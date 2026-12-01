@@ -25,7 +25,7 @@ export function CircuitDossierSections({ circuitId, locale }: { circuitId: strin
     .sort((a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind) || (a.year ?? 0) - (b.year ?? 0));
   const layouts = dossier.layout_timeline.filter(entry => entry.change[locale]?.trim());
   if (!sections.length && !layouts.length) return null;
-  return <div data-testid="circuit-dossier">
+  return <div data-testid="circuit-dossier-sections">
     {sections.map(section => <article key={section.id} data-dossier-kind={section.kind}>
       <h3>{section.title[locale]}</h3>
       <p><small>{kindLabel[section.kind]?.[locale] ?? section.kind}{section.year ? ` · ${section.year}` : ''}</small></p>
