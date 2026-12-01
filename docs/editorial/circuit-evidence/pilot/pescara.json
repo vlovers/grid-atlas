@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 32,
+  "claims": 31,
   "claims_by_type": {
    "statistic": 6,
    "dated_event": 11,
    "measurement": 4,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 11
+   "narrative": 10
   },
   "claims_unaligned_uk": 0,
   "name_agreement": {
    "agree": 10,
    "differ": 0,
    "uk_unrecognised": 1,
-   "no_names": 21
+   "no_names": 20
   },
   "dataset_checks": {
    "supported": 5,
@@ -46,7 +46,7 @@
    "dataset_supported": 3,
    "passages_cover_numbers": 17,
    "passages_partial": 8,
-   "no_passage_in_live_sources": 4,
+   "no_passage_in_live_sources": 3,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
@@ -85,7 +85,7 @@
    "generic": 0,
    "en_uk_issues": 1
   },
-  "evidence_lead_rate": 0.625,
+  "evidence_lead_rate": 0.645,
   "content_complete": false
  },
  "tasks": [
@@ -396,18 +396,6 @@
      "score": 8
     }
    ]
-  },
-  {
-   "claim_id": "pescara:long_history_draft#s8",
-   "circuit_id": "pescara",
-   "block_id": "pescara:long_history_draft",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The extraordinary lap length magnified each delay.",
-   "uk": "Довжина кола збільшувала ціну кожної затримки.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "pescara:corner_group:0#s1",
@@ -1244,11 +1232,11 @@
    "block_id": "pescara:long_history_draft",
    "circuit_id": "pescara",
    "kind": "long_history_draft",
-   "en_words": 137,
-   "uk_words": 121,
-   "sentences": 8,
-   "specificity": 0.153,
-   "lexical_diversity": 0.737,
+   "en_words": 130,
+   "uk_words": 115,
+   "sentences": 7,
+   "specificity": 0.162,
+   "lexical_diversity": 0.746,
    "flags": [],
    "en_uk": [
     "latin_only_in_uk:Ferrari"
