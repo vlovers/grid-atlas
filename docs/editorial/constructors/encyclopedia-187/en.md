@@ -4565,4 +4565,3 @@ The longest driver association by number of recorded seasons is 2: Bernd Schneid
 1989: F1DB reports 16 race entries, 2 race starts, 0 victories and 0 driver podiums. Drivers in race-result records: Aguri Suzuki, Bernd Schneider.
 
 Evidence / Джерела: `f1db-constructors.json`, `f1db-seasons-constructors.json`, `f1db-races-race-results.json`, `f1db-seasons-constructor-standings.json`; exact constructor selector and archive digest in `profiles.json`.
-

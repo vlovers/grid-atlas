@@ -184,7 +184,7 @@ def outputs(collection):
             text.extend([f"## {p['identity']['name']} (`{p['constructor_id']}`)", '',
                          *[para+'\n' for para in p['locales'][locale]],
                          'Evidence / Джерела: `f1db-constructors.json`, `f1db-seasons-constructors.json`, `f1db-races-race-results.json`, `f1db-seasons-constructor-standings.json`; exact constructor selector and archive digest in `profiles.json`.', ''])
-        files[locale+'.md'] = '\n'.join(text)+'\n'
+        files[locale+'.md'] = '\n'.join(text).rstrip()+'\n'
     inventory = ['# Constructor coverage and review queue', '',
         'All 187 identities have reproducible bilingual statistical histories. These are not 187 completed historical biographies. Existing narrative manuscripts remain unchanged and unapproved.', '',
         '| Canonical ID | Seasons | EN / UK words | Existing manuscript sections | Narrative source research | Publication |',

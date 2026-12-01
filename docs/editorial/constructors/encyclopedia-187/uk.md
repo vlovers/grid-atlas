@@ -4565,4 +4565,3 @@ Zakspeed — окремий конструктор в архіві чемпіо�
 1989: F1DB наводить заявки на участь у 16 гонках, старти в 2 гонках, перемоги — 0, подіуми пілотів — 0. Пілоти в записах результатів: Aguri Suzuki, Bernd Schneider.
 
 Evidence / Джерела: `f1db-constructors.json`, `f1db-seasons-constructors.json`, `f1db-races-race-results.json`, `f1db-seasons-constructor-standings.json`; exact constructor selector and archive digest in `profiles.json`.
-
