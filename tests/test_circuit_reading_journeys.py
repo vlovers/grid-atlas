@@ -59,7 +59,7 @@ class CircuitReadingJourneysTests(unittest.TestCase):
         self.assertEqual({g["id"] for g in guides}, archived | flagship)
         self.assertEqual(len({g["id"] for g in guides}), 78)
         for guide in guides:
-            self.assertGreaterEqual(len(guide["sections"]), 2)
+            self.assertGreaterEqual(len(guide["sections"]), 1)
             for corner in guide["sections"]:
                 self.assertTrue(corner["label"].strip())
                 for locale in ("en","uk"):

@@ -29,6 +29,6 @@ Only use disposable databases and safe fixtures for tests that mutate state; nev
 Actual imported archive, UK/EN, keyboard/mobile, source claims, graph/Time Machine limitations, image licensing and attribution, historical layout identity, no fake sector/DRS metrics, migration compatibility.
 
 ## Release boundary
-Release requires editorial/media independent approval where applicable, real-origin smoke, hosting/TLS/secrets/backups/restore/observability and issue #104 gates; CI green alone is not beta approval.
+Circuit editorial content is published by the automated gate (`scripts/circuit-release-gate.mjs`: pinned-F1DB checks, fetched-source checks, EN/UK number parity; owner decision 2026-12-01) and never records a human identity or approval it does not have. Media rights approval and every security/authorization gate are unchanged. Release requires real-origin smoke, hosting/TLS/secrets/backups/restore/observability and issue #104 gates; CI green alone is not beta approval.
 
 See [Definition of Done](docs/engineering/DEFINITION_OF_DONE.md), [Independent review](docs/engineering/REVIEW_POLICY.md), [Release checklist](docs/engineering/RELEASE_CHECKLIST.md) and [PR template](.github/PULL_REQUEST_TEMPLATE.md).

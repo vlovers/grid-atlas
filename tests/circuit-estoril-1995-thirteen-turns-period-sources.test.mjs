@@ -20,7 +20,7 @@ test('1995 Estoril has 13 individually authored bilingual turns, not the 1985 la
   assert.equal(guide.review_status, 'independent_review_pending');
   assert.match(guide.numbering_basis, /period FIA map/);
   assert.ok(!guide.diagram);
-  assert.ok(!release.editions.some(e=>e.circuit_id==='estoril'));
+  assert.ok(!release.editions.some(e=>e.circuit_id==='estoril' && e.actor==='human'));
   assert.match(data.sources['estoril-names'], /AS21\.09\.95\.pdf$/);
   assert.match(data.sources['estoril-map'], /estoril/);
   assert.equal(guide.sections[5].name, 'Parabólica Interior');

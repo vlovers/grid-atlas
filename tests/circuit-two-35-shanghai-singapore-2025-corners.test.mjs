@@ -52,5 +52,5 @@ test('sources and media research do not grant approval', () => {
   assert.equal(manuscript.publication_authorized,false);
   assert.match(manuscript.media_policy,/copyrighted maps referenced by link only/);
   const release=load('../apps/web/src/components/editorial/circuit-release.json');
-  for (const id of expected.keys()) assert.ok(!release.editions.some(e=>e.circuit_id===id));
+  for (const id of expected.keys()) assert.ok(!release.editions.some(e=>e.circuit_id===id && e.actor==='human'));
 });

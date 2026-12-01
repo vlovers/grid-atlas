@@ -14,7 +14,6 @@ import {
 
 const component = readFileSync(new URL('../apps/web/src/components/editorial/circuit-narrative.tsx', import.meta.url), 'utf8');
 const legacy = readFileSync(new URL('../apps/web/src/components/editorial/circuit-history-stories.tsx', import.meta.url), 'utf8');
-const release = JSON.parse(readFileSync(new URL('../apps/web/src/components/editorial/circuit-release.json', import.meta.url), 'utf8'));
 const legacyIds = ['monaco', 'monza', 'suzuka', 'silverstone', 'spa-francorchamps'];
 
 test('all 78 circuits retain a distinct short story, locale and traceable source', () => {

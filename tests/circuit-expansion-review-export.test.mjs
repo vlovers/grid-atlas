@@ -16,7 +16,6 @@ const run = format => {
 };
 const packet = JSON.parse(run('json'));
 const triage = JSON.parse(readFileSync(new URL('docs/editorial/circuit-experience-v3/F1DB_33_EXPANSION_SOURCE_TRIAGE_20261028.json', root), 'utf8'));
-const release = JSON.parse(readFileSync(new URL('apps/web/src/components/editorial/circuit-release.json', root), 'utf8'));
 
 test('offline packet integrates all 165 bilingual drafts from 33 dossiers without publishing', () => {
   assert.equal(packet.kind, 'offline_editorial_review_only');

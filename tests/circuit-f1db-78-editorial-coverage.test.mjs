@@ -17,7 +17,6 @@ test('78 pinned circuit identities each have a distinct bilingual short content 
   assert.equal(audit.summary.pinned_f1db_circuits, 78);
   assert.equal(audit.summary.distinct_circuit_ids_with_bilingual_short_content, 78);
   assert.ok(audit.circuits.every(c => c.short_entry_only && !c.publication_ready && !c.independent_editorial_approval));
-  const releases = read('apps/web/src/components/editorial/circuit-release.json');
   assert.ok(automatedOnly);
   assert.equal(audit.summary.independently_approved_circuit_editions, 0);
   assert.equal(audit.summary.publication_ready_circuits, 0);

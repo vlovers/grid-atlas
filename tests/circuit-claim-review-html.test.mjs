@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+
 import { spawnSync } from 'node:child_process';
 import { automatedOnly } from './fixtures/release-gate.mjs';
 import test from 'node:test';
@@ -61,9 +61,7 @@ test('HTML is a self-contained non-executable research worksheet, not publicatio
   assert.doesNotMatch(html, /<script\b|<img\b|<iframe\b|<form\b|data:image/i);
   assert.doesNotMatch(html, /<link[^>]+href="https?:/i);
   assert.equal(html, run('scripts/render-circuit-claim-review-html.mjs'), 'render is deterministic');
-  const release = JSON.parse(readFileSync(new URL(
-    'apps/web/src/components/editorial/circuit-release.json', root), 'utf8'));
-  assert.ok(automatedOnly, 'human approval gate stays empty');
+  assert.ok(automatedOnly, 'only automated editions exist; no human approval is fabricated');
   assert.equal(queue.summary.publication_ready, 0);
   assert.equal(queue.summary.independently_verified, 0);
 });

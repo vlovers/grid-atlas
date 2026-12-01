@@ -39,7 +39,6 @@ test('19 formerly generic sections now tell specific EN/UK race stories with his
 });
 
 test('distinctive evidence boundaries remain visible in sensitive circuits', () => {
-  const argentina = byId.get('buenos-aires').sections[1];
   const madrid = byId.get('madring').sections[1];
   assert.match(madrid.en, /4\.351.*0\.738/);
   assert.match(madrid.uk, /4,351.*0,738/);

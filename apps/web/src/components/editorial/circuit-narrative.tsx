@@ -21,8 +21,8 @@ function ReviewDetails({ locale }: { locale: Locale }) {
 /** Truthful status for automated editions: AI-assisted source and F1DB checks, no human editorial review. */
 function AutomatedVerificationNote({ locale }: { locale: Locale }) {
   return <details className={styles.review}><summary>{locale === 'uk' ? 'Як перевірено цей текст' : 'How this text was checked'}</summary><p>{locale === 'uk'
-    ? 'Текст перевірено автоматично та за допомогою ШІ: дати, результати й показники звірено з фіксованим набором даних F1DB, а твердження — із цитованими джерелами. Редакційної перевірки людиною не було.'
-    : 'This text was checked automatically and with AI: dates, results and figures against the pinned F1DB dataset, and statements against the cited sources. It has not had a human editorial review.'}</p></details>;
+    ? 'Автоматична перевірка за допомогою ШІ: результати, дати й показники звірено з фіксованим набором даних F1DB, а числа та назви в тексті знайдено в отриманих джерелах цієї траси. Кожне твердження окремо повністю не перевіряли; редакційної перевірки людиною не було.'
+    : 'Automated, AI-assisted check: results, dates and figures were compared with the pinned F1DB dataset, and the numbers and names in the text were found in the sources retrieved for this circuit. Each statement was not individually verified in full, and the text has not had a human editorial review.'}</p></details>;
 }
 
 export function CircuitBiography({ circuitId, locale, allowExpandedEdition = true }: { circuitId: string; locale: Locale; allowExpandedEdition?: boolean }) {

@@ -14,7 +14,7 @@
  * No human identity, signature or approval is ever written. Usage: node scripts/circuit-release-gate.mjs [--check]
  */
 import { createHash } from 'node:crypto';
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { existsSync } from 'node:fs';
 import { extractClaims, loadCorpus, missingTokens } from '../packages/editorial-evidence/src/index.ts';
@@ -60,7 +60,7 @@ for (const id of ids) {
   if (unsupported) reasons.push(`unsupported:${unsupported}`);
   const corpus = corpusFor(id);
   const unresolved = mine.filter(c => ['passages_partial', 'cited_sources_unavailable', 'no_cited_sources'].includes(st(c)) &&
-    (st(c) !== 'passages_partial' || missingTokens(claimText.get(c.claim_id) ?? '', corpus).length > 0)).length;
+    (st(c) === 'no_cited_sources' || !corpus.trim() || missingTokens(claimText.get(c.claim_id) ?? '', corpus).length > 0)).length;
   if (unresolved && !agentCurrent) reasons.push(`unresolved:${unresolved}`);
   const onlyEn = new Set(), onlyUk = new Set();
   for (const b of quality.filter(q => q.circuit_id === id)) for (const i of b.en_uk) {

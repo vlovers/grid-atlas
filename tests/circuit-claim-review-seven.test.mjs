@@ -6,7 +6,6 @@ import { automatedOnly } from './fixtures/release-gate.mjs';
 import { getCircuitContextEvidence } from '../apps/web/src/components/editorial/circuit-context-evidence.ts';
 
 const queue = JSON.parse(readFileSync(new URL('../docs/editorial/circuit-claim-review-seven-20261028.json', import.meta.url), 'utf8'));
-const release = JSON.parse(readFileSync(new URL('../apps/web/src/components/editorial/circuit-release.json', import.meta.url), 'utf8'));
 const expectedIds = ['adelaide', 'aida', 'estoril', 'marina-bay', 'montjuic', 'rouen', 'zolder'];
 const evidenceRoutes = new Set(['candidate-results', 'candidate-context', 'needs-new-evidence', 'editorial-judgment']);
 

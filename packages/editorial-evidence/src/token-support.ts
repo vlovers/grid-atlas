@@ -7,7 +7,7 @@ const fold = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCas
 const STOP = new Set(['grand', 'prix', 'formula', 'world', 'championship', 'british', 'french', 'italian', 'german', 'american', 'australian', 'spanish', 'texan', 'brazilian', 'monaco', 'turn', 'turns']);
 
 export function claimTokens(en: string): string[] {
-  const numbers = en.match(/\d[\d.,  ]*\d|\d/g) ?? [];
+  const numbers = en.match(/\d[\d.,\u00a0 ]*\d|\d/g) ?? [];
   const names = (en.match(/(?<!^)(?<![.!?]\s)\b\p{Lu}[\p{L}'’-]{3,}/gu) ?? []).filter(w => !STOP.has(fold(w)));
   return [...new Set([...numbers.map(n => n.trim()), ...names])];
 }
