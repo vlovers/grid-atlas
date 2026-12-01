@@ -8,6 +8,7 @@ import {
   hasPublicationReadyCornerGuide,
   isCircuitEditionApproved,
 } from '../apps/web/src/components/editorial/circuit-release.ts';
+import { isAutomatedEdition } from './fixtures/release-gate.mjs';
 import { getCircuitContextEvidence } from '../apps/web/src/components/editorial/circuit-context-evidence.ts';
 
 const remaining = ['ain-diab', 'clermont-ferrand', 'dallas', 'detroit', 'pescara', 'porto', 'sebring'];
@@ -53,7 +54,7 @@ test('an edited approval flag and two URLs cannot turn a candidate into an authe
     guide.review_status = 'independent_review_approved';
     for (const section of guide.sections) section.confirmation_status = 'independently_verified';
     assert.equal(hasPublicationReadyCornerGuide('silverstone'), false);
-    assert.equal(isCircuitEditionApproved('silverstone'), false);
+    assert.equal(isCircuitEditionApproved('silverstone'), isAutomatedEdition('silverstone'));
   } finally {
     guide.review_status = originalReview;
     guide.sections.forEach((section, index) => { section.confirmation_status = originalStatuses[index]; });

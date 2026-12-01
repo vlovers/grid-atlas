@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 53,
+  "claims": 50,
   "claims_by_type": {
    "statistic": 9,
    "dated_event": 27,
-   "measurement": 3,
+   "measurement": 2,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 14
+   "narrative": 12
   },
   "claims_unaligned_uk": 4,
   "name_agreement": {
    "agree": 20,
    "differ": 2,
    "uk_unrecognised": 0,
-   "no_names": 27
+   "no_names": 24
   },
   "dataset_checks": {
    "supported": 5,
@@ -45,8 +45,8 @@
    "dataset_conflict": 0,
    "dataset_supported": 4,
    "passages_cover_numbers": 29,
-   "passages_partial": 15,
-   "no_passage_in_live_sources": 5,
+   "passages_partial": 14,
+   "no_passage_in_live_sources": 3,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
@@ -86,7 +86,7 @@
    "generic": 0,
    "en_uk_issues": 3
   },
-  "evidence_lead_rate": 0.623,
+  "evidence_lead_rate": 0.66,
   "content_complete": false
  },
  "tasks": [
@@ -914,39 +914,6 @@
    ]
   },
   {
-   "claim_id": "lusail:corner:lusail-t16#s1",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t16",
-   "claim_type": "measurement",
-   "importance": "critical",
-   "en": "A tidy exit matters greatly: the 2025 FIA map places DRS activation 305 metres after the corner.",
-   "uk": "Чистий вихід особливо важливий: схема FIA 2025 року розташовує активацію DRS за 305 метрів після повороту.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-46370b2f5cef",
-     "passage_sha256": "07aac08475ebd939ad380c291999a334162f343c4cceaa9d33a3c98421f44a94",
-     "offset": 0,
-     "length": 573,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 4
-    },
-    {
-     "source_id": "src-46370b2f5cef",
-     "passage_sha256": "8843d5413695fb5cb05f363b4a8f7a61ad0dc823a9c7f88a65037b776bc70297",
-     "offset": 1262,
-     "length": 175,
-     "numbers_covered": false,
-     "names_matched": [
-      "FIA"
-     ],
-     "score": 2
-    }
-   ]
-  },
-  {
    "claim_id": "lusail:corner_group:0#s1",
    "circuit_id": "lusail",
    "block_id": "lusail:corner_group:0",
@@ -1332,18 +1299,6 @@
    "claim_id": "lusail:origins:1#s3",
    "circuit_id": "lusail",
    "block_id": "lusail:origins:1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Its fast, flowing layout with wide run-offs suited both bikes and cars.",
-   "uk": "Швидка плавна конфігурація із широкими зонами вильоту підходила і мотоциклам, і боліди.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "lusail:origins:1#s4",
-   "circuit_id": "lusail",
-   "block_id": "lusail:origins:1",
    "claim_type": "dated_event",
    "importance": "critical",
    "en": "The motorcycle race later moved to night racing to avoid daytime heat, and MotoGP's 2008 race was the first full night race in that series.",
@@ -1363,7 +1318,7 @@
    ]
   },
   {
-   "claim_id": "lusail:origins:1#s5",
+   "claim_id": "lusail:origins:1#s4",
    "circuit_id": "lusail",
    "block_id": "lusail:origins:1",
    "claim_type": "dated_event",
@@ -1394,18 +1349,6 @@
      "score": 9
     }
    ]
-  },
-  {
-   "claim_id": "lusail:origins:1#s6",
-   "circuit_id": "lusail",
-   "block_id": "lusail:origins:1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The sources opened do not name the designer, the builders or the cost.",
-   "uk": "У відкритих джерелах не названо ні проєктувальника, ні будівельників, ні вартості.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "lusail:legacy_present_day:1#s1",
@@ -1981,6 +1924,20 @@
   },
   {
    "block_id": "lusail:corner:lusail-t12",
+   "circuit_id": "lusail",
+   "kind": "corner_section",
+   "en_words": 0,
+   "uk_words": 0,
+   "sentences": 0,
+   "specificity": 0,
+   "lexical_diversity": 0,
+   "flags": [
+    "en_missing"
+   ],
+   "en_uk": []
+  },
+  {
+   "block_id": "lusail:corner:lusail-t16",
    "circuit_id": "lusail",
    "kind": "corner_section",
    "en_words": 0,

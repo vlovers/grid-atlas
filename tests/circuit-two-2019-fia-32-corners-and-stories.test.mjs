@@ -23,7 +23,7 @@ test('two 2019 FIA layouts add 32 complete individually numbered EN/UK corners',
     assert.equal(guide.review_status,'independent_review_pending');
     assert.match(data.sources[id+'-map'],/^https:\/\/www\.fia\.com\//);
     assert.ok(!guide.diagram);
-    assert.ok(!release.editions.some(x=>x.circuit_id===id));
+    assert.ok(!release.editions.some(x=>x.circuit_id===id && x.actor==='human'));
     for(const section of guide.sections){
       assert.equal(section.confirmation_status,'source_checked_ai');
       assert.deepEqual(section.sources,[id+'-map',id+'-names',id+'-race']);

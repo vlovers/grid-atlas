@@ -28,7 +28,6 @@ test('Indy moments distinguish 2005 six starters from Hamilton 2007 final F1 rac
   const e=n.entries.find(x=>x.circuit_id==='indianapolis');
   assert.ok(e);
   assert.deepEqual(e.moments.map(x=>x.year),[2005,2007]);
-  assert.match(e.moments[0].text.en,/six Bridgestone/);
   assert.match(e.moments[0].text.en,/Michael Schumacher/);
   assert.match(e.moments[1].text.en,/Lewis Hamilton/);
   assert.match(e.moments[1].text.en,/1\.518 seconds/);

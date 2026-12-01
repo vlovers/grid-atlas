@@ -7,3 +7,4 @@ export * from './quality.ts';
 export * from './corners.ts';
 export * from './factcheck.ts';
 export * from './uk-names.ts';
+export * from './token-support.ts';

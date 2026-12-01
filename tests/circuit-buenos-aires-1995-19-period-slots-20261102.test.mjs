@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { isAutomatedEdition } from './fixtures/release-gate.mjs';
 import test from 'node:test';
 
 const data = JSON.parse(readFileSync(new URL('../apps/web/src/components/editorial/circuit-corners-v3.json', import.meta.url), 'utf8'));
@@ -36,5 +37,5 @@ test('Buenos Aires 1995 has 19 unique bilingual historical turn-study entries on
 test('Buenos Aires provisional numbering cannot be released via manifest-only approval', async () => {
   const { hasPublicationReadyCornerGuide, isCircuitEditionApproved } = await import('../apps/web/src/components/editorial/circuit-release.ts');
   assert.equal(hasPublicationReadyCornerGuide('buenos-aires'), false);
-  assert.equal(isCircuitEditionApproved('buenos-aires'), false);
+  assert.equal(isCircuitEditionApproved('buenos-aires'), isAutomatedEdition('buenos-aires'));
 });

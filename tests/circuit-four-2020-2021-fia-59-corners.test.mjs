@@ -43,7 +43,7 @@ test('four historical-era FIA-mapped F1 circuits add 59 individually authored bi
     }
     assert.equal(en.size,spec.turns,id+':duplicate English');
     assert.equal(uk.size,spec.turns,id+':duplicate Ukrainian');
-    assert.ok(!release.editions.some(e=>e.circuit_id===id),id+':not approved');
+    assert.ok(!release.editions.some(e=>e.circuit_id===id && e.actor==='human'),id+':not approved');
   }
 });
 

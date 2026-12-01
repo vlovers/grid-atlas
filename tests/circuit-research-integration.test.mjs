@@ -6,6 +6,7 @@ import test from 'node:test';
 import { candidateCornerGuides, candidateCornerSources, candidateUnnumberedHistoricalRoutes, candidateHistoricalCornerReviewQueue } from '../apps/web/src/components/editorial/circuit-candidates.ts';
 import { publicCircuitStories } from '../apps/web/src/components/editorial/circuit-public-moments.ts';
 import { isCircuitEditionApproved } from '../apps/web/src/components/editorial/circuit-release.ts';
+import { isAutomatedEdition } from './fixtures/release-gate.mjs';
 import { renderCircuitReview } from '../scripts/preview-circuit-v3.mjs';
 
 const load = path => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'));
@@ -38,7 +39,7 @@ test('all 78 identities retain bilingual, source-linked research and fail-closed
   const anchors = new Set();
   for (const record of records) {
     assert.ok(manifest.some(asset => asset.layout_id === record.layout_id), record.circuit_id);
-    assert.equal(isCircuitEditionApproved(record.circuit_id), false);
+    assert.equal(isCircuitEditionApproved(record.circuit_id), isAutomatedEdition(record.circuit_id));
     for (const section of record.sections) {
       if (section.explanation) assert.match(section.explanation.uk, /[А-Яа-яІіЇїЄєҐґ]/);
       const sources = section.source_urls ?? section.sources.map(key => candidateCornerSources[key]);

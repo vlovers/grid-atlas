@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { isAutomatedEdition } from './fixtures/release-gate.mjs';
 import test from 'node:test';
 
 const base = new URL('../apps/web/src/components/editorial/', import.meta.url);
@@ -51,5 +52,5 @@ test('Phoenix bilingual race stories distinguish 1990 and 1991 and remain unappr
   assert.ok(story.moments.every(m => m.text.en.length > 0 && m.text.uk.length > 0));
   const { hasPublicationReadyCornerGuide, isCircuitEditionApproved } = await import('../apps/web/src/components/editorial/circuit-release.ts');
   assert.equal(hasPublicationReadyCornerGuide('phoenix'), false);
-  assert.equal(isCircuitEditionApproved('phoenix'), false);
+  assert.equal(isCircuitEditionApproved('phoenix'), isAutomatedEdition('phoenix'));
 });

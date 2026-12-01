@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { candidateCornerGuides, candidateUnnumberedHistoricalRoutes, candidateUnnumberedGeographicRoutes } from '../apps/web/src/components/editorial/circuit-candidates.ts';
+import { isAutomatedEdition } from './fixtures/release-gate.mjs';
 import { hasPublicationReadyCornerGuide, isCircuitEditionApproved } from '../apps/web/src/components/editorial/circuit-release.ts';
 
 // These source-linked route readings must never be counted as 68 certified turns.
@@ -46,7 +47,7 @@ test('unnumbered route studies do not inflate integrated turn-guide counts or by
   for (const id of expected.keys()) {
     assert.equal(candidateCornerGuides.some(guide => guide.circuit_id === id), false, id);
     assert.equal(hasPublicationReadyCornerGuide(id), false, id);
-    assert.equal(isCircuitEditionApproved(id), false, id);
+    assert.equal(isCircuitEditionApproved(id), isAutomatedEdition(id), id);
   }
 });
 

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { candidateCornerGuides } from '../apps/web/src/components/editorial/circuit-candidates.ts';
+import { isAutomatedEdition } from './fixtures/release-gate.mjs';
 import { hasPublicationReadyCornerGuide, isCircuitEditionApproved } from '../apps/web/src/components/editorial/circuit-release.ts';
 
 test('new historical research cannot become public through a release manifest alone', () => {
@@ -9,7 +10,7 @@ test('new historical research cannot become public through a release manifest al
     assert.ok(guide, id);
     assert.equal(guide.review_status, 'independent_review_pending');
     assert.equal(hasPublicationReadyCornerGuide(id), false, id);
-    assert.equal(isCircuitEditionApproved(id), false, id);
+    assert.equal(isCircuitEditionApproved(id), isAutomatedEdition(id), id);
   }
 });
 

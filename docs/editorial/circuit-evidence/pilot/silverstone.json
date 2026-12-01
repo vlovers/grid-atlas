@@ -20,11 +20,11 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 113,
+  "claims": 111,
   "claims_by_type": {
    "statistic": 10,
    "dated_event": 30,
-   "measurement": 7,
+   "measurement": 5,
    "quotation": 0,
    "interpretation": 0,
    "narrative": 66
@@ -34,10 +34,10 @@
    "agree": 14,
    "differ": 0,
    "uk_unrecognised": 2,
-   "no_names": 61
+   "no_names": 59
   },
   "dataset_checks": {
-   "supported": 15,
+   "supported": 11,
    "conflict": 0,
    "unmatched": 0
   },
@@ -45,7 +45,7 @@
    "dataset_conflict": 0,
    "dataset_supported": 2,
    "passages_cover_numbers": 89,
-   "passages_partial": 12,
+   "passages_partial": 10,
    "no_passage_in_live_sources": 7,
    "cited_sources_unavailable": 2,
    "no_cited_sources": 1
@@ -87,7 +87,7 @@
    "generic": 0,
    "en_uk_issues": 1
   },
-  "evidence_lead_rate": 0.805,
+  "evidence_lead_rate": 0.82,
   "content_complete": false
  },
  "tasks": [
@@ -3664,76 +3664,6 @@
    "claim_id": "silverstone:layout:silverstone-5#s1",
    "circuit_id": "silverstone",
    "block_id": "silverstone:layout:silverstone-5",
-   "claim_type": "measurement",
-   "importance": "critical",
-   "en": "F1DB records a shorter lap (5.057 km) with 17 turns.",
-   "uk": "F1DB фіксує коротше коло (5,057 км) із 17 поворотами.",
-   "status": "passages_partial",
-   "dataset": [
-    {
-     "kind": "layout_length",
-     "status": "supported",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:silverstone-5",
-       "field": "length_km"
-      }
-     ],
-     "detail": "5.057 km matches silverstone-5."
-    },
-    {
-     "kind": "turn_count",
-     "status": "supported",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:silverstone-5",
-       "field": "turns"
-      },
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:silverstone-6",
-       "field": "turns"
-      },
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:silverstone-7",
-       "field": "turns"
-      }
-     ],
-     "detail": "17 turns matches silverstone-5, silverstone-6, silverstone-7."
-    }
-   ],
-   "passages": [
-    {
-     "source_id": "src-7122a88532ef",
-     "passage_sha256": "f339575b17939b71b305917aff9bf04f1fc71e55719a95ef8ecae4cf605f0859",
-     "offset": 362,
-     "length": 160,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 4
-    },
-    {
-     "source_id": "src-7122a88532ef",
-     "passage_sha256": "a0738eb1291594f5f19b2c623147bc655593b1d245bd94048478e4bfbcad8c3d",
-     "offset": 7531,
-     "length": 224,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 4
-    }
-   ]
-  },
-  {
-   "claim_id": "silverstone:layout:silverstone-5#s2",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:layout:silverstone-5",
    "claim_type": "dated_event",
    "importance": "critical",
    "en": "Motor Sport Magazine describes corners being reprofiled and run-off areas enlarged for safety between 1994 and 1997 with the Abbey chicane tweaked, and Autosport notes that by 1995 the track turned right after Bridge towards Priory.",
@@ -3767,7 +3697,7 @@
    ]
   },
   {
-   "claim_id": "silverstone:layout:silverstone-5#s3",
+   "claim_id": "silverstone:layout:silverstone-5#s2",
    "circuit_id": "silverstone",
    "block_id": "silverstone:layout:silverstone-5",
    "claim_type": "dated_event",
@@ -3799,76 +3729,6 @@
   },
   {
    "claim_id": "silverstone:layout:silverstone-6#s1",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:layout:silverstone-6",
-   "claim_type": "measurement",
-   "importance": "critical",
-   "en": "F1DB lists a one-season variant of 5.072 km with 17 turns.",
-   "uk": "F1DB наводить односезонний варіант довжиною 5,072 км із 17 поворотами.",
-   "status": "passages_partial",
-   "dataset": [
-    {
-     "kind": "layout_length",
-     "status": "supported",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:silverstone-6",
-       "field": "length_km"
-      }
-     ],
-     "detail": "5.072 km matches silverstone-6."
-    },
-    {
-     "kind": "turn_count",
-     "status": "supported",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:silverstone-5",
-       "field": "turns"
-      },
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:silverstone-6",
-       "field": "turns"
-      },
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:silverstone-7",
-       "field": "turns"
-      }
-     ],
-     "detail": "17 turns matches silverstone-5, silverstone-6, silverstone-7."
-    }
-   ],
-   "passages": [
-    {
-     "source_id": "src-7122a88532ef",
-     "passage_sha256": "f339575b17939b71b305917aff9bf04f1fc71e55719a95ef8ecae4cf605f0859",
-     "offset": 362,
-     "length": 160,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 4
-    },
-    {
-     "source_id": "src-7122a88532ef",
-     "passage_sha256": "a0738eb1291594f5f19b2c623147bc655593b1d245bd94048478e4bfbcad8c3d",
-     "offset": 7531,
-     "length": 224,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 4
-    }
-   ]
-  },
-  {
-   "claim_id": "silverstone:layout:silverstone-6#s2",
    "circuit_id": "silverstone",
    "block_id": "silverstone:layout:silverstone-6",
    "claim_type": "dated_event",

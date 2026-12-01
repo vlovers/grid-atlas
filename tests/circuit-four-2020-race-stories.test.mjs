@@ -19,7 +19,7 @@ test('four race-era guides have original bilingual biographies and eight individ
       assert.ok(entry.biography.text[locale].trim().split(/\s+/).length> 0,id+':'+locale);
     }
     assert.match(entry.biography.source,/^https:\/\/www\.formula1\.com\//);
-    assert.ok(!release.editions.some(x=>x.circuit_id===id),id+':no publication approval');
+    assert.ok(!release.editions.some(x=>x.circuit_id===id && x.actor==='human'),id+':no publication approval');
     for(const moment of entry.moments){
       assert.equal(moment.year,2020);
       assert.match(moment.source,/^https:\/\/www\.formula1\.com\/en\//);

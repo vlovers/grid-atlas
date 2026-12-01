@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { isAutomatedEdition } from './fixtures/release-gate.mjs';
 import test from 'node:test';
 
 const corners = JSON.parse(readFileSync(new URL('../apps/web/src/components/editorial/circuit-corners-v3.json', import.meta.url), 'utf8'));
@@ -55,6 +56,6 @@ test('historically unverified corner numbering cannot pass the publication gate'
   const {hasPublicationReadyCornerGuide,isCircuitEditionApproved}=await import('../apps/web/src/components/editorial/circuit-release.ts');
   for(const [id] of expected){
     assert.equal(hasPublicationReadyCornerGuide(id),false,id);
-    assert.equal(isCircuitEditionApproved(id),false,id);
+    assert.equal(isCircuitEditionApproved(id), isAutomatedEdition(id),id);
   }
 });

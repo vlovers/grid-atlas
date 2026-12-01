@@ -18,6 +18,13 @@ function ReviewDetails({ locale }: { locale: Locale }) {
     : 'Short summaries of the cited sources, checked with AI. Independent editorial approval remains pending. Race links appear only when the archive identifies exactly one event for the year; stories spanning several years are not linked to a single race.'}</p></details>;
 }
 
+/** Truthful status for automated editions: AI-assisted source and F1DB checks, no human editorial review. */
+function AutomatedVerificationNote({ locale }: { locale: Locale }) {
+  return <details className={styles.review}><summary>{locale === 'uk' ? 'Як перевірено цей текст' : 'How this text was checked'}</summary><p>{locale === 'uk'
+    ? 'Текст перевірено автоматично та за допомогою ШІ: дати, результати й показники звірено з фіксованим набором даних F1DB, а твердження — із цитованими джерелами. Редакційної перевірки людиною не було.'
+    : 'This text was checked automatically and with AI: dates, results and figures against the pinned F1DB dataset, and statements against the cited sources. It has not had a human editorial review.'}</p></details>;
+}
+
 export function CircuitBiography({ circuitId, locale, allowExpandedEdition = true }: { circuitId: string; locale: Locale; allowExpandedEdition?: boolean }) {
   const candidate = circuitNarratives.find(entry => entry.circuit_id === circuitId);
   const approved = allowExpandedEdition && isCircuitEditionApproved(circuitId);
@@ -26,7 +33,7 @@ export function CircuitBiography({ circuitId, locale, allowExpandedEdition = tru
   const previous = getPublicCircuitStory(circuitId);
   const uk = locale === 'uk';
   return <div data-testid="circuit-biography"><h2>{uk ? 'Історія траси' : 'Circuit history'}</h2>
-    {biography ? <><h3>{biography.title[locale]}</h3><p>{biography.text[locale]}</p><a href={biography.source} target="_blank" rel="noopener noreferrer">{uk ? 'Джерело · Formula 1' : 'Source · Formula 1'} ↗</a><ReviewDetails locale={locale} /></>
+    {biography ? <><h3>{biography.title[locale]}</h3><p>{biography.text[locale]}</p>{approved ? <AutomatedVerificationNote locale={locale} /> : null}<a href={biography.source} target="_blank" rel="noopener noreferrer">{uk ? 'Джерело · Formula 1' : 'Source · Formula 1'} ↗</a><ReviewDetails locale={locale} /></>
       : previous ? <><h3>{previous.title[locale]}</h3><p>{previous.description[locale]}</p><p><a href="#circuit-moments">{uk ? 'Джерело та контекст події ↓' : 'Event source and context ↓'}</a></p><ReviewDetails locale={locale} /></>
         : <p>{uk ? 'Окремий нарис історії цієї траси ще не підготовлено. Нижче можна дослідити її конфігурації та Гран-прі.' : 'A dedicated circuit history is not available yet. Explore its layouts and Grands Prix below.'}</p>}
   </div>;

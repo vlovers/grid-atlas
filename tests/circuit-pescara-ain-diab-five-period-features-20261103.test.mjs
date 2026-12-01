@@ -5,6 +5,7 @@ import {
   candidateUnnumberedHistoricalRoutes,
   candidateUnnumberedPeriodBendStudies,
 } from '../apps/web/src/components/editorial/circuit-candidates.ts';
+import { isAutomatedEdition } from './fixtures/release-gate.mjs';
 import { hasPublicationReadyCornerGuide, isCircuitEditionApproved } from '../apps/web/src/components/editorial/circuit-release.ts';
 
 const expected = {
@@ -68,7 +69,7 @@ test('five source-bound historical features preserve the distinction between thr
     assert.equal(uk.size, entries.length);
     assert.equal(candidateCornerGuides.some(guide => guide.circuit_id === id), false);
     assert.equal(hasPublicationReadyCornerGuide(id), false);
-    assert.equal(isCircuitEditionApproved(id), false);
+    assert.equal(isCircuitEditionApproved(id), isAutomatedEdition(id));
     total += entries.length;
   }
   assert.equal(total, 5);

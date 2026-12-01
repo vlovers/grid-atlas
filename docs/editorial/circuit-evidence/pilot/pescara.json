@@ -20,24 +20,24 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 29,
+  "claims": 25,
   "claims_by_type": {
    "statistic": 6,
-   "dated_event": 11,
-   "measurement": 4,
+   "dated_event": 10,
+   "measurement": 2,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 8
+   "narrative": 7
   },
   "claims_unaligned_uk": 0,
   "name_agreement": {
    "agree": 10,
    "differ": 0,
    "uk_unrecognised": 1,
-   "no_names": 18
+   "no_names": 14
   },
   "dataset_checks": {
-   "supported": 5,
+   "supported": 3,
    "conflict": 0,
    "unmatched": 1
   },
@@ -45,8 +45,8 @@
    "dataset_conflict": 0,
    "dataset_supported": 3,
    "passages_cover_numbers": 17,
-   "passages_partial": 8,
-   "no_passage_in_live_sources": 1,
+   "passages_partial": 5,
+   "no_passage_in_live_sources": 0,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
@@ -85,7 +85,7 @@
    "generic": 0,
    "en_uk_issues": 1
   },
-  "evidence_lead_rate": 0.69,
+  "evidence_lead_rate": 0.8,
   "content_complete": false
  },
  "tasks": [
@@ -260,41 +260,6 @@
    "claim_id": "pescara:long_history_draft#s3",
    "circuit_id": "pescara",
    "block_id": "pescara:long_history_draft",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Pescara hosted just one World Championship Grand Prix, in 1957, and its 25.6-kilometre lap remains the longest of any championship layout.",
-   "uk": "Пескара прийняла лише один заліковий Гран-прі, у 1957 році, і її коло завдовжки 25,6 кілометра досі залишається найдовшим серед усіх трас чемпіонату.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-98f89c9b20b2",
-     "passage_sha256": "c4788ac9ff892632af54568063b68b34fb3ec194fccc5360dc101b16a53548bd",
-     "offset": 0,
-     "length": 153,
-     "numbers_covered": false,
-     "names_matched": [
-      "Pescara"
-     ],
-     "score": 10
-    },
-    {
-     "source_id": "src-a2df826858d1",
-     "passage_sha256": "f46b06ae646589f91625367188303a648d67b11ac09f6bc4e657b46c1d28b373",
-     "offset": 0,
-     "length": 489,
-     "numbers_covered": false,
-     "names_matched": [
-      "Pescara"
-     ],
-     "score": 9
-    }
-   ]
-  },
-  {
-   "claim_id": "pescara:long_history_draft#s4",
-   "circuit_id": "pescara",
-   "block_id": "pescara:long_history_draft",
    "claim_type": "narrative",
    "importance": "standard",
    "en": "The period report records a decisive mechanical sequence: Musso's engine seized on lap ten.",
@@ -316,7 +281,7 @@
    ]
   },
   {
-   "claim_id": "pescara:long_history_draft#s5",
+   "claim_id": "pescara:long_history_draft#s4",
    "circuit_id": "pescara",
    "block_id": "pescara:long_history_draft",
    "claim_type": "narrative",
@@ -351,7 +316,7 @@
    ]
   },
   {
-   "claim_id": "pescara:long_history_draft#s6",
+   "claim_id": "pescara:long_history_draft#s5",
    "circuit_id": "pescara",
    "block_id": "pescara:long_history_draft",
    "claim_type": "statistic",
@@ -389,55 +354,6 @@
    "claim_id": "pescara:corner_group:0#s1",
    "circuit_id": "pescara",
    "block_id": "pescara:corner_group:0",
-   "claim_type": "measurement",
-   "importance": "critical",
-   "en": "The Pescara road course ran for roughly 25.6 kilometres through the Abruzzo countryside, including the inland climb, a long straight back down towards the sea and the coast road.",
-   "uk": "Дорожнє кільце Пескари простягалося приблизно на 25,6 кілометра через пагорби Абруццо, з підйомом углиб суходолу, довгою прямою назад до моря та прибережною дорогою.",
-   "status": "passages_partial",
-   "dataset": [
-    {
-     "kind": "layout_length",
-     "status": "supported",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:pescara-1",
-       "field": "length_km"
-      }
-     ],
-     "detail": "25.6 km matches pescara-1."
-    }
-   ],
-   "passages": [
-    {
-     "source_id": "src-a2df826858d1",
-     "passage_sha256": "804a6ed9141d132c5e15364e1bab708913cbc15a19234674906dd963fc433627",
-     "offset": 490,
-     "length": 407,
-     "numbers_covered": false,
-     "names_matched": [
-      "Pescara"
-     ],
-     "score": 10
-    },
-    {
-     "source_id": "src-a2df826858d1",
-     "passage_sha256": "f46b06ae646589f91625367188303a648d67b11ac09f6bc4e657b46c1d28b373",
-     "offset": 0,
-     "length": 489,
-     "numbers_covered": false,
-     "names_matched": [
-      "Pescara"
-     ],
-     "score": 7
-    }
-   ]
-  },
-  {
-   "claim_id": "pescara:corner_group:0#s2",
-   "circuit_id": "pescara",
-   "block_id": "pescara:corner_group:0",
    "claim_type": "dated_event",
    "importance": "critical",
    "en": "It hosted a single Formula 1 World Championship race in 1957.",
@@ -466,7 +382,7 @@
    ]
   },
   {
-   "claim_id": "pescara:corner_group:0#s3",
+   "claim_id": "pescara:corner_group:0#s2",
    "circuit_id": "pescara",
    "block_id": "pescara:corner_group:0",
    "claim_type": "dated_event",
@@ -788,51 +704,6 @@
    ]
   },
   {
-   "claim_id": "pescara:origins:1#s6",
-   "circuit_id": "pescara",
-   "block_id": "pescara:origins:1",
-   "claim_type": "measurement",
-   "importance": "critical",
-   "en": "The lap was roughly 25.6 km, and the circuit ran until 1961.",
-   "uk": "Коло становило приблизно 25,6 км, а траса працювала до 1961 року.",
-   "status": "passages_partial",
-   "dataset": [
-    {
-     "kind": "layout_length",
-     "status": "supported",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:pescara-1",
-       "field": "length_km"
-      }
-     ],
-     "detail": "25.6 km matches pescara-1."
-    }
-   ],
-   "passages": [
-    {
-     "source_id": "src-68540f96b892",
-     "passage_sha256": "2eb124d38df1e0506f145fb21c3f6347a876761df7118fe71c71b89a2c57e81e",
-     "offset": 3457,
-     "length": 98,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 5
-    },
-    {
-     "source_id": "src-1bfbf94cc3be",
-     "passage_sha256": "8682ff454bfb93d38d5a87cc6e15022d91ee3eaf378f863c815ec88cfb81f8eb",
-     "offset": 317,
-     "length": 148,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 5
-    }
-   ]
-  },
-  {
    "claim_id": "pescara:defining_moment:1957#s1",
    "circuit_id": "pescara",
    "block_id": "pescara:defining_moment:1957",
@@ -1084,18 +955,6 @@
    ]
   },
   {
-   "claim_id": "pescara:legacy_present_day:1#s3",
-   "circuit_id": "pescara",
-   "block_id": "pescara:legacy_present_day:1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The public roads on which the course was laid still exist, with several roundabouts added over the years.",
-   "uk": "Громадські дороги, якими проходила траса, існують досі, але за ці роки на них додали кілька кільцевих розв'язок.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "pescara:historical_fact:1#s1",
    "circuit_id": "pescara",
    "block_id": "pescara:historical_fact:1",
@@ -1208,11 +1067,11 @@
    "block_id": "pescara:long_history_draft",
    "circuit_id": "pescara",
    "kind": "long_history_draft",
-   "en_words": 110,
-   "uk_words": 100,
-   "sentences": 6,
-   "specificity": 0.191,
-   "lexical_diversity": 0.773,
+   "en_words": 88,
+   "uk_words": 77,
+   "sentences": 5,
+   "specificity": 0.148,
+   "lexical_diversity": 0.841,
    "flags": [],
    "en_uk": [
     "latin_only_in_uk:Ferrari"

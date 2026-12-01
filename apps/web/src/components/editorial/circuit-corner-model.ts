@@ -1,5 +1,5 @@
 import { candidateCornerGuides, candidateCornerSources } from './circuit-candidates.ts';
-import { isCircuitEditionApproved } from './circuit-release.ts';
+import { hasPublicationReadyCornerGuide, isCircuitEditionApproved } from './circuit-release.ts';
 
 export type CornerSection = {
   id: string; numbers: number[]; name: string | null; aliases: string[];
@@ -13,7 +13,9 @@ export const cornerGuides = candidateCornerGuides as CornerGuide[];
 
 /** Never project a modern guide onto a different or unavailable historical layout. */
 export function cornerGuideFor(circuitId: string, availableLayouts: readonly string[]) {
-  return isCircuitEditionApproved(circuitId) ? cornerGuides.find(guide => guide.circuit_id === circuitId && availableLayouts.includes(guide.layout_id)) ?? null : null;
+  // Numbered-turn guides additionally need a dated numbered map with a verified apex crosswalk; narrative
+  // publication alone never exposes them.
+  return isCircuitEditionApproved(circuitId) && hasPublicationReadyCornerGuide(circuitId) ? cornerGuides.find(guide => guide.circuit_id === circuitId && availableLayouts.includes(guide.layout_id)) ?? null : null;
 }
 
 /** Individual turns retain the section name, never an invented unique name. */

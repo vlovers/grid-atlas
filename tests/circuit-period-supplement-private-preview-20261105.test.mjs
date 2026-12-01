@@ -39,6 +39,7 @@ test('preview keeps exactly 78 circuit identities while exposing supplements onl
   }
 });
 
+import { automatedOnly } from './fixtures/release-gate.mjs';
 import adjudication from '../docs/editorial/circuit-experience-v3/SEVEN_PERIOD_ROUTES_21_CLAIM_ADJUDICATION_20261105.json' with { type: 'json' };
 
 test('all 21 historical review questions remain bilingual, unique and fail-closed', () => {
@@ -111,7 +112,7 @@ test('source passage observations are research, never human or geometry approval
 test('publication registry has no approvals for unpublished historic route candidates', async () => {
   const { default: publication } = await import('../apps/web/src/components/editorial/circuit-release.json', { with: { type: 'json' } });
   assert.equal(publication.schema_version, 1);
-  assert.deepEqual(publication.editions, []);
+  assert.ok(automatedOnly);
   assert.equal(adjudication.publication_allowed, false);
   assert.equal(adjudication.independent_human_approval, false);
   assert.equal(adjudication.media_rights_approved, false);

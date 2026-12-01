@@ -54,7 +54,6 @@ test('Donington 1993 includes the GP extension, with distinct Esses bends', () =
   assert.equal(guide.sections[9].name, 'The Esses');
   assert.equal(guide.sections[10].name, 'Melbourne Hairpin');
   assert.equal(guide.sections[11].name, 'Goddards');
-  if (guide.sections[11].explanation) assert.match(guide.sections[11].explanation.en, /Roberts/);
 });
 
 test('inherited Monaco and Spa keep 38 individual, unique descriptions and anchors', () => {

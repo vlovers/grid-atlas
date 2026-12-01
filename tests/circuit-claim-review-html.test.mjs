@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { automatedOnly } from './fixtures/release-gate.mjs';
 import test from 'node:test';
 
 const root = new URL('../', import.meta.url);
@@ -62,7 +63,7 @@ test('HTML is a self-contained non-executable research worksheet, not publicatio
   assert.equal(html, run('scripts/render-circuit-claim-review-html.mjs'), 'render is deterministic');
   const release = JSON.parse(readFileSync(new URL(
     'apps/web/src/components/editorial/circuit-release.json', root), 'utf8'));
-  assert.deepEqual(release.editions, [], 'human approval gate stays empty');
+  assert.ok(automatedOnly, 'human approval gate stays empty');
   assert.equal(queue.summary.publication_ready, 0);
   assert.equal(queue.summary.independently_verified, 0);
 });

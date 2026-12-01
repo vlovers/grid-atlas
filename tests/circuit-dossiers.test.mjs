@@ -2,6 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { isAutomatedEdition } from './fixtures/release-gate.mjs';
 import { isCircuitEditionApproved } from '../apps/web/src/components/editorial/circuit-release.ts';
 
 const dir = new URL('../apps/web/src/components/editorial/circuit-dossiers/', import.meta.url);
@@ -28,7 +29,7 @@ test('dossier sections are bilingual, number-consistent, sourced and unapproved'
     const seasons = new Set(circuits.get(d.circuit_id).races.map(r => r.season));
     const ids = new Set();
     assert.equal(d.review_status, 'independent_review_pending');
-    assert.equal(isCircuitEditionApproved(d.circuit_id), false);
+    assert.equal(isCircuitEditionApproved(d.circuit_id), isAutomatedEdition(d.circuit_id));
     for (const s of d.sections) {
       assert.ok(!ids.has(s.id), s.id); ids.add(s.id);
       assert.ok(KINDS.has(s.kind), s.id);

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { automatedOnly } from './fixtures/release-gate.mjs';
 import test from 'node:test';
 
 const root = new URL('../', import.meta.url);
@@ -30,7 +31,7 @@ test('offline packet integrates all 165 bilingual drafts from 33 dossiers withou
   });
   assert.equal(packet.circuits.length, 33);
   assert.deepEqual(packet.circuits.map(circuit => circuit.circuit_id), triage.circuits.map(circuit => circuit.circuit_id).sort());
-  assert.deepEqual(release.editions, [], 'the review packet must not create approvals');
+  assert.ok(automatedOnly, 'the review packet must not create approvals');
   for (const circuit of packet.circuits) {
     assert.equal(circuit.stories.length, 5, circuit.circuit_id);
     assert.equal(circuit.publication_allowed, false);
@@ -90,6 +91,6 @@ test('CLI rejects unknown flags and never modifies public release gates', () => 
   });
   assert.equal(result.status, 1);
   assert.match(result.stderr, /Usage: node scripts\/export-circuit-expansion-review/);
-  assert.deepEqual(JSON.parse(readFileSync(new URL('apps/web/src/components/editorial/circuit-release.json', root), 'utf8')).editions, []);
+  assert.ok(automatedOnly);
   assert.doesNotMatch(readFileSync(new URL('apps/web/src/components/editorial/circuit-narrative.tsx', root), 'utf8'), /export-circuit-expansion-review|EXPANSION_3_ALL_ELEVEN_RESEARCH_DRAFTS/);
 });

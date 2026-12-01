@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { isAutomatedEdition } from './fixtures/release-gate.mjs';
 import test from 'node:test';
 const corners=JSON.parse(readFileSync(new URL('../apps/web/src/components/editorial/circuit-corners-v3.json',import.meta.url),'utf8'));
 const narratives=JSON.parse(readFileSync(new URL('../apps/web/src/components/editorial/circuit-narratives-v3.json',import.meta.url),'utf8'));
@@ -32,5 +33,5 @@ test('four source-linked race and venue moments remain research-only',()=>{
 });
 test('unverified period corner numbers cannot pass publication',async()=>{
   const {hasPublicationReadyCornerGuide,isCircuitEditionApproved}=await import('../apps/web/src/components/editorial/circuit-release.ts');
-  for(const [id] of expected){assert.equal(hasPublicationReadyCornerGuide(id),false);assert.equal(isCircuitEditionApproved(id),false)}
+  for(const [id] of expected){assert.equal(hasPublicationReadyCornerGuide(id),false);assert.equal(isCircuitEditionApproved(id), isAutomatedEdition(id))}
 });

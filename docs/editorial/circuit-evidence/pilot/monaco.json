@@ -20,33 +20,33 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 42,
+  "claims": 35,
   "claims_by_type": {
-   "statistic": 2,
-   "dated_event": 21,
-   "measurement": 4,
+   "statistic": 1,
+   "dated_event": 19,
+   "measurement": 2,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 15
+   "narrative": 13
   },
   "claims_unaligned_uk": 2,
   "name_agreement": {
-   "agree": 3,
+   "agree": 2,
    "differ": 0,
    "uk_unrecognised": 1,
-   "no_names": 36
+   "no_names": 30
   },
   "dataset_checks": {
-   "supported": 6,
+   "supported": 3,
    "conflict": 0,
-   "unmatched": 2
+   "unmatched": 1
   },
   "factcheck_status": {
    "dataset_conflict": 0,
    "dataset_supported": 1,
    "passages_cover_numbers": 24,
-   "passages_partial": 13,
-   "no_passage_in_live_sources": 2,
+   "passages_partial": 8,
+   "no_passage_in_live_sources": 0,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 2
   },
@@ -83,9 +83,9 @@
    "shallow": 0,
    "repetitive": 0,
    "generic": 0,
-   "en_uk_issues": 0
+   "en_uk_issues": 1
   },
-  "evidence_lead_rate": 0.595,
+  "evidence_lead_rate": 0.714,
   "content_complete": false
  },
  "tasks": [
@@ -711,111 +711,6 @@
    "block_id": "monaco:formula1_history:1",
    "claim_type": "dated_event",
    "importance": "critical",
-   "en": "F1DB records 72 championship races at the circuit, from 1950 and 1955 through to 2026, with no Monaco race listed for 2020.",
-   "uk": "F1DB фіксує 72 чемпіонатні гонки на цій трасі — з 1950 і 1955 років до 2026 року, причому на 2020 рік етапу в Монако немає.",
-   "status": "passages_partial",
-   "dataset": [
-    {
-     "kind": "race_year",
-     "status": "unmatched",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "circuit:monaco",
-       "field": "first_season"
-      }
-     ],
-     "detail": "2020: no monaco championship race in F1DB (may be a non-championship event, opening date or another venue)."
-    }
-   ],
-   "passages": [
-    {
-     "source_id": "src-d91c353083cc",
-     "passage_sha256": "a9052401a1877369348ea5006f3afa49d312c0a53655b79783537c6a265ec7e5",
-     "offset": 1217,
-     "length": 131,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 13
-    },
-    {
-     "source_id": "src-4e79df1aac49",
-     "passage_sha256": "d9ce224085ca04d2416f25791a0fe8cada9b04e1a11db72e6e12670a54e2eba2",
-     "offset": 1019,
-     "length": 403,
-     "numbers_covered": false,
-     "names_matched": [
-      "Monaco"
-     ],
-     "score": 13
-    }
-   ]
-  },
-  {
-   "claim_id": "monaco:formula1_history:1#s3",
-   "circuit_id": "monaco",
-   "block_id": "monaco:formula1_history:1",
-   "claim_type": "measurement",
-   "importance": "critical",
-   "en": "Across those years the lap changed repeatedly, from 3.18 km in 1950 to 3.337 km today, as the harbour area, the pool section and the pits were rebuilt.",
-   "uk": "За ці роки коло неодноразово змінювалося: від 3.18 км у 1950 році до 3.337 км сьогодні — через перебудову ділянки біля гавані, секції біля басейну та піт-лейну.",
-   "status": "passages_partial",
-   "dataset": [
-    {
-     "kind": "layout_length",
-     "status": "supported",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:monaco-1",
-       "field": "length_km"
-      }
-     ],
-     "detail": "3.18 km matches monaco-1."
-    },
-    {
-     "kind": "layout_length",
-     "status": "supported",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:monaco-6",
-       "field": "length_km"
-      }
-     ],
-     "detail": "3.337 km matches monaco-6."
-    }
-   ],
-   "passages": [
-    {
-     "source_id": "src-d91c353083cc",
-     "passage_sha256": "fd184f32ba7c27dfcb297fddff5b1440cde0c9d6dc4aa0d22111f8e64e53e566",
-     "offset": 481,
-     "length": 426,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 7
-    },
-    {
-     "source_id": "src-4e79df1aac49",
-     "passage_sha256": "b4c8db5080ee7bbd443699ee85a3ed43f047bbbe979940fcaebcdc523e9865e1",
-     "offset": 2256,
-     "length": 216,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 5
-    }
-   ]
-  },
-  {
-   "claim_id": "monaco:formula1_history:1#s4",
-   "circuit_id": "monaco",
-   "block_id": "monaco:formula1_history:1",
-   "claim_type": "dated_event",
-   "importance": "critical",
    "en": "The streets are very narrow, which makes passing difficult: Formula 1 records no passing moves at all in 2003.",
    "uk": "Вулиці дуже вузькі, тому обганяти складно: Формула 1 зафіксувала нуль обгонів у гонці 2003 року.",
    "status": "passages_partial",
@@ -842,40 +737,7 @@
    ]
   },
   {
-   "claim_id": "monaco:formula1_history:1#s5",
-   "circuit_id": "monaco",
-   "block_id": "monaco:formula1_history:1",
-   "claim_type": "statistic",
-   "importance": "critical",
-   "en": "The winners list reflects the premium on qualifying and precision, with Ayrton Senna winning six times between 1987 and 1993, Graham Hill five times in the 1960s and Michael Schumacher five times.",
-   "uk": "Список переможців відображає значення кваліфікації та точності: Айртон Сенна вигравав шість разів між 1987 і 1993 роками, Ґрем Гілл — п'ять разів у 1960-х, Міхаель Шумахер — п'ять разів.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-d91c353083cc",
-     "passage_sha256": "fd184f32ba7c27dfcb297fddff5b1440cde0c9d6dc4aa0d22111f8e64e53e566",
-     "offset": 481,
-     "length": 426,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 3
-    },
-    {
-     "source_id": "src-4e79df1aac49",
-     "passage_sha256": "4ba2267300f155d1fb3e709fcef322b62410de75f97b35ffa02789d0b5f940ff",
-     "offset": 3806,
-     "length": 274,
-     "numbers_covered": false,
-     "names_matched": [
-      "Senna"
-     ],
-     "score": 3
-    }
-   ]
-  },
-  {
-   "claim_id": "monaco:formula1_history:1#s6",
+   "claim_id": "monaco:formula1_history:1#s3",
    "circuit_id": "monaco",
    "block_id": "monaco:formula1_history:1",
    "claim_type": "measurement",
@@ -1096,18 +958,6 @@
    "block_id": "monaco:layout:monaco-1",
    "claim_type": "narrative",
    "importance": "standard",
-   "en": "The original street route used for the first World Championship race.",
-   "uk": "Початковий міський маршрут, який використали в першій гонці чемпіонату світу.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "monaco:layout:monaco-1#s2",
-   "circuit_id": "monaco",
-   "block_id": "monaco:layout:monaco-1",
-   "claim_type": "narrative",
-   "importance": "standard",
    "en": "Motor Sport's history describes its sections as Sainte Dévote, Beau Rivage, Massenet, Casino Square, the Mirabeau corners, the Station Hairpin, Portier, the Tir-aux-Pigeons tunnel, the Chicane du Port, Tabac and a Gasworks hairpin.",
    "uk": "Історія в Motor Sport описує його ділянки: Sainte Dévote, Beau Rivage, Massenet, Casino Square, повороти Mirabeau, шпилька Station, Portier, тунель Tir-aux-Pigeons, Chicane du Port, Tabac і шпилька Gasworks.",
    "status": "passages_cover_numbers",
@@ -1146,57 +996,6 @@
   },
   {
    "claim_id": "monaco:layout:monaco-2#s1",
-   "circuit_id": "monaco",
-   "block_id": "monaco:layout:monaco-2",
-   "claim_type": "measurement",
-   "importance": "critical",
-   "en": "From 1955 the Chicane du Port was repositioned, slightly reducing the distance of the lap to 3.145 km.",
-   "uk": "З 1955 року Chicane du Port змістили, через що довжина кола дещо зменшилася до 3.145 км.",
-   "status": "passages_partial",
-   "dataset": [
-    {
-     "kind": "layout_length",
-     "status": "supported",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "layout:monaco-2",
-       "field": "length_km"
-      }
-     ],
-     "detail": "3.145 km matches monaco-2."
-    }
-   ],
-   "passages": [
-    {
-     "source_id": "src-4e79df1aac49",
-     "passage_sha256": "705d1d1eedac3ba48fc494e491091dd8585d763c3395a715f3740decda7609a2",
-     "offset": 2627,
-     "length": 238,
-     "numbers_covered": false,
-     "names_matched": [
-      "Chicane",
-      "Port"
-     ],
-     "score": 12
-    },
-    {
-     "source_id": "src-4e79df1aac49",
-     "passage_sha256": "8f573901c60a5ade4f426a60d8c83462dea7d51a27bb371314cd46a97c267fd1",
-     "offset": 1852,
-     "length": 220,
-     "numbers_covered": false,
-     "names_matched": [
-      "Chicane",
-      "Port"
-     ],
-     "score": 6
-    }
-   ]
-  },
-  {
-   "claim_id": "monaco:layout:monaco-2#s2",
    "circuit_id": "monaco",
    "block_id": "monaco:layout:monaco-2",
    "claim_type": "dated_event",
@@ -1295,18 +1094,6 @@
    ]
   },
   {
-   "claim_id": "monaco:layout:monaco-3#s3",
-   "circuit_id": "monaco",
-   "block_id": "monaco:layout:monaco-3",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The tunnel was lengthened after a hotel was built above it.",
-   "uk": "Тунель подовжили після того, як над ним збудували готель.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "monaco:layout:monaco-4#s1",
    "circuit_id": "monaco",
    "block_id": "monaco:layout:monaco-4",
@@ -1358,37 +1145,6 @@
      "numbers_covered": false,
      "names_matched": [],
      "score": 6
-    }
-   ]
-  },
-  {
-   "claim_id": "monaco:layout:monaco-4#s3",
-   "circuit_id": "monaco",
-   "block_id": "monaco:layout:monaco-4",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "The sources opened do not explain why F1DB counts three more turns than for 1973-1975.",
-   "uk": "Відкриті джерела не пояснюють, чому F1DB рахує на три повороти більше, ніж для 1973-1975 років.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-cfc968d55e5d",
-     "passage_sha256": "fea9d228155908d5b3b226ceee6fbc285aa8d2388e61c844211c7c5b49960f28",
-     "offset": 2192,
-     "length": 463,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 5
-    },
-    {
-     "source_id": "src-cfc968d55e5d",
-     "passage_sha256": "0e1e3ac151d89eaaa7234e59d618ad513621251e924a7fef050ee2c9c033447a",
-     "offset": 4383,
-     "length": 167,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 5
     }
    ]
   },
@@ -1697,7 +1453,22 @@
    "known_source_urls": []
   }
  ],
- "quality": [],
+ "quality": [
+  {
+   "block_id": "monaco:layout:monaco-1",
+   "circuit_id": "monaco",
+   "kind": "dossier_layout_change",
+   "en_words": 33,
+   "uk_words": 28,
+   "sentences": 1,
+   "specificity": 0.515,
+   "lexical_diversity": 0.879,
+   "flags": [],
+   "en_uk": [
+    "uk_untranslated"
+   ]
+  }
+ ],
  "sources": [
   {
    "source_id": "src-4e79df1aac49",
