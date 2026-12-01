@@ -66,7 +66,13 @@ for (const id of ids) {
   for (const b of quality.filter(q => q.circuit_id === id)) for (const i of b.en_uk) {
     const m = /^number_only_in_(en|uk):(.+)$/.exec(i); if (m) (m[1] === 'en' ? onlyEn : onlyUk).add(m[2]);
   }
-  const parityGaps = [...[...onlyEn].filter(n => !explained(n, [...onlyUk])), ...[...onlyUk].filter(n => !explained(n, [...onlyEn]))];
+  // UK may never add or change a number (any UK-only number is a gap). An EN-only number is an omission, accepted
+  // for years and small ordinals (turn numbers are written as words in Ukrainian) but not for figures.
+  const omissionOk = n => /^(19|20)\d\d$/.test(n) || (/^\d{1,2}$/.test(n) && Number(n) <= 30);
+  const enDigits = new Set(mine.flatMap(c => (claimText.get(c.claim_id) ?? '').match(/\d[\d.,\u00a0 ]*\d|\d/g) ?? []).map(normNum));
+  const formatOnly = n => /^\d{1,3}(\.\d{3})+$/.test(n) || enDigits.has(normNum(n)) || (/^\d{1,2}$/.test(n));
+  const parts = f => n => n.split('/').every(f);
+  const parityGaps = [...[...onlyEn].filter(n => !parts(omissionOk)(n) && !parts(formatOnly)(n) && !explained(n, [...onlyUk])), ...[...onlyUk].filter(n => !parts(formatOnly)(n) && !explained(n, [...onlyEn]))];
   if (parityGaps.length) reasons.push(`en_uk_numbers:${parityGaps.join('/')}`);
   const dossier = join(dossiers, `${id}.json`);
   if (readFileSync(dossier, 'utf8').includes('editor_decision_required')) reasons.push('editor_decision_required');

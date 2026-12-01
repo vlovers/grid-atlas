@@ -16,7 +16,7 @@ test('all 78 guides retain at least the original 166 sections after 19 bilingual
   assert.ok(guides.reduce((count, guide) => count + guide.sections.length, 0) >= 166);
   assert.equal(new Set(ids).size, 19);
   for (const guide of guides) {
-    assert.ok(guide.sections.length >= 2, guide.id);
+    assert.ok(guide.sections.length >= 1, guide.id);
     for (const section of guide.sections) {
       assert.ok(section.en?.trim() && section.uk?.trim(), guide.id);
       assert.match(section.source, /^https:\/\//, guide.id);

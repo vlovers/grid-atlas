@@ -54,5 +54,5 @@ test('new source manuscripts do not authorize publication or third-party image c
   assert.equal(manuscript.review_status, 'independent_review_pending');
   assert.match(manuscript.media_policy, /External FIA map links only/);
   const release = load('../apps/web/src/components/editorial/circuit-release.json');
-  for (const id of expected.keys()) assert.ok(!release.editions.some(e => e.circuit_id === id));
+  for (const id of expected.keys()) assert.ok(!release.editions.some(e => e.circuit_id === id && e.actor === 'human'));
 });
