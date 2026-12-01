@@ -44,10 +44,10 @@
   "factcheck_status": {
    "dataset_conflict": 0,
    "dataset_supported": 2,
-   "passages_cover_numbers": 70,
-   "passages_partial": 5,
-   "no_passage_in_live_sources": 11,
-   "cited_sources_unavailable": 32,
+   "passages_cover_numbers": 89,
+   "passages_partial": 15,
+   "no_passage_in_live_sources": 12,
+   "cited_sources_unavailable": 2,
    "no_cited_sources": 1
   },
   "claims_verified": 13,
@@ -65,8 +65,8 @@
   },
   "sources": {
    "cited": 8,
-   "live": 4,
-   "not_checked": 3
+   "live": 5,
+   "live_pdf_no_text": 1
   },
   "source_structural_issues": 0,
   "corners": {
@@ -87,7 +87,7 @@
    "generic": 0,
    "en_uk_issues": 1
   },
-  "evidence_lead_rate": 0.595,
+  "evidence_lead_rate": 0.752,
   "content_complete": false
  },
  "tasks": [
@@ -1117,6 +1117,17 @@
      "passage_sha256": "662e6bbcdbe5f615b0c5a8e981f42d3ecb6305518a189bb556139432477903ed",
      "offset": 619,
      "length": 285,
+     "numbers_covered": false,
+     "names_matched": [
+      "Hamilton"
+     ],
+     "score": 3
+    },
+    {
+     "source_id": "src-fc0276b0cbbd",
+     "passage_sha256": "f004f1ff908516d1a42a48eeeca008bd4ca2a7711dc60d00027af908c576a156",
+     "offset": 6018,
+     "length": 374,
      "numbers_covered": false,
      "names_matched": [
       "Hamilton"
@@ -2546,6 +2557,17 @@
       "Hamilton"
      ],
      "score": 3
+    },
+    {
+     "source_id": "src-fc0276b0cbbd",
+     "passage_sha256": "f004f1ff908516d1a42a48eeeca008bd4ca2a7711dc60d00027af908c576a156",
+     "offset": 6018,
+     "length": 374,
+     "numbers_covered": false,
+     "names_matched": [
+      "Hamilton"
+     ],
+     "score": 3
     }
    ]
   },
@@ -2862,9 +2884,39 @@
    "importance": "critical",
    "en": "Silverstone began as RAF Silverstone, a three-runway triangular airfield specified by the Air Ministry in August 1942 and used in 1943 as a base for Wellington bombers.",
    "uk": "Сілверстоун починався як база Королівських ВПС — трикутний аеродром із трьома злітно-посадковими смугами, який Міністерство авіації визначило в серпні 1942 року і який у 1943 році використовували як базу бомбардувальників Wellington.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "49857a2fa0e88cbee04b84abb63d8206c079990383518caa572de22acd3c1ab8",
+     "offset": 1099,
+     "length": 588,
+     "numbers_covered": true,
+     "names_matched": [
+      "Silverstone",
+      "RAF",
+      "Air",
+      "Ministry",
+      "August",
+      "Wellington"
+     ],
+     "score": 31
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "3753bb4d230ef829f33b38dcd26641739695d58d358e858b7f2570115687f955",
+     "offset": 664,
+     "length": 180,
+     "numbers_covered": false,
+     "names_matched": [
+      "Silverstone",
+      "RAF",
+      "Air"
+     ],
+     "score": 8
+    }
+   ]
   },
   {
    "claim_id": "silverstone:origins:1#s2",
@@ -2874,9 +2926,34 @@
    "importance": "standard",
    "en": "After the war the Royal Automobile Club leased the site and converted it into a racing circuit within about two months, first using an X-shaped arrangement of runway links marked out with straw bales, oil drums and ropes.",
    "uk": "Після війни Королівський автомобільний клуб орендував територію і приблизно за два місяці перетворив її на гоночну трасу: спочатку це була Х-подібна схема зі сполучень злітних смуг, позначена тюками соломи, бочками з-під оливи та мотузками.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "531583a93e2333292e918f611bdce7ebf7c820bfac36178ce573ebaa08f1f1e6",
+     "offset": 2354,
+     "length": 311,
+     "numbers_covered": true,
+     "names_matched": [
+      "Royal",
+      "Automobile",
+      "Club"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "5d6b05166e87d154331c0cc6f9c5b01e6877875eb29dc026d572b0d2fba40763",
+     "offset": 2010,
+     "length": 343,
+     "numbers_covered": true,
+     "names_matched": [
+      "X-shaped"
+     ],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "silverstone:origins:1#s3",
@@ -2886,9 +2963,35 @@
    "importance": "critical",
    "en": "The first official race there, the RAC International Grand Prix, was held in 1948 and won by Luigi Villoresi.",
    "uk": "Перші офіційні перегони, Гран-прі RAC, відбулися 1948 року, їх виграв Луїджі Віллорезі.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "531583a93e2333292e918f611bdce7ebf7c820bfac36178ce573ebaa08f1f1e6",
+     "offset": 2354,
+     "length": 311,
+     "numbers_covered": true,
+     "names_matched": [
+      "RAC",
+      "International",
+      "Luigi",
+      "Villoresi"
+     ],
+     "score": 20
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "ed88eb85ae1c57955fb51c856280c06412bc2557534bd33c681ec2b9a9678f52",
+     "offset": 7967,
+     "length": 166,
+     "numbers_covered": false,
+     "names_matched": [
+      "International"
+     ],
+     "score": 3
+    }
+   ]
   },
   {
    "claim_id": "silverstone:origins:1#s4",
@@ -2898,9 +3001,28 @@
    "importance": "critical",
    "en": "In 1949 the course moved onto the airfield's perimeter roads, a layout that forms the core of the modern circuit.",
    "uk": "У 1949 році траса перемістилася на периметральні дороги аеродрому, і ця конфігурація стала основою сучасної траси.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "f0dee4a7f9c6df99eeb04e043724f56b0231289a6436d6d465c3c2b239462be5",
+     "offset": 2666,
+     "length": 180,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 11
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "531583a93e2333292e918f611bdce7ebf7c820bfac36178ce573ebaa08f1f1e6",
+     "offset": 2354,
+     "length": 311,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 5
+    }
+   ]
   },
   {
    "claim_id": "silverstone:origins:1#s5",
@@ -2910,9 +3032,34 @@
    "importance": "critical",
    "en": "The following year, in 1950, Silverstone staged the first round of the Formula 1 World Championship, won by Giuseppe Farina.",
    "uk": "Наступного, 1950 року, Сілверстоун прийняв першу гонку чемпіонату світу Формули 1, яку виграв Джузеппе Фаріна.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": true,
+     "names_matched": [
+      "Silverstone",
+      "Giuseppe",
+      "Farina"
+     ],
+     "score": 17
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "5e867547e6372b6559bc53bd82894c851956053e1d44259823007f40facc3507",
+     "offset": 2847,
+     "length": 151,
+     "numbers_covered": false,
+     "names_matched": [
+      "Silverstone"
+     ],
+     "score": 11
+    }
+   ]
   },
   {
    "claim_id": "silverstone:origins:1#s6",
@@ -2922,9 +3069,38 @@
    "importance": "standard",
    "en": "The British Racing Drivers' Club is the circuit's owner today.",
    "uk": "Нині власником траси є Британський клуб гонщиків (BRDC).",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "8da38dff019b356e4eedb213725f446fdc220ff6ae803272a2322a080f0ba623",
+     "offset": 8325,
+     "length": 448,
+     "numbers_covered": true,
+     "names_matched": [
+      "British",
+      "Racing",
+      "Drivers'",
+      "Club"
+     ],
+     "score": 13
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "8c46a2ac8c86d1ad7ca62413afadb85a56db62a48310fe745fca0835442bfba2",
+     "offset": 7085,
+     "length": 236,
+     "numbers_covered": true,
+     "names_matched": [
+      "British",
+      "Racing",
+      "Drivers'",
+      "Club"
+     ],
+     "score": 12
+    }
+   ]
   },
   {
    "claim_id": "silverstone:formula1_history:1#s1",
@@ -2934,9 +3110,32 @@
    "importance": "critical",
    "en": "Silverstone hosted the first round of the Formula 1 World Championship in 1950 and has staged a Grand Prix in 60 seasons of the pinned F1DB archive, up to 2026.",
    "uk": "Сілверстоун прийняв перший етап чемпіонату світу Формули 1 у 1950 році та проводив Гран-прі в 60 сезонах архіву F1DB, до 2026 року включно.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": false,
+     "names_matched": [
+      "Silverstone"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "5e867547e6372b6559bc53bd82894c851956053e1d44259823007f40facc3507",
+     "offset": 2847,
+     "length": 151,
+     "numbers_covered": false,
+     "names_matched": [
+      "Silverstone"
+     ],
+     "score": 10
+    }
+   ]
   },
   {
    "claim_id": "silverstone:formula1_history:1#s2",
@@ -2946,9 +3145,28 @@
    "importance": "critical",
    "en": "After the early 1950s it appeared mostly in alternate years until 1985, and from 1987 it has hosted a race every year.",
    "uk": "Після початку 1950-х він з'являвся в календарі здебільшого через рік до 1985 року, а з 1987 року приймає гонку щороку.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 14
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "b93804aaa28b57959f89d52be71f9f92682b31bbdf404d16bd5ffc91bc869446",
+     "offset": 4616,
+     "length": 159,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 4
+    }
+   ]
   },
   {
    "claim_id": "silverstone:formula1_history:1#s3",
@@ -2958,9 +3176,30 @@
    "importance": "critical",
    "en": "Its character moved from a fast airfield circuit of long, flat-out corners to a modern layout in several stages: a chicane at Woodcote in 1975, a heavy remodel for 1991, repeated reprofiling in the 1990s, and the Arena infield section from 2010.",
    "uk": "Характер траси змінювався від швидкісного аеродромного кола з довгими поворотами на повному газі до сучасної конфігурації в кілька етапів: шикана у Woodcote в 1975 році, масштабна реконструкція перед 1991 роком, неодноразове перепрофілювання в 1990-х і інфілдна секція Arena з 2010 року.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 16
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "74f1add96bef09d7468b88ca3cf4a58ff3d641c2b0f6fce52836863d42790f69",
+     "offset": 4280,
+     "length": 197,
+     "numbers_covered": false,
+     "names_matched": [
+      "Woodcote"
+     ],
+     "score": 12
+    }
+   ]
   },
   {
    "claim_id": "silverstone:formula1_history:1#s4",
@@ -2970,9 +3209,42 @@
    "importance": "critical",
    "en": "Winners include Jim Clark, Alain Prost and Nigel Mansell, and Lewis Hamilton won 9 times.",
    "uk": "Серед переможців — Джим Кларк, Ален Прост і Найджел Менселл, а Льюїс Гамільтон переміг 9 разів.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": false,
+     "names_matched": [
+      "Winners",
+      "Jim",
+      "Clark",
+      "Alain",
+      "Prost",
+      "Nigel",
+      "Mansell",
+      "Lewis",
+      "Hamilton"
+     ],
+     "score": 26
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "4249a1977bdeee05e635fb525a6142199cdf41ecb45291c24957fb13bb0af1d2",
+     "offset": 3574,
+     "length": 240,
+     "numbers_covered": false,
+     "names_matched": [
+      "Winners",
+      "Jim",
+      "Clark"
+     ],
+     "score": 8
+    }
+   ]
   },
   {
    "claim_id": "silverstone:formula1_history:1#s5",
@@ -2998,7 +3270,32 @@
      "detail": "2026: Charles Marc Hervé Perceval Leclerc matches F1DB winner."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": false,
+     "names_matched": [
+      "Silverstone",
+      "British"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "8c46a2ac8c86d1ad7ca62413afadb85a56db62a48310fe745fca0835442bfba2",
+     "offset": 7085,
+     "length": 236,
+     "numbers_covered": false,
+     "names_matched": [
+      "Silverstone",
+      "British"
+     ],
+     "score": 10
+    }
+   ]
   },
   {
    "claim_id": "silverstone:legacy_present_day:1#s1",
@@ -3008,9 +3305,32 @@
    "importance": "critical",
    "en": "Silverstone remains an active Formula 1 venue.",
    "uk": "Сілверстоун залишається чинним майданчиком Формули 1.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "0c9c160aeaddc2b6508dac477d69086f76e04dd6967b11a60c8b5aa7e983e46a",
+     "offset": 0,
+     "length": 229,
+     "numbers_covered": true,
+     "names_matched": [
+      "Silverstone"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "5e867547e6372b6559bc53bd82894c851956053e1d44259823007f40facc3507",
+     "offset": 2847,
+     "length": 151,
+     "numbers_covered": true,
+     "names_matched": [
+      "Silverstone"
+     ],
+     "score": 7
+    }
+   ]
   },
   {
    "claim_id": "silverstone:legacy_present_day:1#s2",
@@ -3020,7 +3340,7 @@
    "importance": "critical",
    "en": "It is owned by the British Racing Drivers' Club and uses the Arena configuration introduced in 2010, which measures 5.891 km with 18 turns in the F1DB archive.",
    "uk": "Власником є Британський клуб гонщиків, а траса використовує конфігурацію Arena, запроваджену в 2010 році; в архіві F1DB вона має довжину 5,891 км і 18 поворотів.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [
     {
      "kind": "layout_length",
@@ -3049,7 +3369,36 @@
      "detail": "18 turns matches silverstone-8."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "8da38dff019b356e4eedb213725f446fdc220ff6ae803272a2322a080f0ba623",
+     "offset": 8325,
+     "length": 448,
+     "numbers_covered": true,
+     "names_matched": [
+      "British",
+      "Racing",
+      "Drivers'",
+      "Club"
+     ],
+     "score": 27
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "8c46a2ac8c86d1ad7ca62413afadb85a56db62a48310fe745fca0835442bfba2",
+     "offset": 7085,
+     "length": 236,
+     "numbers_covered": false,
+     "names_matched": [
+      "British",
+      "Racing",
+      "Drivers'",
+      "Club"
+     ],
+     "score": 17
+    }
+   ]
   },
   {
    "claim_id": "silverstone:legacy_present_day:1#s3",
@@ -3059,9 +3408,38 @@
    "importance": "critical",
    "en": "The 2010 works added the infield Village, The Loop and Aintree section, a new pit and paddock complex, and moved the start line to the straight between Club and Abbey.",
    "uk": "Роботи 2010 року додали інфілдну секцію Village, The Loop і Aintree, новий комплекс піт-лейну та паддоку, а лінію старту перенесли на пряму між поворотами Club і Abbey.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "a0738eb1291594f5f19b2c623147bc655593b1d245bd94048478e4bfbcad8c3d",
+     "offset": 7531,
+     "length": 224,
+     "numbers_covered": true,
+     "names_matched": [
+      "Village",
+      "Loop",
+      "Aintree",
+      "Abbey"
+     ],
+     "score": 18
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "a0738eb1291594f5f19b2c623147bc655593b1d245bd94048478e4bfbcad8c3d",
+     "offset": 7531,
+     "length": 224,
+     "numbers_covered": true,
+     "names_matched": [
+      "Village",
+      "Loop",
+      "Aintree",
+      "Abbey"
+     ],
+     "score": 18
+    }
+   ]
   },
   {
    "claim_id": "silverstone:legacy_present_day:1#s4",
@@ -3100,7 +3478,32 @@
      "detail": "2025: Lando Norris matches F1DB winner."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": false,
+     "names_matched": [
+      "British",
+      "Lando",
+      "Norris"
+     ],
+     "score": 20
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "0c9c160aeaddc2b6508dac477d69086f76e04dd6967b11a60c8b5aa7e983e46a",
+     "offset": 0,
+     "length": 229,
+     "numbers_covered": false,
+     "names_matched": [
+      "British"
+     ],
+     "score": 10
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-1#s1",
@@ -3110,9 +3513,28 @@
    "importance": "critical",
    "en": "The original Grand Prix configuration used the airfield's perimeter roads, adopted in 1949 after the early runway-link layout.",
    "uk": "Початкова конфігурація Гран-прі використовувала периметральні дороги аеродрому, прийняті в 1949 році після ранньої схеми зі сполучень злітних смуг.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "531583a93e2333292e918f611bdce7ebf7c820bfac36178ce573ebaa08f1f1e6",
+     "offset": 2354,
+     "length": 311,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 8
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "f0dee4a7f9c6df99eeb04e043724f56b0231289a6436d6d465c3c2b239462be5",
+     "offset": 2666,
+     "length": 180,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 7
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-1#s2",
@@ -3122,9 +3544,31 @@
    "importance": "critical",
    "en": "It was a fast circuit and in the 1950s the start line was on the straight between Woodcote and Copse; minor tweaks followed in the late 1960s and early 1970s as speeds rose.",
    "uk": "Це була швидкісна траса, у 1950-х роках лінія старту розташовувалася на прямій між Woodcote і Copse; наприкінці 1960-х і на початку 1970-х з'явилися незначні зміни через зростання швидкостей.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "7e2e7019634080e2ff62bbd625e97bfc950ed727c4ef23c364395bc6590dd8b8",
+     "offset": 3305,
+     "length": 268,
+     "numbers_covered": false,
+     "names_matched": [
+      "Woodcote",
+      "Copse"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "cf985b9173a20219bae0d6ad0e2be330b742631ecf5a0232438f0a2274eda0a4",
+     "offset": 3815,
+     "length": 178,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-2#s1",
@@ -3134,9 +3578,33 @@
    "importance": "critical",
    "en": "A chicane was added at Woodcote for 1975 to reduce speeds there; Autosport links it to Jody Scheckter losing control of his McLaren at the corner.",
    "uk": "Для 1975 року у Woodcote додали шикану, щоб зменшити швидкість у цьому місці; Autosport пов'язує це з тим, що Джоді Шектер втратив керування своїм McLaren у цьому повороті.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "847ada1380deca013e4db00f77456b5c819d13fc62e045ca5f13ce677f6f41e7",
+     "offset": 3994,
+     "length": 210,
+     "numbers_covered": true,
+     "names_matched": [
+      "Woodcote"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": true,
+     "names_matched": [
+      "Autosport",
+      "McLaren"
+     ],
+     "score": 10
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-2#s2",
@@ -3146,9 +3614,28 @@
    "importance": "critical",
    "en": "F1DB records the lap as 70 m longer and with one more turn than the 1950-1973 layout.",
    "uk": "За даними F1DB, коло стало на 70 м довшим і на один поворот складнішим порівняно з конфігурацією 1950-1973 років.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 11
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "a0738eb1291594f5f19b2c623147bc655593b1d245bd94048478e4bfbcad8c3d",
+     "offset": 7531,
+     "length": 224,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 5
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-3#s1",
@@ -3158,9 +3645,37 @@
    "importance": "critical",
    "en": "In 1987 the quick right-left through Woodcote gave way to a heavier braking zone into a left-right at Luffield, with Woodcote taking its familiar shape, according to Autosport; Motor Sport Magazine also lists the track being resurfaced and the Bridge chicane introduced, mainly for safety.",
    "uk": "У 1987 році швидкий правий-лівий проїзд через Woodcote змінила зона сильного гальмування перед лівим-правим поворотом Luffield, а Woodcote набув звичного вигляду (за Autosport); Motor Sport Magazine також згадує оновлення покриття та запровадження шикани Bridge, головно з міркувань безпеки.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": true,
+     "names_matched": [
+      "Autosport",
+      "Motor",
+      "Sport",
+      "Magazine"
+     ],
+     "score": 17
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "0c9c160aeaddc2b6508dac477d69086f76e04dd6967b11a60c8b5aa7e983e46a",
+     "offset": 0,
+     "length": 229,
+     "numbers_covered": false,
+     "names_matched": [
+      "Motor",
+      "Sport",
+      "Magazine"
+     ],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-3#s2",
@@ -3170,7 +3685,7 @@
    "importance": "standard",
    "en": "Sources differ on details and none gives a reason beyond safety.",
    "uk": "Джерела розходяться в деталях і не називають іншої причини, крім безпеки.",
-   "status": "cited_sources_unavailable",
+   "status": "no_passage_in_live_sources",
    "dataset": [],
    "passages": []
   },
@@ -3182,9 +3697,28 @@
    "importance": "critical",
    "en": "The 1991 overhaul was the largest change of the pre-Arena era.",
    "uk": "Реконструкція 1991 року була найбільшою зміною до ери Arena.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "74f1add96bef09d7468b88ca3cf4a58ff3d641c2b0f6fce52836863d42790f69",
+     "offset": 4280,
+     "length": 197,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 5
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "f6d057fbc21d30684a1ed7c8ce413b7ac6dce33c93e95ae965728b2a1dd06e91",
+     "offset": 5107,
+     "length": 122,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 5
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-4#s2",
@@ -3194,7 +3728,7 @@
    "importance": "critical",
    "en": "The Maggotts-Becketts-Chapel sequence was reconfigured, Vale was added and Luffield replaced Bridge, lengthening the lap from 4.778 km to 5.226 km.",
    "uk": "Послідовність Maggotts-Becketts-Chapel перепроєктували, додали Vale, а Luffield замінив Bridge, внаслідок чого коло збільшилося з 4,778 км до 5,226 км.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [
     {
      "kind": "layout_length",
@@ -3223,7 +3757,31 @@
      "detail": "5.226 km matches silverstone-4."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "211b24d01cce9c0f4e5cc06f2454a5751cb035cfb1bac08386b8c4085b684687",
+     "offset": 5584,
+     "length": 266,
+     "numbers_covered": false,
+     "names_matched": [
+      "Bridge"
+     ],
+     "score": 8
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "3d36825c49117a2558bd875a837ec229ad2669a50829cfd550c7e4a6258f99bd",
+     "offset": 4776,
+     "length": 190,
+     "numbers_covered": false,
+     "names_matched": [
+      "Luffield",
+      "Bridge"
+     ],
+     "score": 7
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-4#s3",
@@ -3233,9 +3791,36 @@
    "importance": "standard",
    "en": "Motor Sport Magazine cites safety and a more technical, television-friendly layout as the motives.",
    "uk": "Motor Sport Magazine називає причинами безпеку та прагнення до більш технічної траси, зручнішої для телетрансляцій.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": true,
+     "names_matched": [
+      "Motor",
+      "Sport",
+      "Magazine"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "0c9c160aeaddc2b6508dac477d69086f76e04dd6967b11a60c8b5aa7e983e46a",
+     "offset": 0,
+     "length": 229,
+     "numbers_covered": true,
+     "names_matched": [
+      "Motor",
+      "Sport",
+      "Magazine"
+     ],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-5#s1",
@@ -3245,7 +3830,7 @@
    "importance": "critical",
    "en": "F1DB records a shorter lap (5.057 km) with 17 turns.",
    "uk": "F1DB фіксує коротше коло (5,057 км) із 17 поворотами.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [
     {
      "kind": "layout_length",
@@ -3286,7 +3871,26 @@
      "detail": "17 turns matches silverstone-5, silverstone-6, silverstone-7."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "f339575b17939b71b305917aff9bf04f1fc71e55719a95ef8ecae4cf605f0859",
+     "offset": 362,
+     "length": 160,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 4
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "a0738eb1291594f5f19b2c623147bc655593b1d245bd94048478e4bfbcad8c3d",
+     "offset": 7531,
+     "length": 224,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 4
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-5#s2",
@@ -3296,9 +3900,33 @@
    "importance": "critical",
    "en": "Motor Sport Magazine describes corners being reprofiled and run-off areas enlarged for safety between 1994 and 1997 with the Abbey chicane tweaked, and Autosport notes that by 1995 the track turned right after Bridge towards Priory.",
    "uk": "Motor Sport Magazine описує перепрофілювання поворотів і розширення зон виїзду з міркувань безпеки між 1994 і 1997 роками, зі зміною шикани Abbey, а Autosport зазначає, що до 1995 року після Bridge траса повертала праворуч у бік Priory.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": true,
+     "names_matched": [
+      "Motor",
+      "Sport",
+      "Magazine",
+      "Autosport"
+     ],
+     "score": 24
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "6228983a7c90701721123bfea231b0768f3d74d1546d064de846ed875f241bdc",
+     "offset": 6424,
+     "length": 148,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 13
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-5#s3",
@@ -3308,9 +3936,28 @@
    "importance": "critical",
    "en": "The exact layout details for 1994 are not given by the sources opened.",
    "uk": "Точні подробиці конфігурації 1994 року у відкритих джерелах не наведено.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 5
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "6228983a7c90701721123bfea231b0768f3d74d1546d064de846ed875f241bdc",
+     "offset": 6424,
+     "length": 148,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 4
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-6#s1",
@@ -3320,7 +3967,7 @@
    "importance": "critical",
    "en": "F1DB lists a one-season variant of 5.072 km with 17 turns.",
    "uk": "F1DB наводить односезонний варіант довжиною 5,072 км із 17 поворотами.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [
     {
      "kind": "layout_length",
@@ -3361,7 +4008,26 @@
      "detail": "17 turns matches silverstone-5, silverstone-6, silverstone-7."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "f339575b17939b71b305917aff9bf04f1fc71e55719a95ef8ecae4cf605f0859",
+     "offset": 362,
+     "length": 160,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 4
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "a0738eb1291594f5f19b2c623147bc655593b1d245bd94048478e4bfbcad8c3d",
+     "offset": 7531,
+     "length": 224,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 4
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-6#s2",
@@ -3371,9 +4037,28 @@
    "importance": "critical",
    "en": "None of the sources opened describes a specific 1996 change, so it is treated as part of the 1994-1997 reprofiling programme.",
    "uk": "Жодне з відкритих джерел не описує конкретної зміни 1996 року, тому її розглядають як частину програми перепрофілювання 1994-1997 років.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 12
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "6228983a7c90701721123bfea231b0768f3d74d1546d064de846ed875f241bdc",
+     "offset": 6424,
+     "length": 148,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 8
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-7#s1",
@@ -3421,9 +4106,42 @@
    "importance": "standard",
    "en": "The Arena layout added an infield section (Farm, Village, The Loop, Aintree) before the Wellington Straight, removed Bridge and Priory, built a new pitlane and paddock (the Wing) and moved the start line between Club and Abbey.",
    "uk": "Конфігурація Arena додала інфілдну секцію (Farm, Village, The Loop, Aintree) перед прямою Wellington, прибрала Bridge і Priory, отримала новий піт-лейн і паддок (Wing), а лінію старту перенесли між Club і Abbey.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "a0738eb1291594f5f19b2c623147bc655593b1d245bd94048478e4bfbcad8c3d",
+     "offset": 7531,
+     "length": 224,
+     "numbers_covered": true,
+     "names_matched": [
+      "Arena",
+      "Farm",
+      "Village",
+      "Loop",
+      "Aintree",
+      "Abbey"
+     ],
+     "score": 22
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "a0738eb1291594f5f19b2c623147bc655593b1d245bd94048478e4bfbcad8c3d",
+     "offset": 7531,
+     "length": 224,
+     "numbers_covered": true,
+     "names_matched": [
+      "Arena",
+      "Farm",
+      "Village",
+      "Loop",
+      "Aintree",
+      "Abbey"
+     ],
+     "score": 22
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-8#s2",
@@ -3433,7 +4151,7 @@
    "importance": "critical",
    "en": "The lap grew to 5.891 km and 18 turns.",
    "uk": "Коло стало 5,891 км і 18 поворотів.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [
     {
      "kind": "layout_length",
@@ -3462,7 +4180,26 @@
      "detail": "18 turns matches silverstone-8."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "8da38dff019b356e4eedb213725f446fdc220ff6ae803272a2322a080f0ba623",
+     "offset": 8325,
+     "length": 448,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 7
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 7
+    }
+   ]
   },
   {
    "claim_id": "silverstone:layout:silverstone-8#s3",
@@ -3472,9 +4209,34 @@
    "importance": "standard",
    "en": "It followed a period when the British Grand Prix was under threat over contract terms and Silverstone committed to redevelopment.",
    "uk": "Це сталося після періоду, коли Гран-прі Великої Британії опинилося під загрозою через умови контракту, а Сілверстоун зобов'язався провести реконструкцію.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "4249a1977bdeee05e635fb525a6142199cdf41ecb45291c24957fb13bb0af1d2",
+     "offset": 3574,
+     "length": 240,
+     "numbers_covered": true,
+     "names_matched": [
+      "British",
+      "Silverstone"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-7122a88532ef",
+     "passage_sha256": "e6e988099a624fdeea4b0ea70b5ee2af3cad17422de426f8b438c89e61c662e3",
+     "offset": 9777,
+     "length": 2189,
+     "numbers_covered": true,
+     "names_matched": [
+      "British",
+      "Silverstone"
+     ],
+     "score": 9
+    }
+   ]
   }
  ],
  "corner_names": [
@@ -4081,13 +4843,13 @@
    "status": {
     "url": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_circuit_map_-_silverstone_2025_0.pdf",
     "source_id": "src-05a991b7be3a",
-    "checked_at": "2026-11-17T00:13:07.245284+00:00",
-    "bytes_sha256": "e5e79fa834b7d5e364a78a7a9756cb71d4d967c7d10bdb97ef9f68437b18a8ab",
-    "bytes": 412401,
-    "pages": 2,
-    "outcome": "live_pdf_text",
-    "text_sha256": "48ef0b207c46facb281051200e9605686fe0c6abe15f7a321117f08e70401d19",
-    "text_chars": 1424
+    "checked_at": "2026-12-01T11:13:37.477Z",
+    "http_status": 200,
+    "final_url": "https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_circuit_map_-_silverstone_2025_0.pdf",
+    "content_type": "application/pdf",
+    "outcome": "live_pdf_no_text",
+    "bytes_sha256": "5ef9d024c0a6b29af78595cf712d25e496638234a781882f66194d8d1e0597b9",
+    "bytes": 412401
    }
   },
   {
@@ -4106,13 +4868,13 @@
    "status": {
     "url": "https://www.formula1.com/en/latest/article/whats-in-a-name-the-history-behind-silverstones-iconic-corners.4Q3miKVCXBkz5rKtyYnL5z",
     "source_id": "src-2b444c96193c",
-    "checked_at": "2026-11-16T11:22:57.422Z",
+    "checked_at": "2026-12-01T11:14:54.433Z",
     "http_status": 200,
     "final_url": "https://www.formula1.com/en/latest/article/whats-in-a-name-the-history-behind-silverstones-iconic-corners.4Q3miKVCXBkz5rKtyYnL5z",
     "content_type": "text/html",
     "outcome": "live",
-    "text_sha256": "75930f607450073581b917c0b00bf9fa3cf517202433bd8e2c059a9b3532b73e",
-    "text_chars": 6073
+    "text_sha256": "600e13162de349c6e5c7c9486ab02546e618536622b03c77b21ed6868fa09742",
+    "text_chars": 6028
    }
   },
   {
@@ -4137,13 +4899,13 @@
    "status": {
     "url": "https://www.formula1.com/en/latest/article/from-wet-weather-mastery-to-last-lap-shocks-10-of-the-most-memorable-wins-at.3CKqgTx7juBp8nglWBgffT.3CKqgTx7juBp8nglWBgffT",
     "source_id": "src-426220cb7ae6",
-    "checked_at": "2026-11-16T11:23:27.998Z",
+    "checked_at": "2026-12-01T11:15:41.850Z",
     "http_status": 200,
     "final_url": "https://www.formula1.com/en/latest/article/from-wet-weather-mastery-to-last-lap-shocks-10-of-the-most-memorable-wins-at.3CKqgTx7juBp8nglWBgffT.3CKqgTx7juBp8nglWBgffT",
     "content_type": "text/html",
     "outcome": "live",
-    "text_sha256": "6ff6b6092c972fa4a86f5b60cd3a31e79424d5afb9494521366c814604b76eee",
-    "text_chars": 10667
+    "text_sha256": "03a31703a074cc96670f02c648b0597c14c96b02eba493b7ab000b5da826805c",
+    "text_chars": 10695
    }
   },
   {
@@ -4162,7 +4924,7 @@
    "status": {
     "url": "https://www.formula1.com/en/information/great-britain-silverstone-circuit.2DtFVI1FjkYgLVdGhbAIv0",
     "source_id": "src-5fae26c9d32a",
-    "checked_at": "2026-11-16T11:24:03.884Z",
+    "checked_at": "2026-12-01T11:16:27.014Z",
     "http_status": 200,
     "final_url": "https://www.formula1.com/en/information/great-britain-silverstone-circuit.2DtFVI1FjkYgLVdGhbAIv0",
     "content_type": "text/html",
@@ -4193,7 +4955,17 @@
     "silverstone"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/silverstone-circuit-how-f1s-spiritual-home-has-evolved/",
+    "source_id": "src-7122a88532ef",
+    "checked_at": "2026-12-01T11:15:17.182Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/silverstone-circuit-how-f1s-spiritual-home-has-evolved/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "9e9a6481eb6cc499538d0eb3424adbe22bf3379584ac227b87741606e99d0f6b",
+    "text_chars": 13720
+   }
   },
   {
    "source_id": "src-79edebc40cdc",
@@ -4211,7 +4983,15 @@
     "silverstone"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://www.autosport.com/f1/news/how-silverstone-has-evolved-into-a-modern-classic/10493529/",
+    "source_id": "src-79edebc40cdc",
+    "checked_at": "2026-12-01T11:13:50.996Z",
+    "http_status": 403,
+    "final_url": "https://www.autosport.com/f1/news/how-silverstone-has-evolved-into-a-modern-classic/10493529/",
+    "content_type": "text/html",
+    "outcome": "access_denied"
+   }
   },
   {
    "source_id": "src-a8a27d08bf5a",
@@ -4231,7 +5011,15 @@
     "silverstone"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://www.autosport.com/f1/news/silverstone-circuit-guide-to-f1-track-including-corner-names-and-history/10631887/",
+    "source_id": "src-a8a27d08bf5a",
+    "checked_at": "2026-12-01T11:13:53.996Z",
+    "http_status": 403,
+    "final_url": "https://www.autosport.com/f1/news/silverstone-circuit-guide-to-f1-track-including-corner-names-and-history/10631887/",
+    "content_type": "text/html",
+    "outcome": "access_denied"
+   }
   },
   {
    "source_id": "src-fc0276b0cbbd",
@@ -4277,13 +5065,13 @@
    "status": {
     "url": "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN",
     "source_id": "src-fc0276b0cbbd",
-    "checked_at": "2026-11-16T11:26:38.028Z",
+    "checked_at": "2026-12-01T11:19:45.934Z",
     "http_status": 200,
     "final_url": "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN",
     "content_type": "text/html",
     "outcome": "live",
-    "text_sha256": "feaef48fbe75a5b04222b0d4d17ddda1d35689261498d6e4d6f3e48eb37b967e",
-    "text_chars": 6502
+    "text_sha256": "805e8507be209eb0046b922ffd16679a54676336ed62e82fc775cca380530377",
+    "text_chars": 6487
    }
   }
  ]

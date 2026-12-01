@@ -23,11 +23,11 @@
   "claims": 36,
   "claims_by_type": {
    "statistic": 7,
-   "dated_event": 14,
+   "dated_event": 13,
    "measurement": 0,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 15
+   "narrative": 16
   },
   "claims_unaligned_uk": 3,
   "name_agreement": {
@@ -44,10 +44,10 @@
   "factcheck_status": {
    "dataset_conflict": 0,
    "dataset_supported": 2,
-   "passages_cover_numbers": 20,
-   "passages_partial": 4,
-   "no_passage_in_live_sources": 1,
-   "cited_sources_unavailable": 9,
+   "passages_cover_numbers": 25,
+   "passages_partial": 7,
+   "no_passage_in_live_sources": 2,
+   "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
   "claims_verified": 1,
@@ -63,8 +63,7 @@
   },
   "sources": {
    "cited": 5,
-   "live": 2,
-   "not_checked": 3
+   "live": 5
   },
   "source_structural_issues": 0,
   "corners": {
@@ -85,7 +84,7 @@
    "generic": 0,
    "en_uk_issues": 0
   },
-  "evidence_lead_rate": 0.611,
+  "evidence_lead_rate": 0.75,
   "content_complete": false
  },
  "tasks": [
@@ -271,9 +270,9 @@
     },
     {
      "source_id": "src-9f338fcb269b",
-     "passage_sha256": "ea0b13cee3c1bd134ae5f045a99daab2e2454bf1e919af8e26a08a27f3eb771f",
+     "passage_sha256": "e0781c7b85ca268b532f797ad80474da61b109bea24b9761f6b7e973008e9cff",
      "offset": 19215,
-     "length": 3052,
+     "length": 2407,
      "numbers_covered": true,
      "names_matched": [
       "Nigel",
@@ -360,10 +359,10 @@
    "claim_id": "dallas:long_history_draft#s6",
    "circuit_id": "dallas",
    "block_id": "dallas:long_history_draft",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Mansell actually led the first 35 laps before Rosberg passed him; Prost later led too, only to retire after hitting a wall.",
-   "uk": "Менселл утримував лідерство перші 35 кіл, поки його не випередив Росберг; згодом попереду опинився Прост, але після удару об стіну зійшов.",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Mansell led for more than half the race before Rosberg passed him; Prost later led too, only to retire after hitting a wall.",
+   "uk": "Менселл лідирував понад половину гонки, поки його не випередив Росберг; згодом попереду опинився Прост, але після удару об стіну зійшов.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -378,14 +377,14 @@
       "Rosberg",
       "Prost"
      ],
-     "score": 13
+     "score": 11
     },
     {
      "source_id": "src-9f338fcb269b",
-     "passage_sha256": "ea0b13cee3c1bd134ae5f045a99daab2e2454bf1e919af8e26a08a27f3eb771f",
+     "passage_sha256": "e0781c7b85ca268b532f797ad80474da61b109bea24b9761f6b7e973008e9cff",
      "offset": 19215,
-     "length": 3052,
-     "numbers_covered": false,
+     "length": 2407,
+     "numbers_covered": true,
      "names_matched": [
       "Mansell",
       "Prost"
@@ -565,12 +564,14 @@
     },
     {
      "source_id": "src-9f338fcb269b",
-     "passage_sha256": "ea0b13cee3c1bd134ae5f045a99daab2e2454bf1e919af8e26a08a27f3eb771f",
-     "offset": 19215,
-     "length": 3052,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 8
+     "passage_sha256": "3464d7bc0d3084de68fc67a36da9d66e08f18ab5398a1a5dc0e008fd4b1569c9",
+     "offset": 1872,
+     "length": 223,
+     "numbers_covered": false,
+     "names_matched": [
+      "Dallas"
+     ],
+     "score": 7
     }
    ]
   },
@@ -699,32 +700,36 @@
    "importance": "critical",
    "en": "The Dallas circuit was a temporary street course laid out inside Fair Park, the city's fairground, for a single Formula 1 weekend in July 1984.",
    "uk": "Траса в Далласі була тимчасовим вуличним маршрутом, прокладеним на території ярмаркових земель Fair Park, лише на один вікенд Формули 1 у липні 1984 року.",
-   "status": "passages_partial",
+   "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
     {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "dd9f79d5a4de98aaa49ad97634f28805105390a84049de81b845488929c5621c",
-     "offset": 8367,
-     "length": 432,
-     "numbers_covered": false,
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "821cf24223e0ab092f977a66d484a1b543c4df9945132936ecc7b0bbb9aad86d",
+     "offset": 0,
+     "length": 341,
+     "numbers_covered": true,
      "names_matched": [
+      "Dallas",
       "Fair",
-      "Park"
+      "Park",
+      "July"
      ],
-     "score": 10
+     "score": 23
     },
     {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "637c2ab4e80d2c22e90a9f49008dd026b949b9ad78a115e85e2b1cb1d3445584",
-     "offset": 18958,
-     "length": 256,
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "4b768c4856123e03d35e11283a361f6f3693b178c09e58cc4e36928f9a008b17",
+     "offset": 342,
+     "length": 343,
      "numbers_covered": false,
      "names_matched": [
       "Dallas",
-      "Fair"
+      "Fair",
+      "Park",
+      "July"
      ],
-     "score": 10
+     "score": 20
     }
    ]
   },
@@ -777,6 +782,23 @@
    "dataset": [],
    "passages": [
     {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "c37a618f2fc410f4a47f0ba9c61590b1beb654b4a6b5f633ab1db1b71c3e7ba8",
+     "offset": 895,
+     "length": 186,
+     "numbers_covered": true,
+     "names_matched": [
+      "Chris",
+      "Pook",
+      "United",
+      "States",
+      "West",
+      "Long",
+      "Beach"
+     ],
+     "score": 24
+    },
+    {
      "source_id": "src-9f338fcb269b",
      "passage_sha256": "01e4e1ffb183a4cfd8165896b4fb38f59e5671ea0fe51d7a750fd4dd695c4b15",
      "offset": 3326,
@@ -787,18 +809,6 @@
       "Beach"
      ],
      "score": 8
-    },
-    {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "839b75aa148db516f575c6344993d66421073e12d74656d4907608413dace96d",
-     "offset": 1205,
-     "length": 419,
-     "numbers_covered": true,
-     "names_matched": [
-      "United",
-      "States"
-     ],
-     "score": 6
     }
    ]
   },
@@ -850,10 +860,19 @@
    "dataset": [],
    "passages": [
     {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "e8bfc9d9d469b408902a8fd30f766fd1ee7dbdc071dd71c89a7e5aaa04cd0f01",
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "c7435087145fb8e0f459e65d369e44e983a306a1871cdc84538a9c7ff609a62c",
+     "offset": 1494,
+     "length": 115,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 6
+    },
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "821cf24223e0ab092f977a66d484a1b543c4df9945132936ecc7b0bbb9aad86d",
      "offset": 0,
-     "length": 103,
+     "length": 341,
      "numbers_covered": true,
      "names_matched": [],
      "score": 5
@@ -884,7 +903,34 @@
      "detail": "1984: Keijo Erik Rosberg matches F1DB winner."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "1d8f0d23089baabf887ad6b7ad346e855c4fec3809245e67e04fbc80508d716a",
+     "offset": 1221,
+     "length": 126,
+     "numbers_covered": false,
+     "names_matched": [
+      "Keke",
+      "Rosberg",
+      "Williams"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "6c358362202004d42a9d8286a43332539b909ea9a3f13ee4998a21c2637dc6d9",
+     "offset": 3048,
+     "length": 189,
+     "numbers_covered": false,
+     "names_matched": [
+      "Keke",
+      "Rosberg",
+      "Dallas"
+     ],
+     "score": 12
+    }
+   ]
   },
   {
    "claim_id": "dallas:defining_moment:1984#s2",
@@ -894,7 +940,7 @@
    "importance": "standard",
    "en": "The surface broke up from the start of practice, emergency cement repairs failed to cure and the warm-up was cancelled.",
    "uk": "Покриття руйнувалося вже з початку практики, аварійний цемент не встиг схопитися, а розминку скасували.",
-   "status": "cited_sources_unavailable",
+   "status": "no_passage_in_live_sources",
    "dataset": [],
    "passages": []
   },
@@ -906,9 +952,37 @@
    "importance": "critical",
    "en": "Nigel Mansell, on his first pole, led for over half the race before Rosberg passed him; Mansell then pushed his Lotus towards the finish and collapsed from exhaustion.",
    "uk": "Найджел Менселл, який узяв перший у кар'єрі поул, лідирував понад половину гонки, доки Росберг його не обігнав; пізніше Менселл штовхав свій Lotus до фінішу й знепритомнів від виснаження.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "e4695733541695a26cbd5bc389c79016b599b1fa540907e0fed512a3b5254627",
+     "offset": 1348,
+     "length": 279,
+     "numbers_covered": true,
+     "names_matched": [
+      "Nigel",
+      "Mansell",
+      "Lotus"
+     ],
+     "score": 18
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "da8583739645bc165b9b8ac34c9e9062be22d504e975d3c465455ce6653fe856",
+     "offset": 3667,
+     "length": 174,
+     "numbers_covered": true,
+     "names_matched": [
+      "Nigel",
+      "Mansell",
+      "Rosberg",
+      "Lotus"
+     ],
+     "score": 12
+    }
+   ]
   },
   {
    "claim_id": "dallas:defining_moment:1984#s4",
@@ -918,9 +992,32 @@
    "importance": "critical",
    "en": "Only 8 of the 26 starters were classified.",
    "uk": "Класифіковано лише 8 з 26 стартувавших.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "88b56baff32cc1e720f185b91bab8d50a32f1844edc41558056fe5e1e0ba9033",
+     "offset": 5948,
+     "length": 323,
+     "numbers_covered": true,
+     "names_matched": [
+      "Only"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "bdf5fd97a3d070d4e3a6e6fd3cb12b4293178881e69a94c457181e00057f523b",
+     "offset": 4721,
+     "length": 59,
+     "numbers_covered": false,
+     "names_matched": [
+      "Only"
+     ],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "dallas:defining_moment:1984#s5",
@@ -930,9 +1027,32 @@
    "importance": "critical",
    "en": "René Arnoux started from the back after an engine failure on the formation lap and finished second, 22 seconds behind.",
    "uk": "Рене Арну, який через відмову двигуна на формувальному колі стартував з кінця, фінішував другим, відставши на 22 секунди.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "f75da0530895041e0860440dc52eb91714d2c43d687f1b50fa397eb1455c0559",
+     "offset": 7946,
+     "length": 301,
+     "numbers_covered": false,
+     "names_matched": [
+      "Arnoux"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "52c90100410397a8edbdb5743fb5238b3044fe4126e34f73688096ca8c5b505f",
+     "offset": 8248,
+     "length": 315,
+     "numbers_covered": false,
+     "names_matched": [
+      "Arnoux"
+     ],
+     "score": 5
+    }
+   ]
   },
   {
    "claim_id": "dallas:defining_moment:1984#s6",
@@ -942,9 +1062,28 @@
    "importance": "critical",
    "en": "It was Rosberg's only win of 1984 and the first for the Williams-Honda partnership.",
    "uk": "Це була єдина перемога Росберга в 1984 році та перша для зв'язки Williams-Honda.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "1d8f0d23089baabf887ad6b7ad346e855c4fec3809245e67e04fbc80508d716a",
+     "offset": 1221,
+     "length": 126,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 8
+    },
+    {
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "4136cb792138d83d2ddd9ab064b9afc06c368dc25ecc4f672536c7a130f39566",
+     "offset": 565,
+     "length": 207,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 7
+    }
+   ]
   },
   {
    "claim_id": "dallas:legacy_present_day:1#s1",
@@ -958,26 +1097,27 @@
    "dataset": [],
    "passages": [
     {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "e8bfc9d9d469b408902a8fd30f766fd1ee7dbdc071dd71c89a7e5aaa04cd0f01",
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "821cf24223e0ab092f977a66d484a1b543c4df9945132936ecc7b0bbb9aad86d",
      "offset": 0,
-     "length": 103,
+     "length": 341,
+     "numbers_covered": true,
+     "names_matched": [
+      "Dallas",
+      "Crash"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "4b768c4856123e03d35e11283a361f6f3693b178c09e58cc4e36928f9a008b17",
+     "offset": 342,
+     "length": 343,
      "numbers_covered": true,
      "names_matched": [
       "Dallas"
      ],
-     "score": 10
-    },
-    {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "3464d7bc0d3084de68fc67a36da9d66e08f18ab5398a1a5dc0e008fd4b1569c9",
-     "offset": 1872,
-     "length": 223,
-     "numbers_covered": false,
-     "names_matched": [
-      "Dallas"
-     ],
-     "score": 9
+     "score": 13
     }
    ]
   },
@@ -993,28 +1133,28 @@
    "dataset": [],
    "passages": [
     {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "dd9f79d5a4de98aaa49ad97634f28805105390a84049de81b845488929c5621c",
-     "offset": 8367,
-     "length": 432,
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "ea792723ed61c69df0bf393033daeb309b6e08e4452905cfdd594b857539ba6c",
+     "offset": 1610,
+     "length": 125,
      "numbers_covered": true,
      "names_matched": [
       "Fair",
       "Park"
      ],
-     "score": 7
+     "score": 8
     },
     {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "4d429ab795206efc93b1e0c9e1792cde4dc54ccec8cdc541ed0136cd049b3692",
-     "offset": 416,
-     "length": 283,
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "821cf24223e0ab092f977a66d484a1b543c4df9945132936ecc7b0bbb9aad86d",
+     "offset": 0,
+     "length": 341,
      "numbers_covered": true,
      "names_matched": [
       "Fair",
       "Park"
      ],
-     "score": 6
+     "score": 8
     }
    ]
   },
@@ -1042,13 +1182,13 @@
      "score": 10
     },
     {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "c0eb72d812b0b9621427abe2014f89e698b3f74a98e21e0d64fdd65e22c13af4",
-     "offset": 6166,
-     "length": 280,
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "5b96ebd9ae95499aa61f41c42dcb0bd0bd3303bfe1f614b06feb9545f691c6cb",
+     "offset": 2501,
+     "length": 90,
      "numbers_covered": true,
      "names_matched": [
-      "Saturday"
+      "Can-Am"
      ],
      "score": 3
     }
@@ -1078,16 +1218,16 @@
      "score": 9
     },
     {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "dd9f79d5a4de98aaa49ad97634f28805105390a84049de81b845488929c5621c",
-     "offset": 8367,
-     "length": 432,
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "4b768c4856123e03d35e11283a361f6f3693b178c09e58cc4e36928f9a008b17",
+     "offset": 342,
+     "length": 343,
      "numbers_covered": true,
      "names_matched": [
       "Fair",
       "Park"
      ],
-     "score": 6
+     "score": 8
     }
    ]
   },
@@ -1099,9 +1239,32 @@
    "importance": "critical",
    "en": "With temperatures topping 40 C, the start was moved to 11:00 am.",
    "uk": "Коли температура перевищила 40 °C, старт перенесли на 11:00.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "1a8db7264dc383f0395b2cf1d3b50511a4ac052889e559125074cc67221bbd41",
+     "offset": 2099,
+     "length": 160,
+     "numbers_covered": false,
+     "names_matched": [
+      "With"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "ba9df8941290574aab0dd988dcdc14623c8240c52da0e19ca7dd334251d9f187",
+     "offset": 2260,
+     "length": 245,
+     "numbers_covered": false,
+     "names_matched": [
+      "With"
+     ],
+     "score": 5
+    }
+   ]
   },
   {
    "claim_id": "dallas:historical_fact:1#s2",
@@ -1111,9 +1274,34 @@
    "importance": "critical",
    "en": "Jacques Laffite arrived at the track in pyjamas as a joke about the early warm-up time, then finished fourth.",
    "uk": "Жак Лаффіт приїхав на трасу в піжамі як жарт про ранню розминку, а потім фінішував четвертим.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "9f05981fabbdfa8e47e6f46cffbca422d570151157113e4b880e208f2f78bc5c",
+     "offset": 8949,
+     "length": 232,
+     "numbers_covered": false,
+     "names_matched": [
+      "Jacques",
+      "Laffite"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "da667b2a5706f13f684a44dd64e8492b38fae022d769baeef0d3bd589c70ae24",
+     "offset": 9182,
+     "length": 253,
+     "numbers_covered": false,
+     "names_matched": [
+      "Jacques",
+      "Laffite"
+     ],
+     "score": 8
+    }
+   ]
   },
   {
    "claim_id": "dallas:historical_fact:1#s3",
@@ -1123,9 +1311,36 @@
    "importance": "standard",
    "en": "Ayrton Senna insisted a wall had hit him; engineer Pat Symonds later found a concrete block had been pushed out by a few millimetres.",
    "uk": "Айртон Сенна наполягав, що в нього врізалася стіна; інженер Пет Саймондс згодом з'ясував, що бетонний блок змістився на кілька міліметрів.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "272ecb7e3714a8747b60c11d2eb0e768c6b061b6d1851176fd4f6797f745501a",
+     "offset": 7219,
+     "length": 132,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ayrton",
+      "Senna",
+      "Pat",
+      "Symonds"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "1f07befc6597d919f3c45d2d24eab440ea5c96ef6a5f6a6687ce9902031c1e90",
+     "offset": 6731,
+     "length": 152,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ayrton",
+      "Senna"
+     ],
+     "score": 7
+    }
+   ]
   },
   {
    "claim_id": "dallas:historical_fact:1#s4",
@@ -1135,9 +1350,37 @@
    "importance": "standard",
    "en": "Larry Hagman and Linda Gray of the television series Dallas attended, and Hagman waved the green flag.",
    "uk": "На гонку приїхали Ларрі Геґмен і Лінда Ґрей із серіалу «Даллас», а Геґмен змахнув зеленим прапором.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "3744726a6f0e2af45605e4ee977c013e1507daf4de285253b1e009187158c0c7",
+     "offset": 9972,
+     "length": 285,
+     "numbers_covered": true,
+     "names_matched": [
+      "Larry",
+      "Hagman",
+      "Linda",
+      "Gray",
+      "Dallas"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "b6eb494f7c936e950e1659f690b1a39df1fd5b7946a0338497933bc103cd517d",
+     "offset": 10503,
+     "length": 423,
+     "numbers_covered": true,
+     "names_matched": [
+      "Hagman",
+      "Gray"
+     ],
+     "score": 8
+    }
+   ]
   }
  ],
  "corner_names": [],
@@ -1191,7 +1434,17 @@
     "dallas"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://www.formula1.com/en/latest/article/9-reasons-why-the-84-dallas-grand-prix-was-one-of-the-wildest-ra.3NyLie6SKnHuw99aNrsRtF.3NyLie6SKnHuw99aNrsRtF",
+    "source_id": "src-7c9695ec79d3",
+    "checked_at": "2026-12-01T11:17:05.308Z",
+    "http_status": 200,
+    "final_url": "https://www.formula1.com/en/latest/article/9-reasons-why-the-84-dallas-grand-prix-was-one-of-the-wildest-ra.3NyLie6SKnHuw99aNrsRtF.3NyLie6SKnHuw99aNrsRtF",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "005e203428d5840041ea3a82a9a37f403b87ef2e89c566e3906ff69b06f103d2",
+    "text_chars": 11377
+   }
   },
   {
    "source_id": "src-8a871b52a0a3",
@@ -1210,7 +1463,7 @@
    "status": {
     "url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/1984/races/09-dallas/race-results.yml",
     "source_id": "src-8a871b52a0a3",
-    "checked_at": "2026-11-16T11:22:44.212Z",
+    "checked_at": "2026-12-01T11:21:49.498Z",
     "http_status": 200,
     "final_url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/1984/races/09-dallas/race-results.yml",
     "content_type": "text/html",
@@ -1239,13 +1492,13 @@
    "status": {
     "url": "https://www.motorsportmagazine.com/archive/article/august-1984/22/dallas-grand-prix/",
     "source_id": "src-9f338fcb269b",
-    "checked_at": "2026-11-16T11:23:31.858Z",
+    "checked_at": "2026-12-01T11:16:05.233Z",
     "http_status": 200,
     "final_url": "https://www.motorsportmagazine.com/archive/article/august-1984/22/dallas-grand-prix/",
     "content_type": "text/html",
     "outcome": "live",
-    "text_sha256": "59158d1d1f162dfab38b1e6b9a487056d30b1467187a3274f0c2f10acafccc7b",
-    "text_chars": 22443
+    "text_sha256": "b725f281a1ed3bfe2d753b406844bd1c08a90f9c96076667b93518bef1ffd60d",
+    "text_chars": 22299
    }
   },
   {
@@ -1263,7 +1516,17 @@
     "dallas"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://crash.net/track/48/fair-park",
+    "source_id": "src-bd042f2d0c3b",
+    "checked_at": "2026-12-01T11:13:37.501Z",
+    "http_status": 200,
+    "final_url": "https://www.crash.net/track/48/fair-park",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "9fc7067e1dc8cb0ba06ce28d58b4d39be33d90101ede42815d6213a453755a14",
+    "text_chars": 1681
+   }
   },
   {
    "source_id": "src-d7ae7e42e19e",
@@ -1280,7 +1543,17 @@
     "dallas"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://global.honda/en/F1/williams/race/1984_DallasGP/",
+    "source_id": "src-d7ae7e42e19e",
+    "checked_at": "2026-12-01T11:13:49.209Z",
+    "http_status": 200,
+    "final_url": "https://global.honda/en/F1/williams/race/1984_DallasGP/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "a2fb9c5340126f849908ffc6cda2097ce737292085d32666d823ef0c60df1cd9",
+    "text_chars": 5945
+   }
   }
  ]
 }

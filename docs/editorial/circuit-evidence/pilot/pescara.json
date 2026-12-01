@@ -44,10 +44,10 @@
   "factcheck_status": {
    "dataset_conflict": 0,
    "dataset_supported": 3,
-   "passages_cover_numbers": 7,
-   "passages_partial": 3,
-   "no_passage_in_live_sources": 3,
-   "cited_sources_unavailable": 16,
+   "passages_cover_numbers": 17,
+   "passages_partial": 8,
+   "no_passage_in_live_sources": 4,
+   "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
   "claims_verified": 3,
@@ -64,8 +64,7 @@
   },
   "sources": {
    "cited": 6,
-   "live": 2,
-   "not_checked": 4
+   "live": 6
   },
   "source_structural_issues": 0,
   "corners": {
@@ -84,9 +83,9 @@
    "shallow": 0,
    "repetitive": 0,
    "generic": 0,
-   "en_uk_issues": 0
+   "en_uk_issues": 1
   },
-  "evidence_lead_rate": 0.313,
+  "evidence_lead_rate": 0.625,
   "content_complete": false
  },
  "tasks": [
@@ -310,32 +309,21 @@
    "block_id": "pescara:long_history_draft",
    "claim_type": "narrative",
    "importance": "standard",
-   "en": "The period report records a decisive mechanical sequence: Musso's Ferrari split its oil tank on lap ten, leaving oil on the road before its engine seized.",
-   "uk": "Тогочасний репортаж описує вирішальну послідовність поломок: на десятому колі в Ferrari Муссо тріснув масляний бак, олива потрапила на дорогу, а двигун заклинило.",
+   "en": "The period report records a decisive mechanical sequence: Musso's engine seized on lap ten.",
+   "uk": "Тогочасний репортаж описує вирішальну послідовність поломок: на десятому колі в Ferrari Муссо заклинило двигун.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
     {
      "source_id": "src-a2df826858d1",
-     "passage_sha256": "47de8fec089888e6f8ffecc5d06670d51aab30b687a06cbca8ebacc51d039000",
-     "offset": 16494,
-     "length": 209,
+     "passage_sha256": "20cbd61e870ef4d4693078ce078b25a6d3ebbab9970255f1cc053de8bfe630ec",
+     "offset": 8483,
+     "length": 262,
      "numbers_covered": true,
      "names_matched": [
-      "Ferrari"
+      "Musso's"
      ],
-     "score": 9
-    },
-    {
-     "source_id": "src-98f89c9b20b2",
-     "passage_sha256": "732c1588fbd2f2c4dd27cf4e4f91f8d8bceca4dfc87c40cab9be57a3f5e2a961",
-     "offset": 339,
-     "length": 4987,
-     "numbers_covered": true,
-     "names_matched": [
-      "Ferrari"
-     ],
-     "score": 5
+     "score": 3
     }
    ]
   },
@@ -345,22 +333,11 @@
    "block_id": "pescara:long_history_draft",
    "claim_type": "narrative",
    "importance": "standard",
-   "en": "Fangio slid on that oil and damaged a rear wheel against the kerbstones, then lost time returning for repairs.",
-   "uk": "Фанхіо послизнувся на цій оливі, пошкодив заднє колесо об бордюр і втратив час на поверненні до боксів.",
+   "en": "Fangio slid wide on a slick tyre and bent a rear wheel against a kerb, then lost time returning for repairs.",
+   "uk": "Фанхіо занесло на слікових шинах, він погнув заднє колесо об бордюр і втратив час на поверненні до боксів.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
-    {
-     "source_id": "src-a2df826858d1",
-     "passage_sha256": "c3001e9f52e011a0b1f261628d00b8790b495c192e2f22fd0a66d2cd033fcaeb",
-     "offset": 16172,
-     "length": 321,
-     "numbers_covered": true,
-     "names_matched": [
-      "Fangio"
-     ],
-     "score": 6
-    },
     {
      "source_id": "src-a2df826858d1",
      "passage_sha256": "4627572f1f6d20dfb1474c8586c56e9e4e41a041d095291d1fef2e72ee8b4394",
@@ -370,7 +347,18 @@
      "names_matched": [
       "Fangio"
      ],
-     "score": 6
+     "score": 7
+    },
+    {
+     "source_id": "src-a2df826858d1",
+     "passage_sha256": "c3001e9f52e011a0b1f261628d00b8790b495c192e2f22fd0a66d2cd033fcaeb",
+     "offset": 16172,
+     "length": 321,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fangio"
+     ],
+     "score": 5
     }
    ]
   },
@@ -387,20 +375,20 @@
    "passages": [
     {
      "source_id": "src-a2df826858d1",
-     "passage_sha256": "f46b06ae646589f91625367188303a648d67b11ac09f6bc4e657b46c1d28b373",
-     "offset": 0,
-     "length": 489,
+     "passage_sha256": "82869654f19c1f34f26382de938ad7549209348229eaa85ba5efe46bc3fab7ee",
+     "offset": 20127,
+     "length": 632,
      "numbers_covered": true,
      "names_matched": [
       "Moss"
      ],
-     "score": 8
+     "score": 9
     },
     {
      "source_id": "src-a2df826858d1",
-     "passage_sha256": "b2217abeedb550ebfc9acf8d125474f0bfef4e29095781da3c45ae7a5893eed5",
-     "offset": 20127,
-     "length": 1277,
+     "passage_sha256": "f46b06ae646589f91625367188303a648d67b11ac09f6bc4e657b46c1d28b373",
+     "offset": 0,
+     "length": 489,
      "numbers_covered": true,
      "names_matched": [
       "Moss"
@@ -483,18 +471,18 @@
    "passages": [
     {
      "source_id": "src-a2df826858d1",
-     "passage_sha256": "b2217abeedb550ebfc9acf8d125474f0bfef4e29095781da3c45ae7a5893eed5",
-     "offset": 20127,
-     "length": 1277,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 7
-    },
-    {
-     "source_id": "src-a2df826858d1",
      "passage_sha256": "f46b06ae646589f91625367188303a648d67b11ac09f6bc4e657b46c1d28b373",
      "offset": 0,
      "length": 489,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 5
+    },
+    {
+     "source_id": "src-a2df826858d1",
+     "passage_sha256": "9531c5b09a26fbe06d4f88abdf272df8fb929febdb21d4fbbd01ec093e04bdd4",
+     "offset": 4815,
+     "length": 290,
      "numbers_covered": false,
      "names_matched": [],
      "score": 5
@@ -514,20 +502,20 @@
    "passages": [
     {
      "source_id": "src-a2df826858d1",
-     "passage_sha256": "b2217abeedb550ebfc9acf8d125474f0bfef4e29095781da3c45ae7a5893eed5",
-     "offset": 20127,
-     "length": 1277,
+     "passage_sha256": "84ba0a6f0b75c999c5d099e7738ac8027a2f9278a85b173b13a5fd0b1f8f11ec",
+     "offset": 1642,
+     "length": 221,
      "numbers_covered": true,
      "names_matched": [
       "One"
      ],
-     "score": 7
+     "score": 6
     },
     {
      "source_id": "src-a2df826858d1",
-     "passage_sha256": "84ba0a6f0b75c999c5d099e7738ac8027a2f9278a85b173b13a5fd0b1f8f11ec",
-     "offset": 1642,
-     "length": 221,
+     "passage_sha256": "901561b6d88fbc49f5e92d5546c2d13e058141e6fd443c0a03569c537428e38d",
+     "offset": 8746,
+     "length": 378,
      "numbers_covered": true,
      "names_matched": [
       "One"
@@ -645,9 +633,32 @@
    "importance": "standard",
    "en": "The Pescara road circuit was built entirely on public roads near the Adriatic city.",
    "uk": "Дорожню трасу Пескари повністю прокладено громадськими дорогами поблизу адріатичного міста.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-68540f96b892",
+     "passage_sha256": "2dfe0297e3da8f51a1009bcffb818f5c98da02033e3e0516816ea8f23f504b6f",
+     "offset": 3267,
+     "length": 189,
+     "numbers_covered": true,
+     "names_matched": [
+      "Pescara"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-68540f96b892",
+     "passage_sha256": "89eecb3572443433d3ec0c0e2f063adae765466d99910d7b9f056e1867c2a319",
+     "offset": 0,
+     "length": 1862,
+     "numbers_covered": true,
+     "names_matched": [
+      "Pescara"
+     ],
+     "score": 7
+    }
+   ]
   },
   {
    "claim_id": "pescara:origins:1#s2",
@@ -657,9 +668,40 @@
    "importance": "critical",
    "en": "Its first race was held in July 1924 as the Coppa Acerbo, organised by Giacomo Acerbo and named after his brother Tito; Enzo Ferrari won it in an Alfa Romeo.",
    "uk": "Перші перегони відбулися в липні 1924 року як Coppa Acerbo, їх організував Джакомо Ачербо, а назвали на честь його брата Тіто; перемогу здобув Енцо Феррарі на Alfa Romeo.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "97b58383f6e63290d800e11a932c27c08b307fcd3922645b2405cc448bd52627",
+     "offset": 5891,
+     "length": 133,
+     "numbers_covered": false,
+     "names_matched": [
+      "Coppa",
+      "Acerbo",
+      "Enzo",
+      "Ferrari",
+      "Alfa",
+      "Romeo"
+     ],
+     "score": 18
+    },
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "bb6094c65995f31eba7c1b0761e1b33ff7fecdedaffaad25f3664f041414dc28",
+     "offset": 5560,
+     "length": 330,
+     "numbers_covered": false,
+     "names_matched": [
+      "Coppa",
+      "Acerbo",
+      "Giacomo",
+      "Tito"
+     ],
+     "score": 16
+    }
+   ]
   },
   {
    "claim_id": "pescara:origins:1#s3",
@@ -669,7 +711,7 @@
    "importance": "critical",
    "en": "The triangular course used two straights of about 5.5 km each, linked by a winding hill section through villages such as Spoltore and Cappelle sul Tavo, with Spoltore the highest point at 185 metres.",
    "uk": "Трикутний маршрут мав дві прямі приблизно по 5,5 км, з'єднані звивистою гірською ділянкою через села, такі як Сполторе та Каппелле-суль-Таво, причому Сполторе — найвища точка на висоті 185 метрів.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [
     {
      "kind": "layout_length",
@@ -685,7 +727,32 @@
      "detail": "5.5 km matches no F1DB layout (25.579 km); may be a non-F1 or pre-championship course."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "4f4a9925fed33ca8bc2fb2117bbab6b15e7f2813e5151de8faa24c85b90ca0f1",
+     "offset": 2733,
+     "length": 222,
+     "numbers_covered": false,
+     "names_matched": [
+      "Spoltore",
+      "Cappelle",
+      "Tavo"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-68540f96b892",
+     "passage_sha256": "d8f65298f784d9abce3251a40a38b5440669232f9c808766e86a64a156f60124",
+     "offset": 4230,
+     "length": 161,
+     "numbers_covered": false,
+     "names_matched": [
+      "Spoltore"
+     ],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "pescara:origins:1#s4",
@@ -695,9 +762,28 @@
    "importance": "critical",
    "en": "In 1934 an artificial chicane was added to the start/finish straight to slow cars before the pits.",
    "uk": "1934 року на стартову пряму додали штучну шикану, щоб уповільнити машини перед боксами.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-68540f96b892",
+     "passage_sha256": "18594d000be0876d53ba131182c5e5545d5528f728632e8642813db3ffa37ef8",
+     "offset": 4524,
+     "length": 264,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 9
+    },
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "6f2e51a8275b92c1276ca0cbfe490fddf9f1a23844badb90b105b4971802adb9",
+     "offset": 6606,
+     "length": 180,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 4
+    }
+   ]
   },
   {
    "claim_id": "pescara:origins:1#s5",
@@ -707,9 +793,35 @@
    "importance": "standard",
    "en": "After the Second World War the event dropped the Acerbo name and became the Pescara Grand Prix.",
    "uk": "Після Другої світової війни змагання відмовилися від назви Acerbo і стали Гран-прі Пескари.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "8ffd98c37c5928d1d167a36b21a98361a690e604ec47554085431039d5e21041",
+     "offset": 7676,
+     "length": 132,
+     "numbers_covered": true,
+     "names_matched": [
+      "War",
+      "Acerbo",
+      "Pescara"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-1bfbf94cc3be",
+     "passage_sha256": "dbb0dcaaa68c8bdb14df0480c54a6ba254f8a7bde9602442af86066459028f3f",
+     "offset": 2162,
+     "length": 125,
+     "numbers_covered": true,
+     "names_matched": [
+      "War",
+      "Pescara"
+     ],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "pescara:origins:1#s6",
@@ -719,7 +831,7 @@
    "importance": "critical",
    "en": "The lap was roughly 25.6 km, and the circuit ran until 1961.",
    "uk": "Коло становило приблизно 25,6 км, а траса працювала до 1961 року.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [
     {
      "kind": "layout_length",
@@ -735,7 +847,26 @@
      "detail": "25.6 km matches pescara-1."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-68540f96b892",
+     "passage_sha256": "2eb124d38df1e0506f145fb21c3f6347a876761df7118fe71c71b89a2c57e81e",
+     "offset": 3457,
+     "length": 98,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 5
+    },
+    {
+     "source_id": "src-1bfbf94cc3be",
+     "passage_sha256": "8682ff454bfb93d38d5a87cc6e15022d91ee3eaf378f863c815ec88cfb81f8eb",
+     "offset": 317,
+     "length": 148,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 5
+    }
+   ]
   },
   {
    "claim_id": "pescara:defining_moment:1957#s1",
@@ -745,9 +876,33 @@
    "importance": "critical",
    "en": "The 1957 Pescara Grand Prix was added to the calendar at short notice after the Suez crisis led to the cancellation of the Belgian Grand Prix, and it ran in a heatwave with an early start.",
    "uk": "Гран-прі Пескари 1957 року додали до календаря в стислі терміни після того, як через Суецьку кризу скасували Гран-прі Бельгії, і воно відбулося в спеку з раннім стартом.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "29f85f42c5a6572b2165df1bd6c78c30ae01e3cf0a88334afd91d47dca8ae585",
+     "offset": 4483,
+     "length": 231,
+     "numbers_covered": false,
+     "names_matched": [
+      "Suez",
+      "Belgian"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "5c3bd3e89ce60f240d4d6122a4a66c9d951cf9573d9a1cbd354c006521b2dcbd",
+     "offset": 160,
+     "length": 229,
+     "numbers_covered": true,
+     "names_matched": [
+      "Pescara"
+     ],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "pescara:defining_moment:1957#s2",
@@ -757,9 +912,36 @@
    "importance": "critical",
    "en": "Luigi Musso led early in the only Ferrari entered until his engine seized on lap 10.",
    "uk": "Луїджі Муссо лідирував на початку на єдиному заявленому Ferrari, доки його двигун не заклинило на 10-му колі.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-fd378326b8c6",
+     "passage_sha256": "ac48d8901a5ec273fb37d8bd0dac6b1ef986d62348d9a4398b389e2ed0a9392e",
+     "offset": 2537,
+     "length": 247,
+     "numbers_covered": false,
+     "names_matched": [
+      "Luigi",
+      "Musso",
+      "Ferrari"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "69cc20d9c40a8dde388c4db935d5400bc87d308f7c3e2decefba9810772f9614",
+     "offset": 7809,
+     "length": 171,
+     "numbers_covered": false,
+     "names_matched": [
+      "Luigi",
+      "Musso",
+      "Ferrari"
+     ],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "pescara:defining_moment:1957#s3",
@@ -769,9 +951,36 @@
    "importance": "critical",
    "en": "Juan Manuel Fangio, in a Maserati 250F, lost time with a bent rear wheel and a pit stop.",
    "uk": "Хуан Мануель Фанхіо на Maserati 250F втратив час через погнуте заднє колесо й піт-стоп.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "ce95bce3c24482e069b061486e278d0a533320c1dd988f207462322bd3d81899",
+     "offset": 1518,
+     "length": 251,
+     "numbers_covered": true,
+     "names_matched": [
+      "Juan",
+      "Manuel",
+      "Fangio",
+      "Maserati"
+     ],
+     "score": 17
+    },
+    {
+     "source_id": "src-fd378326b8c6",
+     "passage_sha256": "9b9013c1664766e7c7b7686f1219daf76b07bb8929ad20fa98081ed813a2ed26",
+     "offset": 4368,
+     "length": 197,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fangio",
+      "Maserati"
+     ],
+     "score": 11
+    }
+   ]
   },
   {
    "claim_id": "pescara:defining_moment:1957#s4",
@@ -781,9 +990,34 @@
    "importance": "critical",
    "en": "Stirling Moss, in a Vanwall, made a precautionary stop for fluctuating oil pressure and still won by more than three minutes, with Fangio second.",
    "uk": "Стірлінг Мосс на Vanwall зробив запобіжну зупинку через коливання тиску оливи і все одно виграв понад трьома хвилинами, а Фанхіо став другим.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-fd378326b8c6",
+     "passage_sha256": "c68bee1d56b01404497cddcb7d62046cce54eb758dc84afb5c8598d15c0edf57",
+     "offset": 3655,
+     "length": 211,
+     "numbers_covered": true,
+     "names_matched": [
+      "Moss",
+      "Vanwall"
+     ],
+     "score": 18
+    },
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "91da0ee922c35e5ad3414198cb9a0e5c034b8d1a959c12a0898fda803217e047",
+     "offset": 10209,
+     "length": 270,
+     "numbers_covered": false,
+     "names_matched": [
+      "Moss",
+      "Fangio"
+     ],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "pescara:defining_moment:1957#s5",
@@ -793,9 +1027,33 @@
    "importance": "standard",
    "en": "Motor Sport calls it the last genuine road race of the world championship.",
    "uk": "Motor Sport називає цю гонку останньою справжньою дорожньою гонкою чемпіонату світу.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "ba864dba63928db0a2805203489c1ff9f427573f617d115de505320177a4cb5b",
+     "offset": 0,
+     "length": 159,
+     "numbers_covered": true,
+     "names_matched": [
+      "Motor",
+      "Sport"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "b85a04ace1e05c8f7a877184004740d00e1ff4768e14282cf50e51f1365580eb",
+     "offset": 11195,
+     "length": 204,
+     "numbers_covered": true,
+     "names_matched": [
+      "Motor"
+     ],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "pescara:legacy_present_day:1#s1",
@@ -805,9 +1063,30 @@
    "importance": "critical",
    "en": "Pescara's final major event was a 1961 World Sportscar Championship race, after which the circuit was permanently retired because organisers could no longer guarantee the safety of drivers and spectators.",
    "uk": "Останнім великим заходом у Пескарі стали перегони чемпіонату світу зі спортивних автомобілів 1961 року, після чого трасу остаточно закрили, бо організатори більше не могли гарантувати безпеку пілотів і глядачів.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-68540f96b892",
+     "passage_sha256": "29d76d3f1af3dcc49b17b13a34a46eccc17f30b40f1dc6be55b112a311bc6bdb",
+     "offset": 6445,
+     "length": 176,
+     "numbers_covered": true,
+     "names_matched": [
+      "Sportscar"
+     ],
+     "score": 13
+    },
+    {
+     "source_id": "src-1bfbf94cc3be",
+     "passage_sha256": "7a71424ad4a848d35f174743a05383b7048f762df3cc389ea5329fb9336e903b",
+     "offset": 2516,
+     "length": 77,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 7
+    }
+   ]
   },
   {
    "claim_id": "pescara:legacy_present_day:1#s2",
@@ -817,9 +1096,28 @@
    "importance": "critical",
    "en": "The 1957 Grand Prix therefore remained its only round of the Formula 1 World Championship.",
    "uk": "Тому Гран-прі 1957 року лишилося її єдиним етапом чемпіонату світу Формули 1.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-68540f96b892",
+     "passage_sha256": "2641d9088fa5dc0f55f8e13b88faed0abfb11acdf4bdb3b1cf4f1fee38ca9bca",
+     "offset": 2557,
+     "length": 123,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 13
+    },
+    {
+     "source_id": "src-68540f96b892",
+     "passage_sha256": "e224e179ba096d66c498b9d83201fec28574749eea0d4d7af2c20a76f3ffcc81",
+     "offset": 5466,
+     "length": 129,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 13
+    }
+   ]
   },
   {
    "claim_id": "pescara:legacy_present_day:1#s3",
@@ -829,7 +1127,7 @@
    "importance": "standard",
    "en": "The public roads on which the course was laid still exist, with several roundabouts added over the years.",
    "uk": "Громадські дороги, якими проходила траса, існують досі, але за ці роки на них додали кілька кільцевих розв'язок.",
-   "status": "cited_sources_unavailable",
+   "status": "no_passage_in_live_sources",
    "dataset": [],
    "passages": []
   },
@@ -841,9 +1139,32 @@
    "importance": "critical",
    "en": "In the 1957 race Jack Brabham's Cooper, one of only two rear-engined cars, ran out of fuel near the finish and was given a few litres at a closed filling station; he still finished seventh.",
    "uk": "У гонці 1957 року Cooper Джека Бребема, один із лише двох автомобілів із заднім розташуванням двигуна, залишився без пального поблизу фінішу, і йому дали кілька літрів на зачиненій заправці; він усе одно фінішував сьомим.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "5c3bd3e89ce60f240d4d6122a4a66c9d951cf9573d9a1cbd354c006521b2dcbd",
+     "offset": 160,
+     "length": 229,
+     "numbers_covered": false,
+     "names_matched": [
+      "Jack"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "5b55e5f96210ddb10364c5354237575f5397143ca0233f7974a695250b24a251",
+     "offset": 799,
+     "length": 177,
+     "numbers_covered": false,
+     "names_matched": [
+      "Cooper"
+     ],
+     "score": 6
+    }
+   ]
   },
   {
    "claim_id": "pescara:historical_fact:1#s2",
@@ -853,9 +1174,33 @@
    "importance": "standard",
    "en": "The long course also meant local life spilled onto the roads: Motor Sport records children playing near the route and a goatherd crossing the track during practice.",
    "uk": "Довга траса означала й те, що місцеве життя виходило на дороги: Motor Sport згадує дітей, що гралися біля маршруту, і пастуха кіз, який перетинав трасу під час практики.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "ba864dba63928db0a2805203489c1ff9f427573f617d115de505320177a4cb5b",
+     "offset": 0,
+     "length": 159,
+     "numbers_covered": true,
+     "names_matched": [
+      "Motor",
+      "Sport"
+     ],
+     "score": 6
+    },
+    {
+     "source_id": "src-6a1324dcb83d",
+     "passage_sha256": "6280e29928ee8d891a0884d43e63e446a6b5ab369307e90ac74a8fef3970af3e",
+     "offset": 4715,
+     "length": 264,
+     "numbers_covered": true,
+     "names_matched": [
+      "Motor"
+     ],
+     "score": 4
+    }
+   ]
   }
  ],
  "corner_names": [],
@@ -894,7 +1239,22 @@
    "known_source_urls": []
   }
  ],
- "quality": [],
+ "quality": [
+  {
+   "block_id": "pescara:long_history_draft",
+   "circuit_id": "pescara",
+   "kind": "long_history_draft",
+   "en_words": 137,
+   "uk_words": 121,
+   "sentences": 8,
+   "specificity": 0.153,
+   "lexical_diversity": 0.737,
+   "flags": [],
+   "en_uk": [
+    "latin_only_in_uk:Ferrari"
+   ]
+  }
+ ],
  "sources": [
   {
    "source_id": "src-1bfbf94cc3be",
@@ -910,7 +1270,17 @@
     "pescara"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://www.circuitsofthepast.com/pescara-circuit/amp/",
+    "source_id": "src-1bfbf94cc3be",
+    "checked_at": "2026-12-01T11:13:47.682Z",
+    "http_status": 200,
+    "final_url": "https://www.circuitsofthepast.com/pescara-circuit/amp/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "c2aceadca7f0bb3017b905daf4ca9b0489e67431919b1ddf97a68b40f22fc5ba",
+    "text_chars": 3197
+   }
   },
   {
    "source_id": "src-68540f96b892",
@@ -926,7 +1296,17 @@
     "pescara"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://www.formulaonehistory.com/circuits/pescara/",
+    "source_id": "src-68540f96b892",
+    "checked_at": "2026-12-01T11:13:46.694Z",
+    "http_status": 200,
+    "final_url": "https://www.formulaonehistory.com/circuits/pescara/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "d5cb6ef2c765c380d45e9b6929368a8c1d11fc93c4beada063005544585080c5",
+    "text_chars": 7580
+   }
   },
   {
    "source_id": "src-6a1324dcb83d",
@@ -943,7 +1323,17 @@
     "pescara"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://www.motorsportmagazine.com/archive/article/september-2017/78/last-road-race/",
+    "source_id": "src-6a1324dcb83d",
+    "checked_at": "2026-12-01T11:15:14.173Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/archive/article/september-2017/78/last-road-race/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "036f135204c4cefdccd87331244980a65d802ab9f9c60cb7869dcc8fd788dd98",
+    "text_chars": 12756
+   }
   },
   {
    "source_id": "src-98f89c9b20b2",
@@ -962,7 +1352,7 @@
    "status": {
     "url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/1957/races/07-pescara/race-results.yml",
     "source_id": "src-98f89c9b20b2",
-    "checked_at": "2026-11-16T11:22:47.257Z",
+    "checked_at": "2026-12-01T11:21:57.318Z",
     "http_status": 200,
     "final_url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/1957/races/07-pescara/race-results.yml",
     "content_type": "text/html",
@@ -989,13 +1379,13 @@
    "status": {
     "url": "https://www.motorsportmagazine.com/archive/article/september-1957/16/xxv-gran-premio-pescara/",
     "source_id": "src-a2df826858d1",
-    "checked_at": "2026-11-16T11:23:33.397Z",
+    "checked_at": "2026-12-01T11:16:08.205Z",
     "http_status": 200,
     "final_url": "https://www.motorsportmagazine.com/archive/article/september-1957/16/xxv-gran-premio-pescara/",
     "content_type": "text/html",
     "outcome": "live",
-    "text_sha256": "d3aa89422b7599d97e70f217e2811c857218845269d055a27b7992ab7e5ca380",
-    "text_chars": 21591
+    "text_sha256": "bea62d975dc8e30055bb273c34596ad38449ef718639ce41c3295e26575192cc",
+    "text_chars": 21447
    }
   },
   {
@@ -1011,7 +1401,17 @@
     "pescara"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://goodwood.com/grr/race/historic/fangios-1957-part-7-pescara-grand-prix---moss-bites-back",
+    "source_id": "src-fd378326b8c6",
+    "checked_at": "2026-12-01T11:13:37.507Z",
+    "http_status": 200,
+    "final_url": "https://www.goodwood.com/grr/race/historic/fangios-1957-part-7-pescara-grand-prix---moss-bites-back/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "83d483eca396d30c39cac2088e7c52765c60eeca8e0867206caec440dd498490",
+    "text_chars": 4787
+   }
   }
  ]
 }

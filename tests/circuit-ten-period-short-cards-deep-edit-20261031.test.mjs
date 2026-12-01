@@ -20,7 +20,7 @@ const anchors = new Map([
   ['zolder', 'penultimate lap'],
   ['dallas', 'Can-Am'],
   ['zeltweg', 'driveshaft'],
-  ['pescara', 'oil tank'],
+  ['pescara', 'engine seized on lap ten'],
   ['riverside', 'petrol'],
   ['caesars-palace', 'constructors'],
 ]);

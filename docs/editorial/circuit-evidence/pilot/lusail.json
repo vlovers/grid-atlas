@@ -44,10 +44,10 @@
   "factcheck_status": {
    "dataset_conflict": 0,
    "dataset_supported": 4,
-   "passages_cover_numbers": 25,
-   "passages_partial": 12,
-   "no_passage_in_live_sources": 16,
-   "cited_sources_unavailable": 12,
+   "passages_cover_numbers": 29,
+   "passages_partial": 17,
+   "no_passage_in_live_sources": 19,
+   "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
   "claims_verified": 4,
@@ -64,8 +64,8 @@
   },
   "sources": {
    "cited": 9,
-   "live": 4,
-   "not_checked": 4
+   "live": 8,
+   "live_pdf_no_text": 1
   },
   "source_structural_issues": 0,
   "corners": {
@@ -86,7 +86,7 @@
    "generic": 0,
    "en_uk_issues": 1
   },
-  "evidence_lead_rate": 0.42,
+  "evidence_lead_rate": 0.478,
   "content_complete": false
  },
  "tasks": [
@@ -221,9 +221,9 @@
    "passages": [
     {
      "source_id": "src-bc638cbca6a3",
-     "passage_sha256": "2d7a1b95e41b4b0190a3e218d56ada2b919b00ac86b297cc299b06838a8d2c55",
+     "passage_sha256": "fb5655b43dbd7cfc527c17539a676eb4e2b3a3c6f3045a1a2348d5a51306db7f",
      "offset": 288,
-     "length": 65,
+     "length": 79,
      "numbers_covered": true,
      "names_matched": [
       "Max",
@@ -275,7 +275,7 @@
     {
      "source_id": "src-bc638cbca6a3",
      "passage_sha256": "d1e332387cea89feb07b944a464afcc460968441f3bf80ec8310885611aa5001",
-     "offset": 807,
+     "offset": 821,
      "length": 271,
      "numbers_covered": true,
      "names_matched": [
@@ -318,7 +318,7 @@
     {
      "source_id": "src-bc638cbca6a3",
      "passage_sha256": "22faebb838589d9024c04ad88dc096da55a3d01721f23aab8c7aced15bd50567",
-     "offset": 2256,
+     "offset": 2270,
      "length": 189,
      "numbers_covered": true,
      "names_matched": [
@@ -359,7 +359,7 @@
     {
      "source_id": "src-bc638cbca6a3",
      "passage_sha256": "c9a6ac5459d48e7b9200faf10ce62c8c2c93aebf56507a5a0a6959b707c586d4",
-     "offset": 3530,
+     "offset": 3558,
      "length": 74,
      "numbers_covered": true,
      "names_matched": [
@@ -407,7 +407,7 @@
     {
      "source_id": "src-bc638cbca6a3",
      "passage_sha256": "d1e332387cea89feb07b944a464afcc460968441f3bf80ec8310885611aa5001",
-     "offset": 807,
+     "offset": 821,
      "length": 271,
      "numbers_covered": true,
      "names_matched": [
@@ -433,7 +433,7 @@
     {
      "source_id": "src-bc638cbca6a3",
      "passage_sha256": "c9a6ac5459d48e7b9200faf10ce62c8c2c93aebf56507a5a0a6959b707c586d4",
-     "offset": 3530,
+     "offset": 3558,
      "length": 74,
      "numbers_covered": true,
      "names_matched": [
@@ -500,12 +500,12 @@
     },
     {
      "source_id": "src-46370b2f5cef",
-     "passage_sha256": "07aac08475ebd939ad380c291999a334162f343c4cceaa9d33a3c98421f44a94",
-     "offset": 0,
-     "length": 573,
+     "passage_sha256": "8026999669927d4e371ca9e1aaf0bad6b6eaaa8fce71920db01f4f4d2b59428d",
+     "offset": 2496,
+     "length": 851,
      "numbers_covered": true,
      "names_matched": [],
-     "score": 3
+     "score": 4
     }
    ]
   },
@@ -601,18 +601,18 @@
    "passages": [
     {
      "source_id": "src-46370b2f5cef",
-     "passage_sha256": "5118870d46bd94370da867b5d2e2e6694e7ceb67e9d53d4dd4293e2af7b11aac",
-     "offset": 574,
-     "length": 442,
+     "passage_sha256": "8026999669927d4e371ca9e1aaf0bad6b6eaaa8fce71920db01f4f4d2b59428d",
+     "offset": 2496,
+     "length": 851,
      "numbers_covered": true,
      "names_matched": [],
-     "score": 3
+     "score": 4
     },
     {
      "source_id": "src-46370b2f5cef",
-     "passage_sha256": "18bbd2d41f13bd520edef2a376599a83911a2ec8287f2c1d686cf8dc1dec2249",
-     "offset": 2004,
-     "length": 192,
+     "passage_sha256": "5118870d46bd94370da867b5d2e2e6694e7ceb67e9d53d4dd4293e2af7b11aac",
+     "offset": 574,
+     "length": 442,
      "numbers_covered": true,
      "names_matched": [],
      "score": 3
@@ -635,6 +635,15 @@
      "passage_sha256": "5118870d46bd94370da867b5d2e2e6694e7ceb67e9d53d4dd4293e2af7b11aac",
      "offset": 574,
      "length": 442,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 3
+    },
+    {
+     "source_id": "src-46370b2f5cef",
+     "passage_sha256": "8026999669927d4e371ca9e1aaf0bad6b6eaaa8fce71920db01f4f4d2b59428d",
+     "offset": 2496,
+     "length": 851,
      "numbers_covered": true,
      "names_matched": [],
      "score": 3
@@ -842,21 +851,9 @@
    "importance": "critical",
    "en": "Drivers aim for minimum scrub and a clean exit into Turn 11 rather than one late braking manoeuvre.",
    "uk": "Пілоти мінімізують ковзання й готують чистий вхід в одинадцятий замість одного пізнього гальмування.",
-   "status": "passages_partial",
+   "status": "no_passage_in_live_sources",
    "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-46370b2f5cef",
-     "passage_sha256": "ce4957bef59029d164699c9489ad291da1c078955b40ceff6112f612dac5f618",
-     "offset": 2496,
-     "length": 881,
-     "numbers_covered": false,
-     "names_matched": [
-      "Drivers"
-     ],
-     "score": 4
-    }
-   ]
+   "passages": []
   },
   {
    "claim_id": "lusail:corner:lusail-t11#s1",
@@ -883,21 +880,21 @@
    "passages": [
     {
      "source_id": "src-46370b2f5cef",
-     "passage_sha256": "ce4957bef59029d164699c9489ad291da1c078955b40ceff6112f612dac5f618",
-     "offset": 2496,
-     "length": 881,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 5
-    },
-    {
-     "source_id": "src-46370b2f5cef",
      "passage_sha256": "07aac08475ebd939ad380c291999a334162f343c4cceaa9d33a3c98421f44a94",
      "offset": 0,
      "length": 573,
      "numbers_covered": false,
      "names_matched": [],
      "score": 4
+    },
+    {
+     "source_id": "src-46370b2f5cef",
+     "passage_sha256": "5118870d46bd94370da867b5d2e2e6694e7ceb67e9d53d4dd4293e2af7b11aac",
+     "offset": 574,
+     "length": 442,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 3
     }
    ]
   },
@@ -985,15 +982,6 @@
      "numbers_covered": true,
      "names_matched": [],
      "score": 3
-    },
-    {
-     "source_id": "src-46370b2f5cef",
-     "passage_sha256": "ce4957bef59029d164699c9489ad291da1c078955b40ceff6112f612dac5f618",
-     "offset": 2496,
-     "length": 881,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 3
     }
    ]
   },
@@ -1008,15 +996,6 @@
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
-    {
-     "source_id": "src-46370b2f5cef",
-     "passage_sha256": "ce4957bef59029d164699c9489ad291da1c078955b40ceff6112f612dac5f618",
-     "offset": 2496,
-     "length": 881,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 4
-    },
     {
      "source_id": "src-46370b2f5cef",
      "passage_sha256": "07aac08475ebd939ad380c291999a334162f343c4cceaa9d33a3c98421f44a94",
@@ -1103,15 +1082,6 @@
    "passages": [
     {
      "source_id": "src-46370b2f5cef",
-     "passage_sha256": "ce4957bef59029d164699c9489ad291da1c078955b40ceff6112f612dac5f618",
-     "offset": 2496,
-     "length": 881,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 6
-    },
-    {
-     "source_id": "src-46370b2f5cef",
      "passage_sha256": "07aac08475ebd939ad380c291999a334162f343c4cceaa9d33a3c98421f44a94",
      "offset": 0,
      "length": 573,
@@ -1140,6 +1110,15 @@
      "numbers_covered": true,
      "names_matched": [],
      "score": 3
+    },
+    {
+     "source_id": "src-46370b2f5cef",
+     "passage_sha256": "8026999669927d4e371ca9e1aaf0bad6b6eaaa8fce71920db01f4f4d2b59428d",
+     "offset": 2496,
+     "length": 851,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 3
     }
    ]
   },
@@ -1156,21 +1135,23 @@
    "passages": [
     {
      "source_id": "src-46370b2f5cef",
-     "passage_sha256": "ce4957bef59029d164699c9489ad291da1c078955b40ceff6112f612dac5f618",
-     "offset": 2496,
-     "length": 881,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 5
-    },
-    {
-     "source_id": "src-46370b2f5cef",
      "passage_sha256": "07aac08475ebd939ad380c291999a334162f343c4cceaa9d33a3c98421f44a94",
      "offset": 0,
      "length": 573,
      "numbers_covered": false,
      "names_matched": [],
      "score": 4
+    },
+    {
+     "source_id": "src-46370b2f5cef",
+     "passage_sha256": "8843d5413695fb5cb05f363b4a8f7a61ad0dc823a9c7f88a65037b776bc70297",
+     "offset": 1262,
+     "length": 175,
+     "numbers_covered": false,
+     "names_matched": [
+      "FIA"
+     ],
+     "score": 2
     }
    ]
   },
@@ -1488,9 +1469,34 @@
    "importance": "standard",
    "en": "The circuit near Lusail, Qatar, was originally built to host motorcycle Grand Prix racing.",
    "uk": "Траса поблизу Лусаїла в Катарі спочатку була збудована для мотоциклетних Гран прі.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-4f886b37043e",
+     "passage_sha256": "5cf3a7f935814c305ca325930d82e1113723b01636123fe2913fe3f36bf2d171",
+     "offset": 0,
+     "length": 412,
+     "numbers_covered": true,
+     "names_matched": [
+      "Lusail",
+      "Qatar"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-4f886b37043e",
+     "passage_sha256": "9dfc72392c093e6305a342795d33e43032cfd4cd0a0f05012674ded263963d4e",
+     "offset": 896,
+     "length": 67,
+     "numbers_covered": true,
+     "names_matched": [
+      "Lusail",
+      "Qatar"
+     ],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "lusail:origins:1#s2",
@@ -1500,7 +1506,7 @@
    "importance": "critical",
    "en": "Formula 1's circuit profile says it was constructed ahead of Qatar's first MotoGP event in 2004 and finished in just over a year, and a Formula 1 feature on Qatar's motorsport history says it opened in 2004, the same year as the MotoGP debut race there.",
    "uk": "Профіль траси від Формули 1 пише, що її споруджували до першого етапу MotoGP у Катарі 2004 року й завершили трохи більше ніж за рік, а матеріал Формули 1 про історію автоспорту в Катарі каже, що вона відкрилася у 2004 році — того ж року, що й дебютна гонка MotoGP.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [
     {
      "kind": "race_year",
@@ -1516,7 +1522,32 @@
      "detail": "2004: no lusail championship race in F1DB (may be a non-championship event, opening date or another venue)."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-8f5aadf7c2a4",
+     "passage_sha256": "70c9a10468c54757f7f3c1d02b5ec1327e2797e54477891163e0de7408af19cb",
+     "offset": 1453,
+     "length": 177,
+     "numbers_covered": false,
+     "names_matched": [
+      "Qatar's",
+      "MotoGP"
+     ],
+     "score": 18
+    },
+    {
+     "source_id": "src-03ad9ea3354a",
+     "passage_sha256": "91ba9720c7780208105e647c954aed9238ee7b83afde7c654c0e39de8ad16e75",
+     "offset": 991,
+     "length": 213,
+     "numbers_covered": false,
+     "names_matched": [
+      "Qatar's",
+      "MotoGP"
+     ],
+     "score": 16
+    }
+   ]
   },
   {
    "claim_id": "lusail:origins:1#s3",
@@ -1526,7 +1557,7 @@
    "importance": "standard",
    "en": "Its fast, flowing layout with wide run-offs suited both bikes and cars.",
    "uk": "Швидка плавна конфігурація із широкими зонами вильоту підходила і мотоциклам, і боліди.",
-   "status": "cited_sources_unavailable",
+   "status": "no_passage_in_live_sources",
    "dataset": [],
    "passages": []
   },
@@ -1538,9 +1569,19 @@
    "importance": "critical",
    "en": "The motorcycle race later moved to night racing to avoid daytime heat, and MotoGP's 2008 race was the first full night race in that series.",
    "uk": "Згодом мотоциклетну гонку перенесли на вечір, щоб уникнути денної спеки, а гонка MotoGP 2008 року стала першою повністю нічною в цій серії.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-8f5aadf7c2a4",
+     "passage_sha256": "bf093b3eaec7506d6c85af43d95b295d4d368e5e1687ab3065aaf2b980bff68d",
+     "offset": 3031,
+     "length": 174,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 7
+    }
+   ]
   },
   {
    "claim_id": "lusail:origins:1#s5",
@@ -1550,9 +1591,30 @@
    "importance": "critical",
    "en": "Formula 1 first came in 2021, as part of a revised calendar during the COVID-19 pandemic.",
    "uk": "Формула 1 вперше приїхала у 2021 році в межах переглянутого календаря під час пандемії COVID-19.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-4f886b37043e",
+     "passage_sha256": "63cfec353ca77ee48816ef16f662d56dfd0357c67280b0170af545b0e722b7f2",
+     "offset": 413,
+     "length": 203,
+     "numbers_covered": true,
+     "names_matched": [
+      "COVID-"
+     ],
+     "score": 20
+    },
+    {
+     "source_id": "src-03ad9ea3354a",
+     "passage_sha256": "8843d5413695fb5cb05f363b4a8f7a61ad0dc823a9c7f88a65037b776bc70297",
+     "offset": 1236,
+     "length": 175,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 9
+    }
+   ]
   },
   {
    "claim_id": "lusail:origins:1#s6",
@@ -1562,7 +1624,7 @@
    "importance": "standard",
    "en": "The sources opened do not name the designer, the builders or the cost.",
    "uk": "У відкритих джерелах не названо ні проєктувальника, ні будівельників, ні вартості.",
-   "status": "cited_sources_unavailable",
+   "status": "no_passage_in_live_sources",
    "dataset": [],
    "passages": []
   },
@@ -1574,7 +1636,7 @@
    "importance": "critical",
    "en": "Lusail joined the Formula 1 calendar in 2021 and, after a gap in 2022 when Qatar hosted the FIFA World Cup, returned in 2023 under a 10-year agreement that made the race a permanent fixture.",
    "uk": "Lusail увійшла до календаря Формули 1 у 2021 році, а після паузи 2022 року, коли Катар приймав чемпіонат світу з футболу FIFA, повернулася у 2023 році за 10-річною угодою, яка зробила гонку постійним пунктом.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [
     {
      "kind": "race_year",
@@ -1590,7 +1652,30 @@
      "detail": "2022: no lusail championship race in F1DB (may be a non-championship event, opening date or another venue)."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-4f886b37043e",
+     "passage_sha256": "63cfec353ca77ee48816ef16f662d56dfd0357c67280b0170af545b0e722b7f2",
+     "offset": 413,
+     "length": 203,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 17
+    },
+    {
+     "source_id": "src-4f886b37043e",
+     "passage_sha256": "35efb8cc1991806430eee3edb14873e73ab3995740d4768c3e82338ef855cd2b",
+     "offset": 617,
+     "length": 78,
+     "numbers_covered": false,
+     "names_matched": [
+      "Qatar",
+      "FIFA",
+      "Cup"
+     ],
+     "score": 15
+    }
+   ]
   },
   {
    "claim_id": "lusail:legacy_present_day:1#s2",
@@ -1600,9 +1685,28 @@
    "importance": "critical",
    "en": "A Formula 1 feature says the deal keeps the race there until at least 2032 and notes that capacity was raised from 8,000 to 52,000 after upgrades.",
    "uk": "За матеріалом Формули 1, угода залишає гонку тут щонайменше до 2032 року, а місткість після оновлень зросла з 8 000 до 52 000 місць.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-8f5aadf7c2a4",
+     "passage_sha256": "dbb7320f33f2c5978380f688c58efdd54d5d2570e74d2fdc10c890f4370ee33d",
+     "offset": 3521,
+     "length": 162,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 17
+    },
+    {
+     "source_id": "src-8f5aadf7c2a4",
+     "passage_sha256": "225df69e527473fd5a5ecb1dd5e444191d2b7dab50f2a4e7ef776e1a8ca5028a",
+     "offset": 6065,
+     "length": 147,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 10
+    }
+   ]
   },
   {
    "claim_id": "lusail:legacy_present_day:1#s3",
@@ -1612,9 +1716,28 @@
    "importance": "critical",
    "en": "The 2023 race became a full night race in the sprint format, and kerb-related tyre concerns led to an 18-lap limit per set in that race.",
    "uk": "Гонка 2023 року стала повністю нічною у спринтовому форматі, а через проблеми з шинами від поребриків у ній запровадили ліміт 18 кіл на комплект.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-4f886b37043e",
+     "passage_sha256": "9771caf0f1d1d6af93cd71e97981771d2ab701758e2eb1a8d5ce514ee362b0da",
+     "offset": 964,
+     "length": 200,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 7
+    },
+    {
+     "source_id": "src-4f886b37043e",
+     "passage_sha256": "03118c4a5c513c7b57036e9e0e814790aead9f34026d03cfba5b20790cb397a7",
+     "offset": 3525,
+     "length": 101,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 7
+    }
+   ]
   },
   {
    "claim_id": "lusail:legacy_present_day:1#s4",
@@ -1640,7 +1763,29 @@
      "detail": "2025: Max Emilian Verstappen matches F1DB winner."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-4f886b37043e",
+     "passage_sha256": "1b403e3d25a87b02fbdba17541919faba553ce0bffa575866e1e21863864dc2c",
+     "offset": 3944,
+     "length": 365,
+     "numbers_covered": false,
+     "names_matched": [
+      "Max",
+      "Verstappen"
+     ],
+     "score": 17
+    },
+    {
+     "source_id": "src-4f886b37043e",
+     "passage_sha256": "63cfec353ca77ee48816ef16f662d56dfd0357c67280b0170af545b0e722b7f2",
+     "offset": 413,
+     "length": 203,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 13
+    }
+   ]
   },
   {
    "claim_id": "lusail:defining_moment:2021#s1",
@@ -1656,7 +1801,7 @@
     {
      "source_id": "src-bc638cbca6a3",
      "passage_sha256": "cf05ee11766d394358a728a2bbed1e5095a170dc57713fa27557198dc5cc5ff9",
-     "offset": 3861,
+     "offset": 3889,
      "length": 70,
      "numbers_covered": true,
      "names_matched": [
@@ -1694,7 +1839,7 @@
     {
      "source_id": "src-bc638cbca6a3",
      "passage_sha256": "f2452317dd1d99c69324b575568f8908f370137b263df66c0f78f68af65ea605",
-     "offset": 2996,
+     "offset": 3024,
      "length": 247,
      "numbers_covered": false,
      "names_matched": [],
@@ -1702,9 +1847,9 @@
     },
     {
      "source_id": "src-bc638cbca6a3",
-     "passage_sha256": "2d7a1b95e41b4b0190a3e218d56ada2b919b00ac86b297cc299b06838a8d2c55",
+     "passage_sha256": "fb5655b43dbd7cfc527c17539a676eb4e2b3a3c6f3045a1a2348d5a51306db7f",
      "offset": 288,
-     "length": 65,
+     "length": 79,
      "numbers_covered": false,
      "names_matched": [
       "Verstappen"
@@ -1741,7 +1886,7 @@
     {
      "source_id": "src-bc638cbca6a3",
      "passage_sha256": "c9a6ac5459d48e7b9200faf10ce62c8c2c93aebf56507a5a0a6959b707c586d4",
-     "offset": 3530,
+     "offset": 3558,
      "length": 74,
      "numbers_covered": false,
      "names_matched": [
@@ -1753,7 +1898,7 @@
     {
      "source_id": "src-bc638cbca6a3",
      "passage_sha256": "4f10dc12eb6be32770d034daef84e3dfb4ee1f1bebe20f017bc1ad43ed0056c0",
-     "offset": 3244,
+     "offset": 3272,
      "length": 285,
      "numbers_covered": false,
      "names_matched": [
@@ -1777,7 +1922,7 @@
     {
      "source_id": "src-bc638cbca6a3",
      "passage_sha256": "22faebb838589d9024c04ad88dc096da55a3d01721f23aab8c7aced15bd50567",
-     "offset": 2256,
+     "offset": 2270,
      "length": 189,
      "numbers_covered": false,
      "names_matched": [
@@ -1790,7 +1935,7 @@
     {
      "source_id": "src-bc638cbca6a3",
      "passage_sha256": "6a24a5a24070091ebd9248cde948b13ba1aed7ae52e8fc446f8d0c2ac4d7a689",
-     "offset": 1829,
+     "offset": 1843,
      "length": 56,
      "numbers_covered": false,
      "names_matched": [
@@ -1808,9 +1953,43 @@
    "importance": "critical",
    "en": "At Lusail in 2023 Max Verstappen secured his third consecutive drivers' title in Saturday's sprint, finishing second behind Oscar Piastri and ahead of Lando Norris.",
    "uk": "У Лусаїлі у 2023 році Макс Ферстаппен забезпечив собі третій поспіль особистий титул у суботньому спринті, фінішувавши другим позаду Оскара Піастрі та перед Ландо Норрісом.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-1d2ee2608e86",
+     "passage_sha256": "3ace0095389b715df33075f5db8b84dec82ad56cd25d48055d7a8e1f89881ec8",
+     "offset": 0,
+     "length": 501,
+     "numbers_covered": false,
+     "names_matched": [
+      "Max",
+      "Verstappen",
+      "Saturday's",
+      "Oscar",
+      "Piastri",
+      "Lando",
+      "Norris"
+     ],
+     "score": 29
+    },
+    {
+     "source_id": "src-1d2ee2608e86",
+     "passage_sha256": "e0c96f63f41dcce5b763709e131acd7b1f2028308e3f731ee248c10a6ef1c822",
+     "offset": 1480,
+     "length": 457,
+     "numbers_covered": false,
+     "names_matched": [
+      "Max",
+      "Verstappen",
+      "Oscar",
+      "Piastri",
+      "Lando",
+      "Norris"
+     ],
+     "score": 21
+    }
+   ]
   },
   {
    "claim_id": "lusail:defining_moment:2023#s2",
@@ -1820,9 +1999,30 @@
    "importance": "critical",
    "en": "His team mate Sergio Pérez, who needed a top-three finish to keep his title hopes alive, was out after a collision at Turn 2 when he attempted a double pass.",
    "uk": "Його напарник Серхіо Перес, якому потрібне було місце в трійці, щоб зберегти шанси на титул, вибув після зіткнення на повороті 2 під час спроби здвоєного обгону.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_partial",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-1d2ee2608e86",
+     "passage_sha256": "6dcbfe085297d0e22c9e1348aedfee805b34454703051023b5a4c93cd481698a",
+     "offset": 4573,
+     "length": 238,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 14
+    },
+    {
+     "source_id": "src-1d2ee2608e86",
+     "passage_sha256": "afe1146d51aeb683242478a64db86b723c8e4725f02f950e23437242b53bb230",
+     "offset": 873,
+     "length": 287,
+     "numbers_covered": false,
+     "names_matched": [
+      "Sergio"
+     ],
+     "score": 7
+    }
+   ]
   },
   {
    "claim_id": "lusail:defining_moment:2023#s3",
@@ -1832,9 +2032,36 @@
    "importance": "critical",
    "en": "Piastri took his first Formula 1 sprint win after losing the lead to George Russell early on.",
    "uk": "Піастрі здобув свою першу перемогу в спринті Формули 1, після того як на початку втратив лідерство на користь Джорджа Расселла.",
-   "status": "cited_sources_unavailable",
+   "status": "passages_cover_numbers",
    "dataset": [],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-1d2ee2608e86",
+     "passage_sha256": "fcdac69754e2ea06873c901fdba2c7f74168eddfe89df71df5b4c8335dd8c839",
+     "offset": 502,
+     "length": 370,
+     "numbers_covered": true,
+     "names_matched": [
+      "Piastri",
+      "George",
+      "Russell"
+     ],
+     "score": 17
+    },
+    {
+     "source_id": "src-1d2ee2608e86",
+     "passage_sha256": "e0c96f63f41dcce5b763709e131acd7b1f2028308e3f731ee248c10a6ef1c822",
+     "offset": 1480,
+     "length": 457,
+     "numbers_covered": true,
+     "names_matched": [
+      "Piastri",
+      "George",
+      "Russell"
+     ],
+     "score": 12
+    }
+   ]
   },
   {
    "claim_id": "lusail:defining_moment:2023#s4",
@@ -1860,7 +2087,30 @@
      "detail": "2023: Max Emilian Verstappen matches F1DB winner."
     }
    ],
-   "passages": []
+   "passages": [
+    {
+     "source_id": "src-1d2ee2608e86",
+     "passage_sha256": "3ace0095389b715df33075f5db8b84dec82ad56cd25d48055d7a8e1f89881ec8",
+     "offset": 0,
+     "length": 501,
+     "numbers_covered": false,
+     "names_matched": [
+      "Verstappen"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-1d2ee2608e86",
+     "passage_sha256": "6d9ea2165293e9f8522096ca52f19d394b9f0a4b74dfc4ab0529e13c2f296632",
+     "offset": 7873,
+     "length": 141,
+     "numbers_covered": false,
+     "names_matched": [
+      "Sunday"
+     ],
+     "score": 12
+    }
+   ]
   }
  ],
  "corner_names": [],
@@ -1980,7 +2230,17 @@
     "lusail"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://www.formula1.com/en/racing/2026/qatar/circuit",
+    "source_id": "src-03ad9ea3354a",
+    "checked_at": "2026-12-01T11:13:45.128Z",
+    "http_status": 200,
+    "final_url": "https://www.formula1.com/en/racing/2026/qatar",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "9d85eeed28186217f288dfe1bc302a4a9810d087bec5d3d0510431a0c0559ac8",
+    "text_chars": 3627
+   }
   },
   {
    "source_id": "src-1d2ee2608e86",
@@ -1995,7 +2255,17 @@
     "lusail"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://www.formula1.com/en/latest/article/verstappen-secures-third-f1-world-title-as-piastri-takes-sprint-victory-in.4d0SLopnXU9W8uzefnJmu3",
+    "source_id": "src-1d2ee2608e86",
+    "checked_at": "2026-12-01T11:14:29.264Z",
+    "http_status": 200,
+    "final_url": "https://www.formula1.com/en/latest/article/verstappen-secures-third-f1-world-title-as-piastri-takes-sprint-victory-in.4d0SLopnXU9W8uzefnJmu3",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "d5be7ff7406203e19adea79d0daa1369910c357815cb9bfc3e6488ecc9ccf997",
+    "text_chars": 8579
+   }
   },
   {
    "source_id": "src-2e17b165b057",
@@ -2028,13 +2298,13 @@
    "status": {
     "url": "https://www.fia.com/system/files/decision-document/2025_lusail_event_-_circuit_map_-_qatar_2025.pdf",
     "source_id": "src-2e17b165b057",
-    "checked_at": "2026-11-17T00:14:17.165827+00:00",
-    "bytes_sha256": "d91d61779db31011098506302d2b875df2191498ca9b32fc3887f2e245d492a0",
-    "bytes": 410454,
-    "pages": 2,
-    "outcome": "live_pdf_text",
-    "text_sha256": "7abe8be4b236110950abb98d18228c101279c1380950a534d355eef916a47257",
-    "text_chars": 1561
+    "checked_at": "2026-12-01T11:14:39.131Z",
+    "http_status": 200,
+    "final_url": "https://www.fia.com/system/files/decision-document/2025_lusail_event_-_circuit_map_-_qatar_2025.pdf",
+    "content_type": "application/pdf",
+    "outcome": "live_pdf_no_text",
+    "bytes_sha256": "55e8419df2c7977259f95e1645907d42f367254e6693f65e2f025df19d8b4cf2",
+    "bytes": 410454
    }
   },
   {
@@ -2068,13 +2338,13 @@
    "status": {
     "url": "https://www.formula1.com/en/racing/2025/qatar",
     "source_id": "src-46370b2f5cef",
-    "checked_at": "2026-11-16T11:23:37.270Z",
+    "checked_at": "2026-12-01T11:15:52.414Z",
     "http_status": 200,
     "final_url": "https://www.formula1.com/en/racing/2025/qatar",
     "content_type": "text/html",
     "outcome": "live",
-    "text_sha256": "ad4bcf14ca6cc1eee3c4d4cf76f22afca81df3009b920c49df8a70104caee17e",
-    "text_chars": 3615
+    "text_sha256": "989cf16cada6a595efd90a03c71866f3320b3476b018c44ba743e3fca3b070a7",
+    "text_chars": 3512
    }
   },
   {
@@ -2094,13 +2364,13 @@
    "status": {
     "url": "https://www.bbc.co.uk/sport/formula1/59367052",
     "source_id": "src-4f4029399294",
-    "checked_at": "2026-11-16T11:22:06.432Z",
+    "checked_at": "2026-12-01T11:13:39.617Z",
     "http_status": 200,
     "final_url": "https://www.bbc.co.uk/sport/formula1/59367052",
     "content_type": "text/html",
     "outcome": "live",
-    "text_sha256": "3ea0a20da2c6fa84858276213666ce658ed9a4dbd182b40db2450d045bc3bb14",
-    "text_chars": 8765
+    "text_sha256": "d790d0a606857dfb96303af030709f5abc646970a417b45ef4f30f0606b17efe",
+    "text_chars": 10687
    }
   },
   {
@@ -2117,7 +2387,17 @@
     "lusail"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://global.honda/en/F1/circuit/lusail-international-circuit/",
+    "source_id": "src-4f886b37043e",
+    "checked_at": "2026-12-01T11:13:41.013Z",
+    "http_status": 200,
+    "final_url": "https://global.honda/en/F1/circuit/lusail-international-circuit/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "a1f535f642b88ccf59f271993b2f27a05fcd0aba4ca774ce0777de9e2f0ad030",
+    "text_chars": 4627
+   }
   },
   {
    "source_id": "src-8f5aadf7c2a4",
@@ -2133,7 +2413,17 @@
     "lusail"
    ],
    "issues": [],
-   "status": null
+   "status": {
+    "url": "https://www.formula1.com/en/latest/article/qatars-motorsport-evolution-the-sports-hub-with-an-f1-showpiece.3FdUaq1rMWCpNXmXvbAHHl",
+    "source_id": "src-8f5aadf7c2a4",
+    "checked_at": "2026-12-01T11:17:35.695Z",
+    "http_status": 200,
+    "final_url": "https://www.formula1.com/en/latest/article/qatars-motorsport-evolution-the-sports-hub-with-an-f1-showpiece.3FdUaq1rMWCpNXmXvbAHHl",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "8ba9b08d73c9649bd3d6f2b8d126f47f3286853cb6b842f0ab5536b046b9f3d2",
+    "text_chars": 7495
+   }
   },
   {
    "source_id": "src-bc638cbca6a3",
@@ -2152,13 +2442,13 @@
    "status": {
     "url": "https://www.grandprix.com/races/qatar-gp-2021-race-analysis.html",
     "source_id": "src-bc638cbca6a3",
-    "checked_at": "2026-11-16T11:29:53.478Z",
+    "checked_at": "2026-12-01T11:14:21.216Z",
     "http_status": 200,
     "final_url": "https://www.grandprix.com/races/qatar-gp-2021-race-analysis.html",
     "content_type": "text/html",
     "outcome": "live",
-    "text_sha256": "f36504e02241d59efdf69ad7f9c43ad5f975fdad93d9bdb5845d8c495d50f7c3",
-    "text_chars": 4914
+    "text_sha256": "72d8099f369d32cfbe59dcdd9d9ef8425c549132e144b01ae98418b168ba704d",
+    "text_chars": 5257
    }
   },
   {
@@ -2179,7 +2469,7 @@
    "status": {
     "url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/2021/races/20-qatar/race-results.yml",
     "source_id": "src-cf227b1fbbf6",
-    "checked_at": "2026-11-16T11:23:12.770Z",
+    "checked_at": "2026-12-01T11:22:53.043Z",
     "http_status": 200,
     "final_url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/2021/races/20-qatar/race-results.yml",
     "content_type": "text/html",

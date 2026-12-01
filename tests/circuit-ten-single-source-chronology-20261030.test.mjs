@@ -15,7 +15,7 @@ const anchors = {
   'east-london': ['missing locking washer', 'відсутню стопорну шайбу'],
   jacarepagua: ['gear selector jammed in first', 'заклинило на першій передачі'],
   jerez: ['1:21.072', '1:21,072'],
-  monsanto: ['led all 62 laps', 'усі 62 кола'],
+  monsanto: ['was never headed again', 'більше не поступався першим місцем'],
   nivelles: ['on lap nine', "на дев'ятому"],
   pedralbes: ["Ferrari's rear tyres", 'Задні покришки Ferrari'],
   'mont-tremblant': ['lap 71', '71-му колі'],
