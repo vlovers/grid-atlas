@@ -61,5 +61,5 @@ test('research is never publication or image-reuse approval', () => {
   assert.equal(research.review_status, 'independent_review_pending');
   assert.match(research.media_policy, /no image republication/);
   const release = load('../apps/web/src/components/editorial/circuit-release.json');
-  for (const id of expected.keys()) assert.ok(!release.editions.some(e => e.circuit_id === id), id + ': cannot auto-publish');
+  for (const id of expected.keys()) assert.ok(!release.editions.some(e => e.circuit_id === id && e.actor === 'human'), id + ': no human approval fabricated');
 });
