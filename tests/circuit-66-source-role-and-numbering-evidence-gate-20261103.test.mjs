@@ -8,7 +8,6 @@ import {
   hasPublicationReadyCornerGuide,
   isCircuitEditionApproved,
 } from '../apps/web/src/components/editorial/circuit-release.ts';
-import { isAutomatedEdition } from './fixtures/release-gate.mjs';
 import { getCircuitContextEvidence } from '../apps/web/src/components/editorial/circuit-context-evidence.ts';
 
 const remaining = ['ain-diab', 'clermont-ferrand', 'dallas', 'detroit', 'pescara', 'porto', 'sebring'];
