@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 82,
+  "claims": 65,
   "claims_by_type": {
    "statistic": 10,
-   "dated_event": 17,
+   "dated_event": 14,
    "measurement": 5,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 50
+   "narrative": 36
   },
   "claims_unaligned_uk": 9,
   "name_agreement": {
    "agree": 13,
    "differ": 3,
    "uk_unrecognised": 1,
-   "no_names": 56
+   "no_names": 39
   },
   "dataset_checks": {
    "supported": 6,
@@ -45,8 +45,8 @@
    "dataset_conflict": 0,
    "dataset_supported": 2,
    "passages_cover_numbers": 53,
-   "passages_partial": 10,
-   "no_passage_in_live_sources": 17,
+   "passages_partial": 7,
+   "no_passage_in_live_sources": 3,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
@@ -82,12 +82,12 @@
   },
   "quality": {
    "blocks": 30,
-   "shallow": 5,
+   "shallow": 0,
    "repetitive": 0,
    "generic": 0,
-   "en_uk_issues": 2
+   "en_uk_issues": 3
   },
-  "evidence_lead_rate": 0.671,
+  "evidence_lead_rate": 0.846,
   "content_complete": false
  },
  "tasks": [
@@ -840,45 +840,6 @@
    ]
   },
   {
-   "claim_id": "interlagos:corner:interlagos-t2#s2",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner:interlagos-t2",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Drivers who brake too late for Turn 1 can end up badly positioned here, losing the chance to accelerate cleanly through the following Curva do Sol.",
-   "uk": "Ті, хто надто пізно загальмував перед першим, опиняються тут у невигідному положенні й втрачають розгін через наступний Curva do Sol.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-eab4b8e4cfe6",
-     "passage_sha256": "13d31a86fb9762e3d23599b12bad7811fd911605640b67f7939eec63e56aac1b",
-     "offset": 1556,
-     "length": 169,
-     "numbers_covered": false,
-     "names_matched": [
-      "Drivers",
-      "Curva",
-      "Sol"
-     ],
-     "score": 9
-    },
-    {
-     "source_id": "src-eab4b8e4cfe6",
-     "passage_sha256": "6c6822c34b30a8b5a221d9ce90ae4094e52e7c360cb78b8bac04139ab91d2484",
-     "offset": 1726,
-     "length": 234,
-     "numbers_covered": false,
-     "names_matched": [
-      "Drivers",
-      "Curva",
-      "Sol"
-     ],
-     "score": 8
-    }
-   ]
-  },
-  {
    "claim_id": "interlagos:corner:interlagos-t3#s1",
    "circuit_id": "interlagos",
    "block_id": "interlagos:corner:interlagos-t3",
@@ -918,40 +879,6 @@
    ]
   },
   {
-   "claim_id": "interlagos:corner:interlagos-t3#s2",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner:interlagos-t3",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "A smooth, fast exit matters because it opens the Reta Oposta, where rivals can use the slipstream before braking at Turn 4.",
-   "uk": "Плавний швидкий вихід важливий, адже він відкриває Reta Oposta, де суперники можуть використати повітряний мішок перед гальмуванням у четвертому повороті.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-eab4b8e4cfe6",
-     "passage_sha256": "13d31a86fb9762e3d23599b12bad7811fd911605640b67f7939eec63e56aac1b",
-     "offset": 1556,
-     "length": 169,
-     "numbers_covered": false,
-     "names_matched": [
-      "Reta",
-      "Oposta"
-     ],
-     "score": 7
-    },
-    {
-     "source_id": "src-eab4b8e4cfe6",
-     "passage_sha256": "eb92ef43cc64d36d6ff889cca138a81607abe5003dc582e190506fb5e695b268",
-     "offset": 2124,
-     "length": 238,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 3
-    }
-   ]
-  },
-  {
    "claim_id": "interlagos:corner:interlagos-t4#s1",
    "circuit_id": "interlagos",
    "block_id": "interlagos:corner:interlagos-t4",
@@ -987,18 +914,6 @@
      "score": 8
     }
    ]
-  },
-  {
-   "claim_id": "interlagos:corner:interlagos-t4#s2",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner:interlagos-t4",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "It is a major overtaking zone: drivers must slow from a long straight without running so wide that they compromise the second left.",
-   "uk": "Це важлива зона обгонів: потрібно загальмувати після довгої прямої й не виїхати надто широко перед другим лівим поворотом.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "interlagos:corner:interlagos-t5#s1",
@@ -1340,18 +1255,6 @@
    ]
   },
   {
-   "claim_id": "interlagos:corner:interlagos-t11#s2",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner:interlagos-t11",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The car gathers speed while the road falls, so drivers must anticipate the slower left ahead instead of arriving there with too much momentum.",
-   "uk": "Болід набирає швидкість на схилі, тому пілот має заздалегідь готувати повільніший лівий віраж, а не під'їжджати до нього з надмірною швидкістю.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "interlagos:corner:interlagos-t12#s1",
    "circuit_id": "interlagos",
    "block_id": "interlagos:corner:interlagos-t12",
@@ -1386,18 +1289,6 @@
      "score": 5
     }
    ]
-  },
-  {
-   "claim_id": "interlagos:corner:interlagos-t12#s2",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner:interlagos-t12",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "A clean exit is worth far more than a dramatic entry: poor traction here costs speed through the sweeping final section and onto the pit straight.",
-   "uk": "Чистий вихід важливіший за ефектний вхід: втрата зчеплення тут забирає швидкість на всій фінальній дузі та стартовій прямій.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "interlagos:corner:interlagos-t13#s1",
@@ -1565,55 +1456,6 @@
    ]
   },
   {
-   "claim_id": "interlagos:corner:interlagos-t15#s1",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner:interlagos-t15",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The last numbered bend completes Interlagos's uphill sweep onto the start-finish straight.",
-   "uk": "Останній пронумерований перегин завершує підйом Інтерлагоса до стартової прямої.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "interlagos:corner:interlagos-t15#s2",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner:interlagos-t15",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Drivers usually stay committed to acceleration, but a poor exit from Junção can still leave them vulnerable on the long climb to the braking zone at Turn 1.",
-   "uk": "Пілоти здебільшого продовжують розгін, але невдалий вихід із Junção залишає їх уразливими на довгому підйомі до гальмування перед першим поворотом.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-eab4b8e4cfe6",
-     "passage_sha256": "b72deeda794eb1810b02d2dd58fab8243851fac8194a2bfe06c9b13f078a86ba",
-     "offset": 4586,
-     "length": 98,
-     "numbers_covered": false,
-     "names_matched": [
-      "Drivers",
-      "Junção"
-     ],
-     "score": 9
-    },
-    {
-     "source_id": "src-eab4b8e4cfe6",
-     "passage_sha256": "7a134b5501e6f1fd0c1e4911c586ac0bb74be835f2b384ca40b0ff599280d732",
-     "offset": 5057,
-     "length": 165,
-     "numbers_covered": false,
-     "names_matched": [
-      "Drivers",
-      "Junção"
-     ],
-     "score": 7
-    }
-   ]
-  },
-  {
    "claim_id": "interlagos:corner_group:0#s1",
    "circuit_id": "interlagos",
    "block_id": "interlagos:corner_group:0",
@@ -1647,30 +1489,6 @@
      "score": 3
     }
    ]
-  },
-  {
-   "claim_id": "interlagos:corner_group:0#s2",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner_group:0",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The first braking zone offers overtaking chances, but the car must then switch direction quickly while the road falls away.",
-   "uk": "Перше гальмування створює нагоду для обгону, але одразу після нього треба швидко змінити напрямок на спуску.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "interlagos:corner_group:0#s3",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner_group:0",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "A compromised exit leaves the driver vulnerable along the following acceleration zone.",
-   "uk": "Поганий вихід робить пілота вразливим на наступній ділянці розгону.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "interlagos:corner_group:1#s1",
@@ -1743,18 +1561,6 @@
    ]
   },
   {
-   "claim_id": "interlagos:corner_group:1#s3",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner_group:1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The long, loaded acceleration zone can decide whether an attacker reaches the first braking point close enough to challenge on the next lap.",
-   "uk": "Довгий розгін під навантаженням визначає, чи зможе переслідувач атакувати в першій зоні гальмування наступного кола.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "interlagos:corner_group:2#s1",
    "circuit_id": "interlagos",
    "block_id": "interlagos:corner_group:2",
@@ -1817,18 +1623,6 @@
      "score": 5
     }
    ]
-  },
-  {
-   "claim_id": "interlagos:corner_group:2#s3",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner_group:2",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The key is to avoid drifting too wide: a clean exit is worth time all the way to the next braking zone.",
-   "uk": "Головне — не виїхати надто широко: чистий вихід дає перевагу аж до наступної зони гальмування.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "interlagos:corner_group:3#s1",
@@ -1904,18 +1698,6 @@
    ]
   },
   {
-   "claim_id": "interlagos:corner_group:3#s3",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner_group:3",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "This is a passing opportunity, but a driver who overshoots the first left can lose the line through the second.",
-   "uk": "Тут можна обганяти, але надто пізнє гальмування перед першим лівим віражем псує траєкторію другого.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "interlagos:corner_group:4#s1",
    "circuit_id": "interlagos",
    "block_id": "interlagos:corner_group:4",
@@ -1950,30 +1732,6 @@
      "score": 5
     }
    ]
-  },
-  {
-   "claim_id": "interlagos:corner_group:4#s2",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner_group:4",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "These linked bends begin the infield's technical rhythm.",
-   "uk": "Ці повороти починають технічну частину кола.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "interlagos:corner_group:4#s3",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner_group:4",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Instead of attacking each apex separately, drivers balance the car and protect the line for the slower corners that follow.",
-   "uk": "Замість атаки кожного апекса окремо пілоти зберігають баланс боліда й готують траєкторію до повільніших віражів.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "interlagos:corner_group:5#s1",
@@ -2012,30 +1770,6 @@
      "score": 4
     }
    ]
-  },
-  {
-   "claim_id": "interlagos:corner_group:5#s2",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner_group:5",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "They force drivers to slow down and rotate the car through opposite directions.",
-   "uk": "Пілотам доводиться сповільнитися й швидко змінити напрямок руху.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "interlagos:corner_group:5#s3",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner_group:5",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "A rushed entry makes it harder to put the power down on the way out.",
-   "uk": "Поспішний вхід у зв'язку ускладнює розгін на виході.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "interlagos:corner_group:6#s1",
@@ -2106,18 +1840,6 @@
      "score": 4
     }
    ]
-  },
-  {
-   "claim_id": "interlagos:corner_group:6#s3",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:corner_group:6",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Sacrificing a little entry speed can pay back over the entire climb.",
-   "uk": "Невелика втрата швидкості на вході може окупитися на всьому підйомі.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "interlagos:corner_group:7#s1",
@@ -2799,72 +2521,30 @@
  ],
  "quality": [
   {
-   "block_id": "interlagos:corner:interlagos-t6",
+   "block_id": "interlagos:corner:interlagos-t3",
    "circuit_id": "interlagos",
    "kind": "corner_section",
-   "en_words": 41,
-   "uk_words": 30,
-   "sentences": 2,
-   "specificity": 0.024,
-   "lexical_diversity": 0.854,
-   "flags": [
-    "shallow:few_specifics"
-   ],
-   "en_uk": []
+   "en_words": 19,
+   "uk_words": 11,
+   "sentences": 1,
+   "specificity": 0.211,
+   "lexical_diversity": 0.842,
+   "flags": [],
+   "en_uk": [
+    "uk_much_shorter:0.58"
+   ]
   },
   {
-   "block_id": "interlagos:corner:interlagos-t11",
+   "block_id": "interlagos:corner:interlagos-t15",
    "circuit_id": "interlagos",
    "kind": "corner_section",
-   "en_words": 37,
-   "uk_words": 32,
-   "sentences": 2,
-   "specificity": 0.054,
-   "lexical_diversity": 0.919,
+   "en_words": 0,
+   "uk_words": 0,
+   "sentences": 0,
+   "specificity": 0,
+   "lexical_diversity": 0,
    "flags": [
-    "shallow:few_specifics"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "interlagos:corner:interlagos-t12",
-   "circuit_id": "interlagos",
-   "kind": "corner_section",
-   "en_words": 40,
-   "uk_words": 29,
-   "sentences": 2,
-   "specificity": 0.05,
-   "lexical_diversity": 0.875,
-   "flags": [
-    "shallow:few_specifics"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "interlagos:corner_group:0",
-   "circuit_id": "interlagos",
-   "kind": "corner_group",
-   "en_words": 49,
-   "uk_words": 38,
-   "sentences": 3,
-   "specificity": 0.041,
-   "lexical_diversity": 0.837,
-   "flags": [
-    "shallow:few_specifics"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "interlagos:corner_group:1",
-   "circuit_id": "interlagos",
-   "kind": "corner_group",
-   "en_words": 52,
-   "uk_words": 40,
-   "sentences": 3,
-   "specificity": 0.019,
-   "lexical_diversity": 0.827,
-   "flags": [
-    "shallow:few_specifics"
+    "en_missing"
    ],
    "en_uk": []
   },

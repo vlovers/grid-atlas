@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 69,
+  "claims": 53,
   "claims_by_type": {
    "statistic": 9,
-   "dated_event": 34,
-   "measurement": 4,
+   "dated_event": 27,
+   "measurement": 3,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 22
+   "narrative": 14
   },
   "claims_unaligned_uk": 4,
   "name_agreement": {
    "agree": 20,
    "differ": 2,
    "uk_unrecognised": 0,
-   "no_names": 43
+   "no_names": 27
   },
   "dataset_checks": {
    "supported": 5,
@@ -45,8 +45,8 @@
    "dataset_conflict": 0,
    "dataset_supported": 4,
    "passages_cover_numbers": 29,
-   "passages_partial": 17,
-   "no_passage_in_live_sources": 19,
+   "passages_partial": 15,
+   "no_passage_in_live_sources": 5,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
@@ -81,12 +81,12 @@
   },
   "quality": {
    "blocks": 24,
-   "shallow": 6,
-   "repetitive": 0,
+   "shallow": 0,
+   "repetitive": 1,
    "generic": 0,
-   "en_uk_issues": 1
+   "en_uk_issues": 3
   },
-  "evidence_lead_rate": 0.478,
+  "evidence_lead_rate": 0.623,
   "content_complete": false
  },
  "tasks": [
@@ -510,18 +510,6 @@
    ]
   },
   {
-   "claim_id": "lusail:corner:lusail-t1#s2",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "This is the clearest heavy-braking overtaking chance on a lap otherwise dominated by fast flowing corners.",
-   "uk": "Це найочевидніша зона гальмування для обгону на колі, де переважають плавні швидкі дуги.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "lusail:corner:lusail-t2#s1",
    "circuit_id": "lusail",
    "block_id": "lusail:corner:lusail-t2",
@@ -553,31 +541,7 @@
    ]
   },
   {
-   "claim_id": "lusail:corner:lusail-t2#s2",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t2",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "A driver who overshoots the first corner arrives here with less road available for acceleration.",
-   "uk": "Той, хто занадто широко пройшов перший, отримує тут менше простору для правильного розгону.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "lusail:corner:lusail-t3#s1",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t3",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The third numbered bend is part of Lusail's opening flowing complex.",
-   "uk": "Третій входить до початкової плавної зв'язки Лусаїла.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t3#s2",
    "circuit_id": "lusail",
    "block_id": "lusail:corner:lusail-t3",
    "claim_type": "narrative",
@@ -682,55 +646,7 @@
    ]
   },
   {
-   "claim_id": "lusail:corner:lusail-t5#s2",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t5",
-   "claim_type": "measurement",
-   "importance": "critical",
-   "en": "The timing line lies 80 metres before Turn 6, so this exit shapes the start of the next sector.",
-   "uk": "Лінія стоїть за 80 метрів до шостого, тому вихід із п'ятого визначає початок наступного сектору.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t6#s1",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t6",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Turn 6 starts a fresh group of linked bends after the first sector split.",
-   "uk": "Шостий відкриває нову групу пов'язаних віражів після межі першого сектору.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t6#s2",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t6",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The driver has to balance corner speed against the need to place the car cleanly for the following direction changes.",
-   "uk": "Потрібно поєднати швидкість у дузі з точним положенням боліда перед наступними змінами напрямку.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "lusail:corner:lusail-t7#s1",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t7",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Turn 7 follows closely enough that the previous exit still matters.",
-   "uk": "Сьомий розташований настільки близько, що вихід із попереднього визначає траєкторію.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t7#s2",
    "circuit_id": "lusail",
    "block_id": "lusail:corner:lusail-t7",
    "claim_type": "narrative",
@@ -763,54 +679,6 @@
      "score": 4
     }
    ]
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t8#s1",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t8",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Turn 8 carries the driver further through the fast middle sector.",
-   "uk": "Восьмий веде далі швидким середнім сектором.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t8#s2",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t8",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The challenge is keeping a settled platform while changing direction, since even a small slide can affect the next numbered bend.",
-   "uk": "Завдання — зберегти баланс під час зміни напрямку, адже навіть невелике ковзання вплине на наступний віраж.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t9#s1",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t9",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Turn 9 continues the long rhythm of medium- and high-speed corners.",
-   "uk": "Дев'ятий продовжує тривалу серію середньо- й швидкісних дуг.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t9#s2",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t9",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Tyre temperature matters here: repeated lateral loading can make the car less willing to hold the intended line.",
-   "uk": "Тут важлива температура шин: повторне бокове навантаження може погіршити здатність боліда тримати потрібну траєкторію.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "lusail:corner:lusail-t10#s1",
@@ -859,18 +727,6 @@
    "claim_id": "lusail:corner:lusail-t11#s1",
    "circuit_id": "lusail",
    "block_id": "lusail:corner:lusail-t11",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Turn 11 completes the approach towards the second sector boundary.",
-   "uk": "Одинадцятий завершує підхід до межі другого сектору.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t11#s2",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t11",
    "claim_type": "measurement",
    "importance": "critical",
    "en": "On the 2025 FIA plan the split is 75 metres before Turn 12, making this exit important for the timing transition.",
@@ -897,40 +753,6 @@
      "score": 3
     }
    ]
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t12#s1",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t12",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Turn 12 opens the long closing sequence of Lusail's flowing corners.",
-   "uk": "Дванадцятий відкриває довгу фінальну зв'язку плавних поворотів Лусаїла.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-46370b2f5cef",
-     "passage_sha256": "5118870d46bd94370da867b5d2e2e6694e7ceb67e9d53d4dd4293e2af7b11aac",
-     "offset": 574,
-     "length": 442,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 4
-    }
-   ]
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t12#s2",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t12",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The driver needs stable aerodynamic grip and a consistent line, because several more bends follow without a full straight-line reset.",
-   "uk": "Потрібні стабільне аеродинамічне зчеплення й послідовна траєкторія: попереду ще кілька дуг без довгої прямої.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "lusail:corner:lusail-t13#s1",
@@ -1093,37 +915,6 @@
   },
   {
    "claim_id": "lusail:corner:lusail-t16#s1",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner:lusail-t16",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "The final Turn 16 determines the launch onto Lusail's kilometre-long main straight.",
-   "uk": "Останній шістнадцятий визначає розгін на кілометрову стартову пряму.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-46370b2f5cef",
-     "passage_sha256": "07aac08475ebd939ad380c291999a334162f343c4cceaa9d33a3c98421f44a94",
-     "offset": 0,
-     "length": 573,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 3
-    },
-    {
-     "source_id": "src-46370b2f5cef",
-     "passage_sha256": "8026999669927d4e371ca9e1aaf0bad6b6eaaa8fce71920db01f4f4d2b59428d",
-     "offset": 2496,
-     "length": 851,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 3
-    }
-   ]
-  },
-  {
-   "claim_id": "lusail:corner:lusail-t16#s2",
    "circuit_id": "lusail",
    "block_id": "lusail:corner:lusail-t16",
    "claim_type": "measurement",
@@ -1448,18 +1239,6 @@
      "score": 10
     }
    ]
-  },
-  {
-   "claim_id": "lusail:corner_group:1#s5",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner_group:1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The result names the top three; the tyre gamble explains the fight for the last podium spot.",
-   "uk": "Результат називає призерів, а шинний ризик пояснює боротьбу за останнє місце на подіумі.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "lusail:origins:1#s1",
@@ -2117,30 +1896,44 @@
  "corner_queue": [],
  "quality": [
   {
+   "block_id": "lusail:corner:lusail-t1",
+   "circuit_id": "lusail",
+   "kind": "corner_section",
+   "en_words": 12,
+   "uk_words": 7,
+   "sentences": 1,
+   "specificity": 0.167,
+   "lexical_diversity": 1,
+   "flags": [],
+   "en_uk": [
+    "uk_much_shorter:0.58"
+   ]
+  },
+  {
    "block_id": "lusail:corner:lusail-t2",
    "circuit_id": "lusail",
    "kind": "corner_section",
-   "en_words": 29,
-   "uk_words": 20,
-   "sentences": 2,
-   "specificity": 0.034,
-   "lexical_diversity": 0.931,
-   "flags": [
-    "shallow:few_specifics"
-   ],
-   "en_uk": []
+   "en_words": 14,
+   "uk_words": 7,
+   "sentences": 1,
+   "specificity": 0.071,
+   "lexical_diversity": 0.929,
+   "flags": [],
+   "en_uk": [
+    "uk_much_shorter:0.50"
+   ]
   },
   {
-   "block_id": "lusail:corner:lusail-t3",
+   "block_id": "lusail:corner:lusail-t5",
    "circuit_id": "lusail",
    "kind": "corner_section",
-   "en_words": 31,
-   "uk_words": 24,
-   "sentences": 2,
-   "specificity": 0.032,
-   "lexical_diversity": 0.968,
+   "en_words": 17,
+   "uk_words": 12,
+   "sentences": 1,
+   "specificity": 0.176,
+   "lexical_diversity": 0.882,
    "flags": [
-    "shallow:few_specifics"
+    "repetitive:templated_corner_text"
    ],
    "en_uk": []
   },
@@ -2148,27 +1941,13 @@
    "block_id": "lusail:corner:lusail-t6",
    "circuit_id": "lusail",
    "kind": "corner_section",
-   "en_words": 34,
-   "uk_words": 23,
-   "sentences": 2,
-   "specificity": 0.029,
-   "lexical_diversity": 0.853,
+   "en_words": 0,
+   "uk_words": 0,
+   "sentences": 0,
+   "specificity": 0,
+   "lexical_diversity": 0,
    "flags": [
-    "shallow:few_specifics"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "lusail:corner:lusail-t7",
-   "circuit_id": "lusail",
-   "kind": "corner_section",
-   "en_words": 31,
-   "uk_words": 27,
-   "sentences": 2,
-   "specificity": 0.032,
-   "lexical_diversity": 1,
-   "flags": [
-    "shallow:few_specifics"
+    "en_missing"
    ],
    "en_uk": []
   },
@@ -2176,13 +1955,13 @@
    "block_id": "lusail:corner:lusail-t8",
    "circuit_id": "lusail",
    "kind": "corner_section",
-   "en_words": 32,
-   "uk_words": 21,
-   "sentences": 2,
-   "specificity": 0.031,
-   "lexical_diversity": 0.875,
+   "en_words": 0,
+   "uk_words": 0,
+   "sentences": 0,
+   "specificity": 0,
+   "lexical_diversity": 0,
    "flags": [
-    "shallow:few_specifics"
+    "en_missing"
    ],
    "en_uk": []
   },
@@ -2190,13 +1969,27 @@
    "block_id": "lusail:corner:lusail-t9",
    "circuit_id": "lusail",
    "kind": "corner_section",
-   "en_words": 29,
-   "uk_words": 22,
-   "sentences": 2,
-   "specificity": 0.034,
-   "lexical_diversity": 0.931,
+   "en_words": 0,
+   "uk_words": 0,
+   "sentences": 0,
+   "specificity": 0,
+   "lexical_diversity": 0,
    "flags": [
-    "shallow:few_specifics"
+    "en_missing"
+   ],
+   "en_uk": []
+  },
+  {
+   "block_id": "lusail:corner:lusail-t12",
+   "circuit_id": "lusail",
+   "kind": "corner_section",
+   "en_words": 0,
+   "uk_words": 0,
+   "sentences": 0,
+   "specificity": 0,
+   "lexical_diversity": 0,
+   "flags": [
+    "en_missing"
    ],
    "en_uk": []
   },

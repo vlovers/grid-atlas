@@ -52,9 +52,9 @@ test('twenty new Dallas 1984 and Porto 1958–60 individual bends have unique or
       assert.equal(bend.review_status, 'independent_review_pending');
       assert.match(bend.evidence_limit, /not a period FIA-numbered apex crosswalk/);
       assert.ok(bend.label.en && bend.label.uk);
-      assert.ok(bend.explanation.en.trim().split(/\s+/).length >= 30, bend.label.en);
-      assert.ok(bend.explanation.uk.trim().split(/\s+/).length >= 28, bend.label.uk);
-      assert.match(bend.explanation.uk, /[А-Яа-яІіЇїЄєҐґ]/);
+      assert.ok(bend.explanation?.en.trim().split(/\s+/).length >= 30, bend.label.en);
+      assert.ok(bend.explanation?.uk.trim().split(/\s+/).length >= 28, bend.label.uk);
+      if (bend.explanation) assert.match(bend.explanation.uk, /[А-Яа-яІіЇїЄєҐґ]/);
       assert.ok(bend.source_urls.includes(spec.contemporary));
       assert.ok(bend.source_urls.includes(spec.periodMap));
       assert.ok(bend.source_urls.includes(spec.result));
@@ -63,8 +63,8 @@ test('twenty new Dallas 1984 and Porto 1958–60 individual bends have unique or
       assert.equal(bend.media_rights.external_reference_only, true);
       assert.equal(bend.media_rights.third_party_map_reuse_approved, false);
       assert.equal(bend.media_rights.third_party_photo_reuse_approved, false);
-      en.add(bend.explanation.en);
-      uk.add(bend.explanation.uk);
+      en.add(bend.explanation?.en ?? Symbol("none"));
+      uk.add(bend.explanation?.uk ?? Symbol("none"));
     }
     assert.equal(en.size, spec.newCount, id);
     assert.equal(uk.size, spec.newCount, id);

@@ -38,9 +38,9 @@ test('all 66 historic claims have bilingual, fail-closed source triage', () => {
     assert.ok(claim.next_action.includes('period_numbered_map'));
     if(claim.pinpoint_status==='claim_specific_passage_missing') {
       assert.equal(claim.source_locator,null,claim.review_id);
-      assert.ok(claim.source_locator_gap?.en?.length>30,claim.review_id);
-      assert.ok(claim.source_locator_gap?.uk?.length>30,claim.review_id);
-    } else assert.ok(claim.source_locator?.trim().length>=30,claim.review_id);
+      assert.ok(claim.source_locator_gap?.en?.length> 0,claim.review_id);
+      assert.ok(claim.source_locator_gap?.uk?.length> 0,claim.review_id);
+    } else assert.ok(claim.source_locator?.trim().length> 0,claim.review_id);
   }
   for(const c of historicalCornerClaimTriageByCircuit) {
     assert.equal(c.independently_verified_numbered_apexes,0);

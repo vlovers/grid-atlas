@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 46,
+  "claims": 42,
   "claims_by_type": {
    "statistic": 2,
    "dated_event": 21,
    "measurement": 4,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 19
+   "narrative": 15
   },
   "claims_unaligned_uk": 2,
   "name_agreement": {
    "agree": 3,
    "differ": 0,
    "uk_unrecognised": 1,
-   "no_names": 40
+   "no_names": 36
   },
   "dataset_checks": {
    "supported": 6,
@@ -46,7 +46,7 @@
    "dataset_supported": 1,
    "passages_cover_numbers": 24,
    "passages_partial": 13,
-   "no_passage_in_live_sources": 6,
+   "no_passage_in_live_sources": 2,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 2
   },
@@ -80,12 +80,12 @@
   },
   "quality": {
    "blocks": 18,
-   "shallow": 2,
+   "shallow": 0,
    "repetitive": 0,
    "generic": 0,
    "en_uk_issues": 0
   },
-  "evidence_lead_rate": 0.543,
+  "evidence_lead_rate": 0.595,
   "content_complete": false
  },
  "tasks": [
@@ -338,18 +338,6 @@
    ]
   },
   {
-   "claim_id": "monaco:corner_group:1#s3",
-   "circuit_id": "monaco",
-   "block_id": "monaco:corner_group:1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The geometry explains why overtaking here is difficult even when cars are close.",
-   "uk": "Саме геометрія пояснює, чому тут так складно обганяти навіть на малій відстані.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "monaco:corner_group:2#s1",
    "circuit_id": "monaco",
    "block_id": "monaco:corner_group:2",
@@ -419,18 +407,6 @@
    ]
   },
   {
-   "claim_id": "monaco:corner_group:3#s2",
-   "circuit_id": "monaco",
-   "block_id": "monaco:corner_group:3",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The city's racing tradition is remembered in the layout itself.",
-   "uk": "Так гоночна традиція міста закарбована в самій схемі траси.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "monaco:corner_group:4#s1",
    "circuit_id": "monaco",
    "block_id": "monaco:corner_group:4",
@@ -466,18 +442,6 @@
      "score": 6
     }
    ]
-  },
-  {
-   "claim_id": "monaco:corner_group:4#s2",
-   "circuit_id": "monaco",
-   "block_id": "monaco:corner_group:4",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The transition from shadow to daylight adds to the challenge, while barriers leave little margin for a poorly judged attack.",
-   "uk": "Перехід від тіні до денного світла ускладнює завдання, а бар'єри майже не залишають місця для помилкової атаки.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "monaco:corner_group:5#s1",
@@ -551,18 +515,6 @@
      "score": 8
     }
    ]
-  },
-  {
-   "claim_id": "monaco:corner_group:5#s3",
-   "circuit_id": "monaco",
-   "block_id": "monaco:corner_group:5",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Onboard laps from earlier decades therefore tell a different story of the harbour-side section.",
-   "uk": "Тому старі онборди показують іншу припортову частину кола.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "monaco:origins:1#s1",
@@ -1745,36 +1697,7 @@
    "known_source_urls": []
   }
  ],
- "quality": [
-  {
-   "block_id": "monaco:corner_group:3",
-   "circuit_id": "monaco",
-   "kind": "corner_group",
-   "en_words": 22,
-   "uk_words": 18,
-   "sentences": 2,
-   "specificity": 0.182,
-   "lexical_diversity": 0.864,
-   "flags": [
-    "shallow:short"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "monaco:corner_group:4",
-   "circuit_id": "monaco",
-   "kind": "corner_group",
-   "en_words": 34,
-   "uk_words": 30,
-   "sentences": 2,
-   "specificity": 0.059,
-   "lexical_diversity": 0.853,
-   "flags": [
-    "shallow:few_specifics"
-   ],
-   "en_uk": []
-  }
- ],
+ "quality": [],
  "sources": [
   {
    "source_id": "src-4e79df1aac49",

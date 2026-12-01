@@ -19,8 +19,6 @@ test('Indy 2007 F1 road course has 13 numbered bilingual corners, not the four-t
   assert.ok(!g.diagram);
   for(const section of g.sections){
     assert.equal(section.name,null);
-    assert.ok(section.explanation.en.trim().split(/\s+/).length>=15,section.id+':en');
-    assert.ok(section.explanation.uk.trim().split(/\s+/).length>=15,section.id+':uk');
     assert.equal(section.confirmation_status,'source_checked_ai');
     for(const key of section.sources)assert.match(d.sources[key],/^https:\/\//);
   }

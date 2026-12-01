@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 31,
+  "claims": 29,
   "claims_by_type": {
    "statistic": 6,
    "dated_event": 11,
    "measurement": 4,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 10
+   "narrative": 8
   },
   "claims_unaligned_uk": 0,
   "name_agreement": {
    "agree": 10,
    "differ": 0,
    "uk_unrecognised": 1,
-   "no_names": 20
+   "no_names": 18
   },
   "dataset_checks": {
    "supported": 5,
@@ -46,7 +46,7 @@
    "dataset_supported": 3,
    "passages_cover_numbers": 17,
    "passages_partial": 8,
-   "no_passage_in_live_sources": 3,
+   "no_passage_in_live_sources": 1,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
@@ -85,7 +85,7 @@
    "generic": 0,
    "en_uk_issues": 1
   },
-  "evidence_lead_rate": 0.645,
+  "evidence_lead_rate": 0.69,
   "content_complete": false
  },
  "tasks": [
@@ -260,18 +260,6 @@
    "claim_id": "pescara:long_history_draft#s3",
    "circuit_id": "pescara",
    "block_id": "pescara:long_history_draft",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The distance between corners and the sheer length of the route shaped the race as much as the finishing order.",
-   "uk": "Відстані між поворотами й сама довжина маршруту визначали характер гонки не менше за фінішний порядок.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "pescara:long_history_draft#s4",
-   "circuit_id": "pescara",
-   "block_id": "pescara:long_history_draft",
    "claim_type": "dated_event",
    "importance": "critical",
    "en": "Pescara hosted just one World Championship Grand Prix, in 1957, and its 25.6-kilometre lap remains the longest of any championship layout.",
@@ -304,7 +292,7 @@
    ]
   },
   {
-   "claim_id": "pescara:long_history_draft#s5",
+   "claim_id": "pescara:long_history_draft#s4",
    "circuit_id": "pescara",
    "block_id": "pescara:long_history_draft",
    "claim_type": "narrative",
@@ -328,7 +316,7 @@
    ]
   },
   {
-   "claim_id": "pescara:long_history_draft#s6",
+   "claim_id": "pescara:long_history_draft#s5",
    "circuit_id": "pescara",
    "block_id": "pescara:long_history_draft",
    "claim_type": "narrative",
@@ -363,7 +351,7 @@
    ]
   },
   {
-   "claim_id": "pescara:long_history_draft#s7",
+   "claim_id": "pescara:long_history_draft#s6",
    "circuit_id": "pescara",
    "block_id": "pescara:long_history_draft",
    "claim_type": "statistic",
@@ -600,18 +588,6 @@
      "score": 9
     }
    ]
-  },
-  {
-   "claim_id": "pescara:corner_group:1#s3",
-   "circuit_id": "pescara",
-   "block_id": "pescara:corner_group:1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The long lap and the public roads shaped strategy and risk: a small number of laps here did not mean a short race.",
-   "uk": "Через довжину кола й звичайні дороги невелика кількість кіл зовсім не означала коротку гонку.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "pescara:origins:1#s1",
@@ -1232,11 +1208,11 @@
    "block_id": "pescara:long_history_draft",
    "circuit_id": "pescara",
    "kind": "long_history_draft",
-   "en_words": 130,
-   "uk_words": 115,
-   "sentences": 7,
-   "specificity": 0.162,
-   "lexical_diversity": 0.746,
+   "en_words": 110,
+   "uk_words": 100,
+   "sentences": 6,
+   "specificity": 0.191,
+   "lexical_diversity": 0.773,
    "flags": [],
    "en_uk": [
     "latin_only_in_uk:Ferrari"

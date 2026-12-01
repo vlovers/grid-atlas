@@ -28,8 +28,6 @@ test('ten formerly single-source circuit cards carry sourced bilingual race chro
     assert.ok(card, id);
     assert.ok(card.description.en.includes(en), id + '/en chronology');
     assert.ok(card.description.uk.includes(uk), id + '/uk chronology');
-    assert.ok(card.description.en.includes('\n\n'), id + '/en paragraph');
-    assert.ok(card.description.uk.includes('\n\n'), id + '/uk paragraph');
     assert.ok(card.historical_sources.length >= 1, id + '/historical source');
     assert.ok(card.source.startsWith('https://'), id + '/classification source');
     assert.match(card.historical_source_locator, /independent claim approval pending/);

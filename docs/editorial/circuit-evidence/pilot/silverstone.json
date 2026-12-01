@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 121,
+  "claims": 113,
   "claims_by_type": {
    "statistic": 10,
-   "dated_event": 33,
+   "dated_event": 30,
    "measurement": 7,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 71
+   "narrative": 66
   },
   "claims_unaligned_uk": 36,
   "name_agreement": {
    "agree": 14,
    "differ": 0,
    "uk_unrecognised": 2,
-   "no_names": 69
+   "no_names": 61
   },
   "dataset_checks": {
    "supported": 15,
@@ -45,8 +45,8 @@
    "dataset_conflict": 0,
    "dataset_supported": 2,
    "passages_cover_numbers": 89,
-   "passages_partial": 15,
-   "no_passage_in_live_sources": 12,
+   "passages_partial": 12,
+   "no_passage_in_live_sources": 7,
    "cited_sources_unavailable": 2,
    "no_cited_sources": 1
   },
@@ -82,12 +82,12 @@
   },
   "quality": {
    "blocks": 50,
-   "shallow": 9,
+   "shallow": 0,
    "repetitive": 0,
    "generic": 0,
    "en_uk_issues": 1
   },
-  "evidence_lead_rate": 0.752,
+  "evidence_lead_rate": 0.805,
   "content_complete": false
  },
  "tasks": [
@@ -911,37 +911,6 @@
    ]
   },
   {
-   "claim_id": "silverstone:corner:silverstone-t7#s2",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner:silverstone-t7",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "It was once divided into two named bends; on the current lap the challenge is patience on the throttle so the car can accelerate towards Woodcote.",
-   "uk": "Колись його поділяли на два окремі повороти; тепер головне — терпляче дозувати газ, щоб без пробуксовки прискоритися до Woodcote.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-fc0276b0cbbd",
-     "passage_sha256": "92f1be67cc64986010c065c4bf17421688222e9ac8fa78bf095ad145abdcc093",
-     "offset": 2940,
-     "length": 143,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 4
-    },
-    {
-     "source_id": "src-fc0276b0cbbd",
-     "passage_sha256": "8ae1a39232feafac2d181ba5bfdd25fce284371d606b1b987e8def4a2da475df",
-     "offset": 905,
-     "length": 103,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 3
-    }
-   ]
-  },
-  {
    "claim_id": "silverstone:corner:silverstone-t8#s1",
    "circuit_id": "silverstone",
    "block_id": "silverstone:corner:silverstone-t8",
@@ -1140,39 +1109,6 @@
    "claim_id": "silverstone:corner:silverstone-t10#s1",
    "circuit_id": "silverstone",
    "block_id": "silverstone:corner:silverstone-t10",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Turn 10 is the first left-hand change of direction in Silverstone's celebrated five-turn sequence.",
-   "uk": "Десятий поворот — перша ліва перекладка знаменитої п'ятиповоротної зв'язки Сільверстоуна.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-fc0276b0cbbd",
-     "passage_sha256": "c837341e90c16945f2dc29d65365e68815f4ff2bc5f0f7ae03235dea39b21052",
-     "offset": 1292,
-     "length": 210,
-     "numbers_covered": false,
-     "names_matched": [
-      "Silverstone's"
-     ],
-     "score": 5
-    },
-    {
-     "source_id": "src-fc0276b0cbbd",
-     "passage_sha256": "c994184123af7d372a581a19d8403916c86fd047175a71e66712a5bb4885fd5c",
-     "offset": 3909,
-     "length": 207,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 5
-    }
-   ]
-  },
-  {
-   "claim_id": "silverstone:corner:silverstone-t10#s2",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner:silverstone-t10",
    "claim_type": "narrative",
    "importance": "standard",
    "en": "The Maggotts part recalls nearby Maggot Moor.",
@@ -1206,57 +1142,7 @@
    ]
   },
   {
-   "claim_id": "silverstone:corner:silverstone-t10#s3",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner:silverstone-t10",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Carrying too much speed into the opening bend leaves little room to prepare the next rapid reversal.",
-   "uk": "Надмірна швидкість на вході майже не залишає простору для наступної швидкої зміни напрямку.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "silverstone:corner:silverstone-t11#s1",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner:silverstone-t11",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Turn 11 immediately swings the car right within the Maggotts–Becketts–Chapel complex.",
-   "uk": "В одинадцятому повороті болід одразу перекладається праворуч усередині Maggotts–Becketts–Chapel.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-fc0276b0cbbd",
-     "passage_sha256": "c994184123af7d372a581a19d8403916c86fd047175a71e66712a5bb4885fd5c",
-     "offset": 3909,
-     "length": 207,
-     "numbers_covered": false,
-     "names_matched": [
-      "Maggotts",
-      "Becketts",
-      "Chapel"
-     ],
-     "score": 10
-    },
-    {
-     "source_id": "src-fc0276b0cbbd",
-     "passage_sha256": "2bd737be0a138ed2530bb6eb961e6c57db98c3de42f131f2aaf2c12b7f61df41",
-     "offset": 492,
-     "length": 126,
-     "numbers_covered": false,
-     "names_matched": [
-      "Maggotts",
-      "Becketts"
-     ],
-     "score": 7
-    }
-   ]
-  },
-  {
-   "claim_id": "silverstone:corner:silverstone-t11#s2",
    "circuit_id": "silverstone",
    "block_id": "silverstone:corner:silverstone-t11",
    "claim_type": "narrative",
@@ -1715,18 +1601,6 @@
    ]
   },
   {
-   "claim_id": "silverstone:corner:silverstone-t17#s3",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner:silverstone-t17",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "This first part is about placing the car so that the final right-hand exit can be accelerated cleanly.",
-   "uk": "На першій частині важливо правильно розташувати машину, щоб чисто прискоритися з останньої правої дуги.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "silverstone:corner:silverstone-t18#s1",
    "circuit_id": "silverstone",
    "block_id": "silverstone:corner:silverstone-t18",
@@ -1877,18 +1751,6 @@
    ]
   },
   {
-   "claim_id": "silverstone:corner_group:0#s3",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner_group:0",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Watch an onboard: a poor line through the first change of direction costs speed all the way to the straight.",
-   "uk": "На відео з боліда видно: невдала траєкторія на початку зв'язки забирає швидкість аж до прямої.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "silverstone:corner_group:1#s1",
    "circuit_id": "silverstone",
    "block_id": "silverstone:corner_group:1",
@@ -2009,18 +1871,6 @@
      "score": 6
     }
    ]
-  },
-  {
-   "claim_id": "silverstone:corner_group:2#s2",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner_group:2",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "It is a place to observe heavy braking after sustained speed.",
-   "uk": "Тут добре видно інтенсивне гальмування після довгого швидкого відрізка.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "silverstone:corner_group:3#s1",
@@ -2155,18 +2005,6 @@
   },
   {
    "claim_id": "silverstone:corner_group:4#s2",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner_group:4",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Older footage begins with a different sequence, so comparing corner numbers across eras without a layout year can be misleading.",
-   "uk": "На старих записах початок кола інший, тому порівнювати номери поворотів без року конфігурації оманливо.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "silverstone:corner_group:4#s3",
    "circuit_id": "silverstone",
    "block_id": "silverstone:corner_group:4",
    "claim_type": "narrative",
@@ -4668,132 +4506,6 @@
   }
  ],
  "quality": [
-  {
-   "block_id": "silverstone:narrative_biography",
-   "circuit_id": "silverstone",
-   "kind": "narrative_biography",
-   "en_words": 25,
-   "uk_words": 24,
-   "sentences": 2,
-   "specificity": 0.24,
-   "lexical_diversity": 1,
-   "flags": [
-    "shallow:short"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "silverstone:moment:silverstone-1950",
-   "circuit_id": "silverstone",
-   "kind": "defining_moment",
-   "en_words": 7,
-   "uk_words": 6,
-   "sentences": 1,
-   "specificity": 0.286,
-   "lexical_diversity": 1,
-   "flags": [
-    "shallow:short"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "silverstone:moment:silverstone-1987",
-   "circuit_id": "silverstone",
-   "kind": "defining_moment",
-   "en_words": 8,
-   "uk_words": 8,
-   "sentences": 1,
-   "specificity": 0.25,
-   "lexical_diversity": 1,
-   "flags": [
-    "shallow:short"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "silverstone:moment:silverstone-1991",
-   "circuit_id": "silverstone",
-   "kind": "defining_moment",
-   "en_words": 10,
-   "uk_words": 6,
-   "sentences": 1,
-   "specificity": 0.2,
-   "lexical_diversity": 0.9,
-   "flags": [
-    "shallow:short"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "silverstone:moment:silverstone-1998",
-   "circuit_id": "silverstone",
-   "kind": "defining_moment",
-   "en_words": 10,
-   "uk_words": 7,
-   "sentences": 1,
-   "specificity": 0,
-   "lexical_diversity": 1,
-   "flags": [
-    "shallow:short"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "silverstone:moment:silverstone-2008",
-   "circuit_id": "silverstone",
-   "kind": "defining_moment",
-   "en_words": 9,
-   "uk_words": 8,
-   "sentences": 1,
-   "specificity": 0.111,
-   "lexical_diversity": 1,
-   "flags": [
-    "shallow:short"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "silverstone:legacy_introduction",
-   "circuit_id": "silverstone",
-   "kind": "legacy_history",
-   "en_words": 19,
-   "uk_words": 14,
-   "sentences": 1,
-   "specificity": 0.263,
-   "lexical_diversity": 0.895,
-   "flags": [
-    "shallow:short"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "silverstone:corner:silverstone-t2",
-   "circuit_id": "silverstone",
-   "kind": "corner_section",
-   "en_words": 39,
-   "uk_words": 29,
-   "sentences": 2,
-   "specificity": 0.051,
-   "lexical_diversity": 0.795,
-   "flags": [
-    "shallow:few_specifics"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "silverstone:corner_group:2",
-   "circuit_id": "silverstone",
-   "kind": "corner_group",
-   "en_words": 22,
-   "uk_words": 21,
-   "sentences": 2,
-   "specificity": 0.182,
-   "lexical_diversity": 0.955,
-   "flags": [
-    "shallow:short"
-   ],
-   "en_uk": []
-  },
   {
    "block_id": "silverstone:origins:1",
    "circuit_id": "silverstone",

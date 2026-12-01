@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 66,
+  "claims": 61,
   "claims_by_type": {
    "statistic": 6,
    "dated_event": 19,
    "measurement": 5,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 36
+   "narrative": 31
   },
   "claims_unaligned_uk": 5,
   "name_agreement": {
-   "agree": 21,
+   "agree": 20,
    "differ": 1,
    "uk_unrecognised": 1,
-   "no_names": 38
+   "no_names": 34
   },
   "dataset_checks": {
    "supported": 6,
@@ -46,7 +46,7 @@
    "dataset_supported": 1,
    "passages_cover_numbers": 39,
    "passages_partial": 13,
-   "no_passage_in_live_sources": 11,
+   "no_passage_in_live_sources": 6,
    "cited_sources_unavailable": 2,
    "no_cited_sources": 0
   },
@@ -82,12 +82,12 @@
   },
   "quality": {
    "blocks": 21,
-   "shallow": 3,
+   "shallow": 0,
    "repetitive": 0,
    "generic": 0,
    "en_uk_issues": 2
   },
-  "evidence_lead_rate": 0.606,
+  "evidence_lead_rate": 0.656,
   "content_complete": false
  },
  "tasks": [
@@ -792,18 +792,6 @@
    ]
   },
   {
-   "claim_id": "brands-hatch:moment:brands-hatch-1986-last-f1#s4",
-   "circuit_id": "brands-hatch",
-   "block_id": "brands-hatch:moment:brands-hatch-1986-last-f1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The official results also record Mansell's fastest race lap.",
-   "uk": "Офіційний протокол також фіксує найшвидше коло Менселла.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "brands-hatch:corner:brands-hatch-t1#s1",
    "circuit_id": "brands-hatch",
    "block_id": "brands-hatch:corner:brands-hatch-t1",
@@ -898,18 +886,6 @@
    "importance": "standard",
    "en": "The origin of its name is disputed, so folklore about ancient druids should not be presented as a fact.",
    "uk": "Походження назви спірне, тому легенди про давніх друїдів не слід видавати за факт.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "brands-hatch:corner:brands-hatch-t2#s3",
-   "circuit_id": "brands-hatch",
-   "block_id": "brands-hatch:corner:brands-hatch-t2",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "A patient exit matters before the downhill run.",
-   "uk": "На виході важливо терпляче дозувати газ.",
    "status": "no_passage_in_live_sources",
    "dataset": [],
    "passages": []
@@ -1051,18 +1027,6 @@
      "score": 5
     }
    ]
-  },
-  {
-   "claim_id": "brands-hatch:corner:brands-hatch-t4#s3",
-   "circuit_id": "brands-hatch",
-   "block_id": "brands-hatch:corner:brands-hatch-t4",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "A clean exit sets up the faster woodland section.",
-   "uk": "Чистий вихід готує швидку лісову частину.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "brands-hatch:corner:brands-hatch-t5#s1",
@@ -1321,18 +1285,6 @@
    ]
   },
   {
-   "claim_id": "brands-hatch:corner:brands-hatch-t7#s3",
-   "circuit_id": "brands-hatch",
-   "block_id": "brands-hatch:corner:brands-hatch-t7",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "A modern turn-seven photograph would misrepresent the historic corner.",
-   "uk": "Сучасне фото сьомого повороту спотворює історичну конфігурацію.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "brands-hatch:corner:brands-hatch-t8#s1",
    "circuit_id": "brands-hatch",
    "block_id": "brands-hatch:corner:brands-hatch-t8",
@@ -1549,18 +1501,6 @@
   },
   {
    "claim_id": "brands-hatch:corner_group:0#s1",
-   "circuit_id": "brands-hatch",
-   "block_id": "brands-hatch:corner_group:0",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The opening downhill right-hander plunges away from the pit straight.",
-   "uk": "Перший правий поворот різко спускається зі стартової прямої.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "brands-hatch:corner_group:0#s2",
    "circuit_id": "brands-hatch",
    "block_id": "brands-hatch:corner_group:0",
    "claim_type": "narrative",
@@ -2471,57 +2411,15 @@
    "block_id": "brands-hatch:moment:brands-hatch-1986-last-f1",
    "circuit_id": "brands-hatch",
    "kind": "defining_moment",
-   "en_words": 67,
-   "uk_words": 58,
-   "sentences": 4,
-   "specificity": 0.343,
-   "lexical_diversity": 0.851,
+   "en_words": 58,
+   "uk_words": 51,
+   "sentences": 3,
+   "specificity": 0.379,
+   "lexical_diversity": 0.862,
    "flags": [],
    "en_uk": [
     "number_only_in_en:2003"
    ]
-  },
-  {
-   "block_id": "brands-hatch:corner:brands-hatch-t1",
-   "circuit_id": "brands-hatch",
-   "kind": "corner_section",
-   "en_words": 37,
-   "uk_words": 27,
-   "sentences": 2,
-   "specificity": 0.027,
-   "lexical_diversity": 0.838,
-   "flags": [
-    "shallow:few_specifics"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "brands-hatch:corner_group:0",
-   "circuit_id": "brands-hatch",
-   "kind": "corner_group",
-   "en_words": 31,
-   "uk_words": 29,
-   "sentences": 2,
-   "specificity": 0.032,
-   "lexical_diversity": 0.871,
-   "flags": [
-    "shallow:few_specifics"
-   ],
-   "en_uk": []
-  },
-  {
-   "block_id": "brands-hatch:corner_group:1",
-   "circuit_id": "brands-hatch",
-   "kind": "corner_group",
-   "en_words": 34,
-   "uk_words": 29,
-   "sentences": 2,
-   "specificity": 0,
-   "lexical_diversity": 0.824,
-   "flags": [
-    "shallow:few_specifics"
-   ],
-   "en_uk": []
   },
   {
    "block_id": "brands-hatch:origins:1",

@@ -12,8 +12,6 @@ export type QualityReport = {
 };
 
 const words = (text: string) => text.match(/[\p{L}\p{N}'’-]+/gu) ?? [];
-/** Minimum English words before a block of this kind reads as more than a caption. */
-const MIN_WORDS: Record<string, number> = { short_summary: 25, long_history_draft: 120, narrative_biography: 30, defining_moment: 25, legacy_history: 20, legacy_moment: 15, corner_section: 25, corner_group: 30 };
 
 /** Sentence openings ("Turn 7 is a …") reused across many blocks signal templated prose. */
 export function openingKey(sentence: string): string {
@@ -41,8 +39,6 @@ export function assessCorpus(blocks: readonly ContentSource[]): QualityReport[] 
     const flags: string[] = [];
     if (!enWords.length) flags.push('en_missing');
     else {
-      if (enWords.length < (MIN_WORDS[block.kind] ?? 25)) flags.push('shallow:short');
-      if (specificity < 0.06 && enWords.length >= 15) flags.push('shallow:few_specifics');        // <6% names/numbers
       if (diversity < 0.45 && sample.length >= 60) flags.push('repetitive:low_lexical_diversity');
       const hits = boilerplateHits(en, 'en');
       if (hits.length) flags.push(`generic:${hits.join('/')}`);

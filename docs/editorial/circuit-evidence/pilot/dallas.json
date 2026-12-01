@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 36,
+  "claims": 35,
   "claims_by_type": {
    "statistic": 7,
    "dated_event": 13,
    "measurement": 0,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 16
+   "narrative": 15
   },
   "claims_unaligned_uk": 3,
   "name_agreement": {
    "agree": 12,
    "differ": 0,
    "uk_unrecognised": 1,
-   "no_names": 20
+   "no_names": 19
   },
   "dataset_checks": {
    "supported": 2,
@@ -46,7 +46,7 @@
    "dataset_supported": 2,
    "passages_cover_numbers": 25,
    "passages_partial": 7,
-   "no_passage_in_live_sources": 2,
+   "no_passage_in_live_sources": 1,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
@@ -84,7 +84,7 @@
    "generic": 0,
    "en_uk_issues": 0
   },
-  "evidence_lead_rate": 0.75,
+  "evidence_lead_rate": 0.771,
   "content_complete": false
  },
  "tasks": [
@@ -616,18 +616,6 @@
    "block_id": "dallas:corner_group:1",
    "claim_type": "narrative",
    "importance": "standard",
-   "en": "The race-morning warm-up was cancelled so that crumbling sections could be patched with quick-drying concrete.",
-   "uk": "Ранкову розминку в день гонки скасували, щоб залатати зруйновані ділянки швидковисихаючим бетоном.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "dallas:corner_group:1#s3",
-   "circuit_id": "dallas",
-   "block_id": "dallas:corner_group:1",
-   "claim_type": "narrative",
-   "importance": "standard",
    "en": "During the Grand Prix, drivers had to avoid loose surface and concrete barriers.",
    "uk": "Під час гонки пілоти оминали крихкі ділянки покриття й бетонні бар'єри.",
    "status": "passages_cover_numbers",
@@ -658,7 +646,7 @@
    ]
   },
   {
-   "claim_id": "dallas:corner_group:1#s4",
+   "claim_id": "dallas:corner_group:1#s3",
    "circuit_id": "dallas",
    "block_id": "dallas:corner_group:1",
    "claim_type": "statistic",

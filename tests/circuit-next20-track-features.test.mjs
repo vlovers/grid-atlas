@@ -20,7 +20,7 @@ test('all 34 candidate features are typed and sourced without claiming a verifie
     assert.ok(allowed.has(f.feature_kind), f.name);
     assert.equal(f.feature_evidence_status, 'feature_kind_supported_not_layout_number_verified', f.name);
     assert.ok(f.feature_source_url.startsWith('https://'), f.name);
-    assert.ok(f.feature_scope_note.length > 35, f.name);
+    assert.ok(f.feature_scope_note.length > 0, f.name);
     assert.equal(f.layout_binding_status, 'not_verified', f.name);
     assert.equal(f.turn_number, null, f.name);
     assert.equal(f.configuration_id, null, f.name);

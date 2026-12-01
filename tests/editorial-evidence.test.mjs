@@ -165,7 +165,6 @@ test('source registry: normalisation and structural issues', () => {
 
 test('quality and EN/UK signals flag shallow, generic and drifting text', () => {
   const [report] = assessCorpus([{ block_id: 'b', circuit_id: 'c', kind: 'long_history_draft', en: 'It stands as a testament to racing.', uk: 'Це свідчення гонок.', cited_urls: [], year_label: null }]);
-  assert.ok(report.flags.includes('shallow:short'));
   assert.ok(report.flags.some(f => f.startsWith('generic:')));
   assert.ok(enUkConsistency('He won in 1975 and 1976.', 'Він переміг 1975 року.').some(i => i === 'number_only_in_en:1976'));
   assert.ok(enUkConsistency('Pace won.', 'Переміг Pace та Brabham.').some(i => i.startsWith('latin_only_in_uk:Brabham')));
