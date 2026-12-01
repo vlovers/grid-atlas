@@ -908,6 +908,60 @@
    "old": "Ті самі пагорби обрамляють дві різні історії: розлогий Österreichring і компактний сучасний автодром.",
    "new": "",
    "old_sha256": "05294754b0b4a8873c997abe9108af44a9135a967d7e05e90f87f1c45859cf31"
+  },
+  {
+   "claim": "las-vegas:narrative_biography#s3 (narrowed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "agent source check: wording narrowed to cited passages",
+   "old": "The venue's identity is the city itself, but the crucial racing challenge is braking for Turn 14 after the long Strip straight.",
+   "new": "The venue's identity is the city itself, including the famous Strip.",
+   "old_sha256": "ec251310603b7b94b7f59cc77c6f9368ae4cef48292560228597a7b4dbb0a6ae"
+  },
+  {
+   "claim": "las-vegas:narrative_biography#s2 (narrowed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "agent source check: wording narrowed to cited passages",
+   "old": "Its 17 corners mix slow changes of direction around the Sphere with a long flat-out run past the hotels.",
+   "new": "The 6.2 km, 17-turn street circuit winds past landmarks including Caesars Palace, the Bellagio and the Venetian.",
+   "old_sha256": "9a154751ce22500dcbd001462e1c84baa14eb308587452499178ad9499ef63a2"
+  },
+  {
+   "claim": "las-vegas:corner:las-vegas-t13#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "no source for corner character",
+   "old": "Turn 13 is a shallow kink partway along the Strip, not a separate heavy-braking corner.",
+   "new": "",
+   "old_sha256": "5387af0d3ed64eaf3ad4031ea5fee9df1050f25590d3d4806f1e083c799e6396"
+  },
+  {
+   "claim": "clermont-ferrand:defining_moment:1970#s4 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-dossiers/clermont-ferrand.json",
+   "lang": "en+uk",
+   "reason": "interpretive, no source",
+   "old": "The result shows both the demands of the circuit and the physical punishment that its sharp, repeated corners imposed on drivers.",
+   "new": "",
+   "old_sha256": "c29ac5dc12fffb5f20a41b6e48fdf6ab6d20162dcc82de9eca73d8d56b6f48e3"
+  },
+  {
+   "claim": "porto:long_history_draft#s6 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en+uk",
+   "reason": "meta sentence",
+   "old": "The contemporary report explains that intervention, which a finishing table cannot reveal.",
+   "new": "",
+   "old_sha256": "c61a5fab10e766c3b28d3547bdbeb3efd2296ed2e1b9c50573865d82dee2ee83"
+  },
+  {
+   "claim": "porto:defining_moment:1958#s2 (narrowed)",
+   "file": "apps/web/src/components/editorial/circuit-dossiers/porto.json",
+   "lang": "en+uk",
+   "reason": "F1DB pole and winner; damp track and margin unsupported",
+   "old": "Stirling Moss led from the first lap on a damp track and won by over five minutes in a Vanwall.",
+   "new": "Stirling Moss started from pole and won in a Vanwall.",
+   "old_sha256": "8c750ba3e8ce71fb83064f80aa4a033f920fb590423947a10bd69b7a16ba3c9a"
   }
  ],
  "schema_version": 1,
