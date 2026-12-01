@@ -4,6 +4,7 @@ import { getCircuitContextEvidence } from './circuit-context-evidence';
 import { legacyCircuitHistory } from './circuit-history-stories';
 import { isCircuitEditionApproved } from './circuit-release';
 import { circuitStorySourcePresentation, getPublicCircuitStory, parseSingleCircuitYear, uniqueRaceInYear } from './circuit-public-moments';
+import { CircuitDossierSections } from './circuit-dossier-sections';
 import styles from './circuit-history-stories.module.css';
 
 export const circuitNarratives = candidateCircuitNarratives;
@@ -33,9 +34,10 @@ export function CircuitBiography({ circuitId, locale, allowExpandedEdition = tru
   const previous = getPublicCircuitStory(circuitId);
   const uk = locale === 'uk';
   return <div data-testid="circuit-biography"><h2>{uk ? 'Історія траси' : 'Circuit history'}</h2>
-    {biography ? <><h3>{biography.title[locale]}</h3><p>{biography.text[locale]}</p>{approved ? <AutomatedVerificationNote locale={locale} /> : null}<a href={biography.source} target="_blank" rel="noopener noreferrer">{uk ? 'Джерело · Formula 1' : 'Source · Formula 1'} ↗</a><ReviewDetails locale={locale} /></>
+    {biography ? <><h3>{biography.title[locale]}</h3><p>{biography.text[locale]}</p><a href={biography.source} target="_blank" rel="noopener noreferrer">{uk ? 'Джерело · Formula 1' : 'Source · Formula 1'} ↗</a><ReviewDetails locale={locale} /></>
       : previous ? <><h3>{previous.title[locale]}</h3><p>{previous.description[locale]}</p><p><a href="#circuit-moments">{uk ? 'Джерело та контекст події ↓' : 'Event source and context ↓'}</a></p><ReviewDetails locale={locale} /></>
         : <p>{uk ? 'Окремий нарис історії цієї траси ще не підготовлено. Нижче можна дослідити її конфігурації та Гран-прі.' : 'A dedicated circuit history is not available yet. Explore its layouts and Grands Prix below.'}</p>}
+    {approved ? <><CircuitDossierSections circuitId={circuitId} locale={locale} /><AutomatedVerificationNote locale={locale} /></> : null}
   </div>;
 }
 

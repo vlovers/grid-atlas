@@ -16,7 +16,7 @@ const editorial = 'apps/web/src/components/editorial/';
 const snapshots = {
   'circuit-extra-stories.json': 'e43b00467f79ba06952f874805b1cfc5f8174ca5930477c368c0e819a6bc506e',
   'circuit-next20-stories.json': 'b788d29ce666f83854dec0abf148ff8f570150ceebace5c08ad879709e878e47',
-  'circuit-final33-stories.json': '6a61674bf0501f426649121e7dfadafe5e662a29f3ae049e8076f25bdd150b1e',
+  'circuit-final33-stories.json': 'd3d93e2c57b070f0f9752a43e37e06f121c61bc14a54c7df3a54ee40430ed074',
   'circuit-corner-guides.json': '3554a88c2a8d4c265efbe0d9def0f1c4cb19afb7d85aa905e04432b6cd4babd3',
 };
 

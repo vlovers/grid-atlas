@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import publication from './circuit-release.json' with { type: 'json' };
+import { circuitDossiers } from './circuit-dossiers/index.ts';
 import { candidateCircuitNarratives, candidateCornerGuides, candidateCornerSources } from './circuit-candidates.ts';
 
 type HumanEdition = { circuit_id: string; content_sha256: string; author: string; reviewer: string;
@@ -18,6 +19,7 @@ export function circuitEditionDigest(circuitId: string) {
     narrative: candidateCircuitNarratives.find(entry => entry.circuit_id === circuitId) ?? null,
     corners: candidateCornerGuides.find(guide => guide.circuit_id === circuitId) ?? null,
     sources: candidateCornerSources,
+    dossier: circuitDossiers[circuitId] ?? null,
   })).digest('hex');
 }
 

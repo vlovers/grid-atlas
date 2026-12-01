@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 59,
+  "claims": 56,
   "claims_by_type": {
    "statistic": 5,
    "dated_event": 19,
    "measurement": 5,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 30
+   "narrative": 27
   },
-  "claims_unaligned_uk": 5,
+  "claims_unaligned_uk": 3,
   "name_agreement": {
-   "agree": 20,
+   "agree": 21,
    "differ": 1,
    "uk_unrecognised": 1,
-   "no_names": 32
+   "no_names": 30
   },
   "dataset_checks": {
    "supported": 6,
@@ -46,7 +46,7 @@
    "dataset_supported": 1,
    "passages_cover_numbers": 39,
    "passages_partial": 13,
-   "no_passage_in_live_sources": 4,
+   "no_passage_in_live_sources": 1,
    "cited_sources_unavailable": 2,
    "no_cited_sources": 0
   },
@@ -81,13 +81,13 @@
    "dossier_turns_without_established_name": 0
   },
   "quality": {
-   "blocks": 21,
+   "blocks": 20,
    "shallow": 0,
    "repetitive": 0,
    "generic": 0,
    "en_uk_issues": 2
   },
-  "evidence_lead_rate": 0.678,
+  "evidence_lead_rate": 0.714,
   "content_complete": false
  },
  "tasks": [
@@ -774,7 +774,7 @@
    "claim_type": "narrative",
    "importance": "standard",
    "en": "Paddock Hill drops away from the start straight into a steep right-hander.",
-   "uk": null,
+   "uk": "Paddock Hill різко спускається від стартової прямої в правий поворот.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -803,18 +803,6 @@
      "score": 7
     }
    ]
-  },
-  {
-   "claim_id": "brands-hatch:corner:brands-hatch-t1#s2",
-   "circuit_id": "brands-hatch",
-   "block_id": "brands-hatch:corner:brands-hatch-t1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Its paddock-side setting explains the name; braking while the road falls demands a settled car, because the compression at the bottom can widen the exit.",
-   "uk": null,
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "brands-hatch:corner:brands-hatch-t2#s1",
@@ -1517,30 +1505,6 @@
    "block_id": "brands-hatch:corner_group:1",
    "claim_type": "narrative",
    "importance": "standard",
-   "en": "The hairpin at the top of the hill is one of the clearest braking and overtaking points.",
-   "uk": "Шпилька на вершині пагорба — одна з найзрозуміліших зон гальмування й обгонів.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "brands-hatch:corner_group:1#s2",
-   "circuit_id": "brands-hatch",
-   "block_id": "brands-hatch:corner_group:1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "It is a useful beginner's landmark: watch whether an attacking driver can still make a clean exit.",
-   "uk": "Новачкам варто дивитися не лише на атаку, а й на те, чи вдається пілоту чисто вийти з повороту.",
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "brands-hatch:corner_group:2#s1",
-   "circuit_id": "brands-hatch",
-   "block_id": "brands-hatch:corner_group:2",
-   "claim_type": "narrative",
-   "importance": "standard",
    "en": "On the longer Grand Prix circuit, the route leaves the short Indy loop after Surtees and heads into the wooded section containing Hawthorn Bend.",
    "uk": "На довшій конфігурації Grand Prix після Surtees траса виходить за межі короткого Indy-кільця до лісової секції з Hawthorn Bend.",
    "status": "cited_sources_unavailable",
@@ -1548,9 +1512,9 @@
    "passages": []
   },
   {
-   "claim_id": "brands-hatch:corner_group:2#s2",
+   "claim_id": "brands-hatch:corner_group:1#s2",
    "circuit_id": "brands-hatch",
-   "block_id": "brands-hatch:corner_group:2",
+   "block_id": "brands-hatch:corner_group:1",
    "claim_type": "narrative",
    "importance": "standard",
    "en": "These landmarks are mapped by the circuit operator; they should not be retroactively assigned to every historic configuration.",
@@ -2622,8 +2586,7 @@
    "host": "brandshatch.co.uk",
    "class": "other",
    "cited_by": [
-    "brands-hatch:corner_group:0",
-    "brands-hatch:corner_group:1"
+    "brands-hatch:corner_group:0"
    ],
    "circuits": [
     "brands-hatch"
@@ -2673,7 +2636,7 @@
    "host": "msvstatic.blob.core.windows.net",
    "class": "other",
    "cited_by": [
-    "brands-hatch:corner_group:2"
+    "brands-hatch:corner_group:1"
    ],
    "circuits": [
     "brands-hatch"

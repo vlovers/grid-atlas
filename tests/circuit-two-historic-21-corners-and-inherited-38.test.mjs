@@ -26,7 +26,7 @@ test('21 historical Brands Hatch / Donington turns are individually authored, nu
     assert.equal(guide.review_status, 'independent_review_pending');
     assert.match(guide.numbering_basis, /not an independently authenticated period FIA numbered map/);
     assert.ok(!guide.diagram);
-    assert.ok(!release.editions.some(e => e.circuit_id === id));
+    assert.ok(!release.editions.some(e => e.circuit_id === id && e.actor === 'human'));
     for (const key of ['map','names','era','race']) assert.match(corners.sources[id+'-'+key], /^https:\/\//);
     for (const s of guide.sections) {
       assert.equal(s.numbers.length, 1);

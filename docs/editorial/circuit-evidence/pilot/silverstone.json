@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 111,
+  "claims": 106,
   "claims_by_type": {
    "statistic": 10,
-   "dated_event": 30,
+   "dated_event": 27,
    "measurement": 5,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 66
+   "narrative": 64
   },
-  "claims_unaligned_uk": 36,
+  "claims_unaligned_uk": 29,
   "name_agreement": {
    "agree": 14,
    "differ": 0,
    "uk_unrecognised": 2,
-   "no_names": 59
+   "no_names": 61
   },
   "dataset_checks": {
    "supported": 11,
@@ -46,7 +46,7 @@
    "dataset_supported": 2,
    "passages_cover_numbers": 89,
    "passages_partial": 10,
-   "no_passage_in_live_sources": 7,
+   "no_passage_in_live_sources": 2,
    "cited_sources_unavailable": 2,
    "no_cited_sources": 1
   },
@@ -87,7 +87,7 @@
    "generic": 0,
    "en_uk_issues": 1
   },
-  "evidence_lead_rate": 0.82,
+  "evidence_lead_rate": 0.858,
   "content_complete": false
  },
  "tasks": [
@@ -1157,18 +1157,6 @@
    "claim_id": "silverstone:corner:silverstone-t12#s1",
    "circuit_id": "silverstone",
    "block_id": "silverstone:corner:silverstone-t12",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "Turn 12 sends the car left again through the historic sequence.",
-   "uk": null,
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "silverstone:corner:silverstone-t12#s2",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner:silverstone-t12",
    "claim_type": "narrative",
    "importance": "standard",
    "en": "Becketts and Chapel recall the medieval chapel associated with Thomas Becket; the numbered bend is one link in a continuous rhythm, not a place to attack an isolated apex.",
@@ -1206,18 +1194,6 @@
   },
   {
    "claim_id": "silverstone:corner:silverstone-t13#s1",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner:silverstone-t13",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "At Turn 13 the car flicks right before the final left-hand exit of the complex.",
-   "uk": null,
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "silverstone:corner:silverstone-t13#s2",
    "circuit_id": "silverstone",
    "block_id": "silverstone:corner:silverstone-t13",
    "claim_type": "narrative",
@@ -1757,7 +1733,7 @@
    "claim_type": "narrative",
    "importance": "standard",
    "en": "Copse is the fast right-hander after Silverstone's old pit straight.",
-   "uk": null,
+   "uk": "Copse — швидкий правий поворот після старої пітової прямої Сільверстоуна.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -1792,7 +1768,7 @@
    "claim_type": "narrative",
    "importance": "standard",
    "en": "Drivers need a precise entry because the next challenge is the Maggotts–Becketts–Chapel sequence.",
-   "uk": null,
+   "uk": "Тут потрібен точний вхід, адже попереду складна зв'язка Maggotts–Becketts–Chapel.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -1822,18 +1798,6 @@
      "score": 6
     }
    ]
-  },
-  {
-   "claim_id": "silverstone:corner_group:1#s3",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner_group:1",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "The corner is named for nearby woodland; in 2021, contact between Hamilton and Verstappen here became a major moment in the title fight.",
-   "uk": null,
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
   },
   {
    "claim_id": "silverstone:corner_group:2#s1",
@@ -2193,18 +2157,6 @@
    ]
   },
   {
-   "claim_id": "silverstone:corner_group:6#s3",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner_group:6",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Getting the car rotated through the slow middle corner is essential for the acceleration that follows.",
-   "uk": null,
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
    "claim_id": "silverstone:corner_group:7#s1",
    "circuit_id": "silverstone",
    "block_id": "silverstone:corner_group:7",
@@ -2415,18 +2367,6 @@
    "block_id": "silverstone:corner_group:9",
    "claim_type": "narrative",
    "importance": "standard",
-   "en": "These five changes of direction form one continuous high-speed sequence.",
-   "uk": null,
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "silverstone:corner_group:9#s2",
-   "circuit_id": "silverstone",
-   "block_id": "silverstone:corner_group:9",
-   "claim_type": "narrative",
-   "importance": "standard",
    "en": "Maggotts takes its name from nearby Maggot Moor; Becketts and Chapel refer to the medieval chapel associated with Thomas Becket.",
    "uk": null,
    "status": "passages_cover_numbers",
@@ -2462,7 +2402,7 @@
    ]
   },
   {
-   "claim_id": "silverstone:corner_group:9#s3",
+   "claim_id": "silverstone:corner_group:9#s2",
    "circuit_id": "silverstone",
    "block_id": "silverstone:corner_group:9",
    "claim_type": "narrative",

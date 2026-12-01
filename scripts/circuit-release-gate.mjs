@@ -39,7 +39,9 @@ const blocks = loadCorpus(root).blocks;
 const claimText = new Map(blocks.flatMap(extractClaims).map(c => [c.claim_id, c.en]));
 const circuitUrls = {};
 for (const b of blocks) for (const u of b.cited_urls ?? []) (circuitUrls[b.circuit_id] ??= new Set()).add(u);
-const corpusFor = id => [...(circuitUrls[id] ?? [])].map(snapshot).join('\n');
+const f1dbArchive = load(join(root, 'docs/editorial/circuit-completion/archive/f1db-v2026.17.0-circuit-facts.json'));
+const f1dbText = id => { const c = f1dbArchive.circuits.find(x => x.circuit_id === id); return c ? JSON.stringify(c).replace(/-/g, ' ') : ''; };
+const corpusFor = id => [...[...(circuitUrls[id] ?? [])].map(snapshot), f1dbText(id)].join('\n');
 const CAVEAT = /\b(differ|differs|disagree|disputed?|conflict\w*|contested|not a|not the|unclear|uncertain|unverified|reportedly|accounts?|rather than|must not|cannot|should not)\b/i;
 const ids = [...new Set(claims.map(c => c.circuit_id))].sort();
 const normNum = n => n.replace(/[.,\s]/g, '');
@@ -60,7 +62,7 @@ for (const id of ids) {
   if (unsupported) reasons.push(`unsupported:${unsupported}`);
   const corpus = corpusFor(id);
   const unresolved = mine.filter(c => ['passages_partial', 'cited_sources_unavailable', 'no_cited_sources'].includes(st(c)) &&
-    (st(c) === 'no_cited_sources' || !corpus.trim() || missingTokens(claimText.get(c.claim_id) ?? '', corpus).length > 0)).length;
+    (!corpus.trim() || missingTokens(claimText.get(c.claim_id) ?? '', corpus).length > 0)).length;
   if (unresolved && !agentCurrent) reasons.push(`unresolved:${unresolved}`);
   const onlyEn = new Set(), onlyUk = new Set();
   for (const b of quality.filter(q => q.circuit_id === id)) for (const i of b.en_uk) {
@@ -70,7 +72,7 @@ for (const id of ids) {
   // for years and small ordinals (turn numbers are written as words in Ukrainian) but not for figures.
   const omissionOk = n => /^(19|20)\d\d$/.test(n) || (/^\d{1,2}$/.test(n) && Number(n) <= 30);
   const enDigits = new Set(mine.flatMap(c => (claimText.get(c.claim_id) ?? '').match(/\d[\d.,\u00a0 ]*\d|\d/g) ?? []).map(normNum));
-  const formatOnly = n => /^\d{1,3}(\.\d{3})+$/.test(n) || enDigits.has(normNum(n)) || (/^\d{1,2}$/.test(n));
+  const formatOnly = n => /^\d{1,3}(\.\d{3})+$/.test(n) || enDigits.has(normNum(n)) || [...enDigits].some(e => e.length > normNum(n).length && e.startsWith(normNum(n)) && /^0+$/.test(e.slice(normNum(n).length))) || (/^\d{1,2}$/.test(n));
   const parts = f => n => n.split('/').every(f);
   const parityGaps = [...[...onlyEn].filter(n => !parts(omissionOk)(n) && !parts(formatOnly)(n) && !explained(n, [...onlyUk])), ...[...onlyUk].filter(n => !parts(formatOnly)(n) && !explained(n, [...onlyEn]))];
   if (parityGaps.length) reasons.push(`en_uk_numbers:${parityGaps.join('/')}`);

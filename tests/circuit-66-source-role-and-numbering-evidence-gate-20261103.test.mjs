@@ -54,7 +54,7 @@ test('an edited approval flag and two URLs cannot turn a candidate into an authe
     guide.review_status = 'independent_review_approved';
     for (const section of guide.sections) section.confirmation_status = 'independently_verified';
     assert.equal(hasPublicationReadyCornerGuide('silverstone'), false);
-    assert.equal(isCircuitEditionApproved('silverstone'), isAutomatedEdition('silverstone'));
+    assert.equal(isCircuitEditionApproved('silverstone'), false, 'tampering with the guide invalidates the digest-bound edition');
   } finally {
     guide.review_status = originalReview;
     guide.sections.forEach((section, index) => { section.confirmation_status = originalStatuses[index]; });

@@ -20,18 +20,18 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 50,
+  "claims": 49,
   "claims_by_type": {
    "statistic": 9,
    "dated_event": 27,
    "measurement": 2,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 12
+   "narrative": 11
   },
-  "claims_unaligned_uk": 4,
+  "claims_unaligned_uk": 0,
   "name_agreement": {
-   "agree": 20,
+   "agree": 23,
    "differ": 2,
    "uk_unrecognised": 0,
    "no_names": 24
@@ -46,7 +46,7 @@
    "dataset_supported": 4,
    "passages_cover_numbers": 29,
    "passages_partial": 14,
-   "no_passage_in_live_sources": 3,
+   "no_passage_in_live_sources": 2,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
@@ -86,7 +86,7 @@
    "generic": 0,
    "en_uk_issues": 3
   },
-  "evidence_lead_rate": 0.66,
+  "evidence_lead_rate": 0.673,
   "content_complete": false
  },
  "tasks": [
@@ -920,7 +920,7 @@
    "claim_type": "statistic",
    "importance": "critical",
    "en": "Hamilton won Qatar's first Formula 1 Grand Prix at Lusail in 2021, but the last podium place was decided by tyre management.",
-   "uk": null,
+   "uk": "Гамільтон виграв перший Гран-прі Формули-1 у Катарі 2021 року, але боротьбу за останнє місце на подіумі вирішували шини.",
    "status": "dataset_supported",
    "dataset": [
     {
@@ -980,7 +980,7 @@
    "claim_type": "narrative",
    "importance": "standard",
    "en": "Alonso stayed on a one-stop strategy as long stints caused punctures elsewhere.",
-   "uk": null,
+   "uk": "Алонсо залишився на одному піт-стопі, хоча довгі відрізки призводили до проколів в інших пілотів.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -1001,22 +1001,10 @@
    "claim_id": "lusail:corner_group:0#s3",
    "circuit_id": "lusail",
    "block_id": "lusail:corner_group:0",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Pérez closed in, only for a late Virtual Safety Car to ease the pressure.",
-   "uk": null,
-   "status": "no_passage_in_live_sources",
-   "dataset": [],
-   "passages": []
-  },
-  {
-   "claim_id": "lusail:corner_group:0#s4",
-   "circuit_id": "lusail",
-   "block_id": "lusail:corner_group:0",
    "claim_type": "dated_event",
    "importance": "critical",
    "en": "Alonso held third for his first podium since 2014.",
-   "uk": null,
+   "uk": "Алонсо втримав третє місце — перший подіум із 2014 року.",
    "status": "passages_partial",
    "dataset": [
     {
