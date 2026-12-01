@@ -1,31 +1,157 @@
 {
- "schema_version": 1,
- "review_status": "independent_review_pending",
- "circuit_id": "aintree",
- "writer": "research-batch-1",
- "written_at": "2026-11-21",
- "sections": [],
- "layout_timeline": [],
- "corner_names": [],
- "corners_without_established_name": {
-  "layout_id": "aintree-1",
-  "turns": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8
+  "schema_version": 1,
+  "review_status": "independent_review_pending",
+  "circuit_id": "aintree",
+  "writer": "ai-agent-claude (single source-checked pass)",
+  "written_at": "2026-12-01",
+  "sections": [
+    {
+      "id": "aintree:origins:1",
+      "kind": "origins",
+      "year": null,
+      "title": {
+        "en": "A motor-racing circuit around a racecourse",
+        "uk": "Автодром навколо іподрому"
+      },
+      "text": {
+        "en": "Aintree is best known for the Grand National, but its motor-racing circuit opened in 1954, created by Earl Howe and Raymond Mays according to the Aintree Circuit Club. The circuit is a flat 3-mile track laid out around the Grand National horse-racing course.",
+        "uk": "Ейнтрі найвідоміший завдяки Гран-нешнл, але його автодром відкрили 1954 року; за даними Aintree Circuit Club, його створили граф Хау та Реймонд Мейс. Це рівна траса завдовжки 3 милі, прокладена навколо іподрому Гран-нешнл."
+      },
+      "sources": [
+        {
+          "url": "https://www.aintree.org.uk/history/",
+          "publisher": "Aintree Circuit Club",
+          "locator": "History page: opening in 1954, five British Grands Prix, eleven non-championship races"
+        },
+        {
+          "url": "https://lapledger.org/circuits/aintree",
+          "publisher": "Lap Ledger",
+          "locator": "Circuit page: 5 championship races 1955-1962, 4.828 km, 8 turns, clockwise, flat circuit around the Grand National course"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "aintree:formula1_history:1",
+      "kind": "formula1_history",
+      "year": null,
+      "title": {
+        "en": "Five British Grands Prix",
+        "uk": "П’ять Гран-прі Великої Британії"
+      },
+      "text": {
+        "en": "Aintree hosted the British Grand Prix five times in the World Championship, in 1955, 1957, 1959, 1961 and 1962, always on one layout of 4.828 km with eight turns in F1DB. The Aintree Circuit Club also counts eleven non-championship Formula 1 races there, known as the Aintree 200. In 1955 Stirling Moss won for Mercedes, his first World Championship Grand Prix victory, according to the club.",
+        "uk": "Ейнтрі п’ять разів приймав Гран-прі Великої Британії в чемпіонаті світу — у 1955, 1957, 1959, 1961 і 1962 роках, завжди на одній конфігурації завдовжки 4,828 км із вісьмома поворотами за F1DB. Aintree Circuit Club також налічує там одинадцять позачемпіонатних перегонів Формули 1 — «Aintree 200». У 1955 році Стірлінг Мосс виграв за Mercedes свою першу перемогу в Гран-прі чемпіонату світу, за даними клубу."
+      },
+      "sources": [
+        {
+          "url": "https://www.aintree.org.uk/history/",
+          "publisher": "Aintree Circuit Club",
+          "locator": "History page: opening in 1954, five British Grands Prix, eleven non-championship races"
+        },
+        {
+          "url": "https://lapledger.org/circuits/aintree",
+          "publisher": "Lap Ledger",
+          "locator": "Circuit page: 5 championship races 1955-1962, 4.828 km, 8 turns, clockwise, flat circuit around the Grand National course"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "aintree:defining_moment:1957",
+      "kind": "defining_moment",
+      "year": 1957,
+      "title": {
+        "en": "Moss and Brooks share a Vanwall",
+        "uk": "Мосс і Брукс ділять Vanwall"
+      },
+      "text": {
+        "en": "Stirling Moss started from pole position and was ahead of Jean Behra's Maserati at the end of the first lap, but his Vanwall began to sound rough and he pitted. Tony Brooks was called in to hand over his car, and Moss rejoined in ninth place. On lap 69 Behra's clutch failed and Moss moved into the lead, winning the 90-lap race; the win is credited jointly to Moss and Brooks. Grandprix.com calls it the first World Championship victory for a British car. Luigi Musso was second and Mike Hawthorn third.",
+        "uk": "Стірлінг Мосс стартував із поулу й наприкінці першого кола був попереду Maserati Жана Бера, але його Vanwall почав звучати грубо, і він заїхав до боксів. Тоні Брукса покликали віддати свою машину, і Мосс повернувся на трасу дев’ятим. На 69-му колі в Бера відмовило зчеплення, Мосс вийшов уперед і виграв 90-колову гонку; перемогу зараховано Моссу і Бруксу разом. Grandprix.com називає її першою перемогою британського автомобіля в чемпіонаті світу. Луїджі Муссо став другим, Майк Готорн — третім."
+      },
+      "sources": [
+        {
+          "url": "https://www.grandprix.com/races/british-gp-1957.html",
+          "publisher": "Grandprix.com",
+          "locator": "1957 British Grand Prix report and results table"
+        },
+        {
+          "url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/1957/races/05-great-britain/race-results.yml",
+          "publisher": "F1DB v2026.17.0",
+          "locator": "1957 British Grand Prix race results: pole and winners"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "aintree:legacy_present_day:1",
+      "kind": "legacy_present_day",
+      "year": null,
+      "title": {
+        "en": "The circuit survives",
+        "uk": "Траса збереглася"
+      },
+      "text": {
+        "en": "The Aintree Circuit Club says the 3-mile circuit still exists in its entirety, and that it hosted its last British Grand Prix in 1962.",
+        "uk": "За словами Aintree Circuit Club, траса завдовжки 3 милі збереглася повністю, а останнє Гран-прі Великої Британії відбулося на ній 1962 року."
+      },
+      "sources": [
+        {
+          "url": "https://www.aintree.org.uk/history/",
+          "publisher": "Aintree Circuit Club",
+          "locator": "History page: opening in 1954, five British Grands Prix, eleven non-championship races"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    }
+  ],
+  "layout_timeline": [
+    {
+      "layout_id": "aintree-1",
+      "seasons": "1955-1962",
+      "length_km": 4.828,
+      "turns": 8,
+      "change": {
+        "en": "F1DB records one layout for all five championship races: 4.828 km with eight turns, run clockwise. The Aintree Circuit Club describes the circuit as 3 miles long.",
+        "uk": "F1DB фіксує одну конфігурацію для всіх п’яти чемпіонатних гонок: 4,828 км із вісьмома поворотами за годинниковою стрілкою. Aintree Circuit Club описує трасу як завдовжки 3 милі."
+      },
+      "sources": [
+        {
+          "url": "https://lapledger.org/circuits/aintree",
+          "publisher": "Lap Ledger",
+          "locator": "Circuit page: 5 championship races 1955-1962, 4.828 km, 8 turns, clockwise, flat circuit around the Grand National course"
+        },
+        {
+          "url": "https://www.aintree.org.uk/history/",
+          "publisher": "Aintree Circuit Club",
+          "locator": "History page: opening in 1954, five British Grands Prix, eleven non-championship races"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    }
+  ],
+  "corner_names": [],
+  "corners_without_established_name": {
+    "layout_id": "aintree-1",
+    "turns": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "inconsistencies": [],
+  "limitations": [
+    "Corner names were not established from sources that could be opened; only an unreliable hobby blog listed names, so all eight turns remain unnamed.",
+    "The 1955 Mercedes one-two-three-four finish is a club statement and is not repeated here; only F1DB's winner and the club's wording about Moss's first victory are used.",
+    "The 1957 grid order beyond pole position and the first-lap order come from the Grandprix.com report only.",
+    "Corner names: only a hobby blog (yorkshireferret.blogspot.com) listed names (Waterway, Anchor Crossing, Cottage, Tatt's, Melling crossing etc.) and it contains an evident error (claims a 1956 British GP at Aintree), so it is not accepted as a source. Official aintree.org.uk/history and lapledger.org carry no corner names. Wikipedia/f1-fansite were seen only as search leads. No name accepted; none could be tied to F1DB turn numbers 1-8 (F1DB 8 turns vs 10 on lapledger).",
+    "Existing prose names 'Tatts and Becher's' as coming from the racecourse; Becher's/Tatts are only seen in the blog source, so this claim in the existing narrative_biography was not independently verified.",
+    "aintree.org.uk/history credits Earl Howe and Raymond Mays in connection with the circuit's opening, while the blog credits Mirabel Topham's Aintree Automobile Racing Company (1953 formed, opened May 1954); not reconciled, so no origins text written.",
+    "Imagery not assessed."
   ]
- },
- "inconsistencies": [],
- "limitations": [
-  "No sections were missing for Aintree, so none were written.",
-  "Corner names: only a hobby blog (yorkshireferret.blogspot.com) listed names (Waterway, Anchor Crossing, Cottage, Tatt's, Melling crossing etc.) and it contains an evident error (claims a 1956 British GP at Aintree), so it is not accepted as a source. Official aintree.org.uk/history and lapledger.org carry no corner names. Wikipedia/f1-fansite were seen only as search leads. No name accepted; none could be tied to F1DB turn numbers 1-8 (F1DB 8 turns vs 10 on lapledger).",
-  "Existing prose names 'Tatts and Becher's' as coming from the racecourse; Becher's/Tatts are only seen in the blog source, so this claim in the existing narrative_biography was not independently verified.",
-  "aintree.org.uk/history credits Earl Howe and Raymond Mays in connection with the circuit's opening, while the blog credits Mirabel Topham's Aintree Automobile Racing Company (1953 formed, opened May 1954); not reconciled, so no origins text written.",
-  "Imagery not assessed."
- ]
 }

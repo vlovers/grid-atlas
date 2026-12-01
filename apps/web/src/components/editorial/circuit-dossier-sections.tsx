@@ -1,3 +1,4 @@
+import { isCircuitEditionApproved } from './circuit-release.ts';
 import { circuitDossiers, type DossierSource } from './circuit-dossiers/index.ts';
 import styles from './circuit-history-stories.module.css';
 
@@ -17,7 +18,8 @@ function Sources({ sources, locale }: { sources: DossierSource[]; locale: Locale
 
 /** Sourced EN/UK dossier text for an automated edition: origins, F1 history, defining moments, layout changes. */
 export function CircuitDossierSections({ circuitId, locale }: { circuitId: string; locale: Locale }) {
-  const dossier = circuitDossiers[circuitId];
+  // Dossier text is public only for a digest-bound automated edition.
+  const dossier = isCircuitEditionApproved(circuitId) ? circuitDossiers[circuitId] : undefined;
   if (!dossier) return null;
   const sections = [...dossier.sections].filter(section => section.text[locale]?.trim())
     .sort((a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind) || (a.year ?? 0) - (b.year ?? 0));
