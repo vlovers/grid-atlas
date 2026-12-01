@@ -25,14 +25,14 @@ export function CircuitDossierSections({ circuitId, locale }: { circuitId: strin
     .sort((a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind) || (a.year ?? 0) - (b.year ?? 0));
   const layouts = dossier.layout_timeline.filter(entry => entry.change[locale]?.trim());
   if (!sections.length && !layouts.length) return null;
-  return <div data-testid="circuit-dossier-sections">
+  return <div data-testid="circuit-dossier-sections" style={{ overflowWrap: 'anywhere' }}>
     {sections.map(section => <article key={section.id} data-dossier-kind={section.kind}>
       <h3>{section.title[locale]}</h3>
       <p><small>{kindLabel[section.kind]?.[locale] ?? section.kind}{section.year ? ` · ${section.year}` : ''}</small></p>
       <p>{section.text[locale]}</p><Sources sources={section.sources} locale={locale} />
     </article>)}
     {layouts.length > 0 && <div className={styles.timeline}><h3>{locale === 'uk' ? 'Зміни конфігурацій' : 'Layout changes'}</h3>
-      <ol>{layouts.map(entry => <li key={entry.layout_id}><strong>{entry.seasons}{entry.length_km ? ` · ${entry.length_km} km` : ''}{entry.turns ? ` · ${entry.turns} ${locale === 'uk' ? 'пов.' : 'turns'}` : ''}</strong>
+      <ol style={{ paddingInlineStart: '1.25rem' }}>{layouts.map(entry => <li key={entry.layout_id}><strong>{entry.seasons}{entry.length_km ? ` · ${entry.length_km} km` : ''}{entry.turns ? ` · ${entry.turns} ${locale === 'uk' ? 'пов.' : 'turns'}` : ''}</strong>
         <p>{entry.change[locale]}</p><Sources sources={entry.sources} locale={locale} /></li>)}</ol></div>}
   </div>;
 }
