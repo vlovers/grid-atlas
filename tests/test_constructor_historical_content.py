@@ -32,6 +32,10 @@ class ConstructorHistoryTest(unittest.TestCase):
     def test_all_187_are_reviewable_without_rewriting_preserved_manuscripts(self):
         dossiers=review.all_dossiers()
         self.assertEqual(len(review.validate(dossiers)),187)
+        for d in dossiers:
+            if d.get('origins'):
+                self.assertEqual(d['supplementary_source_check']['performed_by'],'Codex')
+                self.assertIsNone(d['supplementary_source_check']['publication_decision'])
         preserved=review.preserved_dossiers()
         self.assertEqual({d['constructor_id'] for d in preserved},set(self.checkpoint['preserved']))
         for d in preserved:

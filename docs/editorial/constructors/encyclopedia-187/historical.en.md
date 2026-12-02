@@ -196,7 +196,7 @@ Review limitations (EN): Chassis reconstruction is not legal succession from Wil
 
 ## Arrows · arrows
 
-Revision: `be0ffe2a9c89e5d51f80b146aab701191c4ae1ad1cae36254ca3fb989e117932`
+Revision: `0c0e76ba45c7bee892d751ad9e1ae36cc9a2a947c743b04713203ac30a070774`
 
 Jackie Oliver and colleagues left Shadow to form Arrows, which entered F1 in 1978. Early promise with Riccardo Patrese was followed by uneven development, including the unsuccessful radical A2. The archive separates the Footwork years from the Arrows name, which returned in 1997 with reigning champion Damon Hill. His near-win in Hungary captured the team's unrealised potential: Arrows never won a championship race, and financial trouble ended its final campaign in 2002.
 
@@ -340,7 +340,7 @@ Review limitations (EN): Exact chassis genealogy and BMW Special naming require 
 
 ## BAR · bar
 
-Revision: `441e3bfc342113d99418fb9eb60e979056d0aaecfe93fd2dbb5c18dc457f51aa`
+Revision: `65da8a3f0e0776282e80b3374c46d663923fceeee49a820b77d0973d04839602`
 
 Craig Pollock developed British American Racing with British American Tobacco backing and Adrian Reynard's chassis expertise, acquiring Tyrrell as the route into F1. The BAR constructor debuted in 1999 with Jacques Villeneuve and Ricardo Zonta, but poor reliability defeated its ambitious launch. Honda involvement and later development produced a much stronger team, culminating in second in the 2004 constructors' championship. The BAR identity ended after 2005; Tyrrell's earlier achievements remain separate.
 
@@ -404,11 +404,11 @@ Review limitations (EN): Later Merzario work is a separate constructor identity.
 
 ## Benetton · benetton
 
-Revision: `61cd135874c0b5a5c20eb71dca8c360944f939be3b1f758e4d3580ed83c4a700`
+Revision: `7190364d3f133c7de3b794777fe2a205e4efe777eb6325d318153921c56ef25c`
 
 Benetton entered Formula 1 as a named team in 1986 after taking over the Toleman operation. Gerhard Berger delivered its first Grand Prix victory during that opening season, but the team's best-known period came later with Michael Schumacher. His drivers' titles in 1994 and 1995 and the constructors' crown in 1995 show how an organisation can progress through changes in competitive strength. Benetton's subsequent transition to Renault must be described as a team-history connection, not as permission to combine differently named constructors' championships.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Benetton entered Formula 1 as a constructor in 1986, but the organisation did not arrive without a past. The clothing company had sponsored teams before acquiring Toleman in 1985. The change gave an existing racing operation a new name, resources and visual identity; it did not turn earlier Toleman results into Benetton results. The distinction is fundamental for a historical encyclopedia: an organisation can continue while a constructor's statistical identity changes.
 
@@ -416,7 +416,7 @@ The team's first win, Gerhard Berger's victory in Mexico in 1986, made the new n
 
 Benetton also offers an instructive ending. The team later carried the Renault name, but this organisational transition should be presented as a linked chapter, not a retroactive reassignment of trophies. In Grid Atlas, the reader should be able to follow the relationships between Toleman, Benetton and Renault while keeping the original constructor attribution of each race intact.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -432,6 +432,14 @@ Sources: 2, 3
 3. [Benetton — a new constructor from an existing team — original source pointer](https://www.formula1.com/en/latest/article/8-of-the-coolest-green-f1-cars-of-all-time.30L4X21K5c5JbWcyUrau4B) — www.formula1.com
    Locator: **Research locators:** Formula 1, *From Nike to Benetton*, section “Benetton: the fashion brand that built a Formula 1 team”, for 1985 acquisition, 1986 entry and Schumacher era: https://www.formula1.com/en/latest/article/from-nike-to-benetton-iconic-fashion-partnerships-that-shaped-formula-1.6dpBXobLVpXXQ2sMw1ZD9y ; Formula 1, *8 of the coolest green F1 cars*, “Benetton B186”: https://www.formula1.com/en/latest/article/8-of-the-coolest-green-f1-cars-of-all-time.30L4X21K5c5JbWcyUrau4B . **Second publisher and archive parity pending.**
    Source access: not recorded; source retrieval required
+
+4. [1985 Toleman purchase, 1986 constructor entry, Schumacher titles and later Renault identity](https://www.formula1.com/en/latest/article/from-nike-to-benetton-iconic-fashion-partnerships-that-shaped-formula-1.6dpBXobLVpXXQ2sMw1ZD9y) — www.formula1.com
+   Locator: 1985 Toleman purchase, 1986 constructor entry, Schumacher titles and later Renault identity
+   Source access: 2026-12-03
+
+5. [1985 Toleman purchase, 1986 constructor entry, Schumacher titles and later Renault identity](https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq) — www.formula1.com
+   Locator: 1985 Toleman purchase, 1986 constructor entry, Schumacher titles and later Renault identity
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -485,11 +493,11 @@ Review limitations (EN): Source mistakenly dates Perkins campaign 1975; pinned a
 
 ## Brabham · brabham
 
-Revision: `b11d9d7e4ef0dd0162ef90c1f0b9729874ba23d418955b726c14b1a2eea33d3c`
+Revision: `d6a62616637b1ea4d1686556f8f0a9e39e85b4100046312deffb157f15c65b7f`
 
 Jack Brabham's team is an unusually direct link between the driver's championship and the construction of his own cars. His 1966 title in a Brabham-built car is an important historical distinction, rather than proof that the team's later ownership and design philosophy remained unchanged. The organisation subsequently experienced further championship success with Nelson Piquet and pursued conspicuous engineering experiments. A useful historical dossier should follow both the driver–constructor relationship and the separate eras of the organisation without treating every Brabham entry as a single unchanging operation.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Jack Brabham occupies a rare position in Formula 1 history because he was not merely a champion who later lent his name to a team. The 1966 season brought him the drivers' title in a car bearing his own name. That achievement makes it possible to tell two stories at once: the practical decisions of the driver during a Grand Prix and the larger choices involved in running a constructor. The names may align, but the responsibilities are different; both must appear in the narrative.
 
@@ -499,7 +507,7 @@ The 1983 season demonstrates that change particularly well. Nelson Piquet won th
 
 The Grid Atlas reader should be able to move from Brabham's 1966 title to its 1983 championship chapter and compare the underlying season evidence. It is essential to identify whether a claim describes a driver's championship, a constructor's classification or the history of a team organisation. Those categories are related, not interchangeable.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -516,11 +524,19 @@ Sources: 2, 3
    Locator: **Review sources:** Formula 1, *From Brawn GP's fairytale to Aston Martin's super start*, “Brabham – 1966”: https://www.formula1.com/en/latest/article/from-brms-rapid-rise-to-brawn-gps-sensational-surge-the-biggest-year-on-year.4vtXUNW9crw8XRAX6ZBB1t ; Formula 1, *Re-writing the F1 rule book*, part one, BT52 and Piquet 1983 paragraphs: https://www.formula1.com/en/latest/article/re-writing-the-f1-rule-book-part-1-from-wing-cars-to-flat-bottoms.EJZ73Lnn0c6EgcMKMAWOU.EJZ73Lnn0c6EgcMKMAWOU . **Independent publisher corroboration, pinned archive result parity and review pending.**
    Source access: not recorded; source retrieval required
 
+4. [1966 Repco-powered BT19 and own-name title; 1983 BMW-powered BT52 after floor rules changed](https://www.formula1.com/en/information/drivers-hall-of-fame-jack-brabham.3XK2XWdL0moCmnSC55m84J) — www.formula1.com
+   Locator: 1966 Repco-powered BT19 and own-name title; 1983 BMW-powered BT52 after floor rules changed
+   Source access: 2026-12-03
+
+5. [1966 Repco-powered BT19 and own-name title; 1983 BMW-powered BT52 after floor rules changed](https://www.formula1.com/en/latest/article/the-key-regulation-changes-in-f1-history-and-the-teams-that-nailed-them.2iq8c5E6S1HOffT5PBLl6i.2iq8c5E6S1HOffT5PBLl6i) — www.formula1.com
+   Locator: 1966 Repco-powered BT19 and own-name title; 1983 BMW-powered BT52 after floor rules changed
+   Source access: 2026-12-03
+
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
 ## Brawn · brawn
 
-Revision: `00c9c5e2dac7ac0ac7a7f3be68673dab8a51f2cb315686f6475142f2a39ffe5b`
+Revision: `167147e788594071b3f775edec1e7f88472ef824b038cf00c2c85e9088906258`
 
 **1.** At the end of 2008, Honda's withdrawal put a whole Formula 1 operation in doubt. Engineers had been preparing a new car, but the name on the factory doors no longer guaranteed that anyone would race it. Jenson Button and Rubens Barrichello could not simply plan for the next season like established rivals. Ross Brawn's rescue kept the operation alive and paired the hastily renamed team with Mercedes power. The extraordinary part of the story is not merely that a car survived the winter. It is that the people who built it had to discover whether a year of work would ever be tested on a starting grid. [BG-A]
 
@@ -528,7 +544,7 @@ Revision: `00c9c5e2dac7ac0ac7a7f3be68673dab8a51f2cb315686f6475142f2a39ffe5b`
 
 **3.** Button secured the drivers' championship in Brazil, and Brawn GP took the constructors' title. One season was enough to turn a rescue into a sporting landmark. Yet the story should not be reduced to a clever diffuser or a fairy-tale headline: staff uncertainty, the need to adapt an existing project, early race execution and the late-season defence all belong in the same account. Read the 2009 championship alongside the later Mercedes era and the contrast is striking: a title-winning name can last one season while its people and infrastructure continue shaping the grid. The distinction between team identity and operational continuity matters. [BG-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -543,6 +559,14 @@ Sources: 1, 2
 
 ---
    Source access: not recorded; source retrieval required
+
+3. [Honda withdrawal, opening six wins in seven races, Button and Brawn titles decided in Brazil](https://www.formula1.com/en/latest/article/from-brms-rapid-rise-to-brawn-gps-sensational-surge-the-biggest-year-on-year.4vtXUNW9crw8XRAX6ZBB1t) — www.formula1.com
+   Locator: Honda withdrawal, opening six wins in seven races, Button and Brawn titles decided in Brazil
+   Source access: 2026-12-03
+
+4. [Honda withdrawal, opening six wins in seven races, Button and Brawn titles decided in Brazil](https://www.formula1.com/en/latest/article/f1-brazil-gp-title-deciders-championship.6j9s6gmm57ar9xJlxUTlQn.6j9s6gmm57ar9xJlxUTlQn) — www.formula1.com
+   Locator: Honda withdrawal, opening six wins in seven races, Button and Brawn titles decided in Brazil
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -1076,7 +1100,7 @@ Review limitations (EN): Detailed braking-system claims omitted pending technica
 
 ## Ferrari · ferrari
 
-Revision: `d6a3b90e2d864f0db7cc118ff224891ffa2e853cd7054ece5bc800f93a099da4`
+Revision: `325a60729970c0567f5c778826a76f64d9163e48f01ca413789f187b52828908`
 
 Ferrari belongs to Formula 1's earliest chapter, but its history is not a single, uninterrupted run of dominance. The team appeared in the inaugural world championship season of 1950 and subsequently became the rare constant in a sport where the identities and fortunes of competitors repeatedly changed. Its place in the championship is therefore measured in more than wins: different generations of drivers inherited both the weight of the name and the expectation that Ferrari should be competing at the front.
 
@@ -1084,7 +1108,7 @@ Alberto Ascari helped establish Ferrari as a championship force in the 1950s. La
 
 For Grid Atlas, Ferrari should be explored season by season rather than flattened into a lifetime trophy count. The meaningful questions are how the team changed between eras, which drivers contributed to each rise and decline, and what the race and championship records actually show. Historic results, source-reported classifications and editorial interpretation belong in separate layers.
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -1104,15 +1128,23 @@ Sources: 1, 2
 - **Pending:** direct pinned-archive ID, per-season competition records, separate-publisher corroboration, English/Ukrainian human review.
    Source access: not recorded; source retrieval required
 
+3. [1950 championship debut, Ascari titles and Schumacher title-winning eras; no current totals inferred](https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/cos_ferrari_inizio_celebrazioni_70_anni_eng.pdf) — www.ferrari.com
+   Locator: 1950 championship debut, Ascari titles and Schumacher title-winning eras; no current totals inferred
+   Source access: 2026-12-03
+
+4. [1950 championship debut, Ascari titles and Schumacher title-winning eras; no current totals inferred](https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/pr_90_years_eng_fin.pdf) — www.ferrari.com
+   Locator: 1950 championship debut, Ascari titles and Schumacher title-winning eras; no current totals inferred
+   Source access: 2026-12-03
+
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
 ## FIRST · first
 
-Revision: `b0690648fd19d4759b39694e62d47f5d6225261711ad94351d02d0073bbf2390`
+Revision: `bf0fdbe9a634e501b4559fd992c64e4799b300eba1f3cd2de74e9c0afebc0fc3`
 
-Lamberto Leoni's FIRST team planned to graduate from Formula 3000 into F1 for 1989 but withdrew before a championship start. The chassis project later formed the basis of Life's unsuccessful 1990 effort. Accounts disagree about whether the crash-test issue was failure or the weight required to pass; that unresolved detail is omitted rather than presented as settled history.
+Lamberto Leoni's FIRST team planned to graduate from Formula 3000 into F1 for 1989 but withdrew before a championship start. The chassis project later formed the basis of Life's unsuccessful 1990 effort. The precise technical and financial causes of FIRST's withdrawal are not established here.
 
-Sources: 1
+Sources: 1, 2, 3
 
 ### Source references
 
@@ -1120,7 +1152,15 @@ Sources: 1
    Locator: Formula One attempt and later Life chassis
    Source access: 2026-12-01
 
-Review limitations (EN): Secondary source and conflicting crash-test accounts; primary corroboration needed before approval.
+2. [Life Racing Engines — constructor history](https://www.grandprix.com/constructors/life-racing-engines.html) — Grandprix.com
+   Locator: Purchase of FIRST chassis designed for Leoni; Marelli adaptation for W12
+   Source access: 2026-12-03
+
+3. [Bruno Giacomelli recalls the Life F190](https://www.motorsportmagazine.com/archive/article/september-2000/91/demeaning-of-life/) — Motor Sport
+   Locator: Primary driver interview and account: chassis acquired from stillborn FIRST team
+   Source access: 2026-12-03
+
+Review limitations (EN): Driver interview corroborates reuse of the stillborn FIRST chassis by Life. Precise crash-test outcome and relative technical/financial causes of withdrawal remain unestablished and are not asserted.
 
 ## Fittipaldi · fittipaldi
 
@@ -1172,7 +1212,7 @@ Review limitations (EN): End-year boundary corroborated by pinned seasons; no le
 
 ## Force India · force-india
 
-Revision: `3b2376f176e9d91f57e1ee3c97a4e91d4b130dfc2673856e28c35b12487b2b72`
+Revision: `34c9155d1298eac81ddd4f0fe0abcdac21b42a4842de724d86da74ca37501ad6`
 
 **1.** Force India arrived on the grid in 2008 carrying a long and complicated institutional history. The operation had passed through other names, including Jordan and Spyker, but a familiar factory or ancestry could not put a new badge near the front of the field. Giancarlo Fisichella brought years of experience to the project. By the 2009 Belgian Grand Prix, the team was better known for fighting to establish itself than for threatening the fastest cars. A pole position at Spa-Francorchamps would therefore have seemed implausible before qualifying began. [FI-A]
 
@@ -1180,7 +1220,7 @@ Revision: `3b2376f176e9d91f57e1ee3c97a4e91d4b130dfc2673856e28c35b12487b2b72`
 
 **3.** The irony came immediately afterwards: Fisichella moved to Ferrari for the remaining races of 2009. The weekend that made Force India visible also helped move its driver elsewhere. This is why a constructor's story cannot be told solely through the final classification. Teams build opportunities for drivers, and those opportunities can change the very lineup that created them. Follow this moment into Fisichella's career, the changing names of the Silverstone-based operation and the 2009 season's wider upheaval. Treat those organisational continuities as a separate question from official constructor results. [FI-A]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -1195,6 +1235,14 @@ Sources: 1, 2
 
 ---
    Source access: not recorded; source retrieval required
+
+3. [Fisichella 2009 Spa pole, KERS-assisted Raikkonen pass after safety car, Force India second place](https://www.formula1.com/en/latest/article/from-backmarker-brilliance-to-stand-in-stars-10-times-f1-drivers-put.K0ACeH79CgDnRTwIhis0K) — www.formula1.com
+   Locator: Fisichella 2009 Spa pole, KERS-assisted Raikkonen pass after safety car, Force India second place
+   Source access: 2026-12-03
+
+4. [Fisichella 2009 Spa pole, KERS-assisted Raikkonen pass after safety car, Force India second place](https://www.fia.com/sites/default/files/2019_belgian_gp_preview_0.pdf) — www.fia.com
+   Locator: Fisichella 2009 Spa pole, KERS-assisted Raikkonen pass after safety car, Force India second place
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -1312,7 +1360,7 @@ Review limitations (EN): Secondary biography; Dora Greifzu entrant role and exac
 
 ## Haas · haas
 
-Revision: `f7d41bfca70295df94b3b256327fc42a58df1ac2d91d46bd4b3ac7afa9636ae1`
+Revision: `a91dd39424c5457d11ccb8d3a78b52e65e087b2c1e37a2657688dc2791f17ee5`
 
 **1.** Haas did not have the luxury of growing quietly into Formula 1. As a new entrant in 2016, every result would be judged against the question of whether an American-backed operation could survive the demands of the championship. In Melbourne, Romain Grosjean qualified nineteenth and then finished sixth. A red flag and the team's tyre strategy helped, but he still had to keep the car on track and hold his position. Haas scored points in its very first Grand Prix. The result mattered because it made the project feel real, not merely because sixth place was an impressive number. [HA-A]
 
@@ -1320,7 +1368,7 @@ Revision: `f7d41bfca70295df94b3b256327fc42a58df1ac2d91d46bd4b3ac7afa9636ae1`
 
 **3.** These two moments illuminate different ways a smaller team can matter. Melbourne was a demonstration that a new organisation could immediately score; São Paulo was a brief disruption of the expected hierarchy years later. Neither solved every structural problem. Both gave drivers and staff a memory that no championship table alone can convey. Read Grosjean's debut alongside the team's early identity, and Magnussen's Sprint pole alongside the 2022 regulations and changing weather. The important question is not whether Haas became a giant, but why isolated results can feel enormous when the usual favourites are elsewhere. [HA-A] [HA-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -1335,6 +1383,14 @@ Sources: 1, 2
 
 ---
    Source access: not recorded; source retrieval required
+
+3. [2016 Grosjean debut sixth and 2022 Interlagos qualifying pole, not a Sunday race victory](https://www.formula1.com/en/latest/article/sixth-place-a-win-for-haas-grosjean.2d2OdhIFsmKBMiV3dTaLZX) — www.formula1.com
+   Locator: 2016 Grosjean debut sixth and 2022 Interlagos qualifying pole, not a Sunday race victory
+   Source access: 2026-12-03
+
+4. [2016 Grosjean debut sixth and 2022 Interlagos qualifying pole, not a Sunday race victory](https://www.formula1.com/en/information/haas-year-by-year.7DczM4FtRLOOlbMMrMVSaE) — www.formula1.com
+   Locator: 2016 Grosjean debut sixth and 2022 Interlagos qualifying pole, not a Sunday race victory
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -1372,7 +1428,7 @@ Review limitations (EN): Source explicitly suggests rather than proves Volkswage
 
 ## Hesketh · hesketh
 
-Revision: `10087cc5ed62909001a61170f8743a4203f9057ad97c64ab5b500618f742baff`
+Revision: `e517e62e27bd0ecb52128db2f850b100935aedba3d4366e1827852d019c110d5`
 
 **1.** Hesketh Racing seemed to belong to a different Formula 1 from the established manufacturers. Its image was flamboyant and unconventional, while James Hunt's speed made the operation impossible to dismiss as a joke. At the 1975 Dutch Grand Prix, the contest was not about whether Hesketh could win a championship; it was about whether a small, irreverent team could beat Ferrari's Niki Lauda on a single afternoon. The contrast was irresistible. Lauda was the season's formidable force, while Hunt still needed his first world championship Grand Prix victory. [HE-A]
 
@@ -1380,7 +1436,7 @@ Revision: `10087cc5ed62909001a61170f8743a4203f9057ad97c64ab5b500618f742baff`
 
 **3.** Hunt would win the drivers' title the following year with McLaren, while Hesketh's moment remained unique. That creates a revealing fork in the story: one driver's breakthrough became a step toward a championship; the team that gave him the opportunity never repeated the feat. The memory of Zandvoort is not only about an eccentric owner or an unlikely celebration. It asks how talent, opportunity and the ability to sustain a racing operation can diverge. Read the Dutch win alongside the 1976 Hunt–Lauda championship, then return to the constructor name on the 1975 classification. The two histories intersect, but they are not the same. [HE-A] [HE-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -1391,6 +1447,14 @@ Sources: 1, 2
 2. [Hesketh — The day the outsiders beat Lauda — original source pointer](https://www.formula1.com/en/results/1975/races) — www.formula1.com
    Locator: **Deep Dive · Sources:** [HE-A] Formula 1, Hesketh's Zandvoort win retrospective: https://www.formula1.com/en/latest/article/when-the-playboys-beat-the-big-boys-remembering-heskeths-amazi.26hkeCckANdHdMd6YCHbTs ; [HE-B] Formula 1, 1975 race winners: https://www.formula1.com/en/results/1975/races
    Source access: not recorded; source retrieval required
+
+3. [1975 Zandvoort Hunt victory over Lauda, dry-tyre timing and differing aerodynamic settings](https://www.heskethracing.co.uk/zandvoort-1975/) — www.heskethracing.co.uk
+   Locator: 1975 Zandvoort Hunt victory over Lauda, dry-tyre timing and differing aerodynamic settings
+   Source access: 2026-12-03
+
+4. [1975 Zandvoort Hunt victory over Lauda, dry-tyre timing and differing aerodynamic settings](https://www.formula1.com/en/latest/article/when-the-playboys-beat-the-big-boys-remembering-heskeths-amazi.26hkeCckANdHdMd6YCHbTs.26hkeCckANdHdMd6YCHbTs) — www.formula1.com
+   Locator: 1975 Zandvoort Hunt victory over Lauda, dry-tyre timing and differing aerodynamic settings
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -1524,11 +1588,11 @@ Review limitations (EN): Health-related reasons omitted pending corroboration.
 
 ## Jordan · jordan
 
-Revision: `0399bd5bf6f7c7342701dcd625fa8595531ec7b30a4c425bcf46a22d907c6b8f`
+Revision: `ce8a7541d429fdb00c24ec77542b6d2d731a6f9e570886507c169c13a6730d57`
 
 Eddie Jordan's Formula 1 team debuted in 1991 and became notable for competing against much larger operations. Its history includes both the early opportunity given to Michael Schumacher and the extraordinary first Grand Prix victory secured by Damon Hill at the 1998 Belgian Grand Prix. A later high point came with Heinz-Harald Frentzen's 1999 season. The Silverstone organisation subsequently changed names, but the Jordan race records must stay attributed to the constructor that entered them rather than automatically migrating into the statistics of successor teams.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Jordan entered Formula 1 in 1991 as the team built by Eddie Jordan, and its first championship season quickly became part of larger driver histories. Michael Schumacher's debut took place with Jordan at the Belgian Grand Prix. It is a memorable detail, but it does not define everything the team achieved in its own right. The constructor's history deserves its own chronology, not only a supporting role in the careers of famous drivers.
 
@@ -1536,7 +1600,7 @@ The 1998 season provides a particularly vivid example. Damon Hill and Ralf Schum
 
 Jordan was later sold and its Silverstone-based operation changed names. Grid Atlas should show the continuity of people and facilities when sources support it, but keep a clean boundary around Jordan's own results. An interactive journey from the 1991 debut to the 1998 Belgian Grand Prix and the 1999 campaign can reveal a great deal without attributing successor teams' records backwards.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -1552,6 +1616,14 @@ Sources: 2, 3
 3. [Jordan — the long road to Spa — original source pointer](https://www.formula1.com/en/latest/article/8-times-a-teams-in-season-development-catapulted-them-up-the-order.3tZtK9mEv6C7br2Ig4avGt.3tZtK9mEv6C7br2Ig4avGt) — www.formula1.com
    Locator: **Research locators:** Formula 1, *Jordan Grand Prix's 10 greatest moments*, “The first win — Belgian Grand Prix, 1998”: https://www.formula1.com/en/latest/article/from-memorable-debuts-to-unexpected-victories-jordan-grand-prixs-10-greatest.6CY81a5nTpky7ECfgfr138 ; Formula 1, *8 times a team's in-season development catapulted them up the order*, “Jordan (1998)”: https://www.formula1.com/en/latest/article/8-times-a-teams-in-season-development-catapulted-them-up-the-order.3tZtK9mEv6C7br2Ig4avGt.3tZtK9mEv6C7br2Ig4avGt . **Independent historical claim review and pinned F1DB checks pending.**
    Source access: not recorded; source retrieval required
+
+4. [1998 Spa first win and Hill/Schumacher one-two after a poor start to the season](https://www.formula1.com/en/latest/article/from-memorable-debuts-to-unexpected-victories-jordan-grand-prixs-10-greatest.6CY81a5nTpky7ECfgfr138) — www.formula1.com
+   Locator: 1998 Spa first win and Hill/Schumacher one-two after a poor start to the season
+   Source access: 2026-12-03
+
+5. [1998 Spa first win and Hill/Schumacher one-two after a poor start to the season](https://www.formula1.com/en/latest/article/8-times-a-teams-in-season-development-catapulted-them-up-the-order.3tZtK9mEv6C7br2Ig4avGt) — www.formula1.com
+   Locator: 1998 Spa first win and Hill/Schumacher one-two after a poor start to the season
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -1621,7 +1693,7 @@ Review limitations (EN): Disputed 1976 fastest-lap attribution intentionally omi
 
 ## Krakau · krakau
 
-Revision: `4765430298a67d10e5fe7f250dfd3f2a4eb0e5bd959e5b79aef770d3077d30fb`
+Revision: `ed5efd85192114862085d284895dfeb0ba4a2078dbdb57d608dcf362c4ff5d67`
 
 Willi Krakau's BMW special belonged to the post-war German tradition of individually built racing cars. Harry Merkel was entered in it for the 1952 German Grand Prix, held under Formula 2 rules, but did not start. This is distinct from Krakau's own AFM entry at the same event: the entrant and driver names must not be mistaken for chassis identities. The brief championship record establishes neither a continuing factory organization nor the workshop's founding and closure dates.
 
@@ -1633,9 +1705,9 @@ Sources: 1, 2
    Locator: Willi Krakau: 1952 Merkel; Krakau BMW Special (Eigenbau)
    Source access: 2026-12-01
 
-2. [Harry Merkel](https://en.wikipedia.org/wiki/Harry_Merkel) — Wikipedia
-   Locator: 1952 constructor and engine entry; distinct from Willi Krakau driving AFM
-   Source access: 2026-12-01
+2. [1952 German Grand Prix](https://www.grandprix.com/races/german-gp-1952.html) — Grandprix.com
+   Locator: Distinct non-starters: #133 Willi Krakau AFM-BMW; #134 Harry Merkel BMW Eigenbau
+   Source access: 2026-12-03
 
 Review limitations (EN): Exact fabrication details and workshop dates remain unavailable. Harry Merkel/Krakau and Willi Krakau/AFM are distinct entries; pinned driver relationship and 8W agree.
 
@@ -1841,7 +1913,7 @@ Review limitations (EN): 1996 win corroborated by pinned archive and takeover in
 
 ## Lola · lola
 
-Revision: `3b0406c25d7cc9f0b59a2f76437cb898b4e582c7c6db5b133040e9b69da829d1`
+Revision: `b76fe2a9ce474a390718c7eb0a55c70d827b19a287b30244b864a9033b9d8ad5`
 
 Eric Broadley built Lola as a specialist supplier across racing categories. John Surtees gave its first F1 chassis pole and podiums in 1962, while later customer programmes linked the constructor to different entrants. Larrousse's Lola cars reached the podium with Aguri Suzuki in 1990, and BMS Scuderia Italia used Lola chassis in 1993. The failed 1997 works attempt ended before either car qualified. These episodes must be separated from Lola-built cars attributed to Honda or other constructors.
 
@@ -1865,11 +1937,11 @@ Review limitations (EN): Full 1997 primary evidence and major dossier expansion 
 
 ## Lotus · lotus
 
-Revision: `0cd8eb8d28dec23a399fa1ff89649415b21e78992e061782534e2fabd3f291d5`
+Revision: `ed5ca4436085e374bb77129cc7451b73356d346cb3ecee23a7b50286220f9fbd`
 
 The original Team Lotus joined Formula 1 under Colin Chapman and became associated with a sustained willingness to rethink racing-car design. Jim Clark's championship seasons, followed by later successes involving Graham Hill and Emerson Fittipaldi, placed the team among the sport's influential competitors. The Lotus 49 and Lotus 79 belong to different technical chapters, so their accomplishments should not be collapsed into a single invention. The original team's history must also remain distinct from later competitors that used a Lotus name.
 
-Sources: 1
+Sources: 1, 4, 5
 
 If a racing car is treated as a collection of separate mechanical pieces, the Lotus story looks like a succession of ingenious parts. The more interesting story is how the team changed the way those pieces worked together. Colin Chapman's organisation became famous for searching for speed in architecture as well as outright engine power: where to place the structure, how the driver sat inside it, and eventually how the body itself moved air. A period-by-period dossier should reveal the questions behind each redesign rather than presenting every Lotus as a miracle that arrived fully formed.
 
@@ -1879,7 +1951,7 @@ Success created another challenge. Rivals could study the direction Lotus had ta
 
 For a reader exploring Grid Atlas, the recommended sequence is Lotus 78 in 1977, Lotus 79 in 1978, then the changing regulatory environment of the early 1980s. Each link should open the exact season and car-era evidence available in the archive. The editorial narrative must not claim that a modern team using the Lotus name inherited every legal identity or constructor result of Chapman's operation.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -1895,6 +1967,14 @@ Sources: 2, 3
 3. [Team Lotus — the car becomes an aerodynamic system — original source pointer](https://www.formula1.com/en/latest/article/re-writing-the-f1-rule-book-part-1-from-wing-cars-to-flat-bottoms.EJZ73Lnn0c6EgcMKMAWOU.EJZ73Lnn0c6EgcMKMAWOU) — www.formula1.com
    Locator: **Review sources:** Formula 1, *TECH TUESDAY: The Lotus 79, F1's ground effect marvel*, passage “Lotus 78 of 1977” and Andretti 1978: https://www.formula1.com/en/latest/article/live-coverage-tech-tuesday-the-lotus-79-f1-s-ground-effect-marvel.sAD9PXt7mC8iMSwwe6CCw ; Formula 1, *Re-writing the F1 rule book*, part one, paragraphs on 1981 restrictions and 1983 flat floors: https://www.formula1.com/en/latest/article/re-writing-the-f1-rule-book-part-1-from-wing-cars-to-flat-bottoms.EJZ73Lnn0c6EgcMKMAWOU.EJZ73Lnn0c6EgcMKMAWOU . **Independent publisher corroboration, precise archive season/constructor attribution and editor sign-off pending.**
    Source access: not recorded; source retrieval required
+
+4. [Original Team Lotus, 1977 Lotus 78, 1978 Lotus 79, Andretti title and 1983 flat-floor rule; distinct from later Lotus names](https://www.formula1.com/en/latest/article/tech-tuesday-the-lotus-79-f1s-ground-effect-marvel.sAD9PXt7mC8iMSwwe6CCw) — www.formula1.com
+   Locator: Original Team Lotus, 1977 Lotus 78, 1978 Lotus 79, Andretti title and 1983 flat-floor rule; distinct from later Lotus names
+   Source access: 2026-12-03
+
+5. [Original Team Lotus, 1977 Lotus 78, 1978 Lotus 79, Andretti title and 1983 flat-floor rule; distinct from later Lotus names](https://www.formula1.com/en/latest/article/re-writing-the-f1-rule-book-part-1-from-wing-cars-to-flat-bottoms.EJZ73Lnn0c6EgcMKMAWOU) — www.formula1.com
+   Locator: Original Team Lotus, 1977 Lotus 78, 1978 Lotus 79, Andretti title and 1983 flat-floor rule; distinct from later Lotus names
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2132,7 +2212,7 @@ Review limitations (EN): Accident mechanism omitted pending primary evidence; co
 
 ## McLaren · mclaren
 
-Revision: `7e17f44e84f3c5dc306bb30274cd85e0358599579a2a6c444601583886c7e1cd`
+Revision: `58964e1137bcb3fe9e6b37b6f860f89e5264666048a2b0a44431c43f44978495`
 
 McLaren's Formula 1 story begins with a driver who wanted to build as well as race cars. Bruce McLaren established his organisation in 1963 and entered the world championship with a car carrying his own name in 1966. This makes the team's early history unusually personal: its founder was not a distant figure in the boardroom but a competitor whose work could be tested in public, on a Grand Prix weekend.
 
@@ -2140,7 +2220,7 @@ The first championship Grand Prix victory arrived at Spa-Francorchamps in 1968, 
 
 Different McLaren eras invite different kinds of questions. Emerson Fittipaldi and James Hunt connect the team's 1970s campaigns with drivers' championships. The Senna–Prost years demonstrate both extraordinary collective performance and intense competition between team-mates. Mika Häkkinen and Lewis Hamilton belong to later title-winning chapters. Placing those careers on one timeline helps a reader see continuity in the name without pretending that personnel, machinery or racing conditions stayed constant.
 
-Sources: 1, 2, 3
+Sources: 1, 2, 3, 4, 5
 
 ### Source references
 
@@ -2171,15 +2251,23 @@ Sources: 1, 2, 3
 - **Pending:** direct pinned-archive ID and race reconciliation, independent publisher corroboration, human review. Sources M-01..04 are **one publisher group**, not four independent confirmations.
    Source access: not recorded; source retrieval required
 
+4. [1963 organization, 1966 F1 entry, 1968 Bruce win, 1970 death and later champion eras](https://www.mclaren.com/racing/latest-news/mclarenracing/article/rookies-guide-f1/) — www.mclaren.com
+   Locator: 1963 organization, 1966 F1 entry, 1968 Bruce win, 1970 death and later champion eras
+   Source access: 2026-12-03
+
+5. [1963 organization, 1966 F1 entry, 1968 Bruce win, 1970 death and later champion eras](https://www.formula1.com/en/information/mclaren-year-by-year.6Gj22qyOorq5dpniarY3rP) — www.formula1.com
+   Locator: 1963 organization, 1966 F1 entry, 1968 Bruce win, 1970 death and later champion eras
+   Source access: 2026-12-03
+
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
 ## Mercedes · mercedes
 
-Revision: `fc612474542ff582d394697c8d7ab4de22872caa141bf4622daa097594e86c58`
+Revision: `2d1c1ec0657eb4c1c895ecd2cd808dd7a86902ebf64972a230508f335a5f3b68`
 
 Mercedes competed in the 1954 and 1955 championship seasons before a long absence as a works constructor. The later Mercedes team was formed through a different organisational path involving Tyrrell, BAR, Honda and Brawn. When the Mercedes name returned in 2010, the modern team's subsequent era was shaped by a powerful technical and sporting organisation; Lewis Hamilton and Nico Rosberg won drivers' championships during a run of constructors' titles. Those two periods share a manufacturer name but should not be represented as one uninterrupted constructor entry or as identical business entities.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Mercedes appears in Formula 1 history in two widely separated works-team eras. The W196 programme, associated with Juan Manuel Fangio, won drivers' championships in 1954 and 1955. The manufacturer then withdrew its works team. Those achievements deserve their own chapter rather than being described as the opening seasons of the modern Brackley organisation.
 
@@ -2187,7 +2275,7 @@ That modern chapter emerged from a different chain of team identities. The organ
 
 The 2016 title race between Rosberg and Lewis Hamilton makes a particularly strong chapter about individual competition inside a dominant team. It should sit alongside—not replace—the constructor's result record. In Grid Atlas, the 1950s Mercedes, the intervening engine-supplier decades and the post-2010 works team should be readable as connected yet historically separate strands.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -2203,6 +2291,14 @@ Sources: 2, 3
 3. [Mercedes — two works eras and a transformed organisation — original source pointer](https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd) — www.formula1.com
    Locator: **Research locators:** Formula 1, *From Fangio to Hamilton — the origins of Mercedes*, 1954–55 and 2010 return: https://www.formula1.com/en/latest/article/watch-from-fangio-to-hamilton-the-origins-of-the-mercedes-f1-team.73nxACJH8npfNGh73qrOtF ; Formula 1, *Mercedes — Year by Year*, 2010, 2012, 2014, 2016: https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd . **Independent corroboration and championship-specific source reconciliation pending.**
    Source access: not recorded; source retrieval required
+
+4. [1954–55 works titles separate from Brackley organization; 2010 return, 2012 Rosberg win and hybrid titles](https://www.formula1.com/en/latest/article/mercedes-incredible-success-through-formula-1-history.7yLliKc36ZI9pd7xzNYFwq.7yLliKc36ZI9pd7xzNYFwq) — www.formula1.com
+   Locator: 1954–55 works titles separate from Brackley organization; 2010 return, 2012 Rosberg win and hybrid titles
+   Source access: 2026-12-03
+
+5. [1954–55 works titles separate from Brackley organization; 2010 return, 2012 Rosberg win and hybrid titles](https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd) — www.formula1.com
+   Locator: 1954–55 works titles separate from Brackley organization; 2010 return, 2012 Rosberg win and hybrid titles
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2256,11 +2352,11 @@ Review limitations (EN): Commercial and legal acquisition details need primary-s
 
 ## Minardi · minardi
 
-Revision: `dd8b848da3ee31bb2998f8fd06d690e5ccfe394e9f6603850bedc6dc4fe56a55`
+Revision: `c5c83e9a122df16ba1341ab4f1ce227e0198f74cdbf7a6f4aa054e78e6cefc89`
 
 Minardi's years in Formula 1 are best understood as a story of persistence rather than championship triumph. The Faenza-based team joined the world championship in 1985 and gave opportunities to drivers at different stages of their careers. Its modest resources and long participation make the detail of individual race results important: simply comparing its total wins with those of larger rivals would conceal the circumstances of its competition. The later Toro Rosso connection should be presented as an organisational transition, not as a retroactive alteration of Minardi's constructor results.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Minardi's Formula 1 story is an argument for recording more than podiums and victories. The Faenza team entered the championship in 1985, lived through changing engine rules and financial pressures, and provided racing opportunities across two decades. Its history is much easier to misunderstand when reduced to a career total: a small independent team could produce memorable performances even without winning a Grand Prix.
 
@@ -2268,7 +2364,7 @@ Pierluigi Martini's repeated spells with Minardi offer one human thread through 
 
 The organisation was acquired and became Toro Rosso after 2005. That transition makes a valuable relationship-map connection, provided it remains labelled as organisational history rather than identity equality. For Grid Atlas, Minardi needs carefully contextualised race finishes, seasons with limited results and explicit unknown states as much as it needs a narrative of survival.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -2284,6 +2380,14 @@ Sources: 2, 3
 3. [Minardi — persistence outside the championship spotlight — original source pointer](https://www.formula1.com/en/latest/article/from-schumacher-to-hamilton-and-martini-which-f1-drivers-have-spent-the-most.6BAVW8LYGYpGpXdimq2PQm.6BAVW8LYGYpGpXdimq2PQm) — www.formula1.com
    Locator: **Research locators:** Formula 1, *The family tree of Formula 1's 11 teams*, Minardi to Toro Rosso: https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq.2QBA1PPMf0bC8mp2xxqZeq ; Formula 1, *Which F1 drivers have spent the most seasons with one team?*, “Pierluigi Martini and Minardi”: https://www.formula1.com/en/latest/article/from-schumacher-to-hamilton-and-martini-which-f1-drivers-have-spent-the-most.6BAVW8LYGYpGpXdimq2PQm.6BAVW8LYGYpGpXdimq2PQm . **Archive race-by-race and independent publisher confirmation pending.**
    Source access: not recorded; source retrieval required
+
+4. [Faenza team championship period 1985–2005; Martini relationship and Toro Rosso transition](https://www.formula1.com/en/latest/article/the-ultimate-underdogs-5-of-minardi-toro-rosso-and-alphatauris-greatest-f1.2V2Gbg85o22mXHbjMkeDrN.2V2Gbg85o22mXHbjMkeDrN) — www.formula1.com
+   Locator: Faenza team championship period 1985–2005; Martini relationship and Toro Rosso transition
+   Source access: 2026-12-03
+
+5. [Faenza team championship period 1985–2005; Martini relationship and Toro Rosso transition](https://www.formula1.com/en/latest/article/from-schumacher-to-hamilton-and-martini-which-f1-drivers-have-spent-the-most.6BAVW8LYGYpGpXdimq2PQm.6BAVW8LYGYpGpXdimq2PQm) — www.formula1.com
+   Locator: Faenza team championship period 1985–2005; Martini relationship and Toro Rosso transition
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2321,17 +2425,21 @@ Review limitations (EN): Material builder/entrant attribution question; do not a
 
 ## Nacke · nacke
 
-Revision: `37428ca17016a8b7cbc093287dce50ea9b67edfe4198e1aaeef98447335880ab`
+Revision: `9d3eaad495c90350e83029ad2b9467c0eee13fe264d5b9eba4cdff09796efe80`
 
 The Nacke label originates in Karl-Günther Bechem's use of the racing pseudonym Bernhard Nacke, not an established separate car company. The 1952 German Grand Prix car is described in specialist history as a Holbein machine, while F1DB preserves Nacke as a constructor identity. Its BMW-powered appearance ended in retirement. A separate factory origin or production legacy cannot be inferred from the pseudonym.
 
-Sources: 1
+Sources: 1, 2
 
 ### Source references
 
 1. [https://www.the-fastlane.co.uk/19523-german-gp-entrants/11/ — constructor history](https://www.the-fastlane.co.uk/19523-german-gp-entrants/11/) — www.the-fastlane.co.uk
    Locator: Bernhard Nacke pseudonym and Holbein-built car
    Source access: 2026-12-01
+
+2. [1952 Grand Prix engine and constructor index](https://forix.autosport.com/8w/6thgear/engines.html) — 8W / FORIX
+   Locator: 1952 BMW Eigenbau engine relationship includes Nacke; chassis grouping differs from manufacturer branding
+   Source access: 2026-12-03
 
 Review limitations (EN): Material canonical-label/chassis discrepancy; exact donor attribution needs independent period evidence.
 
@@ -2609,7 +2717,7 @@ Review limitations (EN): Live 2026 claims omitted to preserve pinned-release sco
 
 ## Racing Point · racing-point
 
-Revision: `a4ea8059ddd2454c057cfb8b5ac67dde43c1eb4da9a2fa853fde7168ccdda844`
+Revision: `bee238fdc755f0bb6028899130554c8f4888bd0db537eed1ffa4bbfac3621cfa`
 
 **1.** Racing Point's 2020 season was full of unusual tensions. The team had a fast car and was preparing to compete under the Aston Martin name the following year, while Sergio Pérez's future with the operation was uncertain. The possibility of leaving made every strong result carry a different weight. At the Sakhir Grand Prix, Pérez's race appeared ruined almost immediately: contact on the opening lap sent him to the pits and left him last. The team's long-awaited first win seemed less likely than ever. [RP-A] [RP-B]
 
@@ -2617,7 +2725,7 @@ Revision: `a4ea8059ddd2454c057cfb8b5ac67dde43c1eb4da9a2fa853fde7168ccdda844`
 
 **3.** For Racing Point, this was the first win under that name and the final season before the Aston Martin rebranding. The team's achievement is therefore a reminder that history has several layers: a racing operation may survive a change of ownership or identity while the official record still names the constructor that entered the event. For Pérez, the victory changed how his uncertain future was discussed; for the team, it offered a defining memory before a new chapter. Read the race beside the 2020 season, Stroll's podium and the later Aston Martin story without retroactively renaming the winning car. [RP-A] [RP-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -2628,6 +2736,14 @@ Sources: 1, 2
 2. [Racing Point — The win that arrived at the end — original source pointer](https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-sakhir-2020.2y9ZmIbhXOhkOoC7unX4Es) — www.formula1.com
    Locator: **Deep Dive · Sources:** [RP-A] Formula 1, Sakhir 2020 race report: https://www.formula1.com/en/latest/article/sergio-perez-takes-sensational-maiden-win-in-sakhir-gp-as-tyre-issues-ruin.2TBf7rg5wpgELNALXJLRHV.html ; [RP-B] Formula 1, Racing Point race-day statements: https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-sakhir-2020.2y9ZmIbhXOhkOoC7unX4Es
    Source access: not recorded; source retrieval required
+
+3. [2020 Sakhir Perez first win, Mercedes pit-stop error, Ocon second and Stroll third](https://www.fia.com/news/f1-perez-takes-shock-first-win-pitstop-error-costs-mercedes) — www.fia.com
+   Locator: 2020 Sakhir Perez first win, Mercedes pit-stop error, Ocon second and Stroll third
+   Source access: 2026-12-03
+
+4. [2020 Sakhir Perez first win, Mercedes pit-stop error, Ocon second and Stroll third](https://www.formula1.com/en/latest/article/sergio-perez-takes-sensational-maiden-win-in-sakhir-gp-as-tyre-issues-ruin.2TBf7rg5wpgELNALXJLRHV) — www.formula1.com
+   Locator: 2020 Sakhir Perez first win, Mercedes pit-stop error, Ocon second and Stroll third
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2697,11 +2813,11 @@ Review limitations (EN): Chassis designer and precise construction arrangements 
 
 ## Red Bull · red-bull
 
-Revision: `b6fd46cfe5752bf68323bf74d0b8dfa9bde01e85ac9a00a58f9a35b50c46585c`
+Revision: `0611e376d403704b4cc1039e851a9c592951c9e95f439cb038cb90edec553862`
 
 Red Bull Racing debuted under that name in 2005 after Red Bull acquired the former Jaguar Racing operation. The Milton Keynes team's organisational history can be traced back through Jaguar to Stewart Grand Prix, but its championship record as a constructor begins with the Red Bull identity. Sebastian Vettel's run of drivers' titles established its first great competitive era, followed by later championship success with Max Verstappen. Presenting these chapters side by side lets a reader recognise institutional changes while keeping every season's entry, driver and constructor attribution exact.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Red Bull Racing's Formula 1 constructor history starts with the 2005 season, but the organisation at Milton Keynes had raced under other names. The team was acquired from Jaguar, whose own predecessor was Stewart Grand Prix. Understanding that route provides useful context without granting Red Bull the constructor results recorded under Jaguar or Stewart.
 
@@ -2709,7 +2825,7 @@ The new name did not produce titles overnight. Early progress led to race-winnin
 
 An archive should resist the temptation to represent these periods with a single trophy graphic. The useful story is how a purchased racing organisation changed into a championship-winning constructor, how it responded when the competitive order shifted, and why Verstappen's era is not just a replay of Vettel's. Every championship result must remain attached to its exact season and constructor identity.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -2725,6 +2841,14 @@ Sources: 2, 3
 3. [Red Bull Racing — an acquisition becomes a constructor dynasty — original source pointer](https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq.2QBA1PPMf0bC8mp2xxqZeq) — www.formula1.com
    Locator: **Research locators:** Formula 1, *Red Bull Racing — Team Profile*, introductory history and 2009–2013 sequence: https://www.formula1.com/en/teams/red-bull-racing ; Formula 1, *The family tree of Formula 1's 11 teams*, Stewart–Jaguar–Red Bull lineage: https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq.2QBA1PPMf0bC8mp2xxqZeq . **Caution:** the team profile's “First Team Entry” reflects predecessor history and must not be interpreted as the first entry of the Red Bull-named constructor.
    Source access: not recorded; source retrieval required
+
+4. [Jaguar purchase at end of 2004, first Red Bull win in 2009 and Vettel 2010–13 titles](https://www.formula1.com/en/latest/article/obituary-remembering-dietrich-mateschitz-red-bull-and-alphatauris-quiet.7CNRiGEhYVanRPbQAx79y) — www.formula1.com
+   Locator: Jaguar purchase at end of 2004, first Red Bull win in 2009 and Vettel 2010–13 titles
+   Source access: 2026-12-03
+
+5. [Jaguar purchase at end of 2004, first Red Bull win in 2009 and Vettel 2010–13 titles](https://www.formula1.com/en/information/drivers-hall-of-fame-sebastian-vettel.GBy6vPkxKOKUV89QOhZe5) — www.formula1.com
+   Locator: Jaguar purchase at end of 2004, first Red Bull win in 2009 and Vettel 2010–13 titles
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2746,11 +2870,11 @@ Review limitations (EN): Museum-board-based secondary account; exact donor model
 
 ## Renault · renault
 
-Revision: `50cb564b937be66913de477acb03238abd10d8b0989a3af43eabb884cc5ced66`
+Revision: `54adddb21ef0fbe0e236270f4c9e902f187a331ab529579a4c0b4a0b3e1120f0`
 
 Renault's story has several distinct Formula 1 chapters. The manufacturer's works entry in the late 1970s brought turbocharged engines into the centre of a technical debate, while later periods involved different organisational arrangements and identities. The title-winning 2005 and 2006 campaigns with Fernando Alonso belong to the Renault-named constructor, yet the Enstone-based organisation also raced under other names. A trustworthy timeline should show the gaps, the technical shifts and the changing labels rather than presenting every year as a continuous factory-team entry.
 
-Sources: 1
+Sources: 1, 4, 5
 
 The Renault story cannot be mapped onto a single uninterrupted Formula 1 team. Its factory effort began in 1977 with an ambitious turbocharged engine project. Early reliability difficulties made the approach appear risky, but the technology helped shift the direction of the sport. Jean-Pierre Jabouille's 1979 victory marked an important milestone for the works programme. The initial Renault chapter, however, did not produce a drivers' or constructors' championship.
 
@@ -2758,7 +2882,7 @@ A later Renault era followed a different organisational route. The Enstone-based
 
 The most compelling way to explore Renault is therefore through contrasting questions. How did a troublesome new engine concept become influential? How did a later team build a championship campaign around Alonso? And which parts of those stories refer to Renault as engine supplier, manufacturer, entrant or chassis constructor? Grid Atlas should offer separate links for each role rather than an invented straight line between all of them.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -2774,6 +2898,14 @@ Sources: 2, 3
 3. [Renault — separate works eras, one recognisable name — original source pointer](https://www.formula1.com/en/latest/article/the-key-regulation-changes-in-f1-history-and-the-teams-that-nailed-them.2iq8c5E6S1HOffT5PBLl6i) — www.formula1.com
    Locator: **Research locators:** Formula 1, *The 75 best drivers, cars, innovations, teams and key figures*, “Renault” passage (1977–2020 works chapters, 1979 Jabouille, Alonso titles, Alpine transition): https://www.formula1.com/en/latest/article/the-75-best-drivers-cars-innovations-teams-and-key-figures-in-f1-history.6VcYXd7l9aI6fysNWtxFja.html ; Formula 1, *The key regulation changes in F1 history*, turbo engine section: https://www.formula1.com/en/latest/article/the-key-regulation-changes-in-f1-history-and-the-teams-that-nailed-them.2iq8c5E6S1HOffT5PBLl6i . **Separate manufacturer/entrant evidence and archive reconciliation pending.**
    Source access: not recorded; source retrieval required
+
+4. [1977 works turbo entry and 1979 breakthrough; Alpine rebrand in 2021; engine supply is a separate role](https://nl.media.renaultgroup.com/wp-content/uploads/2013/06/F1_motor_presskit.pdf) — nl.media.renaultgroup.com
+   Locator: 1977 works turbo entry and 1979 breakthrough; Alpine rebrand in 2021; engine supply is a separate role
+   Source access: 2026-12-03
+
+5. [1977 works turbo entry and 1979 breakthrough; Alpine rebrand in 2021; engine supply is a separate role](https://www.formula1.com/en/latest/article/renault-alpine-f1-team-2021.7eY84dCU9MythQjcYG8T45) — www.formula1.com
+   Locator: 1977 works turbo entry and 1979 breakthrough; Alpine rebrand in 2021; engine supply is a separate role
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2795,7 +2927,7 @@ Review limitations (EN): Race locations corroborated by pinned archive; source's
 
 ## Sauber · sauber
 
-Revision: `4d4d3ea1db69a74df2ddc31bed392e8a554ee8d957589d95a1fe3da75ed273dc`
+Revision: `fe8b9a45c08ef671862b541fd71db8789bef09066fe8b01160b567ee83e38379`
 
 **1.** Sauber's place in Formula 1 is difficult to describe with the language reserved for champions. The Swiss team debuted in 1993, survived changing technical partnerships and later passed through a BMW-backed period. When BMW withdrew, the organisation returned to Peter Sauber's control. That history matters because 2012 did not begin as the coronation of a new powerhouse. It began as another season in which an independent operation needed to turn careful engineering and driver opportunities into results against much larger names. [SA-A]
 
@@ -2803,7 +2935,7 @@ Revision: `4d4d3ea1db69a74df2ddc31bed392e8a554ee8d957589d95a1fe3da75ed273dc`
 
 **3.** The temptation is to write 2012 as the season Sauber almost became a giant. That exaggerates the evidence. The better story is how a smaller team can produce memorable performances without changing its position in Formula 1's hierarchy overnight. The gap between isolated brilliance and repeatable dominance is one of the sport's most important themes. Compare Pérez in Malaysia with his later Racing Point victory, and compare Kobayashi's Japanese podium with the earlier BMW Sauber years. Keep BMW Sauber's records distinct from the independent Sauber constructor where the archive does so. [SA-A] [SA-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -2818,6 +2950,14 @@ Sources: 1, 2
 
 ---
    Source access: not recorded; source retrieval required
+
+3. [2012 Perez/Kobayashi four podiums; BMW Sauber achievements remain a separate constructor identity](https://www.formula1.com/en/latest/article/saubers-best-moments-and-most-memorable-liveries-in-f1.6OIgJH4jiY29sJIHNFrG1W.6OIgJH4jiY29sJIHNFrG1W) — www.formula1.com
+   Locator: 2012 Perez/Kobayashi four podiums; BMW Sauber achievements remain a separate constructor identity
+   Source access: 2026-12-03
+
+4. [2012 Perez/Kobayashi four podiums; BMW Sauber achievements remain a separate constructor identity](https://www.formula1.com/en/information/kick-sauber-year-by-year.JoWXFc6oEcNk5ozeiPxG5) — www.formula1.com
+   Locator: 2012 Perez/Kobayashi four podiums; BMW Sauber achievements remain a separate constructor identity
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -3031,7 +3171,7 @@ Review limitations (EN): Founder attribution deliberately omitted until stronger
 
 ## Stewart · stewart
 
-Revision: `d170c3e8bbcb3228c2242c033814e82509469065897def6dd4586fc643231dcf`
+Revision: `a54293a516e42582e7e5e909687eea9fda05221b37865dc2bb32411ca50041bd`
 
 **1.** A new Formula 1 team does not get much time to prove it belongs. Jackie Stewart's name carried the authority of three world championships, but it could not make his and son Paul's team instantly competitive. Stewart Grand Prix entered in 1997 and was still looking for its defining moment in its third season. The 1999 European Grand Prix began with Johnny Herbert fourteenth and Rubens Barrichello fifteenth on the grid. Nothing about those positions suggested that the afternoon would become the most celebrated result in the team's short history. In Formula 1, however, a race can be transformed by conditions that no qualifying lap predicts. [ST-A]
 
@@ -3039,7 +3179,7 @@ Revision: `d170c3e8bbcb3228c2242c033814e82509469065897def6dd4586fc643231dcf`
 
 **3.** The victory was also Stewart Grand Prix's first and only one. By the following season the operation would carry the Jaguar name after Ford's purchase. That makes the Nürburgring result unusually bittersweet: the team reached its summit just as the badge was about to change. It is tempting to tell this as the triumph of a single tyre call, but the broader question is how a small team's identity survives success, ownership changes and a sport that continually rewrites its grid. Follow the result from Herbert to Barrichello, then onward to Jaguar and the later Red Bull era, while keeping those historically distinct identities separate. [ST-A]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -3055,11 +3195,19 @@ Sources: 1, 2
 ---
    Source access: not recorded; source retrieval required
 
+3. [1997 team entry; 1999 European GP Herbert wet-tyre call, victory and Barrichello third](https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-stewart-gps-fairytale-99-victory.2lCDkxrUBfEdyFprakzrJy) — www.formula1.com
+   Locator: 1997 team entry; 1999 European GP Herbert wet-tyre call, victory and Barrichello third
+   Source access: 2026-12-03
+
+4. [1997 team entry; 1999 European GP Herbert wet-tyre call, victory and Barrichello third](https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB) — www.formula1.com
+   Locator: 1997 team entry; 1999 European GP Herbert wet-tyre call, victory and Barrichello third
+   Source access: 2026-12-03
+
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
 ## Super Aguri · super-aguri
 
-Revision: `90e510d2784655d09a9e1db47f98a629aff87c092618c51dabc5546666d37e5d`
+Revision: `c1402cf9d387d51912493b0a9f1546928ce56c3fd16594dbaa2b0f5e7072e137`
 
 **1.** Super Aguri entered Formula 1 in 2006 with a very different scale of ambition from the factory-backed giants. Aguri Suzuki's team relied on support and partnerships while trying to give Takuma Sato a place to race. For a small operation, simply reaching the grid was an achievement; points were another matter. When the 2007 Canadian Grand Prix began, the result most spectators would remember was expected to come from the leaders, not the Super Aguri garage. The team had already earned its first point in Spain, but Montreal offered a rare chance to become part of the main story. [SG-A] [SG-B]
 
@@ -3067,7 +3215,7 @@ Revision: `90e510d2784655d09a9e1db47f98a629aff87c092618c51dabc5546666d37e5d`
 
 **3.** Less than a year later the story ended. Super Aguri announced its withdrawal on 6 May 2008 amid severe financial difficulties, including problems linked to sponsorship. The result in Canada did not secure the team's long-term survival. That contrast makes the history worth reading: a glorious afternoon and a fragile organisation can coexist. Follow Sato's Montreal result into his wider career, then examine the team's final statement and the economics facing smaller entrants. The lesson is not that sixth place was secretly a win, but that the significance of a result depends on who achieved it and what it cost them to get there. [SG-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -3082,6 +3230,14 @@ Sources: 1, 2
 
 ---
    Source access: not recorded; source retrieval required
+
+3. [2007 Canada Sato sixth after passing Alonso; 2008 withdrawal as financial situation failed](https://global.honda/en/F1/machine/2007_SuperAguriSA07/) — global.honda
+   Locator: 2007 Canada Sato sixth after passing Alonso; 2008 withdrawal as financial situation failed
+   Source access: 2026-12-03
+
+4. [2007 Canada Sato sixth after passing Alonso; 2008 withdrawal as financial situation failed](https://global.honda/en/F1/machine/2008_SuperAguriSA08/) — global.honda
+   Locator: 2007 Canada Sato sixth after passing Alonso; 2008 withdrawal as financial situation failed
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -3215,7 +3371,7 @@ Review limitations (EN): Specific results corroborated by pinned archive; engine
 
 ## Toro Rosso · toro-rosso
 
-Revision: `2b8136aa784d6935d38c8dacf64b90a9efcc9f7904a3852d23b16a778214ca8b`
+Revision: `9cf9f3f4d0bbb93fbf5304edad999a7e1d83a96f8f05e333c39507a4d4fce9fb`
 
 **1.** A junior team is supposed to develop people for somebody else's victories. That was the easy way to explain Toro Rosso, created from the former Minardi operation in Faenza. It had fewer resources and a different role within the Red Bull system than the main team. In 2008, Sebastian Vettel was still early in his Formula 1 career, and few expected his first win to come in the smaller car. But a wet Italian Grand Prix weekend changed the usual hierarchy. The setting made the result especially vivid: this was Monza, in Italy, where a modest Faenza-based team would have its biggest day. [TR-A] [TR-B]
 
@@ -3223,7 +3379,7 @@ Revision: `2b8136aa784d6935d38c8dacf64b90a9efcc9f7904a3852d23b16a778214ca8b`
 
 **3.** Vettel moved to Red Bull Racing in 2009 and won there too, later becoming a four-time champion. Toro Rosso's Monza victory was not a guarantee that the Faenza team would regularly challenge the giants; it was a rare meeting of driver, machine, conditions and execution. Read it beside the later careers of Pierre Gasly and other graduates, and the question becomes larger than one rainy Sunday: what should success look like for a team asked both to race and to develop future stars? Monza offered an answer that no organisational chart could have predicted. [TR-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -3239,11 +3395,19 @@ Sources: 1, 2
 ---
    Source access: not recorded; source retrieval required
 
+3. [Vettel 2008 Monza pole and first win before Red Bull victory in 2009; separate constructor records](https://www.formula1.com/en/information/drivers-hall-of-fame-sebastian-vettel.GBy6vPkxKOKUV89QOhZe5) — www.formula1.com
+   Locator: Vettel 2008 Monza pole and first win before Red Bull victory in 2009; separate constructor records
+   Source access: 2026-12-03
+
+4. [Vettel 2008 Monza pole and first win before Red Bull victory in 2009; separate constructor records](https://www.formula1.com/en/information/racing-bulls-year-by-year.RsVCsWpMnPzUr7nNVSlyO) — www.formula1.com
+   Locator: Vettel 2008 Monza pole and first win before Red Bull victory in 2009; separate constructor records
+   Source access: 2026-12-03
+
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
 ## Toyota · toyota
 
-Revision: `d33f336f12c795147c073ca45405c6f83a696e74d8ee117a6a1042d616d60b04`
+Revision: `b896f6bb97eb627fcd32394c7862ac5aedb803b9c81fd001503b82327b807e9f`
 
 **1.** Money, factories and ambition do not purchase a Formula 1 victory automatically. Toyota entered the championship in 2002 with the resources of a major manufacturer and spent years pursuing the result that would justify the investment. By 2009, Jarno Trulli and Timo Glock had a car capable of reaching the sharp end of qualifying. At Bahrain, they locked out the front row. For a moment, a first victory seemed less like a dream than a reasonable next step. The grid photograph would have told a story of two Toyota cars in front of everyone else. [TO-A] [TO-B]
 
@@ -3251,7 +3415,7 @@ Revision: `d33f336f12c795147c073ca45405c6f83a696e74d8ee117a6a1042d616d60b04`
 
 **3.** On 4 November 2009 Toyota announced its withdrawal at the end of the season, citing the difficult economic environment and its wider priorities. Eight championship seasons were over. The team left with podiums and poles, but no race win. Its story asks whether success in Formula 1 should be measured only by trophies or also by what an ambitious engineering organisation learned and demonstrated. That is an editorial question, not a substitute for results. Follow the Bahrain front row into the 2009 Brawn story, then compare Toyota's ending with the very different fates of manufacturer-backed teams that remained or returned. [TO-D]
 
-Sources: 1, 2, 3, 4
+Sources: 1, 2, 3, 4, 5, 6
 
 ### Source references
 
@@ -3278,6 +3442,14 @@ Sources: 1, 2, 3, 4
 
 ---
    Source access: not recorded; source retrieval required
+
+5. [2009 Bahrain Trulli/Glock front row with no victory; corporate 4 November 2009 withdrawal decision](https://www.formula1.com/en/latest/article/moments-in-time-the-bahrain-grand-prix.10N2GpDrZplA8tVTKVrIA7) — www.formula1.com
+   Locator: 2009 Bahrain Trulli/Glock front row with no victory; corporate 4 November 2009 withdrawal decision
+   Source access: 2026-12-03
+
+6. [2009 Bahrain Trulli/Glock front row with no victory; corporate 4 November 2009 withdrawal decision](https://pressroom.toyota.com/toyota-to-withdraw-from-f1/) — pressroom.toyota.com
+   Locator: 2009 Bahrain Trulli/Glock front row with no victory; corporate 4 November 2009 withdrawal decision
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -3331,11 +3503,11 @@ Review limitations (EN): Very sparse historical notice; founder and car genealog
 
 ## Tyrrell · tyrrell
 
-Revision: `73f3b351c5c1074552393047df797d558ef4c3e477523bff3bd432f2823ea1c4`
+Revision: `516d4af1cae7a17f803597d5a6d4bac25fe39b626f11a01f685532211feb1231`
 
 Ken Tyrrell's team emerged from an earlier period of running cars built by other constructors. Its own chassis arrived as Jackie Stewart was already central to the team's ambitions, and the partnership produced important championship achievements. Tyrrell later became associated with experiments such as the six-wheeled P34, but the unusual appearance of that car should not obscure the team's broader race history. The eventual acquisition of the organisation belongs to a business-continuity story; it does not automatically transfer Tyrrell's constructor trophies to its successors.
 
-Sources: 1
+Sources: 1, 3, 4
 
 Tyrrell is a useful historical case because it makes the difference between a racing organisation and a constructor visible. Ken Tyrrell's team initially competed using chassis supplied by other manufacturers. Jackie Stewart's championship success in this earlier phase belongs to the team's competitive history, but a dossier of the Tyrrell-built constructor needs a separate starting point. A name on the pit wall does not by itself identify the manufacturer of a car.
 
@@ -3345,7 +3517,7 @@ The P34 six-wheeler became the most visually memorable expression of the team's 
 
 Tyrrell's subsequent organisational succession is another important distinction. A later business acquisition may connect team histories, but it does not change the constructor credited in a race result. An encyclopedia that preserves that boundary can still offer readers a rich organisational timeline without corrupting its championship statistics.
 
-Sources: 2
+Sources: 2, 3, 4
 
 ### Source references
 
@@ -3357,6 +3529,14 @@ Sources: 2
 2. [Tyrrell — from entrant to constructor — original source pointer](https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq.2QBA1PPMf0bC8mp2xxqZeq) — www.formula1.com
    Locator: **Review locator:** Formula 1, *The family tree of Formula 1's 11 teams and how they came to be*, Tyrrell/BAR/Honda/Brawn/Mercedes chronology: https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq.2QBA1PPMf0bC8mp2xxqZeq . **Original passage and external evidence verification pending; do not interpret this URL as approval.**
    Source access: not recorded; source retrieval required
+
+3. [Matra/March entrant before own 1970 car, Stewart championships 1971/1973; only factual introduction used, not hypothetical continuation](https://www.formula1.com/en/latest/article/from-an-underdog-win-to-record-breaking-success-7-times-a-driver-signing.47OvmSiAw7g07vkZiEUNsg) — www.formula1.com
+   Locator: Matra/March entrant before own 1970 car, Stewart championships 1971/1973; only factual introduction used, not hypothetical continuation
+   Source access: 2026-12-03
+
+4. [Matra/March entrant before own 1970 car, Stewart championships 1971/1973; only factual introduction used, not hypothetical continuation](https://www.formula1.com/en/latest/article/alternative-histories-what-if-jackie-stewart-hadnt-retired-in-1973.4A6wl9tCI6PZfL54UTUReJ) — www.formula1.com
+   Locator: Matra/March entrant before own 1970 car, Stewart championships 1971/1973; only factual introduction used, not hypothetical continuation
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -3474,7 +3654,7 @@ Review limitations (EN): Factory-history claim in source not repeated; pre-war w
 
 ## Williams · williams
 
-Revision: `b9d1dc71246884a52f70654611fe22aefba33d74a5ce1d9956a24b530ecbd9f4`
+Revision: `92cd7d3b14fe8b6cd66861c806df2b372c26c77c78b6d62944a9805faa69f414`
 
 Williams is a reminder that the identity of a Formula 1 constructor needs historical care. Frank Williams had worked in the sport before the organisation usually associated with the modern Williams name took shape. In 1977 he and engineer Patrick Head established Williams Grand Prix Engineering. Its first season used a March chassis, whereas the FW06 marked the team's move to a car of its own design in 1978. Treating these stages as interchangeable would erase the very decisions that made the later success possible.
 
@@ -3482,7 +3662,7 @@ The transition from entrant to race-winning constructor happened quickly but was
 
 Those early seasons make an unusually clear interactive chapter: a modest opening, the first proprietary car, the first victory, then titles. They also explain why Grid Atlas must distinguish a named entrant, the identity of its chassis constructor and the official championship classification. Looking closely at 1977, 1978, 1979 and 1980 is more informative than presenting a modern team identity as if it described every earlier entry unchanged.
 
-Sources: 1, 2, 3
+Sources: 1, 2, 3, 4, 5
 
 ### Source references
 
@@ -3512,6 +3692,14 @@ Sources: 1, 2, 3
 - W-04: Frank Williams/Patrick Head partnership and engineering context. Formula 1, *Sir Frank Williams' extraordinary career*, “Starting again”: https://www.formula1.com/en/latest/article/sir-frank-williams-extraordinary-career-as-an-f1-team-principal.2x6WiEwj1pU2YGtU9sAAHL.2x6WiEwj1pU2YGtU9sAAHL
 - **Pending:** exact F1DB constructor/entrant identities (1977 March versus 1978 FW06 particularly sensitive), archive results, independent source publisher corroboration, human review. Do not identify the 1977 entrant as a Williams-built chassis.
    Source access: not recorded; source retrieval required
+
+4. [1977 new Williams organization distinct from earlier team; first win 1979 and 1980 titles](https://www.williamsf1.com/persons/sir-frank-williams-v2) — www.williamsf1.com
+   Locator: 1977 new Williams organization distinct from earlier team; first win 1979 and 1980 titles
+   Source access: 2026-12-03
+
+5. [1977 new Williams organization distinct from earlier team; first win 1979 and 1980 titles](https://www.formula1.com/en/latest/article/f1-williams-40-anniversary-facts-stats-video-moments.4gCUxY8VnOgkAGqe8A8646) — www.formula1.com
+   Locator: 1977 new Williams organization distinct from earlier team; first win 1979 and 1980 titles
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 

@@ -73,8 +73,17 @@ def preserved_dossiers():
 
 
 def all_dossiers():
-    return sorted(json.loads((BASE / 'historical.json').read_text())['dossiers'] + preserved_dossiers(),
-                  key=lambda d:d['constructor_id'])
+    authored=json.loads((BASE / 'historical.json').read_text())
+    preserved=preserved_dossiers()
+    for dossier in preserved:
+        check=authored.get('preserved_source_checks', {}).get(dossier['constructor_id'])
+        if check:
+            dossier['supplementary_source_check']=check
+            indices=list(range(len(dossier['sources']),len(dossier['sources'])+len(check['sources'])))
+            dossier['sources'].extend(check['sources'])
+            for section in dossier['sections']:
+                section['source_indices'].extend(indices)
+    return sorted(authored['dossiers'] + preserved,key=lambda d:d['constructor_id'])
 
 
 def validate(dossiers):
@@ -172,7 +181,7 @@ def main():
         queue=dict(publication='awaiting_shared_pipeline',actual_published_count=0,owner_policy='AI-assisted verification accepted; human approval not required',shared_pipeline_pr=425,
             preserved_manuscripts=[dict(constructor_id=p['constructor_id'], existing_manuscripts=p['existing_manuscripts'],historical=None,ukrainian=None) for p in json.loads((BASE/'profiles.json').read_text())['profiles'] if p['constructor_id'] in checkpoint['preserved']],
             reviews=[dict(constructor_id=d['constructor_id'],name=d['name'],origin='preserved' if d.get('origins') else 'new',revision_sha256=revision(d),
-                sources=d['sources'],limitations=d['limitations'],source_preflight_complete=all(s['accessed_on'] for s in d['sources']),verification='source_checked_by_writer' if not d.get('origins') else 'source_recheck_needed',
+                sources=d['sources'],limitations=d['limitations'],source_preflight_complete=all(s['accessed_on'] for s in d['sources']),verification='source_checked_by_writer' if not d.get('origins') else ('historical_anchors_rechecked' if d.get('supplementary_source_check') else 'source_recheck_needed'),supplementary_source_check=d.get('supplementary_source_check'),
                 paragraphs_en=len(d['sections']),paragraphs_uk=len(d['sections'])) for d in dossiers],
             remaining=checkpoint['remaining'])
         payload=json.dumps(queue,ensure_ascii=False,indent=2)+'\n'

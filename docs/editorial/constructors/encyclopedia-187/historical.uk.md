@@ -196,7 +196,7 @@ Review limitations (EN): Chassis reconstruction is not legal succession from Wil
 
 ## Arrows · arrows
 
-Revision: `be0ffe2a9c89e5d51f80b146aab701191c4ae1ad1cae36254ca3fb989e117932`
+Revision: `0c0e76ba45c7bee892d751ad9e1ae36cc9a2a947c743b04713203ac30a070774`
 
 Джекі Олівер і колеги залишили Shadow, створивши Arrows, яка прийшла до Формули-1 1978 року. Ранні сподівання з Ріккардо Патрезе змінилися нестабільним розвитком, зокрема невдалою радикальною A2. Архів відокремлює роки Footwork від назви Arrows, що повернулася 1997-го з чинним чемпіоном Деймоном Гіллом. Його майже здобута перемога в Угорщині показала нереалізований потенціал: Arrows не виграла жодної залікової гонки, а фінансові труднощі завершили останню кампанію 2002 року.
 
@@ -340,7 +340,7 @@ Review limitations (EN): Exact chassis genealogy and BMW Special naming require 
 
 ## BAR · bar
 
-Revision: `441e3bfc342113d99418fb9eb60e979056d0aaecfe93fd2dbb5c18dc457f51aa`
+Revision: `65da8a3f0e0776282e80b3374c46d663923fceeee49a820b77d0973d04839602`
 
 Крейг Поллок розвинув British American Racing за підтримки British American Tobacco та з конструкторським досвідом Едріана Рейнарда, придбавши Tyrrell як шлях до Формули-1. Конструктор BAR дебютував 1999 року з Жаком Вільневом і Рікарду Зонтою, проте ненадійність зруйнувала амбітний початок. Участь Honda й подальший розвиток створили значно сильнішу команду, яка стала другою в Кубку конструкторів 2004-го. Ідентичність BAR завершилася після 2005 року; попередні досягнення Tyrrell залишаються окремими.
 
@@ -404,11 +404,11 @@ Review limitations (EN): Later Merzario work is a separate constructor identity.
 
 ## Benetton · benetton
 
-Revision: `61cd135874c0b5a5c20eb71dca8c360944f939be3b1f758e4d3580ed83c4a700`
+Revision: `7190364d3f133c7de3b794777fe2a205e4efe777eb6325d318153921c56ef25c`
 
 Benetton почала виступати у Формулі-1 під власною назвою 1986 року після придбання команди Toleman. Першу перемогу в Гран-прі того ж сезону здобув Герхард Бергер, але найвідоміший період пов'язаний із Міхаелем Шумахером. Його чемпіонські титули 1994 і 1995 років та Кубок конструкторів 1995-го показують, як змінювався рівень команди. Подальший перехід до Renault потрібно розглядати як зв'язок в історії організації, а не підставу об'єднувати чемпіонські здобутки різних конструкторів.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Benetton прийшла до Формули-1 як конструктор у 1986 році, але сама організація вже мала історію. Компанія з виробництва одягу спочатку підтримувала інші команди як спонсор, а 1985-го придбала Toleman. Зміна власника дала колективу нову назву, ресурси й виразний образ, проте не перетворила попередні результати Toleman на результати Benetton. Для історичної енциклопедії це принципова межа: команда як організація може продовжувати роботу, тоді як статистична ідентичність конструктора змінюється.
 
@@ -416,7 +416,7 @@ Benetton прийшла до Формули-1 як конструктор у 198
 
 Подальша зміна назви на Renault теж потребує пояснення. Це пов'язаний етап розвитку організації, а не перенесення титулів між конструкторами. У Grid Atlas читач має простежити зв'язок Toleman, Benetton і Renault, не втрачаючи точного походження кожного результату.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -432,6 +432,14 @@ Sources: 2, 3
 3. [Benetton — a new constructor from an existing team — original source pointer](https://www.formula1.com/en/latest/article/8-of-the-coolest-green-f1-cars-of-all-time.30L4X21K5c5JbWcyUrau4B) — www.formula1.com
    Locator: **Research locators:** Formula 1, *From Nike to Benetton*, section “Benetton: the fashion brand that built a Formula 1 team”, for 1985 acquisition, 1986 entry and Schumacher era: https://www.formula1.com/en/latest/article/from-nike-to-benetton-iconic-fashion-partnerships-that-shaped-formula-1.6dpBXobLVpXXQ2sMw1ZD9y ; Formula 1, *8 of the coolest green F1 cars*, “Benetton B186”: https://www.formula1.com/en/latest/article/8-of-the-coolest-green-f1-cars-of-all-time.30L4X21K5c5JbWcyUrau4B . **Second publisher and archive parity pending.**
    Source access: not recorded; source retrieval required
+
+4. [1985 Toleman purchase, 1986 constructor entry, Schumacher titles and later Renault identity](https://www.formula1.com/en/latest/article/from-nike-to-benetton-iconic-fashion-partnerships-that-shaped-formula-1.6dpBXobLVpXXQ2sMw1ZD9y) — www.formula1.com
+   Locator: 1985 Toleman purchase, 1986 constructor entry, Schumacher titles and later Renault identity
+   Source access: 2026-12-03
+
+5. [1985 Toleman purchase, 1986 constructor entry, Schumacher titles and later Renault identity](https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq) — www.formula1.com
+   Locator: 1985 Toleman purchase, 1986 constructor entry, Schumacher titles and later Renault identity
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -485,11 +493,11 @@ Review limitations (EN): Source mistakenly dates Perkins campaign 1975; pinned a
 
 ## Brabham · brabham
 
-Revision: `b11d9d7e4ef0dd0162ef90c1f0b9729874ba23d418955b726c14b1a2eea33d3c`
+Revision: `d6a62616637b1ea4d1686556f8f0a9e39e85b4100046312deffb157f15c65b7f`
 
 Команда Джека Бребема по-особливому поєднує кар'єру гонщика зі створенням власних болідів. Його чемпіонський титул 1966 року за кермом автомобіля Brabham — важлива історична відмінність, але це не означає, що власники й підхід до розробки техніки залишалися незмінними. Пізніше команда знову здобувала титули з Нельсоном Піке та експериментувала з інженерними рішеннями. Досьє має простежувати зв'язок між пілотом і конструктором та окремі періоди існування організації, не зливаючи їх в одну статичну історію.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Джек Бребем посідає особливе місце в історії Формули-1: він не просто став чемпіоном, чиє ім'я згодом з'явилося на машині. У сезоні 1966 року він виграв особистий чемпіонат за кермом боліда власної марки. Це дозволяє одночасно розповісти дві історії: про рішення гонщика безпосередньо на трасі та про значно ширші завдання керівництва конструкторською командою. Ім'я було спільним, але відповідальність — різною.
 
@@ -499,7 +507,7 @@ Sources: 1
 
 Читач Grid Atlas має отримати можливість перейти від чемпіонства 1966 року до сезону 1983-го й зіставити джерельні дані. Принципово важливо розрізняти титул пілота, класифікацію конструктора та історію організації. Ці поняття пов'язані між собою, але не тотожні.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -516,11 +524,19 @@ Sources: 2, 3
    Locator: **Review sources:** Formula 1, *From Brawn GP's fairytale to Aston Martin's super start*, “Brabham – 1966”: https://www.formula1.com/en/latest/article/from-brms-rapid-rise-to-brawn-gps-sensational-surge-the-biggest-year-on-year.4vtXUNW9crw8XRAX6ZBB1t ; Formula 1, *Re-writing the F1 rule book*, part one, BT52 and Piquet 1983 paragraphs: https://www.formula1.com/en/latest/article/re-writing-the-f1-rule-book-part-1-from-wing-cars-to-flat-bottoms.EJZ73Lnn0c6EgcMKMAWOU.EJZ73Lnn0c6EgcMKMAWOU . **Independent publisher corroboration, pinned archive result parity and review pending.**
    Source access: not recorded; source retrieval required
 
+4. [1966 Repco-powered BT19 and own-name title; 1983 BMW-powered BT52 after floor rules changed](https://www.formula1.com/en/information/drivers-hall-of-fame-jack-brabham.3XK2XWdL0moCmnSC55m84J) — www.formula1.com
+   Locator: 1966 Repco-powered BT19 and own-name title; 1983 BMW-powered BT52 after floor rules changed
+   Source access: 2026-12-03
+
+5. [1966 Repco-powered BT19 and own-name title; 1983 BMW-powered BT52 after floor rules changed](https://www.formula1.com/en/latest/article/the-key-regulation-changes-in-f1-history-and-the-teams-that-nailed-them.2iq8c5E6S1HOffT5PBLl6i.2iq8c5E6S1HOffT5PBLl6i) — www.formula1.com
+   Locator: 1966 Repco-powered BT19 and own-name title; 1983 BMW-powered BT52 after floor rules changed
+   Source access: 2026-12-03
+
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
 ## Brawn · brawn
 
-Revision: `00c9c5e2dac7ac0ac7a7f3be68673dab8a51f2cb315686f6475142f2a39ffe5b`
+Revision: `167147e788594071b3f775edec1e7f88472ef824b038cf00c2c85e9088906258`
 
 **1.** Наприкінці 2008 року вихід Honda поставив під загрозу існування цілої команди Формули-1. Інженери вже готували нову машину, проте назва на воротах бази більше не гарантувала її появи на старті. Дженсон Баттон і Рубенс Баррікелло не могли спокійно планувати наступний сезон, як їхні суперники. Порятунок, організований Россом Брауном, дозволив зберегти колектив, який під новим ім'ям отримав двигуни Mercedes. Найдивовижніше тут не лише те, що болід пережив зиму. Люди, які його створювали, до останнього не знали, чи побачать результат своєї роботи на справжній стартовій решітці. [BG-A]
 
@@ -528,7 +544,7 @@ Revision: `00c9c5e2dac7ac0ac7a7f3be68673dab8a51f2cb315686f6475142f2a39ffe5b`
 
 **3.** У Бразилії Баттон забезпечив собі чемпіонство, а Brawn GP — Кубок конструкторів. Одного сезону вистачило, щоб історія порятунку перетворилася на спортивну легенду. Проте зводити все до хитрого дифузора було б несправедливо: невизначеність для працівників, переробка наявного проєкту, точна реалізація переваги на старті та оборона наприкінці — частини одного сюжету. Порівняй 2009 рік із подальшою епохою Mercedes: чемпіонська назва може існувати лише сезон, тоді як люди й інфраструктура продовжують визначати майбутнє. Історія команди — це не тільки напис на боліді. [BG-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -543,6 +559,14 @@ Sources: 1, 2
 
 ---
    Source access: not recorded; source retrieval required
+
+3. [Honda withdrawal, opening six wins in seven races, Button and Brawn titles decided in Brazil](https://www.formula1.com/en/latest/article/from-brms-rapid-rise-to-brawn-gps-sensational-surge-the-biggest-year-on-year.4vtXUNW9crw8XRAX6ZBB1t) — www.formula1.com
+   Locator: Honda withdrawal, opening six wins in seven races, Button and Brawn titles decided in Brazil
+   Source access: 2026-12-03
+
+4. [Honda withdrawal, opening six wins in seven races, Button and Brawn titles decided in Brazil](https://www.formula1.com/en/latest/article/f1-brazil-gp-title-deciders-championship.6j9s6gmm57ar9xJlxUTlQn.6j9s6gmm57ar9xJlxUTlQn) — www.formula1.com
+   Locator: Honda withdrawal, opening six wins in seven races, Button and Brawn titles decided in Brazil
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -1076,7 +1100,7 @@ Review limitations (EN): Detailed braking-system claims omitted pending technica
 
 ## Ferrari · ferrari
 
-Revision: `d6a3b90e2d864f0db7cc118ff224891ffa2e853cd7054ece5bc800f93a099da4`
+Revision: `325a60729970c0567f5c778826a76f64d9163e48f01ca413789f187b52828908`
 
 Історія Ferrari починається біля витоків Формули-1, проте її не можна звести до безперервної низки перемог. Команда брала участь уже в першому сезоні чемпіонату світу 1950 року й згодом стала незмінною частиною серії, у якій не раз змінювалися суперники, правила та розподіл сил. Тому значення Ferrari вимірюється не лише трофеями: кожне нове покоління пілотів отримувало разом із місцем у команді очікування боротьби за найвищі позиції.
 
@@ -1084,7 +1108,7 @@ Revision: `d6a3b90e2d864f0db7cc118ff224891ffa2e853cd7054ece5bc800f93a099da4`
 
 У Grid Atlas історію Ferrari варто досліджувати посезонно, а не лише за загальною кількістю нагород. Важливо побачити, як змінювалася команда, хто з гонщиків визначав її шлях і що саме підтверджують результати перегонів. Статистика, офіційно наведені підсумки чемпіонатів і редакційні висновки мають залишатися окремими рівнями розповіді.
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -1104,15 +1128,23 @@ Sources: 1, 2
 - **Pending:** direct pinned-archive ID, per-season competition records, separate-publisher corroboration, English/Ukrainian human review.
    Source access: not recorded; source retrieval required
 
+3. [1950 championship debut, Ascari titles and Schumacher title-winning eras; no current totals inferred](https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/cos_ferrari_inizio_celebrazioni_70_anni_eng.pdf) — www.ferrari.com
+   Locator: 1950 championship debut, Ascari titles and Schumacher title-winning eras; no current totals inferred
+   Source access: 2026-12-03
+
+4. [1950 championship debut, Ascari titles and Schumacher title-winning eras; no current totals inferred](https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/pr_90_years_eng_fin.pdf) — www.ferrari.com
+   Locator: 1950 championship debut, Ascari titles and Schumacher title-winning eras; no current totals inferred
+   Source access: 2026-12-03
+
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
 ## FIRST · first
 
-Revision: `b0690648fd19d4759b39694e62d47f5d6225261711ad94351d02d0073bbf2390`
+Revision: `bf0fdbe9a634e501b4559fd992c64e4799b300eba1f3cd2de74e9c0afebc0fc3`
 
-Команда FIRST Ламберто Леоні планувала перейти з Формули-3000 до Формули-1 1989 року, але відмовилася до залікового старту. Проєкт шасі згодом став основою невдалої спроби Life 1990-го. Джерела розходяться щодо краш-тесту: невдача чи маса, потрібна для його проходження; цю невирішену деталь не подано як встановлену історію.
+Команда FIRST Ламберто Леоні планувала перейти з Формули-3000 до Формули-1 у 1989 році, але відмовилася від участі до старту в чемпіонаті. Згодом її проєкт шасі став основою невдалої програми Life 1990 року. Точні технічні та фінансові причини відмови FIRST тут не встановлено.
 
-Sources: 1
+Sources: 1, 2, 3
 
 ### Source references
 
@@ -1120,7 +1152,15 @@ Sources: 1
    Locator: Formula One attempt and later Life chassis
    Source access: 2026-12-01
 
-Review limitations (EN): Secondary source and conflicting crash-test accounts; primary corroboration needed before approval.
+2. [Life Racing Engines — constructor history](https://www.grandprix.com/constructors/life-racing-engines.html) — Grandprix.com
+   Locator: Purchase of FIRST chassis designed for Leoni; Marelli adaptation for W12
+   Source access: 2026-12-03
+
+3. [Bruno Giacomelli recalls the Life F190](https://www.motorsportmagazine.com/archive/article/september-2000/91/demeaning-of-life/) — Motor Sport
+   Locator: Primary driver interview and account: chassis acquired from stillborn FIRST team
+   Source access: 2026-12-03
+
+Review limitations (EN): Driver interview corroborates reuse of the stillborn FIRST chassis by Life. Precise crash-test outcome and relative technical/financial causes of withdrawal remain unestablished and are not asserted.
 
 ## Fittipaldi · fittipaldi
 
@@ -1172,7 +1212,7 @@ Review limitations (EN): End-year boundary corroborated by pinned seasons; no le
 
 ## Force India · force-india
 
-Revision: `3b2376f176e9d91f57e1ee3c97a4e91d4b130dfc2673856e28c35b12487b2b72`
+Revision: `34c9155d1298eac81ddd4f0fe0abcdac21b42a4842de724d86da74ca37501ad6`
 
 **1.** Force India з'явилася на старті 2008 року зі складною історією попередніх власників і назв. Команда мала зв'язок із Jordan та Spyker, але спільне походження й знайома база не робили нову назву автоматично конкурентною. Джанкарло Фізікелла приніс до проєкту багаторічний досвід. Напередодні Гран-прі Бельгії 2009-го Force India асоціювалася радше з боротьбою за місце в пелотоні, ніж із загрозою фаворитам. Тому думка про поул у Спа-Франкоршамі здавалася майже неймовірною. [FI-A]
 
@@ -1180,7 +1220,7 @@ Revision: `3b2376f176e9d91f57e1ee3c97a4e91d4b130dfc2673856e28c35b12487b2b72`
 
 **3.** Іронія в тому, що майже відразу Фізікелла перейшов до Ferrari на решту сезону. Вікенд, який зробив Force India помітною, допоміг її гонщикові отримати іншу роботу. Тому історію конструктора неможливо розповісти лише підсумковим протоколом: команди створюють можливості, а ці можливості іноді змінюють сам склад команди. Від Спа можна перейти до кар'єри Фізікелли, подальших перейменувань колективу із Сільверстоуна та загальної історії незвичайного 2009 року. Організаційну спадкоємність при цьому слід відділяти від офіційної статистики конструкторів. [FI-A]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -1195,6 +1235,14 @@ Sources: 1, 2
 
 ---
    Source access: not recorded; source retrieval required
+
+3. [Fisichella 2009 Spa pole, KERS-assisted Raikkonen pass after safety car, Force India second place](https://www.formula1.com/en/latest/article/from-backmarker-brilliance-to-stand-in-stars-10-times-f1-drivers-put.K0ACeH79CgDnRTwIhis0K) — www.formula1.com
+   Locator: Fisichella 2009 Spa pole, KERS-assisted Raikkonen pass after safety car, Force India second place
+   Source access: 2026-12-03
+
+4. [Fisichella 2009 Spa pole, KERS-assisted Raikkonen pass after safety car, Force India second place](https://www.fia.com/sites/default/files/2019_belgian_gp_preview_0.pdf) — www.fia.com
+   Locator: Fisichella 2009 Spa pole, KERS-assisted Raikkonen pass after safety car, Force India second place
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -1312,7 +1360,7 @@ Review limitations (EN): Secondary biography; Dora Greifzu entrant role and exac
 
 ## Haas · haas
 
-Revision: `f7d41bfca70295df94b3b256327fc42a58df1ac2d91d46bd4b3ac7afa9636ae1`
+Revision: `a91dd39424c5457d11ccb8d3a78b52e65e087b2c1e37a2657688dc2791f17ee5`
 
 **1.** Haas не мала можливості тихо й непомітно звикати до Формули-1. Для нової команди 2016 року кожен результат мав відповісти на запитання, чи здатний американський проєкт витримати вимоги чемпіонату. У Мельбурні Ромен Грожан кваліфікувався дев'ятнадцятим, а фінішував шостим. Червоний прапор і правильна стратегія з шинами допомогли, але гонщику ще потрібно було втримати позицію та довести болід до фінішу. Haas набрала очки в першому ж Гран-прі. Це було важливо не тільки через цифру «шість», а й тому, що нова команда відразу перестала бути лише сміливим задумом. [HA-A]
 
@@ -1320,7 +1368,7 @@ Revision: `f7d41bfca70295df94b3b256327fc42a58df1ac2d91d46bd4b3ac7afa9636ae1`
 
 **3.** Два епізоди показують різні способи, якими невелика команда може стати важливою. Мельбурн довів, що новачок здатен одразу здобути очки; Сан-Паулу на мить зламав очікувану ієрархію через багато років. Жоден результат не вирішив усіх системних проблем. Але обидва дали гонщикам і працівникам спогади, яких не передає підсумкова таблиця. Читай дебют Грожана поруч із ранньою історією Haas, а поул Магнуссена — з контекстом регламенту 2022 року й мінливої погоди. Цікавіше не те, чи стала Haas грандом, а чому окремі результати можуть означати так багато, коли фаворити залишаються позаду. [HA-A] [HA-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -1335,6 +1383,14 @@ Sources: 1, 2
 
 ---
    Source access: not recorded; source retrieval required
+
+3. [2016 Grosjean debut sixth and 2022 Interlagos qualifying pole, not a Sunday race victory](https://www.formula1.com/en/latest/article/sixth-place-a-win-for-haas-grosjean.2d2OdhIFsmKBMiV3dTaLZX) — www.formula1.com
+   Locator: 2016 Grosjean debut sixth and 2022 Interlagos qualifying pole, not a Sunday race victory
+   Source access: 2026-12-03
+
+4. [2016 Grosjean debut sixth and 2022 Interlagos qualifying pole, not a Sunday race victory](https://www.formula1.com/en/information/haas-year-by-year.7DczM4FtRLOOlbMMrMVSaE) — www.formula1.com
+   Locator: 2016 Grosjean debut sixth and 2022 Interlagos qualifying pole, not a Sunday race victory
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -1372,7 +1428,7 @@ Review limitations (EN): Source explicitly suggests rather than proves Volkswage
 
 ## Hesketh · hesketh
 
-Revision: `10087cc5ed62909001a61170f8743a4203f9057ad97c64ab5b500618f742baff`
+Revision: `e517e62e27bd0ecb52128db2f850b100935aedba3d4366e1827852d019c110d5`
 
 **1.** Здавалося, Hesketh Racing належала до зовсім іншої Формули-1, ніж великі й усталені команди. Її образ був зухвалим і незвичним, але швидкість Джеймса Ганта не дозволяла сприймати колектив як жарт. На Гран-прі Нідерландів 1975 року питання полягало не в боротьбі Hesketh за чемпіонство. Було цікавіше: чи здатна невелика, майже бунтарська команда перемогти Ferrari Нікі Лауди бодай одного дня? Контраст захоплював. Лауда був головною силою сезону, а Гант усе ще чекав на свою першу перемогу в Гран-прі чемпіонату світу. [HE-A]
 
@@ -1380,7 +1436,7 @@ Revision: `10087cc5ed62909001a61170f8743a4203f9057ad97c64ab5b500618f742baff`
 
 **3.** Наступного року Гант здобув титул із McLaren, тоді як успіх Hesketh так і залишився унікальним. Тут історія розходиться на дві дороги: прорив одного гонщика став кроком до чемпіонства, а команда, яка дала йому шанс, більше не повторила перемогу. Зандворт — це не лише ексцентричний власник і несподіване святкування. Це питання про те, наскільки по-різному можуть скластися долі таланту, можливості й організації, що намагається вижити у великому спорті. Читай перемогу в Нідерландах поруч із боротьбою Ганта й Лауди 1976 року, а потім повернися до назви конструктора в протоколі 1975-го. Їхні історії перетинаються, але не збігаються. [HE-A] [HE-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -1391,6 +1447,14 @@ Sources: 1, 2
 2. [Hesketh — The day the outsiders beat Lauda — original source pointer](https://www.formula1.com/en/results/1975/races) — www.formula1.com
    Locator: **Deep Dive · Sources:** [HE-A] Formula 1, Hesketh's Zandvoort win retrospective: https://www.formula1.com/en/latest/article/when-the-playboys-beat-the-big-boys-remembering-heskeths-amazi.26hkeCckANdHdMd6YCHbTs ; [HE-B] Formula 1, 1975 race winners: https://www.formula1.com/en/results/1975/races
    Source access: not recorded; source retrieval required
+
+3. [1975 Zandvoort Hunt victory over Lauda, dry-tyre timing and differing aerodynamic settings](https://www.heskethracing.co.uk/zandvoort-1975/) — www.heskethracing.co.uk
+   Locator: 1975 Zandvoort Hunt victory over Lauda, dry-tyre timing and differing aerodynamic settings
+   Source access: 2026-12-03
+
+4. [1975 Zandvoort Hunt victory over Lauda, dry-tyre timing and differing aerodynamic settings](https://www.formula1.com/en/latest/article/when-the-playboys-beat-the-big-boys-remembering-heskeths-amazi.26hkeCckANdHdMd6YCHbTs.26hkeCckANdHdMd6YCHbTs) — www.formula1.com
+   Locator: 1975 Zandvoort Hunt victory over Lauda, dry-tyre timing and differing aerodynamic settings
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -1524,11 +1588,11 @@ Review limitations (EN): Health-related reasons omitted pending corroboration.
 
 ## Jordan · jordan
 
-Revision: `0399bd5bf6f7c7342701dcd625fa8595531ec7b30a4c425bcf46a22d907c6b8f`
+Revision: `ce8a7541d429fdb00c24ec77542b6d2d731a6f9e570886507c169c13a6730d57`
 
 Команда Едді Джордана дебютувала у Формулі-1 в 1991 році й запам'яталася боротьбою з набагато більшими колективами. До її історії належать і перша можливість Міхаеля Шумахера виступити в Гран-прі, і незвичайна дебютна перемога команди, яку Деймон Гілл здобув на Гран-прі Бельгії 1998 року. Ще одним важливим епізодом став сезон Гайнца-Гаральда Френтцена 1999 року. Пізніше організація в Сільверстоуні змінювала назви, проте результати Jordan мають залишатися за тим конструктором, який їх здобув, а не автоматично переходити до статистики наступників.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Jordan прийшла до Формули-1 у 1991 році як команда Едді Джордана, і вже дебютний сезон зробив її частиною історій відомих гонщиків. Саме з Jordan Міхаель Шумахер дебютував на Гран-прі Бельгії. Це пам'ятний епізод, проте він не повинен затіняти досягнення самої команди. Історія конструктора заслуговує на власну хронологію, а не лише роль тла в біографіях знаменитих пілотів.
 
@@ -1536,7 +1600,7 @@ Jordan прийшла до Формули-1 у 1991 році як команда
 
 Пізніше Jordan продали, а організація в Сільверстоуні неодноразово змінювала назву. Grid Atlas має показувати спадкоємність людей та інфраструктури там, де це підтверджено джерелами, не змішуючи результати різних конструкторів. Інтерактивний шлях від дебюту 1991 року через бельгійську перемогу 1998-го до кампанії 1999-го дасть змогу побачити цю історію без перебільшень.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -1552,6 +1616,14 @@ Sources: 2, 3
 3. [Jordan — the long road to Spa — original source pointer](https://www.formula1.com/en/latest/article/8-times-a-teams-in-season-development-catapulted-them-up-the-order.3tZtK9mEv6C7br2Ig4avGt.3tZtK9mEv6C7br2Ig4avGt) — www.formula1.com
    Locator: **Research locators:** Formula 1, *Jordan Grand Prix's 10 greatest moments*, “The first win — Belgian Grand Prix, 1998”: https://www.formula1.com/en/latest/article/from-memorable-debuts-to-unexpected-victories-jordan-grand-prixs-10-greatest.6CY81a5nTpky7ECfgfr138 ; Formula 1, *8 times a team's in-season development catapulted them up the order*, “Jordan (1998)”: https://www.formula1.com/en/latest/article/8-times-a-teams-in-season-development-catapulted-them-up-the-order.3tZtK9mEv6C7br2Ig4avGt.3tZtK9mEv6C7br2Ig4avGt . **Independent historical claim review and pinned F1DB checks pending.**
    Source access: not recorded; source retrieval required
+
+4. [1998 Spa first win and Hill/Schumacher one-two after a poor start to the season](https://www.formula1.com/en/latest/article/from-memorable-debuts-to-unexpected-victories-jordan-grand-prixs-10-greatest.6CY81a5nTpky7ECfgfr138) — www.formula1.com
+   Locator: 1998 Spa first win and Hill/Schumacher one-two after a poor start to the season
+   Source access: 2026-12-03
+
+5. [1998 Spa first win and Hill/Schumacher one-two after a poor start to the season](https://www.formula1.com/en/latest/article/8-times-a-teams-in-season-development-catapulted-them-up-the-order.3tZtK9mEv6C7br2Ig4avGt) — www.formula1.com
+   Locator: 1998 Spa first win and Hill/Schumacher one-two after a poor start to the season
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -1621,7 +1693,7 @@ Review limitations (EN): Disputed 1976 fastest-lap attribution intentionally omi
 
 ## Krakau · krakau
 
-Revision: `4765430298a67d10e5fe7f250dfd3f2a4eb0e5bd959e5b79aef770d3077d30fb`
+Revision: `ed5efd85192114862085d284895dfeb0ba4a2078dbdb57d608dcf362c4ff5d67`
 
 Саморобний автомобіль Віллі Кракау з двигуном BMW належав до післявоєнної німецької традиції індивідуального будівництва гоночних машин. На Гран-прі Німеччини 1952 року, проведений за правилами Формули-2, його заявили для Гаррі Меркеля, проте на старт він не вийшов. Цей автомобіль відрізняється від AFM, на якому на той самий етап заявився сам Кракау: імена учасника та пілота не можна плутати з ідентичністю шасі. Короткий чемпіонатний запис не встановлює ані існування тривалої заводської організації, ані дат заснування та закриття майстерні.
 
@@ -1633,9 +1705,9 @@ Sources: 1, 2
    Locator: Willi Krakau: 1952 Merkel; Krakau BMW Special (Eigenbau)
    Source access: 2026-12-01
 
-2. [Harry Merkel](https://en.wikipedia.org/wiki/Harry_Merkel) — Wikipedia
-   Locator: 1952 constructor and engine entry; distinct from Willi Krakau driving AFM
-   Source access: 2026-12-01
+2. [1952 German Grand Prix](https://www.grandprix.com/races/german-gp-1952.html) — Grandprix.com
+   Locator: Distinct non-starters: #133 Willi Krakau AFM-BMW; #134 Harry Merkel BMW Eigenbau
+   Source access: 2026-12-03
 
 Review limitations (EN): Exact fabrication details and workshop dates remain unavailable. Harry Merkel/Krakau and Willi Krakau/AFM are distinct entries; pinned driver relationship and 8W agree.
 
@@ -1841,7 +1913,7 @@ Review limitations (EN): 1996 win corroborated by pinned archive and takeover in
 
 ## Lola · lola
 
-Revision: `3b0406c25d7cc9f0b59a2f76437cb898b4e582c7c6db5b133040e9b69da829d1`
+Revision: `b76fe2a9ce474a390718c7eb0a55c70d827b19a287b30244b864a9033b9d8ad5`
 
 Ерік Бродлі розвинув Lola як спеціалізованого постачальника різних гоночних категорій. Джон Сертіс здобув поул і подіуми на першому шасі Формули-1 1962 року, а пізніші клієнтські програми пов’язали конструктора з різними заявниками. Lola колективу Larrousse здобула подіум з Агурі Судзукі 1990-го, а BMS Scuderia Italia використовувала шасі Lola 1993 року. Невдала заводська спроба 1997-го завершилася до кваліфікації будь-якої машини. Ці епізоди слід відділяти від вироблених Lola автомобілів, записаних за Honda чи іншими конструкторами.
 
@@ -1865,11 +1937,11 @@ Review limitations (EN): Full 1997 primary evidence and major dossier expansion 
 
 ## Lotus · lotus
 
-Revision: `0cd8eb8d28dec23a399fa1ff89649415b21e78992e061782534e2fabd3f291d5`
+Revision: `ed5ca4436085e374bb77129cc7451b73356d346cb3ecee23a7b50286220f9fbd`
 
 Оригінальна Team Lotus прийшла до Формули-1 під керівництвом Коліна Чепмена й уславилася прагненням переосмислювати конструкцію гоночних автомобілів. Чемпіонські сезони Джима Кларка, а згодом успіхи Грема Гілла та Емерсона Фіттіпальді зробили команду однією з найвпливовіших у своєму поколінні. Lotus 49 і Lotus 79 належать до різних технічних етапів, тому їх не слід описувати як один винахід. Історію початкової команди потрібно також відокремлювати від пізніших учасників, які використовували назву Lotus.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Якщо розглядати гоночний болід як набір окремих деталей, історія Lotus видаватиметься переліком винахідливих технічних рішень. Але найцікавіше — як команда змінювала взаємодію цих деталей. Колектив Коліна Чепмена шукав швидкість не лише у потужності двигуна, а й у самій архітектурі машини: її конструкції, розташуванні пілота та зрештою в тому, як кузов керує повітряним потоком. Розповідь за окремими епохами має показувати інженерні завдання, а не подавати кожен новий Lotus як диво без передісторії.
 
@@ -1879,7 +1951,7 @@ Lotus 78, що з'явився у 1977 році, — вдалий початок
 
 У Grid Atlas цей сюжет варто проходити послідовно: Lotus 78 у 1977 році, Lotus 79 у 1978-му й технічні обмеження початку 1980-х. Кожен перехід має вести до конкретного сезону й підтверджених записів архіву. Водночас схожість назв різних команд Lotus не дає підстав автоматично об'єднувати їхню юридичну історію або статистику конструкторів.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -1895,6 +1967,14 @@ Sources: 2, 3
 3. [Team Lotus — the car becomes an aerodynamic system — original source pointer](https://www.formula1.com/en/latest/article/re-writing-the-f1-rule-book-part-1-from-wing-cars-to-flat-bottoms.EJZ73Lnn0c6EgcMKMAWOU.EJZ73Lnn0c6EgcMKMAWOU) — www.formula1.com
    Locator: **Review sources:** Formula 1, *TECH TUESDAY: The Lotus 79, F1's ground effect marvel*, passage “Lotus 78 of 1977” and Andretti 1978: https://www.formula1.com/en/latest/article/live-coverage-tech-tuesday-the-lotus-79-f1-s-ground-effect-marvel.sAD9PXt7mC8iMSwwe6CCw ; Formula 1, *Re-writing the F1 rule book*, part one, paragraphs on 1981 restrictions and 1983 flat floors: https://www.formula1.com/en/latest/article/re-writing-the-f1-rule-book-part-1-from-wing-cars-to-flat-bottoms.EJZ73Lnn0c6EgcMKMAWOU.EJZ73Lnn0c6EgcMKMAWOU . **Independent publisher corroboration, precise archive season/constructor attribution and editor sign-off pending.**
    Source access: not recorded; source retrieval required
+
+4. [Original Team Lotus, 1977 Lotus 78, 1978 Lotus 79, Andretti title and 1983 flat-floor rule; distinct from later Lotus names](https://www.formula1.com/en/latest/article/tech-tuesday-the-lotus-79-f1s-ground-effect-marvel.sAD9PXt7mC8iMSwwe6CCw) — www.formula1.com
+   Locator: Original Team Lotus, 1977 Lotus 78, 1978 Lotus 79, Andretti title and 1983 flat-floor rule; distinct from later Lotus names
+   Source access: 2026-12-03
+
+5. [Original Team Lotus, 1977 Lotus 78, 1978 Lotus 79, Andretti title and 1983 flat-floor rule; distinct from later Lotus names](https://www.formula1.com/en/latest/article/re-writing-the-f1-rule-book-part-1-from-wing-cars-to-flat-bottoms.EJZ73Lnn0c6EgcMKMAWOU) — www.formula1.com
+   Locator: Original Team Lotus, 1977 Lotus 78, 1978 Lotus 79, Andretti title and 1983 flat-floor rule; distinct from later Lotus names
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2132,7 +2212,7 @@ Review limitations (EN): Accident mechanism omitted pending primary evidence; co
 
 ## McLaren · mclaren
 
-Revision: `7e17f44e84f3c5dc306bb30274cd85e0358599579a2a6c444601583886c7e1cd`
+Revision: `58964e1137bcb3fe9e6b37b6f860f89e5264666048a2b0a44431c43f44978495`
 
 Історія McLaren у Формулі-1 розпочалася з гонщика, який прагнув не лише виступати, а й будувати власні автомобілі. Брюс Макларен заснував свою команду в 1963 році, а 1966-го вийшов на старт чемпіонату світу за кермом машини зі своїм прізвищем. У цьому й полягає особливість її початкових років: засновник безпосередньо перевіряв свої ідеї на трасі, а не спостерігав за ними лише з керівного кабінету.
 
@@ -2140,7 +2220,7 @@ Revision: `7e17f44e84f3c5dc306bb30274cd85e0358599579a2a6c444601583886c7e1cd`
 
 Кожна епоха McLaren відкриває іншу тему для дослідження. Емерсон Фіттіпальді та Джеймс Гант нагадують про чемпіонські кампанії 1970-х. Протистояння Айртона Сенни й Алена Проста показує, як виняткова швидкість команди могла поєднуватися з гострим суперництвом напарників. Міка Гаккінен і Льюїс Гамільтон належать до пізніших переможних сторінок. Єдина хронологія допомагає побачити тяглість назви, не стираючи змін людей, техніки й обставин.
 
-Sources: 1, 2, 3
+Sources: 1, 2, 3, 4, 5
 
 ### Source references
 
@@ -2171,15 +2251,23 @@ Sources: 1, 2, 3
 - **Pending:** direct pinned-archive ID and race reconciliation, independent publisher corroboration, human review. Sources M-01..04 are **one publisher group**, not four independent confirmations.
    Source access: not recorded; source retrieval required
 
+4. [1963 organization, 1966 F1 entry, 1968 Bruce win, 1970 death and later champion eras](https://www.mclaren.com/racing/latest-news/mclarenracing/article/rookies-guide-f1/) — www.mclaren.com
+   Locator: 1963 organization, 1966 F1 entry, 1968 Bruce win, 1970 death and later champion eras
+   Source access: 2026-12-03
+
+5. [1963 organization, 1966 F1 entry, 1968 Bruce win, 1970 death and later champion eras](https://www.formula1.com/en/information/mclaren-year-by-year.6Gj22qyOorq5dpniarY3rP) — www.formula1.com
+   Locator: 1963 organization, 1966 F1 entry, 1968 Bruce win, 1970 death and later champion eras
+   Source access: 2026-12-03
+
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
 ## Mercedes · mercedes
 
-Revision: `fc612474542ff582d394697c8d7ab4de22872caa141bf4622daa097594e86c58`
+Revision: `2d1c1ec0657eb4c1c895ecd2cd808dd7a86902ebf64972a230508f335a5f3b68`
 
 Mercedes виступала в чемпіонатах 1954 і 1955 років, після чого як заводський конструктор надовго залишила Формулу-1. Сучасна команда сформувалася іншим організаційним шляхом, у якому були Tyrrell, BAR, Honda та Brawn. Після повернення назви Mercedes у 2010 році нова епоха визначилася сильною технічною й спортивною організацією: Льюїс Гамільтон і Ніко Росберг ставали чемпіонами світу під час серії перемог у Кубку конструкторів. Ці дві епохи об'єднує бренд виробника, але їх не можна описувати як безперервні виступи одного незмінного колективу.
 
-Sources: 1
+Sources: 1, 4, 5
 
 У чемпіонатній історії Mercedes є дві заводські епохи, між якими минули десятиліття. Програма W196, тісно пов'язана з Хуаном-Мануелем Фанхіо, принесла особисті чемпіонські титули 1954 і 1955 років. Після цього виробник припинив участь заводської команди. Ці успіхи заслуговують на окремий розділ, а не на роль перших сезонів сучасного колективу з Бреклі.
 
@@ -2187,7 +2275,7 @@ Sources: 1
 
 Боротьба Росберга з Льюїсом Гамільтоном за титул 2016 року — сильна історія про особисте суперництво всередині надзвичайно конкурентоспроможної команди. Але вона має доповнювати, а не замінювати статистику конструктора. У Grid Atlas Mercedes 1950-х, десятиліття роботи з двигунами та заводська команда після 2010 року повинні залишатися пов'язаними, проте окремими сюжетами.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -2203,6 +2291,14 @@ Sources: 2, 3
 3. [Mercedes — two works eras and a transformed organisation — original source pointer](https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd) — www.formula1.com
    Locator: **Research locators:** Formula 1, *From Fangio to Hamilton — the origins of Mercedes*, 1954–55 and 2010 return: https://www.formula1.com/en/latest/article/watch-from-fangio-to-hamilton-the-origins-of-the-mercedes-f1-team.73nxACJH8npfNGh73qrOtF ; Formula 1, *Mercedes — Year by Year*, 2010, 2012, 2014, 2016: https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd . **Independent corroboration and championship-specific source reconciliation pending.**
    Source access: not recorded; source retrieval required
+
+4. [1954–55 works titles separate from Brackley organization; 2010 return, 2012 Rosberg win and hybrid titles](https://www.formula1.com/en/latest/article/mercedes-incredible-success-through-formula-1-history.7yLliKc36ZI9pd7xzNYFwq.7yLliKc36ZI9pd7xzNYFwq) — www.formula1.com
+   Locator: 1954–55 works titles separate from Brackley organization; 2010 return, 2012 Rosberg win and hybrid titles
+   Source access: 2026-12-03
+
+5. [1954–55 works titles separate from Brackley organization; 2010 return, 2012 Rosberg win and hybrid titles](https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd) — www.formula1.com
+   Locator: 1954–55 works titles separate from Brackley organization; 2010 return, 2012 Rosberg win and hybrid titles
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2256,11 +2352,11 @@ Review limitations (EN): Commercial and legal acquisition details need primary-s
 
 ## Minardi · minardi
 
-Revision: `dd8b848da3ee31bb2998f8fd06d690e5ccfe394e9f6603850bedc6dc4fe56a55`
+Revision: `c5c83e9a122df16ba1341ab4f1ce227e0198f74cdbf7a6f4aa054e78e6cefc89`
 
 Роки Minardi у Формулі-1 — передусім історія наполегливості, а не боротьби за чемпіонські трофеї. Команда з Фаенци прийшла до чемпіонату світу 1985 року й давала можливість виступати пілотам на різних етапах кар'єри. Обмежені ресурси й тривала участь роблять важливими навіть окремі фініші: просте порівняння загальної кількості перемог із результатами великих суперників не пояснить умов, у яких вона змагалася. Подальший зв'язок із Toro Rosso потрібно показувати як організаційний перехід, а не переписування історичних результатів конструктора Minardi.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Історія Minardi у Формулі-1 показує, чому енциклопедія має враховувати не лише подіуми й перемоги. Команда з Фаенци дебютувала в чемпіонаті 1985 року, пережила зміни технічних правил і фінансові труднощі та давала можливості пілотам протягом двох десятиліть. Якщо звести цей шлях до підсумкового числа перемог, легко пропустити його сенс: невеликий незалежний колектив міг залишити помітний слід навіть без виграного Гран-прі.
 
@@ -2268,7 +2364,7 @@ Sources: 1
 
 Після 2005 року організацію придбали й перейменували на Toro Rosso. Це чудова можливість показати зв'язок на історичній карті команд, якщо позначити його як організаційну зміну, а не тотожність результатів. У Grid Atlas історія Minardi потребує пояснення окремих фінішів, складних сезонів і прогалин у даних не менше, ніж розповіді про витривалість команди.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -2284,6 +2380,14 @@ Sources: 2, 3
 3. [Minardi — persistence outside the championship spotlight — original source pointer](https://www.formula1.com/en/latest/article/from-schumacher-to-hamilton-and-martini-which-f1-drivers-have-spent-the-most.6BAVW8LYGYpGpXdimq2PQm.6BAVW8LYGYpGpXdimq2PQm) — www.formula1.com
    Locator: **Research locators:** Formula 1, *The family tree of Formula 1's 11 teams*, Minardi to Toro Rosso: https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq.2QBA1PPMf0bC8mp2xxqZeq ; Formula 1, *Which F1 drivers have spent the most seasons with one team?*, “Pierluigi Martini and Minardi”: https://www.formula1.com/en/latest/article/from-schumacher-to-hamilton-and-martini-which-f1-drivers-have-spent-the-most.6BAVW8LYGYpGpXdimq2PQm.6BAVW8LYGYpGpXdimq2PQm . **Archive race-by-race and independent publisher confirmation pending.**
    Source access: not recorded; source retrieval required
+
+4. [Faenza team championship period 1985–2005; Martini relationship and Toro Rosso transition](https://www.formula1.com/en/latest/article/the-ultimate-underdogs-5-of-minardi-toro-rosso-and-alphatauris-greatest-f1.2V2Gbg85o22mXHbjMkeDrN.2V2Gbg85o22mXHbjMkeDrN) — www.formula1.com
+   Locator: Faenza team championship period 1985–2005; Martini relationship and Toro Rosso transition
+   Source access: 2026-12-03
+
+5. [Faenza team championship period 1985–2005; Martini relationship and Toro Rosso transition](https://www.formula1.com/en/latest/article/from-schumacher-to-hamilton-and-martini-which-f1-drivers-have-spent-the-most.6BAVW8LYGYpGpXdimq2PQm.6BAVW8LYGYpGpXdimq2PQm) — www.formula1.com
+   Locator: Faenza team championship period 1985–2005; Martini relationship and Toro Rosso transition
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2321,17 +2425,21 @@ Review limitations (EN): Material builder/entrant attribution question; do not a
 
 ## Nacke · nacke
 
-Revision: `37428ca17016a8b7cbc093287dce50ea9b67edfe4198e1aaeef98447335880ab`
+Revision: `9d3eaad495c90350e83029ad2b9467c0eee13fe264d5b9eba4cdff09796efe80`
 
 Позначення Nacke походить від гоночного псевдоніма Карла-Гюнтера Бехема — Бернгард Накке, а не від установленої окремої автомобільної компанії. Спеціалізована історія описує машину Гран-прі Німеччини 1952 року як Holbein, тоді як F1DB зберігає Nacke як конструкторську ідентичність. Виступ із двигуном BMW завершився сходом. Із псевдоніма не можна вивести окреме заводське походження чи виробничу спадщину.
 
-Sources: 1
+Sources: 1, 2
 
 ### Source references
 
 1. [https://www.the-fastlane.co.uk/19523-german-gp-entrants/11/ — constructor history](https://www.the-fastlane.co.uk/19523-german-gp-entrants/11/) — www.the-fastlane.co.uk
    Locator: Bernhard Nacke pseudonym and Holbein-built car
    Source access: 2026-12-01
+
+2. [1952 Grand Prix engine and constructor index](https://forix.autosport.com/8w/6thgear/engines.html) — 8W / FORIX
+   Locator: 1952 BMW Eigenbau engine relationship includes Nacke; chassis grouping differs from manufacturer branding
+   Source access: 2026-12-03
 
 Review limitations (EN): Material canonical-label/chassis discrepancy; exact donor attribution needs independent period evidence.
 
@@ -2609,7 +2717,7 @@ Review limitations (EN): Live 2026 claims omitted to preserve pinned-release sco
 
 ## Racing Point · racing-point
 
-Revision: `a4ea8059ddd2454c057cfb8b5ac67dde43c1eb4da9a2fa853fde7168ccdda844`
+Revision: `bee238fdc755f0bb6028899130554c8f4888bd0db537eed1ffa4bbfac3621cfa`
 
 **1.** Сезон Racing Point 2020 року був сповнений суперечностей. Команда мала швидкий болід і готувалася наступного року виступати під назвою Aston Martin, а майбутнє Серхіо Переса залишалося невизначеним. Можливий відхід змінював значення кожного сильного результату. На Гран-прі Сахіру його гонка, здавалося, закінчилася ще до того, як почалася: контакт на першому колі змусив заїхати в бокси й відкинув на останнє місце. Довгоочікувана перша перемога команди виглядала ще менш імовірною. [RP-A] [RP-B]
 
@@ -2617,7 +2725,7 @@ Revision: `a4ea8059ddd2454c057cfb8b5ac67dde43c1eb4da9a2fa853fde7168ccdda844`
 
 **3.** Для Racing Point це стала перша перемога під власною назвою і водночас останній сезон перед перейменуванням на Aston Martin. Історія нагадує, що в автоспорті існують різні види спадкоємності: організація може продовжити життя після зміни власника або бренду, але офіційний протокол зберігає назву конструктора конкретної гонки. Для Переса перемога змінила розмову про його невизначене майбутнє, а команда отримала найяскравіший спогад перед новим етапом. Читай її разом із сезоном 2020 року, подіумом Стролла та подальшою історією Aston Martin, не перейменовуючи заднім числом болід-переможець. [RP-A] [RP-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -2628,6 +2736,14 @@ Sources: 1, 2
 2. [Racing Point — The win that arrived at the end — original source pointer](https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-sakhir-2020.2y9ZmIbhXOhkOoC7unX4Es) — www.formula1.com
    Locator: **Deep Dive · Sources:** [RP-A] Formula 1, Sakhir 2020 race report: https://www.formula1.com/en/latest/article/sergio-perez-takes-sensational-maiden-win-in-sakhir-gp-as-tyre-issues-ruin.2TBf7rg5wpgELNALXJLRHV.html ; [RP-B] Formula 1, Racing Point race-day statements: https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-sakhir-2020.2y9ZmIbhXOhkOoC7unX4Es
    Source access: not recorded; source retrieval required
+
+3. [2020 Sakhir Perez first win, Mercedes pit-stop error, Ocon second and Stroll third](https://www.fia.com/news/f1-perez-takes-shock-first-win-pitstop-error-costs-mercedes) — www.fia.com
+   Locator: 2020 Sakhir Perez first win, Mercedes pit-stop error, Ocon second and Stroll third
+   Source access: 2026-12-03
+
+4. [2020 Sakhir Perez first win, Mercedes pit-stop error, Ocon second and Stroll third](https://www.formula1.com/en/latest/article/sergio-perez-takes-sensational-maiden-win-in-sakhir-gp-as-tyre-issues-ruin.2TBf7rg5wpgELNALXJLRHV) — www.formula1.com
+   Locator: 2020 Sakhir Perez first win, Mercedes pit-stop error, Ocon second and Stroll third
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2697,11 +2813,11 @@ Review limitations (EN): Chassis designer and precise construction arrangements 
 
 ## Red Bull · red-bull
 
-Revision: `b6fd46cfe5752bf68323bf74d0b8dfa9bde01e85ac9a00a58f9a35b50c46585c`
+Revision: `0611e376d403704b4cc1039e851a9c592951c9e95f439cb038cb90edec553862`
 
 Red Bull Racing дебютувала під цією назвою 2005 року після придбання колишньої Jaguar Racing. Організаційну історію команди з Мілтон-Кінза можна простежити через Jaguar до Stewart Grand Prix, проте її результати як конструктора Red Bull починаються з нової назви. Серія чемпіонських титулів Себастьяна Феттеля сформувала першу велику переможну епоху, а згодом настали успіхи Макса Ферстаппена. Порівняння цих періодів дозволяє побачити зміни всередині команди та водночас точно співвіднести кожен сезон із його учасниками й конструктором.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Історія конструктора Red Bull Racing у Формулі-1 починається із сезону 2005 року, однак організація в Мілтон-Кінзі існувала й раніше під іншими назвами. Компанія придбала Jaguar, попередником якої була Stewart Grand Prix. Така історична лінія допомагає зрозуміти походження колективу, але не дає права зараховувати Red Bull результати, здобуті під назвами Jaguar чи Stewart.
 
@@ -2709,7 +2825,7 @@ Sources: 1
 
 Історична енциклопедія не повинна зводити ці періоди до однієї картинки з трофеями. Значно цікавіше простежити, як придбаний колектив став чемпіонським конструктором, як реагував на зміну розстановки сил і чому епоха Ферстапена не є простим повторенням часів Феттеля. Кожен титул має бути пов'язаний із конкретним роком та конструктором.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -2725,6 +2841,14 @@ Sources: 2, 3
 3. [Red Bull Racing — an acquisition becomes a constructor dynasty — original source pointer](https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq.2QBA1PPMf0bC8mp2xxqZeq) — www.formula1.com
    Locator: **Research locators:** Formula 1, *Red Bull Racing — Team Profile*, introductory history and 2009–2013 sequence: https://www.formula1.com/en/teams/red-bull-racing ; Formula 1, *The family tree of Formula 1's 11 teams*, Stewart–Jaguar–Red Bull lineage: https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq.2QBA1PPMf0bC8mp2xxqZeq . **Caution:** the team profile's “First Team Entry” reflects predecessor history and must not be interpreted as the first entry of the Red Bull-named constructor.
    Source access: not recorded; source retrieval required
+
+4. [Jaguar purchase at end of 2004, first Red Bull win in 2009 and Vettel 2010–13 titles](https://www.formula1.com/en/latest/article/obituary-remembering-dietrich-mateschitz-red-bull-and-alphatauris-quiet.7CNRiGEhYVanRPbQAx79y) — www.formula1.com
+   Locator: Jaguar purchase at end of 2004, first Red Bull win in 2009 and Vettel 2010–13 titles
+   Source access: 2026-12-03
+
+5. [Jaguar purchase at end of 2004, first Red Bull win in 2009 and Vettel 2010–13 titles](https://www.formula1.com/en/information/drivers-hall-of-fame-sebastian-vettel.GBy6vPkxKOKUV89QOhZe5) — www.formula1.com
+   Locator: Jaguar purchase at end of 2004, first Red Bull win in 2009 and Vettel 2010–13 titles
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2746,11 +2870,11 @@ Review limitations (EN): Museum-board-based secondary account; exact donor model
 
 ## Renault · renault
 
-Revision: `50cb564b937be66913de477acb03238abd10d8b0989a3af43eabb884cc5ced66`
+Revision: `54adddb21ef0fbe0e236270f4c9e902f187a331ab529579a4c0b4a0b3e1120f0`
 
 Історія Renault у Формулі-1 складається з кількох окремих розділів. Заводський дебют наприкінці 1970-х зробив турбодвигуни важливою темою технічних дискусій, а в наступні десятиліття змінювалися організація й назви команд. Чемпіонські кампанії Фернандо Алонсо 2005 та 2006 років належать конструктору Renault, хоча колектив з базою в Енстоуні виступав і під іншими назвами. Достовірна хронологія має показувати перерви, технічні зміни й відмінності між брендами, а не подавати всі сезони як безперервні старти одного заводського складу.
 
-Sources: 1
+Sources: 1, 4, 5
 
 Історію Renault неможливо описати як безперервний шлях однієї незмінної команди. Заводська програма стартувала 1977 року з амбітним проєктом турбодвигуна. Спочатку проблеми з надійністю робили цей напрям ризикованим, але згодом він вплинув на розвиток усієї Формули-1. Перемога Жана-П'єра Жабуя у 1979 році стала важливою віхою заводського проєкту. Водночас перший період Renault не приніс чемпіонських титулів ані пілотам, ані конструктору.
 
@@ -2758,7 +2882,7 @@ Sources: 1
 
 Для читача найцікавіше зіставити різні питання. Як ненадійна спочатку технічна концепція стала впливовою? Як пізніша команда вибудувала чемпіонську кампанію навколо Алонсо? І де в цих історіях Renault виступала постачальником двигунів, виробником, учасником або конструктором шасі? Grid Atlas має показувати ці ролі окремо, а не створювати штучну безперервну лінію.
 
-Sources: 2, 3
+Sources: 2, 3, 4, 5
 
 ### Source references
 
@@ -2774,6 +2898,14 @@ Sources: 2, 3
 3. [Renault — separate works eras, one recognisable name — original source pointer](https://www.formula1.com/en/latest/article/the-key-regulation-changes-in-f1-history-and-the-teams-that-nailed-them.2iq8c5E6S1HOffT5PBLl6i) — www.formula1.com
    Locator: **Research locators:** Formula 1, *The 75 best drivers, cars, innovations, teams and key figures*, “Renault” passage (1977–2020 works chapters, 1979 Jabouille, Alonso titles, Alpine transition): https://www.formula1.com/en/latest/article/the-75-best-drivers-cars-innovations-teams-and-key-figures-in-f1-history.6VcYXd7l9aI6fysNWtxFja.html ; Formula 1, *The key regulation changes in F1 history*, turbo engine section: https://www.formula1.com/en/latest/article/the-key-regulation-changes-in-f1-history-and-the-teams-that-nailed-them.2iq8c5E6S1HOffT5PBLl6i . **Separate manufacturer/entrant evidence and archive reconciliation pending.**
    Source access: not recorded; source retrieval required
+
+4. [1977 works turbo entry and 1979 breakthrough; Alpine rebrand in 2021; engine supply is a separate role](https://nl.media.renaultgroup.com/wp-content/uploads/2013/06/F1_motor_presskit.pdf) — nl.media.renaultgroup.com
+   Locator: 1977 works turbo entry and 1979 breakthrough; Alpine rebrand in 2021; engine supply is a separate role
+   Source access: 2026-12-03
+
+5. [1977 works turbo entry and 1979 breakthrough; Alpine rebrand in 2021; engine supply is a separate role](https://www.formula1.com/en/latest/article/renault-alpine-f1-team-2021.7eY84dCU9MythQjcYG8T45) — www.formula1.com
+   Locator: 1977 works turbo entry and 1979 breakthrough; Alpine rebrand in 2021; engine supply is a separate role
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -2795,7 +2927,7 @@ Review limitations (EN): Race locations corroborated by pinned archive; source's
 
 ## Sauber · sauber
 
-Revision: `4d4d3ea1db69a74df2ddc31bed392e8a554ee8d957589d95a1fe3da75ed273dc`
+Revision: `fe8b9a45c08ef671862b541fd71db8789bef09066fe8b01160b567ee83e38379`
 
 **1.** Місце Sauber у Формулі-1 важко описати словами, якими зазвичай розповідають про чемпіонів. Швейцарська команда дебютувала 1993 року, пережила зміни технічних партнерів і згодом працювала за підтримки BMW. Після виходу BMW контроль над колективом повернувся до Петера Заубера. Це важливо, бо 2012 рік не починався як сходження нової надкоманди. Він був черговим сезоном, коли незалежному колективу потрібно було перетворювати інженерні рішення й можливості гонщиків на результати проти значно сильніших суперників. [SA-A]
 
@@ -2803,7 +2935,7 @@ Revision: `4d4d3ea1db69a74df2ddc31bed392e8a554ee8d957589d95a1fe3da75ed273dc`
 
 **3.** Є спокуса назвати 2012-й роком, коли Sauber майже стала грандом. Це перебільшення. Набагато цікавіше зрозуміти, як невелика команда може здобувати пам'ятні результати, не змінюючи миттєво свого місця в ієрархії. Різниця між окремим блискучим вікендом і стабільним домінуванням — одна з головних тем автоспорту. Порівняй Малайзію Переса з його майбутньою перемогою за Racing Point, а домашній подіум Кобаясі — з роками співпраці Sauber та BMW. Там, де архів розділяє результати BMW Sauber й незалежного конструктора, цей поділ потрібно зберігати. [SA-A] [SA-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -2818,6 +2950,14 @@ Sources: 1, 2
 
 ---
    Source access: not recorded; source retrieval required
+
+3. [2012 Perez/Kobayashi four podiums; BMW Sauber achievements remain a separate constructor identity](https://www.formula1.com/en/latest/article/saubers-best-moments-and-most-memorable-liveries-in-f1.6OIgJH4jiY29sJIHNFrG1W.6OIgJH4jiY29sJIHNFrG1W) — www.formula1.com
+   Locator: 2012 Perez/Kobayashi four podiums; BMW Sauber achievements remain a separate constructor identity
+   Source access: 2026-12-03
+
+4. [2012 Perez/Kobayashi four podiums; BMW Sauber achievements remain a separate constructor identity](https://www.formula1.com/en/information/kick-sauber-year-by-year.JoWXFc6oEcNk5ozeiPxG5) — www.formula1.com
+   Locator: 2012 Perez/Kobayashi four podiums; BMW Sauber achievements remain a separate constructor identity
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -3031,7 +3171,7 @@ Review limitations (EN): Founder attribution deliberately omitted until stronger
 
 ## Stewart · stewart
 
-Revision: `d170c3e8bbcb3228c2242c033814e82509469065897def6dd4586fc643231dcf`
+Revision: `a54293a516e42582e7e5e909687eea9fda05221b37865dc2bb32411ca50041bd`
 
 **1.** Новій команді Формули-1 не дають багато часу, щоб довести свою спроможність. Прізвище Джекі Стюарта мало вагу трьох чемпіонських титулів, але не могло миттєво зробити команду, яку він створив із сином Полом, переможною. Stewart Grand Prix дебютувала 1997 року й у третьому сезоні все ще чекала на визначальний момент. На Гран-прі Європи 1999-го Джонні Герберт стартував чотирнадцятим, а Рубенс Баррікелло — п'ятнадцятим. Ніщо не натякало, що саме цей день стане вершиною короткої історії колективу. Та Формула-1 іноді змінюється швидше, ніж можна передбачити за результатами кваліфікації. [ST-A]
 
@@ -3039,7 +3179,7 @@ Revision: `d170c3e8bbcb3228c2242c033814e82509469065897def6dd4586fc643231dcf`
 
 **3.** Водночас це була перша й остання перемога Stewart Grand Prix. Уже наступного сезону після придбання Ford команда виступала під назвою Jaguar. Через це успіх на Нюрбургринзі має гіркуватий присмак: колектив досяг вершини саме перед зміною імені. Легко звести все до одного вдалого рішення щодо шин, але цікавіше запитати, як зберігається спадкоємність команди після зміни власника та бренду. Від цієї гонки можна перейти до кар'єр Герберта й Баррікелло, а потім — до Jaguar і майбутньої епохи Red Bull, не змішуючи різні історичні назви в одну статистичну команду. [ST-A]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -3055,11 +3195,19 @@ Sources: 1, 2
 ---
    Source access: not recorded; source retrieval required
 
+3. [1997 team entry; 1999 European GP Herbert wet-tyre call, victory and Barrichello third](https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-stewart-gps-fairytale-99-victory.2lCDkxrUBfEdyFprakzrJy) — www.formula1.com
+   Locator: 1997 team entry; 1999 European GP Herbert wet-tyre call, victory and Barrichello third
+   Source access: 2026-12-03
+
+4. [1997 team entry; 1999 European GP Herbert wet-tyre call, victory and Barrichello third](https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB) — www.formula1.com
+   Locator: 1997 team entry; 1999 European GP Herbert wet-tyre call, victory and Barrichello third
+   Source access: 2026-12-03
+
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
 ## Super Aguri · super-aguri
 
-Revision: `90e510d2784655d09a9e1db47f98a629aff87c092618c51dabc5546666d37e5d`
+Revision: `c1402cf9d387d51912493b0a9f1546928ce56c3fd16594dbaa2b0f5e7072e137`
 
 **1.** Super Aguri дебютувала у Формулі-1 2006 року з можливостями, зовсім не схожими на ресурси заводських грандів. Команда Агурі Судзукі залежала від підтримки партнерів і прагнула дати Такумі Сато місце на старті. Для невеликого колективу сама участь уже була досягненням, а очки здавалися окремою складною метою. Перед Гран-прі Канади 2007 року головну історію дня очікували від лідерів, а не від гаража Super Aguri. Команда вже здобула перше очко в Іспанії, але Монреаль дав їй рідкісний шанс стати частиною центральних подій. [SG-A] [SG-B]
 
@@ -3067,7 +3215,7 @@ Revision: `90e510d2784655d09a9e1db47f98a629aff87c092618c51dabc5546666d37e5d`
 
 **3.** Менше ніж за рік історія закінчилася. Шостого травня 2008 року Super Aguri оголосила про вихід із чемпіонату через серйозні фінансові труднощі, зокрема проблеми зі спонсорською підтримкою. Канадський успіх не забезпечив довгого життя команди. Саме цей контраст і робить історію вартою уваги: блискучий день може співіснувати з надзвичайно крихким майбутнім. Від Монреаля можна перейти до кар'єри Сато, а потім — до останньої заяви команди й економіки невеликих учасників. Сенс не в тому, що шосте місце нібито дорівнює перемозі, а в тому, наскільки різним може бути значення одного результату для різних команд. [SG-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -3082,6 +3230,14 @@ Sources: 1, 2
 
 ---
    Source access: not recorded; source retrieval required
+
+3. [2007 Canada Sato sixth after passing Alonso; 2008 withdrawal as financial situation failed](https://global.honda/en/F1/machine/2007_SuperAguriSA07/) — global.honda
+   Locator: 2007 Canada Sato sixth after passing Alonso; 2008 withdrawal as financial situation failed
+   Source access: 2026-12-03
+
+4. [2007 Canada Sato sixth after passing Alonso; 2008 withdrawal as financial situation failed](https://global.honda/en/F1/machine/2008_SuperAguriSA08/) — global.honda
+   Locator: 2007 Canada Sato sixth after passing Alonso; 2008 withdrawal as financial situation failed
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -3215,7 +3371,7 @@ Review limitations (EN): Specific results corroborated by pinned archive; engine
 
 ## Toro Rosso · toro-rosso
 
-Revision: `2b8136aa784d6935d38c8dacf64b90a9efcc9f7904a3852d23b16a778214ca8b`
+Revision: `9cf9f3f4d0bbb93fbf5304edad999a7e1d83a96f8f05e333c39507a4d4fce9fb`
 
 **1.** Від молодшої команди зазвичай очікують, що вона виховуватиме людей для чужих перемог. Так найпростіше було пояснити роль Toro Rosso, створеної на основі Minardi у Фаенці. Вона мала менше ресурсів і виконувала іншу функцію в системі Red Bull, ніж головний колектив. У 2008 році Себастьян Феттель лише починав свій шлях у Формулі-1, і мало хто чекав його першої перемоги саме в молодшій команді. Але дощовий вікенд Гран-прі Італії перевернув звичну ієрархію. Особливо символічно, що все сталося в Монці — на домашній землі невеликого італійського колективу. [TR-A] [TR-B]
 
@@ -3223,7 +3379,7 @@ Revision: `2b8136aa784d6935d38c8dacf64b90a9efcc9f7904a3852d23b16a778214ca8b`
 
 **3.** У 2009 році Феттель перейшов до Red Bull Racing і перемагав уже там, а згодом здобув чотири чемпіонські титули. Монца не означала, що Toro Rosso відтепер регулярно боротиметься з грандами: це був рідкісний збіг можливостей пілота, машини, погоди й безпомилкової роботи. Якщо прочитати цю історію поруч із подальшим шляхом П'єра Гаслі та інших вихованців, виникає ширше запитання: що взагалі означає успіх для команди, яка має одночасно змагатися й готувати майбутніх зірок? Монца дала відповідь, якої не передбачала жодна організаційна схема. [TR-B]
 
-Sources: 1, 2
+Sources: 1, 2, 3, 4
 
 ### Source references
 
@@ -3239,11 +3395,19 @@ Sources: 1, 2
 ---
    Source access: not recorded; source retrieval required
 
+3. [Vettel 2008 Monza pole and first win before Red Bull victory in 2009; separate constructor records](https://www.formula1.com/en/information/drivers-hall-of-fame-sebastian-vettel.GBy6vPkxKOKUV89QOhZe5) — www.formula1.com
+   Locator: Vettel 2008 Monza pole and first win before Red Bull victory in 2009; separate constructor records
+   Source access: 2026-12-03
+
+4. [Vettel 2008 Monza pole and first win before Red Bull victory in 2009; separate constructor records](https://www.formula1.com/en/information/racing-bulls-year-by-year.RsVCsWpMnPzUr7nNVSlyO) — www.formula1.com
+   Locator: Vettel 2008 Monza pole and first win before Red Bull victory in 2009; separate constructor records
+   Source access: 2026-12-03
+
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
 ## Toyota · toyota
 
-Revision: `d33f336f12c795147c073ca45405c6f83a696e74d8ee117a6a1042d616d60b04`
+Revision: `b896f6bb97eb627fcd32394c7862ac5aedb803b9c81fd001503b82327b807e9f`
 
 **1.** Гроші, заводи й амбіції не гарантують перемоги у Формулі-1. Toyota прийшла до чемпіонату 2002 року з ресурсами великого автовиробника й роками намагалася здобути результат, який виправдав би вкладення. До 2009-го Ярно Труллі й Тімо Глок отримали машину, здатну боротися у кваліфікації з найкращими. У Бахрейні вони зайняли весь перший ряд стартової решітки. На мить перша перемога здавалася вже не далекою мрією, а логічним наступним кроком. Світлина старту розповідала б просту історію: два боліди Toyota попереду всіх суперників. [TO-A] [TO-B]
 
@@ -3251,7 +3415,7 @@ Revision: `d33f336f12c795147c073ca45405c6f83a696e74d8ee117a6a1042d616d60b04`
 
 **3.** Четвертого листопада 2009 року Toyota оголосила про вихід із Формули-1 після завершення сезону, пославшись на складну економічну ситуацію та ширші пріоритети компанії. Вісім сезонів закінчилися. Залишилися поули й подіуми, але не перемоги. Ця історія ставить запитання: чи вимірюється успіх у Формулі-1 тільки трофеями, чи також тим, чого навчилася і що продемонструвала велика інженерна команда? Це редакційне питання, а не заміна статистики. Від бахрейнського першого ряду можна перейти до історії Brawn GP, а потім порівняти долю Toyota з іншими заводськими програмами. [TO-D]
 
-Sources: 1, 2, 3, 4
+Sources: 1, 2, 3, 4, 5, 6
 
 ### Source references
 
@@ -3278,6 +3442,14 @@ Sources: 1, 2, 3, 4
 
 ---
    Source access: not recorded; source retrieval required
+
+5. [2009 Bahrain Trulli/Glock front row with no victory; corporate 4 November 2009 withdrawal decision](https://www.formula1.com/en/latest/article/moments-in-time-the-bahrain-grand-prix.10N2GpDrZplA8tVTKVrIA7) — www.formula1.com
+   Locator: 2009 Bahrain Trulli/Glock front row with no victory; corporate 4 November 2009 withdrawal decision
+   Source access: 2026-12-03
+
+6. [2009 Bahrain Trulli/Glock front row with no victory; corporate 4 November 2009 withdrawal decision](https://pressroom.toyota.com/toyota-to-withdraw-from-f1/) — pressroom.toyota.com
+   Locator: 2009 Bahrain Trulli/Glock front row with no victory; corporate 4 November 2009 withdrawal decision
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -3331,11 +3503,11 @@ Review limitations (EN): Very sparse historical notice; founder and car genealog
 
 ## Tyrrell · tyrrell
 
-Revision: `73f3b351c5c1074552393047df797d558ef4c3e477523bff3bd432f2823ea1c4`
+Revision: `516d4af1cae7a17f803597d5a6d4bac25fe39b626f11a01f685532211feb1231`
 
 Команда Кена Тіррелла виросла з періоду, коли він виставляв на перегони машини інших конструкторів. Власне шасі з'явилося тоді, коли Джекі Стюарт уже був ключовим гонщиком колективу, і їхня співпраця принесла важливі чемпіонські результати. Згодом Tyrrell запам'яталася експериментами, зокрема шестиколісним P34, але його незвичний вигляд не повинен затіняти ширшу історію виступів. Подальший продаж команди належить до історії організаційної спадкоємності й не означає автоматичного перенесення титулів конструктора на наступників.
 
-Sources: 1
+Sources: 1, 3, 4
 
 Tyrrell — показовий історичний приклад, бо на її досвіді добре видно різницю між гоночною організацією та конструктором. Спочатку команда Кена Тіррелла виступала на шасі інших виробників. Чемпіонські успіхи Джекі Стюарта того періоду належать до історії колективу, але історія машин власного виробництва потребує окремої відправної точки. Назва на боксах команди ще не означає, що саме вона виготовила болід.
 
@@ -3345,7 +3517,7 @@ Tyrrell — показовий історичний приклад, бо на ї
 
 Подальша організаційна спадкоємність Tyrrell — ще одна окрема тема. Продаж бізнесу може пов'язувати різні колективи, але не змінює конструктора, якому належить історичний результат перегонів. Енциклопедія може докладно пояснити такий зв'язок, не змішуючи статистику чемпіонатів.
 
-Sources: 2
+Sources: 2, 3, 4
 
 ### Source references
 
@@ -3357,6 +3529,14 @@ Sources: 2
 2. [Tyrrell — from entrant to constructor — original source pointer](https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq.2QBA1PPMf0bC8mp2xxqZeq) — www.formula1.com
    Locator: **Review locator:** Formula 1, *The family tree of Formula 1's 11 teams and how they came to be*, Tyrrell/BAR/Honda/Brawn/Mercedes chronology: https://www.formula1.com/en/latest/article/the-family-tree-f1-11-teams-and-how-they-came-to-be.2QBA1PPMf0bC8mp2xxqZeq.2QBA1PPMf0bC8mp2xxqZeq . **Original passage and external evidence verification pending; do not interpret this URL as approval.**
    Source access: not recorded; source retrieval required
+
+3. [Matra/March entrant before own 1970 car, Stewart championships 1971/1973; only factual introduction used, not hypothetical continuation](https://www.formula1.com/en/latest/article/from-an-underdog-win-to-record-breaking-success-7-times-a-driver-signing.47OvmSiAw7g07vkZiEUNsg) — www.formula1.com
+   Locator: Matra/March entrant before own 1970 car, Stewart championships 1971/1973; only factual introduction used, not hypothetical continuation
+   Source access: 2026-12-03
+
+4. [Matra/March entrant before own 1970 car, Stewart championships 1971/1973; only factual introduction used, not hypothetical continuation](https://www.formula1.com/en/latest/article/alternative-histories-what-if-jackie-stewart-hadnt-retired-in-1973.4A6wl9tCI6PZfL54UTUReJ) — www.formula1.com
+   Locator: Matra/March entrant before own 1970 car, Stewart championships 1971/1973; only factual introduction used, not hypothetical continuation
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
@@ -3474,7 +3654,7 @@ Review limitations (EN): Factory-history claim in source not repeated; pre-war w
 
 ## Williams · williams
 
-Revision: `b9d1dc71246884a52f70654611fe22aefba33d74a5ce1d9956a24b530ecbd9f4`
+Revision: `92cd7d3b14fe8b6cd66861c806df2b372c26c77c78b6d62944a9805faa69f414`
 
 Історія Williams нагадує, наскільки обережно потрібно говорити про походження команд Формули-1. Френк Вільямс працював у перегонах ще до появи організації, з якою сьогодні зазвичай пов'язують його прізвище. У 1977 році він разом з інженером Патріком Гедом заснував Williams Grand Prix Engineering. Першого сезону команда використовувала шасі March, а власний FW06 з'явився 1978 року. Змішати ці етапи в один означало б пропустити рішення, завдяки яким став можливим майбутній успіх.
 
@@ -3482,7 +3662,7 @@ Revision: `b9d1dc71246884a52f70654611fe22aefba33d74a5ce1d9956a24b530ecbd9f4`
 
 Перші роки цієї команди можна розгорнути в наочну історичну послідовність: скромний дебют, власний болід, перша перемога і чемпіонські титули. Цей приклад також пояснює, чому Grid Atlas має розрізняти учасника, конструктора шасі й офіційні підсумки чемпіонату. Окремий погляд на сезони 1977–1980 років розповідає значно більше, ніж сучасна назва команди, механічно перенесена на всі попередні старти.
 
-Sources: 1, 2, 3
+Sources: 1, 2, 3, 4, 5
 
 ### Source references
 
@@ -3512,6 +3692,14 @@ Sources: 1, 2, 3
 - W-04: Frank Williams/Patrick Head partnership and engineering context. Formula 1, *Sir Frank Williams' extraordinary career*, “Starting again”: https://www.formula1.com/en/latest/article/sir-frank-williams-extraordinary-career-as-an-f1-team-principal.2x6WiEwj1pU2YGtU9sAAHL.2x6WiEwj1pU2YGtU9sAAHL
 - **Pending:** exact F1DB constructor/entrant identities (1977 March versus 1978 FW06 particularly sensitive), archive results, independent source publisher corroboration, human review. Do not identify the 1977 entrant as a Williams-built chassis.
    Source access: not recorded; source retrieval required
+
+4. [1977 new Williams organization distinct from earlier team; first win 1979 and 1980 titles](https://www.williamsf1.com/persons/sir-frank-williams-v2) — www.williamsf1.com
+   Locator: 1977 new Williams organization distinct from earlier team; first win 1979 and 1980 titles
+   Source access: 2026-12-03
+
+5. [1977 new Williams organization distinct from earlier team; first win 1979 and 1980 titles](https://www.formula1.com/en/latest/article/f1-williams-40-anniversary-facts-stats-video-moments.4gCUxY8VnOgkAGqe8A8646) — www.formula1.com
+   Locator: 1977 new Williams organization distinct from earlier team; first win 1979 and 1980 titles
+   Source access: 2026-12-03
 
 Review limitations (EN): Existing prose preserved verbatim. Original source pointers are not renewed verification. Resolve source URLs, record actual access dates and check each assertion before shared-pipeline verification.
 
