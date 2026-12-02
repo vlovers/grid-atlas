@@ -1,0 +1,26 @@
+.history { border-top: 1px solid var(--line); padding-top: var(--space-block); overflow-wrap: anywhere; }
+.layout { display: grid; grid-template-columns: minmax(0, 760px) minmax(200px, 280px); justify-content: space-between; gap: clamp(2rem, 6vw, 7rem); }
+.layout > * { min-width: 0; }
+.chapter { scroll-margin-top: 2rem; padding-block: 1.5rem 2.5rem; border-bottom: 1px solid var(--line); }
+.chapter header { display: flex; align-items: baseline; gap: 1.2rem; margin-bottom: 1.5rem; }
+.chapter h3 { margin: 0; font: 500 clamp(1.6rem, 3vw, 2.4rem)/1.14 var(--font-display); }
+.number { color: var(--accent-ink); font: .8rem var(--font-mono); flex-shrink: 0; }
+.history .chapter p { color: var(--ink); font: 400 clamp(1.05rem, 1.5vw, 1.18rem)/1.85 var(--font-sans); max-width: 70ch; margin: 0 0 1.3rem; }
+.chapter:first-child > p:first-of-type { font-size: clamp(1.15rem, 1.8vw, 1.4rem); line-height: 1.7; }
+.history .chapter .citations { color: var(--muted); font: .75rem/1.7 var(--font-mono); margin-top: 2rem; }
+.history a { text-underline-offset: .25em; }
+.history a:focus-visible, .history summary:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 4px; }
+.aside { align-self: start; position: sticky; top: 1.5rem; border-top: 2px solid var(--accent); padding-top: 1.5rem; }
+.history .label { font: .7rem/1.7 var(--font-mono); letter-spacing: .08em; color: var(--muted); margin: 1rem 0; }
+.aside ol, .connections { padding-left: 1.2rem; margin: 0 0 2.2rem; }
+.aside li { margin-bottom: .5rem; font-size: .9rem; line-height: 1.6; }
+.aside a { display: inline-block; padding-block: .4rem; }
+.history .disclosure { font: .8rem/1.8 var(--font-sans); color: var(--muted); border-top: 1px solid var(--line); padding-top: 1rem; }
+.sources { margin-top: 2rem; border-block: 1px solid var(--line); }
+.sources summary { padding-block: 1.2rem; cursor: pointer; font: 1rem/1.6 var(--font-sans); }
+.sources summary span { margin-left: .5rem; color: var(--muted); font-family: var(--font-mono); }
+.sources ol { padding-left: 1.5rem; }
+.sources li { padding: 1rem .5rem 1rem 0; border-top: 1px solid var(--line); }
+.history .sources p { color: var(--muted); font-size: .85rem; line-height: 1.7; margin-block: .7rem; }
+@media (max-width: 850px) { .layout { display: flex; flex-direction: column; gap: 2rem; } .aside { position: static; width: 100%; } }
+@media (max-width: 400px) { .chapter header { gap: .7rem; } .history .chapter p { font-size: 1.05rem; } }
