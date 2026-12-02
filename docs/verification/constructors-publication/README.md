@@ -59,7 +59,7 @@ python3 scripts/verify-constructor-publication.py \
 CONSTRUCTOR_WEB_ORIGIN=http://127.0.0.1:3469 node scripts/capture-constructor-publication.mjs
 ```
 
-The full configured browser suite uses its existing synthetic archive fixtures in separate disposable schemas. That regression suite is separate from the full real-archive coverage and screenshots above. Initial browser runs were interrupted by another worktree's global `pkill -f next-server`; only this task's orphan server was stopped before rerunning. A temporary local Node preload gave verification servers a unique process title to avoid further cross-worktree shutdowns; request, rendering and assertions were unchanged. The preload is not shipped.
+The full configured browser suite uses its existing synthetic archive fixtures in separate disposable schemas. That regression suite is separate from the full real-archive coverage and screenshots above. Initial browser runs were interrupted by another worktree's global `pkill -f next-server`; only this task's orphan server was stopped before rerunning. A temporary local Node preload gave verification APIs, web servers and test runners a unique process title to avoid further cross-worktree shutdowns; request, rendering and assertions were unchanged. The preload is not shipped.
 
 ## Release boundary and limitations
 
@@ -68,6 +68,8 @@ Owner approval is required before merge or deployment. No new independent engine
 Deployment must combine the accepted constructor and circuit/release changes, configure the intended public `SITE_URL` and API origin, pass applicable release gates, and rerun the route verifier/smoke against the deployed origin using a release-appropriate read-only verification process. The local verifier deliberately accepts localhost only to prevent accidental production testing. Deployment and production-host SEO have not been accepted by this task.
 
 ## Actual validation results
+
+[Machine-readable command results and log fingerprints](validation.json).
 
 The [tested-artifact fingerprints](tested-artifacts.json) identify the exact constructor code and content used by the production build and real-archive checks. The coverage report's base commit is the manuscript handoff `3540b97e`; its explicit working-tree flag means the integration diff was included in the measured run. PR CI validates the subsequent committed handoff separately.
 
@@ -78,12 +80,14 @@ The [tested-artifact fingerprints](tested-artifacts.json) identify the exact con
 | `pnpm lint` | PASS: zero warnings |
 | `GRID_ATLAS_NEXT_DIST_DIR=.next-test pnpm typecheck` | PASS: API and web |
 | `pnpm test` | PASS: 908 tests |
-| `python3 -m unittest discover -s tests -v` | PASS: 482 tests |
+| `python3 -m unittest discover -s tests -v` | PASS: 483 tests (final run with `TZ=UTC`) |
 | `GRID_ATLAS_NEXT_DIST_DIR=.next-test pnpm build` | PASS: API and production web |
 | `pnpm test:integration` with disposable PostgreSQL | PASS: 99 tests; 1 existing opt-in driver SQL-publisher test skipped (`RUN_EDITORIAL_PUBLICATION_DB_ACCEPTANCE` unset). Constructor publishing uses the repository edition lane, not that legacy driver publisher. |
 | `python3 scripts/audit-doc-links.py` after staging new artifacts | PASS: zero unresolved links |
 | Real-archive route verifier | PASS: 374 routes, 187 pinned result-count comparisons, 374 localized statistic strips, 868 internal destinations, metadata/sitemap/404 checks |
 | Real Chromium constructor matrix | PASS: 96 viewport/locale cases, 24 language switches, 24 keyboard disclosures; zero browser errors, broken images or page overflow |
 | Screenshot framing check | PASS: 12 screenshots, reduced motion; 320px history inspected visually |
-| Complete configured Playwright regression suite | RUNNING; final result will be recorded before handoff |
+| Complete configured Playwright regression suite | PASS: 550 tests in 6.2 minutes (Chromium desktop/mobile and WebKit) |
 | `git diff --check` | PASS |
+
+The first foundation CI run exposed host-calendar dependence in the manuscript validator: Kyiv-dated source observations were still tomorrow on the UTC runner. Constructor validation and ingestion now share an explicit Europe/Kyiv calendar, matching the runtime reader. A deterministic midnight-boundary regression also confirms genuinely future observations remain rejected. UTC-host ingestion reproduces the identical artifact; no source dates, content or checks were weakened. The final Node/Python suites were rerun with `TZ=UTC`.

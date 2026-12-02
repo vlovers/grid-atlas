@@ -1,11 +1,12 @@
 {
-  "scope": "Production build and route/browser evidence cover these exact constructor artifacts; documentation and verification tooling can be updated separately.",
+  "scope": "Production build and route/browser evidence cover the exact runtime content/reader/route artifacts. The ingestion adapter additionally passed UTC-host reproduction after the calendar correction; its output is unchanged.",
   "sha256": {
-    "scripts/ingest-constructor-content.py": "ea09d112066fb182dac57d643a429b4a97072ca874e3a4a6af811d0d56e3159d",
+    "scripts/ingest-constructor-content.py": "e88947b386f1304a8695f3e297f1453b2197cf5f201da01c8a3e9691cfcce57b",
     "apps/web/src/components/editorial/constructor-encyclopedia.json": "e5168e4b09cdddfe7f87b232d00ec4dc71543d1599ce7bf2b6b86ac1d4a112d2",
     "apps/web/src/components/editorial/constructor-encyclopedia.ts": "08c5abcc0e77561a52d12cdae0f80b70732a6d8a78f87ff8bd267963bd912c38",
     "apps/web/src/components/editorial/constructor-history.tsx": "7cbff66ec8d062945a6a41885a432d20d48b734606dcbc203c256dcadbb87713",
     "apps/web/src/components/editorial/constructor-history.module.css": "27411a4de918ad0310c36b08585149ddea98ee5c82c7631bebfa4d3b0472696f",
-    "apps/web/src/app/[locale]/constructors/[id]/page.tsx": "474c392d0c9f331828f4eb4366ef677fb4682f810a540058934cc8e3844f42ce"
+    "apps/web/src/app/[locale]/constructors/[id]/page.tsx": "474c392d0c9f331828f4eb4366ef677fb4682f810a540058934cc8e3844f42ce",
+    "scripts/prepare-constructor-content.py": "3b337a5659a846ac92ec4f1cfd2342ab192ecf3f93278b4fbe7853a1236f4418"
   }
 }

@@ -3,6 +3,8 @@ import json
 import re
 from pathlib import Path
 import unittest
+from datetime import date, datetime, timezone
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / 'docs/editorial/constructors/encyclopedia-187'
@@ -12,6 +14,14 @@ spec.loader.exec_module(review)
 
 
 class ConstructorHistoryTest(unittest.TestCase):
+    def test_research_calendar_is_host_independent_and_still_rejects_future_dates(self):
+        self.assertEqual(review.archive_day(datetime(2026,12,2,22,tzinfo=timezone.utc)),date(2026,12,3))
+        self.assertEqual(review.archive_day(datetime(2026,12,2,21,tzinfo=timezone.utc)),date(2026,12,2))
+        dossier=review.all_dossiers()[0]
+        with patch.object(review,'archive_day',return_value=date(2020,1,1)):
+            with self.assertRaisesRegex(ValueError,'Future source access'):
+                review.validate([dossier])
+
     def setUp(self):
         self.dossiers = json.loads((BASE/'historical.json').read_text())['dossiers']
         self.checkpoint = json.loads((BASE/'checkpoint.json').read_text())

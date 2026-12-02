@@ -83,7 +83,7 @@ def main():
     parser.add_argument('--check',action='store_true')
     args=parser.parse_args()
     bundle=build()
-    if any(date.fromisoformat(e['verified_on']) > date.today() for e in bundle['editions']):
+    if any(date.fromisoformat(e['verified_on']) > manuscripts.archive_day() for e in bundle['editions']):
         raise ValueError('Future source check')
     payload=json.dumps(bundle,ensure_ascii=False,indent=2)+'\n'
     if args.check:

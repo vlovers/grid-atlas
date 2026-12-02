@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
 """Prepare constructor manuscripts and evidence requests for the shared editorial pipeline."""
 import argparse
-from datetime import date
+from datetime import date, datetime
 import hashlib
 import json
 import re
 from urllib.parse import urlparse
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / 'docs/editorial/constructors/encyclopedia-187'
+
+
+def archive_day(instant=None):
+    """Date-only research observations use the archive's calendar, not host TZ."""
+    return (instant or datetime.now(ZoneInfo('Europe/Kyiv'))).astimezone(ZoneInfo('Europe/Kyiv')).date()
 
 
 def revision(dossier):
@@ -105,7 +111,7 @@ def validate(dossiers):
                 raise ValueError('Invalid source URL')
             if not all(source.get(k, '').strip() for k in ('publisher','title','locator')):
                 raise ValueError('Incomplete provenance')
-            if source['accessed_on'] is not None and date.fromisoformat(source['accessed_on']) > date.today():
+            if source['accessed_on'] is not None and date.fromisoformat(source['accessed_on']) > archive_day():
                 raise ValueError('Future source access')
         for s in d['sections']:
             if not s['en'].strip() or not s['uk'].strip() or not s['source_indices']:
