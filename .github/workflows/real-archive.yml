@@ -14,6 +14,7 @@ on:
       - 'scripts/import-f1db.sh'
       - 'scripts/verify-real-archive.py'
       - 'scripts/audit-encyclopedia.py'
+      - 'scripts/audit-encyclopedia-routes.py'
       - 'scripts/audit-circuit-research-archive.py'
       - 'tests/test_circuit_research_archive.py'
       - 'tests/test_import_identity_details.py'
@@ -51,6 +52,7 @@ on:
       - 'scripts/import-f1db.sh'
       - 'scripts/verify-real-archive.py'
       - 'scripts/audit-encyclopedia.py'
+      - 'scripts/audit-encyclopedia-routes.py'
       - 'scripts/audit-circuit-research-archive.py'
       - 'tests/test_circuit_research_archive.py'
       - 'scripts/select-real-archive-stress.py'
@@ -191,6 +193,7 @@ jobs:
             sleep 1
           done
           python3 scripts/audit-encyclopedia.py --archive /tmp/grid-atlas-f1db/f1db-json-splitted.zip --checksums /tmp/grid-atlas-f1db/checksums_sha256.txt --api-url http://127.0.0.1:3350/api --web-url http://127.0.0.1:3351 --output /tmp/encyclopedia-coverage.json
+          python3 scripts/audit-encyclopedia-routes.py --web-url http://127.0.0.1:3351 --output /tmp/encyclopedia-routes.json
       - name: Select real high-degree and long-name cases
         run: python3 scripts/select-real-archive-stress.py
       - name: Test actual imported archive via production web browser
@@ -203,6 +206,7 @@ jobs:
           path: |
             /tmp/encyclopedia-coverage.json
             /tmp/circuit-research-archive.json
+            /tmp/encyclopedia-routes.json
             test-results/
           retention-days: 14
       - name: Upload real archive browser failure evidence

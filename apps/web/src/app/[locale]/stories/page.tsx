@@ -5,13 +5,13 @@ import { editorialStoryPreviews } from '@/components/stories/editorial-previews'
 import { releasePilots, journeyYears } from '@/components/stories/release-model';
 import { resolveReleaseDriver } from '@/components/stories/release-data';
 import { MotorsportArt } from '@/components/stories/motorsport-art';
-import { routeMetadata, pageStructuredData, serializeJsonLd, siteOrigin } from '@/lib/seo';
+import { routeMetadata, withSocial, pageStructuredData, serializeJsonLd, siteOrigin } from '@/lib/seo';
 import styles from '@/components/stories/release.module.css';
 export const dynamic = 'force-dynamic';
 type Props = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
-  return { ...routeMetadata(locale, '/stories'), title: locale === 'uk' ? 'Історії пілотів' : 'Driver stories', description: locale === 'uk' ? 'П’ять маршрутів історією Формули-1: сезони, команди та протоколи гонок.' : 'Five journeys through Formula 1: seasons, constructors and race evidence.' };
+  return withSocial(locale, '/stories', { ...routeMetadata(locale, '/stories'), title: locale === 'uk' ? 'Історії пілотів' : 'Driver stories', description: locale === 'uk' ? 'П’ять маршрутів історією Формули-1: сезони, команди та протоколи гонок.' : 'Five journeys through Formula 1: seasons, constructors and race evidence.' });
 }
 export default async function Stories({ params }: Props) {
   const { locale: raw } = await params, locale = raw === 'en' ? 'en' : 'uk', uk = locale === 'uk';
