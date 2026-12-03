@@ -6,7 +6,7 @@ The owner explicitly authorized merging and publication in the release-finalizat
 
 - Latest main inspected: `f0641a50f83432870524622656fc6f2ac3a413e6`.
 - PR #425: `ee58d5bcea67d9e2f81a8e7cb87bc04ca58f6711`, 78 circuit dossiers.
-- PR #427: `5cace2dedcb5d77c0e56252762e2e248bb6014db`, existing release-agent SEO/mobile convergence and final handoff.
+- PR #427: `a596601494f5c29eda0eb40d6efa4e8009cb2114`, existing release-agent SEO/mobile convergence and final handoff.
 - PR #426 original constructor handoff: `e9f9505ec0c12cc5718dd1e8b5e2e875a042a305`, 187 constructor dossiers. The existing branch now contains both other candidates and the conflict resolution. No replacement branch or batch PR was created.
 
 The release agent inspected original base-to-head changes, identity joins, source gates, EN/UK readers, media boundaries, statistics contracts and overlapping metadata. This is an automated engineering assessment, not a fabricated human or independent-agent approval. The main integration conflict was constructor metadata: retained all historical reader wiring and EN/UK descriptions from #426, while preserving #427's season-qualified titles for same-named constructors and canonical/social metadata.
@@ -35,7 +35,7 @@ The first ordinary browser run overlapped a final rebuild and is not acceptance 
 
 1. Confirm main still equals the reviewed baseline, and all required checks pass on the exact relevant heads.
 2. Merge **#425** using a merge commit, matching head `ee58d5bcea67d9e2f81a8e7cb87bc04ca58f6711`.
-3. Retarget **#427** from the circuit branch to `main`; merge with a merge commit matching `5cace2dedcb5d77c0e56252762e2e248bb6014db` after its checks pass.
+3. Retarget **#427** from the circuit branch to `main`; merge with a merge commit matching `a596601494f5c29eda0eb40d6efa4e8009cb2114` after its checks pass.
 4. Merge **#426** with its exact final combined head after all combined checks pass. It contains both preceding heads, so preserve the already resolved constructor metadata rather than reapplying one branch's file wholesale.
 5. Fetch resulting main and compare its Git tree to the validated combined candidate. Record all merge SHAs and the exact release SHA. A merge commit can differ from the validation commit while containing the identical verified tree; record that distinction explicitly.
 
@@ -66,3 +66,5 @@ Run on the authorized host if its API is private. The command uses GET only, ver
 Before changing traffic, capture the actual live release SHA/artifact and its startup/configuration reference. On failed readiness, dossier, source, language or SEO verification, restore that previous compatible artifact through the same existing supervisor/provider mechanism, verify readiness and public smoke, and withdraw the failed release's acceptance. Do not reverse append-only SQL migrations or restore a database without explicit data-loss authorization. These PRs add no migrations, so application rollback should not require a data restore once compatibility is confirmed.
 
 If code rollback on main is also needed, create reviewed revert commits for the three actual merge commits in reverse order (#426, #427, #425), preserving other merged work. Do not reset or force-push main. Keep the failed and rollback receipts, deployed SHA and incident notes; do not rewrite them into a successful publication claim.
+
+PR #425 merged with owner authorization as `4d29cba1a4fe2e0a79712975aaf0e2bcfb06414f`. The combined branch includes latest main and PR #427’s final target-size specificity fix (`a5966014`), preserving driver milestone-year layout; no unrelated design reboot is included. The initial genuine-archive browser run was interrupted by the parallel circuit process’s global server cleanup, so it is not recorded as a successful full run. The repeat uses the same tests with manually owned production servers and a temporary config that only disables automatic server spawning; no assertions, projects or test cases are removed.
