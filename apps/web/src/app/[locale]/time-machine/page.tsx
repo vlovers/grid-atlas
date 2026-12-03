@@ -1,7 +1,8 @@
 import { EditorialSelect } from '@/components/editorial/select';
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, getLocale } from "next-intl/server";
+import { routeMetadata, withSocial } from "@/lib/seo";
 import { Link } from "@/i18n/navigation";
 import { getData, type CatalogueEntity, type Season } from "@/lib/api";
 import {
@@ -38,7 +39,8 @@ const validId = (value: unknown): value is string =>
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("UI");
-  return { title: t("timeMachineTitle"), description: t("timeMachineLead") };
+  const locale = await getLocale();
+  return withSocial(locale, "/time-machine", { ...routeMetadata(locale, "/time-machine"), title: t("timeMachineTitle"), description: t("timeMachineLead") });
 }
 
 function formatCount(value: number, locale: string) {

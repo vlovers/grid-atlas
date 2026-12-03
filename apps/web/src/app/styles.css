@@ -105,3 +105,6 @@ html[lang=uk] .page :is(h1,h2,h3) { letter-spacing: -.015em; line-height: 1.12; 
 html { font-synthesis: none; }
 html[lang=uk] :is(h1,h2,h3) { letter-spacing: 0; line-height: 1.16; }
 :is(h1,h2,h3) { word-break: normal; overflow-wrap: anywhere; min-width: 0; }
+
+/* WCAG 2.2 AA target size (2.5.8): links in dense tables and lists are at least 24px tall. */
+.page td a,.page th a,.page li>a,.page dd>a,main li>a,nav li>a,a[target="_blank"][rel~="noopener"]{display:inline-flex;align-items:center;min-block-size:24px}

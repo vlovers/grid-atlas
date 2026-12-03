@@ -18,7 +18,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { existsSync } from 'node:fs';
 import { extractClaims, loadCorpus, missingTokens } from '../packages/editorial-evidence/src/index.ts';
-import { circuitEditionDigest } from '../apps/web/src/components/editorial/circuit-release.ts';
+import { circuitEditionDigest, isCircuitEditionApproved } from '../apps/web/src/components/editorial/circuit-release.ts';
 const root = resolve(import.meta.dirname, '..');
 const ev = join(root, 'docs/editorial/circuit-evidence');
 const load = p => JSON.parse(readFileSync(p, 'utf8'));
@@ -34,7 +34,8 @@ const sha = s => createHash('sha256').update(s).digest('hex');
 const f1db = load(join(root, 'docs/editorial/circuit-completion/archive/f1db-v2026.17.0-circuit-facts.json')).source.release;
 const status0 = Object.values(load(join(ev, 'source-status.json')));
 const urlToHash = new Map(status0.filter(r => r.text_sha256).map(r => [r.url, r.text_sha256]));
-const snapshot = u => { const h = urlToHash.get(u); const f = h && join(root, '.grid-atlas/source-snapshots', `${h}.txt`); return f && existsSync(f) ? readFileSync(f, 'utf8') : ''; };
+const snapshotDirectory = process.env.GRID_ATLAS_SOURCE_SNAPSHOTS || join(root, '.grid-atlas/source-snapshots');
+const snapshot = u => { const h = urlToHash.get(u); const f = h && join(snapshotDirectory, `${h}.txt`); if (!f || !existsSync(f)) return ''; const text = readFileSync(f, 'utf8'); if (sha(text) !== h) throw new Error('Source snapshot checksum mismatch'); return text; };
 const blocks = loadCorpus(root).blocks;
 const claimText = new Map(blocks.flatMap(extractClaims).map(c => [c.claim_id, c.en]));
 const circuitUrls = {};
@@ -85,7 +86,11 @@ for (const id of ids) {
     checks: { dataset_conflicts: 0, unsupported_claims: 0, unresolved_claims: 0, en_uk_parity: true } });
 }
 status.counts = { circuits: ids.length, eligible: status.eligible.length, blocked: Object.keys(status.blocked).length };
-if (process.argv.includes('--check')) { console.log(JSON.stringify(status.counts)); process.exit(0); }
+if (process.argv.includes('--check')) {
+  const editionMismatches = status.eligible.filter(id => !isCircuitEditionApproved(id));
+  console.log(JSON.stringify({ ...status.counts, edition_mismatches: editionMismatches.length }));
+  process.exit(status.counts.blocked || editionMismatches.length ? 1 : 0);
+}
 release.editions = editions.sort((a, b) => a.circuit_id.localeCompare(b.circuit_id));
 writeFileSync(releasePath, `${JSON.stringify(release, null, 2)}\n`);
 writeFileSync(join(ev, 'release-status.json'), `${JSON.stringify(status, null, 1)}\n`);

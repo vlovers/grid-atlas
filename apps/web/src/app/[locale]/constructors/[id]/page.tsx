@@ -17,11 +17,12 @@ import { getLocale, getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import { entitySeo } from '@/lib/entity-seo';
 import { getData } from '@/lib/api';
 import { IdentityFacts, type IdentityDetails } from '@/components/identity-facts';
 import { constructorHistory } from '@/components/editorial/constructor-encyclopedia';
 import { ConstructorHistory } from '@/components/editorial/constructor-history';
-import { routeMetadata } from '@/lib/seo';
+import { routeMetadata, withSocial } from '@/lib/seo';
 export const dynamic = 'force-dynamic';
 type Profile = { id: string; name: string; external_id: string; result_entries: number; races: number; seasons: number; first_season: number | null; last_season: number | null; wins: number; podium_finishes: number; driver_points: string | null; points_missing: number };
 type Season = { year: number; races: number; wins: number; podium_finishes: number; driver_points: string | null; points_missing: number };
@@ -33,20 +34,19 @@ type ConstructorCareer = {
     first_win: { race: { id: string; name: string; year: number } } | null };
 };
 type Lineage = { id: string; subject_id: string; subject_name: string; object_id: string; object_name: string; relation_type: string; effective_year: number | null; source_url: string; source_title: string; source_publisher: string; evidence_note: string };
-type Props = { params: Promise<{ id: string }>; searchParams: Promise<{ season?: string | string[] }> };
+type Props = { params: Promise<{ id: string; locale: string }>; searchParams: Promise<{ season?: string | string[] }> };
 const valid = (id: string) => /^[1-9][0-9]*$/.test(id) && Number(id) <= 2147483647;
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations('UI');
-  const { id } = await params;
+  const { id, locale } = await params;
   if (!valid(id)) return { title: t('constructorMissing') };
   const data = await getData<Profile>(`/api/constructors/${id}`);
-  const locale = await getLocale() as 'en' | 'uk';
   const history = data[0] ? constructorHistory(data[0].external_id) : null;
-  const title = data[0] ? `${data[0].name} — ${t('constructor')}` : t('constructorMissing');
-  const description = history?.sections[0].body[locale].replace(/\s+/g,' ').slice(0,180).replace(/\s+\S*$/,'');
-  return { ...routeMetadata(locale,`/constructors/${id}`), title, ...(description ? { description,
-    openGraph: { title, description, type: 'article', locale: locale==='uk'?'uk_UA':'en_GB' },
-    twitter: { card: 'summary', title, description } } : {}) };
+  // Keep #427's disambiguated identity title and #426's localized historical description.
+  const title = (await entitySeo('constructors', id, locale)).title;
+  const description = history?.sections[0].body[locale === 'uk' ? 'uk' : 'en'].replace(/\s+/g,' ').slice(0,180).replace(/\s+\S*$/,'');
+  const metadata = withSocial(locale, `/constructors/${id}`, { ...routeMetadata(locale,`/constructors/${id}`), title, ...(description ? { description } : {}) });
+  return { ...metadata, ...(history ? { openGraph: { ...metadata.openGraph, type: 'article' } } : {}) };
 }
 export default async function ConstructorProfile({ params, searchParams }: Props) {
   const t = await getTranslations('UI');
