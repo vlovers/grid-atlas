@@ -18,18 +18,23 @@ class Head(HTMLParser):
         super().__init__()
         self.lang = None; self.title = ''; self.meta = {}; self.links = []; self.hrefs = []; self.h1 = 0; self.ld = []
         self._title = False; self._seen_title = False; self._ld = False; self._buf = ''
+        self._busy_sections = []
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == 'section': self._busy_sections.append(a.get('aria-busy') == 'true')
         if tag == 'html': self.lang = a.get('lang')
         elif tag == 'title' and not self._seen_title: self._title = self._seen_title = True  # the first one is the document title; SVG titles follow
         elif tag == 'meta' and (a.get('name') or a.get('property')): self.meta[a.get('name') or a.get('property')] = a.get('content', '')
         elif tag == 'link': self.links.append(a)
         elif tag == 'a' and a.get('href'): self.hrefs.append(a['href'])
-        elif tag == 'h1': self.h1 += 1
+        # Next streams a temporary aria-busy loading section followed by the
+        # resolved page. Its loading heading is removed when the boundary resolves.
+        elif tag == 'h1' and not any(self._busy_sections): self.h1 += 1
         elif tag == 'script' and a.get('type') == 'application/ld+json': self._ld = True; self._buf = ''
 
     def handle_endtag(self, tag):
+        if tag == 'section' and self._busy_sections: self._busy_sections.pop()
         if tag == 'title': self._title = False
         elif tag == 'script' and self._ld: self.ld.append(self._buf); self._ld = False
 

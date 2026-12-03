@@ -47,7 +47,7 @@ export function routeMetadata(locale: string, path: string, noindex = false): Me
  */
 export function withSocial(locale: string, path: string, meta: Metadata): Metadata {
   const origin = siteOrigin();
-  const title = typeof meta.title === 'string' ? meta.title : undefined;
+  const title = typeof meta.title === 'string' ? meta.title : meta.title && 'absolute' in meta.title ? meta.title.absolute : meta.title && 'default' in meta.title ? meta.title.default : undefined;
   const description = meta.description ?? undefined;
   const lang = locale === 'uk' ? 'uk_UA' : 'en_GB';
   return {

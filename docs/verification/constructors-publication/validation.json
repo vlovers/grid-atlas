@@ -1,0 +1,60 @@
+{
+  "recorded_at": "2026-12-02T23:03:53.820939+00:00",
+  "runtime_commit": "92e6fa3875f2bff4f2f679ef9fb711d724a4dc85",
+  "ingestion_calendar_fix": "Verified with UTC host; runtime/data artifact unchanged",
+  "environment": "Node 24.21.0; pnpm 10.18.3; Python 3.13.2; disposable PostgreSQL 17; full F1DB v2026.17.0 import",
+  "checks": [
+    {
+      "command": "pnpm check",
+      "result": "PASS",
+      "test_count": null,
+      "log_sha256": "8ffb8408c14e55c6853c5bdbad6863c33376cc7c88c4597e647167cffaf8869d"
+    },
+    {
+      "command": "pnpm lint",
+      "result": "PASS",
+      "test_count": null,
+      "log_sha256": "20aebf9120dacadf49228afaf8c5098a024b80793ed6dec145a25927e2f394ba"
+    },
+    {
+      "command": "GRID_ATLAS_NEXT_DIST_DIR=.next-test pnpm typecheck",
+      "result": "PASS",
+      "test_count": null,
+      "log_sha256": "b5c3d5ba07121b35b686bcfa4e9a93cdb83054bd2c94858f50f8e0da686c2505"
+    },
+    {
+      "command": "TZ=UTC pnpm test",
+      "result": "PASS",
+      "test_count": 908,
+      "log_sha256": "8ec5ed5eef8306a6a6b65e22c8c5f615fa7c7ba11cd1f38caf65cb7e324101a4"
+    },
+    {
+      "command": "TZ=UTC python3 -m unittest discover -s tests -v",
+      "result": "PASS",
+      "test_count": 483,
+      "log_sha256": "ea01a2d386939cf50cf0d6e8046036e2417495ed0dde60f79adef13547ad26f9"
+    },
+    {
+      "command": "GRID_ATLAS_NEXT_DIST_DIR=.next-test pnpm build",
+      "result": "PASS",
+      "test_count": null,
+      "log_sha256": "52436508311258dd039fe1a2f6009b4facf7cc39570bb6c9bbfade7211039f1f"
+    },
+    {
+      "command": "pnpm test:integration",
+      "result": "PASS (99 passed; 1 existing opt-in legacy driver publisher test skipped)",
+      "test_count": 100,
+      "log_sha256": "39659f5216de55b6e439cb1ec7b8e0efa6279c82923d21c124de793cb3a8b5a2"
+    },
+    {
+      "command": "GRID_ATLAS_NEXT_DIST_DIR=.next-test pnpm exec playwright test",
+      "result": "PASS",
+      "test_count": 550,
+      "log_sha256": "474d68ef22ba94f988b063ef941438cf65ce951309d6dc85561ecc8d756f8037"
+    }
+  ],
+  "pr": "https://github.com/vlovers/grid-atlas/pull/426",
+  "actually_deployed": 0,
+  "independent_engineering_review": "Not claimed; requested through integration PR / release coordination",
+  "merge_deployment_approval": "Required from owner"
+}

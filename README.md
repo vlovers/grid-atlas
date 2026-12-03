@@ -4,6 +4,10 @@ A source-backed Formula 1 historical encyclopedia, with searchable drivers, cons
 
 The public beta is in preparation. The archive uses pinned **F1DB v2026.17.0**, covering 1950–2026 through that release, rather than live updates. The interface defaults to Ukrainian at `/uk`, with English at `/en`. Unprefixed routes redirect to Ukrainian; imported names, identifiers and historical evidence are unchanged. Lineage is independently reviewed editorial data: proposed and rejected claims are never public. The 2021 Racing Point → Aston Martin candidate remains **proposed**.
 
+## Authorized encyclopedia release
+
+The owner authorized the unified 78-circuit / 187-constructor release on 3 December 2026. Historical content uses source-checked, digest-bound automated editions; human historical/editorial/localization signatures are not required. Media licensing and security controls are unchanged. The combined release, engineering findings, merge order, production verification and rollback boundaries are recorded in [the release evidence](docs/verification/encyclopedia-release/README.md). Local/CI rendering is not public deployment: consult the actual deployed-origin receipt before claiming publication. Older workflow sections below describe separate legacy SQL/research lanes and do not override this owner policy.
+
 ## Documentation
 
 Start with the [documentation guide](docs/README.md) for current architecture, product status, data provenance, editorial and media review policies, operations, and dated historical evidence. Old audits and screenshots document the state at the time they were captured; they are not current release approvals.

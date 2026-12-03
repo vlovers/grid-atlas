@@ -20,6 +20,9 @@ import type { Metadata } from 'next';
 import { entitySeo } from '@/lib/entity-seo';
 import { getData } from '@/lib/api';
 import { IdentityFacts, type IdentityDetails } from '@/components/identity-facts';
+import { constructorHistory } from '@/components/editorial/constructor-encyclopedia';
+import { ConstructorHistory } from '@/components/editorial/constructor-history';
+import { routeMetadata, withSocial } from '@/lib/seo';
 export const dynamic = 'force-dynamic';
 type Profile = { id: string; name: string; external_id: string; result_entries: number; races: number; seasons: number; first_season: number | null; last_season: number | null; wins: number; podium_finishes: number; driver_points: string | null; points_missing: number };
 type Season = { year: number; races: number; wins: number; podium_finishes: number; driver_points: string | null; points_missing: number };
@@ -37,8 +40,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations('UI');
   const { id, locale } = await params;
   if (!valid(id)) return { title: t('constructorMissing') };
-  // Shared with the layout metadata so the page title carries the same season span that keeps same-named constructors distinct.
-  return { title: (await entitySeo('constructors', id, locale)).title };
+  const data = await getData<Profile>(`/api/constructors/${id}`);
+  const history = data[0] ? constructorHistory(data[0].external_id) : null;
+  // Keep #427's disambiguated identity title and #426's localized historical description.
+  const title = (await entitySeo('constructors', id, locale)).title;
+  const description = history?.sections[0].body[locale === 'uk' ? 'uk' : 'en'].replace(/\s+/g,' ').slice(0,180).replace(/\s+\S*$/,'');
+  const metadata = withSocial(locale, `/constructors/${id}`, { ...routeMetadata(locale,`/constructors/${id}`), title, ...(description ? { description } : {}) });
+  return { ...metadata, ...(history ? { openGraph: { ...metadata.openGraph, type: 'article' } } : {}) };
 }
 export default async function ConstructorProfile({ params, searchParams }: Props) {
   const t = await getTranslations('UI');
@@ -54,6 +62,7 @@ export default async function ConstructorProfile({ params, searchParams }: Props
   ]);
   const locale = await getLocale() as 'uk' | 'en';
   const team = profiles[0];
+  const history = team ? constructorHistory(team.external_id) : null;
   const career = careers[0];
   const driverYears = new Map<string, { id: string; name: string; years: Set<number> }>();
   for (const row of career?.participation ?? []) {
@@ -75,7 +84,7 @@ export default async function ConstructorProfile({ params, searchParams }: Props
   return <section className={`page ${styles.dossier}`} data-testid="constructor-dossier">
     <EditorialHero title={team.name} eyebrow={`${storyCopy[locale].constructorHeader} / ${team.external_id}`}
       context={<><span>{range}</span>{identities[0]?.fields.country && <span>{identities[0].fields.country}</span>}</>}
-      lead={e.constructorLead} media={<EditorialMedia assets={mediaPublication.assets as MediaAsset[]} subject={{ type: 'constructor', id: team.external_id }} title={team.name} years={range} locale={locale}><RecordGraphic rows={seasons.map(season => ({ year: season.year, records: season.races, wins: season.wins }))} label={locale === 'uk' ? 'Зафіксовані гонки' : 'Recorded races'} winsLabel={glossary[locale].wins} locale={locale} /></EditorialMedia>}
+      lead={history ? history.sections[0].body[locale].split(/(?<=[.!?])\s+/)[0] : e.constructorLead} media={<EditorialMedia assets={mediaPublication.assets as MediaAsset[]} subject={{ type: 'constructor', id: team.external_id }} title={team.name} years={range} locale={locale}><RecordGraphic rows={seasons.map(season => ({ year: season.year, records: season.races, wins: season.wins }))} label={locale === 'uk' ? 'Зафіксовані гонки' : 'Recorded races'} winsLabel={glossary[locale].wins} locale={locale} /></EditorialMedia>}
       actions={<><a href={selectedSeason ? "#constructor-season" : "#constructor-archive"}>{e.seasons} ↓</a>{firstRecordedSeason && <Link href={`/explorer/constructors/${id}?year=${firstRecordedSeason.year}`}>{e.atlas} ↗</Link>}</>}
       statistics={[{ label: t('seasons'), value: format(team.seasons) }, { label: t('races'), value: format(team.races) }, { label: t('wins'), value: format(team.wins) }, { label: t('driverPodiums'), value: format(team.podium_finishes) }]} scope={e.recordScope} />
     <SourceAttribution locale={locale} />
@@ -84,7 +93,12 @@ export default async function ConstructorProfile({ params, searchParams }: Props
       ...(career?.milestones.first_win ? [{ id: 'first-win', eyebrow: locale === 'uk' ? 'ПЕРША ПЕРЕМОГА' : 'FIRST WIN', title: career.milestones.first_win.race.name, detail: String(career.milestones.first_win.race.year), href: `/${locale}/races/${career.milestones.first_win.race.id}` }] : []),
       ...[...seasons].sort((a,b) => b.wins-a.wins || a.year-b.year).slice(0,2).map((season,i) => ({ id: `season-${season.year}`, eyebrow: i === 0 ? (locale === 'uk' ? 'НАЙБІЛЬШЕ ПЕРЕМОГ' : 'MOST WINS') : (locale === 'uk' ? 'ЩЕ ОДИН СЕЗОН' : 'ANOTHER SEASON'), title: String(season.year), detail: `${locale === 'uk' ? 'Перемоги' : 'Wins'}: ${season.wins} · ${locale === 'uk' ? 'Гонки' : 'Races'}: ${season.races}`, href: `/${locale}/constructors/${id}?season=${season.year}#constructor-season` }))
     ]} />
-    <EditorialTabs label={e.contents} items={[{ id: 'constructor-archive-portrait', label: e.overview }, { id: 'constructor-key-eras', label: e.seasons }, ...(selectedSeason ? [{ id: 'constructor-season', label: e.drivers }] : []), { id: 'constructor-classifications', label: e.classifications }, { id: 'constructor-archive', label: e.archive }]} />
+    <EditorialTabs label={e.contents} items={[...(history ? [{ id: 'constructor-history', label: locale === 'uk' ? 'Історія' : 'History' }] : []), { id: 'constructor-archive-portrait', label: e.overview }, { id: 'constructor-key-eras', label: e.seasons }, ...(selectedSeason ? [{ id: 'constructor-season', label: e.drivers }] : []), { id: 'constructor-classifications', label: e.classifications }, { id: 'constructor-archive', label: e.archive }]} />
+    {history && <ConstructorHistory article={history} locale={locale} links={[
+      ...(firstRecordedSeason ? [{ href: `/seasons/${firstRecordedSeason.year}`, label: `${locale === 'uk' ? 'Сезон' : 'Season'} ${firstRecordedSeason.year}` }] : []),
+      ...(career?.milestones.first_win ? [{ href: `/races/${career.milestones.first_win.race.id}`, label: `${career.milestones.first_win.race.year} · ${career.milestones.first_win.race.name}` }] : []),
+      ...drivers.slice(0,3).map(driver=>({ href: `/drivers/${driver.id}`, label: driver.name })),
+    ]} />}
     <section className={styles.portrait} aria-labelledby="constructor-archive-portrait" data-testid="constructor-archive-portrait">
       <SectionHeading kicker={e.overview} id="constructor-archive-portrait" title={locale === 'uk' ? 'Історія конструктора за сезонами' : 'Constructor history across seasons'} />
       <p>{locale === 'uk'
