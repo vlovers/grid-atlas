@@ -10,6 +10,19 @@ from pathlib import Path
 SCRIPT = Path(__file__).resolve().parents[1] / 'scripts/audit-encyclopedia-routes.py'
 
 
+class StreamedHeadingTests(unittest.TestCase):
+    def test_loading_heading_is_not_counted_as_a_second_resolved_heading(self):
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('route_head',SCRIPT)
+        module=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        loading='<section aria-busy="true"><h1>Time Machine</h1></section>'
+        parser=module.Head();parser.feed(loading+'<div hidden><section><h1>Time Machine</h1></section></div>')
+        self.assertEqual(parser.h1,1)
+        parser=module.Head();parser.feed(loading+'<h1>One</h1><h1>Two</h1>')
+        self.assertEqual(parser.h1,2,'real duplicate headings must still fail')
+
+
 def page(base, loc, path, *, canonical=True, alts=True, og=True, lang=None, desc='Description {p}', title='Title {p}', switch=True, h1=1, extra=''):
     other = 'uk' if loc == 'en' else 'en'
     me, counter = f'{base}/{loc}{path}', f'{base}/{other}{path}'

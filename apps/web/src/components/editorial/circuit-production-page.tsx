@@ -17,8 +17,8 @@ import { CircuitReviewedArticle } from '@/components/editorial/circuit-reviewed-
 import { catalogueParams, pageHref, type CatalogueParams } from '@/lib/catalogue';
 import styles from '@/app/[locale]/circuits/[id]/circuit.module.css';
 import { circuitReaderDescription } from './circuit-reader-cohort';
-import { CircuitBiography, CircuitMoments } from './circuit-narrative';
-import { CircuitDossierSections } from './circuit-dossier-sections';
+import { CircuitBiography, CircuitMoments, AutomatedVerificationNote } from './circuit-narrative';
+import { CircuitDossierSections, hasPublishedCircuitDossier } from './circuit-dossier-sections';
 import { CircuitResultStatistics } from './circuit-result-statistics';
 
 const CIRCUIT_PAGE_SIZE = 25;
@@ -74,6 +74,7 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
     <section id="circuit-biography" tabIndex={-1}>
       {!publishedArticle && <CircuitBiography circuitId={circuit.external_id} locale={lang} allowExpandedEdition={false} />}
       {!publishedArticle && <CircuitDossierSections circuitId={circuit.external_id} locale={lang} />}
+      {!publishedArticle && hasPublishedCircuitDossier(circuit.external_id) && <AutomatedVerificationNote locale={lang} />}
       <CircuitRecordIntroduction model={reading} name={circuit.name} locale={lang} />
       {identities[0] && <details open><summary>{uk ? 'Ідентичність у джерелі' : 'Identity in the source'}</summary><IdentityFacts identity={identities[0]} locale={lang} /></details>}
       <details data-testid="circuit-evidence-gaps"><summary>{uk ? 'Відомості, що потребують додаткових джерел' : 'Facts requiring additional sources'}</summary>
@@ -85,7 +86,9 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
     {!publishedArticle && <p data-testid="circuit-article-status">
       {reviewed?.status === 'unavailable'
         ? (uk ? 'Редакційна стаття тимчасово недоступна. Архівні відомості можна дослідити нижче.' : 'The editorial article is temporarily unavailable. Explore the archive records below.')
-        : (uk ? 'Опублікованої редакційної статті ще немає. Нижче наведено архівні відомості.' : 'A published editorial article is not available yet. Explore the archive records below.')}
+        : hasPublishedCircuitDossier(circuit.external_id)
+          ? (uk ? 'Історичне досьє доступне після автоматизованої перевірки джерел і даних F1DB.' : 'The historical dossier is available following automated source and F1DB verification.')
+          : (uk ? 'Опублікованої редакційної статті ще немає. Нижче наведено архівні відомості.' : 'A published editorial article is not available yet. Explore the archive records below.')}
     </p>}
     {!publishedArticle && <section id="circuit-moments" tabIndex={-1}><CircuitMoments circuitId={circuit.external_id} locale={lang} history={history} allowExpandedEdition={false} /></section>}
     <CircuitReadingJourney model={reading} circuitId={id} name={circuit.name} locale={lang} />

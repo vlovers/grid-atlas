@@ -5,6 +5,12 @@ import { routeMetadata, withSocial } from '../apps/web/src/lib/seo.ts';
 const original = process.env.SITE_URL;
 const restore = () => { if (original === undefined) delete process.env.SITE_URL; else process.env.SITE_URL = original; };
 
+test('absolute localized home titles also populate social metadata',()=>{
+  const meta=withSocial('uk','/',{title:{absolute:'Атлас історії'},description:'Історія Формули-1'});
+  assert.equal(meta.openGraph.title,'Атлас історії');
+  assert.equal(meta.twitter.title,'Атлас історії');
+});
+
 test('shared links carry the page title, description, canonical URL and language', () => {
   process.env.SITE_URL = 'https://atlas.example';
   try {
