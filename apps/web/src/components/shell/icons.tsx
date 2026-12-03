@@ -5,6 +5,7 @@ const Icon = ({ children }: { children: ReactNode }) => (
   <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">{children}</svg>
 );
 export const icons = {
+  home: <Icon><path d="M4 11.5 12 4l8 7.5" /><path d="M6 10v9.5h12V10" /><path d="M10 19.5v-5h4v5" /></Icon>,
   stories: <Icon><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z" /><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z" /></Icon>,
   drivers: <Icon><circle cx="12" cy="8" r="3.5" /><path d="M5 20c.8-3.6 3.4-5.5 7-5.5s6.2 1.9 7 5.5" /></Icon>,
   constructors: <Icon><path d="M3 18h18" /><path d="M5 18V9l7-4 7 4v9" /><path d="M9 18v-5h6v5" /></Icon>,

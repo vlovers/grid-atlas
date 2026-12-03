@@ -33,3 +33,7 @@
 @media (forced-colors: active) {
   .records, .wins { animation: none; }
 }
+
+.tick, .tickYear { fill: var(--muted); font: 500 11px var(--font-sans); font-variant-numeric: tabular-nums; }
+.tickYear { font-size: 12px; }
+.grid { stroke: var(--line); }

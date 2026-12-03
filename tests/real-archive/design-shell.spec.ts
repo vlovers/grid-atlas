@@ -27,7 +27,7 @@ for (const locale of ['en', 'uk'] as const) {
         const bg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
         expect(luminance(bg) > 0.5).toBe(scheme === 'light');
         await expect(page.getByRole('heading', { level: 1 })).toContainText('Senna');
-        await expect(page.getByTestId('statistic-strip').locator('dd')).toHaveCount(4);
+        await expect(page.getByTestId("statistic-strip").locator("dd")).toHaveCount(3);
         const ink = await colour(page, 'h1', 'color');
         const muted = await colour(page, '[data-testid="editorial-hero"] p', 'color');
         const accent = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--accent-ink').trim());

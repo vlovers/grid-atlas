@@ -17,10 +17,11 @@ export function RecordGraphic({ rows, label, winsLabel, locale }: {
   return <div className={styles.graphic} data-testid="profile-record-graphic">
     <p className={styles.label}>{locale === 'uk' ? 'ЗАФІКСОВАНІ СЕЗОНИ' : 'SEASONS IN THE RECORD'}</p>
     <div className={styles.range}><strong>{first}</strong><span>{sorted.length} {seasonWord}</span><strong>{last}</strong></div>
-    <svg viewBox="0 0 500 180" role="img" aria-label={label}>
+    <svg viewBox="0 0 500 204" role="img" aria-label={label}>
       <title>{label}</title>
       <desc>{sorted.map(row => `${row.year}: ${row.records} ${label}, ${row.wins} ${winsLabel}`).join('; ')}</desc>
       {[10, 60, 110, 160].map(y => <path key={y} className={styles.grid} d={`M8 ${y}H492`} />)}
+      {sorted.filter((row, index) => sorted.length <= 14 || index % Math.ceil(sorted.length / 12) === 0 || row.year === last).map(row => <text key={`t${row.year}`} className={styles.tickYear} x={x(row.year)} y="184" textAnchor="middle" aria-hidden="true">{row.year === first || row.year === last || sorted.length <= 8 ? row.year : String(row.year).slice(2)}</text>)}
       {sorted.map(row => <g key={row.year}>
         <rect className={styles.records} x={x(row.year) - width / 2} y={160 - row.records / max * 150} width={width} height={row.records / max * 150} />
         <rect className={styles.wins} x={x(row.year) - width / 2} y={160 - row.wins / max * 150} width={width} height={row.wins / max * 150} />

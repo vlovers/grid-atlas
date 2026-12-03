@@ -16,7 +16,9 @@ import type { MediaAsset } from '@/components/media/registry';
 import type { PublishedArticle } from '@/lib/api';
 import type { IdentityDetails } from '@/components/identity-facts';
 import { ChampionshipTable, type ChampionshipRow } from '@/components/championship-table';
-import { ArchiveDisclosure, EditorialHero, EditorialMedia, EditorialTabs, SectionHeading, SourceAttribution } from '@/components/editorial/primitives';
+import { ArchiveDisclosure, EditorialMedia, EditorialTabs, SectionHeading, SourceAttribution } from '@/components/editorial/primitives';
+import { ProfileHero, ProfilePortrait } from '@/components/editorial/profile-hero';
+import { selectMediaCollection } from '@/components/media/registry';
 import { editorialCopy } from '@/components/editorial/copy';
 import { driverArchiveOverview, raceMoments, seasonPoints, teamEras, timeMachinePath,
   type DriverCareer, type DriverProfile, type DriverSeason, type DriverTeam, type DriverSeasonResult } from './showcase-model';
@@ -54,15 +56,19 @@ export function DriverShowcase({ driver, career, seasons, teams, article, editor
   }));
 
   return <section className={`page ${styles.showcase}`} data-testid="driver-showcase">
-    <EditorialHero title={driver.name} eyebrow={`${story.driverCover} / ${driver.external_id}`}
-      context={<><span>{range}</span>{identityDetails?.fields.nationality && <span>{identityDetails.fields.nationality}</span>}</>}
+    <ProfileHero title={driver.name} kicker={`${story.driverCover} / ${driver.external_id}`}
+      chips={<>{identityDetails?.fields.nationality && <span>{identityDetails.fields.nationality}</span>}<span>{range}</span></>}
       lead={story.driverLead}
-      media={<EditorialMedia assets={media} subject={{ type: 'driver', id: driver.external_id }} title={driver.name} years={range} locale={locale}><RecordGraphic rows={seasons.map(season => ({ year: season.year, records: season.starts, wins: season.wins }))} label={t.resultEntries} winsLabel={t.winningEntries} locale={locale} /></EditorialMedia>}
-      actions={<>{pilot && <a href={`/${locale}/stories/${pilot.slug}`}>{locale === 'uk' ? 'Дослідити історію' : 'Explore the story'} ↗</a>}<a href="#driver-career">{t.begin} ↓</a>{compare && <a href={`/${locale}${compare}`}>{t.compare} ↗</a>}</>}
-      statistics={[{ label: t.races, value: format(career?.summary.races) }, { label: t.wins, value: format(career?.summary.winning_races) },
-        { label: t.podiums, value: format(career?.summary.podium_result_entries) }, { label: t.period, value: format(driver.seasons) }]} scope={t.scope} />
+      media={selectMediaCollection(media, { type: 'driver', id: driver.external_id })[0]
+        ? <EditorialMedia assets={media} subject={{ type: 'driver', id: driver.external_id }} title={driver.name} years={range} locale={locale} />
+        : <ProfilePortrait name={driver.name} years={range} note={locale === 'uk' ? 'Ліцензованої фотографії ще не опубліковано' : 'No licensed photograph published yet'} />}
+      actions={<>{pilot && <a href={`/${locale}/stories/${pilot.slug}`}>{locale === 'uk' ? 'Дослідити історію' : 'Explore the story'} →</a>}<a href="#driver-career">{t.begin} ↓</a>{compare && <a href={`/${locale}${compare}`}>{t.compare} →</a>}</>}
+      figures={[{ label: t.wins, value: format(career?.summary.winning_races) }, { label: t.podiums, value: format(career?.summary.podium_result_entries) }, { label: t.races, value: format(career?.summary.races) }]}
+      facts={[{ label: locale === 'uk' ? 'Роки в архіві' : 'Active years', value: range }, { label: locale === 'uk' ? 'Команди' : 'Teams', value: [...new Set(eras.map(era => era.name))].slice(0, 4).join(', ') || t.unavailable }, { label: t.period, value: format(driver.seasons) }]}
+      scope={t.scope} />
     <SourceAttribution locale={locale} />
     <EditorialTabs label={t.chapters} items={[[t.biography, 'driver-biography'], [t.career, 'driver-career'], [t.teams, 'driver-teams'], [t.moments, 'driver-moments'], [e.classifications, 'driver-classifications'], [t.statistics, 'driver-archive']].map(([label, id]) => ({ label, id }))} />
+    <section className={styles.recordCard} data-testid="driver-record-chart"><RecordGraphic rows={seasons.map(season => ({ year: season.year, records: season.starts, wins: season.wins }))} label={t.resultEntries} winsLabel={t.winningEntries} locale={locale} /></section>
 
 
     <section id="driver-biography" className={styles.chapter} aria-labelledby="driver-editorial-title" tabIndex={-1}>
