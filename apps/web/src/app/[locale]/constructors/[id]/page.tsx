@@ -17,6 +17,7 @@ import { getLocale, getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import { entitySeo } from '@/lib/entity-seo';
 import { getData } from '@/lib/api';
 import { IdentityFacts, type IdentityDetails } from '@/components/identity-facts';
 export const dynamic = 'force-dynamic';
@@ -30,14 +31,14 @@ type ConstructorCareer = {
     first_win: { race: { id: string; name: string; year: number } } | null };
 };
 type Lineage = { id: string; subject_id: string; subject_name: string; object_id: string; object_name: string; relation_type: string; effective_year: number | null; source_url: string; source_title: string; source_publisher: string; evidence_note: string };
-type Props = { params: Promise<{ id: string }>; searchParams: Promise<{ season?: string | string[] }> };
+type Props = { params: Promise<{ id: string; locale: string }>; searchParams: Promise<{ season?: string | string[] }> };
 const valid = (id: string) => /^[1-9][0-9]*$/.test(id) && Number(id) <= 2147483647;
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations('UI');
-  const { id } = await params;
+  const { id, locale } = await params;
   if (!valid(id)) return { title: t('constructorMissing') };
-  const data = await getData<Profile>(`/api/constructors/${id}`);
-  return { title: data[0] ? `${data[0].name} — ${t('constructor')}` : t('constructorMissing') };
+  // Shared with the layout metadata so the page title carries the same season span that keeps same-named constructors distinct.
+  return { title: (await entitySeo('constructors', id, locale)).title };
 }
 export default async function ConstructorProfile({ params, searchParams }: Props) {
   const t = await getTranslations('UI');

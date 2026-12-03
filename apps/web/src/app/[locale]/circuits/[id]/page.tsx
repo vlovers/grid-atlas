@@ -16,7 +16,7 @@ import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { routeMetadata } from '@/lib/seo';
+import { routeMetadata, withSocial } from '@/lib/seo';
 import { entitySeo } from '@/lib/entity-seo';
 import SeoBreadcrumbs from '@/components/seo-breadcrumbs';
 import { getData } from '@/lib/api';
@@ -41,8 +41,10 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const { page, q } = catalogueParams(await searchParams);
   const offset = (page - 1) * CIRCUIT_PAGE_SIZE;
   const suffix = page > 1 ? ` · ${locale === 'uk' ? 'Сторінка' : 'Page'} ${page}` : '';
-  return { ...routeMetadata(locale, pageHref(`/circuits/${id}`, page), Boolean(q) || (page > 1 && offset >= circuit.races)),
-    title: `${title}${suffix}`, description: `${isCircuitReaderBatch(circuit.external_id) ? circuitReaderDescription(circuit.name, locale) : description}${suffix}` };
+  const href = pageHref(`/circuits/${id}`, page);
+  return withSocial(locale, href, { ...routeMetadata(locale, href, Boolean(q) || (page > 1 && offset >= circuit.races)),
+    title: `${title}${suffix}`, description: `${isCircuitReaderBatch(circuit.external_id) ? circuitReaderDescription(circuit.name, locale) : description}${suffix}`,
+  });
 }
 
 export default async function CircuitPage({ params, searchParams }: Props) {

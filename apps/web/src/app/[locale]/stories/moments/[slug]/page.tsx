@@ -5,6 +5,7 @@ import { editorialOfficialResults } from '@/components/stories/editorial-officia
 import { editorialSeasonRaceWinners } from '@/components/stories/editorial-season-race-winners';
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import { routeMetadata, withSocial } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import { editorialStoryPreviews } from '@/components/stories/editorial-previews';
 import { relatedEditorialMoments } from '@/components/stories/editorial-related';
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const story = resolve(slug);
   if ((locale !== 'uk' && locale !== 'en') || !story) notFound();
-  return { title: `${story[locale].title} — Grid Atlas`, description: story[locale].summary, robots: { index: isAiReviewedStory(slug), follow: true }, alternates: { languages: { en: `/en/stories/moments/${slug}`, uk: `/uk/stories/moments/${slug}` } } };
+  return withSocial(locale, `/stories/moments/${slug}`, { ...routeMetadata(locale, `/stories/moments/${slug}`), title: `${story[locale].title} — Grid Atlas`, description: story[locale].summary, robots: { index: isAiReviewedStory(slug), follow: true } });
 }
 
 /** Deliberately separate from the existing /stories/[slug] driver routes.

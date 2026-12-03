@@ -1,6 +1,6 @@
-import { getLocale } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { getData, type Driver, type Season, type CatalogueEntity } from '@/lib/api';
-import { routeMetadata } from '@/lib/seo';
+import { routeMetadata, withSocial } from '@/lib/seo';
 import { atlasCopy } from '@/components/atlas/copy';
 import { featuredIdentities } from '@/components/atlas/discovery-model';
 import { ConnectionPreview } from '@/components/atlas/connection-preview';
@@ -19,7 +19,11 @@ import type { CircuitTechnicalEvent } from '@/components/circuit-experience';
 import styles from './home.module.css';
 
 export const dynamic = 'force-dynamic';
-export const generateMetadata = async () => routeMetadata(await getLocale(), '/');
+export const generateMetadata = async () => {
+  const locale = await getLocale();
+  const t = await getTranslations({ locale, namespace: 'UI' });
+  return withSocial(locale, '/', { ...routeMetadata(locale, '/'), title: { absolute: t('metadataTitle') }, description: t('metadataDescription') });
+};
 
 export default async function Home() {
   const locale = await getLocale() as 'uk' | 'en';

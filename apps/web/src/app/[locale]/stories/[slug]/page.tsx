@@ -11,7 +11,7 @@ import { teamEras, timeMachinePath } from '@/components/driver/showcase-model';
 import { MotorsportArt } from '@/components/stories/motorsport-art';
 import { PublishedChapters } from '@/components/stories/published-chapters';
 import { CareerMap } from '@/components/atlas/career-map';
-import { routeMetadata, pageStructuredData, serializeJsonLd, siteOrigin } from '@/lib/seo';
+import { routeMetadata, withSocial, pageStructuredData, serializeJsonLd, siteOrigin } from '@/lib/seo';
 import styles from '@/components/stories/release.module.css';
 export const dynamic = 'force-dynamic';
 type Props = { params: Promise<{ locale: string; slug: string }>; searchParams: Promise<{ year?: string | string[] }> };
@@ -20,8 +20,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!releasePilot(slug)) notFound();
   const data = await resolveReleaseDriver(slug, locale);
   if (!data) return { ...routeMetadata(locale, `/stories/${slug}`, true), title: locale === 'uk' ? 'Записи недоступні' : 'Records unavailable' };
-  return { ...routeMetadata(locale, `/stories/${slug}`), title: `${data.profile.name} — ${locale === 'uk' ? 'історія в протоколах' : 'a journey through the records'}`,
-    description: locale === 'uk' ? 'Дослідіть сезони, конструкторів і гонки за перевірюваними записами архіву.' : 'Explore seasons, constructors and races through traceable archive records.' };
+  const uk = locale === 'uk';
+  return withSocial(locale, `/stories/${slug}`, { ...routeMetadata(locale, `/stories/${slug}`),
+    title: `${data.profile.name} — ${uk ? 'історія в протоколах' : 'a journey through the records'}`,
+    description: uk ? `${data.profile.name}: сезони, конструктори й гонки за перевірюваними записами архіву.` : `${data.profile.name}: seasons, constructors and races through traceable archive records.` });
 }
 export default async function DriverStory({ params, searchParams }: Props) {
   const { locale: raw, slug } = await params, locale = raw === 'en' ? 'en' : 'uk', uk = locale === 'uk';

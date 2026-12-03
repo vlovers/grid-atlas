@@ -41,6 +41,23 @@ export function routeMetadata(locale: string, path: string, noindex = false): Me
   };
 }
 
+/**
+ * Open Graph and Twitter summary tags derived from the page's own title and description, so shared links carry the
+ * same canonical URL and language as the page itself.
+ */
+export function withSocial(locale: string, path: string, meta: Metadata): Metadata {
+  const origin = siteOrigin();
+  const title = typeof meta.title === 'string' ? meta.title : undefined;
+  const description = meta.description ?? undefined;
+  const lang = locale === 'uk' ? 'uk_UA' : 'en_GB';
+  return {
+    ...meta,
+    openGraph: { type: 'website', siteName: 'GRID ATLAS', locale: lang, alternateLocale: [locale === 'uk' ? 'en_GB' : 'uk_UA'],
+      ...(title ? { title } : {}), ...(description ? { description } : {}), ...(origin ? { url: localizedUrl(origin, locale, path) } : {}) },
+    twitter: { card: 'summary', ...(title ? { title } : {}), ...(description ? { description } : {}) },
+  };
+}
+
 export type Crumb = { name: string; path: string };
 
 export function pageStructuredData(origin: string, locale: string, crumbs: Crumb[], description: string) {
