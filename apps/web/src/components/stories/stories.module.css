@@ -238,18 +238,20 @@
 .motionControl {
   position:fixed;
   right:20px;
-  bottom:20px;
+  bottom:calc(20px + var(--tabbar-offset,0px));
   z-index:12;
   display:inline-flex;
   align-items:center;
   gap:10px;
-  background:#111b23ed;
-  border:1px solid #71848f;
-  padding:8px 14px;
+  background:color-mix(in srgb,var(--surface) 92%,transparent);
+  border:1px solid var(--line-strong);
+  border-radius:999px;
+  padding:8px 16px;
   min-height:44px;
   color:var(--ink);
-  font-size:.75rem;
-  box-shadow:0 4px 20px #0005;
+  font:600 .75rem var(--font-sans);
+  box-shadow:var(--shadow);
+  backdrop-filter:blur(8px);
 }
 .motionControl>span {
   font-size:1rem;

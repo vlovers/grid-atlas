@@ -1,32 +1,85 @@
+/*
+ * Grid Atlas design tokens (product reboot, Dec 2026).
+ * One neutral ramp, one restrained lime accent, one sans family. Light and dark follow the operating system until the
+ * reader chooses; the choice is stored by the theme toggle as data-theme on <html>.
+ * Legacy token names stay as aliases so every existing component restyles from here.
+ */
 :root {
-  --background: #090b0d;
-  --surface: #141719;
-  --surface-raised: #1c2022;
-  --graphite: #24282b;
-  --ink: #f0ece4;
-  --muted: #a9adb0;
-  --accent: #c43d35;
-  --accent-ink: #ed8278;
-  --burgundy: #572622;
-  --gold: #b49a70;
-  --line: #34383b;
-  --font-display: 'Atlas Serif', 'Atlas Serif Fallback', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Atlas Sans', 'Atlas Sans Fallback', Arial, Helvetica, sans-serif;
-  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
-  --chart-records: #a9adb0;
-  --chart-wins: #ed8278;
-  --chart-podiums: #b49a70;
-  --chart-earlier: #c1c7ce;
-  --chart-later: #d6bc8a;
-  --focus-ring: #d6bc8a;
-  --measure: 1640px;
+  --accent: #c5f135;                 /* fills: buttons, markers, active indicators */
+  --on-accent: #10140a;              /* text on the lime fill, 14:1 */
+  --font-sans: 'Atlas Sans', 'Atlas Sans Fallback', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --font-display: var(--font-sans);
+  --font-mono: var(--font-sans);    /* data labels share the sans family; figures use tabular numerals */
+  --font-code: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --radius-sm: 8px; --radius: 14px; --radius-lg: 22px;
+  --sidebar: 264px;
+  --measure: 1480px;
   --measure-reading: 720px;
-  --gutter: clamp(20px, 4.5vw, 80px);
-  --space-section: clamp(4rem, 7vw, 8rem);
-  --space-block: clamp(1.5rem, 3vw, 3rem);
-  --motion-micro: 180ms;
-  --motion-content: 450ms;
-  --motion-cinematic: 800ms;
+  --gutter: clamp(18px, 3.4vw, 56px);
+  --space-section: clamp(3.5rem, 6vw, 6.5rem);
+  --space-block: clamp(1.25rem, 2.6vw, 2.5rem);
+  --motion-micro: 160ms;
+  --motion-content: 360ms;
+  --motion-cinematic: 640ms;
   --ease-editorial: cubic-bezier(.2, .7, .2, 1);
-  color-scheme: dark;
+  --ring: color-mix(in srgb, var(--accent) 70%, transparent);
 }
+/* Dark is the default surface. */
+:root, :root[data-theme='dark'] {
+  color-scheme: dark;
+  --background: #0a0c09;
+  --surface: #11140f;
+  --surface-raised: #181c15;
+  --graphite: #20251c;
+  --ink: #f2f5ec;
+  --muted: #a1a898;
+  --line: #262b21;
+  --line-strong: #394032;
+  --accent-ink: #c5f135;             /* accent used as text or a thin line on this surface */
+  --burgundy: #1d2415;               /* legacy alias: tinted panel */
+  --gold: #a1a898;                   /* legacy alias: secondary mark */
+  --chart-records: #5d6555;
+  --chart-wins: #c5f135;
+  --chart-podiums: #8fb12c;
+  --chart-earlier: #8c9482;
+  --chart-later: #c5f135;
+  --focus-ring: #c5f135;
+  --shadow: 0 1px 0 rgb(255 255 255 / .03) inset, 0 18px 40px -24px rgb(0 0 0 / .7);
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) { color-scheme: light; }
+}
+/* Light values apply to an explicit light choice and to a light system preference without a stored choice. */
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --background: #f5f6f1;
+  --surface: #ffffff;
+  --surface-raised: #eef0e7;
+  --graphite: #e3e6d9;
+  --ink: #11140c;
+  --muted: #565d4a;
+  --line: #dde1d1;
+  --line-strong: #c3c9b3;
+  --accent-ink: #3c5600;             /* 8.6:1 on white */
+  --burgundy: #e9eed6;
+  --gold: #565d4a;
+  --chart-records: #b6bda6;
+  --chart-wins: #4f7000;
+  --chart-podiums: #7a9a1c;
+  --chart-earlier: #7c8470;
+  --chart-later: #4f7000;
+  --focus-ring: #3c5600;
+  --shadow: 0 1px 0 rgb(255 255 255 / .8) inset, 0 14px 32px -22px rgb(30 40 10 / .35);
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    --background: #f5f6f1; --surface: #ffffff; --surface-raised: #eef0e7; --graphite: #e3e6d9;
+    --ink: #11140c; --muted: #565d4a; --line: #dde1d1; --line-strong: #c3c9b3; --accent-ink: #3c5600;
+    --burgundy: #e9eed6; --gold: #565d4a; --chart-records: #b6bda6; --chart-wins: #4f7000; --chart-podiums: #7a9a1c;
+    --chart-earlier: #7c8470; --chart-later: #4f7000; --focus-ring: #3c5600;
+    --shadow: 0 1px 0 rgb(255 255 255 / .8) inset, 0 14px 32px -22px rgb(30 40 10 / .35);
+  }
+}
+
+@media (max-width: 1023px) { :root { --tabbar-offset: 74px; } }
