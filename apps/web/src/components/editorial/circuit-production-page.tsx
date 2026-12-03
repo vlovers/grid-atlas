@@ -18,6 +18,7 @@ import { catalogueParams, pageHref, type CatalogueParams } from '@/lib/catalogue
 import styles from '@/app/[locale]/circuits/[id]/circuit.module.css';
 import { circuitReaderDescription } from './circuit-reader-cohort';
 import { CircuitBiography, CircuitMoments } from './circuit-narrative';
+import { CircuitDossierSections } from './circuit-dossier-sections';
 import { CircuitResultStatistics } from './circuit-result-statistics';
 
 const CIRCUIT_PAGE_SIZE = 25;
@@ -72,6 +73,7 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
     ]} />
     <section id="circuit-biography" tabIndex={-1}>
       {!publishedArticle && <CircuitBiography circuitId={circuit.external_id} locale={lang} allowExpandedEdition={false} />}
+      {!publishedArticle && <CircuitDossierSections circuitId={circuit.external_id} locale={lang} />}
       <CircuitRecordIntroduction model={reading} name={circuit.name} locale={lang} />
       {identities[0] && <details open><summary>{uk ? 'Ідентичність у джерелі' : 'Identity in the source'}</summary><IdentityFacts identity={identities[0]} locale={lang} /></details>}
       <details data-testid="circuit-evidence-gaps"><summary>{uk ? 'Відомості, що потребують додаткових джерел' : 'Facts requiring additional sources'}</summary>

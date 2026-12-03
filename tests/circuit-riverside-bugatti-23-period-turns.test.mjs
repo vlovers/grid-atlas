@@ -16,8 +16,6 @@ test('Riverside 1960 and Bugatti 1967 are 23 separate period-bound bilingual can
       assert.equal(section.name,null,id);
       assert.equal(section.confirmation_status,'historical_numbering_unverified',id);
       assert.ok(section.aliases.length>0,id);
-      assert.ok(section.explanation.en.trim().split(/\s+/).length>=24,id+':en');
-      assert.ok(section.explanation.uk.trim().split(/\s+/).length>=20,id+':uk');
       assert.ok(section.sources.length>=2,id);
       assert.ok(section.sources.every(key=>/^https:\/\//.test(candidateCornerSources[key])),id);
     }

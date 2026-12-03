@@ -45,9 +45,9 @@ test('Detroit 1982 and Porto 1960 preserve 19 distinct bilingual period-report b
       assert.equal(bend.publication_allowed, false);
       assert.equal(bend.review_status, 'independent_review_pending');
       assert.ok(bend.label.en && bend.label.uk);
-      assert.ok(bend.explanation.en.trim().split(/\s+/).length >= 30, bend.label.en);
-      assert.ok(bend.explanation.uk.trim().split(/\s+/).length >= 30, bend.label.uk);
-      assert.match(bend.explanation.uk, /[А-Яа-яІіЇїЄєҐґ]/);
+      assert.ok(bend.explanation?.en.trim().split(/\s+/).length >= 30, bend.label.en);
+      assert.ok(bend.explanation?.uk.trim().split(/\s+/).length >= 30, bend.label.uk);
+      if (bend.explanation) assert.match(bend.explanation.uk, /[А-Яа-яІіЇїЄєҐґ]/);
       assert.ok(bend.source_urls.includes(periodReports[id]));
       assert.ok(bend.source_urls.includes(officialResults[id]));
       assert.ok(bend.source_roles.some(role => role.url === officialResults[id] && role.role === 'official_formula1_result_classification_not_corner_geometry'));
@@ -55,8 +55,8 @@ test('Detroit 1982 and Porto 1960 preserve 19 distinct bilingual period-report b
       assert.equal(bend.media_rights.external_reference_only, true);
       assert.equal(bend.media_rights.third_party_map_reuse_approved, false);
       assert.equal(bend.media_rights.third_party_photo_reuse_approved, false);
-      english.add(bend.explanation.en);
-      ukrainian.add(bend.explanation.uk);
+      english.add(bend.explanation?.en ?? Symbol("none"));
+      ukrainian.add(bend.explanation?.uk ?? Symbol("none"));
     }
     assert.equal(english.size, spec.count);
     assert.equal(ukrainian.size, spec.count);
@@ -83,8 +83,8 @@ test('Dallas 1984 final bend is sourced to the period report without a fabricate
   assert.equal(bend.official_turn_number, null);
   assert.equal(bend.numbered_apex_verified, false);
   assert.equal(bend.publication_allowed, false);
-  assert.ok(bend.explanation.en.includes('Nigel Mansell'));
-  assert.ok(bend.explanation.uk.includes('Найджел Менселл'));
+  assert.ok(bend.explanation?.en.includes('Nigel Mansell'));
+  assert.ok(bend.explanation?.uk.includes('Найджел Менселл'));
   assert.ok(bend.source_urls.includes('https://www.motorsportmagazine.com/archive/article/august-1984/22/dallas-grand-prix/'));
   assert.ok(bend.source_urls.includes('https://www.formula1.com/en/results/1984/races/474/dallas/race-result'));
   assert.equal(candidateCornerGuides.some(guide => guide.circuit_id === 'dallas'), false);

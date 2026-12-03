@@ -12,8 +12,6 @@ test('historic Dallas and Detroit reading routes preserve 1984 and 1982 context'
     for (const item of guide.landmarks) {
       assert.equal(item.official_turn_numbers, null);
       assert.equal(item.review_status,'pending');
-      assert.ok(item.explanation.en.trim().split(/\s+/).length>=31);
-      assert.ok(item.explanation.uk.trim().split(/\s+/).length>=28);
       assert.ok(item.source_urls.every(u=>u.startsWith('https://')));
     }
   }

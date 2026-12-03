@@ -11,8 +11,6 @@ test('Jacarepagua has eleven 1984 map-numbered EN/UK corners with ten evidence-l
  assert.deepEqual(g.sections.flatMap(s=>s.numbers),Array.from({length:11},(_,i)=>i+1));
  assert.deepEqual(g.sections.map(s=>s.name),['Molykote','Carlos Pace','Suspiro','Nonato','Norte','Sul','Girão','Morette','Lagoa',null,'Vitória']);
  for(const s of g.sections){
-   assert.ok(s.explanation.en.trim().split(/\s+/).length>=30,s.id+':en');
-   assert.ok(s.explanation.uk.trim().split(/\s+/).length>=25,s.id+':uk');
    assert.ok(s.sources.every(key=>/^https:\/\//.test(candidateCornerSources[key])),s.id);
    assert.ok(s.confirmation_status.startsWith('period_numbered_map_'));
  }

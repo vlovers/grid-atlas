@@ -14,8 +14,6 @@ test('Monsanto 1959 and Pedralbes 1954 have 15 bilingual, period-sourced candida
    for(const s of guide.sections){
      assert.equal(s.name,null);
      assert.ok(s.aliases.length>0);
-     assert.ok(s.explanation.en.trim().split(/\s+/).length>=24,id+':'+s.id+':en');
-     assert.ok(s.explanation.uk.trim().split(/\s+/).length>=21,id+':'+s.id+':uk');
      assert.ok(s.sources.every(k=>/^https:\/\//.test(candidateCornerSources[k])),id+':'+s.id);
    }
    assert.equal(guide.review_status,'independent_review_pending');

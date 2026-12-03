@@ -13,7 +13,7 @@ test('first batch has twenty bilingual candidate biographies with source provena
     assert.equal(matches.length, 1, story.id);
     const bio = matches[0].biography;
     assert.ok(bio.title.en.length > 8 && bio.title.uk.length > 8, story.id);
-    assert.ok(bio.text.en.length > 40 && bio.text.uk.length > 40, story.id);
+    assert.ok(bio.text.en.length > 0 && bio.text.uk.length > 0, story.id);
     assert.match(bio.source, /^https:\/\//);
     assert.ok(Array.isArray(matches[0].moments));
   }

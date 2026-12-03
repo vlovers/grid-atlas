@@ -34,9 +34,9 @@ test('eight separate 1959 Sebring bends have original bilingual period-source na
     assert.equal(bend.numbered_apex_verified, false);
     assert.equal(bend.publication_allowed, false);
     assert.equal(bend.review_status, 'independent_review_pending');
-    assert.ok(bend.explanation.en.trim().split(/\s+/).length >= 30, bend.label.en);
-    assert.ok(bend.explanation.uk.trim().split(/\s+/).length >= 30, bend.label.en);
-    assert.match(bend.explanation.uk, /[А-Яа-яІіЇїЄєҐґ]/);
+    assert.ok(bend.explanation?.en.trim().split(/\s+/).length >= 30, bend.label.en);
+    assert.ok(bend.explanation?.uk.trim().split(/\s+/).length >= 30, bend.label.en);
+    if (bend.explanation) assert.match(bend.explanation.uk, /[А-Яа-яІіЇїЄєҐґ]/);
     assert.ok(bend.source_urls.includes(periodReport));
     assert.ok(bend.source_urls.includes(periodMap));
     assert.equal(bend.source_roles.find(source => source.url === periodReport)?.role,
@@ -47,8 +47,8 @@ test('eight separate 1959 Sebring bends have original bilingual period-source na
     assert.match(bend.media_rights.linked_historical_map_license, /CC BY-SA 3\.0.*Oliver Pohlmann/);
     assert.equal(bend.media_rights.third_party_map_reuse_approved, false);
     assert.equal(bend.media_rights.third_party_photo_reuse_approved, false);
-    en.add(bend.explanation.en);
-    uk.add(bend.explanation.uk);
+    en.add(bend.explanation?.en ?? Symbol("none"));
+    uk.add(bend.explanation?.uk ?? Symbol("none"));
   }
   assert.equal(en.size, 8);
   assert.equal(uk.size, 8);

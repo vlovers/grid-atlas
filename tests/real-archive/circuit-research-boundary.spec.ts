@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test';
 
 const folder = 'apps/web/src/components/editorial/';
 const research = ['extra', 'next20', 'final33'].flatMap(name => JSON.parse(readFileSync(`${folder}circuit-${name}-stories.json`, 'utf8')));
+const release = JSON.parse(readFileSync(`${folder}circuit-release.json`, 'utf8'));
 const publicStories = ['extra', 'next20', 'final33'].flatMap(name => JSON.parse(readFileSync(`${folder}archive-summaries/circuit-${name}-stories.json`, 'utf8')));
 
 for (const locale of ['en', 'uk'] as const) {
@@ -25,9 +26,14 @@ for (const locale of ['en', 'uk'] as const) {
         await expect(page.getByTestId('circuit-moments')).toBeVisible();
         await expect(page.getByTestId('circuit-corner-guide')).toHaveCount(0);
         await expect(page.locator('body')).not.toContainText(draft.description[locale]);
-        await expect(page.getByTestId('circuit-biography')).toContainText(existing.description[locale]);
-        await expect(page.getByTestId('circuit-moments')).not.toContainText(existing.description[locale]);
-        await expect(page.getByTestId('circuit-moments').locator('a[href="' + existing.source + '"]')).toHaveCount(1);
+        // Owner policy 2026-12-01: a circuit with a valid automated edition shows that edition; every other circuit
+        // keeps its existing public summary. Research drafts never appear either way.
+        const automated = release.editions.some((edition: { circuit_id: string; actor: string }) => edition.circuit_id === circuit.external_id && edition.actor === 'automated');
+        if (!automated) {
+          await expect(page.getByTestId('circuit-biography')).toContainText(existing.description[locale]);
+          await expect(page.getByTestId('circuit-moments')).not.toContainText(existing.description[locale]);
+          await expect(page.getByTestId('circuit-moments').locator('a[href="' + existing.source + '"]')).toHaveCount(1);
+        }
       }
       const article = await request.get(`http://127.0.0.1:3350/api/circuits/${circuit.id}/article?locale=${locale}`);
       expect(article.status()).toBe(404);

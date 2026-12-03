@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "review_status": "independent_review_pending",
+  "circuit_id": "las-vegas",
+  "writer": "ai-agent-claude (single source-checked pass)",
+  "written_at": "2026-12-01",
+  "sections": [
+    {
+      "id": "las-vegas:origins:1",
+      "kind": "origins",
+      "year": null,
+      "title": {
+        "en": "F1 takes over the Strip",
+        "uk": "Формула 1 виходить на Стріп"
+      },
+      "text": {
+        "en": "Formula 1 acted as both promoter and organiser of the first Las Vegas Grand Prix and insisted that there would be no race unless it ran through the heart of the city and included Las Vegas Boulevard, the Strip. According to Formula 1, the 6.2 km, 17-turn street circuit winds past Caesars Palace, the Bellagio and the Venetian.",
+        "uk": "Формула 1 була одночасно промоутером й організатором першого Гран-прі Лас-Вегаса й наполягала, що гонки не буде, якщо вона не пройде серцем міста та не включатиме Las Vegas Boulevard — Стріп. За даними Формули 1, міська траса завдовжки 6,2 км із 17 поворотами проходить повз Caesars Palace, Bellagio та Venetian."
+      },
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+          "publisher": "The Guardian",
+          "locator": "Race report, 19 November 2023: Formula 1 as promoter and organiser, the Strip and the casinos"
+        },
+        {
+          "url": "https://www.formula1.com/en/racing/2024/las-vegas",
+          "publisher": "Formula1.com",
+          "locator": "Race page, \"What's the circuit like?\": 6.2km, 17-turn street circuit; 1981 and 1982 Caesars Palace titles"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "las-vegas:formula1_history:1",
+      "kind": "formula1_history",
+      "year": null,
+      "title": {
+        "en": "Four races on one layout",
+        "uk": "Чотири гонки на одній конфігурації"
+      },
+      "text": {
+        "en": "F1DB lists four Las Vegas Grands Prix, from 2023 to 2026, all on one layout of 6.201 km with 17 turns. Max Verstappen won in 2023 after a Charles Leclerc pole, George Russell won from pole in 2024, and Verstappen won again in 2025 after a Lando Norris pole. The pinned F1DB release records no winner for the 2026 race.",
+        "uk": "F1DB містить чотири Гран-прі Лас-Вегаса — з 2023 до 2026 року, усі на одній конфігурації завдовжки 6,201 км із 17 поворотами. Макс Ферстаппен переміг у 2023 році після поулу Шарля Леклера, Джордж Расселл виграв із поулу в 2024-му, а Ферстаппен переміг знову в 2025-му після поулу Ландо Норріса. Зафіксований реліз F1DB не містить переможця гонки 2026 року."
+      },
+      "sources": [
+        {
+          "url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/2023/races/21-las-vegas/race-results.yml",
+          "publisher": "F1DB v2026.17.0",
+          "locator": "2023 Las Vegas Grand Prix race results: pole and winner"
+        },
+        {
+          "url": "https://www.formula1.com/en/racing/2024/las-vegas",
+          "publisher": "Formula1.com",
+          "locator": "Race page, \"What's the circuit like?\": 6.2km, 17-turn street circuit; 1981 and 1982 Caesars Palace titles"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "las-vegas:defining_moment:2023",
+      "kind": "defining_moment",
+      "year": 2023,
+      "title": {
+        "en": "Verstappen fights back in the first race",
+        "uk": "Ферстаппен відіграється в першій гонці"
+      },
+      "text": {
+        "en": "Charles Leclerc started on pole with Max Verstappen alongside. Verstappen took the lead at the start but was given a five-second time penalty for forcing Leclerc off the track, and Leclerc passed him before the penalty was served at the first round of pit stops. A Safety Car after Verstappen and George Russell clashed let Verstappen and several others pit again. Verstappen won the 50-lap race by 2.070 seconds from Leclerc, with Sergio Pérez third, 2.241 seconds behind, after Leclerc re-passed Pérez on the final lap.",
+        "uk": "Шарль Леклер стартував із поулу, поруч був Макс Ферстаппен. Ферстаппен вийшов уперед на старті, але отримав п’ятисекундний штраф за те, що виштовхнув Леклера з траси, і Леклер обігнав його до того, як штраф відбули під час першого раунду піт-стопів. Автомобіль безпеки після зіткнення Ферстаппена та Джорджа Расселла дав Ферстаппену й кільком іншим пілотам змогу знову заїхати в бокси. Ферстаппен виграв 50-колову гонку з відривом 2,070 секунди від Леклера; третім був Серхіо Перес — за 2,241 секунди від переможця, після того як Леклер на останньому колі знову обійшов Переса."
+      },
+      "sources": [
+        {
+          "url": "https://www.formula1.com/en/latest/article/verstappen-beats-leclerc-and-perez-to-victory-in-action-packed-las-vegas.czJOEppYohzdjCwIugjwN",
+          "publisher": "Formula1.com",
+          "locator": "2023 race report: start, penalty, Safety Car, final-lap order, results table"
+        },
+        {
+          "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+          "publisher": "The Guardian",
+          "locator": "Race report, 19 November 2023: Formula 1 as promoter and organiser, the Strip and the casinos"
+        },
+        {
+          "url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/2023/races/21-las-vegas/race-results.yml",
+          "publisher": "F1DB v2026.17.0",
+          "locator": "2023 Las Vegas Grand Prix race results: pole and winner"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "las-vegas:defining_moment:2025",
+      "kind": "defining_moment",
+      "year": 2025,
+      "title": {
+        "en": "Norris runs wide, then both McLarens are disqualified",
+        "uk": "Норріс виїжджає за межі, а обидва McLaren дискваліфікують"
+      },
+      "text": {
+        "en": "Lando Norris started on pole and moved across to block Max Verstappen off the line, then ran wide at the first corner, and Verstappen passed him and was left in control of the 50-lap race. Norris and Oscar Piastri were later disqualified because the rearmost skid wear on both McLarens was below the minimum thickness in the technical regulations, which made George Russell second and Kimi Antonelli third.",
+        "uk": "Ландо Норріс стартував із поулу й перекрив дорогу Максу Ферстаппену зі старту, потім виїхав широко в першому повороті, і Ферстаппен обійшов його та контролював 50-колову гонку. Норріса й Оскара Піастрі згодом дискваліфікували, бо знос заднього скідблока на обох McLaren був нижчим за мінімальну товщину, передбачену технічним регламентом; другим став Джордж Расселл, третім — Кімі Антонеллі."
+      },
+      "sources": [
+        {
+          "url": "https://www.formula1.com/en/latest/article/verstappen-beats-norris-for-dominant-las-vegas-gp-victory-as-piastri.6u1Op0SO7YQa2bwJOq8DVI.6u1Op0SO7YQa2bwJOq8DVI",
+          "publisher": "Formula1.com",
+          "locator": "2025 race report: first corner, disqualifications, results table"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "las-vegas:legacy_present_day:1",
+      "kind": "legacy_present_day",
+      "year": null,
+      "title": {
+        "en": "Not the Caesars Palace circuit",
+        "uk": "Не траса Caesars Palace"
+      },
+      "text": {
+        "en": "The Strip circuit is a different venue from the earlier Formula 1 races at Caesars Palace in 1981 and 1982, where, according to Formula 1, Nelson Piquet and Keke Rosberg clinched their world titles with fifth-place finishes.",
+        "uk": "Траса на Стріпі — інший майданчик, ніж попередні гонки Формули 1 біля Caesars Palace у 1981 і 1982 роках, де, за даними Формули 1, Нельсон Піке та Кеке Росберг забезпечили собі титули чемпіонів світу п’ятими місцями."
+      },
+      "sources": [
+        {
+          "url": "https://www.formula1.com/en/racing/2024/las-vegas",
+          "publisher": "Formula1.com",
+          "locator": "Race page, \"What's the circuit like?\": 6.2km, 17-turn street circuit; 1981 and 1982 Caesars Palace titles"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    }
+  ],
+  "layout_timeline": [
+    {
+      "layout_id": "las-vegas-1",
+      "seasons": "2023-2026",
+      "length_km": 6.201,
+      "turns": 17,
+      "change": {
+        "en": "F1DB records one layout for all four races: 6.201 km with 17 turns, run anticlockwise. Formula 1 describes the circuit as 6.2 km long.",
+        "uk": "F1DB фіксує одну конфігурацію для всіх чотирьох гонок: 6,201 км із 17 поворотами проти годинникової стрілки. Формула 1 описує трасу як завдовжки 6,2 км."
+      },
+      "sources": [
+        {
+          "url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/2023/races/21-las-vegas/race-results.yml",
+          "publisher": "F1DB v2026.17.0",
+          "locator": "2023 Las Vegas Grand Prix race results: pole and winner"
+        },
+        {
+          "url": "https://www.formula1.com/en/racing/2024/las-vegas",
+          "publisher": "Formula1.com",
+          "locator": "Race page, \"What's the circuit like?\": 6.2km, 17-turn street circuit; 1981 and 1982 Caesars Palace titles"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    }
+  ],
+  "corner_names": [],
+  "corners_without_established_name": {
+    "layout_id": "las-vegas-1",
+    "turns": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  },
+  "inconsistencies": [],
+  "limitations": [
+    "No source opened here names any of the 17 turns; they remain unnamed.",
+    "The 2026 race is listed in F1DB v2026.17.0 without a recorded winner, so no 2026 result is stated.",
+    "The 2024 race is not described beyond F1DB's pole and winner.",
+    "The existing statements about the 2023 race (Verstappen took the lead at the start, was given a five-second penalty for forcing Leclerc off, passed Leclerc on lap 37, and Leclerc passed Pérez at Turn 14 on the final lap) were checked against the FIA race report and found consistent.",
+    "The formula1.com circuit guide gives no names for any of the 17 turns; a secondary site (f1.newsauto.it) lists names such as 'Sphere Corner', 'East Harmon', 'Sands Avenue', 'Venetian Bend', 'Wynn Curve', 'Flamingo Corner', but it was not opened and is not confirmed by any official source, so no corner names are offered.",
+    "The 2025 disqualification of both McLaren cars and the Russell/Antonelli podium (existing text) were not re-verified in this session.",
+    "The 2026 race result is empty in the brief and was not researched."
+  ]
+}

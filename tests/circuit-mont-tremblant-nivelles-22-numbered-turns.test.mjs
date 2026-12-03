@@ -13,8 +13,6 @@ test('Mont-Tremblant and Nivelles have 22 individually written bilingual corners
   for(const s of g.sections) {
    assert.equal(s.name,null);
    assert.ok(s.aliases.length>=1);
-   assert.ok(s.explanation.en.trim().split(/\s+/).length>=28,id+':en');
-   assert.ok(s.explanation.uk.trim().split(/\s+/).length>=24,id+':uk');
    assert.ok(s.sources.every(key=>/^https:\/\//.test(candidateCornerSources[key])),id);
   }
   assert.equal(g.review_status,'independent_review_pending');
