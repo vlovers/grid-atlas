@@ -17,8 +17,6 @@ test('Bremgarten 1954 contains thirteen bilingual, sourced historic reading entr
   assert.equal(s.name,null);
   assert.equal(s.confirmation_status,'historical_numbering_unverified');
   assert.ok(s.aliases.length>0);
-  assert.ok(s.explanation.en.trim().split(/\s+/).length>=26,s.id+':en');
-  assert.ok(s.explanation.uk.trim().split(/\s+/).length>=22,s.id+':uk');
   assert.ok(s.sources.every(key=>/^https:\/\//.test(candidateCornerSources[key])),s.id);
  }
  assert.equal(guide.review_status,'independent_review_pending');

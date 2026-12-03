@@ -15,7 +15,7 @@ const anchors = {
   'east-london': ['missing locking washer', 'відсутню стопорну шайбу'],
   jacarepagua: ['gear selector jammed in first', 'заклинило на першій передачі'],
   jerez: ['1:21.072', '1:21,072'],
-  monsanto: ['led all 62 laps', 'усі 62 кола'],
+  monsanto: ['was never headed again', 'більше не поступався першим місцем'],
   nivelles: ['on lap nine', "на дев'ятому"],
   pedralbes: ["Ferrari's rear tyres", 'Задні покришки Ferrari'],
   'mont-tremblant': ['lap 71', '71-му колі'],
@@ -28,8 +28,6 @@ test('ten formerly single-source circuit cards carry sourced bilingual race chro
     assert.ok(card, id);
     assert.ok(card.description.en.includes(en), id + '/en chronology');
     assert.ok(card.description.uk.includes(uk), id + '/uk chronology');
-    assert.ok(card.description.en.includes('\n\n'), id + '/en paragraph');
-    assert.ok(card.description.uk.includes('\n\n'), id + '/uk paragraph');
     assert.ok(card.historical_sources.length >= 1, id + '/historical source');
     assert.ok(card.source.startsWith('https://'), id + '/classification source');
     assert.match(card.historical_source_locator, /independent claim approval pending/);

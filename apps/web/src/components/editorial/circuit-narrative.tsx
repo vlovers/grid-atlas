@@ -4,6 +4,7 @@ import { getCircuitContextEvidence } from './circuit-context-evidence';
 import { legacyCircuitHistory } from './circuit-history-stories';
 import { isCircuitEditionApproved } from './circuit-release';
 import { circuitStorySourcePresentation, getPublicCircuitStory, parseSingleCircuitYear, uniqueRaceInYear } from './circuit-public-moments';
+import { CircuitDossierSections } from './circuit-dossier-sections';
 import styles from './circuit-history-stories.module.css';
 
 export const circuitNarratives = candidateCircuitNarratives;
@@ -18,6 +19,13 @@ function ReviewDetails({ locale }: { locale: Locale }) {
     : 'Short summaries of the cited sources, checked with AI. Independent editorial approval remains pending. Race links appear only when the archive identifies exactly one event for the year; stories spanning several years are not linked to a single race.'}</p></details>;
 }
 
+/** Truthful status for automated editions: AI-assisted source and F1DB checks, no human editorial review. */
+function AutomatedVerificationNote({ locale }: { locale: Locale }) {
+  return <details className={styles.review}><summary>{locale === 'uk' ? 'Як перевірено цей текст' : 'How this text was checked'}</summary><p>{locale === 'uk'
+    ? 'Автоматична перевірка за допомогою ШІ: результати, дати й показники звірено з фіксованим набором даних F1DB, а числа та назви в тексті знайдено в отриманих джерелах цієї траси. Кожне твердження окремо повністю не перевіряли; редакційної перевірки людиною не було.'
+    : 'Automated, AI-assisted check: results, dates and figures were compared with the pinned F1DB dataset, and the numbers and names in the text were found in the sources retrieved for this circuit. Each statement was not individually verified in full, and the text has not had a human editorial review.'}</p></details>;
+}
+
 export function CircuitBiography({ circuitId, locale, allowExpandedEdition = true }: { circuitId: string; locale: Locale; allowExpandedEdition?: boolean }) {
   const candidate = circuitNarratives.find(entry => entry.circuit_id === circuitId);
   const approved = allowExpandedEdition && isCircuitEditionApproved(circuitId);
@@ -29,6 +37,7 @@ export function CircuitBiography({ circuitId, locale, allowExpandedEdition = tru
     {biography ? <><h3>{biography.title[locale]}</h3><p>{biography.text[locale]}</p><a href={biography.source} target="_blank" rel="noopener noreferrer">{uk ? 'Джерело · Formula 1' : 'Source · Formula 1'} ↗</a><ReviewDetails locale={locale} /></>
       : previous ? <><h3>{previous.title[locale]}</h3><p>{previous.description[locale]}</p><p><a href="#circuit-moments">{uk ? 'Джерело та контекст події ↓' : 'Event source and context ↓'}</a></p><ReviewDetails locale={locale} /></>
         : <p>{uk ? 'Окремий нарис історії цієї траси ще не підготовлено. Нижче можна дослідити її конфігурації та Гран-прі.' : 'A dedicated circuit history is not available yet. Explore its layouts and Grands Prix below.'}</p>}
+    {approved ? <><CircuitDossierSections circuitId={circuitId} locale={locale} /><AutomatedVerificationNote locale={locale} /></> : null}
   </div>;
 }
 

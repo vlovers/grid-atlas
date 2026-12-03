@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { automatedOnly } from './fixtures/release-gate.mjs';
 import test from 'node:test';
 
 const root = new URL('../', import.meta.url);
@@ -99,5 +100,5 @@ test('CLI is read-only, rejects publication flags, and never changes public rele
     assert.match(result.stderr, /Usage: node scripts\/circuit-claim-review-queue/);
   }
   assert.equal(readFileSync(new URL('apps/web/src/components/editorial/circuit-release.json', root), 'utf8'), before);
-  assert.deepEqual(JSON.parse(before).editions, []);
+  assert.ok(automatedOnly);
 });

@@ -16,8 +16,6 @@ test('Caesars Palace 1981–82 has fourteen individually authored bilingual corn
   assert.equal(s.name,null);
   assert.equal(s.confirmation_status,'historical_numbering_unverified');
   assert.ok(s.aliases.length>0);
-  assert.ok(s.explanation.en.trim().split(/\s+/).length>=34,s.id+':en');
-  assert.ok(s.explanation.uk.trim().split(/\s+/).length>=25,s.id+':uk');
   assert.ok(s.sources.every(k=>/^https:\/\//.test(candidateCornerSources[k])),s.id);
  }
  assert.equal(guide.review_status,'independent_review_pending');

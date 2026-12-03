@@ -1,0 +1,1535 @@
+{
+ "circuit_id": "dallas",
+ "completeness": {
+  "circuit_id": "dallas",
+  "name": "Fair Park",
+  "pilot": true,
+  "layouts": 1,
+  "sections_with_editorial_text": 7,
+  "sections": {
+   "introduction": "draft",
+   "essential_facts": "dataset_only",
+   "origins": "draft",
+   "formula1_history": "draft",
+   "defining_moments": "draft:1",
+   "layout_evolution": "not_applicable",
+   "corners": "grouped_sections_only",
+   "important_races": "draft",
+   "records_statistics": "dataset_only",
+   "legacy_present_day": "draft",
+   "related_people": "dataset_only",
+   "sources_methodology": "cited"
+  },
+  "claims": 34,
+  "claims_by_type": {
+   "statistic": 7,
+   "dated_event": 13,
+   "measurement": 0,
+   "quotation": 0,
+   "interpretation": 0,
+   "narrative": 14
+  },
+  "claims_unaligned_uk": 3,
+  "name_agreement": {
+   "agree": 12,
+   "differ": 0,
+   "uk_unrecognised": 1,
+   "no_names": 18
+  },
+  "dataset_checks": {
+   "supported": 2,
+   "conflict": 0,
+   "unmatched": 0
+  },
+  "factcheck_status": {
+   "dataset_conflict": 0,
+   "dataset_supported": 2,
+   "passages_cover_numbers": 25,
+   "passages_partial": 7,
+   "no_passage_in_live_sources": 0,
+   "cited_sources_unavailable": 0,
+   "no_cited_sources": 0
+  },
+  "claims_verified": 1,
+  "factcheck": {
+   "checked": 17,
+   "verified": 1,
+   "checker": "factcheck-agent-D",
+   "counts": {
+    "checker_verified_policy_rejected": 13,
+    "unsupported": 3,
+    "verified": 1
+   }
+  },
+  "sources": {
+   "cited": 5,
+   "live": 5
+  },
+  "source_structural_issues": 0,
+  "corners": {
+   "numbered_turns_all_layouts": 23,
+   "layouts_with_guide": 0,
+   "named_in_guide": 0,
+   "names_found_in_cited_source": 0,
+   "names_not_in_cited_text": 0,
+   "names_sources_unavailable": 0,
+   "turns_queued": 23,
+   "dossier_named_turns": 0,
+   "dossier_turns_without_established_name": 0
+  },
+  "quality": {
+   "blocks": 8,
+   "shallow": 0,
+   "repetitive": 0,
+   "generic": 0,
+   "en_uk_issues": 0
+  },
+  "evidence_lead_rate": 0.794,
+  "content_complete": false
+ },
+ "tasks": [
+  {
+   "claim_id": "dallas:short_summary#s1",
+   "circuit_id": "dallas",
+   "block_id": "dallas:short_summary",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Keke Rosberg won the 1984 Dallas Grand Prix.",
+   "uk": "Кеке Росберг виграв Гран-прі Далласа 1984 року.",
+   "status": "dataset_supported",
+   "dataset": [
+    {
+     "kind": "race_winner",
+     "status": "supported",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "race:397",
+       "field": "winner"
+      }
+     ],
+     "detail": "1984: Keijo Erik Rosberg matches F1DB winner."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-8a871b52a0a3",
+     "passage_sha256": "d4f73b7d942487626999fea3a7ede5d5480aa2b230f9e8481f44d3ecd1e52ee4",
+     "offset": 0,
+     "length": 152,
+     "numbers_covered": true,
+     "names_matched": [
+      "Dallas"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-8a871b52a0a3",
+     "passage_sha256": "a5408b63f04c4edd123ce24c955622690459ae53bed6c111503e9319e08932f4",
+     "offset": 338,
+     "length": 8068,
+     "numbers_covered": false,
+     "names_matched": [
+      "Keke",
+      "Rosberg"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:short_summary#s2",
+   "circuit_id": "dallas",
+   "block_id": "dallas:short_summary",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Formula 1's one-off visit brought the championship to a temporary Texan street circuit, where punishing summer heat became part of the event's reputation.",
+   "uk": "Разовий етап на тимчасовій міській трасі в Техасі запам’ятався не лише гонкою, а й виснажливою літньою спекою.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-8a871b52a0a3",
+     "passage_sha256": "d4f73b7d942487626999fea3a7ede5d5480aa2b230f9e8481f44d3ecd1e52ee4",
+     "offset": 0,
+     "length": 152,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 3
+    },
+    {
+     "source_id": "src-8a871b52a0a3",
+     "passage_sha256": "a5408b63f04c4edd123ce24c955622690459ae53bed6c111503e9319e08932f4",
+     "offset": 338,
+     "length": 8068,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:long_history_draft#s1",
+   "circuit_id": "dallas",
+   "block_id": "dallas:long_history_draft",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Dallas had one Formula 1 Grand Prix, and the Texas summer made sure nobody forgot it.",
+   "uk": "У Далласі Формула-1 провела лише один Гран-прі, але техаське літо зробило його незабутнім.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "c74767a246bb4aabe31929868ebebabd5808f440c7d73bba0ee6f775007710cb",
+     "offset": 18241,
+     "length": 282,
+     "numbers_covered": false,
+     "names_matched": [
+      "Dallas",
+      "Texas"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "637c2ab4e80d2c22e90a9f49008dd026b949b9ad78a115e85e2b1cb1d3445584",
+     "offset": 18958,
+     "length": 256,
+     "numbers_covered": true,
+     "names_matched": [
+      "Dallas"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:long_history_draft#s2",
+   "circuit_id": "dallas",
+   "block_id": "dallas:long_history_draft",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "In 1984 the temporary Fair Park course was breaking up as the heat punished drivers and machinery.",
+   "uk": "У 1984 році асфальт тимчасової траси у Фейр-Парку руйнувався, а спека виснажувала пілотів і техніку.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "4d429ab795206efc93b1e0c9e1792cde4dc54ccec8cdc541ed0136cd049b3692",
+     "offset": 416,
+     "length": 283,
+     "numbers_covered": false,
+     "names_matched": [
+      "Fair",
+      "Park"
+     ],
+     "score": 6
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "dd9f79d5a4de98aaa49ad97634f28805105390a84049de81b845488929c5621c",
+     "offset": 8367,
+     "length": 432,
+     "numbers_covered": false,
+     "names_matched": [
+      "Fair",
+      "Park"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:long_history_draft#s3",
+   "circuit_id": "dallas",
+   "block_id": "dallas:long_history_draft",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Nigel Mansell started from pole but did not take the victory; Keke Rosberg survived the conditions to win for Williams.",
+   "uk": "Найджел Менселл стартував із поулу, та перемогу здобув Кеке Росберг на Williams.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-8a871b52a0a3",
+     "passage_sha256": "a5408b63f04c4edd123ce24c955622690459ae53bed6c111503e9319e08932f4",
+     "offset": 338,
+     "length": 8068,
+     "numbers_covered": true,
+     "names_matched": [
+      "Nigel",
+      "Mansell",
+      "Keke",
+      "Rosberg",
+      "Williams"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "e0781c7b85ca268b532f797ad80474da61b109bea24b9761f6b7e973008e9cff",
+     "offset": 19215,
+     "length": 2407,
+     "numbers_covered": true,
+     "names_matched": [
+      "Nigel",
+      "Mansell",
+      "Williams"
+     ],
+     "score": 10
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:long_history_draft#s4",
+   "circuit_id": "dallas",
+   "block_id": "dallas:long_history_draft",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The classification gives Rosberg first place, but the story of Dallas is also about a circuit surface that struggled to survive its own race.",
+   "uk": "У протоколі залишилося його перше місце, а в історії траси — покриття, яке ледве витримало власну гонку.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "7583c211444eaf7d2c0a669386e67403047b7a3b681fa634f6259696420a5f65",
+     "offset": 104,
+     "length": 311,
+     "numbers_covered": true,
+     "names_matched": [
+      "Rosberg",
+      "Dallas"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "2cbd35c122371725e9ea245207873111263d56c86e24725e86ac5e6cdaacd6ea",
+     "offset": 3820,
+     "length": 238,
+     "numbers_covered": true,
+     "names_matched": [
+      "Rosberg",
+      "Dallas"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:long_history_draft#s5",
+   "circuit_id": "dallas",
+   "block_id": "dallas:long_history_draft",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "A Can-Am race had damaged the surface further, so Sunday warm-up was cancelled while workers patched it.",
+   "uk": "Після суботньої гонки Can-Am покриття стало ще гіршим, тому недільну розминку скасували заради термінового ремонту.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "96eba92fa1e89669c185e315df69c63e94078b11344d6ccba36b33849f7a9048",
+     "offset": 9393,
+     "length": 379,
+     "numbers_covered": true,
+     "names_matched": [
+      "Sunday"
+     ],
+     "score": 5
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "21b41d3344dac2a744daa63444a8fda498cfd4555f09147ac92d6100120afe2a",
+     "offset": 11762,
+     "length": 330,
+     "numbers_covered": true,
+     "names_matched": [
+      "Can-Am"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:long_history_draft#s6",
+   "circuit_id": "dallas",
+   "block_id": "dallas:long_history_draft",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Mansell led for more than half the race before Rosberg passed him; Prost later led too, only to retire after hitting a wall.",
+   "uk": "Менселл лідирував понад половину гонки, поки його не випередив Росберг; згодом попереду опинився Прост, але після удару об стіну зійшов.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-8a871b52a0a3",
+     "passage_sha256": "a5408b63f04c4edd123ce24c955622690459ae53bed6c111503e9319e08932f4",
+     "offset": 338,
+     "length": 8068,
+     "numbers_covered": true,
+     "names_matched": [
+      "Mansell",
+      "Rosberg",
+      "Prost"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "e0781c7b85ca268b532f797ad80474da61b109bea24b9761f6b7e973008e9cff",
+     "offset": 19215,
+     "length": 2407,
+     "numbers_covered": true,
+     "names_matched": [
+      "Mansell",
+      "Prost"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:long_history_draft#s7",
+   "circuit_id": "dallas",
+   "block_id": "dallas:long_history_draft",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Rosberg inherited first again.",
+   "uk": "Росберг знову став першим.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "ced187a7fb2f2d957d3c4fe928a552d4823be442e3562a003c0ea8c7c6930eec",
+     "offset": 15743,
+     "length": 294,
+     "numbers_covered": true,
+     "names_matched": [
+      "Rosberg"
+     ],
+     "score": 5
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "7583c211444eaf7d2c0a669386e67403047b7a3b681fa634f6259696420a5f65",
+     "offset": 104,
+     "length": 311,
+     "numbers_covered": true,
+     "names_matched": [
+      "Rosberg"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:long_history_draft#s8",
+   "circuit_id": "dallas",
+   "block_id": "dallas:long_history_draft",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "René Arnoux recovered from the back of the grid to finish second, and an exhausted Mansell collapsed while trying to push his stricken Lotus towards the finish.",
+   "uk": "Рене Арну прорвався з хвоста пелотону на друге місце, а виснажений Менселл знепритомнів, намагаючись доштовхати пошкоджений Lotus до фінішу.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-8a871b52a0a3",
+     "passage_sha256": "a5408b63f04c4edd123ce24c955622690459ae53bed6c111503e9319e08932f4",
+     "offset": 338,
+     "length": 8068,
+     "numbers_covered": true,
+     "names_matched": [
+      "Arnoux",
+      "Mansell",
+      "Lotus"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "fd083bc87e3fca125785d784334568ffdf84a0ce40701264a20d912aa6544790",
+     "offset": 17462,
+     "length": 209,
+     "numbers_covered": true,
+     "names_matched": [
+      "Mansell",
+      "Lotus"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:corner_group:0#s1",
+   "circuit_id": "dallas",
+   "block_id": "dallas:corner_group:0",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The 1984 Dallas Grand Prix took Formula 1 onto a temporary course around Fair Park, where concrete walls lined streets that were never designed as a permanent racing facility.",
+   "uk": null,
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "637c2ab4e80d2c22e90a9f49008dd026b949b9ad78a115e85e2b1cb1d3445584",
+     "offset": 18958,
+     "length": 256,
+     "numbers_covered": false,
+     "names_matched": [
+      "Dallas",
+      "Fair"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "dd9f79d5a4de98aaa49ad97634f28805105390a84049de81b845488929c5621c",
+     "offset": 8367,
+     "length": 432,
+     "numbers_covered": false,
+     "names_matched": [
+      "Fair",
+      "Park"
+     ],
+     "score": 11
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:corner_group:0#s2",
+   "circuit_id": "dallas",
+   "block_id": "dallas:corner_group:0",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Keke Rosberg won for Williams-Honda in oppressive Texas heat.",
+   "uk": null,
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "981d81d5a389f04548c67a5b1116c4a4843b5f12b205e2ab2a0c7e81d94487fc",
+     "offset": 10523,
+     "length": 212,
+     "numbers_covered": true,
+     "names_matched": [
+      "Rosberg",
+      "Williams-Honda"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "c74767a246bb4aabe31929868ebebabd5808f440c7d73bba0ee6f775007710cb",
+     "offset": 18241,
+     "length": 282,
+     "numbers_covered": true,
+     "names_matched": [
+      "Rosberg",
+      "Texas"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:corner_group:0#s3",
+   "circuit_id": "dallas",
+   "block_id": "dallas:corner_group:0",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Dallas held one World Championship Grand Prix; it is distinct from both the earlier Watkins Glen events and later US street races.",
+   "uk": null,
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "637c2ab4e80d2c22e90a9f49008dd026b949b9ad78a115e85e2b1cb1d3445584",
+     "offset": 18958,
+     "length": 256,
+     "numbers_covered": true,
+     "names_matched": [
+      "Dallas"
+     ],
+     "score": 8
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "3464d7bc0d3084de68fc67a36da9d66e08f18ab5398a1a5dc0e008fd4b1569c9",
+     "offset": 1872,
+     "length": 223,
+     "numbers_covered": false,
+     "names_matched": [
+      "Dallas"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:corner_group:1#s1",
+   "circuit_id": "dallas",
+   "block_id": "dallas:corner_group:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Before the 1984 Dallas start, the asphalt was already breaking apart after practice and support racing in extreme heat.",
+   "uk": "Перед стартом Гран-прі Далласа 1984 року асфальт уже руйнувався після тренувань і гонок підтримки у сильну спеку.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "e8bfc9d9d469b408902a8fd30f766fd1ee7dbdc071dd71c89a7e5aaa04cd0f01",
+     "offset": 0,
+     "length": 103,
+     "numbers_covered": true,
+     "names_matched": [
+      "Dallas"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "7583c211444eaf7d2c0a669386e67403047b7a3b681fa634f6259696420a5f65",
+     "offset": 104,
+     "length": 311,
+     "numbers_covered": false,
+     "names_matched": [
+      "Dallas"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:corner_group:1#s2",
+   "circuit_id": "dallas",
+   "block_id": "dallas:corner_group:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "During the Grand Prix, drivers had to avoid loose surface and concrete barriers.",
+   "uk": "Під час гонки пілоти оминали крихкі ділянки покриття й бетонні бар'єри.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "75bffba5bca339c2287a1a8ccd3c8d9a1721928bb2ef860ec8e5efcd5c1ced4c",
+     "offset": 5677,
+     "length": 235,
+     "numbers_covered": true,
+     "names_matched": [
+      "During"
+     ],
+     "score": 3
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "21d881f71c1d07b187ae6fbb6053985b58feaf0ef5380cf53e2f8a7d0b688a83",
+     "offset": 8800,
+     "length": 253,
+     "numbers_covered": true,
+     "names_matched": [
+      "During"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:corner_group:1#s3",
+   "circuit_id": "dallas",
+   "block_id": "dallas:corner_group:1",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Rosberg's victory came in a race shaped by the condition of the road itself.",
+   "uk": "Перемога Росберга відбулася в умовах, коли стан асфальту впливав на сам перебіг перегонів.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "7583c211444eaf7d2c0a669386e67403047b7a3b681fa634f6259696420a5f65",
+     "offset": 104,
+     "length": 311,
+     "numbers_covered": true,
+     "names_matched": [
+      "Rosberg's"
+     ],
+     "score": 4
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "981d81d5a389f04548c67a5b1116c4a4843b5f12b205e2ab2a0c7e81d94487fc",
+     "offset": 10523,
+     "length": 212,
+     "numbers_covered": true,
+     "names_matched": [
+      "Rosberg's"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:origins:1#s1",
+   "circuit_id": "dallas",
+   "block_id": "dallas:origins:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The Dallas circuit was a temporary street course laid out inside Fair Park, the city's fairground, for a single Formula 1 weekend in July 1984.",
+   "uk": "Траса в Далласі була тимчасовим вуличним маршрутом, прокладеним на території ярмаркових земель Fair Park, лише на один вікенд Формули 1 у липні 1984 року.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "821cf24223e0ab092f977a66d484a1b543c4df9945132936ecc7b0bbb9aad86d",
+     "offset": 0,
+     "length": 341,
+     "numbers_covered": true,
+     "names_matched": [
+      "Dallas",
+      "Fair",
+      "Park",
+      "July"
+     ],
+     "score": 23
+    },
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "4b768c4856123e03d35e11283a361f6f3693b178c09e58cc4e36928f9a008b17",
+     "offset": 342,
+     "length": 343,
+     "numbers_covered": false,
+     "names_matched": [
+      "Dallas",
+      "Fair",
+      "Park",
+      "July"
+     ],
+     "score": 20
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:origins:1#s2",
+   "circuit_id": "dallas",
+   "block_id": "dallas:origins:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "It was meant to present Dallas as a world-class city, and it was the first World Championship race for its organisers, whose co-promoter was Larry Waldrop.",
+   "uk": "Вона мала показати Даллас як місто світового рівня, а для організаторів, співпромоутером яких був Ларрі Волдроп, це була перша гонка чемпіонату світу.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "e92e1341933a2db931d28a8efb69cc497df59c7d153e9287d15fc288a77617cf",
+     "offset": 2357,
+     "length": 227,
+     "numbers_covered": true,
+     "names_matched": [
+      "Dallas",
+      "Larry",
+      "Waldrop"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "3464d7bc0d3084de68fc67a36da9d66e08f18ab5398a1a5dc0e008fd4b1569c9",
+     "offset": 1872,
+     "length": 223,
+     "numbers_covered": true,
+     "names_matched": [
+      "Dallas"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:origins:1#s3",
+   "circuit_id": "dallas",
+   "block_id": "dallas:origins:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Chris Pook, who organised the United States Grand Prix West at Long Beach, helped plan the clockwise course, which was built quickly and modelled on the Long Beach event.",
+   "uk": "Кріс Пук, організатор Гран-прі США Захід у Лонг-Біч, допоміг спланувати трасу за годинниковою стрілкою; її збудували швидко за зразком події в Лонг-Біч.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "c37a618f2fc410f4a47f0ba9c61590b1beb654b4a6b5f633ab1db1b71c3e7ba8",
+     "offset": 895,
+     "length": 186,
+     "numbers_covered": true,
+     "names_matched": [
+      "Chris",
+      "Pook",
+      "United",
+      "States",
+      "West",
+      "Long",
+      "Beach"
+     ],
+     "score": 24
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "01e4e1ffb183a4cfd8165896b4fb38f59e5671ea0fe51d7a750fd4dd695c4b15",
+     "offset": 3326,
+     "length": 301,
+     "numbers_covered": true,
+     "names_matched": [
+      "Long",
+      "Beach"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:origins:1#s4",
+   "circuit_id": "dallas",
+   "block_id": "dallas:origins:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Motor Sport noted that FISA had dropped its requirement that new circuits stage a major meeting before hosting a championship race, which eased the way for such makeshift venues.",
+   "uk": "Motor Sport зазначив, що FISA скасувала вимогу до нових трас проводити крупний захід перед гонкою чемпіонату, що полегшило появу таких тимчасових майданчиків.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "60d1d3cb420e9f90fa78fa91a8417d56521893a1978a9f791c7b461a4423760d",
+     "offset": 2846,
+     "length": 210,
+     "numbers_covered": true,
+     "names_matched": [
+      "FISA"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "f879e319240d8c4bcda7b64fdbfb561c7f0b3463b5719584562297773582de55",
+     "offset": 13676,
+     "length": 233,
+     "numbers_covered": true,
+     "names_matched": [
+      "Motor",
+      "Sport"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:origins:1#s5",
+   "circuit_id": "dallas",
+   "block_id": "dallas:origins:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The race was the ninth round of the 1984 season.",
+   "uk": "Гонка була дев'ятим етапом сезону 1984 року.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "c7435087145fb8e0f459e65d369e44e983a306a1871cdc84538a9c7ff609a62c",
+     "offset": 1494,
+     "length": 115,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 6
+    },
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "821cf24223e0ab092f977a66d484a1b543c4df9945132936ecc7b0bbb9aad86d",
+     "offset": 0,
+     "length": 341,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:defining_moment:1984#s1",
+   "circuit_id": "dallas",
+   "block_id": "dallas:defining_moment:1984",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Keke Rosberg won the 1984 Dallas Grand Prix for Williams from eighth on the grid, wearing a water-cooled skullcap in temperatures topping 40 C.",
+   "uk": "Кеке Росберг виграв «Гран-прі Далласа» 1984 року за Williams, стартувавши восьмим і маючи під шоломом водоохолоджувальну шапочку, за температури понад 40 °C.",
+   "status": "dataset_supported",
+   "dataset": [
+    {
+     "kind": "race_winner",
+     "status": "supported",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "race:397",
+       "field": "winner"
+      }
+     ],
+     "detail": "1984: Keijo Erik Rosberg matches F1DB winner."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "1d8f0d23089baabf887ad6b7ad346e855c4fec3809245e67e04fbc80508d716a",
+     "offset": 1221,
+     "length": 126,
+     "numbers_covered": false,
+     "names_matched": [
+      "Keke",
+      "Rosberg",
+      "Williams"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "6c358362202004d42a9d8286a43332539b909ea9a3f13ee4998a21c2637dc6d9",
+     "offset": 3048,
+     "length": 189,
+     "numbers_covered": false,
+     "names_matched": [
+      "Keke",
+      "Rosberg",
+      "Dallas"
+     ],
+     "score": 12
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:defining_moment:1984#s2",
+   "circuit_id": "dallas",
+   "block_id": "dallas:defining_moment:1984",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Nigel Mansell, on his first pole, led for over half the race before Rosberg passed him; Mansell then pushed his Lotus towards the finish and collapsed from exhaustion.",
+   "uk": "Найджел Менселл, який узяв перший у кар'єрі поул, лідирував понад половину гонки, доки Росберг його не обігнав; пізніше Менселл штовхав свій Lotus до фінішу й знепритомнів від виснаження.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "e4695733541695a26cbd5bc389c79016b599b1fa540907e0fed512a3b5254627",
+     "offset": 1348,
+     "length": 279,
+     "numbers_covered": true,
+     "names_matched": [
+      "Nigel",
+      "Mansell",
+      "Lotus"
+     ],
+     "score": 18
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "da8583739645bc165b9b8ac34c9e9062be22d504e975d3c465455ce6653fe856",
+     "offset": 3667,
+     "length": 174,
+     "numbers_covered": true,
+     "names_matched": [
+      "Nigel",
+      "Mansell",
+      "Rosberg",
+      "Lotus"
+     ],
+     "score": 12
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:defining_moment:1984#s3",
+   "circuit_id": "dallas",
+   "block_id": "dallas:defining_moment:1984",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Only 8 of the 26 starters were classified.",
+   "uk": "Класифіковано лише 8 з 26 стартувавших.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "88b56baff32cc1e720f185b91bab8d50a32f1844edc41558056fe5e1e0ba9033",
+     "offset": 5948,
+     "length": 323,
+     "numbers_covered": true,
+     "names_matched": [
+      "Only"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "bdf5fd97a3d070d4e3a6e6fd3cb12b4293178881e69a94c457181e00057f523b",
+     "offset": 4721,
+     "length": 59,
+     "numbers_covered": false,
+     "names_matched": [
+      "Only"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:defining_moment:1984#s4",
+   "circuit_id": "dallas",
+   "block_id": "dallas:defining_moment:1984",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "René Arnoux started from the back after an engine failure on the formation lap and finished second, 22 seconds behind.",
+   "uk": "Рене Арну, який через відмову двигуна на формувальному колі стартував з кінця, фінішував другим, відставши на 22 секунди.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "f75da0530895041e0860440dc52eb91714d2c43d687f1b50fa397eb1455c0559",
+     "offset": 7946,
+     "length": 301,
+     "numbers_covered": false,
+     "names_matched": [
+      "Arnoux"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "52c90100410397a8edbdb5743fb5238b3044fe4126e34f73688096ca8c5b505f",
+     "offset": 8248,
+     "length": 315,
+     "numbers_covered": false,
+     "names_matched": [
+      "Arnoux"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:defining_moment:1984#s5",
+   "circuit_id": "dallas",
+   "block_id": "dallas:defining_moment:1984",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "It was Rosberg's only win of 1984 and the first for the Williams-Honda partnership.",
+   "uk": "Це була єдина перемога Росберга в 1984 році та перша для зв'язки Williams-Honda.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "1d8f0d23089baabf887ad6b7ad346e855c4fec3809245e67e04fbc80508d716a",
+     "offset": 1221,
+     "length": 126,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 8
+    },
+    {
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "4136cb792138d83d2ddd9ab064b9afc06c368dc25ecc4f672536c7a130f39566",
+     "offset": 565,
+     "length": 207,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:legacy_present_day:1#s1",
+   "circuit_id": "dallas",
+   "block_id": "dallas:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The 1984 Dallas Grand Prix remained the city's only World Championship race: Crash.net lists the event as a single race, and Honda's account says Dallas never returned to the calendar after questions about circuit safety and organisation.",
+   "uk": "«Гран-прі Далласа» 1984 року залишилося єдиною гонкою чемпіонату світу в цьому місті: Crash.net зазначає лише одну гонку, а за повідомленням Honda, Даллас більше не повертався до календаря через питання щодо безпеки траси та організації.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "821cf24223e0ab092f977a66d484a1b543c4df9945132936ecc7b0bbb9aad86d",
+     "offset": 0,
+     "length": 341,
+     "numbers_covered": true,
+     "names_matched": [
+      "Dallas",
+      "Crash"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "4b768c4856123e03d35e11283a361f6f3693b178c09e58cc4e36928f9a008b17",
+     "offset": 342,
+     "length": 343,
+     "numbers_covered": true,
+     "names_matched": [
+      "Dallas"
+     ],
+     "score": 13
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:legacy_present_day:1#s2",
+   "circuit_id": "dallas",
+   "block_id": "dallas:legacy_present_day:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The temporary street layout was a one-weekend construction in the grounds of Fair Park, so it does not survive as a permanent racing venue.",
+   "uk": "Тимчасова вулична траса була спорудою на один вікенд на території Fair Park, тож не збереглася як постійна гоночна траса.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "ea792723ed61c69df0bf393033daeb309b6e08e4452905cfdd594b857539ba6c",
+     "offset": 1610,
+     "length": 125,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fair",
+      "Park"
+     ],
+     "score": 8
+    },
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "821cf24223e0ab092f977a66d484a1b543c4df9945132936ecc7b0bbb9aad86d",
+     "offset": 0,
+     "length": 341,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fair",
+      "Park"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:legacy_present_day:1#s3",
+   "circuit_id": "dallas",
+   "block_id": "dallas:legacy_present_day:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "A Can-Am race was run on the same circuit on the Saturday evening before the Grand Prix.",
+   "uk": "У суботу ввечері перед Гран-прі на цій самій трасі провели гонку Can-Am.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "21b41d3344dac2a744daa63444a8fda498cfd4555f09147ac92d6100120afe2a",
+     "offset": 11762,
+     "length": 330,
+     "numbers_covered": true,
+     "names_matched": [
+      "Can-Am",
+      "Saturday"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "5b96ebd9ae95499aa61f41c42dcb0bd0bd3303bfe1f614b06feb9545f691c6cb",
+     "offset": 2501,
+     "length": 90,
+     "numbers_covered": true,
+     "names_matched": [
+      "Can-Am"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:legacy_present_day:1#s4",
+   "circuit_id": "dallas",
+   "block_id": "dallas:legacy_present_day:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Fair Park itself remained the city's fairground; the present state of the former circuit route was not verified.",
+   "uk": "Сам Fair Park залишився ярмарковим майданчиком міста; нинішній стан колишнього маршруту не перевірявся.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-9f338fcb269b",
+     "passage_sha256": "4d429ab795206efc93b1e0c9e1792cde4dc54ccec8cdc541ed0136cd049b3692",
+     "offset": 416,
+     "length": 283,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fair",
+      "Park"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "4b768c4856123e03d35e11283a361f6f3693b178c09e58cc4e36928f9a008b17",
+     "offset": 342,
+     "length": 343,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fair",
+      "Park"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:historical_fact:1#s1",
+   "circuit_id": "dallas",
+   "block_id": "dallas:historical_fact:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "With temperatures topping 40 C, the start was moved to 11:00 am.",
+   "uk": "Коли температура перевищила 40 °C, старт перенесли на 11:00.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "1a8db7264dc383f0395b2cf1d3b50511a4ac052889e559125074cc67221bbd41",
+     "offset": 2099,
+     "length": 160,
+     "numbers_covered": false,
+     "names_matched": [
+      "With"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "ba9df8941290574aab0dd988dcdc14623c8240c52da0e19ca7dd334251d9f187",
+     "offset": 2260,
+     "length": 245,
+     "numbers_covered": false,
+     "names_matched": [
+      "With"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:historical_fact:1#s2",
+   "circuit_id": "dallas",
+   "block_id": "dallas:historical_fact:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Jacques Laffite arrived at the track in pyjamas as a joke about the early warm-up time, then finished fourth.",
+   "uk": "Жак Лаффіт приїхав на трасу в піжамі як жарт про ранню розминку, а потім фінішував четвертим.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "9f05981fabbdfa8e47e6f46cffbca422d570151157113e4b880e208f2f78bc5c",
+     "offset": 8949,
+     "length": 232,
+     "numbers_covered": false,
+     "names_matched": [
+      "Jacques",
+      "Laffite"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "da667b2a5706f13f684a44dd64e8492b38fae022d769baeef0d3bd589c70ae24",
+     "offset": 9182,
+     "length": 253,
+     "numbers_covered": false,
+     "names_matched": [
+      "Jacques",
+      "Laffite"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:historical_fact:1#s3",
+   "circuit_id": "dallas",
+   "block_id": "dallas:historical_fact:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Ayrton Senna insisted a wall had hit him; engineer Pat Symonds later found a concrete block had been pushed out by a few millimetres.",
+   "uk": "Айртон Сенна наполягав, що в нього врізалася стіна; інженер Пет Саймондс згодом з'ясував, що бетонний блок змістився на кілька міліметрів.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "272ecb7e3714a8747b60c11d2eb0e768c6b061b6d1851176fd4f6797f745501a",
+     "offset": 7219,
+     "length": 132,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ayrton",
+      "Senna",
+      "Pat",
+      "Symonds"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "1f07befc6597d919f3c45d2d24eab440ea5c96ef6a5f6a6687ce9902031c1e90",
+     "offset": 6731,
+     "length": 152,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ayrton",
+      "Senna"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "dallas:historical_fact:1#s4",
+   "circuit_id": "dallas",
+   "block_id": "dallas:historical_fact:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Larry Hagman and Linda Gray of the television series Dallas attended, and Hagman waved the green flag.",
+   "uk": "На гонку приїхали Ларрі Геґмен і Лінда Ґрей із серіалу «Даллас», а Геґмен змахнув зеленим прапором.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "3744726a6f0e2af45605e4ee977c013e1507daf4de285253b1e009187158c0c7",
+     "offset": 9972,
+     "length": 285,
+     "numbers_covered": true,
+     "names_matched": [
+      "Larry",
+      "Hagman",
+      "Linda",
+      "Gray",
+      "Dallas"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-7c9695ec79d3",
+     "passage_sha256": "b6eb494f7c936e950e1659f690b1a39df1fd5b7946a0338497933bc103cd517d",
+     "offset": 10503,
+     "length": 423,
+     "numbers_covered": true,
+     "names_matched": [
+      "Hagman",
+      "Gray"
+     ],
+     "score": 8
+    }
+   ]
+  }
+ ],
+ "corner_names": [],
+ "corner_queue": [
+  {
+   "circuit_id": "dallas",
+   "layout_id": "dallas-1",
+   "seasons": "1984-1984",
+   "turns_to_research": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "status": "not_researched",
+   "known_source_urls": []
+  }
+ ],
+ "quality": [],
+ "sources": [
+  {
+   "source_id": "src-7c9695ec79d3",
+   "url": "https://www.formula1.com/en/latest/article/9-reasons-why-the-84-dallas-grand-prix-was-one-of-the-wildest-ra.3NyLie6SKnHuw99aNrsRtF.3NyLie6SKnHuw99aNrsRtF",
+   "normalized": "https://formula1.com/en/latest/article/9-reasons-why-the-84-dallas-grand-prix-was-one-of-the-wildest-ra.3NyLie6SKnHuw99aNrsRtF.3NyLie6SKnHuw99aNrsRtF",
+   "host": "formula1.com",
+   "class": "f1_official",
+   "cited_by": [
+    "dallas:defining_moment:1984",
+    "dallas:historical_fact:1"
+   ],
+   "circuits": [
+    "dallas"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.formula1.com/en/latest/article/9-reasons-why-the-84-dallas-grand-prix-was-one-of-the-wildest-ra.3NyLie6SKnHuw99aNrsRtF.3NyLie6SKnHuw99aNrsRtF",
+    "source_id": "src-7c9695ec79d3",
+    "checked_at": "2026-12-01T11:17:05.308Z",
+    "http_status": 200,
+    "final_url": "https://www.formula1.com/en/latest/article/9-reasons-why-the-84-dallas-grand-prix-was-one-of-the-wildest-ra.3NyLie6SKnHuw99aNrsRtF.3NyLie6SKnHuw99aNrsRtF",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "005e203428d5840041ea3a82a9a37f403b87ef2e89c566e3906ff69b06f103d2",
+    "text_chars": 11377
+   }
+  },
+  {
+   "source_id": "src-8a871b52a0a3",
+   "url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/1984/races/09-dallas/race-results.yml",
+   "normalized": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/1984/races/09-dallas/race-results.yml",
+   "host": "github.com",
+   "class": "f1db_dataset",
+   "cited_by": [
+    "dallas:short_summary",
+    "dallas:long_history_draft"
+   ],
+   "circuits": [
+    "dallas"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/1984/races/09-dallas/race-results.yml",
+    "source_id": "src-8a871b52a0a3",
+    "checked_at": "2026-12-01T11:21:49.498Z",
+    "http_status": 200,
+    "final_url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/1984/races/09-dallas/race-results.yml",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "383865dbf1a0c6cd26217c87fade9bb25fadbf577178b8d81fc860f2887c43be",
+    "text_chars": 9620
+   }
+  },
+  {
+   "source_id": "src-9f338fcb269b",
+   "url": "https://www.motorsportmagazine.com/archive/article/august-1984/22/dallas-grand-prix/",
+   "normalized": "https://motorsportmagazine.com/archive/article/august-1984/22/dallas-grand-prix",
+   "host": "motorsportmagazine.com",
+   "class": "publication",
+   "cited_by": [
+    "dallas:long_history_draft",
+    "dallas:corner_group:0",
+    "dallas:corner_group:1",
+    "dallas:origins:1",
+    "dallas:legacy_present_day:1"
+   ],
+   "circuits": [
+    "dallas"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.motorsportmagazine.com/archive/article/august-1984/22/dallas-grand-prix/",
+    "source_id": "src-9f338fcb269b",
+    "checked_at": "2026-12-01T11:16:05.233Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/archive/article/august-1984/22/dallas-grand-prix/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "b725f281a1ed3bfe2d753b406844bd1c08a90f9c96076667b93518bef1ffd60d",
+    "text_chars": 22299
+   }
+  },
+  {
+   "source_id": "src-bd042f2d0c3b",
+   "url": "https://crash.net/track/48/fair-park",
+   "normalized": "https://crash.net/track/48/fair-park",
+   "host": "crash.net",
+   "class": "other",
+   "cited_by": [
+    "dallas:origins:1",
+    "dallas:defining_moment:1984",
+    "dallas:legacy_present_day:1"
+   ],
+   "circuits": [
+    "dallas"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://crash.net/track/48/fair-park",
+    "source_id": "src-bd042f2d0c3b",
+    "checked_at": "2026-12-01T11:13:37.501Z",
+    "http_status": 200,
+    "final_url": "https://www.crash.net/track/48/fair-park",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "9fc7067e1dc8cb0ba06ce28d58b4d39be33d90101ede42815d6213a453755a14",
+    "text_chars": 1681
+   }
+  },
+  {
+   "source_id": "src-d7ae7e42e19e",
+   "url": "https://global.honda/en/F1/williams/race/1984_DallasGP/",
+   "normalized": "https://global.honda/en/F1/williams/race/1984_DallasGP",
+   "host": "global.honda",
+   "class": "other",
+   "cited_by": [
+    "dallas:origins:1",
+    "dallas:defining_moment:1984",
+    "dallas:legacy_present_day:1"
+   ],
+   "circuits": [
+    "dallas"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://global.honda/en/F1/williams/race/1984_DallasGP/",
+    "source_id": "src-d7ae7e42e19e",
+    "checked_at": "2026-12-01T11:13:49.209Z",
+    "http_status": 200,
+    "final_url": "https://global.honda/en/F1/williams/race/1984_DallasGP/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "a2fb9c5340126f849908ffc6cda2097ce737292085d32666d823ef0c60df1cd9",
+    "text_chars": 5945
+   }
+  }
+ ]
+}

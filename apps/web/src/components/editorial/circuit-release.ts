@@ -1,15 +1,25 @@
 import { createHash } from 'node:crypto';
 import publication from './circuit-release.json' with { type: 'json' };
+import { circuitDossiers } from './circuit-dossiers/index.ts';
 import { candidateCircuitNarratives, candidateCornerGuides, candidateCornerSources } from './circuit-candidates.ts';
 
-type Edition = { circuit_id: string; content_sha256: string; author: string; reviewer: string;
+type HumanEdition = { circuit_id: string; content_sha256: string; author: string; reviewer: string;
   actor: 'human'; decision: 'approved'; approved_at: string };
+/**
+ * Owner policy 2026-12-01: human approval is not required. An automated edition is truthful about what
+ * verified it (pinned F1DB dataset checks, fetched-source checks, EN/UK parity) and is bound to the exact
+ * content digest. It never names a human reviewer.
+ */
+type AutomatedEdition = { circuit_id: string; content_sha256: string; actor: 'automated'; decision: 'automated_verified';
+  verified_at: string; f1db_release: string; checks: { dataset_conflicts: number; unsupported_claims: number; unresolved_claims: number; en_uk_parity: boolean } };
+type Edition = HumanEdition | AutomatedEdition;
 
 export function circuitEditionDigest(circuitId: string) {
   return createHash('sha256').update(JSON.stringify({
     narrative: candidateCircuitNarratives.find(entry => entry.circuit_id === circuitId) ?? null,
     corners: candidateCornerGuides.find(guide => guide.circuit_id === circuitId) ?? null,
     sources: candidateCornerSources,
+    dossier: circuitDossiers[circuitId] ?? null,
   })).digest('hex');
 }
 
@@ -63,14 +73,20 @@ export function hasPublicationReadyCornerGuide(circuitId: string) {
   return true;
 }
 
-/** No runtime flag can publish research. Maintainers must review an exact bilingual edition. */
+/** No runtime flag can publish research: an edition must match the exact content digest and pass the recorded checks. */
 export function isCircuitEditionApproved(circuitId: string) {
-  if (!hasPublicationReadyCornerGuide(circuitId)) return false;
   const editions = (publication.editions as Edition[]).filter(edition => edition.circuit_id === circuitId);
   if (editions.length !== 1) return false;
   const [edition] = editions;
+  if (!/^[a-f0-9]{64}$/.test(edition.content_sha256) || edition.content_sha256 !== circuitEditionDigest(circuitId)) return false;
+  if (edition.actor === 'automated') {
+    const { checks } = edition;
+    return edition.decision === 'automated_verified' && /^\d{4}-\d{2}-\d{2}$/.test(edition.verified_at) &&
+      Boolean(edition.f1db_release?.trim()) && checks?.dataset_conflicts === 0 && checks.unsupported_claims === 0 &&
+      checks.unresolved_claims === 0 && checks.en_uk_parity === true;
+  }
+  // Legacy human approvals remain valid but are no longer required.
   return edition.actor === 'human' && edition.decision === 'approved' &&
     Boolean(edition.reviewer?.trim() && edition.author?.trim()) && edition.reviewer !== edition.author &&
-    /^\d{4}-\d{2}-\d{2}$/.test(edition.approved_at) &&
-    /^[a-f0-9]{64}$/.test(edition.content_sha256) && edition.content_sha256 === circuitEditionDigest(circuitId);
+    /^\d{4}-\d{2}-\d{2}$/.test(edition.approved_at);
 }

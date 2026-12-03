@@ -1,0 +1,1518 @@
+{
+ "revisions": [
+  {
+   "claim": "interlagos:long_history_draft#s4",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en",
+   "reason": "disputed: retirement lap inconsistent within Motor Sport (32 vs 33); F1.com shows 32 laps completed",
+   "old": "until trouble with its fuel system ended his race on lap 32.",
+   "new": "until trouble with its fuel system ended his race after 32 laps.",
+   "old_sha256": "bb9ece7342fbf6856234653fd9109b434c583d522054ce08c6ff37fd5fbe5294"
+  },
+  {
+   "claim": "interlagos:long_history_draft#s5",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en",
+   "reason": "consistency with s8 correction: source says Fittipaldi never got close enough",
+   "old": "Pace inherited the lead, but he still had to keep Fittipaldi's closing McLaren behind him.",
+   "new": "Pace inherited the lead, with Fittipaldi's McLaren the car he had to keep behind him.",
+   "old_sha256": "9da5ec2c40655b0ccd4e2575c748f180caf0faaa571266c20b4dc65f6781e173"
+  },
+  {
+   "claim": "interlagos:long_history_draft#s8",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en",
+   "reason": "contradicted: Motor Sport report says the World Champion never got close enough; margin 5.79 s",
+   "old": "Pace did not inherit an easy victory: once Jarier was out, Fittipaldi remained close enough to make the finish a real contest.",
+   "new": "Once Jarier was out, Fittipaldi gave chase but never came close enough to challenge Pace for the win.",
+   "old_sha256": "eba0831009cad42d600dde58835603a42ab01b2ae650caa47b981b3feed9b2f9"
+  },
+  {
+   "claim": "interlagos:long_history_draft (uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "UK misaligned with EN (UK s1 merged EN s1+s2; EN s6 split); UK s7 omitted Jarier; s9 broader than EN; mirrors EN corrections s4/s5/s8",
+   "old": "Інтерлагос уже знав, як звучить домашня перемога: Емерсон Фіттіпальді виграв тут перший заліковий Гран-прі Бразилії 1973 року й повторив успіх у 1974-му.",
+   "new": "Інтерлагос уже знав, як звучить домашня перемога. Емерсон Фіттіпальді виграв тут перший заліковий Гран-прі Бразилії 1973 року й повторив успіх у 1974-му.",
+   "old_sha256": "af8c57cb2e8fda2f6d8d7344d6b705a2632aee009414497afba9eaecd02a93f4"
+  },
+  {
+   "claim": "interlagos:long_history_draft#s4 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "mirror EN s4",
+   "old": "поки на 32-му колі не підвела паливна система.",
+   "new": "поки після 32 кіл не підвела паливна система.",
+   "old_sha256": "e68f8784b9c75cab2ad66368ebd15f07f92cde9fede986c585940b62bd329cf7"
+  },
+  {
+   "claim": "interlagos:long_history_draft#s5 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "mirror EN s5",
+   "old": "Паче очолив гонку, та попереду ще був фініш, а позаду наближався McLaren Фіттіпальді.",
+   "new": "Паче очолив гонку, а позаду, за McLaren, ішов Фіттіпальді, якого треба було стримати.",
+   "old_sha256": "a1cb272f3f36b44093818d76ea803b57f88467d6a2313ab60b64a7e150893933"
+  },
+  {
+   "claim": "interlagos:long_history_draft#s6 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "realign: EN s6 is one sentence",
+   "old": "Карлос утримав перевагу й здобув свою єдину перемогу у Формулі-1. Фіттіпальді став другим, Йохен Масс — третім.",
+   "new": "Йому це вдалося: це була його єдина перемога у Формулі-1, Фіттіпальді фінішував другим, Йохен Масс — третім.",
+   "old_sha256": "3cc94b07d2b11ac1127642119f391e3136e355dab77f3482f182b2429005ef46"
+  },
+  {
+   "claim": "interlagos:long_history_draft#s7 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "UK omitted Jarier and the crowd ending",
+   "old": "Протокол показує бразильський дубль; перебіг гонки нагадує, наскільки іншим міг бути цей день.",
+   "new": "Протокол показує бразильський дубль, але гонка, здавалося, належала Жар'є, доки трибуни не отримали свій фінал.",
+   "old_sha256": "3938045f0752b853e69b139b0f71f8017b35146baf0335d9775f663bf4cacce1"
+  },
+  {
+   "claim": "interlagos:long_history_draft#s8 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "mirror EN s8",
+   "old": "Перемога не дісталася Паче автоматично: після сходу Жар'є Фіттіпальді залишався досить близько, щоб тиснути до фінішу.",
+   "new": "Після сходу Жар'є Фіттіпальді переслідував Паче, але так і не наблизився настільки, щоб поборотися за перемогу.",
+   "old_sha256": "ea3190edb713b9ce3ade8b682ef704f8f53f8a1bafb5a68d63b6bd05582e7aba"
+  },
+  {
+   "claim": "interlagos:long_history_draft#s9 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "UK said \"only one of his career\"; EN says only championship Grand Prix win",
+   "old": "і переможець, для якого цей Гран-прі став єдиним у кар'єрі.",
+   "new": "і місцевий переможець, для якого цей Гран-прі став єдиною перемогою в чемпіонаті.",
+   "old_sha256": "e34fac068582f236341c178467b25311a112aed0ca95bbc110cda9a9fe85d07b"
+  },
+  {
+   "claim": "interlagos:long_history_draft (sources)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "meta",
+   "reason": "cite FIA 2025 media kit, which states Pace \"achieved the only victory of his career\" (checked in stored snapshot)",
+   "old": "\"historical_sources\": [\n      \"https://www.motorsportmagazine.com/archive/article/march-1975/39/brazilian-grand-prix-11/\"\n    ]",
+   "new": "\"historical_sources\": [\n      \"https://www.motorsportmagazine.com/archive/article/march-1975/39/brazilian-grand-prix-11/\",\n      \"https://www.fia.com/sites/default/files/f1sp_2025_media_kit_eng_051125.pdf\"\n    ]",
+   "old_sha256": "1e7f27bd86ad2bb915fa6961f28b768d6d5c7d4535cfb3f7302bb98b8f701bea"
+  },
+  {
+   "claim": "brands-hatch:long_history_draft#s2",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en",
+   "reason": "source wording is \"drive shaft joint\", not CV joint",
+   "old": "His Williams stopped with a broken CV joint.",
+   "new": "His Williams stopped with a broken driveshaft joint.",
+   "old_sha256": "7998d2bd2a7ff12ab998e8cafb4b105ab037215411379d95ba3cdea1add290ed"
+  },
+  {
+   "claim": "brands-hatch:long_history_draft#s3",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en",
+   "reason": "removes duplicate of the Laffite consequence told in s5",
+   "old": "Then a red flag offered him another start — but the crash behind that stoppage had serious consequences for another driver.",
+   "new": "Then a crash further back brought out the red flag and gave him another start.",
+   "old_sha256": "f8c7c4680a258ca81c485636d3898645b7702b91a6336108bfbf520205fef021"
+  },
+  {
+   "claim": "brands-hatch:long_history_draft#s6",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en",
+   "reason": "disputed: lap 23 (grandprix.com) vs lap 22 (Motor Sport); lap number removed",
+   "old": "Piquet led the restart, but Mansell passed him on lap 23 after his team-mate missed a gear.",
+   "new": "Piquet led the restart, but Mansell passed him after his team-mate missed a gear.",
+   "old_sha256": "efa33db3a9ab5edaeb7538ea7dd9c995672e6341cb3ff13c338cec4e05140d27"
+  },
+  {
+   "claim": "brands-hatch:long_history_draft (uk)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "uk",
+   "reason": "UK s1 merged EN s1+s2; UK s3 repeated the red flag; mirrors EN s3/s6",
+   "old": "Домашня гонка Найджела Менселла майже закінчилася відразу: на Williams зламався шарнір приводу.",
+   "new": "Домашня гонка Найджела Менселла, здавалося, тривала лише мить. На його Williams зламався шарнір приводного вала.",
+   "old_sha256": "cb48fbbaed47096f031e3adace4636b5c5e34c23550a9548e5790f15616491d8"
+  },
+  {
+   "claim": "brands-hatch:long_history_draft#s3 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "uk",
+   "reason": "mirror EN s3",
+   "old": "Червоний прапор дав йому ще один шанс, але аварія, що спричинила зупинку, мала тяжкі наслідки для іншого пілота.",
+   "new": "Потім аварія позаду спричинила червоний прапор і дала йому ще один старт.",
+   "old_sha256": "1d4782ee9dba0a4efd3427a0d0e353e3bb48f6fc67c53f4b449d96f31236bcf5"
+  },
+  {
+   "claim": "brands-hatch:long_history_draft#s4 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "uk",
+   "reason": "UK repeated the red flag; EN s4 is the spare car only",
+   "old": "Масова аварія спричинила червоний прапор і дала йому другий шанс — у запасному Williams, підготовленому для Нельсона Піке.",
+   "new": "На рестарт він вийшов у запасному Williams, підготовленому для Нельсона Піке.",
+   "old_sha256": "48569ab711fd26db4568e8dd3875f14d3ece30c4960fe9e6fcbff393716bf828"
+  },
+  {
+   "claim": "brands-hatch:long_history_draft#s6 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "uk",
+   "reason": "mirror EN s6",
+   "old": "Піке лідирував після рестарту, але на 23-му колі пропустив Менселла через помилку під час перемикання передач.",
+   "new": "Піке лідирував після рестарту, але пропустив Менселла через помилку під час перемикання передач.",
+   "old_sha256": "dc1e0932493e6e9a247c07c4be2cd438b5119c8712469de67063b8756de9a549"
+  },
+  {
+   "claim": "brands-hatch:narrative_biography#s4",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en",
+   "reason": "unsupported: no source shows a Dingle Dell chicane at the 1986 race; source supports only that the old Dingle Dell chicane was replaced in 2003",
+   "old": "The original Dingle Dell chicane was still there in the final championship visit; the smoother Sheene Curve did not appear until 2003.",
+   "new": "The smoother Sheene Curve, which replaced the old Dingle Dell chicane, did not appear until 2003, long after Formula 1 had left.",
+   "old_sha256": "98be60bb2ab86c88f2719efd2ee1742fa954736905b93b9f174e60fc5ecad4ea"
+  },
+  {
+   "claim": "brands-hatch:narrative_biography#s4 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "mirror EN",
+   "old": "Під час останнього чемпіонатного візиту ще існувала стара шикана Dingle Dell; плавніша Sheene Curve з'явилася лише у 2003-му.",
+   "new": "Плавніша Sheene Curve, що замінила стару шикану Dingle Dell, з'явилася лише у 2003-му, коли Формула-1 давно покинула трасу.",
+   "old_sha256": "2f4abc6bf250ce3d3d554d5f0200f94cd8dfb1381c7ab0b398893885f2d59c53"
+  },
+  {
+   "claim": "brands-hatch:short_summary#s2 (uk)",
+   "file": "apps/web/src/components/editorial/archive-summaries/circuit-next20-stories.json",
+   "lang": "uk",
+   "reason": "UK added \"Kent hills\", dropped airfield comparison",
+   "old": "Перепади висот на трасі серед пагорбів Кенту робили її зовсім іншою за характером, ніж рівні сучасні автодроми.",
+   "new": "Ця хвиляста англійська траса не була просто ще одним майданчиком: її підйоми й спуски створювали зовсім інше відчуття, ніж рівна сучасна траса на колишньому аеродромі.",
+   "old_sha256": "cdc17277fa19ddcbb549ab189d0d2f5b9be25807153af70fedd60b3873e168b8"
+  },
+  {
+   "claim": "monaco:corner_group:1#s2 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "uk",
+   "reason": "UK implied Station was a hotel; EN says the building beside it",
+   "old": "Її назва змінювалася разом із готелем: Station, Loews, Grand Hotel і Fairmont.",
+   "new": "Її назва змінювалася разом із будівлею поруч: Station, Loews, Grand Hotel і Fairmont.",
+   "old_sha256": "84a3db2e9ddd71b7f326753bf7f9c37e6ce66944b15a486069c89dc74c6492c5"
+  },
+  {
+   "claim": "monaco:corner_group:3#s2 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "uk",
+   "reason": "UK narrowed to founding history",
+   "old": "Так історія заснування гонки зберігається просто на схемі траси.",
+   "new": "Так гоночна традиція міста закарбована в самій схемі траси.",
+   "old_sha256": "8603300639ff948244dc78dce429983c2abef614b10168e6162daafd8ef86b75"
+  },
+  {
+   "claim": "dallas:corner_group:1#s2",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en",
+   "reason": "source puts repairs on race morning in place of the warm-up, not overnight",
+   "old": "Workers patched the course overnight and the morning warm-up was cancelled.",
+   "new": "The race-morning warm-up was cancelled so that crumbling sections could be patched with quick-drying concrete.",
+   "old_sha256": "c152d57eeb45ad608f921b5aea8aeff3ae08299356780c82cf943111c7bc3ef7"
+  },
+  {
+   "claim": "dallas:corner_group:1#s2 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "uk",
+   "reason": "mirror EN",
+   "old": "Покриття латали вночі, а ранкову розминку скасували.",
+   "new": "Ранкову розминку в день гонки скасували, щоб залатати зруйновані ділянки швидковисихаючим бетоном.",
+   "old_sha256": "67a287047cb6197f4909f70df9adb19f21f376221bed57df9e012517652e9a6f"
+  },
+  {
+   "claim": "dallas:corner_group:1#s3",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en",
+   "reason": "tyre wear/temperature management not in source",
+   "old": "During the Grand Prix, drivers had to avoid loose surface and concrete barriers while managing tyre wear and temperatures.",
+   "new": "During the Grand Prix, drivers had to avoid loose surface and concrete barriers.",
+   "old_sha256": "79fd30d5ce709a6aa6d3ab47473783f4db8f42546e31e01e006a51da34fc6c1b"
+  },
+  {
+   "claim": "dallas:corner_group:1#s3 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "uk",
+   "reason": "mirror EN",
+   "old": "Під час гонки пілоти оминали крихкі ділянки дороги й бетонні бар'єри та боролися з перегрівом шин.",
+   "new": "Під час гонки пілоти оминали крихкі ділянки покриття й бетонні бар'єри.",
+   "old_sha256": "83e51ae2493a7bbc54fc3d050bc9a5de78e9014fa6943f5c2c4d0767e7df2120"
+  },
+  {
+   "claim": "pescara:long_history_draft#s4",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en",
+   "reason": "contradicted: race started about 9.30am (morning); \"unmatched\" restated as F1DB fact (pescara-1 25.579 km is the longest championship layout)",
+   "old": "Pescara hosted just one World Championship Grand Prix; that single afternoon left an unmatched circuit-length record.",
+   "new": "Pescara hosted just one World Championship Grand Prix, in 1957, and its 25.6-kilometre lap remains the longest of any championship layout.",
+   "old_sha256": "6a28c716893278e726479985956ae6daa68d5f0c44499bd725bfb9483c20703f"
+  },
+  {
+   "claim": "pescara:long_history_draft#s4 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "mirror EN",
+   "old": "Пескара прийняла лише один заліковий Гран-прі, зате залишила рекорд довжини кола.",
+   "new": "Пескара прийняла лише один заліковий Гран-прі, у 1957 році, і її коло завдовжки 25,6 кілометра досі залишається найдовшим серед усіх трас чемпіонату.",
+   "old_sha256": "9fcec9e932e683ecd6d216b89c7a134d1701a362e49bd9602ca742addad906d2"
+  },
+  {
+   "claim": "pescara:long_history_draft#s3 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "UK dropped \"sheer length of the route\"",
+   "old": "Величезна дистанція між поворотами визначала характер гонки не менше за фінішний порядок.",
+   "new": "Відстані між поворотами й сама довжина маршруту визначали характер гонки не менше за фінішний порядок.",
+   "old_sha256": "c9167961d4b54dce844e7ffe8dc432455fa75cfe2a1d2d81cdd47bb0c4de605c"
+  },
+  {
+   "claim": "pescara:corner_group:0#s1",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en",
+   "reason": "source: the long straight ran at right angles to the coast; the coast road was a separate section",
+   "old": "including the long coastal straight and the inland climb.",
+   "new": "including the inland climb, a long straight back down towards the sea and the coast road.",
+   "old_sha256": "b4772c5a09e34fe66455ea5e18b3a3ef35e7e3f9a32b926707322a045b90ba8e"
+  },
+  {
+   "claim": "pescara:corner_group:0#s1 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "uk",
+   "reason": "mirror EN",
+   "old": "з довгою приморською прямою та підйомом углиб суходолу.",
+   "new": "з підйомом углиб суходолу, довгою прямою назад до моря та прибережною дорогою.",
+   "old_sha256": "3d86e7b76a0e6dc4a3c71b1a3a27cdcd072995ba0c8d19ab2e76d628dae39e1d"
+  },
+  {
+   "claim": "lusail:long_history_draft#s8",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en",
+   "reason": "disputed: BBC says the late VSC put the place beyond doubt (removed uncertainty), punctures created tension; VSC already told in s4, so s8 keeps only the punctures (supported)",
+   "old": "The punctures elsewhere and the late neutralisation explain why the final laps felt so uncertain, even though Hamilton's victory was secure.",
+   "new": "Late punctures elsewhere kept the closing laps tense, even though Hamilton's victory was already secure.",
+   "old_sha256": "8d4d3f47793f2a05bffb74439459b67c0d62299f2ee1a5ee572ca461c32c29a8"
+  },
+  {
+   "claim": "lusail:long_history_draft#s8 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "mirror EN; VSC already told in s4, so s8 keeps only the punctures (supported)",
+   "old": "Проколи в суперників і пізня нейтралізація пояснюють, чому останні кола були такими напруженими, хоча перемога Гамільтона вже не викликала сумнівів.",
+   "new": "Пізні проколи в суперників тримали напругу в останніх колах, хоча перемога Гамільтона вже не викликала сумнівів.",
+   "old_sha256": "f1aea5a3f30e012a5a58ff22bc8c9d640e7a7ee2d0044e260faed1c7c782a51a"
+  },
+  {
+   "claim": "lusail:long_history_draft#s6 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "UK dropped Hamilton, Verstappen, Alonso and Alonso's tyres",
+   "old": "Протокол називає призерів, а напруга останніх кіл була в тому, чи витримають шини.",
+   "new": "Протокол називає Гамільтона, Ферстаппена й Алонсо; напруга останніх кіл полягала в тому, чи витримають шини Алонсо до фінішу.",
+   "old_sha256": "360327efcd77e81d4a384073a5f1145b53df00e28865e0163c65c7c8aba9ce0f"
+  },
+  {
+   "claim": "lusail:long_history_draft#s2 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "\"штраф на старті\" reads as a start penalty; EN says grid penalty",
+   "old": "Макс Ферстаппен після штрафу на старті прорвався на друге місце.",
+   "new": "Макс Ферстаппен, покараний втратою позицій на стартовій решітці, прорвався на друге місце.",
+   "old_sha256": "597fec1779c8a6ddecc97784f00ec0e5a2df934cd9f4e1be72c1633c409030c1"
+  },
+  {
+   "claim": "silverstone:corner:silverstone-t6#s1 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "uk",
+   "reason": "UK said \"one of the oldest\"; EN says pioneering",
+   "old": "вшановує один із найстаріших британських автодромів.",
+   "new": "вшановує британський автодром-першопроходець.",
+   "old_sha256": "812b3c6c3d89872da2db7072561eaa78447c6884d113d2a3b0114d5fdfe71572"
+  },
+  {
+   "claim": "silverstone:corner:silverstone-t11#s2 (uk)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "uk",
+   "reason": "UK added \"heavy\"",
+   "old": "Це не окрема зона сильного гальмування:",
+   "new": "Це не окрема зона гальмування:",
+   "old_sha256": "7da6628f4140e8e4ca281ab2b1235e3a9d9adf9221462333801a610a51a96d4b"
+  },
+  {
+   "claim": "interlagos:corner:* (sources)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "meta",
+   "reason": "the \"interlagos-names\" key pointed to the FIA 2025 media kit, whose stored text names no Interlagos corner except Senna; the Mercedes corner-names page (src-eab4b8e4cfe6) names Descida do Lago, Ferradura, Laranjinha, Pinheirinho, Bico de Pato, Mergulho, Junção, Subida dos Boxes, Café, Curva do Sol, Reta Oposta",
+   "old": "\"interlagos-names\": \"https://www.fia.com/sites/default/files/f1sp_2025_media_kit_eng_051125.pdf\"",
+   "new": "\"interlagos-names\": \"https://www.mercedesamgf1.com/news/how-the-interlagos-corners-got-their-names\"",
+   "old_sha256": "d4a8c3538c255b668d7bafa174aae3817c2325c7c46857c3caacaa8017a780a7"
+  },
+  {
+   "claim": "adelaide:narrative (1994)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en",
+   "reason": "factual: 1994 was Schumacher's first drivers' title, so he could not retain it (Motor Sport, December 1994; F1DB champions) [dossier research, 2026-11-21]",
+   "old": "Schumacher retained the championship, while",
+   "new": "Schumacher won his first championship, while",
+   "old_sha256": "39fe4676c2eb19248efa783a4bb60816ad28171727c53fc2f0f5fdb53c68c02c"
+  },
+  {
+   "claim": "adelaide:narrative (1994) (uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "mirror EN [dossier research, 2026-11-21]",
+   "old": "Шумахер зберіг чемпіонство, а",
+   "new": "Шумахер здобув свій перший чемпіонський титул, а",
+   "old_sha256": "9bd353182defc03f04f59c6287a6269741777be81c7fa3db20a57de6dcca61dd"
+  },
+  {
+   "claim": "reims:narrative (1966)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en",
+   "reason": "contradicted by pinned F1DB: layout reims-2 covers 1953-1966; Circuits of the Past dates the Gueux bypass to 1952-1953 [dossier research, 2026-11-21]",
+   "old": "The result belongs to the revised 1954–72 course, not the older route through the village of Gueux.",
+   "new": "The result belongs to the revised course used from 1953, not the older route through the village of Gueux.",
+   "old_sha256": "48479e1db9cf838232d0e6a70d43550849c5f10dcac21cda306f32a6af90d7e7"
+  },
+  {
+   "claim": "reims:narrative (1966) (uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "mirror EN [dossier research, 2026-11-21]",
+   "old": "Результат належить зміненій конфігурації 1954–1972 років, а не старому маршруту через село Гу.",
+   "new": "Результат належить зміненій конфігурації, що використовувалася з 1953 року, а не старому маршруту через село Гу.",
+   "old_sha256": "6e0b34794d9968a49ef1d94c7565e91210900f0a08665a96c0d2c3d7c3966142"
+  },
+  {
+   "claim": "zolder:narrative_biography",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en",
+   "reason": "unsupported: no opened source gives a ten-corner count for the present circuit; clause removed [dossier research, 2026-11-21]",
+   "old": "the present shorter ten-corner circuit should not be substituted for it.",
+   "new": "the present, shorter circuit should not be substituted for it.",
+   "old_sha256": "ead0044f17d38fbd5e5b84164485321cdedaa2ce128ff1aae2a1b567f41e67c9"
+  },
+  {
+   "claim": "zolder:narrative_biography (uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "mirror EN [dossier research, 2026-11-21]",
+   "old": "її не можна замінювати сучасним коротшим маршрутом із десятьма поворотами.",
+   "new": "її не можна замінювати сучасним коротшим маршрутом.",
+   "old_sha256": "06e6e073b2df07392104f9d1fe59ab568166c295bdc6ec4186c573ff314b67c7"
+  },
+  {
+   "claim": "watkins-glen:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en",
+   "reason": "sources disagree on chicane year (GrandPrix247: 1974; F1DB layout 3 from 1975)",
+   "old": "a safety chicane was installed in the uphill Esses in 1975 after François Cevert's fatal practice accident in 1973.",
+   "new": "a safety chicane was added to the uphill Esses after François Cevert's fatal practice accident in 1973; sources date it to 1974 or 1975, and F1DB's third layout runs from 1975.",
+   "old_sha256": "49646d268d52ccd82646634dc1fa31544dd2064ecb045cf22ec8c54d0de54bc9"
+  },
+  {
+   "claim": "watkins-glen:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "sources disagree on chicane year (GrandPrix247: 1974; F1DB layout 3 from 1975)",
+   "old": "у швидких Esses встановили шикану безпеки в 1975-му.",
+   "new": "у швидких Esses з'явилася шикана безпеки; джерела датують її 1974-м або 1975-м, а третя конфігурація F1DB охоплює 1975–1980 роки.",
+   "old_sha256": "534bb9cf7f83ab9942094dce4663f90e91dc49a88a1c50fc6d258b673498d73d"
+  },
+  {
+   "claim": "anderstorp:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en",
+   "reason": "1978 change unsupported; Motor Sport states 1974",
+   "old": "Norra changed for 1978, the year of the final Swedish Grand Prix.",
+   "new": "Motor Sport dates a chicane at Norra Kurvan to 1974, while F1DB records a single layout for 1973–1978.",
+   "old_sha256": "2d2e0b04e9d7d6526c7dcf3a49ed11109f2e16c8480409da9c2f3169bf4a4deb"
+  },
+  {
+   "claim": "anderstorp:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "1978 change unsupported; Motor Sport states 1974",
+   "old": "Norra змінили до 1978 року, коли відбувся останній Гран-прі Швеції.",
+   "new": "Motor Sport датує шикану на Norra Kurvan 1974 роком, а F1DB фіксує одну конфігурацію для 1973–1978 років.",
+   "old_sha256": "968b1a962d95013bb7d7d04ee34be8e8c3df85047b2f8afeaadc68a8abf4af2e"
+  },
+  {
+   "claim": "bahrain:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en",
+   "reason": "Formula1.com says December 2002, Honda says October 2002",
+   "old": "Construction began in Sakhir in December 2002,",
+   "new": "Construction began in Sakhir in late 2002,",
+   "old_sha256": "2e4464ca8105c525cfce07826257ba8563f8e0d494b2c643864243be8d656824"
+  },
+  {
+   "claim": "bahrain:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "Formula1.com says December 2002, Honda says October 2002",
+   "old": "Будівництво в Сахірі почалося у грудні 2002 року:",
+   "new": "Будівництво в Сахірі почалося наприкінці 2002 року:",
+   "old_sha256": "4ad03612a253a8e6829bbb4220ee33911859c72a4ecd6bc148a658fcce427170"
+  },
+  {
+   "claim": "dallas:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en",
+   "reason": "exact lap count unconfirmed; Honda, Formula1.com and Crash.net agree only on 'more than half'",
+   "old": "Mansell actually led the first 35 laps before Rosberg passed him;",
+   "new": "Mansell led for more than half the race before Rosberg passed him;",
+   "old_sha256": "b87571cbf9f40a1c3ab39bea562ae1fdb3ac3762ae82747a906c4fc6e168f84e"
+  },
+  {
+   "claim": "dallas:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "exact lap count unconfirmed; Honda, Formula1.com and Crash.net agree only on 'more than half'",
+   "old": "Менселл утримував лідерство перші 35 кіл, поки його не випередив Росберг;",
+   "new": "Менселл лідирував понад половину гонки, поки його не випередив Росберг;",
+   "old_sha256": "c4ccdb2fc0b1bafceeb7a4b704c5d40a07273408322334dc8537bfaa637ef74e"
+  },
+  {
+   "claim": "kyalami:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en",
+   "reason": "direction claims contradict each other (official site: original clockwise; F1DB: anticlockwise for both); direction removed, F1DB figures used",
+   "old": "The original clockwise Kyalami joined a long downhill straight with Crowthorne, Barbeque, Jukskei, Sunset and the Esses. The original course is not the rebuilt, anticlockwise circuit used in 1992–93; names that survived the rebuild do not make the layouts interchangeable. The change in direction after the original course was redeveloped is a particularly clear warning against carrying an old corner number onto the modern venue.",
+   "new": "The original Kyalami joined a long downhill straight with Crowthorne, Barbeque, Jukskei, Sunset and the Esses. The original course (F1DB: 4.094 km, nine turns) is not the rebuilt circuit used in 1992–93 (4.261 km, thirteen turns); names that survived the rebuild do not make the layouts interchangeable, a clear warning against carrying an old corner number onto the modern venue.",
+   "old_sha256": "cc7a211801b13d0e3b66bd5766f84c2347b787f081c9c508eb9b71fb349ab79d"
+  },
+  {
+   "claim": "kyalami:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "direction claims contradict each other (official site: original clockwise; F1DB: anticlockwise for both); direction removed, F1DB figures used",
+   "old": "Стара К'яламі за годинниковою стрілкою поєднувала довгу пряму на спуску з Crowthorne, Barbeque, Jukskei, Sunset та Esses. Початковий маршрут — не перебудована траса 1992–1993 років із рухом проти годинникової стрілки; збереження окремих назв не робить маршрути однаковими. Зміна напрямку після перебудови особливо виразно показує, чому старий номер повороту не можна переносити на сучасний автодром.",
+   "new": "Початкова К'яламі поєднувала довгу пряму на спуску з Crowthorne, Barbeque, Jukskei, Sunset та Esses. Початковий маршрут (F1DB: 4,094 км, дев'ять поворотів) — не перебудована траса 1992–1993 років (4,261 км, тринадцять поворотів); збереження окремих назв не робить маршрути однаковими, тож старий номер повороту не можна переносити на сучасний автодром.",
+   "old_sha256": "bd29c136bd81f943348d3c0ef4a9bd0afd01a31851377683d60bebd3ec7c20da"
+  },
+  {
+   "claim": "monsanto:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en",
+   "reason": "Motor Sport 1959: Brabham led first; Gregory not stated to be lapped",
+   "old": "Moss took pole, led all 62 laps and eventually lapped even Masten Gregory in second place; Dan Gurney finished third.",
+   "new": "Moss took pole; Jack Brabham led away at the start, but Moss passed him early and was never headed again. Masten Gregory finished second and Dan Gurney third.",
+   "old_sha256": "d3ff569ac1915ceab1d1c8b0c9461b44e5ca1c4cbd5dc333708246a715f903c0"
+  },
+  {
+   "claim": "monsanto:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "Motor Sport 1959: Brabham led first; Gregory not stated to be lapped",
+   "old": "Мосс здобув поул, пролідирував усі 62 кола й зрештою обігнав на коло навіть Мастена Грегорі, який фінішував другим; третім став Ден Герні.",
+   "new": "Мосс здобув поул; Джек Бребем лідирував на старті, але Мосс рано випередив його й більше не поступався першим місцем. Мастен Грегорі фінішував другим, Ден Герні — третім.",
+   "old_sha256": "b6503a1b23147abb170ca3ffcf36d6501508e652d195a53971e92350a1c0a2b6"
+  },
+  {
+   "claim": "monsanto:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en",
+   "reason": "Motor Sport: lapped most of the field; 'a lap ahead of all classified runners' unsupported",
+   "old": "finished a lap ahead of the other classified runners.",
+   "new": "lapped most of the field.",
+   "old_sha256": "b06919ce4c46d560a3b057726252fa54aa1ebc21bfec496f0916972029f2b4c6"
+  },
+  {
+   "claim": "monsanto:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "Motor Sport 1959: Brabham led first; Gregory not stated to be lapped",
+   "old": "переміг, випередивши інших класифікованих пілотів на коло.",
+   "new": "переміг і обігнав на коло більшість учасників.",
+   "old_sha256": "f825be40bafb5887a4990ac54631e36e917b9b908f3ce2f56595a87f2e0c5021"
+  },
+  {
+   "claim": "pescara:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en",
+   "reason": "oil-tank/oil-slide claim unsupported; Goodwood: engine seized, Fangio bent wheel on a kerb",
+   "old": "Musso's Ferrari split its oil tank on lap ten, leaving oil on the road before its engine seized. Fangio slid on that oil and damaged a rear wheel against the kerbstones, then lost time returning for repairs.",
+   "new": "Musso's engine seized on lap ten. Fangio slid wide on a slick tyre and bent a rear wheel against a kerb, then lost time returning for repairs.",
+   "old_sha256": "0ad0c620e83f81b205a6c6b62bfb923dd82085d97dc604b8ef95a17464ff64f8"
+  },
+  {
+   "claim": "pescara:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "oil-tank/oil-slide claim unsupported; Goodwood: engine seized, Fangio bent wheel on a kerb",
+   "old": "на десятому колі в Ferrari Муссо тріснув масляний бак, олива потрапила на дорогу, а двигун заклинило. Фанхіо послизнувся на цій оливі, пошкодив заднє колесо об бордюр і втратив час на поверненні до боксів.",
+   "new": "на десятому колі в Ferrari Муссо заклинило двигун. Фанхіо занесло на слікових шинах, він погнув заднє колесо об бордюр і втратив час на поверненні до боксів.",
+   "old_sha256": "e10838f9c089c0cc51a11b5d22823bb7c41c0b088bf1a12f743255a7c7355ffc"
+  },
+  {
+   "claim": "phoenix:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en",
+   "reason": "arena cause and 'major' unsupported; Formula One History: slightly revised, 3.721 km",
+   "old": "Construction of a basketball arena forced a major eastern-route redesign for 1991: the shorter phoenix-2 layout must not inherit the 1989–90 turn order.",
+   "new": "The 1991 layout was slightly revised and shortened to 3.721 km; the cause is not established, and the shorter phoenix-2 layout must not inherit the 1989–90 turn order.",
+   "old_sha256": "be0d73acea2c95aa6f80caad6939a1d09702f9620caf1b1d98e7e1e192f5879e"
+  },
+  {
+   "claim": "phoenix:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "arena cause and 'major' unsupported; Formula One History: slightly revised, 3.721 km",
+   "old": "Будівництво баскетбольної арени змусило суттєво змінити східну частину маршруту 1991 року: коротша конфігурація phoenix-2",
+   "new": "У 1991 році конфігурацію дещо змінили й скоротили до 3,721 км; причину не встановлено, а коротша конфігурація phoenix-2",
+   "old_sha256": "508fa51b4e3bc5b1f56c331df6877ca5277cf1ecefc061ecaf293643f3606c56"
+  },
+  {
+   "claim": "phoenix:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en",
+   "reason": "arena cause unsupported",
+   "old": "That extra block pattern was part of the redesign forced by construction of the basketball arena;",
+   "new": "That extra block pattern belongs to the revised 1991 route;",
+   "old_sha256": "a8f6213ba8a80e0d64f2940e157f7296c9ca1e39cba257fdb1d392ee9bb2c39e"
+  },
+  {
+   "claim": "phoenix:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "uk",
+   "reason": "arena cause unsupported",
+   "old": "Цю частину змінили через будівництво баскетбольної арени;",
+   "new": "Ця частина належить до зміненого маршруту 1991 року;",
+   "old_sha256": "e5bda5a982acc86dc43739c34d180f7c9001d8bc650dc21b0f4ab85eb53dbaa9"
+  },
+  {
+   "claim": "reims:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en",
+   "reason": "Circuits of the Past dating: bypass 1952–53, hairpin radii 1954",
+   "old": "The bypass of Gueux village and the 1953–54 changes at Muizon and Thillois produced the 8.302-kilometre Grand Prix layout used through 1966.",
+   "new": "The bypass of Gueux village (works of 1952–53) and the larger hairpin radii at Muizon and Thillois (1954) shaped the 8.302-kilometre layout, which F1DB records from 1953 to 1966.",
+   "old_sha256": "46dc07c97040cce46ad459999b583cd51017f0bb1fa5a19fdbb6ba2e34b4e096"
+  },
+  {
+   "claim": "reims:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "Circuits of the Past dating: bypass 1952–53, hairpin radii 1954",
+   "old": "Об'їзд села Гу та зміни 1953–1954 років у Muizon і Thillois сформували конфігурацію Гран-прі завдовжки 8,302 км, яку використовували до 1966-го.",
+   "new": "Об'їзд села Гу (роботи 1952–1953 років) і більші радіуси шпильок у Muizon і Thillois (1954) сформували конфігурацію завдовжки 8,302 км, яку F1DB фіксує з 1953 до 1966 року.",
+   "old_sha256": "3da4c4632519ab7961757f753e660ccde58f97cafaba5429e8c14c3bf9802388"
+  },
+  {
+   "claim": "sebring:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en",
+   "reason": "Motor Sport: Brabham ran dry about a mile from the finish",
+   "old": "decided a world championship in the final few hundred metres.",
+   "new": "decided a world championship late in the race.",
+   "old_sha256": "85f55dd164359ffeedd60903bfd491fb42d0eca6107f4defcdb17445c77db889"
+  },
+  {
+   "claim": "sebring:editor_conflict",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en",
+   "reason": "Motor Sport: Brabham ran dry about a mile from the finish",
+   "old": "but his fuel ran out with the line in sight.",
+   "new": "but his fuel ran out about a mile from the finish.",
+   "old_sha256": "eed3b4a3808242d95218ff068ba064d330dd164803c056561d51820a3a968e8f"
+  },
+  {
+   "claim": "sebring:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "Motor Sport: Brabham ran dry about a mile from the finish",
+   "old": "вирішив долю чемпіонства за кількасот метрів до фінішу.",
+   "new": "вирішив долю чемпіонства наприкінці гонки.",
+   "old_sha256": "352fcc4a31d5c1854165156b3ea0816fb06fc89d9d6e772541e7f4ab434fed08"
+  },
+  {
+   "claim": "sebring:editor_conflict (uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "Motor Sport: Brabham ran dry about a mile from the finish",
+   "old": "але перед фінішем у машині закінчилося пальне.",
+   "new": "але приблизно за милю до фінішу в машині закінчилося пальне.",
+   "old_sha256": "69491049fa51626794696d06eb4564ee218925e2ad455b83652191715d41cbfe"
+  },
+  {
+   "claim": "imola:long_history_draft#s11 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "A historical guide must leave room for both truths without treating tragedy as a racing twist.",
+   "new": "",
+   "old_sha256": "ac099b5635fd7fd48558e6573e3eb3d3dc3f882aa3a32c855e625c4af16b20c8"
+  },
+  {
+   "claim": "imola:long_history_draft#s11 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Історичний матеріал має вмістити обидві правди, не роблячи з трагедії сюжетний поворот.",
+   "new": "",
+   "old_sha256": "49d5a0772e8973dc5cf7b9012c46410da5af17666937293750e81ceee9cdab34"
+  },
+  {
+   "claim": "imola:long_history_draft#s6 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "The deaths and other incidents accelerated changes to safety rules and the circuit.",
+   "new": "",
+   "old_sha256": "0158abe57f32e97402c5649767ecb19de053c6b69156f8cb17c01a9d0f6166ad"
+  },
+  {
+   "claim": "imola:long_history_draft#s6 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Загибель пілотів та інші інциденти прискорили зміни правил безпеки й самої траси.",
+   "new": "",
+   "old_sha256": "ab16455f97350329c335c6697dcc91f4a9ec22a95fe427944d7a417cdf6b75d0"
+  },
+  {
+   "claim": "catalunya:long_history_draft#s6 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "The final order tells us who took the podium, not why the afternoon felt so unpredictable.",
+   "new": "",
+   "old_sha256": "d0f65ffa523a1fb105864de7bf447e61d8ce3415dc41c8da1e524c2cf6a5ee9c"
+  },
+  {
+   "claim": "catalunya:long_history_draft#s6 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Підсумкова таблиця показує подіум, але не передає непередбачуваності дня.",
+   "new": "",
+   "old_sha256": "2fd8aef346091d1c43f522bf511be94d8c46394d7b2d5067fc9adc3446a64d0e"
+  },
+  {
+   "claim": "magny-cours:long_history_draft#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "Its opening World Championship race was anything but a simple demonstration of the circuit's new corners.",
+   "new": "",
+   "old_sha256": "0476ec76c36770345fe01f721186130f5be4eb9ff039526ba97d6f8b39045746"
+  },
+  {
+   "claim": "magny-cours:long_history_draft#s2 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Перший заліковий заїзд тут не був просто знайомством із новими поворотами.",
+   "new": "",
+   "old_sha256": "8834e07eb251d14f6207a48f1509499bcda8687718885e1278612e772c7f538d"
+  },
+  {
+   "claim": "indianapolis:long_history_draft#s6 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "Angry spectators had paid to watch a full Grand Prix, not a six-car procession.",
+   "new": "",
+   "old_sha256": "09915e8e1d8a9f895b918666f5394b2c69b1a6548d0684645d08fd40db11da72"
+  },
+  {
+   "claim": "indianapolis:long_history_draft#s6 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Обурені глядачі заплатили за повноцінний Гран-прі, а побачили шість автомобілів.",
+   "new": "",
+   "old_sha256": "95befc92d9fd81ec803dde94a37d7f47544e0e8487f1e651d487ffc27c46eb8a"
+  },
+  {
+   "claim": "pescara:long_history_draft#s8 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "The extraordinary lap length magnified each delay.",
+   "new": "",
+   "old_sha256": "8eecd520faa59f6e79ce1b0825dff1789367c63381195ae2d58563fac26b65ba"
+  },
+  {
+   "claim": "pescara:long_history_draft#s8 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Довжина кола збільшувала ціну кожної затримки.",
+   "new": "",
+   "old_sha256": "b49f54caeaeef23b1010923d3990b19b65e895e9284f9f83b852db78e99b996b"
+  },
+  {
+   "claim": "clermont-ferrand:long_history_draft#s6 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "Beltoise's second place was anything but routine.",
+   "new": "",
+   "old_sha256": "dc211a376989d7fcec968969adb78fab6083a578d79e3ab72ad2da008230238a"
+  },
+  {
+   "claim": "clermont-ferrand:long_history_draft#s6 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Друге місце Бельтуаза не було легкою прогулянкою.",
+   "new": "",
+   "old_sha256": "bbf2cc38ba47f6beb6eb9d8eaae391713a3e8bba9cfaca0f2dfd5feaf5397e90"
+  },
+  {
+   "claim": "fuji:narrative_biography#s4 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "Corner numbers and sponsor names must be tied to the correct era.",
+   "new": "",
+   "old_sha256": "caae0afb2ae2e145602a5f3ead638cf79fb0dceefb69cac97fa6a6f80f541a42"
+  },
+  {
+   "claim": "fuji:narrative_biography#s4 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Назви й номери поворотів потрібно прив'язувати до епохи.",
+   "new": "",
+   "old_sha256": "b99e25aed8bce1632b2ad994fd154b45aa225279994515138bddfa1990160451"
+  },
+  {
+   "claim": "magny-cours:narrative_biography#s6 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "The venue's numbered plan and historical notes together make those distinctions visible.",
+   "new": "",
+   "old_sha256": "ea515c65549fbe1b96b22239b0bbde215c274e23f9b203c7003361c51b5023de"
+  },
+  {
+   "claim": "magny-cours:narrative_biography#s6 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Пронумерована схема й історія автодрому допомагають побачити ці відмінності.",
+   "new": "",
+   "old_sha256": "f0062810eb4841050072982986ab046afe1bf8d2ee1ee209d4fbd55470ae3232"
+  },
+  {
+   "claim": "brands-hatch:narrative_biography#s5 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "The nine named sections of the 1986 lap should therefore be read as a historical reconstruction, not a copy of today's circuit guide.",
+   "new": "",
+   "old_sha256": "f2277cd784eba02ebe0271520becd5e564b266d24ef2b7d212efd75f074e0070"
+  },
+  {
+   "claim": "brands-hatch:narrative_biography#s5 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Тому дев'ять названих ділянок кола 1986 року — історична реконструкція, а не копія сучасного путівника.",
+   "new": "",
+   "old_sha256": "779f9b8d91d709f2169881cdc7ca809fd685d30221389e5385b6155fcb1f075c"
+  },
+  {
+   "claim": "estoril:moment:estoril-1994-williams-one-two#s4 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "The official race classification supplies the finishing order and margin.",
+   "new": "",
+   "old_sha256": "cc7920753cb65d5699e93975e538958c7c1f08045217446cd0e4238514e728c4"
+  },
+  {
+   "claim": "estoril:moment:estoril-1994-williams-one-two#s4 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Порядок і відрив підтверджує офіційний протокол.",
+   "new": "",
+   "old_sha256": "55e30ecb4ea5515c65861a6ad738aba27a7dd2f570f6e05b9e1c68cb609e2979"
+  },
+  {
+   "claim": "watkins-glen:moment:watkins-glen-1980-last-f1#s3 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "The fast, bumpy circuit still used the Esses safety chicane in the Esses.",
+   "new": "",
+   "old_sha256": "e904a0292d365ee95e31f6b301e8e8cede89ed5f9fc57d026cbba2676e694955"
+  },
+  {
+   "claim": "watkins-glen:moment:watkins-glen-1980-last-f1#s3 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "На швидкій нерівній трасі ще існувала шикана безпеки в Esses у зв'язці Esses.",
+   "new": "",
+   "old_sha256": "a240c9299c2bea8fab7c82d00ea87eb7f49c19d3eecb101098eabce3de9ea5e9"
+  },
+  {
+   "claim": "interlagos:narrative_biography#s5 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "Fittipaldi’s victories belong to the long-course era; the compact modern lap tells a different part of the same story.",
+   "new": "",
+   "old_sha256": "6be9121c7f03a009a5f4a56c7bc331a0cd0214e461c37aab6c1b383805174624"
+  },
+  {
+   "claim": "interlagos:narrative_biography#s5 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Перемоги Фіттіпальді належать епосі довгого кола; компактний сучасний маршрут розповідає іншу частину тієї самої історії.",
+   "new": "",
+   "old_sha256": "df92a5ebbbd810f6276e488633779d32d0ef8ed65c83f7d2fc75591e7a1f5047"
+  },
+  {
+   "claim": "melbourne:narrative_biography#s5 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "The old high-speed pair became the new turns nine and ten; modern corner numbers therefore cannot be applied unchanged to a lap from the 1990s.",
+   "new": "",
+   "old_sha256": "31a369eb57875f18dd37e0d389a1945bc790f402694b5dc418543b73ad6e8e36"
+  },
+  {
+   "claim": "melbourne:narrative_biography#s5 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Колишня швидкісна зв’язка стала дев’ятим і десятим поворотами, тому сучасна нумерація не описує коло 1990-х без змін.",
+   "new": "",
+   "old_sha256": "b1a57c1588122dee075a795aa580e5b7daca6b437e7e9b42a0e78dc8e412747a"
+  },
+  {
+   "claim": "spielberg:narrative_biography#s6 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; low-value or interpretive sentence removed",
+   "old": "The same hills frame two different stories: the sweeping Österreichring and the compact modern circuit.",
+   "new": "",
+   "old_sha256": "83b62303eb4af15fa16621073c39be13a9834ea126c2b9464e1616a45b798e5b"
+  },
+  {
+   "claim": "spielberg:narrative_biography#s6 (removed, uk)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "uk",
+   "reason": "aligned UK sentence removed with its EN counterpart",
+   "old": "Ті самі пагорби обрамляють дві різні історії: розлогий Österreichring і компактний сучасний автодром.",
+   "new": "",
+   "old_sha256": "05294754b0b4a8873c997abe9108af44a9135a967d7e05e90f87f1c45859cf31"
+  },
+  {
+   "claim": "las-vegas:narrative_biography#s3 (narrowed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "agent source check: wording narrowed to cited passages",
+   "old": "The venue's identity is the city itself, but the crucial racing challenge is braking for Turn 14 after the long Strip straight.",
+   "new": "The venue's identity is the city itself, including the famous Strip.",
+   "old_sha256": "ec251310603b7b94b7f59cc77c6f9368ae4cef48292560228597a7b4dbb0a6ae"
+  },
+  {
+   "claim": "las-vegas:narrative_biography#s2 (narrowed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "agent source check: wording narrowed to cited passages",
+   "old": "Its 17 corners mix slow changes of direction around the Sphere with a long flat-out run past the hotels.",
+   "new": "The 6.2 km, 17-turn street circuit winds past landmarks including Caesars Palace, the Bellagio and the Venetian.",
+   "old_sha256": "9a154751ce22500dcbd001462e1c84baa14eb308587452499178ad9499ef63a2"
+  },
+  {
+   "claim": "las-vegas:corner:las-vegas-t13#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "no source for corner character",
+   "old": "Turn 13 is a shallow kink partway along the Strip, not a separate heavy-braking corner.",
+   "new": "",
+   "old_sha256": "5387af0d3ed64eaf3ad4031ea5fee9df1050f25590d3d4806f1e083c799e6396"
+  },
+  {
+   "claim": "clermont-ferrand:defining_moment:1970#s4 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-dossiers/clermont-ferrand.json",
+   "lang": "en+uk",
+   "reason": "interpretive, no source",
+   "old": "The result shows both the demands of the circuit and the physical punishment that its sharp, repeated corners imposed on drivers.",
+   "new": "",
+   "old_sha256": "c29ac5dc12fffb5f20a41b6e48fdf6ab6d20162dcc82de9eca73d8d56b6f48e3"
+  },
+  {
+   "claim": "porto:long_history_draft#s6 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en+uk",
+   "reason": "meta sentence",
+   "old": "The contemporary report explains that intervention, which a finishing table cannot reveal.",
+   "new": "",
+   "old_sha256": "c61a5fab10e766c3b28d3547bdbeb3efd2296ed2e1b9c50573865d82dee2ee83"
+  },
+  {
+   "claim": "porto:defining_moment:1958#s2 (narrowed)",
+   "file": "apps/web/src/components/editorial/circuit-dossiers/porto.json",
+   "lang": "en+uk",
+   "reason": "F1DB pole and winner; damp track and margin unsupported",
+   "old": "Stirling Moss led from the first lap on a damp track and won by over five minutes in a Vanwall.",
+   "new": "Stirling Moss started from pole and won in a Vanwall.",
+   "old_sha256": "8c750ba3e8ce71fb83064f80aa4a033f920fb590423947a10bd69b7a16ba3c9a"
+  },
+  {
+   "claim": "zandvoort:long_history_draft#s8 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "Ascari's advantage grew after the opening laps, and the podium was filled by his team.",
+   "new": "",
+   "old_sha256": "686a8ae279105963e68403d5336860b5ca5bf028c8b1491a80e32a4990ca81aa"
+  },
+  {
+   "claim": "melbourne:long_history_draft#s9 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "Brundle's escape belonged to another, frightening moment of the day.",
+   "new": "",
+   "old_sha256": "1441672bca4f06febf33abcc3357038d81b4ca73f7701521b2a5e4a87ad78cd7"
+  },
+  {
+   "claim": "melbourne:long_history_draft#s8 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "Villeneuve's pole and leading laps made the debut remarkable before the oil leak changed the order.",
+   "new": "",
+   "old_sha256": "60853533dd78ee56c1e397def3f5084312ca957165464d289900b80a37ba4384"
+  },
+  {
+   "claim": "shanghai:long_history_draft#s10 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "Their small finishing gaps show why Shanghai's first Grand Prix was a closely managed race, not simply a ceremonial debut.",
+   "new": "",
+   "old_sha256": "de401b9b7d72713325ba18d52ea9f67934f1b1abc8af107f7aaadd1528de9ed8"
+  },
+  {
+   "claim": "hockenheimring:long_history_draft#s8 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "Its long straights made position changes possible that would not look the same on the shortened layout introduced decades later.",
+   "new": "",
+   "old_sha256": "53419f2a569a6f2476aeeead6a5daa009d15c09796658760bce939d017a7d26c"
+  },
+  {
+   "claim": "hockenheimring:long_history_draft#s5 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-extra-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "That margin records a close finish; the race itself was a long duel made possible by the fast forest straights.",
+   "new": "",
+   "old_sha256": "2beb80867e879d8ce8c7ff2b5fe445d469e8dd78173f3ac28546621676080798"
+  },
+  {
+   "claim": "aintree:long_history_draft#s8 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "The turning point was not simply a late overtake: the winner had changed cars halfway through the afternoon.",
+   "new": "",
+   "old_sha256": "04b6fe02b965eecada18947ce1c88e2bf06833a28d6e3eacae3c2c6963bca760"
+  },
+  {
+   "claim": "donington:long_history_draft#s9 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "Those decisions, not just the famous first-lap passes, explain the result.",
+   "new": "",
+   "old_sha256": "4b0dee50c5725825b3cf2fbb925e1484f069b5f0f1dc15c7cbc58bcf34250cf3"
+  },
+  {
+   "claim": "donington:long_history_draft#s6 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "As the surface alternated between wet and dry, the leaders repeatedly gambled on tyre changes.",
+   "new": "",
+   "old_sha256": "e0f3667721248637cb603c176bf587a44c29d20a2b6b503c7bdc1164c30cb992"
+  },
+  {
+   "claim": "donington:long_history_draft#s5 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "The first lap was only the opening chapter.",
+   "new": "",
+   "old_sha256": "4165d8404b146313e230c489251a9159677c85252edba7c9c42ace0a19649d82"
+  },
+  {
+   "claim": "marina-bay:long_history_draft#s8 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "The result and the misconduct are distinct historical records.",
+   "new": "",
+   "old_sha256": "fa6f85532015f6fa025d2e296ebf3742bd2215c60141ad871c8e5298f07fc6e3"
+  },
+  {
+   "claim": "jeddah:long_history_draft#s7 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "Those decisions are recorded disciplinary findings, not just rival interpretations of the same incident.",
+   "new": "",
+   "old_sha256": "15ab8d834b0ac27d66eb6df8a14d547e7ce7245c2536532b49c0e1784bd5fa99"
+  },
+  {
+   "claim": "jeddah:long_history_draft#s3 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "An early tyre change under the first stoppage had already altered the order.",
+   "new": "",
+   "old_sha256": "aad79e509e4d433c4a6dc805a5733a1f22571c2bc879295e22d89d79602fee54"
+  },
+  {
+   "claim": "jeddah:long_history_draft#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "The title rivals arrived almost level and left for the finale exactly level on points.",
+   "new": "",
+   "old_sha256": "1c093fee1dd324c2e73fe0084b1f0d71b67c6f2e3b6092e99495a3335d707fc5"
+  },
+  {
+   "claim": "miami:long_history_draft#s5 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-next20-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "The stadium and artificial marina were the backdrop; the early pass and late defence were the race's real turning points.",
+   "new": "",
+   "old_sha256": "ab1f1206654c0fb0aece85611d033025d1736175489f8077590ca4a7b611dbd3"
+  },
+  {
+   "claim": "jerez:long_history_draft#s11 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "That sanction is separate from Häkkinen's win and Villeneuve's third place on the day.",
+   "new": "",
+   "old_sha256": "49a05b4661969979276ae3d25ffdce1a1c97efb33b844f6ebfbef364376b184f"
+  },
+  {
+   "claim": "mosport:long_history_draft#s9 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "It was which cars had actually completed which laps when the pace car joined the wrong queue.",
+   "new": "",
+   "old_sha256": "e7b4cf1cc9d3d021fa271ddd8751f26c0cdc7f5c8209d257f627f5b9f3ea115e"
+  },
+  {
+   "claim": "mosport:long_history_draft#s8 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "The puzzle was not only who drove fastest.",
+   "new": "",
+   "old_sha256": "1b4397e34c277e017417c5cebd46b0d44dd1faf2b06cd11165167e055d1f9ada"
+  },
+  {
+   "claim": "detroit:long_history_draft#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by cited passages; interpretive",
+   "old": "The race was stopped early and resumed as a two-part contest; tyre choices and mechanical trouble kept changing the order.",
+   "new": "",
+   "old_sha256": "939f778d77c91b0eeade532caedd14eb41764d49bf8799118feb717f133880ed"
+  },
+  {
+   "claim": "donington:narrative_biography#s3 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The last section slows into the Esses, Melbourne Hairpin and Goddards.",
+   "new": "",
+   "old_sha256": "c4b980065ef937a573fa882318554ef9226e896ed91914a1a12484c64cb392c9"
+  },
+  {
+   "claim": "donington:narrative_biography#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "Its first half runs downhill through Hollywood and Craner Curves before climbing through McLeans and Coppice.",
+   "new": "",
+   "old_sha256": "cebe3f1521f56ad5a17e55419556bb1519bbb824f0e010d7ed5b0e05472859b0"
+  },
+  {
+   "claim": "donington:corner_group:0#s3 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The changing grip made the opening lap remarkable: the overtakes were not simply the product of a faster car on a straight.",
+   "new": "",
+   "old_sha256": "5b497c74f102734d16916130598b67cbbefb1c0a08900b15fcc9a95458c794f7"
+  },
+  {
+   "claim": "silverstone:corner:silverstone-t12#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "Turn 12 sends the car left again through the historic sequence.",
+   "new": "",
+   "old_sha256": "b5e9e5c190bb984eb0218c1945647c148649e0fc0d7a6f14c8b664eecb3dc056"
+  },
+  {
+   "claim": "silverstone:corner:silverstone-t13#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "At Turn 13 the car flicks right before the final left-hand exit of the complex.",
+   "new": "",
+   "old_sha256": "0511843b8e34bfd0b3831193347fc4dc61dc91c261be3abe313bd73dcc500be0"
+  },
+  {
+   "claim": "silverstone:corner_group:1#s3 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The corner is named for nearby woodland; in 2021, contact between Hamilton and Verstappen here became a major moment in the title fight.",
+   "new": "",
+   "old_sha256": "2ddf6dcb0e74ebf93a2c7448ac872d925039616005989c648be091aefe21f4f0"
+  },
+  {
+   "claim": "silverstone:corner_group:6#s3 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "Getting the car rotated through the slow middle corner is essential for the acceleration that follows.",
+   "new": "",
+   "old_sha256": "b143809775b0f4269e8e83a6a16562fd9f76d1173f93f365c48eafad057fcb21"
+  },
+  {
+   "claim": "silverstone:corner_group:9#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "These five changes of direction form one continuous high-speed sequence.",
+   "new": "",
+   "old_sha256": "114b21f72d040641f567bba3efbbd9cdb0d78fb27a59a0e6bcde7036e2fb0adc"
+  },
+  {
+   "claim": "monza:corner:monza-t1#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The chicane was introduced to slow the cars; braking here invites overtakes, but an ambitious entry must leave room for the immediate left-hand second part.",
+   "new": "",
+   "old_sha256": "1639b6c564012c4f920cd951f7ab1c672c8f2554a9416b8b4d35400365168aad"
+  },
+  {
+   "claim": "monza:layout:monza-7#s1 (narrowed)",
+   "file": "apps/web/src/components/editorial/circuit-dossiers/monza.json",
+   "lang": "en+uk",
+   "reason": "narrowed to what fetched sources and F1DB support",
+   "old": "In 2000 the first variant was redesigned from an S-shaped section into a double right-left curve, raising the road length to 5.793 km.",
+   "new": "In 2000 the first variant was redesigned, raising the road length to 5.793 km.",
+   "old_sha256": "03454c749da73a63acd37e8d738fc8a3cb5389f531396b5f5e2a9607d2126a2c"
+  },
+  {
+   "claim": "austin:corner:austin-t19#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The penultimate corner is a quick, slightly downhill left that tempts drivers to carry too much speed.",
+   "new": "",
+   "old_sha256": "596d14c7f98cb219ad0c8576d488046f1044bc03fb1c3c340c0109081d4aa681"
+  },
+  {
+   "claim": "bahrain:corner:bahrain-t9#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The car is still steering when the driver starts braking for the following, tighter left; this overlap can unload and lock the inside-front tyre.",
+   "new": "",
+   "old_sha256": "4707ab548aa7611319bcbe49e2bcbfa365b62a0948d2ca4b972ad6cfff303ba8"
+  },
+  {
+   "claim": "bahrain:corner:bahrain-t12#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The circuit switches into a flowing right-hand Turn 12.",
+   "new": "",
+   "old_sha256": "8bcad4d7aa7ce449824a7c988af326716bf6b7c943dc0954406a6dfb5bda508b"
+  },
+  {
+   "claim": "bahrain:corner_group:1#s3 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "Watch the exit, not only who is ahead at the apex.",
+   "new": "",
+   "old_sha256": "dcdf5667c1e47892e10aef9a55b0f486e1053f3bd6c39c85289315765382dc98"
+  },
+  {
+   "claim": "bahrain:corner_group:1#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "It is one of the lap's clearest passing opportunities, but the next turns arrive quickly: diving down the inside can cost the racing line and allow a rival to fight back.",
+   "new": "",
+   "old_sha256": "e21af163451faa449d2a3626eeebbdea79afa2eaf3ab867381106fae95ca053e"
+  },
+  {
+   "claim": "interlagos:corner:interlagos-t5#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "Its name refers to the lake-side descent; the exit is about getting the car settled for the faster right-hand section ahead.",
+   "new": "",
+   "old_sha256": "3b65d170bb51bf0c3d551738597757c4832419896426605fbd062967267ae861"
+  },
+  {
+   "claim": "brands-hatch:corner:brands-hatch-t1#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "Its paddock-side setting explains the name; braking while the road falls demands a settled car, because the compression at the bottom can widen the exit.",
+   "new": "",
+   "old_sha256": "45bfe3a6e87aeb999db2fd6fffb2a2df730279887b20e4b1a34656a0b5e5a1f4"
+  },
+  {
+   "claim": "riverside:corner:riverside-t1#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The opening bend begins the uphill section of Riverside's original desert road course.",
+   "new": "",
+   "old_sha256": "48a2484531a32affaf75e160f6ff1ec6a3a65d59ce6a98d1443449a22a878e4c"
+  },
+  {
+   "claim": "riverside:corner:riverside-t8#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "An immediate left-hand change followed Riverside's tightening right.",
+   "new": "",
+   "old_sha256": "bac953c9f3288e1e31e1494feb3bce371daf5d7af80e8e2c0c73ba8905f0b81c"
+  },
+  {
+   "claim": "bugatti:corner:bugatti-t11#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The first part of the S Bleu brought a quicker direction change before the last connection to the pits.",
+   "new": "",
+   "old_sha256": "3638231a079e827e86dce87f5f4a535aedf04fc1d47e34ce86361c1340c5cd99"
+  },
+  {
+   "claim": "bugatti:corner:bugatti-t13#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The final approach demanded a controlled exit because momentum carried across the line; the historical geometry was not necessarily the same as today's permanent-circuit connection.",
+   "new": "",
+   "old_sha256": "9e1c0fc87648320cbc28e35822cf0c73febda95112725b953ee30572b73542fa"
+  },
+  {
+   "claim": "nivelles:corner:nivelles-t6#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corners-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "A second medium-speed direction-change complex followed.",
+   "new": "",
+   "old_sha256": "4829c0ef28fbd55709a644ee70ec06085f6c27d4c7fc1ab08b1bcc2a2b6c48ab"
+  },
+  {
+   "claim": "jerez:corner_group:0#s4 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The champion and race winner were different drivers.",
+   "new": "",
+   "old_sha256": "09162bbf9bd1ac2e9fc36eb9e481f1896bfdf6242b9155af5dc8dc8807d45b32"
+  },
+  {
+   "claim": "fuji:corner_group:1#s4 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The classification identifies the winner; the contemporary race report explains why the title belonged to someone else.",
+   "new": "",
+   "old_sha256": "5054722d9e604cf8d70d548c0c690eb734f820fb272a4cc7bc7b17080d84dd74"
+  },
+  {
+   "claim": "rouen:corner_group:0#s3 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The wooded road course rewarded speed and precision but offered little margin for error.",
+   "new": "",
+   "old_sha256": "1d2c5d1435916b71af7ed7e4e783db61936607c954a310e3a3d2933d58f10d0c"
+  },
+  {
+   "claim": "rouen:corner_group:0#s1 (narrowed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "narrowed to what fetched sources and F1DB support",
+   "old": "Dan Gurney won the 1962 French Grand Prix at Rouen-Les-Essarts in a Porsche 804, giving Porsche its only Formula 1 World Championship victory as a constructor.",
+   "new": "Dan Gurney won the 1962 French Grand Prix at Rouen-Les-Essarts, giving Porsche its only Formula 1 World Championship victory as a constructor.",
+   "old_sha256": "6abeb79bfd9aa9869b686aa719391944cf851d12d475fba94651a90316b92dbc"
+  },
+  {
+   "claim": "yeongam:long_history_draft#s8 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-final33-stories.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The changing weather and two separate retirements shifted both the race and the title fight; neither setback should be collapsed into a vague claim that the team 'lost in the rain'.",
+   "new": "",
+   "old_sha256": "fd2e02b3e0d2db7453687974e41c7e3d1f00ddb30ec90f696ebe42aeae7ebf2e"
+  },
+  {
+   "claim": "sirius:short_summary#s1 (narrowed)",
+   "file": "apps/web/src/components/editorial/archive-summaries/circuit-final33-stories.json",
+   "lang": "en+uk",
+   "reason": "narrowed to what fetched sources and F1DB support",
+   "old": "Lewis Hamilton won the first Russian Grand Prix of the modern World Championship at the Sochi-area circuit in 2014.",
+   "new": "Lewis Hamilton won the first Russian Grand Prix of the modern World Championship at the Sochi circuit in 2014.",
+   "old_sha256": "8065254e4d0a663d34a5fefbf0e767b52f9676ed6a858f83cdd38804d819c1d6"
+  },
+  {
+   "claim": "madring:legacy_present_day:1#s2 (narrowed)",
+   "file": "apps/web/src/components/editorial/circuit-dossiers/madring.json",
+   "lang": "en+uk",
+   "reason": "narrowed to what fetched sources and F1DB support",
+   "old": "Formula 1 announced the deal on 23 January 2024: IFEMA Madrid would organise the Spanish Grand Prix from 2026 to 2035, a period of about ten years.",
+   "new": "Formula 1 announced that IFEMA Madrid would organise the Spanish Grand Prix from 2026 to 2035, a period of about ten years.",
+   "old_sha256": "686e5069dfd6220db0d0b251f21083ee663bcb7548fcef8147b523b2a845c6f3"
+  },
+  {
+   "claim": "imola:narrative_biography#s1 (narrowed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "narrowed to what fetched sources and F1DB support",
+   "old": "Imola opened in 1953 beside the Santerno River in Emilia-Romagna.",
+   "new": "Imola opened in 1953 in Emilia-Romagna.",
+   "old_sha256": "0daade2d5b7eb06ec6b8b9257615f2a9db0e9d07b5d3e38cb0de601e54b52cf0"
+  },
+  {
+   "claim": "aida:corner_group:0#s3 (narrowed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "narrowed to what fetched sources and F1DB support",
+   "old": "Aida hosted only two championship races, in 1994 and 1995, and should not be confused with Suzuka's Japanese Grand Prix.",
+   "new": "Aida hosted only two championship races, in 1994 and 1995.",
+   "old_sha256": "f43821c235cdfc8dfa1bb5e0dcbea143cd1ef053603963b49d816a589d7eb88a"
+  },
+  {
+   "claim": "lusail:corner_group:0#s3 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "Pérez closed in, only for a late Virtual Safety Car to ease the pressure.",
+   "new": "",
+   "old_sha256": "f726c00ce1c671a4edad24a0bca606152c3d5ff4b2b82e76107dd76eecae1be2"
+  },
+  {
+   "claim": "jarama:narrative_biography#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The 1981 Grand Prix used a pre-1990 layout and the final bend still carried the Tunnel name, decades before the María de Villota dedication.",
+   "new": "",
+   "old_sha256": "d46eaf6cc67dfe81c0624bb53c41173f90c7f65c285f3eb9fb62e10dada8b9f6"
+  },
+  {
+   "claim": "jarama:historical_fact:1#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-dossiers/jarama.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "In 1980 Jarama hosted a Spanish Grand Prix at the height of the FISA-FOCA dispute.",
+   "new": "",
+   "old_sha256": "ff7b4e1c2fc64c4b201bf58cf99b5733d7683c9feb7c8448f6222a6f7065fbb6"
+  },
+  {
+   "claim": "phoenix:narrative_biography#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "Jefferson and Washington Streets supplied long straights, while ordinary intersections and temporary concrete walls defined the corners.",
+   "new": "",
+   "old_sha256": "6414b675c190490509a0d71bf87e7e0bc5e246eaedbb97e1af6bf8fe057d0ef6"
+  },
+  {
+   "claim": "buenos-aires:narrative_biography#s6 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "That period account describes the route driven in the 1990s; it does not authenticate every historical corner number or explain all the names’ origins.",
+   "new": "",
+   "old_sha256": "692467d640bd24a77c071330a97132e5ea82f39c378d535d4fbd29367eb2d871"
+  },
+  {
+   "claim": "buenos-aires:narrative_biography#s5 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-narratives-v3.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "A contemporary Atlas F1 preview traces the run through Confitería and the final Horquilla hairpin, where acceleration had to follow heavy braking.",
+   "new": "",
+   "old_sha256": "0abf3f02d9ab9c42868bce9e896453ee7aa44499087c14f427aab1cdc80a1f2d"
+  },
+  {
+   "claim": "imola:corner_group:5#s3 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "A clean passage matters because the track then descends towards the final Rivazza corners.",
+   "new": "",
+   "old_sha256": "caa4170c185e4c10863c77ee1f539d10df828bf23ee6623276b508de2520f170"
+  },
+  {
+   "claim": "imola:layout:imola-1#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-dossiers/imola.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "According to the circuit's own history, the Variante Bassa on the pit straight and the Variante Alta before Rivazza had already been added in 1972 to slow the cars, so they were part of the circuit before its championship debut.",
+   "new": "",
+   "old_sha256": "86e89b379799d0f2dacf44fb2b09c64033059958c19a224023b1b456f529145b"
+  },
+  {
+   "claim": "imola:layout:imola-2#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-dossiers/imola.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The circuit's history also lists work at Acque Minerali, Rivazza and the Variante Bassa.",
+   "new": "",
+   "old_sha256": "c1d812617e913a63b37afa21b1f7aa8793ae78c5663c9fe0073df42825e9f6eb"
+  },
+  {
+   "claim": "brands-hatch:corner_group:1#s2 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "It is a useful beginner's landmark: watch whether an attacking driver can still make a clean exit.",
+   "new": "",
+   "old_sha256": "d1eb2896a4d2b43be7df55c9159d0201a8f4eb5aea6f5d7462156e75a061c163"
+  },
+  {
+   "claim": "brands-hatch:corner_group:1#s1 (removed)",
+   "file": "apps/web/src/components/editorial/circuit-corner-guides.json",
+   "lang": "en+uk",
+   "reason": "unsupported by fetched sources; removed",
+   "old": "The hairpin at the top of the hill is one of the clearest braking and overtaking points.",
+   "new": "",
+   "old_sha256": "193c1f1dcb5e519b7c18cf4ad6bdf46139dd100c632db30b8ccbd348e65e556c"
+  }
+ ],
+ "schema_version": 1,
+ "note": "Revisions to the repository's own drafts, each traced to an independent fact-check finding. Text quoted here is Grid Atlas text, not third-party text."
+}
