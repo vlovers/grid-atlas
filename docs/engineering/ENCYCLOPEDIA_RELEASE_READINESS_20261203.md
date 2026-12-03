@@ -40,9 +40,40 @@ Scope: circuit dossiers (PR #425), the driver and constructor archive, and every
 ## Remaining blockers and risks
 1. PR #425 is not merged; this PR depends on it.
 2. Constructor dossiers are not integrated or audited.
-3. 830 entrant pages are indexable but have no inbound links and are not in the sitemap (the sitemap includes entrants only through published lineage edges, and none exist). They are orphans by design; consider `noindex` until lineage is published.
-4. Invalid explorer evidence URLs (for example without a year) return HTTP 200 with a not-found view, because the segment streams. They are `noindex`, but they are soft 404s.
+3. Issue #428: 830 entrant pages are indexable but have no inbound links and are not in the sitemap (the sitemap includes entrants only through published lineage edges, and none exist). They are orphans by design; consider `noindex` until lineage is published.
+4. Issue #429: invalid explorer evidence URLs (for example without a year) return HTTP 200 with a not-found view, because the segment streams. They are `noindex`, but they are soft 404s.
 5. Server-rendered HTML for `/atlas` and `/time-machine` contains a second `<h1>` from the loading fallback; it is replaced on hydration (one `<h1>` afterwards).
 6. The archive CI job failed once on the F1DB download (`curl` error 618) and passed on re-run; it depends on GitHub release availability.
 7. Release gates in `RELEASE_CHECKLIST.md` and issue #104 (real-origin smoke, hosting, TLS, secrets, backups, observability) are not covered here.
 8. Numbered-turn guides stay hidden without a dated numbered map, as in #425.
+
+## Handoff (from the circuit/encyclopedia agent)
+
+**Ownership:** release convergence now belongs to the constructor integration agent (PR #426). Order I recommend: #425 → #426 → #427 (retarget #427 to `main` after #425). I will not merge or deploy any of them. Issue #104 release gates are unchanged and still required.
+
+**Conflict:** #426 and #427 both edit `apps/web/src/app/[locale]/constructors/[id]/page.tsx` (`generateMetadata`). `git merge-tree` reports this as the only conflicting file.
+
+**Resolution to apply** (keeps #426's history-based description and #427's season-span title and social tags):
+```ts
+type Props = { params: Promise<{ id: string; locale: string }>; searchParams: Promise<{ season?: string | string[] }> };
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const t = await getTranslations('UI');
+  const { id, locale } = await params;
+  if (!valid(id)) return { title: t('constructorMissing') };
+  const [seo, data] = await Promise.all([entitySeo('constructors', id, locale), getData<Profile>(`/api/constructors/${id}`)]);
+  const lang = locale as 'en' | 'uk';
+  const history = data[0] ? constructorHistory(data[0].external_id) : null;
+  const description = history?.sections[0].body[lang].replace(/\s+/g, ' ').slice(0, 180).replace(/\s+\S*$/, '');
+  const meta = withSocial(lang, `/constructors/${id}`, { ...routeMetadata(lang, `/constructors/${id}`), title: seo.title, description: description ?? seo.description });
+  return history ? { ...meta, openGraph: { ...meta.openGraph, type: 'article' } } : meta;
+}
+```
+Imports needed: `entitySeo` from `@/lib/entity-seo`, `withSocial` and `routeMetadata` from `@/lib/seo`.
+
+**Shared files and rules**
+- `lib/seo.ts` (`withSocial`), `lib/entity-seo.ts` (constructor titles carry the season span, e.g. "Racing Bulls — Constructor (2025–2026)"), `app/styles.css` (24px link targets), `fonts.css`/`tokens.css` (metric-matched fallbacks, `font-display: optional`).
+- Any new constructor link inside a table or list must keep 24px height; any long constructor text must wrap at 320px (the real-archive spec `encyclopedia-release.spec.ts` checks overflow, CLS and link targets).
+- Run `scripts/audit-encyclopedia-routes.py --web-url <site>` after integration. It must report 0 violations; it needs `SITE_URL` equal to the web URL.
+- #426's own browser evidence (`docs/verification/constructors-publication`) should be re-run after the merge because titles change.
+
+**Separate actionable issues:** #428 (830 orphan entrant pages) and #429 (invalid explorer evidence URLs return 200).
