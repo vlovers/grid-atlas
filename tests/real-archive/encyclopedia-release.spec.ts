@@ -69,6 +69,19 @@ for (const locale of ['en', 'uk'] as const) {
     expect(await page.evaluate(() => (window as unknown as { __cls: number }).__cls)).toBeLessThan(0.05);
   });
 
+  test(`${locale}: milestone years in linked lists stay on one line (target-size rule must not reflow component layouts)`, async ({ page, request }) => {
+    const rows = (await (await request.get(`${api}/drivers?q=Senna&limit=5`)).json()).data as { id: string; external_id: string }[];
+    const senna = rows.find(row => row.external_id === 'ayrton-senna');
+    expect(senna).toBeTruthy();
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto(`/${locale}/drivers/${senna!.id}`, { waitUntil: 'networkidle' });
+    const wrapped = await page.evaluate(() => [...document.querySelectorAll('li > a > time')].filter(node => {
+      const box = node.getBoundingClientRect(); const size = parseFloat(getComputedStyle(node).fontSize);
+      return box.height > size * 1.7;
+    }).length);
+    expect(wrapped).toBe(0);
+  });
+
   test(`${locale}: language switch keeps the same entity`, async ({ page, request }) => {
     const circuit = await lookup(request, 'circuits', 'aintree');
     await page.goto(`/${locale}/circuits/${circuit}`);
