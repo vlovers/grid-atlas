@@ -35,7 +35,7 @@ export async function AppShell({ locale, children, footer }: { locale: Locale; c
     { href: '/lineage', label: t('lineageTitle'), icon: 'lineage', short: c.sections.lineage },
   ];
   return <div className={styles.shell} data-testid="app-shell">
-    <aside className={styles.sidebar} data-testid="site-header">
+    <header className={styles.sidebar} data-testid="site-header">
       <a href={`/${locale}`} className={styles.brand} aria-label="GRID ATLAS">
         <span className={styles.mark} aria-hidden="true" /><span className={styles.wordmark}><strong>GRID ATLAS</strong><small>{c.tagline}</small></span>
       </a>
@@ -45,7 +45,7 @@ export async function AppShell({ locale, children, footer }: { locale: Locale; c
         <ThemeToggle labels={{ light: c.light, dark: c.dark }} />
         <Suspense><LanguageSwitcher /></Suspense>
       </div>
-    </aside>
+    </header>
     <div className={styles.column}>
       <main id="content" tabIndex={-1}>{children}</main>
       {footer}

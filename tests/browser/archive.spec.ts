@@ -93,8 +93,8 @@ for (const [locale, messages] of [['uk', uk], ['en', en]] as const) {
       await expect(page.getByRole('link', { name: 'verified fixture ↗' })).toHaveAttribute('href', 'https://example.org/constructor/verified');
       await page.getByRole('button', { name: t.zoomIn }).click();
       await expect(page.getByText(t.zoom.replace('{percent}', '125'), { exact: true })).toBeVisible();
-      expect(await page.locator('svg rect').first().evaluate(node => getComputedStyle(node).fill)).toBe('rgb(9, 11, 13)');
-      expect(Number(await page.locator('svg line').first().getAttribute('x2'))).toBeLessThan(Number(await page.locator('svg rect').nth(1).getAttribute('x')));
+      expect(await page.locator('main svg rect').first().evaluate(node => getComputedStyle(node).fill)).toBe(await page.evaluate(() => getComputedStyle(document.body).backgroundColor));
+      expect(Number(await page.locator('main svg line').first().getAttribute('x2'))).toBeLessThan(Number(await page.locator('main svg rect').nth(1).getAttribute('x')));
     });
 
     test('navigation and metadata are localized with no Russian interface copy', async ({ page }) => {

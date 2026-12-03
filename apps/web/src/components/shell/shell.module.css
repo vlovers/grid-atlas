@@ -19,7 +19,7 @@
 .nav { display: flex; flex-direction: column; gap: 1.1rem; min-height: 0; }
 .navGroup ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 .navTitle { margin: 0 0 .4rem; padding-inline: .6rem; font: 650 .68rem/1.4 var(--font-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
-.nav a { display: flex; align-items: center; gap: .75rem; min-height: 40px; padding: 0 .6rem; border-radius: 10px; color: var(--muted); font: 560 .9rem/1.2 var(--font-sans); transition: background var(--motion-micro), color var(--motion-micro); }
+.nav a { display: flex; align-items: center; gap: .75rem; min-height: 44px; padding: 0 .6rem; border-radius: 10px; color: var(--muted); font: 560 .9rem/1.2 var(--font-sans); transition: background var(--motion-micro), color var(--motion-micro); }
 .nav a:hover { background: var(--surface-raised); color: var(--ink); }
 .nav a[aria-current='page'] { background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--ink); box-shadow: inset 2px 0 0 var(--accent-ink); }
 .nav a[aria-current='page'] svg { color: var(--accent-ink); }
@@ -28,12 +28,11 @@
 .tools { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 .iconButton { width: 44px; height: 44px; display: inline-grid; place-items: center; background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 12px; cursor: pointer; padding: 0; transition: border-color var(--motion-micro), background var(--motion-micro); }
 .iconButton:hover { border-color: var(--line-strong); background: var(--surface-raised); }
-/* Show the icon of the theme the button will switch to. */
+/* Show the icon of the theme the button will switch to: sun while dark, moon while light. */
 .iconSun, .iconMoon { display: inline-grid; }
-:root:not([data-theme]) .iconSun { display: none; }
-:root[data-theme='dark'] .iconSun { display: none; }
-:root[data-theme='light'] .iconMoon { display: none; }
-@media (prefers-color-scheme: light) { :root:not([data-theme]) .iconSun { display: inline-grid; } :root:not([data-theme]) .iconMoon { display: none; } }
+:root:not([data-theme]) .iconMoon, :root[data-theme='dark'] .iconMoon { display: none; }
+:root[data-theme='light'] .iconSun { display: none; }
+@media (prefers-color-scheme: light) { :root:not([data-theme]) .iconMoon { display: inline-grid; } :root:not([data-theme]) .iconSun { display: none; } }
 
 /* ---- Search dialog ---- */
 .searchDialog { width: min(640px, calc(100vw - 2rem)); margin: 12vh auto auto; padding: 0; border: 1px solid var(--line-strong); border-radius: var(--radius-lg); background: var(--surface); color: var(--ink); box-shadow: 0 30px 80px -20px rgb(0 0 0 / .6); }
@@ -52,7 +51,7 @@
 .searchStatus { margin: 0; padding: .7rem 1rem; border-top: 1px solid var(--line); font-size: .8rem; color: var(--muted); min-height: 2.6rem; }
 
 /* ---- Footer ---- */
-.footer { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2.5rem var(--gutter); border-top: 1px solid var(--line); font-size: .8rem; color: var(--muted); }
+.footer { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2.5rem var(--gutter) calc(2.5rem + 64px); border-top: 1px solid var(--line); font-size: .8rem; color: var(--muted); }
 .footer strong { font: 700 1rem var(--font-sans); letter-spacing: .06em; color: var(--ink); }
 .footer p { max-width: 52ch; line-height: 1.7; }
 .footer > div + div { justify-self: end; max-width: 46ch; }
@@ -76,6 +75,11 @@
   .navShort { display: block; white-space: nowrap; }
   .footer { grid-template-columns: 1fr; gap: 1rem; padding-block: 2rem; }
   .footer > div + div { justify-self: start; }
+}
+@media (max-width: 400px) {
+  .wordmark { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .sidebar { gap: .35rem; }
+  .iconButton { width: 40px; height: 40px; }
 }
 @media (prefers-reduced-motion: reduce) { .nav a, .searchTrigger, .iconButton { transition: none; } }
 @media (forced-colors: active) { .nav a[aria-current='page'] { outline: 2px solid Highlight; } }

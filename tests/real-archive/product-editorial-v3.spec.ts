@@ -10,7 +10,7 @@ for (const locale of ['en','uk'] as const) {
       await page.waitForLoadState('networkidle');
       await expect(page.getByRole('heading',{level:1})).toHaveText(entity.name);
       await expect(page.locator('head title')).not.toHaveText(/undefined|404|Error/);
-      expect(await page.evaluate((sample)=>document.fonts.check('500 48px "Atlas Serif"',sample),locale==='uk'?'Історія ї ґ є':'History')).toBe(true);
+      expect(await page.evaluate((sample)=>document.fonts.check('650 48px "Atlas Sans"',sample),locale==='uk'?'Історія ї ґ є':'History')).toBe(true);
       await page.evaluate(()=>document.documentElement.style.fontSize='200%');
       expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
       const identity=page.getByTestId('identity-facts');

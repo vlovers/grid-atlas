@@ -22,7 +22,7 @@ for (const locale of ['uk', 'en'] as const) {
         else await expect(hero.getByTestId('home-season-cover')).toBeVisible();
         await expect(hero.locator('img')).toHaveCount(0);
         await page.evaluate(() => document.fonts.ready);
-        expect(await page.locator('h1').evaluate(el => getComputedStyle(el).fontFamily)).toContain('Atlas Serif');
+        expect(await page.locator('h1').evaluate(el => getComputedStyle(el).fontFamily)).toContain('Atlas Sans');
         expect(await page.evaluate(() => document.fonts.check('16px "Atlas Sans"'))).toBe(true);
         expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
         expect(await page.locator('main').evaluate(el => el.getAnimations({ subtree: true }).filter(a => a.playState === 'running').length)).toBe(0);

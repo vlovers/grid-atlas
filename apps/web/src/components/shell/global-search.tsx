@@ -49,6 +49,7 @@ export function GlobalSearch({ locale, copy }: { locale: string; copy: SearchCop
 
   const go = (item: Item) => { close(); setQuery(''); router.push(item.href); };
   const onInputKey = (event: React.KeyboardEvent) => {
+    if (event.key === 'Escape') { event.preventDefault(); close(); return; }  // a search field would otherwise only clear itself
     if (event.key === 'ArrowDown') { event.preventDefault(); setActive(index => Math.min(index + 1, items.length - 1)); }
     else if (event.key === 'ArrowUp') { event.preventDefault(); setActive(index => Math.max(index - 1, 0)); }
     else if (event.key === 'Enter' && items[active]) { event.preventDefault(); go(items[active]); }

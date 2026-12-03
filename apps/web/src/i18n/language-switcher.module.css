@@ -2,3 +2,4 @@
 .switcher a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;min-width:44px;padding:0 .7rem;border:0;border-radius:9px;color:var(--muted)}
 .switcher a:hover{color:var(--ink)}
 .switcher a[aria-current=page]{background:var(--accent);color:var(--on-accent)}
+@media (max-width:400px){.switcher a{min-width:38px;padding:0 .5rem}}

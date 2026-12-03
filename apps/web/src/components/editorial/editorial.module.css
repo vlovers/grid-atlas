@@ -124,7 +124,7 @@ html[lang=uk] .hero .heroCopy h1 { letter-spacing: -.03em; line-height: 1.06; }
 
 /* Section navigation as a quiet pill bar. */
 .tabs { gap: .4rem; padding-block: .25rem .9rem; margin-block: 1.75rem 2.75rem; border-bottom: 1px solid var(--line); flex-wrap: nowrap; scrollbar-width: thin; }
-.tabs a { flex: none; min-height: 40px; padding: 0 .95rem; border: 1px solid var(--line); border-radius: 999px; font: 580 .84rem var(--font-sans); color: var(--muted); background: var(--surface); }
+.tabs a { flex: none; min-height: 44px; padding: 0 .95rem; border: 1px solid var(--line); border-radius: 999px; font: 580 .84rem var(--font-sans); color: var(--muted); background: var(--surface); }
 .tabs a span { color: var(--accent-ink); font: 650 .7rem var(--font-sans); font-variant-numeric: tabular-nums; }
 .tabs a:hover { color: var(--ink); border-color: var(--line-strong); }
 
@@ -148,6 +148,7 @@ html[lang=uk] .hero .heroCopy h1 { letter-spacing: -.03em; line-height: 1.06; }
 
 @media (max-width: 1050px) { .hero .heroCopy h1 { font-size: clamp(2.4rem, 6vw, 4rem); } }
 @media (max-width: 700px) {
+  .sectionHeading { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .hero { padding-top: 0; }
   .hero .heroCopy h1 { font-size: clamp(2.3rem, 11vw, 3.4rem); max-width: 12ch; }
   .statistics { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: .6rem; }

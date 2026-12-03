@@ -2,7 +2,7 @@
 .eyebrow { font: .7rem/1.6 var(--font-sans); letter-spacing: .12em; margin: 0; }
 .scene { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; margin-block: 1rem; min-width: 0; }
 .scene > * { grid-area: 1 / 1; }
-.year { font: 500 clamp(5rem, 11vw, 10rem)/1 var(--font-display); letter-spacing: -.035em; color: var(--gold); align-self: start; }
+.year { font: 700 clamp(3.5rem, 11vw, 9rem)/1 var(--font-sans); letter-spacing: -.05em; color: var(--chart-wins); align-self: start; font-variant-numeric: tabular-nums; }
 .scene img { display: block; width: 86%; justify-self: end; height: clamp(180px, 23vw, 320px); object-fit: contain; margin-top: 2rem; filter: drop-shadow(0 6px 5px #0008); }
 .cover figcaption { margin-top: auto; }
 .name { font: .75rem/1.6 var(--font-mono); color: var(--gold); }
@@ -16,5 +16,5 @@
 .credit p { margin: 0; }
 .cover a { text-decoration: underline; text-underline-offset: .2em; }
 .finish a, .credit a { display: inline-flex; align-items: center; min-height: 44px; }
-@media (max-width: 700px) { .scene img { height: 220px; } .year { font-size: 6rem; } }
+@media (max-width: 700px) { .scene img { height: 220px; } .year { font-size: min(6rem, 22vw); } }
 @media (forced-colors: active) { .cover { background: Canvas; border: 1px solid CanvasText; } .scene img { filter: none; } }
