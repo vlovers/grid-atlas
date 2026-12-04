@@ -1,4 +1,4 @@
-.home { max-width: var(--measure); margin: auto; padding: 0 var(--gutter) 1.5rem; }
+.home { overflow-x: clip; max-width: var(--measure); margin: auto; padding: 0 var(--gutter) 1.5rem; }
 .hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block: 2rem 1.75rem; border-bottom: 1px solid var(--line); }
 .kicker { margin: 0 0 .9rem; display: flex; align-items: center; gap: .8rem; font: 400 0.78rem/1.4 var(--font-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .heroCopy .kicker::after { content: ''; width: 2.5rem; height: 1px; background: var(--accent); }

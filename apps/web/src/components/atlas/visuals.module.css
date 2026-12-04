@@ -235,3 +235,5 @@
 .seasonBrowser .decadeNumber { font: 400 clamp(2.4rem, 4vw, 3.4rem)/1 var(--font-serif); letter-spacing: -.01em; margin: 0; }
 .seasonBrowser .yearDisplay { gap: 1.5rem; padding-block: 1rem; }
 .seasonBrowser .seasonLinks a { font: 400 1.1rem var(--font-sans); min-height: 44px; }
+
+.seasonBrowser .decades { margin-right: 0; max-width: 100%; overflow-x: auto; scrollbar-width: thin; }
