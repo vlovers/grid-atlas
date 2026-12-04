@@ -13,6 +13,8 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import threading
+import time
 from urllib.parse import urlsplit
 from urllib.request import urlopen
 import xml.etree.ElementTree as ET
@@ -28,6 +30,7 @@ def main():
     for key in ('web', 'api', 'output'):
         parser.add_argument('--'+key, required=True)
     parser.add_argument('--production', action='store_true')
+    parser.add_argument('--requests-per-second', type=float, default=0, help='Bound requests against a rate-limited origin; zero is unlimited')
     args = parser.parse_args()
     args.web = args.web.rstrip('/')
     args.api = args.api.rstrip('/')
@@ -41,7 +44,18 @@ def main():
     elif urlsplit(args.web).hostname not in ('localhost', '127.0.0.1'):
         parser.error('Use --production explicitly for a public origin')
 
+    if args.requests_per_second < 0:
+        parser.error('Request rate must be nonnegative')
+    request_lock = threading.Lock()
+    next_request = [0.0]
+
     def get(url):
+        if args.requests_per_second:
+            with request_lock:
+                delay = next_request[0] - time.monotonic()
+                if delay > 0:
+                    time.sleep(delay)
+                next_request[0] = time.monotonic() + 1 / args.requests_per_second
         with urlopen(url, timeout=120) as response:
             assert response.status == 200 and response.url == url, ('Unexpected status or redirect', url)
             return response.read().decode()

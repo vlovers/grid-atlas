@@ -1,0 +1,64 @@
+worker_processes auto;
+pid /tmp/nginx.pid;
+error_log /dev/stderr warn;
+events { worker_connections 1024; }
+http {
+  include /etc/nginx/mime.types;
+  default_type application/octet-stream;
+  server_tokens off;
+  client_body_temp_path /tmp/client;
+  proxy_temp_path /tmp/proxy;
+  fastcgi_temp_path /tmp/fastcgi;
+  uwsgi_temp_path /tmp/uwsgi;
+  scgi_temp_path /tmp/scgi;
+  log_format safe_json escape=json '{"time":"$time_iso8601","event":"http_request","method":"$request_method","path":"$uri","status":$status,"duration":$request_time,"upstream_duration":"$upstream_response_time"}';
+  access_log /dev/stdout safe_json;
+  limit_req_zone $binary_remote_addr zone=pages:10m rate=10r/s;
+  limit_req_zone $binary_remote_addr zone=api:10m rate=20r/s;
+  limit_req_status 429;
+  limit_req_log_level notice;
+  upstream web { server web:3000; keepalive 16; }
+  upstream api { server api:3001; keepalive 16; }
+  server {
+    listen 8080;
+    server_name @DOMAIN@;
+    location = /healthz { access_log off; return 200 'ok'; }
+    location /.well-known/acme-challenge/ { root /var/www/acme; }
+    location / { return 308 @ORIGIN@$request_uri; }
+  }
+  server {
+    listen 8443 ssl;
+    http2 on;
+    server_name @DOMAIN@;
+    ssl_certificate /etc/grid-tls/fullchain.pem;
+    ssl_certificate_key /etc/grid-tls/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_session_cache shared:SSL:10m;
+    ssl_session_tickets off;
+    client_max_body_size 1m;
+    add_header Strict-Transport-Security 'max-age=31536000' always;
+    add_header X-Content-Type-Options nosniff always;
+    add_header X-Frame-Options DENY always;
+    add_header Referrer-Policy strict-origin-when-cross-origin always;
+    add_header Permissions-Policy 'camera=(), microphone=(), geolocation=()' always;
+    add_header Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'" always;
+    @STAGING_HEADER@
+    @STAGING_ROBOTS@
+    if ($request_method !~ ^(GET|HEAD)$) { return 405; }
+    proxy_http_version 1.1;
+    proxy_set_header Connection '';
+    proxy_set_header Host $http_host;
+    proxy_set_header X-Forwarded-Host $http_host;
+    proxy_set_header X-Forwarded-Proto https;
+    # Do not trust a caller's spoofed forwarding header for rate limits or logs.
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_connect_timeout 5s;
+    proxy_read_timeout 30s;
+    proxy_buffering off;
+    location /api/ { limit_req zone=api burst=40 nodelay; proxy_pass http://api; }
+    location /_next/static/ { proxy_pass http://web; }
+    location /fonts/ { proxy_pass http://web; }
+    location /circuit-layouts/ { proxy_pass http://web; }
+    location / { limit_req zone=pages burst=40 nodelay; proxy_pass http://web; }
+  }
+}

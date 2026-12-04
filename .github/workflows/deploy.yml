@@ -1,0 +1,79 @@
+name: Gated container release
+on:
+  workflow_dispatch:
+    inputs:
+      release_sha:
+        description: Full reviewed main commit SHA
+        required: true
+      environment:
+        type: choice
+        options: [staging, production]
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: deploy-${{ inputs.environment }}
+  cancel-in-progress: false
+jobs:
+  build:
+    # Explicitly disabled until owner configures hosting and approves the redesign.
+    if: vars.DEPLOYMENT_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: ${{ inputs.release_sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate candidate on main
+        env:
+          RELEASE_SHA: ${{ inputs.release_sha }}
+        run: |
+          [[ "$RELEASE_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git fetch origin main
+          git merge-base --is-ancestor "$RELEASE_SHA" origin/main
+          test "$(git rev-parse HEAD)" = "$RELEASE_SHA"
+      - name: Build and publish immutable candidate images
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_USER: ${{ github.actor }}
+          RELEASE_SHA: ${{ inputs.release_sha }}
+          IMAGE_PREFIX: ghcr.io/${{ github.repository }}
+        run: |
+          printf '%s' "$GH_TOKEN" | docker login ghcr.io -u "$GH_USER" --password-stdin
+          for target in api web tools; do
+            docker build --platform linux/amd64 -f infra/Dockerfile --target "$target" --build-arg "RELEASE_SHA=$RELEASE_SHA" -t "$IMAGE_PREFIX/$target:$RELEASE_SHA" .
+            docker push "$IMAGE_PREFIX/$target:$RELEASE_SHA"
+          done
+          docker build --platform linux/amd64 -f infra/Dockerfile.postgres --build-arg "RELEASE_SHA=$RELEASE_SHA" -t "$IMAGE_PREFIX/postgres:$RELEASE_SHA" .
+          docker push "$IMAGE_PREFIX/postgres:$RELEASE_SHA"
+          docker logout ghcr.io
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: ${{ inputs.environment }}
+    steps:
+      - name: Deploy through pinned host identity
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.DEPLOY_SSH_PRIVATE_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.DEPLOY_SSH_KNOWN_HOSTS }}
+          DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ vars.DEPLOY_USER }}
+          RELEASE_SHA: ${{ inputs.release_sha }}
+          TARGET_ENV: ${{ inputs.environment }}
+        run: |
+          [[ "$RELEASE_SHA" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$DEPLOY_HOST" =~ ^[a-zA-Z0-9.-]+$ ]]
+          [[ "$DEPLOY_USER" =~ ^[a-z_][a-z0-9_-]*$ ]]
+          [[ "$TARGET_ENV" =~ ^(staging|production)$ ]]
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/grid_atlas
+          chmod 600 ~/.ssh/grid_atlas
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          trap 'rm -f ~/.ssh/grid_atlas' EXIT
+          ssh -i ~/.ssh/grid_atlas -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes "$DEPLOY_USER@$DEPLOY_HOST" /srv/grid-atlas/repository/infra/remote-deploy.sh "$RELEASE_SHA" "$TARGET_ENV"
