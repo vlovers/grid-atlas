@@ -98,6 +98,7 @@ export default async function Home() {
         <h2><a href={path(`/races/${cover.moment.race.id}`)}>{cover.moment.race.name}</a></h2>
         <dl><div><dt>{L('Date', 'Дата')}</dt><dd>{cover.moment.race.date ?? '—'}</dd></div><div><dt>{L('Result', 'Результат')}</dt><dd>{cover.moment.results.map(row => row.position_text).join(' / ') || '—'}</dd></div></dl>
         <a href={path(`/drivers/${cover.driver.id}`)}>{e.openDossier} →</a>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
         {coverArtwork && <img className={styles.recordTrack} src={coverArtwork.path} alt="" width={500} height={500} />}
       </aside> : <div className={styles.recordEmpty}>{L('Archive', 'Архів')}</div>}
     </section>
@@ -144,6 +145,7 @@ export default async function Home() {
     <section className={styles.section} aria-labelledby="home-circuits-title">
       <header className={styles.sectionHead}><h2 id="home-circuits-title">{s.circuitsTitle}</h2><p>{s.circuitsNote}</p><a href={path('/circuits')}>{L('All circuits', 'Усі траси')} →</a></header>
       <ul className={styles.circuits}>{circuits.map((circuit, index) => <li key={circuit.id}><a href={path(`/circuits/${circuit.id}`)}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
         {circuitArtworks[index] ? <img src={circuitArtworks[index].path} width={500} height={500} loading="lazy" alt={locale === 'uk' ? `Контур конфігурації ${circuitArtworks[index].layout_id} траси ${circuit.name}` : `Layout ${circuitArtworks[index].layout_id} outline of ${circuit.name}`} /> : <span className={styles.noLayout} aria-hidden="true" />}
         <strong>{circuit.name}</strong><span>{circuit.external_id}</span></a></li>)}</ul>
     </section>
