@@ -2,7 +2,7 @@
   font-size:.75rem;
   letter-spacing:.15em;
   text-transform:uppercase;
-  font-weight:700;
+  font-weight: 500;
   color:var(--accent-ink);
   line-height:1.6;
   margin:0 0 16px;
@@ -100,7 +100,7 @@
   bottom:-10px;
   color:#f3f0e8;
   font-size:5.2rem;
-  font-weight:900;
+  font-weight: 500;
   line-height:1;
   letter-spacing:-.085em;
   mix-blend-mode:screen;
@@ -151,7 +151,7 @@
   align-items:center;
   gap:20px;
   font-size:.85rem;
-  font-weight:700;
+  font-weight: 500;
   min-height:44px;
   margin-top:auto;
 }
@@ -199,7 +199,7 @@
   bottom:8%;
   font-size:clamp(7rem,14vw,14rem);
   line-height:1;
-  font-weight:900;
+  font-weight: 500;
   letter-spacing:-.08em;
   color:#ffffff19;
 }
@@ -238,18 +238,20 @@
 .motionControl {
   position:fixed;
   right:20px;
-  bottom:20px;
+  bottom:calc(20px + var(--tabbar-offset,0px));
   z-index:12;
   display:inline-flex;
   align-items:center;
   gap:10px;
-  background:#111b23ed;
-  border:1px solid #71848f;
-  padding:8px 14px;
+  background:color-mix(in srgb,var(--surface) 92%,transparent);
+  border:1px solid var(--line-strong);
+  border-radius:999px;
+  padding:8px 16px;
   min-height:44px;
   color:var(--ink);
-  font-size:.75rem;
-  box-shadow:0 4px 20px #0005;
+  font:600 .75rem var(--font-sans);
+  box-shadow:var(--shadow);
+  backdrop-filter:blur(8px);
 }
 .motionControl>span {
   font-size:1rem;

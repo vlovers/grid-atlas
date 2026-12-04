@@ -18,7 +18,7 @@ export function DriverSeasonChart({ seasons, locale, driverId, selectedYear }: P
     <div className={styles.scroll} role="region" tabIndex={0} aria-label={t.heading}>
       <ol className={styles.chart} style={{ '--seasons': chronological.length } as React.CSSProperties}>
         {chronological.map(s => <li key={s.year} className={s.year === selectedYear ? styles.selected : undefined}>
-          <a href={`/${locale}/drivers/${driverId}?season=${s.year}#driver-career`} title={`${t.open}: ${s.year}`} aria-label={`${s.year}: ${format.format(s.starts)} ${t.entries}, ${format.format(s.wins)} ${t.wins}, ${format.format(s.podiums)} ${t.podiums}`} aria-current={s.year === selectedYear ? 'true' : undefined}>
+          <a href={`/${locale}/drivers/${driverId}?tab=career&season=${s.year}#driver-career`} title={`${t.open}: ${s.year}`} aria-label={`${s.year}: ${format.format(s.starts)} ${t.entries}, ${format.format(s.wins)} ${t.wins}, ${format.format(s.podiums)} ${t.podiums}`} aria-current={s.year === selectedYear ? 'true' : undefined}>
             <span className={styles.plot} aria-hidden="true"><span className={styles.entriesBar} style={{ height: `${s.starts / maximum * 100}%` }} /><span className={styles.winsBar} style={{ height: `${s.wins ? s.wins / maximum * 100 : 0}%` }} /><span className={styles.podiumsBar} style={{ height: `${s.podiums ? s.podiums / maximum * 100 : 0}%` }} /></span>
             <strong>{s.year}</strong><small>{format.format(s.wins)} / {format.format(s.starts)}</small>
           </a>
@@ -29,7 +29,7 @@ export function DriverSeasonChart({ seasons, locale, driverId, selectedYear }: P
     <details className={styles.values}><summary>{locale === 'uk' ? 'Точні результати за сезонами' : 'Exact results by season'}</summary>
       <div className={styles.scroll} role="region" tabIndex={0} aria-label={t.heading}>
         <table><caption>{t.heading}</caption><thead><tr><th scope="col">{t.year}</th><th scope="col">{t.entries}</th><th scope="col">{t.wins}</th><th scope="col">{t.podiums}</th></tr></thead>
-          <tbody>{chronological.map(s => <tr key={s.year}><th scope="row"><a href={`/${locale}/drivers/${driverId}?season=${s.year}#driver-career`}>{s.year}</a></th><td>{format.format(s.starts)}</td><td>{format.format(s.wins)}</td><td>{format.format(s.podiums)}</td></tr>)}</tbody>
+          <tbody>{chronological.map(s => <tr key={s.year}><th scope="row"><a href={`/${locale}/drivers/${driverId}?tab=career&season=${s.year}#driver-career`}>{s.year}</a></th><td>{format.format(s.starts)}</td><td>{format.format(s.wins)}</td><td>{format.format(s.podiums)}</td></tr>)}</tbody>
         </table>
       </div>
     </details>

@@ -4,6 +4,7 @@ import { ArchiveFeatures } from '@/components/editorial/archive-features';
 import { CircuitCatalogueFeatures } from '@/components/editorial/circuit-catalogue-features';
 import { archiveCopy } from '@/components/editorial/archive-copy';
 import { atlasCopy } from '@/components/atlas/copy';
+import { teamStyle } from '@/lib/team-colors';
 import styles from './atlas/catalogue.module.css';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { getPathname } from '@/i18n/navigation';
@@ -48,7 +49,7 @@ export default async function Catalogue({ path, title, description, searchParams
     <p role="status" className={styles.status}>{t('catalogueStatus', { page, count: records.length })}{q ? ` · ${t('queryStatus', { query: q })}` : ''}</p>
     {driverIndex && records.length > 0 && <div className={styles.indexMeta}><p><strong>{records.length}</strong> {copy.shown}</p><p>{copy.range}: {offset + 1}—{offset + records.length} / {next ? copy.more : copy.final}</p></div>}
     {records.length ? <div className={`driver-grid ${styles.index}`}>{records.map((record, index) =>
-      <a className="driver" href={getPathname({ locale, href: `${path}/${record.id}` })} key={record.id}><span className={styles.ordinal} aria-hidden="true">{String(offset + index + 1).padStart(3, '0')}</span><div><h2>{record.name}</h2><p className={styles.period}>{record.first_season == null ? (locale === 'uk' ? 'Немає результатів гонок' : 'No race results') : `${record.first_season}${record.last_season !== record.first_season ? `–${record.last_season}` : ''}`}</p>
+      <a className="driver team-context" style={kind === 'constructors' ? teamStyle(record.external_id) : undefined} href={getPathname({ locale, href: `${path}/${record.id}` })} key={record.id}><span className={styles.ordinal} aria-hidden="true">{String(offset + index + 1).padStart(3, '0')}</span><div><h2>{record.name}</h2><p className={styles.period}>{record.first_season == null ? (locale === 'uk' ? 'Немає результатів гонок' : 'No race results') : `${record.first_season}${record.last_season !== record.first_season ? `–${record.last_season}` : ''}`}</p>
         {record.races !== undefined && <dl className={styles.cardStats}><div><dt>{kind === 'circuits' ? (locale === 'uk' ? 'Гран-прі в календарях' : 'Calendar Grands Prix') : (locale === 'uk' ? 'Гонки з результатами' : 'Races with results')}</dt><dd>{record.races}</dd></div>
           {record.wins !== undefined && <div><dt>{locale === 'uk' ? 'Перемоги' : 'Wins'}</dt><dd>{record.wins}</dd></div>}
           {record.titles != null && record.titles > 0 && <div><dt>{locale === 'uk' ? 'Титули' : 'Titles'}</dt><dd>{record.titles}</dd></div>}</dl>}

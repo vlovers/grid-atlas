@@ -5,7 +5,7 @@
 .marker{display:flex;gap:5px;margin-bottom:24px;transform:skewX(-18deg)}
 .marker span{display:block;width:12px;height:26px;background:var(--media-accent)}
 .marker span:nth-child(2){opacity:.55}.marker span:nth-child(3){opacity:.2}
-.kicker{color:var(--media-accent);font-size:.75rem;letter-spacing:.08em;line-height:1.6;text-transform:uppercase;font-weight:700}
+.kicker{color:var(--media-accent);font-size:.75rem;letter-spacing:.08em;line-height:1.6;text-transform:uppercase;font-weight: 500}
 .fallback strong{font-size:clamp(1.3rem,3vw,2rem);line-height:1.2;overflow-wrap:anywhere;margin-top:12px}
 .caption{font-size:.875rem;line-height:1.6;color:var(--media-muted);padding:16px 2px;overflow-wrap:anywhere}
 .caption p{margin:0 0 8px}.caption a,.caption summary{color:var(--media-ink)}

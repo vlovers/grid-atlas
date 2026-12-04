@@ -103,12 +103,14 @@ for(const locale of ['en','uk']as const){
  });
  test(`${locale}: a genuine single-race career reads naturally and reaches interaction before repeated milestones`,async({page,request})=>{
   const sparse=await identity(request,'drivers','adolfo-schwelm-cruz');
-  await page.goto(`/${locale}/drivers/${sparse.id}`);
+  await page.goto(`/${locale}/drivers/${sparse.id}?tab=biography`);
   const overview=page.getByTestId('driver-archive-overview');
   await expect(overview).toContainText(locale==='uk'?'1 гонку':'1 distinct race');
   await expect(overview).toContainText(locale==='uk'?'у 1953 році':'in 1953');
   await expect(overview).not.toContainText(locale==='uk'?'1 гонок':'1 distinct races');
-  const positions=await page.evaluate(()=>({career:document.getElementById('driver-career')!.getBoundingClientRect().top,opening:document.querySelector('[data-testid=driver-opening]')!.getBoundingClientRect().top}));
-  expect(positions.career).toBeLessThan(positions.opening);
+  // Interaction (the tab navigation) must come before the repeated-milestone opening scene on the Overview tab.
+  await page.goto(`/${locale}/drivers/${sparse.id}`);
+  const positions=await page.evaluate(()=>({tabs:document.querySelector('[data-testid=profile-section-nav]')!.getBoundingClientRect().top,opening:document.querySelector('[data-testid=driver-opening]')!.getBoundingClientRect().top}));
+  expect(positions.tabs).toBeLessThan(positions.opening);
  });
 }

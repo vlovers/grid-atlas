@@ -1,16 +1,16 @@
 .graphic { padding: clamp(1.2rem, 3vw, 2.5rem); min-width: 0; }
-.label { font: .7rem/1.5 var(--font-mono); letter-spacing: .1em; color: var(--accent-ink); margin: 0 0 1.5rem; }
+.label { font: 500 .72rem/1.5 var(--font-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--accent-ink); margin: 0 0 1.25rem; }
 .range { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
-.range strong { font: 400 clamp(1.8rem, 3vw, 3rem)/1 var(--font-display); }
-.range span { color: var(--muted); font: .8rem/1.5 var(--font-mono); }
+.range strong { font: 500 clamp(1.8rem, 3vw, 3rem)/1 var(--font-sans); letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.range span { color: var(--muted); font: 560 .82rem/1.5 var(--font-sans); font-variant-numeric: tabular-nums; }
 .graphic svg { display: block; width: 100%; height: auto; margin-top: 1.5rem; }
 .grid { stroke: var(--line); stroke-width: 1; }
-.records { fill: var(--muted); }
-.wins { fill: var(--accent-ink); }
+.records { fill: var(--chart-records); }
+.wins { fill: var(--chart-wins); }
 .legend { display: flex; flex-wrap: wrap; gap: .7rem 1.5rem; margin: 0; font-size: .8rem; color: var(--muted); }
 .legend span { display: inline-flex; align-items: center; gap: .5rem; }
-.legend span::before { content: ''; width: .65rem; height: .65rem; background: var(--muted); }
-.legend span + span::before { background: var(--accent-ink); }
+.legend span::before { content: ''; width: .7rem; height: .7rem; border-radius: 3px; background: var(--chart-records); }
+.legend span + span::before { background: var(--chart-wins); }
 .note, .empty { color: var(--muted); font-size: .8rem; line-height: 1.7; margin: 1rem 0 0; }
 .empty { padding: 2rem; }
 @media (forced-colors: active) { .records { fill: CanvasText; } .wins { fill: Highlight; } .grid { stroke: GrayText; } }
@@ -33,3 +33,16 @@
 @media (forced-colors: active) {
   .records, .wins { animation: none; }
 }
+
+.tick, .tickYear { fill: var(--muted); font: 500 11px var(--font-sans); font-variant-numeric: tabular-nums; }
+.tickYear { font-size: 12px; }
+.grid { stroke: var(--line); }
+
+/* Reboot: compact analytic composition */
+.graphic { padding: 1rem 1.25rem; }
+.label { font: 500 .8rem var(--font-sans); letter-spacing: .06em; margin: 0 0 .4rem; }
+.range { display: flex; align-items: baseline; gap: .75rem; margin-bottom: .5rem; }
+.range strong { font: 500 1rem var(--font-sans); font-variant-numeric: tabular-nums; }
+.range span { font: 400 .9rem var(--font-sans); color: var(--muted); }
+.graphic svg { display: block; width: 100%; height: auto; max-height: 190px; }
+.legend, .note { font: 400 .85rem/1.4 var(--font-sans); }

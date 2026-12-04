@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { getData, getOptionalArchiveData, getOptionalPublishedArticle } from '@/lib/api';
+import { parseTab } from '@/components/editorial/profile-tabs';
 import { DriverShowcase } from '@/components/driver/driver-showcase';
 import type { DriverProfile, DriverCareer, DriverSeason, DriverTeam, DriverSeasonResult } from '@/components/driver/showcase-model';
 import type { MediaAsset } from '@/components/media/registry';
@@ -10,7 +11,7 @@ import mediaPublication from '@/components/media/publication.json';
 import { IdentityFacts, type IdentityDetails } from '@/components/identity-facts';
 
 export const dynamic = 'force-dynamic';
-type Props = { params: Promise<{ id: string; locale: string }>; searchParams: Promise<{ season?: string | string[] }> };
+type Props = { params: Promise<{ id: string; locale: string }>; searchParams: Promise<{ season?: string | string[]; tab?: string | string[] }> };
 function validId(id: string) { return /^[1-9][0-9]*$/.test(id) && Number(id) <= 2147483647; }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -43,5 +44,5 @@ export default async function DriverProfilePage({ params, searchParams }: Props)
   return <DriverShowcase driver={driver} career={careers[0] ?? null} seasons={seasons} teams={teams}
     identity={identities[0] && <IdentityFacts identity={identities[0]} locale={locale} />} identityDetails={identities[0]} championships={championships} relatedDrivers={relatedDrivers} relatedDriversUnavailable={rosters.some(roster => roster.status === 'unavailable')}
     article={article.value} editorialUnavailable={article.status === 'unavailable'} media={mediaPublication.assets as MediaAsset[]} locale={locale}
-    selectedSeason={year === null ? undefined : String(year)} seasonResults={seasonResults} />;
+    tab={parseTab(query.tab)} selectedSeason={year === null ? undefined : String(year)} seasonResults={seasonResults} />;
 }

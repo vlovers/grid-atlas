@@ -32,7 +32,7 @@
 .eyebrow{
   font-size:.8rem;
   letter-spacing:.13em;
-  font-weight:700;
+  font-weight: 500;
   line-height:1.7;
   color:var(--accent-ink)
 }
@@ -133,7 +133,7 @@
 .years{
   font-size:clamp(2rem,4vw,4rem);
   font-variant-numeric:tabular-nums;
-  font-weight:750;
+  font-weight: 500;
   letter-spacing:-.05em;
   margin:1.5rem 0 .5rem
 }
@@ -149,7 +149,7 @@
   background:var(--accent-ink);
   color:#0b0f14;
   padding:.9rem 1.15rem;
-  font-weight:750;
+  font-weight: 500;
   text-decoration:none;
   border:0;
   cursor:pointer
@@ -201,7 +201,7 @@
   font-size:clamp(2.3rem,4vw,4rem);
   margin:0;
   font-variant-numeric:tabular-nums;
-  font-weight:750
+  font-weight: 500
 }
 .chapter{
   padding:clamp(3rem,6vw,6rem) 0;
@@ -235,7 +235,7 @@
 .seasonRail span{
   display:block;
   font-size:clamp(2rem,4vw,3.5rem);
-  font-weight:750;
+  font-weight: 500;
   letter-spacing:-.06em
 }
 .seasonRail small{
@@ -333,7 +333,7 @@
 }
 .provenance summary,.published summary{
   cursor:pointer;
-  font-weight:650;
+  font-weight: 500;
   min-height:44px;
   align-content:center
 }
@@ -429,7 +429,7 @@
 .firstWin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,5rem);align-items:center;padding:clamp(2rem,5vw,5rem);margin:2rem 0;border:1px solid var(--line);background:linear-gradient(135deg,var(--surface),#192820);scroll-margin-top:6rem}
 .firstWin h2{margin:.75rem 0 1.5rem}
 .firstWinEvidence{min-width:0;border-top:3px solid var(--accent-ink);padding:1.5rem;background:#0b0f14}
-.firstWinPosition{display:block;font-size:clamp(5rem,13vw,11rem);font-weight:800;line-height:1;letter-spacing:-.09em;font-variant-numeric:tabular-nums;color:var(--accent-ink)}
+.firstWinPosition{display:block;font-size:clamp(5rem,13vw,11rem);font-weight: 500;line-height:1;letter-spacing:-.09em;font-variant-numeric:tabular-nums;color:var(--accent-ink)}
 .firstWinEvidence h3{margin:.8rem 0}
 .firstWinEvidence small{display:block;margin-top:1.5rem;color:var(--muted);line-height:1.6}
 @media(max-width:700px){.firstWin{grid-template-columns:1fr;padding:1.5rem}.firstWinPosition{font-size:clamp(5rem,24vw,8rem)}}
@@ -467,14 +467,14 @@
 .editorialRaceCard:before{content:'';display:block;width:3rem;height:4px;background:var(--accent-ink);margin-bottom:1.5rem}
 .editorialRaceCard h3{font-size:clamp(1.35rem,2.5vw,2.2rem);margin:.5rem 0 1rem}
 .editorialRaceCard p{max-width:65ch}
-.editorialRaceNumber{font-size:clamp(3.5rem,8vw,6.5rem);font-weight:800;letter-spacing:-.09em;line-height:1;font-variant-numeric:tabular-nums;opacity:.22}
-.editorialRaceCard a{display:inline-flex;min-height:44px;align-items:center;font-weight:700}
+.editorialRaceNumber{font-size:clamp(3.5rem,8vw,6.5rem);font-weight: 500;letter-spacing:-.09em;line-height:1;font-variant-numeric:tabular-nums;opacity:.22}
+.editorialRaceCard a{display:inline-flex;min-height:44px;align-items:center;font-weight: 500}
 @media(prefers-reduced-motion:reduce){.editorialProgress{animation:none;transform:none}}
 
 /* Reading paths become a visual four-act narrative, without JavaScript or external assets. */
 .editorialActs{counter-reset:act;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;list-style:none;padding:0;margin:2rem 0;background:var(--line);border:1px solid var(--line)}
 .editorialAct{counter-increment:act;position:relative;min-width:0;min-height:290px;padding:clamp(1.25rem,2.4vw,2rem);background:var(--surface);display:flex;flex-direction:column;gap:.75rem;transition:background .2s ease}
-.editorialAct:before{content:counter(act,decimal-leading-zero);font-size:clamp(3.5rem,6vw,6rem);font-weight:850;letter-spacing:-.1em;line-height:1;color:var(--accent-ink);opacity:.65}
+.editorialAct:before{content:counter(act,decimal-leading-zero);font-size:clamp(3.5rem,6vw,6rem);font-weight: 500;letter-spacing:-.1em;line-height:1;color:var(--accent-ink);opacity:.65}
 .editorialAct:after{content:'';position:absolute;inset:0 0 auto;height:4px;background:var(--accent-ink);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
 .editorialAct:hover:after,.editorialAct:focus-within:after{transform:scaleX(1)}
 .editorialAct h3{font-size:clamp(1.4rem,2vw,2rem);margin:.5rem 0 0}
@@ -500,7 +500,7 @@
 
 .editorialTakeaways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;list-style:none;padding:0;margin:2rem 0}
 .editorialTakeaways li{min-width:0;padding:1.5rem;border-top:3px solid var(--accent-ink);background:var(--surface)}
-.editorialTakeaways li>span{font-size:3rem;font-weight:800;color:var(--accent-ink)}
+.editorialTakeaways li>span{font-size:3rem;font-weight: 500;color:var(--accent-ink)}
 .editorialTakeaways p{font-size:1.2rem;line-height:1.65}
 @media(max-width:760px){.editorialTakeaways{grid-template-columns:1fr}}
 
@@ -515,13 +515,13 @@
 
 /* Let the history lead: compact navigation before the long read, references after it. */
 .editorialReadingPaths{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
-.editorialReadingPaths a{display:inline-flex;align-items:center;min-height:44px;padding:.6rem .25rem;text-underline-offset:.25em;font-weight:650}
+.editorialReadingPaths a{display:inline-flex;align-items:center;min-height:44px;padding:.6rem .25rem;text-underline-offset:.25em;font-weight: 500}
 .editorialReadingPaths .editorialReadingPrimary{padding:.7rem 1.15rem;background:var(--accent-ink);color:var(--surface);text-decoration:none}
 .editorialReadingPaths a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media(max-width:560px){.editorialReadingPaths{gap:.35rem 1rem}.editorialReadingPaths .editorialReadingPrimary{width:100%;justify-content:center}}
 
 /* Compact, visible editorial review provenance label. */
-.aiReviewedLabel{align-self:flex-start;display:inline-flex;align-items:center;width:max-content;max-width:100%;padding:.3rem .65rem;margin:.25rem 0 .75rem;border:1px solid var(--accent-ink);color:var(--accent-ink);font-size:.78rem;font-weight:700;line-height:1.4;letter-spacing:.02em}
+.aiReviewedLabel{align-self:flex-start;display:inline-flex;align-items:center;width:max-content;max-width:100%;padding:.3rem .65rem;margin:.25rem 0 .75rem;border:1px solid var(--accent-ink);color:var(--accent-ink);font-size:.78rem;font-weight: 500;line-height:1.4;letter-spacing:.02em}
 
 /* Illustrated feature collection: all media is original SVG, not unlicensed historic photography. */
 .editorialFeatureCard{position:relative;display:grid;grid-template-rows:minmax(180px,auto) 1fr;min-width:0;overflow:hidden;border:1px solid var(--line);background:var(--surface);isolation:isolate;transition:border-color .25s ease,transform .25s ease}
@@ -534,8 +534,8 @@
 .editorialFeatureCopy h3 a{text-decoration:none}
 .editorialFeatureCopy h3 a:focus-visible{outline:2px solid var(--accent-ink);outline-offset:4px}
 .editorialFeatureCopy p{margin:0;line-height:1.65}
-.editorialFeatureLink{margin-top:auto!important;font-weight:750}
-.editorialHeroMotif{max-width:48ch;font-size:clamp(1rem,1.7vw,1.28rem);font-weight:650;letter-spacing:.035em;color:var(--accent-ink)}
+.editorialFeatureLink{margin-top:auto!important;font-weight: 500}
+.editorialHeroMotif{max-width:48ch;font-size:clamp(1rem,1.7vw,1.28rem);font-weight: 500;letter-spacing:.035em;color:var(--accent-ink)}
 .editorialSceneFigure{margin:2.5rem 0 3rem;border:1px solid var(--line);background:#111b22;overflow:hidden}
 .editorialSceneArtwork{position:relative;min-height:clamp(220px,32vw,390px);overflow:hidden;isolation:isolate}
 .editorialSceneArtwork>div{inset:0}

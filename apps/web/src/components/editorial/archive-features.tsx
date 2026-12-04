@@ -3,6 +3,7 @@ import { Link } from '@/i18n/navigation';
 import { featuredIdentities } from '@/components/atlas/discovery-model';
 import { SectionHeading } from './primitives';
 import { archiveCopy } from './archive-copy';
+import { teamStyle } from '@/lib/team-colors';
 import styles from './archive.module.css';
 
 const selections = { drivers: ['juan-manuel-fangio', 'ayrton-senna', 'lewis-hamilton'], constructors: ['ferrari', 'mclaren', 'williams'], circuits: ['monaco', 'silverstone', 'suzuka'] };
@@ -24,7 +25,7 @@ export async function ArchiveFeatures({ kind, fallback, locale }: { kind: keyof 
     <SectionHeading kicker={t.index} title={t.selected} note={t.selectedNote} id="archive-featured" />
     <div className={styles.featureGrid}>{previews.map(({ entity, result }, index) => {
       const profile = result[0].status === 'fulfilled' ? result[0].value[0] as Profile | undefined : undefined;
-      return <article className={styles.feature} key={entity.id}>
+      return <article className={`${styles.feature} team-context`} style={kind === 'constructors' ? teamStyle(entity.external_id) : undefined} key={entity.id}>
         <p className={styles.label}>{String(index + 1).padStart(2, '0')} / {entity.external_id}</p>
         <h3><Link href={`/${kind}/${entity.id}`} prefetch={false}>{entity.name}</Link></h3>
         {profile ? <><p className={styles.featureYears}>{profile.first_season ?? '—'}{profile.last_season !== profile.first_season && `—${profile.last_season ?? '—'}`}</p>
