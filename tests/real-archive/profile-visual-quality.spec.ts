@@ -63,7 +63,15 @@ for (const locale of ['en', 'uk'] as const) {
       await page.goto(`/${locale}/${kind}/${identity.id}`);
       await expect(page.locator('main h1')).toHaveCount(1);
       const nav = page.getByTestId('profile-section-nav');
-      for (const link of await nav.getByRole('link').all()) await expect(page.locator((await link.getAttribute('href'))!)).toHaveCount(1);
+      const hrefs = await nav.getByRole('link').evaluateAll(links => links.map(link => link.getAttribute('href')!));
+      for (const href of hrefs) {
+        if (href.startsWith('#')) { await expect(page.locator(href)).toHaveCount(1); continue; }
+        // Tabbed profiles: each tab is its own URL that renders exactly one panel and keeps one h1.
+        await page.goto(new URL(href, page.url()).toString());
+        await expect(page.locator('[data-testid^="tab-"]')).toHaveCount(1);
+        await expect(page.locator('main h1')).toHaveCount(1);
+      }
+      if (hrefs.some(href => !href.startsWith('#'))) await page.goto(`/${locale}/${kind}/${identity.id}`);
       if (external === 'first' || external === 'adderly-fong') await expect(page.getByTestId('profile-record-graphic')).toHaveCount(0);
       await page.emulateMedia({ forcedColors: 'active', reducedMotion: 'reduce' });
       await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });

@@ -73,7 +73,7 @@ export function DriverShowcase({ tab = 'overview', driver, career, seasons, team
     {tab === 'overview' && <div className={styles.overviewGrid} role="region" aria-label={profileTabs[locale].overview} data-testid="tab-overview" id="driver-tab-overview">
     <section className={styles.recordCard} data-testid="driver-record-chart"><RecordGraphic rows={seasons.map(season => ({ year: season.year, records: season.starts, wins: season.wins }))} label={t.resultEntries} winsLabel={t.winningEntries} locale={locale} /></section>
     <section className={styles.chapter} aria-labelledby="driver-eras-title" data-testid="driver-eras-compact">
-      <h2 id="driver-eras-title" className={styles.panelTitle}>{t.teamTitle}</h2>
+      <h2 id="driver-eras-title" className={styles.panelTitle}>{locale === 'uk' ? 'Команди' : 'Constructors'}</h2>
       <ol className={styles.eraList}>{eras.map(era => <li key={era.key}><a href={`/${locale}/constructors/${era.id}`}><strong>{era.name}</strong><span>{era.years[0]}{era.years.at(-1) !== era.years[0] ? `—${era.years.at(-1)}` : ''}</span></a></li>)}</ol>
     </section>
       {identity}
@@ -218,7 +218,6 @@ export function DriverShowcase({ tab = 'overview', driver, career, seasons, team
     {tab === 'results' && <div role="region" aria-label={profileTabs[locale].results} data-testid="tab-results">
     <section id="driver-archive" className={styles.chapter} aria-labelledby="driver-archive-title" tabIndex={-1}>
       <SectionHeading kicker={t.archiveKicker} title={story.records} id="driver-archive-title" note={t.archiveNote} />
-      {identity}
       <aside className={styles.coverage}><strong>{t.titleGap}</strong><p>{t.titleGapNote}</p></aside>
       <details id="driver-graphic" className={styles.disclosure}><summary>{story.graphic}</summary><CareerSignature seasons={seasons} name={driver.name} locale={locale} /></details>
       <details id="driver-seasons" className={styles.disclosure}><summary>{t.seasonsTable} <span>{format(seasons.length)}</span></summary>

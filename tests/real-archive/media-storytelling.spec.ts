@@ -38,6 +38,7 @@ for (const locale of ['uk', 'en'] as const) {
     await page.goto(`/${locale}/drivers/${senna.id}`);
     const profile = page.getByTestId('driver-showcase');
     await expect(profile.getByTestId('driver-opening')).toContainText(firstWin.race.name);
+    await page.goto(`/${locale}/drivers/${senna.id}?tab=results`);
     await expect(profile.getByTestId('career-signature')).not.toBeVisible();
     await expect(profile.locator('#driver-timeline > summary')).toBeVisible();
     await profile.locator('#driver-timeline > summary').press('Enter');

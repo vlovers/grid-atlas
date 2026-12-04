@@ -34,7 +34,7 @@ for(const locale of ['uk','en'] as const){
   const identity=matches.find((r:{external_id:string})=>r.external_id==='juan-manuel-fangio');expect(identity).toBeTruthy();
   const seasons=(await(await request.get(`${api}/drivers/${identity.id}/seasons`)).json()).data.map((r:{year:number})=>r.year).sort((a:number,b:number)=>a-b);
   const year=seasons.find((y:number,i:number)=>i>0&&!seasons.includes(y-1));expect(year).toBeTruthy();
-  await page.goto(`/${locale}/drivers/${identity.id}?season=${year}`);
+  await page.goto(`/${locale}/drivers/${identity.id}?tab=career&season=${year}`);
   const changes=page.getByTestId('driver-era-rail').getByTestId('participation-changes');
   await expect(changes).toHaveAttribute('data-comparison','gap');await expect(changes).toContainText(participationCopy[locale].gap);
   await expect(changes.locator('dl')).toHaveCount(0);

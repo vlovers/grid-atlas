@@ -52,6 +52,8 @@ for (const locale of ['uk', 'en'] as const) {
         await winner.click();
         await expect(page.getByTestId('driver-showcase')).toBeVisible();
       } else {
+        // Drivers keep their race-level ledger on the Career tab; constructors are not tabbed.
+        if (kind === 'drivers') await page.goto(`/${locale}/drivers/${entity.id}?tab=career`);
         await expect(page.getByRole('columnheader', { name: locale === 'uk' ? 'Номер у гонці' : 'Race number' })).toBeVisible();
       }
     });

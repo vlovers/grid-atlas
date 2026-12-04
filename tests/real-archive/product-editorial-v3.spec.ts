@@ -20,6 +20,10 @@ for (const locale of ['en','uk'] as const) {
       if (await fields.count()) { await fields.locator('summary').click();await expect(fields.locator('code').first()).toBeVisible(); }
       expect(errors).toEqual([]);
       if(kind==='drivers') {
+        // The season chart lives on the Career tab; check it at the same 200% text size.
+        await page.goto(`/${locale}/drivers/${entity.id}?tab=career`);await page.waitForLoadState('networkidle');
+        await page.evaluate(()=>document.documentElement.style.fontSize='200%');
+        expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
         const chart=page.getByTestId('driver-season-chart');
         await expect(chart).toContainText(locale==='uk'?'Спільна шкала':'Shared scale');
         await chart.locator('details > summary').click();
