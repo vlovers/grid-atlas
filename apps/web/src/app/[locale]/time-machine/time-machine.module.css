@@ -432,7 +432,7 @@ a.entity:hover strong {
 .yearForm input {
   background: transparent;
   font-size: clamp(1.7rem, 3vw, 2.5rem);
-  font-weight: 650;
+  font-weight: 500;
   border: 0;
   border-bottom: 1px solid #82959f;
   min-height: 60px;
@@ -530,7 +530,7 @@ a.entity:hover strong {
   justify-content: space-between;
   align-items: flex-start;
   font-variant-numeric: tabular-nums;
-  font-weight: 650;
+  font-weight: 500;
 }
 .now .eraYear {
   font-family: var(--font-mono);
@@ -815,7 +815,7 @@ a.entity:hover strong {
 .archiveDisclosure > summary {
   cursor: pointer;
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 500;
   padding: 0.5rem 0;
 }
 .archiveDisclosure .groups {

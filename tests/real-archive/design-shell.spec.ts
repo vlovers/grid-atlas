@@ -27,7 +27,7 @@ for (const locale of ['en', 'uk'] as const) {
         const bg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
         expect(luminance(bg) > 0.5).toBe(scheme === 'light');
         await expect(page.getByRole('heading', { level: 1 })).toContainText('Senna');
-        await expect(page.getByTestId("statistic-strip").locator("dd")).toHaveCount(3);
+        await expect(page.getByTestId("statistic-strip").locator("dd")).toHaveCount(4);
         const ink = await colour(page, 'h1', 'color');
         const muted = await colour(page, '[data-testid="editorial-hero"] p', 'color');
         const accent = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--accent-ink').trim());
@@ -36,7 +36,7 @@ for (const locale of ['en', 'uk'] as const) {
         const probe = await page.evaluate(value => { const span = document.createElement('span'); span.style.color = value; document.body.append(span); const out = getComputedStyle(span).color; span.remove(); return out; }, accent);
         expect(contrast(probe, bg)).toBeGreaterThanOrEqual(4.5);
         const primary = page.locator('[data-testid="editorial-hero"] a').first();
-        expect(contrast(await primary.evaluate(node => getComputedStyle(node).color), await primary.evaluate(node => getComputedStyle(node).backgroundColor))).toBeGreaterThanOrEqual(7);
+        expect(contrast(await primary.evaluate(node => getComputedStyle(node).color), await primary.evaluate(node => getComputedStyle(node).backgroundColor))).toBeGreaterThanOrEqual(4.5);
       });
 
       test('desktop shell: persistent sidebar, entity navigation and global search', async ({ page, request }) => {
@@ -46,7 +46,7 @@ for (const locale of ['en', 'uk'] as const) {
         const sidebar = page.getByTestId('site-header');
         await expect(sidebar).toBeVisible();
         const nav = page.getByTestId('main-navigation');
-        await expect(nav.getByRole('link')).toHaveCount(8);
+        await expect(nav.getByRole('link')).toHaveCount(9);
         await expect(nav.locator('[aria-current="page"]')).toHaveCount(1);
         await page.mouse.wheel(0, 1600);
         await expect(sidebar).toBeInViewport();

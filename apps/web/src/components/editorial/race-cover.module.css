@@ -2,7 +2,7 @@
 .eyebrow { font: .7rem/1.6 var(--font-sans); letter-spacing: .12em; margin: 0; }
 .scene { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; margin-block: 1rem; min-width: 0; }
 .scene > * { grid-area: 1 / 1; }
-.year { font: 700 clamp(3.5rem, 11vw, 9rem)/1 var(--font-sans); letter-spacing: -.05em; color: var(--chart-wins); align-self: start; font-variant-numeric: tabular-nums; }
+.year { font: 500 clamp(3.5rem, 11vw, 9rem)/1 var(--font-sans); letter-spacing: -.05em; color: var(--chart-wins); align-self: start; font-variant-numeric: tabular-nums; }
 .scene img { display: block; width: 86%; justify-self: end; height: clamp(180px, 23vw, 320px); object-fit: contain; margin-top: 2rem; filter: drop-shadow(0 6px 5px #0008); }
 .cover figcaption { margin-top: auto; }
 .name { font: .75rem/1.6 var(--font-mono); color: var(--gold); }
@@ -24,6 +24,6 @@
 .scene { margin-block: .5rem; }
 .year { font-size: clamp(2.4rem, 4.5vw, 4rem); }
 .scene img { height: clamp(110px, 12vw, 170px); margin-top: 0; }
-.cover h2 { font: 700 clamp(1.15rem, 1.6vw, 1.5rem)/1.2 var(--font-sans); letter-spacing: -.02em; margin: .3rem 0; }
+.cover h2 { font: 500 clamp(1.15rem, 1.6vw, 1.5rem)/1.2 var(--font-sans); letter-spacing: -.02em; margin: .3rem 0; }
 .eyebrow, .name, .cover figcaption > p { font-family: var(--font-sans); letter-spacing: .02em; }
-.finish strong { font: 700 1.4rem/1 var(--font-sans); }
+.finish strong { font: 500 1.4rem/1 var(--font-sans); }

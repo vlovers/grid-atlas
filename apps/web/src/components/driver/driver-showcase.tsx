@@ -16,8 +16,9 @@ import type { MediaAsset } from '@/components/media/registry';
 import type { PublishedArticle } from '@/lib/api';
 import type { IdentityDetails } from '@/components/identity-facts';
 import { ChampionshipTable, type ChampionshipRow } from '@/components/championship-table';
-import { ArchiveDisclosure, EditorialMedia, EditorialTabs, SectionHeading, SourceAttribution } from '@/components/editorial/primitives';
+import { ArchiveDisclosure, EditorialMedia, SectionHeading, SourceAttribution } from '@/components/editorial/primitives';
 import { ProfileHero, ProfilePortrait } from '@/components/editorial/profile-hero';
+import { ProfileTabs, TabRedirect, profileTabs, type ProfileTab } from '@/components/editorial/profile-tabs';
 import { selectMediaCollection } from '@/components/media/registry';
 import { editorialCopy } from '@/components/editorial/copy';
 import { driverArchiveOverview, raceMoments, seasonPoints, teamEras, timeMachinePath,
@@ -26,10 +27,10 @@ import { showcaseCopy } from './showcase-copy';
 import styles from './showcase.module.css';
 
 type Props = { driver: DriverProfile; career: DriverCareer | null; seasons: DriverSeason[]; teams: DriverTeam[]; editorialUnavailable?: boolean;
-  article: PublishedArticle | null; media: readonly MediaAsset[]; locale: 'uk' | 'en'; selectedSeason?: string; seasonResults: DriverSeasonResult[]; identity?: React.ReactNode; identityDetails?: IdentityDetails; championships: ChampionshipRow[]; relatedDriversUnavailable?: boolean; relatedDrivers: { driver_id: string; driver_name: string }[] };
+  article: PublishedArticle | null; media: readonly MediaAsset[]; locale: 'uk' | 'en'; selectedSeason?: string; tab?: ProfileTab; seasonResults: DriverSeasonResult[]; identity?: React.ReactNode; identityDetails?: IdentityDetails; championships: ChampionshipRow[]; relatedDriversUnavailable?: boolean; relatedDrivers: { driver_id: string; driver_name: string }[] };
 
 /** Shared public template: all facts and numeric destinations originate in public APIs. */
-export function DriverShowcase({ driver, career, seasons, teams, article, editorialUnavailable, media, locale, selectedSeason, seasonResults, identity, identityDetails, championships, relatedDrivers, relatedDriversUnavailable }: Props) {
+export function DriverShowcase({ tab = 'overview', driver, career, seasons, teams, article, editorialUnavailable, media, locale, selectedSeason, seasonResults, identity, identityDetails, championships, relatedDrivers, relatedDriversUnavailable }: Props) {
   const pilot = releasePilot(driver.external_id);
   const t = showcaseCopy[locale];
   const story = storyCopy[locale];
@@ -62,15 +63,33 @@ export function DriverShowcase({ driver, career, seasons, teams, article, editor
       media={selectMediaCollection(media, { type: 'driver', id: driver.external_id })[0]
         ? <EditorialMedia assets={media} subject={{ type: 'driver', id: driver.external_id }} title={driver.name} years={range} locale={locale} />
         : <ProfilePortrait name={driver.name} years={range} note={locale === 'uk' ? 'Ліцензованої фотографії ще не опубліковано' : 'No licensed photograph published yet'} />}
-      actions={<>{pilot && <a href={`/${locale}/stories/${pilot.slug}`}>{locale === 'uk' ? 'Дослідити історію' : 'Explore the story'} →</a>}<a href="#driver-career">{t.begin} ↓</a>{compare && <a href={`/${locale}${compare}`}>{t.compare} →</a>}</>}
-      figures={[{ label: t.wins, value: format(career?.summary.winning_races) }, { label: t.podiums, value: format(career?.summary.podium_result_entries) }, { label: t.races, value: format(career?.summary.races) }]}
+      actions={<>{pilot && <a href={`/${locale}/stories/${pilot.slug}`}>{locale === 'uk' ? 'Дослідити історію' : 'Explore the story'} →</a>}<a href={`?tab=career#driver-career`}>{t.begin} ↓</a>{compare && <a href={`/${locale}${compare}`}>{t.compare} →</a>}</>}
+      figures={[{ label: locale === 'uk' ? 'Титули (за джерелом)' : 'Titles (source-reported)', value: format(championships.filter(row => row.championship_won && row.classification_status === 'source_reported_final').length) }, { label: t.wins, value: format(career?.summary.winning_races) }, { label: t.podiums, value: format(career?.summary.podium_result_entries) }, { label: t.races, value: format(career?.summary.races) }]}
       facts={[{ label: locale === 'uk' ? 'Роки в архіві' : 'Active years', value: range }, { label: locale === 'uk' ? 'Команди' : 'Teams', value: [...new Set(eras.map(era => era.name))].slice(0, 4).join(', ') || t.unavailable }, { label: t.period, value: format(driver.seasons) }]}
       scope={t.scope} />
     <SourceAttribution locale={locale} />
-    <EditorialTabs label={t.chapters} items={[[t.biography, 'driver-biography'], [t.career, 'driver-career'], [t.teams, 'driver-teams'], [t.moments, 'driver-moments'], [e.classifications, 'driver-classifications'], [t.statistics, 'driver-archive']].map(([label, id]) => ({ label, id }))} />
+    <ProfileTabs label={t.chapters} active={tab} locale={locale} />
+    <TabRedirect active={tab} />
+    {tab === 'overview' && <div className={styles.overviewGrid} role="region" aria-label={profileTabs[locale].overview} data-testid="tab-overview" id="driver-tab-overview">
     <section className={styles.recordCard} data-testid="driver-record-chart"><RecordGraphic rows={seasons.map(season => ({ year: season.year, records: season.starts, wins: season.wins }))} label={t.resultEntries} winsLabel={t.winningEntries} locale={locale} /></section>
-
-
+    <section className={styles.chapter} aria-labelledby="driver-eras-title" data-testid="driver-eras-compact">
+      <h2 id="driver-eras-title" className={styles.panelTitle}>{t.teamTitle}</h2>
+      <ol className={styles.eraList}>{eras.map(era => <li key={era.key}><a href={`/${locale}/constructors/${era.id}`}><strong>{era.name}</strong><span>{era.years[0]}{era.years.at(-1) !== era.years[0] ? `—${era.years.at(-1)}` : ''}</span></a></li>)}</ol>
+    </section>
+    <ArchiveHighlights locale={locale} title={locale === 'uk' ? 'Кар’єра в ключових моментах' : 'Career in key moments'} description={locale === 'uk' ? 'Події та результати з історичного архіву. Це не редакційна біографія.' : 'Events and results from the historical archive, not an approved editorial biography.'} items={[
+      ...(career?.milestones.first_appearance ? [{ id: 'debut', eyebrow: locale === 'uk' ? 'ДЕБЮТ' : 'DEBUT', title: career.milestones.first_appearance.race.name, detail: String(career.milestones.first_appearance.race.year), href: `/${locale}/races/${career.milestones.first_appearance.race.id}` }] : []),
+      ...(career?.milestones.first_win ? [{ id: 'first-win', eyebrow: locale === 'uk' ? 'ПЕРША ПЕРЕМОГА' : 'FIRST WIN', title: career.milestones.first_win.race.name, detail: String(career.milestones.first_win.race.year), href: `/${locale}/races/${career.milestones.first_win.race.id}` }] : []),
+      ...(career?.milestones.last_win ? [{ id: 'last-win', eyebrow: locale === 'uk' ? 'ОСТАННЯ ПЕРЕМОГА' : 'LAST WIN', title: career.milestones.last_win.race.name, detail: String(career.milestones.last_win.race.year), href: `/${locale}/races/${career.milestones.last_win.race.id}` }] : []),
+      ...(career?.milestones.last_appearance ? [{ id: 'last-race', eyebrow: locale === 'uk' ? 'ОСТАННЯ УЧАСТЬ' : 'LAST APPEARANCE', title: career.milestones.last_appearance.race.name, detail: String(career.milestones.last_appearance.race.year), href: `/${locale}/races/${career.milestones.last_appearance.race.id}` }] : [])
+    ]} />
+    <div id="driver-classifications" tabIndex={-1} className={styles.chapter}><ChampionshipTable rows={championships} locale={locale} kind="drivers" scope="career" /></div>
+    <section id="driver-perspectives" className={styles.chapter} aria-labelledby="driver-perspectives-title" data-testid="driver-perspectives">
+      <SectionHeading kicker={e.connections} title={e.perspectives} note={e.perspectivesNote} id="driver-perspectives-title" />
+      {relatedDriversUnavailable && <p role="status" data-testid="connections-unavailable">{locale === 'uk' ? 'Пов’язані записи тимчасово недоступні.' : 'Related records are temporarily unavailable.'}</p>}
+      {relatedDrivers.length ? <ul className={styles.related}>{relatedDrivers.map(related => <li key={related.driver_id}><a href={`/${locale}/drivers/${related.driver_id}?season=${selected?.year}`}>{related.driver_name} <span aria-hidden="true">↗</span></a></li>)}</ul> : !relatedDriversUnavailable && <p>{e.noPerspectives}</p>}
+    </section>
+    </div>}
+    {tab === 'biography' && <div role="region" aria-label={profileTabs[locale].biography} data-testid="tab-biography">
     <section id="driver-biography" className={styles.chapter} aria-labelledby="driver-editorial-title" tabIndex={-1}>
       <SectionHeading kicker={t.editorialKicker} title={t.editorialTitle} id="driver-editorial-title" />
       {overview && <article className={styles.biography} data-testid="driver-archive-overview">
@@ -91,7 +110,8 @@ export function DriverShowcase({ driver, career, seasons, teams, article, editor
       {editorialUnavailable ? <p role="status" data-testid="editorial-unavailable">{locale === 'uk' ? 'Редакційний матеріал тимчасово недоступний. Архівні записи доступні нижче.' : 'Editorial content is temporarily unavailable. Archive records remain available below.'}</p>
         : article ? <div><h3>{t.biography}</h3><PublishedChapters article={article} locale={locale} /></div> : <details className={styles.biographyStatus}><summary>{t.unpublished}</summary><p>{t.unpublishedNote}</p></details>}
     </section>
-
+    </div>}
+    {tab === 'career' && <div role="region" aria-label={profileTabs[locale].career} data-testid="tab-career">
     <section data-story-reveal id="driver-career" className={styles.chapter} aria-labelledby="driver-season-title" tabIndex={-1}>
       <SectionHeading kicker={t.seasonKicker} title={story.seasonTitle} id="driver-season-title" note={story.seasonNote} />
       {peakSeasons.length > 0 ? <ol className={styles.seasonMilestones}>{peakSeasons.map((season, index) =>
@@ -104,7 +124,7 @@ export function DriverShowcase({ driver, career, seasons, teams, article, editor
       <DriverSeasonChart seasons={seasons} locale={locale} driverId={driver.id} selectedYear={selected?.year} />
       {years.length > 0 && <div className={styles.seasonExplorer}>
         <nav aria-label={t.seasonLinks} className={styles.yearNav}>{years.map(year => <a key={year}
-          href={`/${locale}/drivers/${driver.id}?season=${year}#driver-career`} aria-current={selected?.year === year ? 'true' : undefined}>{year}</a>)}</nav>
+          href={`/${locale}/drivers/${driver.id}?tab=career&season=${year}#driver-career`} aria-current={selected?.year === year ? 'true' : undefined}>{year}</a>)}</nav>
         {selected && <section className={styles.selectedSeason} aria-label={`${t.season} ${selected.year}`}>
           <div><span className={styles.kicker}>{t.season}</span><h3>{selected.year}</h3><a className={styles.textLink} href={`/${locale}/seasons/${selected.year}`}>{t.seasonsTable} ↗</a></div>
           <dl>{[{ label: t.resultEntries, value: selected.starts }, { label: t.winningEntries, value: selected.wins },
@@ -159,37 +179,12 @@ export function DriverShowcase({ driver, career, seasons, teams, article, editor
         </section>}
       </div>}
     </section>
-
-    <ArchiveHighlights locale={locale} title={locale === 'uk' ? 'Кар’єра в ключових моментах' : 'Career in key moments'} description={locale === 'uk' ? 'Події та результати з історичного архіву. Це не редакційна біографія.' : 'Events and results from the historical archive, not an approved editorial biography.'} items={[
-      ...(career?.milestones.first_appearance ? [{ id: 'debut', eyebrow: locale === 'uk' ? 'ДЕБЮТ' : 'DEBUT', title: career.milestones.first_appearance.race.name, detail: String(career.milestones.first_appearance.race.year), href: `/${locale}/races/${career.milestones.first_appearance.race.id}` }] : []),
-      ...(career?.milestones.first_win ? [{ id: 'first-win', eyebrow: locale === 'uk' ? 'ПЕРША ПЕРЕМОГА' : 'FIRST WIN', title: career.milestones.first_win.race.name, detail: String(career.milestones.first_win.race.year), href: `/${locale}/races/${career.milestones.first_win.race.id}` }] : []),
-      ...(career?.milestones.last_win ? [{ id: 'last-win', eyebrow: locale === 'uk' ? 'ОСТАННЯ ПЕРЕМОГА' : 'LAST WIN', title: career.milestones.last_win.race.name, detail: String(career.milestones.last_win.race.year), href: `/${locale}/races/${career.milestones.last_win.race.id}` }] : []),
-      ...(career?.milestones.last_appearance ? [{ id: 'last-race', eyebrow: locale === 'uk' ? 'ОСТАННЯ УЧАСТЬ' : 'LAST APPEARANCE', title: career.milestones.last_appearance.race.name, detail: String(career.milestones.last_appearance.race.year), href: `/${locale}/races/${career.milestones.last_appearance.race.id}` }] : [])
-    ]} />
-    {career && <section className={styles.chapter} aria-labelledby="driver-facts-title">
-      <SectionHeading kicker={locale === 'uk' ? 'ФАКТИ / АРХІВ' : 'FACTS / ARCHIVE'}
-        title={locale === 'uk' ? 'Кар’єра в цифрах' : 'Career at a glance'} id="driver-facts-title"
-        note={locale === 'uk' ? 'За результатами гонок у цьому випуску F1DB' : 'From recorded race results in the pinned archive'} />
-      <dl className={styles.quickFacts}>
-        {career.milestones.first_appearance && <div><dt>{locale === 'uk' ? 'Перша участь' : 'First appearance'}</dt>
-          <dd><a href={`/${locale}/races/${career.milestones.first_appearance.race.id}`}>{career.milestones.first_appearance.race.year} · {career.milestones.first_appearance.race.name}</a></dd></div>}
-        {career.milestones.first_win && <div><dt>{locale === 'uk' ? 'Перша перемога' : 'First win'}</dt>
-          <dd><a href={`/${locale}/races/${career.milestones.first_win.race.id}`}>{career.milestones.first_win.race.year} · {career.milestones.first_win.race.name}</a></dd></div>}
-        <div><dt>{locale === 'uk' ? 'Команди за кар’єру' : 'Career constructors'}</dt>
-          <dd>{new Set(career.participation.map(row => row.related_id)).size}</dd></div>
-        <div><dt>{locale === 'uk' ? 'Зафіксовані результати' : 'Recorded result entries'}</dt>
-          <dd>{format(career.summary.result_entries)}</dd></div>
-      </dl>
-      <p>{locale === 'uk' ? 'Титули чемпіона світу, поул-позиції та сходи не виводяться без окремого перевіреного джерела. Кількість команд означає унікальні ідентифікатори конструкторів у результатах.' : 'World titles, pole positions and retirements are not inferred without separately verified sources. Constructor count reflects distinct constructor IDs in race results.'}</p>
-    </section>}
-
     {opening && <section className={styles.openingScene} aria-labelledby="driver-opening-title" data-story-reveal data-testid="driver-opening">
       <div className={styles.openingArt}><span>{opening.race.year}</span><small>{career?.milestones.first_win ? e.firstWin : e.firstRecord}</small></div>
       <div className={styles.openingCopy}><p className={styles.kicker}>{story.opening}</p><h2 id="driver-opening-title">{story.openingTitle}</h2><p>{story.openingNote}</p>
         <span className={styles.openingLabel}>{career?.milestones.first_win ? story.firstWin : story.firstRace} / {opening.race.year}</span>
         <h3><a href={`/${locale}/races/${opening.race.id}`}>{opening.race.name}</a></h3><a className={styles.primary} href={`/${locale}/races/${opening.race.id}`}>{story.openRace} ↗</a></div>
     </section>}
-
     <section data-story-reveal id="driver-teams" className={styles.chapter} aria-labelledby="driver-team-title" tabIndex={-1}>
       <SectionHeading kicker={t.teamKicker} title={t.teamTitle} id="driver-team-title" note={t.teamNote} />
       {eras.length ? <ol className={styles.eras}>{eras.map((era, index) => <li key={era.key}>
@@ -201,7 +196,6 @@ export function DriverShowcase({ driver, career, seasons, teams, article, editor
         </div>
       </li>)}</ol> : <p className={styles.empty}>{t.empty}</p>}
     </section>
-
     <section data-story-reveal id="driver-moments" className={styles.chapter} aria-labelledby="driver-moments-title" tabIndex={-1}>
       <SectionHeading kicker={t.momentKicker} title={t.momentTitle} id="driver-moments-title" note={t.momentNote} />
       {moments.length ? <ol className={styles.moments}>{featuredMoments.map(moment => <li key={moment.race.id}>
@@ -216,16 +210,10 @@ export function DriverShowcase({ driver, career, seasons, teams, article, editor
           <strong>{moment.race.name} ↗</strong><small>{t.classification}: {moment.results.map(r => r.position_text + (r.shared_car ? ` · ${t.shared}` : '')).join(' / ')}</small></a>
       </li>)}</ul>}
     </section>
-
     {compare && <aside className={styles.timeMachine}><div><p className={styles.kicker}>TIME MACHINE / {range}</p>
       <h2>{t.compareTitle}</h2><p>{t.compareNote}</p></div><a className={styles.primary} href={`/${locale}${compare}`}>{t.compare} ↗</a></aside>}
-
-    <section id="driver-perspectives" className={styles.chapter} aria-labelledby="driver-perspectives-title" data-testid="driver-perspectives">
-      <SectionHeading kicker={e.connections} title={e.perspectives} note={e.perspectivesNote} id="driver-perspectives-title" />
-      {relatedDriversUnavailable && <p role="status" data-testid="connections-unavailable">{locale === 'uk' ? 'Пов’язані записи тимчасово недоступні.' : 'Related records are temporarily unavailable.'}</p>}
-      {relatedDrivers.length ? <ul className={styles.related}>{relatedDrivers.map(related => <li key={related.driver_id}><a href={`/${locale}/drivers/${related.driver_id}?season=${selected?.year}`}>{related.driver_name} <span aria-hidden="true">↗</span></a></li>)}</ul> : !relatedDriversUnavailable && <p>{e.noPerspectives}</p>}
-    </section>
-    <div id="driver-classifications" tabIndex={-1} className={styles.chapter}><ChampionshipTable rows={championships} locale={locale} kind="drivers" scope="career" /></div>
+    </div>}
+    {tab === 'results' && <div role="region" aria-label={profileTabs[locale].results} data-testid="tab-results">
     <section id="driver-archive" className={styles.chapter} aria-labelledby="driver-archive-title" tabIndex={-1}>
       <SectionHeading kicker={t.archiveKicker} title={story.records} id="driver-archive-title" note={t.archiveNote} />
       {identity}
@@ -257,7 +245,28 @@ export function DriverShowcase({ driver, career, seasons, teams, article, editor
         <a className={styles.textLink} href={`/${locale}/sources`}>{t.sourceLink} ↗</a>
       </details>
     </section>
+    </div>}
+    {tab === 'statistics' && <div role="region" aria-label={profileTabs[locale].statistics} data-testid="tab-statistics">
+    {career && <section className={styles.chapter} aria-labelledby="driver-facts-title">
+      <SectionHeading kicker={locale === 'uk' ? 'ФАКТИ / АРХІВ' : 'FACTS / ARCHIVE'}
+        title={locale === 'uk' ? 'Кар’єра в цифрах' : 'Career at a glance'} id="driver-facts-title"
+        note={locale === 'uk' ? 'За результатами гонок у цьому випуску F1DB' : 'From recorded race results in the pinned archive'} />
+      <dl className={styles.quickFacts}>
+        {career.milestones.first_appearance && <div><dt>{locale === 'uk' ? 'Перша участь' : 'First appearance'}</dt>
+          <dd><a href={`/${locale}/races/${career.milestones.first_appearance.race.id}`}>{career.milestones.first_appearance.race.year} · {career.milestones.first_appearance.race.name}</a></dd></div>}
+        {career.milestones.first_win && <div><dt>{locale === 'uk' ? 'Перша перемога' : 'First win'}</dt>
+          <dd><a href={`/${locale}/races/${career.milestones.first_win.race.id}`}>{career.milestones.first_win.race.year} · {career.milestones.first_win.race.name}</a></dd></div>}
+        <div><dt>{locale === 'uk' ? 'Команди за кар’єру' : 'Career constructors'}</dt>
+          <dd>{new Set(career.participation.map(row => row.related_id)).size}</dd></div>
+        <div><dt>{locale === 'uk' ? 'Зафіксовані результати' : 'Recorded result entries'}</dt>
+          <dd>{format(career.summary.result_entries)}</dd></div>
+      </dl>
+      <p>{locale === 'uk' ? 'Титули чемпіона світу, поул-позиції та сходи не виводяться без окремого перевіреного джерела. Кількість команд означає унікальні ідентифікатори конструкторів у результатах.' : 'World titles, pole positions and retirements are not inferred without separately verified sources. Constructor count reflects distinct constructor IDs in race results.'}</p>
+    </section>}
+    </div>}
+    {tab === 'media' && <div role="region" aria-label={profileTabs[locale].media} data-testid="tab-media">
     <MediaCollection assets={media} subject={{type:'driver',id:driver.external_id}} label={driver.name} locale={locale}/>
+    </div>}
     <a className={styles.back} href={`/${locale}/drivers`}>← {t.back}</a>
   </section>;
 }
