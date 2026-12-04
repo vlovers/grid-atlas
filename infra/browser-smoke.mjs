@@ -24,6 +24,7 @@ try {
     const response=await page.goto(url,{waitUntil:'networkidle'});
     if(response.status()!==200)throw Error('Page status '+response.status());
     await page.locator('h1').waitFor();if(marker)await page.locator(`[data-testid="${marker}"]`).waitFor();
+    if(kind==='drivers')await page.locator('[data-testid="driver-archive-overview"]').waitFor();
     const dimensions=await page.evaluate(()=>({viewport:innerWidth,document:document.documentElement.scrollWidth}));
     if(dimensions.document>width+1)throw Error('Horizontal overflow '+url+' '+JSON.stringify(dimensions));
     if(errors.length)throw Error(JSON.stringify(errors));

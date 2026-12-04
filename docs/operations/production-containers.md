@@ -60,6 +60,7 @@ measured local use; it is not a capacity or traffic guarantee.
 | Option | Monthly planning estimate | Tradeoff |
 | --- | --- | --- |
 | Hetzner CX33-class single VPS | €8.49 compute + €0.50 IPv4 + ~€1.70 provider backups + €6.49 object storage = **~€17.18 excluding VAT** | Lowest cost; operator owns OS, PostgreSQL patching, recovery and uptime. Budget €18–25; capacity/region availability must be checked before ordering. |
+| Hetzner CPX32 fallback, same CPU/RAM with 160 GB SSD | €35.49 compute + €0.50 IPv4 + ~€7.10 provider backups + €6.49 object storage = **~€49.58 excluding VAT** | Budget ~€50 if the cheaper cost-optimized range is unavailable; compare current regional offers before choosing. |
 | DigitalOcean Basic 4 vCPU / 8 GiB / 160 GiB | **$48 compute**, plus backup/offsite charges | More expensive VPS alternative; same operational duties. |
 | Render managed apps + Postgres | **~$96** example: two $25/2 GB services, $40/2 GB DB, 20 GB DB storage at $0.30/GB | Less host administration; separate import jobs, backup/export, egress, team plan and staging costs may add to this estimate. Confirm PostgreSQL 17 availability and role/extension restrictions before choosing. |
 

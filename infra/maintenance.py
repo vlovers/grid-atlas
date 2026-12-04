@@ -208,8 +208,8 @@ def main():
             tables=['historical_drivers','historical_constructors','historical_circuits','historical_races','historical_race_results','schema_migrations','source_releases']
             fingerprints={table:json.loads(sql(f"SELECT json_build_object('rows',count(*),'md5',md5(string_agg(row_to_json(t)::text,'' ORDER BY row_to_json(t)::text))) FROM {table} t")) for table in tables}
             fingerprints['access_control']=json.loads(sql("""SELECT json_build_object('objects',count(*),'md5',md5(string_agg(item,'' ORDER BY item))) FROM (
-              SELECT c.relname||coalesce(c.relacl::text,'') item FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace WHERE n.nspname='public'
-              UNION ALL SELECT p.oid::regprocedure::text||coalesce(p.proacl::text,'') FROM pg_proc p JOIN pg_namespace n ON n.oid=p.pronamespace WHERE n.nspname='public') permissions"""))
+              SELECT c.relname||ARRAY(SELECT acl::text FROM unnest(coalesce(c.relacl,acldefault(CASE WHEN c.relkind='S' THEN 's'::"char" ELSE 'r'::"char" END,c.relowner))) acl ORDER BY acl::text)::text item FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace WHERE n.nspname='public'
+              UNION ALL SELECT p.oid::regprocedure::text||ARRAY(SELECT acl::text FROM unnest(coalesce(p.proacl,acldefault('f',p.proowner))) acl ORDER BY acl::text)::text FROM pg_proc p JOIN pg_namespace n ON n.oid=p.pronamespace WHERE n.nspname='public') permissions"""))
             print(json.dumps(fingerprints,sort_keys=True))
         elif command=='status':
             log('database_status',drivers=int(sql('SELECT count(*) FROM historical_drivers')),
