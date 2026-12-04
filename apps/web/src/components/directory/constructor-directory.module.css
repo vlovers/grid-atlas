@@ -64,3 +64,5 @@
   .stats > div { padding: 0 .9rem; }
 }
 @media (max-width: 520px) { .stats { width: 100%; } .stats > div { flex: 1; padding: 0 .6rem; } .stats dd { font-size: 1.5rem; } .search input[type='search'] { width: 100%; } }
+
+.table :global(.driver-grid) { margin: 0; padding: 0; }
