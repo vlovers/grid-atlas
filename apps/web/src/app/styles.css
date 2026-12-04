@@ -110,7 +110,7 @@ html[lang=uk] :is(h1,h2,h3) { letter-spacing: 0; line-height: 1.16; }
 :where(.page td a,.page th a,.page li>a,.page dd>a,main li>a,nav li>a,a[target="_blank"][rel~="noopener"]){display:inline-block;min-block-size:24px}
 
 /* ===== Product reboot: application foundation (Dec 2026) ===== */
-html { background: var(--background); color: var(--ink); font-synthesis: none; }
+html { background: var(--background); color: var(--ink); font-synthesis: none; font-size: 15px; }
 body { font-family: var(--font-sans); font-size: 1rem; line-height: 1.55; background: var(--background); color: var(--ink); font-feature-settings: 'ss01', 'cv11'; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
 ::selection { background: color-mix(in srgb, var(--accent) 38%, transparent); color: var(--ink); }
 :is(h1, h2, h3, h4) { font-family: var(--font-sans); font-weight: 650; letter-spacing: -.025em; }
@@ -137,3 +137,8 @@ tbody tr { transition: background var(--motion-micro); }
 tbody tr:hover { background: color-mix(in srgb, var(--accent) 6%, transparent); }
 td[data-numeric], td.numeric { text-align: right; }
 @media (prefers-reduced-motion: reduce) { tbody tr { transition: none; } }
+
+/* Contextual team colour: set --team-dark/--team-light inline on an entity page; neutral surfaces never change. */
+.team-context { --team-ink: var(--team-dark, var(--accent-ink)); --team-mark: var(--team-fill, var(--accent)); --chart-wins: var(--team-ink); --chart-later: var(--team-ink); }
+:root[data-theme='light'] .team-context { --team-ink: var(--team-light, var(--accent-ink)); }
+@media (prefers-color-scheme: light) { :root:not([data-theme]) .team-context { --team-ink: var(--team-light, var(--accent-ink)); } }

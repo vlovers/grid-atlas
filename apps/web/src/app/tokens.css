@@ -1,23 +1,24 @@
 /*
  * Grid Atlas design tokens (product reboot, Dec 2026).
- * One neutral ramp, one restrained lime accent, one sans family. Light and dark follow the operating system until the
+ * Strictly neutral black and white surfaces, Grid Atlas red as the one global accent, one sans family. Entity pages add a
+ * contextual team colour (--team-*) for marks and charts only. Light and dark follow the operating system until the
  * reader chooses; the choice is stored by the theme toggle as data-theme on <html>.
  * Legacy token names stay as aliases so every existing component restyles from here.
  */
 :root {
-  --accent: #c5f135;                 /* fills: buttons, markers, active indicators */
-  --on-accent: #10140a;              /* text on the lime fill, 14:1 */
+  --accent: #e10600;                 /* Grid Atlas red: fills, markers, active indicators */
+  --on-accent: #ffffff;              /* text on the red fill, 4.6:1 */
   --font-sans: 'Atlas Sans', 'Atlas Sans Fallback', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
   --font-display: var(--font-sans);
   --font-mono: var(--font-sans);    /* data labels share the sans family; figures use tabular numerals */
   --font-code: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
   --radius-sm: 6px; --radius: 12px; --radius-lg: 14px;
-  --sidebar: 272px;
-  --measure: 1760px;
+  --sidebar: 232px;
+  --measure: 1680px;
   --measure-reading: 720px;
-  --gutter: clamp(20px, 3.4vw, 56px);
-  --space-section: clamp(3.5rem, 6vw, 6.5rem);
-  --space-block: clamp(1.25rem, 2.6vw, 2.5rem);
+  --gutter: clamp(20px, 2.4vw, 40px);
+  --space-section: clamp(2rem, 3.5vw, 3.25rem);
+  --space-block: clamp(1rem, 1.8vw, 1.5rem);
   --motion-micro: 160ms;
   --motion-content: 360ms;
   --motion-cinematic: 640ms;
@@ -27,59 +28,33 @@
 /* Dark is the default surface. */
 :root, :root[data-theme='dark'] {
   color-scheme: dark;
-  --background: #0a0c09;
-  --surface: #11140f;
-  --surface-raised: #181c15;
-  --graphite: #20251c;
-  --ink: #f2f5ec;
-  --muted: #a1a898;
-  --line: #262b21;
-  --line-strong: #394032;
-  --accent-ink: #c5f135;             /* accent used as text or a thin line on this surface */
-  --burgundy: #1d2415;               /* legacy alias: tinted panel */
-  --gold: #a1a898;                   /* legacy alias: secondary mark */
-  --chart-records: #5d6555;
-  --chart-wins: #c5f135;
-  --chart-podiums: #8fb12c;
-  --chart-earlier: #8c9482;
-  --chart-later: #c5f135;
-  --focus-ring: #c5f135;
-  --shadow: 0 1px 0 rgb(255 255 255 / .03) inset, 0 18px 40px -24px rgb(0 0 0 / .7);
+  --background: #0b0b0b; --surface: #141414; --surface-raised: #1c1c1c; --graphite: #242424;
+  --ink: #f5f5f5; --muted: #a3a3a3; --line: #2a2a2a; --line-strong: #404040;
+  --accent-ink: #ff5a4d;             /* red as text or a thin line on dark, 6.3:1 */
+  --burgundy: #1c1c1c; --gold: #a3a3a3;
+  --chart-records: #4a4a4a; --chart-wins: var(--team-ink, var(--accent-ink)); --chart-podiums: #8a8a8a;
+  --chart-earlier: #8a8a8a; --chart-later: var(--team-ink, var(--accent-ink));
+  --focus-ring: #ffffff;
+  --shadow: none;
 }
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme]) { color-scheme: light; }
-}
-/* Light values apply to an explicit light choice and to a light system preference without a stored choice. */
-
+@media (prefers-color-scheme: light) { :root:not([data-theme]) { color-scheme: light; } }
 :root[data-theme='light'] {
   color-scheme: light;
-  --background: #f5f6f1;
-  --surface: #ffffff;
-  --surface-raised: #eef0e7;
-  --graphite: #e3e6d9;
-  --ink: #11140c;
-  --muted: #565d4a;
-  --line: #dde1d1;
-  --line-strong: #c3c9b3;
-  --accent-ink: #3c5600;             /* 8.6:1 on white */
-  --burgundy: #e9eed6;
-  --gold: #565d4a;
-  --chart-records: #b6bda6;
-  --chart-wins: #4f7000;
-  --chart-podiums: #7a9a1c;
-  --chart-earlier: #7c8470;
-  --chart-later: #4f7000;
-  --focus-ring: #3c5600;
-  --shadow: 0 1px 0 rgb(255 255 255 / .8) inset, 0 14px 32px -22px rgb(30 40 10 / .35);
+  --background: #f5f5f5; --surface: #ffffff; --surface-raised: #ececec; --graphite: #e2e2e2;
+  --ink: #0a0a0a; --muted: #595959; --line: #e0e0e0; --line-strong: #c4c4c4;
+  --accent-ink: #c40500;             /* 6.3:1 on white */
+  --burgundy: #ececec; --gold: #595959;
+  --chart-records: #cfcfcf; --chart-wins: var(--team-ink, var(--accent-ink)); --chart-podiums: #8a8a8a;
+  --chart-earlier: #7a7a7a; --chart-later: var(--team-ink, var(--accent-ink));
+  --focus-ring: #0a0a0a;
+  --shadow: none;
 }
 @media (prefers-color-scheme: light) {
   :root:not([data-theme]) {
-    --background: #f5f6f1; --surface: #ffffff; --surface-raised: #eef0e7; --graphite: #e3e6d9;
-    --ink: #11140c; --muted: #565d4a; --line: #dde1d1; --line-strong: #c3c9b3; --accent-ink: #3c5600;
-    --burgundy: #e9eed6; --gold: #565d4a; --chart-records: #b6bda6; --chart-wins: #4f7000; --chart-podiums: #7a9a1c;
-    --chart-earlier: #7c8470; --chart-later: #4f7000; --focus-ring: #3c5600;
-    --shadow: 0 1px 0 rgb(255 255 255 / .8) inset, 0 14px 32px -22px rgb(30 40 10 / .35);
+    --background: #f5f5f5; --surface: #ffffff; --surface-raised: #ececec; --graphite: #e2e2e2;
+    --ink: #0a0a0a; --muted: #595959; --line: #e0e0e0; --line-strong: #c4c4c4; --accent-ink: #c40500;
+    --burgundy: #ececec; --gold: #595959; --chart-records: #cfcfcf; --chart-podiums: #8a8a8a;
+    --chart-earlier: #7a7a7a; --focus-ring: #0a0a0a; --shadow: none;
   }
 }
-
 @media (max-width: 1023px) { :root { --tabbar-offset: 74px; } }

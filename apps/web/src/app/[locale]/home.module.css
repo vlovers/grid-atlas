@@ -152,3 +152,66 @@
 .coverEmpty h2 { font: 500 clamp(2rem, 4vw, 4rem)/1.16 var(--font-display); margin-block: 1rem 2rem; }
 .coverEmpty nav { display: flex; flex-wrap: wrap; gap: 1rem; }
 .coverEmpty nav a { display: inline-flex; min-height: 44px; align-items: center; border-bottom: 1px solid var(--line); font: 1rem var(--font-mono); }
+
+/* ===== Reboot: dense, functional homepage (Dec 2026) ===== */
+.home { padding: 0 var(--gutter) 1.5rem; }
+.masthead { padding-top: .75rem; }
+.editionLine { padding-bottom: .5rem; font: 600 .7rem/1.6 var(--font-sans); letter-spacing: .06em; }
+.coverFooter { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 1.5rem; padding-block: .75rem; align-items: center; }
+.contents { flex-wrap: wrap; justify-content: flex-start; gap: 0 1.25rem; }
+.contents a { font: 500 .85rem var(--font-sans); min-height: 44px; color: var(--ink); }
+.contents a:hover { color: var(--accent-ink); }
+.search label { font: 600 .7rem var(--font-sans); letter-spacing: .06em; }
+.search > div { border: 1px solid var(--line-strong); border-radius: 6px; padding: 0 .5rem 0 .75rem; margin-top: .3rem; background: var(--surface); }
+.search input { font-size: .92rem; }
+.roundArrow { width: 24px; height: 24px; border-radius: 4px; background: transparent; color: inherit; font-size: 1rem; }
+.editionStrip { padding-block: .6rem; gap: 1.25rem; font: 500 .8rem/1.5 var(--font-sans); border-bottom: 1px solid var(--line); }
+.section, .people { padding-block: var(--space-section) 0; }
+.note { font-size: .9rem; line-height: 1.55; }
+.eyebrow { font: 600 .72rem/1.4 var(--font-sans); margin: 0 0 .5rem; }
+.ordinal { font: 600 .7rem/1.5 var(--font-sans); letter-spacing: .04em; }
+.textLink { font-size: .85rem; margin-top: .4rem; text-underline-offset: .3rem; }
+.readLink { font-size: .8rem; margin-top: .2rem; }
+
+/* People: three compact rows instead of one oversized card. */
+.peopleLayout { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto; gap: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
+.personLead, .personRow { grid-row: auto; position: relative; min-height: 0; padding: 1rem 1.1rem; display: flex; flex-direction: column; justify-content: flex-start; gap: .3rem; background: none; border-top: 0; border-left: 1px solid var(--line); }
+.personLead:first-child { border-left: 0; }
+.personLead:before { display: none; }
+.personLead h3, .personRow h3 { grid-column: auto; font: 700 1.35rem/1.15 var(--font-sans); letter-spacing: -.02em; max-width: none; margin: .25rem 0; }
+.personYears { font: 500 .9rem var(--font-sans); font-variant-numeric: tabular-nums; }
+.personLead:hover, .personRow:hover { background: var(--surface-raised); }
+
+/* Constructors: a compact table-like list with the team colour as a marker. */
+.constructorList { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.constructorList > a { grid-template-columns: 28px minmax(0, 1.6fr) 1fr 1fr 16px; min-height: 52px; gap: .75rem; padding-inline: 1rem; border-top: 0; border-bottom: 1px solid var(--line); box-shadow: inset 3px 0 0 var(--team-fill, transparent); }
+.constructorList > a:last-child { border-bottom: 0; }
+.constructorList > a:hover { background: var(--surface-raised); }
+.constructorList h3 { font: 700 1.2rem/1.15 var(--font-sans); letter-spacing: -.02em; }
+.constructorYears, .constructorWins { font: 600 1rem var(--font-sans); font-variant-numeric: tabular-nums; }
+.constructorList small { display: inline; margin: 0 0 0 .4rem; font: 400 .75rem var(--font-sans); }
+.era { padding: .75rem; border-top: 2px solid var(--accent); border-radius: var(--radius); }
+.moment, .circuit { flex-basis: clamp(240px, 24vw, 340px); min-height: 0; padding: 1rem 1.1rem; border-radius: var(--radius); }
+.momentYear { font: 700 2.2rem/1 var(--font-sans); letter-spacing: -.04em; margin-top: .6rem; color: var(--accent-ink); }
+.moment h3 { font: 650 1.1rem/1.25 var(--font-sans); margin-block: .4rem; }
+.circuit { min-height: 0; }
+.circuit h3 { font: 700 1.3rem/1.15 var(--font-sans); margin: .5rem 0 .25rem; letter-spacing: -.02em; }
+.circuitId { font: 400 .75rem var(--font-sans); margin-bottom: .5rem; }
+.narrative { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.5rem; padding: 1rem 0; }
+.narrativeNumber { font: 700 clamp(3rem, 6vw, 5rem)/1 var(--font-sans); letter-spacing: -.05em; }
+.narrative h2, .machine h2, .explorer h2, .sources h2 { font: 700 clamp(1.3rem, 1.8vw, 1.7rem)/1.15 var(--font-sans); letter-spacing: -.025em; margin: 0 0 .6rem; }
+.pairLinks { gap: 1rem; margin-top: .8rem; }
+.pairLinks strong { font: 650 1.1rem/1.2 var(--font-sans); }
+.pairLinks span { font: 500 .75rem var(--font-sans); }
+.machine { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 1.5rem; padding-block: 1rem; }
+.machineBody { padding-left: 1.5rem; }
+.coverEmpty { min-height: 200px; font: 700 2rem var(--font-sans); }
+@media (max-width: 900px) {
+  .coverFooter, .narrative, .machine { grid-template-columns: minmax(0, 1fr); }
+  .peopleLayout { grid-template-columns: minmax(0, 1fr); }
+  .personLead, .personRow { border-left: 0; border-top: 1px solid var(--line); }
+  .personLead:first-child { border-top: 0; }
+  .constructorList > a { grid-template-columns: 24px minmax(0, 1fr) auto; }
+  .constructorYears { display: none; }
+  .machineBody { padding-left: 0; border-left: 0; }
+}

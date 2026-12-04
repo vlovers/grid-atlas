@@ -16,6 +16,7 @@ import { editorialCopy } from '@/components/editorial/copy';
 import { RaceCover } from '@/components/editorial/race-cover';
 import { CIRCUIT_ARTWORK } from '@/components/circuit-layout-registry';
 import type { CircuitTechnicalEvent } from '@/components/circuit-experience';
+import { teamStyle } from '@/lib/team-colors';
 import styles from './home.module.css';
 
 export const dynamic = 'force-dynamic';
@@ -97,7 +98,7 @@ export default async function Home() {
 
     <section className={styles.section} aria-labelledby="home-constructors-title" data-story-reveal data-testid="featured-constructors">
       <SectionHeading kicker={e.machines} title={e.machinesTitle} note={e.machinesNote} id="home-constructors-title" />
-      <div className={styles.constructorList}>{constructors.map(({ constructor, career }, index) => <a key={constructor.id} href={path(`/constructors/${constructor.id}`)}>
+      <div className={styles.constructorList}>{constructors.map(({ constructor, career }, index) => <a key={constructor.id} className="team-context" style={teamStyle(constructor.external_id)} href={path(`/constructors/${constructor.id}`)}>
         <span className={styles.ordinal}>0{index + 1}</span><h3>{constructor.name}</h3>
         <span className={styles.constructorYears}>{range(career?.summary.first_season, career?.summary.last_season)}<small>{e.years}</small></span>
         <span className={styles.constructorWins}>{career ? num(career.summary.winning_races) : '—'}<small>{t.winningRaces}</small></span><span aria-hidden="true">↗</span>

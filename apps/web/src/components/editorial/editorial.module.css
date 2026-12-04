@@ -94,9 +94,9 @@
 .sectionHeading > div { min-width: 0; }
 
 /* ===== Product reboot: editorial primitives (Dec 2026) ===== */
-.kicker { display: block; margin: 0 0 1rem; font: 600 .78rem/1.4 var(--font-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--accent-ink); }
-.sectionHeading { grid-template-columns: minmax(0, 1fr) minmax(220px, 34%); margin-bottom: 1.5rem; }
-.sectionHeading h2 { font: 700 clamp(1.6rem, 2.3vw, 2.3rem)/1.12 var(--font-sans); letter-spacing: -.035em; max-width: 24ch; }
+.kicker { display: block; margin: 0 0 .5rem; font: 600 .72rem/1.4 var(--font-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--team-ink, var(--accent-ink)); }
+.sectionHeading { grid-template-columns: minmax(0, 1fr) minmax(220px, 34%); margin-bottom: .9rem; gap: 1rem; }
+.sectionHeading h2 { font: 700 clamp(1.25rem, 1.7vw, 1.6rem)/1.15 var(--font-sans); letter-spacing: -.025em; max-width: 30ch; }
 .sectionHeading > p { font-size: .95rem; line-height: 1.6; }
 
 .hero { column-gap: clamp(1.5rem, 3.5vw, 4rem); padding-block: 1rem 0; }
@@ -108,10 +108,10 @@ html[lang=uk] .hero .heroCopy h1 { letter-spacing: -.03em; }
 .heroContext > span + span::before { content: ''; width: 1px; height: 1.1em; margin-inline: 1rem; background: var(--line-strong); }
 .heroLead { font-size: 1.1rem; line-height: 1.6; color: var(--muted); max-width: 44ch; }
 .actions { gap: .75rem; margin-top: 1.6rem; }
-.actions a { min-height: 52px; padding: 0 1.4rem; border: 1px solid var(--line-strong); border-radius: 10px; font: 600 1rem var(--font-sans); color: var(--ink); background: transparent; transition: background var(--motion-micro), border-color var(--motion-micro); }
+.actions a { min-height: 40px; padding: 0 1rem; border: 1px solid var(--line-strong); border-radius: 6px; font: 600 .9rem var(--font-sans); color: var(--ink); background: transparent; transition: background var(--motion-micro), border-color var(--motion-micro); }
 .actions a:hover { border-color: var(--muted); background: var(--surface-raised); color: var(--ink); }
 .actions a:first-child { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-.actions a:first-child:hover { background: color-mix(in srgb, var(--accent) 86%, var(--ink)); color: var(--on-accent); }
+.actions a:first-child:hover { background: color-mix(in srgb, var(--accent) 88%, #000); color: var(--on-accent); }
 
 /* Key figures: strong numerals separated by hairlines; no boxes. */
 .statistics { gap: 0; border-block: 1px solid var(--line); padding-block: 1.5rem; margin-top: 1.25rem; grid-auto-columns: minmax(0, 1fr); }
@@ -124,10 +124,10 @@ html[lang=uk] .hero .heroCopy h1 { letter-spacing: -.03em; }
 .scope { font-size: .8rem; line-height: 1.6; max-width: 100ch; margin-top: 1rem; }
 
 /* Section navigation: text tabs with an accent underline. */
-.tabs { gap: 0 clamp(1.25rem, 3vw, 3rem); padding: 0; margin-block: 1.75rem 2rem; border-bottom: 1px solid var(--line); flex-wrap: nowrap; scrollbar-width: thin; }
-.tabs a { flex: none; min-height: 52px; padding: 0; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; border-radius: 0; font: 500 1rem var(--font-sans); color: var(--ink); background: none; }
+.tabs { gap: 0 clamp(1rem, 2vw, 1.75rem); padding: 0; margin-block: .9rem 1.1rem; border-bottom: 1px solid var(--line); flex-wrap: nowrap; scrollbar-width: thin; }
+.tabs a { flex: none; min-height: 44px; padding: 0; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; border-radius: 0; font: 500 .92rem var(--font-sans); color: var(--ink); background: none; }
 .tabs a span { display: none; }
-.tabs a:hover { border-bottom-color: var(--accent-ink); }
+.tabs a:hover { border-bottom-color: var(--team-mark, var(--accent)); }
 
 /* Media and archive-composition cards. */
 .plate, .media { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; min-height: 420px; }
@@ -161,3 +161,8 @@ html[lang=uk] .hero .heroCopy h1 { letter-spacing: -.03em; }
   .plateContent { padding-top: 6rem; }
   .plateName { font-size: 2.2rem; }
 }
+.hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+.heroCopy { padding-block: .75rem 1rem; }
+.hero .heroCopy h1 { font-size: clamp(2.2rem, 3.4vw, 3.4rem); max-width: 14ch; }
+.media { min-height: 0; height: auto; }
+@media (max-width: 700px) { .hero .heroCopy h1 { font-size: clamp(2rem, 9vw, 2.8rem); } }
