@@ -273,3 +273,6 @@ The local receipt always reports zero publicly published dossiers. Production
 acceptance additionally needs real TLS, external reachability, source/media gates,
 backup destination/restore drill, alert delivery and the approved redesign. This PR
 does not claim those owner actions occurred.
+
+Recorded local results, image IDs, restoration checks and browser captures:
+[4 December rehearsal](production-rehearsal-2026-12-04/README.md).

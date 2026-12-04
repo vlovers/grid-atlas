@@ -1,0 +1,44 @@
+{
+  "local_only": true,
+  "container_recreation_persisted": true,
+  "encrypted_restore_identical": true,
+  "overwrite_refused": true,
+  "repeat_import_idempotent": true,
+  "backup_sha256": "28d95bcaa69f155f2e107e9e071156535e1241afe28b20b5c9f47afba63eb563",
+  "backup_bytes": 2230504,
+  "restored_database": "grid_restore_1796379494",
+  "fingerprints": {
+    "access_control": {
+      "md5": "1dc0223f36e8a1663662446b9daddb45",
+      "objects": 167
+    },
+    "historical_circuits": {
+      "md5": "7427b756061b8ae77edea3fbabee0c1e",
+      "rows": 78
+    },
+    "historical_constructors": {
+      "md5": "7bea46738a6468f150910d6122c29570",
+      "rows": 187
+    },
+    "historical_drivers": {
+      "md5": "ee5c67a105c3de3a22cd44ce6ac73d7f",
+      "rows": 917
+    },
+    "historical_race_results": {
+      "md5": "357f6f65ccc6c1fb504a1ccf6ee33a6e",
+      "rows": 27665
+    },
+    "historical_races": {
+      "md5": "24a5b8cb240adb430c536273c9a2d27d",
+      "rows": 1172
+    },
+    "schema_migrations": {
+      "md5": "04ae5b9d76b478278dec7efd97209fe2",
+      "rows": 17
+    },
+    "source_releases": {
+      "md5": "2cf1c64cb176720ee35bea58eb51f21f",
+      "rows": 1
+    }
+  }
+}
