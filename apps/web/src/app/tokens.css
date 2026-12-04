@@ -8,6 +8,7 @@
 :root {
   --accent: #e10600;                 /* Grid Atlas red: fills, markers, active indicators */
   --on-accent: #ffffff;              /* text on the red fill, 4.6:1 */
+  --font-serif: 'Atlas Serif', 'Atlas Serif Fallback', Georgia, 'Times New Roman', serif;
   --font-sans: 'Atlas Sans', 'Atlas Sans Fallback', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
   --font-display: var(--font-sans);
   --font-mono: var(--font-sans);    /* data labels share the sans family; figures use tabular numerals */

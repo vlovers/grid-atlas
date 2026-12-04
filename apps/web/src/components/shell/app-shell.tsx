@@ -47,7 +47,7 @@ export async function AppShell({ locale, children, footer }: { locale: Locale; c
   return <div className={styles.shell} data-testid="app-shell">
     <div className={styles.rail}>
       <Brand locale={locale} className={styles.brandDesktop} />
-      <AppNavigation locale={locale} label={t('mainNavigation')} groups={[{ items }]} />
+      <AppNavigation locale={locale} label={t('mainNavigation')} groups={[{ title: locale === 'uk' ? 'Досліджувати' : 'Explore', items: items.slice(0, 5) }, { title: locale === 'uk' ? 'Аналіз' : 'Analysis', items: items.slice(6, 9).concat(items.slice(5, 6).slice(0, 0)) }, { title: locale === 'uk' ? 'Редакція' : 'Editorial', items: items.slice(5, 6) }]} />
     </div>
     <div className={styles.column}>
       <header className={styles.topbar} data-testid="site-header">

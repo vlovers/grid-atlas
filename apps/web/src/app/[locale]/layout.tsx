@@ -26,6 +26,8 @@ export default async function LocaleLayout({ children, params }: Props) {
   const [t, messages] = await Promise.all([getTranslations({ locale, namespace: 'UI' }), getMessages({ locale })]);
   return <html lang={locale} suppressHydrationWarning><head>
     <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+    <link rel="preload" href="/fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+    {locale === 'uk' && <link rel="preload" href="/fonts/cormorant-cyrillic.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />}
     <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
     {locale === 'uk' && <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />}
   </head><body><NextIntlClientProvider locale={locale} messages={messages}>
