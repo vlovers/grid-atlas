@@ -5,7 +5,7 @@
 .canvas {
   position:relative;
   height:360px;
-  background:radial-gradient(ellipse,#1c303d88,transparent 70%);
+  background:none;
 }
 .canvas svg {
   position:absolute;
@@ -15,7 +15,7 @@
   pointer-events:none;
 }
 .canvas path {
-  stroke:#ef604faa;
+  stroke:var(--accent);
   stroke-width:1.5;
   stroke-dasharray:6 5;
   fill:none;
@@ -34,7 +34,7 @@
   gap:8px;
   text-align:center;
   line-height:1.2;
-  background:#131c25;
+  background:var(--surface);
   border:1px solid var(--accent);
   font-weight: 500;
   font-size:1rem;

@@ -10,6 +10,7 @@ import { storyCopy } from '@/components/stories/copy';
 import { openingRecord, sharedSeason } from '@/components/stories/story-model';
 import type { DriverCareer, DriverSeason } from '@/components/driver/showcase-model';
 import { selectCircuitCoverArtwork } from '@/components/circuit-layout-registry';
+import { StoryRail } from '@/components/stories/story-rail';
 import { SourceAttribution } from '@/components/editorial/primitives';
 import { editorialCopy } from '@/components/editorial/copy';
 import { CIRCUIT_ARTWORK } from '@/components/circuit-layout-registry';
@@ -91,8 +92,9 @@ export default async function Home() {
           <a className={styles.primary} href={path('/drivers')}>{L('Explore the archive', 'Дослідити архів')} →</a>
           <a href={cover ? path(`/races/${cover.moment.race.id}`) : '#atlas-seasons'}>{cover ? s.start : t.start}</a>
         </div>
+        <form className={styles.find} action={path('/drivers')} role="search"><label htmlFor="home-search">{t.search}</label><div><input id="home-search" name="q" type="search" maxLength={100} placeholder={t.placeholder} /><button type="submit">{t.searchAction}</button></div></form>
       </div>
-      {cover ? <aside className={styles.record} aria-label={s.firstWin}>
+      {cover ? <aside className={styles.record} aria-label={s.firstWin} data-testid="home-race-cover">
         <p className={styles.kicker}>{cover.career?.milestones.first_win ? s.firstWin : s.firstRace} · {cover.driver.name}</p>
         <p className={styles.recordYear}>{cover.moment.race.year}</p>
         <h2><a href={path(`/races/${cover.moment.race.id}`)}>{cover.moment.race.name}</a></h2>
@@ -115,10 +117,10 @@ export default async function Home() {
 
     <section className={styles.section} aria-labelledby="home-moments-title" data-testid="featured-stories">
       <header className={styles.sectionHead}><h2 id="home-moments-title">{L('From the archive', 'З архіву')}</h2><p>{s.momentNote}</p><a href={path('/stories')}>{L('View all stories', 'Усі історії')} →</a></header>
-      {moments.length ? <ol className={styles.stories}>{moments.map(({ driver, career, moment }) => <li key={driver.id}><a href={path(`/races/${moment.race.id}`)}>
+      {moments.length ? <StoryRail label={s.moments} locale={locale}>{moments.map(({ driver, career, moment }) => <a className={styles.storyCard} key={driver.id} href={path(`/races/${moment.race.id}`)}>
         <span className={styles.storyYear}>{moment.race.year}</span>
         <span className={styles.storyBody}><span className={styles.kickerSm}>{career?.milestones.first_win ? s.firstWin : s.firstRace}</span><strong>{moment.race.name}</strong><span>{driver.name}</span></span>
-        <span className={styles.arrow} aria-hidden="true">→</span></a></li>)}</ol> : <p className={styles.note}>{s.noMoments}</p>}
+        <span className={styles.arrow} aria-hidden="true">→</span></a>)}</StoryRail> : <p className={styles.note}>{s.noMoments}</p>}
     </section>
 
     <div className={styles.columns}>
@@ -144,21 +146,24 @@ export default async function Home() {
 
     <section className={styles.section} aria-labelledby="home-circuits-title">
       <header className={styles.sectionHead}><h2 id="home-circuits-title">{s.circuitsTitle}</h2><p>{s.circuitsNote}</p><a href={path('/circuits')}>{L('All circuits', 'Усі траси')} →</a></header>
-      <ul className={styles.circuits}>{circuits.map((circuit, index) => <li key={circuit.id}><a href={path(`/circuits/${circuit.id}`)}>
+      <StoryRail label={s.circuitsTitle} locale={locale}>{circuits.map((circuit, index) => <a className={styles.circuitCard} key={circuit.id} href={path(`/circuits/${circuit.id}`)}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         {circuitArtworks[index] ? <img src={circuitArtworks[index].path} width={500} height={500} loading="lazy" alt={locale === 'uk' ? `Контур конфігурації ${circuitArtworks[index].layout_id} траси ${circuit.name}` : `Layout ${circuitArtworks[index].layout_id} outline of ${circuit.name}`} /> : <span className={styles.noLayout} aria-hidden="true" />}
-        <strong>{circuit.name}</strong><span>{circuit.external_id}</span></a></li>)}</ul>
+        <strong>{circuit.name}</strong><span>{circuit.external_id}</span></a>)}</StoryRail>
     </section>
 
-    <section className={styles.tools} data-testid="season-perspectives" aria-labelledby="home-tools-title">
+    <section className={styles.tools} aria-labelledby="home-tools-title">
       <h2 id="home-tools-title" className="sr-only">{L('Tools', 'Інструменти')}</h2>
       <div className={styles.tool} aria-labelledby="home-machine-title"><h3 id="home-machine-title">{s.machineTitle}</h3><p className={styles.note}>{s.machineNote}</p>
         {focus && years.length > 1 ? <ComparisonLauncher id={focus.driver.id} name={focus.driver.name} years={years} locale={locale} /> : <a className={styles.textLink} href={path('/drivers')}>{t.allDrivers} →</a>}</div>
       <div className={styles.tool} aria-labelledby="home-explorer-title"><h3 id="home-explorer-title">{e.connectionsTitle}</h3><p className={styles.note}>{e.connectionsNote}</p>
         {focus && associations.length > 0 ? <ConnectionPreview id={focus.driver.id} name={focus.driver.name} rows={associations} locale={locale} /> : <p>{t.noConnections}</p>}
         <a className={styles.textLink} href={focus && years.length ? path(`/explorer/drivers/${focus.driver.id}?year=${years[0]}`) : path('/drivers')}>{focus && years.length ? t.graph : t.allDrivers} →</a></div>
-      {pairYear && focus && paired && <p className={styles.pair}>{s.narrativeTitle} {[focus, paired].map(item => <a key={item.driver.id} href={path(`/explorer/drivers/${item.driver.id}?year=${pairYear}`)}>{item.driver.name} · {pairYear}</a>)}</p>}
     </section>
+    {pairYear && focus && paired && <section className={styles.perspectives} data-testid="season-perspectives" aria-labelledby="home-pair-title">
+      <h2 id="home-pair-title">{s.narrativeTitle.replace('\n', ' ')}</h2><p>{s.narrativeNote}</p>
+      <div>{[focus, paired].map(item => <a key={item.driver.id} href={path(`/explorer/drivers/${item.driver.id}?year=${pairYear}`)}>{item.driver.name} · {pairYear} →</a>)}</div>
+    </section>}
     <SourceAttribution locale={locale}>{focus?.career?.observations[0]?.release_tag ? `F1DB / ${focus.career.observations[0].release_tag}` : 'GRID ATLAS / F1DB'}</SourceAttribution>
   </div>;
 }

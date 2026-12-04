@@ -84,3 +84,25 @@ html[lang=uk] .hero h1 { letter-spacing: -.005em; }
   .stories a { grid-template-columns: 4rem minmax(0, 1fr); } .stories .arrow { display: none; }
   .list a { grid-template-columns: minmax(0, 1fr) auto; } .list a span:nth-of-type(2) { display: none; }
 }
+
+.storyCard { flex: 0 0 clamp(280px, 34vw, 460px); display: grid; grid-template-columns: 1fr; gap: .35rem; align-content: start; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); }
+.storyCard:hover, .circuitCard:hover { background: var(--surface); }
+.storyCard .storyYear { padding: 0; font-size: 1.4rem; }
+.circuitCard { flex: 0 0 clamp(280px, 34vw, 460px); display: grid; grid-template-columns: 5rem minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 1rem; align-items: center; padding: .75rem; border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); }
+.circuitCard img, .circuitCard .noLayout { grid-row: 1 / 3; width: 5rem; height: 5rem; object-fit: contain; }
+.circuitCard strong { font: 500 1rem/1.3 var(--font-sans); align-self: end; }
+.circuitCard > span:last-child { font: 400 .85rem var(--font-sans); color: var(--muted); align-self: start; }
+
+.find { margin-top: 1.25rem; max-width: 30rem; }
+.find label { display: block; margin-bottom: .35rem; font: 500 .85rem var(--font-sans); color: var(--muted); }
+.find > div { display: flex; gap: .5rem; }
+.find input { flex: 1; min-width: 0; min-height: 44px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); padding: 0 .75rem; font: 400 .95rem var(--font-sans); }
+.find button { min-height: 44px; padding: 0 1rem; border: 1px solid var(--line-strong); border-radius: 6px; background: transparent; color: var(--ink); font: 500 .9rem var(--font-sans); cursor: pointer; }
+.find button:hover { background: var(--surface-raised); }
+
+.perspectives { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .25rem 2rem; align-items: center; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.perspectives h2 { margin: 0; font: 500 1.2rem/1.25 var(--font-sans); }
+.perspectives p { margin: 0; grid-column: 1; font: 400 .9rem/1.5 var(--font-sans); color: var(--muted); }
+.perspectives div { grid-column: 2; grid-row: 1 / 3; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.perspectives a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .3rem; }
+@media (max-width: 800px) { .perspectives { grid-template-columns: minmax(0, 1fr); } .perspectives div { grid-column: 1; grid-row: auto; } }

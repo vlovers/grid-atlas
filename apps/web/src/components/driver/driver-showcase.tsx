@@ -76,12 +76,19 @@ export function DriverShowcase({ tab = 'overview', driver, career, seasons, team
       <h2 id="driver-eras-title" className={styles.panelTitle}>{t.teamTitle}</h2>
       <ol className={styles.eraList}>{eras.map(era => <li key={era.key}><a href={`/${locale}/constructors/${era.id}`}><strong>{era.name}</strong><span>{era.years[0]}{era.years.at(-1) !== era.years[0] ? `—${era.years.at(-1)}` : ''}</span></a></li>)}</ol>
     </section>
+      {identity}
     <ArchiveHighlights locale={locale} title={locale === 'uk' ? 'Кар’єра в ключових моментах' : 'Career in key moments'} description={locale === 'uk' ? 'Події та результати з історичного архіву. Це не редакційна біографія.' : 'Events and results from the historical archive, not an approved editorial biography.'} items={[
       ...(career?.milestones.first_appearance ? [{ id: 'debut', eyebrow: locale === 'uk' ? 'ДЕБЮТ' : 'DEBUT', title: career.milestones.first_appearance.race.name, detail: String(career.milestones.first_appearance.race.year), href: `/${locale}/races/${career.milestones.first_appearance.race.id}` }] : []),
       ...(career?.milestones.first_win ? [{ id: 'first-win', eyebrow: locale === 'uk' ? 'ПЕРША ПЕРЕМОГА' : 'FIRST WIN', title: career.milestones.first_win.race.name, detail: String(career.milestones.first_win.race.year), href: `/${locale}/races/${career.milestones.first_win.race.id}` }] : []),
       ...(career?.milestones.last_win ? [{ id: 'last-win', eyebrow: locale === 'uk' ? 'ОСТАННЯ ПЕРЕМОГА' : 'LAST WIN', title: career.milestones.last_win.race.name, detail: String(career.milestones.last_win.race.year), href: `/${locale}/races/${career.milestones.last_win.race.id}` }] : []),
       ...(career?.milestones.last_appearance ? [{ id: 'last-race', eyebrow: locale === 'uk' ? 'ОСТАННЯ УЧАСТЬ' : 'LAST APPEARANCE', title: career.milestones.last_appearance.race.name, detail: String(career.milestones.last_appearance.race.year), href: `/${locale}/races/${career.milestones.last_appearance.race.id}` }] : [])
     ]} />
+    {opening && <section className={styles.openingScene} aria-labelledby="driver-opening-title" data-story-reveal data-testid="driver-opening">
+      <div className={styles.openingArt}><span>{opening.race.year}</span><small>{career?.milestones.first_win ? e.firstWin : e.firstRecord}</small></div>
+      <div className={styles.openingCopy}><p className={styles.kicker}>{story.opening}</p><h2 id="driver-opening-title">{story.openingTitle}</h2><p>{story.openingNote}</p>
+        <span className={styles.openingLabel}>{career?.milestones.first_win ? story.firstWin : story.firstRace} / {opening.race.year}</span>
+        <h3><a href={`/${locale}/races/${opening.race.id}`}>{opening.race.name}</a></h3><a className={styles.primary} href={`/${locale}/races/${opening.race.id}`}>{story.openRace} ↗</a></div>
+    </section>}
     <div id="driver-classifications" tabIndex={-1} className={styles.chapter}><ChampionshipTable rows={championships} locale={locale} kind="drivers" scope="career" /></div>
     <section id="driver-perspectives" className={styles.chapter} aria-labelledby="driver-perspectives-title" data-testid="driver-perspectives">
       <SectionHeading kicker={e.connections} title={e.perspectives} note={e.perspectivesNote} id="driver-perspectives-title" />
@@ -179,12 +186,7 @@ export function DriverShowcase({ tab = 'overview', driver, career, seasons, team
         </section>}
       </div>}
     </section>
-    {opening && <section className={styles.openingScene} aria-labelledby="driver-opening-title" data-story-reveal data-testid="driver-opening">
-      <div className={styles.openingArt}><span>{opening.race.year}</span><small>{career?.milestones.first_win ? e.firstWin : e.firstRecord}</small></div>
-      <div className={styles.openingCopy}><p className={styles.kicker}>{story.opening}</p><h2 id="driver-opening-title">{story.openingTitle}</h2><p>{story.openingNote}</p>
-        <span className={styles.openingLabel}>{career?.milestones.first_win ? story.firstWin : story.firstRace} / {opening.race.year}</span>
-        <h3><a href={`/${locale}/races/${opening.race.id}`}>{opening.race.name}</a></h3><a className={styles.primary} href={`/${locale}/races/${opening.race.id}`}>{story.openRace} ↗</a></div>
-    </section>}
+
     <section data-story-reveal id="driver-teams" className={styles.chapter} aria-labelledby="driver-team-title" tabIndex={-1}>
       <SectionHeading kicker={t.teamKicker} title={t.teamTitle} id="driver-team-title" note={t.teamNote} />
       {eras.length ? <ol className={styles.eras}>{eras.map((era, index) => <li key={era.key}>
