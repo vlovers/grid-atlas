@@ -1,10 +1,15 @@
 #!/bin/sh
 set -eu
+GRID_OWNER_PASSWORD=$(cat /run/grid-keys/owner)
+GRID_READER_PASSWORD=$(cat /run/grid-keys/runtime)
+GRID_BACKUP_PASSWORD=$(cat /run/grid-keys/backup)
+export GRID_OWNER_PASSWORD GRID_READER_PASSWORD GRID_BACKUP_PASSWORD
+# psql reads protected process environment; never put passwords in observable argv.
 psql -X -v ON_ERROR_STOP=1 --username "$POSTGRES_USER" --dbname "$POSTGRES_DB" \
-  --set=db_name="$POSTGRES_DB" \
-  --set=owner_pass="$(cat /run/grid-keys/owner)" \
-  --set=reader_pass="$(cat /run/grid-keys/runtime)" \
-  --set=backup_pass="$(cat /run/grid-keys/backup)" <<'SQL'
+  --set=db_name="$POSTGRES_DB" <<'SQL'
+\getenv owner_pass GRID_OWNER_PASSWORD
+\getenv reader_pass GRID_READER_PASSWORD
+\getenv backup_pass GRID_BACKUP_PASSWORD
 CREATE ROLE grid_owner LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION PASSWORD :'owner_pass';
 CREATE ROLE grid_reader LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION PASSWORD :'reader_pass';
 CREATE ROLE grid_backup LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION PASSWORD :'backup_pass';
