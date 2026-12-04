@@ -66,3 +66,10 @@
 @media (max-width: 520px) { .stats { width: 100%; } .stats > div { flex: 1; padding: 0 .6rem; } .stats dd { font-size: 1.5rem; } .search input[type='search'] { width: 100%; } }
 
 .table :global(.driver-grid) { margin: 0; padding: 0; }
+@media (max-width: 700px) {
+  .header { align-items: stretch; }
+  .stats { width: 100%; flex-wrap: wrap; row-gap: 1rem; }
+  .stats > div { flex: 1 1 40%; min-width: 0; padding: 0 .9rem; }
+  .stats > div:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .stats dt { overflow-wrap: anywhere; }
+}
