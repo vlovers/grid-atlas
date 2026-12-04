@@ -19,3 +19,8 @@ playwright-report/
 .grid-atlas/media-review/
 # Retrieved source text is third-party copyright: kept locally for verification, never committed.
 .grid-atlas/source-snapshots/
+
+# Host deployment state, credentials, TLS private keys and encrypted backup artifacts.
+.deploy/
+*.dump.age
+*.agekey
