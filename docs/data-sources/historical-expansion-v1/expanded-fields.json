@@ -1,0 +1,47 @@
+{
+  "f1db-chassis": [
+    "constructorId",
+    "fullName",
+    "id",
+    "name"
+  ],
+  "f1db-engine-manufacturers": [
+    "id",
+    "name"
+  ],
+  "f1db-engines": [
+    "engineManufacturerId",
+    "fullName",
+    "id",
+    "name"
+  ],
+  "f1db-races-race-results": [
+    "engineManufacturerId",
+    "tyreManufacturerId"
+  ],
+  "f1db-seasons-entrants-chassis": [
+    "chassisId",
+    "constructorId",
+    "engineManufacturerId",
+    "entrantId",
+    "year"
+  ],
+  "f1db-seasons-entrants-engines": [
+    "constructorId",
+    "engineId",
+    "engineManufacturerId",
+    "entrantId",
+    "year"
+  ],
+  "f1db-seasons-entrants-tyre-manufacturers": [
+    "constructorId",
+    "engineManufacturerId",
+    "entrantId",
+    "tyreManufacturerId",
+    "year"
+  ],
+  "f1db-tyre-manufacturers": [
+    "id",
+    "name"
+  ]
+}

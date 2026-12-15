@@ -68,6 +68,49 @@ class CoverageTests(unittest.TestCase):
         self.assertEqual(session['race_availability']['represented_races'], 1)
         self.assertEqual(session['race_availability']['race_ids_without_rows'], [2])
 
+    def test_nested_elements_keep_null_and_zero_and_indexed_matrix(self):
+        matrix = io.StringIO()
+        report = audit.build_report({'sample': [{'id': 'one', 'rounds': [0, None, 2], 'obj': {'a': False}},
+                                                 {'id': 'two', 'rounds': []}]}, 'a' * 64, matrix=matrix)
+        nested = report['collections']['sample']['nested_fields']
+        self.assertEqual(nested['/rounds/*']['observed_elements'], 3)
+        self.assertEqual(nested['/rounds/*']['states']['zero'], 1)
+        self.assertEqual(nested['/rounds/*']['states']['null'], 1)
+        self.assertEqual(json.loads(matrix.getvalue().splitlines()[0])['nested_states']['/rounds/1'], ['null'])
+        self.assertEqual(nested['/obj/a']['states']['false'], 1)
+
+    def test_temporal_and_technical_contradictions_and_signed_timing(self):
+        quality = audit.check_quality({
+            'f1db-races': [{'id': 1, 'year': 1950, 'round': 2, 'circuitId': 'a', 'circuitLayoutId': 'wrong'}],
+            'f1db-circuits-layouts': [{'id': 'wrong', 'circuitId': 'b'}],
+            'f1db-chassis': [{'id': 'car', 'constructorId': 'one'}],
+            'f1db-engines': [{'id': 'engine', 'engineManufacturerId': 'one'}],
+            'f1db-seasons-entrants-chassis': [{'year': 1950, 'constructorId': 'two', 'chassisId': 'car'}],
+            'f1db-seasons-entrants-engines': [{'year': 1950, 'engineManufacturerId': 'two', 'engineId': 'engine'}],
+            'results': [{'raceId': 1, 'year': 1951, 'round': 3, 'laps': -1, 'gapMillis': -100}]})
+        checks = {f['check'] for f in quality['findings'] if f['severity'] == 'error'}
+        self.assertTrue({'layout_circuit_mismatch', 'chassis_constructor_mismatch', 'engine_manufacturer_mismatch',
+                         'race_year_mismatch', 'race_round_mismatch', 'negative_laps'} <= checks)
+        self.assertEqual([f['severity'] for f in quality['findings'] if f['check'] == 'signed_timing_delta'], ['info'])
+
+    def test_raw_payload_retention_is_separate_from_typed_support(self):
+        report = audit.build_report({'f1db-engines': [{'id': 'x', 'capacity': 3}]}, 'a' * 64,
+                                   expanded_fields={'f1db-engines': ['id']},
+                                   retained_fields={'f1db-engines': ['id', 'capacity']})
+        self.assertEqual(report['summary']['supported_populated_cells_after'], 1)
+        self.assertEqual(report['summary']['raw_retained_populated_cells_after'], 2)
+        self.assertFalse(report['collections']['f1db-engines']['fields']['capacity']['import_support_after'])
+
+    def test_circuit_coverage_keeps_event_lengths_and_noncontinuous_years(self):
+        report = audit.build_report({'f1db-circuits': [{'id': 'a'}],
+            'f1db-circuits-layouts': [{'id': 'a-1', 'circuitId': 'a', 'length': 5}],
+            'f1db-races': [{'id': 1, 'year': 1950, 'circuitId': 'a', 'circuitLayoutId': 'a-1', 'courseLength': 4.9},
+                           {'id': 2, 'year': 1952, 'circuitId': 'a', 'circuitLayoutId': 'a-1', 'courseLength': 5}]}, 'a' * 64)
+        layout = report['circuits'][0]['configurations'][0]
+        self.assertEqual(layout['observed_years'], [1950, 1952])
+        self.assertEqual(layout['event_lengths_km'], [4.9, 5])
+        self.assertEqual(report['circuits'][0]['categorized_official_records'], 'not_present_in_pinned_archive')
+
     def test_checksum_mismatch_fails_without_report(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
