@@ -15,7 +15,7 @@
       "name": "foundation",
       "command": "pnpm check",
       "status": "PASS",
-      "result": "17 immutable-action workflows"
+      "result": "18 immutable-action workflows"
     },
     {
       "name": "lint",
@@ -106,6 +106,12 @@
       "command": "git diff --check",
       "status": "PASS",
       "result": "no generated web files included"
+    },
+    {
+      "name": "historical_data_ci",
+      "command": ".github/workflows/historical-data.yml",
+      "status": "NOT_RUN_HOSTED",
+      "result": "New dedicated CI executes pinned repeated import,all9PG contracts,all220375 session parity,39assertions,coverage+queue byte reproduction;local underlying commands passed;hosted run pending"
     }
   ],
   "review": {

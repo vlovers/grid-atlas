@@ -176,6 +176,12 @@ result rows and all 1,172 race rows. This checks old public read paths after the
 data expansion; it does not claim public exposure of the new technical/session
 tables or independent historical/media approval.
 
+The dedicated [historical-data CI](../../../.github/workflows/historical-data.yml)
+runs the real pinned import twice, all nine opt-in PostgreSQL contracts, complete
+session/assertion parity and byte-for-byte coverage/research-queue reproduction.
+It uploads the complete source matrix. Hosted results must be checked on the
+candidate SHA; local command evidence is not a claim that hosted CI has passed.
+
 Independent review inspected original main-to-head code/schema/tests and the
 Honda pages. The stale concurrent attachment finding and normalized-name coverage
 overcount were fixed; real two-connection and hash-preserving corruption tests
