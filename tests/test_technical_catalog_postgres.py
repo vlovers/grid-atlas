@@ -4,6 +4,9 @@ GRID_ATLAS_TECHNICAL_TEST_DATABASE_URL must point at the disposable archive.
 The real pinned importer must have completed before this test runs.
 """
 import os
+from pathlib import Path
+import sys
+import time
 import subprocess
 import unittest
 
@@ -45,6 +48,48 @@ UPDATE historical_race_results SET driver_id=(SELECT max(id) FROM historical_dri
 SELECT count(*) FROM historical_result_technical_associations WHERE result_id=(SELECT result_id FROM target);
 ROLLBACK;""")
         self.assertIn('\n0\n',out)
+
+    def test_concurrent_result_reassignment_waits_for_snapshot(self):
+        archive=os.environ.get('GRID_ATLAS_TECHNICAL_TEST_ARCHIVE')
+        checksums=os.environ.get('GRID_ATLAS_TECHNICAL_TEST_CHECKSUMS')
+        if not archive or not checksums:self.skipTest('requires explicit pinned test archive/checksums')
+        sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'packages/data-importer'))
+        import import_technical_catalog as importer
+        data,digest=importer.read_catalog(archive,checksums)
+        sql="SET application_name='technical_snapshot_concurrency_test';\n"+importer.build_sql(data,digest).replace('COMMIT;','SELECT pg_sleep(5);\nCOMMIT;')
+        proc=subprocess.Popen(['psql',URL,'-X','-v','ON_ERROR_STOP=1'],stdin=subprocess.PIPE,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,text=True)
+        proc.stdin.write(sql);proc.stdin.close()
+        try:
+            sleeping=False
+            for _ in range(200):
+                out,_=self.query("SELECT count(*) FROM pg_stat_activity WHERE application_name='technical_snapshot_concurrency_test' AND wait_event='PgSleep'")
+                if out=='1':sleeping=True;break
+                if proc.poll() is not None:break
+                time.sleep(0.1)
+            self.assertTrue(sleeping,'snapshot did not reach precommit synchronization point')
+            _,err=self.query("BEGIN; SET LOCAL lock_timeout='200ms'; UPDATE historical_race_results SET driver_id=(SELECT max(id) FROM historical_drivers) WHERE id=(SELECT min(result_id) FROM historical_result_technical_associations); ROLLBACK",False)
+            self.assertIn('lock timeout',err)
+            self.assertEqual(proc.wait(timeout=30),0,proc.stderr.read())
+        finally:
+            if proc.poll() is None:proc.terminate();proc.wait(timeout=10)
+            proc.stderr.close()
+
+    def test_hash_preserving_relational_drift_rejected_on_reimport(self):
+        archive=os.environ.get('GRID_ATLAS_TECHNICAL_TEST_ARCHIVE')
+        checksums=os.environ.get('GRID_ATLAS_TECHNICAL_TEST_CHECKSUMS')
+        if not archive or not checksums:self.skipTest('requires explicit pinned test archive/checksums')
+        sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'packages/data-importer'))
+        import import_technical_catalog as importer
+        data,digest=importer.read_catalog(archive,checksums)
+        cases=[
+          ("UPDATE historical_result_technical_associations SET engine_manufacturer_id=(SELECT max(id) FROM historical_technical_entities WHERE entity_kind='engine_manufacturer') WHERE result_id=(SELECT min(result_id) FROM historical_result_technical_associations);",'Result technical relational snapshot drift'),
+          ("UPDATE historical_season_technical_associations SET engine_manufacturer_id=(SELECT max(id) FROM historical_technical_entities WHERE entity_kind='engine_manufacturer') WHERE id=(SELECT min(id) FROM historical_season_technical_associations);",'Season technical relational snapshot drift'),
+        ]
+        for corruption,message in cases:
+            with self.subTest(message=message):
+                result=subprocess.run(['psql',URL,'-X','-v','ON_ERROR_STOP=1'],input='BEGIN;\n'+corruption+'\n'+importer.build_sql(data,digest),capture_output=True,text=True)
+                self.assertNotEqual(result.returncode,0)
+                self.assertIn(message,result.stderr)
 
     def test_all_source_identity_and_release_links(self):
         out,_=self.query("""SELECT count(*) FROM historical_technical_entities t JOIN external_identities e ON e.id=t.external_identity_id

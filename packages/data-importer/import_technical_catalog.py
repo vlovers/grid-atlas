@@ -145,6 +145,16 @@ LEFT JOIN tech_resolve m ON m.entity_kind='engine_manufacturer' AND m.external_i
 INSERT INTO historical_season_technical_associations(release_id,season_year,entrant_id,constructor_id,technical_entity_id,engine_manufacturer_id,source_locator,content_hash,source_payload)
 SELECT release_id,year,entrant_id,constructor_id,technical_id,manufacturer_id,locator,hash,payload FROM resolved_seasons
 ON CONFLICT(release_id,source_locator) DO UPDATE SET content_hash=EXCLUDED.content_hash WHERE historical_season_technical_associations.content_hash=EXCLUDED.content_hash;
+-- Hold parent result rows through resolution, snapshot insert and COMMIT.
+-- The identity-invalidation trigger then orders any curated reassignment after
+-- this snapshot or makes it visible before we resolve the source subject.
+SELECT count(*) FROM (
+ SELECT rr.id FROM result_tech_stage st
+ JOIN core_resolve ri ON ri.entity_kind='race' AND ri.external_id=st.payload->>'raceId'
+ JOIN historical_races ra ON ra.external_identity_id=ri.id
+ JOIN historical_race_results rr ON rr.race_id=ra.id AND rr.position_display_order=(st.payload->>'positionDisplayOrder')::integer
+ ORDER BY rr.id FOR UPDATE OF rr
+) AS locked_technical_results;
 CREATE TEMP TABLE resolved_results ON COMMIT DROP AS
 SELECT rr.id AS result_id,r.id AS release_id,m.id AS manufacturer_id,t.id AS tyre_id,st.locator,st.hash,st.payload
 FROM result_tech_stage st CROSS JOIN tech_release r
