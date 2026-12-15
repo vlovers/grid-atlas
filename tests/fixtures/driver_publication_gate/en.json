@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "driver_id": "fixture-driver",
+  "locale": "en",
+  "title": "Synthetic fixture",
+  "author": "Fixture Author",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "src-a",
+      "source_url": "https://example.org/a",
+      "title": "Synthetic src-a",
+      "publisher": "Example group-a",
+      "author": null,
+      "accessed_on": "2026-12-10",
+      "version": "Synthetic v1",
+      "independence_group": "group-a"
+    },
+    {
+      "source_id": "src-b",
+      "source_url": "https://example.net/b",
+      "title": "Synthetic src-b",
+      "publisher": "Example group-b",
+      "author": null,
+      "accessed_on": "2026-12-10",
+      "version": "Synthetic v1",
+      "independence_group": "group-b"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "fixture-driver-birth",
+      "topic": "birth",
+      "statement": "Fixture Driver was born in 1950 in Exampleton.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "src-a",
+          "locator": "Synthetic row 1",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "fixture-driver-early",
+      "topic": "early_career",
+      "statement": "Fixture Driver won 3 regional karting titles before 1970.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "src-a",
+          "locator": "Synthetic row 1",
+          "supports": true
+        },
+        {
+          "source_id": "src-b",
+          "locator": "Synthetic row 2",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "s1",
+      "title": "S",
+      "claim_ids": [
+        "fixture-driver-birth",
+        "fixture-driver-early"
+      ]
+    }
+  ],
+  "gaps": [],
+  "media": []
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "driver_id": "fixture-driver",
+  "locale": "uk",
+  "title": "Synthetic fixture",
+  "author": "Fixture Author",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "src-a",
+      "source_url": "https://example.org/a",
+      "title": "Synthetic src-a",
+      "publisher": "Example group-a",
+      "author": null,
+      "accessed_on": "2026-12-10",
+      "version": "Synthetic v1",
+      "independence_group": "group-a"
+    },
+    {
+      "source_id": "src-b",
+      "source_url": "https://example.net/b",
+      "title": "Synthetic src-b",
+      "publisher": "Example group-b",
+      "author": null,
+      "accessed_on": "2026-12-10",
+      "version": "Synthetic v1",
+      "independence_group": "group-b"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "fixture-driver-birth",
+      "topic": "birth",
+      "statement": "Фікстюр Драйвер народився 1950 року в Екземплтоні.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "src-a",
+          "locator": "Synthetic row 1",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "fixture-driver-early",
+      "topic": "early_career",
+      "statement": "Фікстюр Драйвер виграв 3 регіональні титули з картингу до 1970 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "src-a",
+          "locator": "Synthetic row 1",
+          "supports": true
+        },
+        {
+          "source_id": "src-b",
+          "locator": "Synthetic row 2",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "s1",
+      "title": "S",
+      "claim_ids": [
+        "fixture-driver-birth",
+        "fixture-driver-early"
+      ]
+    }
+  ],
+  "gaps": [],
+  "media": []
+}
