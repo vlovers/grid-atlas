@@ -1,0 +1,46 @@
+{
+  "base_sha": "8df2c2194a9fa62459e9f52896bba01494e8c678",
+  "expanded_suite": {
+    "command": "DATABASE_URL=<disposable> pnpm test:browser",
+    "passed": 534,
+    "failed": 28
+  },
+  "untouched_main_reproduction": {
+    "worktree": "/private/tmp/grid-atlas-data-browser-baseline",
+    "command": "DATABASE_URL=<disposable> GRID_ATLAS_NEXT_DIST_DIR=.next-test pnpm exec playwright test tests/browser/atlas-redesign.spec.ts tests/browser/editorial-overhaul.spec.ts tests/browser/editorial-racing.spec.ts tests/browser/storytelling.spec.ts",
+    "passed": 44,
+    "failed": 28
+  },
+  "identical_failure_sets": true,
+  "failures": [
+    "[desktop] › tests/browser/atlas-redesign.spec.ts:10:7 › en: discovery uses available archive identities and years, then submits a bounded driver search",
+    "[desktop] › tests/browser/atlas-redesign.spec.ts:10:7 › uk: discovery uses available archive identities and years, then submits a bounded driver search",
+    "[desktop] › tests/browser/editorial-overhaul.spec.ts:5:7 › en: compact catalogue and contextual cover preserve real actions",
+    "[desktop] › tests/browser/editorial-overhaul.spec.ts:5:7 › uk: compact catalogue and contextual cover preserve real actions",
+    "[desktop] › tests/browser/editorial-racing.spec.ts:9:9 › en: editorial pages at 1024px retain landmarks, sources and readable fallback",
+    "[desktop] › tests/browser/editorial-racing.spec.ts:9:9 › en: editorial pages at 1440px retain landmarks, sources and readable fallback",
+    "[desktop] › tests/browser/editorial-racing.spec.ts:9:9 › en: editorial pages at 1920px retain landmarks, sources and readable fallback",
+    "[desktop] › tests/browser/editorial-racing.spec.ts:9:9 › en: editorial pages at 390px retain landmarks, sources and readable fallback",
+    "[desktop] › tests/browser/editorial-racing.spec.ts:9:9 › uk: editorial pages at 1024px retain landmarks, sources and readable fallback",
+    "[desktop] › tests/browser/editorial-racing.spec.ts:9:9 › uk: editorial pages at 1440px retain landmarks, sources and readable fallback",
+    "[desktop] › tests/browser/editorial-racing.spec.ts:9:9 › uk: editorial pages at 1920px retain landmarks, sources and readable fallback",
+    "[desktop] › tests/browser/editorial-racing.spec.ts:9:9 › uk: editorial pages at 390px retain landmarks, sources and readable fallback",
+    "[desktop] › tests/browser/storytelling.spec.ts:8:7 › en: art-led front page keeps no-result discovery honest and circuits actionable",
+    "[desktop] › tests/browser/storytelling.spec.ts:8:7 › uk: art-led front page keeps no-result discovery honest and circuits actionable",
+    "[mobile] › tests/browser/atlas-redesign.spec.ts:10:7 › en: discovery uses available archive identities and years, then submits a bounded driver search",
+    "[mobile] › tests/browser/atlas-redesign.spec.ts:10:7 › uk: discovery uses available archive identities and years, then submits a bounded driver search",
+    "[mobile] › tests/browser/editorial-overhaul.spec.ts:5:7 › en: compact catalogue and contextual cover preserve real actions",
+    "[mobile] › tests/browser/editorial-overhaul.spec.ts:5:7 › uk: compact catalogue and contextual cover preserve real actions",
+    "[mobile] › tests/browser/editorial-racing.spec.ts:9:9 › en: editorial pages at 1024px retain landmarks, sources and readable fallback",
+    "[mobile] › tests/browser/editorial-racing.spec.ts:9:9 › en: editorial pages at 1440px retain landmarks, sources and readable fallback",
+    "[mobile] › tests/browser/editorial-racing.spec.ts:9:9 › en: editorial pages at 1920px retain landmarks, sources and readable fallback",
+    "[mobile] › tests/browser/editorial-racing.spec.ts:9:9 › en: editorial pages at 390px retain landmarks, sources and readable fallback",
+    "[mobile] › tests/browser/editorial-racing.spec.ts:9:9 › uk: editorial pages at 1024px retain landmarks, sources and readable fallback",
+    "[mobile] › tests/browser/editorial-racing.spec.ts:9:9 › uk: editorial pages at 1440px retain landmarks, sources and readable fallback",
+    "[mobile] › tests/browser/editorial-racing.spec.ts:9:9 › uk: editorial pages at 1920px retain landmarks, sources and readable fallback",
+    "[mobile] › tests/browser/editorial-racing.spec.ts:9:9 › uk: editorial pages at 390px retain landmarks, sources and readable fallback",
+    "[mobile] › tests/browser/storytelling.spec.ts:8:7 › en: art-led front page keeps no-result discovery honest and circuits actionable",
+    "[mobile] › tests/browser/storytelling.spec.ts:8:7 › uk: art-led front page keeps no-result discovery honest and circuits actionable"
+  ],
+  "cause": "Existing tests expect home-season-cover fallback; current main renders a source-backed RaceCover for synthetic fixture driver. No web/UI changes in data expansion. No assertions weakened."
+}

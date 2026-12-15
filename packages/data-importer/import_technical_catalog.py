@@ -105,6 +105,9 @@ CREATE TEMP TABLE tech_stage(kind TEXT,external_id TEXT,name TEXT,locator TEXT,h
 CREATE TEMP TABLE season_tech_stage(kind TEXT,field TEXT,locator TEXT,hash TEXT,payload JSONB) ON COMMIT DROP;
 CREATE TEMP TABLE result_tech_stage(locator TEXT,hash TEXT,payload JSONB) ON COMMIT DROP;
 {stage}
+ANALYZE tech_stage;
+ANALYZE season_tech_stage;
+ANALYZE result_tech_stage;
 INSERT INTO external_identities(source_id,entity_kind,external_id)
 SELECT r.source_id,st.kind,st.external_id FROM tech_stage st CROSS JOIN tech_release r
 ON CONFLICT(source_id,entity_kind,external_id) DO NOTHING;

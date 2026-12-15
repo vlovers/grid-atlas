@@ -121,6 +121,8 @@ CREATE TEMP TABLE session_stage(race_external_id TEXT,year INTEGER,round INTEGER
  locator TEXT,content_hash TEXT,payload JSONB) ON COMMIT DROP;
 COPY session_stage FROM STDIN WITH (FORMAT csv);
 {csv_text(rows)}\\.
+ANALYZE session_subjects;
+ANALYZE session_stage;
 DO $guard$ BEGIN
  IF NOT EXISTS (SELECT 1 FROM source_releases r JOIN data_sources s ON s.id=r.source_id
   WHERE s.slug='f1db' AND r.release_tag='{RELEASE}' AND r.artifact_name='{ASSET}' AND r.sha256='{digest}')
@@ -136,20 +138,20 @@ END $guard$;
 -- Canonical identity edits must serialize with detail attachment. In particular,
 -- a result edit after resolution cannot evade its AFTER UPDATE invalidation
 -- trigger by occurring before the new detail exists. Use stable lock order.
-SELECT r.id FROM historical_races r
+SELECT count(*) FROM (SELECT r.id FROM historical_races r
  JOIN external_identities e ON e.id=r.external_identity_id
  JOIN data_sources s ON s.id=e.source_id AND s.slug='f1db'
  WHERE e.entity_kind='race' AND EXISTS
   (SELECT 1 FROM session_stage st WHERE st.race_external_id=e.external_id)
- ORDER BY r.id FOR SHARE OF r;
-SELECT rr.id FROM historical_race_results rr
+ ORDER BY r.id FOR SHARE OF r) AS locked_session_races;
+SELECT count(*) FROM (SELECT rr.id FROM historical_race_results rr
  JOIN historical_races r ON r.id=rr.race_id
  JOIN external_identities e ON e.id=r.external_identity_id
  JOIN data_sources s ON s.id=e.source_id AND s.slug='f1db'
  JOIN session_stage st ON st.collection='race-results'
   AND st.race_external_id=e.external_id AND st.display_order=rr.position_display_order
  WHERE e.entity_kind='race'
- ORDER BY rr.id FOR UPDATE OF rr;
+ ORDER BY rr.id FOR UPDATE OF rr) AS locked_session_results;
 CREATE TEMP TABLE resolved_sessions ON COMMIT DROP AS
  SELECT sr.id release_id,r.id race_id,st.collection,st.display_order,
   d.id driver_id,c.id constructor_id,rr.id canonical_result_id,st.locator,st.content_hash,st.payload,

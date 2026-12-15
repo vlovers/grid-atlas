@@ -88,9 +88,9 @@ def main():
     # Hold the actual importer's canonical locks between resolution and insert.
     # A second PostgreSQL connection must fail its curated identity edit on lock
     # timeout; after the importer commits that same edit must invalidate detail.
-    marker = 'ORDER BY rr.id FOR UPDATE OF rr;'
+    marker = 'CREATE TEMP TABLE resolved_sessions ON COMMIT DROP AS'
     assert marker in subset
-    concurrent = subset.replace(marker, marker + '\nSELECT pg_sleep(4) /* race_session_lock_probe */;', 1)
+    concurrent = subset.replace(marker, 'SELECT pg_sleep(4) /* race_session_lock_probe */;\n' + marker, 1)
     with tempfile.TemporaryFile(mode='w+') as receipt:
         process = subprocess.Popen(command, stdin=subprocess.PIPE, stdout=receipt, stderr=receipt, text=True)
         process.stdin.write(concurrent)

@@ -12,4 +12,16 @@ Each loader verifies SHA-256 against the published checksum file, validates the 
 
 `audit_silverstone_release.py --archive ... --checksums ...` checks the six named constructor IDs against the pinned archive. `packages/database/scripts/audit-lineage-manifest-identities.py FILE.json` resolves exact source/kind endpoints in an imported database without persistent changes. The separate proposed importer never verifies historical claims; independent editorial review remains mandatory.
 
-Limitations: field validation is narrower than full JSON Schema / semantic verification; race-result rows lack separate per-row provenance observations; no standings, sprint imports, layouts, chronology-to-lineage inference, legal entity reconciliation or multi-release update policy. Do not change the release pin without a new audit and reviewed reconciliation plan. Checksums prove byte agreement, not historical truth.
+Limitations: field validation is narrower than full JSON Schema / historical semantic verification. Source standings, layouts and session snapshots are imported, but historical scoring rules are not independently recomputed. No exact race chassis/model fitment, lap-by-lap source, chronology-to-lineage inference, legal entity reconciliation or multi-release upgrade policy is supplied. Do not change the release pin without a new audit and reviewed reconciliation plan. Checksums prove byte agreement, not historical truth.
+
+## Historical Data Expansion V1
+
+The pinned wrapper now also imports the canonical technical catalogue and
+seasonal entrant associations (`import_technical_catalog.py`), 19 race-session
+collections (`import_race_sessions.py`), and the explicitly unapproved primary
+technical research pilot (`import_technical_assertions.py`). Apply append-only
+migrations 0018/0019 first; `scripts/import-f1db.sh` does this automatically.
+Exact race chassis/engine-model fitment remains unknown; seasonal links must not
+be used to infer it. No new public technical API or approval state is introduced.
+
+See [measured coverage, source semantics, reproduction and limitations](../../docs/data-sources/historical-expansion-v1/README.md).
