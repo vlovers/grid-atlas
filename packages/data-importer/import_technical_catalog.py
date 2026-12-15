@@ -166,6 +166,24 @@ END $$;
 INSERT INTO historical_result_technical_associations(result_id,release_id,engine_manufacturer_id,tyre_manufacturer_id,source_locator,content_hash)
 SELECT result_id,release_id,manufacturer_id,tyre_id,locator,hash FROM resolved_results
 ON CONFLICT(result_id,release_id) DO NOTHING;
+-- Verify final persisted rows after conflict handling, including concurrent
+-- non-cooperating writers; a matching hash alone cannot certify relational data.
+DO $$ BEGIN
+ IF EXISTS (SELECT 1 FROM tech_stage st CROSS JOIN tech_release r
+ JOIN external_identities e ON e.source_id=r.source_id AND e.entity_kind=st.kind AND e.external_id=st.external_id
+ JOIN source_observations o ON o.external_identity_id=e.id AND o.release_id=r.id
+ WHERE o.content_hash<>st.hash) THEN RAISE EXCEPTION 'Technical final observation drift'; END IF;
+ IF EXISTS (SELECT 1 FROM resolved_seasons st JOIN historical_season_technical_associations a
+ ON a.release_id=st.release_id AND a.source_locator=st.locator
+ WHERE ROW(a.season_year,a.entrant_id,a.constructor_id,a.technical_entity_id,a.engine_manufacturer_id,a.content_hash,a.source_payload)
+ IS DISTINCT FROM ROW(st.year,st.entrant_id,st.constructor_id,st.technical_id,st.manufacturer_id,st.hash,st.payload)) THEN
+ RAISE EXCEPTION 'Season technical relational snapshot drift'; END IF;
+ IF EXISTS (SELECT 1 FROM resolved_results st JOIN historical_result_technical_associations a
+ ON a.release_id=st.release_id AND a.result_id=st.result_id
+ WHERE ROW(a.engine_manufacturer_id,a.tyre_manufacturer_id,a.chassis_id,a.engine_id,a.source_locator,a.content_hash)
+ IS DISTINCT FROM ROW(st.manufacturer_id,st.tyre_id,NULL::bigint,NULL::bigint,st.locator,st.hash)) THEN
+ RAISE EXCEPTION 'Result technical relational snapshot drift'; END IF;
+END $$;
 COMMIT;
 """
 
