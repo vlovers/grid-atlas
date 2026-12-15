@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "driver_id": "john-surtees",
+  "locale": "en",
+  "title": "John Surtees — champion on two wheels and four",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "surtees-f1hof",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/John_Surtees.html",
+      "title": "John Surtees — Hall of Fame (HALL OF FAME - 1964)",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "surtees-f1-double",
+      "source_url": "https://www.formula1.com/en/latest/article/50-years-on-john-surtees-on-his-unique-bike-car-double.60TDlv4eb6RlRED1Vb8DYb",
+      "title": "50 years on - John Surtees on his unique bike-car double",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "surtees-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/august-2012/65/1964-john-surtees",
+      "title": "1964: John Surtees",
+      "publisher": "Motor Sport Magazine",
+      "author": "Alan Henry",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    },
+    {
+      "source_id": "surtees-racefans",
+      "source_url": "https://www.racefans.net/whos-who/whos-who-s/john-surtees/",
+      "title": "John Surtees",
+      "publisher": "RaceFans",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "racefans"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "john-surtees-v3-origins",
+      "topic": "early_career",
+      "statement": "F1DB records John Surtees as born in Tatsfield, United Kingdom, on 11 February 1934. The Formula 1 Hall of Fame profile says he grew up around motorcycles, brought up in the sport by his father, and that he raced for Norton and then MV Agusta, winning seven motorcycle world titles. RaceFans notes that those titles came before his Formula 1 debut in 1960.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers record id=john-surtees: dateOfBirth, placeOfBirth; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1hof",
+          "locator": "Opening paragraphs: raised around bikes by his father; Norton then MV Agusta; seven world titles",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraph 2: motorcycle world titles came before his 1960 F1 debut",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-cars",
+      "topic": "early_career",
+      "statement": "Surtees had not planned to race cars. The Formula 1 website's anniversary article explains that MV Agusta restricted his motorcycle programme, and Ken Tyrrell entered him in a Goodwood car race where he took pole and finished second to Jim Clark. He raced both bikes and cars in 1960, then accepted Colin Chapman's offer of the number-one seat at Lotus.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "surtees-f1-double",
+          "locator": "Paragraphs 21-23: MV Agusta restrictions, Ken Tyrrell and Goodwood, 1960 bikes and cars, Chapman's Lotus offer",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-early-f1",
+      "topic": "teams_seasons",
+      "statement": "F1DB's first Surtees race is the 1960 Monaco Grand Prix for Lotus, and he started from pole at the Portuguese Grand Prix that season. He took four Lotus entries, 12th place in the standings and 6 points. RaceFans says he left Lotus rather than play second driver to Jim Clark and moved to a Yeoman Credit-run Cooper. F1DB shows Cooper in 1961 (12th, 4 points) and Lola in 1962 (fourth, 19 points).",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1960 race result (raceId 86 = Monaco 1960) and 1960-1962 constructorId/standings; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraphs 2-3: Lotus debut at Monaco, left rather than be second driver to Clark, Yeoman Credit Cooper",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-ferrari-hire",
+      "topic": "teams_seasons",
+      "statement": "The Hall of Fame profile says Enzo Ferrari hired Surtees for 1963. His first Ferrari win came at the Nürburgring that year, as F1DB and RaceFans both record. He took pole at Monza as well and finished fourth in the 1963 standings with 22 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1963 race results (win raceId 117 Germany, pole raceId 118 Italy) and standings; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1hof",
+          "locator": "Paragraph on Ferrari: hired by Enzo Ferrari for 1963",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraph 3: found success at Ferrari from 1963, first win at the Nürburgring",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-title-1964",
+      "topic": "championships",
+      "statement": "Surtees won the 1964 world championship with Ferrari by a single point: 40 to Graham Hill's 39 in F1DB, with Jim Clark third on 32. His wins that year were in Germany and Italy. Motor Sport's Alan Henry and RaceFans both record the one-point margin, and the Formula 1 website calls him the first and only person to win world championships on both two and four wheels.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1964 seasons-driver-standings and winning race results; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-motorsport",
+          "locator": "Paragraph 10: won the 1964 championship by one point",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraphs 4-5: 1964 title, two wins",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1-double",
+          "locator": "Introduction: first and only to win world championships on two and four wheels",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-mexico-1964",
+      "topic": "key_events",
+      "statement": "The title was decided at the 1964 Mexican Grand Prix. The Formula 1 website's account says Surtees started fourth, was 13th after the first lap and passed Graham Hill and Lorenzo Bandini after they collided at the hairpin. Jim Clark's leading Lotus then lost its engine less than two laps from the finish and Surtees took second place. F1DB lists Surtees second from fourth on the grid and Clark classified fifth with an engine retirement.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1964 Mexican Grand Prix (raceId 131) results for Surtees and Clark; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1-double",
+          "locator": "Paragraphs 13-17: start fourth, 13th after lap one, Hill/Bandini collision, Clark's engine failure, second place",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-ferrari-exit",
+      "topic": "key_events",
+      "statement": "After a 1965 season ending fifth with 17 points, Surtees left Ferrari in 1966. The Hall of Fame profile and RaceFans both cite a dispute with team manager Eugenio Dragoni, and Alan Henry in Motor Sport says Dragoni used Surtees's injuries from a Can-Am Lola crash as the excuse to push him out. F1DB shows a Belgian Grand Prix win for Ferrari in 1966 and a win in Mexico for Cooper that year, which left him runner-up with 28 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1965-1966 standings and 1966 winning race results (raceIds 143 and 150) with constructorIds; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1hof",
+          "locator": "Paragraph on leaving Ferrari: dispute with Eugenio Dragoni",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraph 6: Mosport 1965 crash, left Ferrari in 1966 after Dragoni dispute",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-motorsport",
+          "locator": "Paragraph 10: Dragoni used crash injuries as the excuse to push him out",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-honda",
+      "topic": "teams_seasons",
+      "statement": "Surtees drove for Honda in 1967 and 1968. His 1967 Italian Grand Prix win at Monza, by a nose over Jack Brabham according to RaceFans, was the last of his six victories. He finished that season fourth with 20 points, then eighth in 1968 with 12 points, taking pole at Monza in 1968.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1967 win (raceId 159, constructorId=honda), Brabham second, 1967-1968 standings, 1968 pole raceId 170; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraph 7: Honda's new F1 team, won at Monza by a nose over Jack Brabham",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-own-team",
+      "topic": "teams_seasons",
+      "statement": "F1DB lists Surtees with BRM in 1969 (10 entries, 11th place, 6 points), then briefly with McLaren in 1970 before entries for his own Surtees team from 1970 to 1972. RaceFans says the BRM year brought one podium, that he built his own team after running a McLaren M7C, and that he stepped back from driving in 1972 while the team competed for six more years.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1969-1972 race results by constructorId (brm, mclaren, surtees) and 1969 standing; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraph 8: BRM year, McLaren M7C, own team, stepped back from driving in 1972, team raced six more years",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-totals",
+      "topic": "key_events",
+      "statement": "F1DB credits Surtees with 111 starts, six wins, eight pole positions, 11 fastest laps and 24 podiums. The wins were Germany in 1963 and 1964, Italy in 1964, Belgium in 1966 (all Ferrari), Mexico in 1966 (Cooper) and Italy in 1967 (Honda).",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers totals and all positionNumber=1 race results with constructorId; see assertions/john-surtees.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-legacy",
+      "topic": "significance",
+      "statement": "The Formula 1 Hall of Fame profile presents Surtees as the only man to win world championships on both motorcycles and Formula 1 cars, and says that after retiring he worked for the Henry Surtees Foundation following the death of his son in 2009. F1DB records his death on 10 March 2017.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "surtees-f1hof",
+          "locator": "Opening and final paragraphs: only champion on both motorcycles and cars; Henry Surtees Foundation after 2009",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1-double",
+          "locator": "Introduction: first, and to date only, world champion on two and four wheels",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "drivers record: dateOfDeath; see assertions/john-surtees.json",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Motorcycles first",
+      "claim_ids": [
+        "john-surtees-v3-origins"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Road to Formula 1",
+      "claim_ids": [
+        "john-surtees-v3-cars",
+        "john-surtees-v3-early-f1"
+      ]
+    },
+    {
+      "section_id": "ferrari",
+      "title": "Ferrari and the 1964 title",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-hire",
+        "john-surtees-v3-title-1964",
+        "john-surtees-v3-mexico-1964"
+      ]
+    },
+    {
+      "section_id": "after-ferrari",
+      "title": "Leaving Ferrari, Honda and the Surtees team",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-exit",
+        "john-surtees-v3-honda",
+        "john-surtees-v3-own-team"
+      ]
+    },
+    {
+      "section_id": "record",
+      "title": "Record",
+      "claim_ids": [
+        "john-surtees-v3-totals"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Legacy",
+      "claim_ids": [
+        "john-surtees-v3-legacy"
+      ]
+    }
+  ],
+  "gaps": [
+    "No fetched source states Surtees's driving style as such; driving-style coverage is omitted rather than inferred.",
+    "Points arithmetic differs by source: RaceFans mentions a 41-point total for Graham Hill before dropped scores, while F1DB counts 39; the dossier follows F1DB and states only the one-point margin, which both agree on.",
+    "Hall of Fame and RaceFans details were read through an automated fetch summary, not a human page read; paragraph locators for those pages follow the summary's numbering and need review. The Motor Sport page was not read for the Mexico finale.",
+    "The seven motorcycle titles are cited to the Hall of Fame profile only; a second publisher for the exact count (and class breakdown) has not been read.",
+    "Which car or chassis Surtees used at Honda and in 1970 McLaren/Surtees transition is not drafted beyond the F1DB constructor ids."
+  ],
+  "media": []
+}

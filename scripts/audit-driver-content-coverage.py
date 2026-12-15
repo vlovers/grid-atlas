@@ -53,7 +53,7 @@ def scan_dossiers():
     """driver_id -> locale -> {claims, sources, groups, status, sections, words, path}."""
     found = defaultdict(lambda: defaultdict(list))
     patterns = [ED.glob("dossiers/*.json"), ED.glob("biography-expansion-batch-2/dossiers/*.json"),
-                ED.glob("pilots/*/*.dossier.json"), ED.glob("drivers/dossiers/*.json")]
+                ED.glob("pilots/*/*.dossier.json"), ED.glob("drivers/*/dossiers/*.json")]
     for gen in patterns:
         for p in sorted(gen):
             try:
@@ -113,7 +113,7 @@ def scan_manuscripts():
     for p in ED.glob("biography-expansion-batch-2/manuscripts/*.md"):
         drv, loc = p.name[:-3].rsplit(".", 1)
         out[drv].add(loc)
-    for p in ED.glob("drivers/manuscripts/*.md"):
+    for p in ED.glob("drivers/*/manuscripts/*.md"):
         drv, loc = p.name[:-3].rsplit(".", 1)
         out[drv].add(loc)
     return out

@@ -1,0 +1,792 @@
+{
+  "assertions": [
+    {
+      "id": "ronnie-peterson-birth",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-origins"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "ronnie-peterson"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1944-02-14",
+          "Örebro"
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1970-march",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-path"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1970,
+        "constructorId": "march"
+      },
+      "select": "count",
+      "expected": 9
+    },
+    {
+      "id": "ronnie-peterson-1971-standing",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-march",
+        "ronnie-peterson-v3-legacy"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1971
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2,
+          33
+        ]
+      ]
+    },
+    {
+      "id": "jackie-stewart-1971-standing",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-march"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jackie-stewart",
+        "year": 1971
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          62
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1971-seconds",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-march"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1971,
+        "positionNumber": 2
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          3
+        ],
+        [
+          6
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1971-podiums",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-march"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1971,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": "count",
+      "expected": 5
+    },
+    {
+      "id": "ronnie-peterson-1971-march",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-march"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1971,
+        "constructorId": "march"
+      },
+      "select": "count",
+      "expected": 11
+    },
+    {
+      "id": "italian-gp-1971-top-two",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-march"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1971,
+        "round": 9,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "peter-gethin",
+          1
+        ],
+        [
+          "ronnie-peterson",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "races-1971-italy",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-march"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1971,
+        "round": 9
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "italy"
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1972-standing",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-march"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1972
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          9
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1973-wins",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lotus73"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1973,
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          8,
+          "lotus"
+        ],
+        [
+          12,
+          "lotus"
+        ],
+        [
+          13,
+          "lotus"
+        ],
+        [
+          15,
+          "lotus"
+        ]
+      ]
+    },
+    {
+      "id": "races-1973-france",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lotus73"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1973,
+        "round": 8
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "france"
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1973-poles",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lotus73"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1973,
+        "gridPositionNumber": 1
+      },
+      "select": "distinct_races",
+      "expected": 9
+    },
+    {
+      "id": "ronnie-peterson-1973-standing",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lotus73"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1973
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          3,
+          52
+        ]
+      ]
+    },
+    {
+      "id": "final-1973-top-two",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lotus73"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1973,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "jackie-stewart",
+          1
+        ],
+        [
+          "emerson-fittipaldi",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1974-wins",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lotus74"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1974,
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          6,
+          "lotus"
+        ],
+        [
+          9,
+          "lotus"
+        ],
+        [
+          13,
+          "lotus"
+        ]
+      ]
+    },
+    {
+      "id": "races-1974-monaco",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lotus74"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1974,
+        "round": 6
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "monaco"
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1974-standing",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lotus74"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1974
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          5,
+          35
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1975-standing",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lean"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1975
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          13,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1975-wins",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lean"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1975,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "ronnie-peterson-1976-win",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lean"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1976,
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          13,
+          "march"
+        ]
+      ]
+    },
+    {
+      "id": "races-1976-italy",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lean"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1976,
+        "round": 13
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "italy"
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1977-tyrrell",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lean"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1977,
+        "constructorId": "tyrrell"
+      },
+      "select": "count",
+      "expected": 17
+    },
+    {
+      "id": "ronnie-peterson-1977-standing",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-lean"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1977
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          14,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1978-wins",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-y1978"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1978,
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          3,
+          "lotus"
+        ],
+        [
+          12,
+          "lotus"
+        ]
+      ]
+    },
+    {
+      "id": "races-1978-south-africa",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-y1978"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1978,
+        "round": 3
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "south-africa"
+        ]
+      ]
+    },
+    {
+      "id": "races-1978-austria",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-y1978"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1978,
+        "round": 12
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "austria"
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1978-standing",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-y1978",
+        "ronnie-peterson-v3-legacy"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1978
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2,
+          51
+        ]
+      ]
+    },
+    {
+      "id": "mario-andretti-1978-standing",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-y1978"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "mario-andretti",
+        "year": 1978
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          64
+        ]
+      ]
+    },
+    {
+      "id": "mario-andretti-1978-lotus",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-chapman"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mario-andretti",
+        "year": 1978,
+        "constructorId": "lotus"
+      },
+      "select": "distinct_races",
+      "expected": 16
+    },
+    {
+      "id": "emerson-fittipaldi-1973-lotus",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-chapman",
+        "ronnie-peterson-v3-lotus73"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "emerson-fittipaldi",
+        "year": 1973,
+        "constructorId": "lotus"
+      },
+      "select": "distinct_races",
+      "expected": 15
+    },
+    {
+      "id": "ronnie-peterson-1973-lotus",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-chapman"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1973,
+        "constructorId": "lotus"
+      },
+      "select": "distinct_races",
+      "expected": 15
+    },
+    {
+      "id": "ronnie-peterson-1978-lotus",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-chapman"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1978,
+        "constructorId": "lotus"
+      },
+      "select": "distinct_races",
+      "expected": 14
+    },
+    {
+      "id": "ronnie-peterson-death",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-monza78"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "ronnie-peterson"
+      },
+      "select": [
+        "dateOfDeath"
+      ],
+      "expected": [
+        [
+          "1978-09-11"
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-1978-monza",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-monza78"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ronnie-peterson",
+        "year": 1978,
+        "round": 14
+      },
+      "select": [
+        "reasonRetired"
+      ],
+      "expected": [
+        [
+          "Fatal collision"
+        ]
+      ]
+    },
+    {
+      "id": "races-1978-monza",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-monza78"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1978,
+        "round": 14
+      },
+      "select": [
+        "grandPrixId",
+        "date"
+      ],
+      "expected": [
+        [
+          "italy",
+          "1978-09-10"
+        ]
+      ]
+    },
+    {
+      "id": "ronnie-peterson-totals",
+      "driver_id": "ronnie-peterson",
+      "claim_ids": [
+        "ronnie-peterson-v3-legacy"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "ronnie-peterson"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPodiums",
+        "totalPolePositions",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          123,
+          10,
+          26,
+          14,
+          0
+        ]
+      ]
+    }
+  ]
+}

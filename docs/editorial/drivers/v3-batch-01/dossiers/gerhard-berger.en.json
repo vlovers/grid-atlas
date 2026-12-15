@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "driver_id": "gerhard-berger",
+  "locale": "en",
+  "title": "Gerhard Berger — ten wins across Benetton, Ferrari and McLaren",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "mclaren-heritage",
+      "source_url": "https://www.mclaren.com/racing/heritage/driver/gerhard-berger/",
+      "title": "Gerhard Berger — McLaren heritage driver profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "honda-profile",
+      "source_url": "https://global.honda/en/F1/driver/GerhardBerger/",
+      "title": "Gerhard Berger — Honda F1 driver profile",
+      "publisher": "Honda Motor Co.",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "honda"
+    },
+    {
+      "source_id": "autosport-imola-1989",
+      "source_url": "https://www.autosport.com/f1/news/the-story-of-bergers-1989-imola-crash-5103171/5103171/",
+      "title": "The story of Berger's 1989 Imola crash",
+      "publisher": "Autosport",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    },
+    {
+      "source_id": "autosport-ferrari-story",
+      "source_url": "https://www.autosport.com/f1/news/how-a-maranello-favourite-went-out-on-a-high-5114213/5114213/",
+      "title": "How a Maranello favourite went out on a high",
+      "publisher": "Autosport",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "gerhard-berger-birth",
+      "topic": "birth",
+      "statement": "Gerhard Berger was born in Wörgl, Austria, on 27 August 1959, according to F1DB. McLaren's heritage profile prints the same date in its statistics box.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "Drivers record: dateOfBirth, placeOfBirth, nationalityCountryId; exact driverId=gerhard-berger; see assertions/gerhard-berger.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Statistics box: born 27 August 1959",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gerhard-berger-early-career",
+      "topic": "early_career",
+      "statement": "McLaren's profile says Berger came to Formula 1 with Formula 3 and touring-car experience and was the son of an Austrian haulage contractor. He made his Formula 1 debut in the summer of 1984 in an ATS-BMW at the Österreichring, his home race; F1DB lists four starts for ATS that season, the first in Austria.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1984 rows: constructorId=ats-wheels, four races, round 12 Austria first; exact driverId=gerhard-berger; see assertions/gerhard-berger.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Biography paragraph on early career: F3 and touring cars, haulage contractor father, 1984 ATS-BMW debut at the Österreichring",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gerhard-berger-arrows-benetton",
+      "topic": "teams_seasons",
+      "statement": "Berger drove for Arrows-BMW in 1985 and moved to Benetton-BMW for 1986. At Benetton he won the Mexican Grand Prix and ended the season seventh with 17 points, and he secured a three-year Ferrari contract.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1985 constructorId=arrows; 1986 Mexico positionNumber=1 constructorId=benetton; 1986 final standings; exact driverId=gerhard-berger; see assertions/gerhard-berger.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Biography paragraph on 1985 and 1986: Arrows-BMW, Benetton-BMW, Mexican GP win, three-year Ferrari contract",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gerhard-berger-ferrari-first",
+      "topic": "teams_seasons",
+      "statement": "At Ferrari from 1987 Berger won the Japanese Grand Prix at Suzuka and the Australian Grand Prix at Adelaide, both from pole, then the 1988 Italian Grand Prix at Monza and the 1989 Portuguese Grand Prix. McLaren's profile calls the Monza win lucky and notes that he was the only non-McLaren winner of 1988. Autosport records him calling the F1/87 his favourite car. His standings were fifth, third and seventh across the three seasons.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1987-1989 constructorId=ferrari positionNumber=1 rows with polePosition; final standings 1987-1989; exact driverId=gerhard-berger; see assertions/gerhard-berger.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Biography paragraphs on 1987 to 1989: Suzuka and Adelaide wins, lucky Monza win 1988, only non-McLaren winner",
+          "supports": true
+        },
+        {
+          "source_id": "autosport-ferrari-story",
+          "locator": "Ferrari paragraphs: joined Ferrari for 1987, F1/87 favourite car, Suzuka and Adelaide",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gerhard-berger-imola-1989",
+      "topic": "key_events",
+      "statement": "At the 1989 San Marino Grand Prix Berger crashed at Tamburello after starting fifth, and his Ferrari burst into flames. Autosport reports that he was unconscious for about three minutes and was treated for second-degree burns to his hands, a bruised collar bone and a cracked rib, and that marshals extinguished the fire quickly. The race was won by Ayrton Senna, and Berger returned later that season to win in Portugal.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1989 San Marino GP row: gridPositionNumber=5, DNF, reasonRetired=Accident; race winner; 1989 Portugal win; exact driverId=gerhard-berger; see assertions/gerhard-berger.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "autosport-imola-1989",
+          "locator": "The Accident, Impact and fire, Medical response and Injuries sections: Tamburello crash, fire, three minutes unconscious, injury list; Butterfly Effect section: Senna won",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gerhard-berger-mclaren",
+      "topic": "teams_seasons",
+      "statement": "For 1990 Berger joined the Honda-powered McLaren team, succeeding Alain Prost as team-mate to Ayrton Senna. He finished fourth in 1990, fourth in 1991 and fifth in 1992. After a winless 1990 he won the 1991 Japanese Grand Prix, and in 1992 he won in Canada and Australia.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1990-1992 constructorId=mclaren rows; positionNumber=1 rows; final standings; exact driverId=gerhard-berger; see assertions/gerhard-berger.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Biography paragraph on 1990: succeeded Alain Prost as Senna's team-mate; statistics box: McLaren span 1990 to 1992",
+          "supports": true
+        },
+        {
+          "source_id": "honda-profile",
+          "locator": "Career section: 1990 no win, 1991 Japanese GP win, 1992 wins in Canada and Australia; Profile section: finishing positions 4th, 4th, 5th",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gerhard-berger-senna",
+      "topic": "key_events",
+      "statement": "Berger spent three seasons at McLaren as Senna's team-mate and, in McLaren's words, became one of his closest friends. Honda's profile says that at the 1991 Japanese Grand Prix Senna, leading on the final lap, deliberately let him take the win. Autosport quotes Berger as saying the team was effectively Senna's, and that this fed his decision to go back to Ferrari.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1991 Japanese GP row: positionNumber=1, constructorId=mclaren; exact driverId=gerhard-berger; see assertions/gerhard-berger.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Biography paragraph on 1990-92: closest friends with Ayrton",
+          "supports": true
+        },
+        {
+          "source_id": "honda-profile",
+          "locator": "Career section, 1991 paragraph: Senna deliberately let Berger win in Japan",
+          "supports": true
+        },
+        {
+          "source_id": "autosport-ferrari-story",
+          "locator": "Senna and McLaren paragraphs: team effectively Senna's team, reason for returning to Ferrari",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gerhard-berger-ferrari-return",
+      "topic": "teams_seasons",
+      "statement": "Berger returned to Ferrari for 1993 to 1995. His only win of that spell was the 1994 German Grand Prix, from pole position; Autosport describes it as a win helped by attrition. He finished eighth in 1993, third in 1994 with 41 points and sixth in 1995.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1993-1995 constructorId=ferrari rows; 1994 Germany positionNumber=1 with polePosition=true; final standings; exact driverId=gerhard-berger; see assertions/gerhard-berger.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "autosport-ferrari-story",
+          "locator": "Ferrari paragraph on second spell: only win Germany 1994, by attrition",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gerhard-berger-benetton-return",
+      "topic": "key_events",
+      "statement": "Berger went back to Benetton after swapping places with Michael Schumacher at the end of 1995. He was sixth in 1996 and fifth in 1997. In 1997 he missed three races after sinus surgery, then won the German Grand Prix from pole shortly after his father died in a light-aircraft accident; Autosport says he called it his best race.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1996-1997 constructorId=benetton rows; 14 starts in 1997; 1997 Germany positionNumber=1 with polePosition=true; exact driverId=gerhard-berger; see assertions/gerhard-berger.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "autosport-ferrari-story",
+          "locator": "1997 German Grand Prix paragraphs: swap with Schumacher, sinus surgery and missed races, father's death, pole and win, best race",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Biography paragraphs: two years at Benetton-Renault; last win at Hockenheim 1997 days after his father died in a light-aircraft accident",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gerhard-berger-style",
+      "topic": "driving_style",
+      "statement": "Honda's profile describes Berger as known for a spectacular driving style and a charismatic personality, and says his approachable manner made him especially popular with Japanese fans. This is an attributed description from a former engine partner, not a measured claim.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "honda-profile",
+          "locator": "Introduction, paragraphs 1 and 2: spectacular driving style, charismatic personality, popularity among Japanese fans",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gerhard-berger-final-race",
+      "topic": "key_events",
+      "statement": "Berger had already decided to retire at the end of 1997. Autosport says his last race, the European Grand Prix at Jerez, ended with fourth place within two seconds of winner Mika Häkkinen. F1DB lists no Berger races after 1997.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1997 round 17 Europe: positionNumber=4; no race rows after 1997; exact driverId=gerhard-berger; see assertions/gerhard-berger.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "autosport-ferrari-story",
+          "locator": "Retirement paragraphs: decision to retire, fourth at Jerez within two seconds of Häkkinen",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gerhard-berger-career-totals",
+      "topic": "significance",
+      "statement": "F1DB credits Berger with 210 starts, 10 wins, 48 podiums, 12 pole positions, 21 fastest laps, one grand slam and 385 points; his best championship finish was third. His ten wins split five with Ferrari, three with McLaren and two with Benetton. Both McLaren's profile and F1DB give 210 Grands Prix and 10 wins.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "Drivers record career totals; positionNumber=1 rows by constructorId; exact driverId=gerhard-berger; see assertions/gerhard-berger.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Statistics box: 210 Grands Prix, 10 wins",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Origins and debut",
+      "claim_ids": [
+        "gerhard-berger-birth",
+        "gerhard-berger-early-career"
+      ]
+    },
+    {
+      "section_id": "early-teams",
+      "title": "Arrows and Benetton, 1985–1986",
+      "claim_ids": [
+        "gerhard-berger-arrows-benetton"
+      ]
+    },
+    {
+      "section_id": "ferrari",
+      "title": "First Ferrari spell, 1987–1989",
+      "claim_ids": [
+        "gerhard-berger-ferrari-first",
+        "gerhard-berger-imola-1989"
+      ]
+    },
+    {
+      "section_id": "mclaren",
+      "title": "McLaren-Honda, 1990–1992",
+      "claim_ids": [
+        "gerhard-berger-mclaren"
+      ]
+    },
+    {
+      "section_id": "rivalry",
+      "title": "Team-mate of Ayrton Senna",
+      "claim_ids": [
+        "gerhard-berger-senna"
+      ]
+    },
+    {
+      "section_id": "return",
+      "title": "Return to Ferrari and Benetton, 1993–1997",
+      "claim_ids": [
+        "gerhard-berger-ferrari-return",
+        "gerhard-berger-benetton-return"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Attributed description of his style",
+      "claim_ids": [
+        "gerhard-berger-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Final race and legacy",
+      "claim_ids": [
+        "gerhard-berger-final-race",
+        "gerhard-berger-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Result of the 1984 Austrian Grand Prix debut: McLaren's profile says he did not finish, whereas F1DB lists a classified 12th place; the claim therefore states no result.",
+    "McLaren's profile describes 1989 as a poor season, which does not match F1DB (seventh, one win); that wording was not used.",
+    "Honda's profile contradicts itself on a 1990 Japanese Grand Prix win; F1DB and its own career section show none, so only 1991 is claimed.",
+    "Autosport's Ferrari article does not name Hockenheim for the 1994 win; the venue rests on F1DB's race identifier.",
+    "Family detail (haulage contractor) and the pre-F1 category results rest on one source and need a second.",
+    "Source passages were read through an automated fetch tool, so verbatim quotation was avoided; human passage review is required."
+  ],
+  "media": []
+}

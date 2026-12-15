@@ -1,0 +1,739 @@
+{
+  "assertions": [
+    {
+      "id": "stirling-moss-birth-death",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-origins",
+        "stirling-moss-v3-legacy"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "stirling-moss"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth",
+        "dateOfDeath"
+      ],
+      "expected": [
+        [
+          "1929-09-17",
+          "West Kensington",
+          "2020-04-12"
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1951-hwm",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-path"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1951
+      },
+      "select": [
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "hwm"
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1952-era",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-path"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1952,
+        "constructorId": "era"
+      },
+      "select": "count",
+      "expected": 3
+    },
+    {
+      "id": "stirling-moss-1952-connaught",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-path"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1952,
+        "constructorId": "connaught"
+      },
+      "select": "count",
+      "expected": 1
+    },
+    {
+      "id": "stirling-moss-1953-cooper",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-path"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1953,
+        "constructorId": "cooper"
+      },
+      "select": "count",
+      "expected": 3
+    },
+    {
+      "id": "stirling-moss-1954-spa",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-mercedes"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1954,
+        "round": 3
+      },
+      "select": [
+        "constructorId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "maserati",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "belgian-gp-1954-round",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-mercedes"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1954,
+        "round": 3
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "belgium"
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1955-mercedes",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-mercedes"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1955,
+        "constructorId": "mercedes"
+      },
+      "select": "distinct_races",
+      "expected": 6
+    },
+    {
+      "id": "stirling-moss-1955-all-races",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-mercedes"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1955
+      },
+      "select": "distinct_races",
+      "expected": 6
+    },
+    {
+      "id": "stirling-moss-1955-standing",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-mercedes"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1955
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2,
+          23
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1955-british-gp",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-mercedes"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1955,
+        "round": 6
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "mercedes"
+        ]
+      ]
+    },
+    {
+      "id": "fangio-1955-mercedes",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-mercedes"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "juan-manuel-fangio",
+        "year": 1955,
+        "constructorId": "mercedes",
+        "round": 6
+      },
+      "select": "count",
+      "expected": 1
+    },
+    {
+      "id": "fangio-1955-champion",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-mercedes",
+        "stirling-moss-v3-vanwall"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "juan-manuel-fangio",
+        "year": [
+          1955,
+          1956,
+          1957
+        ],
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 3
+    },
+    {
+      "id": "stirling-moss-1957-wins",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-vanwall"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1957,
+        "positionNumber": 1,
+        "constructorId": "vanwall"
+      },
+      "select": [
+        "round",
+        "sharedCar"
+      ],
+      "expected": [
+        [
+          5,
+          true
+        ],
+        [
+          7,
+          false
+        ],
+        [
+          8,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1957-standing",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-vanwall"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1957
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1956-standing",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-vanwall"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1956
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1958-wins",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-title58"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1958,
+        "positionNumber": 1
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          9
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1958-standing",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-title58"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1958
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2,
+          41
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1958-standing",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-title58",
+        "stirling-moss-v3-portugal"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1958
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          42
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1958-wins",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-title58"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1958,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 1
+    },
+    {
+      "id": "stirling-moss-1958-portugal",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-portugal"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1958,
+        "round": 9
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1958-portugal",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-portugal"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1958,
+        "round": 9
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1959-teams",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-independent"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1959
+      },
+      "select": [
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "cooper"
+        ],
+        [
+          "cooper"
+        ],
+        [
+          "cooper"
+        ],
+        [
+          "cooper"
+        ],
+        [
+          "cooper"
+        ],
+        [
+          "cooper"
+        ],
+        [
+          "brm"
+        ],
+        [
+          "brm"
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1960-teams",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-independent"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1960
+      },
+      "select": [
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "lotus"
+        ],
+        [
+          "lotus"
+        ],
+        [
+          "lotus"
+        ],
+        [
+          "lotus"
+        ],
+        [
+          "lotus"
+        ],
+        [
+          "cooper"
+        ],
+        [
+          "cooper"
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1961-teams",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-independent"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1961
+      },
+      "select": [
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "lotus"
+        ],
+        [
+          "lotus"
+        ],
+        [
+          "lotus"
+        ],
+        [
+          "lotus"
+        ],
+        [
+          "lotus"
+        ],
+        [
+          "lotus"
+        ],
+        [
+          "lotus"
+        ],
+        [
+          "lotus"
+        ],
+        [
+          "ferguson"
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1959-wins",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-independent"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1959,
+        "positionNumber": 1
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-1959-poles",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-independent"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1959,
+        "gridPositionNumber": 1
+      },
+      "select": "distinct_races",
+      "expected": 4
+    },
+    {
+      "id": "stirling-moss-1960-poles",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-independent"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1960,
+        "gridPositionNumber": 1
+      },
+      "select": "distinct_races",
+      "expected": 4
+    },
+    {
+      "id": "stirling-moss-1959-1961-standings",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-independent"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": [
+          1959,
+          1960,
+          1961
+        ],
+        "positionNumber": 3
+      },
+      "select": "count",
+      "expected": 3
+    },
+    {
+      "id": "stirling-moss-1955-1958-standings",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-legacy"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": [
+          1955,
+          1956,
+          1957,
+          1958
+        ],
+        "positionNumber": 2
+      },
+      "select": "count",
+      "expected": 4
+    },
+    {
+      "id": "stirling-moss-1961-wins",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-monaco61"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1961,
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "constructorId",
+        "gridPositionNumber"
+      ],
+      "expected": [
+        [
+          1,
+          "lotus",
+          1
+        ],
+        [
+          6,
+          "lotus",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "stirling-moss-after-1961",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-crash"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": [
+          1962,
+          1963,
+          1964
+        ]
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "stirling-moss-career-totals",
+      "driver_id": "stirling-moss",
+      "claim_ids": [
+        "stirling-moss-v3-legacy"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "stirling-moss"
+      },
+      "select": [
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalPodiums",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          16,
+          16,
+          24,
+          0
+        ]
+      ]
+    }
+  ]
+}
