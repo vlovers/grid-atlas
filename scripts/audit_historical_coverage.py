@@ -23,6 +23,7 @@ except ModuleNotFoundError as exc:
 STATES = ('missing', 'null', 'empty_string', 'empty_array', 'empty_object', 'false', 'true', 'zero', 'value')
 REFERENCES = {
     'driverId': ('f1db-drivers', 'id'),
+    'parentDriverId': ('f1db-drivers', 'id'),
     'constructorId': ('f1db-constructors', 'id'),
     'parentConstructorId': ('f1db-constructors', 'id'),
     'entrantId': ('f1db-entrants', 'id'),
@@ -35,6 +36,7 @@ REFERENCES = {
     'chassisId': ('f1db-chassis', 'id'),
     'tyreManufacturerId': ('f1db-tyre-manufacturers', 'id'),
     'countryId': ('f1db-countries', 'id'),
+    'countryOfBirthCountryId': ('f1db-countries', 'id'),
     'nationalityCountryId': ('f1db-countries', 'id'),
     'secondNationalityCountryId': ('f1db-countries', 'id'),
     'continentId': ('f1db-continents', 'id'),
@@ -97,7 +99,10 @@ def load_collections(archive):
                 continue
             rows = json.loads(bundle.read(member))
             if isinstance(rows, list):
-                result[Path(member.filename).stem] = rows
+                key = Path(member.filename).stem
+                if key in result:
+                    raise ValueError(f'Duplicate collection: {key}')
+                result[key] = rows
     return result
 
 
@@ -168,6 +173,7 @@ def check_quality(collections):
                     findings.append({'severity': 'error', 'check': 'invalid_year_range', 'collection': name, 'key': record_key(row, index)})
     unmapped = sorted({field for rows in collections.values() for row in rows if isinstance(row, dict)
                        for field in row if field.endswith('Id') and field not in REFERENCES})
+    findings.extend(check_consistency(collections))
     return {'references': references, 'unmapped_reference_fields': unmapped, 'findings': findings,
             'not_checked': ['Independent historical truth and row-level primary citations',
                             'Recomputation of changing championship/drop-score rules',
@@ -176,8 +182,112 @@ def check_quality(collections):
                             'Engine/chassis inferred from constructor or season alone']}
 
 
-def build_report(collections, digest, *, matrix=None, expanded_fields=None):
+def nested_states(value, prefix='', *, wildcard=False):
+    """Describe every nested value without treating missing array items as zero."""
+    output = {}
+    if isinstance(value, dict):
+        for key, item in value.items():
+            path = prefix + '/' + key.replace('~', '~0').replace('/', '~1')
+            if prefix:
+                output.setdefault(path, []).append(state(item))
+            for child, states in nested_states(item, path, wildcard=wildcard).items():
+                output.setdefault(child, []).extend(states)
+    elif isinstance(value, list):
+        for index, item in enumerate(value):
+            path = prefix + '/' + ('*' if wildcard else str(index))
+            output.setdefault(path, []).append(state(item))
+            for child, states in nested_states(item, path, wildcard=wildcard).items():
+                output.setdefault(child, []).extend(states)
+    return output
+
+
+def check_consistency(collections):
+    """Source-internal contradictions only; never rebuild historical scoring."""
+    findings = []
+    races = {r['id']: r for r in collections.get('f1db-races', []) if isinstance(r, dict) and 'id' in r}
+    layouts = {r['id']: r for r in collections.get('f1db-circuits-layouts', []) if isinstance(r, dict) and 'id' in r}
+    chassis = {r['id']: r for r in collections.get('f1db-chassis', []) if isinstance(r, dict) and 'id' in r}
+    engines = {r['id']: r for r in collections.get('f1db-engines', []) if isinstance(r, dict) and 'id' in r}
+    for name, rows in sorted(collections.items()):
+        records = [r for r in rows if isinstance(r, dict)]
+        if name.startswith('f1db-seasons-entrants') and records:
+            keys = sorted(set().union(*(r.keys() for r in records)) - {'rounds', 'roundsText', 'testDriver'})
+            counts = Counter(tuple(json.dumps(r.get(k), sort_keys=True) for k in keys) for r in records)
+            if any(n > 1 for n in counts.values()):
+                findings.append({'severity': 'error', 'check': 'duplicate_seasonal_association', 'collection': name,
+                                 'count': sum(n - 1 for n in counts.values() if n > 1)})
+        for index, row in enumerate(rows):
+            if not isinstance(row, dict):
+                continue
+            problems = []
+            race = races.get(row.get('raceId'))
+            if race:
+                for field in ('year', 'round'):
+                    if row.get(field) is not None and row[field] != race.get(field):
+                        problems.append('race_' + field + '_mismatch')
+            layout = layouts.get(row.get('circuitLayoutId'))
+            if layout and layout.get('circuitId') != row.get('circuitId'):
+                problems.append('layout_circuit_mismatch')
+            model = chassis.get(row.get('chassisId'))
+            if model and row.get('constructorId') != model.get('constructorId'):
+                problems.append('chassis_constructor_mismatch')
+            engine = engines.get(row.get('engineId'))
+            if engine and row.get('engineManufacturerId') != engine.get('engineManufacturerId'):
+                problems.append('engine_manufacturer_mismatch')
+            for field in ('laps', 'timeMillis', 'pitStops', 'points', 'courseLength', 'length', 'turns'):
+                value = row.get(field)
+                if type(value) in (int, float) and value < 0:
+                    problems.append('negative_' + field)
+            for field in ('gapMillis', 'intervalMillis'):
+                value = row.get(field)
+                if type(value) in (int, float) and value < 0:
+                    findings.append({'severity': 'info', 'check': 'signed_timing_delta', 'collection': name,
+                        'key': record_key(row, index), 'field': field, 'value': value,
+                        'semantics': 'Signed timing differences can reflect classification order or historical qualifying formats; not an automatic data error.'})
+            for check in problems:
+                findings.append({'severity': 'error', 'check': check, 'collection': name, 'key': record_key(row, index)})
+    counts = Counter(r.get('circuitId') for r in races.values())
+    result_races = {r.get('raceId') for r in collections.get('f1db-races-race-results', []) if isinstance(r, dict)}
+    classified_counts = Counter(r.get('circuitId') for r in races.values() if r['id'] in result_races)
+    for row in collections.get('f1db-circuits', []):
+        if not isinstance(row, dict) or 'id' not in row:
+            continue
+        if row.get('totalRacesHeld') is not None and row['totalRacesHeld'] != counts[row['id']]:
+            findings.append({'severity': 'info' if row['totalRacesHeld'] == classified_counts[row['id']] else 'warning', 'check': 'circuit_total_races_disagrees', 'circuit_id': row['id'],
+                             'source_total': row['totalRacesHeld'], 'observed_race_records': counts[row['id']],
+                             'races_with_result_rows': classified_counts[row['id']],
+                             'semantics': 'Recorded races may include scheduled events; investigate before changing source totals.'})
+    return findings
+
+
+def circuit_coverage(collections):
+    races = [r for r in collections.get('f1db-races', []) if isinstance(r, dict)]
+    layouts = [r for r in collections.get('f1db-circuits-layouts', []) if isinstance(r, dict)]
+    result = []
+    for circuit in collections.get('f1db-circuits', []):
+        if not isinstance(circuit, dict) or 'id' not in circuit:
+            continue
+        selected = [r for r in races if r.get('circuitId') == circuit['id']]
+        configurations = []
+        for layout in layouts:
+            if layout.get('circuitId') != circuit['id']:
+                continue
+            events = [r for r in selected if r.get('circuitLayoutId') == layout['id']]
+            configurations.append({'layout_id': layout['id'], 'source_length_km': layout.get('length'),
+                'race_ids': [r['id'] for r in events], 'observed_years': sorted({r['year'] for r in events}),
+                'event_lengths_km': sorted({r['courseLength'] for r in events if r.get('courseLength') is not None}),
+                'source_locator': 'f1db-circuits-layouts.json#id=' + layout['id']})
+        result.append({'circuit_id': circuit['id'], 'race_rows': len(selected),
+            'race_ids_without_layout': [r['id'] for r in selected if r.get('circuitLayoutId') is None],
+            'configurations': configurations, 'categorized_official_records': 'not_present_in_pinned_archive',
+            'surveyed_historical_maps': 'not_present_in_json_archive',
+            'semantics': 'Observed years are not continuous validity periods. Event lengths stay event-specific; no modern dimensions applied historically.'})
+    return result
+
+
+def build_report(collections, digest, *, matrix=None, expanded_fields=None, retained_fields=None):
     expanded_fields = expanded_fields or {}
+    retained_fields = retained_fields or {}
     report = {'schema_version': 1, 'source': {'name': 'F1DB', 'release': 'v2026.17.0',
               'asset': 'f1db-json-splitted.zip', 'sha256': digest, 'license': 'CC BY 4.0',
               'url': 'https://github.com/f1db/f1db/releases/tag/v2026.17.0'},
@@ -188,7 +298,12 @@ def build_report(collections, digest, *, matrix=None, expanded_fields=None):
                             'import_support': 'declared field allowlist, not measured database rows',
                             'display_parity': 'not measured; run audit-encyclopedia.py against a real imported archive',
                             'matrix_states': list(STATES)},
-              'collections': {}}
+              'collections': {}, 'circuits': circuit_coverage(collections),
+              'unavailable_source_datasets': {
+                  'lap_by_lap_timing': 'not present in pinned split archive; fastest-lap classifications are separate',
+                  'point_scoring_rule_definitions': 'not present; points and championship standings are source-reported outcomes',
+                  'categorized_official_circuit_records': 'not present; quickest observed race lap is not automatically an official circuit record',
+                  'chassis_exact_race_fitment': 'not present; chassis and engine models have seasonal entrant associations only'}}
     race_years = {r['id']: r.get('year') for r in collections.get('f1db-races', []) if isinstance(r, dict) and 'id' in r}
     for name, rows in sorted(collections.items()):
         records = [r for r in rows if isinstance(r, dict)]
@@ -202,17 +317,26 @@ def build_report(collections, digest, *, matrix=None, expanded_fields=None):
             field_report[field] = {'states': {k: counts[k] for k in STATES}, 'populated': populated,
                                    'coverage_ratio': populated / len(rows) if rows else None,
                                    'import_support_before': baseline, 'import_support_after': expanded,
+                                   'source_payload_retained_after': field in retained_fields.get(name, []),
                                    'display_parity': 'not_measured'}
+        nested_counts = {}
+        for row in records:
+            for path, states in nested_states(row, wildcard=True).items():
+                nested_counts.setdefault(path, Counter()).update(states)
         if matrix:
             for index, row in enumerate(rows):
                 matrix.write(json.dumps({'collection': name, 'key': record_key(row, index) if isinstance(row, dict) else {'row_index': index},
-                                         'states': {field: state(row.get(field, MISSING)) if isinstance(row, dict) else 'missing' for field in fields}},
+                                         'states': {field: state(row.get(field, MISSING)) if isinstance(row, dict) else 'missing' for field in fields},
+                                         'nested_states': nested_states(row)},
                                         sort_keys=True, ensure_ascii=False) + '\n')
         season_counts = Counter(str(r.get('year', race_years.get(r.get('raceId')))) for r in records
                                 if 'year' in r or r.get('raceId') in race_years)
         represented_races = {r['raceId'] for r in records if r.get('raceId') in race_years}
         report['collections'][name] = {'rows': len(rows), 'fields': field_report,
-            'season_row_counts': dict(sorted(season_counts.items()))}
+            'season_row_counts': dict(sorted(season_counts.items())),
+            'nested_fields': {path: {'observed_elements': sum(counts.values()), 'states': {k: counts[k] for k in STATES},
+                'denominator': 'observed nested values only; missing or empty arrays add no elements'}
+                for path, counts in sorted(nested_counts.items())}}
         if 'raceId' in fields:
             report['collections'][name]['race_availability'] = {
                 'represented_races': len(represented_races), 'canonical_races': len(race_years),
@@ -223,7 +347,8 @@ def build_report(collections, digest, *, matrix=None, expanded_fields=None):
                          'fields': sum(len(c['fields']) for c in report['collections'].values()),
                          'populated_source_cells': sum(f['populated'] for c in report['collections'].values() for f in c['fields'].values()),
                          'supported_populated_cells_before': sum(f['populated'] for c in report['collections'].values() for f in c['fields'].values() if f['import_support_before']),
-                         'supported_populated_cells_after': sum(f['populated'] for c in report['collections'].values() for f in c['fields'].values() if f['import_support_after'])}
+                         'supported_populated_cells_after': sum(f['populated'] for c in report['collections'].values() for f in c['fields'].values() if f['import_support_after']),
+                         'raw_retained_populated_cells_after': sum(f['populated'] for c in report['collections'].values() for f in c['fields'].values() if f['source_payload_retained_after'])}
     return report
 
 
@@ -234,15 +359,19 @@ def main():
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--entity-matrix', type=Path, help='Optional full entity/field JSONL matrix (can be large)')
     parser.add_argument('--expanded-fields', type=Path, help='JSON mapping collection names to newly imported source fields')
+    parser.add_argument('--retained-fields', type=Path, help='JSON mapping of raw source_payload retention, separate from typed import support')
     args = parser.parse_args()
     try:
         integrity = integrity_audit(args.archive, args.checksums)
         expanded = json.loads(args.expanded_fields.read_text()) if args.expanded_fields else {}
         if not isinstance(expanded, dict) or any(not isinstance(k, str) or not isinstance(v, list) or any(not isinstance(f, str) for f in v) for k, v in expanded.items()):
             raise ValueError('Expanded fields must map collection names to lists of field names')
+        retained = json.loads(args.retained_fields.read_text()) if args.retained_fields else {}
+        if not isinstance(retained, dict) or any(not isinstance(k, str) or not isinstance(v, list) or any(not isinstance(f, str) for f in v) for k, v in retained.items()):
+            raise ValueError('Retained fields must map collection names to lists of field names')
         matrix = args.entity_matrix.open('w', encoding='utf-8') if args.entity_matrix else None
         try:
-            report = build_report(load_collections(args.archive), integrity['sha256'], matrix=matrix, expanded_fields=expanded)
+            report = build_report(load_collections(args.archive), integrity['sha256'], matrix=matrix, expanded_fields=expanded, retained_fields=retained)
         finally:
             if matrix:
                 matrix.close()
