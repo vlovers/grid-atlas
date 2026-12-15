@@ -26,6 +26,31 @@ CREATE TABLE historical_race_session_records (
 );
 CREATE INDEX historical_race_session_records_driver_idx
  ON historical_race_session_records(driver_id,race_id);
+CREATE FUNCTION refuse_session_snapshot_update() RETURNS trigger
+LANGUAGE plpgsql AS $$
+BEGIN
+ IF NEW IS DISTINCT FROM OLD THEN
+  RAISE EXCEPTION 'Race session source snapshots are immutable';
+ END IF;
+ RETURN NEW;
+END $$;
+CREATE TRIGGER immutable_session_snapshot BEFORE UPDATE ON historical_race_session_records
+FOR EACH ROW EXECUTE FUNCTION refuse_session_snapshot_update();
+-- If a curated canonical result slot changes identity, its former detail cannot
+-- remain attached to it. Reimport will fail closed until identity is reconciled.
+CREATE FUNCTION clear_session_detail_on_result_identity_change() RETURNS trigger
+LANGUAGE plpgsql AS $$
+BEGIN
+ IF ROW(NEW.race_id,NEW.position_display_order,NEW.driver_id,NEW.constructor_id)
+ IS DISTINCT FROM ROW(OLD.race_id,OLD.position_display_order,OLD.driver_id,OLD.constructor_id) THEN
+  DELETE FROM historical_race_session_records WHERE canonical_result_id=OLD.id;
+ END IF;
+ RETURN NEW;
+END $$;
+CREATE TRIGGER result_session_detail_identity_invalidation
+AFTER UPDATE OF race_id,position_display_order,driver_id,constructor_id
+ON historical_race_results FOR EACH ROW
+EXECUTE FUNCTION clear_session_detail_on_result_identity_change();
 COMMENT ON TABLE historical_race_session_records IS
  'Pinned source records; JSON null, false, zero and missing keys remain distinct. Race-results supplements omitted time/grid/penalty fields on canonical_result_id. Fastest laps are per-driver fastest-lap records, not lap-by-lap timing. Source-reported standings are not recomputed championship totals.';
 COMMIT;
