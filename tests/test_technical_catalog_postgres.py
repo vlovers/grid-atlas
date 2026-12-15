@@ -16,7 +16,7 @@ URL=os.environ.get('GRID_ATLAS_TECHNICAL_TEST_DATABASE_URL')
 @unittest.skipUnless(URL,'requires explicit disposable technical-catalog database')
 class TechnicalPostgresTests(unittest.TestCase):
     def query(self,sql,success=True):
-        result=subprocess.run(['psql',URL,'-X','-A','-t','-v','ON_ERROR_STOP=1','-c',sql],capture_output=True,text=True)
+        result=subprocess.run(['psql',URL,'-X','-A','-t','-v','ON_ERROR_STOP=1'],input=sql,capture_output=True,text=True)
         if success:self.assertEqual(result.returncode,0,result.stderr)
         else:self.assertNotEqual(result.returncode,0,'expected database guard rejection')
         return result.stdout.strip(),result.stderr
