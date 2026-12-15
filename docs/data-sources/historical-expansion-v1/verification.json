@@ -1,0 +1,157 @@
+{
+  "checked_on": "2026-12-15",
+  "base_sha": "8df2c2194a9fa62459e9f52896bba01494e8c678",
+  "environment": {
+    "node": "24.21.0",
+    "pnpm": "10.18.3",
+    "postgres": "17 disposable Docker localhost55534;separate main-upgrade acceptance and independent contract databases",
+    "source_release": "v2026.17.0",
+    "production_access": false,
+    "merged": false,
+    "deployed": false
+  },
+  "checks": [
+    {
+      "name": "foundation",
+      "command": "pnpm check",
+      "status": "PASS",
+      "result": "18 immutable-action workflows"
+    },
+    {
+      "name": "lint",
+      "command": "pnpm lint",
+      "status": "PASS",
+      "result": "Node24"
+    },
+    {
+      "name": "types",
+      "command": "pnpm typecheck",
+      "status": "PASS",
+      "result": "all workspace packages"
+    },
+    {
+      "name": "node",
+      "command": "pnpm test",
+      "status": "PASS",
+      "result": "1065 passed; Node24; loopback allowed"
+    },
+    {
+      "name": "python",
+      "command": "python3 -m unittest discover -s tests -v",
+      "status": "PASS",
+      "result": "545 tests:536 passed,9 explicit opt-in PostgreSQL skips; all9 separately executed"
+    },
+    {
+      "name": "build",
+      "command": "pnpm build",
+      "status": "PASS",
+      "result": "Node24 production build; API rebuilt after readiness-contract update"
+    },
+    {
+      "name": "api_integration",
+      "command": "DATABASE_URL=<disposable> pnpm test:integration",
+      "status": "PASS",
+      "result": "99 passed,1 existing opt-in publication test skipped"
+    },
+    {
+      "name": "technical_postgres",
+      "command": "GRID_ATLAS_TECHNICAL_TEST_DATABASE_URL=<disposable> GRID_ATLAS_TECHNICAL_TEST_ARCHIVE=$ARCHIVE GRID_ATLAS_TECHNICAL_TEST_CHECKSUMS=$CHECKSUMS python3 -m unittest discover -s tests -p test_technical_catalog_postgres.py -v",
+      "status": "PASS",
+      "result": "9 passed,0 skipped; real two-connection identity race and hash-preserving drift rejection"
+    },
+    {
+      "name": "race_postgres",
+      "command": "GRID_ATLAS_TEST_DISPOSABLE_DATABASE=1 DATABASE_URL=<disposable> python3 tests/integration/race-session-storage.py --archive $ARCHIVE --checksums $CHECKSUMS",
+      "status": "PASS",
+      "result": "all220375 payload/hash/subject comparisons; repeat,immutability,conflict rollback,concurrency,invalidation"
+    },
+    {
+      "name": "assertion_postgres",
+      "command": "GRID_ATLAS_TEST_DISPOSABLE_DATABASE=1 DATABASE_URL=<disposable> python3 tests/integration/technical-assertion-storage.py",
+      "status": "PASS",
+      "result": "39 complete fact/evidence comparisons;6 SQLNULLs;repeat;drift+rollback"
+    },
+    {
+      "name": "populated_upgrade",
+      "command": "main@8df2c219 wrapper against new disposable DB; then candidate bash scripts/import-f1db.sh $ARCHIVE $CHECKSUMS twice",
+      "status": "PASS",
+      "result": "migrations0001-0017 with real data upgraded through0019; stable old counts;1664entities/6274season/27665result/220375session/39assertions;repeat no duplicate additions"
+    },
+    {
+      "name": "source_coverage",
+      "command": "python3 scripts/audit_historical_coverage.py --archive $ARCHIVE --checksums $CHECKSUMS --output docs/data-sources/historical-expansion-v1/coverage.json --expanded-fields docs/data-sources/historical-expansion-v1/expanded-fields.json --retained-fields docs/data-sources/historical-expansion-v1/retained-fields.json",
+      "status": "PASS",
+      "result": "47collections247570records690fields;0errors0warnings51informational findings"
+    },
+    {
+      "name": "db_api_web_parity",
+      "command": "DATABASE_URL=<disposable> python3 scripts/audit-encyclopedia.py --archive $ARCHIVE --checksums $CHECKSUMS --api-url http://127.0.0.1:3355/api --web-url http://127.0.0.1:3356 --output /private/tmp/grid-atlas-data-encyclopedia-parity.json",
+      "status": "PASS",
+      "result": "11504API requests;2406pages;75558rendered links;all27665results+1172races;0failures"
+    },
+    {
+      "name": "browser",
+      "command": "DATABASE_URL=<disposable> pnpm test:browser",
+      "status": "FAIL_PREEXISTING_BASELINE",
+      "result": "534passed28failed;untouched main reproduces identical28failures(44passed in four affected specs);#437;no assertions disabled"
+    },
+    {
+      "name": "docs",
+      "command": "python3 scripts/audit-doc-links.py",
+      "status": "PASS",
+      "result": "0 unresolved tracked local links after staging"
+    },
+    {
+      "name": "whitespace",
+      "command": "git diff --check",
+      "status": "PASS",
+      "result": "no generated web files included"
+    },
+    {
+      "name": "historical_data_ci",
+      "command": ".github/workflows/historical-data.yml",
+      "status": "NOT_RUN_HOSTED",
+      "result": "New dedicated CI executes pinned repeated import,all9PG contracts,all220375 session parity,39assertions,coverage+queue byte reproduction;local underlying commands passed;hosted run pending"
+    }
+  ],
+  "review": {
+    "reviewer": "independent review agent; race-depth agent independently inspected coverage and four primary Honda pages",
+    "scope": "original main-to-candidate diff,contracts,source/schema,tests,root followups",
+    "resolved": [
+      {
+        "severity": "HIGH",
+        "finding": "concurrent curated result reassignment after source resolution could attach stale technical/session detail",
+        "resolution": "ordered parent row locks before resolution through commit;real two-connection testsPASS"
+      },
+      {
+        "severity": "MEDIUM",
+        "finding": "short name and fullName counted as separately normalized despite one display_name",
+        "resolution": "short name raw-only in coverage mapping"
+      },
+      {
+        "severity": "MEDIUM",
+        "finding": "factual-extraction evidence hash did not bind subject/property/variant/year",
+        "resolution": "evidence fields explicitly bound;missingvalue rejected;negative unit tests and PGparityPASS"
+      }
+    ],
+    "scope_limitations": "#436:research100 is not100 fully enriched historically significant cars;#437:baseline browser failures prevent all-green acceptance;no human publication approval fabricated"
+  },
+  "initial_failed_attempts": [
+    {
+      "command": "pnpm test (default shell Node20)",
+      "cause": "unsupported runtime .ts modules;repeated under required Node24"
+    },
+    {
+      "command": "Node24 test/Python test inside sandbox",
+      "cause": "loopback EPERM;repeated with permission and passed"
+    },
+    {
+      "command": "race-session storage test after count-wrapped lock output",
+      "cause": "test synchronization marker referenced old SQL shape;updated marker and all checks passed"
+    },
+    {
+      "command": "doc link audit before staging",
+      "cause": "new target files not yet tracked;rerun after staging required"
+    }
+  ]
+}

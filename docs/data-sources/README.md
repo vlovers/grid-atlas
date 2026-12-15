@@ -8,3 +8,12 @@
 | [Jolpica-F1](https://github.com/jolpica/jolpica-f1) | Independent historical cross-checks | Candidate; review reuse restrictions |
 
 Do not scrape official sites, embed protected logos or batch-ingest images before legal/source review. Importers must pin upstream versions and retain provenance and attribution.
+
+## Historical Data Expansion V1
+
+The [15 December 2026 measured expansion](historical-expansion-v1/README.md)
+adds exhaustive per-record/field coverage, checksum-verified technical catalogues,
+seasonal technical associations and race-session source snapshots while retaining
+the v2026.17.0 pin. Its research data is not public editorial approval. See the
+report for actual before/after storage, raw versus normalized field coverage,
+primary-source pilot, tests and outstanding historical evidence.
