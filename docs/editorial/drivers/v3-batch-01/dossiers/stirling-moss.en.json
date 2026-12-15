@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "driver_id": "stirling-moss",
+  "locale": "en",
+  "title": "Stirling Moss — the champion who was never crowned",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "moss-f1",
+      "source_url": "https://www.formula1.com/en/latest/article/the-king-that-was-never-crowned-sir-stirling-moss-remembered.1hsgcCo24xkLW8APD4Wuy5",
+      "title": "The king that was never crowned - Sir Stirling Moss remembered",
+      "publisher": "Formula 1",
+      "author": "David Tremayne",
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "moss-espn",
+      "source_url": "https://africa.espn.com/f1/story/_/id/29025743/stirling-moss-obituary-mr-motor-racing-1929-2020",
+      "title": "Stirling Moss obituary: Mr Motor Racing, 1929-2020",
+      "publisher": "ESPN",
+      "author": "Laurence Edmondson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "espn"
+    },
+    {
+      "source_id": "moss-imshof",
+      "source_url": "https://www.motorsportshalloffame.com/inductees/stirling-moss/",
+      "title": "Stirling Moss — Class of 1990",
+      "publisher": "International Motorsports Hall of Fame",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "imshof"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "stirling-moss-v3-origins",
+      "topic": "birth",
+      "statement": "Stirling Moss was born on 17 September 1929 in West Kensington, London. The International Motorsports Hall of Fame says his parents disapproved of his racing and that his father had raced at Indianapolis. His competitive debut came in 1948: the Hall of Fame places it in a Cooper Formula 3 car at a Bugatti Owners' Club hill climb, and ESPN describes local hill-climbs as the first step at the age of 18.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table: dateOfBirth and placeOfBirth for driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-imshof",
+          "locator": "Paragraphs 3-4: birth, parents' disapproval, father at Indianapolis, 1948 Bugatti Owners' Club hill climb in a Cooper F3 car",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Early-career section, paragraph 9: local hill-climbs and first professional race in 1948 at 18",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-path",
+      "topic": "early_career",
+      "statement": "Success in Formula 3 won Moss a Formula 2 drive with HWM, and within about two years he was racing in Formula 1 and sports cars, ESPN reports. F1DB's first World Championship entry for him is at HWM in 1951; in 1952 and 1953 the archive then lists ERA, Connaught and Cooper. ESPN links the modest early results to the strength of the Italian marques against the British cars he drove.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: first rows 1951 constructorId=hwm; 1952 era/connaught; 1953 cooper; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Early-career section, paragraphs 9-10: Formula 3, HWM, early British cars versus Italian marques",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-mercedes",
+      "topic": "teams_seasons",
+      "statement": "In 1954 Moss drove a Maserati, and ESPN says a third place at Spa persuaded Mercedes to sign him for 1955. All of his 1955 grand prix entries were for Mercedes, where he was Juan Manuel Fangio's team-mate. Moss finished second in the championship with 23 points, behind Fangio, and won the British Grand Prix at Aintree, his first World Championship victory.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1954 Belgian GP result (maserati, third); 1955 standings and results, round 6 British GP win; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Mercedes section, paragraphs 12 and 14: Spa third place, Mercedes contract, support role to Fangio, Aintree win",
+          "supports": true
+        },
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraph 21: Moss as Fangio's Formula 1 team-mate at Mercedes-Benz in 1955",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-mille",
+      "topic": "key_events",
+      "statement": "Moss's best-known non-championship drive came in the 1955 Mille Miglia, the 1,000-mile Italian road race. He won in a Mercedes-Benz 300 SLR with the journalist Denis Jenkinson, who passed on the corners by hand signals from notes on a long roll of paper. ESPN gives the time as 10 hours 7 minutes 48 seconds, an average of 97.96 mph, and says the record was never beaten.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "moss-espn",
+          "locator": "Mille Miglia passages, paragraphs 3 and 15-19: 300 SLR, Jenkinson's notes, 10h07m48s, 97.96 mph",
+          "supports": true
+        },
+        {
+          "source_id": "moss-imshof",
+          "locator": "Paragraphs 2 and 5: 1955 Mille Miglia win; co-drove a Mercedes-Benz with Jenkinson",
+          "supports": true
+        },
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraph 21 and photo caption: Mille Miglia win alongside Jenkinson in the 1955 Mercedes season",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-vanwall",
+      "topic": "teams_seasons",
+      "statement": "In 1957 Moss returned to British machinery. ESPN says he won three races for Vanwall in 1957 and again finished second to Fangio. F1DB records the 1957 wins at Aintree, Pescara and Monza; the British Grand Prix result was in a shared car, and Moss was runner-up in the championship for a third successive year.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1957 results (vanwall wins rounds 5, 7, 8; round 5 sharedCar=true) and 1957 standings; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Vanwall section, paragraph 20: returned to British machinery in 1957, three wins, second to Fangio",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-title58",
+      "topic": "championships",
+      "statement": "The 1958 season gave Moss four victories, in Argentina, the Netherlands, Portugal and Morocco, to one for Mike Hawthorn. Hawthorn nevertheless won the championship, 42 points to 41. Formula1.com notes that under the scoring rules of the time Hawthorn's raw total was reduced from 49 to 42, and that the Vanwall was quicker than Hawthorn's Ferrari in most respects but let down by reliability.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1958 results (four wins) and 1958 standings; exact driverId=stirling-moss and mike-hawthorn; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraphs 9-10: four wins to one, one point margin, 49 points counted as 42, Vanwall reliability",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Vanwall section, paragraph 21: four wins in 1958, one point behind Hawthorn",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-portugal",
+      "topic": "key_events",
+      "statement": "The title race turned partly on the 1958 Portuguese Grand Prix. Formula1.com says Hawthorn spun on the last lap, restarted his car and was in danger of exclusion for driving on an escape road; Moss spoke in his defence and the stewards accepted that Hawthorn had remained on the track. Hawthorn finished second, behind Moss. Moss later said that the intervention cost him the title.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1958 Portuguese GP results (round 9): Moss win; Hawthorn second in the race; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraphs 11-13: Hawthorn's last-lap spin, escape road, Moss's testimony and its later cost",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-independent",
+      "topic": "teams_seasons",
+      "statement": "ESPN says Vanwall folded in 1959 after Stuart Lewis-Evans's death and that Moss then drove for the privateer Rob Walker from 1959 to 1961. F1DB lists Cooper and BRM entries in 1959, Lotus and Cooper in 1960, and Lotus and Ferguson in 1961. He took the Italian and Portuguese Grands Prix in 1959, finished third in the championship in each of those three years, and set four pole positions in both 1959 and 1960.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1959-1961 results, grid positions and standings; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Rob Walker section, paragraph 22: Vanwall folded, privateer Rob Walker 1959-61",
+          "supports": true
+        },
+        {
+          "source_id": "moss-imshof",
+          "locator": "Paragraph 2: third in the championship 1959-61",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-monaco61",
+      "topic": "key_events",
+      "statement": "In 1961 Moss won at Monaco and the Nürburgring in a Lotus that ESPN calls outdated. The Hall of Fame describes the Monaco win as a victory over the Ferraris in an underpowered Lotus-Climax, by 3.6 seconds. F1DB shows that he started from pole at Monaco and third at the Nürburgring.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1961 rounds 1 and 6: positionNumber=1, constructorId=lotus, grid 1 and 3; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Paragraph 25: Monaco and Nürburgring wins in an outdated Lotus",
+          "supports": true
+        },
+        {
+          "source_id": "moss-imshof",
+          "locator": "Paragraphs 8-9: underpowered Lotus-Climax, beat the Ferraris by 3.6 seconds",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-crash",
+      "topic": "key_events",
+      "statement": "Moss's top-level career ended with a crash at the Glover Trophy at Goodwood on Easter Monday 1962. ESPN says he was in a coma for three weeks, and the Hall of Fame records partial paralysis on his left side. He tested privately at Goodwood on 1 May 1963 and then announced his retirement, feeling that he could no longer meet his own standard. F1DB has no World Championship result for him after 1961.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: no rows for driverId=stirling-moss in 1962 or later; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Paragraphs 26-30: Easter Monday 1962, Goodwood crash, three-week coma, retirement",
+          "supports": true
+        },
+        {
+          "source_id": "moss-imshof",
+          "locator": "Paragraphs 10-12: Glover Trophy crash, left side partially paralysed, private session on 1 May 1963, retirement",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-style",
+      "topic": "driving_style",
+      "statement": "Formula1.com reports that Moss saw himself as a racer rather than merely a driver and preferred losing while going fast enough to win over winning slowly. ESPN characterises him as a relentless, fast driver whose range across disciplines was as important as his Grand Prix record.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraph 17: racer rather than driver, preference for racing hard",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Paragraphs 2-3 and 17: pace and all-round range",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-legacy",
+      "topic": "significance",
+      "statement": "Moss died on 12 April 2020. F1DB credits him with 16 victories, 16 pole positions and 24 podiums without a championship; he was second in the standings from 1955 to 1958 and third from 1959 to 1961. For that reason Formula1.com argues that the missing title became part of his legacy, and ESPN calls him Mr Motor Racing, an early sporting celebrity who stayed a reference point until he retired from public life in January 2018.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table: totalRaceWins, totalPolePositions, totalPodiums, totalChampionshipWins, dateOfDeath; standings 1955-1961; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraphs 20 and 31-32: record, second 1955-58 and third 1959-61, never-won-the-title legacy",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Paragraphs 4, 8 and 31: Mr Motor Racing, celebrity status, retirement from public life",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Beginnings",
+      "claim_ids": [
+        "stirling-moss-v3-origins",
+        "stirling-moss-v3-path"
+      ]
+    },
+    {
+      "section_id": "mercedes",
+      "title": "Mercedes and the Mille Miglia",
+      "claim_ids": [
+        "stirling-moss-v3-mercedes",
+        "stirling-moss-v3-mille"
+      ]
+    },
+    {
+      "section_id": "vanwall",
+      "title": "Vanwall and the 1958 title race",
+      "claim_ids": [
+        "stirling-moss-v3-vanwall",
+        "stirling-moss-v3-title58",
+        "stirling-moss-v3-portugal"
+      ]
+    },
+    {
+      "section_id": "independent",
+      "title": "Independent years and great wins",
+      "claim_ids": [
+        "stirling-moss-v3-independent",
+        "stirling-moss-v3-monaco61"
+      ]
+    },
+    {
+      "section_id": "crash",
+      "title": "Goodwood and retirement",
+      "claim_ids": [
+        "stirling-moss-v3-crash"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Driving style",
+      "claim_ids": [
+        "stirling-moss-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Legacy",
+      "claim_ids": [
+        "stirling-moss-v3-legacy"
+      ]
+    }
+  ],
+  "gaps": [
+    "Moss's lifetime win totals differ between sources (ESPN: 212 of 529 races; Hall of Fame: 194 of 466 starts); none is used. Formula1.com gives 20 fastest laps while F1DB gives 19; the figure is omitted.",
+    "Related-driver context (Fangio, Hawthorn, Tony Brooks, Rob Walker) is covered only briefly; the shared 1957 British Grand Prix car and its co-driver are not named because no fetched source was read for the co-driver.",
+    "Moss's purchase of the Maserati 250F, his Jaguar period and Mille Miglia detail beyond ESPN need a primary or specialist source; the Moss-Fangio 1955 Aintree 'gift' question is unresolved.",
+    "All passages were read through a fetch tool's page summary; human editors must read each cited paragraph and the Ukrainian translation before approval."
+  ],
+  "media": []
+}

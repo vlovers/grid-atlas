@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "driver_id": "david-coulthard",
+  "locale": "uk",
+  "title": "Девід Култхард — стабільний боєць за перемоги від Williams до McLaren і Red Bull",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "mclaren-heritage",
+      "source_url": "https://www.mclaren.com/racing/heritage/driver/david-coulthard/",
+      "title": "David Coulthard — McLaren heritage driver profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "crash-biography",
+      "source_url": "https://www.crash.net/f1/racer/221/david-coulthard?page=5",
+      "title": "David Coulthard — full biography (Crash.net driver profile)",
+      "publisher": "Crash.net",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "crash-net"
+    },
+    {
+      "source_id": "crash-monaco-2006",
+      "source_url": "https://crash.net/f1/news/55837/1/superman-coulthard-flies-to-first-rbr-podium",
+      "title": "Superman Coulthard flies to first RBR podium",
+      "publisher": "Crash.net",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "crash-net"
+    },
+    {
+      "source_id": "gp247-melbourne-1997",
+      "source_url": "https://www.grandprix247.com/2019/03/10/melbourne-flashback-coulthard-ends-winless-streak-in-1997/",
+      "title": "Melbourne Flashback: Coulthard ends winless streak in 1997",
+      "publisher": "GrandPrix247",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "grandprix247"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "david-coulthard-birth",
+      "topic": "birth",
+      "statement": "Девід Култхард народився в Твінголмі (Велика Британія); у F1DB датою народження вказано 27 березня 1971 року. У профілі McLaren Heritage у блоці статистики стоїть інший день (7 березня), тому перед публікацією точну дату слід звірити з первинним документом.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "Drivers record: dateOfBirth, placeOfBirth, nationalityCountryId; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Statistics box at the top of the profile: birth date printed as 7 March 1971 (conflicts with F1DB)",
+          "supports": false
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-junior-path",
+      "topic": "early_career",
+      "statement": "Згідно з профілем McLaren Heritage, Култхард почав із картингу, а далі просувався молодіжними формулами з болідами з відкритими колесами у складі Paul Stewart Racing. На 1994 рік він став офіційним тест-пілотом Williams-Renault, тож потрапив до провідної команди Формули 1 ще до свого першого старту в чемпіонаті світу.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Early-career paragraph: karting, Paul Stewart Racing, 1994 Williams-Renault test driver",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, Williams section: test driver role before 1994 race seat",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-debut-1994",
+      "topic": "early_career",
+      "statement": "Смерть Айртона Сенни на Гран-прі Сан-Марино 1994 року відкрила для Култхарда місце в гоночному складі Williams поруч із Деймоном Гіллом. Першим результатом Култхарда у F1DB є Гран-прі Іспанії, п'ятий етап 1994 року; того сезону він провів за Williams вісім гонок без перемог.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1994 race results: round 5 Spain onward, constructorId=williams; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Early-career paragraph: race seat alongside Damon Hill after Senna died at the 1994 San Marino GP",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, Williams section: test driver who took Senna's seat after Imola 1994",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-williams-1995",
+      "topic": "teams_seasons",
+      "statement": "У 1995 році Култхард залишився у Williams і виграв свій перший Гран-прі в Ешторілі: перемога на Гран-прі Португалії прийшла зі старту з поула. Сезон він завершив третім у заліку пілотів із 49 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1995 Portuguese GP positionNumber=1 with polePosition=true; 1995 final standings; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Paragraph on Williams and move to McLaren: 1995 win at Estoril",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, Williams section: hired for 1995, won in Portugal, third overall",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-mclaren-move",
+      "topic": "teams_seasons",
+      "statement": "На 1996 рік Култхард перейшов до McLaren-Mercedes як напарник Міки Гаккінена й залишався в команді до 2004 року. Його перша перемога за McLaren прийшла в Мельбурні на старті сезону 1997; за даними GrandPrix247, це була його друга перемога в кар'єрі та перша після Португалії 1995 року. Пізніше того ж року він виграв і на Монці.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1996-2004 constructorId=mclaren rows; 1997 positionNumber=1 rows (Australia, Italy); exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Williams-and-McLaren paragraph: 1996 move, partner Häkkinen, Melbourne win in 1997; statistics box: McLaren span 1996 to 2004",
+          "supports": true
+        },
+        {
+          "source_id": "gp247-melbourne-1997",
+          "locator": "Opening paragraph and final race paragraph: second win, first since 1995 Portuguese GP",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-mclaren-wins",
+      "topic": "key_events",
+      "statement": "Дванадцять із тринадцяти перемог Култхарда в Гран-прі прийшли за McLaren: Австралія та Італія в 1997-му, Сан-Марино в 1998-му, Британія та Бельгія в 1999-му, Британія, Монако й Франція в 2000-му, Бразилія й Австрія в 2001-му, Монако в 2002-му та Австралія в 2003-му. Crash.net зазначає, що Монако 2002 було єдиною перемогою McLaren того сезону, а за перемогою в Австралії 2003 року настав складний період із кваліфікаціями.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "All positionNumber=1 rows with constructorId=mclaren; races table year/grandPrixId; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Statistics box and introduction: 13 wins, all but one for McLaren",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, McLaren section: 1997 to 2003 wins, Monaco 2002 as the team's only win that year, 2003 Australia then qualifying struggles",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-runner-up-2001",
+      "topic": "championships",
+      "statement": "Култхард фінішував другим у чемпіонаті світу 2001 року з 65 очками, позаду Міхаеля Шумахера, який набрав 123. Профіль McLaren подає цей результат на тлі років поруч із Гаккіненом в один із найсильніших періодів команди, а за F1DB це його найкраще місце в чемпіонаті; Crash.net додає, що друге місце він здобув після вдалого старту сезону з перемогами в Бразилії та Австрії.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "2001 final driver standings, positions 1 and 2; drivers record bestChampionshipPosition; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Introduction: second in the 2001 world championship behind Michael Schumacher",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, McLaren section: 2001 start with wins in Austria and Brazil, runner-up",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-consistency",
+      "topic": "teams_seasons",
+      "statement": "З 1997 до 2002 року Култхард щороку завершував чемпіонат у п'ятірці найкращих: третій у 1997-му та 1998-му, четвертий у 1999-му, третій у 2000-му, другий у 2001-му та п'ятий у 2002-му. Найбільшу суму очок у цей період, 73, він набрав у 2000 році, коли виграв три Гран-прі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1997-2002 final standings; 2000 points total and three 2000 wins; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-hakkinen",
+      "topic": "key_events",
+      "statement": "За даними профілю самої команди, у McLaren Култхарда впродовж усього періоду порівнювали з напарником Мікою Гаккіненом. Crash.net розміщує його перемогу на Гран-прі Сан-Марино 1998 року саме в цьому контексті: вона прийшла, поки Гаккінен вів боротьбу за титул. У F1DB ця гонка зафіксована для Култхарда і як поул, і як перемога.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1998 San Marino GP row: positionNumber=1, polePosition=true; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Introduction: McLaren years measured against team-mate Mika Häkkinen",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, McLaren section: San Marino 1998 win while Häkkinen led the title push",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-red-bull",
+      "topic": "teams_seasons",
+      "statement": "Култхард приєднався до Red Bull Racing на 2005 рік і до 2008-го провів за команду 72 гонки без перемог. Третє місце на Гран-прі Монако 2006 року принесло команді перший подіум; Crash.net описав цей результат із темою фільму про Супермена та плащем, вручений разом із трофеєм. Другий подіум за Red Bull він здобув, фінішувавши третім у Канаді 2008 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "2005-2008 constructorId=red-bull rows; positionNumber=3 rows; no red-bull wins; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "crash-monaco-2006",
+          "locator": "Opening and sixth paragraphs: first podium for the team, Superman decals, cape with trophy",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, Red Bull section: Monaco 2006 first podium; Canada 2008 third",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-after-racing",
+      "topic": "significance",
+      "statement": "У F1DB немає гонок Култхарда після 2008 року. За даними Crash.net, він залишився в Red Bull як амбасадор, радник і час від часу тест-пілот, а на 2009 рік долучився до коментаторської команди BBC. Підсумок кар'єри за F1DB: 247 заявок, 246 стартів, 13 перемог, 62 подіуми, 12 поулів, 18 найшвидших кіл і 535 очок.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "Drivers record career totals; no race rows after 2008; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, Retirement paragraph: ambassador, adviser, occasional tester; BBC commentary from 2009",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Витоки та шлях до Формули 1",
+      "claim_ids": [
+        "david-coulthard-birth",
+        "david-coulthard-junior-path"
+      ]
+    },
+    {
+      "section_id": "williams",
+      "title": "Дебют і Williams, 1994–1995",
+      "claim_ids": [
+        "david-coulthard-debut-1994",
+        "david-coulthard-williams-1995"
+      ]
+    },
+    {
+      "section_id": "mclaren",
+      "title": "Роки в McLaren, 1996–2004",
+      "claim_ids": [
+        "david-coulthard-mclaren-move",
+        "david-coulthard-mclaren-wins"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "Ключові сезони",
+      "claim_ids": [
+        "david-coulthard-runner-up-2001",
+        "david-coulthard-consistency"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Суперництво з напарником",
+      "claim_ids": [
+        "david-coulthard-hakkinen"
+      ]
+    },
+    {
+      "section_id": "red-bull",
+      "title": "Red Bull Racing, 2005–2008",
+      "claim_ids": [
+        "david-coulthard-red-bull"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Спадщина",
+      "claim_ids": [
+        "david-coulthard-after-racing"
+      ]
+    }
+  ],
+  "gaps": [
+    "Розбіжність у даті народження: F1DB (27 березня 1971) проти профілю McLaren Heritage (7 березня 1971); потрібен первинний документ.",
+    "Вік, у якому він почав займатися картингом, у використаних джерелах подано неоднозначно, тому його пропущено.",
+    "У жодному з опрацьованих джерел не знайдено перевірюваного формулювання про стиль пілотування, тож твердження про стиль не додано.",
+    "Сімейне походження, навчання та результати у Формулі Ford не підтверджені отриманим джерелом і пропущені.",
+    "Причини відходу з McLaren після 2004 року та подробиці підписання з Red Bull не підтверджені й пропущені.",
+    "Пов'язані гонки, команди й сезони подано лише ідентифікаторами архіву; додаткового джерельного наративу немає."
+  ],
+  "media": []
+}

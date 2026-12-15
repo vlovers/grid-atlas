@@ -1,0 +1,308 @@
+{
+  "assertions": [
+    {
+      "id": "jody-scheckter-identity",
+      "driver_id": "jody-scheckter",
+      "claim_ids": [
+        "jody-scheckter-v3-birth-early"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "jody-scheckter"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1950-01-29",
+          "East London"
+        ]
+      ]
+    },
+    {
+      "id": "jody-scheckter-totals",
+      "driver_id": "jody-scheckter",
+      "claim_ids": [
+        "jody-scheckter-v3-career-totals",
+        "jody-scheckter-v3-ferrari-1979"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "jody-scheckter"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceEntries",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          112,
+          113,
+          10,
+          3,
+          5,
+          33,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "jody-scheckter-1972-debut",
+      "driver_id": "jody-scheckter",
+      "claim_ids": [
+        "jody-scheckter-v3-mclaren-debut"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jody-scheckter",
+        "year": 1972
+      },
+      "select": [
+        "round",
+        "constructorId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          12,
+          "mclaren",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "jody-scheckter-1973-mclaren",
+      "driver_id": "jody-scheckter",
+      "claim_ids": [
+        "jody-scheckter-v3-mclaren-debut"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jody-scheckter",
+        "year": [
+          1973
+        ],
+        "constructorId": "mclaren"
+      },
+      "select": "distinct_races",
+      "expected": 5
+    },
+    {
+      "id": "jody-scheckter-wins",
+      "driver_id": "jody-scheckter",
+      "claim_ids": [
+        "jody-scheckter-v3-tyrrell",
+        "jody-scheckter-v3-six-wheeler",
+        "jody-scheckter-v3-wolf",
+        "jody-scheckter-v3-ferrari-1979",
+        "jody-scheckter-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jody-scheckter",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1974,
+          7,
+          "tyrrell"
+        ],
+        [
+          1974,
+          10,
+          "tyrrell"
+        ],
+        [
+          1975,
+          3,
+          "tyrrell"
+        ],
+        [
+          1976,
+          7,
+          "tyrrell"
+        ],
+        [
+          1977,
+          1,
+          "wolf"
+        ],
+        [
+          1977,
+          6,
+          "wolf"
+        ],
+        [
+          1977,
+          16,
+          "wolf"
+        ],
+        [
+          1979,
+          6,
+          "ferrari"
+        ],
+        [
+          1979,
+          7,
+          "ferrari"
+        ],
+        [
+          1979,
+          13,
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "jody-scheckter-standings",
+      "driver_id": "jody-scheckter",
+      "claim_ids": [
+        "jody-scheckter-v3-tyrrell",
+        "jody-scheckter-v3-wolf",
+        "jody-scheckter-v3-retirement"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jody-scheckter",
+        "year": [
+          1974,
+          1977,
+          1978,
+          1980
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1974,
+          3,
+          45
+        ],
+        [
+          1977,
+          2,
+          55
+        ],
+        [
+          1978,
+          7,
+          24
+        ],
+        [
+          1980,
+          19,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "jody-scheckter-1977-standings",
+      "driver_id": "jody-scheckter",
+      "claim_ids": [
+        "jody-scheckter-v3-wolf"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1977,
+        "positionNumber": [
+          1
+        ]
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "niki-lauda",
+          72
+        ]
+      ]
+    },
+    {
+      "id": "jody-scheckter-1979-standings",
+      "driver_id": "jody-scheckter",
+      "claim_ids": [
+        "jody-scheckter-v3-ferrari-1979"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1979,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "points",
+        "championshipWon"
+      ],
+      "expected": [
+        [
+          "jody-scheckter",
+          1,
+          51,
+          true
+        ],
+        [
+          "gilles-villeneuve",
+          2,
+          47,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "jody-scheckter-villeneuve-1979-wins",
+      "driver_id": "jody-scheckter",
+      "claim_ids": [
+        "jody-scheckter-v3-ferrari-1979"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gilles-villeneuve",
+        "year": 1979,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 3
+    },
+    {
+      "id": "jody-scheckter-1980-ferrari",
+      "driver_id": "jody-scheckter",
+      "claim_ids": [
+        "jody-scheckter-v3-retirement"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jody-scheckter",
+        "year": [
+          1980
+        ],
+        "constructorId": "ferrari"
+      },
+      "select": "distinct_races",
+      "expected": 14
+    }
+  ]
+}

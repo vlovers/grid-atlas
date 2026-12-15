@@ -1,0 +1,588 @@
+{
+  "assertions": [
+    {
+      "id": "mike-hawthorn-birth",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-origins"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "mike-hawthorn"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1929-04-10",
+          "Mexborough"
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1952-standing",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-start"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1952
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          5,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1952-cooper",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-start"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1952,
+        "constructorId": "cooper"
+      },
+      "select": "count",
+      "expected": 5
+    },
+    {
+      "id": "mike-hawthorn-1953-standing",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-ferrari-53-54"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1953
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          4,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1954-standing",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-ferrari-53-54"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1954
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          3,
+          24.64
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-53-54-wins",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-ferrari-53-54"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "positionNumber": 1,
+        "year": [
+          1953,
+          1954
+        ]
+      },
+      "select": [
+        "raceId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          28,
+          "ferrari"
+        ],
+        [
+          41,
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-53-54-win-races",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-ferrari-53-54"
+      ],
+      "table": "races",
+      "where": {
+        "id": [
+          28,
+          41
+        ]
+      },
+      "select": [
+        "id",
+        "grandPrixId",
+        "year"
+      ],
+      "expected": [
+        [
+          28,
+          "france",
+          1953
+        ],
+        [
+          41,
+          "spain",
+          1954
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1953-fangio",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-ferrari-53-54"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "raceId": 28,
+        "driverId": "juan-manuel-fangio"
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1955-vanwall",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-lean-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1955,
+        "constructorId": "vanwall"
+      },
+      "select": "count",
+      "expected": 2
+    },
+    {
+      "id": "mike-hawthorn-1955-ferrari",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-lean-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1955,
+        "constructorId": "ferrari"
+      },
+      "select": "count",
+      "expected": 3
+    },
+    {
+      "id": "mike-hawthorn-1956-constructors",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-lean-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1956,
+        "constructorId": [
+          "maserati",
+          "brm",
+          "vanwall"
+        ]
+      },
+      "select": "count",
+      "expected": 5
+    },
+    {
+      "id": "mike-hawthorn-1956-standing",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-lean-years"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1956
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          12,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1957-ferrari",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-ferrari-1957"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1957,
+        "constructorId": "ferrari"
+      },
+      "select": "count",
+      "expected": 7
+    },
+    {
+      "id": "mike-hawthorn-1957-standing",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-ferrari-1957"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1957
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          4,
+          13
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1957-wins",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-ferrari-1957"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1957,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "mike-hawthorn-1958-standing",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-title-1958"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1958
+      },
+      "select": [
+        "positionNumber",
+        "points",
+        "championshipWon"
+      ],
+      "expected": [
+        [
+          1,
+          42,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1958-moss-standing",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-title-1958"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1958
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2,
+          41
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1958-brooks-standing",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-title-1958"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "tony-brooks",
+        "year": 1958
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          3,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1958-wins",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-title-1958"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1958,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId"
+      ],
+      "expected": [
+        [
+          70
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1958-win-race",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-title-1958"
+      ],
+      "table": "races",
+      "where": {
+        "id": 70
+      },
+      "select": [
+        "grandPrixId",
+        "year"
+      ],
+      "expected": [
+        [
+          "france",
+          1958
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1958-moss-wins",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-title-1958"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "stirling-moss",
+        "year": 1958,
+        "positionNumber": 1
+      },
+      "select": "distinct_races",
+      "expected": 4
+    },
+    {
+      "id": "mike-hawthorn-1958-poles",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-title-1958"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "year": 1958,
+        "polePosition": true
+      },
+      "select": [
+        "raceId"
+      ],
+      "expected": [
+        [
+          69
+        ],
+        [
+          70
+        ],
+        [
+          72
+        ],
+        [
+          75
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-1958-pole-races",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-title-1958"
+      ],
+      "table": "races",
+      "where": {
+        "id": [
+          69,
+          70,
+          72,
+          75
+        ]
+      },
+      "select": [
+        "id",
+        "grandPrixId",
+        "year"
+      ],
+      "expected": [
+        [
+          69,
+          "belgium",
+          1958
+        ],
+        [
+          70,
+          "france",
+          1958
+        ],
+        [
+          72,
+          "germany",
+          1958
+        ],
+        [
+          75,
+          "morocco",
+          1958
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-career-totals",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "mike-hawthorn"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums"
+      ],
+      "expected": [
+        [
+          45,
+          3,
+          4,
+          6,
+          18
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-all-wins",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "mike-hawthorn",
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "year",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          28,
+          1953,
+          "ferrari"
+        ],
+        [
+          41,
+          1954,
+          "ferrari"
+        ],
+        [
+          70,
+          1958,
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "mike-hawthorn-death",
+      "driver_id": "mike-hawthorn",
+      "claim_ids": [
+        "mike-hawthorn-v3-death"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "mike-hawthorn"
+      },
+      "select": [
+        "dateOfDeath"
+      ],
+      "expected": [
+        [
+          "1959-01-22"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,956 @@
+{
+  "assertions": [
+    {
+      "id": "john-surtees-birth",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-origins"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "john-surtees"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1934-02-11",
+          "Tatsfield"
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-first-race",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-early-f1"
+      ],
+      "table": "races",
+      "where": {
+        "id": 86
+      },
+      "select": [
+        "grandPrixId",
+        "year",
+        "round"
+      ],
+      "expected": [
+        [
+          "monaco",
+          1960,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1960-lotus",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-early-f1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1960,
+        "constructorId": "lotus"
+      },
+      "select": "count",
+      "expected": 4
+    },
+    {
+      "id": "john-surtees-1960-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-early-f1"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1960
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          12,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1960-pole",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-early-f1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1960,
+        "polePosition": true
+      },
+      "select": [
+        "raceId"
+      ],
+      "expected": [
+        [
+          92
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1960-pole-race",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-early-f1"
+      ],
+      "table": "races",
+      "where": {
+        "id": 92
+      },
+      "select": [
+        "grandPrixId",
+        "year"
+      ],
+      "expected": [
+        [
+          "portugal",
+          1960
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1961-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-early-f1"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1961
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          12,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1961-cooper",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-early-f1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1961,
+        "constructorId": "cooper"
+      },
+      "select": "count",
+      "expected": 8
+    },
+    {
+      "id": "john-surtees-1962-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-early-f1"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1962
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          4,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1962-lola",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-early-f1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1962,
+        "constructorId": "lola"
+      },
+      "select": "count",
+      "expected": 9
+    },
+    {
+      "id": "john-surtees-1963-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-hire"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1963
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          4,
+          22
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1963-win",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-hire"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1963,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          117,
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1963-win-race",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-hire"
+      ],
+      "table": "races",
+      "where": {
+        "id": 117
+      },
+      "select": [
+        "grandPrixId",
+        "year"
+      ],
+      "expected": [
+        [
+          "germany",
+          1963
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1963-pole",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-hire"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1963,
+        "polePosition": true
+      },
+      "select": [
+        "raceId"
+      ],
+      "expected": [
+        [
+          118
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1963-pole-race",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-hire"
+      ],
+      "table": "races",
+      "where": {
+        "id": 118
+      },
+      "select": [
+        "grandPrixId",
+        "year"
+      ],
+      "expected": [
+        [
+          "italy",
+          1963
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1964-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-title-1964"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1964
+      },
+      "select": [
+        "positionNumber",
+        "points",
+        "championshipWon"
+      ],
+      "expected": [
+        [
+          1,
+          40,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1964-hill-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-title-1964"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "graham-hill",
+        "year": 1964
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2,
+          39
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1964-clark-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-title-1964"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jim-clark",
+        "year": 1964
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          3,
+          32
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1964-wins",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-title-1964"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1964,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId"
+      ],
+      "expected": [
+        [
+          127
+        ],
+        [
+          129
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1964-win-races",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-title-1964"
+      ],
+      "table": "races",
+      "where": {
+        "id": [
+          127,
+          129
+        ]
+      },
+      "select": [
+        "id",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          127,
+          "germany"
+        ],
+        [
+          129,
+          "italy"
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1964-mexico-race",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-mexico-1964"
+      ],
+      "table": "races",
+      "where": {
+        "id": 131
+      },
+      "select": [
+        "grandPrixId",
+        "year"
+      ],
+      "expected": [
+        [
+          "mexico",
+          1964
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1964-mexico-surtees",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-mexico-1964"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "raceId": 131,
+        "driverId": "john-surtees"
+      },
+      "select": [
+        "positionNumber",
+        "gridPositionNumber"
+      ],
+      "expected": [
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1964-mexico-clark",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-mexico-1964"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "raceId": 131,
+        "driverId": "jim-clark"
+      },
+      "select": [
+        "positionNumber",
+        "reasonRetired"
+      ],
+      "expected": [
+        [
+          5,
+          "Engine"
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1965-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-exit"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1965
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          5,
+          17
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1966-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-exit"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1966
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2,
+          28
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1966-wins",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-exit"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1966,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          143,
+          "ferrari"
+        ],
+        [
+          150,
+          "cooper"
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1966-win-races",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-exit"
+      ],
+      "table": "races",
+      "where": {
+        "id": [
+          143,
+          150
+        ]
+      },
+      "select": [
+        "id",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          143,
+          "belgium"
+        ],
+        [
+          150,
+          "mexico"
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1967-win",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-honda"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1967,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          159,
+          "honda"
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1967-win-race",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-honda"
+      ],
+      "table": "races",
+      "where": {
+        "id": 159
+      },
+      "select": [
+        "grandPrixId",
+        "year"
+      ],
+      "expected": [
+        [
+          "italy",
+          1967
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1967-brabham-second",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-honda"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "raceId": 159,
+        "driverId": "jack-brabham"
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1967-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-honda"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1967
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          4,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1968-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-honda"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1968
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          8,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1968-pole",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-honda"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1968,
+        "polePosition": true
+      },
+      "select": [
+        "raceId"
+      ],
+      "expected": [
+        [
+          170
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1968-pole-race",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-honda"
+      ],
+      "table": "races",
+      "where": {
+        "id": 170
+      },
+      "select": [
+        "grandPrixId",
+        "year"
+      ],
+      "expected": [
+        [
+          "italy",
+          1968
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-honda-entries",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-honda"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "constructorId": "honda"
+      },
+      "select": "count",
+      "expected": 21
+    },
+    {
+      "id": "john-surtees-1966-ferrari-entries",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-exit"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1966,
+        "constructorId": "ferrari"
+      },
+      "select": "count",
+      "expected": 2
+    },
+    {
+      "id": "john-surtees-1969-brm",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-own-team"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1969,
+        "constructorId": "brm"
+      },
+      "select": "count",
+      "expected": 10
+    },
+    {
+      "id": "john-surtees-1969-standing",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-own-team"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1969
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          11,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-1970-mclaren",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-own-team"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1970,
+        "constructorId": "mclaren"
+      },
+      "select": "count",
+      "expected": 4
+    },
+    {
+      "id": "john-surtees-surtees-team-entries",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-own-team"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "constructorId": "surtees"
+      },
+      "select": "count",
+      "expected": 20
+    },
+    {
+      "id": "john-surtees-last-year",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-own-team"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "year": 1972
+      },
+      "select": [
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "surtees"
+        ],
+        [
+          "surtees"
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-career-totals",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "john-surtees"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums"
+      ],
+      "expected": [
+        [
+          111,
+          6,
+          8,
+          11,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-all-wins",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "john-surtees",
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "year",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          117,
+          1963,
+          "ferrari"
+        ],
+        [
+          127,
+          1964,
+          "ferrari"
+        ],
+        [
+          129,
+          1964,
+          "ferrari"
+        ],
+        [
+          143,
+          1966,
+          "ferrari"
+        ],
+        [
+          150,
+          1966,
+          "cooper"
+        ],
+        [
+          159,
+          1967,
+          "honda"
+        ]
+      ]
+    },
+    {
+      "id": "john-surtees-death",
+      "driver_id": "john-surtees",
+      "claim_ids": [
+        "john-surtees-v3-legacy"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "john-surtees"
+      },
+      "select": [
+        "dateOfDeath"
+      ],
+      "expected": [
+        [
+          "2017-03-10"
+        ]
+      ]
+    }
+  ]
+}
