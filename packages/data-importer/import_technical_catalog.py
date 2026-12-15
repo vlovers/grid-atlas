@@ -161,7 +161,7 @@ WHERE di.external_id=st.payload->>'driverId' AND ci.external_id=st.payload->>'co
 DO $$ BEGIN
  IF (SELECT count(*) FROM resolved_results)<>(SELECT count(*) FROM result_tech_stage) THEN RAISE EXCEPTION 'Missing or mismatched historical results'; END IF;
  IF EXISTS (SELECT 1 FROM historical_result_technical_associations a JOIN resolved_results st ON st.result_id=a.result_id AND st.release_id=a.release_id WHERE a.content_hash<>st.hash) THEN RAISE EXCEPTION 'Result technical snapshot drift'; END IF;
- IF EXISTS (SELECT 1 FROM historical_season_technical_associations a JOIN resolved_seasons st ON st.locator=a.source_locator AND st.release_id=a.release_id WHERE a.content_hash<>st.hash) THEN RAISE EXCEPTION 'Season technical snapshot drift'; END IF;
+ IF EXISTS (SELECT 1 FROM historical_season_technical_associations a JOIN resolved_seasons st ON st.locator=a.source_locator AND st.release_id=a.release_id WHERE a.content_hash<>st.hash OR a.source_payload<>st.payload) THEN RAISE EXCEPTION 'Season technical snapshot drift'; END IF;
 END $$;
 INSERT INTO historical_result_technical_associations(result_id,release_id,engine_manufacturer_id,tyre_manufacturer_id,source_locator,content_hash)
 SELECT result_id,release_id,manufacturer_id,tyre_id,locator,hash FROM resolved_results

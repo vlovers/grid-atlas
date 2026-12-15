@@ -70,6 +70,7 @@ CREATE TABLE technical_specification_assertions (
 -- Guard kind/source consistency as well as numeric foreign keys.
 CREATE FUNCTION validate_technical_entity_links() RETURNS trigger LANGUAGE plpgsql AS $$
 BEGIN
+ IF TG_OP='UPDATE' AND ROW(NEW.external_identity_id,NEW.release_id,NEW.entity_kind,NEW.display_name,NEW.source_locator,NEW.content_hash,NEW.source_payload) IS DISTINCT FROM ROW(OLD.external_identity_id,OLD.release_id,OLD.entity_kind,OLD.display_name,OLD.source_locator,OLD.content_hash,OLD.source_payload) THEN RAISE EXCEPTION 'Technical source snapshots are immutable'; END IF;
  IF NOT EXISTS (SELECT 1 FROM external_identities e JOIN source_releases r ON r.source_id=e.source_id
    WHERE e.id=NEW.external_identity_id AND e.entity_kind=NEW.entity_kind AND r.id=NEW.release_id) THEN
    RAISE EXCEPTION 'Technical identity kind/source mismatch';
@@ -110,6 +111,17 @@ BEGIN
 END $$;
 CREATE TRIGGER season_technical_kinds BEFORE INSERT OR UPDATE ON historical_season_technical_associations
 FOR EACH ROW EXECUTE FUNCTION validate_season_technical_kinds();
+-- A curated result-identity change cannot retain a former subject's fitment.
+CREATE FUNCTION clear_result_technical_on_identity_change() RETURNS trigger LANGUAGE plpgsql AS $$
+BEGIN
+ IF ROW(NEW.race_id,NEW.position_display_order,NEW.driver_id,NEW.constructor_id)
+ IS DISTINCT FROM ROW(OLD.race_id,OLD.position_display_order,OLD.driver_id,OLD.constructor_id) THEN
+  DELETE FROM historical_result_technical_associations WHERE result_id=OLD.id;
+ END IF;
+ RETURN NEW;
+END $$;
+CREATE TRIGGER result_technical_identity_invalidation AFTER UPDATE OF race_id,position_display_order,driver_id,constructor_id
+ON historical_race_results FOR EACH ROW EXECUTE FUNCTION clear_result_technical_on_identity_change();
 COMMENT ON TABLE historical_technical_entities IS 'Release-scoped F1DB snapshots. source_payload preserves original names and nullable source fields; usage is derived only from linked observed results.';
 COMMENT ON TABLE historical_result_technical_associations IS 'Exact race-result associations, including shared-car and non-start result records. Not driver contracts or official start counts.';
 COMMENT ON TABLE technical_specification_assertions IS 'Unapproved research facts with explicit variant, time applicability, evidence, units and conditions; NULL value means unknown, never zero.';
