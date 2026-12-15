@@ -133,6 +133,23 @@ DO $guard$ BEGIN
   WHERE s.slug='f1db'))
  THEN RAISE EXCEPTION 'Missing or mismatched canonical source observation'; END IF;
 END $guard$;
+-- Canonical identity edits must serialize with detail attachment. In particular,
+-- a result edit after resolution cannot evade its AFTER UPDATE invalidation
+-- trigger by occurring before the new detail exists. Use stable lock order.
+SELECT r.id FROM historical_races r
+ JOIN external_identities e ON e.id=r.external_identity_id
+ JOIN data_sources s ON s.id=e.source_id AND s.slug='f1db'
+ WHERE e.entity_kind='race' AND EXISTS
+  (SELECT 1 FROM session_stage st WHERE st.race_external_id=e.external_id)
+ ORDER BY r.id FOR SHARE OF r;
+SELECT rr.id FROM historical_race_results rr
+ JOIN historical_races r ON r.id=rr.race_id
+ JOIN external_identities e ON e.id=r.external_identity_id
+ JOIN data_sources s ON s.id=e.source_id AND s.slug='f1db'
+ JOIN session_stage st ON st.collection='race-results'
+  AND st.race_external_id=e.external_id AND st.display_order=rr.position_display_order
+ WHERE e.entity_kind='race'
+ ORDER BY rr.id FOR UPDATE OF rr;
 CREATE TEMP TABLE resolved_sessions ON COMMIT DROP AS
  SELECT sr.id release_id,r.id race_id,st.collection,st.display_order,
   d.id driver_id,c.id constructor_id,rr.id canonical_result_id,st.locator,st.content_hash,st.payload,
