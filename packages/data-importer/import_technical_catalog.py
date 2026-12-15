@@ -175,6 +175,8 @@ def dataset(data, digest):
     for kind, field, _, _, raw in data['seasonal']:
         row = json.loads(raw)
         usage[(kind, row[field])].add(row['year'])
+        if row.get('engineManufacturerId') is not None:
+            usage[('engine_manufacturer', row['engineManufacturerId'])].add(row['year'])
     entities = []
     for kind, key, name, locator, sha, raw in data['entities']:
         years = sorted(usage[(kind, key)])
