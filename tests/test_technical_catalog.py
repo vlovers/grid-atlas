@@ -78,7 +78,7 @@ class TechnicalCatalogTests(unittest.TestCase):
 
     def test_no_fabricated_race_fitment(self):
         sql=m.build_sql(self.data(),'a'*64)
-        insert=sql.split('INSERT INTO historical_result_technical_associations(')[1].split('COMMIT;')[0]
+        insert=sql.split('INSERT INTO historical_result_technical_associations(')[1].split('ON CONFLICT(result_id,release_id)')[0]
         self.assertNotIn('chassis_id',insert)
         self.assertNotIn('engine_id',insert)
 
