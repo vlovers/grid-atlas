@@ -11,7 +11,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { extractClaims, missingTokens, normalizeWhitespace, sourceId } from '../packages/editorial-evidence/src/index.ts';
 import { sha256 } from '../packages/editorial-policy/src/index.ts';
 
-const BASE = 'docs/editorial/constructors/', DOSSIERS = `${BASE}dossiers/`, VERDICTS = 'docs/editorial/fact-store/verdicts/constructor/', REFS = '.grid-atlas/constructor-refs/';
+const BASE = 'docs/editorial/constructors/', DOSSIERS = `${BASE}dossiers/`, VERDICTS = 'docs/editorial/fact-store/verdicts/constructor/', REFS = '.grid-atlas/constructor-refs/', LETTERS = '.grid-atlas/constructor-letters/';
 const SPLIT = /(?<=[.!?»”"])\s+(?=[A-ZÀ-ÝА-ЯҐЄІЇ«“"0-9])/;
 /** Only silences false hints when an English sentence rests on a French source. */
 const FRENCH = { janvier: 'January', février: 'February', mars: 'March', avril: 'April', mai: 'May', juin: 'June', juillet: 'July', août: 'August', septembre: 'September', octobre: 'October', novembre: 'November', décembre: 'December', belgique: 'Belgium', allemagne: 'Germany', italie: 'Italy', espagne: 'Spain', autriche: 'Austria', suisse: 'Switzerland', suède: 'Sweden', brésil: 'Brazil', argentine: 'Argentina', mexique: 'Mexico', japon: 'Japan', hongrie: 'Hungary', afrique: 'Africa African', bretagne: 'Britain British', angleterre: 'England', silverstone: 'British', 'etats': 'United States', états: 'United States', londres: 'London', europe: 'European', pays: 'Netherlands Dutch', turin: 'Turin', australie: 'Australia Australian', malaisie: 'Malaysia', portugal: 'Portuguese' };
@@ -35,11 +35,14 @@ export function constructorTools({ at, json, save, snapshot, names, articles, so
 
   /** Numbered sentences of every readable source: a1.. for the first, b1.. for the second. */
   function evidence(id, cap = Infinity) {
-    const urls = [...new Set([...articles.get(id).sections.flatMap(s => s.sources.map(x => x.url)), ...(dossier(id)?.sections.flatMap(s => s.sources.map(x => x.url)) ?? []), ...(extra[id] ?? [])])].filter(u => !/wikipedia\.org|github\.com/.test(u));
+    // Letters are kept per constructor and only ever appended to, so a reference never changes its meaning.
+    const file = `${LETTERS}${id}.json`, known = existsSync(at(file)) ? json(file) : [];
+    const urls = [...new Set([...known, ...articles.get(id).sections.flatMap(s => s.sources.map(x => x.url)), ...(extra[id] ?? []), ...(dossier(id)?.sections.flatMap(s => s.sources.map(x => x.url)) ?? [])])].filter(u => known.includes(u) || (!/wikipedia\.org|github\.com/.test(u) && snapshot(u)));
+    if (urls.length > known.length) save(file, urls);
     const seen = new Set(), out = []; let left = cap;
     for (const url of urls) {
       const raw = snapshot(url); if (!raw || seen.has(sourceId(url))) continue; seen.add(sourceId(url));
-      const letter = String.fromCharCode(97 + out.length), rows = []; let size = 0;
+      const letter = String.fromCharCode(97 + urls.indexOf(url)), rows = []; let size = 0;
       // The cap is for the whole constructor: what a short page leaves over goes to the next one. Numbers do not depend on it.
       const share = left / (urls.length - urls.indexOf(url));
       for (const line of raw.split('\n').map(normalizeWhitespace).filter(l => l.length >= 60 && !/cookie|newsletter|subscribe|copyright|A B C D E F G H|site amateur|amateur site|Formula One Group|propriété exclusive|exclusive property|Toute utilisation|Any use on another/i.test(l)))
@@ -59,7 +62,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, so
   }
 
   const line = text => { const m = text.match(/^(.*?)\s*\|\|\s*(.*?)\s*\[([a-z0-9 ,]+)\]\s*$/); if (!m) throw new Error(`cannot read: ${text.slice(0, 120)}`); return { en: m[1].trim(), uk: m[2].trim(), ref: m[3].split(/[ ,]+/).filter(Boolean) }; };
-  const digits = s => String((s.replace(/(?<=\d)[,.\s\u00a0](?=\d{3}\b)/g, '').match(/\d+(?:[.,]\d+)?/g) ?? []).map(n => n.replace(',', '.')).sort());
+  const digits = s => String((s.replace(/Formula (?:1|One|2|Two|3|Three)(?!\d)|Формул[а-яіїє]+[- ][123](?!\d)|\bF[123]\b/g, '').replace(/(?<=\d)[,.\s\u00a0](?=\d{3}\b)/g, '').match(/\d+(?:[.,]\d+)?/g) ?? []).map(n => n.replace(',', '.')).sort());
   const publisher = url => { const h = new URL(url).hostname.replace(/^www\./, ''); return { 'statsf1.com': 'STATS F1', 'grandprix.com': 'GrandPrix.com', 'oldracingcars.com': 'OldRacingCars.com', 'motorsportmagazine.com': 'Motor Sport Magazine', 'formula1.com': 'Formula1.com' }[h] ?? h; };
 
   /** Turns evidence numbers into a locator and a hash; the third-party text itself is never stored in the repository. */
@@ -71,8 +74,11 @@ export function constructorTools({ at, json, save, snapshot, names, articles, so
 
   function store(id, sections, old, today) {
     const accessed = new Map(articles.get(id).sections.flatMap(s => s.sources.map(x => [x.url, x])));
+    // A section that rests on results alone names the archive release itself as its source.
+    const archiveRow = { url: 'https://github.com/f1db/f1db/releases/tag/v2026.17.0', title: 'F1DB v2026.17.0', publisher: 'F1DB', locator: `Race results and entries: ${id}`, accessed_on: today };
+    const cite = found => found.length ? found : [archiveRow];
     save(`${DOSSIERS}${id}.json`, { constructor_id: id, written_on: today, writer: 'AI writer; every sentence is checked by a separate AI checker, not by a person',
-      sections: sections.map(s => ({ title: s.title, sentences: s.sentences.map(({ en, uk }) => ({ en, uk })), sources: s.sources ?? [...new Set(s.sentences.flatMap(x => locate(id, x).evidence.map(e => e.url)))].map(url => ({ url, title: accessed.get(url)?.title ?? `${facts[id].name}: ${publisher(url)}`, publisher: publisher(url), locator: accessed.get(url)?.locator ?? 'Constructor history text', accessed_on: today })) })),
+      sections: sections.map(s => ({ title: s.title, sentences: s.sentences.map(({ en, uk }) => ({ en, uk })), sources: cite(s.sources ?? [...new Set(s.sentences.flatMap(x => locate(id, x).evidence.map(e => e.url)))].map(url => ({ url, title: accessed.get(url)?.title ?? `${facts[id].name}: ${publisher(url)}`, publisher: publisher(url), locator: accessed.get(url)?.locator ?? 'Constructor history text', accessed_on: today }))) })),
       research_limitations: old.limitations || articles.get(id).research_limitations, open_questions: old.questions });
   }
 

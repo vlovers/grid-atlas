@@ -41,7 +41,9 @@ def numbers(text):
 
 
 def joined(text):
-    return re.sub(r'(?<!\d)(\d{1,3})[, \u00a0\u202f](?=\d{3}(?!\d))',r'\1',text)  # 1,098 and 1 098 are one number
+    # "Formula Two" and "Формула-2" are names, and 1,098 and 1 098 are one number.
+    text = re.sub(r'Formula (?:1|One|2|Two|3|Three)(?!\d)|Формул[а-яіїє]+[- ][123](?!\d)|\bF[123]\b','',text)
+    return re.sub(r'(?<!\d)(\d{1,3})[, \u00a0\u202f](?=\d{3}(?!\d))',r'\1',text)
 
 
 def chapter(sentences, locale):
@@ -83,7 +85,7 @@ def build():
         for i,s in enumerate(new['sections'] if new else []):
             body = {loc:chapter(s['sentences'],loc) for loc in ('en','uk')}
             if numbers(joined(body['en'])) != numbers(joined(body['uk'])):
-                raise ValueError(f'EN/UK numeric mismatch: {cid} {i+1}')
+                raise ValueError(f'EN/UK numeric mismatch: {cid} {i+1}: {sorted(numbers(joined(body["en"])) ^ numbers(joined(body["uk"])))}')
             sections.append(dict(id=f'{cid}-history-{i+1}',title=s['title'],body=body,sources=s['sources']))
         for i,s in enumerate([] if new else d['sections']):
             body = {loc:prose(s[loc],loc) for loc in ('en','uk')}
