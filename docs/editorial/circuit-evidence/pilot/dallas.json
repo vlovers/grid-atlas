@@ -20,21 +20,21 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 34,
+  "claims": 33,
   "claims_by_type": {
    "statistic": 7,
    "dated_event": 13,
    "measurement": 0,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 14
+   "narrative": 13
   },
   "claims_unaligned_uk": 3,
   "name_agreement": {
    "agree": 12,
    "differ": 0,
    "uk_unrecognised": 1,
-   "no_names": 18
+   "no_names": 17
   },
   "dataset_checks": {
    "supported": 2,
@@ -44,9 +44,9 @@
   "factcheck_status": {
    "dataset_conflict": 0,
    "dataset_supported": 2,
-   "passages_cover_numbers": 25,
-   "passages_partial": 7,
-   "no_passage_in_live_sources": 0,
+   "passages_cover_numbers": 24,
+   "passages_partial": 6,
+   "no_passage_in_live_sources": 1,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
@@ -84,7 +84,7 @@
    "generic": 0,
    "en_uk_issues": 0
   },
-  "evidence_lead_rate": 0.794,
+  "evidence_lead_rate": 0.788,
   "content_complete": false
  },
  "tasks": [
@@ -727,8 +727,8 @@
    "block_id": "dallas:origins:1",
    "claim_type": "narrative",
    "importance": "standard",
-   "en": "It was meant to present Dallas as a world-class city, and it was the first World Championship race for its organisers, whose co-promoter was Larry Waldrop.",
-   "uk": "Вона мала показати Даллас як місто світового рівня, а для організаторів, співпромоутером яких був Ларрі Волдроп, це була перша гонка чемпіонату світу.",
+   "en": "It was the first World Championship race for its organisers, whose co-promoter was Larry Waldrop.",
+   "uk": "Для організаторів, співпромоутером яких був Ларрі Волдроп, це була перша гонка чемпіонату світу.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -739,22 +739,21 @@
      "length": 227,
      "numbers_covered": true,
      "names_matched": [
-      "Dallas",
       "Larry",
       "Waldrop"
      ],
-     "score": 10
+     "score": 7
     },
     {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "3464d7bc0d3084de68fc67a36da9d66e08f18ab5398a1a5dc0e008fd4b1569c9",
-     "offset": 1872,
-     "length": 223,
+     "source_id": "src-bd042f2d0c3b",
+     "passage_sha256": "0a7b3b543226ea6720ae619fed7c082b150cc454ae57cf84bc2346718db72a12",
+     "offset": 1082,
+     "length": 138,
      "numbers_covered": true,
      "names_matched": [
-      "Dallas"
+      "Larry"
      ],
-     "score": 8
+     "score": 4
     }
    ]
   },
@@ -764,11 +763,23 @@
    "block_id": "dallas:origins:1",
    "claim_type": "narrative",
    "importance": "standard",
-   "en": "Chris Pook, who organised the United States Grand Prix West at Long Beach, helped plan the clockwise course, which was built quickly and modelled on the Long Beach event.",
-   "uk": "Кріс Пук, організатор Гран-прі США Захід у Лонг-Біч, допоміг спланувати трасу за годинниковою стрілкою; її збудували швидко за зразком події в Лонг-Біч.",
+   "en": "The course was completed only shortly before race weekend and was modelled on the Long Beach street race.",
+   "uk": "Трасу завершили лише незадовго до гоночного вікенду, а зразком для неї стала вулична гонка в Лонг-Біч.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
+    {
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "2f0a7cc46eaaeec8d8e2c330d480f101a114a492fbbd7eb398e23ddb9ad38d43",
+     "offset": 1736,
+     "length": 217,
+     "numbers_covered": true,
+     "names_matched": [
+      "Long",
+      "Beach"
+     ],
+     "score": 9
+    },
     {
      "source_id": "src-bd042f2d0c3b",
      "passage_sha256": "c37a618f2fc410f4a47f0ba9c61590b1beb654b4a6b5f633ab1db1b71c3e7ba8",
@@ -776,27 +787,10 @@
      "length": 186,
      "numbers_covered": true,
      "names_matched": [
-      "Chris",
-      "Pook",
-      "United",
-      "States",
-      "West",
       "Long",
       "Beach"
      ],
-     "score": 24
-    },
-    {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "01e4e1ffb183a4cfd8165896b4fb38f59e5671ea0fe51d7a750fd4dd695c4b15",
-     "offset": 3326,
-     "length": 301,
-     "numbers_covered": true,
-     "names_matched": [
-      "Long",
-      "Beach"
-     ],
-     "score": 8
+     "score": 7
     }
    ]
   },
@@ -926,8 +920,8 @@
    "block_id": "dallas:defining_moment:1984",
    "claim_type": "statistic",
    "importance": "critical",
-   "en": "Nigel Mansell, on his first pole, led for over half the race before Rosberg passed him; Mansell then pushed his Lotus towards the finish and collapsed from exhaustion.",
-   "uk": "Найджел Менселл, який узяв перший у кар'єрі поул, лідирував понад половину гонки, доки Росберг його не обігнав; пізніше Менселл штовхав свій Lotus до фінішу й знепритомнів від виснаження.",
+   "en": "Nigel Mansell started from pole and led for over half the race until Rosberg passed him; Mansell later tried to push his car to the line and collapsed, exhausted and dehydrated.",
+   "uk": "Найджел Менселл стартував з поулу й лідирував понад половину гонки, доки Росберг його не обігнав; пізніше Менселл спробував доштовхати болід до фінішу й знепритомнів від виснаження та зневоднення.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -939,10 +933,9 @@
      "numbers_covered": true,
      "names_matched": [
       "Nigel",
-      "Mansell",
-      "Lotus"
+      "Mansell"
      ],
-     "score": 18
+     "score": 14
     },
     {
      "source_id": "src-7c9695ec79d3",
@@ -953,10 +946,9 @@
      "names_matched": [
       "Nigel",
       "Mansell",
-      "Rosberg",
-      "Lotus"
+      "Rosberg"
      ],
-     "score": 12
+     "score": 9
     }
    ]
   },
@@ -1036,30 +1028,11 @@
    "block_id": "dallas:defining_moment:1984",
    "claim_type": "statistic",
    "importance": "critical",
-   "en": "It was Rosberg's only win of 1984 and the first for the Williams-Honda partnership.",
-   "uk": "Це була єдина перемога Росберга в 1984 році та перша для зв'язки Williams-Honda.",
-   "status": "passages_partial",
+   "en": "It was the first win for the Williams-Honda partnership.",
+   "uk": "Це була перша перемога для зв'язки Williams-Honda.",
+   "status": "no_passage_in_live_sources",
    "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-bd042f2d0c3b",
-     "passage_sha256": "1d8f0d23089baabf887ad6b7ad346e855c4fec3809245e67e04fbc80508d716a",
-     "offset": 1221,
-     "length": 126,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 8
-    },
-    {
-     "source_id": "src-d7ae7e42e19e",
-     "passage_sha256": "4136cb792138d83d2ddd9ab064b9afc06c368dc25ecc4f672536c7a130f39566",
-     "offset": 565,
-     "length": 207,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 7
-    }
-   ]
+   "passages": []
   },
   {
    "claim_id": "dallas:legacy_present_day:1#s1",
@@ -1067,11 +1040,23 @@
    "block_id": "dallas:legacy_present_day:1",
    "claim_type": "dated_event",
    "importance": "critical",
-   "en": "The 1984 Dallas Grand Prix remained the city's only World Championship race: Crash.net lists the event as a single race, and Honda's account says Dallas never returned to the calendar after questions about circuit safety and organisation.",
-   "uk": "«Гран-прі Далласа» 1984 року залишилося єдиною гонкою чемпіонату світу в цьому місті: Crash.net зазначає лише одну гонку, а за повідомленням Honda, Даллас більше не повертався до календаря через питання щодо безпеки траси та організації.",
+   "en": "The 1984 Dallas Grand Prix remained the city's only World Championship race: Honda's account says it appeared on the Formula 1 calendar only once and sparked serious debate about circuit safety standards and race organisation.",
+   "uk": "«Гран-прі Далласа» 1984 року залишилося єдиною гонкою чемпіонату світу в цьому місті: за повідомленням Honda, воно з'явилося в календарі Формули 1 лише раз і викликало серйозні дискусії щодо стандартів безпеки траси та організації гонки.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
+    {
+     "source_id": "src-d7ae7e42e19e",
+     "passage_sha256": "b76a23b41d5c2442e4d34bf5e6339ad725296aaee14b3310f3d609ce2e023fb5",
+     "offset": 0,
+     "length": 194,
+     "numbers_covered": true,
+     "names_matched": [
+      "Dallas",
+      "Honda's"
+     ],
+     "score": 16
+    },
     {
      "source_id": "src-bd042f2d0c3b",
      "passage_sha256": "821cf24223e0ab092f977a66d484a1b543c4df9945132936ecc7b0bbb9aad86d",
@@ -1079,21 +1064,9 @@
      "length": 341,
      "numbers_covered": true,
      "names_matched": [
-      "Dallas",
-      "Crash"
-     ],
-     "score": 15
-    },
-    {
-     "source_id": "src-bd042f2d0c3b",
-     "passage_sha256": "4b768c4856123e03d35e11283a361f6f3693b178c09e58cc4e36928f9a008b17",
-     "offset": 342,
-     "length": 343,
-     "numbers_covered": true,
-     "names_matched": [
       "Dallas"
      ],
-     "score": 13
+     "score": 16
     }
    ]
   },
@@ -1167,43 +1140,6 @@
       "Can-Am"
      ],
      "score": 3
-    }
-   ]
-  },
-  {
-   "claim_id": "dallas:legacy_present_day:1#s4",
-   "circuit_id": "dallas",
-   "block_id": "dallas:legacy_present_day:1",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "Fair Park itself remained the city's fairground; the present state of the former circuit route was not verified.",
-   "uk": "Сам Fair Park залишився ярмарковим майданчиком міста; нинішній стан колишнього маршруту не перевірявся.",
-   "status": "passages_cover_numbers",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-9f338fcb269b",
-     "passage_sha256": "4d429ab795206efc93b1e0c9e1792cde4dc54ccec8cdc541ed0136cd049b3692",
-     "offset": 416,
-     "length": 283,
-     "numbers_covered": true,
-     "names_matched": [
-      "Fair",
-      "Park"
-     ],
-     "score": 9
-    },
-    {
-     "source_id": "src-bd042f2d0c3b",
-     "passage_sha256": "4b768c4856123e03d35e11283a361f6f3693b178c09e58cc4e36928f9a008b17",
-     "offset": 342,
-     "length": 343,
-     "numbers_covered": true,
-     "names_matched": [
-      "Fair",
-      "Park"
-     ],
-     "score": 8
     }
    ]
   },

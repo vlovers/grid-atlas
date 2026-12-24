@@ -10,7 +10,7 @@ const history: Record<string, LocaleStory> = {
       { year: '2003', title: 'Not a single overtake', description: 'Formula 1 records no passing moves at the 2003 Grand Prix — a striking example of how difficult overtaking can be on these streets.', url: 'https://www.formula1.com/en/racing/2023/monaco' }
     ]},
     uk: { title: 'Місто, яке стає гоночною трасою', introduction: 'Історія Гран-прі Монако почалася в 1929 році — задовго до чемпіонату світу Формули-1. Вузькі вулиці винагороджують точність і майже не пробачають помилок.', moments: [
-      { year: '1929', title: 'Гонки приходять до Монте-Карло', description: 'Антоні Ноге організував перший Гран-прі Монако, започаткувавши традицію вуличних перегонів, старшу за чемпіонат світу.', url: 'https://www.formula1.com/en/racing/2023/monaco' },
+      { year: '1929', title: 'Гонки приходять до Монте-Карло', description: 'Антоні Ногес організував перший Гран-прі Монако, започаткувавши традицію вуличних перегонів, старшу за чемпіонат світу.', url: 'https://www.formula1.com/en/racing/2023/monaco' },
       { year: '2003', title: 'Жодного обгону', description: 'За даними Формули-1, на Гран-прі 2003 року не було жодного обгону. Це яскравий приклад того, наскільки важко випереджати суперників на цих вулицях.', url: 'https://www.formula1.com/en/racing/2023/monaco' }
     ]}
   },
@@ -20,18 +20,18 @@ const history: Record<string, LocaleStory> = {
       { year: '2020', title: 'Gasly’s breakthrough', description: 'Pierre Gasly held off Carlos Sainz to claim his first Formula 1 victory at Monza.', url: 'https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi' }
     ]},
     uk: { title: 'Тут усе вирішують тисячні секунди', introduction: 'Довгі прямі Монци та боротьба у повітряному потоці подарували Формулі-1 одні з найщільніших фінішів.', moments: [
-      { year: '1971', title: 'Найщільніший фініш', description: 'Пітер Гетин випередив Ронні Петерсона лише на 0,010 секунди після неймовірної боротьби першої п’ятірки.', url: 'https://www.formula1.com/en/results/1971/races/299/italy/race-result' },
+      { year: '1971', title: 'Найщільніший фініш', description: 'Пітер Гетін випередив Ронні Петерсона лише на 0,010 секунди після неймовірної боротьби першої п’ятірки.', url: 'https://www.formula1.com/en/results/1971/races/299/italy/race-result' },
       { year: '2020', title: 'Прорив Гаслі', description: 'П’єр Гаслі стримав Карлоса Сайнса та здобув свою першу перемогу у Формулі-1 саме в Монці.', url: 'https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi' }
     ]}
   },
   suzuka: {
     en: { title: 'A figure-eight of championship drama', introduction: 'Suzuka’s unique crossing layout became the stage for one of Formula 1’s fiercest rivalries.', moments: [
       { year: '1988', title: 'Senna’s first title', description: 'After a poor start, Ayrton Senna recovered to win and secure his first World Championship.', url: 'https://www.formula1.com/en/latest/article/what-makes-the-japanese-grand-prix-special-and-why-you-should-see-it.eFK4inb6tYknE3luYyh8f' },
-      { year: '1989', title: 'The Senna–Prost collision', description: 'The McLaren team-mates collided at the chicane. Senna was disqualified, leaving Prost with the championship.', url: 'https://www.formula1.com/en/latest/article/what-makes-the-japanese-grand-prix-special-and-why-you-should-see-it.eFK4inb6tYknE3luYyh8f' }
+      { year: '1989', title: 'The Senna–Prost collision', description: 'Senna and Prost collided at the chicane. Senna was disqualified, leaving Prost with the championship.', url: 'https://www.formula1.com/en/latest/article/what-makes-the-japanese-grand-prix-special-and-why-you-should-see-it.eFK4inb6tYknE3luYyh8f' }
     ]},
     uk: { title: 'Вісімка чемпіонських драм', introduction: 'Незвичне кільце Сузуки з перетином на різних рівнях стало сценою одного з найгостріших протистоянь Формули-1.', moments: [
       { year: '1988', title: 'Перший титул Сенни', description: 'Після невдалого старту Айртон Сенна відігрався, переміг і здобув свій перший чемпіонський титул.', url: 'https://www.formula1.com/en/latest/article/what-makes-the-japanese-grand-prix-special-and-why-you-should-see-it.eFK4inb6tYknE3luYyh8f' },
-      { year: '1989', title: 'Зіткнення Сенни та Проста', description: 'Напарники McLaren зіткнулися в шикані. Згодом Сенну дискваліфікували, і чемпіоном став Прост.', url: 'https://www.formula1.com/en/latest/article/what-makes-the-japanese-grand-prix-special-and-why-you-should-see-it.eFK4inb6tYknE3luYyh8f' }
+      { year: '1989', title: 'Зіткнення Сенни та Проста', description: 'Сенна і Прост зіткнулися в шикані. Згодом Сенну дискваліфікували, і чемпіоном став Прост.', url: 'https://www.formula1.com/en/latest/article/what-makes-the-japanese-grand-prix-special-and-why-you-should-see-it.eFK4inb6tYknE3luYyh8f' }
     ]}
   },
   silverstone: {

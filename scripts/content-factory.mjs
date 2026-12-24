@@ -8,7 +8,10 @@
  *   check <circuit>... | --all structure, numbers, EN/UK, F1DB, source tokens; unchanged content is skipped
  *   packet <circuit>           every displayed sentence without a current verdict, with candidate passages
  *   verdicts <circuit> <file> [checker]  record an independent checker's verdicts, bound to sentence hashes
+ *   fixes <circuit> <file>     apply the replacements a checker proposed
  *   findings <circuit>...      sentences that need an edit, with the checker's note
+ *   review                     local page .grid-atlas/HUMAN_REVIEW.html: sensitive statements and disputed names for the owner
+ *   decisions <file>           record the owner's exported decisions (docs/editorial/fact-store/human-decisions.json)
  *   merge-sources              fold fetched rows into docs/editorial/circuit-evidence/source-status.json
  *   store [<editorial dir>]    rebuild the reusable fact store index (circuits, constructors, drivers)
  *   batch constructors         tiers and measured gaps of all 187 constructors
@@ -17,6 +20,7 @@
  * A passing check proves structure and token support only. Factual status comes from `verdicts`.
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { dirname, join, resolve } from 'node:path';
 import { F1dbIndex, checkCandidate, displayedBlocks, extractClaims, findPassages, loadCorpus, missingTokens, normalizeWhitespace, sourceId, ukNameMap } from '../packages/editorial-evidence/src/index.ts';
 import { sha256 } from '../packages/editorial-policy/src/index.ts';
@@ -118,13 +122,28 @@ function checkCircuit(id) {
       if (seen.has(key)) errors.push(`${claim.claim_id}: repeats ${seen.get(key)}`); else seen.set(key, claim.claim_id);
     }
   }
+  const verdicts = verdictsOf(id);
+  for (const b of shown(id).filter(x => x.kind.startsWith('dossier_'))) for (const c of extractClaims(b)) { const url = verdicts[sentenceKey(c)]?.evidence?.url; if (url && !b.cited_urls.includes(url)) errors.push(`${c.claim_id}: its verdict rests on ${url}, which the section does not cite`); }
   return errors;
+}
+
+/** Apply a checker's replacements ([{n, en, uk}], numbered as in the last packet). The new sentences then need a verdict from another checker. */
+function applyFixes(id, file) {
+  const items = json(`${PACKETS}${id}.json`), paths = [`${DOSSIER}${id}.json`, 'apps/web/src/components/editorial/circuit-narratives-v3.json', 'apps/web/src/components/editorial/circuit-history-stories.tsx'];
+  const escaped = text => JSON.stringify(text).slice(1, -1), manual = []; let edits = 0;
+  for (const fix of JSON.parse(readFileSync(resolve(file), 'utf8'))) for (const lang of ['en', 'uk']) {
+    const old = items[fix.n - 1]?.[lang], next = fix[lang]; if (old === next || (!old && !next)) continue;
+    const path = old && paths.find(p => readFileSync(at(p), 'utf8').split(escaped(old)).length === 2), text = path && readFileSync(at(path), 'utf8');
+    if (!path || (!next && text.includes(`"${escaped(old)}"`))) { manual.push(`${fix.n} ${lang}: ${next || '(remove)'}`); continue; }
+    writeFileSync(at(path), next ? text.replace(escaped(old), () => escaped(next)) : text.includes(` ${escaped(old)}`) ? text.replace(` ${escaped(old)}`, '') : text.replace(`${escaped(old)} `, '')); edits++;
+  }
+  console.log(JSON.stringify({ circuit: id, edits, by_hand: manual }));
 }
 
 function check(ids) {
   let failed = 0, cached = 0;
   for (const id of ids) {
-    const inputs = blocksOf(id).flatMap(b => [b.en, b.uk, ...b.cited_urls.map(u => statuses()[sourceId(u)]?.text_sha256 ?? '')]).join('\n');
+    const inputs = JSON.stringify(verdictsOf(id)) + blocksOf(id).flatMap(b => [b.en, b.uk, ...b.cited_urls.map(u => statuses()[sourceId(u)]?.text_sha256 ?? '')]).join('\n');
     const hash = sha256(readFileSync(import.meta.filename, 'utf8') + inputs + readFileSync(at(`${DOSSIER}${id}.json`), 'utf8')), path = `${CACHE}${id}.json`;
     if (existsSync(at(path)) && json(path).hash === hash) { cached++; continue; }
     const errors = checkCircuit(id);
@@ -148,7 +167,7 @@ function packet(id) {
         if (!split.has(p.url)) split.set(p.url, normalizeWhitespace(snapshot(p.url)));
         const text = split.get(p.url), at = Math.max(0, text.indexOf(p.raw)), from = Math.max(0, at - 120);
         return { url: p.url, quote: normalizeWhitespace(text.slice(from, at + Math.min(p.raw.length, 380) + 120)) }; });
-      items.push({ key, passages });
+      items.push({ key, passages, en: c.en, uk: c.uk });
       const checks = checkCandidate(c, dataset).filter(x => x.status === 'supported').map(x => x.detail).join(' | ');
       out.push(`[${items.length}] EN: ${c.en}${c.uk ? `\n    UK: ${c.uk}` : ''}${checks ? `\n    F1DB ok: ${checks}` : ''}`);
       passages.forEach((p, n) => { const ref = printed.get(p.quote); out.push(`    (${n + 1}) s${b.cited_urls.indexOf(p.url) + 1}: ${ref ? `same as [${ref}]` : p.quote}`); if (!ref) printed.set(p.quote, `${items.length}](${n + 1})`.replace('](', '-').replace(')', '')); });
@@ -206,13 +225,20 @@ const HISTORY = 'apps/web/src/components/editorial/constructor-encyclopedia.json
 const constructorTier = i => i.totalChampionshipWins || CONSTRUCTOR_S.has(i.id) ? 'S' : i.totalPodiums || i.totalRaceStarts >= 50 ? 'A' : 'B';
 const runs = years => years.reduce((out, y) => { const last = out.at(-1); if (last && y === last[1] + 1) last[1] = y; else out.push([y, y]); return out; }, []).map(([a, b]) => a === b ? `${a}` : `${a}-${b}`).join(', ');
 
+/** What a constructor needs next. A 60-word text about a car with one or two starts may already be complete, so it is checked before anything is written. */
+const constructorWork = r => r.words_en >= r.guide || (r.tier === 'B' && r.starts <= 2) ? 'check_first' : r.words_en >= 150 && r.sources >= 2 ? 'extend' : 'research';
+/** Packs share sources: the Indianapolis cars of 1950-1960, otherwise the decade of the first season. */
+const constructorPack = (r, seasons, country) => `${r.tier}-${r.work}-${country === 'united-states-of-america' && Math.max(...seasons) <= 1960 ? 'indianapolis' : `${Math.floor(Math.min(...seasons) / 10) * 10}s`}`;
+
 function constructorRows() {
   const articles = new Map(json(HISTORY).articles.map(a => [a.constructor_id, a]));
   return json(`${CONSTRUCTORS}encyclopedia-187/profiles.json`).profiles.map(p => {
     const a = articles.get(p.constructor_id), i = p.identity, en = a.sections.map(s => s.body.en).join(' '), tier = constructorTier(i);
     const urls = [...new Set(a.sections.flatMap(s => s.sources.map(x => x.url)))];
-    return { profile: p, article: a, urls, row: { constructor_id: i.id, tier, starts: i.totalRaceStarts, wins: i.totalRaceWins, titles: i.totalChampionshipWins, words_en: words(en), words_uk: words(a.sections.map(s => s.body.uk).join(' ')), guide: GUIDE[tier],
-      source_hosts: new Set(urls.map(u => new URL(u).hostname.replace(/^www\./, ''))).size, reader_meta_text: /Grid Atlas/.test(en) ? 1 : 0, needs_work: words(en) < GUIDE[tier] || urls.length < 2 || /Grid Atlas/.test(en) ? 1 : 0 } };
+    const row = { constructor_id: i.id, tier, starts: i.totalRaceStarts, wins: i.totalRaceWins, titles: i.totalChampionshipWins, words_en: words(en), words_uk: words(a.sections.map(s => s.body.uk).join(' ')), guide: GUIDE[tier],
+      source_hosts: new Set(urls.map(u => new URL(u).hostname.replace(/^www\./, ''))).size, reader_meta_text: /Grid Atlas/.test(en) ? 1 : 0, needs_work: words(en) < GUIDE[tier] || urls.length < 2 || /Grid Atlas/.test(en) ? 1 : 0, sources: urls.length, readable_sources: urls.filter(snapshotPath).length };
+    row.work = constructorWork(row); row.pack = constructorPack(row, p.activity_seasons, i.countryId);
+    return { profile: p, article: a, urls, row };
   });
 }
 
@@ -233,12 +259,44 @@ function constructorSheet(id) {
     sources: urls.map(url => ({ url, text: snapshotPath(url)?.replace(`${root}/`, '') ?? null })) };
 }
 
+const DECISIONS = 'docs/editorial/fact-store/human-decisions.json', NAMES = 'docs/editorial/fact-store/disputed-names.json';
+const SENSITIVE = /\b(kill(ed|ing|s)?|died|dies|deaths?|deadly|fatal\w*|injur\w+|lost (his|her|their) li(fe|ves)|casualt\w+|coma|paraly\w+|lawsuit|sued|court|judge|convict\w+|arrest\w*|bribe\w*|corrupt\w*|fraud|prosecut\w+|bankrupt\w*|illegal\w*|kidnap\w*|massacre|disaster)\b/i;
+/** Sentences only a person may accept: deaths, injuries, legal matters. Flagged by a checker or by the word list. */
+const sensitive = id => { const v = verdictsOf(id); return shown(id).flatMap(b => extractClaims(b).flatMap(c => { const key = sentenceKey(c), x = v[key]; return /human_review/.test(x?.note ?? '') || SENSITIVE.test(c.en) ? [{ circuit: id, block: b, claim: c, key, verdict: x }] : []; })); };
+const decisions = () => existsSync(at(DECISIONS)) ? json(DECISIONS).decisions : {};
+const nameKey = n => sha256(`name:${n.en}:${n.used}`).slice(0, 16);
+
+function review() {
+  // Site ids are created at import, so the stable link to a circuit is its text in the repository.
+  const branch = execFileSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], { cwd: root }).toString().trim(), pageOf = id => `https://github.com/vlovers/grid-atlas/blob/${branch}/${DOSSIER}${id}.json`;
+  const done = decisions(), evidence = x => { if (!x?.evidence) return x?.f1db ? 'Рядок зафіксованого архіву F1DB' : ''; const t = normalizeWhitespace(snapshot(x.evidence.url) ?? ''); return t.slice(Math.max(0, x.evidence.offset - 150), x.evidence.offset + x.evidence.length + 150); };
+  const items = [...circuits.keys()].flatMap(sensitive).filter(s => !done[s.key]).map(s => ({ key: s.key, group: circuits.get(s.circuit).name, page: pageOf(s.circuit), context: s.block.uk, en: s.claim.en, uk: s.claim.uk ?? s.block.uk, url: s.verdict?.evidence?.url ?? s.block.cited_urls[0], quote: evidence(s.verdict), ai: s.verdict?.verdict ?? 'unchecked' }));
+  const disputed = existsSync(at(NAMES)) ? json(NAMES).names.filter(n => !done[nameKey(n)]).map(n => ({ key: nameKey(n), group: 'Написання імен', page: pageOf(n.circuits[0]), context: '', en: n.en, uk: n.used, url: '', quote: `Інший варіант: ${n.alternative}. ${n.why} Траси: ${n.circuits.join(', ')}.`, ai: 'name' })) : [];
+  const data = JSON.stringify([...items, ...disputed]).replace(/</g, '\\u003c');
+  writeFileSync(at('.grid-atlas/HUMAN_REVIEW.html'), readFileSync(at('scripts/human-review.template.html'), 'utf8').replace('"__ITEMS__"', () => data));
+  console.log(JSON.stringify({ statements: items.length, names: disputed.length, decided: Object.keys(done).length, file: at('.grid-atlas/HUMAN_REVIEW.html') }));
+}
+
+function decide(file) {
+  const input = JSON.parse(readFileSync(resolve(file), 'utf8')), known = decisions(), valid = new Set([...[...circuits.keys()].flatMap(sensitive).map(s => s.key), ...(existsSync(at(NAMES)) ? json(NAMES).names.map(nameKey) : [])]);
+  if (!input.reviewer) throw new Error('reviewer is required');
+  for (const [key, d] of Object.entries(input.decisions)) { if (!valid.has(key)) throw new Error(`${key}: no such statement now`); if (!['approved', 'change'].includes(d.decision)) throw new Error(`${key}: ${d.decision}`); known[key] = { ...d, reviewer: input.reviewer, on: input.on }; }
+  save(DECISIONS, { note: 'Decisions of a person, exported from HUMAN_REVIEW.html. Never written by an agent.', decisions: known });
+  console.log(JSON.stringify({ recorded: Object.keys(input.decisions).length, total: Object.keys(known).length }));
+}
+
+const QUESTIONS = 'docs/editorial/circuit-completion/OPEN_QUESTIONS.csv';
 export function matrix() {
+  const done = decisions(), questions = existsSync(at(QUESTIONS)) ? readFileSync(at(QUESTIONS), 'utf8').split('\n').slice(1) : [];
   return archive.circuits.map(({ circuit_id: id, races }) => {
-    const claims = shown(id).flatMap(extractClaims), known = verdictsOf(id), v = claims.map(c => known[sentenceKey(c)]).filter(Boolean), en = shown(id).reduce((n, b) => n + words(b.en), 0), uk = shown(id).reduce((n, b) => n + words(b.uk), 0);
+    const mine = sensitive(id), claims = shown(id).flatMap(extractClaims), known = verdictsOf(id), v = claims.map(c => known[sentenceKey(c)]).filter(Boolean), en = shown(id).reduce((n, b) => n + words(b.en), 0), uk = shown(id).reduce((n, b) => n + words(b.uk), 0);
     const hosts = new Set(shown(id).flatMap(b => b.cited_urls).map(u => new URL(u).hostname.replace(/^www\./, ''))).size;
     const sections = json(`${DOSSIER}${id}.json`).sections.map(s => s.kind);
-    return { circuit_id: id, tier: tierOf(id), races: races.length, words_en: en, words_uk: uk, guide: GUIDE[tierOf(id)], source_hosts: hosts, sections: [...new Set(sections)].sort().join('+'), sentences: claims.length, supported: v.filter(x => x.verdict === 'supported').length, unresolved: v.filter(x => x.verdict !== 'supported').length, unchecked: claims.length - v.length };
+    return { circuit_id: id, tier: tierOf(id), races: races.length, words_en: en, words_uk: uk, guide: GUIDE[tierOf(id)], source_hosts: hosts, sections: [...new Set(sections)].sort().join('+'), sentences: claims.length, supported: v.filter(x => x.verdict === 'supported').length, unresolved: v.filter(x => x.verdict !== 'supported').length, unchecked: claims.length - v.length,
+      // Six separate states; none of them stands in for another.
+      editorial_coverage: en >= GUIDE[tierOf(id)] ? 'guide_reached' : 'below_guide', structural_check: checkCircuit(id).filter(e => !/not in any fetched source|none of its sources has readable/.test(e)).length ? 'failed' : 'passed',
+      claim_check: v.length < claims.length ? 'incomplete' : v.every(x => x.verdict === 'supported') ? 'all_supported' : 'has_unresolved', human_check: `${mine.filter(m => done[m.key]?.decision === 'approved').length}/${mine.length}`,
+      open_questions: questions.filter(q => q.replace(/^"([^"]+)"/, "$1").startsWith(`${id},`)).length };
   });
 }
 
@@ -270,10 +328,13 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'check') check(args[0] === '--all' ? [...circuits.keys()] : args);
   else if (command === 'packet') console.log(args.map(packet).join('\n\n'));
   else if (command === 'verdicts') record(...args);
+  else if (command === 'fixes') applyFixes(...args);
   else if (command === 'findings') console.log(findings(args));
   else if (command === 'merge-sources') { const cited = new Set(corpus.blocks.flatMap(b => b.cited_urls).map(sourceId)), old = json(STATUS);
     save(STATUS, Object.fromEntries(Object.entries(statuses()).filter(([id]) => id in old || cited.has(id)).sort(([a], [b]) => a.localeCompare(b)))); console.log('merged'); }
+  else if (command === 'review') review();
+  else if (command === 'decisions') decide(args[0]);
   else if (command === 'store') store(args);
-  else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' ? matrix() : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
+  else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' ? matrix().map(r => ({ ...r, integration: r.structural_check === 'passed' && r.claim_check === 'all_supported' ? r.human_check.split('/')[0] === r.human_check.split('/')[1] ? 'ready' : 'ready_after_human_review' : 'blocked' })) : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
   else { console.error('see the header for commands'); process.exitCode = 2; }
 }

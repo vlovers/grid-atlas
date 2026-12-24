@@ -11,7 +11,7 @@
    "essential_facts": "dataset_only",
    "origins": "draft",
    "formula1_history": "draft",
-   "defining_moments": "draft:2",
+   "defining_moments": "draft:5",
    "layout_evolution": "draft",
    "corners": "grouped_sections_only",
    "important_races": "draft",
@@ -20,33 +20,33 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 35,
+  "claims": 74,
   "claims_by_type": {
-   "statistic": 1,
-   "dated_event": 19,
-   "measurement": 2,
+   "statistic": 8,
+   "dated_event": 32,
+   "measurement": 3,
    "quotation": 0,
-   "interpretation": 0,
-   "narrative": 13
+   "interpretation": 1,
+   "narrative": 30
   },
   "claims_unaligned_uk": 2,
   "name_agreement": {
-   "agree": 2,
-   "differ": 0,
-   "uk_unrecognised": 1,
-   "no_names": 30
+   "agree": 15,
+   "differ": 4,
+   "uk_unrecognised": 3,
+   "no_names": 50
   },
   "dataset_checks": {
-   "supported": 3,
+   "supported": 5,
    "conflict": 0,
    "unmatched": 1
   },
   "factcheck_status": {
    "dataset_conflict": 0,
-   "dataset_supported": 1,
-   "passages_cover_numbers": 24,
-   "passages_partial": 8,
-   "no_passage_in_live_sources": 0,
+   "dataset_supported": 3,
+   "passages_cover_numbers": 52,
+   "passages_partial": 11,
+   "no_passage_in_live_sources": 6,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 2
   },
@@ -63,8 +63,8 @@
    }
   },
   "sources": {
-   "cited": 4,
-   "live": 4
+   "cited": 14,
+   "live": 14
   },
   "source_structural_issues": 0,
   "corners": {
@@ -79,13 +79,13 @@
    "dossier_turns_without_established_name": 1
   },
   "quality": {
-   "blocks": 18,
+   "blocks": 26,
    "shallow": 0,
    "repetitive": 0,
    "generic": 0,
    "en_uk_issues": 1
   },
-  "evidence_lead_rate": 0.714,
+  "evidence_lead_rate": 0.743,
   "content_complete": false
  },
  "tasks": [
@@ -120,7 +120,7 @@
    "claim_type": "narrative",
    "importance": "standard",
    "en": "Antony Noghès organised Monaco’s first Grand Prix, establishing a street-racing tradition older than the World Championship.",
-   "uk": "Антоні Ноге організував перший Гран-прі Монако, започаткувавши традицію вуличних перегонів, старшу за чемпіонат світу.",
+   "uk": "Антоні Ногес організував перший Гран-прі Монако, започаткувавши традицію вуличних перегонів, старшу за чемпіонат світу.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -743,7 +743,7 @@
    "claim_type": "measurement",
    "importance": "critical",
    "en": "The current 78-lap race is run over 3.337 km, and the lap record of 1:12.909 was set by Lewis Hamilton in 2021.",
-   "uk": "Сучасна гонка триває 78 кіл на трасі довжиною 3.337 км, а рекорд кола — 1:12.909 — належить Льюїсу Гамільтону (2021).",
+   "uk": "Сучасна гонка триває 78 кіл на трасі довжиною 3,337 км, а рекорд кола — 1:12.909 — належить Льюїсу Гамільтону (2021).",
    "status": "passages_cover_numbers",
    "dataset": [
     {
@@ -841,8 +841,8 @@
    "block_id": "monaco:legacy_present_day:1",
    "claim_type": "measurement",
    "importance": "critical",
-   "en": "The circuit is still a temporary street course around the principality's harbour and hillside roads, 3.337 km long, and Formula 1 calls it incredibly narrow and iconic.",
-   "uk": "Це все ще тимчасова міська траса вулицями та узбережжям князівства довжиною 3.337 км; Формула 1 називає її надзвичайно вузькою та знаковою.",
+   "en": "The circuit is still a street course around the principality's harbour and hillside roads, 3.337 km long, and Formula 1 calls it incredibly narrow and iconic.",
+   "uk": "Це й досі міська траса вулицями та узбережжям князівства завдовжки 3,337 км; Формула 1 називає її надзвичайно вузькою та знаковою.",
    "status": "passages_cover_numbers",
    "dataset": [
     {
@@ -949,6 +949,1331 @@
       "Noghès"
      ],
      "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:origins:2#s1",
+   "circuit_id": "monaco",
+   "block_id": "monaco:origins:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Antony Noghès, born in 1890, was a civil servant in charge of tobacco distribution in the principality who had already helped to create the Monte Carlo Rally, first held in 1911.",
+   "uk": "Антоні Ногес, народжений у 1890 році, був державним службовцем, який відповідав за розповсюдження тютюну в князівстві, і вже встиг долучитися до створення Ралі Монте-Карло, вперше проведеного в 1911 році.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-548f665aef79",
+     "passage_sha256": "34e3df8d5fca39c0c2d4b6a315df261015ee90ddc7955e31842cf35c69e48285",
+     "offset": 3339,
+     "length": 109,
+     "numbers_covered": false,
+     "names_matched": [
+      "Antony",
+      "Noghès",
+      "Monte",
+      "Carlo",
+      "Rally"
+     ],
+     "score": 21
+    },
+    {
+     "source_id": "src-548f665aef79",
+     "passage_sha256": "6558a82fe80edf4a1391bbdd406d79a746c2a7dec9ce7d34d5aa7d487f96eedf",
+     "offset": 389,
+     "length": 158,
+     "numbers_covered": false,
+     "names_matched": [
+      "Monte",
+      "Carlo",
+      "Rally"
+     ],
+     "score": 16
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:origins:2#s2",
+   "circuit_id": "monaco",
+   "block_id": "monaco:origins:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Rally competitors set out from points all around Europe and drove to the principality in January, which advertised its mild winter climate.",
+   "uk": "Учасники ралі стартували з різних куточків Європи і в січні їхали до князівства, що рекламувало його м'який зимовий клімат.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-548f665aef79",
+     "passage_sha256": "0d711b2bd22804c9c998affd6d7588be74434271e6dce7b3f71a2fbc30944a13",
+     "offset": 3449,
+     "length": 183,
+     "numbers_covered": true,
+     "names_matched": [
+      "Europe",
+      "January"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-548f665aef79",
+     "passage_sha256": "6558a82fe80edf4a1391bbdd406d79a746c2a7dec9ce7d34d5aa7d487f96eedf",
+     "offset": 389,
+     "length": 158,
+     "numbers_covered": true,
+     "names_matched": [
+      "Rally"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:origins:2#s3",
+   "circuit_id": "monaco",
+   "block_id": "monaco:origins:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "His idea of a race around the narrow streets met not only opposition but derision.",
+   "uk": "Його задум влаштувати перегони вузькими вулицями наразився не лише на опір, а й на глузування.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "monaco:origins:2#s4",
+   "circuit_id": "monaco",
+   "block_id": "monaco:origins:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Noghès argued that a race would attract tourists and benefit the hotel owners and the famous casino, and he convinced Prince Louis II that it would be a boost for the principality.",
+   "uk": "Ногес доводив, що перегони привабать туристів і будуть корисними власникам готелів та знаменитому казино, і переконав князя Луї II, що це піде на користь князівству.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-10c5e21f2618",
+     "passage_sha256": "332b5d462b499c5137231d448312525cc687c462eec8a91102a89ac38a52d65a",
+     "offset": 1028,
+     "length": 189,
+     "numbers_covered": true,
+     "names_matched": [
+      "Prince",
+      "Louis"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-548f665aef79",
+     "passage_sha256": "cd86fb87343d4c44849a761c3b08def61a839e8f76b11cf9b8a3e7949c02cde4",
+     "offset": 23,
+     "length": 256,
+     "numbers_covered": true,
+     "names_matched": [
+      "Noghès"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:origins:2#s5",
+   "circuit_id": "monaco",
+   "block_id": "monaco:origins:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "He then had to persuade the sport's international federation in Paris to sanction the event and secured financial backing from the Société des Bains de Mer, the owners of the casino.",
+   "uk": "Потім йому довелося переконати міжнародну федерацію автоспорту в Парижі санкціонувати подію, а фінансову підтримку він отримав від Société des Bains de Mer, власника казино.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-10c5e21f2618",
+     "passage_sha256": "9e2a38fa6dec5b62a6a95fee75563f5c6ebf91afffed0b3e723518860ac1a963",
+     "offset": 1445,
+     "length": 167,
+     "numbers_covered": true,
+     "names_matched": [
+      "Bains",
+      "Mer"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-548f665aef79",
+     "passage_sha256": "84d6dd7a67a5416546a9fc985c8dcc1327dffba94cf01b2bb62aaa5570ce59de",
+     "offset": 2525,
+     "length": 146,
+     "numbers_covered": true,
+     "names_matched": [
+      "Paris"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:origins:2#s6",
+   "circuit_id": "monaco",
+   "block_id": "monaco:origins:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The reputation of Louis Chiron, a Monegasque already successful as a Bugatti works driver, eased his path with the governing body.",
+   "uk": "Репутація Луї Шірона, монегаска, який уже успішно виступав за заводську команду Bugatti, полегшила йому шлях у коридорах федерації.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-548f665aef79",
+     "passage_sha256": "84d6dd7a67a5416546a9fc985c8dcc1327dffba94cf01b2bb62aaa5570ce59de",
+     "offset": 2525,
+     "length": 146,
+     "numbers_covered": true,
+     "names_matched": [
+      "Monegasque",
+      "Bugatti"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-548f665aef79",
+     "passage_sha256": "0799c66ea5b4cbafb5e3b6c239e7c44e392d4d01bd5f342321f958af2aab345f",
+     "offset": 2418,
+     "length": 106,
+     "numbers_covered": true,
+     "names_matched": [
+      "Louis",
+      "Chiron"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:origins:2#s7",
+   "circuit_id": "monaco",
+   "block_id": "monaco:origins:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "After repeatedly wandering the streets, Noghès concluded that there was only one feasible circuit, running along the port, up the hill to the casino and back down to the quayside.",
+   "uk": "Багато разів обійшовши вулиці, Ногес дійшов висновку, що можлива лише одна траса: вздовж порту, вгору на пагорб до казино і назад униз до набережної.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-548f665aef79",
+     "passage_sha256": "7ff0702360f7f4e3d96112972120137937b5fd572b2868422a668e9b4db5dbb5",
+     "offset": 1767,
+     "length": 130,
+     "numbers_covered": true,
+     "names_matched": [
+      "Noghès"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-4e79df1aac49",
+     "passage_sha256": "2caacbd0db1fa84ddf2dc37bc065d99a32044d641d2d0ed014bf9aeb0656152e",
+     "offset": 3528,
+     "length": 176,
+     "numbers_covered": true,
+     "names_matched": [
+      "Noghès"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:origins:2#s8",
+   "circuit_id": "monaco",
+   "block_id": "monaco:origins:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "On 14 April 1929 the streets were barricaded with sandbags and hoardings, and wooden bridges let spectators move around the town.",
+   "uk": "14 квітня 1929 року вулиці перегородили мішками з піском і щитами, а дерев'яні містки дозволяли глядачам пересуватися містом.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-10c5e21f2618",
+     "passage_sha256": "b79679607a551e35b6ca8f967a3708a9c737be100e2f8c81f3bf8835fb6b7b49",
+     "offset": 2473,
+     "length": 104,
+     "numbers_covered": true,
+     "names_matched": [
+      "April"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-548f665aef79",
+     "passage_sha256": "1c5be2bf42c99cc73af82615cf913a9aefcb99347913dc8938eb6fe745ef6ca1",
+     "offset": 2815,
+     "length": 74,
+     "numbers_covered": true,
+     "names_matched": [
+      "April"
+     ],
+     "score": 10
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:origins:2#s9",
+   "circuit_id": "monaco",
+   "block_id": "monaco:origins:2",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "The first race ran over 100 laps and was won by William Grover, an Englishman who raced under the name Williams, in a Bugatti.",
+   "uk": "Перші перегони тривали 100 кіл, а переміг у них на Bugatti англієць Вільям Ґровер, який виступав під ім'ям Williams.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-10c5e21f2618",
+     "passage_sha256": "9be09d335afee831a6d358b50d9ab50f04d6105e8194204905d5c5d9d4e5365b",
+     "offset": 3892,
+     "length": 204,
+     "numbers_covered": false,
+     "names_matched": [
+      "William",
+      "Grover",
+      "Englishman",
+      "Williams",
+      "Bugatti"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-10c5e21f2618",
+     "passage_sha256": "4b95c5d365b201b31c47a770333b4bb8cee246fbb7df9eb70cd7f37caa1b2ab4",
+     "offset": 2971,
+     "length": 141,
+     "numbers_covered": false,
+     "names_matched": [
+      "Williams",
+      "Bugatti"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:formula1_history:2#s1",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The first World Championship visit in 1950 was chaotic: almost half of the field was eliminated when a wave flooded the circuit at Tabac.",
+   "uk": "Перший візит чемпіонату світу в 1950 році був хаотичним: майже половина пелотону вибула, коли хвиля залила трасу біля Tabac.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4e79df1aac49",
+     "passage_sha256": "b4c8db5080ee7bbd443699ee85a3ed43f047bbbe979940fcaebcdc523e9865e1",
+     "offset": 2256,
+     "length": 216,
+     "numbers_covered": true,
+     "names_matched": [
+      "Tabac"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-4e79df1aac49",
+     "passage_sha256": "d9ce224085ca04d2416f25791a0fe8cada9b04e1a11db72e6e12670a54e2eba2",
+     "offset": 1019,
+     "length": 403,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:formula1_history:2#s2",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "In the 1950s and 1960s straw bales, wooden fences or in some places nothing at all separated the cars from fans and photographers.",
+   "uk": "У 1950-х і 1960-х роках боліди від уболівальників і фотографів відділяли солом'яні тюки, дерев'яні паркани, а подекуди взагалі нічого.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-cfc968d55e5d",
+     "passage_sha256": "145e672d25733aa5395c72430196c16e3726f3afef6a2749d8382623d0f4f179",
+     "offset": 1612,
+     "length": 228,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 4
+    },
+    {
+     "source_id": "src-4e79df1aac49",
+     "passage_sha256": "d9ce224085ca04d2416f25791a0fe8cada9b04e1a11db72e6e12670a54e2eba2",
+     "offset": 1019,
+     "length": 403,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:formula1_history:2#s3",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:2",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "In 1961 Stirling Moss, in Rob Walker's Lotus, held off the Ferraris and won despite an enormous power disadvantage, after a race of 100 laps.",
+   "uk": "У 1961 році Стірлінг Мосс на Lotus команди Роба Вокера стримав суперників із Ferrari і переміг у гонці зі 100 кіл попри величезне відставання в потужності.",
+   "status": "dataset_supported",
+   "dataset": [
+    {
+     "kind": "race_winner",
+     "status": "supported",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "race:95",
+       "field": "winner"
+      }
+     ],
+     "detail": "1961: Stirling Craufurd Moss matches F1DB winner."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-a49dd57ebd2c",
+     "passage_sha256": "10042176a052b3fd27f96a84450114714462a20186af84b47959691b038f27c0",
+     "offset": 1700,
+     "length": 1301,
+     "numbers_covered": false,
+     "names_matched": [
+      "Stirling",
+      "Moss",
+      "Lotus"
+     ],
+     "score": 13
+    },
+    {
+     "source_id": "src-a49dd57ebd2c",
+     "passage_sha256": "ec9634e0476befb57dc265e03ad46c95ab79cbe5ac7a69d61ed237f3aba98719",
+     "offset": 801,
+     "length": 102,
+     "numbers_covered": false,
+     "names_matched": [
+      "Moss",
+      "Rob",
+      "Lotus"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:formula1_history:2#s4",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The harbour chicane was still a fast left-right flick, and in 1967 Lorenzo Bandini lost control there while chasing Denny Hulme.",
+   "uk": "Шикана біля гавані тоді ще була швидким зв'язуванням «ліворуч — праворуч», і в 1967 році Лоренцо Бандіні втратив там керування, переслідуючи Денні Галма.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-cfc968d55e5d",
+     "passage_sha256": "77532bc4f6da962c3f03a8c14cd9abb4e59ad30e3961bda686bfef4f1ebf565f",
+     "offset": 2656,
+     "length": 207,
+     "numbers_covered": true,
+     "names_matched": [
+      "Lorenzo",
+      "Bandini"
+     ],
+     "score": 16
+    },
+    {
+     "source_id": "src-4e79df1aac49",
+     "passage_sha256": "4ba2267300f155d1fb3e709fcef322b62410de75f97b35ffa02789d0b5f940ff",
+     "offset": 3806,
+     "length": 274,
+     "numbers_covered": true,
+     "names_matched": [
+      "Lorenzo",
+      "Bandini"
+     ],
+     "score": 12
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:formula1_history:2#s5",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "His Ferrari overturned and caught fire, and he died of his burns some days after the race.",
+   "uk": "Його Ferrari перекинулася й загорілася, а через кілька днів після гонки він помер від опіків.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b7c48bb0807a",
+     "passage_sha256": "354c63df8e05781f8469a5087142191097cf9dc0af53b66dbe89f7dca28dd9a1",
+     "offset": 261,
+     "length": 206,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ferrari"
+     ],
+     "score": 5
+    },
+    {
+     "source_id": "src-4e79df1aac49",
+     "passage_sha256": "dd7feab09a879bea288aa981df5e2123e211de2c7294d01c97c75ee226611fb2",
+     "offset": 5679,
+     "length": 499,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ferrari"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:formula1_history:3#s1",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:3",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Between 1973 and 1985 the circuit underwent major alterations to secure its future on the Formula 1 calendar.",
+   "uk": "Між 1973 і 1985 роками трасу суттєво переробили, щоб забезпечити її майбутнє в календарі Формули-1.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4e79df1aac49",
+     "passage_sha256": "b0ca18dd6f17af85bf315a7f66c6689ca84399c84b6d89951d9ef50c1b7ac66e",
+     "offset": 2991,
+     "length": 222,
+     "numbers_covered": true,
+     "names_matched": [
+      "Between"
+     ],
+     "score": 19
+    },
+    {
+     "source_id": "src-cfc968d55e5d",
+     "passage_sha256": "a34d94693a21f56e7ed5e986a24287ecdd1d5b80c9f9d7a41c78d408a10600ce",
+     "offset": 0,
+     "length": 255,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:formula1_history:3#s2",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:3",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The city itself was changing around the track: a hotel was built over the tunnel, which had previously been considerably shorter, and the pool section was laid out on reclaimed land.",
+   "uk": "Саме місто навколо траси змінювалося: над тунелем, який раніше був значно коротшим, звели готель, а ділянку біля басейну проклали на землі, відвойованій у моря.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "monaco:formula1_history:3#s3",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:3",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The old station hairpin took the name of the hotel and has changed its name several times since as the building changed hands.",
+   "uk": "Колишня шпилька біля вокзалу взяла назву готелю, а відтоді кілька разів змінювала ім'я разом зі зміною власників.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "monaco:formula1_history:3#s4",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:3",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Today the whole lap is enclosed by barriers, tyre walls and catch fencing, which leaves no room for error but helps to protect drivers, marshals and spectators.",
+   "uk": "Сьогодні все коло оточене бар'єрами, стінками з покришок і захисною сіткою, що не залишає права на помилку, але допомагає захистити пілотів, маршалів і глядачів.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-cfc968d55e5d",
+     "passage_sha256": "46d08a8968b7d678ad0f000a0e59ea4c8aa855cc7965c7c61d883895d704747d",
+     "offset": 4069,
+     "length": 128,
+     "numbers_covered": true,
+     "names_matched": [
+      "Today"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:formula1_history:4#s1",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:4",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Nelson Piquet described a lap of Monaco as like riding a bicycle around your living room.",
+   "uk": "Нельсон Піке порівнював коло в Монако з їздою на велосипеді по власній вітальні.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4e79df1aac49",
+     "passage_sha256": "6d88169f9e9b43fc44e7067769da9a2c218dac97ea1fea61202b235b0cb0030e",
+     "offset": 644,
+     "length": 300,
+     "numbers_covered": true,
+     "names_matched": [
+      "Nelson",
+      "Piquet"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-4e79df1aac49",
+     "passage_sha256": "d9ce224085ca04d2416f25791a0fe8cada9b04e1a11db72e6e12670a54e2eba2",
+     "offset": 1019,
+     "length": 403,
+     "numbers_covered": true,
+     "names_matched": [
+      "Monaco"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:formula1_history:4#s2",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:4",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The circuit demands uninterrupted concentration and inch-perfect accuracy to stay at the limit without touching the barriers.",
+   "uk": "Траса вимагає безперервної концентрації та точності до сантиметра, щоб їхати на межі й не зачепити бар'єрів.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "monaco:formula1_history:4#s3",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:4",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "A Grandprix.com report from 1996 noted that sheer power was of no use there: a car needed low-speed punch and agility, and some engine manufacturers built special engines and chassis for this one track.",
+   "uk": "У звіті Grandprix.com 1996 року зазначалося, що сама лише потужність тут не допомагає: потрібні тяга на низьких швидкостях і маневреність, а деякі виробники двигунів створювали спеціальні двигуни й шасі для однієї цієї траси.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-7ba72172ab27",
+     "passage_sha256": "766ed604e1c80abf94da7092712c6cbf91a76bfb488c7035eabc7f25e6a759f4",
+     "offset": 0,
+     "length": 119,
+     "numbers_covered": true,
+     "names_matched": [
+      "Grandprix"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-4e79df1aac49",
+     "passage_sha256": "4ba2267300f155d1fb3e709fcef322b62410de75f97b35ffa02789d0b5f940ff",
+     "offset": 3806,
+     "length": 274,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:formula1_history:4#s4",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:4",
+   "claim_type": "measurement",
+   "importance": "critical",
+   "en": "The run from pole position to Sainte Dévote is the shortest on the calendar, less than 150 metres, and the hotel hairpin is the slowest corner of the season.",
+   "uk": "Відрізок від поул-позиції до Sainte Dévote найкоротший у календарі, менш ніж 150 метрів, а готельна шпилька — найповільніший поворот сезону.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-d4dcbc1ba584",
+     "passage_sha256": "4a866455563068cc7d0aae76f1adc17031fa3bf840b72d9b9c04b02a66e2fad9",
+     "offset": 696,
+     "length": 244,
+     "numbers_covered": true,
+     "names_matched": [
+      "Sainte"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-4e79df1aac49",
+     "passage_sha256": "b661541632824c6b499cc25e28079bdb5e4ee1cd371f031f3153bd7b278d28f3",
+     "offset": 410,
+     "length": 233,
+     "numbers_covered": false,
+     "names_matched": [
+      "Sainte"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:formula1_history:4#s5",
+   "circuit_id": "monaco",
+   "block_id": "monaco:formula1_history:4",
+   "claim_type": "interpretation",
+   "importance": "standard",
+   "en": "The harbour chicane after the tunnel offers one of the best chances to overtake, although the heavy braking there has also caused many crashes.",
+   "uk": "Шикана біля гавані після тунелю дає одну з найкращих нагод для обгону, хоча різке гальмування там спричинило й чимало аварій.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "monaco:defining_moment:1982#s1",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1982",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The 1982 race came only a fortnight after Gilles Villeneuve was killed at Zolder, and Ferrari entered a single car.",
+   "uk": "Гонка 1982 року відбулася лише через два тижні після загибелі Жиля Вільнева в Золдері, і Ferrari виставила тільки один болід.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-2cb022efb022",
+     "passage_sha256": "212e2ceeb6a7483aa13378f95cb9601f329a8870338538e127d103745ceacd07",
+     "offset": 0,
+     "length": 164,
+     "numbers_covered": true,
+     "names_matched": [
+      "Gilles",
+      "Villeneuve",
+      "Zolder"
+     ],
+     "score": 16
+    },
+    {
+     "source_id": "src-2cb022efb022",
+     "passage_sha256": "a4509c1063e6957882b93a29264c5db89572fbee35f035f21998855dedb5b3a6",
+     "offset": 165,
+     "length": 46,
+     "numbers_covered": false,
+     "names_matched": [
+      "Ferrari"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1982#s2",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1982",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Rain fell in the closing stages, and on lap 74 the leader Alain Prost went off heavily at the chicane, bruising his legs.",
+   "uk": "Наприкінці пішов дощ, і на 74-му колі лідер Ален Прост сильно вилетів на шикані, забивши ноги.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-2cb022efb022",
+     "passage_sha256": "921311690992605bcbc3e7971c4d510cffba67dee6e882e581cae40243428a85",
+     "offset": 2450,
+     "length": 74,
+     "numbers_covered": true,
+     "names_matched": [
+      "Prost"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-2cb022efb022",
+     "passage_sha256": "477d7d0327fd6f2801ece9e4a8e51d7a686b78191f79ca13f08120cdb23bcf96",
+     "offset": 3246,
+     "length": 1680,
+     "numbers_covered": true,
+     "names_matched": [
+      "Alain",
+      "Prost"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1982#s3",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1982",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Riccardo Patrese inherited the lead and then spun at the hotel hairpin.",
+   "uk": "Лідерство перейшло до Рікардо Патрезе, але потім його розвернуло на готельній шпильці.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-2cb022efb022",
+     "passage_sha256": "6e2a2d55532b8154c32c65e2bf9345199630cf4ae9e63d198b03410dbd39424d",
+     "offset": 942,
+     "length": 287,
+     "numbers_covered": true,
+     "names_matched": [
+      "Riccardo",
+      "Patrese"
+     ],
+     "score": 6
+    },
+    {
+     "source_id": "src-2cb022efb022",
+     "passage_sha256": "5f9da5058eec89c23ec14435a7c8c0edba8078ca80eac602dc55d0b98f9bb398",
+     "offset": 2577,
+     "length": 92,
+     "numbers_covered": true,
+     "names_matched": [
+      "Patrese"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1982#s4",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1982",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Didier Pironi went to the front but ran out of fuel on the final lap, and Andrea de Cesaris, who would have been next, was also out of fuel.",
+   "uk": "Дідьє Піроні вийшов уперед, проте на останньому колі в нього скінчилося пальне, а без пального залишився й Андреа де Чезаріс, який був би наступним.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-2cb022efb022",
+     "passage_sha256": "477d7d0327fd6f2801ece9e4a8e51d7a686b78191f79ca13f08120cdb23bcf96",
+     "offset": 3246,
+     "length": 1680,
+     "numbers_covered": true,
+     "names_matched": [
+      "Didier",
+      "Pironi",
+      "Andrea",
+      "Cesaris"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-2cb022efb022",
+     "passage_sha256": "6e2a2d55532b8154c32c65e2bf9345199630cf4ae9e63d198b03410dbd39424d",
+     "offset": 942,
+     "length": 287,
+     "numbers_covered": true,
+     "names_matched": [
+      "Pironi",
+      "Andrea",
+      "Cesaris"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1982#s5",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1982",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Patrese, whose car had been pushed by marshals from a dangerous position and bump-started downhill, drove through to take his first Grand Prix victory without even knowing that he had won.",
+   "uk": "Патрезе, чий болід маршали зіштовхнули з небезпечного місця так, що двигун завівся на спуску, доїхав і здобув свою першу перемогу в Гран-прі, навіть не знаючи, що виграв.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-2cb022efb022",
+     "passage_sha256": "f369b06dc97281c2856db9ca0b040e24b9b23ade224b580167c86e7ee79dda4b",
+     "offset": 2852,
+     "length": 118,
+     "numbers_covered": true,
+     "names_matched": [
+      "Patrese"
+     ],
+     "score": 8
+    },
+    {
+     "source_id": "src-2cb022efb022",
+     "passage_sha256": "6e2a2d55532b8154c32c65e2bf9345199630cf4ae9e63d198b03410dbd39424d",
+     "offset": 942,
+     "length": 287,
+     "numbers_covered": true,
+     "names_matched": [
+      "Patrese"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1984#s1",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1984",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Heavy rain delayed the start in 1984, and Prost, on pole position, led until Nigel Mansell passed him, only for Mansell to crash a few laps later.",
+   "uk": "У 1984 році сильний дощ затримав старт, а Прост, що стартував з поулу, лідирував, доки його не обійшов Найджел Менселл, який за кілька кіл потрапив в аварію.",
+   "status": "dataset_supported",
+   "dataset": [
+    {
+     "kind": "pole",
+     "status": "supported",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "race:394",
+       "field": "pole"
+      }
+     ],
+     "detail": "1984: Alain Marie Pascal Prost matches F1DB pole."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-3ec93295b7ee",
+     "passage_sha256": "85dfc44225b8213817aa5c9497fe62377772f1cd5f0ff0c9a3cf5740227fc779",
+     "offset": 316,
+     "length": 262,
+     "numbers_covered": false,
+     "names_matched": [
+      "Prost",
+      "Nigel",
+      "Mansell"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-3ec93295b7ee",
+     "passage_sha256": "b1f6247a89b1dea272006f98e02790e71058cac65bfe3ee8dfe9e928f5f686d1",
+     "offset": 1285,
+     "length": 153,
+     "numbers_covered": false,
+     "names_matched": [
+      "Prost",
+      "Nigel",
+      "Mansell"
+     ],
+     "score": 11
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1984#s2",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1984",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Ayrton Senna had started 13th in his Toleman and, once in second place, began cutting Prost's lead of about half a minute.",
+   "uk": "Айртон Сенна стартував на Toleman 13-м і, вийшовши на друге місце, почав скорочувати перевагу Проста, що становила близько пів хвилини.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-3ec93295b7ee",
+     "passage_sha256": "7cb1e6fbe129b6b6d01bb94204469b4186ca83d2c03353f3473a2473f1f31749",
+     "offset": 2395,
+     "length": 1450,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ayrton",
+      "Senna",
+      "Toleman"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-3ec93295b7ee",
+     "passage_sha256": "d1f431ce649c51f2c37099a9d40d038254e04d131b2e9f7af1cea0d6d5971692",
+     "offset": 1439,
+     "length": 166,
+     "numbers_covered": false,
+     "names_matched": [
+      "Ayrton",
+      "Senna",
+      "Toleman"
+     ],
+     "score": 10
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1984#s3",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1984",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Prost repeatedly signalled that conditions were too dangerous, and clerk of the course Jacky Ickx stopped the race.",
+   "uk": "Прост кілька разів подавав знаки, що умови надто небезпечні, і директор перегонів Жакі Ікс зупинив гонку.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-e07b5e612198",
+     "passage_sha256": "b7160aa094d8c66658dcaabaf8b453a054d66417af4d9740db2b5fd91ff4d67a",
+     "offset": 1909,
+     "length": 212,
+     "numbers_covered": true,
+     "names_matched": [
+      "Jacky",
+      "Ickx"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-e07b5e612198",
+     "passage_sha256": "7d6eb6836bf474332b8971acc712a55480930a8ec14fa1ee0015247150be2e12",
+     "offset": 5741,
+     "length": 59,
+     "numbers_covered": true,
+     "names_matched": [
+      "Jacky",
+      "Ickx"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1984#s4",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1984",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "The result was taken from the last lap completed by all remaining cars, which gave Prost the victory with Senna second.",
+   "uk": "Результат визначили за останнім колом, яке завершили всі боліди, що залишалися на трасі, тож переміг Прост, а Сенна став другим.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-e07b5e612198",
+     "passage_sha256": "273b41f90f44c27c1c3caa750bca8b020484f9ad2f3b46ac04bae0836b83ed46",
+     "offset": 6200,
+     "length": 129,
+     "numbers_covered": true,
+     "names_matched": [
+      "Prost"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-3ec93295b7ee",
+     "passage_sha256": "7a1a80ec151d139ebae93993c5a3f0c7996fe6fc64c2476c8818ecc79fa8524f",
+     "offset": 1823,
+     "length": 123,
+     "numbers_covered": true,
+     "names_matched": [
+      "Prost",
+      "Senna"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1984#s5",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1984",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The decision was controversial, partly because Ickx drove for Porsche in endurance racing and Porsche had engineered the engine in Prost's McLaren.",
+   "uk": "Рішення викликало суперечки, зокрема тому, що Ікс виступав за Porsche в перегонах на витривалість, а двигун у McLaren Проста створили саме в Porsche.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-e07b5e612198",
+     "passage_sha256": "b4673d5d61526510f67ffbb3800aed67f0bf4d529816eb0d0981012cde004647",
+     "offset": 6370,
+     "length": 141,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ickx",
+      "Porsche",
+      "McLaren"
+     ],
+     "score": 13
+    },
+    {
+     "source_id": "src-3ec93295b7ee",
+     "passage_sha256": "7cb1e6fbe129b6b6d01bb94204469b4186ca83d2c03353f3473a2473f1f31749",
+     "offset": 2395,
+     "length": 1450,
+     "numbers_covered": true,
+     "names_matched": [
+      "Porsche",
+      "McLaren"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1992#s1",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1992",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "After five consecutive victories in 1992, Nigel Mansell was leading in Monaco when he felt something wrong at the rear of his Williams on lap 71.",
+   "uk": "Після п'яти перемог поспіль у 1992 році Найджел Менселл лідирував у Монако, коли на 71-му колі відчув несправність у задній частині свого Williams.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-e8e8d16085d6",
+     "passage_sha256": "d4c161b021fcfd1cdedcb899cab496d9899373bba9e43e71b85deddd3db99d32",
+     "offset": 0,
+     "length": 433,
+     "numbers_covered": false,
+     "names_matched": [
+      "Nigel",
+      "Mansell",
+      "Monaco"
+     ],
+     "score": 17
+    },
+    {
+     "source_id": "src-e8e8d16085d6",
+     "passage_sha256": "9c7b9369e0d2e7059ea8072961985713ee49ddcbe78a022683e2879ea61e8bc6",
+     "offset": 3251,
+     "length": 1909,
+     "numbers_covered": false,
+     "names_matched": [
+      "Nigel",
+      "Mansell",
+      "Williams"
+     ],
+     "score": 12
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1992#s2",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1992",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "A loose wheel nut sent him into the pits, and he emerged five seconds behind Senna.",
+   "uk": "Через ослаблену гайку колеса він заїхав у бокси й повернувся на трасу на п'ять секунд позаду Сенни.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-e8e8d16085d6",
+     "passage_sha256": "b545f42bb09d96e692e0dae3d2f58112024b3da59f5ae593f831a5e4f9fff344",
+     "offset": 2710,
+     "length": 38,
+     "numbers_covered": true,
+     "names_matched": [
+      "Senna"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-e8e8d16085d6",
+     "passage_sha256": "9c7b9369e0d2e7059ea8072961985713ee49ddcbe78a022683e2879ea61e8bc6",
+     "offset": 3251,
+     "length": 1909,
+     "numbers_covered": true,
+     "names_matched": [
+      "Senna"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1992#s3",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1992",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "He caught the McLaren quickly and spent the last four laps trying every possible way past, but Senna left no gap.",
+   "uk": "Він швидко наздогнав McLaren і останні чотири кола пробував усі можливі способи обігнати, але Сенна не залишив жодної щілини.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-e8e8d16085d6",
+     "passage_sha256": "720e53efb18edb941919a0c9d92e3c005dc99314bc52d9ff4bf85a7bdeabade2",
+     "offset": 2749,
+     "length": 193,
+     "numbers_covered": true,
+     "names_matched": [
+      "Senna"
+     ],
+     "score": 13
+    },
+    {
+     "source_id": "src-e8e8d16085d6",
+     "passage_sha256": "9c7b9369e0d2e7059ea8072961985713ee49ddcbe78a022683e2879ea61e8bc6",
+     "offset": 3251,
+     "length": 1909,
+     "numbers_covered": true,
+     "names_matched": [
+      "McLaren",
+      "Senna"
+     ],
+     "score": 10
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:defining_moment:1992#s4",
+   "circuit_id": "monaco",
+   "block_id": "monaco:defining_moment:1992",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "They crossed the line separated by two tenths of a second.",
+   "uk": "Вони перетнули фініш із різницею у дві десятих секунди.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "monaco:legacy_present_day:2#s1",
+   "circuit_id": "monaco",
+   "block_id": "monaco:legacy_present_day:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Formula 1 calls Monaco one of the sport's most enduring races, and its tight, twisty streets, glamour and setting make it one of the most famous sporting events in the world.",
+   "uk": "Формула-1 називає Монако однією з найдовговічніших гонок свого спорту, а вузькі звивисті вулиці, гламур і розташування роблять її однією з найвідоміших спортивних подій світу.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-109adf6701e3",
+     "passage_sha256": "14c607d5a6dd318485845da39a4c3384cc467ceca4282ff872ed4eabfc22ebf8",
+     "offset": 486,
+     "length": 207,
+     "numbers_covered": true,
+     "names_matched": [
+      "Monaco"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-109adf6701e3",
+     "passage_sha256": "05978e33a70999a2f3c36924c16470100ac7aa34593b380ec9ae85b735718c93",
+     "offset": 1783,
+     "length": 299,
+     "numbers_covered": true,
+     "names_matched": [
+      "Monaco"
+     ],
+     "score": 10
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:legacy_present_day:2#s2",
+   "circuit_id": "monaco",
+   "block_id": "monaco:legacy_present_day:2",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "In 2024 Charles Leclerc became the first Monegasque to win the World Championship Grand Prix at home.",
+   "uk": "У 2024 році Шарль Леклер став першим монегаском, який виграв домашній Гран-прі в межах чемпіонату світу.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-109adf6701e3",
+     "passage_sha256": "7486d2e535cc03c91574677a9552c67f603eeb8a812babf72e3800cf041fc2b8",
+     "offset": 906,
+     "length": 202,
+     "numbers_covered": true,
+     "names_matched": [
+      "Charles",
+      "Leclerc",
+      "Monegasque"
+     ],
+     "score": 17
+    },
+    {
+     "source_id": "src-109adf6701e3",
+     "passage_sha256": "048b3f79756135eedcba11f0863d66d4a8f66b191bda36e32775b956ac0f35c4",
+     "offset": 5477,
+     "length": 112,
+     "numbers_covered": true,
+     "names_matched": [
+      "Charles",
+      "Leclerc"
+     ],
+     "score": 11
+    }
+   ]
+  },
+  {
+   "claim_id": "monaco:legacy_present_day:2#s3",
+   "circuit_id": "monaco",
+   "block_id": "monaco:legacy_present_day:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "In September 2025 Formula 1 announced that the race would stay on the calendar until 2035 inclusive, extending an agreement with the Automobile Club de Monaco that already ran through 2031.",
+   "uk": "У вересні 2025 року Формула-1 оголосила, що гонка залишиться в календарі до 2035 року включно, продовживши угоду з Автомобільним клубом Монако, яка вже діяла до 2031 року.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-109adf6701e3",
+     "passage_sha256": "0f98ff47d50755cd1aff7f1cc42379ab9085924efe730844d3df6f5502b9c9c7",
+     "offset": 278,
+     "length": 207,
+     "numbers_covered": true,
+     "names_matched": [
+      "Automobile",
+      "Club",
+      "Monaco"
+     ],
+     "score": 31
+    },
+    {
+     "source_id": "src-109adf6701e3",
+     "passage_sha256": "945aa00c87b6824140e91a223510c51eaf5ef0a6b0c26f75bcd645a9db3c8d1b",
+     "offset": 0,
+     "length": 277,
+     "numbers_covered": false,
+     "names_matched": [
+      "Monaco"
+     ],
+     "score": 18
     }
    ]
   },
@@ -1116,39 +2441,6 @@
    ]
   },
   {
-   "claim_id": "monaco:layout:monaco-4#s2",
-   "circuit_id": "monaco",
-   "block_id": "monaco:layout:monaco-4",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "The 1973 swimming-pool and La Rascasse arrangement otherwise remained in place for these ten seasons.",
-   "uk": "Решта розв'язки з басейном і La Rascasse, створена у 1973 році, залишалася на місці ці десять сезонів.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-cfc968d55e5d",
-     "passage_sha256": "0e1e3ac151d89eaaa7234e59d618ad513621251e924a7fef050ee2c9c033447a",
-     "offset": 4383,
-     "length": 167,
-     "numbers_covered": false,
-     "names_matched": [
-      "Rascasse"
-     ],
-     "score": 7
-    },
-    {
-     "source_id": "src-cfc968d55e5d",
-     "passage_sha256": "0d475427da4cfa9773f506d127d464149d8045b920f112212cc70f805ac5bee6",
-     "offset": 3627,
-     "length": 163,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 6
-    }
-   ]
-  },
-  {
    "claim_id": "monaco:layout:monaco-5#s1",
    "circuit_id": "monaco",
    "block_id": "monaco:layout:monaco-5",
@@ -1194,7 +2486,7 @@
    "claim_type": "dated_event",
    "importance": "critical",
    "en": "Motor Sport links the change to drivers' calls for a safer alternative after Lorenzo Bandini's fatal accident in 1967.",
-   "uk": "Motor Sport пов'язує це зі вимогами гонщиків знайти безпечнішу альтернативу після фатальної аварії Лоренцо Бандіні в 1967 році.",
+   "uk": "Motor Sport пов'язує це з вимогами гонщиків знайти безпечнішу альтернативу після фатальної аварії Лоренцо Бандіні в 1967 році.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -1230,7 +2522,7 @@
    "claim_type": "dated_event",
    "importance": "critical",
    "en": "In 2003 the inside barrier at Sainte Dévote was opened up to create more run-off and the left-hand kink at La Rascasse was widened; the pit area was extended further in 2004 to make room for an upgraded pit lane, with garages facing away from the circuit.",
-   "uk": "У 2003 році внутрішній бар'єр на Sainte Dévote відкрили, щоб створити більше зони безпеки, а лівий злам на La Rascasse розширили; у 2004 році піт-зону ще розширили, щоб розмістити вдосконалений піт-лейн із боксами, зверненими від траси.",
+   "uk": "У 2003 році внутрішній бар'єр на Sainte Dévote відкрили, щоб створити більше зони безпеки, а лівий вигин на La Rascasse розширили; у 2004 році піт-зону ще розширили, щоб розмістити вдосконалений піт-лейн із боксами, зверненими від траси.",
    "status": "passages_partial",
    "dataset": [],
    "passages": [
@@ -1471,6 +2763,106 @@
  ],
  "sources": [
   {
+   "source_id": "src-109adf6701e3",
+   "url": "https://www.formula1.com/en/latest/article/f1-to-race-in-monaco-through-2035-after-contract-extension.6djpsN0QD5Zygd4SIcrSZO",
+   "normalized": "https://formula1.com/en/latest/article/f1-to-race-in-monaco-through-2035-after-contract-extension.6djpsN0QD5Zygd4SIcrSZO",
+   "host": "formula1.com",
+   "class": "f1_official",
+   "cited_by": [
+    "monaco:legacy_present_day:2"
+   ],
+   "circuits": [
+    "monaco"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.formula1.com/en/latest/article/f1-to-race-in-monaco-through-2035-after-contract-extension.6djpsN0QD5Zygd4SIcrSZO",
+    "source_id": "src-109adf6701e3",
+    "checked_at": "2026-12-24T17:58:24.355Z",
+    "http_status": 200,
+    "final_url": "https://www.formula1.com/en/latest/article/f1-to-race-in-monaco-through-2035-after-contract-extension.6djpsN0QD5Zygd4SIcrSZO",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "221ee80d127d899cb25e19fac22049c88e32b970f20a7020334bac34daea203c",
+    "text_chars": 6870
+   }
+  },
+  {
+   "source_id": "src-10c5e21f2618",
+   "url": "https://www.grandprix.com/features/joe-saward/historical-how-monaco-got-a-grand-prix.html",
+   "normalized": "https://grandprix.com/features/joe-saward/historical-how-monaco-got-a-grand-prix.html",
+   "host": "grandprix.com",
+   "class": "publication",
+   "cited_by": [
+    "monaco:origins:2"
+   ],
+   "circuits": [
+    "monaco"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.grandprix.com/features/joe-saward/historical-how-monaco-got-a-grand-prix.html",
+    "source_id": "src-10c5e21f2618",
+    "checked_at": "2026-12-24T17:56:09.109Z",
+    "http_status": 200,
+    "final_url": "https://www.grandprix.com/features/joe-saward/historical-how-monaco-got-a-grand-prix.html",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "7f603db2e7b2c22b2e58cad3e40489009150f47d22b70a8840709f4630948729",
+    "text_chars": 7283
+   }
+  },
+  {
+   "source_id": "src-2cb022efb022",
+   "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+   "normalized": "https://grandprix.com/races/monaco-gp-1982.html",
+   "host": "grandprix.com",
+   "class": "publication",
+   "cited_by": [
+    "monaco:defining_moment:1982"
+   ],
+   "circuits": [
+    "monaco"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+    "source_id": "src-2cb022efb022",
+    "checked_at": "2026-12-24T17:58:30.976Z",
+    "http_status": 200,
+    "final_url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "515756cdbd99e57c2b1f6a61db1f9c49ed4c273a9f9948fa8e136abc817809e6",
+    "text_chars": 6098
+   }
+  },
+  {
+   "source_id": "src-3ec93295b7ee",
+   "url": "https://www.grandprix.com/races/monaco-gp-1984.html",
+   "normalized": "https://grandprix.com/races/monaco-gp-1984.html",
+   "host": "grandprix.com",
+   "class": "publication",
+   "cited_by": [
+    "monaco:defining_moment:1984"
+   ],
+   "circuits": [
+    "monaco"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1984.html",
+    "source_id": "src-3ec93295b7ee",
+    "checked_at": "2026-12-24T17:56:12.702Z",
+    "http_status": 200,
+    "final_url": "https://www.grandprix.com/races/monaco-gp-1984.html",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "478f8b4ab3447da8df3f37030bff7460e3b2c9e96d31183381146748f6a15a6a",
+    "text_chars": 4943
+   }
+  },
+  {
    "source_id": "src-4e79df1aac49",
    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
    "normalized": "https://motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
@@ -1480,6 +2872,10 @@
     "monaco:origins:1",
     "monaco:formula1_history:1",
     "monaco:legacy_present_day:1",
+    "monaco:origins:2",
+    "monaco:formula1_history:2",
+    "monaco:formula1_history:3",
+    "monaco:formula1_history:4",
     "monaco:layout:monaco-1",
     "monaco:layout:monaco-2",
     "monaco:layout:monaco-3",
@@ -1503,12 +2899,114 @@
    }
   },
   {
+   "source_id": "src-548f665aef79",
+   "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/who-was-antony-noghes-all-you-need-to-know-about-the-monaco-gp-creator",
+   "normalized": "https://motorsportmagazine.com/articles/single-seaters/f1/who-was-antony-noghes-all-you-need-to-know-about-the-monaco-gp-creator",
+   "host": "motorsportmagazine.com",
+   "class": "publication",
+   "cited_by": [
+    "monaco:origins:2"
+   ],
+   "circuits": [
+    "monaco"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/who-was-antony-noghes-all-you-need-to-know-about-the-monaco-gp-creator",
+    "source_id": "src-548f665aef79",
+    "checked_at": "2026-12-24T17:56:05.915Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/who-was-antony-noghes-all-you-need-to-know-about-the-monaco-gp-creator/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "5da4123fdd7d07abe5891a4942706982968a08de195d2e8de225084d356c6632",
+    "text_chars": 5488
+   }
+  },
+  {
+   "source_id": "src-7ba72172ab27",
+   "url": "https://www.grandprix.com/races/monaco-gp-1996.html",
+   "normalized": "https://grandprix.com/races/monaco-gp-1996.html",
+   "host": "grandprix.com",
+   "class": "publication",
+   "cited_by": [
+    "monaco:formula1_history:4"
+   ],
+   "circuits": [
+    "monaco"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1996.html",
+    "source_id": "src-7ba72172ab27",
+    "checked_at": "2026-12-24T17:56:12.818Z",
+    "http_status": 200,
+    "final_url": "https://www.grandprix.com/races/monaco-gp-1996.html",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "17efc43fb8dfb9b15b9a2d8168b5d12def7a1a991302f73e7aa05354d3a48585",
+    "text_chars": 28031
+   }
+  },
+  {
+   "source_id": "src-a49dd57ebd2c",
+   "url": "https://www.grandprix.com/races/monaco-gp-1961.html",
+   "normalized": "https://grandprix.com/races/monaco-gp-1961.html",
+   "host": "grandprix.com",
+   "class": "publication",
+   "cited_by": [
+    "monaco:formula1_history:2"
+   ],
+   "circuits": [
+    "monaco"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1961.html",
+    "source_id": "src-a49dd57ebd2c",
+    "checked_at": "2026-12-24T17:58:09.957Z",
+    "http_status": 200,
+    "final_url": "https://www.grandprix.com/races/monaco-gp-1961.html",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "cdf24cf0e7208d9c35bb2b6884549476c2dd03a1443fabc6e951e9508335e3ee",
+    "text_chars": 3928
+   }
+  },
+  {
+   "source_id": "src-b7c48bb0807a",
+   "url": "https://www.grandprix.com/races/monaco-gp-1967.html",
+   "normalized": "https://grandprix.com/races/monaco-gp-1967.html",
+   "host": "grandprix.com",
+   "class": "publication",
+   "cited_by": [
+    "monaco:formula1_history:2"
+   ],
+   "circuits": [
+    "monaco"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1967.html",
+    "source_id": "src-b7c48bb0807a",
+    "checked_at": "2026-12-24T17:56:15.816Z",
+    "http_status": 200,
+    "final_url": "https://www.grandprix.com/races/monaco-gp-1967.html",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "a53422defaf5357547da3e7a64cc0d9b9a1682c6b34b12a3ea3d8a6b55090a3f",
+    "text_chars": 4802
+   }
+  },
+  {
    "source_id": "src-cfc968d55e5d",
    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
    "normalized": "https://carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
    "host": "carthrottle.com",
    "class": "other",
    "cited_by": [
+    "monaco:formula1_history:2",
+    "monaco:formula1_history:3",
     "monaco:layout:monaco-3",
     "monaco:layout:monaco-4",
     "monaco:layout:monaco-5",
@@ -1545,6 +3043,7 @@
     "monaco:corner_group:5",
     "monaco:origins:1",
     "monaco:legacy_present_day:1",
+    "monaco:formula1_history:4",
     "monaco:layout:monaco-3"
    ],
    "circuits": [
@@ -1590,6 +3089,56 @@
     "outcome": "live",
     "text_sha256": "93d623b873759797dcbb2bf25fdda2482baaa7c23694a6a3c74a3f5b0007c1f4",
     "text_chars": 3496
+   }
+  },
+  {
+   "source_id": "src-e07b5e612198",
+   "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+   "normalized": "https://motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna",
+   "host": "motorsportmagazine.com",
+   "class": "publication",
+   "cited_by": [
+    "monaco:defining_moment:1984"
+   ],
+   "circuits": [
+    "monaco"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+    "source_id": "src-e07b5e612198",
+    "checked_at": "2026-12-24T17:56:12.528Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "cb7e021b40944d7d8302d29e7e8e10f16034063455f7f98093cb7fb7fa434113",
+    "text_chars": 9153
+   }
+  },
+  {
+   "source_id": "src-e8e8d16085d6",
+   "url": "https://www.grandprix.com/races/monaco-gp-1992.html",
+   "normalized": "https://grandprix.com/races/monaco-gp-1992.html",
+   "host": "grandprix.com",
+   "class": "publication",
+   "cited_by": [
+    "monaco:defining_moment:1992"
+   ],
+   "circuits": [
+    "monaco"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1992.html",
+    "source_id": "src-e8e8d16085d6",
+    "checked_at": "2026-12-24T17:56:17.356Z",
+    "http_status": 200,
+    "final_url": "https://www.grandprix.com/races/monaco-gp-1992.html",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "ee0932f9ce7d244be44ea3c789ce590e6fd24c2fa76c4563d9ad381a6238d3bb",
+    "text_chars": 6378
    }
   }
  ]

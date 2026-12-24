@@ -145,7 +145,9 @@ export async function check(record) {
       const bytes = Buffer.from(await response.arrayBuffer());
       return { ...row, outcome: 'live_pdf_no_text', bytes_sha256: sha256(bytes.toString('latin1')), bytes: bytes.length };
     }
-    const html = await response.text();
+    const bytes = Buffer.from(await response.arrayBuffer());
+    const charset = (type.match(/charset=([\w-]+)/i) ?? bytes.toString('latin1', 0, 2048).match(/charset=["']?([\w-]+)/i))?.[1] ?? 'utf-8';
+    const html = (() => { try { return new TextDecoder(charset).decode(bytes); } catch { return bytes.toString('utf8'); } })();
     const text = htmlToText(html);
     const hash = sha256(text);
     writeFileSync(join(SNAPSHOTS, `${hash}.txt`), text);

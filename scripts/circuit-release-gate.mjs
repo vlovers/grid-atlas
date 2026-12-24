@@ -9,7 +9,7 @@
  *    semantic proof), and no source-unavailable claim remains, unless an agent source check covers the
  *    circuit's current content fingerprint (see agent-source-checks.json; an agent is not a human),
  *  - when every sentence the page shows has a recorded sentence verdict (fact-store/verdicts, bound to the exact EN+UK text), those
- *    verdicts replace the two token rules above: any verdict other than `supported` blocks, and drafts the page never shows are not judged,
+ *    verdicts replace the two token rules above: any verdict other than `supported`, or a passage missing from the stored source, blocks, and drafts the page never shows are not judged,
  *  - EN and UK numbers agree after format normalisation,
  *  - no dossier inconsistency is marked editor_decision_required.
  * Eligible circuits get an `automated` edition in circuit-release.json bound to the exact content digest.
@@ -19,7 +19,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { existsSync } from 'node:fs';
-import { displayedBlocks, extractClaims, loadCorpus, missingTokens } from '../packages/editorial-evidence/src/index.ts';
+import { displayedBlocks, extractClaims, loadCorpus, missingTokens, normalizeWhitespace, sourceId } from '../packages/editorial-evidence/src/index.ts';
 import { circuitEditionDigest, isCircuitEditionApproved } from '../apps/web/src/components/editorial/circuit-release.ts';
 const root = resolve(import.meta.dirname, '..');
 const ev = join(root, 'docs/editorial/circuit-evidence');
@@ -35,9 +35,10 @@ const dossiers = join(root, 'apps/web/src/components/editorial/circuit-dossiers'
 const sha = s => createHash('sha256').update(s).digest('hex');
 const f1db = load(join(root, 'docs/editorial/circuit-completion/archive/f1db-v2026.17.0-circuit-facts.json')).source.release;
 const status0 = Object.values(load(join(ev, 'source-status.json')));
-const urlToHash = new Map(status0.filter(r => r.text_sha256).map(r => [r.url, r.text_sha256]));
+const urlToHash = new Map(status0.filter(r => r.text_sha256).map(r => [sourceId(r.url), r.text_sha256]));
 const snapshotDirectory = process.env.GRID_ATLAS_SOURCE_SNAPSHOTS || join(root, '.grid-atlas/source-snapshots');
-const snapshot = u => { const h = urlToHash.get(u); const f = h && join(snapshotDirectory, `${h}.txt`); if (!f || !existsSync(f)) return ''; const text = readFileSync(f, 'utf8'); if (sha(text) !== h) throw new Error('Source snapshot checksum mismatch'); return text; };
+const snapshot = u => { const h = urlToHash.get(sourceId(u)); const f = h && join(snapshotDirectory, `${h}.txt`); if (!f || !existsSync(f)) return ''; const text = readFileSync(f, 'utf8'); if (sha(text) !== h) throw new Error('Source snapshot checksum mismatch'); return text; };
+const normalizedText = new Map(), normalized = u => { if (!normalizedText.has(u)) normalizedText.set(u, normalizeWhitespace(snapshot(u))); return normalizedText.get(u); };
 const blocks = loadCorpus(root).blocks;
 const claimText = new Map(blocks.flatMap(extractClaims).map(c => [c.claim_id, c.en]));
 const shownClaims = {};
@@ -64,8 +65,11 @@ for (const id of ids) {
   const conflicts = (Array.isArray(dataset) ? dataset : Object.values(dataset)).filter(d => d.claim_id.split(':')[0] === id && d.status === 'conflict').length;
   if (conflicts) reasons.push(`dataset_conflicts:${conflicts}`);
   const st = c => tasks.get(c.claim_id)?.status;
-  const known = verdictsFor(id), verdicts = (shownClaims[id] ?? []).map(c => known[sha(`${c.en}\n${c.uk ?? ''}`).slice(0, 16)]?.verdict);
-  const judged = verdicts.length > 0 && verdicts.every(Boolean), rejected = verdicts.filter(v => v && v !== 'supported').length;
+  const known = verdictsFor(id), verdicts = (shownClaims[id] ?? []).map(c => known[sha(`${c.en}\n${c.uk ?? ''}`).slice(0, 16)]);
+  const judged = verdicts.length > 0 && verdicts.every(Boolean), rejected = verdicts.filter(v => v && v.verdict !== 'supported').length;
+  // A verdict counts only while its passage is still in the stored source, byte for byte.
+  const lost = verdicts.filter(v => v?.evidence && sha(normalized(v.evidence.url).slice(v.evidence.offset, v.evidence.offset + v.evidence.length)) !== v.evidence.sha256).length;
+  if (lost) reasons.push(`verdict_passage_not_found:${lost}`);
   if (rejected) reasons.push(`verdict_not_supported:${rejected}`);
   const unsupported = judged ? 0 : mine.filter(c => st(c) === 'no_passage_in_live_sources' && !accepted.has(c.claim_id) && !CAVEAT.test(claimText.get(c.claim_id) ?? '')).length;
   if (unsupported) reasons.push(`unsupported:${unsupported}`);

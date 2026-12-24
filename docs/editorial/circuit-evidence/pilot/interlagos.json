@@ -44,8 +44,8 @@
   "factcheck_status": {
    "dataset_conflict": 0,
    "dataset_supported": 2,
-   "passages_cover_numbers": 109,
-   "passages_partial": 29,
+   "passages_cover_numbers": 110,
+   "passages_partial": 28,
    "no_passage_in_live_sources": 13,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
@@ -87,7 +87,7 @@
    "generic": 0,
    "en_uk_issues": 5
   },
-  "evidence_lead_rate": 0.725,
+  "evidence_lead_rate": 0.732,
   "content_complete": false
  },
  "tasks": [
@@ -3907,15 +3907,15 @@
      "score": 11
     },
     {
-     "source_id": "src-2f4372f7b7a7",
-     "passage_sha256": "427da5411145a03d2cc15b04394970069ae92322040e79a39ea0558d31233874",
-     "offset": 7664,
-     "length": 101,
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "0235bc2cbe13b260fc5df19b71202dad61d427d32176cb7ff13cfafa815b3430",
+     "offset": 4691,
+     "length": 340,
      "numbers_covered": false,
      "names_matched": [
-      "Brazilian"
+      "Interlagos"
      ],
-     "score": 8
+     "score": 9
     }
    ]
   },
@@ -3968,24 +3968,24 @@
    "dataset": [],
    "passages": [
     {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "05fd04f3a4b74ff2f872ee718c3b84739124b5801f9d6f2694ec7dee55fa620a",
+     "offset": 1390,
+     "length": 299,
+     "numbers_covered": false,
+     "names_matched": [
+      "Michael",
+      "Schumacher"
+     ],
+     "score": 11
+    },
+    {
      "source_id": "src-2f4372f7b7a7",
      "passage_sha256": "c09630f081fc34d655179d4f4349bf6da90615e019c600c5da864e9ad1679f32",
      "offset": 2598,
      "length": 176,
      "numbers_covered": false,
      "names_matched": [
-      "Schumacher"
-     ],
-     "score": 7
-    },
-    {
-     "source_id": "src-2f4372f7b7a7",
-     "passage_sha256": "dedd7dcfa6f9ccca836b042cbbdeed61a7be315236a913c7b2c5f5213302bc6c",
-     "offset": 9002,
-     "length": 105,
-     "numbers_covered": false,
-     "names_matched": [
-      "Michael",
       "Schumacher"
      ],
      "score": 7
@@ -4039,9 +4039,21 @@
    "importance": "critical",
    "en": "Jenson Button settled the 2009 title with a drive from 14th on the grid to fifth.",
    "uk": "Дженсон Баттон вирішив долю титулу 2009 року, прорвавшись із 14-го місця на старті на п'яте.",
-   "status": "passages_partial",
+   "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "6d3bb320644c1d56f3023d285bcb530a1b6ae8f3822090bac8ec7a4bdf803e34",
+     "offset": 2462,
+     "length": 439,
+     "numbers_covered": true,
+     "names_matched": [
+      "Jenson",
+      "Button"
+     ],
+     "score": 19
+    },
     {
      "source_id": "src-b8140bfaf61a",
      "passage_sha256": "d7d2d3536f9a28481f25c69b6ea3d0010a6e241d956a03f7ed3a13266e5851f4",
@@ -4053,18 +4065,6 @@
       "Button"
      ],
      "score": 8
-    },
-    {
-     "source_id": "src-2f4372f7b7a7",
-     "passage_sha256": "7196b5e6993b2a9bd000fb23ebd7900c7d2b73f2eb964624cc54477c03b5fde7",
-     "offset": 6106,
-     "length": 142,
-     "numbers_covered": false,
-     "names_matched": [
-      "Jenson",
-      "Button"
-     ],
-     "score": 7
     }
    ]
   },
@@ -5572,6 +5572,7 @@
    "cited_by": [
     "interlagos:origins:1",
     "interlagos:origins:2",
+    "interlagos:formula1_history:1",
     "interlagos:defining_moment:1991",
     "interlagos:legacy_present_day:1",
     "interlagos:layout:interlagos-1",
@@ -5680,6 +5681,7 @@
    "cited_by": [
     "interlagos:moment:interlagos-1991-senna-gearbox",
     "interlagos:defining_moment:1991",
+    "interlagos:formula1_history:3",
     "interlagos:defining_moment:2012",
     "jacarepagua:defining_moment:1982",
     "jacarepagua:defining_moment:1989"
@@ -6017,10 +6019,12 @@
    "cited_by": [
     "interlagos:formula1_history:3",
     "interlagos:defining_moment:2008",
-    "interlagos:defining_moment:2012"
+    "interlagos:defining_moment:2012",
+    "yas-marina:defining_moment:2010"
    ],
    "circuits": [
-    "interlagos"
+    "interlagos",
+    "yas-marina"
    ],
    "issues": [],
    "status": {

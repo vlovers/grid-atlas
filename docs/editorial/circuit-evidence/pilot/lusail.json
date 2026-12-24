@@ -37,15 +37,15 @@
    "no_names": 24
   },
   "dataset_checks": {
-   "supported": 5,
+   "supported": 4,
    "conflict": 0,
    "unmatched": 6
   },
   "factcheck_status": {
    "dataset_conflict": 0,
-   "dataset_supported": 4,
+   "dataset_supported": 3,
    "passages_cover_numbers": 29,
-   "passages_partial": 14,
+   "passages_partial": 15,
    "no_passage_in_live_sources": 2,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
@@ -86,7 +86,7 @@
    "generic": 0,
    "en_uk_issues": 3
   },
-  "evidence_lead_rate": 0.673,
+  "evidence_lead_rate": 0.653,
   "content_complete": false
  },
  "tasks": [
@@ -1455,24 +1455,10 @@
    "block_id": "lusail:legacy_present_day:1",
    "claim_type": "statistic",
    "importance": "critical",
-   "en": "The F1DB lists races in 2021, 2023, 2024 and 2025, all three of the latest won by Max Verstappen, and the circuit remains an active Formula 1 venue.",
-   "uk": "F1DB наводить гонки 2021, 2023, 2024 і 2025 років, три останні виграв Макс Ферстаппен, і траса залишається діючою трасою Формули 1.",
-   "status": "dataset_supported",
-   "dataset": [
-    {
-     "kind": "race_winner",
-     "status": "supported",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "race:1148",
-       "field": "winner"
-      }
-     ],
-     "detail": "2025: Max Emilian Verstappen matches F1DB winner."
-    }
-   ],
+   "en": "F1DB records winners for the 2021, 2023, 2024 and 2025 races, the last three of them Max Verstappen, and no winner for 2026; the circuit remains an active Formula 1 venue.",
+   "uk": "F1DB наводить переможців гонок 2021, 2023, 2024 і 2025 років, три останні з них — Макс Ферстаппен, а переможця 2026 року не містить; траса залишається діючою трасою Формули 1.",
+   "status": "passages_partial",
+   "dataset": [],
    "passages": [
     {
      "source_id": "src-4f886b37043e",
@@ -1942,11 +1928,11 @@
    "block_id": "lusail:legacy_present_day:1",
    "circuit_id": "lusail",
    "kind": "dossier_legacy_present_day",
-   "en_words": 118,
-   "uk_words": 103,
+   "en_words": 121,
+   "uk_words": 110,
    "sentences": 4,
-   "specificity": 0.22,
-   "lexical_diversity": 0.669,
+   "specificity": 0.223,
+   "lexical_diversity": 0.678,
    "flags": [],
    "en_uk": [
     "number_only_in_en:52.000/8.000",

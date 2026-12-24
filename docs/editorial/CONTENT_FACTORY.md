@@ -37,4 +37,10 @@ A different agent from the writer. `packet <id>` prints the displayed sentences 
 
 Append ` ## UK: <correction>` for a language error and ` ## human_review` for deaths, injuries and legal matters. `findings <id>` lists what the editor must fix. The release gate accepts a circuit only when every displayed sentence is `supported`, once the circuit has been checked this way.
 
+The checker also writes a replacement for every sentence that is not `S` or has a language error (`[{"n": 15, "en": "…", "uk": "…"}]`, empty strings to remove it). `fixes <id> <file>` applies them, and another checker reads only the changed sentences. No separate fixing agent is needed.
+
+Five or six circuits per checker worked best: the passages stay in one reading and the agent finishes in about ten turns.
+
+`review` builds the local page `.grid-atlas/HUMAN_REVIEW.html` for the owner; `decisions <file>` records what the owner exported from it. Agents never write decisions.
+
 Verdicts are bound to the sentence, so an edited sentence loses its verdict and only that sentence is checked again. Deaths, injuries, health and legal matters keep `human_review` in the note until a person has read them.
