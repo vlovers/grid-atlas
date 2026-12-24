@@ -73,6 +73,8 @@ async function main() {
     INSERT INTO content_articles(subject_driver_id,locale,slug,title,body_markdown)
       SELECT subject_driver_id,'uk','synthetic-private-uk','PRIVATE UK DRAFT SHOULD NEVER APPEAR','Private untranslated fixture' FROM content_claims;
   `);
+  // Test-only empty archive variant, confined to this random owned schema.
+  if (process.env.GRID_ATLAS_BROWSER_EMPTY_RESULTS === '1') await fixture.query('DELETE FROM historical_race_results');
   app = await NestFactory.create(AppModule, { logger: false });
   // Fault injection is limited to a synthetic identity in this owned test schema.
   app.use('/api/drivers/2/article', (_request, response) => response.status(503).json({ status: 'not_ready' }));

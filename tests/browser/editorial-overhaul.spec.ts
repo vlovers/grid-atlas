@@ -4,7 +4,7 @@ import { chooseOption } from './select-option';
 for (const locale of ['uk', 'en'] as const) {
   test(`${locale}: compact catalogue and contextual cover preserve real actions`, async ({ page }) => {
     await page.goto(`/${locale}`);
-    await expect(page.getByTestId('home-season-cover')).toBeVisible();
+    await expect(page.getByTestId('home-race-cover')).toBeVisible();
     await expect(page.getByTestId('career-signature')).toHaveCount(0);
     await page.goto(`/${locale}/drivers`);
     const cards = page.locator('.driver-grid > a');

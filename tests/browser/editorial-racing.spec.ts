@@ -19,7 +19,7 @@ for (const locale of ['uk', 'en'] as const) {
         await expect(hero).toBeVisible();
         await expect(page.locator('main h1')).toHaveCount(1);
         if (path) await expect(hero.locator('[data-editorial-media="archive-composition"]')).toContainText(t.plateNote);
-        else await expect(hero.getByTestId('home-season-cover')).toBeVisible();
+        else await expect(hero.getByTestId('home-race-cover')).toBeVisible();
         await expect(hero.locator('img')).toHaveCount(0);
         await page.evaluate(() => document.fonts.ready);
         expect(await page.locator('h1').evaluate(el => getComputedStyle(el).fontFamily)).toContain('Atlas Serif');
