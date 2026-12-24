@@ -1,0 +1,163 @@
+[
+  {
+    "feature": "Home",
+    "route": "",
+    "status": "PARTIAL",
+    "evidence": "Renders in EN/UK, 0 console errors, 0 overflow at 1440/390px",
+    "gaps": "No global search; legal full names instead of common names; no photographs"
+  },
+  {
+    "feature": "Drivers catalogue",
+    "route": "/drivers",
+    "status": "CRITICAL_BUG",
+    "evidence": "917 drivers listed with paging",
+    "gaps": "Search 'Lewis Hamilton' returns 0 results: it matches only the legal full name or hyphenated id; Cyrillic search returns 0; CLS 0.278 on slow mobile profile"
+  },
+  {
+    "feature": "Driver profile",
+    "route": "/drivers/72",
+    "status": "PARTIAL",
+    "evidence": "Career, seasons, teams, classifications and race moments from imported results",
+    "gaps": "Biography slot shows 'Biography not available yet' for all 917; no qualifying, grid, sprint or pole detail; country names untranslated in UK"
+  },
+  {
+    "feature": "Constructors catalogue",
+    "route": "/constructors",
+    "status": "COMPLETE",
+    "evidence": "187 constructors with search and paging",
+    "gaps": "No Cyrillic search"
+  },
+  {
+    "feature": "Constructor profile",
+    "route": "/constructors/59",
+    "status": "PARTIAL",
+    "evidence": "History text and statistics rendered for 187/187",
+    "gaps": "Most texts under 100 words; no cars, engines, personnel or lineage data; internal editor notes visible in several texts"
+  },
+  {
+    "feature": "Circuits catalogue",
+    "route": "/circuits",
+    "status": "COMPLETE",
+    "evidence": "78 circuits with layout drawings",
+    "gaps": "No Cyrillic search"
+  },
+  {
+    "feature": "Circuit profile",
+    "route": "/circuits/50",
+    "status": "PARTIAL",
+    "evidence": "Dossier text, layouts, winners and race list rendered for 78/78",
+    "gaps": "Corner names not shown on any circuit; no maps beyond outline drawings; no photographs"
+  },
+  {
+    "feature": "Seasons catalogue",
+    "route": "/seasons",
+    "status": "COMPLETE",
+    "evidence": "77 seasons grouped by decade",
+    "gaps": "-"
+  },
+  {
+    "feature": "Season profile",
+    "route": "/seasons/1988",
+    "status": "PARTIAL",
+    "evidence": "Calendar, both championship tables and line-ups",
+    "gaps": "No narrative overview, rules, technical context; sprint races absent; 2026 stops after round 17"
+  },
+  {
+    "feature": "Grands Prix (event history)",
+    "route": "/grands-prix",
+    "status": "ABSENT",
+    "evidence": "404",
+    "gaps": "54 Grand Prix identities exist in F1DB but have no table, API or page"
+  },
+  {
+    "feature": "Race page",
+    "route": "/races/467",
+    "status": "PARTIAL",
+    "evidence": "1,172 races; full classification for the 1,166 with results",
+    "gaps": "No qualifying, grid, fastest laps, pit stops, sprint or times; no narrative"
+  },
+  {
+    "feature": "Statistics",
+    "route": "/statistics",
+    "status": "ABSENT",
+    "evidence": "404",
+    "gaps": "No route, API or navigation entry"
+  },
+  {
+    "feature": "Records",
+    "route": "/records",
+    "status": "ABSENT",
+    "evidence": "404",
+    "gaps": "No route, API or navigation entry"
+  },
+  {
+    "feature": "Compare",
+    "route": "/compare",
+    "status": "ABSENT",
+    "evidence": "404; Time Machine compares two seasons of one entity only",
+    "gaps": "No driver-to-driver or constructor-to-constructor comparison"
+  },
+  {
+    "feature": "History Atlas",
+    "route": "/atlas",
+    "status": "PARTIAL",
+    "evidence": "Search, season map, race evidence and permalink worked in a real browser run on imported data",
+    "gaps": "Driver map for one season is often two nodes; no career-wide graph; noindex; same search defect"
+  },
+  {
+    "feature": "Time Machine",
+    "route": "/time-machine",
+    "status": "PARTIAL",
+    "evidence": "Two-season comparison worked for Hamilton 2024 to 2025 on imported data",
+    "gaps": "Wording is defensive and hard for a general reader; compares associations only, not performance"
+  },
+  {
+    "feature": "Team Lineage Explorer",
+    "route": "/lineage",
+    "status": "PLACEHOLDER",
+    "evidence": "Page and API work; API returns an empty list",
+    "gaps": "0 lineage claims in the database; page states transitions are still to come"
+  },
+  {
+    "feature": "Stories",
+    "route": "/stories",
+    "status": "PARTIAL",
+    "evidence": "5 driver journeys and 10 race/season stories render in EN/UK",
+    "gaps": "10 stories are missing from the sitemap; hub promises driver stories but journeys are record walk-throughs"
+  },
+  {
+    "feature": "Collections",
+    "route": "/collections",
+    "status": "ABSENT",
+    "evidence": "404",
+    "gaps": "No route, model or content"
+  },
+  {
+    "feature": "Sources",
+    "route": "/sources",
+    "status": "COMPLETE",
+    "evidence": "Shows F1DB release, checksum, licence and limits",
+    "gaps": "Does not list editorial sources used by dossiers"
+  },
+  {
+    "feature": "Global Search",
+    "route": "/search",
+    "status": "ABSENT",
+    "evidence": "404",
+    "gaps": "Search exists only inside each catalogue"
+  },
+  {
+    "feature": "Cars and engines",
+    "route": "/cars",
+    "status": "ABSENT",
+    "evidence": "404 on main; catalogue exists only on local branch recovery/technical-v2-20261223",
+    "gaps": "Needs PR #438 plus the unpushed web branch; the planned API was not found on that branch"
+  },
+  {
+    "feature": "Entrants",
+    "route": "/entrants/1",
+    "status": "PARTIAL",
+    "evidence": "830 entrant pages respond",
+    "gaps": "Orphan pages with no inbound links (issue #428)"
+  }
+]
