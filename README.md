@@ -63,6 +63,19 @@ prove that its schema matches the API. Diagnose deep-route dependencies with
 `node scripts/doctor-archive.mjs --api-origin http://127.0.0.1:3001`.
 See [archive recovery and environment troubleshooting](docs/delivery/archive-recovery.md).
 
+## Technical archive maintenance
+
+Catalogue and global search support source common/full names, reordered tokens,
+accents and bounded spelling suggestions. The bilingual archive search lives at
+`/uk/search` and `/en/search`; Ukrainian input aliases have explicitly bounded
+[coverage](docs/engineering/technical-foundation-20261224/search.md).
+
+The default pin remains v2026.17.0. The audited v2026.23.0 upgrade is a separate,
+atomic operator path with exact-byte checks, conflict rollback and preserved
+editorial identities. Read the [Content Factory compatibility contract](docs/engineering/technical-foundation-20261224/compatibility.md)
+before updating an existing installation. Do not use individual importers to
+bypass the upgrade or downgrade a populated archive.
+
 ## Circuit editorial publication
 
 Circuit text publication is disabled by default. The trusted workflow uses

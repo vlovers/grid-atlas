@@ -11,7 +11,7 @@ from pathlib import Path
 import subprocess
 import sys
 import zipfile
-from import_seasons import verified_seasons, ASSET, RELEASE
+from import_seasons import verified_seasons, ASSET, RELEASE, require_audited_archive, release_guard_body
 
 
 def read_races(archive, checksums):
@@ -64,6 +64,7 @@ def build_sql(records, digest):
     return f"""\\set ON_ERROR_STOP on
 BEGIN;
 SELECT pg_advisory_xact_lock(17021951);
+DO $release_guard$ BEGIN {release_guard_body()} END $release_guard$;
 CREATE TEMP TABLE race_stage(external_id TEXT, season_year INTEGER, round INTEGER, circuit_external_id TEXT, race_date DATE, official_name TEXT, content_hash TEXT) ON COMMIT DROP;
 COPY race_stage FROM STDIN WITH (FORMAT csv);
 {stream.getvalue()}\\.
@@ -112,6 +113,7 @@ def main():
     parser.add_argument("--archive", required=True)
     parser.add_argument("--checksums", required=True)
     args = parser.parse_args()
+    require_audited_archive(args.archive)
     url = os.environ.get("DATABASE_URL")
     if not url:
         parser.error("DATABASE_URL required")

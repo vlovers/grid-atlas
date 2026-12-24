@@ -21,6 +21,7 @@ This directory contains **current operating documentation**, **historical implem
 | Unified catalogue and archive templates | [Unified archive implementation](design/unified-archive/README.md) and [media context/provenance](media/library-v1-foundation.md) |
 | Current sprint status and visual evidence | [23 October audit](sprint-audit-2026-10-23.md) and [Visual Storytelling V2](design/visual-storytelling-v2/README.md) |
 | Media licensing and SVG attribution | [Approved imagery workflow](media/approved-imagery-workflow.md), [media registry](media/README.md) and [historical SVG provenance](media/historical-circuit-svg-provenance.md) |
+| Technical search, stable-release compatibility and measured validation | [Technical foundation](engineering/technical-foundation-20261224/README.md) |
 | Deployment and operational safety | [Operations](operations/phase-1.md) |
 | Production circuit history reader | [EN/UK reader, twenty-circuit acceptance and live publication boundaries](design/circuit-production-reader/README.md) — implementation and test evidence, not historical/media approval |
 | Circuit implementation | [Circuit V2 data contract](product/circuit-experience-v2.md), [source-backed circuit covers](media/circuit-cover-artwork.md); later V3/V4 behavior is in the application and its browser tests |

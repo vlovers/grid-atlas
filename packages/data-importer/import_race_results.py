@@ -10,7 +10,7 @@ from pathlib import Path
 import subprocess
 import sys
 import zipfile
-from import_seasons import verified_seasons, ASSET, RELEASE
+from import_seasons import verified_seasons, ASSET, RELEASE, require_audited_archive, release_guard_body
 
 
 def read_results(archive, checksums):
@@ -73,6 +73,7 @@ def build_sql(rows, digest):
     return f"""\\set ON_ERROR_STOP on
 BEGIN;
 SELECT pg_advisory_xact_lock(17021951);
+DO $release_guard$ BEGIN {release_guard_body()} END $release_guard$;
 CREATE TEMP TABLE result_stage (
  race_external_id TEXT, position_display_order INTEGER, driver_external_id TEXT,
  constructor_external_id TEXT, position_number INTEGER, position_text TEXT,
@@ -82,6 +83,9 @@ CREATE TEMP TABLE result_stage (
 ) ON COMMIT DROP;
 COPY result_stage FROM STDIN WITH (FORMAT csv);
 {stream.getvalue()}\\.
+-- Planner statistics on the complete staged archive prevent quadratic joins
+-- during repeat imports and post-write identity validation. No persistent index.
+ANALYZE result_stage;
 DO $guard$
 BEGIN
  IF NOT EXISTS (SELECT 1 FROM source_releases r JOIN data_sources s ON s.id=r.source_id
@@ -173,6 +177,7 @@ def main():
     p.add_argument("--archive", required=True)
     p.add_argument("--checksums", required=True)
     args = p.parse_args()
+    require_audited_archive(args.archive)
     url = os.getenv("DATABASE_URL")
     if not url:
         p.error("DATABASE_URL required")

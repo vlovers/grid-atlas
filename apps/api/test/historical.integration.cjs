@@ -244,3 +244,33 @@ test('circuit classifications expose source flags and ties while retaining unkno
       flags_release_id=NULL,flags_source_locator=NULL,flags_content_hash=NULL WHERE race_id=1`);
   }
 });
+
+test('global search covers archive identities, seasons and races, never editorial bodies', async () => {
+  const shared = await get('search?q=alpha');
+  assert.deepEqual(shared.map(row => row.kind).sort(), ['constructors', 'entrants']);
+  assert.deepEqual((await get('search?q=1950')).map(row => row.kind).sort(), ['races', 'seasons']);
+  assert.equal((await get('search?q=race%20shared%20car%20Synthetic'))[0].kind, 'races');
+  assert.equal((await get('search?q=%25'))[0].kind, 'circuits');
+  assert.deepEqual(await get('search'), []);
+  assert.deepEqual(await get('search?q=unrelatednonsense'), []);
+  const response = await fetch(base + '/api/search?q=a&q=b');
+  assert.equal(response.status, 400);
+});
+
+test('standings finality and title counts follow audited row release, not the app default or current year', async () => {
+  const { rows: [release] } = await db.query("INSERT INTO source_releases(source_id,release_tag,artifact_name,sha256) VALUES(1,'v2026.17.0','classification-fixture',repeat('c',64)) RETURNING id");
+  try {
+    await db.query('INSERT INTO historical_seasons(year) VALUES(2026) ON CONFLICT DO NOTHING');
+    await db.query(`INSERT INTO historical_championship_standings(season_year,entity_kind,position_display_order,position_number,position_text,driver_id,points,championship_won,release_id,source_locator,content_hash)
+      VALUES(2026,'driver',1,1,'1',1,200,false,$1,'synthetic-classification',repeat('d',64))`, [release.id]);
+    assert.equal((await get('seasons/2026/standings/drivers'))[0].classification_status, 'provisional');
+    assert.equal((await get('drivers?q=driver-a'))[0].titles, null);
+    await db.query("UPDATE source_releases SET release_tag='v2026.23.0' WHERE id=$1", [release.id]);
+    await db.query('UPDATE historical_championship_standings SET championship_won=true WHERE release_id=$1', [release.id]);
+    assert.equal((await get('seasons/2026/standings/drivers'))[0].classification_status, 'source_reported_final');
+    assert.equal((await get('drivers?q=driver-a'))[0].titles, 1);
+  } finally {
+    await db.query('DELETE FROM historical_championship_standings WHERE release_id=$1', [release.id]);
+    await db.query('DELETE FROM source_releases WHERE id=$1', [release.id]);
+  }
+});

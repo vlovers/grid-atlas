@@ -1,6 +1,7 @@
 import { BadRequestException, NotFoundException, Controller, Get, Inject, Param, Query } from '@nestjs/common';
 import { Pool } from 'pg';
 import { DB } from './tokens';
+import { rankedIdentities, type SearchIdentity } from './search';
 
 function integer(value: string | undefined, fallback: number, min: number, max: number, label: string): number {
   if (value === undefined) return fallback;
@@ -20,8 +21,45 @@ function searchTerm(value: string | undefined): string {
 export class HistoricalController {
   constructor(@Inject(DB) private readonly db: Pool) {}
 
+
+  /** Small identity projection only; never load result or editorial bodies to search.
+   * No cache: imports and name corrections are immediately visible. Stats stay page-bounded. */
+  private async searchIds(kind: 'drivers' | 'constructors' | 'circuits', q: string) {
+    if (!q) return null;
+    const { rows } = await this.db.query<SearchIdentity>(`SELECT entity.id::text AS id,
+      entity.display_name AS name, e.external_id, details.fields->>'full_name' AS full_name,
+      details.fields->>'common_name' AS common_name, details.fields->>'previous_names' AS previous_names,
+      details.fields->>'place_name' AS place_name
+      FROM historical_${kind} entity JOIN external_identities e ON e.id=entity.external_identity_id
+      LEFT JOIN historical_identity_details details ON details.external_identity_id=e.id`);
+    return rankedIdentities(rows, q).map(row => row.id);
+  }
+
   @Get('health')
   health() { return { status: 'ok' }; }
+
+
+  @Get('search')
+  async search(@Query('q') query?: string, @Query('limit') limit?: string, @Query('offset') offset?: string) {
+    const q = searchTerm(query);
+    const l = integer(limit, 50, 1, 100, 'limit');
+    const o = integer(offset, 0, 0, 100000, 'offset');
+    if (!q) return { data: [], limit: l, offset: o };
+    const unions = ['drivers', 'constructors', 'circuits', 'entrants'].map(kind => `
+      SELECT entity.id::text AS id, entity.display_name AS name, e.external_id,
+        '${kind}' AS kind, details.fields->>'full_name' AS full_name,
+        details.fields->>'common_name' AS common_name,
+        details.fields->>'previous_names' AS previous_names, details.fields->>'place_name' AS place_name
+      FROM historical_${kind} entity JOIN external_identities e ON e.id=entity.external_identity_id
+      LEFT JOIN historical_identity_details details ON details.external_identity_id=e.id`);
+    unions.push(`SELECT r.id::text, r.official_name, e.external_id, 'races',
+      r.season_year::text || ' ' || r.official_name, NULL, NULL, NULL
+      FROM historical_races r JOIN external_identities e ON e.id=r.external_identity_id`);
+    unions.push(`SELECT year::text, year::text, year::text, 'seasons', NULL, NULL, NULL, NULL FROM historical_seasons`);
+    const { rows } = await this.db.query<SearchIdentity & { kind: string }>(unions.join(' UNION ALL '));
+    const ranked = rankedIdentities(rows, q).slice(o, o + l);
+    return { data: ranked.map(row => ({ id: row.id, name: row.name, external_id: row.external_id, kind: row.kind })), limit: l, offset: o };
+  }
 
   @Get('sources')
   async sources() {
@@ -58,7 +96,7 @@ export class HistoricalController {
   }
 
   // F1DB's official-style season classification source rows, not sums of race points.
-  // The 2026 release is pinned during the active season: positions are provisional.
+  // Classification finality follows the audited release on each row; never wall-clock time.
   @Get('seasons/:year/standings/:kind')
   async seasonStandings(@Param('year') year: string, @Param('kind') kind: string) {
     const y = integer(year, 1950, 1950, 2200, 'year');
@@ -72,7 +110,7 @@ export class HistoricalController {
       COALESCE(d.display_name,c.display_name) AS entity_name,
       st.engine_manufacturer_external_id, st.source_locator, sr.release_tag,
       sr.sha256 AS release_sha256, st.content_hash,
-      CASE WHEN st.season_year >= 2026 THEN 'provisional' ELSE 'source_reported_final' END AS classification_status
+      CASE WHEN st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0') THEN 'source_reported_final' ELSE 'provisional' END AS classification_status
       FROM historical_championship_standings st
       JOIN source_releases sr ON sr.id=st.release_id
       LEFT JOIN historical_drivers d ON d.id=st.driver_id
@@ -102,7 +140,7 @@ export class HistoricalController {
       st.championship_won, st.engine_manufacturer_external_id,
       st.source_locator, sr.release_tag, sr.sha256 AS release_sha256,
       st.content_hash,
-      CASE WHEN st.season_year >= 2026 THEN 'provisional' ELSE 'source_reported_final' END AS classification_status
+      CASE WHEN st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0') THEN 'source_reported_final' ELSE 'provisional' END AS classification_status
       FROM historical_championship_standings st
       JOIN source_releases sr ON sr.id=st.release_id
       WHERE st.${fk}=$1 ORDER BY st.season_year DESC, st.position_display_order`, [id]);
@@ -122,7 +160,7 @@ export class HistoricalController {
       JOIN historical_drivers d ON d.id = rr.driver_id
       WHERE r.season_year = $1
       GROUP BY c.id, c.display_name, d.id, d.display_name
-      ORDER BY c.display_name, d.display_name`, [y]);
+      ORDER BY c.display_name COLLATE "C", d.display_name COLLATE "C"`, [y]);
     return { data: rows };
   }
 
@@ -131,20 +169,21 @@ export class HistoricalController {
     const l = integer(limit, 50, 1, 100, 'limit');
     const o = integer(offset, 0, 0, 100000, 'offset');
     const q = searchTerm(query);
+    const ids = await this.searchIds('drivers', q);
     const { rows } = await this.db.query(`WITH page AS (
         SELECT d.id AS entity_id, d.id::text AS id, d.display_name AS name, e.external_id
         FROM historical_drivers d JOIN external_identities e ON e.id=d.external_identity_id
-        WHERE strpos(lower(d.display_name), lower($3)) > 0 OR strpos(lower(e.external_id), lower($3)) > 0
-        ORDER BY d.display_name, d.id LIMIT $1 OFFSET $2
-      ) SELECT page.id, page.name, page.external_id, totals.*, (SELECT CASE WHEN COUNT(*) FILTER (WHERE st.season_year < 2026)=0 THEN NULL ELSE COUNT(DISTINCT st.season_year)
-          FILTER (WHERE st.championship_won AND st.season_year < 2026)::int END
-          FROM historical_championship_standings st WHERE st.driver_id=page.entity_id) AS titles
+        WHERE $3::bigint[] IS NULL OR d.id=ANY($3::bigint[])
+        ORDER BY array_position($3::bigint[], d.id), d.display_name COLLATE "C", d.id LIMIT $1 OFFSET $2
+      ) SELECT page.id, page.name, page.external_id, totals.*, (SELECT CASE WHEN COUNT(*) FILTER (WHERE (st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0')))=0 THEN NULL ELSE COUNT(DISTINCT st.season_year)
+          FILTER (WHERE st.championship_won AND (st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0')))::int END
+          FROM historical_championship_standings st JOIN source_releases sr ON sr.id=st.release_id WHERE st.driver_id=page.entity_id) AS titles
       FROM page CROSS JOIN LATERAL (SELECT COUNT(DISTINCT rr.race_id)::int AS races,
           COUNT(DISTINCT rr.race_id) FILTER (WHERE rr.position_number=1)::int AS wins,
           MIN(r.season_year) AS first_season, MAX(r.season_year) AS last_season
           FROM historical_race_results rr JOIN historical_races r ON r.id=rr.race_id
           WHERE rr.driver_id=page.entity_id) totals
-      ORDER BY page.name, page.entity_id`, [l, o, q]);
+      ORDER BY array_position($3::bigint[], page.entity_id), page.name COLLATE "C", page.entity_id`, [l, o, ids]);
     return { data: rows, limit: l, offset: o };
   }
 
@@ -216,7 +255,7 @@ export class HistoricalController {
       JOIN historical_constructors c ON c.id = rr.constructor_id
       WHERE rr.driver_id = $1
       GROUP BY r.season_year, c.id, c.display_name
-      ORDER BY r.season_year DESC, c.display_name`, [driverId]);
+      ORDER BY r.season_year DESC, c.display_name COLLATE "C"`, [driverId]);
     return { data: rows };
   }
 
@@ -278,20 +317,21 @@ export class HistoricalController {
     const l = integer(limit, 50, 1, 100, 'limit');
     const o = integer(offset, 0, 0, 100000, 'offset');
     const q = searchTerm(query);
+    const ids = await this.searchIds('constructors', q);
     const { rows } = await this.db.query(`WITH page AS (
         SELECT c.id AS entity_id, c.id::text AS id, c.display_name AS name, e.external_id
         FROM historical_constructors c JOIN external_identities e ON e.id=c.external_identity_id
-        WHERE strpos(lower(c.display_name), lower($3)) > 0 OR strpos(lower(e.external_id), lower($3)) > 0
-        ORDER BY c.display_name, c.id LIMIT $1 OFFSET $2
-      ) SELECT page.id, page.name, page.external_id, totals.*, (SELECT CASE WHEN COUNT(*) FILTER (WHERE st.season_year < 2026)=0 THEN NULL ELSE COUNT(DISTINCT st.season_year)
-          FILTER (WHERE st.championship_won AND st.season_year < 2026)::int END
-          FROM historical_championship_standings st WHERE st.constructor_id=page.entity_id) AS titles
+        WHERE $3::bigint[] IS NULL OR c.id=ANY($3::bigint[])
+        ORDER BY array_position($3::bigint[], c.id), c.display_name COLLATE "C", c.id LIMIT $1 OFFSET $2
+      ) SELECT page.id, page.name, page.external_id, totals.*, (SELECT CASE WHEN COUNT(*) FILTER (WHERE (st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0')))=0 THEN NULL ELSE COUNT(DISTINCT st.season_year)
+          FILTER (WHERE st.championship_won AND (st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0')))::int END
+          FROM historical_championship_standings st JOIN source_releases sr ON sr.id=st.release_id WHERE st.constructor_id=page.entity_id) AS titles
       FROM page CROSS JOIN LATERAL (SELECT COUNT(DISTINCT rr.race_id)::int AS races,
           COUNT(DISTINCT rr.race_id) FILTER (WHERE rr.position_number=1)::int AS wins,
           MIN(r.season_year) AS first_season, MAX(r.season_year) AS last_season
           FROM historical_race_results rr JOIN historical_races r ON r.id=rr.race_id
           WHERE rr.constructor_id=page.entity_id) totals
-      ORDER BY page.name, page.entity_id`, [l, o, q]);
+      ORDER BY array_position($3::bigint[], page.entity_id), page.name COLLATE "C", page.entity_id`, [l, o, ids]);
     return { data: rows, limit: l, offset: o };
   }
 
@@ -361,7 +401,7 @@ export class HistoricalController {
       JOIN historical_races r ON r.id = rr.race_id
       JOIN historical_drivers d ON d.id = rr.driver_id
       WHERE rr.constructor_id = $1 AND r.season_year = $2
-      GROUP BY d.id, d.display_name ORDER BY races DESC, d.display_name, d.id`,
+      GROUP BY d.id, d.display_name ORDER BY races DESC, d.display_name COLLATE "C", d.id`,
       [constructorId, seasonYear]);
     return { data: rows };
   }
@@ -371,15 +411,16 @@ export class HistoricalController {
     const l = integer(limit, 50, 1, 100, 'limit');
     const o = integer(offset, 0, 0, 100000, 'offset');
     const q = searchTerm(query);
+    const ids = await this.searchIds('circuits', q);
     const { rows } = await this.db.query(`WITH page AS (
         SELECT c.id AS entity_id, c.id::text AS id, c.display_name AS name, e.external_id
         FROM historical_circuits c JOIN external_identities e ON e.id=c.external_identity_id
-        WHERE strpos(lower(c.display_name), lower($3)) > 0 OR strpos(lower(e.external_id), lower($3)) > 0
-        ORDER BY c.display_name, c.id LIMIT $1 OFFSET $2
+        WHERE $3::bigint[] IS NULL OR c.id=ANY($3::bigint[])
+        ORDER BY array_position($3::bigint[], c.id), c.display_name COLLATE "C", c.id LIMIT $1 OFFSET $2
       ) SELECT page.id, page.name, page.external_id, totals.*
       FROM page CROSS JOIN LATERAL (SELECT COUNT(*)::int AS races, MIN(r.season_year) AS first_season,
           MAX(r.season_year) AS last_season FROM historical_races r WHERE r.circuit_id = page.entity_id) totals
-      ORDER BY page.name, page.entity_id`, [l, o, q]);
+      ORDER BY array_position($3::bigint[], page.entity_id), page.name COLLATE "C", page.entity_id`, [l, o, ids]);
     return { data: rows, limit: l, offset: o };
   }
 

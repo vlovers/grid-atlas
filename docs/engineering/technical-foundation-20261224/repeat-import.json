@@ -1,0 +1,183 @@
+{
+  "measurement": "alternating warm repeated result import; first pair excluded; same full .23 restored database",
+  "runs": [
+    {
+      "mode": "before",
+      "run": 1,
+      "wall_seconds": 3.212490375037305,
+      "sql_ms": [
+        {
+          "command": "DO",
+          "ms": 6.916
+        },
+        {
+          "command": "COPY 27797",
+          "ms": 278.413
+        },
+        {
+          "command": "DO",
+          "ms": 222.145
+        },
+        {
+          "command": "INSERT 0 0",
+          "ms": 1207.629
+        },
+        {
+          "command": "DO",
+          "ms": 1419.246
+        }
+      ]
+    },
+    {
+      "mode": "after",
+      "run": 1,
+      "wall_seconds": 2.347639000043273,
+      "sql_ms": [
+        {
+          "command": "DO",
+          "ms": 2.543
+        },
+        {
+          "command": "COPY 27797",
+          "ms": 225.608
+        },
+        {
+          "command": "ANALYZE",
+          "ms": 375.712
+        },
+        {
+          "command": "DO",
+          "ms": 147.04
+        },
+        {
+          "command": "INSERT 0 0",
+          "ms": 1173.481
+        },
+        {
+          "command": "DO",
+          "ms": 364.537
+        }
+      ]
+    },
+    {
+      "mode": "before",
+      "run": 2,
+      "wall_seconds": 3.5528493750607595,
+      "sql_ms": [
+        {
+          "command": "DO",
+          "ms": 9.776
+        },
+        {
+          "command": "COPY 27797",
+          "ms": 378.087
+        },
+        {
+          "command": "DO",
+          "ms": 360.341
+        },
+        {
+          "command": "INSERT 0 0",
+          "ms": 1322.982
+        },
+        {
+          "command": "DO",
+          "ms": 1352.756
+        }
+      ]
+    },
+    {
+      "mode": "after",
+      "run": 2,
+      "wall_seconds": 2.5879368329187855,
+      "sql_ms": [
+        {
+          "command": "DO",
+          "ms": 2.861
+        },
+        {
+          "command": "COPY 27797",
+          "ms": 382.758
+        },
+        {
+          "command": "ANALYZE",
+          "ms": 581.591
+        },
+        {
+          "command": "DO",
+          "ms": 146.771
+        },
+        {
+          "command": "INSERT 0 0",
+          "ms": 1078.62
+        },
+        {
+          "command": "DO",
+          "ms": 321.583
+        }
+      ]
+    },
+    {
+      "mode": "before",
+      "run": 3,
+      "wall_seconds": 2.7385519579984248,
+      "sql_ms": [
+        {
+          "command": "DO",
+          "ms": 2.96
+        },
+        {
+          "command": "COPY 27797",
+          "ms": 151.937
+        },
+        {
+          "command": "DO",
+          "ms": 177.017
+        },
+        {
+          "command": "INSERT 0 0",
+          "ms": 1104.829
+        },
+        {
+          "command": "DO",
+          "ms": 1239.077
+        }
+      ]
+    },
+    {
+      "mode": "after",
+      "run": 3,
+      "wall_seconds": 2.3002842909190804,
+      "sql_ms": [
+        {
+          "command": "DO",
+          "ms": 3.986
+        },
+        {
+          "command": "COPY 27797",
+          "ms": 187.521
+        },
+        {
+          "command": "ANALYZE",
+          "ms": 386.802
+        },
+        {
+          "command": "DO",
+          "ms": 158.927
+        },
+        {
+          "command": "INSERT 0 0",
+          "ms": 1154.441
+        },
+        {
+          "command": "DO",
+          "ms": 342.657
+        }
+      ]
+    }
+  ],
+  "median_seconds": {
+    "before": 3.212490375037305,
+    "after": 2.347639000043273
+  }
+}

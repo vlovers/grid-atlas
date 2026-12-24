@@ -1,0 +1,26 @@
+{
+  "probe": "isolated synthetic unpublishable payload; compilation only, not approved content or production capacity",
+  "runs": [
+    {
+      "constructor_records": 187,
+      "constructor_json_bytes": 591241,
+      "exit_code": 0,
+      "wall_seconds": 17.306030999985524,
+      "time_receipt": "       17.30 real        31.72 user         3.39 sys\n          1223245824  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n              272061  page reclaims\n                1847  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                 118  messages sent\n                  86  messages received\n                  20  signals received\n                4942  voluntary context switches\n              164474  involuntary context switches\n          1954231191  instructions retired\n           730477474  cycles elapsed\n            80386816  peak memory footprint\n"
+    },
+    {
+      "constructor_records": 1000,
+      "constructor_json_bytes": 2780038,
+      "exit_code": 0,
+      "wall_seconds": 16.457813333021477,
+      "time_receipt": "       16.45 real        31.96 user         2.79 sys\n          1469612032  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n              286626  page reclaims\n                1835  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                 113  messages sent\n                  85  messages received\n                  20  signals received\n                1553  voluntary context switches\n              149323  involuntary context switches\n          1955899817  instructions retired\n           749232880  cycles elapsed\n            81583088  peak memory footprint\n"
+    },
+    {
+      "constructor_records": 5000,
+      "constructor_json_bytes": 13937025,
+      "exit_code": 0,
+      "wall_seconds": 24.718543166993186,
+      "time_receipt": "       24.71 real        35.91 user         3.42 sys\n          1461878784  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n              370011  page reclaims\n                1834  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                 113  messages sent\n                  85  messages received\n                  20  signals received\n                2480  voluntary context switches\n              183299  involuntary context switches\n          1958512445  instructions retired\n           707494523  cycles elapsed\n            81271624  peak memory footprint\n"
+    }
+  ]
+}
