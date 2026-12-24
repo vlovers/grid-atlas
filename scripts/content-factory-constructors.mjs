@@ -4,6 +4,8 @@
  *
  *   pack <id>...       facts, current text and numbered source sentences for a writer
  *   build <file>       writer's answer → docs/editorial/constructors/dossiers/<id>.json, evidence kept for the checker
+ *   morepack <pack> <id>...  numbered current text and only the source sentences missing from an earlier pack
+ *   extend <file>      sentences to insert (`> 3.4` = after sentence 4 of section 3) → the same dossier
  *   checkpack <id>...  every sentence without a verdict and only the evidence it names
  *   accept <file> <checker>  checker's answer → corrections and verdicts
  */
@@ -95,6 +97,26 @@ export function constructorTools({ at, json, save, snapshot, names, articles, so
     flush(); console.log(done.join('\n'));
   }
 
+  function morepack(id, seen) {
+    const known = new Set(), d = dossier(id); let cur;
+    for (const l of seen.split('\n')) { if (l[0] === '@') cur = l.slice(1); else if (cur === id) { const n = l.match(/^([a-z]\d+) /)?.[1]; if (n) known.add(n); } }
+    return [`@${id}`, factLines(id), ...d.sections.flatMap((s, i) => [`${i + 1} # ${s.title.en} | ${s.title.uk}`, ...s.sentences.map((x, j) => `${i + 1}.${j + 1} ${x.en}`)]),
+      ...evidence(id).flatMap(s => { const rows = s.rows.filter(r => !known.has(r.n)); return rows.length ? [`SOURCE ${s.letter} ${s.url}`, ...rows.map(r => `${r.n} ${r.text}`)] : []; })].join('\n');
+  }
+
+  function extend(file, today) {
+    const jobs = new Map(); let id, spot;
+    for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue;
+      if (l[0] === '@') { id = l.slice(1).trim(); jobs.set(id, []); spot = null; } else if (l[0] === '>') { const [a, b] = l.slice(1).trim().split('.').map(Number); spot = { section: a, after: b ?? null, title: null, sentences: [] }; jobs.get(id).push(spot); }
+      else if (l[0] === '#') { const [en, uk] = l.slice(1).split('|').map(x => x.trim()); spot.title = { en, uk }; } else if (l[0] === '?' || l[0] === '!') continue; else spot.sentences.push(line(l)); }
+    for (const [cid, spots] of jobs) { const d = dossier(cid), r = refs(cid); let n = 0;
+      for (const p of spots) for (const s of p.sentences) { const w = warn(cid, s, locate(cid, s)); if (w) console.log(`${cid}: ${w} — ${s.en.slice(0, 70)}`); r[keyOf(s)] = s.ref; n++; }
+      // From the end, so earlier positions keep their numbers.
+      for (const p of spots.sort((x, y) => y.section - x.section || (y.after ?? 1e6) - (x.after ?? 1e6))) if (p.title) d.sections.splice(p.section, 0, { title: p.title, sentences: p.sentences }); else d.sections[p.section - 1].sentences.splice(p.after ?? d.sections[p.section - 1].sentences.length, 0, ...p.sentences);
+      save(`${REFS}${cid}.json`, r); store(cid, d.sections.map(s => ({ title: s.title, sentences: s.sentences.map(x => ({ en: x.en, uk: x.uk, ref: r[keyOf(x)] })) })), { limitations: d.research_limitations, questions: d.open_questions }, d.written_on);
+      const count = k => d.sections.flatMap(s => s.sentences).reduce((t, x) => t + x[k].split(/\s+/).length, 0); console.log(`${cid} +${n} sentences, en ${count('en')} uk ${count('uk')}`); }
+  }
+
   const open = id => { const known = verdicts(id); return dossier(id).sections.flatMap(s => s.sentences).filter(s => !known[keyOf(s)]); };
   function checkpack(id) {
     const r = refs(id), items = open(id).map(s => ({ ...s, ref: r[keyOf(s)] })), used = new Map(); if (!items.length) return '';
@@ -138,5 +160,5 @@ export function constructorTools({ at, json, save, snapshot, names, articles, so
   }
 
   const all = () => existsSync(at(DOSSIERS)) ? readdirSync(at(DOSSIERS)).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)) : [];
-  return { pack, build, checkpack, accept, dossier, verdicts, keyOf, evidence, facts, all, sensitive, state };
+  return { pack, build, morepack, extend, checkpack, accept, dossier, verdicts, keyOf, evidence, facts, all, sensitive, state };
 }

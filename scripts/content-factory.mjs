@@ -14,7 +14,7 @@
  *   decisions <file>           record the owner's exported decisions (docs/editorial/fact-store/human-decisions.json)
  *   merge-sources              fold fetched rows into docs/editorial/circuit-evidence/source-status.json
  *   store [<editorial dir>]    rebuild the reusable fact store index (circuits, constructors, drivers)
- *   pack|build|checkpack|accept  constructors, see content-factory-constructors.mjs
+ *   pack|build|morepack|extend|checkpack|accept  constructors, see content-factory-constructors.mjs
  *   batch constructors         tiers and measured gaps of all 187 constructors
  *   matrix [constructors]      states of all 78 circuits or 187 constructors
  *   review constructors        the constructors' queue for a person
@@ -355,6 +355,8 @@ if (process.argv[1] === import.meta.filename) {
     save(STATUS, Object.fromEntries(Object.entries(statuses()).filter(([id]) => id in old || cited.has(id)).sort(([a], [b]) => a.localeCompare(b)))); console.log('merged'); }
   else if (command === 'pack') { const c = constructors(), cap = args[0].startsWith('--cap=') ? +args.shift().slice(6) : undefined; console.log(args.map(id => c.pack(id, cap)).join('\n\n')); }
   else if (command === 'build') constructors().build(resolve(args[0]), today());
+  else if (command === 'morepack') { const c = constructors(), seen = readFileSync(resolve(args.shift()), 'utf8'); console.log(args.map(id => c.morepack(id, seen)).join('\n\n')); }
+  else if (command === 'extend') constructors().extend(resolve(args[0]), today());
   else if (command === 'checkpack') { const c = constructors(); console.log(args.map(c.checkpack).filter(Boolean).join('\n\n')); }
   else if (command === 'accept') constructors().accept(resolve(args[0]), args[1], today());
   else if (command === 'review') { if (args[0] === 'constructors') reviewConstructors(); else review(); }
