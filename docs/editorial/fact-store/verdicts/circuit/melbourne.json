@@ -1,0 +1,471 @@
+{
+ "circuit_id": "melbourne",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "3a9092748834dd95": {
+   "en": "Motor racing at Albert Park predates Formula 1: the Australian Grand Prix was run in the Melbourne parkland in 1953 and 1956, the second won by Stirling Moss.",
+   "verdict": "partial",
+   "note": "\"predates Formula 1\" is wrong wording: F1 existed from 1950, the source only says the first world championship GP at Albert Park was 1996. Cited sources give two races \"during the 1950s\" and Moss in 1956; the year 1953 is not stated. UK: \"задовго до Формули 1\" is wrong the same way; use \"задовго до того, як туди прийшов чемпіонат світу Формули 1\"",
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "52b0e6513bb5d728": {
+   "en": "The modern circuit came from a decision to move the Grand Prix out of Adelaide.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa",
+    "offset": 693,
+    "length": 437,
+    "sha256": "e5b0682ec19a1b28799594aa9f2d6ef3e17cc84cb39ea3c1618efb76b783c550"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "6fa2179b72d33370": {
+   "en": "Formula 1's account says the switch was arranged in 1993 through a deal so secret that its proponents used aliases when travelling to the UK to meet Bernie Ecclestone.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/tremayne-how-melbourne-snatched-the-australian-gp-from-adelaide-30-years-ago.6dd1UXHv7YOOd5PSGXAFN9",
+    "offset": 514,
+    "length": 449,
+    "sha256": "634d17015ee579e84ca06ca508910ff97ba0c583e3d219359f2f0b183558a238"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "58a9e1aef597765e": {
+   "en": "The new track used existing roads around Albert Park Lake, including Aughtie Drive and Lakeside Drive, with a detour through the Lakeside Stadium car park.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa",
+    "offset": 891,
+    "length": 495,
+    "sha256": "71d09b9bce700e883cf77fb75daf4c6c49e9cef6ab4b29da06869115cbc87ce8"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "410f07b1a4b99d8c": {
+   "en": "Adelaide staged its last Grand Prix at the end of 1995, and Melbourne hosted its first about four months later, at the start of 1996.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa",
+    "offset": 1147,
+    "length": 528,
+    "sha256": "74200688cfdad049ef446f545140a29a4dbe82b99b218233c743c168b501efba"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "61313b4410f0ba82": {
+   "en": "Not everyone wanted a race in the park.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://blogs.unimelb.edu.au/librarycollections/?p=5540",
+    "offset": 3703,
+    "length": 620,
+    "sha256": "6a0336e6123c17e43e4407b0940d9385ee3d9508a4e35100e4e6c6b9bd04cc29"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "49f8e534f22d7728": {
+   "en": "Victorian Premier Jeff Kennett announced on 17 December 1993 that the Grand Prix would be held at Albert Park from 1996, promising jobs, economic benefits and international exposure.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://blogs.unimelb.edu.au/librarycollections/?p=5540",
+    "offset": 1991,
+    "length": 430,
+    "sha256": "c57163919666f233cc922c57f1f9238efbc301bcc3cd00892097e5ba399b7f38"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "f17f5c3977d4fb9e": {
+   "en": "In February 1994 residents formed the group Save Albert Park on the principle that a public park should not host a motor race.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://blogs.unimelb.edu.au/librarycollections/?p=5540",
+    "offset": 3703,
+    "length": 620,
+    "sha256": "6a0336e6123c17e43e4407b0940d9385ee3d9508a4e35100e4e6c6b9bd04cc29"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "0b2929fcd90b43b8": {
+   "en": "They did not object to a Grand Prix in Melbourne, but argued for an existing or upgraded track instead of the roads around the lake.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://blogs.unimelb.edu.au/librarycollections/?p=5540",
+    "offset": 4465,
+    "length": 418,
+    "sha256": "746bc1eb9fe721e6a0910c9ed15f6e1d5e98b7da01511929eff10afc672c34a7"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "e2a6253fa1bd4d4e": {
+   "en": "A rally on 15 May 1994 drew 10,000 people, and the group still campaigns for a permanent end to racing in the park.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://blogs.unimelb.edu.au/librarycollections/?p=5540",
+    "offset": 1524,
+    "length": 119,
+    "sha256": "ad4ac2c2a1b317c70e48fd06f423d4a0665a9b5b82b35601a3b87bd0d473785b"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "618b64df442599c3": {
+   "en": "Because the circuit is temporary, it can be bumpy, and it is often slippery at the start of the weekend before the cars lay down rubber.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa",
+    "offset": 2280,
+    "length": 388,
+    "sha256": "442550d724842085ebac2f330fe06a4f9ce6b0fd963555b7640a3a1a8684946b"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "8daaba63970a7584": {
+   "en": "Several places on the lap reward a car whose front end reacts at once, so that the driver can throw it into the corner.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa",
+    "offset": 1728,
+    "length": 423,
+    "sha256": "eff79acbfb0b96e2104b0ac5222650b7afd758c0a49f13827dc346dc4283c1b4"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "8cb1e51fb3ce0a77": {
+   "en": "It is also one of the faster tracks on the calendar: Lando Norris's pole lap in 2025 averaged well over 250 km/h.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa",
+    "offset": 1912,
+    "length": 386,
+    "sha256": "be7cbf161819544487109bd59dd4c1320be2614762e46a6673ce914f57f17e31"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "cc4cd14b1f350d3d": {
+   "en": "Overtaking, however, was notoriously hard for years, and improving it was the aim of the 2022 rebuild.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
+    "offset": 2265,
+    "length": 344,
+    "sha256": "b873b9f17da3387ee19d0beab37803a6e305919d1c0133b554e5be7b79563ec7"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "f7f494201b07a2d5": {
+   "en": "Daniel Ricciardo was closely involved in the corner changes, and former racers Damon Hill, David Coulthard and Mark Webber also had a say.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
+    "offset": 2045,
+    "length": 459,
+    "sha256": "5353e3e9ce8b384a77a76b176bb7aedf92d08bd0b538c9a1bc2736ce68939abc"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "0e2ca25bfbf00144": {
+   "en": "Simulations suggested that the widened Turn 6 could be taken 70 km/h faster than before.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
+    "offset": 3128,
+    "length": 419,
+    "sha256": "c32ab3613752337f94011fe27c0ea35e57a1c46d5aa63ca684892defbba769cc"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "ef0b66063fb9e142": {
+   "en": "The first Melbourne race borrowed from its predecessor: Adelaide's grandstands, pedestrian bridges and concrete barriers were taken down and hauled there in 70 truckloads.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/australian-gp-1996.html",
+    "offset": 168,
+    "length": 439,
+    "sha256": "3e1a76ec6d7fddf0baca8ef195b9492752687ef71a9a71bd45fe42525b4a1c0c"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "54d0f1c63b367d60": {
+   "en": "As a season opener, the race could reveal a new order at once.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+    "offset": 5717,
+    "length": 27,
+    "sha256": "dafdac722711a65a9c36cf2ddd793c8d39fd120ca61e1301475c4d81814cc5cc"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "391345afe5f6a9f0": {
+   "en": "In 1998, under revised aerodynamic rules, only the two McLarens finished on the lead lap, and David Coulthard let Mika Häkkinen back past near the end to honour a pre-race agreement.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+    "offset": 2214,
+    "length": 136,
+    "sha256": "301f70b128b376982bffa1a122e532e9c36394042054377f4b37136679223553"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "aece1d9a00e0994f": {
+   "en": "In 2009 the Brawn team, born from the collapse of Honda, finished first and second in its first race.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+    "offset": 5252,
+    "length": 584,
+    "sha256": "a31a83b641fcdedcca73adcc8b8402b5acbcd37a5141bc7bf6d52725d2913a0a"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "8d77f207f5f8a256": {
+   "en": "Accidents at the first corners shaped other years.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+    "offset": 2762,
+    "length": 50,
+    "sha256": "f54c7d9b51907247ff56fac97fc76a3cf4a7c5ef53422d008e4245547eacd521"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "e31966a8690b9c59": {
+   "en": "In 2002 Ralf Schumacher's Williams was launched off the back of Rubens Barrichello's Ferrari, and a second pile-up behind them took out six more drivers.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+    "offset": 3097,
+    "length": 62,
+    "sha256": "9991773b6e820b090adeb013d89556a90e9755173b07ce72e46496821fee1c10"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "f93a75ca1c4bb8ed": {
+   "en": "The high number of retirements helped Mark Webber to fifth place for the small Minardi team on his debut, at his home race.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+    "offset": 3208,
+    "length": 419,
+    "sha256": "330f201bd8c37b54db9c6bcc04499e94d547c2cc5ff15e3ed71751e7ff36256b"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "e9075666399778d4": {
+   "en": "The first Grand Prix at Albert Park lasted three corners before it had to be stopped.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+    "offset": 0,
+    "length": 446,
+    "sha256": "6e55b8ac3e1af560602744d1a27d887bfea86b77e55efb6bce98ecd80b636214"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "50cbc476265824b6": {
+   "en": "As the field bunched into Turn 3, Martin Brundle's Jordan was launched over the back of Johnny Herbert's Sauber, barrel-rolled and broke in two.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+    "offset": 1259,
+    "length": 385,
+    "sha256": "e7f46cf14ac7e3b327ced5126147c9e11392cb1ace449e606db86a6394b447c0"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "1b6db968b3909ddb": {
+   "en": "Brundle was uninjured and took the restart in the spare car, though he later spun off.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+    "offset": 1405,
+    "length": 337,
+    "sha256": "9407b0c91af71b2fb7b36c143710cea653c5bcef93332da3ac8fe586ffe618d6"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "6233d57d62cb9e19": {
+   "en": "Jacques Villeneuve, on pole for Williams in his first Grand Prix, was on course for a debut victory until an oil leak slowed his car.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+    "offset": 1504,
+    "length": 447,
+    "sha256": "3e1b8c00ff1f3d1da06296694509447c7933a7714db742a1ef88ae796ce1d8cb"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "6b77a1595f659012": {
+   "en": "His team-mate Damon Hill won instead and became Melbourne's first Formula 1 winner.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+    "offset": 1504,
+    "length": 447,
+    "sha256": "3e1b8c00ff1f3d1da06296694509447c7933a7714db742a1ef88ae796ce1d8cb"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "9e377c02b64cd114": {
+   "en": "The 2020 race was cancelled before it could take place: a McLaren team member tested positive for COVID-19, the team withdrew, and most of the other team principals felt the race should not go ahead.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/formula-1-fia-and-agpc-announce-cancellation-of-the-2020-australian-grand.KKpXZDcd77WbO6T0MGoO7",
+    "offset": 314,
+    "length": 610,
+    "sha256": "6e9b5a755286a26f42c909bbc97295525e4acc0562aa39ffe87a8c327e587cf3"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "fc238984188a73a7": {
+   "en": "The 2021 event was cancelled as well, and Formula 1 returned in 2022.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportweek.com/2022/12/15/australian-gp-in-melbourne-extended-through-2037/",
+    "offset": 1794,
+    "length": 546,
+    "sha256": "e5ac23067a41952fa084d5c4afa0577780260373b140c5b63dd9da6030b8e4f1"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "0ef769e9e254f63f": {
+   "en": "That year Melbourne signed a contract to 2035 and then extended it to 2037.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportweek.com/2022/12/15/australian-gp-in-melbourne-extended-through-2037/",
+    "offset": 1316,
+    "length": 373,
+    "sha256": "0aadf3f06c0b5b77d46eb3d4dfb92a974100de98b212277face1fcf75aa540f1"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "37aeecd0b046c683": {
+   "en": "The pit building, put up in 1995, no longer meets the standards of Formula 1 or the FIA.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://aapnews.aap.com.au/news/upgrades-revved-up-for-australia-s-f1-grand-prix-venue",
+    "offset": 1003,
+    "length": 330,
+    "sha256": "0c2ce542af78d11605568567526589733fa6af6a9f272df9b024a136f664ffc3"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "b83169e5d67835d5": {
+   "en": "The Victorian government therefore announced new garages, a race control area, media facilities and viewing spaces, with work to begin after the 2026 race and end in 2028.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://aapnews.aap.com.au/news/upgrades-revved-up-for-australia-s-f1-grand-prix-venue",
+    "offset": 625,
+    "length": 450,
+    "sha256": "ab610877eb53e821f0eca4313e07fa0097ef363bef185be486625bb157182524"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "313b3bba57331535": {
+   "en": "Outside the Grand Prix, the pits and the playing fields around them are used for community sport.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://aapnews.aap.com.au/news/upgrades-revved-up-for-australia-s-f1-grand-prix-venue",
+    "offset": 2179,
+    "length": 117,
+    "sha256": "af12f2d5190e3d0265d16991d4506c63d6891cedb9fa8ea2418da73c6379bc8e"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "1eb58a8495ec5b0e": {
+   "en": "It included a chicane on the kinked back straight, which was removed for the 2022 revision.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
+    "offset": 0,
+    "length": 499,
+    "sha256": "ddb4b6accb964a8343c4897a2a3a31df292cc0a5e127b812d69ed4ffc8e11121"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "f35774f8663b4f60": {
+   "en": "For 2022 the back-straight chicane was removed, so the former Turns 11 and 12 became Turns 9 and 10, giving a 5.278 km lap with 14 turns.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
+    "offset": 3515,
+    "length": 426,
+    "sha256": "06fbf4de3adafeb68fc33260c60ff98ed8208deb34faf81e2eef32199faa88a3"
+   },
+   "note": "UK: \"а коло стало 5.278 км із 14 поворотами\" is ungrammatical; use \"а довжина кола тепер становить 5,278 км при 14 поворотах\"",
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "095d0f8eb640ba67": {
+   "en": "The works also widened Turn 1 entry by 2.5 m, cut 4 m from the inside of Turn 3, added 7.5 m to Turn 6, tightened Turn 11 and widened Turn 13 by 3.5 m.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
+    "offset": 3702,
+    "length": 619,
+    "sha256": "4a1509c8d4ed0b82266408f8c43e8508166352934585653c3a3387da554da908"
+   },
+   "note": "UK: \"суттєво затягнули поворот 11\" is a calque; use \"поворот 11 зробили значно крутішим\"",
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "df5a5fb61d989574": {
+   "en": "The pit lane was widened and the whole surface was resurfaced for the first time since 1996.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
+    "offset": 1788,
+    "length": 494,
+    "sha256": "cdbc5113ca2693e35e9773edae7bf6d4c684a85f1ef3d1a35f5c2a94cb5ba95b"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "9cf4e0a61f146efa": {
+   "en": "A fourth DRS zone was added.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
+    "offset": 2371,
+    "length": 444,
+    "sha256": "f9136f43f0a5dac4fb3443b582c88c0c1a4cc60e35f97cfedab11e82c799c22b"
+   },
+   "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

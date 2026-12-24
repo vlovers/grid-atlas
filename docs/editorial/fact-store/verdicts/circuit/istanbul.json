@@ -2,36 +2,16 @@
  "circuit_id": "istanbul",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "81f6bba5cbba483d": {
-   "en": "Felipe Massa won his first Formula 1 Grand Prix at İstanbul Park in 2006.",
-   "verdict": "supported",
-   "f1db": "F1DB row in the packet: 2006-08-27 felipe-massa",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
-  "bac63a166b2ee146": {
-   "en": "The anticlockwise Turkish circuit gave the Ferrari driver his breakthrough in a season dominated by the title fight elsewhere.",
-   "verdict": "partial",
-   "evidence": {
-    "url": "https://global.honda/en/F1/circuit/istanbul-park/",
-    "offset": 3897,
-    "length": 58,
-    "sha256": "49773d603739ab5bdbc4ee6f4ca92d115e734d020245b9d7507eeb0db1599ffb"
-   },
-   "note": "The first win is supported. No readable source in the packet gives the anticlockwise direction, and \"elsewhere\" is wrong in sense: Alonso and Schumacher fought for second in this very race and Alonso extended his lead. UK: drops \"elsewhere\" and speaks of a season of fierce title fighting.",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "e02baf4d6254ca69": {
    "en": "Istanbul Park was a purpose-built circuit created for Formula 1's expansion into new countries.",
    "verdict": "supported",
    "evidence": {
     "url": "https://global.honda/en/F1/circuit/istanbul-park/",
-    "offset": 328,
-    "length": 65,
-    "sha256": "2e814e5659ff0fb141d3c8e3e4bd170aab4e527edbe58a8bc79adf5a4921a686"
+    "offset": 0,
+    "length": 499,
+    "sha256": "6ae44c7ae760ca46891f015d21b4229b16fb2c2f71624597c92af30fb3778972"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "8e75f82591cf8e41": {
@@ -39,11 +19,12 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://global.honda/en/F1/circuit/istanbul-park/",
-    "offset": 395,
-    "length": 72,
-    "sha256": "88db97a6b68583fc877a304d86b5a51a922b5140a22671c90a2314ded44830fe"
+    "offset": 0,
+    "length": 499,
+    "sha256": "6ae44c7ae760ca46891f015d21b4229b16fb2c2f71624597c92af30fb3778972"
    },
-   "checker": "checker-c5",
+   "note": "UK: «з стратегією» -> «зі стратегією».",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "cbe5ae0efa745da9": {
@@ -51,39 +32,42 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://global.honda/en/F1/circuit/istanbul-park/",
-    "offset": 469,
-    "length": 73,
-    "sha256": "b07e24bd769f9f15a9748e5451b314caf8b032350a795851d660ae4bf22e36df"
+    "offset": 350,
+    "length": 373,
+    "sha256": "bb9fe428b224b6ab5f7d63d9b5fe982f43bee48a81f738f87320a19573951ee7"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
-  "c44b42988bda6cb8": {
+  "2086770e520d7ce9": {
    "en": "It was completed in 2005 and its first Formula 1 race, the Turkish Grand Prix, took place in August 2005, won by Kimi Räikkönen for McLaren.",
    "verdict": "supported",
    "evidence": {
     "url": "https://global.honda/en/F1/circuit/istanbul-park/",
-    "offset": 647,
-    "length": 62,
-    "sha256": "5c22e2fcf728a8ad90d65eaf1ed7e8580b1285219a18a0089c50b6389181e4da"
+    "offset": 3693,
+    "length": 107,
+    "sha256": "43405ac54d02cf5dc43745a3f7c85e174ad10db8f8b8a6fe4958bcae84c40046"
    },
-   "note": "UK: \"Гран прі\" needs a hyphen, \"Гран-прі\".",
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
-  "22fa57c885460c73": {
+  "ea07627e2756293e": {
    "en": "Because the track was new, there was no earlier Grand Prix tradition on the site.",
-   "verdict": "supported",
-   "f1db": "F1DB row in the packet: first race 2005-08-21, no earlier row for the venue",
-   "note": "UK: \"Гран прі\" needs a hyphen, \"Гран-прі\".",
-   "checker": "checker-c5",
+   "verdict": "unsupported",
+   "note": "No passage says there was no earlier Grand Prix tradition on the site or gives the track's newness as a cause; the source only says the circuit was completed in 2005 and hosted its first Turkish GP there.",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
-  "26d50fab50a11122": {
-   "en": "Drivers noted its constant elevation changes, anticlockwise direction and the long multi-apex Turn 8, and it was soon seen as a template for modern F1 venues.",
-   "verdict": "source_unavailable",
-   "note": "The cited Autosport feature returned access denied and has no cached text. Readable sources support only the elevation changes and the multi-apex Turn 8, not the drivers' comments, the anticlockwise direction or the \"template\" claim. UK: \"багатоапексний\" is unnatural; write \"поворот 8 з кількома апексами\".",
-   "checker": "checker-c5",
+  "bcb6b164f375113c": {
+   "en": "The circuit stands out for its elevation changes and the long multi-apex Turn 8.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://global.honda/en/F1/circuit/istanbul-park/",
+    "offset": 3352,
+    "length": 110,
+    "sha256": "4b06dce233aed43111a7ee6851b58f73dfcc637ddc4b98b155282ed0d25df31c"
+   },
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "160bc223274b838c": {
@@ -92,10 +76,10 @@
    "evidence": {
     "url": "https://global.honda/en/F1/circuit/istanbul-park/",
     "offset": 741,
-    "length": 41,
-    "sha256": "2b800f6a612c7c11c0cd6d4c8a22fcef6f00755d47c7c5d722bb08dad6c1dc5a"
+    "length": 133,
+    "sha256": "393c83f929a7aa389e45b6064828ea90088b95070ace603a79c1379be8e10b70"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "4ac89167e7447d1b": {
@@ -103,11 +87,11 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://global.honda/en/F1/circuit/istanbul-park/",
-    "offset": 2142,
-    "length": 50,
-    "sha256": "e266da45ac20d0b329f18af01cadd71775ed0dcaba27097f376d24d5213528a0"
+    "offset": 2113,
+    "length": 80,
+    "sha256": "e756919a05fe52fcab0fbed731b79b5ca0f3239fe16d11556209408bf457e7ef"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "4914bb764cbad299": {
@@ -115,11 +99,11 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://global.honda/en/F1/circuit/istanbul-park/",
-    "offset": 2892,
-    "length": 41,
-    "sha256": "90f6099f84cac6ca512b584eaba39eff63c9682deed6c7ceebcc41596f472fb7"
+    "offset": 2675,
+    "length": 379,
+    "sha256": "c582332ba8b7341aa653e019aba2d125c4fb8d7fa26feb2083d66fc6e0eb3f30"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "5f71635cb86dfcf9": {
@@ -127,11 +111,11 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://global.honda/en/F1/circuit/istanbul-park/",
-    "offset": 3148,
-    "length": 69,
-    "sha256": "734c8180198d0c40d4231c60c493a50f2ed3adb67b7f193b5f29dca71a8e2ff1"
+    "offset": 2952,
+    "length": 386,
+    "sha256": "39438f1f2421fa66551fa1f1c0282e753f3b68aa59718aa2a577ca9a7bde1503"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "9bebd9cf9833188c": {
@@ -139,11 +123,11 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://global.honda/en/F1/circuit/istanbul-park/",
-    "offset": 1383,
-    "length": 98,
-    "sha256": "f1ed57939e42e24133ae304b4c11036dc6a3e08adb365c1139f190e43c518f77"
+    "offset": 1163,
+    "length": 439,
+    "sha256": "d80b06b7f8ab4776d33e5353ce2be370b504f627bb118aabfb19ff0119519ebc"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "1319f7f8208419f5": {
@@ -151,11 +135,11 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://www.grandprix.com/races/turkish-gp-2006-race-incidents.html",
-    "offset": 2464,
-    "length": 66,
-    "sha256": "624b5194fccd1d104e4869d3b5a912cb0c36f01fb1009e75e4355f066821c296"
+    "offset": 2069,
+    "length": 514,
+    "sha256": "e1cd3b723678541e3341f6bd4157d8b63abcfd4833bb33f62abcaf69c1d9a0bf"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "8e6a956fd72c5f63": {
@@ -163,11 +147,11 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://www.grandprix.com/races/turkish-gp-2006-race-incidents.html",
-    "offset": 2555,
-    "length": 35,
-    "sha256": "95a07a05d2906cc213d518fdd6806804d846db9060af4ee45dfeb74689cc9773"
+    "offset": 2535,
+    "length": 48,
+    "sha256": "c639351ef951c814fdea3973259c0ab64feb1c663e00c4561087130033ef5c72"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "2791d05e29425dd7": {
@@ -175,11 +159,11 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://www.grandprix.com/races/turkish-gp-2006-race-incidents.html",
-    "offset": 6147,
-    "length": 49,
-    "sha256": "a15a19da098ad25e26702105f2e6eec977babb8b606523a27cec280f372ed96b"
+    "offset": 3810,
+    "length": 620,
+    "sha256": "841f9a28fb50a9bfdb153be4694d8f5b3beef0ed691d2b629fd3f68fdca1601c"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "cc1465832497af34": {
@@ -188,10 +172,10 @@
    "evidence": {
     "url": "https://www.grandprix.com/races/turkish-gp-2006-race-incidents.html",
     "offset": 6357,
-    "length": 31,
-    "sha256": "03dab7fa68a28cdc96b9dfd767a98c0ccbe4af2a349a01f557ebca954691cff5"
+    "length": 53,
+    "sha256": "d7052e26e6ccb9f94bdb879304006f4435b0feab742fa1f8915e55b9d902ada6"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "f16076b740d111f8": {
@@ -199,11 +183,11 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
-    "offset": 2097,
-    "length": 35,
-    "sha256": "22de6d4069e4e27153c3ad1fb19c21273ba25059df469a4fc947ce7ded5549cf"
+    "offset": 2224,
+    "length": 71,
+    "sha256": "b2738f2c098129d3ac77f21fabc68615c267bdd24a163b8439129c27e851ee56"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "c53476e399d1c650": {
@@ -215,7 +199,7 @@
     "length": 49,
     "sha256": "651a5f2764f65f782092450500cf83309644615dde1ac424f2eff310052f8796"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "07b02a6f42504642": {
@@ -224,10 +208,10 @@
    "evidence": {
     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
     "offset": 3277,
-    "length": 50,
-    "sha256": "253f948a476cb97c2e9837f2ca9860b01684f382667c09bb2438f5ade762a660"
+    "length": 51,
+    "sha256": "45a45e38f1b6eb668e7418910ab87e4d0ede5f54c4315fec3c7ad68d2754df56"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "98709a05383f21d2": {
@@ -235,11 +219,11 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://global.honda/en/F1/circuit/istanbul-park/",
-    "offset": 4440,
-    "length": 38,
-    "sha256": "2875de745b3a57cbe8e4323214055c91c916646adb4a3220cb9c16d84877e155"
+    "offset": 4205,
+    "length": 394,
+    "sha256": "fc18fb40330402235cd7c7c9f5ad96d0e9068ade248a7922a51bf4adc86c99ac"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "7a9945a0d0918328": {
@@ -247,24 +231,23 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://www.formula1.com/en/latest/article/hamilton-seals-historic-7th-title-with-peerless-wet-weather-victory-in.4wK1atemiXDvWXQxOknL4J",
-    "offset": 3759,
-    "length": 39,
-    "sha256": "97bf82efad678197d7c5b8fdb397221d4df07f5a1184cfa9dbfe4332daacf521"
+    "offset": 525,
+    "length": 398,
+    "sha256": "9a696b93d256b04693c31e8a34496d7e3441d2ff27bcb9601e6ad0c3329e815f"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
-  "3ed49fde8ed4d3ff": {
-   "en": "He changed his intermediate tyres only once, made them last and won by more than 30 seconds.",
-   "verdict": "partial",
+  "a359df70cfaad4b1": {
+   "en": "He stopped only once, for intermediate tyres, made them last and won by more than 30 seconds.",
+   "verdict": "supported",
    "evidence": {
     "url": "https://www.formula1.com/en/latest/article/hamilton-seals-historic-7th-title-with-peerless-wet-weather-victory-in.4wK1atemiXDvWXQxOknL4J",
-    "offset": 4244,
-    "length": 46,
-    "sha256": "3bc5c6bd1a3aed2dfe156c392f73d5f64811e3c7ed3a99fbbd0fe9aac79f0877"
+    "offset": 8672,
+    "length": 37,
+    "sha256": "b17f6686762ba83877c6f4fddc4fe7981519081964dedb91b7851e102a6cc0d5"
    },
-   "note": "The margin and the worn tyres are supported. Hamilton did not replace intermediates once: he started on full wets, stopped once for intermediates and refused a new set. The article's introduction is loosely worded, but its race account is clear. UK: repeats the error.",
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "88725173383ab273": {
@@ -272,23 +255,23 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://www.formula1.com/en/latest/article/hamilton-seals-historic-7th-title-with-peerless-wet-weather-victory-in.4wK1atemiXDvWXQxOknL4J",
-    "offset": 482,
-    "length": 41,
-    "sha256": "92a51eaf30b1c5cb1d19749f3fac023d5e60b9d4a1209c4163db4d1d462dc862"
+    "offset": 426,
+    "length": 97,
+    "sha256": "82defe2d1b6e82b11c840fb322d0a4e51f2cbe943646fb4783d13e442abfe633"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "2271f829357a45fe": {
    "en": "The circuit also hosted the 2021 race and then dropped off the calendar again.",
    "verdict": "supported",
    "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/formula-1-returns-to-turkeys-istanbul-park-from-2027-as-part-of-new-five-year-agreement.1I7OZGeDPoC6Vysv3iqadY",
-    "offset": 687,
-    "length": 55,
-    "sha256": "61ae7f376445efdbbe2c3d4fcf68791b05241f18d5653e1e33e2bad53d7a021b"
+    "url": "https://global.honda/en/F1/circuit/istanbul-park/",
+    "offset": 1586,
+    "length": 411,
+    "sha256": "cae2e08a86201e28c97dc78f0e3f68abcaebf48bfaddde2018cf1628cb130c27"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
   "a93536ede285f7fe": {
@@ -296,11 +279,11 @@
    "verdict": "supported",
    "evidence": {
     "url": "https://www.formula1.com/en/latest/article/formula-1-returns-to-turkeys-istanbul-park-from-2027-as-part-of-new-five-year-agreement.1I7OZGeDPoC6Vysv3iqadY",
-    "offset": 456,
-    "length": 49,
-    "sha256": "53bbd80bccbd9f53fe41aa434fb4b6ec4905c4d5a523af06303e7382fec0bd61"
+    "offset": 173,
+    "length": 523,
+    "sha256": "8beaa70fe1c7a84f17fdca4dd42cd6592ac20a912dad4e319c746690cb3d22c5"
    },
-   "checker": "checker-c5",
+   "checker": "checker-a",
    "checked_on": "2026-12-24"
   }
  }

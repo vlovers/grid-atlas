@@ -2,26 +2,6 @@
  "circuit_id": "hockenheimring",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "b04d1ee340036334": {
-   "en": "Hockenheim hosted its first World Championship German Grand Prix in 1970, won by Jochen Rindt.",
-   "verdict": "supported",
-   "f1db": "F1DB row in the packet: 1970-08-02 jochen-rindt",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
-  "67aea9e28cdf0c70": {
-   "en": "Hockenheimring grew from a proposal by local timekeeper Ernst Christ in 1930.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/august-2026/23/hockenheims-forest-straights-the-circuit-formula-1-left-behind/",
-    "offset": 881,
-    "length": 48,
-    "sha256": "be16070ae1b5d356f9bd256cd46d67f84987f7e6d74554d352cb5677405ba517"
-   },
-   "note": "UK: \"Крайста\" follows an English reading of a German surname; use \"Криста\".",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "6594b007e3928ded": {
    "en": "The municipal council approved the plans on Christmas Day 1931, construction began on 23 March 1932 and the first motorcycle race was held on 25 May 1932.",
    "verdict": "supported",
@@ -31,32 +11,6 @@
     "length": 41,
     "sha256": "b6f70cdf49c91cabbdb6761db5ddcff714e45e91e5dc6274b65aa330dfa41103"
    },
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
-  "fd4a0c9e9e732c6e": {
-   "en": "In 1938 it was shortened and the Ostkurve was added, creating an oval-like layout; cars raced there again on 11 May 1947.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.hockenheimring.de/en/info/hockenheimring/history/",
-    "offset": 2135,
-    "length": 86,
-    "sha256": "bd188861d9c6fab962b42307cbf1e0318aadcb108ee27363b3b4e7c5b3ea3144"
-   },
-   "note": "UK: \"її\" has no feminine antecedent for the track and grammatically points to the previous sentence's race; write \"трасу скоротили\".",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
-  "6a3301b30f6ee011": {
-   "en": "The first German Motorcycle Grand Prix followed in 1957.",
-   "verdict": "partial",
-   "evidence": {
-    "url": "https://www.hockenheimring.de/en/info/hockenheimring/history/",
-    "offset": 2925,
-    "length": 38,
-    "sha256": "4761e51ca9db6feadc500ff11f53aed1815ee85890a03760ac27868a0e523b97"
-   },
-   "note": "The source is about the race held at Hockenheim; the sentence drops the place and reads as the first German motorcycle Grand Prix anywhere. UK: states that wider claim outright; \"Гран-прі з мотоциклів\" is also unnatural, use \"мотоциклетний Гран-прі\".",
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
@@ -515,19 +469,6 @@
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
-  "1dfa979709e5e188": {
-   "en": "RaceFans describes the 1980-2001 period as one of minor change, with safety chicanes progressively tightened.",
-   "verdict": "partial",
-   "evidence": {
-    "url": "https://www.racefans.net/?p=35357",
-    "offset": 1708,
-    "length": 81,
-    "sha256": "1967739e03df72e5bc9ca785c929471888dc579dd5df53cecdd452dccb93a6ab"
-   },
-   "note": "Progressive tightening is supported. \"1980-2001\" is not RaceFans's period: it covers the time from 1970 until 2002, and it calls the chicane changes, including the new Ostkurve chicane, the only significant ones, not minor.",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "767570984e2ae375": {
    "en": "The long forest straights remained until the layout was removed after 2001.",
    "verdict": "supported",
@@ -588,17 +529,59 @@
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
-  "591300fdfb27f523": {
-   "en": "Grandstand capacity rose from 83,000 to 120,000 and the old forest was left to regrow.",
-   "verdict": "partial",
+  "7b631683a1ec0292": {
+   "en": "Hockenheimring grew from a proposal by local timekeeper Ernst Christ in 1930.",
+   "verdict": "supported",
    "evidence": {
     "url": "https://www.motorsportmagazine.com/archive/article/august-2026/23/hockenheims-forest-straights-the-circuit-formula-1-left-behind/",
-    "offset": 2922,
-    "length": 39,
-    "sha256": "1c096fd0cab7d2d339730d1a513aa7db52a8791dd4c01706586d6d6be390e65b"
+    "offset": 761,
+    "length": 355,
+    "sha256": "365fe92069f1e6a6d4860a296971b6d69612933a951c1bdb6a2d7fad489c74b6"
    },
-   "note": "The capacity figures are supported. The old section was demolished so that more trees could be planted; it was not left to regrow.",
-   "checker": "checker-c5",
+   "checker": "checker-b",
+   "checked_on": "2026-12-24"
+  },
+  "1c6500c6d0ce4bc8": {
+   "en": "In 1938 it was shortened and the Ostkurve was added, creating an oval-like layout; cars raced there again on 11 May 1947.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.hockenheimring.de/en/info/hockenheimring/history/",
+    "offset": 1813,
+    "length": 339,
+    "sha256": "c38cc9ee16ddf683d5e3e569a39476e3f488d9d461d0e8d8d444213c76e57812"
+   },
+   "checker": "checker-b",
+   "checked_on": "2026-12-24"
+  },
+  "1f1dc3fb8f8f795a": {
+   "en": "The circuit held its first German Motorcycle Grand Prix in 1957.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.hockenheimring.de/en/info/hockenheimring/history/",
+    "offset": 2766,
+    "length": 318,
+    "sha256": "508a65f53e4a872ecfdf9f591049439f925e193a42b992dcdbaa822287acc7c0"
+   },
+   "checker": "checker-b",
+   "checked_on": "2026-12-24"
+  },
+  "75d497eaba8cf511": {
+   "en": "The chicanes were progressively tightened for safety as the years went by.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.racefans.net/?p=11281",
+    "offset": 1531,
+    "length": 106,
+    "sha256": "fba0f15f98318b7c921586462068df7112b27b415adbd7355a566042170ef167"
+   },
+   "checker": "checker-b",
+   "checked_on": "2026-12-24"
+  },
+  "e785cb240f74b811": {
+   "en": "Grandstand capacity rose from 83,000 to 120,000 and the old forest section was demolished so that more trees could be planted.",
+   "verdict": "partial",
+   "note": "capacity 83,000 to 120,000 is supported; demolishing the forest section \"so that more trees could be planted\" is not stated: the F1 article speaks only of a doctrine to save forests and merge the enclosed trees with the adjacent forest (the planting claim appears only in reader comments)",
+   "checker": "checker-b",
    "checked_on": "2026-12-24"
   }
  }

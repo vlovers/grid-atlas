@@ -1,0 +1,189 @@
+{
+ "circuit_id": "madring",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "706599709ea23640": {
+   "en": "Madrid won the Spanish Grand Prix from 2026 through an agreement between Formula 1 and IFEMA Madrid, the operator of the city's exhibition centre.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/madrid-formula-1-calendar-2026-spanish-grand-prix.rKwSPJ74MczwzDhHVxdQz",
+    "offset": 0,
+    "length": 499,
+    "sha256": "9b288977520d791f59d4891b4dc71ef18c86aa5ceed38a6f98bc630155e7baa1"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "0da7f5aeb0481fea": {
+   "en": "The Italian company Dromo, led by Jarno Zaffelli, drew the original layout.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1s-new-madrid-circuit-grand-prix-racing-returns-to-spanish-capital",
+    "offset": 2296,
+    "length": 462,
+    "sha256": "cad19848bf747ebbb98e25a44b7d677eee95dd24567bc9f4b02f14ccfefbb780"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "befa0fa6b0e30af9": {
+   "en": "Dromo was removed from the project before it was finished, and the Tilke company took over.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.lanacion.com.ar/usa/ap-interview-madring-track-creator-says-changes-by-new-designers-affected-overtaking-at-spanish-gp-nid15092026/",
+    "offset": 2045,
+    "length": 357,
+    "sha256": "58171a513a4f8d14ab5818fd6c06283c71bcfb022c9126c984b1723603316f8e"
+   },
+   "note": "human_review",
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "04ab45ff20a63949": {
+   "en": "The southern part uses public roads and turns exhibition halls into pit garages, while the northern part, in Valdebebas, is purpose-built and hilly.",
+   "verdict": "partial",
+   "note": "\"the northern part is purpose-built\" is overstated: the source says the Valdebebas section has inclines and fast sweepers, \"making it feel much more like a purpose-built facility\", not that it is purpose-built.",
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "a12ce86ff6b87ab2": {
+   "en": "A dual carriageway separates the two, so the track passes under it twice.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/why-madrids-la-monumental-corner-lives-up-to-its-name.2tbqkIagDDXxFRR48YH4Ih",
+    "offset": 4615,
+    "length": 84,
+    "sha256": "bef3e145e66e93135739d71132d4ed6e19f84f77369cb3c00d359c2ecc4b8967"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "03f3750cef97387d": {
+   "en": "The lap was designed around Turn 12, La Monumental, a 550 m banked curve named after a famous Spanish bullring, with a gradient of up to 24 percent.",
+   "verdict": "partial",
+   "note": "\"The lap was designed around Turn 12\" is not stated; \"up to 24 percent\" comes from a restriction \"not to exceed a 24% gradient\", equivalent to 13.5 degrees. Length 550 m and bullring name are supported.",
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "72007db8940056cd": {
+   "en": "Drivers were meant to take it flat out and attack on the straight that follows.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.lanacion.com.ar/usa/ap-interview-madring-track-creator-says-changes-by-new-designers-affected-overtaking-at-spanish-gp-nid15092026/",
+    "offset": 3744,
+    "length": 442,
+    "sha256": "c0eecd67fecee1ebb4f1e261d429136acbbf6083732dd80a85d71eb8ce9e819b"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "15a50bfcbdd54f43": {
+   "en": "In the first race some lifted off early in the corner to save battery power, and there were few passes.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.lanacion.com.ar/usa/ap-interview-madring-track-creator-says-changes-by-new-designers-affected-overtaking-at-spanish-gp-nid15092026/",
+    "offset": 1176,
+    "length": 74,
+    "sha256": "cf499c868ca7e08e8a5a889b3a9e16493472ee0632f754942e3288c47d773b66"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "e9bc0f0886332cb0": {
+   "en": "Zaffelli blamed moved kerbs, the removal of a gravel run-off at Turn 5, the choice of asphalt and the new Formula 1 rules on battery use, while drivers praised the thrill of the lap but criticised the lack of overtaking.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.lanacion.com.ar/usa/ap-interview-madring-track-creator-says-changes-by-new-designers-affected-overtaking-at-spanish-gp-nid15092026/",
+    "offset": 1374,
+    "length": 117,
+    "sha256": "f151987654fc87e56761d75d5e0146efde3881e2dbc898084a326458ac4e71de"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "f4c5bc846889e9ab": {
+   "en": "Lando Norris took the first pole at Madring and was pulling away when Lance Stroll stopped at Turn 20.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/spanish-gp-2026-race-notes.html",
+    "offset": 2883,
+    "length": 47,
+    "sha256": "0b7b285ba1f912278178f5f88d4c3a823de8b347ee000f2cf4f8f01745ed3484"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "affda0ab83582f55": {
+   "en": "The Virtual Safety Car came just after Norris had passed the pit entry, so Kimi Antonelli and Max Verstappen could make cheap stops and he could not.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/spanish-gp-2026-race-notes.html",
+    "offset": 250,
+    "length": 354,
+    "sha256": "273ea2af40fcfb26c06886dc8c473df8030763a98333709b35d96ed5d8200d07"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "bcf4c8a7e21356dc": {
+   "en": "Norris stopped after racing had resumed, and a slow tyre change cost him more time.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/antonelli-clinches-victory-over-verstappen-and-norris-in-spanish-gp.644ZZfPzRPEaUh2JBHcB9",
+    "offset": 7459,
+    "length": 450,
+    "sha256": "5a18dcb8cb05110487317fd68373df382b14ebdf0efb0ea338028641793aa792"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "005e881a2e34cd5f": {
+   "en": "Antonelli won for Mercedes by 4.351 seconds from Verstappen, with Norris third.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/antonelli-clinches-victory-over-verstappen-and-norris-in-spanish-gp.644ZZfPzRPEaUh2JBHcB9",
+    "offset": 1528,
+    "length": 620,
+    "sha256": "7d9eccd7828d28ece5b087c1e301fdf157e98346d78f18d623cd0641cf26ef5a"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "f2476ae83c2b957c": {
+   "en": "Madrid's agreement covers the Spanish Grand Prix from 2026 to 2035.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/madrid-formula-1-calendar-2026-spanish-grand-prix.rKwSPJ74MczwzDhHVxdQz",
+    "offset": 0,
+    "length": 499,
+    "sha256": "9b288977520d791f59d4891b4dc71ef18c86aa5ceed38a6f98bc630155e7baa1"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "427b71305cb79ae1": {
+   "en": "The 2026 race was the first in the city since Jarama hosted Formula 1 in 1981.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1s-new-madrid-circuit-grand-prix-racing-returns-to-spanish-capital",
+    "offset": 115,
+    "length": 541,
+    "sha256": "9bffdcef6fbb721a1380bcacb4f22ded343a89118c2984662d5a8a38d712ae63"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "ec3dbf51c2cc7a54": {
+   "en": "After it, the organisers said they were open to improving the layout, and the FIA had already indicated which changes might be needed.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.lanacion.com.ar/usa/ap-interview-madring-track-creator-says-changes-by-new-designers-affected-overtaking-at-spanish-gp-nid15092026/",
+    "offset": 5200,
+    "length": 512,
+    "sha256": "2b7952f33b8de337785e000d7d55414ddbe463116471e0bc1adc73d3502c3936"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

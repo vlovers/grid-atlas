@@ -2,13 +2,6 @@
  "circuit_id": "brands-hatch",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "bf433b855c160e28": {
-   "en": "Brands Hatch hosted the 1986 British Grand Prix, won by Nigel Mansell.",
-   "verdict": "supported",
-   "f1db": "F1DB row in the packet: 1986 British Grand Prix winner nigel-mansell",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "73755c1a2b207252": {
    "en": "Brands Hatch began in 1926, when cyclists from Gravesend used a bowl-shaped mushroom field on Brands Hatch Farm, near West Kingsdown in Kent, as a venue.",
    "verdict": "supported",
@@ -30,19 +23,6 @@
     "length": 85,
     "sha256": "d4dfa4aeccca8f8f758dee3322e6292473d75267f5e0a19367a28c5db6a2dd8b"
    },
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
-  "e6ab21ee86290185": {
-   "en": "In 1950 the grass track was paved as a one-mile tarmac course for cars at a reported cost of 17,000 pounds, with the first race, for 500cc Formula 3 cars, held on 16 April.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://heritage.kent.gov.uk/Monument/MKE78692",
-    "offset": 1975,
-    "length": 48,
-    "sha256": "feb3c1bf282b9285c08a2ac50e8180d4987d28ec45431205ac5136c7acb95b36"
-   },
-   "note": "UK: \"боліддів\" is a misspelling of \"болідів\".",
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
@@ -446,19 +426,6 @@
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
-  "bc45bd2204671121": {
-   "en": "The circuit was losing heavily when Jonathan Palmer's MotorSport Vision took it over in 2004.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.brandshatch.co.uk/century-of-power",
-    "offset": 11089,
-    "length": 16,
-    "sha256": "82f20294f6fe607efe73eeac72c649cd31d76d7187010367d224b4b2108b384e"
-   },
-   "note": "UK: \"перебрала\" reads as \"sorted through\"; use \"придбала\" or \"перейняла\".",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "ecad4832dca0c559": {
    "en": "British touring cars, superbikes and GT racing kept it busy, road cycling events of the 2012 Paralympic Games were held here, and in 2026 the venue marked its centenary.",
    "verdict": "supported",
@@ -515,19 +482,6 @@
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
-  "cb8d6784e3c697b2": {
-   "en": "Paddock Bend was remade as a tighter turn, the Bottom Straight was moved back into the South Bank so it ran straight, ending in a tighter climbing left-hander at South Bank Corner, and the descent from Druids Hairpin was renamed Graham Hill.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/page/april-1976/28",
-    "offset": 5122,
-    "length": 62,
-    "sha256": "c2b4b66b6134d5eefdc400c99fc35ffccb10333d73b2ae51fe3db2cb6e4fd8aa"
-   },
-   "note": "UK: \"тугіший поворот\" is a calque of \"tighter turn\"; use \"крутіший\".",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "1ef46b8d9e4f0ad3": {
    "en": "Most drivers found the revised circuit slightly slower.",
    "verdict": "supported",
@@ -545,6 +499,42 @@
    "verdict": "supported",
    "f1db": "F1DB row in the packet: brands-hatch-2 4.207km 9t 1976-1986",
    "checker": "checker-c5",
+   "checked_on": "2026-12-24"
+  },
+  "00d441ee95549134": {
+   "en": "In 1950 the grass track was paved as a one-mile tarmac course for cars at a reported cost of 17,000 pounds, with the first race, for 500cc Formula 3 cars, held on 16 April.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://heritage.kent.gov.uk/Monument/MKE78692",
+    "offset": 1812,
+    "length": 331,
+    "sha256": "011d6ccedc02b9875e83c0dd0b6b937f6d03ab96f99f17f1bd51b786b556e1dd"
+   },
+   "checker": "checker-b",
+   "checked_on": "2026-12-24"
+  },
+  "d2a9a520810bdac5": {
+   "en": "The circuit was losing heavily when Jonathan Palmer's MotorSport Vision took it over in 2004.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.brandshatch.co.uk/century-of-power",
+    "offset": 10905,
+    "length": 86,
+    "sha256": "22d03511c4720643a7685e6c9100d6184262202e4058e17020283d7a7f05ec35"
+   },
+   "checker": "checker-b",
+   "checked_on": "2026-12-24"
+  },
+  "d084d0cd709f353a": {
+   "en": "Paddock Bend was remade as a tighter turn, the Bottom Straight was moved back into the South Bank so it ran straight, ending in a tighter climbing left-hander at South Bank Corner, and the descent from Druids Hairpin was renamed Graham Hill.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/page/april-1976/28",
+    "offset": 5423,
+    "length": 437,
+    "sha256": "ca5755d8d6dd8c1f279d576cbf53c8106bcfacebedb99cdceccd010c86881072"
+   },
+   "checker": "checker-b",
    "checked_on": "2026-12-24"
   }
  }

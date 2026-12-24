@@ -2,30 +2,6 @@
  "circuit_id": "hungaroring",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "400201e5176f7c9b": {
-   "en": "Built in just nine months, the Hungaroring hosted its first F1 race in 1986.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/information/hungary-hungaroring-budapest.3Sz0BTKiIf7ov9bnezZ5dU",
-    "offset": 378,
-    "length": 47,
-    "sha256": "b41c5dc1ad36c44f9b737990c8b3ebfb35dc9187bf898b953e92afeda2fcbf8b"
-   },
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
-  "458bb668e9a5c30e": {
-   "en": "Nelson Piquet overtook Ayrton Senna around the outside in a famous move on his way to victory.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/information/hungary-hungaroring-budapest.3Sz0BTKiIf7ov9bnezZ5dU",
-    "offset": 749,
-    "length": 92,
-    "sha256": "5cb6224e94528f76192ca420d0bfdb073e5136437bb7336054cf4521d74c1afa"
-   },
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "8a9433b79fa1521b": {
    "en": "Bernie Ecclestone wanted a Grand Prix in the Eastern Bloc and first tried Moscow.",
    "verdict": "supported",
@@ -410,19 +386,6 @@
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
-  "031109a53dc8832f": {
-   "en": "When the Hungaroring first hosted Formula 1 in 1986, its narrow, twisty and bumpy layout with few passing places was described as Monaco without barriers.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-change-that-transformed-hungaroring-from-mickey-mouse-to-magnificent/",
-    "offset": 1403,
-    "length": 48,
-    "sha256": "d26af7f976ca6c37c21111ecac82a48f9df4276cb7863e1ec25ee82ae8f49cb0"
-   },
-   "note": "UK: \"горбисту\" means hilly; the source says bumpy (\"вибоїсту\"/\"нерівну\"). \"порівнювали з «Монако без бар'єрів»\" should be \"називали «Монако без бар'єрів»\".",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "5e8ba8af9a461196": {
    "en": "Motor Sport's race report said the new surface was dusty and very slippery early on, with a racing line building up as rubber was laid down, so drivers who left it lost grip quickly.",
    "verdict": "supported",
@@ -432,19 +395,6 @@
     "length": 54,
     "sha256": "c773d830a2501aec7da5bfb491cd715739ae07e6ee93afe0c5b9f5c8f46cbe51"
    },
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
-  "a29304287a4340c5": {
-   "en": "It also reported upwards of 120,000 spectators on race day, and drivers complained that the first part of the lap was a tight complex of twists with no really long straight.",
-   "verdict": "partial",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/september-1986/61/formula-one-hungarian-grand-prix-2/",
-    "offset": 1856,
-    "length": 52,
-    "sha256": "361a88aeccc9da39c3e57473459197b94ff1a64d8c9020155fc90395b1fb972c"
-   },
-   "note": "The 120,000 crowd and missing long straight are supported. The drivers did not complain of a tight first complex: that phrase is the reporter's own description of the opening lap. Their other complaint was a lack of fast corners.",
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
@@ -496,32 +446,6 @@
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
-  "da15037840b6613e": {
-   "en": "The second phase brought a new main building and a new main grandstand, with the aim of making the Hungaroring an events centre that works all year.",
-   "verdict": "partial",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/hungarorings-redevelopment-continues-with-amazing-transformation-ahead-of.2BSWRWfuboKed0dTkwRXdW",
-    "offset": 3403,
-    "length": 51,
-    "sha256": "b54cab538c89eb1cee4fec8619d17475ec94a1d68dd23543a986d3a6dc9c5af6"
-   },
-   "note": "The cited January 2025 article shows both structures still under construction, with the main building not expected to be finished for the 2025 race; \"brought\" states completion. The all-year events aim is supported.",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
-  "7d843fdfb506a13d": {
-   "en": "The original 1986 circuit, built in about nine months from 1985 in a natural bowl near Mogyorod, measured 4.014 km (F1DB: 16 turns).",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/information/hungary-hungaroring-budapest.3Sz0BTKiIf7ov9bnezZ5dU",
-    "offset": 1842,
-    "length": 36,
-    "sha256": "69e77eab0a7490c719e4fcc93d12d7520c4ea00a9401a527083bc50117a2ad1c"
-   },
-   "note": "UK: \"Могйорода\" is a wrong transliteration and clashes with \"Модьорода\" in the origins section; use \"Модьорода\".",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "0f6497905bf64d3d": {
    "en": "The small chicane that had been built to avoid an underground spring was gone by the 1989 race, which made that corner faster.",
    "verdict": "supported",
@@ -563,6 +487,54 @@
    "verdict": "supported",
    "f1db": "F1DB row in the packet: hungaroring-3 4.381km 14t 2003-2026",
    "checker": "checker-c5",
+   "checked_on": "2026-12-24"
+  },
+  "93a2b705eecbee0d": {
+   "en": "When the Hungaroring first hosted Formula 1 in 1986, its narrow, twisty and bumpy layout with few passing places was described as Monaco without barriers.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-change-that-transformed-hungaroring-from-mickey-mouse-to-magnificent/",
+    "offset": 1169,
+    "length": 445,
+    "sha256": "5bdbf95eef63782345f04ef91f0402564ea8d231887c80dedbaf0225c4718940"
+   },
+   "checker": "checker-b",
+   "checked_on": "2026-12-24"
+  },
+  "e420fcd19a5221d7": {
+   "en": "It also reported upwards of 120,000 spectators on race day, and drivers complained that the circuit lacked fast corners and a really long straight.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/september-1986/61/formula-one-hungarian-grand-prix-2/",
+    "offset": 1808,
+    "length": 100,
+    "sha256": "67b8b8182bb6ec736c7a6c7163745773f298aaf7423bdcc95a8459fdd6aec0f6"
+   },
+   "checker": "checker-b",
+   "checked_on": "2026-12-24"
+  },
+  "69c311225ede75aa": {
+   "en": "The second phase set out to add a new main building and a new main grandstand, with the aim of making the Hungaroring an events centre that works all year.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/hungarorings-redevelopment-continues-with-amazing-transformation-ahead-of.2BSWRWfuboKed0dTkwRXdW",
+    "offset": 3639,
+    "length": 112,
+    "sha256": "e78148384d10f0cc824db207208da04f64f97069feca19d7430e3bd6c98e1f27"
+   },
+   "checker": "checker-b",
+   "checked_on": "2026-12-24"
+  },
+  "bf0f6c1e18fba958": {
+   "en": "The original 1986 circuit, built in about nine months from 1985 in a natural bowl near Mogyorod, measured 4.014 km (F1DB: 16 turns).",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/information/hungary-hungaroring-budapest.3Sz0BTKiIf7ov9bnezZ5dU",
+    "offset": 1842,
+    "length": 36,
+    "sha256": "69e77eab0a7490c719e4fcc93d12d7520c4ea00a9401a527083bc50117a2ad1c"
+   },
+   "checker": "checker-b",
    "checked_on": "2026-12-24"
   }
  }
