@@ -2,14 +2,15 @@
 /**
  * Content factory: one compact fact sheet per entity, cached source fetches, incremental checks.
  *
- *   sheet <circuit>            known facts, hidden drafts, sources, gaps (what a writer needs, nothing else)
+ *   sheet <circuit> | constructor:<id>  known facts, hidden drafts, sources, gaps (what a writer needs, nothing else)
  *   fetch <url> [<url>...]     polite cached snapshot; prints outcome and local text path
  *   find <url> <words...>      sentences of a cached source that contain all words
  *   check <circuit>... | --all structure, numbers, EN/UK, F1DB, source tokens; unchanged content is skipped
  *   packet <circuit>           every displayed sentence without a current verdict, with candidate passages
  *   verdicts <circuit> <file>  record an independent checker's verdicts, bound to sentence hashes
  *   merge-sources              fold fetched rows into docs/editorial/circuit-evidence/source-status.json
- *   store                      rebuild the reusable fact store index (circuits, constructors, drivers)
+ *   store [<editorial dir>]    rebuild the reusable fact store index (circuits, constructors, drivers)
+ *   batch constructors         tiers and measured gaps of all 187 constructors
  *   matrix                     tier coverage of all 78 circuits
  *
  * A passing check proves structure and token support only. Factual status comes from `verdicts`.
@@ -84,7 +85,7 @@ async function fetchAll(urls) {
   const { check } = await import('./source-fetch.mjs');
   for (const url of urls) {
     const id = sourceId(url), known = statuses()[id];
-    if (!(known && snapshotPath(url)) && known?.outcome !== 'gone') { statusCache[id] = await check({ url, source_id: id }); save(`${ROWS}${id}.json`, statusCache[id]); }
+    if (!(known?.text_chars >= 200 && snapshotPath(url)) && known?.outcome !== 'gone') { statusCache[id] = await check({ url, source_id: id }); save(`${ROWS}${id}.json`, statusCache[id]); }
     const row = statuses()[id];
     console.log(JSON.stringify({ url, outcome: row.outcome, chars: row.text_chars ?? 0, text: snapshotPath(url)?.replace(`${root}/`, '') ?? null }));
   }
@@ -165,6 +166,39 @@ function record(id, file) {
   console.log(JSON.stringify({ circuit: id, displayed: current.size, unchecked: [...current.keys()].filter(k => !known[k]).length, ...tally }));
 }
 
+/** S = world champions (constructors since 1958, or the car of a drivers' champion); A = a podium or 50 starts. */
+const CONSTRUCTOR_S = new Set(['alfa-romeo', 'maserati']);
+const HISTORY = 'apps/web/src/components/editorial/constructor-encyclopedia.json', CONSTRUCTORS = 'docs/editorial/constructors/';
+const constructorTier = i => i.totalChampionshipWins || CONSTRUCTOR_S.has(i.id) ? 'S' : i.totalPodiums || i.totalRaceStarts >= 50 ? 'A' : 'B';
+const runs = years => years.reduce((out, y) => { const last = out.at(-1); if (last && y === last[1] + 1) last[1] = y; else out.push([y, y]); return out; }, []).map(([a, b]) => a === b ? `${a}` : `${a}-${b}`).join(', ');
+
+function constructorRows() {
+  const articles = new Map(json(HISTORY).articles.map(a => [a.constructor_id, a]));
+  return json(`${CONSTRUCTORS}encyclopedia-187/profiles.json`).profiles.map(p => {
+    const a = articles.get(p.constructor_id), i = p.identity, en = a.sections.map(s => s.body.en).join(' '), tier = constructorTier(i);
+    const urls = [...new Set(a.sections.flatMap(s => s.sources.map(x => x.url)))];
+    return { profile: p, article: a, urls, row: { constructor_id: i.id, tier, starts: i.totalRaceStarts, wins: i.totalRaceWins, titles: i.totalChampionshipWins, words_en: words(en), words_uk: words(a.sections.map(s => s.body.uk).join(' ')), guide: GUIDE[tier],
+      source_hosts: new Set(urls.map(u => new URL(u).hostname.replace(/^www\./, ''))).size, reader_meta_text: /Grid Atlas/.test(en) ? 1 : 0, needs_work: words(en) < GUIDE[tier] || urls.length < 2 || /Grid Atlas/.test(en) ? 1 : 0 } };
+  });
+}
+
+function constructorSheet(id) {
+  const entry = constructorRows().find(r => r.row.constructor_id === id);
+  if (!entry) throw new Error(`unknown constructor ${id}`);
+  const { profile: p, article: a, urls, row } = entry, name = p.identity.name;
+  const heading = new RegExp(`^#{2,3} .*${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'i');
+  const drafts = ['batch-01-founders', '../constructor-arcs'].flatMap(dir => readdirSync(at(CONSTRUCTORS + dir)).filter(f => f.endsWith('.md') && !/README|AUDIT|PREVIEW|VERIFICATION/.test(f)).flatMap(f =>
+    readFileSync(at(`${CONSTRUCTORS}${dir}/${f}`), 'utf8').split(/\n(?=#{2,3} )/).filter(part => heading.test(part)).map(text => ({ file: join(dir, f), text }))));
+  const elsewhere = existsSync(at('docs/editorial/fact-store/facts.jsonl')) ? readFileSync(at('docs/editorial/fact-store/facts.jsonl'), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l))
+    .filter(f => f.owner !== `constructor:${id}` && f.state !== 'unsupported' && f.state !== 'contradicted' && new RegExp(`\\b${name}\\b`).test(f.en)).sort((x, y) => (y.state === 'supported') - (x.state === 'supported')).slice(0, 25) : [];
+  return { ...row, name, full_name: p.identity.fullName, country: p.identity.countryId, seasons: runs(p.activity_seasons),
+    championships: p.constructor_classifications.filter(c => c.championshipWon).map(c => c.year), engines: Object.entries(Object.groupBy(p.entrant_engine_relationships, r => r.engineManufacturerId)).map(([e, rs]) => `${e}: ${runs([...new Set(rs.map(r => r.year))].sort())}`),
+    main_drivers: [...p.driver_relationships].sort((x, y) => y.result_rows - x.result_rows).slice(0, 12).map(d => `${d.source_name} ${runs(d.seasons)}`),
+    shown_text: a.sections.map(s => ({ id: s.id, en: s.body.en, uk: s.body.uk, sources: s.sources.map(x => x.url) })), limitations: a.research_limitations,
+    unused_drafts: drafts, reusable_facts: elsewhere.map(f => ({ from: f.owner, state: f.state, en: f.en, urls: f.urls })),
+    sources: urls.map(url => ({ url, text: snapshotPath(url)?.replace(`${root}/`, '') ?? null })) };
+}
+
 export function matrix() {
   return archive.circuits.map(({ circuit_id: id, races }) => {
     const v = Object.values(verdictsOf(id)), claims = shown(id).flatMap(extractClaims), en = shown(id).reduce((n, b) => n + words(b.en), 0), uk = shown(id).reduce((n, b) => n + words(b.uk), 0);
@@ -175,15 +209,19 @@ export function matrix() {
 }
 
 /** Reusable facts: one line per sourced sentence, indexed by every driver, constructor and circuit it names. */
-function store() {
+function store(extra) {
   const facts = [], add = (owner, id, en, urls, state) => facts.push({ id, owner, en, urls: [...new Set(urls)], state });
   for (const id of circuits.keys()) { const v = verdictsOf(id); for (const b of blocksOf(id)) for (const c of extractClaims(b)) add(`circuit:${id}`, c.claim_id, c.en, b.cited_urls, v[sentenceKey(c)]?.verdict ?? 'unchecked'); }
   for (const a of json('apps/web/src/components/editorial/constructor-encyclopedia.json').articles) for (const s of a.sections)
     extractClaims({ block_id: s.id, circuit_id: a.constructor_id, kind: 'dossier_historical_fact', file: '', json_path: '', en: s.body.en, uk: s.body.uk, cited_urls: [], year_label: null }).forEach(c => add(`constructor:${a.constructor_id}`, c.claim_id, c.en, s.sources.map(x => x.url), 'unchecked'));
-  const drivers = join(root, 'docs/editorial/drivers');
-  const walk = dir => existsSync(dir) ? readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(join(dir, e.name)) : e.name.endsWith('en.json') ? [join(dir, e.name)] : []) : [];
-  for (const f of walk(drivers)) { const d = JSON.parse(readFileSync(f, 'utf8')); if (!d.driver_id || !d.claims) continue; const src = new Map(d.sources.map(s => [s.source_id, s.source_url]));
-    for (const c of d.claims) add(`driver:${d.driver_id}`, c.claim_id ?? c.id, c.text ?? c.claim ?? c.statement ?? '', (c.evidence ?? c.sources ?? []).map(e => src.get(e.source_id ?? e)).filter(Boolean), 'unchecked'); }
+  // The richest dossier of each driver wins; a second directory may hold drafts from another checkout.
+  const walk = dir => existsSync(dir) ? readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(join(dir, e.name)) : /(^|\.)en(\.|$)/.test(e.name) || dir.endsWith('/en') ? [join(dir, e.name)] : []) : [];
+  const drivers = new Map();
+  for (const f of [at('docs/editorial'), ...extra.map(d => resolve(d))].flatMap(d => ['drivers', 'dossiers', 'pilots', 'biography-expansion-batch-2/dossiers'].flatMap(s => walk(join(d, s)))).filter(f => f.endsWith('.json'))) {
+    const d = JSON.parse(readFileSync(f, 'utf8')); if (!d.driver_id || !d.claims?.length) continue;
+    if (JSON.stringify(d.claims).length > JSON.stringify(drivers.get(d.driver_id)?.claims ?? '').length) drivers.set(d.driver_id, d); }
+  for (const [id, d] of [...drivers].sort()) { const src = new Map(d.sources.map(s => [s.source_id, s.source_url]));
+    for (const c of d.claims) add(`driver:${id}`, c.claim_id, c.statement, (c.evidence ?? []).map(e => src.get(e.source_id)).filter(Boolean), 'unchecked'); }
   mkdirSync(at('docs/editorial/fact-store'), { recursive: true });
   writeFileSync(at('docs/editorial/fact-store/facts.jsonl'), facts.map(f => JSON.stringify(f)).join('\n') + '\n');
   console.log(JSON.stringify({ facts: facts.length, owners: new Set(facts.map(f => f.owner)).size }));
@@ -191,7 +229,7 @@ function store() {
 
 const [command, ...args] = process.argv.slice(2);
 if (process.argv[1] === import.meta.filename) {
-  if (command === 'sheet') console.log(JSON.stringify(sheet(args[0]), null, 1));
+  if (command === 'sheet') console.log(JSON.stringify(args[0].startsWith('constructor:') ? constructorSheet(args[0].slice(12)) : sheet(args[0]), null, 1));
   else if (command === 'fetch') await fetchAll(args);
   else if (command === 'find') { const text = snapshot(args[0]); if (!text) throw new Error('fetch the source first');
     console.log(normalizeWhitespace(text).split(/(?<=[.!?])\s+/).filter(s => args.slice(1).every(w => s.toLowerCase().includes(w.toLowerCase()))).slice(0, 12).map(s => s.slice(0, 600)).join('\n---\n') || 'no match'); }
@@ -199,7 +237,7 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'packet') console.log(JSON.stringify(packet(args[0]), null, 1));
   else if (command === 'verdicts') record(args[0], args[1]);
   else if (command === 'merge-sources') { save(STATUS, Object.fromEntries(Object.entries(statuses()).sort(([a], [b]) => a.localeCompare(b)))); console.log('merged'); }
-  else if (command === 'store') store();
-  else if (command === 'matrix') { const rows = matrix(); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
+  else if (command === 'store') store(args);
+  else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' ? matrix() : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
   else { console.error('see the header for commands'); process.exitCode = 2; }
 }
