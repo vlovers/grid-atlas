@@ -16,7 +16,8 @@
  *   store [<editorial dir>]    rebuild the reusable fact store index (circuits, constructors, drivers)
  *   pack|build|checkpack|accept  constructors, see content-factory-constructors.mjs
  *   batch constructors         tiers and measured gaps of all 187 constructors
- *   matrix                     tier coverage of all 78 circuits
+ *   matrix [constructors]      states of all 78 circuits or 187 constructors
+ *   review constructors        the constructors' queue for a person
  *
  * A passing check proves structure and token support only. Factual status comes from `verdicts`.
  */
@@ -282,8 +283,23 @@ function review() {
   console.log(JSON.stringify({ statements: items.length, names: disputed.length, decided: Object.keys(done).length, file: at('.grid-atlas/HUMAN_REVIEW.html') }));
 }
 
+/** The constructors' own queue: a page with the source quotes, kept out of the repository, and a list without them. */
+function reviewConstructors() {
+  const c = constructors(), done = decisions(), branch = execFileSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], { cwd: root }).toString().trim(), cell = t => `"${String(t).replace(/"/g, '""')}"`;
+  const items = c.all().flatMap(id => c.sensitive(id, SENSITIVE)), open = items.filter(s => !done[s.key]);
+  const quote = v => (v?.evidence ?? []).map(e => normalizeWhitespace(snapshot(e.url) ?? '').slice(e.offset, e.offset + e.length)).join(' … ') || (v?.f1db ? 'Рядок архіву F1DB' : '');
+  const page = open.map(s => ({ key: s.key, group: s.name, page: `https://github.com/vlovers/grid-atlas/blob/${branch}/${CONSTRUCTORS}dossiers/${s.constructor_id}.json`, context: s.context, en: s.en, uk: s.uk, url: s.url, quote: quote(s.verdict), ai: s.verdict?.verdict ?? 'unchecked' }));
+  writeFileSync(at('.grid-atlas/HUMAN_REVIEW_CONSTRUCTORS.html'), readFileSync(at('scripts/human-review.template.html'), 'utf8').replace('"__ITEMS__"', () => JSON.stringify(page).replace(/</g, '\\u003c')));
+  writeFileSync(at(`${CONSTRUCTORS}HUMAN_REVIEW.csv`), `${['key,constructor_id,decision,en,uk,source', ...items.map(s => [s.key, s.constructor_id, done[s.key]?.decision ?? 'waiting', cell(s.en), cell(s.uk), s.url].join(','))].join('\n')}\n`);
+  console.log(JSON.stringify({ statements: items.length, waiting: open.length, file: at('.grid-atlas/HUMAN_REVIEW_CONSTRUCTORS.html') }));
+}
+function constructorMatrix() {
+  const c = constructors(), done = decisions();
+  return constructorRows().map(({ row }) => { const s = c.state(row, row.constructor_id, SENSITIVE, done), [a, b] = s.human_check.split('/'); return { ...s, integration: s.structural_check !== 'passed' || s.claim_check !== 'all_supported' || s.stored_evidence !== 'matches' ? 'blocked' : a === b ? 'ready' : 'ready_after_human_review' }; });
+}
+
 function decide(file) {
-  const input = JSON.parse(readFileSync(resolve(file), 'utf8')), known = decisions(), valid = new Set([...[...circuits.keys()].flatMap(sensitive).map(s => s.key), ...(existsSync(at(NAMES)) ? json(NAMES).names.map(nameKey) : [])]);
+  const input = JSON.parse(readFileSync(resolve(file), 'utf8')), known = decisions(), valid = new Set([...constructors().all().flatMap(id => constructors().sensitive(id, SENSITIVE)).map(s => s.key), ...[...circuits.keys()].flatMap(sensitive).map(s => s.key), ...(existsSync(at(NAMES)) ? json(NAMES).names.map(nameKey) : [])]);
   if (!input.reviewer) throw new Error('reviewer is required');
   for (const [key, d] of Object.entries(input.decisions)) { if (!valid.has(key)) throw new Error(`${key}: no such statement now`); if (!['approved', 'change'].includes(d.decision)) throw new Error(`${key}: ${d.decision}`); known[key] = { ...d, reviewer: input.reviewer, on: input.on }; }
   save(DECISIONS, { note: 'Decisions of a person, exported from HUMAN_REVIEW.html. Never written by an agent.', decisions: known });
@@ -341,9 +357,9 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'build') constructors().build(resolve(args[0]), today());
   else if (command === 'checkpack') { const c = constructors(); console.log(args.map(c.checkpack).filter(Boolean).join('\n\n')); }
   else if (command === 'accept') constructors().accept(resolve(args[0]), args[1], today());
-  else if (command === 'review') review();
+  else if (command === 'review') { if (args[0] === 'constructors') reviewConstructors(); else review(); }
   else if (command === 'decisions') decide(args[0]);
   else if (command === 'store') store(args);
-  else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' ? matrix().map(r => ({ ...r, integration: r.structural_check === 'passed' && r.claim_check === 'all_supported' ? r.human_check.split('/')[0] === r.human_check.split('/')[1] ? 'ready' : 'ready_after_human_review' : 'blocked' })) : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
+  else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' && args[0] === 'constructors' ? constructorMatrix() : command === 'matrix' ? matrix().map(r => ({ ...r, integration: r.structural_check === 'passed' && r.claim_check === 'all_supported' ? r.human_check.split('/')[0] === r.human_check.split('/')[1] ? 'ready' : 'ready_after_human_review' : 'blocked' })) : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
   else { console.error('see the header for commands'); process.exitCode = 2; }
 }

@@ -8,7 +8,7 @@
  *   accept <file> <checker>  checker's answer → corrections and verdicts
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { extractClaims, missingTokens, normalizeWhitespace, sourceId } from '../packages/editorial-evidence/src/index.ts';
+import { missingTokens, normalizeWhitespace, sourceId } from '../packages/editorial-evidence/src/index.ts';
 import { sha256 } from '../packages/editorial-policy/src/index.ts';
 
 const BASE = 'docs/editorial/constructors/', DOSSIERS = `${BASE}dossiers/`, VERDICTS = 'docs/editorial/fact-store/verdicts/constructor/', REFS = '.grid-atlas/constructor-refs/', LETTERS = '.grid-atlas/constructor-letters/';
@@ -125,6 +125,18 @@ export function constructorTools({ at, json, save, snapshot, names, articles, so
     }
   }
 
+  /** Deaths, injuries, legal matters, and whatever a checker marked: only a person may accept these. */
+  const sensitive = (id, words) => { const d = dossier(id), v = verdicts(id); return d ? d.sections.flatMap(sec => sec.sentences.filter(x => /human_review/.test(v[keyOf(x)]?.note ?? '') || words.test(x.en)).map(x => ({ key: keyOf(x), constructor_id: id, name: facts[id].name, context: sec.sentences.map(y => y.uk).join(' '), en: x.en, uk: x.uk, verdict: v[keyOf(x)], url: v[keyOf(x)]?.evidence?.[0]?.url ?? '' }))) : []; };
+
+  /** Six separate states for one constructor; none of them stands in for another. */
+  function state(row, id, words, done) {
+    const d = dossier(id), v = verdicts(id), xs = d?.sections.flatMap(s => s.sentences) ?? [], count = k => xs.reduce((n, x) => n + x[k].split(/\s+/).length, 0), mine = sensitive(id, words), en = count('en'), checked = xs.filter(x => v[keyOf(x)]?.verdict === 'supported');
+    const moved = checked.filter(x => v[keyOf(x)].evidence.some(e => { const t = snapshot(e.url); return !t || sha256(normalizeWhitespace(t).slice(e.offset, e.offset + e.length)) !== e.sha256; })).length;
+    const hosts = new Set(d?.sections.flatMap(s => s.sources.map(x => new URL(x.url).hostname.replace(/^www\./, '')))), unique = t => String([...new Set(digits(t).split(','))]), numbers = xs.filter(x => unique(x.en) !== unique(x.uk)).length;
+    return { constructor_id: id, tier: row.tier, starts: row.starts, wins: row.wins, titles: row.titles, sections: d?.sections.length ?? 0, sentences: xs.length, words_en: en, words_uk: count('uk'), guide: row.guide, editorial_coverage: en >= row.guide ? 'guide_reached' : 'below_guide', source_hosts: hosts.size,
+      structural_check: !d ? 'not_rewritten' : numbers ? 'numbers_differ' : 'passed', claim_check: checked.length === xs.length && xs.length ? 'all_supported' : 'incomplete', stored_evidence: moved ? `${moved}_moved` : 'matches', human_check: `${mine.filter(m => done[m.key]?.decision === 'approved').length}/${mine.length}`, open_questions: d?.open_questions.length ?? 0 };
+  }
+
   const all = () => existsSync(at(DOSSIERS)) ? readdirSync(at(DOSSIERS)).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)) : [];
-  return { pack, build, checkpack, accept, dossier, verdicts, keyOf, evidence, facts, all, DOSSIERS, extractClaims };
+  return { pack, build, checkpack, accept, dossier, verdicts, keyOf, evidence, facts, all, sensitive, state };
 }
