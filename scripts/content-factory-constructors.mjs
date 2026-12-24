@@ -1,0 +1,124 @@
+/**
+ * Constructor side of content-factory.mjs. Same rules as for circuits, but each source sentence has a number,
+ * so writer and checker name their evidence (`a12`) instead of reading or quoting pages again.
+ *
+ *   pack <id>...       facts, current text and numbered source sentences for a writer
+ *   build <file>       writer's answer → docs/editorial/constructors/dossiers/<id>.json, evidence kept for the checker
+ *   checkpack <id>...  every sentence without a verdict and only the evidence it names
+ *   accept <file> <checker>  checker's answer → corrections and verdicts
+ */
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { extractClaims, missingTokens, normalizeWhitespace, sourceId } from '../packages/editorial-evidence/src/index.ts';
+import { sha256 } from '../packages/editorial-policy/src/index.ts';
+
+const BASE = 'docs/editorial/constructors/', DOSSIERS = `${BASE}dossiers/`, VERDICTS = 'docs/editorial/fact-store/verdicts/constructor/', REFS = '.grid-atlas/constructor-refs/';
+const SPLIT = /(?<=[.!?»”"])\s+(?=[A-ZÀ-ÝА-ЯҐЄІЇ«“"0-9])/;
+/** Only silences false hints when an English sentence rests on a French source. */
+const FRENCH = { janvier: 'January', février: 'February', mars: 'March', avril: 'April', mai: 'May', juin: 'June', juillet: 'July', août: 'August', septembre: 'September', octobre: 'October', novembre: 'November', décembre: 'December', belgique: 'Belgium', allemagne: 'Germany', italie: 'Italy', espagne: 'Spain', autriche: 'Austria', suisse: 'Switzerland', suède: 'Sweden', brésil: 'Brazil', argentine: 'Argentina', mexique: 'Mexico', japon: 'Japan', hongrie: 'Hungary', afrique: 'Africa African', bretagne: 'Britain British', angleterre: 'England', silverstone: 'British', 'etats': 'United States', états: 'United States', londres: 'London', europe: 'European', pays: 'Netherlands Dutch', turin: 'Turin', australie: 'Australia Australian', malaisie: 'Malaysia', portugal: 'Portuguese' };
+const list = xs => xs.join(', ');
+
+export function constructorTools({ at, json, save, snapshot, names, articles, sourcesFile = '.grid-atlas/constructor-sources.json' }) {
+  const facts = json(`${BASE}archive/f1db-v2026.23.0-constructor-facts.json`).constructors;
+  const extra = existsSync(at(sourcesFile)) ? json(sourcesFile) : {};
+  const keyOf = s => sha256(`${s.en}\n${s.uk}`).slice(0, 16);
+  const dossier = id => existsSync(at(`${DOSSIERS}${id}.json`)) ? json(`${DOSSIERS}${id}.json`) : null;
+  const verdicts = id => existsSync(at(`${VERDICTS}${id}.json`)) ? json(`${VERDICTS}${id}.json`).verdicts : {};
+  const refs = id => existsSync(at(`${REFS}${id}.json`)) ? json(`${REFS}${id}.json`) : {};
+
+  function factLines(id) {
+    const f = facts[id], active = f.last?.startsWith('2026');
+    const years = Object.entries(f.years).map(([y, r]) => `${y}: ${[r.entrants && `entrant ${list(r.entrants.slice(0, 4))}`, r.chassis && `chassis ${list(r.chassis)}`, r.engines && `engine ${list(r.engines)}`, r.drivers && `drivers ${list(r.drivers.slice(0, 6))}`, r.standing && `championship ${list(r.standing)}`].filter(Boolean).join('; ')}`);
+    return [`F1DB: ${f.name} (${f.full_name}), ${f.country}; entries ${f.entries}, starts ${f.starts}, wins ${f.wins}, podiums ${f.podiums}, poles ${f.poles}, points ${f.points}${f.titles.length ? `, constructors' titles ${list(f.titles)}` : ''}${active ? ' (still racing: do not use totals)' : ''}`,
+      `first ${f.first}; last ${f.last}`, f.win_list.length && `wins: ${f.win_list.join('; ')}`, f.best_results.length && `best: ${f.best_results.join('; ')}`, f.poles_list.length && `poles: ${f.poles_list.join('; ')}`,
+      f.chronology.length && `F1DB display grouping, NOT proof of succession: ${f.chronology.join('; ')}`, ...years].filter(Boolean).join('\n');
+  }
+
+  /** Numbered sentences of every readable source: a1.. for the first, b1.. for the second. */
+  function evidence(id, cap = Infinity) {
+    const urls = [...new Set([...articles.get(id).sections.flatMap(s => s.sources.map(x => x.url)), ...(dossier(id)?.sections.flatMap(s => s.sources.map(x => x.url)) ?? []), ...(extra[id] ?? [])])].filter(u => !/wikipedia\.org|github\.com/.test(u));
+    const seen = new Set(), out = []; let left = cap;
+    for (const url of urls) {
+      const raw = snapshot(url); if (!raw || seen.has(sourceId(url))) continue; seen.add(sourceId(url));
+      const letter = String.fromCharCode(97 + out.length), rows = []; let size = 0;
+      // The cap is for the whole constructor: what a short page leaves over goes to the next one. Numbers do not depend on it.
+      const share = left / (urls.length - urls.indexOf(url));
+      for (const line of raw.split('\n').map(normalizeWhitespace).filter(l => l.length >= 60 && !/cookie|newsletter|subscribe|copyright|A B C D E F G H|site amateur|amateur site|Formula One Group|propriété exclusive|exclusive property|Toute utilisation|Any use on another/i.test(l)))
+        for (const text of line.split(SPLIT)) if (text.length > 15 && size < share) { rows.push({ n: `${letter}${rows.length + 1}`, text }); size += text.length; }
+      // Some builders have only a data card on the page: founder, first race, grid, laps.
+      if (!rows.length && url.includes('statsf1.com')) for (const re of [/(?:Founder|Fondateur|Nation) : .*?(?=(?:Never ranked|Ranked in|Jamais classé|Classement en|Classé))/, /[\d ]+(?:laps raced|tours parcourus)/]) { const m = normalizeWhitespace(raw).match(re)?.[0].trim(); if (m && m.length < 400) rows.push({ n: `${letter}${rows.length + 1}`, text: m }); }
+      left -= size; if (rows.length) out.push({ url, letter, rows });
+    }
+    return out;
+  }
+
+  function pack(id, cap) {
+    const a = articles.get(id), d = dossier(id), used = names.filter(n => Object.values(facts[id].years).some(y => y.drivers?.some(x => n.en.includes(x.split(' ').at(-1)))));
+    return [`@${id}`, factLines(id), used.length && `UK names: ${list(used.map(n => n.uk))}`,
+      ...(d ? d.sections.flatMap(s => [`NOW # ${s.title.en} | ${s.title.uk}`, ...s.sentences.map(x => `NOW ${x.en} || ${x.uk}`)]) : a.sections.flatMap(s => [`NOW EN: ${s.body.en}`, `NOW UK: ${s.body.uk}`])), `LIMITS: ${a.research_limitations}`,
+      ...evidence(id, cap).flatMap(s => [`SOURCE ${s.letter} ${s.url}`, ...s.rows.map(r => `${r.n} ${r.text}`)])].filter(Boolean).join('\n');
+  }
+
+  const line = text => { const m = text.match(/^(.*?)\s*\|\|\s*(.*?)\s*\[([a-z0-9 ,]+)\]\s*$/); if (!m) throw new Error(`cannot read: ${text.slice(0, 120)}`); return { en: m[1].trim(), uk: m[2].trim(), ref: m[3].split(/[ ,]+/).filter(Boolean) }; };
+  const digits = s => String((s.replace(/(?<=\d)[,.\s\u00a0](?=\d{3}\b)/g, '').match(/\d+(?:[.,]\d+)?/g) ?? []).map(n => n.replace(',', '.')).sort());
+  const publisher = url => { const h = new URL(url).hostname.replace(/^www\./, ''); return { 'statsf1.com': 'STATS F1', 'grandprix.com': 'GrandPrix.com', 'oldracingcars.com': 'OldRacingCars.com', 'motorsportmagazine.com': 'Motor Sport Magazine', 'formula1.com': 'Formula1.com' }[h] ?? h; };
+
+  /** Turns evidence numbers into a locator and a hash; the third-party text itself is never stored in the repository. */
+  function locate(id, s) {
+    const all = new Map(evidence(id).flatMap(x => x.rows.map(r => [r.n, { url: x.url, text: r.text }]))), found = s.ref.filter(r => r !== 'f1db').map(r => { if (!all.has(r)) throw new Error(`${id}: no passage ${r}: ${s.en.slice(0, 60)}`); return { ref: r, ...all.get(r) }; });
+    return { passages: found, evidence: found.map(p => { const offset = normalizeWhitespace(snapshot(p.url)).indexOf(p.text); if (offset < 0) throw new Error(`${id}: passage ${p.ref} moved`); return { url: p.url, offset, length: p.text.length, sha256: sha256(p.text) }; }), f1db: s.ref.includes('f1db') };
+  }
+  const warn = (id, s, found) => { const lost = missingTokens(s.en, [...found.passages.map(p => p.text.replace(/[a-zéûô]{3,}/gi, w => `${w} ${FRENCH[w.toLowerCase()] ?? ''}`)), factLines(id).replace(/-/g, ' '), 'Second World War Formula European French Italian British German American Nürburgring'].join('\n')); return [lost.length && `not in evidence: ${list(lost)}`, digits(s.en) !== digits(s.uk) && `EN/UK numbers ${digits(s.en)} / ${digits(s.uk)}`].filter(Boolean).join('; '); };
+
+  function store(id, sections, old, today) {
+    const accessed = new Map(articles.get(id).sections.flatMap(s => s.sources.map(x => [x.url, x])));
+    save(`${DOSSIERS}${id}.json`, { constructor_id: id, written_on: today, writer: 'AI writer; every sentence is checked by a separate AI checker, not by a person',
+      sections: sections.map(s => ({ title: s.title, sentences: s.sentences.map(({ en, uk }) => ({ en, uk })), sources: s.sources ?? [...new Set(s.sentences.flatMap(x => locate(id, x).evidence.map(e => e.url)))].map(url => ({ url, title: accessed.get(url)?.title ?? `${facts[id].name}: ${publisher(url)}`, publisher: publisher(url), locator: accessed.get(url)?.locator ?? 'Constructor history text', accessed_on: today })) })),
+      research_limitations: old.limitations || articles.get(id).research_limitations, open_questions: old.questions });
+  }
+
+  function build(file, today) {
+    let id, sections, notes; const done = [], flush = () => { if (!id) return;
+      for (const s of sections) if (!s.sentences.some(x => x.ref.some(r => r !== 'f1db'))) throw new Error(`${id}: section "${s.title.en}" has no published source`);
+      store(id, sections, notes, today); save(`${REFS}${id}.json`, Object.fromEntries(sections.flatMap(s => s.sentences.map(x => [keyOf(x), x.ref]))));
+      const all = sections.flatMap(s => s.sentences), count = k => all.reduce((n, x) => n + x[k].split(/\s+/).length, 0); done.push(`${id} ${sections.length}s ${all.length} sentences en ${count('en')} uk ${count('uk')}`); };
+    for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue;
+      if (l[0] === '@') { flush(); id = l.slice(1).trim(); if (!facts[id]) throw new Error(`unknown ${id}`); sections = []; notes = { limitations: '', questions: [] }; }
+      else if (l[0] === '#') { const [en, uk] = l.slice(1).split('|').map(x => x.trim()); if (!uk) throw new Error(`${id}: title ${l}`); sections.push({ title: { en, uk }, sentences: [] }); }
+      else if (l[0] === '?') notes.questions.push(l.slice(1).trim()); else if (l[0] === '!') notes.limitations = `${notes.limitations} ${l.slice(1).trim()}`.trim();
+      else { const s = line(l); sections.at(-1).sentences.push(s); const w = warn(id, s, locate(id, s)); if (w) console.log(`${id}: ${w} — ${s.en.slice(0, 70)}`); } }
+    flush(); console.log(done.join('\n'));
+  }
+
+  const open = id => { const known = verdicts(id); return dossier(id).sections.flatMap(s => s.sentences).filter(s => !known[keyOf(s)]); };
+  function checkpack(id) {
+    const r = refs(id), items = open(id).map(s => ({ ...s, ref: r[keyOf(s)] })), used = new Map(); if (!items.length) return '';
+    const out = items.map((s, i) => { const found = locate(id, s); found.passages.forEach(p => used.set(p.ref, p.text)); const w = warn(id, s, found); return `[${i + 1}] ${s.en} || ${s.uk} [${s.ref.join(' ')}]${w ? `\n    ! ${w}` : ''}`; });
+    return [`@${id}`, factLines(id), ...out, ...[...used].sort((x, y) => x[0][0].localeCompare(y[0][0]) || x[0].slice(1) - y[0].slice(1)).map(([n, t]) => `${n} ${t}`)].join('\n');
+  }
+
+  function accept(file, checker, today) {
+    const jobs = new Map(); let id;
+    for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue; if (l[0] === '@') { id = l.slice(1).trim(); jobs.set(id, []); } else jobs.get(id).push(l); }
+    for (const [cid, lines] of jobs) {
+      const d = dossier(cid), items = open(cid), known = verdicts(cid), r = refs(cid), state = new Map(), human = new Set(); let fixed = 0, dropped = 0;
+      const numbers = t => t.split(/[ ,]+/).filter(Boolean).flatMap(x => { const [a, b = a] = x.split('-').map(Number); return Array.from({ length: b - a + 1 }, (_, i) => a + i); });
+      for (const l of lines) { const [, op, rest] = l.match(/^(ok|h|fix|drop|\?)\s*(.*)$/) ?? []; if (!op) throw new Error(`${cid}: cannot read ${l}`);
+        if (op === 'ok') numbers(rest).forEach(n => state.set(n, { op })); else if (op === 'h') numbers(rest).forEach(n => human.add(n)); else if (op === 'drop') numbers(rest).forEach(n => state.set(n, { op }));
+        else if (op === '?') d.open_questions.push(rest); else { const [, n, text] = rest.match(/^(\d+)\s*\|\s*(.*)$/) ?? []; if (!n) throw new Error(`${cid}: ${l}`); state.set(+n, { op, s: line(text) }); } }
+      const missing = items.map((_, i) => i + 1).filter(n => !state.has(n)); if (missing.length) throw new Error(`${cid}: no decision for ${missing}`);
+      const record = (s, ref, n, note) => { const found = locate(cid, { ...s, ref }); known[keyOf(s)] = { en: s.en, verdict: 'supported', evidence: found.evidence, ...(found.f1db ? { f1db: 'pinned archive row' } : {}), ...(human.has(n) || note ? { note: [note, human.has(n) && 'human_review'].filter(Boolean).join('; ') } : {}), checker, checked_on: today }; };
+      items.forEach((s, i) => { const n = i + 1, x = state.get(n), k = keyOf(s), sec = d.sections.find(q => q.sentences.some(y => keyOf(y) === k)), at0 = sec.sentences.findIndex(y => keyOf(y) === k);
+        if (x.op === 'ok') record(s, r[k], n); else if (x.op === 'drop') { sec.sentences.splice(at0, 1); dropped++; }
+        else { const w = warn(cid, x.s, locate(cid, x.s)); if (w) console.log(`${cid} fix ${n}: ${w} — ${x.s.en.slice(0, 80)}`); sec.sentences[at0] = { en: x.s.en, uk: x.s.uk }; r[keyOf(x.s)] = x.s.ref; record(x.s, x.s.ref, n, 'corrected by the checker'); fixed++; } });
+      d.sections = d.sections.filter(s => s.sentences.length);
+      for (const s of d.sections) s.sentences.forEach(x => r[keyOf(x)] ??= []);
+      store(cid, d.sections.map(s => ({ title: s.title, sentences: s.sentences.map(x => ({ ...x, ref: r[keyOf(x)] })) })), { limitations: d.research_limitations, questions: d.open_questions }, d.written_on);
+      const live = new Set(d.sections.flatMap(s => s.sentences.map(keyOf))); for (const k of Object.keys(known)) if (!live.has(k)) delete known[k];
+      save(`${REFS}${cid}.json`, r); save(`${VERDICTS}${cid}.json`, { constructor_id: cid, note: 'AI checker, separate from the writer. Not a human review.', verdicts: known });
+      console.log(JSON.stringify({ constructor: cid, sentences: live.size, supported: Object.keys(known).length, fixed, dropped, human_review: human.size }));
+    }
+  }
+
+  const all = () => existsSync(at(DOSSIERS)) ? readdirSync(at(DOSSIERS)).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)) : [];
+  return { pack, build, checkpack, accept, dossier, verdicts, keyOf, evidence, facts, all, DOSSIERS, extractClaims };
+}

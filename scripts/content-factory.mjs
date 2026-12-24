@@ -14,6 +14,7 @@
  *   decisions <file>           record the owner's exported decisions (docs/editorial/fact-store/human-decisions.json)
  *   merge-sources              fold fetched rows into docs/editorial/circuit-evidence/source-status.json
  *   store [<editorial dir>]    rebuild the reusable fact store index (circuits, constructors, drivers)
+ *   pack|build|checkpack|accept  constructors, see content-factory-constructors.mjs
  *   batch constructors         tiers and measured gaps of all 187 constructors
  *   matrix                     tier coverage of all 78 circuits
  *
@@ -23,6 +24,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { execFileSync } from 'node:child_process';
 import { dirname, join, resolve } from 'node:path';
 import { F1dbIndex, checkCandidate, displayedBlocks, extractClaims, findPassages, loadCorpus, missingTokens, normalizeWhitespace, sourceId, ukNameMap } from '../packages/editorial-evidence/src/index.ts';
+import { constructorTools } from './content-factory-constructors.mjs';
 import { sha256 } from '../packages/editorial-policy/src/index.ts';
 
 const root = resolve(import.meta.dirname, '..');
@@ -219,6 +221,9 @@ function record(id, file, checker) {
   console.log(JSON.stringify({ circuit: id, displayed: current.size, unchecked: [...current.keys()].filter(k => !known[k]).length, ...tally }));
 }
 
+const constructors = () => constructorTools({ at, json, save, snapshot, names, articles: new Map(json(HISTORY).articles.map(a => [a.constructor_id, a])) });
+const today = () => new Date().toISOString().slice(0, 10);
+
 /** S = world champions (constructors since 1958, or the car of a drivers' champion); A = a podium or 50 starts. */
 const CONSTRUCTOR_S = new Set(['alfa-romeo', 'maserati']);
 const HISTORY = 'apps/web/src/components/editorial/constructor-encyclopedia.json', CONSTRUCTORS = 'docs/editorial/constructors/';
@@ -332,6 +337,10 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'findings') console.log(findings(args));
   else if (command === 'merge-sources') { const cited = new Set(corpus.blocks.flatMap(b => b.cited_urls).map(sourceId)), old = json(STATUS);
     save(STATUS, Object.fromEntries(Object.entries(statuses()).filter(([id]) => id in old || cited.has(id)).sort(([a], [b]) => a.localeCompare(b)))); console.log('merged'); }
+  else if (command === 'pack') { const c = constructors(), cap = args[0].startsWith('--cap=') ? +args.shift().slice(6) : undefined; console.log(args.map(id => c.pack(id, cap)).join('\n\n')); }
+  else if (command === 'build') constructors().build(resolve(args[0]), today());
+  else if (command === 'checkpack') { const c = constructors(); console.log(args.map(c.checkpack).filter(Boolean).join('\n\n')); }
+  else if (command === 'accept') constructors().accept(resolve(args[0]), args[1], today());
   else if (command === 'review') review();
   else if (command === 'decisions') decide(args[0]);
   else if (command === 'store') store(args);

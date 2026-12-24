@@ -1,0 +1,57 @@
+{
+ "constructor_id": "hall",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "b69e02475d018988": {
+   "en": "Hall was an American constructor founded by Karl Hall.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/hall.aspx",
+     "offset": 102,
+     "length": 134,
+     "sha256": "19fea4ae574c442fb44cc1f12afa0d41ec88de7317c80f9d1a9d9df7cdea8584"
+    }
+   ],
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "dc6ee3397fac2b58": {
+   "en": "Hall himself entered the Offenhauser-engined car for Bill Mackey in the 1951 Indianapolis 500.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "6485ad3d63d3d518": {
+   "en": "Mackey started 33rd, completed 97 laps and was classified 19th.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/hall.aspx",
+     "offset": 102,
+     "length": 134,
+     "sha256": "19fea4ae574c442fb44cc1f12afa0d41ec88de7317c80f9d1a9d9df7cdea8584"
+    },
+    {
+     "url": "https://www.statsf1.com/en/hall.aspx",
+     "offset": 368,
+     "length": 19,
+     "sha256": "8829a9594e763bffa8a5232d3e9cf581a72a17a8203148c0a0ad0038d98200ff"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "9b6c585330bd5b0d": {
+   "en": "That race was the only world championship start for the Hall constructor.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  }
+ }
+}
