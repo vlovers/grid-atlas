@@ -7,7 +7,8 @@
  *   find <url> <words...>      sentences of a cached source that contain all words
  *   check <circuit>... | --all structure, numbers, EN/UK, F1DB, source tokens; unchanged content is skipped
  *   packet <circuit>           every displayed sentence without a current verdict, with candidate passages
- *   verdicts <circuit> <file>  record an independent checker's verdicts, bound to sentence hashes
+ *   verdicts <circuit> <file> [checker]  record an independent checker's verdicts, bound to sentence hashes
+ *   findings <circuit>...      sentences that need an edit, with the checker's note
  *   merge-sources              fold fetched rows into docs/editorial/circuit-evidence/source-status.json
  *   store [<editorial dir>]    rebuild the reusable fact store index (circuits, constructors, drivers)
  *   batch constructors         tiers and measured gaps of all 187 constructors
@@ -49,8 +50,8 @@ const snapshotPath = url => { const hash = statuses()[sourceId(url)]?.text_sha25
 const snapshot = url => { const path = snapshotPath(url); return path ? readFileSync(path, 'utf8') : null; };
 const corpus = loadCorpus(root);
 const blocksOf = id => corpus.blocks.filter(b => b.circuit_id === id && !b.kind.startsWith('corner'));
-/** Text the production page renders: the dossier plus the short public summary or the legacy history. */
-const shown = id => blocksOf(id).filter(b => b.kind.startsWith('dossier_') || (corpus.legacy.includes(id) ? b.kind.startsWith('legacy_') : b.kind === 'short_summary'));
+/** Text the production page renders: the dossier, plus the legacy history of the five circuits that have one. */
+const shown = id => blocksOf(id).filter(b => b.kind.startsWith('dossier_') || b.kind.startsWith('legacy_'));
 const docsOf = urls => [...new Set(urls)].flatMap(url => { const text = snapshot(url); return text ? [{ source_id: sourceId(url), url, text }] : []; });
 const dataset = new F1dbIndex(archive, ukNameMap(names));
 const verdictsOf = id => existsSync(at(`${VERDICTS}${id}.json`)) ? json(`${VERDICTS}${id}.json`).verdicts : {};
@@ -111,7 +112,7 @@ function checkCircuit(id) {
     if (String(digits.en(b.en)) !== String(digits.uk(b.uk))) errors.push(`${b.block_id}: EN/UK numbers differ: ${digits.en(b.en)} | ${digits.uk(b.uk)}`);
     for (const claim of extractClaims(b)) {
       for (const k of checkCandidate(claim, dataset)) if (k.status === 'conflict') errors.push(`${claim.claim_id}: F1DB conflict: ${k.detail}`);
-      const missing = missingTokens(claim.en.replace(/['’]s\b/g, ''), all).flatMap(m => m.split(/,\s+/)).filter(m => !(/^\d+$/.test(m) && all.includes(m)) && !COMMON.has(m.toLowerCase()) && !all.toLowerCase().includes(m.toLowerCase().replace(/['’]s?$/, '').replaceAll('’', "'")) && !all.toLowerCase().includes(m.toLowerCase().replaceAll("'", '’').replace(/’s?$/, '')));
+      const missing = missingTokens(claim.en.replace(/['’]s\b/g, ''), all).flatMap(m => m.split(/,\s+/)).filter(m => !(/^\d+$/.test(m) && all.includes(m)) && !(m.startsWith('0.') && all.includes(m.slice(1))) && !COMMON.has(m.toLowerCase()) && !all.toLowerCase().includes(m.toLowerCase().replace(/['’]s?$/, '').replaceAll('’', "'")) && !all.toLowerCase().includes(m.toLowerCase().replaceAll("'", '’').replace(/’s?$/, '')));
       if (missing.length) errors.push(`${claim.claim_id}: not in any fetched source or F1DB: ${missing.join(', ')} — "${claim.en}"`);
       const key = claim.en.toLowerCase().replace(/[^a-z0-9 ]/g, '');
       if (seen.has(key)) errors.push(`${claim.claim_id}: repeats ${seen.get(key)}`); else seen.set(key, claim.claim_id);
@@ -133,17 +134,50 @@ function check(ids) {
   process.exitCode = failed ? 1 : 0;
 }
 
+const PACKETS = '.grid-atlas/packets/';
+/** Compact text for one reading: numbered sentences, each with its best passages plus the sentence before and after. */
 function packet(id) {
-  const verdicts = verdictsOf(id), facts = circuits.get(id);
-  const pending = shown(id).flatMap(b => extractClaims(b).map(c => ({ c, b }))).filter(({ c }) => !verdicts[sentenceKey(c)]);
-  return { circuit_id: id, name: facts.name, f1db: { layouts: facts.layouts.map(l => `${l.layout_id} ${l.length_km}km ${l.turns}t ${l.seasons[0]}-${l.seasons.at(-1)}`), races: facts.races.map(r => `${r.date} ${r.winners.join('+')} pole:${(r.pole ?? []).join('+')}`) },
-    sources: [...new Set(pending.flatMap(({ b }) => b.cited_urls))].map((url, i) => ({ n: i, url, text: snapshotPath(url)?.replace(`${root}/`, '') ?? null })),
-    sentences: pending.map(({ c, b }) => ({ key: sentenceKey(c), block: b.block_id, en: c.en, uk: c.uk ?? b.uk,
-      f1db: checkCandidate(c, dataset).map(k => `${k.status}: ${k.detail}`), passages: findPassages(c.en, docsOf(b.cited_urls)).map(p => ({ url: p.url, text: p.text })) })) };
+  const verdicts = verdictsOf(id), facts = circuits.get(id), items = [], out = [`# ${id} — ${facts.name}`, `F1DB layouts: ${facts.layouts.map(l => `${l.length_km}km/${l.turns}t ${l.seasons[0]}-${l.seasons.at(-1)}`).join('; ')}`, `F1DB races (date winner/pole): ${facts.races.map(r => `${r.date} ${r.winners.join('+')}/${(r.pole ?? []).join('+')}`).join('; ')}`];
+  const split = new Map();
+  for (const b of shown(id)) {
+    const docs = docsOf(b.cited_urls.filter(u => !/github\.com\/f1db/.test(u))), printed = new Map(); let head = false;
+    for (const c of extractClaims(b)) {
+      const key = sentenceKey(c); if (verdicts[key]) continue;
+      if (!head) { out.push(`\n## ${b.block_id}`, ...b.cited_urls.map((u, n) => `source ${n + 1}: ${u}${snapshotPath(u) ? '' : ' (no readable text)'}`)); if (!c.uk) out.push(`UK (whole section): ${b.uk}`); head = true; }
+      const passages = docs.flatMap(d => findPassages(c.en, [d])).sort((x, y) => y.score - x.score).slice(0, 3).map(p => {
+        if (!split.has(p.url)) split.set(p.url, normalizeWhitespace(snapshot(p.url)));
+        const text = split.get(p.url), at = Math.max(0, text.indexOf(p.raw)), from = Math.max(0, at - 120);
+        return { url: p.url, quote: normalizeWhitespace(text.slice(from, at + Math.min(p.raw.length, 380) + 120)) }; });
+      items.push({ key, passages });
+      const checks = checkCandidate(c, dataset).filter(x => x.status === 'supported').map(x => x.detail).join(' | ');
+      out.push(`[${items.length}] EN: ${c.en}${c.uk ? `\n    UK: ${c.uk}` : ''}${checks ? `\n    F1DB ok: ${checks}` : ''}`);
+      passages.forEach((p, n) => { const ref = printed.get(p.quote); out.push(`    (${n + 1}) s${b.cited_urls.indexOf(p.url) + 1}: ${ref ? `same as [${ref}]` : p.quote}`); if (!ref) printed.set(p.quote, `${items.length}](${n + 1})`.replace('](', '-').replace(')', '')); });
+    }
+  }
+  save(`${PACKETS}${id}.json`, items);
+  return out.join('\n');
 }
 
-function record(id, file) {
-  const input = JSON.parse(readFileSync(resolve(file), 'utf8')), known = verdictsOf(id);
+/** `3 S 2` = sentence 3 supported by passage 2; `3 S f1db`; `3 S <url> | <exact quote>`; `4 P what is wrong`; optional ` ## UK: note`. */
+function parseVerdicts(id, text) {
+  const items = json(`${PACKETS}${id}.json`), kinds = { S: 'supported', P: 'partial', U: 'unsupported', C: 'contradicted', N: 'source_unavailable' };
+  return text.split('\n').filter(l => /^\d+ /.test(l)).map(line => {
+    const [main, ...extra] = line.split(' ## '), uk = extra.join('; '), [, n, kind, rest = ''] = main.match(/^(\d+) ([SPUCN])\s*(.*)$/) ?? [], item = items[n - 1];
+    if (!item) throw new Error(`cannot read: ${line}`);
+    const v = { key: item.key, verdict: kinds[kind], note: [kind === 'S' ? '' : rest, uk].filter(Boolean).join(' ') || undefined };
+    if (kind !== 'S') return v;
+    if (/^f1db/i.test(rest)) return { ...v, f1db: 'pinned archive row' };
+    if (/^\d+$/.test(rest.trim())) { const p = item.passages[rest - 1]; if (!p) throw new Error(`no passage: ${line}`); return { ...v, url: p.url, quote: p.quote }; }
+    const [url, quote] = rest.split(' | '); return { ...v, url, quote };
+  });
+}
+
+/** Sentences that need an edit: not supported, or with a note on the Ukrainian. */
+const findings = ids => ids.flatMap(id => { const v = verdictsOf(id); return shown(id).flatMap(b => extractClaims(b).filter(c => { const x = v[sentenceKey(c)]; return x && (x.verdict !== 'supported' || /UK:/.test(x.note ?? '')); })
+  .map(c => `${b.block_id} [${v[sentenceKey(c)].verdict}]\n  EN: ${c.en}\n  UK: ${c.uk ?? b.uk}\n  NOTE: ${v[sentenceKey(c)].note}`)); }).join('\n');
+
+function record(id, file, checker) {
+  const raw = readFileSync(resolve(file), 'utf8'), input = raw.startsWith('{') ? JSON.parse(raw) : { checker, verdicts: parseVerdicts(id, raw) }, known = verdictsOf(id);
   const current = new Map(shown(id).flatMap(extractClaims).map(c => [sentenceKey(c), c]));
   const allowed = new Set(['supported', 'partial', 'unsupported', 'contradicted', 'source_unavailable']);
   if (!input.checker) throw new Error('checker is required');
@@ -234,8 +268,9 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'find') { const text = snapshot(args[0]); if (!text) throw new Error('fetch the source first');
     console.log(normalizeWhitespace(text).split(/(?<=[.!?])\s+/).filter(s => args.slice(1).every(w => s.toLowerCase().includes(w.toLowerCase()))).slice(0, 12).map(s => s.slice(0, 600)).join('\n---\n') || 'no match'); }
   else if (command === 'check') check(args[0] === '--all' ? [...circuits.keys()] : args);
-  else if (command === 'packet') console.log(JSON.stringify(packet(args[0]), null, 1));
-  else if (command === 'verdicts') record(args[0], args[1]);
+  else if (command === 'packet') console.log(args.map(packet).join('\n\n'));
+  else if (command === 'verdicts') record(...args);
+  else if (command === 'findings') console.log(findings(args));
   else if (command === 'merge-sources') { save(STATUS, Object.fromEntries(Object.entries(statuses()).sort(([a], [b]) => a.localeCompare(b)))); console.log('merged'); }
   else if (command === 'store') store(args);
   else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' ? matrix() : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }

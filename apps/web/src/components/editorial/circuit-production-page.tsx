@@ -17,7 +17,7 @@ import { CircuitReviewedArticle } from '@/components/editorial/circuit-reviewed-
 import { catalogueParams, pageHref, type CatalogueParams } from '@/lib/catalogue';
 import styles from '@/app/[locale]/circuits/[id]/circuit.module.css';
 import { circuitReaderDescription } from './circuit-reader-cohort';
-import { CircuitBiography, CircuitMoments, AutomatedVerificationNote } from './circuit-narrative';
+import { CircuitBiography, CircuitMoments, AutomatedVerificationNote, hasLegacyCircuitHistory } from './circuit-narrative';
 import { CircuitDossierSections, hasPublishedCircuitDossier } from './circuit-dossier-sections';
 import { CircuitResultStatistics } from './circuit-result-statistics';
 
@@ -52,6 +52,8 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
   const publication = await readCircuitPublication(circuit.external_id, layouts, readerEvents);
   const approvedPhoto = selectMediaCollection(publication, { type: 'circuit', id: circuit.external_id })[0];
   const circuitPath = `/circuits/${id}`;
+  // A checked dossier replaces the older one-paragraph teaser instead of repeating it.
+  const dossierOnly = hasPublishedCircuitDossier(circuit.external_id) && !hasLegacyCircuitHistory(circuit.external_id);
   return <><SeoBreadcrumbs locale={locale} crumbs={crumbs.map((crumb, index) => index === crumbs.length - 1 ? { ...crumb, path: pageHref(circuitPath, page) } : crumb)} description={circuitReaderDescription(circuit.name, locale)} /><section className={`page ${styles.dossier}`} data-testid="circuit-dossier">
     <EditorialHero title={circuit.name} eyebrow={uk ? 'ТРАСА / ІСТОРІЯ ФОРМУЛИ-1' : 'THE CIRCUIT / FORMULA 1 HISTORY'}
       context={<><span>{identities[0]?.fields.country}</span><span>{circuit.first_season ?? '—'}–{circuit.last_season ?? '—'}</span></>}
@@ -61,7 +63,7 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
     <SourceAttribution locale={lang} />
     <EditorialTabs label={uk ? 'Розділи траси' : 'Circuit sections'} items={[
       { id: 'circuit-biography', label: uk ? 'Історія траси' : 'Circuit history' },
-      ...(!publishedArticle ? [{ id: 'circuit-moments', label: uk ? 'Події та джерела' : 'Events & sources' }] : []),
+      ...(!publishedArticle && !dossierOnly ? [{ id: 'circuit-moments', label: uk ? 'Події та джерела' : 'Events & sources' }] : []),
       ...(publishedArticle ? [{ id: 'circuit-reviewed-article', label: uk ? 'Редакційна стаття' : 'Editorial article' }] : []),
       { id: 'circuit-race-journey', label: uk ? 'Гонки різних епох' : 'Races across eras' },
       { id: 'circuit-corners', label: uk ? 'Назви поворотів' : 'Corner names' },
@@ -72,8 +74,10 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
       { id: 'circuit-sources', label: uk ? 'Джерела й межі' : 'Sources & limits' },
     ]} />
     <section id="circuit-biography" tabIndex={-1}>
-      {!publishedArticle && <CircuitBiography circuitId={circuit.external_id} locale={lang} allowExpandedEdition={false} />}
-      {!publishedArticle && <CircuitDossierSections circuitId={circuit.external_id} locale={lang} />}
+      {!publishedArticle && !dossierOnly && <CircuitBiography circuitId={circuit.external_id} locale={lang} allowExpandedEdition={false} />}
+      {!publishedArticle && (dossierOnly
+        ? <div data-testid="circuit-biography"><h2>{uk ? 'Історія траси' : 'Circuit history'}</h2><CircuitDossierSections circuitId={circuit.external_id} locale={lang} /></div>
+        : <CircuitDossierSections circuitId={circuit.external_id} locale={lang} />)}
       {!publishedArticle && hasPublishedCircuitDossier(circuit.external_id) && <AutomatedVerificationNote locale={lang} />}
       <CircuitRecordIntroduction model={reading} name={circuit.name} locale={lang} />
       {identities[0] && <details open><summary>{uk ? 'Ідентичність у джерелі' : 'Identity in the source'}</summary><IdentityFacts identity={identities[0]} locale={lang} /></details>}
@@ -90,7 +94,7 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
           ? (uk ? 'Історичне досьє доступне після автоматизованої перевірки джерел і даних F1DB.' : 'The historical dossier is available following automated source and F1DB verification.')
           : (uk ? 'Опублікованої редакційної статті ще немає. Нижче наведено архівні відомості.' : 'A published editorial article is not available yet. Explore the archive records below.')}
     </p>}
-    {!publishedArticle && <section id="circuit-moments" tabIndex={-1}><CircuitMoments circuitId={circuit.external_id} locale={lang} history={history} allowExpandedEdition={false} /></section>}
+    {!publishedArticle && !dossierOnly && <section id="circuit-moments" tabIndex={-1}><CircuitMoments circuitId={circuit.external_id} locale={lang} history={history} allowExpandedEdition={false} /></section>}
     <CircuitReadingJourney model={reading} circuitId={id} name={circuit.name} locale={lang} />
     <section id="circuit-corners" tabIndex={-1} className={styles.cornerStatus} data-testid="circuit-corner-status">
       <h2>{uk ? 'Назви, які потребують своєї епохи' : 'Names need their own era'}</h2>

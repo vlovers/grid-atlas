@@ -8,6 +8,7 @@ import { CircuitDossierSections } from './circuit-dossier-sections';
 import styles from './circuit-history-stories.module.css';
 
 export const circuitNarratives = candidateCircuitNarratives;
+export const hasLegacyCircuitHistory = (id: string) => Boolean(legacyCircuitHistory[id]);
 export const hasPublicCircuitMoments = (id: string) => Boolean(legacyCircuitHistory[id]) || isCircuitEditionApproved(id) || Boolean(getPublicCircuitStory(id));
 type Locale = 'en' | 'uk';
 type Race = { race_id: string; season_year: number; race_name: string; race_date: string | null;

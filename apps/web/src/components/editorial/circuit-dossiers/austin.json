@@ -1,87 +1,211 @@
 {
- "schema_version": 1,
- "review_status": "independent_review_pending",
- "circuit_id": "austin",
- "writer": "research-batch-1",
- "written_at": "2026-11-21",
- "sections": [
-  {
-   "id": "austin:defining_moment:2012",
-   "kind": "defining_moment",
-   "year": 2012,
-   "title": {
-    "en": "Hamilton passes Vettel on the first race at Austin",
-    "uk": "Гамільтон обганяє Феттеля в першій гонці в Остіні"
-   },
-   "text": {
-    "en": "The first United States Grand Prix at Circuit of the Americas, in 2012, was decided by one pass. Lewis Hamilton spent much of the race chasing Sebastian Vettel and struggled in the flowing corners. On lap 42 Vettel caught the HRT of Narain Karthikeyan, Hamilton followed him out of a corner into the DRS zone, and moved ahead despite Vettel weaving. Hamilton won for McLaren, with Vettel second and Fernando Alonso third, almost 40 seconds behind the winner. The race returned Formula 1 to the United States after the 2007 race, and the pass gave the new circuit an immediate talking point.",
-    "uk": "Перше Гран-прі США на Circuit of the Americas у 2012 році вирішив один обгін. Льюїс Гамільтон більшу частину перегонів переслідував Себастьяна Феттеля й мав труднощі в плавних поворотах. На 42-му колі Феттель наздогнав HRT Нарайна Картікеяна, Гамільтон вийшов слідом за ним із повороту в зону DRS і випередив суперника, хоча Феттель маневрував. Гамільтон переміг за McLaren, Феттель фінішував другим, а Фернандо Алонсо — третім, майже на 40 секунд позаду переможця. Перегони повернули Формулу 1 до США після гонки 2007 року, а обгін одразу дав новій трасі тему для розмов."
-   },
-   "sources": [
+  "schema_version": 1,
+  "review_status": "independent_review_pending",
+  "circuit_id": "austin",
+  "writer": "research-batch-1",
+  "written_at": "2026-11-21",
+  "sections": [
     {
-     "url": "https://www.racefans.net/2012/11/18/2012-united-states-grand-prix-report/",
-     "publisher": "RaceFans",
-     "locator": "report intro paras 1-3 and 'Hamilton versus Vettel' section; closing note on 'recently-completed' circuit and last US GP in 2007"
+      "id": "austin:origins:1",
+      "kind": "origins",
+      "year": null,
+      "title": {
+        "en": "A circuit built for Formula 1",
+        "uk": "Траса, збудована для Формули 1"
+      },
+      "text": {
+        "en": "Circuit of the Americas was conceived by promoter Tavo Hellmund and motorcycle world champion Kevin Schwantz, with race-circuit architect Hermann Tilke helping to design it. Formula 1 announced a 10-year deal with Hellmund's company in May 2010, and Red McCombs and Bobby Epstein came in as financial backers. Epstein controlled 647 acres in southeast Travis County that had been due to become a housing development, and that land became the core of the circuit. The name reflects its intended role as the nearest Grand Prix facility for much of South and Central America. Work began in December 2010, but in November 2011 construction was halted in a contract dispute between Formula 1, the race promoters and the developers. Hellmund later sued his partners, and in June 2012 he left the project under an out-of-court settlement. The FIA gave the circuit its final approval in September 2012, about sixty days before the first race.",
+        "uk": "Circuit of the Americas задумали промоутер Таво Геллмунд і чемпіон світу з мотоперегонів Кевін Швантц, а проєктувати трасу допомагав архітектор автодромів Герман Тільке. У травні 2010 року Формула 1 оголосила про 10-річну угоду з компанією Геллмунда, а фінансовими партнерами стали Ред Маккомбс і Боббі Епштейн. Епштейн контролював 647 акрів на південному сході округу Тревіс, де планували житлову забудову, і саме ця земля стала основою автодрому. Назва відбиває задуману роль траси як найближчої арени Гран-прі для значної частини Південної та Центральної Америки. Роботи почалися в грудні 2010 року, але в листопаді 2011 року будівництво зупинили через контрактну суперечку між Формулою 1, промоутерами гонки та забудовниками. Згодом Геллмунд подав до суду на партнерів, а в червні 2012 року залишив проєкт за позасудовою угодою. FIA остаточно схвалила трасу у вересні 2012 року, приблизно за шістдесят днів до першої гонки."
+      },
+      "sources": [
+        {
+          "url": "https://www.iracing.com/tracks/circuit-of-the-americas/",
+          "publisher": "iracing.com",
+          "locator": "Conception, Tilke, McCombs, construction start, FIA final approval"
+        },
+        {
+          "url": "https://www.austinchronicle.com/news/hellmund-agrees-to-settle-f1-suit-11754849/",
+          "publisher": "Austin Chronicle",
+          "locator": "Land, lawsuit, settlement, timeline of the May 2010 deal"
+        },
+        {
+          "url": "https://www.austinchronicle.com/news/2011-12-02/f1-friction-squealing-brakes",
+          "publisher": "Austin Chronicle",
+          "locator": "Meaning of the name"
+        },
+        {
+          "url": "https://www.foxsports.com/stories/nascar/austin-track-development-on-hold",
+          "publisher": "FOX Sports",
+          "locator": "Construction halted, November 2011"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "austin:formula1_history:1",
+      "kind": "formula1_history",
+      "year": null,
+      "title": {
+        "en": "What the lap asks",
+        "uk": "Чого вимагає коло"
+      },
+      "text": {
+        "en": "The lap runs counter-clockwise and opens with a climb of 133 feet to Turn 1, a tight hairpin at the crest. The track then drops into a series of fast, sweeping corners, with Turns 3 to 6 resembling Silverstone's Maggotts and Becketts or the S Curves at Suzuka. Another hairpin leads onto a straight of about 1 km. A sequence of multi-apex corners in a stadium-like section follows, and Turns 12 to 15 recall the stadium section at Hockenheim. The wide uphill run into Turn 1 has provided overtaking action.",
+        "uk": "Коло проходять проти годинникової стрілки, і починається воно з підйому на 133 фути до 1-го повороту — крутої шпильки на вершині. Далі траса спускається в серію швидких плавних віражів, а повороти 3–6 нагадують Maggotts і Becketts у Сільверстоуні чи S-подібні повороти Судзуки. Ще одна шпилька виводить на пряму довжиною близько 1 км. За нею йде низка поворотів із кількома апексами в секції, схожій на стадіон, а повороти 12–15 перегукуються зі стадіонною частиною Гоккенгайма. Широкий підйом до 1-го повороту давав нагоди для обгонів."
+      },
+      "sources": [
+        {
+          "url": "https://www.iracing.com/tracks/circuit-of-the-americas/",
+          "publisher": "iracing.com",
+          "locator": "Layout description"
+        },
+        {
+          "url": "https://www.formula1.com/en/information/united-states-circuit-of-the-americas-austin.5RpZ6us0a3FoaoRxTMpbxI",
+          "publisher": "formula1.com",
+          "locator": "What's the circuit like?"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "austin:defining_moment:2012",
+      "kind": "defining_moment",
+      "year": 2012,
+      "title": {
+        "en": "Hamilton passes Vettel on the first race at Austin",
+        "uk": "Гамільтон обганяє Феттеля в першій гонці в Остіні"
+      },
+      "text": {
+        "en": "The first United States Grand Prix at Circuit of the Americas, in 2012, was decided by one pass. Lewis Hamilton spent much of the race chasing Sebastian Vettel and struggled in the flowing corners. On lap 42 Vettel caught the HRT of Narain Karthikeyan, Hamilton followed him out of a corner into the DRS zone, and moved ahead despite Vettel weaving. Hamilton won for McLaren, with Vettel second and Fernando Alonso third, almost 40 seconds behind the winner. The race returned Formula 1 to the United States after the 2007 race, and the pass gave the new circuit an immediate talking point.",
+        "uk": "Перше Гран-прі США на Circuit of the Americas у 2012 році вирішив один обгін. Льюїс Гамільтон більшу частину перегонів переслідував Себастьяна Феттеля й мав труднощі в плавних поворотах. На 42-му колі Феттель наздогнав HRT Нарайна Картікеяна, Гамільтон вийшов слідом за ним із повороту в зону DRS і випередив суперника, хоча Феттель маневрував. Гамільтон переміг за McLaren, Феттель фінішував другим, а Фернандо Алонсо — третім, майже на 40 секунд позаду переможця. Перегони повернули Формулу 1 до США після гонки 2007 року, а обгін одразу дав новій трасі тему для розмов."
+      },
+      "sources": [
+        {
+          "url": "https://www.racefans.net/2012/11/18/2012-united-states-grand-prix-report/",
+          "publisher": "RaceFans",
+          "locator": "report intro paras 1-3 and 'Hamilton versus Vettel' section; closing note on 'recently-completed' circuit and last US GP in 2007"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "austin:defining_moment:2015",
+      "kind": "defining_moment",
+      "year": 2015,
+      "title": {
+        "en": "A title won after the storm",
+        "uk": "Титул після бурі"
+      },
+      "text": {
+        "en": "Rain linked to Hurricane Patricia swamped the 2015 weekend: final practice was cancelled, qualifying moved to Sunday and Q3 was never run. In the race Nico Rosberg led Lewis Hamilton late on, but on lap 48 he went off line at the exit of Turn 12 and Hamilton went through. Hamilton won ahead of Rosberg and Sebastian Vettel and secured his third world championship. The weekend hurt the promoters badly, with Epstein calling it financially devastating.",
+        "uk": "Дощі, пов'язані з ураганом «Патрисія», залили вікенд 2015 року: останню практику скасували, кваліфікацію перенесли на неділю, а Q3 так і не провели. У гонці Ніко Росберг наприкінці випереджав Льюїса Гамільтона, але на 48-му колі на виході з 12-го повороту зійшов з оптимальної траєкторії, і Гамільтон прорвався вперед. Гамільтон переміг, випередивши Росберга й Себастьяна Феттеля, і здобув свій третій титул чемпіона світу. Вікенд боляче вдарив по організаторах: Епштейн назвав його фінансово руйнівним."
+      },
+      "sources": [
+        {
+          "url": "https://www.fia.com/news/hamilton-seals-third-world-title-us-grand-prix-victory",
+          "publisher": "FIA",
+          "locator": "Race account, lap 48 and title"
+        },
+        {
+          "url": "https://www.planetf1.com/features/2015-us-grand-prix-almost-killed-cota",
+          "publisher": "PlanetF1",
+          "locator": "Hurricane Patricia, cancelled practice, Epstein quote"
+        },
+        {
+          "url": "https://www.formula1.com/en/latest/article/rosberg-on-pole-in-austin-after-rain-curtailed-qualifying.74wg9TQFZCQWoRXPzlYAlm",
+          "publisher": "formula1.com",
+          "locator": "Qualifying on Sunday, Q3 cancelled"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "austin:defining_moment:2018",
+      "kind": "defining_moment",
+      "year": 2018,
+      "title": {
+        "en": "Raikkonen ends a 113-race wait for a win",
+        "uk": "Райкконен завершує очікування перемоги тривалістю 113 гонок"
+      },
+      "text": {
+        "en": "At Austin in 2018 Kimi Raikkonen won for Ferrari after starting second, finishing 1.281 seconds ahead of Max Verstappen, who had started 18th. Lewis Hamilton took third, 2.342 seconds behind, and so did not clinch the drivers' title: it moved on to Mexico with Hamilton 70 points clear. The FIA's report counts the win as coming after 113 races without a victory and recalls that his previous win was the 2013 Australian Grand Prix.",
+        "uk": "В Остіні 2018 року Кімі Райкконен виграв за Ferrari, стартувавши другим, і фінішував на 1,281 секунди попереду Макса Ферстаппена, який стартував з 18-ї позиції. Льюїс Гамільтон став третім, на 2,342 секунди позаду, тож не забезпечив собі титул: боротьба перейшла до Мексики, де Гамільтон мав перевагу в 70 очок. У звіті FIA ця перемога прийшла після 113 гонок без виграшу, а попередня була в Гран-прі Австралії 2013 року."
+      },
+      "sources": [
+        {
+          "url": "https://api.fia.com/news/raikkonen-wins-austin-ahead-verstappen-hamilton-title-fight-goes-mexico",
+          "publisher": "FIA",
+          "locator": "lead and paras 2, 4, 14, 15, 18; results table margins"
+        }
+      ],
+      "review_status": "independent_review_pending"
+    },
+    {
+      "id": "austin:legacy_present_day:1",
+      "kind": "legacy_present_day",
+      "year": null,
+      "title": {
+        "en": "Survival and repairs",
+        "uk": "Виживання і ремонт"
+      },
+      "text": {
+        "en": "The race's future was in doubt after 2015, when Texas also moved to cut the state money that paid the sanctioning fee from $25 million to $19.5 million. The 2016 Grand Prix was confirmed only in March of that year, and the circuit introduced a rain refund policy to win back spectators. The ground itself has been a second problem: the track sits on soft soil, and water erosion has repeatedly spoiled the smoothness of the surface. After complaints from MotoGP riders, the circuit repaved Turns 2 to 10 and 12 to 16 ahead of the 2022 season and built a concrete pad to reinforce the areas at Turns 2 and 10. Besides Formula 1, the venue has hosted motorcycle, touring car and sports car races.",
+        "uk": "Після 2015 року майбутнє гонки опинилося під питанням, адже влада Техасу ще й вирішила урізати кошти штату на ліцензійний внесок із 25 до 19,5 мільйона доларів. Гран-прі 2016 року підтвердили лише в березні того ж року, а автодром запровадив повернення грошей на випадок дощу, щоб повернути глядачів. Другою проблемою став сам ґрунт: траса лежить на м'якій землі, і водна ерозія раз у раз псувала рівність покриття. Після скарг гонщиків MotoGP автодром перед сезоном 2022 року заново заасфальтував повороти 2–10 і 12–16 та спорудив бетонну основу для зміцнення ділянок у 2-му та 10-му поворотах. Окрім Формули 1, тут проводили мотоциклетні, кузовні та спортпрототипні гонки."
+      },
+      "sources": [
+        {
+          "url": "https://www.planetf1.com/features/2015-us-grand-prix-almost-killed-cota",
+          "publisher": "PlanetF1",
+          "locator": "Funding cut, March 2016 confirmation, refund policy"
+        },
+        {
+          "url": "https://the-race.com/motogp/cota-fixing-bumps-after-f1-and-motogp-controversy",
+          "publisher": "The Race",
+          "locator": "Soft soil, water erosion, 2022 resurfacing"
+        },
+        {
+          "url": "https://www.iracing.com/tracks/circuit-of-the-americas/",
+          "publisher": "iracing.com",
+          "locator": "Other series hosted"
+        }
+      ],
+      "review_status": "independent_review_pending"
     }
-   ],
-   "review_status": "independent_review_pending"
+  ],
+  "layout_timeline": [],
+  "corner_names": [],
+  "corners_without_established_name": {
+    "layout_id": "austin-1",
+    "turns": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
   },
-  {
-   "id": "austin:defining_moment:2018",
-   "kind": "defining_moment",
-   "year": 2018,
-   "title": {
-    "en": "Raikkonen ends a 113-race wait for a win",
-    "uk": "Райкконен завершує очікування перемоги тривалістю 113 гонок"
-   },
-   "text": {
-    "en": "At Austin in 2018 Kimi Raikkonen won for Ferrari after starting second, finishing 1.281 seconds ahead of Max Verstappen, who had started 18th. Lewis Hamilton took third, 2.342 seconds behind, and so did not clinch the drivers' title: it moved on to Mexico with Hamilton 70 points clear. The FIA's report counts the win as coming after 113 races without a victory and recalls that his previous win was the 2013 Australian Grand Prix.",
-    "uk": "В Остіні 2018 року Кімі Райкконен виграв за Ferrari, стартувавши другим, і фінішував на 1,281 секунди попереду Макса Ферстаппена, який стартував з 18-ї позиції. Льюїс Гамільтон став третім, на 2,342 секунди позаду, тож не забезпечив собі титул: боротьба перейшла до Мексики, де Гамільтон мав перевагу в 70 очок. У звіті FIA ця перемога прийшла після 113 гонок без виграшу, а попередня була в Гран-прі Австралії 2013 року."
-   },
-   "sources": [
-    {
-     "url": "https://api.fia.com/news/raikkonen-wins-austin-ahead-verstappen-hamilton-title-fight-goes-mexico",
-     "publisher": "FIA",
-     "locator": "lead and paras 2, 4, 14, 15, 18; results table margins"
-    }
-   ],
-   "review_status": "independent_review_pending"
-  }
- ],
- "layout_timeline": [],
- "corner_names": [],
- "corners_without_established_name": {
-  "layout_id": "austin-1",
-  "turns": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8,
-   9,
-   10,
-   11,
-   12,
-   13,
-   14,
-   15,
-   16,
-   17,
-   18,
-   19,
-   20
+  "inconsistencies": [],
+  "limitations": [
+    "Corner names: the fetched Formula 1 circuit guide only describes corners ('the uphill Turn 1', Turns 13-15 as an odd complex, Turn 19, Turn 20) without formal names. The NASCAR and Asetek guides returned 403. Widely used labels such as 'the Esses' (Turns 3-6) were seen only in search snippets and so are not accepted.",
+    "Existing prose says Hamilton passed Vettel 'into Turn 12'; RaceFans only says Hamilton followed Vettel 'out of turn nine into the DRS zone'. The turn number of the pass was not independently verified, and the new text avoids it.",
+    "Existing prose that Hamilton 'had already passed Mark Webber' was not verified (RaceFans mentions Webber retiring on lap 17).",
+    "2026 race has no F1DB winner (blank); not discussed.",
+    "Ukrainian transliterations Картікеян (Narain Karthikeyan) is not in the approved name table.",
+    "Imagery not assessed."
   ]
- },
- "inconsistencies": [],
- "limitations": [
-  "Corner names: the fetched Formula 1 circuit guide only describes corners ('the uphill Turn 1', Turns 13-15 as an odd complex, Turn 19, Turn 20) without formal names. The NASCAR and Asetek guides returned 403. Widely used labels such as 'the Esses' (Turns 3-6) were seen only in search snippets and so are not accepted.",
-  "Existing prose says Hamilton passed Vettel 'into Turn 12'; RaceFans only says Hamilton followed Vettel 'out of turn nine into the DRS zone'. The turn number of the pass was not independently verified, and the new text avoids it.",
-  "Existing prose that Hamilton 'had already passed Mark Webber' was not verified (RaceFans mentions Webber retiring on lap 17).",
-  "2026 race has no F1DB winner (blank); not discussed.",
-  "Ukrainian transliterations Картікеян (Narain Karthikeyan) is not in the approved name table.",
-  "Imagery not assessed."
- ]
 }
