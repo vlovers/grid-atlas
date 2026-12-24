@@ -39,7 +39,7 @@ for (const locale of ['en', 'uk'] as const) {
       await expect(selected).toContainText(String(record.year));
       const story = publicStories.find((row: { id: string }) => row.id === record.circuit_id);
       const candidate = expanded.find((row: { circuit_id: string }) => row.circuit_id === record.circuit_id);
-      await expect(page.getByTestId('circuit-biography')).toContainText(story.description[locale]);
+      await expect(page.getByTestId('circuit-biography')).toContainText(JSON.parse(readFileSync(`${editorial}circuit-dossiers/${record.circuit_id}.json`, 'utf8')).sections[0].text[locale]);
       // New source-backed drafts remain private until real independent approval.
       if (candidate.biography.text[locale] !== story.description[locale]) await expect(page.locator('body')).not.toContainText(candidate.biography.text[locale]);
       for (const moment of candidate.moments) if (moment.text[locale] !== story.description[locale]) await expect(page.locator('body')).not.toContainText(moment.text[locale]);

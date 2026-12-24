@@ -6,7 +6,7 @@ const narrative = readFileSync(new URL('../apps/web/src/components/editorial/cir
 const stories = readFileSync(new URL('../apps/web/src/components/editorial/circuit-public-moments.ts', import.meta.url), 'utf8');
 
 test('unapproved circuit history renders only the existing public bilingual summary', () => {
-  assert.match(narrative, /const previous = getPublicCircuitStory\(circuitId\)/);
+  assert.match(narrative, /const previous = approved && hasPublishedCircuitDossier\(circuitId\) \? undefined : getPublicCircuitStory\(circuitId\)/);
   assert.match(narrative, /const biography = approved \? candidate\?\.biography/);
   assert.match(narrative, /previous \? <><h3>\{previous\.title\[locale\]\}<\/h3>/);
   assert.match(narrative, /<p>\{previous\.description\[locale\]\}<\/p>/);

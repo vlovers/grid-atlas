@@ -1,0 +1,774 @@
+{
+ "circuit_id": "monaco",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "de8d9fafe970eb29": {
+   "en": "The Monaco Grand Prix began in 1929, long before the Formula 1 World Championship.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/racing/2023/monaco",
+    "offset": 1021,
+    "length": 74,
+    "sha256": "25e61508f8f3fdf122e540189eb133e06799195464e6d85cc29d7a9e2addc61c"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "bd64baea60231661": {
+   "en": "Its narrow streets reward precision and punish small mistakes.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/racing/2023/monaco",
+    "offset": 1645,
+    "length": 30,
+    "sha256": "1848c4e144d6f936a620909c5e3573cac48e7eb44e552fc74f00347daa6d1a37"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "86ba1065e7d97549": {
+   "en": "Formula 1 records no passing moves at the 2003 Grand Prix — a striking example of how difficult overtaking can be on these streets.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/racing/2023/monaco",
+    "offset": 1557,
+    "length": 364,
+    "sha256": "2ccfddec1a66854587429c564c22c466ece152f6f49ff67d3d6e3b3e43748cba"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "a06e681aaf4c60d0": {
+   "en": "Racing on the streets of Monaco began in 1929, when Antony Noghès organised a race with members of the Automobile Club de Monaco.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/racing/2023/monaco",
+    "offset": 901,
+    "length": 435,
+    "sha256": "a59a1bbe3523f01a3527b386cf01ae58569c9fd45841f1627c4fc2083d1414f8"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "0bae0f291c4d061a": {
+   "en": "Motor Sport's layout history describes the original circuit as having 12 corners, starting on Boulevard Albert I and turning right at Sainte Dévote, and running through the Beau Rivage, Massenet, Casino Square and Mirabeau sections to a Station Hairpin, Portier, the Tir-aux-Pigeons tunnel, the Chicane du Port, Tabac and a Gasworks hairpin.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 1486,
+    "length": 484,
+    "sha256": "a1bd1c2103b1189935cc5b5b6d76390a02e0f3086c0758e226c9293a13aca235"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "dadc5d06f09ee773": {
+   "en": "The Grand Prix was therefore long established before the Formula 1 World Championship began in 1950.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/racing/2023/monaco",
+    "offset": 1097,
+    "length": 370,
+    "sha256": "36b0dcf2bc292b5a27c8487fcc736030d31c157d349fe2ac93f695a16f51aa59"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "2def9228e05a6ffd": {
+   "en": "The same Noghès is later honoured by the name of the final corner of the modern lap.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 290,
+    "length": 473,
+    "sha256": "9cb68120e6b3256f5e56b11f14e733a38f95ddeb2e8c648890d270a864e6acb7"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "5c08d44376028499": {
+   "en": "Monaco was on the calendar in 1950, the first year of the World Championship, and Formula 1 says it has stayed there since 1955.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/racing/2023/monaco",
+    "offset": 1097,
+    "length": 370,
+    "sha256": "36b0dcf2bc292b5a27c8487fcc736030d31c157d349fe2ac93f695a16f51aa59"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "9295c83112f769e7": {
+   "en": "The streets are very narrow, which makes passing difficult: Formula 1 records no passing moves at all in 2003.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/racing/2023/monaco",
+    "offset": 1557,
+    "length": 364,
+    "sha256": "2ccfddec1a66854587429c564c22c466ece152f6f49ff67d3d6e3b3e43748cba"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "61e4f1581c16f529": {
+   "en": "Monaco remains an active Formula 1 venue: the F1DB brief records a Monaco Grand Prix in 2026, its most recent season, won by Kimi Antonelli.",
+   "verdict": "supported",
+   "f1db": "pinned archive row",
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "6b6ca78bd26304d0": {
+   "en": "It has kept the character of the 1929 route while being altered at its edges: a harbour section rebuilt in 1986, a new pit complex that now returns cars to the track at the exit of Sainte Dévote, and a reprofiled swimming pool section and Tabac in 2015.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 4841,
+    "length": 152,
+    "sha256": "ef41ee676063b0c449f5fd250c7a363894f6de221b144b692a85f360f1a212dc"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "060425c371d214fb": {
+   "en": "The final corner still carries the name of Antony Noghès, who organised the first race.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX",
+    "offset": 7292,
+    "length": 410,
+    "sha256": "77a9fea00d61c47fddbbebac4726674596a9bef764892cebd95037685ca548c8"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "f6ce6e6c8c187716": {
+   "en": "Motor Sport's history describes its sections as Sainte Dévote, Beau Rivage, Massenet, Casino Square, the Mirabeau corners, the Station Hairpin, Portier, the Tir-aux-Pigeons tunnel, the Chicane du Port, Tabac and a Gasworks hairpin.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 1486,
+    "length": 484,
+    "sha256": "a1bd1c2103b1189935cc5b5b6d76390a02e0f3086c0758e226c9293a13aca235"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "8ae6184673919d11": {
+   "en": "The start-finish line was briefly moved opposite the harbour and returned to its original position in 1963.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 2747,
+    "length": 363,
+    "sha256": "8243973b8d0e5426c03dd918d3205127d8775bdf472450fa916df2afdf53ee10"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "86e02ed73efca3b3": {
+   "en": "The construction of the Rainier III Nautical Stadium swimming pool in 1973 drastically altered the track.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+    "offset": 3507,
+    "length": 402,
+    "sha256": "335050e7fefc49dfc1c4bd8b706da23901a51f4eaaa1fa77c6b9a6cb9b2433b0"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "23643cfb1fd78efd": {
+   "en": "The Gasworks hairpin was removed, four corners were added around the pool and La Rascasse replaced the old end of the lap.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+    "offset": 3671,
+    "length": 343,
+    "sha256": "6882d568e5f4234db6d077588579e43ae3baaff418d68ae75f24aed7ee5bd8c8"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "9def8674d3fa4008": {
+   "en": "In 1976 Sainte Dévote, previously a faster right-hander, was tightened.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+    "offset": 646,
+    "length": 305,
+    "sha256": "a6cd24f1bdc5e8e55b089137c3ee7862defa8373a988c13ea5d4db9e8b0fad68"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "7a55b33ef8d77b05": {
+   "en": "For 1986 a new concrete section extending over the harbour created the Nouvelle Chicane, turning the fast Chicane du Port into a slower complex of corners.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 3686,
+    "length": 514,
+    "sha256": "8d644a9e4fd2093a1815bb5051e962c24a42ffbe17b12dc7ef7e0187d9bdcd29"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "dfc9e7292888b4ea": {
+   "en": "Motor Sport also reports a later pit-exit arrangement that rejoins at the exit of Sainte Dévote, and a 2015 move of Tabac closer to the harbour side with a reprofiled swimming pool section.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 4894,
+    "length": 345,
+    "sha256": "897317b3f09f6076faadad25d3958bc5d2c80d8fbeabc15d468aa5b3ebfa51b5"
+   },
+   "checker": "sonnet-checker-c7",
+   "checked_on": "2026-12-24"
+  },
+  "8f81f3a662f197a8": {
+   "en": "Antony Noghès organised Monaco’s first Grand Prix, establishing a street-racing tradition older than the World Championship.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/racing/2023/monaco",
+    "offset": 901,
+    "length": 435,
+    "sha256": "a59a1bbe3523f01a3527b386cf01ae58569c9fd45841f1627c4fc2083d1414f8"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "1ec7bd71ed45521f": {
+   "en": "Antony Noghès, born in 1890, was a civil servant in charge of tobacco distribution in the principality who had already helped to create the Monte Carlo Rally, first held in 1911.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/who-was-antony-noghes-all-you-need-to-know-about-the-monaco-gp-creator",
+    "offset": 270,
+    "length": 397,
+    "sha256": "b24dcd4ce26e15cc168caba662a0b71295afece3c6c7846f4b813763b808c0c8"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "b6677cfa2b27ef63": {
+   "en": "Rally competitors set out from points all around Europe and drove to the principality in January, which advertised its mild winter climate.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/who-was-antony-noghes-all-you-need-to-know-about-the-monaco-gp-creator",
+    "offset": 3329,
+    "length": 423,
+    "sha256": "1e5cede8c2677430d256e59a301348092905a8281812f706f53426c440bb1737"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "c3d72577be017ba0": {
+   "en": "His idea of a race around the narrow streets met not only opposition but derision.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/features/joe-saward/historical-how-monaco-got-a-grand-prix.html",
+    "offset": 443,
+    "length": 129,
+    "sha256": "a6943c68f1fb4b1420f4c9fc59dc137ce37c511eb84a7df56b86a42fc1225848"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "4492b20f2fb7069d": {
+   "en": "Noghès argued that a race would attract tourists and benefit the hotel owners and the famous casino, and he convinced Prince Louis II that it would be a boost for the principality.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/features/joe-saward/historical-how-monaco-got-a-grand-prix.html",
+    "offset": 908,
+    "length": 428,
+    "sha256": "dca8924bce5003c8679a34af727df1807fb5d14d2682e4c370f6f0e20778a783"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "75fc2269c889a6eb": {
+   "en": "He then had to persuade the sport's international federation in Paris to sanction the event and secured financial backing from the Société des Bains de Mer, the owners of the casino.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/features/joe-saward/historical-how-monaco-got-a-grand-prix.html",
+    "offset": 1326,
+    "length": 406,
+    "sha256": "5b68096865519442d6d662fe7f93c8a97346795b8c9f33452ae9690d34c90a6e"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "51b9f00cfd7d4f51": {
+   "en": "The reputation of Louis Chiron, a Monegasque already successful as a Bugatti works driver, eased his path with the governing body.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/who-was-antony-noghes-all-you-need-to-know-about-the-monaco-gp-creator",
+    "offset": 2298,
+    "length": 346,
+    "sha256": "93a0202e2ecaf221b995702dec4bda62950dc05c3cdc6e8dd164e1f46d049e15"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "6917a78d638ae9ba": {
+   "en": "After repeatedly wandering the streets, Noghès concluded that there was only one feasible circuit, running along the port, up the hill to the casino and back down to the quayside.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/who-was-antony-noghes-all-you-need-to-know-about-the-monaco-gp-creator",
+    "offset": 1647,
+    "length": 369,
+    "sha256": "a95be4ba96f157801b5d05e863637be7cba2fd4e0166711ea29f0eb7a979eff7"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "002bb9d385857cac": {
+   "en": "On 14 April 1929 the streets were barricaded with sandbags and hoardings, and wooden bridges let spectators move around the town.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/features/joe-saward/historical-how-monaco-got-a-grand-prix.html",
+    "offset": 2353,
+    "length": 344,
+    "sha256": "caafae7503303223fe5de17a7b7b6fb88f9c23239338183d2ea8d304737157c7"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "f92ed1aa0a64f389": {
+   "en": "The first race ran over 100 laps and was won by William Grover, an Englishman who raced under the name Williams, in a Bugatti.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 178,
+    "length": 27,
+    "sha256": "1585beaba785d5f34eec1e178fb6a64503a8635a015bc9fbbb1b69ca6d391220"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "738d60a0e0832ff5": {
+   "en": "The first World Championship visit in 1950 was chaotic: almost half of the field was eliminated when a wave flooded the circuit at Tabac.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 2136,
+    "length": 456,
+    "sha256": "1cb1d09520adf53ab77e838baf143e602e1212daefbad08c242670a03bde820b"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "6875fd89f4841bb4": {
+   "en": "In the 1950s and 1960s straw bales, wooden fences or in some places nothing at all separated the cars from fans and photographers.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+    "offset": 1301,
+    "length": 148,
+    "sha256": "a8ff2e9ca2a8f6da6d4b07862824c4fae45c6b24f8f7531a6ca93d97e512a3d7"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "b7c5657eac597546": {
+   "en": "In 1961 Stirling Moss, in Rob Walker's Lotus, held off the Ferraris and won despite an enormous power disadvantage, after a race of 100 laps.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1961.html",
+    "offset": 1581,
+    "length": 619,
+    "sha256": "09c10aeed0c32bdfe1c6fe4563d3572d44fdf721f0a2bedd67b3736d46603d27"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "661e610009bf217c": {
+   "en": "The harbour chicane was still a fast left-right flick, and in 1967 Lorenzo Bandini lost control there while chasing Denny Hulme.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+    "offset": 2536,
+    "length": 447,
+    "sha256": "ccc08c190546ebe925661c019165e46227121c98e19110ff345aedba98dc1373"
+   },
+   "note": "human_review",
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "990ed11fe85a2895": {
+   "en": "His Ferrari overturned and caught fire, and he died of his burns some days after the race.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1967.html",
+    "offset": 2296,
+    "length": 128,
+    "sha256": "26f496d00e1a2e3ba8d91dff5cde80c63f63d204cc367b969329a472b5598f2c"
+   },
+   "note": "human_review",
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "03e5637ef5accc17": {
+   "en": "Between 1973 and 1985 the circuit underwent major alterations to secure its future on the Formula 1 calendar.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 2871,
+    "length": 462,
+    "sha256": "42bca8da1eec7ad9038195fbae18484d555fb49d3a2fa844bb79faebb41fa208"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "208ea96f6a7b53cf": {
+   "en": "The city itself was changing around the track: a hotel was built over the tunnel, which had previously been considerably shorter, and the pool section was laid out on reclaimed land.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 3399,
+    "length": 128,
+    "sha256": "adafc9af25008bacc4ba82d20d71036916d3df647676ff1947dbdfef6505e1a8"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "9afce559e0190311": {
+   "en": "The old station hairpin took the name of the hotel and has changed its name several times since as the building changed hands.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+    "offset": 2090,
+    "length": 101,
+    "sha256": "426efa31bf93a5fe3abfbddd1411416b5513e572894a06a5d887663e8fb96223"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "a177288cf8223641": {
+   "en": "Today the whole lap is enclosed by barriers, tyre walls and catch fencing, which leaves no room for error but helps to protect drivers, marshals and spectators.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+    "offset": 1450,
+    "length": 161,
+    "sha256": "59111747399c0fc2c32e257a2ff9a4f548583a92db45c1d6989bb84b31683d0d"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "6bbe58bf06968ade": {
+   "en": "Nelson Piquet described a lap of Monaco as like riding a bicycle around your living room.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 524,
+    "length": 540,
+    "sha256": "8c186695f7a3d8a61ea4f140fe59cf492738d060c5d5d4ed53b432abd1b8b718"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "4d66a66b30427ab4": {
+   "en": "The circuit demands uninterrupted concentration and inch-perfect accuracy to stay at the limit without touching the barriers.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 785,
+    "length": 159,
+    "sha256": "02b5872f9d216aef6af44aa130d47d9fb95729e8d6719012e56c7d4d278691f2"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "63934f4d9d452aec": {
+   "en": "The run from pole position to Sainte Dévote is the shortest on the calendar, less than 150 metres, and the hotel hairpin is the slowest corner of the season.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX",
+    "offset": 577,
+    "length": 483,
+    "sha256": "f07e40e8a29ba36395e25a439c7a4b914c6d4d3eafec27804fb2b8a60263c486"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "6a44d349474ecfe3": {
+   "en": "The harbour chicane after the tunnel offers one of the best chances to overtake, although the heavy braking there has also caused many crashes.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX",
+    "offset": 5483,
+    "length": 175,
+    "sha256": "5469e36aba2dff4a16d9d2a889cdbcb9b6e6f1df8c8bafdd5dd7c37dbd6a866c"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "fa473674ee0e5098": {
+   "en": "The 1982 race came only a fortnight after Gilles Villeneuve was killed at Zolder, and Ferrari entered a single car.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+    "offset": 0,
+    "length": 284,
+    "sha256": "9556f7e3ddad3a19ee3daf43b0f85b7a4eb6f2fc3827befc917604138b6bf01c"
+   },
+   "note": "human_review",
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "0df23bfe780d0372": {
+   "en": "Rain fell in the closing stages, and on lap 74 the leader Alain Prost went off heavily at the chicane, bruising his legs.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+    "offset": 2330,
+    "length": 314,
+    "sha256": "7f11e4a23ce49ed2460a941757e839af85664b4ec9c0a5f1e18cdf5026d824af"
+   },
+   "note": "human_review",
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "d6f76a3f12c9f702": {
+   "en": "Riccardo Patrese inherited the lead and then spun at the hotel hairpin.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+    "offset": 822,
+    "length": 527,
+    "sha256": "9b7eb2111a62a68bcfc3f850a13e205a5a478e0b0c0e89c57b97908b9ae85d58"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "2a0f450512d78d6c": {
+   "en": "Didier Pironi went to the front but ran out of fuel on the final lap, and Andrea de Cesaris, who would have been next, was also out of fuel.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+    "offset": 3126,
+    "length": 620,
+    "sha256": "da2423e84988db9d44b62868b3b20d1ba3d101f0fe9709875f4dcf1c8582c76a"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "e3203f6c82c68398": {
+   "en": "Patrese, whose car had been pushed by marshals from a dangerous position and bump-started downhill, drove through to take his first Grand Prix victory without even knowing that he had won.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+    "offset": 2732,
+    "length": 358,
+    "sha256": "921f29be9d6a4b67cf63b0ca86dc3fe2a3e8328b979da594efcde5be30597f85"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "0b7dc38939b880ca": {
+   "en": "Heavy rain delayed the start in 1984, and Prost, on pole position, led until Nigel Mansell passed him, only for Mansell to crash a few laps later.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1984.html",
+    "offset": 196,
+    "length": 502,
+    "sha256": "a2ec93ee76a0cd7cd2f1f752a444b624213b6c9cebedb286ff82283450120e7f"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "3d140097122003e8": {
+   "en": "Ayrton Senna had started 13th in his Toleman and, once in second place, began cutting Prost's lead of about half a minute.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1984.html",
+    "offset": 2276,
+    "length": 618,
+    "sha256": "54393ef2ea4abfc3bd89152f3d2b4d4f77615b9700d98f220306d4b697f1bb38"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "b701997e12dc77cb": {
+   "en": "Prost repeatedly signalled that conditions were too dangerous, and clerk of the course Jacky Ickx stopped the race.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+    "offset": 1789,
+    "length": 452,
+    "sha256": "8cca2acc811572a14860c63a53434194eca618a4b493154167a99c5cdea16aa9"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "604bbae5fcc9ca09": {
+   "en": "The result was taken from the last lap completed by all remaining cars, which gave Prost the victory with Senna second.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+    "offset": 6080,
+    "length": 369,
+    "sha256": "6480c1be84c1c4c5680b65e88e6b968fd71a2f530f0ee6214f9d82238d51ebff"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "5e9cb394ff410ea6": {
+   "en": "The decision was controversial, partly because Ickx drove for Porsche in endurance racing and Porsche had engineered the engine in Prost's McLaren.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+    "offset": 6250,
+    "length": 380,
+    "sha256": "1c5adea735ea2ef54d563d0c343edaf5850c6080d0f7f43df693bb891fcb6e96"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "58c025d004f9e924": {
+   "en": "After five consecutive victories in 1992, Nigel Mansell was leading in Monaco when he felt something wrong at the rear of his Williams on lap 71.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1992.html",
+    "offset": 0,
+    "length": 500,
+    "sha256": "e937d5d3055737091c4ecfb8933b0e599585b077d0485aaacab5028afb88ac2c"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "246821fdf7494d96": {
+   "en": "A loose wheel nut sent him into the pits, and he emerged five seconds behind Senna.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1992.html",
+    "offset": 2590,
+    "length": 278,
+    "sha256": "740dbac170b801912dfb7fb481a4a21b15732e226fb0fd1f40f87b11002670a4"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "e4da0613639c7f02": {
+   "en": "He caught the McLaren quickly and spent the last four laps trying every possible way past, but Senna left no gap.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1992.html",
+    "offset": 2629,
+    "length": 433,
+    "sha256": "5f5c67ccb07e7babb5ac61cfd4414e40807cffdf2104102e61b7040c4bb6075c"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "8a0aed887e62609f": {
+   "en": "They crossed the line separated by two tenths of a second.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1992.html",
+    "offset": 2943,
+    "length": 81,
+    "sha256": "857c2f47d156e2588be85fc4b5d7637a231e0098dfa0a75565a3c243a85e3b03"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "dc9add90c36e47e0": {
+   "en": "Formula 1 calls Monaco one of the sport's most enduring races, and its tight, twisty streets, glamour and setting make it one of the most famous sporting events in the world.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/f1-to-race-in-monaco-through-2035-after-contract-extension.6djpsN0QD5Zygd4SIcrSZO",
+    "offset": 366,
+    "length": 447,
+    "sha256": "3a44eba93321fdfe7b69d5c8e5eef2cb8a26a965dcbf2c2d2846e93ecbaadf70"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "71cea68b9baf36f2": {
+   "en": "In 2024 Charles Leclerc became the first Monegasque to win the World Championship Grand Prix at home.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/f1-to-race-in-monaco-through-2035-after-contract-extension.6djpsN0QD5Zygd4SIcrSZO",
+    "offset": 786,
+    "length": 442,
+    "sha256": "da9ba6ef93870f6993040cf44e8f363c4cedca563720126135cc2d185958442f"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "ac82f5ba9c427a93": {
+   "en": "In September 2025 Formula 1 announced that the race would stay on the calendar until 2035 inclusive, extending an agreement with the Automobile Club de Monaco that already ran through 2031.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/f1-to-race-in-monaco-through-2035-after-contract-extension.6djpsN0QD5Zygd4SIcrSZO",
+    "offset": 158,
+    "length": 447,
+    "sha256": "aa3f64ca6614fae4830ea885e212649a990c96e68678ddd0243b4510380bd8df"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "5f5aa80f2781423c": {
+   "en": "Motor Sport links the change to drivers' calls for a safer alternative after Lorenzo Bandini's fatal accident in 1967.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 3686,
+    "length": 514,
+    "sha256": "8d644a9e4fd2093a1815bb5051e962c24a42ffbe17b12dc7ef7e0187d9bdcd29"
+   },
+   "note": "human_review",
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "7c3221f1e773efae": {
+   "en": "In 2003 the inside barrier at Sainte Dévote was opened up to create more run-off and the left-hand kink at La Rascasse was widened; the pit area was extended further in 2004 to make room for an upgraded pit lane, with garages facing away from the circuit.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+    "offset": 832,
+    "length": 108,
+    "sha256": "6790b63da0428d6d562e8e882452dd074b94938863e046c189cc895d99b2cc62"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "7fa4179734f22a22": {
+   "en": "The current 78-lap race is run over 3.337 km, and the lap record of 1:12.909 was set by Lewis Hamilton in 2021.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/racing/2023/monaco",
+    "offset": 361,
+    "length": 620,
+    "sha256": "8f9d92d0a32e188007593fb95b1cd13b4d79c40747f83a130018161f67a4d153"
+   },
+   "checker": "sonnet-checker-r2",
+   "checked_on": "2026-12-24"
+  },
+  "de11757a0623572f": {
+   "en": "A Grandprix.com report from 1996 noted that sheer power was of no use there: a car needed low-speed punch and agility, and some engine manufacturers built special engines and chassis for this one track.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1996.html",
+    "offset": 5232,
+    "length": 65,
+    "sha256": "054389f6d42d794dd93889086c79535dd1a5ef6b5e4b4d51230d70b61b17db5b"
+   },
+   "checker": "sonnet-checker-r2",
+   "checked_on": "2026-12-24"
+  },
+  "14b06bbb03cf855b": {
+   "en": "The circuit is still a street course around the principality's harbour and hillside roads, 3.337 km long, and Formula 1 calls it incredibly narrow and iconic.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/racing/2023/monaco",
+    "offset": 1374,
+    "length": 37,
+    "sha256": "21138fdc60bef5be0bbf1e240a2f433ea68f29b0bca39477a62a7645997bb969"
+   },
+   "checker": "opus-lead-r3",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

@@ -9,44 +9,44 @@
   "sections": {
    "introduction": "draft",
    "essential_facts": "dataset_only",
-   "origins": "mentioned_in_draft",
+   "origins": "draft",
    "formula1_history": "draft",
-   "defining_moments": "draft:2",
+   "defining_moments": "draft:8",
    "layout_evolution": "draft",
    "corners": "one_layout_drafted:15/41",
    "important_races": "draft",
    "records_statistics": "dataset_only",
-   "legacy_present_day": "mentioned_in_draft",
+   "legacy_present_day": "draft",
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 63,
+  "claims": 153,
   "claims_by_type": {
-   "statistic": 9,
-   "dated_event": 14,
-   "measurement": 5,
+   "statistic": 23,
+   "dated_event": 45,
+   "measurement": 8,
    "quotation": 0,
-   "interpretation": 0,
-   "narrative": 35
+   "interpretation": 1,
+   "narrative": 76
   },
   "claims_unaligned_uk": 7,
   "name_agreement": {
-   "agree": 13,
-   "differ": 3,
-   "uk_unrecognised": 1,
-   "no_names": 39
+   "agree": 43,
+   "differ": 10,
+   "uk_unrecognised": 4,
+   "no_names": 89
   },
   "dataset_checks": {
-   "supported": 6,
+   "supported": 7,
    "conflict": 0,
-   "unmatched": 0
+   "unmatched": 6
   },
   "factcheck_status": {
    "dataset_conflict": 0,
    "dataset_supported": 2,
-   "passages_cover_numbers": 53,
-   "passages_partial": 7,
-   "no_passage_in_live_sources": 1,
+   "passages_cover_numbers": 110,
+   "passages_partial": 28,
+   "no_passage_in_live_sources": 13,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
   },
@@ -64,8 +64,8 @@
    }
   },
   "sources": {
-   "cited": 10,
-   "live": 8,
+   "cited": 23,
+   "live": 21,
    "live_pdf_no_text": 2
   },
   "source_structural_issues": 0,
@@ -81,13 +81,13 @@
    "dossier_turns_without_established_name": 0
   },
   "quality": {
-   "blocks": 30,
+   "blocks": 44,
    "shallow": 0,
    "repetitive": 0,
    "generic": 0,
-   "en_uk_issues": 3
+   "en_uk_issues": 5
   },
-  "evidence_lead_rate": 0.873,
+  "evidence_lead_rate": 0.732,
   "content_complete": false
  },
  "tasks": [
@@ -1926,13 +1926,3071 @@
    ]
   },
   {
+   "claim_id": "interlagos:origins:1#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Interlagos began as a property development.",
+   "uk": "Інтерлагос починався як проєкт забудови.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "e906fe885f7b337a7c7676a352b67dc2cde5ef9e357731f0a51fbefbcc0d8d7a",
+     "offset": 0,
+     "length": 290,
+     "numbers_covered": true,
+     "names_matched": [
+      "Interlagos"
+     ],
+     "score": 3
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "4dea700e7e7ea06443e3e318907075fc72fcfaf3bdabf6a5be3965005d0a08b4",
+     "offset": 829,
+     "length": 214,
+     "numbers_covered": true,
+     "names_matched": [
+      "Interlagos"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:origins:1#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "In the 1920s the British engineer Louis Romero Sanson planned a resort district between the Guarapiranga and Billings reservoirs, with houses, a hotel, an artificial beach and a racing circuit.",
+   "uk": "У 1920-х роках британський інженер Луїс Ромеро Сансон задумав курортний район між водосховищами Гуарапіранга та Біллінгс: із будинками, готелем, штучним пляжем і гоночною трасою.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "e906fe885f7b337a7c7676a352b67dc2cde5ef9e357731f0a51fbefbcc0d8d7a",
+     "offset": 0,
+     "length": 290,
+     "numbers_covered": true,
+     "names_matched": [
+      "Louis",
+      "Romero",
+      "Sanson",
+      "Guarapiranga",
+      "Billings"
+     ],
+     "score": 19
+    },
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "33c4cb931930744ddfb07b48eadb345bfb9443766317b3e5fc6dbbd46f236130",
+     "offset": 0,
+     "length": 332,
+     "numbers_covered": true,
+     "names_matched": [
+      "Louis",
+      "Romero",
+      "Sanson"
+     ],
+     "score": 12
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:origins:1#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The name was suggested by the French planner Alfred Agache, who also saw a likeness to Interlaken.",
+   "uk": "Назву запропонував французький містобудівник Альфред Агаш, який до того ж бачив у цій місцевості схожість з Інтерлакеном.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "8c67f060d931eb9b0d7acd149e78cfc990f2602bbecde5f0ed20ba377fce0a5c",
+     "offset": 291,
+     "length": 159,
+     "numbers_covered": true,
+     "names_matched": [
+      "Alfred",
+      "Agache"
+     ],
+     "score": 6
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "37b0b9a4f77de3823044a1cd960960170ec90d3055b64e27f0db05c4ed84b33f",
+     "offset": 451,
+     "length": 100,
+     "numbers_covered": true,
+     "names_matched": [
+      "Agache",
+      "Interlaken"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:origins:1#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The crash of 1929 and the São Paulo uprising of 1932 drained the project of money.",
+   "uk": "Криза 1929 року та повстання в Сан-Паулу 1932 року залишили проєкт без грошей.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "1c8264c8412b7dd2ab7d9a97edcac9e433d606abef8d969d84115ed12d2e328d",
+     "offset": 1722,
+     "length": 100,
+     "numbers_covered": true,
+     "names_matched": [
+      "São",
+      "Paulo"
+     ],
+     "score": 13
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "37b0b9a4f77de3823044a1cd960960170ec90d3055b64e27f0db05c4ed84b33f",
+     "offset": 451,
+     "length": 100,
+     "numbers_covered": false,
+     "names_matched": [
+      "São",
+      "Paulo"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:origins:1#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "What revived it was a race on ordinary streets.",
+   "uk": "Повернула його до життя гонка на звичайних вулицях.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:origins:1#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "On 12 July 1936 São Paulo staged its first international motor race in the city itself, and the French driver Hellé-Nice crashed into spectators, causing several deaths and more than 30 injuries.",
+   "uk": "12 липня 1936 року Сан-Паулу провів свої перші міжнародні автоперегони просто в місті, і французька гонщиця Елле-Ніс врізалася в глядачів: кілька людей загинули, понад 30 дістали поранення.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "d0dbca3ad9dcbc239ec1e55f1ba4f32a1eab1109f61fa0ed764d5ac59f69bf3a",
+     "offset": 465,
+     "length": 165,
+     "numbers_covered": false,
+     "names_matched": [
+      "São",
+      "Paulo"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "8d343fc34393cfc326994d6e3ee0a9c6590c0909a7f206d9cea12d96e30f55c1",
+     "offset": 4204,
+     "length": 718,
+     "numbers_covered": false,
+     "names_matched": [
+      "São",
+      "Paulo"
+     ],
+     "score": 11
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:origins:1#s7",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The city now had a pressing reason to want a purpose-built circuit, and Sanson's plan gave it one.",
+   "uk": "Тепер місто мало вагому причину прагнути спеціально збудованої траси, а план Сансона давав таку можливість.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:origins:2#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Sanson's team laid the track in a natural basin ringed by higher ground, from which the public could see almost 90% of it.",
+   "uk": "Команда Сансона проклала трасу в природній улоговині, оточеній пагорбами, звідки публіка бачила майже 90% кола.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "c6e5295a29c7b360172e666c75afec36dd75e680d9eab4b04d7e481bc67eaf4f",
+     "offset": 7312,
+     "length": 135,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:origins:2#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Brooklands in England and Montlhéry in France were among the models.",
+   "uk": "Серед взірців були англійський Бруклендс і французький Монлері.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-42e2fe1c7c1f",
+     "passage_sha256": "6cc2fa2946143fb866fecbf3ffe082b50c224162830d5448305ecbd1e2967efa",
+     "offset": 523,
+     "length": 144,
+     "numbers_covered": true,
+     "names_matched": [
+      "Brooklands",
+      "France"
+     ],
+     "score": 6
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "b8505acb861820d033006ef9f34143d1d1e0a00fb08e6cd6c3cc855fe71e1019",
+     "offset": 2459,
+     "length": 276,
+     "numbers_covered": true,
+     "names_matched": [
+      "Brooklands"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:origins:2#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:2",
+   "claim_type": "measurement",
+   "importance": "critical",
+   "en": "The original course measured 7,960 m, ran anticlockwise and could also be used as a fast outer ring of a little over 3,200 m.",
+   "uk": "Початкова траса мала 7960 м, проходила проти годинникової стрілки й могла використовуватися також як швидке зовнішнє кільце завдовжки трохи більш як 3200 м.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "6969abc63c6a4ae9e8259a0055303f2b57f3fcb270ec53b94eec83aeeb701509",
+     "offset": 1219,
+     "length": 137,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:origins:2#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:2",
+   "claim_type": "measurement",
+   "importance": "critical",
+   "en": "Some fifteen thousand people came to the opening on 12 May 1940, which offered a motorcycle race and a 200 km Grand Prix for cars.",
+   "uk": "На відкриття 12 травня 1940 року прийшли близько п'ятнадцяти тисяч людей: їм показали мотоциклетну гонку та 200-кілометровий Гран-прі для автомобілів.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "8d343fc34393cfc326994d6e3ee0a9c6590c0909a7f206d9cea12d96e30f55c1",
+     "offset": 4204,
+     "length": 718,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 10
+    },
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "41e94b0a601df9587cb5653b124361bd6f6834826c83822be1ba6adb5a4ec25f",
+     "offset": 1513,
+     "length": 116,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:origins:2#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "They found a track but little else.",
+   "uk": "Траса на них чекала, але майже нічого крім неї.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:origins:2#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The construction money had run out, so there were no grandstands, pits or timing tower, and only a crude barbed-wire fence enclosed the grounds.",
+   "uk": "Гроші на будівництво скінчилися, тож не було ні трибун, ні боксів, ні вежі хронометражу, а територію оточувала лише груба огорожа з колючого дроту.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:origins:2#s7",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "After a race in 1954 to mark São Paulo's 400th anniversary the circuit became city property.",
+   "uk": "Після гонки 1954 року на честь 400-річчя Сан-Паулу автодром став власністю міста.",
+   "status": "passages_cover_numbers",
+   "dataset": [
+    {
+     "kind": "race_year",
+     "status": "unmatched",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "circuit:interlagos",
+       "field": "first_season"
+      }
+     ],
+     "detail": "1954: no interlagos championship race in F1DB (may be a non-championship event, opening date or another venue)."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "5d57d514c0062de3c92e6e21dcb288e705e0e380214be417f14e4623800e1f79",
+     "offset": 2127,
+     "length": 235,
+     "numbers_covered": true,
+     "names_matched": [
+      "São"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "8d343fc34393cfc326994d6e3ee0a9c6590c0909a7f206d9cea12d96e30f55c1",
+     "offset": 4204,
+     "length": 718,
+     "numbers_covered": false,
+     "names_matched": [
+      "São"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:origins:2#s8",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:origins:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "From 1956 long-distance racing, led by the Mil Milhas, was its main attraction until Formula 1 arrived.",
+   "uk": "Від 1956 року його головною принадою були гонки на витривалість на чолі з Mil Milhas, аж поки не приїхала Формула-1.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "afd45b13e15fb16fa8722d0e9ec6c629887299bce205ea7439e5166a31a7ec5a",
+     "offset": 2430,
+     "length": 228,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 7
+    },
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "04ed74e79e989bb5ae530d3757275851110635971bfb9367b8db8bf0aa28baf8",
+     "offset": 2659,
+     "length": 96,
+     "numbers_covered": false,
+     "names_matched": [
+      "Mil",
+      "Milhas"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:1#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The old lap folded a long, fast perimeter and a tight infield into the same bowl.",
+   "uk": "Старе коло вміщувало в одній улоговині довгий швидкий периметр і тісну внутрішню частину.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:historical_fact:1#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Drivers took the first two curves flat out, ran down the long straight and swept through Curves 3 and 4 to the medium-speed Ferradura.",
+   "uk": "Перші два віражі гонщики проходили на повному газу, мчали довгою прямою та крізь віражі 3 і 4 виходили до середньошвидкісної Ferradura.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "fad307d1bbbca0f65e9a2afb4174dc5de9c1b7485b168c9bee34a736e32ccc0b",
+     "offset": 7992,
+     "length": 154,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ferradura"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "097dc4e289f8e99fe3ee8127a49ce41f79de36b188c9a12d5b602ac70ffcb9ea",
+     "offset": 14362,
+     "length": 742,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:1#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "After the lake came Curva do Sol, a very fast bend named because drivers faced the setting sun there late in the day.",
+   "uk": "Після озера починався Curva do Sol — дуже швидкий поворот, названий так тому, що надвечір гонщикам світило там в обличчя сонце.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "a63896ff8e38358cdf77069e261a351af6699934712581c7fa5010bae67f393c",
+     "offset": 8147,
+     "length": 268,
+     "numbers_covered": true,
+     "names_matched": [
+      "Curva",
+      "Sol"
+     ],
+     "score": 5
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "1718b853c8a04db2f85c7a2cd7baaed92cd547cf522d8ba217b5a1a5b882a7d9",
+     "offset": 7753,
+     "length": 238,
+     "numbers_covered": true,
+     "names_matched": [
+      "Curva"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:1#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Laranja borrowed the slang word for drivers who could not get through it with the throttle fully open.",
+   "uk": "Laranja запозичив назву з жаргону: так називали пілотів, які не могли проїхати його з повністю натиснутою педаллю газу.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "0ab9b7a12fc9a46dfcf216291f1437bd51d1e3d48f06b4ced1e52e763cdde433",
+     "offset": 8575,
+     "length": 192,
+     "numbers_covered": true,
+     "names_matched": [
+      "Laranja"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:1#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Then the pace collapsed through the S, Pinheirinho, which had a pair of pine trees beside it, and the Cotovelo, later called Bico de Pato for its duck-bill shape.",
+   "uk": "Далі темп різко падав: ішли S, Pinheirinho, біля якого росла пара сосен, і Cotovelo, згодом названий Bico de Pato через форму качиного дзьоба.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "9801da83fa152881d8b0bf3084b4ed46b01371f937de2ba0cbe2243d7c9f33e8",
+     "offset": 8812,
+     "length": 272,
+     "numbers_covered": true,
+     "names_matched": [
+      "Pinheirinho",
+      "Cotovelo",
+      "Bico",
+      "Pato"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-b6da35e8ebcd",
+     "passage_sha256": "f9969cbc29874abd34432abd2a6b787168f91f0b39df202e8b8a87e7923ce4b1",
+     "offset": 11332,
+     "length": 362,
+     "numbers_covered": true,
+     "names_matched": [
+      "Then",
+      "Pinheirinho"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:1#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Emerson Fittipaldi remembered a seemingly endless run of oddly cambered switchbacks, some banked and most of them quick.",
+   "uk": "Емерсон Фіттіпальді згадував нібито нескінченну низку зигзагів із незвичними нахилами, подекуди профільованих і здебільшого швидких.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b6da35e8ebcd",
+     "passage_sha256": "20ca2b3069660556cb8c971d6a31df70f43116061258de40ca9a4c06866d43d5",
+     "offset": 4773,
+     "length": 640,
+     "numbers_covered": true,
+     "names_matched": [
+      "Emerson",
+      "Fittipaldi"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "bddf8becb2ad2366e6daf9dbd44ba7fd56f898e66a4ca9d9925cba595214a873",
+     "offset": 9846,
+     "length": 35,
+     "numbers_covered": true,
+     "names_matched": [
+      "Emerson",
+      "Fittipaldi"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:1#s7",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "By 1979 the ground had shifted so much that Autocourse judged it the bumpiest track on the calendar and the toughest on drivers and chassis.",
+   "uk": "До 1979 року ґрунт настільки просів, що Autocourse назвав трасу найнерівнішою в календарі та найважчою для гонщиків і шасі.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b6da35e8ebcd",
+     "passage_sha256": "d83ccf58829f8559d88f329e6ce4a878a1bd7011162f8563bd7dc3490c954822",
+     "offset": 3880,
+     "length": 300,
+     "numbers_covered": true,
+     "names_matched": [
+      "Autocourse"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "6dc89d2bd8c52a3893f39d4955db298726d1d921c3077174fb616b09273b2af9",
+     "offset": 12983,
+     "length": 39,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:1#s8",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Teams came a month before the race to test, recalled the engineer Ricardo Divila, because those tests served as a base for the whole year.",
+   "uk": "За словами інженера Рікардо Дівіли, команди приїздили на тести за місяць до гонки, бо ці тести слугували основою на весь рік.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-88eba359908f",
+     "passage_sha256": "4f9682d2ab2b8422534aee74002ef77e0928c59fc2e4a469f20cea58d45c2b68",
+     "offset": 793,
+     "length": 179,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ricardo",
+      "Divila"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:1#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:1",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Interlagos closed for rebuilding at the end of 1967 and reopened in 1970 with a Formula Ford race won by the young Emerson Fittipaldi.",
+   "uk": "Наприкінці 1967 року Інтерлагос закрили на реконструкцію, а 1970-го він знову відкрився гонкою Формули-Форд, яку виграв молодий Емерсон Фіттіпальді.",
+   "status": "passages_cover_numbers",
+   "dataset": [
+    {
+     "kind": "race_year",
+     "status": "unmatched",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "circuit:interlagos",
+       "field": "first_season"
+      }
+     ],
+     "detail": "1967: no interlagos championship race in F1DB (may be a non-championship event, opening date or another venue)."
+    },
+    {
+     "kind": "race_year",
+     "status": "unmatched",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "circuit:interlagos",
+       "field": "first_season"
+      }
+     ],
+     "detail": "1970: no interlagos championship race in F1DB (may be a non-championship event, opening date or another venue)."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "cb4653af995a8648c357ede8d87ff4b94ac89dfb288fcf45dde018f7ce69052e",
+     "offset": 11346,
+     "length": 324,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ford",
+      "Emerson",
+      "Fittipaldi"
+     ],
+     "score": 17
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "097dc4e289f8e99fe3ee8127a49ce41f79de36b188c9a12d5b602ac70ffcb9ea",
+     "offset": 14362,
+     "length": 742,
+     "numbers_covered": true,
+     "names_matched": [
+      "Interlagos",
+      "Ford"
+     ],
+     "score": 14
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:1#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "More work in 1971 brought fencing at the pits, kerbs, a tunnel to the infield and a four-storey broadcast building, all aimed at attracting Formula 1.",
+   "uk": "Роботи 1971 року додали огорожу біля боксів, бордюри, тунель до внутрішньої зони та чотириповерхову будівлю для телерадіотрансляцій — усе заради приїзду Формули-1.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-bceb8bb570ed",
+     "passage_sha256": "b7a12bc22e8b24469aa8b2d2d61ded86abe3dd7e1fa8ee81a7570d97353fa575",
+     "offset": 0,
+     "length": 195,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 9
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "0224a8015ff1ee533ccb832940c580ac0ca0e1797b19f05e6b88e086b9c2aaa5",
+     "offset": 10500,
+     "length": 130,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:1#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:1",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "A race outside the championship on 30 March 1972, won by Carlos Reutemann, served as the test.",
+   "uk": "Випробуванням стала гонка поза чемпіонатом 30 березня 1972 року, яку виграв Карлос Ройтеманн.",
+   "status": "passages_partial",
+   "dataset": [
+    {
+     "kind": "race_year",
+     "status": "unmatched",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "circuit:interlagos",
+       "field": "first_season"
+      }
+     ],
+     "detail": "1972: no interlagos championship race in F1DB (may be a non-championship event, opening date or another venue)."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-b6da35e8ebcd",
+     "passage_sha256": "834daaa144c28e01f0d8da72c4e707f9b6dacb8359c36468bcee0be9a9cf75e2",
+     "offset": 2532,
+     "length": 230,
+     "numbers_covered": false,
+     "names_matched": [
+      "Carlos",
+      "Reutemann"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "2863829d7b0165568519f1685b0506f8023a7d512598c3e5c3eaa17c25a38d82",
+     "offset": 12077,
+     "length": 86,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:1#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:1",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "The championship followed in 1973, and Fittipaldi's victories that year and the next carried the aspirations of a whole nation.",
+   "uk": "Чемпіонат прийшов 1973-го, і перемоги Фіттіпальді того й наступного року несли сподівання цілого народу.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b6da35e8ebcd",
+     "passage_sha256": "af0d56932fa0ccaba26cfcdbe7c409fa693290261638eb6bee1f02e9512d8074",
+     "offset": 2236,
+     "length": 229,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 10
+    },
+    {
+     "source_id": "src-b6da35e8ebcd",
+     "passage_sha256": "20ca2b3069660556cb8c971d6a31df70f43116061258de40ca9a4c06866d43d5",
+     "offset": 4773,
+     "length": 640,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fittipaldi's"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:1#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "It could be an unruly one: in both 1974 and 1975 the start was delayed while broken glass from thrown beer bottles was cleared from the track.",
+   "uk": "Часом вона була буйною: і 1974-го, і 1975 року старт затримували, поки з траси прибирали скло від кинутих пивних пляшок.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b6da35e8ebcd",
+     "passage_sha256": "7f7b4a3f9237f4eaf7379073bb2e0eb17bdda0a117de0402a57706164e59543a",
+     "offset": 6621,
+     "length": 173,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 16
+    },
+    {
+     "source_id": "src-b6da35e8ebcd",
+     "passage_sha256": "af0d56932fa0ccaba26cfcdbe7c409fa693290261638eb6bee1f02e9512d8074",
+     "offset": 2236,
+     "length": 229,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:1#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The race went to Rio de Janeiro in 1978, came back for 1979 and 1980, and then left again.",
+   "uk": "1978 року гонка переїхала до Ріо-де-Жанейро, у 1979-му та 1980-му повернулася, а потім знову залишила місто.",
+   "status": "passages_partial",
+   "dataset": [
+    {
+     "kind": "race_year",
+     "status": "unmatched",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "circuit:interlagos",
+       "field": "first_season"
+      }
+     ],
+     "detail": "1978: no interlagos championship race in F1DB (may be a non-championship event, opening date or another venue)."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "10a963652e2f248bac599e3e1308e5b1b878925a40edef86a5baccbc10a975bd",
+     "offset": 12923,
+     "length": 59,
+     "numbers_covered": false,
+     "names_matched": [
+      "Rio",
+      "Janeiro"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "10a963652e2f248bac599e3e1308e5b1b878925a40edef86a5baccbc10a975bd",
+     "offset": 12923,
+     "length": 59,
+     "numbers_covered": false,
+     "names_matched": [
+      "Rio",
+      "Janeiro"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:1#s7",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "São Paulo had no money to bring the circuit up to the standard the FIA required, and there were concerns about the safety of the old course.",
+   "uk": "Сан-Паулу не мав грошей, щоб довести автодром до вимог FIA, а безпека старої траси викликала занепокоєння.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "2442ce6b1f717b29851490c18224279f47431ced7151bdbbf0a55a0186312570",
+     "offset": 13023,
+     "length": 168,
+     "numbers_covered": true,
+     "names_matched": [
+      "São",
+      "Paulo",
+      "FIA"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "2442ce6b1f717b29851490c18224279f47431ced7151bdbbf0a55a0186312570",
+     "offset": 13023,
+     "length": 168,
+     "numbers_covered": true,
+     "names_matched": [
+      "São",
+      "Paulo",
+      "FIA"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:1975#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:1975",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Jean-Pierre Jarier's Shadow was the fastest car of the weekend: he took pole and built a lead of almost twenty seconds.",
+   "uk": "Найшвидшою машиною вікенду був Shadow Жана-П'єра Жар'є: він здобув поул і створив відрив майже у двадцять секунд.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-636e356b4110",
+     "passage_sha256": "05278a4d33bc184e4e5eabe6f64c1fc72dfa8566910cc28416767cd35e5fef7e",
+     "offset": 5174,
+     "length": 272,
+     "numbers_covered": false,
+     "names_matched": [
+      "Jean-Pierre",
+      "Jarier's",
+      "Shadow"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-636e356b4110",
+     "passage_sha256": "f953e2f09afb4ac95b2ba137a5c20d8acbc86de5873db508dd1c287442124d31",
+     "offset": 15647,
+     "length": 234,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:1975#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:1975",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Then its fuel system began to falter, and on lap 32 of 40 the car rolled to a stop.",
+   "uk": "Потім почала підводити паливна система, і на 32-му колі з 40 машина зупинилася.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-636e356b4110",
+     "passage_sha256": "b165c126d31171b26b5a4988dca9ee5e14932445f5336ab14c8d9a2cfbbbf24e",
+     "offset": 16538,
+     "length": 146,
+     "numbers_covered": false,
+     "names_matched": [
+      "Then"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-636e356b4110",
+     "passage_sha256": "59962bc433321d7a04324d8a1376af4042bd1cc5f82bbab7efa4055315d55f0d",
+     "offset": 761,
+     "length": 178,
+     "numbers_covered": false,
+     "names_matched": [
+      "Then"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:1975#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:1975",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The grandstands erupted, because the new leader was Carlos Pace in a Brabham, with Emerson Fittipaldi's McLaren next.",
+   "uk": "Трибуни вибухнули, адже гонку очолив Карлос Паче на Brabham, а наступним був McLaren Емерсона Фіттіпальді.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-636e356b4110",
+     "passage_sha256": "f9e198a44a53a127528783921b8e53896bb2435548724c9a9b392aed80e525f7",
+     "offset": 3617,
+     "length": 305,
+     "numbers_covered": true,
+     "names_matched": [
+      "Pace",
+      "Brabham",
+      "Emerson"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-636e356b4110",
+     "passage_sha256": "05278a4d33bc184e4e5eabe6f64c1fc72dfa8566910cc28416767cd35e5fef7e",
+     "offset": 5174,
+     "length": 272,
+     "numbers_covered": true,
+     "names_matched": [
+      "Carlos",
+      "Pace",
+      "Emerson"
+     ],
+     "score": 10
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:1975#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:1975",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Fittipaldi gained about half a second a lap but never got close enough to attack.",
+   "uk": "Фіттіпальді відігравав приблизно пів секунди на колі, але так і не наблизився для атаки.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-636e356b4110",
+     "passage_sha256": "613ec91fea30344b54f66e2c7f2e839855428d555f4bdc5ece1542133fea2eac",
+     "offset": 17516,
+     "length": 270,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fittipaldi"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-636e356b4110",
+     "passage_sha256": "917641ff92eb91610c80e8c59b55a7949d5231a34271c3ac21d0af73d4b7bcec",
+     "offset": 3084,
+     "length": 273,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fittipaldi"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:1975#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:1975",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "It remained Pace's only Grand Prix win.",
+   "uk": "Ця перемога в Гран-прі залишилася для Паче єдиною.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-636e356b4110",
+     "passage_sha256": "9df0045383050b50ff0d83c84ad071ed2204ed5532fc37f94340c56abb15836d",
+     "offset": 15193,
+     "length": 301,
+     "numbers_covered": true,
+     "names_matched": [
+      "Pace's"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:1975#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:1975",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "He was killed in an aircraft accident in 1977, and in 1985 the circuit was given his name.",
+   "uk": "1977 року він загинув в авіакатастрофі, а 1985-го автодром дістав його ім'я.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "fae7ae3513301980e2ba0eb3bc6c7d5a514ee639dd7c90065881ac087b56881c",
+     "offset": 13328,
+     "length": 146,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 8
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "fae7ae3513301980e2ba0eb3bc6c7d5a514ee639dd7c90065881ac087b56881c",
+     "offset": 13328,
+     "length": 146,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:2#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "By the end of 1989 the positions had reversed, and it was Rio's city government that could not pay for the Grand Prix.",
+   "uk": "Наприкінці 1989 року ролі помінялися: тепер уже міська влада Ріо не могла оплатити Гран-прі.",
+   "status": "passages_partial",
+   "dataset": [
+    {
+     "kind": "race_year",
+     "status": "unmatched",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "circuit:interlagos",
+       "field": "first_season"
+      }
+     ],
+     "detail": "1989: no interlagos championship race in F1DB (may be a non-championship event, opening date or another venue)."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-0f90aa905535",
+     "passage_sha256": "1d9291d57ee9134f61a8964eca8355719293d540127ebaac500a4190b8f9aa5a",
+     "offset": 7397,
+     "length": 127,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 6
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "08c4de07834aa860f56efd33444decc0d06d14bcf19d67204d93bcd8196798c5",
+     "offset": 13475,
+     "length": 310,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:2#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "São Paulo's mayor, Luiza Erundina, and the head of the Brazilian motorsport confederation, Piero Gancia, joined forces to bring it back.",
+   "uk": "Мерка Сан-Паулу Луїза Ерундіна та голова Бразильської конфедерації автоспорту П'єро Ганча об'єднали зусилля, щоб повернути гонку.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "08c4de07834aa860f56efd33444decc0d06d14bcf19d67204d93bcd8196798c5",
+     "offset": 13475,
+     "length": 310,
+     "numbers_covered": true,
+     "names_matched": [
+      "São",
+      "Luiza",
+      "Erundina",
+      "Piero",
+      "Gancia"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "08c4de07834aa860f56efd33444decc0d06d14bcf19d67204d93bcd8196798c5",
+     "offset": 13475,
+     "length": 310,
+     "numbers_covered": true,
+     "names_matched": [
+      "São",
+      "Luiza",
+      "Erundina",
+      "Piero",
+      "Gancia"
+     ],
+     "score": 15
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:2#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The price was the old lap.",
+   "uk": "Ціною стало старе коло.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:formula1_history:2#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:2",
+   "claim_type": "measurement",
+   "importance": "critical",
+   "en": "New pits and a control tower went up, and the distance fell to 4,325 m, in line with a trend towards circuits of no more than 4,500 m.",
+   "uk": "Збудували нові бокси та вежу управління, а довжину скоротили до 4325 м, відповідно до тенденції до трас не довших за 4500 м.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "e57bd9937496fc279c423d8d1d0cc66db6a3002820a728f74ed6e04cb03cdb28",
+     "offset": 13786,
+     "length": 232,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 6
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "e57bd9937496fc279c423d8d1d0cc66db6a3002820a728f74ed6e04cb03cdb28",
+     "offset": 13786,
+     "length": 232,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:2#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The downhill Senna S, designed with input from Ayrton Senna, replaced the old first corner.",
+   "uk": "Замість старого першого повороту з'явилася S Сенни на спуску, спроєктована за участю Айртона Сенни.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-64203cebf2d7",
+     "passage_sha256": "b90ef7dea6c7671945e1f3d0f907d2cf90daf10a05d571c7bc43e63059cb1702",
+     "offset": 2155,
+     "length": 138,
+     "numbers_covered": true,
+     "names_matched": [
+      "Senna",
+      "Ayrton"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-8b234cfa3446",
+     "passage_sha256": "5e9b12a39fccfdf849bc925571a05a57c21611d666a89a4a4a0c596f75fd88b3",
+     "offset": 917,
+     "length": 123,
+     "numbers_covered": true,
+     "names_matched": [
+      "Senna"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:2#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Parts of the original track are still visible around the new one.",
+   "uk": "Довкола нової траси й досі видно частини старої.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:formula1_history:2#s7",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "For the first race many spectators had spent up to a month's wages on a ticket, and Senna led it comfortably.",
+   "uk": "На першу гонку багато глядачів витратили до місячної зарплати за квиток, і Сенна впевнено лідирував.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-64203cebf2d7",
+     "passage_sha256": "c4fbd8c9d9c9c878813589eb6c9a72c6bb49565ac0760a63b6c8b92bf229dc4b",
+     "offset": 3371,
+     "length": 162,
+     "numbers_covered": true,
+     "names_matched": [
+      "For",
+      "Senna"
+     ],
+     "score": 5
+    },
+    {
+     "source_id": "src-0f90aa905535",
+     "passage_sha256": "92acf4f7ac87af4d7016bd70c8281fd0a74cf54bd5a6839fe4d706b198168c99",
+     "offset": 2484,
+     "length": 133,
+     "numbers_covered": true,
+     "names_matched": [
+      "For"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:2#s8",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:2",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Around lap 40 he broke his front wing against Satoru Nakajima's Tyrrell while lapping it, and Alain Prost won for Ferrari.",
+   "uk": "Приблизно на 40-му колі він зламав переднє антикрило об Tyrrell Сатору Накадзіми, обганяючи його на коло, і Ален Прост переміг за Ferrari.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "8cabf70154021b07fc780d2c36f9b0531f6e87ee94af6278caff78ebcfae3927",
+     "offset": 14073,
+     "length": 136,
+     "numbers_covered": false,
+     "names_matched": [
+      "Alain",
+      "Prost"
+     ],
+     "score": 6
+    },
+    {
+     "source_id": "src-4d76c278d7c1",
+     "passage_sha256": "ebdeb35ae9774167f164b481bee4446a0e859feaca1944cd9c14ebc68ca35ab3",
+     "offset": 17507,
+     "length": 136,
+     "numbers_covered": false,
+     "names_matched": [
+      "Alain",
+      "Prost"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:2#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The shorter lap kept the hillside.",
+   "uk": "Коротше коло зберегло схил.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:historical_fact:2#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "It plunges through the Senna S and Curva do Sol to the back straight, reaches one of its lowest points near the lake and then twists back and forth across the slope.",
+   "uk": "Воно пірнає крізь S Сенни та Curva do Sol до зворотної прямої, опускається до однієї з найнижчих ділянок біля озера, а потім петляє схилом туди й назад.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-eab4b8e4cfe6",
+     "passage_sha256": "13d31a86fb9762e3d23599b12bad7811fd911605640b67f7939eec63e56aac1b",
+     "offset": 1556,
+     "length": 169,
+     "numbers_covered": true,
+     "names_matched": [
+      "Curva",
+      "Sol"
+     ],
+     "score": 6
+    },
+    {
+     "source_id": "src-eab4b8e4cfe6",
+     "passage_sha256": "6c6822c34b30a8b5a221d9ce90ae4094e52e7c360cb78b8bac04139ab91d2484",
+     "offset": 1726,
+     "length": 234,
+     "numbers_covered": true,
+     "names_matched": [
+      "Curva",
+      "Sol"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:2#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Bico de Pato is a slow, hairpin-like right-hander, and Mergulho sends the cars downhill again and demands precision.",
+   "uk": "Bico de Pato — повільний правий поворот, схожий на шпильку, а Mergulho знову посилає машини вниз і вимагає точності.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-64203cebf2d7",
+     "passage_sha256": "5020b61b1df4ea3cc24de2eaa5ba360b4fc864c398f2e5c4779f8477899483d5",
+     "offset": 2783,
+     "length": 74,
+     "numbers_covered": true,
+     "names_matched": [
+      "Bico",
+      "Pato"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-eab4b8e4cfe6",
+     "passage_sha256": "1d5e458b507f35dba3e2e74e4f5495ab546b3aa5d4fdeb32cf6e7ca1c3c9b0a0",
+     "offset": 3512,
+     "length": 151,
+     "numbers_covered": true,
+     "names_matched": [
+      "Bico",
+      "Pato"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:2#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Junção, Turn 12, is probably the most critical, because drivers are at full throttle from its exit all the way up to Turn 1.",
+   "uk": "Мабуть, найважливіший — Junção, 12-й поворот, бо від виходу з нього гонщики тримають повний газ аж до повороту 1.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-eab4b8e4cfe6",
+     "passage_sha256": "b72deeda794eb1810b02d2dd58fab8243851fac8194a2bfe06c9b13f078a86ba",
+     "offset": 4586,
+     "length": 98,
+     "numbers_covered": false,
+     "names_matched": [
+      "Junção"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-eab4b8e4cfe6",
+     "passage_sha256": "d2db273b81e07f1c54c673735e3413c55cda8fb78ee30fb233ae920e0dafbd77",
+     "offset": 4145,
+     "length": 208,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:2#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:2",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The climb includes a gradient of 10%, and the braking zone at its end is the best overtaking place on the lap.",
+   "uk": "Підйом сягає ухилу 10%, а зона гальмування в його кінці — найкраще місце для обгону на колі.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-eab4b8e4cfe6",
+     "passage_sha256": "7a134b5501e6f1fd0c1e4911c586ac0bb74be835f2b384ca40b0ff599280d732",
+     "offset": 5057,
+     "length": 165,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 4
+    },
+    {
+     "source_id": "src-eab4b8e4cfe6",
+     "passage_sha256": "b2ce95903ffd5a832ef993daa46e6fbd3825e8c9774edca6ca91a5b9f7699be0",
+     "offset": 0,
+     "length": 300,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:historical_fact:2#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:2",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The anticlockwise direction and the bumps add to the strain.",
+   "uk": "Рух проти годинникової стрілки та нерівності додають навантаження.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:historical_fact:2#s7",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:historical_fact:2",
+   "claim_type": "measurement",
+   "importance": "critical",
+   "en": "At about 800 m above sea level, the circuit is also known for sudden showers that can overturn a race.",
+   "uk": "Траса лежить приблизно на висоті 800 м над рівнем моря й відома також раптовими зливами, здатними перевернути гонку.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-64203cebf2d7",
+     "passage_sha256": "262e86c3fd7f496fb8ae36731af01520cb7e20d5756617b74e487e224756c0bc",
+     "offset": 3165,
+     "length": 106,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:1991#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:1991",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Ayrton Senna came to Interlagos in 1991 with two world titles and 26 Grand Prix wins, but none in Brazil.",
+   "uk": "1991 року Айртон Сенна приїхав до Інтерлагоса з двома чемпіонськими титулами та 26 перемогами в Гран-прі, але жодної з них він не здобув у Бразилії.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "3a5d5e80c9f470f194e50122feb7c9a0ea577dba9d570f5a4bb2d7cb82e0158b",
+     "offset": 0,
+     "length": 402,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ayrton",
+      "Senna",
+      "Interlagos",
+      "Brazil"
+     ],
+     "score": 25
+    },
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "eb8ccf3513bba26756f69e43991a849ed6795bafbfb594b99668323f66c9caf4",
+     "offset": 508,
+     "length": 216,
+     "numbers_covered": false,
+     "names_matched": [
+      "Senna",
+      "Interlagos"
+     ],
+     "score": 11
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:1991#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:1991",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "With victory in sight, his McLaren lost third, fourth and fifth gears in quick succession.",
+   "uk": "Коли перемога була вже близько, його McLaren одну за одною втратив третю, четверту й п'яту передачі.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "c4c973f13b4155459d640350a533d82b5398ed18141bae19a4f1918fef6d9831",
+     "offset": 725,
+     "length": 225,
+     "numbers_covered": true,
+     "names_matched": [
+      "McLaren"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "eb8ccf3513bba26756f69e43991a849ed6795bafbfb594b99668323f66c9caf4",
+     "offset": 508,
+     "length": 216,
+     "numbers_covered": true,
+     "names_matched": [
+      "With"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:1991#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:1991",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "He forced it into sixth and coaxed it to the line ahead of Riccardo Patrese's closing Williams.",
+   "uk": "Він увімкнув шосту й дотягнув машину до фінішу попереду Williams Рікардо Патрезе, який швидко наближався.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "c4c973f13b4155459d640350a533d82b5398ed18141bae19a4f1918fef6d9831",
+     "offset": 725,
+     "length": 225,
+     "numbers_covered": true,
+     "names_matched": [
+      "Riccardo",
+      "Patrese's",
+      "Williams"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "b3b3f5038ebf8fb114a08830d96c684d307d57cb066ebc0ce1a349a0b7d1bc96",
+     "offset": 4500,
+     "length": 190,
+     "numbers_covered": true,
+     "names_matched": [
+      "Riccardo"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:1991#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:1991",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Cramp and muscle spasms, which he put down partly to tight belts and partly to emotion, left him so spent that he had to be lifted from the car and struggled to raise the trophy.",
+   "uk": "Судоми та м'язові спазми, які він пояснював почасти затягнутими ременями, почасти емоціями, так виснажили його, що з машини його довелося піднімати, а кубок він ледве зміг підняти.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:defining_moment:1991#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:1991",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "He won at Interlagos again in 1993.",
+   "uk": "В Інтерлагосі він переміг ще раз 1993 року.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "e7c6e90e25b10c83be01a66f81f44eb2aa36a8ac880961bcd286ba3519728e37",
+     "offset": 6276,
+     "length": 29,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 4
+    },
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "3a5d5e80c9f470f194e50122feb7c9a0ea577dba9d570f5a4bb2d7cb82e0158b",
+     "offset": 0,
+     "length": 402,
+     "numbers_covered": false,
+     "names_matched": [
+      "Interlagos"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2003#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2003",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "A storm before the 2003 race left a stream running across Turn 3, where car after car slid off, including those of Michael Schumacher and Juan Pablo Montoya.",
+   "uk": "Злива перед гонкою 2003 року залишила потік води впоперек повороту 3, де машини вилітали одна за одною, серед них боліди Міхаеля Шумахера та Хуана Пабло Монтойї.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-93f283306d35",
+     "passage_sha256": "62e3ab4fe9a9b161fca3d554837890124615bc507dc312f23ba43541201175db",
+     "offset": 1072,
+     "length": 321,
+     "numbers_covered": false,
+     "names_matched": [
+      "Michael",
+      "Schumacher",
+      "Juan",
+      "Pablo",
+      "Montoya"
+     ],
+     "score": 20
+    },
+    {
+     "source_id": "src-93f283306d35",
+     "passage_sha256": "9451a01e4ce1fddc0844f4019dc7296d07cae6bd68bd3a294cfbf44af44994b3",
+     "offset": 4397,
+     "length": 196,
+     "numbers_covered": false,
+     "names_matched": [
+      "Juan",
+      "Pablo",
+      "Montoya"
+     ],
+     "score": 13
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2003#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2003",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Rubens Barrichello was leading his home race when his car ran out of fuel.",
+   "uk": "Рубенс Барікелло лідирував у домашній гонці, коли в його машині скінчилося пальне.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-93f283306d35",
+     "passage_sha256": "4ea1df1c05cdd9c46f86df6fcf717edb82d61df546efd6f566253d6284cf7ad3",
+     "offset": 2192,
+     "length": 804,
+     "numbers_covered": true,
+     "names_matched": [
+      "Rubens",
+      "Barrichello"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-93f283306d35",
+     "passage_sha256": "7cebeba4ec0a97ce44eab73b0af8fa54e9890004d257e81a33b3f886ec99f5fa",
+     "offset": 1598,
+     "length": 593,
+     "numbers_covered": true,
+     "names_matched": [
+      "Barrichello"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2003#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2003",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Giancarlo Fisichella's uncompetitive Jordan, which had refuelled early behind the safety car, passed Kimi Räikkönen for the lead at Mergulho.",
+   "uk": "Неконкурентний Jordan Джанкарло Фізікелли, який рано дозаправився за машиною безпеки, обійшов Кімі Райкконена в Mergulho й вийшов уперед.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-93f283306d35",
+     "passage_sha256": "6a63a281b64b02c16540bfa61c6471527eee54cd3a838734deb5b15862ebd897",
+     "offset": 1394,
+     "length": 203,
+     "numbers_covered": true,
+     "names_matched": [
+      "Giancarlo",
+      "Kimi"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-93f283306d35",
+     "passage_sha256": "1466b2cee0546d6cc8394ff689d69132f44dbeea957f3041d4a1db706a9c90d0",
+     "offset": 3299,
+     "length": 121,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fisichella's",
+      "Jordan"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2003#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2003",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Mark Webber then crashed on the run to the line, Fernando Alonso struck a wheel torn from his car, and the race was stopped.",
+   "uk": "Потім на під'їзді до фінішної прямої розбився Марк Веббер, Фернандо Алонсо налетів на його відірване колесо, і гонку зупинили.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-93f283306d35",
+     "passage_sha256": "4ea1df1c05cdd9c46f86df6fcf717edb82d61df546efd6f566253d6284cf7ad3",
+     "offset": 2192,
+     "length": 804,
+     "numbers_covered": true,
+     "names_matched": [
+      "Mark",
+      "Webber",
+      "Alonso"
+     ],
+     "score": 13
+    },
+    {
+     "source_id": "src-93f283306d35",
+     "passage_sha256": "62e3ab4fe9a9b161fca3d554837890124615bc507dc312f23ba43541201175db",
+     "offset": 1072,
+     "length": 321,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fernando",
+      "Alonso"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2003#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2003",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "A timing error first gave the win to Räikkönen.",
+   "uk": "Через помилку хронометражу перемогу спершу віддали Райкконену.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2003#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2003",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Six days later, after an FIA investigation, it was awarded to Fisichella.",
+   "uk": "Через шість днів, після розслідування FIA, її присудили Фізікеллі.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-93f283306d35",
+     "passage_sha256": "8bb26a4bfa41dc95c2562a2b0ea0a78f0dfe873df574d00dbb74e5c8944a9992",
+     "offset": 13951,
+     "length": 218,
+     "numbers_covered": true,
+     "names_matched": [
+      "Six",
+      "FIA",
+      "Fisichella"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-93f283306d35",
+     "passage_sha256": "6a63a281b64b02c16540bfa61c6471527eee54cd3a838734deb5b15862ebd897",
+     "offset": 1394,
+     "length": 203,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fisichella"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:3#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:3",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "In 2004 the Brazilian race moved from the opening months of the season to its end, and between 2005 and 2012 the drivers' title was decided at Interlagos six times.",
+   "uk": "2004 року бразильська гонка перейшла з перших місяців сезону на його кінець, і між 2005 та 2012 роками доля титулу серед пілотів шість разів вирішувалася в Інтерлагосі.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "e5b2a4baa8a7de1628073bf4283d2c3490742eb7c728c7c8283b2e48c7f33caa",
+     "offset": 777,
+     "length": 104,
+     "numbers_covered": false,
+     "names_matched": [
+      "Brazilian",
+      "Interlagos"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "0235bc2cbe13b260fc5df19b71202dad61d427d32176cb7ff13cfafa815b3430",
+     "offset": 4691,
+     "length": 340,
+     "numbers_covered": false,
+     "names_matched": [
+      "Interlagos"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:3#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:3",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Fernando Alonso clinched both of his there.",
+   "uk": "Фернандо Алонсо оформив тут обидва свої чемпіонства.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "2236204a6e833dcd9fb28c3fa10c52b8a9ae31c4f2e7fde352e41d45da6f6c64",
+     "offset": 688,
+     "length": 88,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fernando",
+      "Alonso"
+     ],
+     "score": 6
+    },
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "af7270f90b911c25034259c838b8dccc40246192f11ac03148ed1875180c534c",
+     "offset": 882,
+     "length": 245,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fernando",
+      "Alonso"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:3#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:3",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "In 2005 third place was enough; in 2006 he finished second while Michael Schumacher recovered from an early puncture to fourth.",
+   "uk": "2005 року вистачило третього місця, а 2006-го він фінішував другим, тимчасом як Міхаель Шумахер після раннього проколу відновився до четвертого.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "05fd04f3a4b74ff2f872ee718c3b84739124b5801f9d6f2694ec7dee55fa620a",
+     "offset": 1390,
+     "length": 299,
+     "numbers_covered": false,
+     "names_matched": [
+      "Michael",
+      "Schumacher"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "c09630f081fc34d655179d4f4349bf6da90615e019c600c5da864e9ad1679f32",
+     "offset": 2598,
+     "length": 176,
+     "numbers_covered": false,
+     "names_matched": [
+      "Schumacher"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:3#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:3",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "In 2007 Lewis Hamilton arrived seven points ahead of Kimi Räikkönen, slipped back with an early error and a gearbox fault, and lost the championship to the Ferrari driver by a single point.",
+   "uk": "2007 року Льюїс Гамільтон приїхав із перевагою в сім очок над Кімі Райкконеном, відкотився через помилку на початку й збій коробки передач і поступився чемпіонством пілотові Ferrari одним очком.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b8140bfaf61a",
+     "passage_sha256": "a322e3d5c7837c36ebd4ebc6b499f1584990a10fcc0e904ba8faf4902d819edb",
+     "offset": 1648,
+     "length": 296,
+     "numbers_covered": true,
+     "names_matched": [
+      "Lewis",
+      "Hamilton",
+      "Räikkönen",
+      "Ferrari"
+     ],
+     "score": 22
+    },
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "b4812de0c1895ed8c9c7689530eaefd125ebbb015806cb4edea1ba0521779e68",
+     "offset": 3426,
+     "length": 194,
+     "numbers_covered": false,
+     "names_matched": [
+      "Kimi",
+      "Ferrari"
+     ],
+     "score": 11
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:3#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:3",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Jenson Button settled the 2009 title with a drive from 14th on the grid to fifth.",
+   "uk": "Дженсон Баттон вирішив долю титулу 2009 року, прорвавшись із 14-го місця на старті на п'яте.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "6d3bb320644c1d56f3023d285bcb530a1b6ae8f3822090bac8ec7a4bdf803e34",
+     "offset": 2462,
+     "length": 439,
+     "numbers_covered": true,
+     "names_matched": [
+      "Jenson",
+      "Button"
+     ],
+     "score": 19
+    },
+    {
+     "source_id": "src-b8140bfaf61a",
+     "passage_sha256": "d7d2d3536f9a28481f25c69b6ea3d0010a6e241d956a03f7ed3a13266e5851f4",
+     "offset": 5697,
+     "length": 242,
+     "numbers_covered": false,
+     "names_matched": [
+      "Jenson",
+      "Button"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:formula1_history:3#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:formula1_history:3",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "A compact lap and unreliable weather made Interlagos well suited to such reversals.",
+   "uk": "Компактне коло та мінлива погода добре пасували до таких поворотів.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "d86a72cbbf6928c914a6acdf23e63f9a1cb1f00d45a652a6024f1f67b825b469",
+     "offset": 423,
+     "length": 160,
+     "numbers_covered": true,
+     "names_matched": [
+      "Interlagos"
+     ],
+     "score": 3
+    },
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "e5b2a4baa8a7de1628073bf4283d2c3490742eb7c728c7c8283b2e48c7f33caa",
+     "offset": 777,
+     "length": 104,
+     "numbers_covered": true,
+     "names_matched": [
+      "Interlagos"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2008#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2008",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Felipe Massa did all he could at home in 2008, winning from pole for Ferrari.",
+   "uk": "2008 року вдома Феліпе Масса зробив усе, що міг: виграв за Ferrari з поулу.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-eab4b8e4cfe6",
+     "passage_sha256": "aee62117723e0177f528e2c25cc08936cfa4240fd51e4301b19198a95934ad1a",
+     "offset": 4354,
+     "length": 231,
+     "numbers_covered": true,
+     "names_matched": [
+      "Felipe",
+      "Massa"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "7753588119701801d57f7501194bff44ef1b334bd97a1f89ffd4ad22a1d6f713",
+     "offset": 4899,
+     "length": 119,
+     "numbers_covered": true,
+     "names_matched": [
+      "Felipe",
+      "Massa"
+     ],
+     "score": 10
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2008#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2008",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Lewis Hamilton needed fifth place to be champion, but late rain scrambled the order and dropped him to sixth.",
+   "uk": "Льюїсу Гамільтону для титулу потрібне було п'яте місце, але пізній дощ перемішав порядок і відкинув його на шосте.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "11934a5a05537b9b1915267ba797956b9b6e79aece3d9ee0982be4b48018fec8",
+     "offset": 260,
+     "length": 162,
+     "numbers_covered": true,
+     "names_matched": [
+      "Lewis",
+      "Hamilton"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "ea62f8ca7205e5fd37dae175de74eea6e078325e10b1855175a16a581d8ce28e",
+     "offset": 0,
+     "length": 259,
+     "numbers_covered": true,
+     "names_matched": [
+      "Lewis",
+      "Hamilton"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2008#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2008",
+   "claim_type": "interpretation",
+   "importance": "standard",
+   "en": "When Massa crossed the line, the crowd celebrated a Brazilian champion.",
+   "uk": "Коли Масса перетнув фініш, трибуни святкували чемпіонство бразильця.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "ad06d6463ea0d98e8a60364d01a3c9a307426b838ef25df36304772986ed36d9",
+     "offset": 5657,
+     "length": 108,
+     "numbers_covered": true,
+     "names_matched": [
+      "Massa"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-b8140bfaf61a",
+     "passage_sha256": "382c939ef64967e45a86cea8c334e2e2340de5c0385fd37b8eb93e9afbff9435",
+     "offset": 3540,
+     "length": 168,
+     "numbers_covered": true,
+     "names_matched": [
+      "Massa"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2008#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2008",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Hamilton was still on the lap.",
+   "uk": "Гамільтон ще був на колі.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b8140bfaf61a",
+     "passage_sha256": "a322e3d5c7837c36ebd4ebc6b499f1584990a10fcc0e904ba8faf4902d819edb",
+     "offset": 1648,
+     "length": 296,
+     "numbers_covered": true,
+     "names_matched": [
+      "Hamilton"
+     ],
+     "score": 4
+    },
+    {
+     "source_id": "src-b8140bfaf61a",
+     "passage_sha256": "d794612b83ac0956d831202970606695ddb4db5fa9f4ad3ac8ec593e441b2aed",
+     "offset": 6521,
+     "length": 149,
+     "numbers_covered": true,
+     "names_matched": [
+      "Hamilton"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2008#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2008",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Ahead of him Timo Glock's Toyota was struggling on dry tyres, and in the final corner the McLaren went past.",
+   "uk": "Попереду Toyota Тімо Глока ледве трималася на сухих шинах, і в останньому повороті McLaren її обійшов.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b8140bfaf61a",
+     "passage_sha256": "4bc5804ef33d6b90a89456d13cbb3684952bfb3ceab5f9d28ee67d738eaf26d1",
+     "offset": 3415,
+     "length": 124,
+     "numbers_covered": true,
+     "names_matched": [
+      "Timo",
+      "Toyota"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "789c89fa41efad58072e60e017ebd33b8c83d0b70380b1fb14ce96c1e843ba15",
+     "offset": 5766,
+     "length": 161,
+     "numbers_covered": true,
+     "names_matched": [
+      "Timo",
+      "Toyota"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2008#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2008",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Fifth place gave Hamilton his first title by one point, less than a minute after Massa had appeared to win it.",
+   "uk": "П'яте місце принесло Гамільтону перший титул з перевагою в одне очко — менш ніж за хвилину після того, як чемпіоном здавався Масса.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b8140bfaf61a",
+     "passage_sha256": "ce9e4be22cecaf42af017f4fdc1139c3b3909144fc99f53df3b64bb08547ee96",
+     "offset": 3709,
+     "length": 153,
+     "numbers_covered": false,
+     "names_matched": [
+      "Fifth",
+      "Hamilton",
+      "Massa"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-b8140bfaf61a",
+     "passage_sha256": "e0f352abcf7d5f95b4ab5a9dafaf986f2b90887b722ff841f59b355b9cad0e78",
+     "offset": 7578,
+     "length": 866,
+     "numbers_covered": true,
+     "names_matched": [
+      "Fifth"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2012#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2012",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Sebastian Vettel began the 2012 finale 13 points ahead of Fernando Alonso and, by Turn 4 on the first lap, was facing the wrong way after contact with Bruno Senna.",
+   "uk": "Себастьян Феттель починав фінал 2012 року з перевагою в 13 очок над Фернандо Алонсо, а вже в повороті 4 першого кола стояв проти руху після контакту з Бруно Сенною.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "0235bc2cbe13b260fc5df19b71202dad61d427d32176cb7ff13cfafa815b3430",
+     "offset": 4691,
+     "length": 340,
+     "numbers_covered": true,
+     "names_matched": [
+      "Sebastian",
+      "Vettel",
+      "Fernando",
+      "Alonso",
+      "Bruno",
+      "Senna"
+     ],
+     "score": 31
+    },
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "b187d46251c64e113c2e7a4b3e9f577f3d0c46d4314b16278ca818b5d9fcfce8",
+     "offset": 8120,
+     "length": 232,
+     "numbers_covered": false,
+     "names_matched": [
+      "Sebastian",
+      "Vettel",
+      "Alonso"
+     ],
+     "score": 15
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2012#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2012",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "His Red Bull was damaged but still ran.",
+   "uk": "Його Red Bull було пошкоджено, але машина їхала.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b8140bfaf61a",
+     "passage_sha256": "feac7d45660f723789e826e2e257e4330de6fdaaeac2468fff6f826ee97c43c4",
+     "offset": 5521,
+     "length": 175,
+     "numbers_covered": true,
+     "names_matched": [
+      "Red",
+      "Bull"
+     ],
+     "score": 6
+    },
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "8c7c4e214615fd6546d78489bc69131f0b09f95f4fd8c61df39cf1ace896508e",
+     "offset": 6657,
+     "length": 185,
+     "numbers_covered": true,
+     "names_matched": [
+      "Red",
+      "Bull"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2012#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2012",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "In changeable weather, with a faulty radio and a slow pit stop against him, he worked his way back to sixth.",
+   "uk": "За мінливої погоди, попри несправне радіо й повільний піт-стоп, він пробився назад на шосте місце.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2012#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2012",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Alonso finished second to Jenson Button, and that left him three points short.",
+   "uk": "Алонсо фінішував другим за Дженсоном Баттоном, і йому забракло трьох очок.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b8140bfaf61a",
+     "passage_sha256": "d7d2d3536f9a28481f25c69b6ea3d0010a6e241d956a03f7ed3a13266e5851f4",
+     "offset": 5697,
+     "length": 242,
+     "numbers_covered": false,
+     "names_matched": [
+      "Alonso",
+      "Jenson",
+      "Button"
+     ],
+     "score": 15
+    },
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "c09630f081fc34d655179d4f4349bf6da90615e019c600c5da864e9ad1679f32",
+     "offset": 2598,
+     "length": 176,
+     "numbers_covered": false,
+     "names_matched": [
+      "Alonso"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2012#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2012",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Vettel became the youngest triple champion in Formula 1 history.",
+   "uk": "Феттель став наймолодшим триразовим чемпіоном в історії Формули-1.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-35a1f5021090",
+     "passage_sha256": "77d9f6e740621ebbf240b1c3937c4a055706c3dc4e9101c6d21eb4008c0e65d6",
+     "offset": 5791,
+     "length": 104,
+     "numbers_covered": true,
+     "names_matched": [
+      "Vettel"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-2f4372f7b7a7",
+     "passage_sha256": "b6516a15b043107df0d53333459066150bf2e76a5f07bc8279f4dd3335a801a5",
+     "offset": 6041,
+     "length": 25,
+     "numbers_covered": true,
+     "names_matched": [
+      "Vettel"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2024#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2024",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Saturday's weather was so bad in 2024 that qualifying was moved to Sunday, the day of the race.",
+   "uk": "2024 року в суботу була така негода, що кваліфікацію перенесли на неділю, день гонки.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "6a532cbb76793850f6ca877b5c83b9822b2b815e992831038a051e2f9cb22276",
+     "offset": 3892,
+     "length": 394,
+     "numbers_covered": false,
+     "names_matched": [
+      "Sunday"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "606ab6bc21be468023363f23e2557ab16d3d1dd0616e00611f571087fca9246a",
+     "offset": 0,
+     "length": 658,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2024#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2024",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Five drivers crashed in it.",
+   "uk": "П'ятеро гонщиків розбили в ній свої боліди.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "b6e43a50b0c7bf90e1b10261db12b8246dbce1e42572489cacb8a1c609d8580f",
+     "offset": 4400,
+     "length": 205,
+     "numbers_covered": true,
+     "names_matched": [
+      "Five"
+     ],
+     "score": 8
+    },
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "afe0f4417da3f64eaa70cd9246fd9d2ccb841cbccc78c8aa3664d970c3f33980",
+     "offset": 14567,
+     "length": 85,
+     "numbers_covered": true,
+     "names_matched": [
+      "Five"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2024#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2024",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Max Verstappen was 12th and dropped to 17th with an engine penalty, while his title rival Lando Norris started from pole.",
+   "uk": "Макс Ферстаппен був 12-м і через штраф за двигун опустився на 17-те місце, а його суперник у боротьбі за титул Ландо Норріс стартував із поулу.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "542b0c3d5c6667dd74401d5a8d41afb285253d9cbbeb3e197083e13defe1ef69",
+     "offset": 4909,
+     "length": 253,
+     "numbers_covered": true,
+     "names_matched": [
+      "Verstappen"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "9a92fbb921a4d35d9b1bd3b5719c577204df28a8a213ba174c3d669db959fbec",
+     "offset": 2149,
+     "length": 401,
+     "numbers_covered": false,
+     "names_matched": [
+      "Max",
+      "Verstappen",
+      "Norris"
+     ],
+     "score": 12
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2024#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2024",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Verstappen climbed steadily in the wet and gained again when Franco Colapinto's crash brought out a red flag just after George Russell and Norris had made pit stops.",
+   "uk": "Ферстаппен упевнено піднімався на мокрій трасі й виграв іще більше, коли аварія Франко Колапінто спричинила червоний прапор одразу після піт-стопів Джорджа Расселла та Норріса.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "350600d916e90e5c5824db4e0e85b7362e27db10e76411b06991c38a15287e3a",
+     "offset": 1210,
+     "length": 244,
+     "numbers_covered": true,
+     "names_matched": [
+      "Franco",
+      "Russell",
+      "Norris"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "9a92fbb921a4d35d9b1bd3b5719c577204df28a8a213ba174c3d669db959fbec",
+     "offset": 2149,
+     "length": 401,
+     "numbers_covered": true,
+     "names_matched": [
+      "Verstappen",
+      "George",
+      "Russell",
+      "Norris"
+     ],
+     "score": 12
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2024#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2024",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "He took the lead from Esteban Ocon after a later restart and won by more than 19 seconds.",
+   "uk": "Після пізнішого рестарту він відібрав лідерство в Естебана Окона й переміг із відривом понад 19 секунд.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "492506377e1d1d55995e80c1362a4bed29c5bab6d5bf234b15fbf99477fc4792",
+     "offset": 15170,
+     "length": 159,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ocon"
+     ],
+     "score": 8
+    },
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "16cb1f613af4c23c5f58942f8071d5d94ce212b5f812aac9b87a57dbd461a1ea",
+     "offset": 1455,
+     "length": 139,
+     "numbers_covered": false,
+     "names_matched": [
+      "Esteban",
+      "Ocon"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:defining_moment:2024#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:defining_moment:2024",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Norris was sixth.",
+   "uk": "Норріс був шостим.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "9a92fbb921a4d35d9b1bd3b5719c577204df28a8a213ba174c3d669db959fbec",
+     "offset": 2149,
+     "length": 401,
+     "numbers_covered": true,
+     "names_matched": [
+      "Norris"
+     ],
+     "score": 4
+    },
+    {
+     "source_id": "src-66a26dedce98",
+     "passage_sha256": "dc86ec238be4836ba4a6856a6566217656626a170031fc7572a1ab1453e64d27",
+     "offset": 13287,
+     "length": 187,
+     "numbers_covered": true,
+     "names_matched": [
+      "Norris"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:legacy_present_day:1#s1",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:legacy_present_day:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Interlagos is now the only South American round of the championship.",
+   "uk": "Нині Інтерлагос — єдиний етап чемпіонату в Південній Америці.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-aee4df152b41",
+     "passage_sha256": "d14e2a9aa4d922196eca97ffe5ba094f4b8347b2399214c804a9f52ac15653af",
+     "offset": 1150,
+     "length": 67,
+     "numbers_covered": true,
+     "names_matched": [
+      "South",
+      "American"
+     ],
+     "score": 9
+    },
+    {
+     "source_id": "src-aee4df152b41",
+     "passage_sha256": "80028404c8921afa3e26ff6b0e1a44d500117896461003847937b9ba79f9197e",
+     "offset": 996,
+     "length": 153,
+     "numbers_covered": true,
+     "names_matched": [
+      "Interlagos"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:legacy_present_day:1#s2",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Since 2021 the race has carried the name of São Paulo rather than Brazil, after the city government became one of its key supporters.",
+   "uk": "Від 2021 року гонка називається Гран-прі Сан-Паулу, а не Бразилії, бо міська влада стала однією з головних її опор.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-64203cebf2d7",
+     "passage_sha256": "dc2d1b6654f752fe1e69b917843b3c767343aacbaae0f55305534c34d3f28b02",
+     "offset": 1543,
+     "length": 185,
+     "numbers_covered": true,
+     "names_matched": [
+      "Paulo"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-aee4df152b41",
+     "passage_sha256": "583dc610571af5ddca851e2a5edfad28a3e0fc24c3a7bedc6aad8dd5489148be",
+     "offset": 0,
+     "length": 905,
+     "numbers_covered": false,
+     "names_matched": [
+      "Paulo",
+      "Brazil"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:legacy_present_day:1#s3",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "A contract signed in 2023 secured it until 2030, and a further extension has taken that to 2035.",
+   "uk": "Контракт 2023 року закріпив її до 2030 року, а нове продовження — до 2035-го.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-aee4df152b41",
+     "passage_sha256": "dc26b88bf5b515860de4fe12d478ba55c8862ac62a5037ab51540a193bf5d671",
+     "offset": 906,
+     "length": 89,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 11
+    },
+    {
+     "source_id": "src-c8ee84ac1c45",
+     "passage_sha256": "e1166e4d2523d29fa66b8ecec7f46ba9fb3969eafb0531df07dc3892584fdc5b",
+     "offset": 0,
+     "length": 345,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 11
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:legacy_present_day:1#s4",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The city has also been turning the grounds into a venue for concerts: more than R$400 million went into work completed by 2023, including drainage, sewerage and lighting for the event areas.",
+   "uk": "Місто також перетворює територію на майданчик для концертів: понад 400 мільйонів реалів пішло на роботи, завершені до 2023 року, зокрема на дренаж, каналізацію та освітлення зон для подій.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "545acfc16bf571b36985cc8f9237ce5fdddac1b8b7185f46d3a684d195bcb544",
+     "offset": 8692,
+     "length": 273,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 7
+    },
+    {
+     "source_id": "src-c8ee84ac1c45",
+     "passage_sha256": "6032f6b7e3faba3062dbc53c798ce646cec204b691df833616a73128816c7cdb",
+     "offset": 803,
+     "length": 399,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 6
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:legacy_present_day:1#s5",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Racing schools and national series such as Stock Car fill the calendar between Grands Prix, and part of the old long straight has been used for drag racing since 2015.",
+   "uk": "Між Гран-прі календар заповнюють школи водіння та національні серії, як-от Stock Car, а частину старої довгої прямої від 2015 року використовують для дрегрейсингу.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-aee4df152b41",
+     "passage_sha256": "b345de17bf5bbfbeea911693bb0eea8ae7d9ac0b3f03477d36032fc2a8a484db",
+     "offset": 3502,
+     "length": 1225,
+     "numbers_covered": false,
+     "names_matched": [
+      "Racing"
+     ],
+     "score": 5
+    },
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "e63c2198fdde624e060b52fbafe331f19f40b0a0281343bdb61cda568be72ff0",
+     "offset": 7348,
+     "length": 280,
+     "numbers_covered": false,
+     "names_matched": [
+      "Stock",
+      "Car"
+     ],
+     "score": 5
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:legacy_present_day:1#s6",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "A mural of Senna by Eduardo Kobra was added in 2020 for the circuit's 80th anniversary.",
+   "uk": "2020 року, до 80-річчя автодрому, тут з'явився мурал Едуардо Кобри із Сенною.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "1408af1765230b6692f3275a76f8d4eb31c01fb761ca690b3179243dadcaed9c",
+     "offset": 8300,
+     "length": 247,
+     "numbers_covered": true,
+     "names_matched": [
+      "Senna",
+      "Eduardo",
+      "Kobra"
+     ],
+     "score": 16
+    },
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "d547d38baa93b0465bb4bb98ea2f7d0c81474ad52dc3a40babc21859fe013b73",
+     "offset": 8548,
+     "length": 113,
+     "numbers_covered": true,
+     "names_matched": [
+      "Senna",
+      "Eduardo",
+      "Kobra"
+     ],
+     "score": 16
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:legacy_present_day:1#s7",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:legacy_present_day:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Home winners are rare these days.",
+   "uk": "Домашні переможці тепер рідкість.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-aee4df152b41",
+     "passage_sha256": "66c6a741dc973989f6dd100a9029ed26dd0e389bdb0212423270149c387e86da",
+     "offset": 1218,
+     "length": 274,
+     "numbers_covered": true,
+     "names_matched": [
+      "Home"
+     ],
+     "score": 3
+    },
+    {
+     "source_id": "src-aee4df152b41",
+     "passage_sha256": "7326fdf8baad6f0073ce9163dc55ad071cde8f0a335e5aa85197357377166cb7",
+     "offset": 2501,
+     "length": 226,
+     "numbers_covered": true,
+     "names_matched": [
+      "Home"
+     ],
+     "score": 3
+    }
+   ]
+  },
+  {
+   "claim_id": "interlagos:legacy_present_day:1#s8",
+   "circuit_id": "interlagos",
+   "block_id": "interlagos:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Since Senna in 1993 only Felipe Massa has managed it, in 2006 and 2008, while Barrichello, who grew up within sight of the track, never did.",
+   "uk": "Після Сенни 1993 року це вдалося лише Феліпе Массі, у 2006 і 2008 роках, а Барікелло, який виріс поруч із трасою, так і не переміг.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-d065c07675db",
+     "passage_sha256": "3a503e6e4e7115b38a74d9ee6b383a60ce8f3a223323ef7125e40d4396cf7cf8",
+     "offset": 2393,
+     "length": 1516,
+     "numbers_covered": true,
+     "names_matched": [
+      "Senna",
+      "Felipe",
+      "Massa"
+     ],
+     "score": 21
+    },
+    {
+     "source_id": "src-8b234cfa3446",
+     "passage_sha256": "8f6275a71bdde76889ec6cb794c0c47d2d87c0fc5a16e68ae8f4d96c7e14c62b",
+     "offset": 1146,
+     "length": 205,
+     "numbers_covered": false,
+     "names_matched": [
+      "Felipe",
+      "Massa",
+      "Barrichello"
+     ],
+     "score": 21
+    }
+   ]
+  },
+  {
    "claim_id": "interlagos:layout:interlagos-1#s1",
    "circuit_id": "interlagos",
    "block_id": "interlagos:layout:interlagos-1",
    "claim_type": "measurement",
    "importance": "critical",
-   "en": "The long original-era circuit used for the championship rounds of 1973-1980 is recorded by F1DB at 7.873 km with 26 turns.",
-   "uk": "Довга траса початкової епохи, що приймала етапи чемпіонату 1973-1980 років, за F1DB має 7.873 км і 26 поворотів.",
+   "en": "The course used from 1973 to 1980 appears in the record as 7.873 km with 26 turns.",
+   "uk": "Траса, на якій їздили від 1973 до 1980 року, фігурує в записах як 7,873 км із 26 поворотами.",
    "status": "passages_partial",
    "dataset": [
     {
@@ -1964,22 +5022,22 @@
    ],
    "passages": [
     {
-     "source_id": "src-64203cebf2d7",
-     "passage_sha256": "fc65e4ed96f2ad4e6f1eb766ed199f1f2b7e68dc25bfe7cf85941f5901bf8898",
-     "offset": 0,
-     "length": 211,
+     "source_id": "src-d065c07675db",
+     "passage_sha256": "a109624797a6baace222ec10aaa68471c6e2bbac89097238bfa1c175988aac32",
+     "offset": 1111,
+     "length": 176,
      "numbers_covered": false,
      "names_matched": [],
-     "score": 8
+     "score": 4
     },
     {
-     "source_id": "src-00cacd2cfad1",
-     "passage_sha256": "c35f9b287a3f9b1681177fc7e50dcee84f99ba8c479b715a84d788e87e9c868e",
-     "offset": 4645,
-     "length": 145,
+     "source_id": "src-d065c07675db",
+     "passage_sha256": "3a503e6e4e7115b38a74d9ee6b383a60ce8f3a223323ef7125e40d4396cf7cf8",
+     "offset": 2393,
+     "length": 1516,
      "numbers_covered": false,
      "names_matched": [],
-     "score": 7
+     "score": 4
     }
    ]
   },
@@ -1989,19 +5047,28 @@
    "block_id": "interlagos:layout:interlagos-1",
    "claim_type": "measurement",
    "importance": "critical",
-   "en": "The city's timeline says a 1978 reform brought the track to 7,873 m from an earlier, longer length, without giving a reason.",
-   "uk": "За хронологією міської адміністрації, реформа 1978 року скоротила трасу до 7873 м від попередньої, довшої довжини, причину не названо.",
-   "status": "passages_cover_numbers",
+   "en": "The lap had originally measured 7,960 m and was trimmed to 7,873 m by work in the late 1970s, before Formula 1 returned from its first year in Rio.",
+   "uk": "Спершу коло мало 7960 м, а до 7873 м його скоротили роботи наприкінці 1970-х, перед поверненням Формули-1 після першого року в Ріо.",
+   "status": "passages_partial",
    "dataset": [],
    "passages": [
     {
-     "source_id": "src-00cacd2cfad1",
-     "passage_sha256": "dc5c6f7d65ed0cd9bd26e0f7e41c8b40ea5ad4281ac310cf7537d40b2894b271",
-     "offset": 5374,
-     "length": 146,
-     "numbers_covered": true,
+     "source_id": "src-d065c07675db",
+     "passage_sha256": "a5ee7151d2b1be1a035bb17eea79ef12bcd34ee6efc12900263bc02e69fe4257",
+     "offset": 927,
+     "length": 183,
+     "numbers_covered": false,
      "names_matched": [],
-     "score": 7
+     "score": 9
+    },
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "3ad485cb78a0247369ebc60071e35ec613d9c9f0fd620f551c93a0ebbc42ff67",
+     "offset": 3590,
+     "length": 163,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 6
     }
    ]
   },
@@ -2009,58 +5076,27 @@
    "claim_id": "interlagos:layout:interlagos-1#s3",
    "circuit_id": "interlagos",
    "block_id": "interlagos:layout:interlagos-1",
-   "claim_type": "measurement",
-   "importance": "critical",
-   "en": "Honda's circuit guide describes the pre-1990 course as roughly 8 km.",
-   "uk": "Путівник Honda описує трасу до 1990 року як приблизно 8 км.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-64203cebf2d7",
-     "passage_sha256": "95df8512abb94548bb7fe00e479b1b9d1f17981f7a928964485e1e4f70693133",
-     "offset": 611,
-     "length": 179,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 5
-    },
-    {
-     "source_id": "src-00cacd2cfad1",
-     "passage_sha256": "a0e14c584b8b39d01577a84f2ef0ab3322acb8cce2b2e69dc6e87135cdcf6346",
-     "offset": 5792,
-     "length": 127,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 4
-    }
-   ]
-  },
-  {
-   "claim_id": "interlagos:layout:interlagos-1#s4",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:layout:interlagos-1",
    "claim_type": "dated_event",
    "importance": "critical",
-   "en": "This is the layout that the 1990 rebuild replaced.",
-   "uk": "Саме цю конфігурацію замінила перебудова 1990 року.",
+   "en": "The 1990 rebuild replaced it.",
+   "uk": "Її замінила перебудова 1990 року.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
     {
-     "source_id": "src-00cacd2cfad1",
-     "passage_sha256": "a0e14c584b8b39d01577a84f2ef0ab3322acb8cce2b2e69dc6e87135cdcf6346",
-     "offset": 5792,
-     "length": 127,
+     "source_id": "src-d065c07675db",
+     "passage_sha256": "c38102acd81190a86a4643302adbdb0783385a4296ab22312e5e17b4d227051f",
+     "offset": 178,
+     "length": 129,
      "numbers_covered": true,
      "names_matched": [],
      "score": 4
     },
     {
-     "source_id": "src-64203cebf2d7",
-     "passage_sha256": "95df8512abb94548bb7fe00e479b1b9d1f17981f7a928964485e1e4f70693133",
-     "offset": 611,
-     "length": 179,
+     "source_id": "src-d065c07675db",
+     "passage_sha256": "3a503e6e4e7115b38a74d9ee6b383a60ce8f3a223323ef7125e40d4396cf7cf8",
+     "offset": 2393,
+     "length": 1516,
      "numbers_covered": true,
      "names_matched": [],
      "score": 4
@@ -2073,8 +5109,8 @@
    "block_id": "interlagos:layout:interlagos-2",
    "claim_type": "measurement",
    "importance": "critical",
-   "en": "At the end of 1989 the circuit was rebuilt to bring Formula 1 back, cutting the lap to roughly 4.3 km; the city timeline gives 4,325 m for that first rebuild and presents it as part of a move toward circuits of up to 4,500 m.",
-   "uk": "Наприкінці 1989 року трасу перебудували, щоб повернути Формулу 1, скоротивши коло приблизно до 4.3 км; хронологія міста називає для першої перебудови 4325 м і подає її як частину тенденції до трас завдовжки до 4500 м.",
+   "en": "The rebuild finished in March 1990 cut the lap to about 4.3 km while keeping the changes of elevation.",
+   "uk": "Перебудова, завершена в березні 1990 року, скоротила коло приблизно до 4,3 км, але зберегла перепади висот.",
    "status": "passages_partial",
    "dataset": [
     {
@@ -2093,22 +5129,22 @@
    ],
    "passages": [
     {
-     "source_id": "src-00cacd2cfad1",
-     "passage_sha256": "fd378b71fa50b7b71a9ac805b3b63c84d94b093bf580f9ed042669d5ca753bd0",
-     "offset": 5521,
-     "length": 153,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 7
-    },
-    {
-     "source_id": "src-00cacd2cfad1",
-     "passage_sha256": "12f054fe632ecf75425a4881e7f47be0b2f11f6f5acea16ef5a9cd6c1059eba3",
-     "offset": 5675,
-     "length": 116,
+     "source_id": "src-64203cebf2d7",
+     "passage_sha256": "29824a298119ba634df9744484458559606efb2c692e8bbb3ff5c674dcd82bd4",
+     "offset": 1871,
+     "length": 199,
      "numbers_covered": false,
      "names_matched": [],
      "score": 6
+    },
+    {
+     "source_id": "src-00cacd2cfad1",
+     "passage_sha256": "a0e14c584b8b39d01577a84f2ef0ab3322acb8cce2b2e69dc6e87135cdcf6346",
+     "offset": 5792,
+     "length": 127,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 4
     }
    ]
   },
@@ -2116,79 +5152,11 @@
    "claim_id": "interlagos:layout:interlagos-2#s2",
    "circuit_id": "interlagos",
    "block_id": "interlagos:layout:interlagos-2",
-   "claim_type": "narrative",
-   "importance": "standard",
-   "en": "The rebuilt lap kept the elevation changes, and the opening Senna S was created in the redesign with input from Ayrton Senna.",
-   "uk": "Нове коло зберегло перепади висот, а початковий S do Senna створили під час перепроєктування за участі Айртона Сенни.",
-   "status": "passages_cover_numbers",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-64203cebf2d7",
-     "passage_sha256": "b90ef7dea6c7671945e1f3d0f907d2cf90daf10a05d571c7bc43e63059cb1702",
-     "offset": 2155,
-     "length": 138,
-     "numbers_covered": true,
-     "names_matched": [
-      "Senna",
-      "Ayrton"
-     ],
-     "score": 12
-    },
-    {
-     "source_id": "src-00cacd2cfad1",
-     "passage_sha256": "9fe1580cb79228db8490abfb9b6dc29277c9b16c283a0c660df90eec6f680adb",
-     "offset": 5920,
-     "length": 151,
-     "numbers_covered": true,
-     "names_matched": [
-      "Senna",
-      "Ayrton"
-     ],
-     "score": 6
-    }
-   ]
-  },
-  {
-   "claim_id": "interlagos:layout:interlagos-2#s3",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:layout:interlagos-2",
-   "claim_type": "dated_event",
-   "importance": "critical",
-   "en": "The reopened circuit hosted the 1990 race on 23 March.",
-   "uk": "Оновлена траса прийняла гонку 1990 року 23 березня.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-00cacd2cfad1",
-     "passage_sha256": "a0e14c584b8b39d01577a84f2ef0ab3322acb8cce2b2e69dc6e87135cdcf6346",
-     "offset": 5792,
-     "length": 127,
-     "numbers_covered": true,
-     "names_matched": [],
-     "score": 7
-    },
-    {
-     "source_id": "src-64203cebf2d7",
-     "passage_sha256": "95df8512abb94548bb7fe00e479b1b9d1f17981f7a928964485e1e4f70693133",
-     "offset": 611,
-     "length": 179,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 5
-    }
-   ]
-  },
-  {
-   "claim_id": "interlagos:layout:interlagos-2#s4",
-   "circuit_id": "interlagos",
-   "block_id": "interlagos:layout:interlagos-2",
    "claim_type": "measurement",
    "importance": "critical",
-   "en": "The current length is given by Honda as 4.309 km, matching F1DB.",
-   "uk": "Нинішню довжину Honda подає як 4.309 км, що збігається з F1DB.",
-   "status": "passages_cover_numbers",
+   "en": "It was first given as 4,325 m and is now 4.309 km with 15 turns.",
+   "uk": "Спершу його довжину визначали як 4325 м, а нині це 4,309 км і 15 поворотів.",
+   "status": "passages_partial",
    "dataset": [
     {
      "kind": "layout_length",
@@ -2202,6 +5170,19 @@
       }
      ],
      "detail": "4.309 km matches interlagos-2."
+    },
+    {
+     "kind": "turn_count",
+     "status": "supported",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "layout:interlagos-2",
+       "field": "turns"
+      }
+     ],
+     "detail": "15 turns matches interlagos-2."
     }
    ],
    "passages": [
@@ -2210,33 +5191,29 @@
      "passage_sha256": "fc65e4ed96f2ad4e6f1eb766ed199f1f2b7e68dc25bfe7cf85941f5901bf8898",
      "offset": 0,
      "length": 211,
-     "numbers_covered": true,
-     "names_matched": [
-      "Honda"
-     ],
-     "score": 10
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 4
     },
     {
      "source_id": "src-64203cebf2d7",
-     "passage_sha256": "2f200fab80dd04f3a3cfbf1d79a162a04095a3568c524300b9f4db245e5190a5",
-     "offset": 5153,
-     "length": 358,
-     "numbers_covered": true,
-     "names_matched": [
-      "Honda"
-     ],
-     "score": 9
+     "passage_sha256": "19abda3fe55d46f7d34a75c45b56dc03d3d815b5ce69155c1f97c3ef4425d10c",
+     "offset": 2858,
+     "length": 193,
+     "numbers_covered": false,
+     "names_matched": [],
+     "score": 4
     }
    ]
   },
   {
-   "claim_id": "interlagos:layout:interlagos-2#s5",
+   "claim_id": "interlagos:layout:interlagos-2#s3",
    "circuit_id": "interlagos",
    "block_id": "interlagos:layout:interlagos-2",
    "claim_type": "dated_event",
    "importance": "critical",
-   "en": "Later work did not change the layout in the sources opened: a 2007 asphalt and drainage project with a new pit entrance, safety reforms at several points in 2009, new pits and paddock in 2014 and a full resurfacing in 2023.",
-   "uk": "Подальші роботи, згадані у відкритих джерелах, конфігурацію не змінювали: у 2007 році — проєкт з асфальтом і дренажем та новий в'їзд до піт-лейну, у 2009 році — безпекові доробки в кількох місцях, у 2014 році — нові піти й паддок, у 2023 році — повне перекриття асфальту.",
+   "en": "Later projects improved the same lap: new asphalt with better drainage and a new pit entrance in 2007, safety work at several points in 2009, and rebuilt pits and paddock in 2014.",
+   "uk": "Пізніші проєкти вдосконалювали те саме коло: 2007 року поклали новий асфальт із кращим дренажем і збудували новий в'їзд на піт-лейн, 2009-го підвищили безпеку в кількох місцях, а 2014-го перебудували бокси й паддок.",
    "status": "passages_partial",
    "dataset": [],
    "passages": [
@@ -2525,32 +5502,63 @@
    "en_uk": []
   },
   {
+   "block_id": "interlagos:origins:2",
+   "circuit_id": "interlagos",
+   "kind": "dossier_origins",
+   "en_words": 149,
+   "uk_words": 130,
+   "sentences": 8,
+   "specificity": 0.141,
+   "lexical_diversity": 0.779,
+   "flags": [],
+   "en_uk": [
+    "number_only_in_en:3.200/7.960",
+    "number_only_in_uk:3200/7960"
+   ]
+  },
+  {
+   "block_id": "interlagos:formula1_history:2",
+   "circuit_id": "interlagos",
+   "kind": "dossier_formula1_history",
+   "en_words": 149,
+   "uk_words": 115,
+   "sentences": 8,
+   "specificity": 0.154,
+   "lexical_diversity": 0.711,
+   "flags": [],
+   "en_uk": [
+    "number_only_in_en:4.325/4.500",
+    "number_only_in_uk:4325/4500"
+   ]
+  },
+  {
    "block_id": "interlagos:layout:interlagos-1",
    "circuit_id": "interlagos",
    "kind": "dossier_layout_change",
-   "en_words": 65,
-   "uk_words": 56,
-   "sentences": 4,
-   "specificity": 0.154,
-   "lexical_diversity": 0.815,
+   "en_words": 54,
+   "uk_words": 46,
+   "sentences": 3,
+   "specificity": 0.204,
+   "lexical_diversity": 0.778,
    "flags": [],
    "en_uk": [
-    "number_only_in_uk:7873"
+    "number_only_in_en:7.960",
+    "number_only_in_uk:7873/7960"
    ]
   },
   {
    "block_id": "interlagos:layout:interlagos-2",
    "circuit_id": "interlagos",
    "kind": "dossier_layout_change",
-   "en_words": 135,
-   "uk_words": 117,
-   "sentences": 5,
-   "specificity": 0.141,
-   "lexical_diversity": 0.696,
+   "en_words": 69,
+   "uk_words": 65,
+   "sentences": 3,
+   "specificity": 0.13,
+   "lexical_diversity": 0.783,
    "flags": [],
    "en_uk": [
-    "number_only_in_en:4.325/4.500",
-    "number_only_in_uk:4325/4500"
+    "number_only_in_en:4.325",
+    "number_only_in_uk:4325"
    ]
   }
  ],
@@ -2562,6 +5570,11 @@
    "host": "prefeitura.sp.gov.br",
    "class": "other",
    "cited_by": [
+    "interlagos:origins:1",
+    "interlagos:origins:2",
+    "interlagos:formula1_history:1",
+    "interlagos:defining_moment:1991",
+    "interlagos:legacy_present_day:1",
     "interlagos:layout:interlagos-1",
     "interlagos:layout:interlagos-2"
    ],
@@ -2579,6 +5592,58 @@
     "outcome": "live",
     "text_sha256": "8a03923663b87ed3f744fad6cfb83348ae3c3f7b9437bd609748f01673a48adf",
     "text_chars": 10414
+   }
+  },
+  {
+   "source_id": "src-0f90aa905535",
+   "url": "https://www.motorsportmagazine.com/archive/article/may-1990/6/the-scarlet-pimpernel/",
+   "normalized": "https://motorsportmagazine.com/archive/article/may-1990/6/the-scarlet-pimpernel",
+   "host": "motorsportmagazine.com",
+   "class": "publication",
+   "cited_by": [
+    "interlagos:formula1_history:2"
+   ],
+   "circuits": [
+    "interlagos"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.motorsportmagazine.com/archive/article/may-1990/6/the-scarlet-pimpernel/",
+    "source_id": "src-0f90aa905535",
+    "checked_at": "2026-12-24T13:24:45.578Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/archive/article/may-1990/6/the-scarlet-pimpernel/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "6d3c867a644847185328ab6c34bfe59111d870a2819f0aa59bb2311420e7fa40",
+    "text_chars": 16093
+   }
+  },
+  {
+   "source_id": "src-2f4372f7b7a7",
+   "url": "https://www.formula1.com/en/latest/article/f1-brazil-gp-title-deciders-championship.6j9s6gmm57ar9xJlxUTlQn.6j9s6gmm57ar9xJlxUTlQn",
+   "normalized": "https://formula1.com/en/latest/article/f1-brazil-gp-title-deciders-championship.6j9s6gmm57ar9xJlxUTlQn.6j9s6gmm57ar9xJlxUTlQn",
+   "host": "formula1.com",
+   "class": "f1_official",
+   "cited_by": [
+    "interlagos:formula1_history:3",
+    "interlagos:defining_moment:2008",
+    "interlagos:defining_moment:2012"
+   ],
+   "circuits": [
+    "interlagos"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.formula1.com/en/latest/article/f1-brazil-gp-title-deciders-championship.6j9s6gmm57ar9xJlxUTlQn.6j9s6gmm57ar9xJlxUTlQn",
+    "source_id": "src-2f4372f7b7a7",
+    "checked_at": "2026-12-24T13:23:10.762Z",
+    "http_status": 200,
+    "final_url": "https://www.formula1.com/en/latest/article/f1-brazil-gp-title-deciders-championship.6j9s6gmm57ar9xJlxUTlQn.6j9s6gmm57ar9xJlxUTlQn",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "a7df67c3a214d99cac20003ae4f8d6e3df04fae36f62f85a8311d876f43cc983",
+    "text_chars": 10284
    }
   },
   {
@@ -2614,10 +5679,16 @@
    "host": "formula1.com",
    "class": "f1_official",
    "cited_by": [
-    "interlagos:moment:interlagos-1991-senna-gearbox"
+    "interlagos:moment:interlagos-1991-senna-gearbox",
+    "interlagos:defining_moment:1991",
+    "interlagos:formula1_history:3",
+    "interlagos:defining_moment:2012",
+    "jacarepagua:defining_moment:1982",
+    "jacarepagua:defining_moment:1989"
    ],
    "circuits": [
-    "interlagos"
+    "interlagos",
+    "jacarepagua"
    ],
    "issues": [],
    "status": {
@@ -2642,7 +5713,8 @@
     "interlagos:narrative_biography",
     "interlagos:moment:interlagos-1973-home-beginning",
     "interlagos:corner_group:0",
-    "interlagos:corner_group:1"
+    "interlagos:corner_group:1",
+    "interlagos:origins:2"
    ],
    "circuits": [
     "interlagos"
@@ -2661,13 +5733,44 @@
    }
   },
   {
+   "source_id": "src-4d76c278d7c1",
+   "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/historia",
+   "normalized": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/historia",
+   "host": "prefeitura.sp.gov.br",
+   "class": "other",
+   "cited_by": [
+    "interlagos:origins:1",
+    "interlagos:origins:2",
+    "interlagos:historical_fact:1",
+    "interlagos:formula1_history:1",
+    "interlagos:defining_moment:1975",
+    "interlagos:formula1_history:2"
+   ],
+   "circuits": [
+    "interlagos"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/historia",
+    "source_id": "src-4d76c278d7c1",
+    "checked_at": "2026-12-24T13:22:51.531Z",
+    "http_status": 200,
+    "final_url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/historia",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "1f8685fe42c169d06ef82073692faca917ffc25ea74b9dd32a12a2c248ce1675",
+    "text_chars": 18897
+   }
+  },
+  {
    "source_id": "src-636e356b4110",
    "url": "https://www.motorsportmagazine.com/archive/article/march-1975/39/brazilian-grand-prix-11/",
    "normalized": "https://motorsportmagazine.com/archive/article/march-1975/39/brazilian-grand-prix-11",
    "host": "motorsportmagazine.com",
    "class": "publication",
    "cited_by": [
-    "interlagos:long_history_draft"
+    "interlagos:long_history_draft",
+    "interlagos:defining_moment:1975"
    ],
    "circuits": [
     "interlagos"
@@ -2692,7 +5795,10 @@
    "host": "global.honda",
    "class": "other",
    "cited_by": [
-    "interlagos:layout:interlagos-1",
+    "interlagos:defining_moment:1975",
+    "interlagos:formula1_history:2",
+    "interlagos:historical_fact:2",
+    "interlagos:legacy_present_day:1",
     "interlagos:layout:interlagos-2"
    ],
    "circuits": [
@@ -2709,6 +5815,109 @@
     "outcome": "live",
     "text_sha256": "ad6650a4c9b6f22b41c91a5d8ebd735248a72431a1e9aa7646c002a2d74efe1e",
     "text_chars": 5846
+   }
+  },
+  {
+   "source_id": "src-66a26dedce98",
+   "url": "https://www.formula1.com/en/latest/article/verstappen-wins-chaotic-sao-paulo-grand-prix-after-stunning-recovery-from.1DIc8pzRmGbC3jHJmvtBi1",
+   "normalized": "https://formula1.com/en/latest/article/verstappen-wins-chaotic-sao-paulo-grand-prix-after-stunning-recovery-from.1DIc8pzRmGbC3jHJmvtBi1",
+   "host": "formula1.com",
+   "class": "f1_official",
+   "cited_by": [
+    "interlagos:defining_moment:2024"
+   ],
+   "circuits": [
+    "interlagos"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.formula1.com/en/latest/article/verstappen-wins-chaotic-sao-paulo-grand-prix-after-stunning-recovery-from.1DIc8pzRmGbC3jHJmvtBi1",
+    "source_id": "src-66a26dedce98",
+    "checked_at": "2026-12-24T13:24:54.550Z",
+    "http_status": 200,
+    "final_url": "https://www.formula1.com/en/latest/article/verstappen-wins-chaotic-sao-paulo-grand-prix-after-stunning-recovery-from.1DIc8pzRmGbC3jHJmvtBi1",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "00c891698547cf3bd08cebdf6a70693b339b4768209048e26505306135f5e523",
+    "text_chars": 18067
+   }
+  },
+  {
+   "source_id": "src-88eba359908f",
+   "url": "https://istoe.com.br/historias-do-circuito-antigo-de-interlagos-seguem-vivas",
+   "normalized": "https://istoe.com.br/historias-do-circuito-antigo-de-interlagos-seguem-vivas",
+   "host": "istoe.com.br",
+   "class": "other",
+   "cited_by": [
+    "interlagos:historical_fact:1",
+    "interlagos:formula1_history:2"
+   ],
+   "circuits": [
+    "interlagos"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://istoe.com.br/historias-do-circuito-antigo-de-interlagos-seguem-vivas",
+    "source_id": "src-88eba359908f",
+    "checked_at": "2026-12-24T13:23:03.238Z",
+    "http_status": 200,
+    "final_url": "https://istoe.com.br/historias-do-circuito-antigo-de-interlagos-seguem-vivas",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "86eebc16b7f6525db4322c8da53927a206328bcd021a39d70994dc1b6c61695f",
+    "text_chars": 3214
+   }
+  },
+  {
+   "source_id": "src-8b234cfa3446",
+   "url": "https://www.motorsportmagazine.com/database/circuits/interlagos",
+   "normalized": "https://motorsportmagazine.com/database/circuits/interlagos",
+   "host": "motorsportmagazine.com",
+   "class": "publication",
+   "cited_by": [
+    "interlagos:formula1_history:2",
+    "interlagos:historical_fact:2",
+    "interlagos:legacy_present_day:1"
+   ],
+   "circuits": [
+    "interlagos"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.motorsportmagazine.com/database/circuits/interlagos",
+    "source_id": "src-8b234cfa3446",
+    "checked_at": "2026-12-24T13:23:46.962Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/database/circuits/interlagos/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "1dba8fadb6bd6e74a4fb9781fd19589553d685cd61f3599a69340accf9c4157f",
+    "text_chars": 2404
+   }
+  },
+  {
+   "source_id": "src-93f283306d35",
+   "url": "https://www.the-race.com/formula-1/f1-revisited-a-race-that-took-six-days-to-decide-a-winner.md",
+   "normalized": "https://the-race.com/formula-1/f1-revisited-a-race-that-took-six-days-to-decide-a-winner.md",
+   "host": "the-race.com",
+   "class": "other",
+   "cited_by": [
+    "interlagos:defining_moment:2003"
+   ],
+   "circuits": [
+    "interlagos"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.the-race.com/formula-1/f1-revisited-a-race-that-took-six-days-to-decide-a-winner.md",
+    "source_id": "src-93f283306d35",
+    "checked_at": "2026-12-24T13:24:52.746Z",
+    "http_status": 200,
+    "final_url": "https://www.the-race.com/formula-1/f1-revisited-a-race-that-took-six-days-to-decide-a-winner.md",
+    "content_type": "text/markdown",
+    "outcome": "live",
+    "text_sha256": "577dcde01c0c7309e5a08704e27cd6586f9eac9cee983d341eafba1bf1b69202",
+    "text_chars": 15114
    }
   },
   {
@@ -2748,6 +5957,167 @@
     "outcome": "live_pdf_no_text",
     "bytes_sha256": "d0a51c2a80f1e456dc16c2c746f992d199995c2145e607ac41f5230285ffbdcc",
     "bytes": 3714010
+   }
+  },
+  {
+   "source_id": "src-aee4df152b41",
+   "url": "https://www.flashscore.com.ng/news/auto-racing-formula-1-interlagos-circuit-extends-formula-1-contract-to-keep-brazil-gp-in-sao-paulo/6B8VlrhK/",
+   "normalized": "https://flashscore.com.ng/news/auto-racing-formula-1-interlagos-circuit-extends-formula-1-contract-to-keep-brazil-gp-in-sao-paulo/6B8VlrhK",
+   "host": "flashscore.com.ng",
+   "class": "other",
+   "cited_by": [
+    "interlagos:legacy_present_day:1"
+   ],
+   "circuits": [
+    "interlagos"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.flashscore.com.ng/news/auto-racing-formula-1-interlagos-circuit-extends-formula-1-contract-to-keep-brazil-gp-in-sao-paulo/6B8VlrhK/",
+    "source_id": "src-aee4df152b41",
+    "checked_at": "2026-12-24T13:23:48.665Z",
+    "http_status": 200,
+    "final_url": "https://www.flashscore.com.ng/news/auto-racing-formula-1-interlagos-circuit-extends-formula-1-contract-to-keep-brazil-gp-in-sao-paulo/6B8VlrhK/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "ee9ef191a231df6c56781127a8b4f9aa2b81c317da05042afcf1ea7f2f1e2047",
+    "text_chars": 4807
+   }
+  },
+  {
+   "source_id": "src-b6da35e8ebcd",
+   "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-f1s-finest-arena-is-reminder-of-why-we-fell-in-love-with-motor-sport/",
+   "normalized": "https://motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-f1s-finest-arena-is-reminder-of-why-we-fell-in-love-with-motor-sport",
+   "host": "motorsportmagazine.com",
+   "class": "publication",
+   "cited_by": [
+    "interlagos:historical_fact:1",
+    "interlagos:formula1_history:1"
+   ],
+   "circuits": [
+    "interlagos"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-f1s-finest-arena-is-reminder-of-why-we-fell-in-love-with-motor-sport/",
+    "source_id": "src-b6da35e8ebcd",
+    "checked_at": "2026-12-24T13:22:58.271Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-f1s-finest-arena-is-reminder-of-why-we-fell-in-love-with-motor-sport/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "d0a708ff9d2f31a0f7312960824c764aa3d35b24aebacdefad850aff9e41a54f",
+    "text_chars": 13940
+   }
+  },
+  {
+   "source_id": "src-b8140bfaf61a",
+   "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/interlagos-the-turning-point-for-f1-championship-battles/",
+   "normalized": "https://motorsportmagazine.com/articles/single-seaters/f1/interlagos-the-turning-point-for-f1-championship-battles",
+   "host": "motorsportmagazine.com",
+   "class": "publication",
+   "cited_by": [
+    "interlagos:formula1_history:3",
+    "interlagos:defining_moment:2008",
+    "interlagos:defining_moment:2012",
+    "yas-marina:defining_moment:2010"
+   ],
+   "circuits": [
+    "interlagos",
+    "yas-marina"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/interlagos-the-turning-point-for-f1-championship-battles/",
+    "source_id": "src-b8140bfaf61a",
+    "checked_at": "2026-12-24T13:23:06.023Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/interlagos-the-turning-point-for-f1-championship-battles/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "10d686c0c0a7e1e0b5559208d15c4676ad175a907e1e4f0ce86efe4ff303dd67",
+    "text_chars": 8824
+   }
+  },
+  {
+   "source_id": "src-bceb8bb570ed",
+   "url": "https://www.motorsportmagazine.com/archive/article/september-2025/23/jacarepagua-when-formula-1-raced-in-rio",
+   "normalized": "https://motorsportmagazine.com/archive/article/september-2025/23/jacarepagua-when-formula-1-raced-in-rio",
+   "host": "motorsportmagazine.com",
+   "class": "publication",
+   "cited_by": [
+    "interlagos:formula1_history:1",
+    "jacarepagua:origins:1",
+    "jacarepagua:formula1_history:1",
+    "jacarepagua:defining_moment:1982",
+    "jacarepagua:legacy_present_day:1"
+   ],
+   "circuits": [
+    "interlagos",
+    "jacarepagua"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.motorsportmagazine.com/archive/article/september-2025/23/jacarepagua-when-formula-1-raced-in-rio",
+    "source_id": "src-bceb8bb570ed",
+    "checked_at": "2026-12-01T11:16:32.308Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/archive/article/september-2025/23/jacarepagua-when-formula-1-raced-in-rio/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "3da867a195d9b48f259d061bd08ddf705972350885a3da54ec97830536739d71",
+    "text_chars": 5100
+   }
+  },
+  {
+   "source_id": "src-c8ee84ac1c45",
+   "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-sao-paolo-until-2030-after-new-five-year-extension.5UhmDjszyMNhTSbmPloxt9",
+   "normalized": "https://formula1.com/en/latest/article/formula-1-to-race-in-sao-paolo-until-2030-after-new-five-year-extension.5UhmDjszyMNhTSbmPloxt9",
+   "host": "formula1.com",
+   "class": "f1_official",
+   "cited_by": [
+    "interlagos:legacy_present_day:1"
+   ],
+   "circuits": [
+    "interlagos"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-sao-paolo-until-2030-after-new-five-year-extension.5UhmDjszyMNhTSbmPloxt9",
+    "source_id": "src-c8ee84ac1c45",
+    "checked_at": "2026-12-24T13:23:13.446Z",
+    "http_status": 200,
+    "final_url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-sao-paolo-until-2030-after-new-five-year-extension.5UhmDjszyMNhTSbmPloxt9",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "afdf56a4411e7615f624fa2cf0de18ff6da73351e56c931deb6efd78e33d7b5f",
+    "text_chars": 4578
+   }
+  },
+  {
+   "source_id": "src-d065c07675db",
+   "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/circuito",
+   "normalized": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/circuito",
+   "host": "prefeitura.sp.gov.br",
+   "class": "other",
+   "cited_by": [
+    "interlagos:legacy_present_day:1",
+    "interlagos:layout:interlagos-1"
+   ],
+   "circuits": [
+    "interlagos"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/circuito",
+    "source_id": "src-d065c07675db",
+    "checked_at": "2026-12-24T13:22:53.718Z",
+    "http_status": 200,
+    "final_url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/circuito",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "68dd56e3dcda58c2e51ef94f2354bbe6e7d10c197909b54f23d2ec23be0d26e9",
+    "text_chars": 4925
    }
   },
   {
@@ -2802,7 +6172,9 @@
     "interlagos:corner_group:4",
     "interlagos:corner_group:5",
     "interlagos:corner_group:6",
-    "interlagos:corner_group:7"
+    "interlagos:corner_group:7",
+    "interlagos:historical_fact:2",
+    "interlagos:defining_moment:2008"
    ],
    "circuits": [
     "interlagos"
