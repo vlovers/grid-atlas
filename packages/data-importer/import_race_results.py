@@ -83,9 +83,6 @@ CREATE TEMP TABLE result_stage (
 ) ON COMMIT DROP;
 COPY result_stage FROM STDIN WITH (FORMAT csv);
 {stream.getvalue()}\\.
--- Planner statistics on the complete staged archive prevent quadratic joins
--- during repeat imports and post-write identity validation. No persistent index.
-ANALYZE result_stage;
 DO $guard$
 BEGIN
  IF NOT EXISTS (SELECT 1 FROM source_releases r JOIN data_sources s ON s.id=r.source_id
@@ -153,19 +150,25 @@ WHERE existing.driver_id=EXCLUDED.driver_id AND existing.constructor_id=EXCLUDED
 -- A direct writer may have inserted an absent slot after the preflight read.
 -- ON CONFLICT locks that row but must never attach another identity's flags.
 -- Reject the skipped conflict and roll back the whole import, including earlier rows.
+-- Materialize source identity resolution before the inequality comparison. Otherwise
+-- fresh databases without persistent-table statistics can choose a quadratic join order.
 DO $identity_after_write$
 BEGIN
  IF EXISTS (
-  SELECT 1 FROM result_stage st
-  JOIN data_sources s ON s.slug='f1db'
-  JOIN external_identities er ON er.source_id=s.id AND er.entity_kind='race' AND er.external_id=st.race_external_id
-  JOIN historical_races r ON r.external_identity_id=er.id
-  JOIN historical_race_results rr ON rr.race_id=r.id AND rr.position_display_order=st.position_display_order
-  JOIN external_identities ed ON ed.source_id=s.id AND ed.entity_kind='driver' AND ed.external_id=st.driver_external_id
-  JOIN historical_drivers d ON d.external_identity_id=ed.id
-  JOIN external_identities ec ON ec.source_id=s.id AND ec.entity_kind='constructor' AND ec.external_id=st.constructor_external_id
-  JOIN historical_constructors c ON c.external_identity_id=ec.id
-  WHERE rr.driver_id<>d.id OR rr.constructor_id<>c.id
+  WITH expected AS MATERIALIZED (
+   SELECT r.id AS race_id,st.position_display_order,d.id AS driver_id,c.id AS constructor_id
+   FROM result_stage st
+   JOIN data_sources s ON s.slug='f1db'
+   JOIN external_identities er ON er.source_id=s.id AND er.entity_kind='race' AND er.external_id=st.race_external_id
+   JOIN historical_races r ON r.external_identity_id=er.id
+   JOIN external_identities ed ON ed.source_id=s.id AND ed.entity_kind='driver' AND ed.external_id=st.driver_external_id
+   JOIN historical_drivers d ON d.external_identity_id=ed.id
+   JOIN external_identities ec ON ec.source_id=s.id AND ec.entity_kind='constructor' AND ec.external_id=st.constructor_external_id
+   JOIN historical_constructors c ON c.external_identity_id=ec.id
+  )
+  SELECT 1 FROM expected st JOIN historical_race_results rr
+   ON rr.race_id=st.race_id AND rr.position_display_order=st.position_display_order
+  WHERE rr.driver_id<>st.driver_id OR rr.constructor_id<>st.constructor_id
  ) THEN RAISE EXCEPTION 'Existing result identity differs; flag import rolled back'; END IF;
 END $identity_after_write$;
 COMMIT;

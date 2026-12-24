@@ -10,20 +10,27 @@ No production connection or fabricated historical fixture was used for SQL/API/p
 | Path | Before | After | Method |
 | --- | --- | --- | --- |
 | Sitemap enumeration | median 645 ms | median 279 ms | Four measured warm samples after warm-up; same 2,445 paths and 97 real API reads; `performance.json` |
-| Repeat `.23` result import | median 3.212 s | median 2.348 s | Three measured alternating pairs after excluded warm-up; same 27,797 rows; `repeat-import.json` |
+| Warm repeat `.23` result import | median 2.337 s | median 2.463 s | Three measured alternating pairs after excluded warm-up; original `origin/main` versus final guard; same 27,797 rows; `repeat-import.json` |
 
 Sitemap now runs at most four independent enumerations concurrently; individual pagination
 and fail-closed completeness checks remain unchanged. It emits the same 4,890 localized
 URLs. Search and noindex exploration URLs remain outside the map; no fake last-modified
 values or private content paths are introduced.
 
-The repeat-import improvement comes from `ANALYZE result_stage` after the complete COPY.
-The temporary table previously had no cardinality statistics. The post-write identity guard
-fell from approximately 1.24–1.42 s to 0.32–0.36 s; analysis cost is included in total time.
-No persistent index, extension, new table, weakened guard or additional migration is needed.
-Measurements alternated the exact existing `import_race_results.build_sql` with and without
-the single ANALYZE statement on the same upgraded disposable database. Initial pair excluded;
-`psql` timing receipts and end-to-end elapsed values are preserved in the JSON.
+The post-write identity guard now materializes source-ID resolution before comparing
+race-result subjects. A fresh-schema regression exposed a prolonged plan in the original
+guard (observed query around 60 seconds; complete conflict/repeat test 162.7 seconds).
+Materialization preserves all joins, slot matching and both inequality checks while preventing
+optimizer reordering across that boundary. The independently reviewed change leaves row locks,
+upsert handling and transaction rollback intact. The complete same fresh-schema regression fell from **162.719 s to 43.018 s**; both
+runs passed all five tests. `fresh-upgrade.json` records the observed commands and scope.
+
+Warm repeated imports are approximately unchanged, with an observed ~0.13-second cost in
+this small sample. This is a deliberate worst-case reliability tradeoff, not a claim that all
+imports became faster. A temporary ANALYZE experiment was removed after final comparative
+measurements showed its extra work did not pay off with the materialized guard. No persistent
+index, extension, new table, weakened check or additional migration was introduced.
+The JSON contains alternating original/final psql timing receipts, with the warm-up excluded.
 
 ## SQL, API and large tables
 
