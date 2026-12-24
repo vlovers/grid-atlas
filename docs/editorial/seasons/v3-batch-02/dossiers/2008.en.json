@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "season_year": 2008,
+  "locale": "en",
+  "title": "2008 — The title decided on the last corner of the last race",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "s2008-autosport",
+      "source_url": "https://www.autosport.com/motorsport/feature/1873/the-2008-racebyrace-review",
+      "title": "The 2008 Race-by-Race Review",
+      "publisher": "Autosport",
+      "author": null,
+      "independence_group": "autosport",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2008-racefans",
+      "source_url": "https://www.racefans.net/2008/02/25/2008-the-new-rules/",
+      "title": "2008: The new rules",
+      "publisher": "RaceFans",
+      "author": null,
+      "independence_group": "racefans",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2008-sky",
+      "source_url": "https://www.skysports.com/f1/news/4684788/2008-f1-review",
+      "title": "2008 F1 review",
+      "publisher": "Sky Sports",
+      "author": null,
+      "independence_group": "skysports",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "season-2008-v3-context",
+      "topic": "context",
+      "statement": "The 2008 season had 18 rounds and was fought mainly between Ferrari (Kimi Räikkönen, the 2007 champion, and Felipe Massa) and McLaren (Lewis Hamilton and Heikki Kovalainen), with BMW Sauber's Robert Kubica also winning a race. Autosport says there was often little to choose between Ferrari and McLaren, and that rarely had a grid held so many drivers in peak form.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races 2008 count; seasons-driver-standings 2007 champion; see assertions/2008.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-autosport",
+          "locator": "Season overview and race-by-race notes",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2008-v3-rules",
+      "topic": "key_events",
+      "statement": "RaceFans' preview lists the main 2008 technical changes: a standard engine control unit supplied by McLaren Electronic Systems, which let the FIA enforce a ban on traction control and similar driver aids; an engine development freeze; gearboxes that had to last four races, with a five-place grid penalty for a change; and taller cockpit sides for head protection. Only this one source was read for these rules.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2008-racefans",
+          "locator": "Standard ECU, traction control ban, engine freeze, four-race gearbox and raised cockpit-side sections",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2008-v3-opening",
+      "topic": "key_events",
+      "statement": "Hamilton won the opening round in Melbourne from pole while Ferrari had a poor race, with Räikkönen eighth and Massa retiring. Räikkönen won in Malaysia and Spain, and Autosport notes that the Spanish win gave him a nine-point lead; F1DB shows it was his last win of 2008. Massa won in Bahrain and Turkey, and Hamilton won in Monaco.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2008 rounds 1-6 winners and Räikkönen win count; see assertions/2008.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-autosport",
+          "locator": "Notes for Australia, Malaysia, Bahrain, Spain, Turkey and Monaco",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2008-v3-summer",
+      "topic": "key_events",
+      "statement": "In Canada Kubica won BMW's first Grand Prix after Hamilton and Räikkönen were both caught in a pit-lane incident. Massa won in France; Hamilton won a wet British Grand Prix by lapping most of the field and then the German Grand Prix after a late safety car; and Kovalainen took his first win in Hungary after Massa's engine failed three laps from the end. Sky says Massa's title hopes were later undermined by his results at Silverstone and Hockenheim.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2008 rounds 7-11 winners; see assertions/2008.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-autosport",
+          "locator": "Notes for Canada, France, Britain, Germany and Hungary",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-sky",
+          "locator": "Most-improved-driver paragraph: Silverstone and Hockenheim results undermined Massa",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2008-v3-spa",
+      "topic": "key_events",
+      "statement": "At Spa Autosport records that Hamilton was given a 25-second penalty for cutting the chicane, and that Massa was awarded the win. Räikkönen crashed out in the rain. F1DB lists Massa as the winner of the Belgian Grand Prix.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2008 round 13 winner; see assertions/2008.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-autosport",
+          "locator": "Belgium note: 25-second penalty, win awarded to Massa",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2008-v3-monza-asia",
+      "topic": "key_events",
+      "statement": "At Monza Sebastian Vettel won in the rain for Toro Rosso, which Autosport calls both the youngest pole-sitter and winner in the sport's history and Toro Rosso's first victory; Sky names Toro Rosso its team of the year. Fernando Alonso won the first night race in Singapore and then in Japan, where Autosport says Hamilton's first-corner move led to a collision with Räikkönen and a later contact with Massa, both drivers being penalised. Hamilton won in China with Massa second.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2008 rounds 14-17 winners; see assertions/2008.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-autosport",
+          "locator": "Notes for Italy, Singapore, Japan and China",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-sky",
+          "locator": "Team-of-the-year and driver-of-the-year paragraphs; Singapore remarks",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2008-v3-brazil",
+      "topic": "championships",
+      "statement": "Massa won the Brazilian Grand Prix from pole, but Hamilton finished fifth, which was enough for the title. Autosport and Sky both place the decisive moment on the final corner, where Hamilton passed Toyota's Timo Glock, who had stayed on dry tyres as a downpour arrived; F1DB records Hamilton fifth and Glock sixth.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2008 round 18; see assertions/2008.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-autosport",
+          "locator": "Brazil note: final corner, Glock on dry tyres",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-sky",
+          "locator": "Opening paragraph: title on the final corner of the final race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2008-v3-outcome",
+      "topic": "championships",
+      "statement": "Hamilton finished on 98 points, one ahead of Massa on 97, with Räikkönen and Kubica level on 75 in third and fourth. Ferrari won the constructors' title with 172 points to McLaren's 151. F1DB gives Massa six wins to Hamilton's five, and Sky names Massa its most improved driver even though he lost the title.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2008 positions 1-4; seasons-constructor-standings 2008; win counts; see assertions/2008.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-autosport",
+          "locator": "Final standings summary: 98-97, Ferrari 172 v McLaren 151",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-sky",
+          "locator": "Most-improved driver paragraph",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2008-v3-significance",
+      "topic": "significance",
+      "statement": "Sky describes Hamilton as Britain's first champion in twelve years and reads the finale as showing the razor-thin margins of modern Formula 1. Autosport notes that radical rule changes were expected for 2009 and that there were fears they might produce a runaway champion; the next season is covered in the separate 2009 history.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2008-sky",
+          "locator": "Opening and closing paragraphs",
+          "supports": true
+        },
+        {
+          "source_id": "s2008-autosport",
+          "locator": "Closing remarks on 2009 rule changes",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "context",
+      "title": "A new rulebook and a tight grid",
+      "claim_ids": [
+        "season-2008-v3-context",
+        "season-2008-v3-rules"
+      ]
+    },
+    {
+      "section_id": "spring",
+      "title": "Spring: Ferrari recovers, Hamilton leads",
+      "claim_ids": [
+        "season-2008-v3-opening"
+      ]
+    },
+    {
+      "section_id": "summer",
+      "title": "Summer: wet races and shifting fortunes",
+      "claim_ids": [
+        "season-2008-v3-summer"
+      ]
+    },
+    {
+      "section_id": "autumn",
+      "title": "Autumn: Spa, Monza and Asia",
+      "claim_ids": [
+        "season-2008-v3-spa",
+        "season-2008-v3-monza-asia"
+      ]
+    },
+    {
+      "section_id": "finale",
+      "title": "Interlagos",
+      "claim_ids": [
+        "season-2008-v3-brazil"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Outcome and significance",
+      "claim_ids": [
+        "season-2008-v3-outcome",
+        "season-2008-v3-significance"
+      ]
+    }
+  ],
+  "gaps": [
+    "The 2008 technical rules are sourced only to RaceFans' preview; a second independent source (and the FIA technical regulations) should be consulted. The preview was written before the season, so it describes the rules rather than their effect on racing.",
+    "The Spa penalty and the Japan collisions are given as Autosport describes them; the FIA stewards' decisions, the later appeal and the full circumstances were not read in primary form and are not adjudicated here.",
+    "The Singapore race is mentioned only as the first night race and a winner; the later-revealed controversy around Renault's Singapore crash is not covered because no fetched source addressed it, and no claim is made about it.",
+    "The Brazil points situation before the race was not established from a fetched source and is omitted; the Glock tyre detail comes from Autosport and Sky summaries rather than the timing record.",
+    "All source pages were read through an automated fetch tool that returned summaries of the text; human passage-level review is pending."
+  ],
+  "media": []
+}

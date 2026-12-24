@@ -1,0 +1,540 @@
+{
+  "schema_version": 1,
+  "release": "v2026.17.0",
+  "sha256": "0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8",
+  "publication_allowed": false,
+  "season_year": 1976,
+  "assertions": [
+    {
+      "id": "1976-calendar",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-calendar"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1976
+      },
+      "select": [
+        "round",
+        "grandPrixId",
+        "circuitId",
+        "date"
+      ],
+      "expected": [
+        [
+          1,
+          "brazil",
+          "interlagos",
+          "1976-01-25"
+        ],
+        [
+          10,
+          "germany",
+          "nurburgring",
+          "1976-08-01"
+        ],
+        [
+          11,
+          "austria",
+          "spielberg",
+          "1976-08-15"
+        ],
+        [
+          12,
+          "netherlands",
+          "zandvoort",
+          "1976-08-29"
+        ],
+        [
+          13,
+          "italy",
+          "monza",
+          "1976-09-12"
+        ],
+        [
+          14,
+          "canada",
+          "mosport",
+          "1976-10-03"
+        ],
+        [
+          15,
+          "united-states",
+          "watkins-glen",
+          "1976-10-10"
+        ],
+        [
+          16,
+          "japan",
+          "fuji",
+          "1976-10-24"
+        ],
+        [
+          2,
+          "south-africa",
+          "kyalami",
+          "1976-03-06"
+        ],
+        [
+          3,
+          "united-states-west",
+          "long-beach",
+          "1976-03-28"
+        ],
+        [
+          4,
+          "spain",
+          "jarama",
+          "1976-05-02"
+        ],
+        [
+          5,
+          "belgium",
+          "zolder",
+          "1976-05-16"
+        ],
+        [
+          6,
+          "monaco",
+          "monaco",
+          "1976-05-30"
+        ],
+        [
+          7,
+          "sweden",
+          "anderstorp",
+          "1976-06-13"
+        ],
+        [
+          8,
+          "france",
+          "paul-ricard",
+          "1976-07-04"
+        ],
+        [
+          9,
+          "great-britain",
+          "brands-hatch",
+          "1976-07-18"
+        ]
+      ]
+    },
+    {
+      "id": "1976-winners",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-lauda-lead",
+        "season-1976-v3-hunt-run",
+        "season-1976-v3-standings"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1976,
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "niki-lauda",
+          "ferrari"
+        ],
+        [
+          10,
+          "james-hunt",
+          "mclaren"
+        ],
+        [
+          11,
+          "john-watson",
+          "penske"
+        ],
+        [
+          12,
+          "james-hunt",
+          "mclaren"
+        ],
+        [
+          13,
+          "ronnie-peterson",
+          "march"
+        ],
+        [
+          14,
+          "james-hunt",
+          "mclaren"
+        ],
+        [
+          15,
+          "james-hunt",
+          "mclaren"
+        ],
+        [
+          16,
+          "mario-andretti",
+          "lotus"
+        ],
+        [
+          2,
+          "niki-lauda",
+          "ferrari"
+        ],
+        [
+          3,
+          "clay-regazzoni",
+          "ferrari"
+        ],
+        [
+          4,
+          "james-hunt",
+          "mclaren"
+        ],
+        [
+          5,
+          "niki-lauda",
+          "ferrari"
+        ],
+        [
+          6,
+          "niki-lauda",
+          "ferrari"
+        ],
+        [
+          7,
+          "jody-scheckter",
+          "tyrrell"
+        ],
+        [
+          8,
+          "james-hunt",
+          "mclaren"
+        ],
+        [
+          9,
+          "niki-lauda",
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "1976-spain-top2",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-spain-width"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1976,
+        "round": 4,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "james-hunt",
+          "mclaren"
+        ],
+        [
+          2,
+          "niki-lauda",
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "1976-sweden-top2",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-p34"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1976,
+        "round": 7,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "jody-scheckter",
+          "tyrrell"
+        ],
+        [
+          2,
+          "patrick-depailler",
+          "tyrrell"
+        ]
+      ]
+    },
+    {
+      "id": "1976-britain-top2",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-france-britain"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1976,
+        "round": 9,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "niki-lauda",
+          "ferrari"
+        ],
+        [
+          2,
+          "jody-scheckter",
+          "tyrrell"
+        ]
+      ]
+    },
+    {
+      "id": "1976-germany-top3",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-nurburgring"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1976,
+        "round": 10,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "james-hunt",
+          "mclaren"
+        ],
+        [
+          2,
+          "jody-scheckter",
+          "tyrrell"
+        ],
+        [
+          3,
+          "jochen-mass",
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "1976-lauda-missed",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-return"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1976,
+        "round": [
+          11,
+          12
+        ],
+        "driverId": "niki-lauda"
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "1976-monza-lauda",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-return"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1976,
+        "round": 13,
+        "driverId": "niki-lauda"
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "1976-fuji-top3",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-fuji"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1976,
+        "round": 16,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "mario-andretti",
+          "lotus"
+        ],
+        [
+          2,
+          "patrick-depailler",
+          "tyrrell"
+        ],
+        [
+          3,
+          "james-hunt",
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "1976-drivers",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-cast",
+        "season-1976-v3-standings"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1976,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "james-hunt",
+          69
+        ],
+        [
+          2,
+          "niki-lauda",
+          68
+        ],
+        [
+          3,
+          "jody-scheckter",
+          49
+        ]
+      ]
+    },
+    {
+      "id": "1976-constructors",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-cast"
+      ],
+      "table": "seasons-constructor-standings",
+      "where": {
+        "year": 1976,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "constructorId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "ferrari",
+          83
+        ],
+        [
+          2,
+          "mclaren",
+          74
+        ],
+        [
+          3,
+          "tyrrell",
+          71
+        ]
+      ]
+    },
+    {
+      "id": "1977-champion",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "season-1976-v3-aftermath"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1977,
+        "positionNumber": 1
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "niki-lauda",
+          72
+        ]
+      ]
+    }
+  ]
+}

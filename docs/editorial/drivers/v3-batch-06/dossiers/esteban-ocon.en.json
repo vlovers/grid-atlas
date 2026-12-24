@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "driver_id": "esteban-ocon",
+  "locale": "en",
+  "title": "Esteban Ocon — Alpine's first Grand Prix winner",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "ocon-f1",
+      "source_url": "https://www.formula1.com/en/drivers/esteban-ocon",
+      "title": "Esteban Ocon — driver profile",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "ocon-motorsport",
+      "source_url": "https://motorsportmagazine.com/database/drivers/esteban-ocon",
+      "title": "Esteban Ocon — Motor Sport database profile",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "esteban-ocon-v3-birth-early",
+      "topic": "birth",
+      "statement": "Esteban Ocon was born on 17 September 1996 in Évreux, in Normandy. Formula 1's profile says his parents sold their house and lived in a caravan while travelling to circuits to support his karting, and Motor Sport describes him as a multiple national karting champion.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1996-09-17, placeOfBirth=Évreux; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography section, karting paragraph: parents sold their house and lived in a caravan",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "Biography summary: Normandy-born multiple national karting champion",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-junior-titles",
+      "topic": "early_career",
+      "statement": "Ocon won the 2014 European Formula 3 title, beating Max Verstappen according to Formula 1's profile, and Motor Sport credits him with nine wins for Prema that year. In 2015 he was GP3 champion with ART Grand Prix, backed by Mercedes. In 2016 he was part-way through a DTM season with Mercedes when Manor offered him a Formula 1 seat.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography section, junior career paragraphs: 2014 European F3 title, 2015 GP3 title, 2016 DTM then Manor offer",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "Early career subsections: champion in F3 and GP3; 2014 Prema with nine wins; 2015 ART; 2016 DTM then Manor",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-manor-2016",
+      "topic": "teams_seasons",
+      "statement": "Ocon made his Formula 1 debut with Manor in 2016, replacing Rio Haryanto from the Belgian Grand Prix onwards, according to Formula 1's profile. F1DB records nine starts for him that year and no championship points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2016 constructorId=manor 9 races; seasons-driver-standings 2016 position 23, 0 points; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography, Manor paragraph: replaced Rio Haryanto from the Belgian Grand Prix",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "Teams and years: 2016 Manor, finished all nine races",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-force-india",
+      "topic": "teams_seasons",
+      "statement": "Ocon drove for Force India in 2017 and 2018. F1DB gives him eighth in the 2017 standings with 87 points and twelfth in 2018 with 49. Motor Sport notes two fifth places in 2017 and four sixth places in 2018, and Formula 1's profile recalls his on-track duels with team-mate Sergio Pérez and his being moved aside at the end of 2018 after Lawrence Stroll's takeover. He then spent 2019 as Mercedes reserve driver.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=force-india 2017 (20 races), 2018 (21 races), 2017 rounds 5 and 18 positionNumber=5; seasons-driver-standings 2017 position 8, 2018 position 12; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography, Force India paragraphs: duels with Pérez, moved aside after the Stroll takeover, Mercedes reserve year",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "Teams and years: 2017-2018 Force India, best result fifth twice in 2017; 2019 Mercedes reserve",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-renault-sakhir",
+      "topic": "key_events",
+      "statement": "Ocon returned to a race seat with Renault in 2020. He finished second at the Sakhir Grand Prix in Bahrain, his first Formula 1 podium, and ended the season twelfth with 62 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2020 round 16 (sakhir) positionNumber=2 constructorId=renault; seasons-driver-standings 2020 position 12, 62 points; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography, Renault paragraph: returned with Renault in 2020",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "2020-2023 Renault/Alpine paragraph: maiden podium, second at Sakhir",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-hungary-win",
+      "topic": "key_events",
+      "statement": "Ocon won the 2021 Hungarian Grand Prix for Alpine, his only Formula 1 victory. Formula 1's profile notes that it was Alpine's first F1 win, and F1DB places him eleventh in the 2021 standings with 74 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2021 round 11 (hungary) positionNumber=1 constructorId=alpine; seasons-driver-standings 2021 position 11, 74 points; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography, Alpine paragraph: Alpine's first F1 win scored by Ocon in 2021",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "Wins and podiums list: 1 win, Hungarian Grand Prix 2021",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-alpine-years",
+      "topic": "teams_seasons",
+      "statement": "Ocon stayed with Alpine from 2021 to 2024. F1DB gives him eighth in 2022 with 92 points, third at Monaco in 2023 and second at São Paulo in 2024. Motor Sport describes 2024 as a difficult season whose highlight was the Brazilian second place.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=alpine 2021-2024; 2023 round 6 (monaco) positionNumber=3; 2024 round 21 (sao-paulo) positionNumber=2; seasons-driver-standings 2022 position 8, 92 points; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "2020-2023 and 2024 paragraphs: Monaco podium, difficult 2024 with second in Brazil as highlight",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-haas-years",
+      "topic": "teams_seasons",
+      "statement": "Ocon joined Haas for 2025. F1DB records 24 starts and fifteenth place with 38 points that year, and 17 starts for Haas in the 2026 data, with 7 points. Formula 1's profile and Motor Sport differ on how his time at Haas ended, so no departure date is stated here.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=haas 2025 (24 races), 2026 (17 races); seasons-driver-standings 2025 position 15, 38 points; 2026 7 points; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography and 2026 Season subsection: joined Haas in 2025; 2026 total 7 points",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "2025 and 2026 entries: season-best fifth in China, 38 points",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Ocon 197 starts, 1 win, 4 podiums, no pole positions, 1 fastest lap and no world championships. Formula 1's profile agrees on the single win and the four podiums.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=197, totalRaceWins=1, totalPolePositions=0, totalFastestLaps=1, totalPodiums=4, totalChampionshipWins=0; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Statistics section, Career Stats: one win, four podiums, no poles or titles",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Karting and junior titles",
+      "claim_ids": [
+        "esteban-ocon-v3-birth-early",
+        "esteban-ocon-v3-junior-titles"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Manor and Force India",
+      "claim_ids": [
+        "esteban-ocon-v3-manor-2016",
+        "esteban-ocon-v3-force-india"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "Renault and Alpine",
+      "claim_ids": [
+        "esteban-ocon-v3-renault-sakhir",
+        "esteban-ocon-v3-hungary-win",
+        "esteban-ocon-v3-alpine-years"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Haas",
+      "claim_ids": [
+        "esteban-ocon-v3-haas-years"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Career totals",
+      "claim_ids": [
+        "esteban-ocon-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Ocon is an active-era driver: nothing is stated beyond the pinned archive and the pages read. Formula 1's profile and Motor Sport disagree on how his Haas tenure ended, and both list slightly different start counts and 2026 standings than the pinned archive, so the archive figures are used.",
+    "Motor Sport's page lists three podiums in prose while its own and F1DB totals imply four; the 2023 Las Vegas and other non-podium results are not used.",
+    "Not sourced and omitted: driving style, rivalries beyond the Pérez duels, and Ocon's 2024 departure details.",
+    "Related entities for the reader to link: drivers Sergio Pérez, Max Verstappen and Pierre Gasly; teams Manor, Force India, Renault, Alpine and Haas; the 2021 Hungarian Grand Prix and 2020 Sakhir Grand Prix."
+  ],
+  "media": []
+}

@@ -1,0 +1,353 @@
+{
+  "assertions": [
+    {
+      "id": "2009-calendar",
+      "driver_id": "season-2009",
+      "claim_ids": [
+        "season-2009-v3-context",
+        "season-2009-v3-tally"
+      ],
+      "table": "races",
+      "where": {
+        "year": 2009
+      },
+      "select": "count",
+      "expected": 17
+    },
+    {
+      "id": "2009-first-seven-winners",
+      "driver_id": "season-2009",
+      "claim_ids": [
+        "season-2009-v3-brawn-start"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2009,
+        "round": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId"
+      ],
+      "expected": [
+        [
+          1,
+          "jenson-button"
+        ],
+        [
+          2,
+          "jenson-button"
+        ],
+        [
+          3,
+          "sebastian-vettel"
+        ],
+        [
+          4,
+          "jenson-button"
+        ],
+        [
+          5,
+          "jenson-button"
+        ],
+        [
+          6,
+          "jenson-button"
+        ],
+        [
+          7,
+          "jenson-button"
+        ]
+      ]
+    },
+    {
+      "id": "2009-malaysia-win-points",
+      "driver_id": "season-2009",
+      "claim_ids": [
+        "season-2009-v3-brawn-start"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2009,
+        "round": 2,
+        "positionNumber": 1
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "jenson-button",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "2009-china-top2",
+      "driver_id": "season-2009",
+      "claim_ids": [
+        "season-2009-v3-redbull",
+        "season-2009-v3-brawn-start"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2009,
+        "round": 3,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId"
+      ],
+      "expected": [
+        [
+          1,
+          "sebastian-vettel"
+        ],
+        [
+          2,
+          "mark-webber"
+        ]
+      ]
+    },
+    {
+      "id": "2009-mid-winners",
+      "driver_id": "season-2009",
+      "claim_ids": [
+        "season-2009-v3-redbull",
+        "season-2009-v3-tally"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2009,
+        "round": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId"
+      ],
+      "expected": [
+        [
+          10,
+          "lewis-hamilton"
+        ],
+        [
+          11,
+          "rubens-barrichello"
+        ],
+        [
+          12,
+          "kimi-raikkonen"
+        ],
+        [
+          13,
+          "rubens-barrichello"
+        ],
+        [
+          14,
+          "lewis-hamilton"
+        ],
+        [
+          8,
+          "sebastian-vettel"
+        ],
+        [
+          9,
+          "mark-webber"
+        ]
+      ]
+    },
+    {
+      "id": "2009-late-winners",
+      "driver_id": "season-2009",
+      "claim_ids": [
+        "season-2009-v3-brazil",
+        "season-2009-v3-tally"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2009,
+        "round": [
+          15,
+          16,
+          17
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId"
+      ],
+      "expected": [
+        [
+          15,
+          "sebastian-vettel"
+        ],
+        [
+          16,
+          "mark-webber"
+        ],
+        [
+          17,
+          "sebastian-vettel"
+        ]
+      ]
+    },
+    {
+      "id": "2009-button-wins",
+      "driver_id": "season-2009",
+      "claim_ids": [
+        "season-2009-v3-tally"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2009,
+        "driverId": "jenson-button",
+        "positionNumber": 1
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ]
+    },
+    {
+      "id": "2009-brazil-button",
+      "driver_id": "season-2009",
+      "claim_ids": [
+        "season-2009-v3-brazil"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2009,
+        "round": 16,
+        "driverId": "jenson-button"
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "id": "2009-drivers-top4",
+      "driver_id": "season-2009",
+      "claim_ids": [
+        "season-2009-v3-tally"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 2009,
+        "positionNumber": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "jenson-button",
+          95
+        ],
+        [
+          2,
+          "sebastian-vettel",
+          84
+        ],
+        [
+          3,
+          "rubens-barrichello",
+          77
+        ],
+        [
+          4,
+          "mark-webber",
+          69.5
+        ]
+      ]
+    },
+    {
+      "id": "2009-constructors-top2",
+      "driver_id": "season-2009",
+      "claim_ids": [
+        "season-2009-v3-tally",
+        "season-2009-v3-significance"
+      ],
+      "table": "seasons-constructor-standings",
+      "where": {
+        "year": 2009,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "constructorId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "brawn",
+          172
+        ],
+        [
+          2,
+          "red-bull",
+          153.5
+        ]
+      ]
+    }
+  ]
+}

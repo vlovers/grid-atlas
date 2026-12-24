@@ -1,0 +1,363 @@
+{
+  "assertions": [
+    {
+      "id": "2008-calendar",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-context"
+      ],
+      "table": "races",
+      "where": {
+        "year": 2008
+      },
+      "select": "count",
+      "expected": 18
+    },
+    {
+      "id": "2008-champion-2007",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-context"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 2007,
+        "positionNumber": 1
+      },
+      "select": [
+        "driverId"
+      ],
+      "expected": [
+        [
+          "kimi-raikkonen"
+        ]
+      ]
+    },
+    {
+      "id": "2008-opening-winners",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-opening"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2008,
+        "round": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId"
+      ],
+      "expected": [
+        [
+          1,
+          "lewis-hamilton"
+        ],
+        [
+          2,
+          "kimi-raikkonen"
+        ],
+        [
+          3,
+          "felipe-massa"
+        ],
+        [
+          4,
+          "kimi-raikkonen"
+        ],
+        [
+          5,
+          "felipe-massa"
+        ],
+        [
+          6,
+          "lewis-hamilton"
+        ]
+      ]
+    },
+    {
+      "id": "2008-raikkonen-wins",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-opening"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2008,
+        "driverId": "kimi-raikkonen",
+        "positionNumber": 1
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "2008-summer-winners",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-summer"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2008,
+        "round": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId"
+      ],
+      "expected": [
+        [
+          10,
+          "lewis-hamilton"
+        ],
+        [
+          11,
+          "heikki-kovalainen"
+        ],
+        [
+          7,
+          "robert-kubica"
+        ],
+        [
+          8,
+          "felipe-massa"
+        ],
+        [
+          9,
+          "lewis-hamilton"
+        ]
+      ]
+    },
+    {
+      "id": "2008-belgium-winner",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-spa"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2008,
+        "round": 13,
+        "positionNumber": 1
+      },
+      "select": [
+        "driverId"
+      ],
+      "expected": [
+        [
+          "felipe-massa"
+        ]
+      ]
+    },
+    {
+      "id": "2008-autumn-winners",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-monza-asia"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2008,
+        "round": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          14,
+          "sebastian-vettel",
+          "toro-rosso"
+        ],
+        [
+          15,
+          "fernando-alonso",
+          "renault"
+        ],
+        [
+          16,
+          "fernando-alonso",
+          "renault"
+        ],
+        [
+          17,
+          "lewis-hamilton",
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "2008-brazil-result",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-brazil"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2008,
+        "round": 18,
+        "driverId": [
+          "felipe-massa",
+          "lewis-hamilton",
+          "timo-glock"
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "felipe-massa",
+          1
+        ],
+        [
+          "lewis-hamilton",
+          5
+        ],
+        [
+          "timo-glock",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "2008-drivers-top4",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-outcome"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 2008,
+        "positionNumber": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "lewis-hamilton",
+          98
+        ],
+        [
+          2,
+          "felipe-massa",
+          97
+        ],
+        [
+          3,
+          "kimi-raikkonen",
+          75
+        ],
+        [
+          4,
+          "robert-kubica",
+          75
+        ]
+      ]
+    },
+    {
+      "id": "2008-constructors-top2",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-outcome"
+      ],
+      "table": "seasons-constructor-standings",
+      "where": {
+        "year": 2008,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "constructorId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "ferrari",
+          172
+        ],
+        [
+          2,
+          "mclaren",
+          151
+        ]
+      ]
+    },
+    {
+      "id": "2008-massa-wins",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-outcome"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2008,
+        "driverId": "felipe-massa",
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 6
+    },
+    {
+      "id": "2008-hamilton-wins",
+      "driver_id": "season-2008",
+      "claim_ids": [
+        "season-2008-v3-outcome"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2008,
+        "driverId": "lewis-hamilton",
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 5
+    }
+  ]
+}

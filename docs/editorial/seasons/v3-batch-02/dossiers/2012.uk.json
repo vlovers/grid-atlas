@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "season_year": 2012,
+  "locale": "uk",
+  "title": "2012 — Вісім переможців, недосконала Ferrari і титул у три очки",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "s2012-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/january-2025/64/2012-f1-season-vettel-vs-alonso-and-a-title-decider-in-the-final-race/",
+      "title": "2012 F1 season: Vettel vs Alonso and a title decider in the final race",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "independence_group": "motorsport-magazine",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2012-racefans-review",
+      "source_url": "https://www.racefans.net/2012/12/31/complete-f1-fanatic-2012-season-review/",
+      "title": "The complete F1 Fanatic 2012 season review",
+      "publisher": "RaceFans",
+      "author": null,
+      "independence_group": "racefans",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2012-racefans-brazil",
+      "source_url": "https://www.racefans.net/2012/11/25/2012-brazilian-grand-prix-report/",
+      "title": "2012 Brazilian GP: Button wins, Vettel takes third title",
+      "publisher": "RaceFans",
+      "author": null,
+      "independence_group": "racefans",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2012-racefans-tech",
+      "source_url": "https://www.racefans.net/2012/01/27/2012-technical-preview/",
+      "title": "How the 2012 rules will influence F1 car design",
+      "publisher": "RaceFans",
+      "author": null,
+      "independence_group": "racefans",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "season-2012-v3-context",
+      "topic": "context",
+      "statement": "Сезон 2012 року мав 20 етапів. Себастьян Феттель і Red Bull захищали обидва титули, McLaren виставляла Льюїса Гамільтона й Дженсона Баттона, Ferrari покладалася на Фернандо Алонсо, а Кімі Ряйкконен повернувся в Lotus — за F1DB. RaceFans додає, що Міхаель Шумахер завершив кар’єру наприкінці року після трирічного повернення в Mercedes, а Гамільтон залишив McLaren після шести років.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races 2012 count; seasons-driver-standings 2011; race results 2012 Lotus; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-review",
+          "locator": "Closing season notes: Schumacher's retirement, Hamilton leaving McLaren",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-rules",
+      "topic": "key_events",
+      "statement": "Технічний огляд RaceFans описує правила 2012 року: останні 10 см кожного вихлопу мали бути круглою тонкостінною трубою діаметром 75 мм у визначеній зоні та діапазоні кутів, що обмежувало спрямування газів на заднє антикрило чи дифузор; мапи двигуна обмежили; а максимальну висоту носа біля передньої осі зменшили з 625 до 550 мм, що дало ступінчасті носи. Motor Sport зазначає, що пізніше Red Bull у другій половині сезону добре налагодила вихлоп із ефектом Коанда.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2012-racefans-tech",
+          "locator": "Exhaust, engine mapping and nose height sections",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Red Bull section: Coanda-effect exhaust working in the second half",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-seven",
+      "topic": "key_events",
+      "statement": "За F1DB, у перших семи етапах було сім різних переможців: Баттон, Алонсо, Росберг, Феттель, Мальдонадо, Веббер і Гамільтон. Motor Sport пов’язує такий розкид із шинами Pirelli й відзначає перемогу Пастора Мальдонадо в Іспанії за Williams — останню для команди; RaceFans називає її кінцем восьмирічного очікування Williams. Motor Sport також фіксує критику високої деградації цих шин.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2012 rounds 1-7 winners; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Early races paragraph and closing remarks on tyre degradation",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-review",
+          "locator": "Spain note: Williams' eight-year wait",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-ferrari",
+      "topic": "key_events",
+      "statement": "За Motor Sport, Ferrari F2012 не була сильним болідом, тож кампанія Алонсо трималася на його майстерності, а двоетапне оновлення в Іспанії та Канаді зробило машину конкурентнішою. У F1DB зафіксовано перемоги Алонсо в Малайзії, Валенсії та Німеччині, де він узяв і поул, а RaceFans зазначає, що його стратегічна ставка в Канаді не спрацювала.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2012 Alonso wins and round 10 pole; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Ferrari section: car quality and upgrades",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-review",
+          "locator": "Canada note: failed strategy gamble",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-redbull",
+      "topic": "key_events",
+      "statement": "Феттель виграв чотири гонки поспіль — у Сінгапурі, Японії, Південній Кореї та Індії, що F1DB підтверджує для етапів 14–17, а Motor Sport пов’язує з удосконаленим вихлопом Red Bull. Motor Sport додає, що аварії на старті в Спа, через які Ромена Грожана відсторонили, і в Судзуці, де вибув Алонсо, зіграли на користь Феттелю.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2012 rounds 14-17 winners and round 15 Alonso; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Red Bull's surge and start-crash paragraphs",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-brazil",
+      "topic": "championships",
+      "statement": "RaceFans повідомляє, що в Бразилії Феттель на першому колі повернув у Бруно Сенну, опустився на 22-ге місце й відіграв позиції у мінливих умовах із пошкодженою машиною; Алонсо піднявся на друге місце за переможцем Баттоном, але шостого місця Феттелю вистачило. У F1DB Баттон перший, Алонсо другий, Феттель шостий, а Гамільтон зійшов після зіткнення з Ніко Гюлькенбергом, що, за RaceFans, поклало край його роботі в McLaren.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2012 round 20; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-brazil",
+          "locator": "Race report: first-lap collision, recovery, Hülkenberg and Hamilton",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Brazil finale paragraph",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-outcome",
+      "topic": "championships",
+      "statement": "Феттель виграв титул із 281 очком проти 278 в Алонсо — різниця три очки, а Ряйкконен був третім із 207. Red Bull виграла кубок конструкторів із 460 очками проти 400 у Ferrari. RaceFans називає це третім поспіль чемпіонством і для Феттеля, і для Red Bull.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2010-2012; seasons-constructor-standings 2012 top 2; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-review",
+          "locator": "Title fight paragraph",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-significance",
+      "topic": "significance",
+      "statement": "За F1DB, у 2012 році гонки вигравали вісім різних гонщиків. Автор Motor Sport називає сезон найзахопливішим, найнепередбачуванішим і найскандальнішим у XXI столітті на той момент та сезоном героїчної поразки для Алонсо, водночас вважаючи Феттеля гідним чемпіоном — це оцінка, а не статистика. RaceFans обирає Алонсо гонщиком року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2012 distinct winners; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Significance paragraph",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-review",
+          "locator": "Driver of the Year note",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "context",
+      "title": "Троє чемпіонів і нові правила",
+      "claim_ids": [
+        "season-2012-v3-context",
+        "season-2012-v3-rules"
+      ]
+    },
+    {
+      "section_id": "opening",
+      "title": "Сім переможців у семи гонках",
+      "claim_ids": [
+        "season-2012-v3-seven"
+      ]
+    },
+    {
+      "section_id": "middle",
+      "title": "Ставка Ferrari і повернення Red Bull",
+      "claim_ids": [
+        "season-2012-v3-ferrari",
+        "season-2012-v3-redbull"
+      ]
+    },
+    {
+      "section_id": "finale",
+      "title": "Інтерлагос",
+      "claim_ids": [
+        "season-2012-v3-brazil"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Підсумок і значення",
+      "claim_ids": [
+        "season-2012-v3-outcome",
+        "season-2012-v3-significance"
+      ]
+    }
+  ],
+  "gaps": [
+    "Зведення Motor Sport каже, що Алонсо виграв у Монако; за F1DB і RaceFans, там переміг Веббер. Твердження про Монако пропущено, усіх переможців подано за F1DB.",
+    "Аварію на старті в Спа, відсторонення Грожана та інцидент у Судзуці викладено за Motor Sport; рішення стюардів FIA та директора гонки не читали.",
+    "Роль Pirelli подано як атрибуцію Motor Sport; жодних регламентних чи фірмових документів Pirelli не вивчали, а вплив деградації шин на результати не вимірювали.",
+    "Жодне з опрацьованих джерел не обговорює DRS, правила про гнучкість антикрил чи заморожування двигунів у 2012-му, тому тверджень про них немає; за оглядом RaceFans, змін щодо гнучкості крил у 2012 році не було.",
+    "Усі сторінки прочитано через автоматичний інструмент, який повертав зведення тексту; редакторська перевірка за фрагментами ще попереду. Видавці: Motor Sport Magazine і RaceFans (три сторінки RaceFans — один видавець)."
+  ],
+  "media": []
+}

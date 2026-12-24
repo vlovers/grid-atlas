@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "season_year": 1950,
+  "locale": "en",
+  "title": "1950 — the first World Championship season",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "f1-first-race",
+      "source_url": "https://www.formula1.com/en/latest/features/2016/5/f1-first-race-1950-silverstone.html",
+      "title": "Ten fascinating facts about the very first F1 race",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "f1-alfetta",
+      "source_url": "https://www.formula1.com/en/latest/article/under-bodywork-of-the-alfa-romeo-alfetta-70-years-after-it-won-the-first.3pnyQUiSHqUdEN3Dk85nnq.html",
+      "title": "Under the bodywork of the Alfa Romeo 'Alfetta' – 70 years after it won the first ever F1 race",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "ms-farina",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/december-2004/80/substance-with-style/",
+      "title": "Giuseppe Farina: Formula 1's first world champion (December 2004)",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "ms-opener",
+      "source_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/classic-season-opener-1950-british-gp",
+      "title": "Classic season opener: 1950 British GP",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "ms-db1950",
+      "source_url": "https://www.motorsportmagazine.com/database/championships/f1/1950-f1-world-championship",
+      "title": "1950 F1 World Championship (database overview)",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "museo-alfa",
+      "source_url": "https://www.museoalfaromeo.com/en-us/storia/Pages/1950-Alfetta-158.aspx",
+      "title": "GP Tipo 158 Alfetta",
+      "publisher": "Museo Storico Alfa Romeo",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "alfa-romeo"
+    },
+    {
+      "source_id": "autosport-alfa",
+      "source_url": "https://www.autosport.com/f1/news/when-alfa-romeo-went-unbeaten-in-f1-5110943/5110943/",
+      "title": "When Alfa Romeo went unbeaten in F1",
+      "publisher": "Autosport",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "season-1950-v3-calendar",
+      "topic": "context",
+      "statement": "The 1950 season was the first of the Formula 1 World Championship for drivers. F1DB lists seven rounds between 13 May and 3 September 1950: Great Britain at Silverstone, Monaco, the Indianapolis 500, Switzerland, Belgium, France and Italy at Monza.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races rows year=1950, rounds 1-7; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-opener",
+      "topic": "context",
+      "statement": "The first championship race was held at Silverstone on 13 May 1950. Formula 1 notes that it was officially the Grand Prix d'Europe and also counted as the British Grand Prix, that King George VI attended, and that 21 drivers started. Farina won from pole in an Alfa Romeo 158, 2.6 seconds ahead of his team-mate Luigi Fagioli, with Reg Parnell third in a fourth Alfa.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1-first-race",
+          "locator": "Date, venue, dual title, royal attendance, 21 starters, pole, 70 laps, 2.6 s margin",
+          "supports": true
+        },
+        {
+          "source_id": "ms-opener",
+          "locator": "Race result: Farina, Fagioli, Parnell",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1950 round=1 positions 1-3; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-indy",
+      "topic": "context",
+      "statement": "The Indianapolis 500 counted as a round of the 1950 championship, but the Alfa Romeo team did not enter it. Autosport says the European teams stayed away, and the Alfa Romeo museum says the team skipped the race while winning six of the seven championship rounds. F1DB records Johnnie Parsons as the winner of that round.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "autosport-alfa",
+          "locator": "Season context: European teams skipped the Indianapolis 500",
+          "supports": true
+        },
+        {
+          "source_id": "museo-alfa",
+          "locator": "Alfa Romeo skipped Indianapolis; six of seven championship wins",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1950 round=3 winner; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-formula",
+      "topic": "technical_changes",
+      "statement": "Formula 1 explains that the new Grand Prix formula of 1950 allowed either 1.5-litre supercharged engines or 4.5-litre naturally aspirated engines. That rule made the pre-war voiturette Alfettas eligible for the new world championship.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1-alfetta",
+          "locator": "1950 regulations paragraph: 1.5-litre supercharged or 4.5-litre naturally aspirated",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-alfetta",
+      "topic": "technical_changes",
+      "statement": "According to Formula 1, the Alfa Romeo 158 had a supercharged 1.5-litre straight-eight engine, designed by Gioacchino Colombo for the voiturette class, with its first race win in August 1938. Its power rose from about 190 bhp originally to roughly 350 bhp in 1950, at the cost of very heavy fuel consumption. The article says the car won 47 of the 54 races it entered between 1938 and 1951.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1-alfetta",
+          "locator": "Key specs: engine, designer, 1938 first win, power progression, 47 of 54 races",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-alfa-trio",
+      "topic": "participants",
+      "statement": "Alfa Romeo fielded Giuseppe 'Nino' Farina, Juan Manuel Fangio and Luigi Fagioli, according to the Alfa Romeo museum and Motor Sport. The three took the top three places in the final drivers' standings: Farina 30 points, Fangio 27, Fagioli 24.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "museo-alfa",
+          "locator": "Drivers fielded: Farina, Fangio, Fagioli",
+          "supports": true
+        },
+        {
+          "source_id": "ms-farina",
+          "locator": "Farina drove alongside Fangio and Fagioli",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings year=1950 positions 1-3; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-no-orders",
+      "topic": "title_fight",
+      "statement": "Motor Sport's profile of Farina says there were no team orders at Alfa Romeo in 1950 and that he took the title on merit. It adds that Fangio was often quicker in practice, while Farina was hard to beat in races.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-farina",
+          "locator": "No team orders; Farina took the title on merit; Fangio often quicker in practice",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-wins-split",
+      "topic": "title_fight",
+      "statement": "Farina and Fangio each won three of the six Grands Prix. F1DB records Farina as the winner in Great Britain, Switzerland and Italy, and Fangio in Monaco, Belgium and France; Motor Sport likewise says they won three each.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1950 position 1 by round; see assertions/1950.json",
+          "supports": true
+        },
+        {
+          "source_id": "ms-db1950",
+          "locator": "Overview: Farina and Fangio each won three Grands Prix; Farina clinched the title at the final race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-monza",
+      "topic": "key_races",
+      "statement": "At the Italian Grand Prix at Monza, Farina won the race and secured the title. Motor Sport says he led almost all of the way while holding off Fangio and Alberto Ascari in a 4.5-litre Ferrari. F1DB records Fangio, who had taken pole, as a gearbox retirement after 23 laps in his own car, with Ferrari second (Ascari and Dorino Serafini share the position) and Fagioli third.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-farina",
+          "locator": "Monza section: Farina led nearly all the race, held off Fangio and Ascari",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1950 round=7 positions 1-3 and Fangio DNF rows; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-standings",
+      "topic": "outcome",
+      "statement": "The official final standings place Farina first on 30 points and Fangio second on 27, a three-point margin; Fagioli finished third on 24. F1DB records no constructors' championship for 1950, so the story rests on the drivers' table.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings year=1950 positions 1-3; seasons-constructor-standings has no 1950 rows; see assertions/1950.json",
+          "supports": true
+        },
+        {
+          "source_id": "ms-farina",
+          "locator": "Farina became the first Formula 1 World Champion",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-after",
+      "topic": "significance",
+      "statement": "The title did not settle the rivalry. In 1951 Fangio won the championship with Alfa Romeo's developed 159 car while Farina finished fourth, according to Motor Sport and Formula 1, and F1DB's 1951 table agrees with those placings. Autosport and Alfa Romeo's museum describe 1950 as the season in which the Alfa Romeo team went unbeaten in the championship rounds it contested.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-farina",
+          "locator": "1951: Fangio champion, Farina fourth",
+          "supports": true
+        },
+        {
+          "source_id": "f1-alfetta",
+          "locator": "Alfetta carried Farina to 1950 and Fangio to 1951",
+          "supports": true
+        },
+        {
+          "source_id": "autosport-alfa",
+          "locator": "Alfa Romeo unbeaten in the 1950 championship rounds it entered",
+          "supports": true
+        },
+        {
+          "source_id": "museo-alfa",
+          "locator": "Unbeaten after Silverstone debut",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings year=1951 positions 1 and 4; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "context",
+      "title": "The first season",
+      "claim_ids": [
+        "season-1950-v3-calendar",
+        "season-1950-v3-opener",
+        "season-1950-v3-indy"
+      ]
+    },
+    {
+      "section_id": "rules-tech",
+      "title": "Rules and the Alfetta",
+      "claim_ids": [
+        "season-1950-v3-formula",
+        "season-1950-v3-alfetta"
+      ]
+    },
+    {
+      "section_id": "title-fight",
+      "title": "A fight inside one team",
+      "claim_ids": [
+        "season-1950-v3-alfa-trio",
+        "season-1950-v3-no-orders",
+        "season-1950-v3-wins-split",
+        "season-1950-v3-monza"
+      ]
+    },
+    {
+      "section_id": "outcome",
+      "title": "Outcome and significance",
+      "claim_ids": [
+        "season-1950-v3-standings",
+        "season-1950-v3-after"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Attendance at Silverstone is reported as about 120,000 by Formula 1 and about 150,000 by Motor Sport; no figure is used.",
+    "Motor Sport's statements that Farina led the Belgian and French races until mechanical failures were not used: F1DB classifies Farina fourth in Belgium and the account was not reconciled.",
+    "The 1950 points system (shared drives, fastest-lap point, number of scores counted) was not confirmed by a first-rate source and is omitted.",
+    "Motor Sport's Silverstone account of Fangio hitting a straw bale is single-source and omitted; the Monza account of Fangio challenging Farina conflicts in detail with F1DB's gearbox retirement after 23 laps, so only the F1DB retirement is stated.",
+    "Existing coverage (title-deciders-volume-03, season-research-batch-2) is not edited here; reconcile 'Fangio's car failed at Monza' with this dossier's cautious wording.",
+    "Related entities for the reader to link: drivers Farina, Fangio, Fagioli, Ascari; team Alfa Romeo; circuits Silverstone and Monza."
+  ],
+  "media": []
+}

@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "driver_id": "olivier-panis",
+  "locale": "uk",
+  "title": "Олів'є Паніс — переможець Монако 1996 року",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "panis-f1",
+      "source_url": "https://www.formula1.com/en/latest/article/olivier-panis-on-that-monaco-grand-prix-victory.3ssD41qZZk0IiGkCdA6j0Z",
+      "title": "Olivier Panis on THAT Monaco Grand Prix victory",
+      "publisher": "Formula 1",
+      "author": "Lawrence Barretto",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "panis-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/an-out-of-body-experience-panis-on-his-improbable-monaco-gp-win/",
+      "title": "'An out-of-body experience' — Panis on his improbable Monaco GP win",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    },
+    {
+      "source_id": "panis-grandprix",
+      "source_url": "https://www.grandprix.com/gpe/drv-panoli.html",
+      "title": "Olivier Panis — GrandPrix.com driver profile",
+      "publisher": "GrandPrix.com",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "grandprix-com"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "olivier-panis-v3-birth-early",
+      "topic": "birth",
+      "statement": "Олів'є Паніс народився 2 вересня 1966 року в Уллені. GrandPrix.com пише, що він пройшов через картинг і юніорські категорії Elf, у французькій Формулі 3 став четвертим і другим, а потім виграв титул у Формулі 3000.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1966-09-02, placeOfBirth=Oullins; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-grandprix",
+          "locator": "Opening career paragraphs: karting, Elf juniors, French F3 fourth and second, F3000 title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-ligier-1994-95",
+      "topic": "teams_seasons",
+      "statement": "Паніс прийшов у Формулу 1 в Ligier у 1994 році. За F1DB він був другим на Гран-прі Німеччини в Гокенгаймі 1994 року й другим на Гран-прі Австралії 1995 року, а в заліку посідав одинадцяте та восьме місця. GrandPrix.com також згадує друге місце в Гокенгаймі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: ligier 1994 round 9 (germany) positionNumber=2; 1995 round 17 (australia) positionNumber=2; seasons-driver-standings 1994 position 11, 1995 position 8; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-grandprix",
+          "locator": "Ligier paragraph: joined Ligier for 1994, second at Hockenheim",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-monaco-1996-start",
+      "topic": "key_events",
+      "statement": "До Гран-прі Монако 1996 року ніхто не вигравав там зі старту нижче восьмого місця, Ligier не вигравала 15 років, а Паніс не мав жодної перемоги у Формулі 1. Він стартував чотирнадцятим через проблеми з електрикою в кваліфікації, і Formula 1, і Motor Sport розповідають, що в дощ він усе одно сподівався на очки чи подіум.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "panis-f1",
+          "locator": "Background and Start and expectations paragraphs: no winner from below eighth, 14th on the grid, electronics problem",
+          "supports": true
+        },
+        {
+          "source_id": "panis-motorsport",
+          "locator": "Opening section: 14th on the grid after electrical fault, expectation of points",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-monaco-1996-win",
+      "topic": "key_events",
+      "statement": "Паніс виграв Гран-прі Монако 1996 року за Ligier, стартувавши чотирнадцятим. На мокрій трасі він обганяв машини, поки інші розбивалися чи зупинялися, заїхав по слікові шини й очолив гонку після відмови двигуна Деймона Гілла та сходу Жана Алезі. Коли за десять кіл до фінішу йому сказали, що бракує пального, він відмовився заїжджати в бокси й дотримувався посиланих за колами цільових показників витрати, щоб утримати Девіда Култхарда позаду. Motor Sport додає, що класифіковано лише три машини, а гонку скоротили до 75 кіл через ліміт часу.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1996 round 6 (monaco) positionNumber=1 constructorId=ligier; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-f1",
+          "locator": "Race and tyres and Lead and fuel paragraphs: passed seven cars, slicks after Hill, inherited lead, refused fuel stop, held off Coulthard",
+          "supports": true
+        },
+        {
+          "source_id": "panis-motorsport",
+          "locator": "Middle and later sections: slicks around lap 30, three classified finishers, race cut to 75 laps, fuel-saving technique",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-prost-1997",
+      "topic": "teams_seasons",
+      "statement": "У 1997 році Паніс виступав за Prost Grand Prix. За F1DB він був третім у Бразилії та другим в Іспанії, а GrandPrix.com розповідає, що далі він сильно розбився в Канаді й зламав обидві ноги; F1DB фіксує лише десять його гонок того року, у заліку він дев'ятий із 16 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: prost 1997 (10 races), round 2 (brazil) positionNumber=3, round 6 (spain) positionNumber=2; seasons-driver-standings 1997 position 9, 16 points; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-grandprix",
+          "locator": "Prost paragraph: strong 1997 start, Canada crash, broken legs",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-prost-decline",
+      "topic": "teams_seasons",
+      "statement": "GrandPrix.com описує 1998 і 1999 роки як важкі: слабкий болід і швидший напарник Ярно Труллі, який його заміняв. За F1DB у кожному з цих сезонів він провів по 16 гонок за Prost, а в 1999 році набрав лише 2 очки й став п'ятнадцятим.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: prost 1998 (16 races), 1999 (16 races); seasons-driver-standings 1999 position 15, 2 points; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-grandprix",
+          "locator": "Prost paragraph: 1998 and 1999 weak car, Trulli quicker",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-bar-toyota",
+      "topic": "teams_seasons",
+      "statement": "За даними GrandPrix.com, після періоду тест-пілота McLaren Паніс виступав за BAR у 2001 і 2002 роках та за Toyota у 2003 і 2004. F1DB фіксує 17, 17, 16 та 17 гонок і чотирнадцяте, чотирнадцяте, п'ятнадцяте й чотирнадцяте місця в заліку; GrandPrix.com пише, що наприкінці 2004 року він залишив місце гонщика й став тест-пілотом Toyota.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: bar 2001 (17), 2002 (17); toyota 2003 (16), 2004 (17); seasons-driver-standings 2001 position 14, 2002 14, 2003 15, 2004 14; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-grandprix",
+          "locator": "Later career paragraph: McLaren test driver, BAR 2001-02, Toyota 2003-04, then Toyota test role",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Панісом 157 стартів (158 заявок), 1 перемогу, 5 подіумів і 76 очок, без поулів, найшвидших кіл і чемпіонських титулів. Ця перемога в Монако 1996 року — єдина.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=157, totalRaceEntries=158, totalRaceWins=1, totalPodiums=5, totalPoints=76, totalPolePositions=0, totalFastestLaps=0, totalChampionshipWins=0; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-f1",
+          "locator": "Background paragraphs: Monaco 1996 as his first win",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Витоки та юніорська кар'єра",
+      "claim_ids": [
+        "olivier-panis-v3-birth-early"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Ligier",
+      "claim_ids": [
+        "olivier-panis-v3-ligier-1994-95"
+      ]
+    },
+    {
+      "section_id": "wins",
+      "title": "Монако 1996",
+      "claim_ids": [
+        "olivier-panis-v3-monaco-1996-start",
+        "olivier-panis-v3-monaco-1996-win"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Prost, BAR і Toyota",
+      "claim_ids": [
+        "olivier-panis-v3-prost-1997",
+        "olivier-panis-v3-prost-decline",
+        "olivier-panis-v3-bar-toyota"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Підсумки кар'єри",
+      "claim_ids": [
+        "olivier-panis-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Без джерел і тому пропущено: як Паніс потрапив до Ligier (стаття Formula 1 лише згадує, що його підписав Флавіо Бріаторе), очки 1998–1999 років поза даними F1DB, його плани на 2000 рік і рекорди Ligier та Mugen-Honda, згадані побіжно.",
+    "Тексти Motor Sport і GrandPrix.com не зіставлялися щодо точної дати аварії в Канаді 1997 року та гонки повернення, тому стверджено лише зламані ноги та десять стартів.",
+    "Манеру пілотування й суперництво не підкріплено джерелами, тому їх пропущено; завершення виступів Паніса описано лише як перехід на роль тест-пілота.",
+    "Пов'язані сутності для перехресних посилань: пілоти Деймон Гілл, Жан Алезі, Девід Култхард і Ярно Труллі; команди Ligier, Prost, BAR і Toyota; Гран-прі Монако 1996 року."
+  ],
+  "media": []
+}

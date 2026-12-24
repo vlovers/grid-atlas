@@ -1,0 +1,876 @@
+{
+  "assertions": [
+    {
+      "id": "ayrton-senna-identity",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-birth-kart",
+        "ayrton-senna-v3-williams-death"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "ayrton-senna"
+      },
+      "select": [
+        "fullName",
+        "dateOfBirth",
+        "dateOfDeath",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "Ayrton Senna da Silva",
+          "1960-03-21",
+          "1994-05-01",
+          "São Paulo"
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-totals",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-legacy",
+        "ayrton-senna-v3-style",
+        "ayrton-senna-championships"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "ayrton-senna"
+      },
+      "select": [
+        "totalRaceEntries",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPodiums",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          162,
+          161,
+          41,
+          80,
+          65,
+          19,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1984-toleman",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-opening",
+        "ayrton-senna-v3-toleman-season"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "constructorId": "toleman"
+      },
+      "select": "distinct_races",
+      "expected": 15
+    },
+    {
+      "id": "ayrton-senna-1984-standing",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-toleman-season"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ayrton-senna",
+        "year": 1984
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          9,
+          13
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-monaco-1984",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-monaco-1984-p2"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "year": 1984,
+        "round": 6
+      },
+      "select": [
+        "positionNumber",
+        "gridPositionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2,
+          13,
+          "toleman"
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-monaco-1984-prost",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-monaco-1984-p2"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1984,
+        "round": 6
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-monaco-1984-date",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-monaco-1984-p2"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1984,
+        "round": 6
+      },
+      "select": [
+        "grandPrixId",
+        "date"
+      ],
+      "expected": [
+        [
+          "monaco",
+          "1984-06-03"
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-portugal-1985",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-portugal-1985-p1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "year": 1985,
+        "round": 2
+      },
+      "select": [
+        "positionNumber",
+        "gridPositionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          1,
+          "lotus"
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-portugal-1985-date",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-portugal-1985-p1"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1985,
+        "round": 2
+      },
+      "select": [
+        "grandPrixId",
+        "date"
+      ],
+      "expected": [
+        [
+          "portugal",
+          "1985-04-21"
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-lotus-wins",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-lotus-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "constructorId": "lotus",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round"
+      ],
+      "expected": [
+        [
+          1985,
+          2
+        ],
+        [
+          1985,
+          13
+        ],
+        [
+          1986,
+          2
+        ],
+        [
+          1986,
+          7
+        ],
+        [
+          1987,
+          4
+        ],
+        [
+          1987,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-lotus-standings",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-lotus-years"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ayrton-senna",
+        "year": [
+          1985,
+          1986,
+          1987
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1985,
+          4
+        ],
+        [
+          1986,
+          4
+        ],
+        [
+          1987,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-lotus-rows",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-teams"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "constructorId": "lotus"
+      },
+      "select": "count",
+      "expected": 48
+    },
+    {
+      "id": "ayrton-senna-mclaren-rows",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-teams"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "constructorId": "mclaren"
+      },
+      "select": "count",
+      "expected": 96
+    },
+    {
+      "id": "ayrton-senna-williams-rows",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-teams",
+        "ayrton-senna-v3-williams-death"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "constructorId": "williams"
+      },
+      "select": [
+        "year",
+        "round",
+        "gridPositionNumber",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1994,
+          1,
+          1,
+          null
+        ],
+        [
+          1994,
+          2,
+          1,
+          null
+        ],
+        [
+          1994,
+          3,
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1988-standings",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-1988-standings",
+        "ayrton-senna-v3-mclaren-1988"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1988,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          "ayrton-senna",
+          1,
+          90
+        ],
+        [
+          "alain-prost",
+          2,
+          87
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1988-wins-senna",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-mclaren-1988"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "year": 1988,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 8
+    },
+    {
+      "id": "ayrton-senna-1988-wins-prost",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-mclaren-1988"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1988,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 7
+    },
+    {
+      "id": "ayrton-senna-1988-wins-berger",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-mclaren-1988"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": 1988,
+        "positionNumber": 1
+      },
+      "select": [
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1989-suzuka",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-1989-suzuka"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1989,
+        "round": 15,
+        "driverId": [
+          "ayrton-senna",
+          "alain-prost"
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionText",
+        "reasonRetired"
+      ],
+      "expected": [
+        [
+          "ayrton-senna",
+          "DSQ",
+          "Rejoined track illegally"
+        ],
+        [
+          "alain-prost",
+          "DNF",
+          "Collision"
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1989-decider",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-1989-suzuka"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1989,
+        "round": 15
+      },
+      "select": [
+        "grandPrixId",
+        "driversChampionshipDecider"
+      ],
+      "expected": [
+        [
+          "japan",
+          true
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1989-standings",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-1989-suzuka"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1989,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          "alain-prost",
+          1,
+          76
+        ],
+        [
+          "ayrton-senna",
+          2,
+          60
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1990-suzuka",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-1990-suzuka"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1990,
+        "round": 15,
+        "driverId": [
+          "ayrton-senna",
+          "alain-prost"
+        ]
+      },
+      "select": [
+        "driverId",
+        "gridPositionNumber",
+        "positionText",
+        "reasonRetired",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "ayrton-senna",
+          1,
+          "DNF",
+          "Collision",
+          "mclaren"
+        ],
+        [
+          "alain-prost",
+          2,
+          "DNF",
+          "Collision",
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1990-decider",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-1990-suzuka"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1990,
+        "round": 15
+      },
+      "select": [
+        "grandPrixId",
+        "driversChampionshipDecider"
+      ],
+      "expected": [
+        [
+          "japan",
+          true
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1990-standings",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-1990-suzuka"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1990,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          "ayrton-senna",
+          1,
+          78
+        ],
+        [
+          "alain-prost",
+          2,
+          71
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-titles",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-championships",
+        "ayrton-senna-v3-1991-title",
+        "ayrton-senna-opening"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ayrton-senna",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "points"
+      ],
+      "expected": [
+        [
+          1988,
+          90
+        ],
+        [
+          1990,
+          78
+        ],
+        [
+          1991,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1991",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-1991-title"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1991,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "ayrton-senna",
+          96
+        ],
+        [
+          "nigel-mansell",
+          72
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1991-wins",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-1991-title"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "year": 1991,
+        "positionNumber": 1
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          16
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1992-93-standings",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-1992-93"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ayrton-senna",
+        "year": [
+          1992,
+          1993
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1992,
+          4,
+          50
+        ],
+        [
+          1993,
+          2,
+          73
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1992-93-wins",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-1992-93"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "year": [
+          1992,
+          1993
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round"
+      ],
+      "expected": [
+        [
+          1992,
+          6
+        ],
+        [
+          1992,
+          11
+        ],
+        [
+          1992,
+          13
+        ],
+        [
+          1993,
+          2
+        ],
+        [
+          1993,
+          3
+        ],
+        [
+          1993,
+          6
+        ],
+        [
+          1993,
+          15
+        ],
+        [
+          1993,
+          16
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-1993-prost",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-v3-1992-93"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1993
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          99
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-monaco-1993",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-monaco-1993-p1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "year": 1993,
+        "round": 6
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "ayrton-senna-monaco-1993-date",
+      "driver_id": "ayrton-senna",
+      "claim_ids": [
+        "ayrton-senna-monaco-1993-p1"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1993,
+        "round": 6
+      },
+      "select": [
+        "grandPrixId",
+        "date"
+      ],
+      "expected": [
+        [
+          "monaco",
+          "1993-05-23"
+        ]
+      ]
+    }
+  ]
+}

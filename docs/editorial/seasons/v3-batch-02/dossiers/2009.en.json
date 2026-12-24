@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "season_year": 2009,
+  "locale": "en",
+  "title": "2009 — A rescued team, a new rulebook and the Brawn summer",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "s2009-autosport",
+      "source_url": "https://www.autosport.com/f1/feature/2506/the-2009-formula-1-racebyrace-review",
+      "title": "The 2009 Formula 1 race-by-race review",
+      "publisher": "Autosport",
+      "author": null,
+      "independence_group": "autosport",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2009-sky",
+      "source_url": "https://www.skysports.com/f1/news/5793399/f1-review-of-2009",
+      "title": "F1 review of 2009",
+      "publisher": "Sky Sports",
+      "author": null,
+      "independence_group": "skysports",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2009-racefans",
+      "source_url": "https://www.racefans.net/2009/03/22/f1-2009-new-rules-at-a-glance/",
+      "title": "F1 2009: New rules at a glance",
+      "publisher": "RaceFans",
+      "author": null,
+      "independence_group": "racefans",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2009-f1com",
+      "source_url": "https://www.formula1.com/en/latest/article/the-key-regulation-changes-in-f1-history-and-the-teams-that-nailed-them.2iq8c5E6S1HOffT5PBLl6i",
+      "title": "The key regulation changes in F1 history and the teams that nailed them",
+      "publisher": "Formula 1",
+      "author": null,
+      "independence_group": "formula1",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "season-2009-v3-context",
+      "topic": "context",
+      "statement": "Sky Sports reports that Honda withdrew from Formula 1 in late 2008, leaving its team at risk, and that Ross Brawn kept it alive to debut as Brawn GP in 2009. Formula 1's own history describes the car as running a Mercedes engine and building on development funded earlier by Honda. Sky adds that bookmakers had offered odds of 80-1 on Jenson Button winning the title when Honda left.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2009-sky",
+          "locator": "Brawn GP origins and Button odds paragraphs",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-f1com",
+          "locator": "2009 paragraph: Brawn GP, Mercedes engine, Honda's earlier investment",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-rules",
+      "topic": "key_events",
+      "statement": "RaceFans lists the main 2009 changes: slick tyres replaced the grooved ones, the optional KERS energy-recovery system could deliver up to 400 kJ per lap, the rev limit fell from 19,000 to 18,000 rpm, drivers could adjust the front wing up to twice per lap by up to six degrees, front wings became wider and rear wings narrower and taller, and many winglets were banned while diffusers were more tightly restricted. Formula 1's history describes the package as an overhaul that left essentially the front and rear wings as the main aerodynamic devices. The points scale stayed at 10-8-6-5-4-3-2-1.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2009-racefans",
+          "locator": "Sporting changes and technical changes lists",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-f1com",
+          "locator": "2009 paragraph: aerodynamics overhaul, slicks, adjustable front wing, optional KERS",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-diffuser",
+      "topic": "key_events",
+      "statement": "Autosport records that after the opening race in Australia, Brawn's rivals complained about the diffuser regulations, and Sky and Formula 1 both credit Brawn's double diffuser with its strong start. Sky adds that a tyre-warming problem hurt the car in mid-season.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2009-autosport",
+          "locator": "Australia note: diffuser complaints",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-sky",
+          "locator": "Technical edge paragraph: double diffuser, tyre-warming problem",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-f1com",
+          "locator": "2009 paragraph: double diffuser",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-brawn-start",
+      "topic": "key_events",
+      "statement": "Button won in Australia and Malaysia, and F1DB shows him winning six of the first seven rounds; the exception was China, won by Vettel. Autosport notes that the Malaysian race was cut short by heavy rain, so only half points were awarded, which F1DB reflects as five points for the winner. Hamilton's third place in Australia was later stripped, according to Autosport and Sky, after he and McLaren misled the stewards.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2009 rounds 1-7 winners and Malaysia points; see assertions/2009.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-autosport",
+          "locator": "Notes for Australia, Malaysia and China",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-sky",
+          "locator": "Hamilton paragraph: Australian third place stripped",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-redbull",
+      "topic": "key_events",
+      "statement": "Autosport describes Red Bull's first win in China as a one-two for Vettel and Webber, followed by a Vettel-led one-two at Silverstone and Mark Webber's first Grand Prix win in Germany. In F1DB, Rubens Barrichello won for Brawn at Valencia and Monza, Hamilton won in Hungary and Singapore, and Räikkönen won at Spa. Autosport also notes that Massa was badly injured in a qualifying accident in Hungary.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2009 rounds 3, 8-14 winners and China second place; see assertions/2009.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-autosport",
+          "locator": "Notes for China, Britain, Germany, Hungary, Europe, Belgium, Italy and Singapore",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-brazil",
+      "topic": "championships",
+      "statement": "Webber won the Brazilian Grand Prix, and F1DB records Button fifth, enough to clinch the drivers' title with a round to spare; Sky also says Button clinched it with fifth. Vettel had won in Japan two rounds earlier and also won the Abu Dhabi finale.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2009 rounds 15-17; see assertions/2009.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-sky",
+          "locator": "Brazil paragraph: Button clinched with fifth",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-autosport",
+          "locator": "Notes for Japan, Brazil and Abu Dhabi",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-tally",
+      "topic": "championships",
+      "statement": "Button ended with 95 points, ahead of Vettel on 84 and Rubens Barrichello on 77, with Webber fourth on 69.5. In the constructors' standings F1DB has Brawn first on 172 and Red Bull second on 153.5. All six of Button's wins came in the first seven rounds; Red Bull won more of the later ones.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2009 top 4; seasons-constructor-standings 2009 top 2; see assertions/2009.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-sky",
+          "locator": "Button paragraph: title after a dominant start",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-significance",
+      "topic": "significance",
+      "statement": "Sky argues that the season reshuffled the order and left a more competitive 2010 in prospect, noting that the team would later become Mercedes and that Button went on to McLaren. Formula 1's history credits the 2009 rules and Brawn's double diffuser with a team that won both championships in its only season.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2009-sky",
+          "locator": "Significance paragraph",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-f1com",
+          "locator": "2009 paragraph: Brawn won both world championships",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "seasons-constructor-standings 2009 brawn; see assertions/2009.json",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "context",
+      "title": "From Honda's exit to Brawn GP",
+      "claim_ids": [
+        "season-2009-v3-context"
+      ]
+    },
+    {
+      "section_id": "rules",
+      "title": "A rewritten rulebook",
+      "claim_ids": [
+        "season-2009-v3-rules",
+        "season-2009-v3-diffuser"
+      ]
+    },
+    {
+      "section_id": "brawn",
+      "title": "The Brawn start",
+      "claim_ids": [
+        "season-2009-v3-brawn-start"
+      ]
+    },
+    {
+      "section_id": "redbull",
+      "title": "Red Bull closes in",
+      "claim_ids": [
+        "season-2009-v3-redbull"
+      ]
+    },
+    {
+      "section_id": "title",
+      "title": "Brazil and the final tally",
+      "claim_ids": [
+        "season-2009-v3-brazil",
+        "season-2009-v3-tally"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Historical significance",
+      "claim_ids": [
+        "season-2009-v3-significance"
+      ]
+    }
+  ],
+  "gaps": [
+    "Sources conflict on Button's Brazilian finishing position: Autosport's round summary says fourth, while F1DB and Sky say fifth. This history follows F1DB and Sky; an editor should check the FIA classification.",
+    "The legality of the double diffuser (FIA stewards' and appeal decisions in Australia and the later appeal) was not read in primary form and is not adjudicated; only the existence of the complaints is reported.",
+    "The Autosport race-by-race text mentions several other incidents (Hamilton's Australian disqualification circumstances, Renault allegations at Monza) that are not described here because the fetched summary does not give enough detail.",
+    "The statement that Brawn won both titles rests on F1DB and Formula 1's history; its status as the first constructors' champion in a debut season was not confirmed from a fetched page and is not claimed.",
+    "All source pages were read through an automated fetch tool that returned summaries of the text; human passage-level review is pending."
+  ],
+  "media": []
+}

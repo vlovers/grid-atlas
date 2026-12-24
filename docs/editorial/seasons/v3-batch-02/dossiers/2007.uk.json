@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "season_year": 2007,
+  "locale": "uk",
+  "title": "2007 — Троє гонщиків, одне очко: титул Ряйкконена і війна всередині McLaren",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "s2007-motorsport",
+      "source_url": "https://motorsportmagazine.com/archive/article/january-2025/62/2007-f1-season-three-way-title-fight-that-announced-the-arrival-of-lewis-hamilton",
+      "title": "2007 F1 season: three-way title fight that announced the arrival of Lewis Hamilton",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "independence_group": "motorsport-magazine",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2007-autosport",
+      "source_url": "https://www.autosport.com/motorsport/feature/1333/the-2007-racebyrace-review",
+      "title": "The 2007 Race-by-Race Review",
+      "publisher": "Autosport",
+      "author": null,
+      "independence_group": "autosport",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2007-aljazeera",
+      "source_url": "https://www.aljazeera.com/sports/2007/10/22/raikkonen-on-top-of-the-world",
+      "title": "Raikkonen on top of the world",
+      "publisher": "Al Jazeera",
+      "author": null,
+      "independence_group": "aljazeera",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "season-2007-v3-context",
+      "topic": "context",
+      "statement": "У 2007 році Льюїс Гамільтон дебютував у Формулі 1 за McLaren поруч із Фернандо Алонсо, який, за F1DB, виграв особистий залік 2006 року; за Ferrari виступали Кімі Ряйкконен і Феліпе Масса. Сезон налічував 17 етапів — від Мельбурна до Інтерлагосу. Autosport і Motor Sport подають рік як боротьбу трьох: Ряйкконена, Гамільтона й Алонсо.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races 2007 rounds 1-17; seasons-driver-standings 2006; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Overall-shape passage: three drivers close at the finale",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-motorsport",
+          "locator": "Championship-outcome passage: three-way fight between Hamilton, Alonso and Räikkönen",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-opening",
+      "topic": "key_events",
+      "statement": "Ряйкконен виграв стартовий етап в Австралії з поула, Гамільтон на дебюті був третім, а Алонсо переміг у Малайзії. Autosport зазначає, що Гамільтон першим із гонщиків потрапив на подіум у кожній зі своїх перших трьох гонок. Далі Гамільтон виграв у Канаді та США — за F1DB, це 6-й і 7-й етапи.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2007 rounds 1, 2, 6, 7 winners; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Round-by-round notes for Australia, Malaysia, Bahrain, Canada and the USA",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-ferrari-return",
+      "topic": "key_events",
+      "statement": "Ряйкконен виграв у Франції та Великій Британії в липні, що, за Autosport, повернуло його до боротьби за титул. Алонсо переміг у мокрому Гран-прі Європи на Нюрбургрингу, де Гамільтон після ризикованих рішень із шинами фінішував дев’ятим — так подає той самий огляд.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2007 rounds 8-10 winners; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Notes for France, Britain and Europe",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-hungary",
+      "topic": "key_events",
+      "statement": "Угорщина в серпні стала для McLaren найгіршим моментом: Motor Sport описує, як двоє гонщиків змагалися між собою під час складної процедури кваліфікації, а після неї пресконференція вийшла хаотичною. Autosport додає, що Гамільтон виграв гонку, але McLaren втратила кубкові очки через суперечку навколо кваліфікації.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2007 round 11 winner; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-motorsport",
+          "locator": "Hungarian Grand Prix weekend passage",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Hungary note: lost constructors' points after the qualifying dispute",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-spygate",
+      "topic": "key_events",
+      "statement": "Motor Sport повідомляє, що на Гран-прі Великої Британії стало відомо: 780 сторінок конфіденційної технічної документації Ferrari потрапили до McLaren, а у вересні FIA оштрафувала McLaren на 49,2 млн фунтів і прибрала її очки з кубкового заліку. За Autosport, пізніше слухання визнало McLaren винною після того, як оскаржили початкове рішення без покарання. У F1DB Ferrari очолює кубковий залік 2007 року з 204 очками, а McLaren позначено як виключену (EX) без очок.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-constructor-standings 2007: ferrari position 1, 204 points; mclaren positionText EX, 0 points; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-motorsport",
+          "locator": "Spygate passage: 780 pages, £49.2m fine, constructors' points removed",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Off-track issues: initial no-penalty decision, appeal, later guilty finding",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-late-season",
+      "topic": "key_events",
+      "statement": "Гамільтон виграв у зливу на Фудзі, поки Алонсо розбився, і, за Autosport, це дало Гамільтону 12 очок над напарником. Далі Ряйкконен переміг у Китаї, де Гамільтон уперше зійшов із дистанції, злетівши на вході в піт-лейн на зношених шинах; Motor Sport також згадує гнів Алонсо після кваліфікації, у якій він програв Гамільтону півсекунди.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2007 rounds 15-16 winners; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Japan and China notes",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-motorsport",
+          "locator": "Chinese Grand Prix passage",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-brazil",
+      "topic": "championships",
+      "statement": "За Al Jazeera, до Інтерлагосу Гамільтон мав чотири очки над Алонсо і сім над Ряйкконеном. На першому колі він виїхав за межі траси, потім виникла проблема з коробкою передач, і він фінішував сьомим; Ряйкконен випередив Массу під час других піт-стопів і виграв, Алонсо був третім. У F1DB зафіксовано перемогу Ряйкконена, третє місце Алонсо, сьоме — Гамільтона та титул Ряйкконена зі 110 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2007 round 17; seasons-driver-standings 2007; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-aljazeera",
+          "locator": "Pre-race standings, Hamilton's first-lap error and gearbox problem, Räikkönen's win",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Brazil note: Hamilton seventh, Räikkönen wins",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-margin",
+      "topic": "championships",
+      "statement": "Ряйкконен виграв чемпіонат, набравши 110 очок проти 109 і в Гамільтона, і в Алонсо, хоча за два етапи до кінця, за Autosport, відставав на 17 очок. Al Jazeera пояснює, що Гамільтон посів друге місце за додатковими показниками, бо мав на одне друге місце більше; у F1DB Гамільтон другий, Алонсо третій.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2007 positions 1-3; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Overall-shape passage: 17 points behind with two races left; 110 v 109",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-aljazeera",
+          "locator": "Final-standings passage and countback explanation",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-significance",
+      "topic": "significance",
+      "statement": "Результат приніс Ferrari обидва титули, а Autosport вважає, що Гамільтона, який довго очолював залік, підвела недосвідченість у фінальних гонках — це редакційна оцінка, а не статистика. Motor Sport подає сезон як той, що сповістив про прихід Гамільтона.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-constructor-standings 2007 ferrari; seasons-driver-standings 2007; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-aljazeera",
+          "locator": "Ferrari's double paragraph",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Hamilton-as-rookie passage",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-motorsport",
+          "locator": "Article framing: arrival of Lewis Hamilton",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "context",
+      "title": "Три претенденти і новачок",
+      "claim_ids": [
+        "season-2007-v3-context"
+      ]
+    },
+    {
+      "section_id": "fight",
+      "title": "Як хитався чемпіонат",
+      "claim_ids": [
+        "season-2007-v3-opening",
+        "season-2007-v3-ferrari-return"
+      ]
+    },
+    {
+      "section_id": "scandal",
+      "title": "«Шпигунський скандал» і розлад у McLaren",
+      "claim_ids": [
+        "season-2007-v3-hungary",
+        "season-2007-v3-spygate"
+      ]
+    },
+    {
+      "section_id": "finale",
+      "title": "Інтерлагос і розрив в одне очко",
+      "claim_ids": [
+        "season-2007-v3-late-season",
+        "season-2007-v3-brazil"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Підсумок і значення",
+      "claim_ids": [
+        "season-2007-v3-margin",
+        "season-2007-v3-significance"
+      ]
+    }
+  ],
+  "gaps": [
+    "Для 2007 року не наведено жодного твердження про технічні чи регламентні зміни: жодна з опрацьованих сторінок не охоплювала правило єдиного постачальника шин Bridgestone, заморожування двигунів чи електроніку. Перед публікацією потрібен розділ із підтверджених джерел.",
+    "Шпигунський скандал викладено лише за Motor Sport і Autosport; рішення Всесвітньої ради FIA, апеляцію та точний розрахунок очок і штрафу в першоджерелах не читано. Повідомлення розходяться в тому, як розписано втрату очок McLaren, тому наведено лише штраф і виключення з кубкового заліку.",
+    "Autosport також згадує недоведені підозри щодо температури палива у Williams і BMW після Бразилії та апеляцію McLaren; тут їх пропущено до перевірки за первинними документами FIA.",
+    "Офіційна сторінка Ferrari про 2007 рік не повернула придатного тексту й не використана.",
+    "Усі сторінки прочитано через автоматичний інструмент, який повертав зведення тексту; редакторська перевірка за фрагментами ще попереду."
+  ],
+  "media": []
+}

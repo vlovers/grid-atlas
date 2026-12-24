@@ -1,0 +1,281 @@
+{
+  "reviewer_role": "historical_fact_checker",
+  "reviewer_kind": "ai",
+  "human": false,
+  "findings": [
+    {
+      "driver_id": "jackie-stewart",
+      "locale": "en",
+      "claim_id": "jackie-stewart-b2-1969",
+      "severity": "error",
+      "issue": "Lists Monaco among Stewart's 1969 winning rounds. Graham Hill won Monaco 1969 (Lotus); Stewart took pole but retired with a halfshaft failure. His six 1969 wins were South Africa, Spain, Netherlands, France, Britain, Italy.",
+      "evidence_url_or_f1db_query": "F1DB query: races-race-results year=1969 grandPrixId=monaco: graham-hill positionNumber=1; jackie-stewart DNF (Halfshaft), grid 1",
+      "suggested_fix": "Replace 'Monaco' with Spain or Netherlands (e.g. 'including South Africa, Spain, France and Britain')."
+    },
+    {
+      "driver_id": "mike-hawthorn",
+      "locale": "en",
+      "claim_id": "mike-hawthorn-v3-death",
+      "severity": "error",
+      "issue": "Places the fatal crash 'in south-west London'. Hawthorn died on the A3 Guildford bypass, Surrey, not London. The statement is attributed to the Le Mans organiser, but the fact is wrong as written.",
+      "evidence_url_or_f1db_query": "https://en.wikipedia.org/wiki/Mike_Hawthorn ; https://www.autosport.com/f1/feature/1973/50-years-on-mike-hawthorn ; Motor Sport Doug Nye 'My hero Mike Hawthorn' (A3 Guildford bypass)",
+      "suggested_fix": "Say 'on the A3 Guildford bypass in Surrey' and drop the south-west London placement (or flag the organiser's wording as an error)."
+    },
+    {
+      "driver_id": "mike-hawthorn",
+      "locale": "en",
+      "claim_id": "mike-hawthorn-v3-le-mans-1955",
+      "severity": "error",
+      "issue": "Says Mercedes withdrew 'before midnight'. The Mercedes cars were withdrawn in the early hours of Sunday (about 1:45-2 am), after midnight, following the Saturday-evening Levegh disaster.",
+      "evidence_url_or_f1db_query": "https://www.24h-lemans.com/en/news/60-years-ago-the-1955-24-hours-of-le-mans-20653 ; https://en.wikipedia.org/wiki/1955_24_Hours_of_Le_Mans",
+      "suggested_fix": "Say 'after Mercedes withdrew in the early hours' or 'overnight'."
+    },
+    {
+      "driver_id": "mike-hawthorn",
+      "locale": "en",
+      "claim_id": "mike-hawthorn-v3-le-mans-1955",
+      "severity": "warning",
+      "issue": "'An accident involving Hawthorn ... left him unhurt' understates the event. The 1955 Le Mans disaster killed Pierre Levegh and about 83 spectators and Hawthorn's braking before the pits is central to the episode. A reader cannot tell what happened, and 'bittersweet' framing risks minimising it.",
+      "evidence_url_or_f1db_query": "https://en.wikipedia.org/wiki/1955_Le_Mans_disaster ; https://www.motorsportmagazine.com/articles/sports-cars/le-mans/the-day-racing-lost-its-innocence-the-1955-le-mans-tragedy/",
+      "suggested_fix": "State plainly that the race was overshadowed by the disaster that killed Levegh and about 83 spectators, that Hawthorn was involved, and that the official inquiry assigned no blame."
+    },
+    {
+      "driver_id": "mike-hawthorn",
+      "locale": "en",
+      "claim_id": "mike-hawthorn-v3-moss",
+      "severity": "warning",
+      "issue": "Repeats 'the two were never team-mates' as an absolute. F1DB lists Hawthorn with Maserati in the 1956 Argentine GP (3rd) and as a Maserati non-starter at the 1956 Belgian GP, the same marque Moss drove in those races. The quote is attributed, but the dossier is not flagging the conflict.",
+      "evidence_url_or_f1db_query": "F1DB query: races-race-results year=1956 driverId in (mike-hawthorn, stirling-moss): constructorId=maserati for both at argentina; hawthorn maserati DNS at belgium",
+      "suggested_fix": "Soften to 'never regular team-mates', or note the 1956 one-off Maserati overlap in F1DB."
+    },
+    {
+      "driver_id": "carlos-reutemann",
+      "locale": "en",
+      "claim_id": "carlos-reutemann-retirement-politics",
+      "severity": "error",
+      "issue": "Says he was 'elected governor ... in December 1991'. He was elected on 8 September 1991; December 1991 (10/11 Dec) is when he took office.",
+      "evidence_url_or_f1db_query": "https://en.wikipedia.org/wiki/Governor_of_Santa_Fe_Province ; https://dialnet.unirioja.es/descarga/articulo/9241263.pdf",
+      "suggested_fix": "'elected governor of Santa Fe in September 1991 and took office that December'."
+    },
+    {
+      "driver_id": "john-surtees",
+      "locale": "en",
+      "claim_id": "john-surtees-v3-mexico-1964",
+      "severity": "warning",
+      "issue": "Narrative says Surtees 'passed Graham Hill and Lorenzo Bandini after they collided at the hairpin'. Accounts say Bandini hit Hill, and Surtees reached second only on the final lap when Ferrari signalled Bandini to slow and let him through (Bandini finished 3rd, 0.69 s behind per F1DB gap difference). Omits the team-order element and implies on-track passes.",
+      "evidence_url_or_f1db_query": "https://en.wikipedia.com/wiki/1964_Mexican_Grand_Prix ; https://hagerty.com/media/?p=266069 ; https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/48/48-1964-mexican-gp-surtees-wins-f1-title-on-last-lap ; F1DB query: 1964 mexico: surtees P2 +1:08.940, bandini P3 +1:09.630",
+      "suggested_fix": "Rewrite: Bandini and Hill collided; Surtees recovered and was waved through by Bandini on the last lap after Clark's retirement."
+    },
+    {
+      "driver_id": "james-hunt",
+      "locale": "en",
+      "claim_id": "james-hunt-v3-lauda-rivalry",
+      "severity": "warning",
+      "issue": "Calls the 1976 German GP a 'shortened, restarted' race. It was red-flagged and restarted, but the restart ran the full scheduled 14 laps (F1DB Hunt laps=14, time 1:41:42.7).",
+      "evidence_url_or_f1db_query": "F1DB query: races-race-results 1976 germany driverId=james-hunt laps=14 ; https://en.wikipedia.org/wiki/1976_German_Grand_Prix",
+      "suggested_fix": "Drop 'shortened'; say 'restarted'."
+    },
+    {
+      "driver_id": "jody-scheckter",
+      "locale": "en",
+      "claim_id": "jody-scheckter-v3-silverstone-1973",
+      "severity": "warning",
+      "issue": "Attributes a broken leg for de Adamich (via F1 profile). Autosport and other accounts say he was trapped with a broken ankle; nine cars were involved. 'Eight cars destroyed' is source-dependent.",
+      "evidence_url_or_f1db_query": "https://www.autosport.com/f1/news/the-victim-of-the-1973-british-gp-crash-5102479/5102479/ ; https://en.wikipedia.org/wiki/1973_British_Grand_Prix",
+      "suggested_fix": "Say 'broke an ankle (the F1 profile says leg)' or omit the injury detail; use 'nine cars were involved'."
+    },
+    {
+      "driver_id": "phil-hill",
+      "locale": "en",
+      "claim_id": "phil-hill-v3-von-trips",
+      "severity": "warning",
+      "issue": "Gives 14 spectators killed. Many sources (RaceFans, Ferrari, Wikipedia) give 15 (11 at the scene, 4 later); 14 appears in the contemporaneous Motor Sport report. Count is contested.",
+      "evidence_url_or_f1db_query": "https://www.racefans.net/?p=50423 ; https://en.wikipedia.org/wiki/1961_Italian_Grand_Prix",
+      "suggested_fix": "Write 'killed 15 spectators (contemporary reports said 14)' or 'more than a dozen spectators'."
+    },
+    {
+      "driver_id": "phil-hill",
+      "locale": "en",
+      "claim_id": "phil-hill-v3-after-ferrari",
+      "severity": "warning",
+      "issue": "Relays that Hill 'retired from single-seaters in 1964'. F1DB lists 1966 entries for Hill (Monaco Lotus DNS, Belgium McLaren DNS, Italy Eagle DNQ), so he attempted F1 after 1964. The statement is attributed but conflicts with the pinned data.",
+      "evidence_url_or_f1db_query": "F1DB query: races-race-results driverId=phil-hill year=1966: monaco lotus DNS, belgium mclaren DNS, italy eagle DNQ",
+      "suggested_fix": "Add 'though F1DB shows non-starting entries in 1966'."
+    },
+    {
+      "driver_id": "jackie-stewart",
+      "locale": "en",
+      "claim_id": "jackie-stewart-b2-team-owner",
+      "severity": "note",
+      "issue": "'Later returned to team ownership' implies a prior ownership stint. Stewart Grand Prix (1997) was his first Formula 1 team.",
+      "evidence_url_or_f1db_query": "https://en.wikipedia.org/wiki/Stewart_Grand_Prix",
+      "suggested_fix": "Use 'later became a team owner'."
+    },
+    {
+      "driver_id": "juan-manuel-fangio",
+      "locale": "en",
+      "claim_id": "juan-manuel-fangio-b2-balcarce",
+      "severity": "note",
+      "issue": "'while still at school' is imprecise: Fangio left school around 13 and went to work in a Balcarce workshop (Wikipedia).",
+      "evidence_url_or_f1db_query": "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio",
+      "suggested_fix": "'as a teenager, after leaving school'."
+    },
+    {
+      "driver_id": "nigel-mansell",
+      "locale": "en",
+      "claim_id": "nigel-mansell-b2-america",
+      "severity": "note",
+      "issue": "'Rather than defend the title' frames departure as choice; he left after a contract dispute with Williams (Prost signing). Causal framing not supported by cited evidence.",
+      "evidence_url_or_f1db_query": "General contemporary reporting (Autosport/Motor Sport 1992 Monza announcement); not in dossier sources",
+      "suggested_fix": "Add the contract dispute or reword neutrally."
+    },
+    {
+      "driver_id": "graham-hill",
+      "locale": "en",
+      "claim_id": "graham-hill-b2-injury",
+      "severity": "note",
+      "issue": "'His record includes Lotus machinery, Brabham and then the team he established' omits Shadow (1973) and lists his own team's cars as Lola/Hill; F1DB shows Hill with Shadow in 1973 and Lola in 1974.",
+      "evidence_url_or_f1db_query": "F1DB query: races-race-results driverId=graham-hill: 1973 shadow (12), 1974 lola (15), 1975 lola(3)+hill(1)",
+      "suggested_fix": "Add Shadow or say 'later cars included'."
+    },
+    {
+      "driver_id": "gilles-villeneuve",
+      "locale": "en",
+      "claim_id": "gilles-villeneuve-v3-origins",
+      "severity": "note",
+      "issue": "Snowmobile title years rest on one source (Canadian Encyclopedia). Other sources date his Eagle River world title to 1973-74; I could not corroborate the 1971 North American title.",
+      "evidence_url_or_f1db_query": "https://thecanadianencyclopedia.ca/en/article/gilles-villeneuve ; https://www.snowtechmagazine.com/1973-alouette-super-villeneuve-magic-born",
+      "suggested_fix": "Attribute explicitly ('according to') and add a second source or hedge years."
+    },
+    {
+      "driver_id": "john-surtees",
+      "locale": "en",
+      "claim_id": "john-surtees-v3-ferrari-exit",
+      "severity": "note",
+      "issue": "Calls the 1965 injury crash a 'Can-Am Lola crash'. The Mosport crash was in September 1965, before the Can-Am series began in 1966. Attributed to Motor Sport but anachronistic.",
+      "evidence_url_or_f1db_query": "General record: Surtees Lola T70 Mosport Sept 1965",
+      "suggested_fix": "Say 'a Lola sports-car crash at Mosport in 1965'."
+    },
+    {
+      "driver_id": "denny-hulme",
+      "locale": "en",
+      "claim_id": "denny-hulme-v3-character",
+      "severity": "note",
+      "issue": "'Lemon Prize' twice could not be independently confirmed; it is cited to two sources the dossier states were read through summaries.",
+      "evidence_url_or_f1db_query": "No independent source found",
+      "suggested_fix": "Keep attributed, verify against primary text before publication."
+    }
+  ],
+  "per_driver": {
+    "emerson-fittipaldi": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 0
+    },
+    "graham-hill": {
+      "claims_checked": 11,
+      "errors": 0,
+      "warnings": 0
+    },
+    "jack-brabham": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 0
+    },
+    "jackie-stewart": {
+      "claims_checked": 12,
+      "errors": 1,
+      "warnings": 0
+    },
+    "jim-clark": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 0
+    },
+    "juan-manuel-fangio": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 0
+    },
+    "mika-hakkinen": {
+      "claims_checked": 13,
+      "errors": 0,
+      "warnings": 0
+    },
+    "nigel-mansell": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 0
+    },
+    "niki-lauda": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 0
+    },
+    "sebastian-vettel": {
+      "claims_checked": 13,
+      "errors": 0,
+      "warnings": 0
+    },
+    "carlos-reutemann": {
+      "claims_checked": 12,
+      "errors": 1,
+      "warnings": 0
+    },
+    "david-coulthard": {
+      "claims_checked": 11,
+      "errors": 0,
+      "warnings": 0
+    },
+    "denny-hulme": {
+      "claims_checked": 11,
+      "errors": 0,
+      "warnings": 0
+    },
+    "gerhard-berger": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 0
+    },
+    "gilles-villeneuve": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 0
+    },
+    "james-hunt": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 1
+    },
+    "jody-scheckter": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 1
+    },
+    "john-surtees": {
+      "claims_checked": 11,
+      "errors": 0,
+      "warnings": 1
+    },
+    "mike-hawthorn": {
+      "claims_checked": 12,
+      "errors": 2,
+      "warnings": 2
+    },
+    "phil-hill": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 2
+    },
+    "ronnie-peterson": {
+      "claims_checked": 11,
+      "errors": 0,
+      "warnings": 0
+    },
+    "stirling-moss": {
+      "claims_checked": 12,
+      "errors": 0,
+      "warnings": 0
+    }
+  }
+}

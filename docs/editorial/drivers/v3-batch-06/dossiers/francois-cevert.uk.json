@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "driver_id": "francois-cevert",
+  "locale": "uk",
+  "title": "Франсуа Север — втрачений чемпіон Tyrrell",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "cevert-f1",
+      "source_url": "https://www.formula1.com/en/latest/article/f1-icons-the-lost-champion-jackie-stewart-on-ill-fated-protegefrancois-cevert.2Ah8H0ZH2sS4AECo24KSmc",
+      "title": "F1 Icons: The lost champion — Jackie Stewart on ill-fated protege Francois Cevert",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "cevert-goodwood",
+      "source_url": "https://goodwood.com/grr/f1/francois-cevert-the-f1-champion-that-never-was",
+      "title": "Francois Cevert: the F1 champion that never was",
+      "publisher": "Goodwood Road & Racing",
+      "author": "Rachel Roberts",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "goodwood"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "francois-cevert-v3-birth-early",
+      "topic": "birth",
+      "statement": "Франсуа Север народився в Парижі 25 лютого 1944 року. Goodwood пише, що він починав з мотоциклів, після військової служби пересів на автомобілі, навчався в гоночних школах, виграв титул французької Формули 3 з Tecno і став третім у Формулі 2 у 1969 році. Профіль Формули 1 додає, що він був лідером юніорських формул і класично навченим піаністом.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1944-02-25, placeOfBirth=Paris; exact driverId/id=francois-cevert; see assertions/francois-cevert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-goodwood",
+          "locator": "Background paragraphs 3-4: Paris 1944, motorcycles, national service, schools, French F3 title with Tecno, F2 third in 1969",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-f1",
+          "locator": "Opening section paragraphs 3-5: junior front-runner, pianist",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "francois-cevert-v3-stewart-mentor",
+      "topic": "key_events",
+      "statement": "Профіль Формули 1 розповідає, що Джекі Стюарт уперше помітив Севера у 1967 році, коли разом із Кеном Тіреллом оцінював учнів школи молодих гонщиків на Поль-Рікарі, у 1969-му змагався з ним у Формулі 2, а в 1970-му допоміг вирішити, що той приєднається до Tyrrell. Далі Стюарт опікувався ним і вони стали близькими друзями; співпраця тривала з 1970 по 1973 рік.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "cevert-f1",
+          "locator": "Master/pupil section paragraphs 1-5: Paul Ricard 1967, F2 1969, Crystal Palace 1970, mentoring, friendship 1970-1973",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-goodwood",
+          "locator": "Joining Tyrrell paragraphs 5-7: Stewart spotted his talent and mentored him closely",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "francois-cevert-v3-early-f1",
+      "topic": "teams_seasons",
+      "statement": "F1DB фіксує за Севером одну гонку 1969 року за Tecno та дев'ять гонок 1970 року за March, з одним очком і двадцять другим місцем у заліку того сезону. Профіль Формули 1 датує його дебют серединою 1970 року як другого пілота Tyrrell, а Goodwood — 1969 роком, тому дата дебюту тут не називається.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: tecno 1969 (1 race), march 1970 (9 races); seasons-driver-standings 1970 position 22, 1 point; exact driverId/id=francois-cevert; see assertions/francois-cevert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-f1",
+          "locator": "Background paragraphs 3-5: debut in mid-1970 as Tyrrell's second driver",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-goodwood",
+          "locator": "Joining Tyrrell paragraphs 5-7: dates the debut to 1969",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "francois-cevert-v3-1971-season",
+      "topic": "teams_seasons",
+      "statement": "У 1971 році, першому повному сезоні Севера в Tyrrell, за F1DB він був другим на Гран-прі Франції та Німеччини й третім на Гран-прі Італії, що дало третє місце в заліку з 26 очками. Goodwood зазначає, що Tyrrell виграла Кубок конструкторів того року, а Север у Франції та Німеччині фінішував другим позаду Стюарта.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: tyrrell 1971 (11 races), round 5 (france) positionNumber=2, round 7 (germany) positionNumber=2, round 9 (italy) positionNumber=3; seasons-driver-standings 1971 position 3, 26 points; exact driverId/id=francois-cevert; see assertions/francois-cevert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-goodwood",
+          "locator": "1971 season paragraphs 8-10: Constructors' Championship, second in France and Germany, third in standings",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "francois-cevert-v3-1971-us-gp",
+      "topic": "championships",
+      "statement": "Север виграв Гран-прі США 1971 року у Вотткінс-Глені за Tyrrell, і це його єдина перемога в Гран-прі. Goodwood пише, що Стюарт пропустив його вперед, суперники Жакі Ікс і Дені Халм вибули, а Север виграв упевнено, ставши другим французом, який виграв Гран-прі від 1958 року; профіль Формули 1 підтверджує перемогу.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1971 round 11 (united-states) positionNumber=1 constructorId=tyrrell; exact driverId/id=francois-cevert; see assertions/francois-cevert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-goodwood",
+          "locator": "1971 season paragraphs 8-9: Stewart lets him through, Ickx failure, Hulme crash, comfortable win",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-f1",
+          "locator": "The crash section paragraph 1: only Grand Prix victory at the 1971 United States Grand Prix",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "francois-cevert-v3-1972-73",
+      "topic": "teams_seasons",
+      "statement": "За F1DB Север у 1972 році був шостим із 15 очками, а в 1973-му четвертим із 47 очками, коли сім разів піднімався на подіум: шість других місць і одне третє. Goodwood і Formula 1 згадують, що у 1973 році він тричі фінішував позаду лідера команди Стюарта, а Goodwood називає Бельгію, Нідерланди та Німеччину.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: tyrrell 1973 podium rounds 1, 4, 5, 7, 8, 10, 11 (second except round 7 third); seasons-driver-standings 1972 position 6, 15 points; 1973 position 4, 47 points; exact driverId/id=francois-cevert; see assertions/francois-cevert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-goodwood",
+          "locator": "1972-73 results paragraphs 10-11: second to Stewart in Belgium, the Netherlands and Germany",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-f1",
+          "locator": "The crash section paragraph 1: followed his team leader home three times in 1973",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "francois-cevert-v3-death-1973",
+      "topic": "death",
+      "statement": "Север загинув 6 жовтня 1973 року під час кваліфікації до Гран-прі США у Вотткінс-Глені, останньої гонки сезону. Goodwood пише, що він боровся за поул; профіль Формули 1 повідомляє, що його Tyrrell вилетів з траси в Ессах. Стюарт уже виграв третій титул і планував цю гонку як свою сотню й останню, чого Север не знав, а Goodwood зазначає, що Tyrrell знялася з гонки.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfDeath=1973-10-06; exact driverId/id=francois-cevert; see assertions/francois-cevert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-f1",
+          "locator": "The crash section paragraphs 1-4: qualifying crash in the Esses, Stewart's 100th race and planned retirement",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-goodwood",
+          "locator": "Death at Watkins Glen paragraph 12: killed going for pole, Tyrrell withdrew",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "francois-cevert-v3-legacy",
+      "topic": "significance",
+      "statement": "І профіль Формули 1, і Goodwood повідомляють, що Стюарт вірив: Север став би чемпіоном світу; Goodwood додає, що Стюарт присвятив себе покращенню безпеки в гонках, і подає кар'єру Севера як історію про те, що могло бути.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "cevert-f1",
+          "locator": "The legacy section paragraphs 1-4: Stewart believed Cevert would have been champion",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-goodwood",
+          "locator": "Legacy paragraphs 13-14: Stewart's safety work, Cevert as a what-if, Stewart's belief",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "francois-cevert-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Севером 47 стартів (48 заявок), 1 перемогу, 13 подіумів, жодного поулу, 2 найшвидші кола та 89 очок без чемпіонських титулів.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=47, totalRaceEntries=48, totalRaceWins=1, totalPodiums=13, totalPolePositions=0, totalFastestLaps=2, totalPoints=89, totalChampionshipWins=0; exact driverId/id=francois-cevert; see assertions/francois-cevert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "cevert-goodwood",
+          "locator": "Whole article: only one victory, 1971 United States Grand Prix",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Від Парижа до Формули 1",
+      "claim_ids": [
+        "francois-cevert-v3-birth-early",
+        "francois-cevert-v3-stewart-mentor",
+        "francois-cevert-v3-early-f1"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "Tyrrell, 1971–1973",
+      "claim_ids": [
+        "francois-cevert-v3-1971-season",
+        "francois-cevert-v3-1971-us-gp",
+        "francois-cevert-v3-1972-73"
+      ]
+    },
+    {
+      "section_id": "death",
+      "title": "Вотткінс-Глен 1973",
+      "claim_ids": [
+        "francois-cevert-v3-death-1973"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Спадщина",
+      "claim_ids": [
+        "francois-cevert-v3-legacy",
+        "francois-cevert-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Дати дебюту суперечать одна одній: профіль Формули 1 називає середину 1970 року, Goodwood — 1969 рік (і датує підписання з Tyrrell та перше очко інакше, ніж F1DB), тому наведено лише записи F1DB. Деталь Goodwood про перше очко пропущено.",
+    "Описи аварії у Вотткінс-Глені розходяться (думка Стюарта про вплив боліда чи передачі та твердження Goodwood про боротьбу за поул); наведено лише узгоджені факти про аварію в кваліфікації 6 жовтня 1973 року.",
+    "Без джерел і тому пропущено: манеру пілотування (профіль Формули 1 містить лише особисту оцінку таланту), подробиці виступів у Формулі 3 з Tecno та перебіг сезону 1972 року.",
+    "Пов'язані сутності для перехресних посилань: пілоти Джекі Стюарт і Жан-П'єр Бельтуаз (який, за Autosport у досьє Бельтуаза, одружився із сестрою Севера); команди Tecno, March і Tyrrell; Гран-прі США 1971 та 1973 років."
+  ],
+  "media": []
+}

@@ -1,0 +1,449 @@
+{
+  "assertions": [
+    {
+      "id": "2010-calendar",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-grid"
+      ],
+      "table": "races",
+      "where": {
+        "year": 2010
+      },
+      "select": "count",
+      "expected": 19
+    },
+    {
+      "id": "2010-abu-dhabi-points",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-rules",
+        "season-2010-v3-abu-dhabi"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2010,
+        "round": 19,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "sebastian-vettel",
+          25
+        ],
+        [
+          2,
+          "lewis-hamilton",
+          18
+        ],
+        [
+          3,
+          "jenson-button",
+          15
+        ]
+      ]
+    },
+    {
+      "id": "2010-constructors-count",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-grid"
+      ],
+      "table": "seasons-constructor-standings",
+      "where": {
+        "year": 2010
+      },
+      "select": "count",
+      "expected": 12
+    },
+    {
+      "id": "2010-newcomers",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-grid"
+      ],
+      "table": "seasons-constructor-standings",
+      "where": {
+        "year": 2010,
+        "constructorId": [
+          "lotus-racing",
+          "hrt",
+          "virgin",
+          "mercedes"
+        ]
+      },
+      "select": [
+        "constructorId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "hrt",
+          11
+        ],
+        [
+          "lotus-racing",
+          10
+        ],
+        [
+          "mercedes",
+          4
+        ],
+        [
+          "virgin",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "2010-opening-winners",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-spring"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2010,
+        "round": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "fernando-alonso",
+          "ferrari"
+        ],
+        [
+          2,
+          "jenson-button",
+          "mclaren"
+        ],
+        [
+          3,
+          "sebastian-vettel",
+          "red-bull"
+        ],
+        [
+          4,
+          "jenson-button",
+          "mclaren"
+        ],
+        [
+          5,
+          "mark-webber",
+          "red-bull"
+        ],
+        [
+          6,
+          "mark-webber",
+          "red-bull"
+        ],
+        [
+          7,
+          "lewis-hamilton",
+          "mclaren"
+        ],
+        [
+          8,
+          "lewis-hamilton",
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "2010-vettel-poles",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-redbull"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2010,
+        "driverId": "sebastian-vettel",
+        "polePosition": true
+      },
+      "select": "count",
+      "expected": 10
+    },
+    {
+      "id": "2010-webber-poles",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-redbull"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2010,
+        "driverId": "mark-webber",
+        "polePosition": true
+      },
+      "select": "count",
+      "expected": 5
+    },
+    {
+      "id": "2010-vettel-wins",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-redbull"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2010,
+        "driverId": "sebastian-vettel",
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 5
+    },
+    {
+      "id": "2010-webber-wins",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-redbull"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2010,
+        "driverId": "mark-webber",
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 4
+    },
+    {
+      "id": "2010-korea-results",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-korea"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2010,
+        "round": 17,
+        "driverId": [
+          "fernando-alonso",
+          "sebastian-vettel",
+          "mark-webber"
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionText"
+      ],
+      "expected": [
+        [
+          "fernando-alonso",
+          "1"
+        ],
+        [
+          "mark-webber",
+          "DNF"
+        ],
+        [
+          "sebastian-vettel",
+          "DNF"
+        ]
+      ]
+    },
+    {
+      "id": "2010-final-four-winners",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-korea"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2010,
+        "round": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId"
+      ],
+      "expected": [
+        [
+          16,
+          "sebastian-vettel"
+        ],
+        [
+          17,
+          "fernando-alonso"
+        ],
+        [
+          18,
+          "sebastian-vettel"
+        ],
+        [
+          19,
+          "sebastian-vettel"
+        ]
+      ]
+    },
+    {
+      "id": "2010-abu-dhabi-contenders",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-abu-dhabi"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2010,
+        "round": 19,
+        "driverId": [
+          "vitaly-petrov",
+          "fernando-alonso",
+          "mark-webber"
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "gridPositionNumber"
+      ],
+      "expected": [
+        [
+          "fernando-alonso",
+          7,
+          3
+        ],
+        [
+          "mark-webber",
+          8,
+          5
+        ],
+        [
+          "vitaly-petrov",
+          6,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "2010-abu-dhabi-pole",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-abu-dhabi"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2010,
+        "round": 19,
+        "polePosition": true
+      },
+      "select": [
+        "driverId"
+      ],
+      "expected": [
+        [
+          "sebastian-vettel"
+        ]
+      ]
+    },
+    {
+      "id": "2010-drivers-top4",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-outcome"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 2010,
+        "positionNumber": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "sebastian-vettel",
+          256
+        ],
+        [
+          2,
+          "fernando-alonso",
+          252
+        ],
+        [
+          3,
+          "mark-webber",
+          242
+        ],
+        [
+          4,
+          "lewis-hamilton",
+          240
+        ]
+      ]
+    },
+    {
+      "id": "2010-constructors-top2",
+      "driver_id": "season-2010",
+      "claim_ids": [
+        "season-2010-v3-outcome"
+      ],
+      "table": "seasons-constructor-standings",
+      "where": {
+        "year": 2010,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "constructorId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "red-bull",
+          498
+        ],
+        [
+          2,
+          "mclaren",
+          454
+        ]
+      ]
+    }
+  ]
+}

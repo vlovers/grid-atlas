@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "season_year": 1976,
+  "locale": "en",
+  "title": "1976 — Hunt, Lauda and a title decided by one point",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "ms-fuji",
+      "source_url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/118/11-1976-japanese-gp-james-hunt-claims-the-f1-title",
+      "title": "11. 1976 Japanese GP: James Hunt claims the F1 title",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "ms-spain",
+      "source_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fia-error-that-changed-f1-title-race-why-james-hunt-shouldnt-have-been-champion/",
+      "title": "The other F1 title-changing error: why James Hunt shouldn't have been champion",
+      "publisher": "Motor Sport Magazine",
+      "author": "Matt Bishop",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "ms-german",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/september-1976/34/german-grand-prix-15",
+      "title": "1976 German Grand Prix race report (September 1976)",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "goodwood-1976",
+      "source_url": "https://www.goodwood.com/grr/f1/james-hunts-1976-championship-season/",
+      "title": "James Hunt's 1976 championship season",
+      "publisher": "Goodwood Road & Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "goodwood"
+    },
+    {
+      "source_id": "f1-p34",
+      "source_url": "https://www.formula1.com/en/latest/features/2016/6/six-fascinating-facts-tyrrell-P34.html",
+      "title": "Six appeal - 6 fascinating facts about Tyrrell's six-wheeler",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "season-1976-v3-calendar",
+      "topic": "context",
+      "statement": "The 1976 season had 16 rounds in F1DB, from Brazil at Interlagos on 25 January to Japan at Fuji on 24 October. Two drivers of the 1976 title fight, Niki Lauda and James Hunt, drove for Ferrari and McLaren; Goodwood notes that Lauda started the year as the defending champion.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races rows year=1976 rounds 1-16; see assertions/1976.json",
+          "supports": true
+        },
+        {
+          "source_id": "goodwood-1976",
+          "locator": "Round 1 summary: Lauda the defending champion",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-cast",
+      "topic": "participants",
+      "statement": "Hunt won the drivers' title with 69 points to Lauda's 68, and Jody Scheckter of Tyrrell was third on 49. In the constructors' table Ferrari finished first on 83 points, McLaren second on 74 and Tyrrell third on 71, so Ferrari took the team title even though its driver lost the drivers' one.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings and seasons-constructor-standings year=1976 top three; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-spain-width",
+      "topic": "technical_changes",
+      "statement": "At the Spanish Grand Prix on 2 May, Hunt won for McLaren but was disqualified about half an hour later because the McLaren M23 was found to be 1.8 cm wider than the regulations allowed; Ligier's car was also excluded. Both teams appealed, the FIA's International Court of Appeal in Paris heard the case on 5 July, and the disqualifications were overturned, with each team fined US$3,000. Motor Sport's author argues the exclusion should have stood, which on his reading would have made Lauda champion; that is the author's view, not an established result.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-spain",
+          "locator": "Spanish GP section: 1.8 cm width, Ligier, appeal 5 July, US$3,000 fines, author's view",
+          "supports": true
+        },
+        {
+          "source_id": "goodwood-1976",
+          "locator": "Spain: Hunt reinstated about two months later on appeal",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 round=4 position 1; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-p34",
+      "topic": "technical_changes",
+      "statement": "Tyrrell's P34 was the season's most unusual car, with four small front wheels and two conventional rear wheels. Formula 1 says designer Derek Gardner expected the 10-inch Goodyear front tyres to cause less lift and allow less front downforce, which he estimated at about 40 horsepower. Jody Scheckter won the Swedish Grand Prix in it from pole position with Patrick Depailler second, and Tyrrell dropped the concept at the end of 1977 mainly because development of the small tyres lagged behind Goodyear's full-size ones.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1-p34",
+          "locator": "Wheel layout, front tyres, aerodynamic rationale, Sweden win, abandonment",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 round=7 positions 1-2; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-lauda-lead",
+      "topic": "title_fight",
+      "statement": "Lauda built the early advantage. Ferrari won the first three rounds, with Lauda winning in Brazil and South Africa and his team-mate Clay Regazzoni winning at Long Beach, and Lauda added wins in Belgium and Monaco, four victories in the first six rounds. Hunt's first win came in Spain, and Goodwood notes that Hunt retired from the Brazilian race with a sticking throttle and later retired twice in Belgium and Monaco.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 rounds 1-6 position 1; see assertions/1976.json",
+          "supports": true
+        },
+        {
+          "source_id": "goodwood-1976",
+          "locator": "Round summaries for Brazil, South Africa, USA West, Belgium and Monaco",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-france-britain",
+      "topic": "key_races",
+      "statement": "Hunt won the French Grand Prix from pole after both Lauda and Regazzoni suffered engine failures, according to Goodwood. At Brands Hatch a first-corner clash between Lauda and Regazzoni led to a red flag, and Goodwood says Hunt won after the restart but that his victory was disallowed later after a Ferrari complaint about the use of a spare car; F1DB's classification lists Lauda as winner of the British Grand Prix with Scheckter second.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "goodwood-1976",
+          "locator": "France and Britain round summaries",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 rounds 8-9 positions 1-2; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-nurburgring",
+      "topic": "key_races",
+      "statement": "On 1 August, in the German Grand Prix at the Nürburgring, Lauda's Ferrari left the track early in the race on the lower part of the circuit and caught fire, and it was struck by cars driven by Brett Lunger and Harald Ertl. Motor Sport's contemporary report says the race was stopped and run again; Hunt won the restart for McLaren about thirty seconds ahead of Scheckter. Lauda was taken to hospital in Adenau, then to a specialist burns hospital in Mannheim.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-german",
+          "locator": "Accident location and sequence; red flag and restart; winner and margin; hospitals",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 round=10 positions 1-3; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-return",
+      "topic": "key_races",
+      "statement": "Lauda missed the next two rounds, in Austria and the Netherlands, and returned at Monza on 12 September, finishing fourth. F1DB's results for the two missed rounds contain no entry for him.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "goodwood-1976",
+          "locator": "Italy: Lauda returned and finished fourth",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 rounds 11-12 driver niki-lauda absent; round 13 position 4; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-hunt-run",
+      "topic": "title_fight",
+      "statement": "Hunt narrowed the gap with wins in the Netherlands, Canada and the United States. Goodwood says that after Watkins Glen he was three points behind Lauda, and Motor Sport gives the standings before Fuji as 68 for Lauda and 65 for Hunt.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 rounds 12, 14, 15 position 1; see assertions/1976.json",
+          "supports": true
+        },
+        {
+          "source_id": "goodwood-1976",
+          "locator": "USA: three points behind Lauda",
+          "supports": true
+        },
+        {
+          "source_id": "ms-fuji",
+          "locator": "Lauda led 68 to 65 before the race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-fuji",
+      "topic": "key_races",
+      "statement": "The final round at Fuji on 24 October was run in heavy rain and started about an hour and a half late. Motor Sport says Lauda pulled into the pits after a couple of laps and retired, citing the conditions. Hunt, needing third place, led before tyre trouble forced a long stop; he recovered to third behind Mario Andretti, who won, and Patrick Depailler, which was enough for the title.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-fuji",
+          "locator": "Fuji: delayed start, Lauda withdrawal, Hunt's tyre trouble, Andretti and Depailler",
+          "supports": true
+        },
+        {
+          "source_id": "goodwood-1976",
+          "locator": "Japan: Hunt third, one-point margin",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 round=16 positions 1-3; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-standings",
+      "topic": "outcome",
+      "statement": "Hunt therefore became champion by a single point, 69 to 68, after finishing third in a season in which he won six races and Lauda four. F1DB's results show Hunt's wins in Spain, France, Germany, the Netherlands, Canada and the United States.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings year=1976 positions 1-2; races-race-results year=1976 Hunt wins; see assertions/1976.json",
+          "supports": true
+        },
+        {
+          "source_id": "ms-fuji",
+          "locator": "Hunt won the title by a single point",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-aftermath",
+      "topic": "significance",
+      "statement": "Motor Sport says Enzo Ferrari was angry about Lauda's withdrawal at Fuji and felt he had returned too soon. Lauda won the 1977 championship for Ferrari, according to F1DB, and then left the team for Brabham.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-fuji",
+          "locator": "Aftermath: Enzo Ferrari's anger, 1977 title and move to Brabham",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings year=1977 position 1; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "context",
+      "title": "Two title contenders",
+      "claim_ids": [
+        "season-1976-v3-calendar",
+        "season-1976-v3-cast"
+      ]
+    },
+    {
+      "section_id": "regs-tech",
+      "title": "Rules and technology",
+      "claim_ids": [
+        "season-1976-v3-spain-width",
+        "season-1976-v3-p34"
+      ]
+    },
+    {
+      "section_id": "fight",
+      "title": "The fight",
+      "claim_ids": [
+        "season-1976-v3-lauda-lead",
+        "season-1976-v3-france-britain",
+        "season-1976-v3-nurburgring",
+        "season-1976-v3-return",
+        "season-1976-v3-hunt-run"
+      ]
+    },
+    {
+      "section_id": "finale",
+      "title": "The finale and its meaning",
+      "claim_ids": [
+        "season-1976-v3-fuji",
+        "season-1976-v3-standings",
+        "season-1976-v3-aftermath"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Sources disagree on why Lauda stopped at Fuji: Motor Sport says he cited the conditions rather than his injuries, while Goodwood attributes the withdrawal to burns. Only Motor Sport's account is used, attributed.",
+    "The Brands Hatch protest and disqualification of Hunt are single-source (Goodwood); Motor Sport's Spain article does not describe the restart dispute. The F1DB classification is the stated result.",
+    "The width excess at Jarama is given as 1.8 cm by both Motor Sport and Goodwood in the pages read; other secondary sources give a different figure, so the number should be checked against the 1976 appeal judgement.",
+    "Lauda's cause of accident, his rescue and the airbox rule change before Jarama were not found in sources read and are omitted; no regulation on tyres, engines or aerodynamics beyond the width rule and the P34 is sourced.",
+    "Related entities for the reader to link: drivers Lauda, Hunt, Scheckter, Andretti, Depailler, Regazzoni; teams McLaren, Ferrari, Tyrrell; circuits Jarama, Nürburgring, Fuji."
+  ],
+  "media": []
+}

@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "release": "v2026.17.0",
+  "sha256": "0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8",
+  "publication_allowed": false,
+  "season_year": 1950,
+  "assertions": [
+    {
+      "id": "1950-calendar",
+      "driver_id": "nino-farina",
+      "claim_ids": [
+        "season-1950-v3-calendar",
+        "season-1950-v3-indy"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1950
+      },
+      "select": [
+        "round",
+        "grandPrixId",
+        "circuitId",
+        "date"
+      ],
+      "expected": [
+        [
+          1,
+          "great-britain",
+          "silverstone",
+          "1950-05-13"
+        ],
+        [
+          2,
+          "monaco",
+          "monaco",
+          "1950-05-21"
+        ],
+        [
+          3,
+          "indianapolis",
+          "indianapolis",
+          "1950-05-30"
+        ],
+        [
+          4,
+          "switzerland",
+          "bremgarten",
+          "1950-06-04"
+        ],
+        [
+          5,
+          "belgium",
+          "spa-francorchamps",
+          "1950-06-18"
+        ],
+        [
+          6,
+          "france",
+          "reims",
+          "1950-07-02"
+        ],
+        [
+          7,
+          "italy",
+          "monza",
+          "1950-09-03"
+        ]
+      ]
+    },
+    {
+      "id": "1950-winners",
+      "driver_id": "nino-farina",
+      "claim_ids": [
+        "season-1950-v3-wins-split",
+        "season-1950-v3-calendar",
+        "season-1950-v3-indy"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1950,
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "nino-farina",
+          "alfa-romeo"
+        ],
+        [
+          2,
+          "juan-manuel-fangio",
+          "alfa-romeo"
+        ],
+        [
+          3,
+          "johnnie-parsons",
+          "kurtis-kraft"
+        ],
+        [
+          4,
+          "nino-farina",
+          "alfa-romeo"
+        ],
+        [
+          5,
+          "juan-manuel-fangio",
+          "alfa-romeo"
+        ],
+        [
+          6,
+          "juan-manuel-fangio",
+          "alfa-romeo"
+        ],
+        [
+          7,
+          "nino-farina",
+          "alfa-romeo"
+        ]
+      ]
+    },
+    {
+      "id": "1950-silverstone-podium",
+      "driver_id": "nino-farina",
+      "claim_ids": [
+        "season-1950-v3-opener"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1950,
+        "round": 1,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "nino-farina",
+          "alfa-romeo"
+        ],
+        [
+          2,
+          "luigi-fagioli",
+          "alfa-romeo"
+        ],
+        [
+          3,
+          "reg-parnell",
+          "alfa-romeo"
+        ]
+      ]
+    },
+    {
+      "id": "1950-monza-fangio",
+      "driver_id": "nino-farina",
+      "claim_ids": [
+        "season-1950-v3-monza"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1950,
+        "round": 7,
+        "driverId": "juan-manuel-fangio"
+      },
+      "select": [
+        "positionText",
+        "reasonRetired",
+        "laps",
+        "sharedCar"
+      ],
+      "expected": [
+        [
+          "DNF",
+          "Gearbox",
+          23,
+          false
+        ],
+        [
+          "DNF",
+          null,
+          null,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "1950-monza-podium",
+      "driver_id": "nino-farina",
+      "claim_ids": [
+        "season-1950-v3-monza"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1950,
+        "round": 7,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "positionText",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "1",
+          "nino-farina",
+          "alfa-romeo"
+        ],
+        [
+          "2",
+          "alberto-ascari",
+          "ferrari"
+        ],
+        [
+          "2",
+          "dorino-serafini",
+          "ferrari"
+        ],
+        [
+          "3",
+          "luigi-fagioli",
+          "alfa-romeo"
+        ]
+      ]
+    },
+    {
+      "id": "1950-standings",
+      "driver_id": "nino-farina",
+      "claim_ids": [
+        "season-1950-v3-alfa-trio",
+        "season-1950-v3-standings"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1950,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "nino-farina",
+          30
+        ],
+        [
+          2,
+          "juan-manuel-fangio",
+          27
+        ],
+        [
+          3,
+          "luigi-fagioli",
+          24
+        ]
+      ]
+    },
+    {
+      "id": "1950-no-constructors",
+      "driver_id": "nino-farina",
+      "claim_ids": [
+        "season-1950-v3-standings"
+      ],
+      "table": "seasons-constructor-standings",
+      "where": {
+        "year": 1950
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "1951-standings",
+      "driver_id": "nino-farina",
+      "claim_ids": [
+        "season-1950-v3-after"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1951,
+        "positionNumber": [
+          1,
+          4
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "juan-manuel-fangio",
+          31
+        ],
+        [
+          4,
+          "nino-farina",
+          19
+        ]
+      ]
+    }
+  ]
+}

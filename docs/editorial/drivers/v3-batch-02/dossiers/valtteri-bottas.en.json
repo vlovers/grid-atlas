@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "driver_id": "valtteri-bottas",
+  "locale": "en",
+  "title": "Valtteri Bottas — Mercedes winner without a title",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "bottas-motorsportmag",
+      "source_url": "https://www.motorsportmagazine.com/database/drivers/valtteri-bottas/",
+      "title": "Valtteri Bottas — Motor Sport Database driver profile",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportmagazine"
+    },
+    {
+      "source_id": "bottas-f1",
+      "source_url": "https://www.formula1.com/en/drivers/valtteri-bottas",
+      "title": "Valtteri Bottas — Formula 1 driver profile",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "bottas-therace",
+      "source_url": "https://www.the-race.com/formula-1/valtteri-bottas-mercedes-f1-return-how-good-was-failed-first-stint",
+      "title": "Bottas returns to Mercedes - where he 'failed' the first time",
+      "publisher": "The Race",
+      "author": "Scott Mitchell-Malm (interview); article attribution to be confirmed by editor",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "therace"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "valtteri-bottas-v3-birth-juniors",
+      "topic": "early_career",
+      "statement": "Valtteri Bottas was born in Nastola, Finland, on 28 August 1989. Motor Sport's profile says he won both the Formula Renault Eurocup and the Northern European Cup in 2008 with Motopark Academy, then finished third in the Formula 3 Euroseries standings in 2009 and 2010 with ART Grand Prix, and won the 2011 GP3 Series title with ART.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1989-08-28, placeOfBirth=Nastola, countryOfBirthCountryId=finland; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Biography paragraph: born in Nastola, Finland, 1989",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Junior titles section: 2008 Eurocup and NEC, 2009-2010 Formula 3 Euroseries third, 2011 GP3 title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-williams",
+      "topic": "teams_seasons",
+      "statement": "Bottas was a Williams reserve and Friday test driver in 2012 and became a race driver in 2013. F1DB shows 17th in the 2013 standings and fourth in 2014 with 186 points, the best finish of his Williams years; across 2014 to 2016 he stood on the podium nine times, six of them in 2014.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=williams 2013-2016; podiums 2014 rounds 8, 9, 10, 12, 16, 19; 2015 rounds 7, 17; 2016 round 7; seasons-driver-standings 2013 position 17, 2014 position 4 points 186; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Williams (2012-2013) section: reserve and Friday driver in 2012, race driver in 2013",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Biography paragraph: Williams debut in 2013",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-mercedes-move",
+      "topic": "teams_seasons",
+      "statement": "Bottas joined Mercedes for 2017 after Nico Rosberg retired. Motor Sport says he won three races that year, including Sochi and Abu Dhabi, and finished third in the championship; F1DB gives 305 points. Formula 1's profile says he partnered Lewis Hamilton to the team's constructors' title.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2017 rounds 4, 9, 20 positionNumber=1 constructorId=mercedes; races 2017 round 4 grandPrixId=russia, round 20 grandPrixId=abu-dhabi; seasons-driver-standings 2017 position 3 points 305; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Mercedes (2017-2021) section: joined after Rosberg's retirement, three wins and third in 2017",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Mercedes (2017-2021) paragraph: 2017 wins, constructors' title with Hamilton",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-hamilton-years",
+      "topic": "teams_seasons",
+      "statement": "Formula 1's profile says Bottas won no race in 2018 while Hamilton won 11, and Bottas called it his worst season; F1DB shows fifth with 247 points. Motor Sport adds that he said he considered retiring after being asked to move aside for Hamilton. He then won four races in 2019 and finished second with 326 points, won two in 2020 for second again, and took one win in 2021 before Mercedes let him go.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: mercedes wins 2019 rounds 1, 4, 17, 19; 2020 rounds 1, 10; 2021 round 16; none in 2018; lewis-hamilton 2018 wins=11; seasons-driver-standings 2018 position 5, 2019 position 2 points 326, 2020 position 2 points 223; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Mercedes (2017-2021) paragraph: 2018 worst season, 2019 four wins and second, 2020 two wins, 2021 one win and exit",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Style paragraph: 2018 retirement thoughts after being asked to move aside",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-mercedes-totals",
+      "topic": "key_events",
+      "statement": "F1DB shows all ten of Bottas's wins and 20 pole positions came in his five Mercedes seasons. The Race says Mercedes won five straight constructors' titles in his time there, that he took 58 podiums for the team and that his ten wins exceed Juan Manuel Fangio's for Mercedes.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: positionNumber=1 rows all constructorId=mercedes 2017-2021 (10); polePosition=true rows constructorId=mercedes (20); exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-therace",
+          "locator": "Key numbers section: 10 wins, 20 poles, 58 podiums, five straight constructors' titles",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-hamilton-russell",
+      "topic": "key_events",
+      "statement": "Motor Sport says Bottas was usually second best to Hamilton but beat him in Australia in 2019, a win F1DB confirms with Hamilton second, and took the 2019 title fight into the final rounds. The same profile recalls his 2021 Imola collision with George Russell, followed by a helmet slap that drew a rebuke from Toto Wolff. The Race quotes Bottas calling Hamilton the best driver in Formula 1 history.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2019 round 1 bottas positionNumber=1, lewis-hamilton positionNumber=2; races 2019 round 1 grandPrixId=australia; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Rivalries section: Hamilton, Australia 2019, Russell at Imola 2021 and Wolff's rebuke",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-therace",
+          "locator": "Hamilton comparison section: Bottas calls Hamilton the best in F1 history",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-style-verdict",
+      "topic": "driving_style",
+      "statement": "Motor Sport describes Bottas as a strong qualifier with consistent one-lap pace who was openly self-critical. The Race gives a more critical verdict on his Mercedes years: on his best days he was unbeatable, but those days were too rare, and errors, crashes, penalties and bad luck undercut strong results; it treats 2021, with four poles but one win, as typical.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Style section: strong qualifier, consistent one-lap pace, self-critical",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-therace",
+          "locator": "Consistency and bad luck section: errors, crashes, penalties; 2021 as a typical summary",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-sauber-years",
+      "topic": "teams_seasons",
+      "statement": "Bottas moved to Alfa Romeo for 2022, replacing Kimi Raikkonen and partnering rookie Zhou Guanyu. F1DB shows tenth in 2022 with 49 points, 15th in 2023 with 10 and 22nd in 2024, by then with Kick Sauber, with no points. Motor Sport adds that his best result in 2024 was 11th in Qatar.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: alfa-romeo 2022-2023, kick-sauber 2024; seasons-driver-standings 2022 position 10 points 49, 2023 position 15 points 10, 2024 position 22 points 0; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Alfa Romeo / Kick Sauber (2022-2024) paragraph: replaced Raikkonen, mentored Zhou",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Alfa Romeo / Sauber section: 2022 tenth, 2023 ten points, 2024 none, 11th in Qatar",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-reserve-cadillac",
+      "topic": "teams_seasons",
+      "statement": "Formula 1's and Motor Sport's profiles both say Bottas spent 2025 as a Mercedes reserve driver; F1DB lists no 2025 race entries for him. The pinned F1DB archive then shows him with Cadillac in 2026, with 17 race entries, no points and 22nd place in the standings at that point in the data, and Formula 1's profile names Sergio Perez as his team-mate.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: no 2025 rows; constructorId=cadillac 2026 (17 races); seasons-driver-standings 2026 position 22 points 0; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Mercedes reserve and Cadillac paragraphs: 2025 reserve role, Cadillac with Perez",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Later career section: 2025 reserve driver, 2026 Cadillac return",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Bottas 264 entries, 263 starts, 10 wins, 20 pole positions, 19 fastest laps and 67 podiums, with 1,797 championship points, two sprint wins and no title. Motor Sport's profile calls him a consistent, quick driver who never won a championship and is remembered for his Mercedes years and for his public profile away from the track.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceEntries=264, totalRaceStarts=263, totalRaceWins=10, totalPolePositions=20, totalFastestLaps=19, totalPodiums=67, totalChampionshipPoints=1797, totalSprintRaceWins=2, totalChampionshipWins=0; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Legacy section: consistent, quick, ten wins and 20 poles, no title, off-track profile",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Karting to GP3",
+      "claim_ids": [
+        "valtteri-bottas-v3-birth-juniors"
+      ]
+    },
+    {
+      "section_id": "williams",
+      "title": "Williams",
+      "claim_ids": [
+        "valtteri-bottas-v3-williams"
+      ]
+    },
+    {
+      "section_id": "mercedes",
+      "title": "Mercedes, 2017-2021",
+      "claim_ids": [
+        "valtteri-bottas-v3-mercedes-move",
+        "valtteri-bottas-v3-hamilton-years",
+        "valtteri-bottas-v3-mercedes-totals"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Hamilton and Russell",
+      "claim_ids": [
+        "valtteri-bottas-v3-hamilton-russell"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Strengths and shortfalls",
+      "claim_ids": [
+        "valtteri-bottas-v3-style-verdict"
+      ]
+    },
+    {
+      "section_id": "later",
+      "title": "Alfa Romeo, Sauber, reserve role and Cadillac",
+      "claim_ids": [
+        "valtteri-bottas-v3-sauber-years",
+        "valtteri-bottas-v3-reserve-cadillac"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Career totals",
+      "claim_ids": [
+        "valtteri-bottas-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Live Formula 1 and Motor Sport profile pages include later 2026 results than the pinned F1DB release (for example career entry counts of 268 versus 264), so only pinned figures are stated.",
+    "Motor Sport's profile text gives a few finishing positions that disagree with F1DB (for example its description of 2014 to 2016 seasons); where they differ only F1DB is used.",
+    "The Race article's byline was not visible in the extraction (it quotes an older interview by Scott Mitchell-Malm); its author field is a placeholder for the editor to confirm.",
+    "Not sourced and omitted: Bottas's rally and Movember interests, his personal life, and the circumstances of his Cadillac signing.",
+    "Related entities for the reader to link: drivers Lewis Hamilton, George Russell, Nico Rosberg, Zhou Guanyu and Sergio Perez; teams Williams, Mercedes, Alfa Romeo, Sauber and Cadillac; the 2019 season."
+  ],
+  "media": []
+}

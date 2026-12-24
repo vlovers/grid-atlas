@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "driver_id": "rene-arnoux",
+  "locale": "uk",
+  "title": "Рене Арну — швидкий переможець турбоепохи за Renault і Ferrari",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "arnoux-autosport",
+      "source_url": "https://www.autosport.com/f1/feature/7720/the-ups-and-downs-of-a-french-f1-trailblazer",
+      "title": "The ups and downs of a French F1 trail-blazer",
+      "publisher": "Autosport (GP Racing)",
+      "author": "Damien Smith",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    },
+    {
+      "source_id": "arnoux-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/may-2001/78/blinded-by-the-light/",
+      "title": "René Arnoux: Blinded by the light",
+      "publisher": "Motor Sport Magazine",
+      "author": "Mark Hughes",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportmag"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "rene-arnoux-v3-early-juniors",
+      "topic": "early_career",
+      "statement": "Рене Арну народився 4 липня 1948 року. Обидва джерела змальовують пілота, який піднявся французькими формульними серіями: Motor Sport пише, що до картингу його залучив батько, що він вчився на механіка в гаражі Alpine Renault і відвідував школу Winfield у 1972 році, а Autosport — що картингом він почав займатися у вісім років. Обидва джерела кажуть, що чемпіонат Європи Формули 2 1976 року він програв Жан-П'єру Жабує зовсім небагато, а в 1977-му виграв титул.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1948-07-04; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Early career and junior ranks paragraphs: karting, Alpine Renault garage, Winfield 1972, 1976 F2 near miss, 1977 F2 title",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Early career and F2 section: karting at eight, 1976 title lost by one point to Jabouille, 1977 title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-martini-surtees",
+      "topic": "teams_seasons",
+      "statement": "Арну дебютував у Формулі 1 у 1978 році в недофінансованій команді Martini, за яку F1DB фіксує сім гонок; обидва джерела кажуть, що болід був слабким. Згодом Джон Сертіс дав йому два виїзди наприкінці сезону, які F1DB відносить до боліда Surtees.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=martini 1978 (7 races); constructorId=surtees 1978 (2 races); exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Martini and Surtees (1978) section: poor untested car, Surtees rides in Canada and Watkins Glen",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Rise through the junior ranks paragraph: Martini F1 project, two late-season Surtees races",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-renault-dijon",
+      "topic": "teams_seasons",
+      "statement": "Renault взяла Арну на 1979 рік, і він залишався там чотири сезони, розвиваючи турбоболіда. На Гран-прі Франції 1979 року в Діжоні він бився колесо в колесо з Жилем Вільневом в одній із найпам'ятніших дуелей епохи; Autosport пише, що він фінішував третім позаду переможця, напарника Жабує, а Motor Sport — що його двигун почав глухнути, коли він їхав третім. За F1DB, у 1979 році він провів п'ятнадцять гонок за Renault і посів восьме місце в чемпіонаті.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=renault 1979 (15 races) to 1982; seasons-driver-standings 1979 position 8 (17 points); exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Renault years and 1979 French GP sections: Larrousse's offer, Dijon duel with Villeneuve, third behind Jabouille",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Renault years and 1979 Dijon duel paragraph: confirmed for 1979, duel, engine cutting out",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-renault-wins",
+      "topic": "key_events",
+      "statement": "Арну виграв чотири Гран-прі за Renault: Бразилії та Південної Африки в 1980 році, а також Франції та Італії в 1982-му. У 1980 і 1982 роках він завершував чемпіонат шостим. Motor Sport згадує його поул на Йстеррайхрінгу 1980 року як приклад швидкості на одному колі, а Autosport зазначає, що Renault тоді ставила потужність вище за надійність.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: positionNumber=1 constructorId=renault 1980 rounds 2 and 3, 1982 rounds 11 and 15; seasons-driver-standings 1980 position 6 and 1982 position 6; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Renault years paragraph: 1980 Osterreichring pole, one-lap speed",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Renault years section: power prioritised over reliability",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-prost-ricard",
+      "topic": "key_events",
+      "statement": "Ален Прост прийшов у Renault у 1981 році, і двоє пілотів стали суперниками всередині команди. Motor Sport повідомляє, що в Поль-Рікарі 1982 року після перемоги Арну нібито погодився пропустити Проста, а потім передумав, що зашкодило його позиції в Renault; Autosport фіксує, що Арну захищав свою поведінку рівними контрактами і ще не вирішеною титульною боротьбою. Версії розходяться щодо того, про що саме домовлялися, тому стверджено лише спільний факт напруження довкола Гран-прі Франції. Після 1982 року Арну залишив Renault.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1982 round 11 positionNumber=1 gridPositionNumber=1 constructorId=renault; last renault season 1982; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Prost rivalry paragraph: Ricard episode, damage to position at Renault",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Prost rivalry section: equal contracts, defence of the Ricard decision",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-ferrari-1983",
+      "topic": "championships",
+      "statement": "Арну перейшов у Ferrari на 1983 рік, виграв Гран-прі Канади, Німеччини та Нідерландів і став третім у чемпіонаті з 49 очками позаду Нельсона Піке (59) та Алена Проста (57). Він залишався в боротьбі за титул до фінальної гонки. Обидва джерела кажуть, що проблеми з електрикою в Детройті дорого йому коштували: Motor Sport пише, що вільний дріт запалювання, імовірно, коштував йому титулу, коли він домінував, а Autosport називає проблеми в Детройті та Австрії.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1983 positionNumber=1 rounds 8, 10, 12 constructorId=ferrari; seasons-driver-standings 1983 positions 1-3; races 1983 round 15 driversChampionshipDecider=true; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Ferrari and the 1983 title fight paragraph: three wins, final-round contention, Detroit ignition wire",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Ferrari (1983-1984) section: strong start, Detroit and Austria problems cost the title chance",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-ferrari-exit",
+      "topic": "teams_seasons",
+      "statement": "У 1984 році Арну став шостим у чемпіонаті з 27 очками; Autosport називає болід неконкурентним і хвалить напарника Мікеле Альборето, а Motor Sport пише, що його форма впала, хоча заїзд у Далласі з кінця стартової решітки на друге місце запам'ятався. За F1DB, у 1985 році він провів лише одну гонку за Ferrari. Обидва джерела кажуть, що після першої гонки він залишив Ferrari; Motor Sport повідомляє, що команда послалася на несанкціоновану міжсезонну операцію на нозі, а Autosport — що Арну відмовився пояснювати й згадав особисту проблему та неконкурентний болід. Тому причини не стверджуються.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1984 position 6 (27 points); races-race-results: constructorId=ferrari 1984 (16 races), 1985 (1 race); exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Ferrari and 1985 departure sections: uncompetitive 1984 car, Alboreto praised, left after Brazilian GP",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Ferrari split paragraph: dismissal after first race of 1985, leg operation cited; 1984 form drop",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-ligier-years",
+      "topic": "teams_seasons",
+      "statement": "Після перерви Арну повернувся в Ligier і виступав за команду з 1986 по 1989 рік (F1DB: 16, 15, 16 і 16 гонок). У 1986 році він був десятим у чемпіонаті з 14 очками, а в 1989-му — 23-м із 2 очками. Motor Sport пише, що у 1986-му він лідирував у Детройті й завершив кар'єру після 1989 року, коли Ligier занепадала; Autosport називає п'яте місце в Канаді 1989 року його найкращим результатом цього періоду.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=ligier 1986-1989 (16, 15, 16, 16 races); seasons-driver-standings 1986 position 10 (14 points) and 1989 position 23 (2 points); exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Ligier and retirement paragraph: Detroit lead 1986, decline through 1989, retired",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Ligier (1986-1989) section: best result fifth in Canada 1989, retired from F1",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-style-quali",
+      "topic": "driving_style",
+      "statement": "Motor Sport описує підхід Арну як інстинктивний і агресивний, а не аналітичний: найсильнішим він був у кваліфікації на одному колі в турбоепоху та в щільній боротьбі, хоча інколи їздив неакуратно. Видання виділяє його поул у Сільверстоуні в липні 1983 року, який, за його даними, випередив поле майже на 0,7 секунди. F1DB фіксує за ним 18 поулів.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalPolePositions=18; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Introduction and driving style paragraphs: 18 poles, Silverstone 1983 pole, instinctive aggressive approach",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Арну 149 стартів, 7 перемог, 18 поулів, 12 найшвидших кіл і 22 подіуми без чемпіонського титулу. Чотири перемоги він здобув за Renault і три — за Ferrari. Motor Sport вважає його, ймовірно, найшвидшим пілотом епохи після Вільньова та Піроні, але не найкращим, а Autosport зазначає, що від нього багато чого очікували.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=149, totalRaceWins=7, totalPolePositions=18, totalFastestLaps=12, totalPodiums=22, totalChampionshipWins=0; races-race-results positionNumber=1 constructors; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Introduction and legacy paragraphs: fastest after Villeneuve and Pironi but never the best",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Intro paragraph: 149 starts, 7 wins, 18 poles",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Картинг, юніорські серії та Формула 2",
+      "claim_ids": [
+        "rene-arnoux-v3-early-juniors"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Martini і Surtees, 1978",
+      "claim_ids": [
+        "rene-arnoux-v3-martini-surtees"
+      ]
+    },
+    {
+      "section_id": "renault",
+      "title": "Renault, 1979–1982",
+      "claim_ids": [
+        "rene-arnoux-v3-renault-dijon",
+        "rene-arnoux-v3-renault-wins"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Прост і Поль-Рікар",
+      "claim_ids": [
+        "rene-arnoux-v3-prost-ricard"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "Ferrari і титульна боротьба 1983 року",
+      "claim_ids": [
+        "rene-arnoux-v3-ferrari-1983",
+        "rene-arnoux-v3-ferrari-exit"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Ligier і завершення кар'єри",
+      "claim_ids": [
+        "rene-arnoux-v3-ligier-years"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Швидкість у кваліфікації",
+      "claim_ids": [
+        "rene-arnoux-v3-style-quali"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Спадщина",
+      "claim_ids": [
+        "rene-arnoux-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Місце народження не вказано: F1DB подає Понтшарра, а Motor Sport — Гренобль, тому жодне з них не стверджується.",
+    "Епізод у Поль-Рікарі 1982 року та звільнення з Ferrari 1985 року джерела й сам Арну описують по-різному; стверджено лише спільний контур. Матеріал Autosport — інтерв'ю-фічер, у якому висловлювання відображають власну версію Арну.",
+    "Прочитано лише двох видавців поза F1DB (Autosport і Motor Sport); сторінки formula1.com і спадщини Ferrari не знайдено або не прочитано.",
+    "Пов'язані сутності для перехресних посилань: пілоти Ален Прост, Жиль Вільнев, Жан-П'єр Жабує та Мікеле Альборето; команди Renault, Ferrari, Ligier, Martini і Surtees; сезон 1983 і Гран-прі Франції 1979 року."
+  ],
+  "media": []
+}

@@ -1,0 +1,285 @@
+{
+  "assertions": [
+    {
+      "id": "2007-calendar",
+      "driver_id": "season-2007",
+      "claim_ids": [
+        "season-2007-v3-context"
+      ],
+      "table": "races",
+      "where": {
+        "year": 2007
+      },
+      "select": "count",
+      "expected": 17
+    },
+    {
+      "id": "2007-champion-2006",
+      "driver_id": "season-2007",
+      "claim_ids": [
+        "season-2007-v3-context"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 2006,
+        "driverId": "fernando-alonso"
+      },
+      "select": [
+        "positionNumber",
+        "championshipWon"
+      ],
+      "expected": [
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "2007-early-winners",
+      "driver_id": "season-2007",
+      "claim_ids": [
+        "season-2007-v3-opening"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2007,
+        "round": [
+          1,
+          2,
+          6,
+          7
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId"
+      ],
+      "expected": [
+        [
+          1,
+          "kimi-raikkonen"
+        ],
+        [
+          2,
+          "fernando-alonso"
+        ],
+        [
+          6,
+          "lewis-hamilton"
+        ],
+        [
+          7,
+          "lewis-hamilton"
+        ]
+      ]
+    },
+    {
+      "id": "2007-midseason-winners",
+      "driver_id": "season-2007",
+      "claim_ids": [
+        "season-2007-v3-ferrari-return"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2007,
+        "round": [
+          8,
+          9,
+          10
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId"
+      ],
+      "expected": [
+        [
+          10,
+          "fernando-alonso"
+        ],
+        [
+          8,
+          "kimi-raikkonen"
+        ],
+        [
+          9,
+          "kimi-raikkonen"
+        ]
+      ]
+    },
+    {
+      "id": "2007-hungary-winner",
+      "driver_id": "season-2007",
+      "claim_ids": [
+        "season-2007-v3-hungary"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2007,
+        "round": 11,
+        "positionNumber": 1
+      },
+      "select": [
+        "driverId"
+      ],
+      "expected": [
+        [
+          "lewis-hamilton"
+        ]
+      ]
+    },
+    {
+      "id": "2007-constructors-ferrari",
+      "driver_id": "season-2007",
+      "claim_ids": [
+        "season-2007-v3-spygate",
+        "season-2007-v3-significance"
+      ],
+      "table": "seasons-constructor-standings",
+      "where": {
+        "year": 2007,
+        "constructorId": "ferrari"
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          204
+        ]
+      ]
+    },
+    {
+      "id": "2007-mclaren-excluded",
+      "driver_id": "season-2007",
+      "claim_ids": [
+        "season-2007-v3-spygate"
+      ],
+      "table": "seasons-constructor-standings",
+      "where": {
+        "year": 2007,
+        "constructorId": "mclaren"
+      },
+      "select": [
+        "positionText",
+        "points"
+      ],
+      "expected": [
+        [
+          "EX",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "2007-fuji-china-winners",
+      "driver_id": "season-2007",
+      "claim_ids": [
+        "season-2007-v3-late-season"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2007,
+        "round": [
+          15,
+          16
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId"
+      ],
+      "expected": [
+        [
+          15,
+          "lewis-hamilton"
+        ],
+        [
+          16,
+          "kimi-raikkonen"
+        ]
+      ]
+    },
+    {
+      "id": "2007-brazil-top",
+      "driver_id": "season-2007",
+      "claim_ids": [
+        "season-2007-v3-brazil"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2007,
+        "round": 17,
+        "driverId": [
+          "kimi-raikkonen",
+          "fernando-alonso",
+          "lewis-hamilton"
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "fernando-alonso",
+          3
+        ],
+        [
+          "kimi-raikkonen",
+          1
+        ],
+        [
+          "lewis-hamilton",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "2007-drivers-top3",
+      "driver_id": "season-2007",
+      "claim_ids": [
+        "season-2007-v3-brazil",
+        "season-2007-v3-margin",
+        "season-2007-v3-significance"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 2007,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "kimi-raikkonen",
+          110
+        ],
+        [
+          2,
+          "lewis-hamilton",
+          109
+        ],
+        [
+          3,
+          "fernando-alonso",
+          109
+        ]
+      ]
+    }
+  ]
+}

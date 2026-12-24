@@ -1,0 +1,2644 @@
+{
+ "reviewer_role": "source_verification",
+ "reviewer_kind": "ai",
+ "human": false,
+ "scope": "v3-batch-01 (12) and biography-expansion-batch-2 (10) English dossiers",
+ "reviewed_on": "2026-12-15",
+ "method": "WebFetch (LLM-summarised page text), curl and GitHub API for blocked/empty pages; not a human review",
+ "limitations": [
+  "WebFetch returns model-summarised text, so quotations and paragraph-number locators were checked loosely",
+  "F1DB-only claims were not re-derived from the pinned zip",
+  "Independence judged from publisher/author evidence only; text overlap between outlets was not diffed"
+ ],
+ "sources": [
+  {
+   "driver_id": "emerson-fittipaldi",
+   "source_id": "fittipaldi-hall",
+   "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-emerson-fittipaldi.2H5252hs7KMUh5HBXoYdoW",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "emerson-fittipaldi-b2-brazil",
+    "emerson-fittipaldi-b2-1970"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "emerson-fittipaldi",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "emerson-fittipaldi-b2-1970",
+    "emerson-fittipaldi-b2-1972",
+    "emerson-fittipaldi-b2-peterson",
+    "emerson-fittipaldi-b2-regazzoni",
+    "emerson-fittipaldi-b2-1975",
+    "emerson-fittipaldi-b2-copersucar",
+    "emerson-fittipaldi-b2-1980",
+    "emerson-fittipaldi-b2-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "emerson-fittipaldi",
+   "source_id": "fittipaldi-title",
+   "url": "https://www.mclaren.com/racing/heritage/how-emerson-fittipaldi-won-mclarens-first-f1-title-on-three-hours-sleep/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [
+    "emerson-fittipaldi-b2-move",
+    "emerson-fittipaldi-b2-regazzoni",
+    "emerson-fittipaldi-b2-legacy"
+   ],
+   "unsupported_claims": [
+    "emerson-fittipaldi-b2-style"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"mclaren\" with fittipaldi-mclaren-profile: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Rear-wing reduction is described as a joint team decision, not specifically with Gordon Coppuck."
+  },
+  {
+   "driver_id": "emerson-fittipaldi",
+   "source_id": "fittipaldi-rrdc",
+   "url": "https://rrdc.org/member/emerson-fittipaldi/",
+   "status": "ok",
+   "publisher": "Road Racing Drivers Club",
+   "independence_group": "rrdc",
+   "supports_claims": [
+    "emerson-fittipaldi-b2-1980",
+    "emerson-fittipaldi-b2-indy"
+   ],
+   "unsupported_claims": [
+    "emerson-fittipaldi-b2-copersucar",
+    "emerson-fittipaldi-b2-legacy"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"rrdc\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page says he built his own F1 car in 1976 but names neither Copersucar nor Wilson, and gives no 14-win total."
+  },
+  {
+   "driver_id": "emerson-fittipaldi",
+   "source_id": "fittipaldi-indy",
+   "url": "https://www.indianapolismotorspeedway.com/events/indy500/history/historical-stats/driver-stats/drivers/emerson-fittipaldi",
+   "status": "ok",
+   "publisher": "Indianapolis Motor Speedway",
+   "independence_group": "ims",
+   "supports_claims": [
+    "emerson-fittipaldi-b2-indy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"ims\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "emerson-fittipaldi",
+   "source_id": "fittipaldi-mclaren-profile",
+   "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/emerson-fittipaldi/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [
+    "emerson-fittipaldi-b2-style"
+   ],
+   "unsupported_claims": [
+    "emerson-fittipaldi-b2-1972"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"mclaren\" with fittipaldi-title: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page confirms youngest champion at 25 and smooth touch but does not list the 1972 race wins (Spain, Belgium, Britain, Austria, Italy); that list rests on F1DB only."
+  },
+  {
+   "driver_id": "graham-hill",
+   "source_id": "graham-museum",
+   "url": "https://www.motorsportshalloffame.com/inductees/graham-hill/",
+   "status": "ok",
+   "publisher": "International Motorsports Hall of Fame",
+   "independence_group": "imshof",
+   "supports_claims": [
+    "graham-hill-b2-beginnings"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"imshof\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "graham-hill",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "graham-hill-b2-lotus-brm",
+    "graham-hill-b2-1962",
+    "graham-hill-b2-monaco",
+    "graham-hill-b2-1964-rival",
+    "graham-hill-b2-1968",
+    "graham-hill-b2-injury"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "graham-hill",
+   "source_id": "graham-lemans",
+   "url": "https://www.24h-lemans.com/en/news/1972-24-hours-of-le-mans-graham-hill-completes-the-triple-crown-56778",
+   "status": "ok",
+   "publisher": "Automobile Club de l’Ouest",
+   "independence_group": "aco",
+   "supports_claims": [
+    "graham-hill-b2-1962",
+    "graham-hill-b2-monaco",
+    "graham-hill-b2-1968",
+    "graham-hill-b2-indy",
+    "graham-hill-b2-lemans",
+    "graham-hill-b2-ending"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"aco\" with graham-lemans-drive: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Same publisher (ACO) as graham-lemans-drive."
+  },
+  {
+   "driver_id": "graham-hill",
+   "source_id": "graham-indy",
+   "url": "https://www.indianapolismotorspeedway.com/events/indy500/history/historical-stats/driver-stats/drivers/graham-hill",
+   "status": "ok",
+   "publisher": "Indianapolis Motor Speedway",
+   "independence_group": "ims",
+   "supports_claims": [
+    "graham-hill-b2-indy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"ims\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "graham-hill",
+   "source_id": "graham-lemans-drive",
+   "url": "https://www.24h-lemans.com/en/news/graham-hill-and-the-triple-crown-2-le-mans-1972-the-ultimate-prize-46431",
+   "status": "ok",
+   "publisher": "Automobile Club de l’Ouest",
+   "independence_group": "aco",
+   "supports_claims": [
+    "graham-hill-b2-lemans",
+    "graham-hill-b2-style"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"aco\" with graham-lemans: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Same publisher (ACO) as graham-lemans; they are two articles from one organiser, so not independent corroboration. Rain-tyre account is narrative; Pescarolo is quoted on Hill driving at night in rain."
+  },
+  {
+   "driver_id": "graham-hill",
+   "source_id": "graham-hall",
+   "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-graham-hill.NUqzbttsJ2gsuGtW9PzNG",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "graham-hill-b2-injury",
+    "graham-hill-b2-ending"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page does not name Watkins Glen for the 1969 accident and does not explicitly say Brise was on the plane."
+  },
+  {
+   "driver_id": "jack-brabham",
+   "source_id": "brabham-sahof",
+   "url": "https://sahof.org.au/hall-of-fame-member/jack-brabham/",
+   "status": "ok",
+   "publisher": "Sport Australia Hall of Fame",
+   "independence_group": "sahof",
+   "supports_claims": [
+    "jack-brabham-b2-australia",
+    "jack-brabham-b2-1959"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"sahof\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page does not say the midget racing was on dirt ovals (says oval racing)."
+  },
+  {
+   "driver_id": "jack-brabham",
+   "source_id": "brabham-hall",
+   "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-jack-brabham.3XK2XWdL0moCmnSC55m84J",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "jack-brabham-b2-cooper",
+    "jack-brabham-b2-1960",
+    "jack-brabham-b2-style"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "jack-brabham",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "jack-brabham-b2-cooper",
+    "jack-brabham-b2-1959",
+    "jack-brabham-b2-1960",
+    "jack-brabham-b2-gurney",
+    "jack-brabham-b2-1966",
+    "jack-brabham-b2-hulme",
+    "jack-brabham-b2-1970"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "jack-brabham",
+   "source_id": "brabham-tauranac",
+   "url": "https://brdc.co.uk/notice-of-death-ron-tauranac-1925-2020/",
+   "status": "unreachable_timeout",
+   "publisher": "British Racing Drivers’ Club",
+   "independence_group": "brdc",
+   "supports_claims": [],
+   "unsupported_claims": [],
+   "unverified_claims": [
+    "jack-brabham-b2-tauranac",
+    "jack-brabham-b2-hulme",
+    "jack-brabham-b2-1970",
+    "jack-brabham-b2-legacy"
+   ],
+   "independence_note": "Own independence group \"brdc\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [
+    "https://www.the-race.com/formula-1/obituary-design-legend-ron-tauranac/ (opened: confirms F1/F2/F3 designs, customer cars, 1970 BT33 monocoque; does NOT mention Repco/Hulme or a shareholding sale, only that Tauranac sold to Ecclestone at end of 1971)",
+    "https://www.motorsportmagazine.com/articles/single-seaters/f1/obituary-ron-tauranac-1925-2020 (listed in search, not opened)"
+   ],
+   "page_note": "WebFetch timed out twice and curl returned no response (HTTP 000) from this environment; search results list the same page. Content could not be checked."
+  },
+  {
+   "driver_id": "jack-brabham",
+   "source_id": "brabham-imeche",
+   "url": "https://www.imeche.org/docs/default-source/heritage/engineering-heritage-awards-handbook.pdf?sfvrsn=0",
+   "status": "pdf_text_unreadable",
+   "publisher": "Institution of Mechanical Engineers",
+   "independence_group": "imeche",
+   "supports_claims": [],
+   "unsupported_claims": [],
+   "unverified_claims": [
+    "jack-brabham-b2-engineering",
+    "jack-brabham-b2-1966",
+    "jack-brabham-b2-style",
+    "jack-brabham-b2-legacy"
+   ],
+   "independence_note": "Own independence group \"imeche\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "URL returns a 4.2 MB PDF (HTTP 200) but its text is in compressed streams that could not be extracted here; BT19 citation on printed p.69 not verified. b2-engineering cites this as its only source."
+  },
+  {
+   "driver_id": "jackie-stewart",
+   "source_id": "stewart-archive",
+   "url": "https://www.duffyarchive.com/portrait/jackie-stewart/",
+   "status": "ok",
+   "publisher": "The Duffy Archive",
+   "independence_group": "duffy",
+   "supports_claims": [
+    "jackie-stewart-b2-beginnings"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"duffy\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "jackie-stewart",
+   "source_id": "stewart-rad",
+   "url": "https://www.raceagainstdementia.com/about-us/our-history",
+   "status": "ok",
+   "publisher": "Race Against Dementia",
+   "independence_group": "race-against-dementia",
+   "supports_claims": [
+    "jackie-stewart-b2-beginnings",
+    "jackie-stewart-b2-team-owner",
+    "jackie-stewart-b2-charity"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"race-against-dementia\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page says left school at 15 (Duffy Archive says 16); claim does not state an age."
+  },
+  {
+   "driver_id": "jackie-stewart",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "jackie-stewart-b2-brm",
+    "jackie-stewart-b2-1968",
+    "jackie-stewart-b2-1969",
+    "jackie-stewart-b2-1971",
+    "jackie-stewart-b2-1973",
+    "jackie-stewart-b2-style",
+    "jackie-stewart-b2-cevert",
+    "jackie-stewart-b2-team-owner"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "jackie-stewart",
+   "source_id": "stewart-hall",
+   "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-jackie-stewart.18715uErEG7LS83UDkeqP4",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "jackie-stewart-b2-1968",
+    "jackie-stewart-b2-risk",
+    "jackie-stewart-b2-style"
+   ],
+   "unsupported_claims": [
+    "jackie-stewart-b2-cevert"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page says Cevert was killed in what was to be Stewart's last race and the team withdrew, but does not name the US GP; also no mention of Watkins Glen."
+  },
+  {
+   "driver_id": "jackie-stewart",
+   "source_id": "stewart-safety",
+   "url": "https://www.racingarchives.org/journal-of-motorsports-culture-history/the-crusading-days-of-jackie-stewart-evaluating-the-development-of-safety-in-motor-racing-during-the-1960s/",
+   "status": "ok",
+   "publisher": "International Motor Racing Research Center",
+   "independence_group": "imrrc",
+   "supports_claims": [
+    "jackie-stewart-b2-spa"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"imrrc\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "jackie-stewart",
+   "source_id": "stewart-rolex",
+   "url": "https://www.rolex.com/en-us/rolex-family/motor-sport/jackie-stewart",
+   "status": "blocked_403",
+   "publisher": "Rolex",
+   "independence_group": "rolex",
+   "supports_claims": [],
+   "unsupported_claims": [],
+   "unverified_claims": [
+    "jackie-stewart-b2-style"
+   ],
+   "independence_note": "Own independence group \"rolex\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [
+    "https://www.rolex.com/en-ca/rolex-family/motor-sport/jackie-stewart (also 403)"
+   ],
+   "page_note": "HTTP 403 to automated fetch (also via curl). Search snippets from rolex.com regional pages confirm Testimonee since 1968 only; the smooth/strategic wording was not seen."
+  },
+  {
+   "driver_id": "jackie-stewart",
+   "source_id": "stewart-ukdri",
+   "url": "https://www.ukdri.ac.uk/partners/race-against-dementia",
+   "status": "ok",
+   "publisher": "UK Dementia Research Institute",
+   "independence_group": "ukdri",
+   "supports_claims": [],
+   "unsupported_claims": [
+    "jackie-stewart-b2-charity"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"ukdri\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page confirms founding by Stewart after Helen Stewart diagnosis, research funding and the 2025 fellowship partnership; it does not describe motorsport-derived methods. This is a partner page, not independent of Race Against Dementia for founding facts."
+  },
+  {
+   "driver_id": "jim-clark",
+   "source_id": "clark-early",
+   "url": "https://jimclarktrust.com/jim-clark/the-early-years/",
+   "status": "ok",
+   "publisher": "The Jim Clark Trust",
+   "independence_group": "jim-clark-trust",
+   "supports_claims": [
+    "jim-clark-b2-farm"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"jim-clark-trust\" with clark-tragedy: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "jim-clark",
+   "source_id": "clark-hall",
+   "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-jim-clark.2xXQsIYM7LBHJrP4Gw6rRD",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "jim-clark-b2-lotus-entry",
+    "jim-clark-b2-style"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "jim-clark",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "jim-clark-b2-lotus-entry",
+    "jim-clark-b2-1962",
+    "jim-clark-b2-1963",
+    "jim-clark-b2-1964-65",
+    "jim-clark-b2-1966",
+    "jim-clark-b2-49",
+    "jim-clark-b2-graham-team",
+    "jim-clark-b2-final-win"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "jim-clark",
+   "source_id": "clark-indy-history",
+   "url": "https://www.indianapolismotorspeedway.com/news-multimedia/news/2020/02/28/clarks-rear-engine-victory-in-1965-was-evolution-of-revolution-at-indy-2020",
+   "status": "ok",
+   "publisher": "Indianapolis Motor Speedway",
+   "independence_group": "ims",
+   "supports_claims": [
+    "jim-clark-b2-1964-65",
+    "jim-clark-b2-indy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"ims\" with clark-indy-stats: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page does not mention Clark skipping Monaco 1965."
+  },
+  {
+   "driver_id": "jim-clark",
+   "source_id": "clark-indy-stats",
+   "url": "https://www.indianapolismotorspeedway.com/events/indy500/history/historical-stats/driver-stats/drivers/jim-clark",
+   "status": "ok",
+   "publisher": "Indianapolis Motor Speedway",
+   "independence_group": "ims",
+   "supports_claims": [
+    "jim-clark-b2-indy",
+    "jim-clark-b2-style",
+    "jim-clark-b2-final-win"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"ims\" with clark-indy-history: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "jim-clark",
+   "source_id": "lotus-49",
+   "url": "https://classicteamlotus.co.uk/en/about/team-lotus-register-2/type-49/",
+   "status": "ok",
+   "publisher": "Classic Team Lotus",
+   "independence_group": "classic-team-lotus",
+   "supports_claims": [
+    "jim-clark-b2-49"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"classic-team-lotus\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page does not name Clark as winner at Zandvoort 1967 but credits Clark with five victories in the type 49."
+  },
+  {
+   "driver_id": "jim-clark",
+   "source_id": "clark-tragedy",
+   "url": "https://jimclarktrust.com/jim-clark/tragedy/",
+   "status": "ok",
+   "publisher": "The Jim Clark Trust",
+   "independence_group": "jim-clark-trust",
+   "supports_claims": [
+    "jim-clark-b2-death"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"jim-clark-trust\" with clark-early: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "juan-manuel-fangio",
+   "source_id": "fangio-cultura",
+   "url": "https://www.cultura.gob.ar/juan-manuel-fangio-9172/",
+   "status": "blocked_403",
+   "publisher": "Ministerio de Cultura, Argentina",
+   "independence_group": "argentina-cultura",
+   "supports_claims": [],
+   "unsupported_claims": [],
+   "unverified_claims": [
+    "juan-manuel-fangio-b2-balcarce",
+    "juan-manuel-fangio-b2-last-season"
+   ],
+   "independence_note": "Own independence group \"argentina-cultura\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [
+    "https://www.museofangio.com/en/juan-manuel-fangio/biography/1-primera-parte-1911-1936/ (opened: birth 24 June 1911, notes registry error of 23 June; workshops Cerri 1921, Capettini 1922, Carlini 1923, Viggiano 1924)",
+    "https://www.museofangio.com/es/juan-manuel-fangio/biografia/4-cuarta-parte-1950-1958/ (already cited as fangio-museum; covers 1958)"
+   ],
+   "page_note": "HTTP 403 to WebFetch and curl. b2-balcarce cites ONLY this source."
+  },
+  {
+   "driver_id": "juan-manuel-fangio",
+   "source_id": "fangio-hall",
+   "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-juan-manuel-fangio.6SSng3B5E6j6pxPNbyqQIv",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "juan-manuel-fangio-b2-road-racing",
+    "juan-manuel-fangio-b2-mechanical-style"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"formula1\" with fangio-germany: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "juan-manuel-fangio",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "juan-manuel-fangio-b2-alfa",
+    "juan-manuel-fangio-b2-injury",
+    "juan-manuel-fangio-b2-split-1954",
+    "juan-manuel-fangio-b2-mercedes-1955",
+    "juan-manuel-fangio-b2-ferrari-1956",
+    "juan-manuel-fangio-b2-final-title",
+    "juan-manuel-fangio-b2-last-season",
+    "juan-manuel-fangio-b2-historical-weight"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "juan-manuel-fangio",
+   "source_id": "fangio-museum",
+   "url": "https://www.museofangio.com/es/juan-manuel-fangio/biografia/4-cuarta-parte-1950-1958/",
+   "status": "ok",
+   "publisher": "Fundación Museo Fangio",
+   "independence_group": "museo-fangio",
+   "supports_claims": [
+    "juan-manuel-fangio-b2-injury",
+    "juan-manuel-fangio-b2-ferrari-1956",
+    "juan-manuel-fangio-b2-final-title",
+    "juan-manuel-fangio-b2-historical-weight"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"museo-fangio\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "juan-manuel-fangio",
+   "source_id": "mercedes-roots",
+   "url": "https://www.mercedesamgf1.com/news/marking-a-milestone-125-years-of-motorsport",
+   "status": "ok",
+   "publisher": "Mercedes-AMG Petronas F1 Team",
+   "independence_group": "mercedes",
+   "supports_claims": [
+    "juan-manuel-fangio-b2-split-1954",
+    "juan-manuel-fangio-b2-mercedes-1955"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"mercedes\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Team site. fangio-museum, fangio-hall and mercedes-roots are different organisations, but b2-split-1954 and b2-mercedes-1955 rely on one team page plus F1DB."
+  },
+  {
+   "driver_id": "juan-manuel-fangio",
+   "source_id": "fangio-ring",
+   "url": "https://www.nuerburgring.de/history?locale=en",
+   "status": "ok",
+   "publisher": "Nürburgring",
+   "independence_group": "nuerburgring",
+   "supports_claims": [
+    "juan-manuel-fangio-b2-germany-1957"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"nuerburgring\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "WebFetch returned only navigation (history text is in the raw HTML); curl of the raw HTML does contain the 1957 entry: Fangio overtook the Ferraris of Collins and Hawthorn for his fifth title and third and final Nuerburgring win."
+  },
+  {
+   "driver_id": "juan-manuel-fangio",
+   "source_id": "fangio-germany",
+   "url": "https://www.formula1.com/en/results/1957/races/155/germany/race-result",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "juan-manuel-fangio-b2-germany-1957"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"formula1\" with fangio-hall: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "source_id": "hakkinen-hall",
+   "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-mika-hakkinen.7ptiWW1foQkbFQSp2boc9d",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "mika-hakkinen-b2-early",
+    "mika-hakkinen-b2-portugal",
+    "mika-hakkinen-b2-1999",
+    "mika-hakkinen-b2-2001"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "source_id": "hakkinen-mclaren",
+   "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/mika-hakkinen/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [
+    "mika-hakkinen-b2-2001"
+   ],
+   "unsupported_claims": [
+    "mika-hakkinen-b2-first-win",
+    "mika-hakkinen-b2-legacy",
+    "mika-hakkinen-b2-test-role"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"mclaren\" with hakkinen-australia, hakkinen-spa, hakkinen-style: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page gives career span 1993-2001 and retirement at end of 2001 but does not state the first win (Jerez 1997), does not describe the Coulthard relationship, and does not give 1993 or say he replaced Andretti."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "mika-hakkinen-b2-test-role",
+    "mika-hakkinen-b2-portugal",
+    "mika-hakkinen-b2-adelaide",
+    "mika-hakkinen-b2-first-win",
+    "mika-hakkinen-b2-1998",
+    "mika-hakkinen-b2-1999",
+    "mika-hakkinen-b2-spa",
+    "mika-hakkinen-b2-2001",
+    "mika-hakkinen-b2-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "source_id": "hakkinen-australia",
+   "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/mika-hakkinen/mikas-australian-highs-and-lows/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [
+    "mika-hakkinen-b2-adelaide",
+    "mika-hakkinen-b2-melbourne"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"mclaren\" with hakkinen-mclaren, hakkinen-spa, hakkinen-style: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Strong first-person McLaren source for 1995 accident, Paul Ricard test and 1998 Melbourne agreement (same publisher group as the other McLaren pages)."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "source_id": "hakkinen-spa",
+   "url": "https://www.mclaren.com/racing/heritage/formula-1/mclarens-nine-most-legendary-laps/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [],
+   "unsupported_claims": [
+    "mika-hakkinen-b2-spa"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"mclaren\" with hakkinen-mclaren, hakkinen-australia, hakkinen-style: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page confirms lap 41 pass with Zonta but does not say which side of Zonta each car took; Yle does."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "source_id": "hakkinen-spa-independent",
+   "url": "https://yle.fi/a/3-8453512",
+   "status": "ok",
+   "publisher": "Yle",
+   "independence_group": "yle",
+   "supports_claims": [
+    "mika-hakkinen-b2-spa"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"yle\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Finnish-language Yle piece (Jarno Ranta, 13 Nov 2015) with commentator Kyllonen; own journalism, independent of McLaren. It states Hakkinen passed Zonta on the right while Schumacher went left."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "source_id": "hakkinen-style",
+   "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/mika-hakkinen/mika-flying-finn/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [
+    "mika-hakkinen-b2-style"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"mclaren\" with hakkinen-mclaren, hakkinen-australia, hakkinen-spa: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Prew says Hakkinen wanted front-end grip and corner-entry stability; \"responsive front end\" is a paraphrase."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "source_id": "hakkinen-dtm",
+   "url": "https://www.dtm.com/en/news/f1-stars-in-dtm-cars",
+   "status": "js_shell_unreadable",
+   "publisher": "DTM",
+   "independence_group": "dtm",
+   "supports_claims": [],
+   "unsupported_claims": [],
+   "unverified_claims": [
+    "mika-hakkinen-b2-dtm"
+   ],
+   "independence_note": "Own independence group \"dtm\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [
+    "https://en.wikipedia.org/wiki/Mika_H%C3%A4kkinen (opened: 2005 Spa win, 2006 none, 2007 Lausitz and Mugello = 3 wins; 31-start total not confirmed)",
+    "https://dtm.fandom.com/wiki/Mika_H%C3%A4kkinen (fan wiki, HTTP 402 to fetch; search snippet says 31 starts)"
+   ],
+   "page_note": "HTTP 200 but the page is a client-rendered shell (title \"DTM\" only); no article text retrievable by WebFetch or curl. b2-dtm cites only this source."
+  },
+  {
+   "driver_id": "nigel-mansell",
+   "source_id": "mansell-williams",
+   "url": "https://www.williamsf1.com/articles/1ca7e503-ce57-4de8-8a81-ef16744af669/atlassian-williams-f1-team-champions-roll-call-meet-the-drivers-who-took-us-to-glory?scrollto=Keke+Rosberg",
+   "status": "ok",
+   "publisher": "Williams F1 Team",
+   "independence_group": "williams",
+   "supports_claims": [
+    "nigel-mansell-b2-early",
+    "nigel-mansell-b2-1985",
+    "nigel-mansell-b2-ferrari",
+    "nigel-mansell-b2-legacy"
+   ],
+   "unsupported_claims": [
+    "nigel-mansell-b2-1992"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"williams\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page confirms junior racing, 1979 test, 1980 debut, 1985 Brands Hatch win, Ferrari/1991 return, but gives no nine-win count and no 108 vs 56 points (says \"nearly double\")."
+  },
+  {
+   "driver_id": "nigel-mansell",
+   "source_id": "mansell-hall",
+   "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-nigel-mansell.3mLYxotFMTyLgIRxilGObS",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "nigel-mansell-b2-early",
+    "nigel-mansell-b2-legacy"
+   ],
+   "unsupported_claims": [
+    "nigel-mansell-b2-america"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"formula1\" with mansell-car: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Confirms 1993 IndyCar title; Newman/Haas not named."
+  },
+  {
+   "driver_id": "nigel-mansell",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "nigel-mansell-b2-first-podium",
+    "nigel-mansell-b2-1985",
+    "nigel-mansell-b2-1986",
+    "nigel-mansell-b2-1987",
+    "nigel-mansell-b2-ferrari",
+    "nigel-mansell-b2-1991",
+    "nigel-mansell-b2-1992",
+    "nigel-mansell-b2-america",
+    "nigel-mansell-b2-mclaren",
+    "nigel-mansell-b2-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "nigel-mansell",
+   "source_id": "mansell-mclaren",
+   "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/nigel-mansell/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [
+    "nigel-mansell-b2-1986",
+    "nigel-mansell-b2-mclaren"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"mclaren\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page does not name Adelaide for 1986 (mansell-honda does)."
+  },
+  {
+   "driver_id": "nigel-mansell",
+   "source_id": "mansell-honda",
+   "url": "https://global.honda/en/F1/williams/records/",
+   "status": "ok",
+   "publisher": "Honda",
+   "independence_group": "honda",
+   "supports_claims": [
+    "nigel-mansell-b2-1986",
+    "nigel-mansell-b2-1987"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"honda\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Honda race tables confirm Adelaide 1986 pole and burst tyre, 1986 Mansell 5 wins vs Piquet 4, 1987 Mansell 6 vs Piquet 3."
+  },
+  {
+   "driver_id": "nigel-mansell",
+   "source_id": "mansell-car",
+   "url": "https://www.formula1.com/en/latest/article/the-car-i-loved-and-the-car-i-loathed-with-nigel-mansell.1Z1IMj47wzmWAREsfGEB8k.1Z1IMj47wzmWAREsfGEB8k",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "nigel-mansell-b2-style"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"formula1\" with mansell-hall: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "niki-lauda",
+   "source_id": "lauda-hall",
+   "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-niki-lauda.2Ye7VYWdXwhb97ZqLyxvX",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "niki-lauda-b2-early",
+    "niki-lauda-b2-fuji",
+    "niki-lauda-b2-brabham"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"formula1\" with lauda-monza, lauda-setup: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "niki-lauda",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "niki-lauda-b2-brm-ferrari",
+    "niki-lauda-b2-1975",
+    "niki-lauda-b2-monza",
+    "niki-lauda-b2-fuji",
+    "niki-lauda-b2-brabham",
+    "niki-lauda-b2-1982",
+    "niki-lauda-b2-1984",
+    "niki-lauda-b2-1985",
+    "niki-lauda-b2-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "niki-lauda",
+   "source_id": "lauda-mercedes",
+   "url": "https://www.mercedesamgf1.com/news/niki-lauda-why-he-was-special",
+   "status": "ok",
+   "publisher": "Mercedes-AMG Petronas F1 Team",
+   "independence_group": "mercedes",
+   "supports_claims": [
+    "niki-lauda-b2-1975",
+    "niki-lauda-b2-mercedes",
+    "niki-lauda-b2-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"mercedes\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "niki-lauda",
+   "source_id": "lauda-monza",
+   "url": "https://www.formula1.com/en/latest/article/niki-laudas-1976-comeback-at-monza-f1s-best-drives-7.2unsQDzPIUws9wefP9N27Y.2unsQDzPIUws9wefP9N27Y.2unsQDzPIUws9wefP9N27Y",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "niki-lauda-b2-monza"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"formula1\" with lauda-hall, lauda-setup: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "niki-lauda",
+   "source_id": "lauda-mclaren",
+   "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/niki-lauda/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [
+    "niki-lauda-b2-1982",
+    "niki-lauda-b2-1985"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"mclaren\" with lauda-finale: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "niki-lauda",
+   "source_id": "lauda-finale",
+   "url": "https://www.mclaren.com/racing/heritage/close-run-things-mclarens-closest-championship-battles/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [],
+   "unsupported_claims": [
+    "niki-lauda-b2-1984"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"mclaren\" with lauda-mclaren: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Confirms half-point margin only; does not mention Monaco half points or the Estoril finale."
+  },
+  {
+   "driver_id": "niki-lauda",
+   "source_id": "lauda-setup",
+   "url": "https://www.formula1.com/en/latest/article/how-niki-laudas-final-title-winning-car-the-1984-mclaren-mp4-2-changed-f1.7vGiQXahtUbaKo70ZJ8OGQ",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "niki-lauda-b2-setup",
+    "niki-lauda-b2-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"formula1\" with lauda-hall, lauda-monza: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "sebastian-vettel",
+   "source_id": "vettel-hall",
+   "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-sebastian-vettel.GBy6vPkxKOKUV89QOhZe5",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "sebastian-vettel-b2-early",
+    "sebastian-vettel-b2-2012"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "sebastian-vettel",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "sebastian-vettel-b2-early",
+    "sebastian-vettel-b2-toro-rosso",
+    "sebastian-vettel-b2-2009",
+    "sebastian-vettel-b2-2010",
+    "sebastian-vettel-b2-2011",
+    "sebastian-vettel-b2-2012",
+    "sebastian-vettel-b2-2013",
+    "sebastian-vettel-b2-2014",
+    "sebastian-vettel-b2-ferrari",
+    "sebastian-vettel-b2-aston",
+    "sebastian-vettel-b2-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "sebastian-vettel",
+   "source_id": "vettel-newey",
+   "url": "https://www.redbull.com/us-en/theredbulletin/adrian-newey-oracle-red-bull-racing-cars",
+   "status": "blocked_403",
+   "publisher": "Red Bull / The Red Bulletin",
+   "independence_group": "red-bull",
+   "supports_claims": [],
+   "unsupported_claims": [],
+   "unverified_claims": [
+    "sebastian-vettel-b2-2011",
+    "sebastian-vettel-b2-style"
+   ],
+   "independence_note": "Own independence group \"red-bull\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "HTTP 403 to curl; WebFetch returned an empty page. b2-style cites ONLY this source (plus none other); no alternative found that reports Newey on Vettel turning in hard and early."
+  },
+  {
+   "driver_id": "sebastian-vettel",
+   "source_id": "vettel-malaysia",
+   "url": "https://www.fia.com/news/vettel-takes-controversial-win-sepang",
+   "status": "ok",
+   "publisher": "FIA",
+   "independence_group": "fia",
+   "supports_claims": [
+    "sebastian-vettel-b2-malaysia"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"fia\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "sebastian-vettel",
+   "source_id": "vettel-malaysia-independent",
+   "url": "https://www.racefans.net/2013/03/24/vettel-apologises-webber-victory-proud/",
+   "status": "ok",
+   "publisher": "RaceFans",
+   "independence_group": "racefans",
+   "supports_claims": [
+    "sebastian-vettel-b2-malaysia"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"racefans\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "RaceFans (Keith Collantine, 24 Mar 2013) is its own report built on driver quotes; independent of the FIA release."
+  },
+  {
+   "driver_id": "sebastian-vettel",
+   "source_id": "vettel-cooper",
+   "url": "https://adamcooperf1.com/2014/06/03/adrian-newey-seb-has-a-very-particular-way-of-driving/",
+   "status": "ok",
+   "publisher": "Adam Cooper F1",
+   "independence_group": "adam-cooper",
+   "supports_claims": [
+    "sebastian-vettel-b2-2014"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"adam-cooper\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Adam Cooper F1 (3 Jun 2014): Newey quotes confirmed. Page is the sole source for b2-2014 Newey quotes; Newey is also the source for vettel-newey, so these two are interview-dependent on the same person."
+  },
+  {
+   "driver_id": "sebastian-vettel",
+   "source_id": "vettel-retirement",
+   "url": "https://www.astonmartinf1.com/en-GB/news/announcement/sebastian-vettel-to-retire-from-f1-at-the-end-of-the-2022-season?rendr_audience=public%2C+non-connected",
+   "status": "ok",
+   "publisher": "Aston Martin F1 Team",
+   "independence_group": "aston-martin",
+   "supports_claims": [
+    "sebastian-vettel-b2-aston",
+    "sebastian-vettel-b2-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"aston-martin\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [
+    "https://www.astonmartinf1.com/en-GB/news/announcement/sebastian-vettel-to-retire-from-f1-at-the-end-of-the-2022-season"
+   ],
+   "page_note": "Dossier URL with ?rendr_audience=... returns HTTP 401; the same page without the query string loads and confirms 28 July 2022 announcement and first-person family quote."
+  },
+  {
+   "driver_id": "carlos-reutemann",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "carlos-reutemann-birth",
+    "carlos-reutemann-debut-1972",
+    "carlos-reutemann-brabham",
+    "carlos-reutemann-ferrari",
+    "carlos-reutemann-lotus-williams-1980",
+    "carlos-reutemann-season-1981",
+    "carlos-reutemann-las-vegas-1981",
+    "carlos-reutemann-jones",
+    "carlos-reutemann-retirement-politics",
+    "carlos-reutemann-career-totals"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "carlos-reutemann",
+   "source_id": "f1-obituary",
+   "url": "https://www.formula1.com/en/latest/article/carlos-reutemann-an-enigmatic-genius-remembered.yIEzYRnAZyQk1vUshHZI1",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "carlos-reutemann-birth",
+    "carlos-reutemann-early-racing",
+    "carlos-reutemann-debut-1972",
+    "carlos-reutemann-brabham",
+    "carlos-reutemann-ferrari",
+    "carlos-reutemann-lotus-williams-1980",
+    "carlos-reutemann-season-1981",
+    "carlos-reutemann-las-vegas-1981",
+    "carlos-reutemann-jones",
+    "carlos-reutemann-style",
+    "carlos-reutemann-retirement-politics"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page says he was lined up to replace Lauda but Lauda returned at Monza; wording \"replaced the injured Lauda\" is supported by The Race."
+  },
+  {
+   "driver_id": "carlos-reutemann",
+   "source_id": "the-race-obituary",
+   "url": "https://the-race.com/formula-1/carlos-reutemann-dies-aged-79-obituary/",
+   "status": "ok",
+   "publisher": "The Race",
+   "independence_group": "the-race",
+   "supports_claims": [
+    "carlos-reutemann-debut-1972",
+    "carlos-reutemann-brabham",
+    "carlos-reutemann-ferrari",
+    "carlos-reutemann-lotus-williams-1980",
+    "carlos-reutemann-style"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"the-race\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "carlos-reutemann",
+   "source_id": "sky-obituary",
+   "url": "https://www.skysports.com/f1/news/12040/12351172/carlos-reutemann-a-race-winning-formula-1-star-of-the-1970s-and-1980s-dies-aged-79",
+   "status": "ok",
+   "publisher": "Sky Sports",
+   "independence_group": "sky-sports",
+   "supports_claims": [
+    "carlos-reutemann-las-vegas-1981",
+    "carlos-reutemann-retirement-politics",
+    "carlos-reutemann-career-totals"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"sky-sports\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Sky obituary reads as a short agency-style summary; check overlap with The Race/F1 obituaries for the career-total figures."
+  },
+  {
+   "driver_id": "carlos-reutemann",
+   "source_id": "autosport-1981",
+   "url": "https://autosport.com/all/news/the-mystery-capitulation-that-denied-f1s-ultimate-enigma-title-glory/6645002/",
+   "status": "ok",
+   "publisher": "Autosport",
+   "independence_group": "motorsport-network",
+   "supports_claims": [
+    "carlos-reutemann-season-1981",
+    "carlos-reutemann-las-vegas-1981",
+    "carlos-reutemann-jones"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"motorsport-network\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "david-coulthard",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "david-coulthard-birth",
+    "david-coulthard-debut-1994",
+    "david-coulthard-williams-1995",
+    "david-coulthard-mclaren-move",
+    "david-coulthard-mclaren-wins",
+    "david-coulthard-runner-up-2001",
+    "david-coulthard-consistency",
+    "david-coulthard-hakkinen",
+    "david-coulthard-red-bull",
+    "david-coulthard-after-racing"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "david-coulthard",
+   "source_id": "mclaren-heritage",
+   "url": "https://www.mclaren.com/racing/heritage/driver/david-coulthard/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [
+    "david-coulthard-junior-path",
+    "david-coulthard-debut-1994",
+    "david-coulthard-williams-1995",
+    "david-coulthard-mclaren-move",
+    "david-coulthard-mclaren-wins",
+    "david-coulthard-runner-up-2001",
+    "david-coulthard-hakkinen"
+   ],
+   "unsupported_claims": [
+    "david-coulthard-birth"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"mclaren\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Statistics box prints 7 March 1971 for birth; F1DB has 27 March. Dossier correctly marks this source supports:false for the birth claim."
+  },
+  {
+   "driver_id": "david-coulthard",
+   "source_id": "crash-biography",
+   "url": "https://www.crash.net/f1/racer/221/david-coulthard?page=5",
+   "status": "ok",
+   "publisher": "Crash.net",
+   "independence_group": "crash-net",
+   "supports_claims": [
+    "david-coulthard-junior-path",
+    "david-coulthard-debut-1994",
+    "david-coulthard-williams-1995",
+    "david-coulthard-mclaren-wins",
+    "david-coulthard-runner-up-2001",
+    "david-coulthard-hakkinen",
+    "david-coulthard-red-bull",
+    "david-coulthard-after-racing"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"crash-net\" with crash-monaco-2006: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "david-coulthard",
+   "source_id": "crash-monaco-2006",
+   "url": "https://crash.net/f1/news/55837/1/superman-coulthard-flies-to-first-rbr-podium",
+   "status": "ok",
+   "publisher": "Crash.net",
+   "independence_group": "crash-net",
+   "supports_claims": [
+    "david-coulthard-red-bull"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"crash-net\" with crash-biography: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page metadata says Updated 31 Mar 2022 and the body does not state 2006; year inferred from a photo caption dated 28.05.2006."
+  },
+  {
+   "driver_id": "david-coulthard",
+   "source_id": "gp247-melbourne-1997",
+   "url": "https://www.grandprix247.com/2019/03/10/melbourne-flashback-coulthard-ends-winless-streak-in-1997/",
+   "status": "ok",
+   "publisher": "GrandPrix247",
+   "independence_group": "grandprix247",
+   "supports_claims": [
+    "david-coulthard-mclaren-move"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"grandprix247\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "denny-hulme",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "denny-hulme-v3-origins",
+    "denny-hulme-v3-brabham",
+    "denny-hulme-v3-title",
+    "denny-hulme-v3-mclaren-move",
+    "denny-hulme-v3-wins",
+    "denny-hulme-v3-totals",
+    "denny-hulme-v3-last",
+    "denny-hulme-v3-death"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "denny-hulme",
+   "source_id": "hulme-f1hof",
+   "url": "https://www.formula1.com/en/drivers/hall-of-fame/Denny_Hulme.html",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "denny-hulme-v3-origins",
+    "denny-hulme-v3-start",
+    "denny-hulme-v3-title",
+    "denny-hulme-v3-mclaren-move",
+    "denny-hulme-v3-wins",
+    "denny-hulme-v3-canam",
+    "denny-hulme-v3-last",
+    "denny-hulme-v3-character",
+    "denny-hulme-v3-death"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "denny-hulme",
+   "source_id": "hulme-crash",
+   "url": "https://www.crash.net/f1/feature/209173/1/in-memory-of-denny-hulme",
+   "status": "ok",
+   "publisher": "Crash.net",
+   "independence_group": "crashnet",
+   "supports_claims": [
+    "denny-hulme-v3-start",
+    "denny-hulme-v3-brabham",
+    "denny-hulme-v3-title",
+    "denny-hulme-v3-canam",
+    "denny-hulme-v3-last",
+    "denny-hulme-v3-character",
+    "denny-hulme-v3-death"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"crashnet\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Crash.net says Driver to Europe 1960; Motor Sport database says 1959; F1 Hall of Fame says 1960. Dossier should avoid stating a year unless attributed."
+  },
+  {
+   "driver_id": "denny-hulme",
+   "source_id": "hulme-msdb",
+   "url": "https://motorsportmagazine.com/database/drivers/denny-hulme",
+   "status": "ok",
+   "publisher": "Motor Sport Magazine",
+   "independence_group": "motorsport-magazine",
+   "supports_claims": [
+    "denny-hulme-v3-start",
+    "denny-hulme-v3-mclaren-move",
+    "denny-hulme-v3-canam",
+    "denny-hulme-v3-death"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"motorsport-magazine\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Motor Sport database summary; independent of Crash.net/F1 Hall of Fame by publisher."
+  },
+  {
+   "driver_id": "gerhard-berger",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "gerhard-berger-birth",
+    "gerhard-berger-early-career",
+    "gerhard-berger-arrows-benetton",
+    "gerhard-berger-ferrari-first",
+    "gerhard-berger-imola-1989",
+    "gerhard-berger-mclaren",
+    "gerhard-berger-senna",
+    "gerhard-berger-ferrari-return",
+    "gerhard-berger-benetton-return",
+    "gerhard-berger-final-race",
+    "gerhard-berger-career-totals"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "gerhard-berger",
+   "source_id": "mclaren-heritage",
+   "url": "https://www.mclaren.com/racing/heritage/driver/gerhard-berger/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [
+    "gerhard-berger-birth",
+    "gerhard-berger-early-career",
+    "gerhard-berger-arrows-benetton",
+    "gerhard-berger-ferrari-first",
+    "gerhard-berger-mclaren",
+    "gerhard-berger-senna",
+    "gerhard-berger-benetton-return",
+    "gerhard-berger-career-totals"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"mclaren\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "gerhard-berger",
+   "source_id": "honda-profile",
+   "url": "https://global.honda/en/F1/driver/GerhardBerger/",
+   "status": "ok",
+   "publisher": "Honda Motor Co.",
+   "independence_group": "honda",
+   "supports_claims": [
+    "gerhard-berger-mclaren",
+    "gerhard-berger-senna",
+    "gerhard-berger-style"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"honda\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "gerhard-berger",
+   "source_id": "autosport-imola-1989",
+   "url": "https://www.autosport.com/f1/news/the-story-of-bergers-1989-imola-crash-5103171/5103171/",
+   "status": "ok",
+   "publisher": "Autosport",
+   "independence_group": "motorsport-network",
+   "supports_claims": [
+    "gerhard-berger-imola-1989"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"motorsport-network\" with autosport-ferrari-story: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "gerhard-berger",
+   "source_id": "autosport-ferrari-story",
+   "url": "https://www.autosport.com/f1/news/how-a-maranello-favourite-went-out-on-a-high-5114213/5114213/",
+   "status": "ok",
+   "publisher": "Autosport",
+   "independence_group": "motorsport-network",
+   "supports_claims": [
+    "gerhard-berger-ferrari-first",
+    "gerhard-berger-senna",
+    "gerhard-berger-ferrari-return",
+    "gerhard-berger-benetton-return",
+    "gerhard-berger-final-race"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"motorsport-network\" with autosport-imola-1989: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Nigel Roebuck feature in Autosport; same author as the Autosport/Motor Sport Peterson pieces but different driver, no overlap issue here."
+  },
+  {
+   "driver_id": "gilles-villeneuve",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "gilles-villeneuve-v3-origins",
+    "gilles-villeneuve-v3-mclaren",
+    "gilles-villeneuve-v3-ferrari",
+    "gilles-villeneuve-v3-canada78",
+    "gilles-villeneuve-v3-season79",
+    "gilles-villeneuve-v3-dijon",
+    "gilles-villeneuve-v3-y1981",
+    "gilles-villeneuve-v3-imola82",
+    "gilles-villeneuve-v3-death",
+    "gilles-villeneuve-v3-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "gilles-villeneuve",
+   "source_id": "gv-cdnenc",
+   "url": "https://thecanadianencyclopedia.ca/en/article/gilles-villeneuve",
+   "status": "ok",
+   "publisher": "The Canadian Encyclopedia (Historica Canada)",
+   "independence_group": "historica-canada",
+   "supports_claims": [
+    "gilles-villeneuve-v3-origins",
+    "gilles-villeneuve-v3-path",
+    "gilles-villeneuve-v3-canada78",
+    "gilles-villeneuve-v3-season79",
+    "gilles-villeneuve-v3-death",
+    "gilles-villeneuve-v3-style",
+    "gilles-villeneuve-v3-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"historica-canada\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Canadian Encyclopedia gives birthplace as Chambly, Quebec, contradicting the dossier statement (Saint-Jean-sur-Richelieu, from F1DB). Does not state 1978 for the Montreal win."
+  },
+  {
+   "driver_id": "gilles-villeneuve",
+   "source_id": "gv-autosport",
+   "url": "https://www.autosport.com/f1/feature/4424/the-moments-that-defined-gilles",
+   "status": "ok",
+   "publisher": "Autosport",
+   "independence_group": "motorsport-network",
+   "supports_claims": [
+    "gilles-villeneuve-v3-path",
+    "gilles-villeneuve-v3-mclaren",
+    "gilles-villeneuve-v3-ferrari",
+    "gilles-villeneuve-v3-canada78",
+    "gilles-villeneuve-v3-dijon",
+    "gilles-villeneuve-v3-y1981",
+    "gilles-villeneuve-v3-imola82",
+    "gilles-villeneuve-v3-style"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"motorsport-network\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "gilles-villeneuve",
+   "source_id": "gv-msm",
+   "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/136/5-1979-french-gp-the-f1-race-where-everybody-forgot-the-winner",
+   "status": "ok",
+   "publisher": "Motor Sport Magazine",
+   "independence_group": "motorsport-magazine",
+   "supports_claims": [
+    "gilles-villeneuve-v3-dijon"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"motorsport-magazine\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "gilles-villeneuve",
+   "source_id": "gv-f1",
+   "url": "https://www.formula1.com/en/latest/article.beyond-the-grid-andretti-scheckter-arnoux-and-more-remember-gilles.7lQgrMQnxn0fijFLsQ3x8U.html",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "gilles-villeneuve-v3-season79",
+    "gilles-villeneuve-v3-style"
+   ],
+   "unsupported_claims": [
+    "gilles-villeneuve-v3-dijon"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page names no circuit for Arnoux battle (Dijon not stated) and Andretti passage does not explain his speed."
+  },
+  {
+   "driver_id": "james-hunt",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "james-hunt-v3-birth-early",
+    "james-hunt-v3-hesketh-path",
+    "james-hunt-v3-hesketh-win",
+    "james-hunt-v3-mclaren-move",
+    "james-hunt-v3-1976-wins",
+    "james-hunt-v3-1976-title",
+    "james-hunt-v3-1977-wins",
+    "james-hunt-v3-legacy-death",
+    "james-hunt-v3-career-totals"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "james-hunt",
+   "source_id": "hunt-f1-hall",
+   "url": "https://www.formula1.com/en/drivers/hall-of-fame/James_Hunt.html",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "james-hunt-v3-birth-early",
+    "james-hunt-v3-junior-crashes",
+    "james-hunt-v3-mclaren-move",
+    "james-hunt-v3-1976-wins",
+    "james-hunt-v3-1976-title",
+    "james-hunt-v3-lauda-rivalry",
+    "james-hunt-v3-1977-wins",
+    "james-hunt-v3-temper-style",
+    "james-hunt-v3-legacy-death"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "james-hunt",
+   "source_id": "hunt-mclaren",
+   "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/james-hunt/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [
+    "james-hunt-v3-junior-crashes",
+    "james-hunt-v3-hesketh-path",
+    "james-hunt-v3-hesketh-win",
+    "james-hunt-v3-mclaren-move",
+    "james-hunt-v3-1976-wins",
+    "james-hunt-v3-1976-title",
+    "james-hunt-v3-lauda-rivalry",
+    "james-hunt-v3-1977-wins",
+    "james-hunt-v3-temper-style",
+    "james-hunt-v3-legacy-death"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"mclaren\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "james-hunt",
+   "source_id": "hunt-goodwood",
+   "url": "https://www.goodwood.com/grr/f1/remembering-james-hunts-10-f1-wins/",
+   "status": "ok",
+   "publisher": "Goodwood Road & Racing",
+   "independence_group": "goodwood",
+   "supports_claims": [
+    "james-hunt-v3-hesketh-win",
+    "james-hunt-v3-1976-wins",
+    "james-hunt-v3-lauda-rivalry",
+    "james-hunt-v3-1977-wins",
+    "james-hunt-v3-career-totals"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"goodwood\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "jody-scheckter",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "jody-scheckter-v3-birth-early",
+    "jody-scheckter-v3-mclaren-debut",
+    "jody-scheckter-v3-tyrrell",
+    "jody-scheckter-v3-six-wheeler",
+    "jody-scheckter-v3-wolf",
+    "jody-scheckter-v3-ferrari-1979",
+    "jody-scheckter-v3-retirement",
+    "jody-scheckter-v3-career-totals"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "jody-scheckter",
+   "source_id": "scheckter-f1-hall",
+   "url": "https://www.formula1.com/en/drivers/hall-of-fame/Jody_Scheckter.html",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "jody-scheckter-v3-birth-early",
+    "jody-scheckter-v3-europe-scholarship",
+    "jody-scheckter-v3-mclaren-debut",
+    "jody-scheckter-v3-silverstone-1973",
+    "jody-scheckter-v3-tyrrell",
+    "jody-scheckter-v3-six-wheeler",
+    "jody-scheckter-v3-wolf",
+    "jody-scheckter-v3-ferrari-1979",
+    "jody-scheckter-v3-style",
+    "jody-scheckter-v3-retirement",
+    "jody-scheckter-v3-later-life"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "jody-scheckter",
+   "source_id": "scheckter-mclaren",
+   "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/jody-scheckter/",
+   "status": "ok",
+   "publisher": "McLaren Racing",
+   "independence_group": "mclaren",
+   "supports_claims": [
+    "jody-scheckter-v3-europe-scholarship",
+    "jody-scheckter-v3-mclaren-debut",
+    "jody-scheckter-v3-silverstone-1973",
+    "jody-scheckter-v3-tyrrell",
+    "jody-scheckter-v3-wolf",
+    "jody-scheckter-v3-ferrari-1979",
+    "jody-scheckter-v3-style",
+    "jody-scheckter-v3-retirement",
+    "jody-scheckter-v3-career-totals"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"mclaren\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "jody-scheckter",
+   "source_id": "scheckter-sky",
+   "url": "https://www.skysports.com/f1/news/7762484/f1-legends-jody-scheckter",
+   "status": "ok",
+   "publisher": "Sky Sports",
+   "independence_group": "skysports",
+   "supports_claims": [
+    "jody-scheckter-v3-birth-early",
+    "jody-scheckter-v3-europe-scholarship",
+    "jody-scheckter-v3-mclaren-debut",
+    "jody-scheckter-v3-tyrrell",
+    "jody-scheckter-v3-ferrari-1979",
+    "jody-scheckter-v3-style",
+    "jody-scheckter-v3-career-totals"
+   ],
+   "unsupported_claims": [
+    "jody-scheckter-v3-silverstone-1973"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"skysports\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page has no section headings (locators such as \"1972 controversies section\" do not exist). It mentions the Silverstone pile-up and a four-race stand-down but gives no year."
+  },
+  {
+   "driver_id": "john-surtees",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "john-surtees-v3-origins",
+    "john-surtees-v3-early-f1",
+    "john-surtees-v3-ferrari-hire",
+    "john-surtees-v3-title-1964",
+    "john-surtees-v3-mexico-1964",
+    "john-surtees-v3-ferrari-exit",
+    "john-surtees-v3-honda",
+    "john-surtees-v3-own-team",
+    "john-surtees-v3-totals",
+    "john-surtees-v3-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "john-surtees",
+   "source_id": "surtees-f1hof",
+   "url": "https://www.formula1.com/en/drivers/hall-of-fame/John_Surtees.html",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "john-surtees-v3-origins",
+    "john-surtees-v3-ferrari-hire",
+    "john-surtees-v3-ferrari-exit",
+    "john-surtees-v3-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"formula1\" with surtees-f1-double: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "john-surtees",
+   "source_id": "surtees-f1-double",
+   "url": "https://www.formula1.com/en/latest/article/50-years-on-john-surtees-on-his-unique-bike-car-double.60TDlv4eb6RlRED1Vb8DYb",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "john-surtees-v3-cars",
+    "john-surtees-v3-title-1964",
+    "john-surtees-v3-legacy"
+   ],
+   "unsupported_claims": [
+    "john-surtees-v3-mexico-1964"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Shares independence_group \"formula1\" with surtees-f1hof: not independent corroboration of each other. ",
+   "alternative_urls": [],
+   "page_note": "Page has no numbered paragraphs (locators \"Paragraphs 13-17\" cannot be matched); it says Surtees passed Hill after the Hill/Bandini contact, not Bandini."
+  },
+  {
+   "driver_id": "john-surtees",
+   "source_id": "surtees-motorsport",
+   "url": "https://www.motorsportmagazine.com/archive/article/august-2012/65/1964-john-surtees",
+   "status": "ok",
+   "publisher": "Motor Sport Magazine",
+   "independence_group": "motorsport-magazine",
+   "supports_claims": [
+    "john-surtees-v3-title-1964",
+    "john-surtees-v3-ferrari-exit"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"motorsport-magazine\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "john-surtees",
+   "source_id": "surtees-racefans",
+   "url": "https://www.racefans.net/whos-who/whos-who-s/john-surtees/",
+   "status": "ok",
+   "publisher": "RaceFans",
+   "independence_group": "racefans",
+   "supports_claims": [
+    "john-surtees-v3-origins",
+    "john-surtees-v3-early-f1",
+    "john-surtees-v3-ferrari-hire",
+    "john-surtees-v3-title-1964",
+    "john-surtees-v3-ferrari-exit",
+    "john-surtees-v3-honda",
+    "john-surtees-v3-own-team"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"racefans\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "RaceFans who's-who entry; year of BRM stint not stated on page."
+  },
+  {
+   "driver_id": "mike-hawthorn",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "mike-hawthorn-v3-origins",
+    "mike-hawthorn-v3-start",
+    "mike-hawthorn-v3-ferrari-53-54",
+    "mike-hawthorn-v3-lean-years",
+    "mike-hawthorn-v3-ferrari-1957",
+    "mike-hawthorn-v3-title-1958",
+    "mike-hawthorn-v3-totals",
+    "mike-hawthorn-v3-death"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "mike-hawthorn",
+   "source_id": "hawthorn-f1hof",
+   "url": "https://www.formula1.com/en/drivers/hall-of-fame/Mike_Hawthorn.html",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "mike-hawthorn-v3-origins",
+    "mike-hawthorn-v3-start",
+    "mike-hawthorn-v3-ferrari-53-54",
+    "mike-hawthorn-v3-le-mans-1955",
+    "mike-hawthorn-v3-title-1958",
+    "mike-hawthorn-v3-retirement",
+    "mike-hawthorn-v3-style"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "mike-hawthorn",
+   "source_id": "hawthorn-aco",
+   "url": "https://www.24h-lemans.com/en/news/the-stunning-life-and-legacy-of-mike-hawthorn-58367",
+   "status": "ok",
+   "publisher": "Automobile Club de l’Ouest",
+   "independence_group": "aco",
+   "supports_claims": [
+    "mike-hawthorn-v3-origins",
+    "mike-hawthorn-v3-start",
+    "mike-hawthorn-v3-ferrari-53-54",
+    "mike-hawthorn-v3-lean-years",
+    "mike-hawthorn-v3-le-mans-1955",
+    "mike-hawthorn-v3-ferrari-1957",
+    "mike-hawthorn-v3-title-1958",
+    "mike-hawthorn-v3-moss",
+    "mike-hawthorn-v3-retirement",
+    "mike-hawthorn-v3-death"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"aco\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Le Mans organiser article. A fetch summary attributed the 1953 win over Fangio to the British GP, whereas F1 Hall of Fame and F1DB give the French GP at Reims: check the ACO text before relying on it for 1953."
+  },
+  {
+   "driver_id": "mike-hawthorn",
+   "source_id": "hawthorn-motorsport",
+   "url": "https://www.motorsportmagazine.com/archive/article/february-2019/42/mike-hawthorn-britains-forgotten-world-champion",
+   "status": "ok",
+   "publisher": "Motor Sport Magazine",
+   "independence_group": "motorsport-magazine",
+   "supports_claims": [
+    "mike-hawthorn-v3-start",
+    "mike-hawthorn-v3-ferrari-53-54",
+    "mike-hawthorn-v3-lean-years",
+    "mike-hawthorn-v3-ferrari-1957",
+    "mike-hawthorn-v3-title-1958",
+    "mike-hawthorn-v3-moss",
+    "mike-hawthorn-v3-retirement",
+    "mike-hawthorn-v3-style",
+    "mike-hawthorn-v3-totals",
+    "mike-hawthorn-v3-death"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"motorsport-magazine\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Motor Sport (Paul Fearnley); Vanwall spell was brief and \"tyre-conscious\" is an inference from Englebert vs Dunlop context."
+  },
+  {
+   "driver_id": "phil-hill",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "phil-hill-v3-birth-early",
+    "phil-hill-v3-f1-entry",
+    "phil-hill-v3-monza-1960",
+    "phil-hill-v3-1961-title",
+    "phil-hill-v3-von-trips",
+    "phil-hill-v3-after-ferrari",
+    "phil-hill-v3-death",
+    "phil-hill-v3-career-totals"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "phil-hill",
+   "source_id": "hill-f1-hall",
+   "url": "https://www.formula1.com/en/drivers/hall-of-fame/Phil_Hill.html",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "phil-hill-v3-birth-early",
+    "phil-hill-v3-sportscars",
+    "phil-hill-v3-le-mans",
+    "phil-hill-v3-f1-entry",
+    "phil-hill-v3-monza-1960",
+    "phil-hill-v3-1961-title",
+    "phil-hill-v3-von-trips",
+    "phil-hill-v3-after-ferrari",
+    "phil-hill-v3-style",
+    "phil-hill-v3-retirement-later",
+    "phil-hill-v3-death",
+    "phil-hill-v3-career-totals"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "phil-hill",
+   "source_id": "hill-imshof",
+   "url": "https://www.motorsportshalloffame.com/inductees/phil-hill/",
+   "status": "ok",
+   "publisher": "International Motorsports Hall of Fame",
+   "independence_group": "imshof",
+   "supports_claims": [
+    "phil-hill-v3-birth-early",
+    "phil-hill-v3-sportscars",
+    "phil-hill-v3-le-mans",
+    "phil-hill-v3-1961-title",
+    "phil-hill-v3-von-trips",
+    "phil-hill-v3-retirement-later"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"imshof\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page opened; cited claims match."
+  },
+  {
+   "driver_id": "phil-hill",
+   "source_id": "hill-motorsportcom",
+   "url": "https://au.motorsport.com/f1/news/phil-hill-americas-first-formula-1-world-champion/4782985/",
+   "status": "ok",
+   "publisher": "Motorsport.com",
+   "independence_group": "motorsportcom",
+   "supports_claims": [
+    "phil-hill-v3-sportscars",
+    "phil-hill-v3-le-mans",
+    "phil-hill-v3-f1-entry",
+    "phil-hill-v3-monza-1960",
+    "phil-hill-v3-1961-title",
+    "phil-hill-v3-von-trips",
+    "phil-hill-v3-after-ferrari",
+    "phil-hill-v3-style",
+    "phil-hill-v3-retirement-later",
+    "phil-hill-v3-death"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"motorsportcom\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Motorsport.com places Hill's retirement at 40 and the Nuerburgring win in 1966; IMSHOF says retired at 39. Dossier already records the disagreement."
+  },
+  {
+   "driver_id": "ronnie-peterson",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "ronnie-peterson-v3-origins",
+    "ronnie-peterson-v3-path",
+    "ronnie-peterson-v3-march",
+    "ronnie-peterson-v3-lotus73",
+    "ronnie-peterson-v3-lotus74",
+    "ronnie-peterson-v3-lean",
+    "ronnie-peterson-v3-y1978",
+    "ronnie-peterson-v3-monza78",
+    "ronnie-peterson-v3-chapman",
+    "ronnie-peterson-v3-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "ronnie-peterson",
+   "source_id": "rp-f1",
+   "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "ronnie-peterson-v3-origins",
+    "ronnie-peterson-v3-path",
+    "ronnie-peterson-v3-march",
+    "ronnie-peterson-v3-lotus73",
+    "ronnie-peterson-v3-y1978",
+    "ronnie-peterson-v3-monza78",
+    "ronnie-peterson-v3-style",
+    "ronnie-peterson-v3-chapman",
+    "ronnie-peterson-v3-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page paragraphs are not numbered, so \"Paragraph 28\" style locators cannot be matched."
+  },
+  {
+   "driver_id": "ronnie-peterson",
+   "source_id": "rp-autosport",
+   "url": "https://www.autosport.com/f1/feature/8417/the-lotus-legend-who-lived-on-opposite-lock",
+   "status": "ok",
+   "publisher": "Autosport",
+   "independence_group": "motorsport-network",
+   "supports_claims": [
+    "ronnie-peterson-v3-path",
+    "ronnie-peterson-v3-march",
+    "ronnie-peterson-v3-lotus73",
+    "ronnie-peterson-v3-lotus74",
+    "ronnie-peterson-v3-lean",
+    "ronnie-peterson-v3-y1978",
+    "ronnie-peterson-v3-style",
+    "ronnie-peterson-v3-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"motorsport-network\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Nigel Roebuck feature (Autosport, 40th anniversary of death). Same author as rp-msm (\"Mad Ronald\", Motor Sport May 1997); registered as different independence groups (motorsport-network vs motorsport-magazine) although the two texts are by one writer and cover the same ground."
+  },
+  {
+   "driver_id": "ronnie-peterson",
+   "source_id": "rp-msm",
+   "url": "https://www.motorsportmagazine.com/archive/article/may-1997/25/mad-ronald/",
+   "status": "ok",
+   "publisher": "Motor Sport Magazine",
+   "independence_group": "motorsport-magazine",
+   "supports_claims": [
+    "ronnie-peterson-v3-lean",
+    "ronnie-peterson-v3-y1978",
+    "ronnie-peterson-v3-monza78",
+    "ronnie-peterson-v3-style",
+    "ronnie-peterson-v3-chapman",
+    "ronnie-peterson-v3-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"motorsport-magazine\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Nigel Roebuck, Motor Sport May 1997 (online 2014). Not independent of rp-autosport in authorship."
+  },
+  {
+   "driver_id": "stirling-moss",
+   "source_id": "f1db",
+   "url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+   "status": "ok",
+   "publisher": "F1DB",
+   "independence_group": "f1db",
+   "supports_claims": [
+    "stirling-moss-v3-origins",
+    "stirling-moss-v3-path",
+    "stirling-moss-v3-mercedes",
+    "stirling-moss-v3-vanwall",
+    "stirling-moss-v3-title58",
+    "stirling-moss-v3-portugal",
+    "stirling-moss-v3-independent",
+    "stirling-moss-v3-monaco61",
+    "stirling-moss-v3-crash",
+    "stirling-moss-v3-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Reference dataset; independent of narrative sources, but not editorial approval.",
+   "alternative_urls": []
+  },
+  {
+   "driver_id": "stirling-moss",
+   "source_id": "moss-f1",
+   "url": "https://www.formula1.com/en/latest/article/the-king-that-was-never-crowned-sir-stirling-moss-remembered.1hsgcCo24xkLW8APD4Wuy5",
+   "status": "ok",
+   "publisher": "Formula 1",
+   "independence_group": "formula1",
+   "supports_claims": [
+    "stirling-moss-v3-mercedes",
+    "stirling-moss-v3-mille",
+    "stirling-moss-v3-portugal",
+    "stirling-moss-v3-style",
+    "stirling-moss-v3-legacy"
+   ],
+   "unsupported_claims": [
+    "stirling-moss-v3-title58"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"formula1\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Article says Hawthorn's Ferrari was inferior to the Vanwall on many points but \"reliability wasn't one of them\"; it does not say the Vanwall was let down by reliability, which is an inference in the dossier."
+  },
+  {
+   "driver_id": "stirling-moss",
+   "source_id": "moss-espn",
+   "url": "https://africa.espn.com/f1/story/_/id/29025743/stirling-moss-obituary-mr-motor-racing-1929-2020",
+   "status": "ok",
+   "publisher": "ESPN",
+   "independence_group": "espn",
+   "supports_claims": [
+    "stirling-moss-v3-origins",
+    "stirling-moss-v3-path",
+    "stirling-moss-v3-mercedes",
+    "stirling-moss-v3-mille",
+    "stirling-moss-v3-vanwall",
+    "stirling-moss-v3-title58",
+    "stirling-moss-v3-independent",
+    "stirling-moss-v3-monaco61",
+    "stirling-moss-v3-crash",
+    "stirling-moss-v3-style",
+    "stirling-moss-v3-legacy"
+   ],
+   "unsupported_claims": [],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"espn\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "ESPN Africa edition, Laurence Edmondson, 12 Apr 2020; own content. Gives 97.96 mph vs dossier 97.9."
+  },
+  {
+   "driver_id": "stirling-moss",
+   "source_id": "moss-imshof",
+   "url": "https://www.motorsportshalloffame.com/inductees/stirling-moss/",
+   "status": "ok",
+   "publisher": "International Motorsports Hall of Fame",
+   "independence_group": "imshof",
+   "supports_claims": [
+    "stirling-moss-v3-mille",
+    "stirling-moss-v3-independent",
+    "stirling-moss-v3-monaco61",
+    "stirling-moss-v3-crash"
+   ],
+   "unsupported_claims": [
+    "stirling-moss-v3-origins"
+   ],
+   "unverified_claims": [],
+   "independence_note": "Own independence group \"imshof\"; no shared-text evidence found in this review. ",
+   "alternative_urls": [],
+   "page_note": "Page says born in London (not West Kensington); says left side partially paralysed; Monaco 1961 beat Ginther, not \"the Ferraris\"."
+  }
+ ],
+ "findings": [
+  {
+   "driver_id": "gilles-villeneuve",
+   "claim_id": "gilles-villeneuve-v3-origins",
+   "severity": "medium",
+   "issue": "Canadian Encyclopedia (gv-cdnenc) gives the birthplace as Chambly, Quebec; dossier states Saint-Jean-sur-Richelieu from F1DB and does not mention the conflict.",
+   "suggested_fix": "Attribute the birthplace to F1DB only or add a note that sources disagree (Chambly vs Saint-Jean-sur-Richelieu)."
+  },
+  {
+   "driver_id": "juan-manuel-fangio",
+   "claim_id": "juan-manuel-fangio-b2-balcarce",
+   "severity": "medium",
+   "issue": "Sole source fangio-cultura returns HTTP 403 to automated fetch, so the claim has a single, unverifiable source.",
+   "suggested_fix": "Add Fundacion Museo Fangio biography part 1 (opened, confirms 24 June 1911 and Cerri/Capettini/Carlini/Viggiano workshops) as second source."
+  },
+  {
+   "driver_id": "jack-brabham",
+   "claim_id": "jack-brabham-b2-engineering",
+   "severity": "medium",
+   "issue": "Sole source (IMechE handbook PDF) could not be text-extracted; printed p.69 BT19 citation not verified. Claim has no second source.",
+   "suggested_fix": "Human or tooling check of the PDF page; add a second source for the BT19/Repco adaptation and Irving credit."
+  },
+  {
+   "driver_id": "jack-brabham",
+   "claim_id": "jack-brabham-b2-tauranac",
+   "severity": "medium",
+   "issue": "Sole source brdc.co.uk notice unreachable (timeouts, no HTTP response) from this environment; claim cannot be confirmed.",
+   "suggested_fix": "Re-check from another network; The Race obituary (opened) supports F1/F2/F3 designs and customer-car business and could be added."
+  },
+  {
+   "driver_id": "jack-brabham",
+   "claim_id": "jack-brabham-b2-hulme",
+   "severity": "low",
+   "issue": "Repco/Hulme 1967 and BRDC shareholding transfer (b2-1970) rely on brdc.co.uk, unreachable. The Race obituary does not mention Repco/Hulme and says Tauranac sold to Ecclestone at end of 1971, not a 1970 shareholding transfer by Brabham.",
+   "suggested_fix": "Verify the 1970 shareholding statement against the BRDC page text or another source."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "claim_id": "mika-hakkinen-b2-dtm",
+   "severity": "medium",
+   "issue": "Sole source dtm.com is a script-rendered shell with no readable text; 31 starts and three wins unverifiable there.",
+   "suggested_fix": "Add a readable source; Wikipedia (opened) confirms three wins (Spa 2005, Lausitz and Mugello 2007); 31 starts only in a fan-wiki snippet."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "claim_id": "mika-hakkinen-b2-first-win",
+   "severity": "low",
+   "issue": "hakkinen-mclaren is cited for the first-win claim but the page does not state the first win or Jerez 1997.",
+   "suggested_fix": "Cite F1DB alone or a source that covers Jerez 1997."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "claim_id": "mika-hakkinen-b2-legacy",
+   "severity": "low",
+   "issue": "hakkinen-mclaren cited for \"team relationship\" (Coulthard) but the page does not describe it; hakkinen-australia does.",
+   "suggested_fix": "Re-point the evidence to hakkinen-australia."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "claim_id": "mika-hakkinen-b2-test-role",
+   "severity": "low",
+   "issue": "McLaren profile gives no 1993 date and does not say he replaced Andretti; hakkinen-hall says Andretti left with three races to go.",
+   "suggested_fix": "Cite hakkinen-hall for the replacement."
+  },
+  {
+   "driver_id": "mika-hakkinen",
+   "claim_id": "mika-hakkinen-b2-spa",
+   "severity": "low",
+   "issue": "McLaren page does not state which side of Zonta each driver took; only Yle does. \"McLaren's account and Yle's retrospective describe the move\" overstates the McLaren page.",
+   "suggested_fix": "Reword to say McLaren describes the pass and Yle gives the side."
+  },
+  {
+   "driver_id": "sebastian-vettel",
+   "claim_id": "sebastian-vettel-b2-style",
+   "severity": "medium",
+   "issue": "Sole source (redbull.com Red Bulletin) blocked (HTTP 403 / empty body) so Newey on Vettel turning hard and early into corners is unverified; no alternative found after search.",
+   "suggested_fix": "Verify manually; if unverifiable, drop or soften the claim and the same detail in b2-2011."
+  },
+  {
+   "driver_id": "sebastian-vettel",
+   "claim_id": "sebastian-vettel-b2-aston",
+   "severity": "low",
+   "issue": "Dossier URL with ?rendr_audience=... returns HTTP 401; the plain URL loads.",
+   "suggested_fix": "Use https://www.astonmartinf1.com/en-GB/news/announcement/sebastian-vettel-to-retire-from-f1-at-the-end-of-the-2022-season"
+  },
+  {
+   "driver_id": "nigel-mansell",
+   "claim_id": "nigel-mansell-b2-1992",
+   "severity": "medium",
+   "issue": "mansell-williams is cited for \"FW14B, nine wins and Patrese comparison\" but the page gives no win count and no 108 vs 56 points (says \"nearly double\").",
+   "suggested_fix": "Rely on F1DB for the figures or change the locator; do not present the Williams page as the source of the totals."
+  },
+  {
+   "driver_id": "emerson-fittipaldi",
+   "claim_id": "emerson-fittipaldi-b2-copersucar",
+   "severity": "medium",
+   "issue": "RRDC page does not name Copersucar or Wilson Fittipaldi; the Copersucar/brother attribution is unsupported by the only non-F1DB source.",
+   "suggested_fix": "Add a source naming Copersucar and Wilson (F1 Hall of Fame page for Fittipaldi would be a candidate; not opened for this)."
+  },
+  {
+   "driver_id": "emerson-fittipaldi",
+   "claim_id": "emerson-fittipaldi-b2-1972",
+   "severity": "low",
+   "issue": "mclaren-profile locator covers age 25 and Lotus 72 only; the list of five 1972 wins is not on that page.",
+   "suggested_fix": "Note the race list rests on F1DB."
+  },
+  {
+   "driver_id": "emerson-fittipaldi",
+   "claim_id": "emerson-fittipaldi-b2-style",
+   "severity": "low",
+   "issue": "Rear-wing reduction was a joint team decision on the McLaren page, not attributed to preparation with Gordon Coppuck.",
+   "suggested_fix": "Reword to remove Coppuck attribution of the wing change."
+  },
+  {
+   "driver_id": "jackie-stewart",
+   "claim_id": "jackie-stewart-b2-style",
+   "severity": "medium",
+   "issue": "stewart-rolex returns HTTP 403 (also regional Rolex pages); the \"smooth and strategically astute\" wording could not be seen. Only stewart-hall remains accessible and it does not use that wording.",
+   "suggested_fix": "Verify the Rolex text manually or find a second source for the smooth/strategic characterisation."
+  },
+  {
+   "driver_id": "jackie-stewart",
+   "claim_id": "jackie-stewart-b2-charity",
+   "severity": "low",
+   "issue": "UKDRI page does not mention motorsport methods; it is also a partner of Race Against Dementia, so it is not independent of stewart-rad for the founding facts.",
+   "suggested_fix": "Cite stewart-rad (or a third-party) for the methods statement and treat UKDRI only as evidence of partnership."
+  },
+  {
+   "driver_id": "jackie-stewart",
+   "claim_id": "jackie-stewart-b2-cevert",
+   "severity": "low",
+   "issue": "F1 Hall of Fame page does not name the US GP; claim detail comes only from F1DB.",
+   "suggested_fix": "Keep, but do not cite the Hall page for the race name."
+  },
+  {
+   "driver_id": "stirling-moss",
+   "claim_id": "stirling-moss-v3-title58",
+   "severity": "low",
+   "issue": "Formula1.com says the Ferrari was inferior to the Vanwall on many points \"but reliability wasn't one of them\"; dossier says the Vanwall was \"let down by reliability\", which the page does not state.",
+   "suggested_fix": "Reword to say the Ferrari matched the Vanwall for reliability."
+  },
+  {
+   "driver_id": "stirling-moss",
+   "claim_id": "stirling-moss-v3-origins",
+   "severity": "low",
+   "issue": "IMSHOF page says born in London (no West Kensington); father at Indianapolis 1924-25 and parental disapproval are supported.",
+   "suggested_fix": "Attribute West Kensington to another source or drop the district."
+  },
+  {
+   "driver_id": "jody-scheckter",
+   "claim_id": "jody-scheckter-v3-silverstone-1973",
+   "severity": "low",
+   "issue": "scheckter-sky locator \"1972 controversies section\" does not exist; the page has no headings and gives no year for the pile-up or four-race stand-down.",
+   "suggested_fix": "Fix the locator and avoid presenting the Sky page as dating the suspension to 1973."
+  },
+  {
+   "driver_id": "john-surtees",
+   "claim_id": "john-surtees-v3-mexico-1964",
+   "severity": "low",
+   "issue": "F1.com page says Surtees passed Hill after the Hill/Bandini contact, not Bandini; locators use paragraph numbers that the unnumbered page does not have.",
+   "suggested_fix": "Reword the Bandini overtaking claim and use descriptive locators."
+  },
+  {
+   "driver_id": "gilles-villeneuve",
+   "claim_id": "gilles-villeneuve-v3-dijon",
+   "severity": "low",
+   "issue": "gv-f1 page does not name Dijon and Andretti passage does not explain his speed.",
+   "suggested_fix": "Do not cite gv-f1 for the circuit."
+  },
+  {
+   "driver_id": "ronnie-peterson",
+   "claim_id": "ronnie-peterson-v3-style",
+   "severity": "medium",
+   "issue": "rp-autosport and rp-msm are both by Nigel Roebuck and are registered as separate independence groups; the claims v3-lean, v3-y1978, v3-style, v3-legacy then rest on one author twice plus F1DB. Authorship overlap (not text identity) is evidenced.",
+   "suggested_fix": "Mark the two as one author/independence group or add a genuinely separate source; rp-f1 supports only parts of these claims."
+  },
+  {
+   "driver_id": "ronnie-peterson",
+   "claim_id": "ronnie-peterson-v3-lean",
+   "severity": "low",
+   "issue": "Locators use paragraph numbers (\"Paragraphs 10-11\") for pages with unnumbered paragraphs, so they cannot be audited.",
+   "suggested_fix": "Use descriptive locators."
+  },
+  {
+   "driver_id": "david-coulthard",
+   "claim_id": "david-coulthard-birth",
+   "severity": "low",
+   "issue": "Birth date conflict is correctly flagged (McLaren prints 7 March, F1DB 27 March). The evidence flag supports:false is accurate.",
+   "suggested_fix": "None; keep human check against a primary document as stated."
+  },
+  {
+   "driver_id": "david-coulthard",
+   "claim_id": "david-coulthard-red-bull",
+   "severity": "low",
+   "issue": "Crash.net Monaco article has no year in its body and shows an updated date of 2022; the 2006 date rests on a photo caption.",
+   "suggested_fix": "Add a dated source (e.g. Crash.net biography page, which does state Monaco 2006)."
+  },
+  {
+   "driver_id": "mike-hawthorn",
+   "claim_id": "mike-hawthorn-v3-ferrari-53-54",
+   "severity": "low",
+   "issue": "A fetch summary of the ACO article attributed the 1953 win over Fangio to the British GP, while F1 Hall of Fame and F1DB give the French GP at Reims.",
+   "suggested_fix": "Re-read the ACO paragraph before keeping it as a citation for the 1953 win; Motor Sport and F1 Hall of Fame suffice."
+  },
+  {
+   "driver_id": "graham-hill",
+   "claim_id": "graham-hill-b2-lemans",
+   "severity": "low",
+   "issue": "Both Le Mans articles come from one publisher (ACO), so the two are not independent corroboration of the Triple Crown account.",
+   "suggested_fix": "Treat as one source group (already aco) and cite F1 Hall or Indianapolis for the Triple Crown parts."
+  },
+  {
+   "driver_id": "denny-hulme",
+   "claim_id": "denny-hulme-v3-start",
+   "severity": "low",
+   "issue": "Driver to Europe year differs across sources (1959 Motor Sport database vs 1960 Crash.net and F1 Hall of Fame).",
+   "suggested_fix": "State the year only with attribution, or omit."
+  },
+  {
+   "driver_id": "niki-lauda",
+   "claim_id": "niki-lauda-b2-1984",
+   "severity": "low",
+   "issue": "lauda-finale confirms the half-point margin but not Monaco half points or Estoril as the finale.",
+   "suggested_fix": "Cite F1DB for the venue."
+  },
+  {
+   "driver_id": "nigel-mansell",
+   "claim_id": "nigel-mansell-b2-america",
+   "severity": "low",
+   "issue": "F1 Hall page does not name Newman/Haas.",
+   "suggested_fix": "Cite another source for the team name or drop it."
+  },
+  {
+   "driver_id": "carlos-reutemann",
+   "claim_id": "carlos-reutemann-ferrari",
+   "severity": "low",
+   "issue": "F1.com obituary says Reutemann was lined up to replace Lauda but Lauda returned at Monza; The Race supports the \"replace\" wording.",
+   "suggested_fix": "Cite The Race for that sentence."
+  }
+ ],
+ "totals": {
+  "sources_reviewed": 119,
+  "unique_urls": 98,
+  "dossiers": 22,
+  "status_counts": {
+   "ok": 113,
+   "unreachable_timeout": 1,
+   "pdf_text_unreadable": 1,
+   "blocked_403": 3,
+   "js_shell_unreadable": 1
+  },
+  "findings": 34,
+  "findings_by_severity": {
+   "high": 0,
+   "medium": 10,
+   "low": 24
+  },
+  "sources_with_unsupported_claims": 16,
+  "sources_unverifiable": 6
+ }
+}

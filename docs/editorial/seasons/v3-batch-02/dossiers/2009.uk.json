@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "season_year": 2009,
+  "locale": "uk",
+  "title": "2009 — Врятована команда, новий регламент і літо Brawn",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "s2009-autosport",
+      "source_url": "https://www.autosport.com/f1/feature/2506/the-2009-formula-1-racebyrace-review",
+      "title": "The 2009 Formula 1 race-by-race review",
+      "publisher": "Autosport",
+      "author": null,
+      "independence_group": "autosport",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2009-sky",
+      "source_url": "https://www.skysports.com/f1/news/5793399/f1-review-of-2009",
+      "title": "F1 review of 2009",
+      "publisher": "Sky Sports",
+      "author": null,
+      "independence_group": "skysports",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2009-racefans",
+      "source_url": "https://www.racefans.net/2009/03/22/f1-2009-new-rules-at-a-glance/",
+      "title": "F1 2009: New rules at a glance",
+      "publisher": "RaceFans",
+      "author": null,
+      "independence_group": "racefans",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2009-f1com",
+      "source_url": "https://www.formula1.com/en/latest/article/the-key-regulation-changes-in-f1-history-and-the-teams-that-nailed-them.2iq8c5E6S1HOffT5PBLl6i",
+      "title": "The key regulation changes in F1 history and the teams that nailed them",
+      "publisher": "Formula 1",
+      "author": null,
+      "independence_group": "formula1",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "season-2009-v3-context",
+      "topic": "context",
+      "statement": "Sky Sports повідомляє, що Honda пішла з Формули 1 наприкінці 2008 року, залишивши команду під загрозою, а Росс Браун зберіг її і вивів у 2009-му під назвою Brawn GP. В описі Формули 1 болід працював із двигуном Mercedes і спирався на розробки, раніше профінансовані Honda. Sky додає, що, коли Honda пішла, букмекери пропонували коефіцієнт 80:1 на титул Дженсона Баттона.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2009-sky",
+          "locator": "Brawn GP origins and Button odds paragraphs",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-f1com",
+          "locator": "2009 paragraph: Brawn GP, Mercedes engine, Honda's earlier investment",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-rules",
+      "topic": "key_events",
+      "statement": "RaceFans перелічує головні зміни 2009 року: слики замінили шини з канавками, необов’язкова система рекуперації KERS могла давати до 400 кДж за коло, обмеження обертів знизили з 19 000 до 18 000 за хвилину, пілоти могли регулювати переднє антикрило до двох разів за коло на шість градусів, переднє крило стало ширшим, а заднє — вужчим і вищим, багато малих елементів заборонили, а дифузори суворіше обмежили. Опис Формули 1 називає це перебудовою, після якої основними аеродинамічними елементами лишилися переднє та заднє антикрила. Шкала очок лишилася 10-8-6-5-4-3-2-1.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2009-racefans",
+          "locator": "Sporting changes and technical changes lists",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-f1com",
+          "locator": "2009 paragraph: aerodynamics overhaul, slicks, adjustable front wing, optional KERS",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-diffuser",
+      "topic": "key_events",
+      "statement": "Autosport зазначає, що після першої гонки в Австралії суперники Brawn поскаржилися на регламент щодо дифузорів, а Sky і Формула 1 пов’язують сильний старт команди з її подвійним дифузором. Sky додає, що в середині сезону болід підвела проблема з прогрівом шин.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2009-autosport",
+          "locator": "Australia note: diffuser complaints",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-sky",
+          "locator": "Technical edge paragraph: double diffuser, tyre-warming problem",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-f1com",
+          "locator": "2009 paragraph: double diffuser",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-brawn-start",
+      "topic": "key_events",
+      "statement": "Баттон виграв в Австралії та Малайзії, а за F1DB — шість із перших семи етапів; виняток становив Китай, де переміг Феттель. Autosport зазначає, що малайзійську гонку скоротила злива, тому нарахували лише половину очок, і F1DB відображає це як п’ять очок переможцю. За Autosport і Sky, третє місце Гамільтона в Австралії згодом скасували після того, як він і McLaren ввели стюардів в оману.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2009 rounds 1-7 winners and Malaysia points; see assertions/2009.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-autosport",
+          "locator": "Notes for Australia, Malaysia and China",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-sky",
+          "locator": "Hamilton paragraph: Australian third place stripped",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-redbull",
+      "topic": "key_events",
+      "statement": "Autosport описує першу перемогу Red Bull у Китаї як дубль Феттеля й Веббера, далі — дубль Red Bull на чолі з Феттелем у Сільверстоуні та першу перемогу Марка Веббера в Німеччині. У F1DB Рубенс Баррікелло виграв для Brawn у Валенсії та Монці, Гамільтон переміг в Угорщині та Сінгапурі, а Ряйкконен — у Спа. Autosport також зазначає, що в Угорщині Масса отримав серйозні травми в аварії під час кваліфікації.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2009 rounds 3, 8-14 winners and China second place; see assertions/2009.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-autosport",
+          "locator": "Notes for China, Britain, Germany, Hungary, Europe, Belgium, Italy and Singapore",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-brazil",
+      "topic": "championships",
+      "statement": "Веббер виграв Гран-прі Бразилії, а в F1DB Баттон п’ятий, чого вистачило, щоб за етап до кінця здобути титул; Sky також пише, що Баттон забезпечив чемпіонство п’ятим місцем. Феттель за два етапи до того виграв у Японії, а також переміг у фіналі в Абу-Дабі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2009 rounds 15-17; see assertions/2009.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-sky",
+          "locator": "Brazil paragraph: Button clinched with fifth",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-autosport",
+          "locator": "Notes for Japan, Brazil and Abu Dhabi",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-tally",
+      "topic": "championships",
+      "statement": "Баттон завершив сезон із 95 очками, випередивши Феттеля з 84 та Рубенса Баррікелло з 77; Веббер четвертий із 69,5. У кубку конструкторів за F1DB Brawn перша з 172 очками, Red Bull друга з 153,5. Усі шість перемог Баттона припали на перші сім етапів; пізніші частіше вигравала Red Bull.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2009 top 4; seasons-constructor-standings 2009 top 2; see assertions/2009.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-sky",
+          "locator": "Button paragraph: title after a dominant start",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2009-v3-significance",
+      "topic": "significance",
+      "statement": "Sky вважає, що сезон перемішав порядок і обіцяв конкурентніший 2010 рік, і зазначає, що команда згодом стане Mercedes, а Баттон перейде до McLaren. Історичний огляд Формули 1 пов’язує правила 2009 року та подвійний дифузор Brawn з командою, яка в єдиному своєму сезоні виграла обидва чемпіонати.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2009-sky",
+          "locator": "Significance paragraph",
+          "supports": true
+        },
+        {
+          "source_id": "s2009-f1com",
+          "locator": "2009 paragraph: Brawn won both world championships",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "seasons-constructor-standings 2009 brawn; see assertions/2009.json",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "context",
+      "title": "Від відходу Honda до Brawn GP",
+      "claim_ids": [
+        "season-2009-v3-context"
+      ]
+    },
+    {
+      "section_id": "rules",
+      "title": "Переписаний регламент",
+      "claim_ids": [
+        "season-2009-v3-rules",
+        "season-2009-v3-diffuser"
+      ]
+    },
+    {
+      "section_id": "brawn",
+      "title": "Старт Brawn",
+      "claim_ids": [
+        "season-2009-v3-brawn-start"
+      ]
+    },
+    {
+      "section_id": "redbull",
+      "title": "Red Bull наздоганяє",
+      "claim_ids": [
+        "season-2009-v3-redbull"
+      ]
+    },
+    {
+      "section_id": "title",
+      "title": "Бразилія та підсумкова таблиця",
+      "claim_ids": [
+        "season-2009-v3-brazil",
+        "season-2009-v3-tally"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Історичне значення",
+      "claim_ids": [
+        "season-2009-v3-significance"
+      ]
+    }
+  ],
+  "gaps": [
+    "Джерела розходяться щодо місця Баттона в Бразилії: у підсумку етапу Autosport — четверте, а F1DB і Sky — п’яте. Тут використано F1DB і Sky; редактор має звірити з класифікацією FIA.",
+    "Законність подвійного дифузора (рішення стюардів FIA та апеляція) у первинних документах не читали й не оцінюють; повідомлено лише про сам факт скарг.",
+    "Текст Autosport згадує інші епізоди (обставини дискваліфікації Гамільтона в Австралії, звинувачення проти Renault у Монці), які тут не описані, бо в отриманому зведенні бракує подробиць.",
+    "Твердження, що Brawn виграла обидва титули, спирається на F1DB та історичний огляд Формули 1; статус «першої чемпіонки серед конструкторів у дебютному сезоні» не підтверджено опрацьованою сторінкою й не заявляється.",
+    "Усі сторінки прочитано через автоматичний інструмент, який повертав зведення тексту; редакторська перевірка за фрагментами ще попереду."
+  ],
+  "media": []
+}

@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "season_year": 1950,
+  "locale": "uk",
+  "title": "1950 — перший сезон чемпіонату світу",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "f1-first-race",
+      "source_url": "https://www.formula1.com/en/latest/features/2016/5/f1-first-race-1950-silverstone.html",
+      "title": "Ten fascinating facts about the very first F1 race",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "f1-alfetta",
+      "source_url": "https://www.formula1.com/en/latest/article/under-bodywork-of-the-alfa-romeo-alfetta-70-years-after-it-won-the-first.3pnyQUiSHqUdEN3Dk85nnq.html",
+      "title": "Under the bodywork of the Alfa Romeo 'Alfetta' – 70 years after it won the first ever F1 race",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "ms-farina",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/december-2004/80/substance-with-style/",
+      "title": "Giuseppe Farina: Formula 1's first world champion (December 2004)",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "ms-opener",
+      "source_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/classic-season-opener-1950-british-gp",
+      "title": "Classic season opener: 1950 British GP",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "ms-db1950",
+      "source_url": "https://www.motorsportmagazine.com/database/championships/f1/1950-f1-world-championship",
+      "title": "1950 F1 World Championship (database overview)",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "museo-alfa",
+      "source_url": "https://www.museoalfaromeo.com/en-us/storia/Pages/1950-Alfetta-158.aspx",
+      "title": "GP Tipo 158 Alfetta",
+      "publisher": "Museo Storico Alfa Romeo",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "alfa-romeo"
+    },
+    {
+      "source_id": "autosport-alfa",
+      "source_url": "https://www.autosport.com/f1/news/when-alfa-romeo-went-unbeaten-in-f1-5110943/5110943/",
+      "title": "When Alfa Romeo went unbeaten in F1",
+      "publisher": "Autosport",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "season-1950-v3-calendar",
+      "topic": "context",
+      "statement": "1950 рік був першим сезоном чемпіонату світу Формули 1 для пілотів. За F1DB, він складався із семи етапів між 13 травня і 3 вересня 1950 року: Велика Британія в Сільверстоуні, Монако, «500 миль Індіанаполіса», Швейцарія, Бельгія, Франція та Італія в Монці.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races rows year=1950, rounds 1-7; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-opener",
+      "topic": "context",
+      "statement": "Перша гонка чемпіонату відбулася в Сільверстоуні 13 травня 1950 року. За даними Formula 1, формально це було Гран-прі Європи, яке водночас зараховувалося як Гран-прі Великої Британії; на трибунах був король Георг VI, а на старт вийшов 21 пілот. Фаріна виграв із поулу на Alfa Romeo 158, випередивши на 2,6 секунди напарника Луїджі Фаджолі; третім став Рег Парнелл на четвертій Alfa.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1-first-race",
+          "locator": "Date, venue, dual title, royal attendance, 21 starters, pole, 70 laps, 2.6 s margin",
+          "supports": true
+        },
+        {
+          "source_id": "ms-opener",
+          "locator": "Race result: Farina, Fagioli, Parnell",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1950 round=1 positions 1-3; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-indy",
+      "topic": "context",
+      "statement": "«500 миль Індіанаполіса» зараховувалися як етап чемпіонату 1950 року, але команда Alfa Romeo в ній не брала участі. За Autosport, європейські команди не їздили до США, а музей Alfa Romeo зазначає, що команда пропустила цю гонку й виграла шість із семи етапів. Згідно з F1DB, переможцем цього етапу був Джонні Парсонс.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "autosport-alfa",
+          "locator": "Season context: European teams skipped the Indianapolis 500",
+          "supports": true
+        },
+        {
+          "source_id": "museo-alfa",
+          "locator": "Alfa Romeo skipped Indianapolis; six of seven championship wins",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1950 round=3 winner; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-formula",
+      "topic": "technical_changes",
+      "statement": "Formula 1 пояснює, що новий регламент Гран-прі 1950 року дозволяв або 1,5-літрові двигуни з наддувом, або 4,5-літрові атмосферні. Завдяки цьому передвоєнні «вуатюретки» Alfetta стали допущеними до нового чемпіонату світу.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1-alfetta",
+          "locator": "1950 regulations paragraph: 1.5-litre supercharged or 4.5-litre naturally aspirated",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-alfetta",
+      "topic": "technical_changes",
+      "statement": "За даними Formula 1, Alfa Romeo 158 мала рядний восьмициліндровий двигун об'ємом 1,5 літра з наддувом; його створив Джоаккіно Коломбо для класу «вуатюреток», а першу перемогу болід здобув у серпні 1938 року. Потужність зросла приблизно зі 190 к.с. спочатку до близько 350 к.с. у 1950-му ціною дуже високої витрати пального. У статті сказано, що болід виграв 47 із 54 гонок, у яких брав участь між 1938 і 1951 роками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1-alfetta",
+          "locator": "Key specs: engine, designer, 1938 first win, power progression, 47 of 54 races",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-alfa-trio",
+      "topic": "participants",
+      "statement": "За даними музею Alfa Romeo та Motor Sport, команда виставила Джузеппе «Ніно» Фаріну, Хуана-Мануеля Фанхіо та Луїджі Фаджолі. Саме вони посіли три перші місця в підсумковій таблиці пілотів: Фаріна — 30 очок, Фанхіо — 27, Фаджолі — 24.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "museo-alfa",
+          "locator": "Drivers fielded: Farina, Fangio, Fagioli",
+          "supports": true
+        },
+        {
+          "source_id": "ms-farina",
+          "locator": "Farina drove alongside Fangio and Fagioli",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings year=1950 positions 1-3; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-no-orders",
+      "topic": "title_fight",
+      "statement": "У профілі Фаріни Motor Sport сказано, що в Alfa Romeo 1950 року не було командних наказів і що він виграв титул заслужено. Там же зазначено, що Фанхіо часто був швидшим на тренуваннях, а Фаріну було важко перемогти в гонках.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-farina",
+          "locator": "No team orders; Farina took the title on merit; Fangio often quicker in practice",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-wins-split",
+      "topic": "title_fight",
+      "statement": "Фаріна й Фанхіо виграли по три з шести Гран-прі. За F1DB, Фаріна переміг у Великій Британії, Швейцарії та Італії, а Фанхіо — в Монако, Бельгії та Франції; Motor Sport так само зазначає по три перемоги в кожного.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1950 position 1 by round; see assertions/1950.json",
+          "supports": true
+        },
+        {
+          "source_id": "ms-db1950",
+          "locator": "Overview: Farina and Fangio each won three Grands Prix; Farina clinched the title at the final race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-monza",
+      "topic": "key_races",
+      "statement": "У Гран-прі Італії в Монці Фаріна виграв гонку й гарантував собі титул. За Motor Sport, він лідирував майже всю дистанцію, стримуючи Фанхіо та Альберто Аскарі на 4,5-літровому Ferrari; F1DB фіксує Фанхіо, який стартував з поулу, як того, хто зійшов через коробку передач після 23 кіл на власному боліді; друге місце посів Ferrari (його ділять Аскарі та Доріно Серафіні), третє — Фаджолі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-farina",
+          "locator": "Monza section: Farina led nearly all the race, held off Fangio and Ascari",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1950 round=7 positions 1-3 and Fangio DNF rows; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-standings",
+      "topic": "outcome",
+      "statement": "В офіційному підсумку Фаріна посідає перше місце з 30 очками, Фанхіо — друге з 27, тобто різниця становить три очки; Фаджолі завершив сезон третім із 24 очками. У F1DB немає кубка конструкторів за 1950 рік, тому розповідь спирається на особисту таблицю.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings year=1950 positions 1-3; seasons-constructor-standings has no 1950 rows; see assertions/1950.json",
+          "supports": true
+        },
+        {
+          "source_id": "ms-farina",
+          "locator": "Farina became the first Formula 1 World Champion",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1950-v3-after",
+      "topic": "significance",
+      "statement": "Титул не поставив крапку в цьому суперництві. У 1951 році Фанхіо виграв чемпіонат на вдосконаленій Alfa Romeo 159, а Фаріна фінішував четвертим — про це пишуть Motor Sport і Formula 1, а таблиця F1DB за 1951 рік збігається з цими місцями. Autosport і музей Alfa Romeo описують 1950 рік як сезон, у якому команда Alfa Romeo не зазнала поразок у чемпіонатних гонках, де брала участь.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-farina",
+          "locator": "1951: Fangio champion, Farina fourth",
+          "supports": true
+        },
+        {
+          "source_id": "f1-alfetta",
+          "locator": "Alfetta carried Farina to 1950 and Fangio to 1951",
+          "supports": true
+        },
+        {
+          "source_id": "autosport-alfa",
+          "locator": "Alfa Romeo unbeaten in the 1950 championship rounds it entered",
+          "supports": true
+        },
+        {
+          "source_id": "museo-alfa",
+          "locator": "Unbeaten after Silverstone debut",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings year=1951 positions 1 and 4; see assertions/1950.json",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "context",
+      "title": "Перший сезон",
+      "claim_ids": [
+        "season-1950-v3-calendar",
+        "season-1950-v3-opener",
+        "season-1950-v3-indy"
+      ]
+    },
+    {
+      "section_id": "rules-tech",
+      "title": "Регламент і Alfetta",
+      "claim_ids": [
+        "season-1950-v3-formula",
+        "season-1950-v3-alfetta"
+      ]
+    },
+    {
+      "section_id": "title-fight",
+      "title": "Боротьба всередині однієї команди",
+      "claim_ids": [
+        "season-1950-v3-alfa-trio",
+        "season-1950-v3-no-orders",
+        "season-1950-v3-wins-split",
+        "season-1950-v3-monza"
+      ]
+    },
+    {
+      "section_id": "outcome",
+      "title": "Підсумок і значення",
+      "claim_ids": [
+        "season-1950-v3-standings",
+        "season-1950-v3-after"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі уривки та обидва переклади потребують незалежного редакційного огляду людиною; сторінки опрацьовано машинним скороченням, джерела не архівовано.",
+    "Відвідуваність Сільверстоуна Formula 1 оцінює приблизно в 120 тисяч, Motor Sport — у 150 тисяч; жодна цифра не використана.",
+    "Твердження Motor Sport, що Фаріна лідирував у Бельгії та Франції до механічних поломок, не використано: F1DB класифікує Фаріну четвертим у Бельгії, а розбіжність не узгоджено.",
+    "Систему нарахування очок 1950 року (поділені пілотажі, очко за найшвидше коло, кількість зарахованих результатів) не підтверджено надійним джерелом, тому її пропущено.",
+    "Виліт Фанхіо на солом'яні тюки в Сільверстоуні описано лише одним джерелом і пропущено; розповідь Motor Sport про боротьбу Фанхіо з Фаріною в Монці в деталях розходиться з даними F1DB про сходження через коробку після 23 кіл, тому наведено лише F1DB.",
+    "Наявні матеріали (title-deciders-volume-03, season-research-batch-2) тут не редагуються; формулювання «машина Фанхіо зламалася в Монці» слід узгодити з обережнішим текстом цього досьє.",
+    "Пов'язані сутності для читача: пілоти Фаріна, Фанхіо, Фаджолі, Аскарі; команда Alfa Romeo; траси Сільверстоун і Монца."
+  ],
+  "media": []
+}

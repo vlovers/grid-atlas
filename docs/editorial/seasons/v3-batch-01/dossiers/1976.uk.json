@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "season_year": 1976,
+  "locale": "uk",
+  "title": "1976 — Гант, Лауда й титул, вирішений одним очком",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "ms-fuji",
+      "source_url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/118/11-1976-japanese-gp-james-hunt-claims-the-f1-title",
+      "title": "11. 1976 Japanese GP: James Hunt claims the F1 title",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "ms-spain",
+      "source_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fia-error-that-changed-f1-title-race-why-james-hunt-shouldnt-have-been-champion/",
+      "title": "The other F1 title-changing error: why James Hunt shouldn't have been champion",
+      "publisher": "Motor Sport Magazine",
+      "author": "Matt Bishop",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "ms-german",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/september-1976/34/german-grand-prix-15",
+      "title": "1976 German Grand Prix race report (September 1976)",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport"
+    },
+    {
+      "source_id": "goodwood-1976",
+      "source_url": "https://www.goodwood.com/grr/f1/james-hunts-1976-championship-season/",
+      "title": "James Hunt's 1976 championship season",
+      "publisher": "Goodwood Road & Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "goodwood"
+    },
+    {
+      "source_id": "f1-p34",
+      "source_url": "https://www.formula1.com/en/latest/features/2016/6/six-fascinating-facts-tyrrell-P34.html",
+      "title": "Six appeal - 6 fascinating facts about Tyrrell's six-wheeler",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "season-1976-v3-calendar",
+      "topic": "context",
+      "statement": "У F1DB сезон 1976 року налічує 16 етапів: від Гран-прі Бразилії в Інтерлагосі 25 січня до Гран-прі Японії на трасі Фудзі 24 жовтня. У боротьбі за титул зійшлися Нікі Лауда на Ferrari та Джеймс Гант на McLaren; Goodwood зазначає, що Лауда розпочав рік чинним чемпіоном.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races rows year=1976 rounds 1-16; see assertions/1976.json",
+          "supports": true
+        },
+        {
+          "source_id": "goodwood-1976",
+          "locator": "Round 1 summary: Lauda the defending champion",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-cast",
+      "topic": "participants",
+      "statement": "Гант виграв особистий залік із 69 очками проти 68 в Лауди, а Джоді Шектер із Tyrrell став третім із 49. У Кубку конструкторів Ferrari посіла перше місце з 83 очками, McLaren — друге з 74, Tyrrell — третє з 71, тож Ferrari здобула командний титул, хоча її пілот програв особистий.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings and seasons-constructor-standings year=1976 top three; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-spain-width",
+      "topic": "technical_changes",
+      "statement": "У Гран-прі Іспанії 2 травня Гант виграв за McLaren, але приблизно за півгодини його дискваліфікували: стюарди виявили, що McLaren M23 на 1,8 см ширший, ніж дозволяв регламент; так само виключили й болід Ligier. Обидві команди оскаржили рішення, Міжнародний апеляційний суд FIA в Парижі розглянув справу 5 липня, дискваліфікації скасували, а кожну команду оштрафували на 3000 доларів США. Автор Motor Sport стверджує, що виключення мало залишитися чинним і тоді чемпіоном став би Лауда; це лише думка автора, а не встановлений результат.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-spain",
+          "locator": "Spanish GP section: 1.8 cm width, Ligier, appeal 5 July, US$3,000 fines, author's view",
+          "supports": true
+        },
+        {
+          "source_id": "goodwood-1976",
+          "locator": "Spain: Hunt reinstated about two months later on appeal",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 round=4 position 1; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-p34",
+      "topic": "technical_changes",
+      "statement": "Tyrrell P34 була найнезвичайнішим боліdom сезону: чотири малі передні колеса й два звичайні задні. За даними Formula 1, конструктор Дерек Гарднер сподівався, що 10-дюймові передні шини Goodyear створюватимуть менший підйом і дозволять зменшити притискну силу спереду — він оцінював вигоду приблизно в 40 кінських сил. Джоді Шектер виграв на ньому Гран-прі Швеції з поулу, Патрік Депайє став другим, а наприкінці 1977 року Tyrrell відмовилася від концепції головно тому, що розвиток малих шин відставав від повнорозмірних шин Goodyear.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1-p34",
+          "locator": "Wheel layout, front tyres, aerodynamic rationale, Sweden win, abandonment",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 round=7 positions 1-2; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-lauda-lead",
+      "topic": "title_fight",
+      "statement": "Лауда створив перевагу на початку сезону. Ferrari виграла перші три етапи: Лауда — у Бразилії та Південній Африці, а його напарник Клей Реґаццоні — в Лонг-Біч; потім Лауда додав перемоги в Бельгії та Монако, отже виграв чотири з перших шести етапів. Перша перемога Ганта прийшла в Іспанії; Goodwood згадує, що в Бразилії він зійшов через заїдання дросельної заслінки, а в Бельгії та Монако також не фінішував.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 rounds 1-6 position 1; see assertions/1976.json",
+          "supports": true
+        },
+        {
+          "source_id": "goodwood-1976",
+          "locator": "Round summaries for Brazil, South Africa, USA West, Belgium and Monaco",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-france-britain",
+      "topic": "key_races",
+      "statement": "За даними Goodwood, Гант виграв Гран-прі Франції з поулу після того, як у Лауди та Реґаццоні відмовили двигуни. У Брендс-Гетчі зіткнення Лауди й Реґаццоні в першому повороті призвело до червоного прапора; Goodwood пише, що Гант переміг після рестарту, але згодом його перемогу анулювали після скарги Ferrari щодо використання запасного боліда. У класифікації F1DB переможцем Гран-прі Великої Британії значиться Лауда, другим — Шектер.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "goodwood-1976",
+          "locator": "France and Britain round summaries",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 rounds 8-9 positions 1-2; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-nurburgring",
+      "topic": "key_races",
+      "statement": "1 серпня, під час Гран-прі Німеччини на Нюрбургринзі, болід Лауди на початку гонки злетів із траси в нижній частині кола й загорівся; в нього врізалися автомобілі Бретта Лунджера та Гарольда Ертля. Згідно з сучасним звітом Motor Sport, гонку зупинили й провели заново; рестарт виграв Гант на McLaren приблизно за тридцять секунд до Шектера. Лауду доправили до лікарні в Аденау, а потім до спеціалізованого опікового центру в Мангаймі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-german",
+          "locator": "Accident location and sequence; red flag and restart; winner and margin; hospitals",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 round=10 positions 1-3; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-return",
+      "topic": "key_races",
+      "statement": "Лауда пропустив наступні два етапи — в Австрії та Нідерландах — і повернувся в Монці 12 вересня, фінішувавши четвертим. У результатах F1DB за ці два етапи його немає.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "goodwood-1976",
+          "locator": "Italy: Lauda returned and finished fourth",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 rounds 11-12 driver niki-lauda absent; round 13 position 4; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-hunt-run",
+      "topic": "title_fight",
+      "statement": "Гант скоротив відставання завдяки перемогам у Нідерландах, Канаді та США. За Goodwood, після Воткінс-Ґлена він відставав від Лауди на три очки, а Motor Sport наводить розклад перед Фудзі: 68 очок у Лауди й 65 у Ганта.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 rounds 12, 14, 15 position 1; see assertions/1976.json",
+          "supports": true
+        },
+        {
+          "source_id": "goodwood-1976",
+          "locator": "USA: three points behind Lauda",
+          "supports": true
+        },
+        {
+          "source_id": "ms-fuji",
+          "locator": "Lauda led 68 to 65 before the race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-fuji",
+      "topic": "key_races",
+      "statement": "Фінальний етап на Фудзі 24 жовтня проходив під сильним дощем і стартував приблизно на півтори години пізніше. За Motor Sport, Лауда заїхав у бокси через кілька кіл і завершив гонку, послалавшись на умови. Гант, якому було потрібне третє місце, лідирував, доки проблеми з шинами не призвели до тривалого піт-стопу; він відіграв позиції й фінішував третім позаду переможця Маріо Андретті та другого Патріка Депайє, чого вистачило для титулу.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-fuji",
+          "locator": "Fuji: delayed start, Lauda withdrawal, Hunt's tyre trouble, Andretti and Depailler",
+          "supports": true
+        },
+        {
+          "source_id": "goodwood-1976",
+          "locator": "Japan: Hunt third, one-point margin",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results year=1976 round=16 positions 1-3; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-standings",
+      "topic": "outcome",
+      "statement": "Отже, Гант став чемпіоном з перевагою в одне очко, 69 проти 68, фінішувавши третім; за сезон він виграв шість гонок, а Лауда — чотири. У результатах F1DB перемоги Ганта значаться в Іспанії, Франції, Німеччині, Нідерландах, Канаді та США.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings year=1976 positions 1-2; races-race-results year=1976 Hunt wins; see assertions/1976.json",
+          "supports": true
+        },
+        {
+          "source_id": "ms-fuji",
+          "locator": "Hunt won the title by a single point",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-1976-v3-aftermath",
+      "topic": "significance",
+      "statement": "Motor Sport пише, що Енцо Феррарі був розлючений відмовою Лауди продовжувати гонку на Фудзі й вважав, що той повернувся за кермо надто рано. За F1DB, Лауда виграв чемпіонат 1977 року за Ferrari, а потім залишив команду заради Brabham.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ms-fuji",
+          "locator": "Aftermath: Enzo Ferrari's anger, 1977 title and move to Brabham",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings year=1977 position 1; see assertions/1976.json",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "context",
+      "title": "Двоє претендентів на титул",
+      "claim_ids": [
+        "season-1976-v3-calendar",
+        "season-1976-v3-cast"
+      ]
+    },
+    {
+      "section_id": "regs-tech",
+      "title": "Регламент і технології",
+      "claim_ids": [
+        "season-1976-v3-spain-width",
+        "season-1976-v3-p34"
+      ]
+    },
+    {
+      "section_id": "fight",
+      "title": "Боротьба за титул",
+      "claim_ids": [
+        "season-1976-v3-lauda-lead",
+        "season-1976-v3-france-britain",
+        "season-1976-v3-nurburgring",
+        "season-1976-v3-return",
+        "season-1976-v3-hunt-run"
+      ]
+    },
+    {
+      "section_id": "finale",
+      "title": "Фінал і його значення",
+      "claim_ids": [
+        "season-1976-v3-fuji",
+        "season-1976-v3-standings",
+        "season-1976-v3-aftermath"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі уривки та обидва переклади потребують незалежного редакційного огляду людиною; сторінки опрацьовано машинним скороченням, джерела не архівовано.",
+    "Джерела розходяться щодо причини, чому Лауда зупинився на Фудзі: Motor Sport пише, що він послався на умови, а не на травми, тоді як Goodwood пов'язує відмову з опіками. Використано лише версію Motor Sport, з атрибуцією.",
+    "Протест у Брендс-Гетчі й дискваліфікація Ганта підтверджені лише одним джерелом (Goodwood); стаття Motor Sport про Іспанію не описує суперечку навколо рестарту. Як результат наведено класифікацію F1DB.",
+    "Перевищення ширини в Харамі в прочитаних сторінках Motor Sport і Goodwood становить 1,8 см; інші вторинні джерела називають іншу цифру, тож її слід звірити з рішенням апеляційного суду 1976 року.",
+    "Причину аварії Лауди, його порятунок і зміну правила щодо повітрозабірників перед Харамою не знайдено у прочитаних джерелах, тому їх пропущено; крім правила про ширину та P34, жодних технічних норм щодо шин, двигунів чи аеродинаміки не підтверджено.",
+    "Пов'язані сутності для читача: пілоти Лауда, Гант, Шектер, Андретті, Депайє, Реґаццоні; команди McLaren, Ferrari, Tyrrell; траси Харама, Нюрбургринг, Фудзі."
+  ],
+  "media": []
+}

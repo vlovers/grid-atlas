@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "season_year": 2012,
+  "locale": "en",
+  "title": "2012 — Eight winners, a flawed Ferrari and a three-point title",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "s2012-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/january-2025/64/2012-f1-season-vettel-vs-alonso-and-a-title-decider-in-the-final-race/",
+      "title": "2012 F1 season: Vettel vs Alonso and a title decider in the final race",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "independence_group": "motorsport-magazine",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2012-racefans-review",
+      "source_url": "https://www.racefans.net/2012/12/31/complete-f1-fanatic-2012-season-review/",
+      "title": "The complete F1 Fanatic 2012 season review",
+      "publisher": "RaceFans",
+      "author": null,
+      "independence_group": "racefans",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2012-racefans-brazil",
+      "source_url": "https://www.racefans.net/2012/11/25/2012-brazilian-grand-prix-report/",
+      "title": "2012 Brazilian GP: Button wins, Vettel takes third title",
+      "publisher": "RaceFans",
+      "author": null,
+      "independence_group": "racefans",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2012-racefans-tech",
+      "source_url": "https://www.racefans.net/2012/01/27/2012-technical-preview/",
+      "title": "How the 2012 rules will influence F1 car design",
+      "publisher": "RaceFans",
+      "author": null,
+      "independence_group": "racefans",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "season-2012-v3-context",
+      "topic": "context",
+      "statement": "The 2012 season had 20 rounds. Sebastian Vettel and Red Bull were defending both titles, McLaren fielded Lewis Hamilton and Jenson Button, Ferrari relied on Fernando Alonso, and Kimi Räikkönen was back with Lotus, according to F1DB. RaceFans adds that Michael Schumacher retired at the end of the year after a three-year comeback with Mercedes and that Hamilton left McLaren after six years.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races 2012 count; seasons-driver-standings 2011; race results 2012 Lotus; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-review",
+          "locator": "Closing season notes: Schumacher's retirement, Hamilton leaving McLaren",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-rules",
+      "topic": "key_events",
+      "statement": "RaceFans' technical preview describes the 2012 rules: the final 10 cm of each exhaust had to be a round, thin-walled 75 mm pipe within a defined zone and angle range, which limited how far gases could be aimed at the rear wing or diffuser; engine mapping was restricted; and the maximum nose height near the front axle was cut from 625 mm to 550 mm, which produced the stepped noses. Motor Sport says Red Bull later got its Coanda-effect exhaust working well in the second half of the season.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "s2012-racefans-tech",
+          "locator": "Exhaust, engine mapping and nose height sections",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Red Bull section: Coanda-effect exhaust working in the second half",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-seven",
+      "topic": "key_events",
+      "statement": "F1DB shows seven different winners in the first seven rounds: Button, Alonso, Rosberg, Vettel, Maldonado, Webber and Hamilton. Motor Sport credits Pirelli's tyres with producing that spread and notes Pastor Maldonado's win in Spain for Williams, the team's last victory; RaceFans calls it the end of Williams' eight-year wait. Motor Sport also records criticism of the tyres' high degradation.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2012 rounds 1-7 winners; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Early races paragraph and closing remarks on tyre degradation",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-review",
+          "locator": "Spain note: Williams' eight-year wait",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-ferrari",
+      "topic": "key_events",
+      "statement": "Motor Sport says the Ferrari F2012 was not a strong car, so Alonso's campaign relied on his driving, with a two-part upgrade at the Spanish and Canadian rounds making it more competitive. F1DB records Alonso's wins in Malaysia, Valencia and Germany, where he also took pole, and RaceFans notes that his Canadian strategy gamble failed.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2012 Alonso wins and round 10 pole; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Ferrari section: car quality and upgrades",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-review",
+          "locator": "Canada note: failed strategy gamble",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-redbull",
+      "topic": "key_events",
+      "statement": "Vettel won four races in a row — Singapore, Japan, South Korea and India — which F1DB confirms for rounds 14 to 17 and Motor Sport ties to Red Bull's improved exhaust. Motor Sport adds that start crashes at Spa, which led to a ban for Romain Grosjean, and at Suzuka, where Alonso was eliminated, helped Vettel's cause.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2012 rounds 14-17 winners and round 15 Alonso; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Red Bull's surge and start-crash paragraphs",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-brazil",
+      "topic": "championships",
+      "statement": "RaceFans reports that in Brazil Vettel turned into Bruno Senna on the first lap, dropped to 22nd, and recovered in changing conditions with a damaged car; Alonso climbed to second behind race winner Button, but Vettel's sixth place was enough. F1DB records Button first, Alonso second, Vettel sixth and Hamilton retiring after a collision with Nico Hülkenberg, which RaceFans says ended his time at McLaren.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2012 round 20; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-brazil",
+          "locator": "Race report: first-lap collision, recovery, Hülkenberg and Hamilton",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Brazil finale paragraph",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-outcome",
+      "topic": "championships",
+      "statement": "Vettel won the title with 281 points to Alonso's 278, a three-point margin, with Räikkönen third on 207. Red Bull won the constructors' title with 460 points to Ferrari's 400. RaceFans calls it a third straight championship for both Vettel and Red Bull.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2010-2012; seasons-constructor-standings 2012 top 2; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-review",
+          "locator": "Title fight paragraph",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2012-v3-significance",
+      "topic": "significance",
+      "statement": "F1DB shows eight different drivers winning races in 2012. Motor Sport's author calls it the most thrilling, unpredictable and controversial season of the century so far and a season of heroic failure for Alonso, while saying Vettel was a worthy champion — an assessment, not a statistic. RaceFans names Alonso its Driver of the Year.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2012 distinct winners; see assertions/2012.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-motorsport",
+          "locator": "Significance paragraph",
+          "supports": true
+        },
+        {
+          "source_id": "s2012-racefans-review",
+          "locator": "Driver of the Year note",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "context",
+      "title": "Three champions and a new set of rules",
+      "claim_ids": [
+        "season-2012-v3-context",
+        "season-2012-v3-rules"
+      ]
+    },
+    {
+      "section_id": "opening",
+      "title": "Seven winners in seven races",
+      "claim_ids": [
+        "season-2012-v3-seven"
+      ]
+    },
+    {
+      "section_id": "middle",
+      "title": "Ferrari's gamble and Red Bull's comeback",
+      "claim_ids": [
+        "season-2012-v3-ferrari",
+        "season-2012-v3-redbull"
+      ]
+    },
+    {
+      "section_id": "finale",
+      "title": "Interlagos",
+      "claim_ids": [
+        "season-2012-v3-brazil"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Outcome and significance",
+      "claim_ids": [
+        "season-2012-v3-outcome",
+        "season-2012-v3-significance"
+      ]
+    }
+  ],
+  "gaps": [
+    "Motor Sport's fetched summary says Alonso won at Monaco; F1DB and RaceFans show Webber winning there. The Monaco claim is omitted and F1DB is followed for all winners.",
+    "The Spa start crash, Grosjean's ban and the Suzuka incident are as Motor Sport describes them; the FIA stewards' and race-director decisions were not read.",
+    "Pirelli's role is stated as Motor Sport's attribution; no tyre-supplier regulation or Pirelli document was consulted, and the effect of tyre degradation on results was not measured.",
+    "No source fetched discusses DRS, the wing-flex rules or the engine freeze for 2012, so no claim is made about them; RaceFans' preview found no 2012 rule change on wing flex.",
+    "All source pages were read through an automated fetch tool that returned summaries of the text; human passage-level review is pending. Publishers: Motor Sport Magazine and RaceFans (three RaceFans pages are one publisher)."
+  ],
+  "media": []
+}

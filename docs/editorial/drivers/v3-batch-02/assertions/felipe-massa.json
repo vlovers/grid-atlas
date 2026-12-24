@@ -1,0 +1,512 @@
+{
+  "assertions": [
+    {
+      "id": "felipe-massa-identity",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-birth-juniors"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "felipe-massa"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1981-04-25",
+          "São Paulo"
+        ]
+      ]
+    },
+    {
+      "id": "felipe-massa-totals",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "felipe-massa"
+      },
+      "select": [
+        "totalRaceEntries",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalChampionshipPoints",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          271,
+          269,
+          11,
+          16,
+          15,
+          41,
+          1167,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "felipe-massa-sauber-years",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-sauber"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "felipe-massa",
+        "constructorId": "sauber",
+        "year": [
+          2002,
+          2004,
+          2005
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 53
+    },
+    {
+      "id": "felipe-massa-no-2003",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-sauber"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "felipe-massa",
+        "year": 2003
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "felipe-massa-wins",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-ferrari-2006",
+        "felipe-massa-v3-ferrari-2007",
+        "felipe-massa-v3-2008-title-fight",
+        "felipe-massa-v3-alonso-years",
+        "felipe-massa-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "felipe-massa",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2006,
+          14,
+          "ferrari"
+        ],
+        [
+          2006,
+          18,
+          "ferrari"
+        ],
+        [
+          2007,
+          3,
+          "ferrari"
+        ],
+        [
+          2007,
+          4,
+          "ferrari"
+        ],
+        [
+          2007,
+          12,
+          "ferrari"
+        ],
+        [
+          2008,
+          3,
+          "ferrari"
+        ],
+        [
+          2008,
+          5,
+          "ferrari"
+        ],
+        [
+          2008,
+          8,
+          "ferrari"
+        ],
+        [
+          2008,
+          12,
+          "ferrari"
+        ],
+        [
+          2008,
+          13,
+          "ferrari"
+        ],
+        [
+          2008,
+          18,
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "felipe-massa-poles",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-ferrari-2006",
+        "felipe-massa-v3-2008-title-fight"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "felipe-massa",
+        "polePosition": true,
+        "year": [
+          2006,
+          2008
+        ],
+        "round": [
+          14,
+          18
+        ]
+      },
+      "select": [
+        "year",
+        "round"
+      ],
+      "expected": [
+        [
+          2006,
+          14
+        ],
+        [
+          2006,
+          18
+        ],
+        [
+          2008,
+          18
+        ]
+      ]
+    },
+    {
+      "id": "felipe-massa-races-2006-07",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-ferrari-2007"
+      ],
+      "table": "races",
+      "where": {
+        "year": 2007,
+        "round": [
+          3,
+          4
+        ]
+      },
+      "select": [
+        "round",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          3,
+          "bahrain"
+        ],
+        [
+          4,
+          "spain"
+        ]
+      ]
+    },
+    {
+      "id": "felipe-massa-standings",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-sauber",
+        "felipe-massa-v3-ferrari-2006",
+        "felipe-massa-v3-ferrari-2007",
+        "felipe-massa-v3-hungary-2009",
+        "felipe-massa-v3-alonso-years",
+        "felipe-massa-v3-williams"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "felipe-massa",
+        "year": [
+          2002,
+          2004,
+          2005,
+          2006,
+          2007,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2002,
+          13,
+          4
+        ],
+        [
+          2004,
+          12,
+          12
+        ],
+        [
+          2005,
+          13,
+          11
+        ],
+        [
+          2006,
+          3,
+          80
+        ],
+        [
+          2007,
+          4,
+          94
+        ],
+        [
+          2009,
+          11,
+          22
+        ],
+        [
+          2010,
+          6,
+          144
+        ],
+        [
+          2011,
+          6,
+          118
+        ],
+        [
+          2012,
+          7,
+          122
+        ],
+        [
+          2013,
+          8,
+          112
+        ],
+        [
+          2014,
+          7,
+          134
+        ],
+        [
+          2015,
+          6,
+          121
+        ],
+        [
+          2016,
+          11,
+          53
+        ],
+        [
+          2017,
+          11,
+          43
+        ]
+      ]
+    },
+    {
+      "id": "felipe-massa-2008-top2",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-2008-title-fight"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 2008,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          "lewis-hamilton",
+          1,
+          98
+        ],
+        [
+          "felipe-massa",
+          2,
+          97
+        ]
+      ]
+    },
+    {
+      "id": "felipe-massa-2009-entries",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-hungary-2009"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "felipe-massa",
+        "year": 2009
+      },
+      "select": "distinct_races",
+      "expected": 10
+    },
+    {
+      "id": "felipe-massa-2009-podium",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-hungary-2009"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "felipe-massa",
+        "year": 2009,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "round",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          9,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "felipe-massa-2010-entries",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-hungary-2009"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "felipe-massa",
+        "year": 2010
+      },
+      "select": "distinct_races",
+      "expected": 19
+    },
+    {
+      "id": "felipe-massa-germany-2010",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-alonso-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2010,
+        "round": 11,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "fernando-alonso",
+          1
+        ],
+        [
+          "felipe-massa",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "felipe-massa-williams-podiums",
+      "driver_id": "felipe-massa",
+      "claim_ids": [
+        "felipe-massa-v3-williams"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "felipe-massa",
+        "constructorId": "williams",
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "year",
+        "round",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          2014,
+          13,
+          3
+        ],
+        [
+          2014,
+          18,
+          3
+        ],
+        [
+          2014,
+          19,
+          2
+        ],
+        [
+          2015,
+          8,
+          3
+        ],
+        [
+          2015,
+          12,
+          3
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "driver_id": "juan-pablo-montoya",
+  "locale": "en",
+  "title": "Juan Pablo Montoya — seven-time Grand Prix winner",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "montoya-mclaren",
+      "source_url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/juan-pablo-montoya/",
+      "title": "Juan Pablo Montoya — McLaren heritage profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "montoya-f1",
+      "source_url": "https://www.formula1.com/en/latest/article/beyond-the-grid-legends-juan-pablo-montoyas-race-for-the-2003-championship.pg1Mnxbgseok3aMEoG56N",
+      "title": "Beyond the Grid Legends: Juan Pablo Montoya's race for the 2003 championship",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "montoya-autosport",
+      "source_url": "https://www.autosport.com/f1/news/montoya-succeeds-where-champions-failed-5063190/5063190/",
+      "title": "Montoya succeeds where champions failed",
+      "publisher": "Autosport",
+      "author": "Alan Baldwin",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    },
+    {
+      "source_id": "montoya-motorsportcom",
+      "source_url": "https://www.motorsport.com/f1/news/montoya-williams-monaco-win-2003/6523021/",
+      "title": "Montoya's Williams Monaco win, 2003",
+      "publisher": "Motorsport.com",
+      "author": "Pablo Elizalde",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportcom"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "juan-pablo-montoya-v3-path-cart",
+      "topic": "early_career",
+      "statement": "Juan Pablo Montoya was born on 20 September 1975. McLaren's profile says he won the 1998 Formula 3000 championship, moved to the United States in 1999 and won the CART title in his first season; it notes that only he and Nigel Mansell have won CART as rookies. Autosport's 2003 report adds that he won the Indianapolis 500 in 2000.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1975-09-20; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Introduction paragraph: 1998 F3000 title, 1999 CART title as a rookie",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-autosport",
+          "locator": "Montoya's reaction paragraph: 2000 Indianapolis 500 win",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-debut-monza",
+      "topic": "key_events",
+      "statement": "Montoya made his Formula 1 debut with Williams in 2001, entering all 17 rounds that year, and took his first Grand Prix win at Monza in September, from pole position. Motorsport.com notes that this first win came only days after the 11 September attacks. He finished sixth in the 2001 standings with 31 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2001 round 15 positionNumber=1 gridPositionNumber=1 constructorId=williams; williams 2001 17 races; seasons-driver-standings 2001 position 6 (31 points); exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Indy 500 and Williams section: 2001 debut, first win at Italian GP",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-motorsportcom",
+          "locator": "Win and context paragraph: maiden Italian GP victory days after 11 September",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-poles-2002",
+      "topic": "teams_seasons",
+      "statement": "In 2002 Montoya took seven pole positions for Williams, which Motorsport.com says he failed to turn into wins, and finished third in the championship with 50 points. McLaren's profile says he did not win again until 2003.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2002 gridPositionNumber=1 (7 races); seasons-driver-standings 2002 position 3 (50 points); no race wins in 2002; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-motorsportcom",
+          "locator": "Win and context paragraph: seven poles in 2002 without a win",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Indy 500 and Williams section: no win until 2003",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-monaco-2003",
+      "topic": "key_events",
+      "statement": "Montoya won the 2003 Monaco Grand Prix from third on the grid, his second Grand Prix victory and the first Williams win at Monaco in 20 years, with Kimi Raikkonen second. Autosport's report says he beat Raikkonen and Michael Schumacher was third and that the team had gone 22 races without a victory; McLaren's profile adds a second win that year at the German Grand Prix.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2003 round 7 (Monaco) and round 12 (Germany) positionNumber=1 constructorId=williams; round 7 gridPositionNumber=3; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-autosport",
+          "locator": "Opening and context paragraphs: Monaco 2003, 20-year Williams wait, 22-race drought, Raikkonen second",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-motorsportcom",
+          "locator": "Win and Williams drought paragraphs: second career win, 20 years without a Monaco win",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Indy 500 and Williams section: 2003 Monaco and German wins",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-title-2003",
+      "topic": "championships",
+      "statement": "Formula 1's podcast page says Montoya went into the final two races of 2003 three points behind leader Michael Schumacher in a three-way fight that included Kimi Raikkonen, and describes a collision with Rubens Barrichello that ended his title hopes. He finished third in the standings with 82 points, behind Schumacher (93) and Raikkonen (91).",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2003 positions 1-3 (Schumacher 93, Raikkonen 91, Montoya 82); exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-f1",
+          "locator": "2003 title fight and season's ending paragraphs: three points behind, three-way fight, Barrichello collision",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-williams-exit",
+      "topic": "teams_seasons",
+      "statement": "Montoya ended his Williams career with a win in the 2004 Brazilian Grand Prix, having already committed to McLaren for 2005. F1DB records him fifth in the 2004 standings with 58 points. Williams-era wins by F1DB total five: Italy 2001, Monaco and Germany 2003 and Brazil 2004, in addition to the 2001 Monza victory already noted.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2004 round 18 positionNumber=1 constructorId=williams gridPositionNumber=2; seasons-driver-standings 2004 position 5 (58 points); williams wins 2001-2004; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Indy 500 and Williams section: ended Williams spell with 2004 Brazilian GP win before joining McLaren",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-autosport",
+          "locator": "Context paragraphs: Williams-era wins listed alongside Monaco",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-mclaren-2005",
+      "topic": "key_events",
+      "statement": "At McLaren in 2005, alongside Kimi Raikkonen, Montoya won the British, Italian and Brazilian Grands Prix and finished fourth in the championship with 60 points, according to F1DB and McLaren's profile.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2005 positionNumber=1 rounds 11, 15, 17 constructorId=mclaren; seasons-driver-standings 2005 position 4 (60 points); mclaren 2005 17 races; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "McLaren 2005-2006 section: team-mate Raikkonen, British, Italian and Brazilian wins",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-leaves-f1",
+      "topic": "key_events",
+      "statement": "Montoya's 2006 form fell away: F1DB shows ten McLaren races and eighth place with 26 points. McLaren's profile says he preferred life and racing in the United States and left Formula 1 for NASCAR after the 2006 United States Grand Prix at Indianapolis. He later returned to McLaren in IndyCar with Arrow McLaren in 2021 and 2022.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: mclaren 2006 (10 races); seasons-driver-standings 2006 position 8 (26 points); exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "McLaren 2006 and Arrow McLaren sections: form drop, NASCAR move after Indianapolis, 2021-2022 return",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-legacy",
+      "topic": "significance",
+      "statement": "McLaren's profile calls Montoya one of its most exciting recent drivers who never fully realised his potential. Autosport describes his Monaco 2003 drive as near-flawless, and Motorsport.com says he stayed calm under pressure there. The pinned F1DB record gives him 94 starts, 7 wins, 13 pole positions, 12 fastest laps and 30 podiums, with no world championship.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=94, totalRaceWins=7, totalPolePositions=13, totalFastestLaps=12, totalPodiums=30, totalChampionshipWins=0; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Introduction paragraph: exciting but never fully realised potential",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-autosport",
+          "locator": "Driving style and race craft paragraph: near-flawless Monaco drive",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-motorsportcom",
+          "locator": "Race unfolding paragraph: calm under pressure",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "From CART to Formula 1",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-path-cart"
+      ]
+    },
+    {
+      "section_id": "williams",
+      "title": "Williams, 2001-04",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-debut-monza",
+        "juan-pablo-montoya-v3-poles-2002",
+        "juan-pablo-montoya-v3-monaco-2003",
+        "juan-pablo-montoya-v3-williams-exit"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "The 2003 title fight",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-title-2003"
+      ]
+    },
+    {
+      "section_id": "mclaren",
+      "title": "McLaren and departure",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-mclaren-2005",
+        "juan-pablo-montoya-v3-leaves-f1"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Legacy",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-legacy"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "McLaren's profile gives 95 Grands Prix; the pinned F1DB record gives 94 starts, so the F1DB figure is used. McLaren's page also places the Indianapolis 500 win alongside his 2001 debut without a year; Autosport's 2000 date is used.",
+    "The Formula 1 page is a podcast announcement (not an article); it names the 2003 collision with Barrichello and the 2004 Imola incident with Schumacher without detail, so neither incident is described further. Williams-era relations with team management, mentioned by other sources, are not asserted.",
+    "Not sourced and omitted: Montoya's early life beyond his birthdate, his rivalry with Ralf Schumacher and his driving style beyond the Monaco assessments.",
+    "Related entities for the reader to link: drivers Michael Schumacher, Ralf Schumacher, Kimi Raikkonen and Rubens Barrichello; teams Williams and McLaren; the 2003 season and the 2003 Monaco Grand Prix."
+  ],
+  "media": []
+}

@@ -1,0 +1,446 @@
+{
+  "assertions": [
+    {
+      "id": "riccardo-patrese-identity",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-early-shadow-arrows"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "riccardo-patrese"
+      },
+      "select": [
+        "dateOfBirth"
+      ],
+      "expected": [
+        [
+          "1954-04-17"
+        ]
+      ]
+    },
+    {
+      "id": "riccardo-patrese-totals",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-career-totals",
+        "riccardo-patrese-v3-benetton-end"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "riccardo-patrese"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          256,
+          6,
+          8,
+          13,
+          37,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "riccardo-patrese-wins",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-brabham-monaco",
+        "riccardo-patrese-v3-brabham-alfa",
+        "riccardo-patrese-v3-williams-1988-91",
+        "riccardo-patrese-v3-1992-second",
+        "riccardo-patrese-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1982,
+          6,
+          "brabham"
+        ],
+        [
+          1983,
+          15,
+          "brabham"
+        ],
+        [
+          1990,
+          3,
+          "williams"
+        ],
+        [
+          1991,
+          6,
+          "williams"
+        ],
+        [
+          1991,
+          13,
+          "williams"
+        ],
+        [
+          1992,
+          15,
+          "williams"
+        ]
+      ]
+    },
+    {
+      "id": "riccardo-patrese-grids",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-brabham-monaco",
+        "riccardo-patrese-v3-brabham-alfa"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "positionNumber": 1,
+        "year": [
+          1982,
+          1983
+        ]
+      },
+      "select": [
+        "year",
+        "round",
+        "gridPositionNumber"
+      ],
+      "expected": [
+        [
+          1982,
+          6,
+          2
+        ],
+        [
+          1983,
+          15,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "riccardo-patrese-standings",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-monza-1978",
+        "riccardo-patrese-v3-brabham-monaco",
+        "riccardo-patrese-v3-brabham-alfa",
+        "riccardo-patrese-v3-williams-1988-91",
+        "riccardo-patrese-v3-benetton-end"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "year": [
+          1978,
+          1982,
+          1983,
+          1989,
+          1990,
+          1991,
+          1993
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1978,
+          12,
+          11
+        ],
+        [
+          1982,
+          10,
+          21
+        ],
+        [
+          1983,
+          9,
+          13
+        ],
+        [
+          1989,
+          3,
+          40
+        ],
+        [
+          1990,
+          7,
+          23
+        ],
+        [
+          1991,
+          3,
+          53
+        ],
+        [
+          1993,
+          5,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "riccardo-patrese-1992-top2",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-1992-second"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1992,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          "nigel-mansell",
+          1,
+          108
+        ],
+        [
+          "riccardo-patrese",
+          2,
+          56
+        ]
+      ]
+    },
+    {
+      "id": "riccardo-patrese-1991-poles",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-williams-1988-91"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "year": 1991,
+        "gridPositionNumber": 1
+      },
+      "select": "distinct_races",
+      "expected": 4
+    },
+    {
+      "id": "riccardo-patrese-shadow-1977",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-early-shadow-arrows"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "constructorId": "shadow",
+        "year": [
+          1977
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 9
+    },
+    {
+      "id": "riccardo-patrese-arrows-1978",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-early-shadow-arrows",
+        "riccardo-patrese-v3-monza-1978"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "constructorId": "arrows",
+        "year": [
+          1978
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 14
+    },
+    {
+      "id": "riccardo-patrese-arrows-1979",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-early-shadow-arrows"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "constructorId": "arrows",
+        "year": [
+          1979
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 15
+    },
+    {
+      "id": "riccardo-patrese-arrows-1980",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-early-shadow-arrows"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "constructorId": "arrows",
+        "year": [
+          1980
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 14
+    },
+    {
+      "id": "riccardo-patrese-arrows-1981",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-early-shadow-arrows"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "constructorId": "arrows",
+        "year": [
+          1981
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 15
+    },
+    {
+      "id": "riccardo-patrese-alfa-1984-85",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-brabham-alfa"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "constructorId": "alfa-romeo",
+        "year": [
+          1984,
+          1985
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 32
+    },
+    {
+      "id": "riccardo-patrese-brabham-1986",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-brabham-alfa"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "constructorId": "brabham",
+        "year": [
+          1986
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 16
+    },
+    {
+      "id": "riccardo-patrese-brabham-1987",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-brabham-alfa"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "constructorId": "brabham",
+        "year": [
+          1987
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 15
+    },
+    {
+      "id": "riccardo-patrese-williams-1987",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-brabham-alfa"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "constructorId": "williams",
+        "year": [
+          1987
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 1
+    },
+    {
+      "id": "riccardo-patrese-williams-1988-92",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-williams-1988-91"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "constructorId": "williams",
+        "year": [
+          1988,
+          1989,
+          1990,
+          1991,
+          1992
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 80
+    },
+    {
+      "id": "riccardo-patrese-benetton-1993",
+      "driver_id": "riccardo-patrese",
+      "claim_ids": [
+        "riccardo-patrese-v3-benetton-end"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "riccardo-patrese",
+        "constructorId": "benetton",
+        "year": [
+          1993
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 16
+    }
+  ]
+}

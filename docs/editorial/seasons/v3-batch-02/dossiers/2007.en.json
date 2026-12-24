@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "season_year": 2007,
+  "locale": "en",
+  "title": "2007 — Three drivers, one point: Räikkönen's title and the McLaren civil war",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "s2007-motorsport",
+      "source_url": "https://motorsportmagazine.com/archive/article/january-2025/62/2007-f1-season-three-way-title-fight-that-announced-the-arrival-of-lewis-hamilton",
+      "title": "2007 F1 season: three-way title fight that announced the arrival of Lewis Hamilton",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "independence_group": "motorsport-magazine",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2007-autosport",
+      "source_url": "https://www.autosport.com/motorsport/feature/1333/the-2007-racebyrace-review",
+      "title": "The 2007 Race-by-Race Review",
+      "publisher": "Autosport",
+      "author": null,
+      "independence_group": "autosport",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    },
+    {
+      "source_id": "s2007-aljazeera",
+      "source_url": "https://www.aljazeera.com/sports/2007/10/22/raikkonen-on-top-of-the-world",
+      "title": "Raikkonen on top of the world",
+      "publisher": "Al Jazeera",
+      "author": null,
+      "independence_group": "aljazeera",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "season-2007-v3-context",
+      "topic": "context",
+      "statement": "In 2007 Lewis Hamilton made his Formula 1 debut for McLaren alongside Fernando Alonso, who had won the 2006 drivers' title according to F1DB; Ferrari fielded Kimi Räikkönen and Felipe Massa. The season ran for 17 rounds from Melbourne to Interlagos. Autosport and Motor Sport both frame the year as a three-way fight between Räikkönen, Hamilton and Alonso.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races 2007 rounds 1-17; seasons-driver-standings 2006; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Overall-shape passage: three drivers close at the finale",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-motorsport",
+          "locator": "Championship-outcome passage: three-way fight between Hamilton, Alonso and Räikkönen",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-opening",
+      "topic": "key_events",
+      "statement": "Räikkönen won the opening round in Australia from pole, with Hamilton third on debut, and Alonso won in Malaysia. Autosport records that Hamilton became the first driver to reach the podium in each of his first three Grands Prix. Hamilton then won in Canada and the United States, which F1DB confirms as rounds 6 and 7.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2007 rounds 1, 2, 6, 7 winners; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Round-by-round notes for Australia, Malaysia, Bahrain, Canada and the USA",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-ferrari-return",
+      "topic": "key_events",
+      "statement": "Räikkönen won in France and Britain in July, which Autosport describes as returning him to title contention. Alonso won the wet European Grand Prix at the Nürburgring, where Hamilton finished ninth after tyre gambles, according to the same review.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2007 rounds 8-10 winners; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Notes for France, Britain and Europe",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-hungary",
+      "topic": "key_events",
+      "statement": "Hungary in August was a low point inside McLaren: Motor Sport describes the two drivers fighting each other in a complicated qualifying procedure and a chaotic press conference afterwards. Autosport adds that Hamilton won the race but McLaren lost constructors' points over the qualifying dispute.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2007 round 11 winner; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-motorsport",
+          "locator": "Hungarian Grand Prix weekend passage",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Hungary note: lost constructors' points after the qualifying dispute",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-spygate",
+      "topic": "key_events",
+      "statement": "Motor Sport reports that at the British Grand Prix it emerged that 780 pages of confidential Ferrari technical documents had passed to McLaren, and that in September the FIA fined McLaren £49.2m and removed its points from the constructors' standings. Autosport says a later hearing found McLaren guilty after an initial decision without penalty was challenged. F1DB lists Ferrari first in the 2007 constructors' standings with 204 points and records McLaren as excluded (EX) with no points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-constructor-standings 2007: ferrari position 1, 204 points; mclaren positionText EX, 0 points; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-motorsport",
+          "locator": "Spygate passage: 780 pages, £49.2m fine, constructors' points removed",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Off-track issues: initial no-penalty decision, appeal, later guilty finding",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-late-season",
+      "topic": "key_events",
+      "statement": "Hamilton won in torrential rain at Fuji while Alonso crashed, which Autosport says put Hamilton 12 points ahead of his team-mate. Räikkönen then won in China, where Hamilton retired from a race for the first time after leaving the track at the pit-lane entry on worn tyres; Motor Sport also records Alonso's anger after qualifying half a second slower than Hamilton.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2007 rounds 15-16 winners; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Japan and China notes",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-motorsport",
+          "locator": "Chinese Grand Prix passage",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-brazil",
+      "topic": "championships",
+      "statement": "Al Jazeera reports that Hamilton arrived at Interlagos four points ahead of Alonso and seven ahead of Räikkönen. He ran wide on the first lap, then suffered a gearbox problem, and finished seventh; Räikkönen passed Massa during the second pit stops to win, and Alonso was third. F1DB records Räikkönen's win, Alonso third and Hamilton seventh, and Räikkönen champion with 110 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2007 round 17; seasons-driver-standings 2007; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-aljazeera",
+          "locator": "Pre-race standings, Hamilton's first-lap error and gearbox problem, Räikkönen's win",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Brazil note: Hamilton seventh, Räikkönen wins",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-margin",
+      "topic": "championships",
+      "statement": "Räikkönen won the championship with 110 points to 109 for each of Hamilton and Alonso, after being 17 points behind with two races left, according to Autosport. Al Jazeera explains that Hamilton took second place on countback because he had one more runner-up finish; F1DB lists Hamilton second and Alonso third.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2007 positions 1-3; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Overall-shape passage: 17 points behind with two races left; 110 v 109",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-aljazeera",
+          "locator": "Final-standings passage and countback explanation",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "season-2007-v3-significance",
+      "topic": "significance",
+      "statement": "The result gave Ferrari both titles, and Autosport argues that Hamilton, who led the standings for much of the year, was undone by inexperience in the final races — an editorial judgement, not a statistic. Motor Sport frames the season as the one that announced Hamilton's arrival.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-constructor-standings 2007 ferrari; seasons-driver-standings 2007; see assertions/2007.json",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-aljazeera",
+          "locator": "Ferrari's double paragraph",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-autosport",
+          "locator": "Hamilton-as-rookie passage",
+          "supports": true
+        },
+        {
+          "source_id": "s2007-motorsport",
+          "locator": "Article framing: arrival of Lewis Hamilton",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "context",
+      "title": "A crowded front row of talent",
+      "claim_ids": [
+        "season-2007-v3-context"
+      ]
+    },
+    {
+      "section_id": "fight",
+      "title": "How the championship swung",
+      "claim_ids": [
+        "season-2007-v3-opening",
+        "season-2007-v3-ferrari-return"
+      ]
+    },
+    {
+      "section_id": "scandal",
+      "title": "Spygate and the McLaren rift",
+      "claim_ids": [
+        "season-2007-v3-hungary",
+        "season-2007-v3-spygate"
+      ]
+    },
+    {
+      "section_id": "finale",
+      "title": "Interlagos and the one-point margin",
+      "claim_ids": [
+        "season-2007-v3-late-season",
+        "season-2007-v3-brazil"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Outcome and significance",
+      "claim_ids": [
+        "season-2007-v3-margin",
+        "season-2007-v3-significance"
+      ]
+    }
+  ],
+  "gaps": [
+    "No technical or regulatory-change claim is made for 2007: none of the fetched pages covered the Bridgestone single-supplier tyre rule, the engine freeze or electronics rules. Add a sourced technical section before publication.",
+    "Spygate is summarised from Motor Sport and Autosport only; the FIA World Motor Sport Council decisions, the appeal and the precise points/fine breakdown were not read in primary form. Reports differ on how McLaren's points losses were itemised, so only the fine and the constructors' exclusion are stated.",
+    "Autosport also mentions unproven fuel-temperature concerns about Williams and BMW after Brazil and a McLaren appeal; they are omitted here pending primary FIA documents.",
+    "The Ferrari official history page for 2007 returned no usable text and was not used.",
+    "All source pages were read through an automated fetch tool that returned summaries of the text; human passage-level review is pending."
+  ],
+  "media": []
+}

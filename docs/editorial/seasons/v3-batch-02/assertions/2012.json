@@ -1,0 +1,397 @@
+{
+  "assertions": [
+    {
+      "id": "2012-calendar",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-context"
+      ],
+      "table": "races",
+      "where": {
+        "year": 2012
+      },
+      "select": "count",
+      "expected": 20
+    },
+    {
+      "id": "2012-previous-champions",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-context",
+        "season-2012-v3-outcome"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": [
+          2010,
+          2011,
+          2012
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "driverId"
+      ],
+      "expected": [
+        [
+          2010,
+          "sebastian-vettel"
+        ],
+        [
+          2011,
+          "sebastian-vettel"
+        ],
+        [
+          2012,
+          "sebastian-vettel"
+        ]
+      ]
+    },
+    {
+      "id": "2012-lotus-raikkonen",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-context"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2012,
+        "round": 18,
+        "positionNumber": 1
+      },
+      "select": [
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "kimi-raikkonen",
+          "lotus-f1"
+        ]
+      ]
+    },
+    {
+      "id": "2012-first-seven-winners",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-seven"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2012,
+        "round": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "jenson-button",
+          "mclaren"
+        ],
+        [
+          2,
+          "fernando-alonso",
+          "ferrari"
+        ],
+        [
+          3,
+          "nico-rosberg",
+          "mercedes"
+        ],
+        [
+          4,
+          "sebastian-vettel",
+          "red-bull"
+        ],
+        [
+          5,
+          "pastor-maldonado",
+          "williams"
+        ],
+        [
+          6,
+          "mark-webber",
+          "red-bull"
+        ],
+        [
+          7,
+          "lewis-hamilton",
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "2012-alonso-wins",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-ferrari"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2012,
+        "driverId": "fernando-alonso",
+        "positionNumber": 1
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          10
+        ],
+        [
+          2
+        ],
+        [
+          8
+        ]
+      ]
+    },
+    {
+      "id": "2012-germany-pole",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-ferrari"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2012,
+        "round": 10,
+        "polePosition": true
+      },
+      "select": [
+        "driverId"
+      ],
+      "expected": [
+        [
+          "fernando-alonso"
+        ]
+      ]
+    },
+    {
+      "id": "2012-vettel-run",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-redbull"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2012,
+        "round": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "driverId"
+      ],
+      "expected": [
+        [
+          14,
+          "sebastian-vettel"
+        ],
+        [
+          15,
+          "sebastian-vettel"
+        ],
+        [
+          16,
+          "sebastian-vettel"
+        ],
+        [
+          17,
+          "sebastian-vettel"
+        ]
+      ]
+    },
+    {
+      "id": "2012-japan-alonso",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-redbull"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2012,
+        "round": 15,
+        "driverId": "fernando-alonso"
+      },
+      "select": [
+        "positionText"
+      ],
+      "expected": [
+        [
+          "DNF"
+        ]
+      ]
+    },
+    {
+      "id": "2012-brazil-results",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-brazil"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2012,
+        "round": 20,
+        "driverId": [
+          "jenson-button",
+          "fernando-alonso",
+          "sebastian-vettel",
+          "lewis-hamilton"
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionText"
+      ],
+      "expected": [
+        [
+          "fernando-alonso",
+          "2"
+        ],
+        [
+          "jenson-button",
+          "1"
+        ],
+        [
+          "lewis-hamilton",
+          "DNF"
+        ],
+        [
+          "sebastian-vettel",
+          "6"
+        ]
+      ]
+    },
+    {
+      "id": "2012-drivers-top3",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-outcome"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 2012,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "sebastian-vettel",
+          281
+        ],
+        [
+          2,
+          "fernando-alonso",
+          278
+        ],
+        [
+          3,
+          "kimi-raikkonen",
+          207
+        ]
+      ]
+    },
+    {
+      "id": "2012-constructors-top2",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-outcome"
+      ],
+      "table": "seasons-constructor-standings",
+      "where": {
+        "year": 2012,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "constructorId",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          "red-bull",
+          460
+        ],
+        [
+          2,
+          "ferrari",
+          400
+        ]
+      ]
+    },
+    {
+      "id": "2012-hamilton-mclaren",
+      "driver_id": "season-2012",
+      "claim_ids": [
+        "season-2012-v3-context"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2012,
+        "round": 1,
+        "driverId": [
+          "lewis-hamilton",
+          "jenson-button",
+          "fernando-alonso",
+          "michael-schumacher"
+        ]
+      },
+      "select": [
+        "driverId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "fernando-alonso",
+          "ferrari"
+        ],
+        [
+          "jenson-button",
+          "mclaren"
+        ],
+        [
+          "lewis-hamilton",
+          "mclaren"
+        ],
+        [
+          "michael-schumacher",
+          "mercedes"
+        ]
+      ]
+    }
+  ]
+}
