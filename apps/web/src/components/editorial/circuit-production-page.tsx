@@ -37,6 +37,8 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
     getData<CircuitLayout>(`/api/circuits/${id}/layouts`),
     getData<CircuitTechnicalEvent>(`/api/circuits/${id}/technical-history`),
   ]);
+  const recordReleases = [...new Set(technicalEvents.map(event => event.release_tag))].sort().join(', ');
+  const provisional2026 = technicalEvents.some(event => event.season_year === 2026 && event.release_tag !== 'v2026.23.0');
   const reviewed = process.env.CIRCUIT_EDITORIAL_UI_ENABLED === '1'
     ? await getOptionalPublishedCircuitArticle(id, lang) : null;
   const publishedArticle = reviewed?.status === 'available' ? reviewed.value : null;
@@ -130,7 +132,7 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
     </section>
     <section id="circuit-sources" tabIndex={-1} aria-labelledby="circuit-sources-title" className={styles.sourceNote}>
       <h2 id="circuit-sources-title">{uk ? 'Звідки починається розповідь' : 'Where the story starts'}</h2>
-      <p>{uk ? 'Ідентичності, результати та параметри гонок — із закріпленого випуску F1DB v2026.17.0. Вони не підтверджують причини подій, назви поворотів або точну геометрію. Спільні автомобілі можуть мати кількох переможців; відсутній запис не доводить, що гонки не було. Дані за 2026 рік попередні.' : 'Identities, results and race measurements follow the pinned F1DB release v2026.17.0. They do not establish causes, corner names or exact geometry. Shared drives may have several winning drivers; a missing record does not prove that a race never happened. The 2026 records remain provisional.'}</p>
+      <p data-testid="circuit-source-release">{uk ? `Параметри гонок — із випусків F1DB: ${recordReleases || 'версію не надано'}. Вони не підтверджують причини подій, назви поворотів або точну геометрію. Спільні автомобілі можуть мати кількох переможців; відсутній запис не доводить, що гонки не було.` : `Race measurements follow imported F1DB releases: ${recordReleases || 'version unavailable'}. They do not establish causes, corner names or exact geometry. Shared drives may have several winning drivers; a missing record does not prove that a race never happened.`}{provisional2026 && (uk ? ' Дані за 2026 рік попередні.' : ' The 2026 records remain provisional.')}</p>
       <p>{uk ? 'Схеми й фотографії потребують окремої перевірки прав; наявність файлу або ліцензійної позначки не є таким схваленням. Джерела редакційних тверджень наведено біля самих тверджень, коли статтю опубліковано.' : 'Diagrams and photographs require individual rights approval; an available file or a license label does not grant that approval. Published editorial claims carry their own source links alongside the text.'}</p>
       <Link href="/sources">{t('sourcesTitle')} ↗</Link>
     </section>

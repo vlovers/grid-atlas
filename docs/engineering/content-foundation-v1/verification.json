@@ -1,0 +1,44 @@
+{
+  "foundation_input": "5237d2d886fed74c0590d9556b194ebe90c900d3",
+  "content_input": "28f86ce53630b8128c3d3920c24adb64d6db698a",
+  "merge": "b5ec5a86de8e67bd7cba26c741a04ecdc4662149",
+  "scope": "Targeted integration only; existing full foundation regressions reused",
+  "results": {
+    "frozen_install": "PASS",
+    "check": "PASS",
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "production_build": "PASS",
+    "targeted_unit": {
+      "passed": 25,
+      "failed": 0
+    },
+    "candidate_browser": {
+      "passed": 10,
+      "failed": 0,
+      "seconds": 15.6,
+      "dossier_route_responses": 312
+    },
+    "additional_search_smoke": {
+      "passed": 2,
+      "failed": 0
+    },
+    "atomic_upgrade": "PASS: .17 to .23 in content_foundation_v1",
+    "protected_files": 782,
+    "dossiers": 78,
+    "valid_existing_editions": 78,
+    "current_bound_verdicts": 1519,
+    "historical_unbound_verdicts_retained": 2,
+    "human_review_notes_retained": 74
+  },
+  "editorial_mutations": 0,
+  "main_merge": false,
+  "production_deploy": false,
+  "independent_review": "One existing reviewer; no blocking findings; fail-closed edition-count suggestion applied",
+  "known_release_check": {
+    "eligible": 40,
+    "unresolved": 38,
+    "edition_mismatches": 0,
+    "source_cache": "not copied or fetched; existing editorial constraint retained"
+  }
+}

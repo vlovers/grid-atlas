@@ -1,3 +1,4 @@
+import { seasonIsProvisional } from '@/lib/season-status';
 import { ChampionshipTable, type ChampionshipRow } from '@/components/championship-table';
 import { EditorialHero, EditorialTabs, SourceAttribution } from '@/components/editorial/primitives';
 import { SeasonStories } from '@/components/editorial/season-stories';
@@ -40,7 +41,7 @@ export default async function SeasonPage({ params }: { params: Promise<{ year: s
   const raceCalendar = [...races].sort((a,b) => a.round-b.round);
   const a = archiveCopy[locale];
   const uk = locale === 'uk';
-  const provisional = Number(year) >= 2026 || driverStandings.some(row => row.classification_status === 'provisional');
+  const provisional = seasonIsProvisional(Number(year), [...driverStandings, ...constructorStandings]);
   const leaders = driverStandings.slice(0, 3);
   return <section className={`page ${archiveStyles.page} ${styles.season}`} data-testid="season-dossier">
     <EditorialHero title={t('seasonTitle', { year })} eyebrow={storyCopy[locale].seasonHeader} lead={t('seasonLead')}
