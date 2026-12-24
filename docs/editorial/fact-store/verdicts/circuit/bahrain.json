@@ -74,13 +74,6 @@
    "checker": "checker-h",
    "checked_on": "2026-12-24"
   },
-  "d6df6cb8d560b4e9": {
-   "en": "The circuit is a test of braking and traction.",
-   "verdict": "partial",
-   "note": "No source calls the circuit as a whole a test of braking and traction; Honda says the layout is stop-and-go and that braking and traction on the exit are crucial in one sector",
-   "checker": "checker-h",
-   "checked_on": "2026-12-24"
-  },
   "64d66f35a91721b4": {
    "en": "Its four straights are linked mainly by slow corners, and the heavy stops for Turn 1 and Turn 4 are the main overtaking places.",
    "verdict": "supported",
@@ -138,13 +131,6 @@
     "length": 399,
     "sha256": "1c3033b1a219703d216ccaa4191fa04821c81d95f794b8dcfa2c7c950de3bf3b"
    },
-   "checker": "checker-h",
-   "checked_on": "2026-12-24"
-  },
-  "a94100e0e41c37de": {
-   "en": "On the opening lap of the Bahrain Grand Prix on 29 November 2020, Romain Grosjean's Haas touched Daniil Kvyat's AlphaTauri on the exit of Turn 3.",
-   "verdict": "partial",
-   "note": "The cited FIA article does not name the teams (Haas, AlphaTauri); it supports the date-less collision of Grosjean's right rear and Kvyat's front left wheel on the exit of Turn 3 on the opening lap human_review",
    "checker": "checker-h",
    "checked_on": "2026-12-24"
   },
@@ -535,6 +521,31 @@
     "sha256": "11cc320db1b7685af2a675f5a928a74e7bc598562f449d56aaf13b700a90946d"
    },
    "checker": "checker-h",
+   "checked_on": "2026-12-24"
+  },
+  "d98d0b84ec9f6dc7": {
+   "en": "The circuit has a stop-and-go layout.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://global.honda/en/F1/circuit/bahrain-international-circuit/",
+    "offset": 4320,
+    "length": 83,
+    "sha256": "e2ffd747815c6db44a42bacd2679bfbe532894f6e0d52d4a6a5c3e3d62b9e410"
+   },
+   "checker": "checker-k",
+   "checked_on": "2026-12-24"
+  },
+  "b19f9e75c56f6541": {
+   "en": "On the opening lap of the 2020 Bahrain Grand Prix, Romain Grosjean's car touched Daniil Kvyat's on the exit of Turn 3.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+    "offset": 9438,
+    "length": 527,
+    "sha256": "b87c1caa403ce616c1bcc239ca6f7ad155904d64a5e57ee2237bc57877b1500b"
+   },
+   "note": "human_review",
+   "checker": "checker-k",
    "checked_on": "2026-12-24"
   }
  }

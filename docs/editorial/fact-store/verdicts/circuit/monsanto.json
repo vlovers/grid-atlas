@@ -74,13 +74,6 @@
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
-  "24e4ae1a55bbde15": {
-   "en": "The bumps, cambers and tightening curves suited the small, nimble Coopers.",
-   "verdict": "partial",
-   "note": "That bumps, cambers and tightening curves suited the Coopers is not stated: the source describes those features in the circuit description, and separately says the Cooper-Walker proved well suited to the circuit and the Coopers were more flickable than the Ferraris.",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
   "163d747a955bd835": {
    "en": "Their drivers could flick them from lock to lock, while the Ferraris felt jumpy and discouraged any sliding, and Coopers held the first four places in the opening laps.",
    "verdict": "supported",
@@ -248,6 +241,18 @@
     "sha256": "cbad9492ab7cc02418f85f7aed132436651d0213c53f02008cbe53dc7d1a381b"
    },
    "checker": "checker-d",
+   "checked_on": "2026-12-24"
+  },
+  "c142b0a30700596c": {
+   "en": "The circuit had bumps, cambers and tightening curves, and the Coopers were more flickable there than the Ferraris.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/october-1959/28/viii-grand-prix-of-portugal-moss-and-cooper-walker/",
+    "offset": 5124,
+    "length": 427,
+    "sha256": "e0b8145acc5cee8fb57474957c7098edde4b8bbf1098b42576c1da6324bdb1c1"
+   },
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

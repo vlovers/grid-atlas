@@ -257,19 +257,6 @@
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
-  "d89d8472e3248ca4": {
-   "en": "He sat in the flames for 23.51 seconds before the rescue crews put them out, and he escaped with broken bones and burns.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
-    "offset": 1158,
-    "length": 59,
-    "sha256": "cb4ad968508e419926a99a51db539e91ff6eea6abd0d5fd62fec6bde7284f847"
-   },
-   "note": "UK: \"врятувався з переломами та опіками\" звучить неприродно; краще \"і вижив, відбувшись переломами та опіками\".; human_review",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
   "362c58a77c19a41f": {
    "en": "The restart then broke the McLaren partnership.",
    "verdict": "supported",
@@ -316,13 +303,6 @@
     "sha256": "f89ccea8eb5106c9527e6e6b9c70d61bb7a8642cf24a4b1dfa02af55361e7e71"
    },
    "note": "human_review",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
-  "feeab3159974d3e5": {
-   "en": "The first warning was a crash into a catch-fence that left Rubens Barrichello unconscious.",
-   "verdict": "partial",
-   "note": "\"The first warning\" (order) is not stated: sources only say the weekend saw Barrichello's impact into a catch-fence that left him unconscious, and mention it beside Ratzenberger's accident without ordering it as the first. human_review",
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
@@ -449,13 +429,6 @@
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
-  "5155c89d8ec73b88": {
-   "en": "The circuit was modernised in 2008 with new pit garages, and the old Variante Bassa before the pit straight disappeared.",
-   "verdict": "partial",
-   "note": "New pit garages are not dated to 2008: the database says the circuit was modernised in 2008 (Variante Bassa bypassed, pitlane lengthened); the sources mentioning new or rebuilt garages give no year.",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
   "3246e7288abc3002": {
    "en": "A return still looked a forlorn hope until the pandemic of 2020 sent the promoter looking for replacement venues, and Imola was given a race weekend compressed into two days.",
    "verdict": "supported",
@@ -480,19 +453,6 @@
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
-  "0d60a1255cfc8c9b": {
-   "en": "Kimi Räikkönen took pole and led until his driveshaft broke, which handed Alonso the race.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2005-san-marino-grand-prix-alonso-and-schumachers-epic-showdown",
-    "offset": 1703,
-    "length": 532,
-    "sha256": "15a2a4e147f68c4d817f5e592c1a20e7cc48695bfd6f6b3330880968346f916d"
-   },
-   "note": "UK: \"що віддало гонку Алонсо\" - незграбна калька; краще \"і перемога дісталася Алонсо\".",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
   "b88b925071017e31": {
    "en": "Michael Schumacher had started far back after a mistake in qualifying, but his Bridgestone tyres liked the cool weather and he lapped far faster than anyone else in the middle of the race.",
    "verdict": "supported",
@@ -502,13 +462,6 @@
     "length": 80,
     "sha256": "040574a5729fd63095621280008fd3b112112852c4e624111bf8b657d49155fd"
    },
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
-  "c6d881fe54873a63": {
-   "en": "He came out of his last pit stop just behind the Renault and pressed it for the final 12 laps.",
-   "verdict": "partial",
-   "note": "\"Came out just behind the Renault\" is not supported: the source says that after his final stop on lap 50 Schumacher emerged in third and then set about closing in on the leaders.",
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
@@ -650,6 +603,68 @@
     "sha256": "7632b76f8fdf628b2ddc52ae29d3f0c28d7e775d821494a46a285f7b1fe0e391"
    },
    "checker": "checker-d",
+   "checked_on": "2026-12-24"
+  },
+  "0444797e4a0bfc12": {
+   "en": "He sat in the flames for 23.51 seconds before the rescue crews put them out, and he escaped with broken bones and burns.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+    "offset": 1132,
+    "length": 85,
+    "sha256": "a7195fca44a5491bb271d1c981b969094888a9df071a412a158903ba7f08e25f"
+   },
+   "note": "human_review",
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "c940f273b111380a": {
+   "en": "A crash into a catch-fence that weekend left Rubens Barrichello unconscious.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF",
+    "offset": 251,
+    "length": 362,
+    "sha256": "b147d2c1137e957d89d862e2d73d02e75a63cbadc5bdee4522bf7341cab7dcea"
+   },
+   "note": "human_review",
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "79699c3377771b03": {
+   "en": "The circuit was modernised in 2008, and the old Variante Bassa before the pit straight disappeared.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/database/circuits/imola",
+    "offset": 1243,
+    "length": 34,
+    "sha256": "2f19b2d97357aad7418d968bc21b389bd186be9b6245e51c2484cabe4648d3bf"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "50de3fcdb7b946cc": {
+   "en": "Kimi Räikkönen took pole and led until his driveshaft broke, which handed Alonso the race.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2005-san-marino-grand-prix-alonso-and-schumachers-epic-showdown",
+    "offset": 1703,
+    "length": 532,
+    "sha256": "15a2a4e147f68c4d817f5e592c1a20e7cc48695bfd6f6b3330880968346f916d"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "59bbebcde5a02807": {
+   "en": "After his final pit stop on lap 50 he emerged third and then set about closing in on the leaders.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2005-san-marino-grand-prix-alonso-and-schumachers-epic-showdown",
+    "offset": 4391,
+    "length": 408,
+    "sha256": "c8c671ec95b1ef67cec3540f2d2ba53054c51496e80f35885a28f095ff3216e0"
+   },
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

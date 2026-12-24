@@ -26,6 +26,15 @@ Text rules:
 
 ## Checker
 
-A different agent from the writer. `packet <id>` lists each displayed sentence with candidate passages. Read the cached source when a passage is not enough. Verdicts: `supported` (needs `url` + a short exact `quote`, or `f1db`), `partial`, `unsupported`, `contradicted`, `source_unavailable`. Also compare the Ukrainian sentence with the English one. Write `{"checker":"<name>","verdicts":[{"key","verdict","url","quote","f1db","note"}]}` and run `verdicts <id> <file>`. Only hashes and offsets of quotes are stored.
+A different agent from the writer. `packet <id>` prints the displayed sentences that have no verdict yet, numbered, with the best passages of the cited sources; `find <url> <words>` searches a cached source. The answer is one line per sentence, recorded with `verdicts <id> <file> <checker>`:
+
+```
+12 S 2                       supported by its passage (2)
+13 S f1db                    supported by the F1DB rows
+14 S <url> | <exact quote>   supported by another passage
+15 P <what is not supported> (U unsupported, C contradicted, N no readable source)
+```
+
+Append ` ## UK: <correction>` for a language error and ` ## human_review` for deaths, injuries and legal matters. `findings <id>` lists what the editor must fix. The release gate accepts a circuit only when every displayed sentence is `supported`, once the circuit has been checked this way.
 
 Verdicts are bound to the sentence, so an edited sentence loses its verdict and only that sentence is checked again. Deaths, injuries, health and legal matters keep `human_review` in the note until a person has read them.

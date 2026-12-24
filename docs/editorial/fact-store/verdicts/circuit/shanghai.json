@@ -50,13 +50,6 @@
    "checker": "checker-g",
    "checked_on": "2026-12-24"
   },
-  "3f31aab1e3f552aa": {
-   "en": "The layout is loosely based on the Chinese character 上 (shang), the first character of the city's name.",
-   "verdict": "partial",
-   "note": "that 上 is \"the first character of the city's name\" is not stated: the sources say the layout is loosely based on the \"shang\" symbol, meaning upwards",
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
   "d39c09e205adf124": {
    "en": "Its first Formula 1 race, the 2004 Chinese Grand Prix on 26 September, was one of two new venues on that year's calendar alongside Bahrain.",
    "verdict": "supported",
@@ -66,13 +59,6 @@
     "length": 500,
     "sha256": "978482b98af236f802c0b05528da02935e50378bd3f16697716d98507a2a8f8a"
    },
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
-  "0e2ab9a2b72322e3": {
-   "en": "The authorities wanted the circuit to show Shanghai to the world, and its buildings were designed to impress.",
-   "verdict": "partial",
-   "note": "\"its buildings were designed to impress\" is not stated: the source says the circuit was created to exhibit the city to the world and calls the finished complex and engineering impressive, without stating that intent for the buildings",
    "checker": "checker-g",
    "checked_on": "2026-12-24"
   },
@@ -422,6 +408,30 @@
     "sha256": "e18414763f644e2288ef8db24317e85e614b3adbccb43e51bf301d722bfc2f3b"
    },
    "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "e7db1c602ccedb5b": {
+   "en": "The authorities wanted the circuit to show Shanghai to the world.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://formulaonehistory.com/circuits/shanghai-international-circuit",
+    "offset": 2372,
+    "length": 359,
+    "sha256": "016edfb5ebd4408a8bacb7d05759386f16d1114b2591a86c3fb4828aa07b3f61"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "600f6cd53ecfe5ff": {
+   "en": "The layout is loosely based on the Chinese character 上 (shang).",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/database/circuits/shanghai",
+    "offset": 297,
+    "length": 409,
+    "sha256": "f38d5d74b4bbd5440dd95d053c7299b0837877795f66f873e8f4b4cda9ee72ef"
+   },
+   "checker": "checker-k",
    "checked_on": "2026-12-24"
   }
  }

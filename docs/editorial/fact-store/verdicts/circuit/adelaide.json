@@ -26,20 +26,6 @@
    "checker": "checker-g",
    "checked_on": "2026-12-24"
   },
-  "5f12613f2912881f": {
-   "en": "Organisers met Bernie Ecclestone in 1984, and on 28 October 1984 Adelaide signed a three-year deal to host the Australian Grand Prix as a world championship round.",
-   "verdict": "partial",
-   "note": "\"signed a three-year deal\" on 28 October is not stated: the source says that on that date final confirmation was given, there was a three-year contract starting from October 1984, and it was a handshake agreement. UK: \"підписала трирічну угоду\" same problem; use \"отримала остаточне підтвердження трирічної угоди\"",
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
-  "0c9d1a730bd964b8": {
-   "en": "The circuit was laid out around the Victoria Park racecourse in the city's East Parklands, with public roads closed for the weekend.",
-   "verdict": "partial",
-   "note": "roads closed \"for the weekend\" is not stated; the sources give a circuit on the boulevards with a loop in Victoria Park (Speedcafe mentions legislation for road closures, with no duration)",
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
   "04c5c3ac640cc2d9": {
    "en": "The first race, the 1985 season finale, was held on 3 November 1985 and won by Keke Rosberg.",
    "verdict": "supported",
@@ -307,19 +293,6 @@
    "checker": "checker-g",
    "checked_on": "2026-12-24"
   },
-  "ef019abaf875fb3e": {
-   "en": "He wrestled the Williams to a halt in an escape road.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1-1986-australian-gp/",
-    "offset": 8529,
-    "length": 355,
-    "sha256": "3dc736ec89df3e0ba4661e13a3bbbc4b89345159d68f906d7a3e7ef1beab15a2"
-   },
-   "note": "UK: \"на смузі безпеки\" is not an escape road; use \"на запасній (аварійній) ділянці траси\"",
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
   "11ac3a6676b122d2": {
    "en": "Williams could not risk the same happening to Piquet and called him in for fresh tyres.",
    "verdict": "supported",
@@ -365,19 +338,6 @@
     "length": 39,
     "sha256": "93f5121ed8f8ac7a01e89b6316d85362cff01fc13d3cff120311ada08ec7d645"
    },
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
-  "1a785c6d2e93eb14": {
-   "en": "Schumacher was 1.9 seconds ahead when his Benetton slid over a bump at East Terrace and hit the wall.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/july-2004/157/race-94-australian-gp",
-    "offset": 492,
-    "length": 325,
-    "sha256": "9f3f7bd6d62fb27b1465e306df3270dc07ccdea6a0d4e6a6281096696f11ed27"
-   },
-   "note": "UK: \"на вибоїні\" means a pothole; use \"на нерівності\"",
    "checker": "checker-g",
    "checked_on": "2026-12-24"
   },
@@ -499,6 +459,55 @@
     "sha256": "a7f6d9d5db5b40cc93e524db41c37091fb8a57211e64c6d0afd1d286605c695a"
    },
    "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "85587b93d1f21109": {
+   "en": "Organisers met Bernie Ecclestone in 1984, and on 28 October 1984 Adelaide received final confirmation of a three-year contract to host the Australian Grand Prix as a world championship round.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://speedcafe.com/how-motorsport-came-to-the-streets-of-adelaide/",
+    "offset": 6948,
+    "length": 342,
+    "sha256": "929181f79dcf4e4a476f70548fd62bd19996b82850bbb2f3f0a20651fd0a60c4"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "6612c3be26518c5e": {
+   "en": "The circuit was laid out on the city's boulevards, with a loop in the Victoria Park racecourse in the East Parklands.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/april-2025/96/adelaide-australias-200mph-streets-circuit-that-witnessed-incredible-f1-moments",
+    "offset": 6911,
+    "length": 481,
+    "sha256": "2996dda109135efd52c99210b0f01000eedc76c43c7c5afa88430398e9cc6ba9"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "836317c83bbb5221": {
+   "en": "He wrestled the Williams to a halt in an escape road.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1-1986-australian-gp/",
+    "offset": 8529,
+    "length": 355,
+    "sha256": "3dc736ec89df3e0ba4661e13a3bbbc4b89345159d68f906d7a3e7ef1beab15a2"
+   },
+   "note": "UK: «запасна ділянка траси» неточно передає escape road; краще: «Він насилу зупинив Williams на аварійному виїзді.»",
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "f01a38bc581e1d5a": {
+   "en": "Schumacher was 1.9 seconds ahead when his Benetton slid over a bump at East Terrace and hit the wall.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/july-2004/157/race-94-australian-gp",
+    "offset": 492,
+    "length": 325,
+    "sha256": "9f3f7bd6d62fb27b1465e306df3270dc07ccdea6a0d4e6a6281096696f11ed27"
+   },
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

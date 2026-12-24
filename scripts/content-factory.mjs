@@ -18,7 +18,7 @@
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
-import { F1dbIndex, checkCandidate, extractClaims, findPassages, loadCorpus, missingTokens, normalizeWhitespace, sourceId, ukNameMap } from '../packages/editorial-evidence/src/index.ts';
+import { F1dbIndex, checkCandidate, displayedBlocks, extractClaims, findPassages, loadCorpus, missingTokens, normalizeWhitespace, sourceId, ukNameMap } from '../packages/editorial-evidence/src/index.ts';
 import { sha256 } from '../packages/editorial-policy/src/index.ts';
 
 const root = resolve(import.meta.dirname, '..');
@@ -50,8 +50,8 @@ const snapshotPath = url => { const hash = statuses()[sourceId(url)]?.text_sha25
 const snapshot = url => { const path = snapshotPath(url); return path ? readFileSync(path, 'utf8') : null; };
 const corpus = loadCorpus(root);
 const blocksOf = id => corpus.blocks.filter(b => b.circuit_id === id && !b.kind.startsWith('corner'));
-/** Text the production page renders: the dossier, plus the legacy history of the five circuits that have one. */
-const shown = id => blocksOf(id).filter(b => b.kind.startsWith('dossier_') || b.kind.startsWith('legacy_'));
+/** Text the circuit page renders. */
+const shown = id => displayedBlocks(root, blocksOf(id));
 const docsOf = urls => [...new Set(urls)].flatMap(url => { const text = snapshot(url); return text ? [{ source_id: sourceId(url), url, text }] : []; });
 const dataset = new F1dbIndex(archive, ukNameMap(names));
 const verdictsOf = id => existsSync(at(`${VERDICTS}${id}.json`)) ? json(`${VERDICTS}${id}.json`).verdicts : {};
@@ -235,7 +235,7 @@ function constructorSheet(id) {
 
 export function matrix() {
   return archive.circuits.map(({ circuit_id: id, races }) => {
-    const v = Object.values(verdictsOf(id)), claims = shown(id).flatMap(extractClaims), en = shown(id).reduce((n, b) => n + words(b.en), 0), uk = shown(id).reduce((n, b) => n + words(b.uk), 0);
+    const claims = shown(id).flatMap(extractClaims), known = verdictsOf(id), v = claims.map(c => known[sentenceKey(c)]).filter(Boolean), en = shown(id).reduce((n, b) => n + words(b.en), 0), uk = shown(id).reduce((n, b) => n + words(b.uk), 0);
     const hosts = new Set(shown(id).flatMap(b => b.cited_urls).map(u => new URL(u).hostname.replace(/^www\./, ''))).size;
     const sections = json(`${DOSSIER}${id}.json`).sections.map(s => s.kind);
     return { circuit_id: id, tier: tierOf(id), races: races.length, words_en: en, words_uk: uk, guide: GUIDE[tierOf(id)], source_hosts: hosts, sections: [...new Set(sections)].sort().join('+'), sentences: claims.length, supported: v.filter(x => x.verdict === 'supported').length, unresolved: v.filter(x => x.verdict !== 'supported').length, unchecked: claims.length - v.length };
@@ -271,7 +271,8 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'packet') console.log(args.map(packet).join('\n\n'));
   else if (command === 'verdicts') record(...args);
   else if (command === 'findings') console.log(findings(args));
-  else if (command === 'merge-sources') { save(STATUS, Object.fromEntries(Object.entries(statuses()).sort(([a], [b]) => a.localeCompare(b)))); console.log('merged'); }
+  else if (command === 'merge-sources') { const cited = new Set(corpus.blocks.flatMap(b => b.cited_urls).map(sourceId)), old = json(STATUS);
+    save(STATUS, Object.fromEntries(Object.entries(statuses()).filter(([id]) => id in old || cited.has(id)).sort(([a], [b]) => a.localeCompare(b)))); console.log('merged'); }
   else if (command === 'store') store(args);
   else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' ? matrix() : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
   else { console.error('see the header for commands'); process.exitCode = 2; }

@@ -2,19 +2,6 @@
  "circuit_id": "watkins-glen",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "8955153c5a5d69f0": {
-   "en": "Racing came to Watkins Glen through Cameron Argetsinger, a law student and car enthusiast who drew a 6.6-mile course over the village streets and the lanes around the glen.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/february-2002/77/watkins-glen",
-    "offset": 1569,
-    "length": 135,
-    "sha256": "d916ea3d62017afcd9516ccf288429dc7288b392bfd66f6c07a27d13cbb9761d"
-   },
-   "note": "UK: перевірити транслітерацію Argetsinger (\"Аргетсінгер\" замість \"Арджентсінджер\": зайве \"н\").",
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
   "8eae035c9512e71f": {
    "en": "He had not yet crossed the Atlantic, but he wanted a track in the European manner, with its start and finish on the main street.",
    "verdict": "supported",
@@ -88,19 +75,6 @@
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
-  "80f52b584fe68de4": {
-   "en": "Money made the Glen important to teams as well.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
-    "offset": 3389,
-    "length": 331,
-    "sha256": "d13aed529a2e4780d92b0dd7d6249d962be50b39c87173bd89fd1b5a4bb025c6"
-   },
-   "note": "UK: незграбне \"важливий грошима\"; краще \"Глен був важливий для команд і з фінансового погляду\".",
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
   "3c5a796daf800654": {
    "en": "By 1969 its purse was larger than that of any other road race in the world, and in 1971 the winner's prize alone was $50,000.",
    "verdict": "supported",
@@ -158,13 +132,6 @@
     "length": 79,
     "sha256": "2d0e71e0677d78a0df3c5c0b93c4fbcbb6d391c542f20e3bcc705b9a8bb8d716"
    },
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
-  "6a0a1464d3ff0873": {
-   "en": "Teams and drivers complained about primitive facilities and falling safety standards, while part of the crowd turned a muddy camping area called the Bog into a place of burning cars.",
-   "verdict": "partial",
-   "note": "\"camping area\" is not stated: the source says an area called \"The Bog\" became infamous for drunken revelry, mud-pit car burnings and all-night chaos. UK: \"багнистий табір\" — прибрати \"табір\": \"багнисту ділянку, відому як Bog\".",
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
@@ -311,19 +278,6 @@
     "length": 79,
     "sha256": "cb525290cdcec68d611e95e5da3ed6d6ff053d93ec372e520f82520e0a3648c1"
    },
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
-  "e036c18625245d4d": {
-   "en": "Jackie Stewart, who had planned to retire after his 100th Grand Prix that weekend, never started it.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
-    "offset": 4431,
-    "length": 393,
-    "sha256": "94466fe77a5c479e68ae63e8a1fb0c0efbb0b42e3348162eb5554b006ebfedfc"
-   },
-   "note": "UK: дубль \"сотого, 100-го\"; має бути \"після свого 100-го Гран-прі того вікенду\".",
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
@@ -580,6 +534,54 @@
     "sha256": "2f1c13155583d526173f2bbd2403588bbc7bea59b0d34030ab88461936f46fe1"
    },
    "checker": "checker-c",
+   "checked_on": "2026-12-24"
+  },
+  "bb3acbce4871268f": {
+   "en": "Racing came to Watkins Glen through Cameron Argetsinger, a law student and car enthusiast who drew a 6.6-mile course over the village streets and the lanes around the glen.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/february-2002/77/watkins-glen",
+    "offset": 1593,
+    "length": 74,
+    "sha256": "1098351a5aade02d321b20eed19b9413ed441486e22b28475801a59b545cdf87"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "89ba322b27e36ae7": {
+   "en": "Money made the Glen important to teams as well.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
+    "offset": 3389,
+    "length": 331,
+    "sha256": "d13aed529a2e4780d92b0dd7d6249d962be50b39c87173bd89fd1b5a4bb025c6"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "0b253aedc7fd9e3c": {
+   "en": "Teams and drivers complained about primitive facilities and falling safety standards, while part of the crowd turned a muddy area called the Bog into a place of burning cars.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
+    "offset": 5015,
+    "length": 344,
+    "sha256": "045ebd56be747701e19bef94d05c151fb0cb41d33ab7bad1255a1514a1a5ce1e"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "e00808d1dde1d5a9": {
+   "en": "Jackie Stewart, who had planned to retire after his 100th Grand Prix that weekend, never started it.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
+    "offset": 4431,
+    "length": 393,
+    "sha256": "94466fe77a5c479e68ae63e8a1fb0c0efbb0b42e3348162eb5554b006ebfedfc"
+   },
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

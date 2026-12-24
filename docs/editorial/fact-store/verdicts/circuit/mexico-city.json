@@ -2,19 +2,6 @@
  "circuit_id": "mexico-city",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "1a94140f70b3cd1b": {
-   "en": "The circuit was built in 1959 in Mexico City's Magdalena Mixiuhca sports park, using the park's existing internal roads.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/information/mexico-autodromo-hermanos-rodriguez-mexico-city.1K2WPfBcI8kTXjcTHcbsBM",
-    "offset": 254,
-    "length": 524,
-    "sha256": "a9b744142f061353be91d89ead913c6e1410548fc679389044a64812b33a5ab6"
-   },
-   "note": "UK: \"в мексиканському спортивному парку\" loses Mexico City; use \"у спортивному парку Magdalena Mixiuhca в Мехіко\"",
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
   "8e247f1f872df5dd": {
    "en": "The idea came from the father of the racing brothers Ricardo and Pedro Rodríguez, an adviser to the country's president, who approved it, and the work was finished in under a year.",
    "verdict": "supported",
@@ -101,19 +88,6 @@
    "checker": "checker-b",
    "checked_on": "2026-12-24"
   },
-  "f913191435584e65": {
-   "en": "It was also a place where engines mattered in an unusual way, since thin air at altitude robbed them of power.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/why-thin-air-of-mexico-city-plays-havoc-with-f1-cars",
-    "offset": 1606,
-    "length": 80,
-    "sha256": "ecc6e12deba500ca49778e4b74a6ff2f973e5bd3c7a25653a24f370d7c373b5c"
-   },
-   "note": "UK: \"Двигуни важили тут по-особливому\" is unnatural; use \"Тут від двигунів залежало по-особливому: розріджене повітря на висоті відбирало в них потужність.\"",
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
   "2260f49cc02901e1": {
    "en": "By the end of the decade the crowds had outgrown the circuit's facilities.",
    "verdict": "supported",
@@ -147,19 +121,6 @@
     "length": 344,
     "sha256": "769d31813af1519cc5f10c72ab4cced447c88381cda8611e09013cab95765398"
    },
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
-  "fe40bc285fcb62cc": {
-   "en": "Graham Hill had already been spun round by Lorenzo Bandini's Ferrari, which damaged his exhaust and cost him power.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/december-1964/25/iii-gran-premio-de-mexico/",
-    "offset": 15795,
-    "length": 441,
-    "sha256": "67ce6e368b817c8a53d4ec9785e808ab2e8f2fde5bcc1d37b1cd792a62f8ede9"
-   },
-   "note": "UK: \"вихлоп пошкодило\" is faulty; use \"Ґрема Гілла вже раніше розвернула Ferrari Лоренцо Бандіні, пошкодивши вихлоп, і машина втратила потужність.\"",
    "checker": "checker-b",
    "checked_on": "2026-12-24"
   },
@@ -259,13 +220,6 @@
    "checker": "checker-b",
    "checked_on": "2026-12-24"
   },
-  "ddc0fa05d6193adf": {
-   "en": "Thousands broke down fences and sat at the edge of the asphalt, some of them on the crash barrier itself.",
-   "verdict": "partial",
-   "note": "\"sat at the edge of the asphalt\" is not stated: thousands crowded onto the safety banks, some sat on the Armco, others sat a few metres from the tarmac",
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
   "d17ded07e8e446a0": {
    "en": "Pedro Rodríguez and Jackie Stewart toured the track asking them to move back, with little effect.",
    "verdict": "supported",
@@ -323,19 +277,6 @@
     "length": 31,
     "sha256": "890f00a265ce68e686d69383f1a34da25f5ad24ec77407c864b6f827ff587238"
    },
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
-  "a0b200af6397472e": {
-   "en": "Renovation brought Formula 1 back in 1986, with the Peraltada still at the end of the lap.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.mclaren.com/racing/formula-1/2018/mexican-grand-prix/peril-of-the-peraltada-2190643/",
-    "offset": 2453,
-    "length": 48,
-    "sha256": "9b65ce3dc95eeb2ec51a633174df60476a765bf02bb23ebc61b2659679966dba"
-   },
-   "note": "UK: gender of Peraltada is masculine elsewhere; use \"і Peraltada, як і раніше, завершував коло\"",
    "checker": "checker-b",
    "checked_on": "2026-12-24"
   },
@@ -567,13 +508,6 @@
    "checker": "checker-b",
    "checked_on": "2026-12-24"
   },
-  "712277c503ebf2bb": {
-   "en": "The race was the season finale from 1964 and was dropped after 1970 over crowd-control problems.",
-   "verdict": "partial",
-   "note": "dropped \"over crowd-control problems\" is incomplete: McLaren says those troubles together with the death of Pedro Rodriguez in 1971 led to the event being dropped",
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
   "2b706f062f9ab45e": {
    "en": "The circuit returned in 1986 in mildly modified form after extensive renovations, renamed in honour of the Rodríguez brothers.",
    "verdict": "supported",
@@ -646,7 +580,80 @@
    "checker": "checker-b",
    "checked_on": "2026-12-24"
   },
-  "634cc2f1306e3da3": {
+  "faf9926366786dd3": {
+   "en": "The circuit was built in 1959 in Mexico City's Magdalena Mixiuhca sports park, using the park's existing internal roads.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/information/mexico-autodromo-hermanos-rodriguez-mexico-city.1K2WPfBcI8kTXjcTHcbsBM",
+    "offset": 254,
+    "length": 524,
+    "sha256": "a9b744142f061353be91d89ead913c6e1410548fc679389044a64812b33a5ab6"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "31afc5e1cb8f7b57": {
+   "en": "It was also a place where engines mattered in an unusual way, since thin air at altitude robbed them of power.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/why-thin-air-of-mexico-city-plays-havoc-with-f1-cars",
+    "offset": 1232,
+    "length": 84,
+    "sha256": "5a3947de93b845b46083828838e3232ea5eda2d6bf0b96c797afe2969443e36d"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "333f214e14b3385e": {
+   "en": "Graham Hill had already been spun round by Lorenzo Bandini's Ferrari, which damaged his exhaust and cost him power.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/december-1964/25/iii-gran-premio-de-mexico/",
+    "offset": 15795,
+    "length": 441,
+    "sha256": "67ce6e368b817c8a53d4ec9785e808ab2e8f2fde5bcc1d37b1cd792a62f8ede9"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "27917867c212a092": {
+   "en": "Thousands broke down fences and crowded onto the safety banks, some of them sitting on the crash barrier itself.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-race-lined-human-guard-rails-1970-mexican-grand-prix",
+    "offset": 1372,
+    "length": 364,
+    "sha256": "466de81685947f5a1364a33d931331e53cc00e4d781132b35d0c0dc5bb689221"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "ec124013c2f49ae1": {
+   "en": "Renovation brought Formula 1 back in 1986, with the Peraltada still at the end of the lap.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.mclaren.com/racing/formula-1/2018/mexican-grand-prix/peril-of-the-peraltada-2190643/",
+    "offset": 2055,
+    "length": 23,
+    "sha256": "7a26ef9669083904dd0124930d3d0a76fe9e4a9821857ad7ebb1014995b5f143"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "55755ed9a541a8f5": {
+   "en": "The race was the season finale from 1964 and was dropped after 1970 over crowd-control problems and the death of Pedro Rodriguez in 1971.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.mclaren.com/racing/formula-1/2018/mexican-grand-prix/peril-of-the-peraltada-2190643/",
+    "offset": 1765,
+    "length": 409,
+    "sha256": "9d095b6b4cbb5beefe540c41ca7311f4f1d5f644cad413b0c13ce7c74fcee4cb"
+   },
+   "note": "human_review",
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "938e5440014e406b": {
    "en": "Tilke's Christian Epp said the FIA would not allow the Peraltada to be kept because it was too dangerous.",
    "verdict": "supported",
    "evidence": {
@@ -655,8 +662,7 @@
     "length": 38,
     "sha256": "58faee15ce882a057b7942beebc9673ab8dc15930f6a67df00f2f71df699325f"
    },
-   "note": "UK: \"не дозволила б\" wrongly makes it hypothetical; use \"Представник Tilke Крістіан Епп сказав, що FIA не дозволила залишити Peraltada, бо він був надто небезпечним.\"",
-   "checker": "checker-b",
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

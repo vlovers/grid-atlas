@@ -2,13 +2,6 @@
  "circuit_id": "melbourne",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "3a9092748834dd95": {
-   "en": "Motor racing at Albert Park predates Formula 1: the Australian Grand Prix was run in the Melbourne parkland in 1953 and 1956, the second won by Stirling Moss.",
-   "verdict": "partial",
-   "note": "\"predates Formula 1\" is wrong wording: F1 existed from 1950, the source only says the first world championship GP at Albert Park was 1996. Cited sources give two races \"during the 1950s\" and Moss in 1956; the year 1953 is not stated. UK: \"задовго до Формули 1\" is wrong the same way; use \"задовго до того, як туди прийшов чемпіонат світу Формули 1\"",
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
   "52b0e6513bb5d728": {
    "en": "The modern circuit came from a decision to move the Grand Prix out of Adelaide.",
    "verdict": "supported",
@@ -417,32 +410,6 @@
    "checker": "checker-g",
    "checked_on": "2026-12-24"
   },
-  "f35774f8663b4f60": {
-   "en": "For 2022 the back-straight chicane was removed, so the former Turns 11 and 12 became Turns 9 and 10, giving a 5.278 km lap with 14 turns.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
-    "offset": 3515,
-    "length": 426,
-    "sha256": "06fbf4de3adafeb68fc33260c60ff98ed8208deb34faf81e2eef32199faa88a3"
-   },
-   "note": "UK: \"а коло стало 5.278 км із 14 поворотами\" is ungrammatical; use \"а довжина кола тепер становить 5,278 км при 14 поворотах\"",
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
-  "095d0f8eb640ba67": {
-   "en": "The works also widened Turn 1 entry by 2.5 m, cut 4 m from the inside of Turn 3, added 7.5 m to Turn 6, tightened Turn 11 and widened Turn 13 by 3.5 m.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
-    "offset": 3702,
-    "length": 619,
-    "sha256": "4a1509c8d4ed0b82266408f8c43e8508166352934585653c3a3387da554da908"
-   },
-   "note": "UK: \"суттєво затягнули поворот 11\" is a calque; use \"поворот 11 зробили значно крутішим\"",
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
   "df5a5fb61d989574": {
    "en": "The pit lane was widened and the whole surface was resurfaced for the first time since 1996.",
    "verdict": "supported",
@@ -465,6 +432,42 @@
     "sha256": "f9136f43f0a5dac4fb3443b582c88c0c1a4cc60e35f97cfedab11e82c799c22b"
    },
    "checker": "checker-g",
+   "checked_on": "2026-12-24"
+  },
+  "dd1dc776f288d97b": {
+   "en": "Motor racing at Albert Park began long before the Formula 1 world championship arrived there: the Australian Grand Prix was run in the Melbourne parkland during the 1950s, and Stirling Moss won it in 1956.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.goodwood.com/grr/f1/the-history-of-the-australian-grand-prix/",
+    "offset": 1318,
+    "length": 83,
+    "sha256": "5ad95766a668d411be9f704ec69c9751654b952ae2716a338dad1ecf1e40a51b"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "8e0709ee26a05cfc": {
+   "en": "For 2022 the back-straight chicane was removed, so the former Turns 11 and 12 became Turns 9 and 10, giving a 5.278 km lap with 14 turns.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
+    "offset": 3515,
+    "length": 426,
+    "sha256": "06fbf4de3adafeb68fc33260c60ff98ed8208deb34faf81e2eef32199faa88a3"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "98ad2171e059c192": {
+   "en": "The works also widened Turn 1 entry by 2.5 m, cut 4 m from the inside of Turn 3, added 7.5 m to Turn 6, tightened Turn 11 and widened Turn 13 by 3.5 m.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/why-the-albert-park-changes-should-add-up-to-a-thrilling-racing-spectacle.5XY84WeuRvqgKRkRGSjGKb",
+    "offset": 3248,
+    "length": 53,
+    "sha256": "3dbc0126c01a96839b328468e42befe04c3e4e035ff7a4bfcb14579564a6c7f3"
+   },
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

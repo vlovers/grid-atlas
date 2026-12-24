@@ -110,13 +110,6 @@
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
-  "12d6021a6023ab04": {
-   "en": "The best place to overtake was Tarzan, a wide 180-degree right-hander at the end of the long pit straight, where several lines were possible and drivers stayed off the brakes as long as they dared.",
-   "verdict": "partial",
-   "note": "\"The best place to overtake\" is stronger than the source: Roebuck says the Tarzan entry is wide and multi-line and that watching there you saw a whole season's racing, not that it was the best overtaking spot",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "de080da2a454c754": {
    "en": "Motor Sport's Nigel Roebuck called Zandvoort the best circuit for racing he ever saw.",
    "verdict": "supported",
@@ -505,19 +498,6 @@
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
-  "9ff2ba7ec1bd42c8": {
-   "en": "In its short life the revived event became known for its fan experience and its banked corners.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/formula-1-to-celebrate-final-dutch-grand-prix-in-2026-after-one-year.7EYLHSMGIJyqefI5tMjLrZ",
-    "offset": 846,
-    "length": 109,
-    "sha256": "2b9e2e0feb5c50c35513f87c9e744d8753fd01cd517a9b546ea6b7256e27c6ea"
-   },
-   "note": "UK: \"поворотами з віражами\" is tautological; write \"профільованими поворотами (віражами)\".",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "b1b4b0fb18f510b0": {
    "en": "The circuit had already shown that it can live without the championship.",
    "verdict": "supported",
@@ -563,13 +543,6 @@
     "length": 432,
     "sha256": "e58b0df8cc728aba6a29c80955326fb9a0722e54aacd915076a8401eb74c30fa"
    },
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
-  "1914873de899a22e": {
-   "en": "The roughly 4.3 km lap had fast, flowing corners such as Tarzan, Scheivlak and Bosuit with few run-offs.",
-   "verdict": "partial",
-   "note": "Tarzan is not shown to be a \"fast, flowing\" corner: the source only calls the layout fast and flowing and lists Tarzan among iconic sections; Roebuck describes it as a 180-degree right where drivers braked from the long straight UK: \"зон виїзду\" should be \"зон вильоту\".",
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
@@ -630,19 +603,6 @@
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
-  "f7365ea303203c8a": {
-   "en": "After F1's return was confirmed in May 2019, the designer Dromo led a major upgrade with banked corners at Hugenholtz and Arie Luyendyk (about 18 degrees at the last corner), better safety infrastructure and a full resurface.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-circuit-reborn-the-many-lives-of-zandvoort",
-    "offset": 5772,
-    "length": 418,
-    "sha256": "379505b23703e02a0772871e67ecbde35349f93d03734b1b137fa015fd558400"
-   },
-   "note": "UK: \"з віражами з нахилом\" is tautological; write \"з профільованими поворотами у Hugenholtz і Arie Luyendyk\".",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "ed77d2b2cc492cbe": {
    "en": "The banked final corner debuted in 2021; the 2020 race was cancelled because of the pandemic.",
    "verdict": "supported",
@@ -653,6 +613,54 @@
     "sha256": "ffbe01fac42f051c3d1987d2fccf7a72d4a7994531c62e0c49f0d8b6dbb851fc"
    },
    "checker": "checker-f",
+   "checked_on": "2026-12-24"
+  },
+  "be562162b11a06af": {
+   "en": "Tarzan, a wide 180-degree right-hander at the end of the long pit straight, allowed several lines, and drivers stayed off the brakes as long as they dared.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/january-2005/16/nigel-roebucks-legends-16",
+    "offset": 2747,
+    "length": 452,
+    "sha256": "dd080888f05d5d1eeb6e6ac319e9a3d245f41833513be76543c558519bfb6734"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "f20d568ac3574fe8": {
+   "en": "In its short life the revived event became known for its fan experience and its banked corners.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/formula-1-to-celebrate-final-dutch-grand-prix-in-2026-after-one-year.7EYLHSMGIJyqefI5tMjLrZ",
+    "offset": 846,
+    "length": 49,
+    "sha256": "66767ebec909c8c25febc867fb550a0bc0ad866ee5adabdcfd20e289b28b95fa"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "f54c74eca16021d4": {
+   "en": "After F1's return was confirmed in May 2019, the designer Dromo led a major upgrade with banked corners at Hugenholtz and Arie Luyendyk (about 18 degrees at the last corner), better safety infrastructure and a full resurface.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-circuit-reborn-the-many-lives-of-zandvoort",
+    "offset": 7418,
+    "length": 57,
+    "sha256": "d177b8f74d4d5d4f1f35d33ca33dda76208a8a4b2e27994e606114a7c4e1ea12"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "c1a60d81e525435c": {
+   "en": "The roughly 4.2 km lap was fast and flowing, with corners such as Tarzan, Scheivlak and Bosuit and few run-offs.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-circuit-reborn-the-many-lives-of-zandvoort",
+    "offset": 1971,
+    "length": 409,
+    "sha256": "df3ee1824cb2412a8e1d14edf0bdc9de015676ee20b55471174b350df27b1411"
+   },
+   "checker": "checker-k",
    "checked_on": "2026-12-24"
   }
  }

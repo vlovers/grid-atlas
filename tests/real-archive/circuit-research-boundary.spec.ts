@@ -6,6 +6,9 @@ const research = ['extra', 'next20', 'final33'].flatMap(name => JSON.parse(readF
 const release = JSON.parse(readFileSync(`${folder}circuit-release.json`, 'utf8'));
 const publicStories = ['extra', 'next20', 'final33'].flatMap(name => JSON.parse(readFileSync(`${folder}archive-summaries/circuit-${name}-stories.json`, 'utf8')));
 
+// Circuits outside this cohort use the older page, which shows the narrative moments next to the dossier.
+const cohort = new Set(JSON.parse(readFileSync(`${folder}circuit-targets.json`, 'utf8')).targets.map((row: { circuit_id: string }) => row.circuit_id));
+
 for (const locale of ['en', 'uk'] as const) {
   test(`${locale}: every actual circuit keeps unreviewed candidate prose outside public routes`, async ({ page, request }) => {
     test.setTimeout(180_000);
@@ -28,7 +31,7 @@ for (const locale of ['en', 'uk'] as const) {
         // Owner policy 2026-12-01: a circuit with a valid automated edition shows that edition; every other circuit
         // keeps its existing public summary. Research drafts never appear either way.
         const automated = release.editions.some((edition: { circuit_id: string; actor: string }) => edition.circuit_id === circuit.external_id && edition.actor === 'automated');
-        await expect(page.getByTestId('circuit-moments')).toHaveCount(automated ? 0 : 1);
+        await expect(page.getByTestId('circuit-moments')).toHaveCount(automated && cohort.has(circuit.external_id) ? 0 : 1);
         if (!automated) {
           await expect(page.getByTestId('circuit-biography')).toContainText(existing.description[locale]);
           await expect(page.getByTestId('circuit-moments')).not.toContainText(existing.description[locale]);

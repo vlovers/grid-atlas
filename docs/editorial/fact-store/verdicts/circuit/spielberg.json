@@ -50,13 +50,6 @@
    "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
-  "60436f5db322fa79": {
-   "en": "More than 100,000 people came to the first Formula 1 race there in 1970, hoping to see Jochen Rindt win.",
-   "verdict": "partial",
-   "note": "\"hoping to see Jochen Rindt win\" is not stated; the source says only that more than 100,000 spectators watched him take pole position.",
-   "checker": "checker-a",
-   "checked_on": "2026-12-24"
-  },
   "7d288cc8670df0f9": {
    "en": "He started from pole position, but his engine failed on lap 21, and Jacky Ickx and Clay Regazzoni finished first and second for Ferrari.",
    "verdict": "supported",
@@ -90,13 +83,6 @@
     "length": 503,
     "sha256": "6cee9a9e7c156c78c166acba77685e1ba8d02b5a515c51636d0322320d113ffa"
    },
-   "checker": "checker-a",
-   "checked_on": "2026-12-24"
-  },
-  "7d89dbc08180bc85": {
-   "en": "That speed carried a price: Mark Donohue crashed in the warm-up for the 1975 race and died two days later in hospital.",
-   "verdict": "partial",
-   "note": "\"That speed carried a price\" presents speed as the cause of the accident; the sources report the warm-up crash, rollover and death two days later but do not attribute it to speed. human_review",
    "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
@@ -457,17 +443,41 @@
    "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
-  "4223e885ba8600bb": {
+  "36a0bef9ba48dbba": {
+   "en": "Jochen Rindt took pole position for the first Formula 1 race there in 1970, watched by more than 100,000 spectators.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.redbullring.com/en/history/",
+    "offset": 0,
+    "length": 500,
+    "sha256": "6ba0d90261b1551c846c93556ef2c1e6a7db6d41da6e438ead91f938d86f0953"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "66c79ca24b3869fb": {
+   "en": "Mark Donohue crashed in the warm-up for the 1975 race and died two days later in hospital.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.redbullring.com/en/history/",
+    "offset": 13757,
+    "length": 319,
+    "sha256": "31c2f49c638c674bc305e156c88c7fc19414e1e4bc3d0fa5eab06e2e91a1eb55"
+   },
+   "note": "human_review",
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "58ae74d417959eb1": {
    "en": "It was resurfaced in 2015-2016 for MotoGP, and a chicane at turn 2 was added for motorcycles only in 2022.",
    "verdict": "supported",
    "evidence": {
     "url": "https://www.redbullring.com/en/history/",
     "offset": 3875,
-    "length": 105,
-    "sha256": "d979ad2fcfedc4e45f7c99bff8d93f15d00a78d80e970da384b334b6f1474b9f"
+    "length": 90,
+    "sha256": "51048403055b87d8a1c313c2e296d14eb63d721255b31c1a6bbac5ef439274f4"
    },
-   "note": "UK: «перекрили асфальтом» читається як «перегородили»; краще: «У 2015-2016 роках для MotoGP повністю замінили асфальтове покриття, а в 2022 році на повороті 2 з'явилася шикана лише для мотоциклів.»",
-   "checker": "checker-a",
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

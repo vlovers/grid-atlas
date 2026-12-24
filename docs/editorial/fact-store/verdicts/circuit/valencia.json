@@ -2,19 +2,6 @@
  "circuit_id": "valencia",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "4e6edcb5e83258ea": {
-   "en": "Fernando Alonso's success had made Formula 1 popular in Spain, and Valencia became its second venue, in the port area that had recently staged the America's Cup.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-270m-ghost-inside-valencias-abandoned-street-circuit/",
-    "offset": 589,
-    "length": 447,
-    "sha256": "0b92cdd43f840a9f813aadbd97c895ed8661a2f4973b1b82b99e0b74319edad3"
-   },
-   "note": "UK: \"другою трасою країни стала Валенсія з портовою зоною\" - спотворює зміст; краще \"і другим місцем проведення в країні стала Валенсія - траса в портовій зоні, яка незадовго до того приймала Кубок Америки\".",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
   "dac92df4d04ad3b1": {
    "en": "Politics played its part: Bernie Ecclestone said the contract would be signed only if the conservative politician Francisco Camps was re-elected, and he was.",
    "verdict": "supported",
@@ -219,11 +206,28 @@
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
-  "c8217e2ed3428f5b": {
-   "en": "By late 2025 the harbourside pit buildings were fenced off and gutted, and runners and cyclists used the former pitlane; kerbs, barriers and the port swing bridge remained.",
-   "verdict": "partial",
-   "note": "\"By late 2025\" is not supported: the article gives no publication month (it only refers to next season having two races in Spain), though the fenced-off gutted buildings, running/cycling pitlane, kerbs, barriers and swing bridge are described.",
-   "checker": "checker-d",
+  "26f4971f6afb7b96": {
+   "en": "Fernando Alonso's success had made Formula 1 popular in Spain, and Valencia became its second venue, in the port area that had recently staged the America's Cup.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-270m-ghost-inside-valencias-abandoned-street-circuit/",
+    "offset": 589,
+    "length": 447,
+    "sha256": "0b92cdd43f840a9f813aadbd97c895ed8661a2f4973b1b82b99e0b74319edad3"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "c941fa54d1963950": {
+   "en": "Later the harbourside pit buildings were fenced off and gutted, and runners and cyclists used the former pitlane; kerbs, barriers and the port swing bridge remained.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-270m-ghost-inside-valencias-abandoned-street-circuit/",
+    "offset": 2817,
+    "length": 36,
+    "sha256": "c8a55c4db69cc6d2ef5edd2b56167a15a04b087cb0dd748a20bd6d2f6e14e796"
+   },
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

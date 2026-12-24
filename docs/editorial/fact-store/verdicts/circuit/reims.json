@@ -2,19 +2,6 @@
  "circuit_id": "reims",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "41ba2a65fe9b9179": {
-   "en": "Motor racing came to the Reims area in the 1920s with the Grand Prix de la Marne, whose first edition in 1925 used the roughly 20 km Beine-Nauroy circuit east of Reims.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.circuitsofthepast.com/?p=2850",
-    "offset": 582,
-    "length": 339,
-    "sha256": "e14afe7473dd2e8a0cc0172a2f75a34f045f40b909c05c6ce5ca75ca101eb16e"
-   },
-   "note": "UK: «Бен-Нороі» — помилкова передача Beine-Nauroy, треба «Бен-Норуа».",
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
   "196122d61883c4fd": {
    "en": "In 1926 the event moved to a new course on public roads west of the city, near the village of Gueux.",
    "verdict": "supported",
@@ -24,45 +11,6 @@
     "length": 326,
     "sha256": "0c1c2f6a6dbc89d3f6fde9fa25d0d9f971ef8bfbf0cb41613b7d594206f2a4a2"
    },
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
-  "e8cf70aa035a2d72": {
-   "en": "This triangular circuit, linking Gueux, Thillois and Muizon through wine country, became the Circuit Reims-Gueux.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formulaonehistory.com/circuits/circuit-de-reims-gueux/",
-    "offset": 1821,
-    "length": 406,
-    "sha256": "0874efec96a8cbc2b4b1749abca19678eee54997626d5663ffc3aeac4c2dce01"
-   },
-   "note": "UK: «через винні краї» — неприродно: «Ця трикутна траса, що з'єднувала Гьо, Тійуа та Мюізон серед виноградників, стала Circuit Reims-Gueux.»",
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
-  "d112e31318706015": {
-   "en": "Early versions had two straights of about 2.2 km each, a few tight corners and fast kinks.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formulaonehistory.com/circuits/circuit-de-reims-gueux/",
-    "offset": 2792,
-    "length": 410,
-    "sha256": "7dc131cd4f6753b636d0d666e9c671502f8207c7e7ec80f59c9ea1fcd73ba315"
-   },
-   "note": "UK: «тугих поворотів» — краще «крутих поворотів».",
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
-  "6605079ffc013362": {
-   "en": "The roads also staged the Reims 12 Hours sports-car race, revived in 1953 and run until 1967, and the circuit joined the World Championship calendar in 1950 as one of several venues for the French Grand Prix.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/october-2025/21/the-much-missed-reims-gueux",
-    "offset": 852,
-    "length": 428,
-    "sha256": "6a0cff8e14b562361c5691ab87cd2f76f8799cf279230d5b40e12f3c33161efb"
-   },
-   "note": "UK: «спортивно-автомобільні Reims 12 Hours» неграматично: «Тут також проводили перегони спортивних автомобілів «12 годин Реймса», відновлені 1953 року, які тривали до 1967 року, а 1950 року траса увійшла до календаря чемпіонату світу як один із кількох майданчиків Гран-прі Франції.»",
    "checker": "checker-e",
    "checked_on": "2026-12-24"
   },
@@ -414,13 +362,6 @@
    "checker": "checker-e",
    "checked_on": "2026-12-24"
   },
-  "886fbb6db9fcea16": {
-   "en": "A longer back straight made it one of Europe's fastest circuits, alongside Spa and Avus.",
-   "verdict": "contradicted",
-   "note": "This sentence stands under the original 1950-1951 layout, but the source gives the longer back straight to the later, shortened revision: \"The original track was shortened but a longer back straight made it one of the fastest in Europe, along with Spa and Avus.\"",
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
   "67477cfef6682284": {
    "en": "It was reworked in 1952-1953 to bypass the village.",
    "verdict": "supported",
@@ -430,19 +371,6 @@
     "length": 66,
     "sha256": "fa16699419ef9ab98bf70cbfeedce5eb922d498ba5b6691f60447042927c490b"
    },
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
-  "e32b81896705a701": {
-   "en": "Work began in 1952 to reroute the track in two phases.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.circuitsofthepast.com/?p=2850",
-    "offset": 1538,
-    "length": 326,
-    "sha256": "4b30fd37b1a7fb7a24446e9a1f0ca9ba4f4d2e1a0680b5c3186fc196aba73fca"
-   },
-   "note": "UK: «роботи з перенесення траси» — трасу не переносили, а змінювали маршрут: «1952 року почали змінювати маршрут траси, це зробили у два етапи.»",
    "checker": "checker-e",
    "checked_on": "2026-12-24"
   },
@@ -482,11 +410,76 @@
    "checker": "checker-e",
    "checked_on": "2026-12-24"
   },
-  "fe97bb8232ab2131": {
-   "en": "This layout, 8.302 km long with 7 turns, hosted every race from 1953 to the last French Grand Prix at Reims in 1966; the circuit's final races were in 1972.",
-   "verdict": "partial",
-   "note": "\"Every race\" is not supported: F1DB only shows that the World Championship Grands Prix of 1953-1966 used 8.302 km, and the sources say the course was still altered in 1954 (larger hairpin radius).",
-   "checker": "checker-e",
+  "b708e6a74c613da7": {
+   "en": "Motor racing came to the Reims area in the 1920s with the Grand Prix de la Marne, whose first edition in 1925 used the roughly 20 km Beine-Nauroy circuit east of Reims.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.circuitsofthepast.com/?p=2850",
+    "offset": 286,
+    "length": 397,
+    "sha256": "2a4aed4468c562557e0fa644411b1a91130d0e89c51bd422ea2fd7f83335f593"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "06d736addf49e116": {
+   "en": "This triangular circuit, linking Gueux, Thillois and Muizon through wine country, became the Circuit Reims-Gueux.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formulaonehistory.com/circuits/circuit-de-reims-gueux/",
+    "offset": 5406,
+    "length": 66,
+    "sha256": "49e93a3389e8e1e2bfbc91f2122e14b4f1fb8d75edefc7cd79863c5c893e25de"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "51c61cd2487b76ef": {
+   "en": "Early versions had two straights of about 2.2 km each, a few tight corners and fast kinks.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formulaonehistory.com/circuits/circuit-de-reims-gueux/",
+    "offset": 2792,
+    "length": 410,
+    "sha256": "7dc131cd4f6753b636d0d666e9c671502f8207c7e7ec80f59c9ea1fcd73ba315"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "7102906d2fbbef7a": {
+   "en": "The roads also staged the Reims 12 Hours sports-car race, revived in 1953 and run until 1967, and the circuit joined the World Championship calendar in 1950 as one of several venues for the French Grand Prix.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/october-2025/21/the-much-missed-reims-gueux",
+    "offset": 495,
+    "length": 472,
+    "sha256": "1d106089ff46c1125f1ecb9c6cfac6ecb0beb35991acac6a2bbb703b892a5320"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "20195bf582bb25a7": {
+   "en": "Work began in 1952 to reroute the track in two phases.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.circuitsofthepast.com/?p=2850",
+    "offset": 1538,
+    "length": 326,
+    "sha256": "4b30fd37b1a7fb7a24446e9a1f0ca9ba4f4d2e1a0680b5c3186fc196aba73fca"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "f8f9700ac229d3bc": {
+   "en": "This layout, 8.302 km long with 7 turns, was used for the World Championship Grands Prix at Reims from 1953 to the last French Grand Prix there in 1966; the circuit's final races were in 1972.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formulaonehistory.com/circuits/circuit-de-reims-gueux/",
+    "offset": 4469,
+    "length": 34,
+    "sha256": "d81862284df3fd8e42bc456b6614d224c027e58e6e1cebc811e2c5bc65290dda"
+   },
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

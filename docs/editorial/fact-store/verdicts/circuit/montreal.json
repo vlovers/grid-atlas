@@ -255,13 +255,6 @@
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
-  "59e3a39d8f6d299c": {
-   "en": "The island is virtually flat, and the lap is mostly a sequence of full-throttle runs, slow chicanes and a hairpin, with walls close by in many places.",
-   "verdict": "partial",
-   "note": "\"virtually flat\" is not stated by the cited sources (they describe flat-out blasts, tight chicanes, the hairpin and walls very close in a lot of places). UK: те саме щодо \"Острів майже рівний\".",
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
   "89ff4b5dae147cf8": {
    "en": "Teams choose low-drag settings for the straights, and that leaves less air resistance to help when the driver brakes.",
    "verdict": "supported",
@@ -502,13 +495,6 @@
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
-  "c09b68b4b5022cea": {
-   "en": "The picture of the day belonged to Villeneuve.",
-   "verdict": "unsupported",
-   "note": "\"The picture of the day belonged to Villeneuve\" is the writer's judgement; no cited passage says so. UK: \"Та образ того дня створив Вільнев\" читається незграбно; краще \"Образом того дня став Вільнев\".",
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
   "b812a07d605681d4": {
    "en": "After contact with another car his front wing folded up over the nose of the Ferrari, and he drove on, peering round it, until the whole nose cone tore away.",
    "verdict": "supported",
@@ -518,13 +504,6 @@
     "length": 480,
     "sha256": "22a6f568c08be455dca5c00cb25eac3b3c281f0cdc470aeca71cfc76f2918eff"
    },
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
-  "7eee952383e0b6fc": {
-   "en": "He still finished third.",
-   "verdict": "unsupported",
-   "note": "the finishing position is not stated in the cited passage: it only says he \"was holding third place\" while driving with the folded wing.",
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
@@ -550,19 +529,6 @@
     "length": 485,
     "sha256": "67965bb7d0ecb129893575360c1b0ccabfe3a24859dd94024bb1c6a8c5718fed"
    },
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
-  "220123fde0850321": {
-   "en": "The field scattered around the stationary car, and Riccardo Paletti, arriving from the back at about 100 mph, ran straight into it.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/july-1982/48/canadian-grand-prix-14/",
-    "offset": 9459,
-    "length": 619,
-    "sha256": "fabbadc73865684c66a68ed3e5e46e7d4e983190374cb0aed175efaedfbcce1d"
-   },
-   "note": "UK: \"Машини розліталися\" означає інше, ніж \"scattered/dodged around\"; краще \"Пелотон кинувся врозтіч, об'їжджаючи нерухомий болід\".; human_review",
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
@@ -928,13 +894,6 @@
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
-  "efbf93e94d2b3814": {
-   "en": "Jenson Button's race seemed ruined early, when he knocked his team-mate Hamilton into the pit wall and was given a drive-through penalty.",
-   "verdict": "contradicted",
-   "note": "the drive-through was not for knocking Hamilton into the pit wall: the source says it was given \"for going too fast behind\" the Safety Car. UK: та сама помилка; виправити так, щоб штрафний проїзд був за перевищення швидкості за автомобілем безпеки.",
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
   "bc251b1e78b4c316": {
    "en": "Then rain stopped everything for 125 minutes.",
    "verdict": "supported",
@@ -1271,6 +1230,67 @@
     "sha256": "071a68f66cd2fb8d874407dd680ba6dcf37e95747d7c10300fa6900542a838a0"
    },
    "checker": "checker-c",
+   "checked_on": "2026-12-24"
+  },
+  "817ee5132f7439eb": {
+   "en": "The lap is mostly a sequence of full-throttle runs, slow chicanes and a hairpin, with walls close by in many places.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-gilles-villeneuve.5RUqO9YE80jmCiuODWNX9g",
+    "offset": 1762,
+    "length": 101,
+    "sha256": "0049d00be7922fcabfe969f234f2f183f428a170444f0e00332a804de1674d89"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "bac132c1bbd07520": {
+   "en": "Villeneuve's Ferrari was damaged during the race.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/november-1981/72/canadian-grand-prix-12/",
+    "offset": 25667,
+    "length": 93,
+    "sha256": "f08c7ffadb8816f7ccdeb2c91efe45916a639685721ab874dd362503eb21c5ce"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "8cb2c82bd9433199": {
+   "en": "While driving with the folded wing, he was holding third place.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/november-1981/72/canadian-grand-prix-12/",
+    "offset": 28597,
+    "length": 37,
+    "sha256": "fbb230358a43cc40f5bd20ed1125abd4f9c7e3f4e3dc20961f4db51a413b6c25"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "924e2bc4bdc052f6": {
+   "en": "The field scattered around the stationary car, and Riccardo Paletti, arriving from the back at about 100 mph, ran straight into it.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/july-1982/48/canadian-grand-prix-14/",
+    "offset": 9459,
+    "length": 619,
+    "sha256": "fabbadc73865684c66a68ed3e5e46e7d4e983190374cb0aed175efaedfbcce1d"
+   },
+   "note": "human_review",
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "7c3f2a4429cd4ea9": {
+   "en": "Jenson Button's race seemed ruined early: he knocked his team-mate Hamilton into the pit wall, and he was also given a drive-through penalty for going too fast behind the Safety Car.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/f1s-best-drives-9-buttons-against-the-odds-canadian-comeback.5KWCMW2CEMQwbtzJcAA8Jh",
+    "offset": 1933,
+    "length": 361,
+    "sha256": "57787fa27d27d991c83ae183ec89cfaa961b1960bccfd8029a5289ff615d21f7"
+   },
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

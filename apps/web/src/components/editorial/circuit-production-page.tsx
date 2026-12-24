@@ -17,7 +17,7 @@ import { CircuitReviewedArticle } from '@/components/editorial/circuit-reviewed-
 import { catalogueParams, pageHref, type CatalogueParams } from '@/lib/catalogue';
 import styles from '@/app/[locale]/circuits/[id]/circuit.module.css';
 import { circuitReaderDescription } from './circuit-reader-cohort';
-import { CircuitBiography, CircuitMoments, AutomatedVerificationNote, hasLegacyCircuitHistory } from './circuit-narrative';
+import { CircuitBiography, CircuitMoments, AutomatedVerificationNote } from './circuit-narrative';
 import { CircuitDossierSections, hasPublishedCircuitDossier } from './circuit-dossier-sections';
 import { CircuitResultStatistics } from './circuit-result-statistics';
 
@@ -53,7 +53,7 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
   const approvedPhoto = selectMediaCollection(publication, { type: 'circuit', id: circuit.external_id })[0];
   const circuitPath = `/circuits/${id}`;
   // A checked dossier replaces the older one-paragraph teaser instead of repeating it.
-  const dossierOnly = hasPublishedCircuitDossier(circuit.external_id) && !hasLegacyCircuitHistory(circuit.external_id);
+  const dossierOnly = hasPublishedCircuitDossier(circuit.external_id);
   return <><SeoBreadcrumbs locale={locale} crumbs={crumbs.map((crumb, index) => index === crumbs.length - 1 ? { ...crumb, path: pageHref(circuitPath, page) } : crumb)} description={circuitReaderDescription(circuit.name, locale)} /><section className={`page ${styles.dossier}`} data-testid="circuit-dossier">
     <EditorialHero title={circuit.name} eyebrow={uk ? 'ТРАСА / ІСТОРІЯ ФОРМУЛИ-1' : 'THE CIRCUIT / FORMULA 1 HISTORY'}
       context={<><span>{identities[0]?.fields.country}</span><span>{circuit.first_season ?? '—'}–{circuit.last_season ?? '—'}</span></>}

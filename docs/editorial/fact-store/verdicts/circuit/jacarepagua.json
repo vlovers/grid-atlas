@@ -2,13 +2,6 @@
  "circuit_id": "jacarepagua",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "5d622ec45029df07": {
-   "en": "Jacarepaguá was built in the Rio de Janeiro district of the same name, on the site of the older Autódromo Nova Caledônia.",
-   "verdict": "partial",
-   "note": "The sources say it rose from the ruins of Autódromo Nova Caledônia in Rio de Janeiro; none says it was in a district of the same name (gdecarli only mentions a lagoon with the same name)",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "50241e03300c9007": {
    "en": "Work on the new circuit began in 1971, but local politics stalled the project, and Formula 1 held a non-championship race at Interlagos in São Paulo in 1972 instead.",
    "verdict": "supported",
@@ -69,13 +62,6 @@
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
-  "a4733de930b28840": {
-   "en": "Where Interlagos folded itself over a hillside, Jacarepaguá was flat and conventional, with a long main straight and mostly medium-speed corners.",
-   "verdict": "partial",
-   "note": "\"Folded itself over a hillside\" is not in the sources, which only call Interlagos shorter, tighter and majestically undulating; the description of Jacarepaguá is supported",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "1b7be7f8e0d2a543": {
    "en": "For the drivers, one of its difficulties was that it ran anticlockwise.",
    "verdict": "supported",
@@ -85,19 +71,6 @@
     "length": 85,
     "sha256": "04bb7f583cdab4d168d30642a716bf4a019649f033acb4fc746be77a979a6a44"
    },
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
-  "2e93877fda4faebd": {
-   "en": "Its Grand Prix began as a single visit in 1978, when Reutemann led from start to finish and Emerson Fittipaldi's second place gave his own Copersucar team its best result in front of a home crowd.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rickety-stands-riotous-nightlife-and-ronnie-biggs-when-jacarepagua-hosted-the-brazilian-gp/",
-    "offset": 2469,
-    "length": 620,
-    "sha256": "841cfb650baef268ba01bec916313c31ab52b700577775d81540e862c11d2d70"
-   },
-   "note": "UK: \"Гран-прі тут почався з одного візиту 1978 року\" is unnatural; write \"Спершу Гран-прі завітав сюди лише раз, 1978 року\".",
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
@@ -221,13 +194,6 @@
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
-  "9b21d10ca17f5d64": {
-   "en": "Ground-effect cars cornered so hard that his team-mate Riccardo Patrese spun off, reportedly after blacking out.",
-   "verdict": "partial",
-   "note": "The source says Patrese spun off reportedly after blacking out from exertion, in stifling heat; it does not say the cars' cornering made him spin, only that ground-effect G-forces made races physically demanding",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "86a78d8fa8b950a2": {
    "en": "On the podium Piquet's own legs gave way.",
    "verdict": "supported",
@@ -276,19 +242,6 @@
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
-  "08d24a683baedeab": {
-   "en": "Ayrton Senna took pole in his first race for the team, but his gear selector jammed on the final parade lap and the start was delayed.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/races/brazilian-gp-1988.html",
-    "offset": 2399,
-    "length": 346,
-    "sha256": "1cab985b4cbbbe63170f97c8cba33cad43820925bded3880d3ee5e5ae6c15151"
-   },
-   "note": "UK: \"прогрівочному\" is a Russianism; write \"прогрівальному\".",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "910a28e5325ab9d1": {
    "en": "He took the spare car, started from the pit lane and charged back through the field.",
    "verdict": "supported",
@@ -313,19 +266,6 @@
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
-  "f57ffd951f127d4d": {
-   "en": "Prost, third on the grid, took control at the start and won ahead of Gerhard Berger's Ferrari, with Piquet third for Lotus.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/races/brazilian-gp-1988.html",
-    "offset": 3014,
-    "length": 620,
-    "sha256": "82759d688888c46be84544381fab0e91f5a55b0e9c1282ed8c2afae0f7cacc3c"
-   },
-   "note": "UK: \"на старті\" is repeated; write \"Прост, третій на стартовій решітці, вийшов уперед на старті\".",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "0bce10433a377a07": {
    "en": "The last Grand Prix at Jacarepaguá, in 1989, went to Nigel Mansell on his debut for Ferrari.",
    "verdict": "supported",
@@ -347,13 +287,6 @@
     "length": 513,
     "sha256": "ab51511c318cb8091feabaded4ae6460378c64e7c1945b219da1ef51b2306bcf"
    },
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
-  "602f1cb707e31e20": {
-   "en": "Mansell started sixth, passed Riccardo Patrese for the lead on lap 15 and regained it after the pit stops.",
-   "verdict": "partial",
-   "note": "Passing Patrese on lap 15 and returning to the front after the stops are supported, but no cited source says Mansell started sixth",
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
@@ -487,6 +420,90 @@
     "sha256": "bac18c2256c80597622dde062f6a86b069bfa27b838f89298f5a893d8bb3d3a8"
    },
    "checker": "checker-f",
+   "checked_on": "2026-12-24"
+  },
+  "eab566b7562b2a9a": {
+   "en": "Jacarepaguá was built in Rio de Janeiro, on the site of the older Autódromo Nova Caledônia.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/september-2025/23/jacarepagua-when-formula-1-raced-in-rio",
+    "offset": 0,
+    "length": 315,
+    "sha256": "28e2af83f969de0865122711eb41a68d947f1e2b740f10833f604e27c5966afe"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "18656d885efa8eab": {
+   "en": "Its Grand Prix began as a single visit in 1978, when Reutemann led from start to finish and Emerson Fittipaldi's second place gave his own Copersucar team its best result in front of a home crowd.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rickety-stands-riotous-nightlife-and-ronnie-biggs-when-jacarepagua-hosted-the-brazilian-gp/",
+    "offset": 2469,
+    "length": 620,
+    "sha256": "841cfb650baef268ba01bec916313c31ab52b700577775d81540e862c11d2d70"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "b687efe03a524048": {
+   "en": "Ground-effect G-forces made races physically demanding, and his team-mate Riccardo Patrese spun off, reportedly after blacking out from exertion in stifling heat.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/watch-heroic-drives-senna-piquet-button-brazil.1yYQZ4UG2JcBSjBYKhvUrb",
+    "offset": 3300,
+    "length": 467,
+    "sha256": "09a90c8c25ff82a91fedd52ab25ef926cc9aa5576fea83ff5f385d3a1119ba6e"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "f857d98f7f8745fe": {
+   "en": "Ayrton Senna took pole in his first race for the team, but his gear selector jammed on the final parade lap and the start was delayed.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/brazilian-gp-1988.html",
+    "offset": 360,
+    "length": 114,
+    "sha256": "4683eb7ff21f7baede001f189a39675a0099ec853d852c04be3e165831a5d9e6"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "5ae6d73963f81f72": {
+   "en": "Prost, third on the grid, took control at the start and won ahead of Gerhard Berger's Ferrari, with Piquet third for Lotus.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/brazilian-gp-1988.html",
+    "offset": 2759,
+    "length": 76,
+    "sha256": "15d46e83d054d27803d2bf78a6d53757fc3340924b6f199075b9647dccf406b0"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "098ec36fbef1317e": {
+   "en": "Mansell passed Riccardo Patrese for the lead on lap 15 and regained it after the pit stops.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://f1i.com/magazine/32700-brazil-1989-il-leone-roars-to-win-on-ferrari-debut.html",
+    "offset": 2798,
+    "length": 328,
+    "sha256": "1b17d0f1f681bad2adb6c5892f61d7c6c85004794a9d60e038ec84e8337e840c"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "ee9c7956d391c6ae": {
+   "en": "Unlike the majestically undulating old Interlagos, Jacarepaguá was flat and conventional, with a long main straight and mostly medium-speed corners.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rickety-stands-riotous-nightlife-and-ronnie-biggs-when-jacarepagua-hosted-the-brazilian-gp/",
+    "offset": 2041,
+    "length": 455,
+    "sha256": "7d6bbeaae59064306162ff32fb90f8e482bf6bded16b0ce5659ca4e52622aad3"
+   },
+   "checker": "checker-k",
    "checked_on": "2026-12-24"
   }
  }

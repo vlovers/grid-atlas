@@ -62,13 +62,6 @@
    "checker": "checker-h",
    "checked_on": "2026-12-24"
   },
-  "c4c6323ebe0f787e": {
-   "en": "The original Kyalami was fast and hard on machinery.",
-   "verdict": "partial",
-   "note": "\"Hard on machinery\" is not stated; the sources call it very fast and a good test of car and driver",
-   "checker": "checker-h",
-   "checked_on": "2026-12-24"
-  },
   "5a3a48acba9a869f": {
    "en": "Its long main straight went over a brow and then downhill to the demanding first corner, Crowthorne.",
    "verdict": "supported",
@@ -310,19 +303,6 @@
    "checker": "checker-h",
    "checked_on": "2026-12-24"
   },
-  "e12d479dee9ba39c": {
-   "en": "That made Kyalami the title decider between Alain Prost of Renault, Nelson Piquet of Brabham and Rene Arnoux of Ferrari.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/november-1983/66/south-african-grand-prix-9/",
-    "offset": 3708,
-    "length": 364,
-    "sha256": "47257ec7f650c32f5dfe85e4f0c66b20074a48b5516f594f2ba531f23e92c028"
-   },
-   "note": "UK: \"визначала чемпіона між\" є невдалим; \"Тож на Kyalami вирішувалася доля титулу між Аленом Простом із Renault, Нельсоном Піке з Brabham і Рене Арну з Ferrari.\"",
-   "checker": "checker-h",
-   "checked_on": "2026-12-24"
-  },
   "d04dbe37e296dcc6": {
    "en": "Piquet led from the start and kept the lead through his pit stop.",
    "verdict": "supported",
@@ -450,13 +430,6 @@
    "checker": "checker-h",
    "checked_on": "2026-12-24"
   },
-  "679e697fbc86f940": {
-   "en": "This layout ended after the 1985 race, when half of the land was sold to pay for a new track that reused some old sections.",
-   "verdict": "partial",
-   "note": "Grandprix.com does not date the land sale to the end of the 1985 race; the circuit's own site says the original layout was modified in 1988 and the top section sold in 1989",
-   "checker": "checker-h",
-   "checked_on": "2026-12-24"
-  },
   "567f2418045d9a4e": {
    "en": "The 1992 and 1993 Grands Prix used the rebuilt circuit, which kept parts of the old track but lost its most famous sections.",
    "verdict": "supported",
@@ -491,6 +464,42 @@
     "sha256": "4533e915324bc8dce375218b38e0ae8b9139fe7faad92bfe60acd0a98723afcf"
    },
    "checker": "checker-h",
+   "checked_on": "2026-12-24"
+  },
+  "d495bd5420f6357b": {
+   "en": "The original Kyalami was very fast.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/november-1983/66/south-african-grand-prix-9/",
+    "offset": 935,
+    "length": 499,
+    "sha256": "8439cbef06557d8ffc35604120a3b194b0be89fd07de58dff8d5617682f9188f"
+   },
+   "checker": "checker-k",
+   "checked_on": "2026-12-24"
+  },
+  "4c63856141665e7c": {
+   "en": "That made Kyalami the title decider between Alain Prost of Renault, Nelson Piquet of Brabham and Rene Arnoux of Ferrari.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/gpe/rr388.html",
+    "offset": 0,
+    "length": 394,
+    "sha256": "6819759ed01d97eafec429bf19474c77f13b60f6ffd99fd65c02aa0a86a1eff0"
+   },
+   "checker": "checker-k",
+   "checked_on": "2026-12-24"
+  },
+  "ffd83538a42fa34d": {
+   "en": "The original layout was modified in 1988, and the top section was sold in 1989.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.kyalamigrandprixcircuit.com/about-kyalami/",
+    "offset": 1603,
+    "length": 52,
+    "sha256": "3b4985b1737d541f252bce80e5bca077d1559b008a71664d47c6a5577ebec8f6"
+   },
+   "checker": "checker-k",
    "checked_on": "2026-12-24"
   }
  }

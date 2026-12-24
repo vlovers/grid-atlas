@@ -26,13 +26,6 @@
    "checker": "checker-e",
    "checked_on": "2026-12-24"
   },
-  "8afd900fbf284947": {
-   "en": "The kart track was inaugurated on 7 August 1960 and named after Jean Behra, the French driver killed a year earlier.",
-   "verdict": "partial",
-   "note": "The source says the whole Jean Behra Motor Stadium (the complex, then opening with the kart track) was named after Behra on 7 August 1960, not the kart track specifically. human_review",
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
   "d4a0d63c6e203e96": {
    "en": "A circuit for cars and motorcycles followed in 1961, and an enlarged 3.85 km version opened in May 1971.",
    "verdict": "supported",
@@ -174,19 +167,6 @@
     "length": 86,
     "sha256": "482532155ab5b1f57ba3c038e31a720bef0e65eff7a766d398817783efb0ac36"
    },
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
-  "586fcd166538cfc7": {
-   "en": "The public still came: attendance on race day was put at about 100,000.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/page/august-1991/9",
-    "offset": 509,
-    "length": 357,
-    "sha256": "689e044d578eff12a49fa7ea8fced504e9e37557da58e27da519a2cfd581d2b3"
-   },
-   "note": "UK: «нарахували» означає точний підрахунок, а джерело дає оцінку: «Проте глядачі приїхали: відвідуваність у день гонки оцінювали приблизно в 100 000.»",
    "checker": "checker-e",
    "checked_on": "2026-12-24"
   },
@@ -567,6 +547,31 @@
    "verdict": "supported",
    "f1db": "pinned archive row",
    "checker": "checker-e",
+   "checked_on": "2026-12-24"
+  },
+  "35ddcc88a3fd9523": {
+   "en": "The kart track was inaugurated on 7 August 1960, when the whole motor stadium was named after Jean Behra, the French driver killed a year earlier.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.circuitmagnycours.com/en/histoire-du-circuit/",
+    "offset": 1773,
+    "length": 532,
+    "sha256": "adc9b1e190679ccaf83d3d6d2b9a2debde373a4086db6e0261ec9d584ecf9a63"
+   },
+   "note": "human_review",
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "ed4bc117ef82715f": {
+   "en": "The public still came: attendance on race day was put at about 100,000.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/page/august-1991/9",
+    "offset": 509,
+    "length": 357,
+    "sha256": "689e044d578eff12a49fa7ea8fced504e9e37557da58e27da519a2cfd581d2b3"
+   },
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

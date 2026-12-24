@@ -134,19 +134,6 @@
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
-  "b5bd82d339324708": {
-   "en": "Jody Scheckter inherited the win for Wolf, ahead of Patrick Depailler and Mass.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
-    "offset": 12254,
-    "length": 369,
-    "sha256": "ac5cf63072dc48ae5127b3460f6e4ffea69eecf0ba2771a0c15c3ba836c34406"
-   },
-   "note": "UK: прізвище Depailler — \"Патрік Депайє\", а не \"Депає\".",
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
   "be7fb6e21a823e79": {
    "en": "Mosport's last Formula 1 Canadian Grand Prix was in 1977, won by Jody Scheckter, and the race moved to Montreal in 1978.",
    "verdict": "supported",
@@ -156,20 +143,6 @@
     "length": 390,
     "sha256": "3ff78bfcc99b0f1d7f003f414e1dafc971f161726aff67c4b1f210b62c69ad78"
    },
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
-  "3470111c06bbab4e": {
-   "en": "After a receivership in 1966 it was bought by Cantrack Motor Racing, led by Harvey M.",
-   "verdict": "partial",
-   "note": "\"led by Harvey M. Hudes\" is not stated: the source calls him Cantrack's accountant who became the driving force behind the track until March 1996, not the leader of the company.",
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
-  "36852afc5489d531": {
-   "en": "Hudes until his death in 1996, and in 1997-1998 it passed through International Motorsports Group and Panoz Motorsports.",
-   "verdict": "partial",
-   "note": "the continuation \"Hudes until his death in 1996\" completes the unsupported \"Cantrack led by Harvey M. Hudes\": the source says he was its accountant and the driving force behind the track (IMSG 1997 lease and Panoz 1998 are supported). human_review",
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
@@ -207,6 +180,30 @@
     "sha256": "e5f5447cc716817341004d22713ee6eba73dca27487312e0e9bf621ab4bead95"
    },
    "checker": "checker-c",
+   "checked_on": "2026-12-24"
+  },
+  "29f647b1355a0bcd": {
+   "en": "Jody Scheckter inherited the win for Wolf, ahead of Patrick Depailler and Mass.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+    "offset": 12254,
+    "length": 369,
+    "sha256": "ac5cf63072dc48ae5127b3460f6e4ffea69eecf0ba2771a0c15c3ba836c34406"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "ebcfd1915975644a": {
+   "en": "After a receivership in 1966 it was bought by Cantrack Motor Racing, whose accountant Harvey Hudes became the driving force behind the track until March 1996, and in 1997-1998 it passed through International Motorsports Group and Panoz Motorsports.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://canadiantiremotorsportpark.com/pages/history",
+    "offset": 2970,
+    "length": 80,
+    "sha256": "be0b34052bb9a1c22086e6644b400fea2292b8c0a27b86c933fc607d3436572d"
+   },
+   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }
