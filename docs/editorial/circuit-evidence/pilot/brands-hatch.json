@@ -11,42 +11,42 @@
    "essential_facts": "dataset_only",
    "origins": "draft",
    "formula1_history": "draft",
-   "defining_moments": "draft:2",
+   "defining_moments": "draft:6",
    "layout_evolution": "draft",
    "corners": "one_layout_drafted:9/18",
    "important_races": "draft",
    "records_statistics": "dataset_only",
-   "legacy_present_day": "mentioned_in_draft",
+   "legacy_present_day": "draft",
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 56,
+  "claims": 87,
   "claims_by_type": {
-   "statistic": 5,
-   "dated_event": 19,
+   "statistic": 8,
+   "dated_event": 35,
    "measurement": 5,
    "quotation": 0,
    "interpretation": 0,
-   "narrative": 27
+   "narrative": 39
   },
   "claims_unaligned_uk": 3,
   "name_agreement": {
-   "agree": 21,
-   "differ": 1,
-   "uk_unrecognised": 1,
-   "no_names": 30
+   "agree": 38,
+   "differ": 3,
+   "uk_unrecognised": 3,
+   "no_names": 40
   },
   "dataset_checks": {
-   "supported": 6,
+   "supported": 7,
    "conflict": 0,
-   "unmatched": 6
+   "unmatched": 8
   },
   "factcheck_status": {
    "dataset_conflict": 0,
-   "dataset_supported": 1,
-   "passages_cover_numbers": 39,
-   "passages_partial": 13,
-   "no_passage_in_live_sources": 1,
+   "dataset_supported": 2,
+   "passages_cover_numbers": 60,
+   "passages_partial": 19,
+   "no_passage_in_live_sources": 4,
    "cited_sources_unavailable": 2,
    "no_cited_sources": 0
   },
@@ -64,8 +64,8 @@
    }
   },
   "sources": {
-   "cited": 14,
-   "live": 12,
+   "cited": 20,
+   "live": 18,
    "live_pdf_no_text": 1
   },
   "source_structural_issues": 0,
@@ -81,13 +81,13 @@
    "dossier_turns_without_established_name": 0
   },
   "quality": {
-   "blocks": 20,
+   "blocks": 26,
    "shallow": 0,
    "repetitive": 0,
    "generic": 0,
    "en_uk_issues": 2
   },
-  "evidence_lead_rate": 0.714,
+  "evidence_lead_rate": 0.713,
   "content_complete": false
  },
  "tasks": [
@@ -1613,7 +1613,7 @@
    "claim_type": "dated_event",
    "importance": "critical",
    "en": "In 1950 the grass track was paved as a one-mile tarmac course for cars at a reported cost of 17,000 pounds, with the first race, for 500cc Formula 3 cars, held on 16 April.",
-   "uk": "У 1950 році трав'яний трек заасфальтували як одномильну трасу для автомобілів, за повідомленнями, за 17 000 фунтів, а перші перегони, для боліддів Формули 3 класу 500 куб. см, відбулися 16 квітня.",
+   "uk": "У 1950 році трав'яний трек заасфальтували як одномильну трасу для автомобілів, за повідомленнями, за 17 000 фунтів, а перші перегони, для болідів Формули 3 класу 500 куб. см, відбулися 16 квітня.",
    "status": "passages_partial",
    "dataset": [],
    "passages": [
@@ -1646,7 +1646,7 @@
    "claim_type": "measurement",
    "importance": "critical",
    "en": "The Druids hairpin was added in 1953, the direction was reversed to clockwise in 1954, and a large loop in 1959 extended the lap to 2.65 miles for Grand Prix racing.",
-   "uk": "Шпильку Druids додали в 1953 році, напрямок змінили на за годинниковою стрілкою в 1954 році, а велика петля 1959 року подовжила коло до 2,65 милі для Гран-прі.",
+   "uk": "Шпильку Druids додали в 1953 році, з 1954 року коло почали проїжджати за годинниковою стрілкою, а велика петля 1959 року подовжила його до 2,65 милі для Гран-прі.",
    "status": "passages_partial",
    "dataset": [
     {
@@ -1764,6 +1764,902 @@
    ]
   },
   {
+   "claim_id": "brands-hatch:formula1_history:1#s1",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:formula1_history:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Brands Hatch lies in a bowl, and from almost anywhere on its grass banks a spectator can see a third of the lap, sometimes half.",
+   "uk": "Брендс-Гетч лежить в улоговині, і майже з будь-якого місця на трав'яних схилах глядач бачить третину кола, а часом і половину.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-346d635aa5b9",
+     "passage_sha256": "f3a0fb056da903ad43b313ce490608644aa2e4032d8754663ea9b35fc02ce885",
+     "offset": 1988,
+     "length": 252,
+     "numbers_covered": true,
+     "names_matched": [
+      "Brands",
+      "Hatch"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-346d635aa5b9",
+     "passage_sha256": "1087478c58c04f05738e9d9cddb54f52515f9fd240422ed1bafdc63f49b23000",
+     "offset": 2241,
+     "length": 92,
+     "numbers_covered": true,
+     "names_matched": [
+      "Brands",
+      "Hatch"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:formula1_history:1#s2",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:formula1_history:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "For the driver it is all slopes.",
+   "uk": "Для пілота ж це суцільні спуски й підйоми.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-346d635aa5b9",
+     "passage_sha256": "57020d940cce1e82c0ebede70c76c2c4074c745d77c51c6fd151d40da985cae0",
+     "offset": 1681,
+     "length": 306,
+     "numbers_covered": true,
+     "names_matched": [
+      "For"
+     ],
+     "score": 3
+    },
+    {
+     "source_id": "src-346d635aa5b9",
+     "passage_sha256": "981d7db48f696d356c034022b25b23e958c1952651c11c7cdb75a3963b4bf93b",
+     "offset": 761,
+     "length": 178,
+     "numbers_covered": true,
+     "names_matched": [
+      "For"
+     ],
+     "score": 2
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:formula1_history:1#s3",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:formula1_history:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Paddock Hill Bend plunges downhill just after the start, with an apex that cannot be seen in advance, and the track then climbs to the Druids hairpin.",
+   "uk": "Paddock Hill Bend одразу після старту падає вниз, а його апекс заздалегідь не видно; далі траса підіймається до шпильки Druids.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-346d635aa5b9",
+     "passage_sha256": "91f61e5ae7d5adcebdf9467732be41c6a0b8b7a3c9c2ddca3870ffee8330fba3",
+     "offset": 3143,
+     "length": 191,
+     "numbers_covered": true,
+     "names_matched": [
+      "Paddock",
+      "Hill",
+      "Bend"
+     ],
+     "score": 17
+    },
+    {
+     "source_id": "src-523e6ec7df90",
+     "passage_sha256": "591be55b121591c9d003c7db0331f1f66614904c32ec7c3d546b5e06c61e166e",
+     "offset": 2029,
+     "length": 135,
+     "numbers_covered": true,
+     "names_matched": [
+      "Paddock",
+      "Hill",
+      "Bend"
+     ],
+     "score": 10
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:formula1_history:1#s4",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:formula1_history:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The Grand Prix loop runs on into the woods, where the cars could be heard but not seen.",
+   "uk": "Петля Гран-прі веде в ліс, де машини було чути, але не видно.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "brands-hatch:formula1_history:1#s5",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:formula1_history:1",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Emerson Fittipaldi, who won here in 1972, remembered an extremely bumpy, tiring circuit on which a skilled driver could make up for the faults of his car.",
+   "uk": "Емерсон Фіттіпальді, який переміг тут у 1972 році, згадував надзвичайно вибоїсту, виснажливу трасу, де вправний пілот міг компенсувати вади своєї машини.",
+   "status": "dataset_supported",
+   "dataset": [
+    {
+     "kind": "race_winner",
+     "status": "supported",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "race:215",
+       "field": "winner"
+      }
+     ],
+     "detail": "1972: Emerson Fittipaldi matches F1DB winner."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-346d635aa5b9",
+     "passage_sha256": "57020d940cce1e82c0ebede70c76c2c4074c745d77c51c6fd151d40da985cae0",
+     "offset": 1681,
+     "length": 306,
+     "numbers_covered": false,
+     "names_matched": [
+      "Emerson",
+      "Fittipaldi"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-523e6ec7df90",
+     "passage_sha256": "980a0034174bf0c1dee689eaa1c0a1fca0c29b729b28de868ef58c826f223317",
+     "offset": 4704,
+     "length": 191,
+     "numbers_covered": true,
+     "names_matched": [
+      "Emerson",
+      "Fittipaldi"
+     ],
+     "score": 11
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:formula1_history:1#s6",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:formula1_history:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "From 1964 Brands Hatch took turns with Silverstone to stage the British Grand Prix, and in the years between, its Race of Champions brought Formula 1 cars to Kent without championship points.",
+   "uk": "Із 1964 року Брендс-Гетч по черзі із Сільверстоуном приймав Гран-прі Великої Британії, а в проміжні роки машини Формули-1 приїздили до Кенту на позазалікову Race of Champions.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-523e6ec7df90",
+     "passage_sha256": "51891d024140deb2cf5d8a963d8e044d233341bbab6d2bacc4d97b22333e9adb",
+     "offset": 6031,
+     "length": 458,
+     "numbers_covered": false,
+     "names_matched": [
+      "Brands",
+      "Hatch",
+      "Silverstone",
+      "British",
+      "Race",
+      "Champions"
+     ],
+     "score": 28
+    },
+    {
+     "source_id": "src-346d635aa5b9",
+     "passage_sha256": "1087478c58c04f05738e9d9cddb54f52515f9fd240422ed1bafdc63f49b23000",
+     "offset": 2241,
+     "length": 92,
+     "numbers_covered": false,
+     "names_matched": [
+      "From",
+      "Brands",
+      "Hatch",
+      "Silverstone",
+      "British"
+     ],
+     "score": 22
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:formula1_history:1#s7",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:formula1_history:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Promoter John Webb then secured a Grand Prix every year from 1982 to 1986, by adding European rounds to the British ones.",
+   "uk": "Згодом промоутер Джон Вебб домігся, щоб Гран-прі проводили тут щороку з 1982 до 1986 року: до британських етапів додалися європейські.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-523e6ec7df90",
+     "passage_sha256": "42753fb02bb12795d2d825068e5c5ca6b39257b46771b3cfd296d8d8b198ceef",
+     "offset": 6588,
+     "length": 253,
+     "numbers_covered": true,
+     "names_matched": [
+      "John",
+      "Webb",
+      "European",
+      "British"
+     ],
+     "score": 22
+    },
+    {
+     "source_id": "src-523e6ec7df90",
+     "passage_sha256": "3bcb07a06abf4d73ef1518f5669e08048f33dee31d95633bc4fce566218c322a",
+     "offset": 7060,
+     "length": 372,
+     "numbers_covered": true,
+     "names_matched": [
+      "John",
+      "British"
+     ],
+     "score": 16
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1964#s1",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1964",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The circuit had been tarmacked only 14 years before its first championship Grand Prix.",
+   "uk": "Трасу заасфальтували лише за 14 років до її першого залікового Гран-прі.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-745aee00de94",
+     "passage_sha256": "78159a9d45aeb47f27595204187ab4d13938de57b6df732a63ec56975fa8654c",
+     "offset": 849,
+     "length": 300,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 12
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1964#s2",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1964",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Jim Clark led from the start, while Graham Hill fell back and then passed three cars in one move at Bottom Bend, the corner that now bears his name.",
+   "uk": "Джим Кларк лідирував зі старту, а Ґрем Гілл спершу відстав, але потім одним маневром обійшов три машини в Bottom Bend — повороті, що тепер носить його ім'я.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-745aee00de94",
+     "passage_sha256": "735851e5d1aecac70a46f90f51a2f8032a25d6d096cb0be87ead1c5a2ea30b6b",
+     "offset": 1150,
+     "length": 340,
+     "numbers_covered": false,
+     "names_matched": [
+      "Jim",
+      "Clark",
+      "Graham",
+      "Hill"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-745aee00de94",
+     "passage_sha256": "556f2e5ee75dbc6cf2950bb52e352499e0e30e2b4ef0bdf6528a58d2688abd26",
+     "offset": 2703,
+     "length": 177,
+     "numbers_covered": false,
+     "names_matched": [
+      "Hill",
+      "Bottom",
+      "Bend"
+     ],
+     "score": 11
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1964#s3",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1964",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Once Dan Gurney had dropped out of the fight with mechanical trouble, Clark's Lotus and Hill's BRM were alone, and they lapped everyone up to fourth place.",
+   "uk": "Коли Ден Герні через технічні проблеми вибув із боротьби, Lotus Кларка й BRM Гілла залишилися наодинці та обігнали на коло всіх аж до четвертого місця.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-745aee00de94",
+     "passage_sha256": "a4188bd810290a072af1281025056129b8c874934163722529c3b0e2b54b9ed0",
+     "offset": 1788,
+     "length": 275,
+     "numbers_covered": true,
+     "names_matched": [
+      "Lotus",
+      "Hill's",
+      "BRM"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-745aee00de94",
+     "passage_sha256": "594a8d01c0e3e0d5b172bd260ea6230808959d1447109f1801306859abcf3b11",
+     "offset": 3109,
+     "length": 129,
+     "numbers_covered": true,
+     "names_matched": [
+      "Clark's",
+      "Lotus",
+      "Hill's"
+     ],
+     "score": 10
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1964#s4",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1964",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Clark held on by 2.8 seconds, and John Surtees completed an all-British podium.",
+   "uk": "Кларк утримав перевагу у 2,8 секунди, а Джон Сертіс доповнив суто британський подіум.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-745aee00de94",
+     "passage_sha256": "0b82dd0bfc9bda3d5a052163b37b3cf9a8c088a079c726ae48c78c4d4aca6b61",
+     "offset": 3461,
+     "length": 171,
+     "numbers_covered": false,
+     "names_matched": [
+      "John",
+      "Surtees",
+      "British"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-745aee00de94",
+     "passage_sha256": "735851e5d1aecac70a46f90f51a2f8032a25d6d096cb0be87ead1c5a2ea30b6b",
+     "offset": 1150,
+     "length": 340,
+     "numbers_covered": false,
+     "names_matched": [
+      "Clark",
+      "John",
+      "Surtees"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1976#s1",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1976",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The Ferraris of Niki Lauda and Clay Regazzoni touched at Paddock Hill Bend on the opening lap, and James Hunt's McLaren was thrown into the air in the collision that followed.",
+   "uk": "На першому колі в Paddock Hill Bend зачепилися Ferrari Нікі Лауди й Клея Регаццоні, і в зіткненні, що сталося далі, McLaren Джеймса Ганта підкинуло в повітря.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-e6018e244e82",
+     "passage_sha256": "65d3014ed5ffdfd1453b645b38a692265936dfbc351c7e8f3191c48a249e5390",
+     "offset": 3522,
+     "length": 1855,
+     "numbers_covered": true,
+     "names_matched": [
+      "Niki",
+      "Lauda",
+      "Clay",
+      "Regazzoni",
+      "James",
+      "McLaren"
+     ],
+     "score": 19
+    },
+    {
+     "source_id": "src-e6018e244e82",
+     "passage_sha256": "23ff131adbd931c5b6cb529b14219316696100c59eecb91f248cac2329d217bc",
+     "offset": 1281,
+     "length": 167,
+     "numbers_covered": true,
+     "names_matched": [
+      "Lauda",
+      "Regazzoni",
+      "Paddock",
+      "Hill",
+      "Bend"
+     ],
+     "score": 16
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1976#s2",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1976",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The race was stopped, and Hunt was at first barred from the restart.",
+   "uk": "Гонку зупинили, а Ганта спершу не допустили до рестарту.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-829053111119",
+     "passage_sha256": "ef0a4f769604de534b842e5daa8bdc1cb9c743d0477abf69a9e3229928cacaa0",
+     "offset": 1290,
+     "length": 230,
+     "numbers_covered": true,
+     "names_matched": [
+      "Hunt"
+     ],
+     "score": 7
+    },
+    {
+     "source_id": "src-e6018e244e82",
+     "passage_sha256": "23ff131adbd931c5b6cb529b14219316696100c59eecb91f248cac2329d217bc",
+     "offset": 1281,
+     "length": 167,
+     "numbers_covered": true,
+     "names_matched": [
+      "Hunt"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1976#s3",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1976",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "The crowd made its anger heard, mechanics repaired his car during the argument, and he was allowed to race.",
+   "uk": "Трибуни гучно обурилися, механіки під час суперечки відремонтували його машину, і йому дозволили їхати.",
+   "status": "no_passage_in_live_sources",
+   "dataset": [],
+   "passages": []
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1976#s4",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1976",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "On lap 45 Hunt passed Lauda, who had gear selection trouble, and he finished well ahead.",
+   "uk": "На 45-му колі Гант обігнав Лауду, у якого були проблеми з перемиканням передач, і фінішував далеко попереду.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-e6018e244e82",
+     "passage_sha256": "836e4d397b1108fa81c9efb2302a38235aa3a70681acadd86a1897cf20cfd8bf",
+     "offset": 2908,
+     "length": 119,
+     "numbers_covered": true,
+     "names_matched": [
+      "Hunt",
+      "Lauda"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-e6018e244e82",
+     "passage_sha256": "65d3014ed5ffdfd1453b645b38a692265936dfbc351c7e8f3191c48a249e5390",
+     "offset": 3522,
+     "length": 1855,
+     "numbers_covered": true,
+     "names_matched": [
+      "Hunt",
+      "Lauda"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1976#s5",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1976",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Ferrari appealed, and in September Hunt was disqualified and the win passed to Lauda, his rival for the title.",
+   "uk": "Ferrari подала апеляцію, і у вересні Ганта дискваліфікували, а перемога перейшла до Лауди, його суперника в боротьбі за титул.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-e6018e244e82",
+     "passage_sha256": "c88dbaa358c7fac461df98e18f76d6a39a0839dd25bcabe71d112013cca585e5",
+     "offset": 3322,
+     "length": 161,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ferrari",
+      "September",
+      "Hunt",
+      "Lauda"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-e6018e244e82",
+     "passage_sha256": "65d3014ed5ffdfd1453b645b38a692265936dfbc351c7e8f3191c48a249e5390",
+     "offset": 3522,
+     "length": 1855,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ferrari",
+      "Hunt",
+      "Lauda"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1985#s1",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1985",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Keke Rosberg touched Ayrton Senna's Lotus while trying to pass for the lead, spun and lost almost a lap having a punctured tyre changed.",
+   "uk": "Кеке Росберг спробував відібрати лідерство в Айртона Сенни, зачепив його Lotus, розвернувся й утратив майже коло на заміні пробитої шини.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b5c0cd7866a0",
+     "passage_sha256": "6e2befde68a4afa91905f823cc23f0957fa5db2faacb8806a4e0dd083fa60d39",
+     "offset": 4712,
+     "length": 355,
+     "numbers_covered": true,
+     "names_matched": [
+      "Rosberg",
+      "Senna's"
+     ],
+     "score": 8
+    },
+    {
+     "source_id": "src-a4d301a3de8d",
+     "passage_sha256": "a0aeda87927adf94354157487b15839c9b6bdbf3f0a3ebce0801f5350da2ca3e",
+     "offset": 1505,
+     "length": 203,
+     "numbers_covered": true,
+     "names_matched": [
+      "Ayrton",
+      "Lotus"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1985#s2",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1985",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "He rejoined just in front of Senna and held him up, and his Williams team-mate Nigel Mansell went through into the lead on lap 9.",
+   "uk": "Він повернувся на трасу просто перед Сенною і стримав його, а Найджел Менселл, напарник Росберга по Williams, на 9-му колі вийшов у лідери.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-b5c0cd7866a0",
+     "passage_sha256": "6e2befde68a4afa91905f823cc23f0957fa5db2faacb8806a4e0dd083fa60d39",
+     "offset": 4712,
+     "length": 355,
+     "numbers_covered": false,
+     "names_matched": [
+      "Senna",
+      "Williams",
+      "Mansell"
+     ],
+     "score": 12
+    },
+    {
+     "source_id": "src-b5c0cd7866a0",
+     "passage_sha256": "d73fb69e8284a7ab5361b38e7f338e5df6fe5215ae763a2abd6beed9dcc45297",
+     "offset": 3925,
+     "length": 116,
+     "numbers_covered": false,
+     "names_matched": [
+      "Senna",
+      "Williams",
+      "Mansell"
+     ],
+     "score": 11
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1985#s3",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1985",
+   "claim_type": "statistic",
+   "importance": "critical",
+   "en": "Mansell finished 21 seconds clear and won a Grand Prix at last, at his 72nd attempt.",
+   "uk": "Менселл фінішував із відривом 21 секунда й нарешті виграв Гран-прі — з 72-ї спроби.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-a4d301a3de8d",
+     "passage_sha256": "c146407db025f5beacc9bfb24742b9984e0602cac772073cafb08bad113220a3",
+     "offset": 0,
+     "length": 363,
+     "numbers_covered": false,
+     "names_matched": [
+      "Mansell"
+     ],
+     "score": 8
+    },
+    {
+     "source_id": "src-b5c0cd7866a0",
+     "passage_sha256": "f11f6200725df5779ab3938e0913b890260c0c12152349482ab2474d99090992",
+     "offset": 5288,
+     "length": 98,
+     "numbers_covered": false,
+     "names_matched": [
+      "Mansell"
+     ],
+     "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1985#s4",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1985",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Alain Prost came fourth, which was enough to make him world champion for the first time.",
+   "uk": "Ален Прост приїхав четвертим, і цього вистачило, щоб він уперше став чемпіоном світу.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-a4d301a3de8d",
+     "passage_sha256": "a0aeda87927adf94354157487b15839c9b6bdbf3f0a3ebce0801f5350da2ca3e",
+     "offset": 1505,
+     "length": 203,
+     "numbers_covered": false,
+     "names_matched": [
+      "Alain",
+      "Prost"
+     ],
+     "score": 8
+    },
+    {
+     "source_id": "src-b5c0cd7866a0",
+     "passage_sha256": "200fbcd292385a85f9b33cff382bf5efab6e16c94f48d9e6166cc5cb846e5bf0",
+     "offset": 6350,
+     "length": 176,
+     "numbers_covered": true,
+     "names_matched": [
+      "Prost"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1986#s1",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1986",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Nigel Mansell's Williams broke at the start, but a collision behind him stopped the race.",
+   "uk": "Williams Найджела Менселла зламався на старті, але зіткнення позаду зупинило гонку.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-00f752b98688",
+     "passage_sha256": "e48d9e30bd6d8b0d5b5947cc1b97b65f6cbf392ba7d4025c84f8f7867d2a35f0",
+     "offset": 1120,
+     "length": 307,
+     "numbers_covered": true,
+     "names_matched": [
+      "Nigel",
+      "Williams"
+     ],
+     "score": 8
+    },
+    {
+     "source_id": "src-00f752b98688",
+     "passage_sha256": "1b690345fc7131e503c8e5939b7bdc97fe057c5d193fc88f6583ed9656ad6776",
+     "offset": 2625,
+     "length": 185,
+     "numbers_covered": true,
+     "names_matched": [
+      "Nigel",
+      "Williams"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1986#s2",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1986",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Jacques Laffite's Ligier had gone head-on into the barrier; both his legs were broken, and his Formula 1 career was over.",
+   "uk": "Ligier Жака Лаффіта лоб у лоб врізався у відбійник: пілот зламав обидві ноги, і його кар'єра у Формулі-1 завершилася.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-f1165736bdf8",
+     "passage_sha256": "496e46677a320decf0fd3c5d1165d22cb7fb26f48c58a75e34247c6242afaa0e",
+     "offset": 2926,
+     "length": 1515,
+     "numbers_covered": true,
+     "names_matched": [
+      "Jacques",
+      "Ligier"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-346d635aa5b9",
+     "passage_sha256": "60fda455b5fdb114077c01bc98f2919c2afe9ffe23fe8280c17c0540f0b6e464",
+     "offset": 7930,
+     "length": 291,
+     "numbers_covered": true,
+     "names_matched": [
+      "Jacques"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1986#s3",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1986",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Nearly an hour and a half later Mansell took the restart in the spare car, which had been set up for his team-mate Nelson Piquet.",
+   "uk": "Майже за півтори години Менселл вийшов на рестарт у запасній машині, налаштованій для його напарника Нельсона Піке.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-f1165736bdf8",
+     "passage_sha256": "ddd88b5ffcc41a8d6c9fc115b8d01ff91c3254890e7ff117c07f079d381037d9",
+     "offset": 1783,
+     "length": 213,
+     "numbers_covered": true,
+     "names_matched": [
+      "Nearly",
+      "Mansell",
+      "Piquet"
+     ],
+     "score": 13
+    },
+    {
+     "source_id": "src-00f752b98688",
+     "passage_sha256": "570b4636cbf2db91aa9ef85fe0e971022aa9834e85befd5055ed6f245d92c466",
+     "offset": 4445,
+     "length": 397,
+     "numbers_covered": true,
+     "names_matched": [
+      "Mansell",
+      "Nelson",
+      "Piquet"
+     ],
+     "score": 13
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1986#s4",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1986",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "On lap 23 Piquet missed a gear and Mansell went ahead.",
+   "uk": "На 23-му колі Піке схибив із передачею, і Менселл вийшов уперед.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-f1165736bdf8",
+     "passage_sha256": "61561620e2079c97fe4918262e43fab19213349e9ec3409f17bb7852004edf84",
+     "offset": 2357,
+     "length": 96,
+     "numbers_covered": false,
+     "names_matched": [
+      "Piquet",
+      "Mansell"
+     ],
+     "score": 10
+    },
+    {
+     "source_id": "src-f1165736bdf8",
+     "passage_sha256": "496e46677a320decf0fd3c5d1165d22cb7fb26f48c58a75e34247c6242afaa0e",
+     "offset": 2926,
+     "length": 1515,
+     "numbers_covered": true,
+     "names_matched": [
+      "Piquet",
+      "Mansell"
+     ],
+     "score": 9
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:defining_moment:1986#s5",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:defining_moment:1986",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The two Williams cars fought on to the finish and lapped everyone else.",
+   "uk": "Два Williams боролися до самого фінішу й обігнали всіх інших на коло.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-f1165736bdf8",
+     "passage_sha256": "496e46677a320decf0fd3c5d1165d22cb7fb26f48c58a75e34247c6242afaa0e",
+     "offset": 2926,
+     "length": 1515,
+     "numbers_covered": true,
+     "names_matched": [
+      "Williams"
+     ],
+     "score": 6
+    },
+    {
+     "source_id": "src-00f752b98688",
+     "passage_sha256": "34b5268fcfd93f2d9a47da2c3f466c49982080c581172f77f789cdc28bf70905",
+     "offset": 744,
+     "length": 266,
+     "numbers_covered": true,
+     "names_matched": [
+      "Williams"
+     ],
+     "score": 6
+    }
+   ]
+  },
+  {
    "claim_id": "brands-hatch:historical_fact:1#s1",
    "circuit_id": "brands-hatch",
    "block_id": "brands-hatch:historical_fact:1",
@@ -1806,7 +2702,7 @@
    "claim_type": "dated_event",
    "importance": "critical",
    "en": "The same record notes that the lap was run anticlockwise at first and reversed to clockwise in 1954 when a pit lane and spectator banks were built, long before the 1964 world championship race.",
-   "uk": "У тому самому записі зазначено, що спершу коло проїжджали проти годинникової стрілки, а в 1954 році напрямок змінили на за годинниковою стрілкою, коли побудували піт-лейн і глядацькі насипи, задовго до гонки чемпіонату світу 1964 року.",
+   "uk": "У тому самому записі зазначено, що спершу коло проїжджали проти годинникової стрілки, а в 1954 році, коли побудували піт-лейн і глядацькі насипи, його почали проїжджати за годинниковою стрілкою — задовго до гонки чемпіонату світу 1964 року.",
    "status": "passages_partial",
    "dataset": [],
    "passages": [
@@ -1827,6 +2723,239 @@
      "numbers_covered": false,
      "names_matched": [],
      "score": 7
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:legacy_present_day:1#s1",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "By the late 1980s Formula 1 wanted bigger paddocks, wider tracks and better safety, and a circuit hemmed in by woodland and village roads could not provide them.",
+   "uk": "Наприкінці 1980-х Формула-1 потребувала більших паддоків, ширших трас і кращої безпеки, а затиснутий між лісом і сільськими дорогами автодром не міг їх забезпечити.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-346d635aa5b9",
+     "passage_sha256": "c1689afd3bced4f99a524a87351ae135231c81089bc2769c546589946cbb39cc",
+     "offset": 4181,
+     "length": 194,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 16
+    },
+    {
+     "source_id": "src-523e6ec7df90",
+     "passage_sha256": "51891d024140deb2cf5d8a963d8e044d233341bbab6d2bacc4d97b22333e9adb",
+     "offset": 6031,
+     "length": 458,
+     "numbers_covered": true,
+     "names_matched": [],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:legacy_present_day:1#s2",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:legacy_present_day:1",
+   "claim_type": "narrative",
+   "importance": "standard",
+   "en": "Its barriers stood close to the track, as Laffite's accident had shown.",
+   "uk": "Відбійники стояли близько до траси, і аварія Лаффіта це засвідчила.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-d3ae3dd521cf",
+     "passage_sha256": "da02c99f4d8e01ba9f262bb0fbe1f633bb267fc592f21f70e337d614981c6f3d",
+     "offset": 3315,
+     "length": 210,
+     "numbers_covered": true,
+     "names_matched": [
+      "Laffite's"
+     ],
+     "score": 4
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:legacy_present_day:1#s3",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The British Grand Prix has been held at Silverstone since 1987.",
+   "uk": "Із 1987 року Гран-прі Великої Британії проводять у Сільверстоуні.",
+   "status": "passages_partial",
+   "dataset": [
+    {
+     "kind": "race_year",
+     "status": "unmatched",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "circuit:brands-hatch",
+       "field": "first_season"
+      }
+     ],
+     "detail": "1987: no brands-hatch championship race in F1DB (may be a non-championship event, opening date or another venue)."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-d3ae3dd521cf",
+     "passage_sha256": "da02c99f4d8e01ba9f262bb0fbe1f633bb267fc592f21f70e337d614981c6f3d",
+     "offset": 3315,
+     "length": 210,
+     "numbers_covered": false,
+     "names_matched": [
+      "British",
+      "Silverstone"
+     ],
+     "score": 11
+    },
+    {
+     "source_id": "src-346d635aa5b9",
+     "passage_sha256": "1087478c58c04f05738e9d9cddb54f52515f9fd240422ed1bafdc63f49b23000",
+     "offset": 2241,
+     "length": 92,
+     "numbers_covered": false,
+     "names_matched": [
+      "British",
+      "Silverstone"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:legacy_present_day:1#s4",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "Brands Hatch later acquired the rights to stage it in 2002, on condition that planning permission was granted for the necessary work, but the race did not return.",
+   "uk": "Згодом Брендс-Гетч отримав права на гонку 2002 року за умови, що дадуть дозвіл на потрібну перебудову, але вона сюди не повернулася.",
+   "status": "passages_cover_numbers",
+   "dataset": [
+    {
+     "kind": "race_year",
+     "status": "unmatched",
+     "refs": [
+      {
+       "dataset": "f1db",
+       "release": "v2026.17.0",
+       "record": "circuit:brands-hatch",
+       "field": "first_season"
+      }
+     ],
+     "detail": "2002: no brands-hatch championship race in F1DB (may be a non-championship event, opening date or another venue)."
+    }
+   ],
+   "passages": [
+    {
+     "source_id": "src-d3ae3dd521cf",
+     "passage_sha256": "d08c96ed586894922da3bdd5efce91df361206da1817c0916086e60ebde468b4",
+     "offset": 3819,
+     "length": 185,
+     "numbers_covered": true,
+     "names_matched": [
+      "Brands",
+      "Hatch"
+     ],
+     "score": 13
+    },
+    {
+     "source_id": "src-346d635aa5b9",
+     "passage_sha256": "60fda455b5fdb114077c01bc98f2919c2afe9ffe23fe8280c17c0540f0b6e464",
+     "offset": 7930,
+     "length": 291,
+     "numbers_covered": false,
+     "names_matched": [
+      "Brands",
+      "Hatch"
+     ],
+     "score": 8
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:legacy_present_day:1#s5",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "The circuit was losing heavily when Jonathan Palmer's MotorSport Vision took it over in 2004.",
+   "uk": "Автодром зазнавав великих збитків, коли у 2004 році його придбала компанія MotorSport Vision Джонатана Палмера.",
+   "status": "passages_cover_numbers",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-523e6ec7df90",
+     "passage_sha256": "d857ca1896c0ed06241a331ad8e0681235233e799cdb1d9b16af9690693611e4",
+     "offset": 10992,
+     "length": 114,
+     "numbers_covered": true,
+     "names_matched": [
+      "Jonathan",
+      "MotorSport",
+      "Vision"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-523e6ec7df90",
+     "passage_sha256": "931070051404365df88eec63a73f93f5826cb9c0da5fbea4fee14071286b03f6",
+     "offset": 11781,
+     "length": 125,
+     "numbers_covered": true,
+     "names_matched": [
+      "Jonathan",
+      "MotorSport",
+      "Vision"
+     ],
+     "score": 14
+    }
+   ]
+  },
+  {
+   "claim_id": "brands-hatch:legacy_present_day:1#s6",
+   "circuit_id": "brands-hatch",
+   "block_id": "brands-hatch:legacy_present_day:1",
+   "claim_type": "dated_event",
+   "importance": "critical",
+   "en": "British touring cars, superbikes and GT racing kept it busy, road cycling events of the 2012 Paralympic Games were held here, and in 2026 the venue marked its centenary.",
+   "uk": "Британські турингові машини, супербайки та перегони GT не дають йому простоювати, у 2012 році тут пройшли шосейні велогонки Паралімпійських ігор, а у 2026 році автодром відзначив сторіччя.",
+   "status": "passages_partial",
+   "dataset": [],
+   "passages": [
+    {
+     "source_id": "src-523e6ec7df90",
+     "passage_sha256": "8a1d28475dcc9b43465147f89eae708df7ccd8f52890be9eaf13a874ad00ddef",
+     "offset": 13260,
+     "length": 82,
+     "numbers_covered": false,
+     "names_matched": [
+      "Paralympic",
+      "Games"
+     ],
+     "score": 14
+    },
+    {
+     "source_id": "src-523e6ec7df90",
+     "passage_sha256": "b26473e65833fc019af4f71fd33e956234febf3149e6a61ce9c3dc073bfa68bd",
+     "offset": 13819,
+     "length": 141,
+     "numbers_covered": false,
+     "names_matched": [
+      "Paralympic",
+      "Games"
+     ],
+     "score": 10
     }
    ]
   },
@@ -1894,8 +3023,8 @@
    "block_id": "brands-hatch:layout:brands-hatch-1",
    "claim_type": "dated_event",
    "importance": "critical",
-   "en": "Several fatal accidents in the mid-1960s to 1971, including Jo Siffert's in October 1971, led to safety modifications around the track, though the opened sources do not detail which corners were altered.",
-   "uk": "Кілька смертельних аварій у середині 1960-х і до 1971 року, зокрема загибель Жо Сіффера в жовтні 1971 року, призвели до змін заради безпеки навколо траси, хоча у відкритих джерелах не уточнено, які саме повороти змінювали.",
+   "en": "Several fatal accidents in the mid-1960s to 1971, including Jo Siffert's in October 1971, led to safety modifications around the track.",
+   "uk": "Кілька смертельних аварій у середині 1960-х і до 1971 року, зокрема загибель Жо Сіффера в жовтні 1971 року, призвели до змін заради безпеки навколо траси.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -1927,9 +3056,9 @@
    "block_id": "brands-hatch:layout:brands-hatch-1",
    "claim_type": "measurement",
    "importance": "critical",
-   "en": "The F1DB records this layout at 4.265 km with 9 turns.",
-   "uk": "F1DB фіксує цю конфігурацію як 4,265 км із 9 поворотами.",
-   "status": "passages_partial",
+   "en": "The lap measured 4.265 km and had 9 turns.",
+   "uk": "Коло мало довжину 4,265 км і 9 поворотів.",
+   "status": "no_passage_in_live_sources",
    "dataset": [
     {
      "kind": "layout_length",
@@ -1964,26 +3093,7 @@
      "detail": "9 turns matches brands-hatch-1, brands-hatch-2."
     }
    ],
-   "passages": [
-    {
-     "source_id": "src-d3ae3dd521cf",
-     "passage_sha256": "47eef48cb2ae10604c4084dd779f60334c084d978a949b0371708c0fcaba54bb",
-     "offset": 2774,
-     "length": 66,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 4
-    },
-    {
-     "source_id": "src-d3ae3dd521cf",
-     "passage_sha256": "1ae8e1a9e556d3a67c52809420b5ddf971efac862b27bf407e4a739c3083b633",
-     "offset": 1794,
-     "length": 136,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 3
-    }
-   ]
+   "passages": []
   },
   {
    "claim_id": "brands-hatch:layout:brands-hatch-2#s1",
@@ -2028,7 +3138,7 @@
    "claim_type": "narrative",
    "importance": "standard",
    "en": "Paddock Bend was remade as a tighter turn, the Bottom Straight was moved back into the South Bank so it ran straight, ending in a tighter climbing left-hander at South Bank Corner, and the descent from Druids Hairpin was renamed Graham Hill.",
-   "uk": "Паддок-бенд перебудували на тугіший поворот, Bottom Straight перенесли назад до South Bank, щоб вона була прямою й закінчувалася тугішим лівим поворотом під підйом у South Bank Corner, а спуск від шпильки Druids перейменували на Graham Hill.",
+   "uk": "Паддок-бенд перебудували на крутіший поворот, Bottom Straight перенесли назад до South Bank, щоб вона була прямою й закінчувалася тугішим лівим поворотом під підйом у South Bank Corner, а спуск від шпильки Druids перейменували на Graham Hill.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -2384,7 +3494,8 @@
    "host": "motorsportmagazine.com",
    "class": "publication",
    "cited_by": [
-    "brands-hatch:long_history_draft"
+    "brands-hatch:long_history_draft",
+    "brands-hatch:defining_moment:1986"
    ],
    "circuits": [
     "brands-hatch"
@@ -2437,13 +3548,42 @@
    }
   },
   {
+   "source_id": "src-346d635aa5b9",
+   "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/brands-hatch-f1s-beloved-countryside-amphitheatre",
+   "normalized": "https://motorsportmagazine.com/articles/single-seaters/f1/brands-hatch-f1s-beloved-countryside-amphitheatre",
+   "host": "motorsportmagazine.com",
+   "class": "publication",
+   "cited_by": [
+    "brands-hatch:formula1_history:1",
+    "brands-hatch:defining_moment:1986",
+    "brands-hatch:legacy_present_day:1"
+   ],
+   "circuits": [
+    "brands-hatch"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/brands-hatch-f1s-beloved-countryside-amphitheatre",
+    "source_id": "src-346d635aa5b9",
+    "checked_at": "2026-12-24T13:24:31.041Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/brands-hatch-f1s-beloved-countryside-amphitheatre/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "080059e14b99420da80d1682be4a2c9b110562acb77ae964fcd0c98f037db84a",
+    "text_chars": 12325
+   }
+  },
+  {
    "source_id": "src-523e6ec7df90",
    "url": "https://www.brandshatch.co.uk/century-of-power",
    "normalized": "https://brandshatch.co.uk/century-of-power",
    "host": "brandshatch.co.uk",
    "class": "other",
    "cited_by": [
-    "brands-hatch:origins:1"
+    "brands-hatch:origins:1",
+    "brands-hatch:formula1_history:1",
+    "brands-hatch:legacy_present_day:1"
    ],
    "circuits": [
     "brands-hatch"
@@ -2520,6 +3660,31 @@
    }
   },
   {
+   "source_id": "src-745aee00de94",
+   "url": "https://www.brandshatch.co.uk/news/2024/dec/18/retrospective-when-clark-and-hill-dominated-brands-hatchs-first-world-championship-grand-prix",
+   "normalized": "https://brandshatch.co.uk/news/2024/dec/18/retrospective-when-clark-and-hill-dominated-brands-hatchs-first-world-championship-grand-prix",
+   "host": "brandshatch.co.uk",
+   "class": "other",
+   "cited_by": [
+    "brands-hatch:defining_moment:1964"
+   ],
+   "circuits": [
+    "brands-hatch"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.brandshatch.co.uk/news/2024/dec/18/retrospective-when-clark-and-hill-dominated-brands-hatchs-first-world-championship-grand-prix",
+    "source_id": "src-745aee00de94",
+    "checked_at": "2026-12-24T13:24:34.325Z",
+    "http_status": 200,
+    "final_url": "https://www.brandshatch.co.uk/news/2024/dec/18/retrospective-when-clark-and-hill-dominated-brands-hatchs-first-world-championship-grand-prix",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "3ce00c8c19ab8b8c33bac89abe44bb0e4ab88d8d9ae1de36ae8ac2bdf7d8efe9",
+    "text_chars": 4357
+   }
+  },
+  {
    "source_id": "src-7489b82575d9",
    "url": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/1986/races/09-great-britain/race-results.yml",
    "normalized": "https://github.com/f1db/f1db/blob/v2026.17.0/src/data/seasons/1986/races/09-great-britain/race-results.yml",
@@ -2580,6 +3745,31 @@
    }
   },
   {
+   "source_id": "src-829053111119",
+   "url": "https://www.racefans.net/?p=449760",
+   "normalized": "https://racefans.net/?p=449760",
+   "host": "racefans.net",
+   "class": "publication",
+   "cited_by": [
+    "brands-hatch:defining_moment:1976"
+   ],
+   "circuits": [
+    "brands-hatch"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.racefans.net/?p=449760",
+    "source_id": "src-829053111119",
+    "checked_at": "2026-12-24T13:24:48.266Z",
+    "http_status": 200,
+    "final_url": "https://www.racefans.net/f1-information/going-to-a-race/brands-hatch/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "4475855d7e6f72c725b7254935f44216747960606cfae2b095021f86c8991f99",
+    "text_chars": 2463
+   }
+  },
+  {
    "source_id": "src-8bb1c2866347",
    "url": "https://www.brandshatch.co.uk/grandstands",
    "normalized": "https://brandshatch.co.uk/grandstands",
@@ -2605,6 +3795,31 @@
    }
   },
   {
+   "source_id": "src-a4d301a3de8d",
+   "url": "https://global.honda/en/mansell/race/1985_Rd14_Europe/",
+   "normalized": "https://global.honda/en/mansell/race/1985_Rd14_Europe",
+   "host": "global.honda",
+   "class": "other",
+   "cited_by": [
+    "brands-hatch:defining_moment:1985"
+   ],
+   "circuits": [
+    "brands-hatch"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://global.honda/en/mansell/race/1985_Rd14_Europe/",
+    "source_id": "src-a4d301a3de8d",
+    "checked_at": "2026-12-24T13:25:17.113Z",
+    "http_status": 200,
+    "final_url": "https://global.honda/en/mansell/race/1985_Rd14_Europe/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "859ab7dc57d4100ba3ff70a52673b72710749e98c7b8b719faaeead57a925e5c",
+    "text_chars": 3729
+   }
+  },
+  {
    "source_id": "src-ac7524388aba",
    "url": "https://www.motorsportmagazine.com/archive/page/april-1976/28",
    "normalized": "https://motorsportmagazine.com/archive/page/april-1976/28",
@@ -2627,6 +3842,31 @@
     "outcome": "live",
     "text_sha256": "781e666fb51c13d60b175895c7c6d8334f8df8e31575ec5307cc8978aef0e872",
     "text_chars": 18861
+   }
+  },
+  {
+   "source_id": "src-b5c0cd7866a0",
+   "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-making-of-mansell-brands-hatch-race-that-fuelled-him-to-f1-title",
+   "normalized": "https://motorsportmagazine.com/articles/single-seaters/f1/the-making-of-mansell-brands-hatch-race-that-fuelled-him-to-f1-title",
+   "host": "motorsportmagazine.com",
+   "class": "publication",
+   "cited_by": [
+    "brands-hatch:defining_moment:1985"
+   ],
+   "circuits": [
+    "brands-hatch"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-making-of-mansell-brands-hatch-race-that-fuelled-him-to-f1-title",
+    "source_id": "src-b5c0cd7866a0",
+    "checked_at": "2026-12-24T13:25:19.940Z",
+    "http_status": 200,
+    "final_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-making-of-mansell-brands-hatch-race-that-fuelled-him-to-f1-title/",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "6c792d655a0fec855a86fa7d54602aca8cb8e3951d92ddc0ca65a150d7ed7ec7",
+    "text_chars": 10446
    }
   },
   {
@@ -2663,6 +3903,7 @@
    "cited_by": [
     "brands-hatch:origins:1",
     "brands-hatch:historical_fact:1",
+    "brands-hatch:legacy_present_day:1",
     "brands-hatch:layout:brands-hatch-1"
    ],
    "circuits": [
@@ -2738,13 +3979,39 @@
    }
   },
   {
+   "source_id": "src-e6018e244e82",
+   "url": "https://www.grandprix.com/races/british-gp-1976.html",
+   "normalized": "https://grandprix.com/races/british-gp-1976.html",
+   "host": "grandprix.com",
+   "class": "publication",
+   "cited_by": [
+    "brands-hatch:defining_moment:1976"
+   ],
+   "circuits": [
+    "brands-hatch"
+   ],
+   "issues": [],
+   "status": {
+    "url": "https://www.grandprix.com/races/british-gp-1976.html",
+    "source_id": "src-e6018e244e82",
+    "checked_at": "2026-12-24T13:24:37.527Z",
+    "http_status": 200,
+    "final_url": "https://www.grandprix.com/races/british-gp-1976.html",
+    "content_type": "text/html",
+    "outcome": "live",
+    "text_sha256": "af79786b68dc36875899ce8ed1c5fe38e00807c81f14d8d7a1b5a32f7e8859e7",
+    "text_chars": 6532
+   }
+  },
+  {
    "source_id": "src-f1165736bdf8",
    "url": "https://www.grandprix.com/races/british-gp-1986.html",
    "normalized": "https://grandprix.com/races/british-gp-1986.html",
    "host": "grandprix.com",
    "class": "publication",
    "cited_by": [
-    "brands-hatch:long_history_draft"
+    "brands-hatch:long_history_draft",
+    "brands-hatch:defining_moment:1986"
    ],
    "circuits": [
     "brands-hatch"

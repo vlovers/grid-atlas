@@ -4,7 +4,7 @@ import { getCircuitContextEvidence } from './circuit-context-evidence';
 import { legacyCircuitHistory } from './circuit-history-stories';
 import { isCircuitEditionApproved } from './circuit-release';
 import { circuitStorySourcePresentation, getPublicCircuitStory, parseSingleCircuitYear, uniqueRaceInYear } from './circuit-public-moments';
-import { CircuitDossierSections } from './circuit-dossier-sections';
+import { CircuitDossierSections, hasPublishedCircuitDossier } from './circuit-dossier-sections';
 import styles from './circuit-history-stories.module.css';
 
 export const circuitNarratives = candidateCircuitNarratives;
@@ -31,7 +31,8 @@ export function CircuitBiography({ circuitId, locale, allowExpandedEdition = tru
   const approved = allowExpandedEdition && isCircuitEditionApproved(circuitId);
   const existing = legacyCircuitHistory[circuitId]?.[locale];
   const biography = approved ? candidate?.biography : existing ? { title: { en: existing.title, uk: existing.title }, text: { en: existing.introduction, uk: existing.introduction }, source: existing.moments[0]?.url } : undefined;
-  const previous = getPublicCircuitStory(circuitId);
+  // The older teaser is only a stand-in for a circuit that has no checked dossier.
+  const previous = approved && hasPublishedCircuitDossier(circuitId) ? undefined : getPublicCircuitStory(circuitId);
   const uk = locale === 'uk';
   return <div data-testid="circuit-biography"><h2>{uk ? 'Історія траси' : 'Circuit history'}</h2>
     {biography ? <><h3>{biography.title[locale]}</h3><p>{biography.text[locale]}</p><a href={biography.source} target="_blank" rel="noopener noreferrer">{uk ? 'Джерело · Formula 1' : 'Source · Formula 1'} ↗</a><ReviewDetails locale={locale} /></>

@@ -97,3 +97,13 @@ export type Dossier = {
   layout_timeline: { layout_id: string; seasons: string; length_km: number; turns: number; change: Localized; sources: Source[]; review_status: string }[];
   corner_names: { layout_id: string; turns: number[]; name: string; status: string; period: string; source: Source; review_status: string }[];
 };
+
+/**
+ * Blocks whose text a published circuit page renders. Every page shows the dossier; the circuits outside the
+ * production reader cohort use the older page, which also shows the expanded narrative and its moments.
+ */
+export function displayedBlocks(root: string, blocks: ContentSource[]): ContentSource[] {
+  const cohort = new Set((JSON.parse(readFileSync(join(root, `${E}circuit-targets.json`), 'utf8')) as { targets: { circuit_id: string }[] }).targets.map(t => t.circuit_id));
+  const narrative = (b: ContentSource) => b.file === `${E}circuit-narratives-v3.json`;
+  return blocks.filter(b => b.kind.startsWith('dossier_') || b.kind.startsWith('legacy_') || (!cohort.has(b.circuit_id) && narrative(b)));
+}

@@ -59,10 +59,20 @@ export function buildRegistry(blocks: readonly ContentSource[], pinnedRelease: s
   return [...byId.values()].sort((a, b) => a.source_id.localeCompare(b.source_id));
 }
 
-/** Plain text from HTML: drop scripts/styles/nav chrome, decode common entities, collapse space. */
+/**
+ * Plain text from HTML: drop scripts/styles/nav chrome, decode common entities, collapse space.
+ * ASP.NET sites wrap the whole article in one form, so forms are kept when dropping them leaves nothing to read.
+ */
 export function htmlToText(html: string): string {
+  const text = extract(html, 'script|style|noscript|svg|nav|footer|header|form');
+  if (text.length >= 200) return text;
+  const withForms = extract(html, 'script|style|noscript|svg|nav|footer|header');
+  return withForms.length > 1000 ? withForms : text;
+}
+
+function extract(html: string, dropped: string): string {
   return html
-    .replace(/<(script|style|noscript|svg|nav|footer|header|form)[\s\S]*?<\/\1>/gi, ' ')
+    .replace(new RegExp(`<(${dropped})\\b[\\s\\S]*?</\\1>`, 'gi'), ' ')
     .replace(/<br\s*\/?>|<\/(p|div|li|h[1-6]|tr|section|article)>/gi, '\n')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;|&rsquo;|&lsquo;/g, "'")
