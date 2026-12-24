@@ -33,19 +33,20 @@ identities: [6,254 queries on .17](search-17.json) and [6,270 on .23](search-23.
 
 | Check | Result | Actual command / scope |
 | --- | --- | --- |
+| Clean frozen install | PASS | `pnpm install --frozen-lockfile`; separate clean clone; all four hydration helpers present |
 | Foundation | PASS | `pnpm check`; 17 workflows pinned to immutable actions |
 | Lint / types | PASS | `pnpm lint`; `pnpm typecheck` |
 | Node | PASS, 1,076 | `pnpm test` |
 | Python | PASS, 498, one opt-in skipped | `python3 -m unittest discover -s tests -v` |
 | API integration | PASS, 101; one unrelated opt-in publication test skipped | `pnpm test:integration`; random schemas in disposable PostgreSQL |
 | Production build + browser regression | PASS, 570 | `pnpm test:browser`; desktop/mobile/WebKit; no retries/assertion suppression |
-| Full genuine-archive browser suite | RUNNING | `GRID_ATLAS_NEXT_DIST_DIR=.next-test pnpm exec playwright test --config playwright.real-archive.config.ts`; .17 real archive |
+| Full genuine-archive browser suite | PASS, 276 (16.9 min) | `GRID_ATLAS_NEXT_DIST_DIR=.next-test pnpm exec playwright test --config playwright.real-archive.config.ts`; .17 real archive |
 | F1DB upgrade | PASS, five including real DB test | `F1DB_BASELINE_ARCHIVE=... F1DB_CANDIDATE_ARCHIVE=... python3 -m unittest tests.test_f1db_upgrade -v`; final fresh-schema run 43.018 s |
 | Final importer guard | PASS, six | `python3 -m unittest tests.test_import_race_results -v` after last narrow SQL change |
 | Security | PASS, zero advisories | `pnpm audit --json`; [targeted remediation](security.md) |
 | Recovery / collation | PASS | 33 table comparisons + ACLs; 32 real response comparisons on en_US.utf8 versus C |
 | Documentation | PASS | `python3 scripts/audit-doc-links.py`; no unresolved tracked links |
-| Hosted CI | PENDING | Not claimed green before inspecting exact PR head |
+| Hosted CI | PARTIAL | On implementation `a8d1c1a8`: Foundation, API, visual/accessibility and F1DB import passed; web and real-archive jobs still running at observation. Final documentation head must be checked separately. |
 
 Runtime/toolchain: Node 24.21.0, pnpm 10.18.3, Python 3.13.2, PostgreSQL 17.11;
 all database writes were confined to disposable archives and owned test schemas.
