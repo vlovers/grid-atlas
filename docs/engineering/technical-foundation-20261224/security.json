@@ -1,0 +1,130 @@
+{
+  "before": {
+    "info": 0,
+    "low": 0,
+    "moderate": 9,
+    "high": 6,
+    "critical": 1
+  },
+  "after": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0
+  },
+  "advisories": [
+    {
+      "package": "postcss",
+      "severity": "moderate",
+      "title": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output",
+      "url": "https://github.com/advisories/GHSA-qx2v-qp2m-jg93",
+      "patched_versions": ">=8.5.10"
+    },
+    {
+      "package": "postcss",
+      "severity": "high",
+      "title": "PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments",
+      "url": "https://github.com/advisories/GHSA-6g55-p6wh-862q",
+      "patched_versions": ">=8.5.12"
+    },
+    {
+      "package": "postcss",
+      "severity": "moderate",
+      "title": "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q \u2014 attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset",
+      "url": "https://github.com/advisories/GHSA-fxqj-rqcc-2cmp",
+      "patched_versions": ">=8.5.23"
+    },
+    {
+      "package": "postcss",
+      "severity": "high",
+      "title": "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure",
+      "url": "https://github.com/advisories/GHSA-r28c-9q8g-f849",
+      "patched_versions": ">=8.5.18"
+    },
+    {
+      "package": "body-parser",
+      "severity": "high",
+      "title": "body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body",
+      "url": "https://github.com/advisories/GHSA-27r3-jxmh-p828",
+      "patched_versions": ">=2.4.0"
+    },
+    {
+      "package": "multer",
+      "severity": "high",
+      "title": "multer vulnerable to Denial of Service via a pending asynchronous fileFilter after request teardown",
+      "url": "https://github.com/advisories/GHSA-q7qp-rjg7-q26m",
+      "patched_versions": ">=2.5.0"
+    },
+    {
+      "package": "minimatch",
+      "severity": "moderate",
+      "title": "minimatch has potential denial of service via globparts amplification",
+      "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+      "patched_versions": ">=11.0.1"
+    },
+    {
+      "package": "next",
+      "severity": "moderate",
+      "title": "Next.js: SVG rejection bypass in the image optimization",
+      "url": "https://github.com/advisories/GHSA-7qx7-33qx-rqx2",
+      "patched_versions": ">=15.5.29"
+    },
+    {
+      "package": "next",
+      "severity": "moderate",
+      "title": "Next.js: HttpOnly cookie exposure through internal response header on Next.js Edge runtime routes",
+      "url": "https://github.com/advisories/GHSA-f3mh-rxg3-f5g2",
+      "patched_versions": ">=15.5.29"
+    },
+    {
+      "package": "next",
+      "severity": "moderate",
+      "title": "Next.js: Cross-client response injection and disclosure in self-hosted Next.js applications forwarding fetched responses",
+      "url": "https://github.com/advisories/GHSA-pc58-hwjq-p385",
+      "patched_versions": ">=15.5.29"
+    },
+    {
+      "package": "cross-spawn",
+      "severity": "critical",
+      "title": "cross-spawn: Command injection on Windows when spawning batch files",
+      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+      "patched_versions": ">=7.1.0"
+    },
+    {
+      "package": "minimatch",
+      "severity": "moderate",
+      "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+      "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+      "patched_versions": ">=11.0.8"
+    },
+    {
+      "package": "cross-spawn",
+      "severity": "high",
+      "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+      "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+      "patched_versions": ">=7.1.0"
+    },
+    {
+      "package": "cross-spawn",
+      "severity": "high",
+      "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+      "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+      "patched_versions": ">=7.1.1"
+    },
+    {
+      "package": "semver",
+      "severity": "moderate",
+      "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+      "patched_versions": ">=7.8.6"
+    },
+    {
+      "package": "semver",
+      "severity": "moderate",
+      "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+      "patched_versions": ">=6.3.2"
+    }
+  ]
+}

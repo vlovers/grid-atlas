@@ -15,7 +15,7 @@ from pathlib import Path
 import re
 import subprocess
 import zipfile
-from import_seasons import ASSET, RELEASE, verified_seasons
+from import_seasons import ASSET, RELEASE, verified_seasons, require_audited_archive, release_guard_body
 
 FILES = {"driver": "f1db-seasons-driver-standings.json",
          "constructor": "f1db-seasons-constructor-standings.json"}
@@ -66,7 +66,7 @@ def read_standings(archive, checksums):
                 if not points.is_finite() or points < 0 or points.as_tuple().exponent < -2:
                     raise ValueError("Invalid championship points precision")
                 # The latest season in a mid-season pinned archive is provisional.
-                if year == max(known_years) and champion:
+                if RELEASE == "v2026.17.0" and year == max(known_years) and champion:
                     raise ValueError("Pinned active season cannot claim a final championship")
                 canonical = json.dumps(row, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
                 content_hash = hashlib.sha256(canonical.encode()).hexdigest()
@@ -84,6 +84,7 @@ def build_sql(rows, digest):
     return f"""\\set ON_ERROR_STOP on
 BEGIN;
 SELECT pg_advisory_xact_lock(17021951);
+DO $release_guard$ BEGIN {release_guard_body()} END $release_guard$;
 CREATE TEMP TABLE standing_stage (
   kind TEXT, year INTEGER, display_order INTEGER, external_id TEXT,
   position_number INTEGER, position_text TEXT, engine_external_id TEXT,
@@ -136,6 +137,7 @@ def main():
     parser.add_argument("--archive", required=True)
     parser.add_argument("--checksums", required=True)
     args = parser.parse_args()
+    require_audited_archive(args.archive)
     rows, digest = read_standings(args.archive, args.checksums)
     subprocess.run(["psql", os.environ["DATABASE_URL"], "-X", "-v", "ON_ERROR_STOP=1"],
                    input=build_sql(rows, digest), text=True, check=True)

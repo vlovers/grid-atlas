@@ -1,0 +1,120 @@
+{
+  "runs": [
+    {
+      "command": [
+        "node",
+        "--test",
+        "--test-name-pattern=local preview requires|private historical review serves",
+        "tests/driver-showcase.test.mjs",
+        "tests/circuit-experience-v3.test.mjs"
+      ],
+      "run": 1,
+      "exit_code": 0,
+      "wall_seconds": 0.35640612500719726
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "--test-name-pattern=request budget",
+        "tests/api-reliability.test.mjs"
+      ],
+      "run": 1,
+      "exit_code": 0,
+      "wall_seconds": 0.19022258301265538
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "--test-name-pattern=local preview requires|private historical review serves",
+        "tests/driver-showcase.test.mjs",
+        "tests/circuit-experience-v3.test.mjs"
+      ],
+      "run": 2,
+      "exit_code": 0,
+      "wall_seconds": 0.3987620419356972
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "--test-name-pattern=request budget",
+        "tests/api-reliability.test.mjs"
+      ],
+      "run": 2,
+      "exit_code": 0,
+      "wall_seconds": 0.16283595806453377
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "--test-name-pattern=local preview requires|private historical review serves",
+        "tests/driver-showcase.test.mjs",
+        "tests/circuit-experience-v3.test.mjs"
+      ],
+      "run": 3,
+      "exit_code": 0,
+      "wall_seconds": 0.3766270410269499
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "--test-name-pattern=request budget",
+        "tests/api-reliability.test.mjs"
+      ],
+      "run": 3,
+      "exit_code": 0,
+      "wall_seconds": 0.1754659169819206
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "--test-name-pattern=local preview requires|private historical review serves",
+        "tests/driver-showcase.test.mjs",
+        "tests/circuit-experience-v3.test.mjs"
+      ],
+      "run": 4,
+      "exit_code": 0,
+      "wall_seconds": 0.41080054198391736
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "--test-name-pattern=request budget",
+        "tests/api-reliability.test.mjs"
+      ],
+      "run": 4,
+      "exit_code": 0,
+      "wall_seconds": 0.1582870000274852
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "--test-name-pattern=local preview requires|private historical review serves",
+        "tests/driver-showcase.test.mjs",
+        "tests/circuit-experience-v3.test.mjs"
+      ],
+      "run": 5,
+      "exit_code": 0,
+      "wall_seconds": 0.32746608403977007
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "--test-name-pattern=request budget",
+        "tests/api-reliability.test.mjs"
+      ],
+      "run": 5,
+      "exit_code": 0,
+      "wall_seconds": 0.15483549993950874
+    }
+  ],
+  "increased_timeouts": false
+}

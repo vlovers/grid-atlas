@@ -11,7 +11,7 @@ import subprocess
 import sys
 import zipfile
 
-from import_seasons import ASSET, RELEASE, verified_seasons
+from import_seasons import ASSET, RELEASE, verified_seasons, require_audited_archive, release_guard_body
 
 KINDS = {
     "f1db-constructors.json": ("constructor", "historical_constructors"),
@@ -60,6 +60,7 @@ def make_sql(entities, digest):
     writer.writerows(entities)
     statements = [r"\set ON_ERROR_STOP on", "BEGIN;",
                   "SELECT pg_advisory_xact_lock(17021951);",
+                  f"DO $release_guard$ BEGIN {release_guard_body()} END $release_guard$;",
                   "CREATE TEMP TABLE f1db_stage(kind TEXT, external_id TEXT, title TEXT, content_hash TEXT) ON COMMIT DROP;",
                   "COPY f1db_stage(kind,external_id,title,content_hash) FROM STDIN WITH (FORMAT csv);",
                   stage.getvalue() + r"\.",
@@ -98,6 +99,7 @@ def main():
     parser.add_argument("--archive", required=True)
     parser.add_argument("--checksums", required=True)
     args = parser.parse_args()
+    require_audited_archive(args.archive)
     url = os.environ.get("DATABASE_URL")
     if not url:
         parser.error("DATABASE_URL is required")

@@ -1,0 +1,1436 @@
+{
+  "baseline": "v2026.17.0",
+  "candidate": "v2026.23.0",
+  "sha256": "05ed5fda08177dfd69eae523955acbf46c032f5cdf01315388463bcc7f9c681e",
+  "collections": {
+    "f1db-chassis.json": {
+      "baseline_rows": 1153,
+      "candidate_rows": 1153,
+      "fields": [
+        "constructorId",
+        "fullName",
+        "id",
+        "name"
+      ]
+    },
+    "f1db-circuits-layouts.json": {
+      "baseline_rows": 160,
+      "candidate_rows": 160,
+      "fields": [
+        "circuitId",
+        "effective",
+        "id",
+        "length",
+        "turns"
+      ]
+    },
+    "f1db-circuits.json": {
+      "baseline_rows": 78,
+      "candidate_rows": 78,
+      "fields": [
+        "countryId",
+        "direction",
+        "fullName",
+        "id",
+        "latitude",
+        "length",
+        "longitude",
+        "name",
+        "placeName",
+        "previousNames",
+        "totalRacesHeld",
+        "turns",
+        "type"
+      ]
+    },
+    "f1db-constructors-chronology.json": {
+      "baseline_rows": 217,
+      "candidate_rows": 217,
+      "fields": [
+        "constructorId",
+        "parentConstructorId",
+        "positionDisplayOrder",
+        "yearFrom",
+        "yearTo"
+      ]
+    },
+    "f1db-constructors.json": {
+      "baseline_rows": 187,
+      "candidate_rows": 187,
+      "fields": [
+        "bestChampionshipPosition",
+        "bestRaceResult",
+        "bestSprintRaceResult",
+        "bestStartingGridPosition",
+        "countryId",
+        "fullName",
+        "id",
+        "name",
+        "total1And2Finishes",
+        "totalChampionshipPoints",
+        "totalChampionshipWins",
+        "totalFastestLaps",
+        "totalPodiumRaces",
+        "totalPodiums",
+        "totalPoints",
+        "totalPolePositions",
+        "totalRaceEntries",
+        "totalRaceLaps",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalSprintRaceStarts",
+        "totalSprintRaceWins"
+      ]
+    },
+    "f1db-continents.json": {
+      "baseline_rows": 7,
+      "candidate_rows": 7,
+      "fields": [
+        "code",
+        "demonym",
+        "id",
+        "name"
+      ]
+    },
+    "f1db-countries.json": {
+      "baseline_rows": 249,
+      "candidate_rows": 249,
+      "fields": [
+        "alpha2Code",
+        "alpha3Code",
+        "continentId",
+        "demonym",
+        "id",
+        "iocCode",
+        "name"
+      ]
+    },
+    "f1db-drivers-family-relationships.json": {
+      "baseline_rows": 86,
+      "candidate_rows": 86,
+      "fields": [
+        "driverId",
+        "parentDriverId",
+        "positionDisplayOrder",
+        "type"
+      ]
+    },
+    "f1db-drivers.json": {
+      "baseline_rows": 917,
+      "candidate_rows": 921,
+      "fields": [
+        "abbreviation",
+        "bestChampionshipPosition",
+        "bestRaceResult",
+        "bestSprintRaceResult",
+        "bestStartingGridPosition",
+        "countryOfBirthCountryId",
+        "dateOfBirth",
+        "dateOfDeath",
+        "firstName",
+        "fullName",
+        "gender",
+        "id",
+        "lastName",
+        "name",
+        "nationalityCountryId",
+        "permanentNumber",
+        "placeOfBirth",
+        "secondNationalityCountryId",
+        "totalChampionshipPoints",
+        "totalChampionshipWins",
+        "totalDriverOfTheDay",
+        "totalFastestLaps",
+        "totalGrandSlams",
+        "totalPodiums",
+        "totalPoints",
+        "totalPolePositions",
+        "totalRaceEntries",
+        "totalRaceLaps",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalSprintRaceStarts",
+        "totalSprintRaceWins"
+      ]
+    },
+    "f1db-engine-manufacturers.json": {
+      "baseline_rows": 78,
+      "candidate_rows": 78,
+      "fields": [
+        "bestChampionshipPosition",
+        "bestRaceResult",
+        "bestSprintRaceResult",
+        "bestStartingGridPosition",
+        "countryId",
+        "id",
+        "name",
+        "totalChampionshipPoints",
+        "totalChampionshipWins",
+        "totalFastestLaps",
+        "totalPodiumRaces",
+        "totalPodiums",
+        "totalPoints",
+        "totalPolePositions",
+        "totalRaceEntries",
+        "totalRaceLaps",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalSprintRaceStarts",
+        "totalSprintRaceWins"
+      ]
+    },
+    "f1db-engines.json": {
+      "baseline_rows": 424,
+      "candidate_rows": 424,
+      "fields": [
+        "aspiration",
+        "capacity",
+        "configuration",
+        "engineManufacturerId",
+        "fullName",
+        "id",
+        "name"
+      ]
+    },
+    "f1db-entrants.json": {
+      "baseline_rows": 830,
+      "candidate_rows": 830,
+      "fields": [
+        "id",
+        "name"
+      ]
+    },
+    "f1db-grands-prix.json": {
+      "baseline_rows": 54,
+      "candidate_rows": 54,
+      "fields": [
+        "abbreviation",
+        "countryId",
+        "fullName",
+        "id",
+        "name",
+        "shortName",
+        "totalRacesHeld"
+      ]
+    },
+    "f1db-races-constructor-standings.json": {
+      "baseline_rows": 10676,
+      "candidate_rows": 10742,
+      "fields": [
+        "championshipWon",
+        "constructorId",
+        "engineManufacturerId",
+        "points",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "positionsGained",
+        "raceId",
+        "round",
+        "year"
+      ]
+    },
+    "f1db-races-driver-of-the-day-results.json": {
+      "baseline_rows": 904,
+      "candidate_rows": 934,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "percentage",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "raceId",
+        "round",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-driver-standings.json": {
+      "baseline_rows": 21588,
+      "candidate_rows": 21735,
+      "fields": [
+        "championshipWon",
+        "driverId",
+        "points",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "positionsGained",
+        "raceId",
+        "round",
+        "year"
+      ]
+    },
+    "f1db-races-fastest-laps.json": {
+      "baseline_rows": 17214,
+      "candidate_rows": 17343,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gap",
+        "gapMillis",
+        "interval",
+        "intervalMillis",
+        "lap",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-free-practice-1-results.json": {
+      "baseline_rows": 16208,
+      "candidate_rows": 16318,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gap",
+        "gapMillis",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-free-practice-2-results.json": {
+      "baseline_rows": 15597,
+      "candidate_rows": 15728,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gap",
+        "gapMillis",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-free-practice-3-results.json": {
+      "baseline_rows": 8911,
+      "candidate_rows": 9043,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gap",
+        "gapMillis",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-free-practice-4-results.json": {
+      "baseline_rows": 706,
+      "candidate_rows": 706,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gap",
+        "gapMillis",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-pit-stops.json": {
+      "baseline_rows": 22632,
+      "candidate_rows": 22867,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "lap",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "raceId",
+        "round",
+        "stop",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-pre-qualifying-results.json": {
+      "baseline_rows": 647,
+      "candidate_rows": 647,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gap",
+        "gapMillis",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "q1",
+        "q1Millis",
+        "q2",
+        "q2Millis",
+        "q3",
+        "q3Millis",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-qualifying-1-results.json": {
+      "baseline_rows": 7707,
+      "candidate_rows": 7707,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gap",
+        "gapMillis",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "q1",
+        "q1Millis",
+        "q2",
+        "q2Millis",
+        "q3",
+        "q3Millis",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-qualifying-2-results.json": {
+      "baseline_rows": 7541,
+      "candidate_rows": 7541,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gap",
+        "gapMillis",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "q1",
+        "q1Millis",
+        "q2",
+        "q2Millis",
+        "q3",
+        "q3Millis",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-qualifying-results.json": {
+      "baseline_rows": 27083,
+      "candidate_rows": 27214,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gap",
+        "gapMillis",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "q1",
+        "q1Millis",
+        "q2",
+        "q2Millis",
+        "q3",
+        "q3Millis",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-race-results.json": {
+      "baseline_rows": 27665,
+      "candidate_rows": 27797,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "driverOfTheDay",
+        "engineManufacturerId",
+        "fastestLap",
+        "gap",
+        "gapLaps",
+        "gapMillis",
+        "grandSlam",
+        "gridPositionNumber",
+        "gridPositionText",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "pitStops",
+        "points",
+        "polePosition",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "positionsGained",
+        "qualificationPositionNumber",
+        "qualificationPositionText",
+        "raceId",
+        "reasonRetired",
+        "round",
+        "sharedCar",
+        "time",
+        "timeMillis",
+        "timePenalty",
+        "timePenaltyMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-sprint-qualifying-results.json": {
+      "baseline_rows": 488,
+      "candidate_rows": 488,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gap",
+        "gapMillis",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "q1",
+        "q1Millis",
+        "q2",
+        "q2Millis",
+        "q3",
+        "q3Millis",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-sprint-race-results.json": {
+      "baseline_rows": 612,
+      "candidate_rows": 612,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "driverOfTheDay",
+        "engineManufacturerId",
+        "fastestLap",
+        "gap",
+        "gapLaps",
+        "gapMillis",
+        "grandSlam",
+        "gridPositionNumber",
+        "gridPositionText",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "pitStops",
+        "points",
+        "polePosition",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "positionsGained",
+        "qualificationPositionNumber",
+        "qualificationPositionText",
+        "raceId",
+        "reasonRetired",
+        "round",
+        "sharedCar",
+        "time",
+        "timeMillis",
+        "timePenalty",
+        "timePenaltyMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-sprint-starting-grid-positions.json": {
+      "baseline_rows": 611,
+      "candidate_rows": 611,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gridPenalty",
+        "gridPenaltyPositions",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "qualificationPositionNumber",
+        "qualificationPositionText",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-starting-grid-positions.json": {
+      "baseline_rows": 25902,
+      "candidate_rows": 26034,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gridPenalty",
+        "gridPenaltyPositions",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "qualificationPositionNumber",
+        "qualificationPositionText",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races-warming-up-results.json": {
+      "baseline_rows": 7683,
+      "candidate_rows": 7683,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "driverNumber",
+        "engineManufacturerId",
+        "gap",
+        "gapMillis",
+        "interval",
+        "intervalMillis",
+        "laps",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "raceId",
+        "round",
+        "time",
+        "timeMillis",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-races.json": {
+      "baseline_rows": 1172,
+      "candidate_rows": 1172,
+      "fields": [
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "constructorsChampionshipDecider",
+        "courseLength",
+        "date",
+        "direction",
+        "distance",
+        "driversChampionshipDecider",
+        "freePractice1Date",
+        "freePractice1Time",
+        "freePractice2Date",
+        "freePractice2Time",
+        "freePractice3Date",
+        "freePractice3Time",
+        "freePractice4Date",
+        "freePractice4Time",
+        "grandPrixId",
+        "id",
+        "laps",
+        "officialName",
+        "preQualifyingDate",
+        "preQualifyingTime",
+        "qualifying1Date",
+        "qualifying1Time",
+        "qualifying2Date",
+        "qualifying2Time",
+        "qualifyingDate",
+        "qualifyingFormat",
+        "qualifyingTime",
+        "round",
+        "scheduledDistance",
+        "scheduledLaps",
+        "sprintQualifyingDate",
+        "sprintQualifyingFormat",
+        "sprintQualifyingTime",
+        "sprintRaceDate",
+        "sprintRaceDistance",
+        "sprintRaceLaps",
+        "sprintRaceScheduledDistance",
+        "sprintRaceScheduledLaps",
+        "sprintRaceTime",
+        "time",
+        "turns",
+        "warmingUpDate",
+        "warmingUpTime",
+        "year"
+      ]
+    },
+    "f1db-seasons-constructor-standings.json": {
+      "baseline_rows": 721,
+      "candidate_rows": 721,
+      "fields": [
+        "championshipWon",
+        "constructorId",
+        "engineManufacturerId",
+        "points",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "year"
+      ]
+    },
+    "f1db-seasons-constructors.json": {
+      "baseline_rows": 1079,
+      "candidate_rows": 1079,
+      "fields": [
+        "bestRaceResult",
+        "bestSprintRaceResult",
+        "bestStartingGridPosition",
+        "constructorId",
+        "positionNumber",
+        "positionText",
+        "total1And2Finishes",
+        "totalFastestLaps",
+        "totalPodiumRaces",
+        "totalPodiums",
+        "totalPoints",
+        "totalPolePositions",
+        "totalRaceEntries",
+        "totalRaceLaps",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalSprintRaceStarts",
+        "totalSprintRaceWins",
+        "year"
+      ]
+    },
+    "f1db-seasons-driver-standings.json": {
+      "baseline_rows": 1681,
+      "candidate_rows": 1683,
+      "fields": [
+        "championshipWon",
+        "driverId",
+        "points",
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "year"
+      ]
+    },
+    "f1db-seasons-drivers.json": {
+      "baseline_rows": 3416,
+      "candidate_rows": 3421,
+      "fields": [
+        "bestRaceResult",
+        "bestSprintRaceResult",
+        "bestStartingGridPosition",
+        "driverId",
+        "positionNumber",
+        "positionText",
+        "totalDriverOfTheDay",
+        "totalFastestLaps",
+        "totalGrandSlams",
+        "totalPodiums",
+        "totalPoints",
+        "totalPolePositions",
+        "totalRaceEntries",
+        "totalRaceLaps",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalSprintRaceStarts",
+        "totalSprintRaceWins",
+        "year"
+      ]
+    },
+    "f1db-seasons-engine-manufacturers.json": {
+      "baseline_rows": 560,
+      "candidate_rows": 560,
+      "fields": [
+        "bestRaceResult",
+        "bestSprintRaceResult",
+        "bestStartingGridPosition",
+        "engineManufacturerId",
+        "positionNumber",
+        "positionText",
+        "totalFastestLaps",
+        "totalPodiumRaces",
+        "totalPodiums",
+        "totalPoints",
+        "totalPolePositions",
+        "totalRaceEntries",
+        "totalRaceLaps",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalSprintRaceStarts",
+        "totalSprintRaceWins",
+        "year"
+      ]
+    },
+    "f1db-seasons-entrants-chassis.json": {
+      "baseline_rows": 2292,
+      "candidate_rows": 2292,
+      "fields": [
+        "chassisId",
+        "constructorId",
+        "engineManufacturerId",
+        "entrantId",
+        "year"
+      ]
+    },
+    "f1db-seasons-entrants-constructors.json": {
+      "baseline_rows": 1925,
+      "candidate_rows": 1925,
+      "fields": [
+        "constructorId",
+        "engineManufacturerId",
+        "entrantId",
+        "year"
+      ]
+    },
+    "f1db-seasons-entrants-drivers.json": {
+      "baseline_rows": 3882,
+      "candidate_rows": 3887,
+      "fields": [
+        "constructorId",
+        "driverId",
+        "engineManufacturerId",
+        "entrantId",
+        "rounds",
+        "roundsText",
+        "testDriver",
+        "year"
+      ]
+    },
+    "f1db-seasons-entrants-engines.json": {
+      "baseline_rows": 2027,
+      "candidate_rows": 2027,
+      "fields": [
+        "constructorId",
+        "engineId",
+        "engineManufacturerId",
+        "entrantId",
+        "year"
+      ]
+    },
+    "f1db-seasons-entrants-tyre-manufacturers.json": {
+      "baseline_rows": 1955,
+      "candidate_rows": 1955,
+      "fields": [
+        "constructorId",
+        "engineManufacturerId",
+        "entrantId",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-seasons-entrants.json": {
+      "baseline_rows": 1799,
+      "candidate_rows": 1799,
+      "fields": [
+        "countryId",
+        "entrantId",
+        "year"
+      ]
+    },
+    "f1db-seasons-tyre-manufacturers.json": {
+      "baseline_rows": 160,
+      "candidate_rows": 160,
+      "fields": [
+        "bestRaceResult",
+        "bestSprintRaceResult",
+        "bestStartingGridPosition",
+        "totalFastestLaps",
+        "totalPodiumRaces",
+        "totalPodiums",
+        "totalPolePositions",
+        "totalRaceEntries",
+        "totalRaceLaps",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalSprintRaceStarts",
+        "totalSprintRaceWins",
+        "tyreManufacturerId",
+        "year"
+      ]
+    },
+    "f1db-seasons.json": {
+      "baseline_rows": 77,
+      "candidate_rows": 77,
+      "fields": [
+        "year"
+      ]
+    },
+    "f1db-tyre-manufacturers.json": {
+      "baseline_rows": 9,
+      "candidate_rows": 9,
+      "fields": [
+        "bestRaceResult",
+        "bestSprintRaceResult",
+        "bestStartingGridPosition",
+        "countryId",
+        "id",
+        "name",
+        "totalFastestLaps",
+        "totalPodiumRaces",
+        "totalPodiums",
+        "totalPolePositions",
+        "totalRaceEntries",
+        "totalRaceLaps",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalSprintRaceStarts",
+        "totalSprintRaceWins"
+      ]
+    }
+  },
+  "source_corrections": [
+    {
+      "collection": "f1db-races.json",
+      "key": [
+        1051
+      ],
+      "fields": [
+        "date"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        23,
+        16
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        320,
+        14
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        320,
+        15
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        331,
+        26
+      ],
+      "fields": [
+        "positionText"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        360,
+        12
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        360,
+        14
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        360,
+        17
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        360,
+        20
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        360,
+        21
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        360,
+        24
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        360,
+        25
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        431,
+        20
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        441,
+        22
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        453,
+        25
+      ],
+      "fields": [
+        "positionText",
+        "laps"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        455,
+        26
+      ],
+      "fields": [
+        "positionText",
+        "laps"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        470,
+        25
+      ],
+      "fields": [
+        "positionText",
+        "laps"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        502,
+        26
+      ],
+      "fields": [
+        "positionText",
+        "laps"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        510,
+        32
+      ],
+      "fields": [
+        "positionText"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        560,
+        24
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        563,
+        25
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        629,
+        17
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        663,
+        14
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        898,
+        15
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        898,
+        16
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        898,
+        18
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        898,
+        19
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        898,
+        22
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        900,
+        22
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        903,
+        20
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        904,
+        14
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        904,
+        16
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        904,
+        19
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        904,
+        20
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        904,
+        21
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        904,
+        22
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        961,
+        20
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        964,
+        18
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        976,
+        19
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        977,
+        16
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        977,
+        17
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        981,
+        17
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        1062,
+        17
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        1090,
+        18
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    },
+    {
+      "collection": "f1db-races-race-results.json",
+      "key": [
+        1148,
+        17
+      ],
+      "fields": [
+        "reasonRetired"
+      ]
+    }
+  ],
+  "editorial_writes": 0,
+  "applied": false
+}

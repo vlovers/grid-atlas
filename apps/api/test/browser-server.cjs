@@ -36,7 +36,7 @@ async function main() {
       WHERE external_id IN ('driver-a','alpha','circuit-fixture') AND entity_kind IN ('driver','constructor','circuit');
     INSERT INTO historical_identity_details(external_identity_id,release_id,source_locator,fields)
       SELECT id,1,'fixture.json#id='||external_id,
-        CASE entity_kind WHEN 'driver' THEN '{"full_name":"Synthetic driver full name","permanent_number":"0","date_of_birth":"1990-01-02","nationality":"Synthetic Country"}'::jsonb
+        CASE entity_kind WHEN 'driver' THEN '{"full_name":"Driver A full name","permanent_number":"0","date_of_birth":"1990-01-02","nationality":"Synthetic Country"}'::jsonb
         WHEN 'constructor' THEN '{"country":"Synthetic Country"}'::jsonb
         ELSE '{"place_name":"Synthetic City","circuit_type":"STREET","country":"Synthetic Country"}'::jsonb END
       FROM external_identities WHERE external_id IN ('driver-a','alpha','circuit-fixture') AND entity_kind IN ('driver','constructor','circuit');

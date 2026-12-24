@@ -16,14 +16,14 @@ from pathlib import Path
 import subprocess
 import zipfile
 
-from import_seasons import ASSET, RELEASE, verified_seasons
+from import_seasons import ASSET, RELEASE, verified_seasons, require_audited_archive, release_guard_body
 
 FIELDS = {
-    "driver": {"fullName": "full_name", "abbreviation": "abbreviation",
+    "driver": {"name": "common_name", "fullName": "full_name", "abbreviation": "abbreviation",
                "permanentNumber": "permanent_number", "dateOfBirth": "date_of_birth",
                "dateOfDeath": "date_of_death", "placeOfBirth": "place_of_birth"},
-    "constructor": {"fullName": "full_name"},
-    "circuit": {"fullName": "full_name", "placeName": "place_name", "type": "circuit_type",
+    "constructor": {"name": "common_name", "fullName": "full_name"},
+    "circuit": {"name": "common_name", "fullName": "full_name", "placeName": "place_name", "type": "circuit_type",
                 "direction": "direction", "latitude": "latitude", "longitude": "longitude",
                 "previousNames": "previous_names"},
 }
@@ -101,6 +101,7 @@ def build_sql(rows, digest):
     return f"""\\set ON_ERROR_STOP on
 BEGIN;
 SELECT pg_advisory_xact_lock(17021951);
+DO $release_guard$ BEGIN {release_guard_body()} END $release_guard$;
 CREATE TEMP TABLE identity_stage(kind TEXT, external_id TEXT, content_hash TEXT, locator TEXT, fields JSONB) ON COMMIT DROP;
 COPY identity_stage FROM STDIN WITH (FORMAT csv);
 {stage.getvalue()}\\.
@@ -131,6 +132,7 @@ def main():
     parser.add_argument("--archive", required=True)
     parser.add_argument("--checksums", required=True)
     args = parser.parse_args()
+    require_audited_archive(args.archive)
     rows, digest = read_details(args.archive, args.checksums)
     subprocess.run(["psql", os.environ["DATABASE_URL"], "-X", "-v", "ON_ERROR_STOP=1"],
                    input=build_sql(rows, digest), text=True, check=True)

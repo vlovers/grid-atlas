@@ -15,7 +15,7 @@ import re
 import subprocess
 import zipfile
 from decimal import Decimal, InvalidOperation
-from import_seasons import ASSET, RELEASE, verified_seasons
+from import_seasons import ASSET, RELEASE, verified_seasons, require_audited_archive, release_guard_body
 
 def decimal_field(row, key, optional=False):
     if optional and row.get(key) is None:
@@ -96,6 +96,7 @@ def build_sql(layouts, races, digest):
     return f"""\\set ON_ERROR_STOP on
 BEGIN;
 SELECT pg_advisory_xact_lock(17021951);
+DO $release_guard$ BEGIN {release_guard_body()} END $release_guard$;
 CREATE TEMP TABLE layout_stage(external_id TEXT, circuit_external_id TEXT, effective BOOLEAN, length_km NUMERIC(10,3), turns INTEGER, content_hash TEXT, locator TEXT) ON COMMIT DROP;
 COPY layout_stage FROM STDIN WITH (FORMAT csv);
 {layouts_csv.getvalue()}\\.
@@ -147,6 +148,7 @@ def main():
     p.add_argument("--archive", required=True)
     p.add_argument("--checksums", required=True)
     args = p.parse_args()
+    require_audited_archive(args.archive)
     layouts, races, digest = read_circuit_facts(args.archive, args.checksums)
     subprocess.run(["psql", os.environ["DATABASE_URL"], "-X", "-v", "ON_ERROR_STOP=1"],
                    input=build_sql(layouts,races,digest), text=True, check=True)
