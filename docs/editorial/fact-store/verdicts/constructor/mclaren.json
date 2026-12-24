@@ -93,26 +93,6 @@
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
   },
-  "05bbbdaaf5abd405": {
-   "en": "The company was busy elsewhere, in Ford's sportscar programme and in CanAm, where McLaren and Denny Hulme began a long run of success in 1966.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
-     "offset": 1181,
-     "length": 234,
-     "sha256": "fd2f8ab17d1ed5599dc97dd3a52bbbf293e6475c61a48ebf271e256aa0c855f1"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
-     "offset": 1416,
-     "length": 156,
-     "sha256": "69710d581ddf0b0b6894697a98baf1e9f7faa4d90b06889ca076e6e3cf486bf9"
-    }
-   ],
-   "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
-  },
   "c846e3057f1f92d6": {
    "en": "BRM engines followed in Formula 1, but the arrival of the Cosworth DFV let Herd design a far stronger car, the M7.",
    "verdict": "supported",
@@ -1600,6 +1580,26 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker",
    "checker": "cons-checker-s1",
+   "checked_on": "2026-12-24"
+  },
+  "ff0a0c12fa02a25a": {
+   "en": "The company was busy elsewhere, in Ford's sportscar programme and in CanAm, where McLaren and Denny Hulme began a long run of success.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
+     "offset": 1181,
+     "length": 234,
+     "sha256": "fd2f8ab17d1ed5599dc97dd3a52bbbf293e6475c61a48ebf271e256aa0c855f1"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
+     "offset": 1416,
+     "length": 156,
+     "sha256": "69710d581ddf0b0b6894697a98baf1e9f7faa4d90b06889ca076e6e3cf486bf9"
+    }
+   ],
+   "checker": "cons-checker-s2b",
    "checked_on": "2026-12-24"
   }
  }
