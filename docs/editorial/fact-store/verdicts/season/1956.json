@@ -506,39 +506,6 @@
    "checker": "season-checker-5",
    "checked_on": "2026-12-25"
   },
-  "13ce2968adafc9bd": {
-   "en": "Another French constructor bowed out more quietly: Gordini, without the money to keep developing its cars against ever more professional rivals, ended its Formula 1 programme after 1956 and later turned to tuning Renaults.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/gordini.aspx",
-     "offset": 6225,
-     "length": 73,
-     "sha256": "0820bf7a2ec275ba9f19f9faee801679387c11792067dd1f91f4ea0a9f47179b"
-    },
-    {
-     "url": "https://www.statsf1.com/en/gordini.aspx",
-     "offset": 6725,
-     "length": 223,
-     "sha256": "c0828a7d09b420221274909717bf188d2b3dbe94f36327f7b339aeb5a888730c"
-    },
-    {
-     "url": "https://www.statsf1.com/en/gordini.aspx",
-     "offset": 6960,
-     "length": 150,
-     "sha256": "3372817d4defb551cfc0c9fc8707a53c0f46dff05fb971ee1494a7528b2ec677"
-    },
-    {
-     "url": "https://www.statsf1.com/en/gordini.aspx",
-     "offset": 7111,
-     "length": 141,
-     "sha256": "15355f380c6a6d35f49dab742e6f6c07c9b034a7803649c6588c177a8ffe5545"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
-  },
   "6626ef64fbba96e8": {
    "en": "In America, meanwhile, the mechanic A. J. Watson had built his first car of his own for the Indianapolis 500, taking the familiar Kurtis design and making it narrower, lower and lighter.",
    "verdict": "supported",
@@ -905,6 +872,83 @@
      }
     ],
     "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "430690a8334560e7": {
+   "en": "Another French constructor bowed out more quietly: Gordini, without the money to keep developing its cars against ever more professional rivals, had all but left Formula 1 after 1956 and later turned to tuning Renaults.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/gordini.aspx",
+     "offset": 6725,
+     "length": 223,
+     "sha256": "c0828a7d09b420221274909717bf188d2b3dbe94f36327f7b339aeb5a888730c"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/gordini-equipe-gordini.html",
+     "offset": 382,
+     "length": 548,
+     "sha256": "d574328ba53dce2b7578866950c43ee0e83772e99ff0024f5cd3d8301b8a857f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1954-british-grand-prix/",
+     "offset": 2129,
+     "length": 570,
+     "sha256": "6edde43af1552bebb0caf1cd226d867ab3f39a53503d3d50348daa943823de7f"
+    },
+    {
+     "url": "https://www.statsf1.com/en/gordini.aspx",
+     "offset": 6960,
+     "length": 150,
+     "sha256": "3372817d4defb551cfc0c9fc8707a53c0f46dff05fb971ee1494a7528b2ec677"
+    },
+    {
+     "url": "https://www.statsf1.com/en/gordini.aspx",
+     "offset": 7111,
+     "length": 141,
+     "sha256": "15355f380c6a6d35f49dab742e6f6c07c9b034a7803649c6588c177a8ffe5545"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/gordini.aspx",
+      "offset": 6725,
+      "length": 223,
+      "sha256": "c0828a7d09b420221274909717bf188d2b3dbe94f36327f7b339aeb5a888730c"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/gordini-equipe-gordini.html",
+      "offset": 382,
+      "length": 548,
+      "sha256": "d574328ba53dce2b7578866950c43ee0e83772e99ff0024f5cd3d8301b8a857f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1954-british-grand-prix/",
+      "offset": 2129,
+      "length": 570,
+      "sha256": "6edde43af1552bebb0caf1cd226d867ab3f39a53503d3d50348daa943823de7f"
+     },
+     {
+      "url": "https://www.statsf1.com/en/gordini.aspx",
+      "offset": 6960,
+      "length": 150,
+      "sha256": "3372817d4defb551cfc0c9fc8707a53c0f46dff05fb971ee1494a7528b2ec677"
+     },
+     {
+      "url": "https://www.statsf1.com/en/gordini.aspx",
+      "offset": 7111,
+      "length": 141,
+      "sha256": "15355f380c6a6d35f49dab742e6f6c07c9b034a7803649c6588c177a8ffe5545"
+     }
+    ],
+    "checker": "season-sensitive-5",
     "checked_on": "2026-12-25"
    }
   }

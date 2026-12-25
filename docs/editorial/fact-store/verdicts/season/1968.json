@@ -184,40 +184,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
-  },
-  "5f0e46ed4eba88b3": {
-   "en": "His mechanic was blamed in the press, but a forensic examination of the wreck concluded that no part had failed: a slow puncture had suddenly let down the right rear tyre.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
-     "offset": 1636,
-     "length": 218,
-     "sha256": "735b3bbd3eb7c15cbedff59206abbe985e93f590c7f5a2daf1dd0e8c2f159ba9"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
-     "offset": 2858,
-     "length": 114,
-     "sha256": "f7a6e3aaf0a8a580638ab52e32b22114e561eab5b748a5a8b22a19a40fa1aca4"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
-     "offset": 3009,
-     "length": 189,
-     "sha256": "83149f0d440ffb66a413bd74c0688218220b3f307422f001cfa097ba9e3d13a5"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
-     "offset": 3199,
-     "length": 274,
-     "sha256": "06b362e62190e981156293bd01e1f158e3bb46ad763bb121f06b2eb724a1073a"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
+      "offset": 1470,
+      "length": 119,
+      "sha256": "f9ec142babea3c8272203d26fc823fd5bb709b0d55bc543fafe8e0b5573309f6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
+      "offset": 2568,
+      "length": 289,
+      "sha256": "233937203843fbe9bbfe0ba484c5f0a318e676853ea8198a011e5f7296501bff"
+     },
+     {
+      "url": "https://www.formula1.com/en/drivers/hall-of-fame/Jim_Clark.html",
+      "offset": 202,
+      "length": 248,
+      "sha256": "b207402eaf31e512c9635c5aabbd78fb0c0a164484b00836447f6733d726803a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
+      "offset": 1267,
+      "length": 202,
+      "sha256": "f74f03eacf055ecc29817b29945dfe9fc086654a923fe3f1334bf6b5e6ac64f1"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "094bc6dd880aee74": {
    "en": "The team had another blow in May, when Mike Spence, brought in to take Clark's place at Indianapolis, was killed testing a turbine-powered Lotus, and Chapman declared that he was giving up motor racing.",
@@ -256,7 +255,51 @@
    ],
    "note": "human_review",
    "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 8636,
+      "length": 130,
+      "sha256": "e1e2b4b244d1580f533602597aa9595eea3de09db9a7fec9585fce66c0e19bb1"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/50-years-on-remembering-jackie-stewarts-epic-nurburgring-victory.10GBDb9O4aAQUS00sQmAm2",
+      "offset": 5014,
+      "length": 327,
+      "sha256": "da5a74129e9ce2bf3cc297ca0888de8bd02c01fdb9c838298bac8ea8cc133de7"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 8767,
+      "length": 123,
+      "sha256": "e503c5ab30c261e7f0e0c874a3fc15fdb6125808e759d434b390021d9bb1bf39"
+     },
+     {
+      "url": "https://indymotorspeedway.com/memorial_1968.html",
+      "offset": 2533,
+      "length": 84,
+      "sha256": "2bdb80d7f176a71ed82d49fe0f35232cab303dd4998d1e6652ae32d13ba5d3e3"
+     },
+     {
+      "url": "https://www.supercars.net/blog/three-lost-lives",
+      "offset": 2175,
+      "length": 161,
+      "sha256": "38137be2393378b2678d9f475ef1b03f37ff427f632d6275aacdf374227cfc40"
+     },
+     {
+      "url": "https://www.supercars.net/blog/three-lost-lives",
+      "offset": 1754,
+      "length": 160,
+      "sha256": "160e75ad6940d5e8aaecf624bd99f0cc490b4767a864f950f9888db8588aa0cd"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "7057c6b7e924c100": {
    "en": "He changed his mind within days, and it fell to Hill, who had been champion before, to carry Lotus.",
@@ -503,7 +546,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1968.html",
+      "offset": 1775,
+      "length": 110,
+      "sha256": "c6d2399fd5211d7f0da54cdbffc0540ef251b5ec93bcaf552b873682b33be481"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1968.html",
+      "offset": 1886,
+      "length": 35,
+      "sha256": "b1cae019ca2fb7d43809a39038bae2d0df01643c57e1322869f91b50db501090"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1968.html",
+      "offset": 1922,
+      "length": 106,
+      "sha256": "73c493c7452dab0d51821e20c7c708675edf5fad2036066fecfb6999171466c3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-2001/90/road-to-rouen/",
+      "offset": 9935,
+      "length": 492,
+      "sha256": "b0a5cef05b74a544e48e7145f1ecb3e8763f7ee0c0f43e66211618efb4798d35"
+     },
+     {
+      "url": "https://global.honda/en/F1/HONDA1964-1968/grand-prix-digest/1968/",
+      "offset": 2134,
+      "length": 494,
+      "sha256": "a45fad9379c4bfbfbe541236b58640e9895f354968a67e659482a1b5f7115725"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "6356cda560c30e9d": {
    "en": "The race went on and Jacky Ickx, the one driver to start on full wet tyres in light rain, scored his first victory; Surtees was second in the water-cooled Honda.",
@@ -757,27 +838,6 @@
    "checker": "season-checker-8",
    "checked_on": "2026-12-25"
   },
-  "3d5e88d7c9553d83": {
-   "en": "Not everyone could pay for the new age: Dan Gurney's Eagle team, unable to meet the cost of developing its Weslake V12 and dogged by unreliability, closed its European workshops at the end of the year to concentrate on American racing.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/eagle.aspx",
-     "offset": 4445,
-     "length": 196,
-     "sha256": "627ac9289aae7ea41562e5fd47ed145451a2c3e14a637142c755994b7249730c"
-    },
-    {
-     "url": "https://www.statsf1.com/en/eagle.aspx",
-     "offset": 5110,
-     "length": 154,
-     "sha256": "acf04b4c2cfc238861165af89ccb7ced58e82bffb4bffb4c635d96f734622d99"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
-  },
   "60686b1de20ef0f7": {
    "en": "Lotus took the constructors' championship too, in the year it lost Clark.",
    "verdict": "supported",
@@ -792,7 +852,141 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "championship result, the loss of Clark is stated and checked in earlier sentences",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 648,
+      "length": 86,
+      "sha256": "a496db5c22664ba4b77896b0021567c7c6f0549a6da12377f317d0d50e21b5f2"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "ba74deeaa09f3026": {
+   "en": "His mechanic, Dave Sims, later said he had got much of the blame in the national press, but according to Motor Sport a forensic investigation of the wreckage proved there had been no mechanical failure: a slow puncture had suddenly let down the right rear tyre.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
+     "offset": 2858,
+     "length": 114,
+     "sha256": "f7a6e3aaf0a8a580638ab52e32b22114e561eab5b748a5a8b22a19a40fa1aca4"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
+     "offset": 1636,
+     "length": 218,
+     "sha256": "735b3bbd3eb7c15cbedff59206abbe985e93f590c7f5a2daf1dd0e8c2f159ba9"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
+     "offset": 3009,
+     "length": 189,
+     "sha256": "83149f0d440ffb66a413bd74c0688218220b3f307422f001cfa097ba9e3d13a5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Dave Sims, Clark's mechanic, on being blamed in the press, in his own words; the cause is attributed",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
+      "offset": 2858,
+      "length": 114,
+      "sha256": "f7a6e3aaf0a8a580638ab52e32b22114e561eab5b748a5a8b22a19a40fa1aca4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
+      "offset": 1636,
+      "length": 218,
+      "sha256": "735b3bbd3eb7c15cbedff59206abbe985e93f590c7f5a2daf1dd0e8c2f159ba9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/jim-clark-special/123/tragedy-in-germany-hockenheim-april-7-1968/",
+      "offset": 3009,
+      "length": 189,
+      "sha256": "83149f0d440ffb66a413bd74c0688218220b3f307422f001cfa097ba9e3d13a5"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "40986c6c57955246": {
+   "en": "Not everyone could pay for the new age: Dan Gurney's Eagle team, short of money and dogged by the unreliability of its Weslake V12, had by the end of 1968 given up Formula 1 to concentrate on American racing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/march-2007/68/the-eagle-was-grounded/",
+     "offset": 1562,
+     "length": 507,
+     "sha256": "51af478e193eed7b4ce3f59cf70feed4d6091acaaf128c9b3d247dd532fc5069"
+    },
+    {
+     "url": "https://www.grandprix.com/gpe/con-anglo.html",
+     "offset": 1626,
+     "length": 484,
+     "sha256": "ed8c334785b2a2cc37deb5e65101580598b5eecd45d8fd7e3184fade9418ffb9"
+    },
+    {
+     "url": "https://www.statsf1.com/en/eagle.aspx",
+     "offset": 4445,
+     "length": 196,
+     "sha256": "627ac9289aae7ea41562e5fd47ed145451a2c3e14a637142c755994b7249730c"
+    },
+    {
+     "url": "https://www.statsf1.com/en/eagle.aspx",
+     "offset": 5110,
+     "length": 154,
+     "sha256": "acf04b4c2cfc238861165af89ccb7ced58e82bffb4bffb4c635d96f734622d99"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-2007/68/the-eagle-was-grounded/",
+      "offset": 1562,
+      "length": 507,
+      "sha256": "51af478e193eed7b4ce3f59cf70feed4d6091acaaf128c9b3d247dd532fc5069"
+     },
+     {
+      "url": "https://www.grandprix.com/gpe/con-anglo.html",
+      "offset": 1626,
+      "length": 484,
+      "sha256": "ed8c334785b2a2cc37deb5e65101580598b5eecd45d8fd7e3184fade9418ffb9"
+     },
+     {
+      "url": "https://www.statsf1.com/en/eagle.aspx",
+      "offset": 4445,
+      "length": 196,
+      "sha256": "627ac9289aae7ea41562e5fd47ed145451a2c3e14a637142c755994b7249730c"
+     },
+     {
+      "url": "https://www.statsf1.com/en/eagle.aspx",
+      "offset": 5110,
+      "length": 154,
+      "sha256": "acf04b4c2cfc238861165af89ccb7ced58e82bffb4bffb4c635d96f734622d99"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

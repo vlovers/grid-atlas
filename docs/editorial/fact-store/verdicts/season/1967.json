@@ -612,7 +612,51 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1967.html",
+      "offset": 2296,
+      "length": 128,
+      "sha256": "26f496d00e1a2e3ba8d91dff5cde80c63f63d204cc367b969329a472b5598f2c"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/lorenzo-bandini.html",
+      "offset": 2668,
+      "length": 114,
+      "sha256": "02b2f9804e008b8b2e93077ebdb0f625da6b1116c434f41babd4c76f37eb16a1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/16/legends-10/",
+      "offset": 571,
+      "length": 89,
+      "sha256": "9f6c05d82e646ce9747d2a35383758f6ad74eb43b0b917abeec2c17e8921af4a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/16/legends-10/",
+      "offset": 759,
+      "length": 143,
+      "sha256": "3f5fbb9f36f7519beb45c11fd9e2f62cc8e7c7bc557a8568bc25a11262505f42"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/16/legends-10/",
+      "offset": 903,
+      "length": 89,
+      "sha256": "097c8db364afcf04b2f45f65ab7fe95f3a62e5435117ec598297a3da4e99cfaa"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/16/legends-10/",
+      "offset": 3236,
+      "length": 110,
+      "sha256": "b872bb48984d0906b8e7a2fd68d7c4d1186892775800e31367a2003a8a5126c0"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "8d8c22bcc36df020": {
    "en": "The marshals had only ropes to right it, no fireproof clothing and old, useless extinguishers, and nearly five minutes passed before he was out; he died three days later.",
@@ -645,7 +689,51 @@
    ],
    "note": "human_review",
    "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/drivers/lorenzo-bandini.html",
+      "offset": 2783,
+      "length": 95,
+      "sha256": "6fd0969f825b59ca68882ca976936d71e9a0d675d81ac20b033d92e655eaaaf1"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1967.html",
+      "offset": 2672,
+      "length": 570,
+      "sha256": "6060c9cdd9781cb28fee4183fedd08e316bfddd68980ad746796bb1353d307fe"
+     },
+     {
+      "url": "https://uk.news.yahoo.com/on-this-day--lorenzo-bandini-killed-in-monaco-grand-prix-crash-101629263.html",
+      "offset": 267,
+      "length": 378,
+      "sha256": "cb97b7b686adf2f0cfba6e50ce3f68562624f19f07d1e28b015e6d47cf4bf4c0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/16/legends-10/",
+      "offset": 2756,
+      "length": 72,
+      "sha256": "9aad1e7ae744705927539d179e6dd5e8a2f64c52275aadf74eb9402850d9e916"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/16/legends-10/",
+      "offset": 2829,
+      "length": 108,
+      "sha256": "eb166b2769610a92b3a51c6fc9eb2db992d5efae056e0354f0ff7d505631d14d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/16/legends-10/",
+      "offset": 2938,
+      "length": 106,
+      "sha256": "b2964b3393d320c0ed7a5b8efcbc0e2f4f0b4217b5fc886aca92757f2ca39cde"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "6e35a784603119dd": {
    "en": "The race was never stopped, as races were not in those days.",
@@ -664,21 +752,6 @@
      "sha256": "1e158a70a31127199a3ac80d776c293faa12544057018193427a2734d2d2fe0e"
     }
    ],
-   "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
-  },
-  "2e498dae8fe333fc": {
-   "en": "Such was the revulsion at what had happened to a popular man that Stewart was suddenly no longer a lone voice calling for safety.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-2007/30/good-rindt/",
-     "offset": 1224,
-     "length": 193,
-     "sha256": "f13662c1aaa5e8932f34f954582da0e1eb9192e9f260fb0e8514c732d3f55a6d"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
    "checker": "season-checker-8",
    "checked_on": "2026-12-25"
   },
@@ -1044,6 +1117,21 @@
     }
    ],
    "f1db": "pinned archive row",
+   "checker": "season-checker-8",
+   "checked_on": "2026-12-25"
+  },
+  "27174cdbe3de1272": {
+   "en": "Until then Stewart had argued for safety as a lone voice; the horror of Monaco brought others to his side.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-2007/30/good-rindt/",
+     "offset": 1224,
+     "length": 193,
+     "sha256": "f13662c1aaa5e8932f34f954582da0e1eb9192e9f260fb0e8514c732d3f55a6d"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
    "checker": "season-checker-8",
    "checked_on": "2026-12-25"
   }

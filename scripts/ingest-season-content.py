@@ -28,10 +28,7 @@ KNOWN_AS = {'nino-farina': ('Giuseppe Farina', 'Джузеппе Фаріна'),
 
 
 # A number may be a figure in one language and a word in the other: `1.5-litre` is naturally `півторалітровий`.
-WORDS = {'0': r'zero|нуль|нул', '1': r'one|first|once|single|a (?=second|point|lap|metre|mile|year)|од(?:ин|н[аоуиіе])|перш|півтор|раз', '2': r'two|second|twice|дв[аоіу]|друг|обидв|обо', '3': r'three|third|тр(?:и|ьо|ет)', '4': r'four|чотир|чверт|четвер', '5': r"five|fifth|half|п'ят|пів|половин",
-         '6': r'six|шіст|шост|шести', '7': r'seven|сім|сьом|семи', '8': r'eight|вісім|восьм|вісьм', '9': r"nine|ninth|дев'ят", '10': r"\bten|десят", '11': r'eleven|одинадцят', '12': r'twel|дванадцят|dozen|дюжин', '13': r'thirteen|тринадцят', '14': r'fourteen|чотирнадцят',
-         '15': r"fifteen|quarter|п'ятнадцят|чверть", '16': r'sixteen|шістнадцят', '17': r'seventeen|сімнадцят', '18': r'eighteen|вісімнадцят', '19': r"nineteen|дев'ятнадцят", '20': r'twent|двадцят', '24': r'twenty-four|day and night|доб|двадцят', '30': r'thirt|half past|тридцят|пів на', '40': r'forty|fortieth|сорок',
-         '50': r"fift|half a hundred|п'ятдесят|півсот", '60': r'sixt|шістдесят|годин', '100': r'hundred|сот|сто', '000': r'thousand|тисяч'}
+WORDS = json.loads((ROOT/'docs/editorial/names/number-words.json').read_text())
 
 
 def unmatched(en, uk):

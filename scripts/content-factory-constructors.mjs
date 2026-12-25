@@ -75,6 +75,9 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
   }
 
   const line = text => { const m = text.match(/^(.*?)\s*\|\|\s*(.*?)\s*\[([A-Za-z0-9 ,]+)\]\s*$/); if (!m) throw new Error(`cannot read: ${text.slice(0, 120)}`); return { en: m[1].trim(), uk: m[2].trim(), ref: m[3].split(/[ ,]+/).filter(Boolean) }; };
+  /** The ingest's rule: a figure in one language may be a word in the other (`1.5-litre`, `півторалітровий`). */
+  const spelled = ({ en, uk }) => { const words = json('docs/editorial/names/number-words.json'), parts = t => new Set(digits(t).match(/\d+/g) ?? []), a = parts(en), b = parts(uk);
+    return [...a].every(n => b.has(n) || (words[n] && new RegExp(words[n], 'i').test(uk))) && [...b].every(n => a.has(n) || (words[n] && new RegExp(words[n], 'i').test(en))); };
   const digits = s => String((s.replace(/Formula (?:1|One|2|Two|3|Three)(?!\d)|Формул[а-яіїє]+[- ][123](?!\d)|\bF[123]\b/g, '').replace(/(?<=\d)[,.\s\u00a0](?=\d{3}(?!\d))/g, '').match(/\d+(?:[.,]\d+)?/g) ?? []).map(n => n.replace(',', '.')).sort());
   const publisher = url => { const h = new URL(url).hostname.replace(/^www\./, ''); return { 'statsf1.com': 'STATS F1', 'grandprix.com': 'GrandPrix.com', 'oldracingcars.com': 'OldRacingCars.com', 'motorsportmagazine.com': 'Motor Sport Magazine', 'formula1.com': 'Formula1.com' }[h] ?? h; };
 
@@ -183,7 +186,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
   function state(row, id, words, done) {
     const d = dossier(id), v = verdicts(id), xs = d?.sections.flatMap(s => s.sentences) ?? [], count = k => xs.reduce((n, x) => n + x[k].split(/\s+/).length, 0), mine = sensitive(id, words), en = count('en'), checked = xs.filter(x => v[keyOf(x)]?.verdict === 'supported');
     const moved = checked.filter(x => v[keyOf(x)].evidence.some(e => { const t = snapshot(e.url); return !t || sha256(normalizeWhitespace(t).slice(e.offset, e.offset + e.length)) !== e.sha256; })).length;
-    const hosts = new Set(d?.sections.flatMap(s => s.sources.map(x => new URL(x.url).hostname.replace(/^www\./, '')))), unique = t => String([...new Set(digits(t).split(','))]), numbers = xs.filter(x => unique(x.en) !== unique(x.uk)).length;
+    const hosts = new Set(d?.sections.flatMap(s => s.sources.map(x => new URL(x.url).hostname.replace(/^www\./, '')))), unique = t => String([...new Set(digits(t).split(','))]), numbers = xs.filter(x => unique(x.en) !== unique(x.uk) && !spelled(x)).length;
     return { [ID]: id, tier: row.tier, starts: row.starts, wins: row.wins, titles: row.titles, sections: d?.sections.length ?? 0, sentences: xs.length, words_en: en, words_uk: count('uk'), guide: row.guide, editorial_coverage: en >= row.guide ? 'guide_reached' : 'below_guide', source_hosts: hosts.size,
       structural_check: !d ? 'not_rewritten' : numbers ? 'numbers_differ' : 'passed', claim_check: checked.length === xs.length && xs.length ? 'all_supported' : 'incomplete', stored_evidence: moved ? `${moved}_moved` : 'matches', sensitive_check: `${mine.filter(m => m.verdict?.sensitive?.status === 'AI_VERIFIED' || done[m.key]?.decision === 'approved').length}/${mine.length}`, open_questions: d?.open_questions.length ?? 0 };
   }

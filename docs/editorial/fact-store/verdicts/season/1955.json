@@ -549,7 +549,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-21-alberto-ascari-130858",
+      "offset": 2461,
+      "length": 343,
+      "sha256": "95f7c94fc56ea76fbc6577e56c978149a86f1eae92b22c65d190b456860ef3a5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2012/99/the-last-great-italian-gp-star",
+      "offset": 14074,
+      "length": 266,
+      "sha256": "1ee40be6387821b2398b89db478c36fcd35e5270f40af2bc24aa430216ea972f"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-21-alberto-ascari-130858",
+      "offset": 2379,
+      "length": 81,
+      "sha256": "eeb215f9ccfacb631cb86fca58c5c77877ef9086a71ab7b33b5fe833e3ca737a"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/alberto-ascari-italys-greatest-formula-1-star/",
+      "offset": 5769,
+      "length": 447,
+      "sha256": "8515873adcf71eba32b7f3e87f80f6d098dbf0bc94ced0f551231c9b51188692"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "79969aa6c08230f0": {
    "en": "Ferrari, which had been struggling, had been given the means of its next title.",
@@ -822,7 +854,39 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.thedrive.com/news/switzerland-just-lifted-the-racing-ban-it-passed-after-the-1955-le-mans-disaster",
+      "offset": 431,
+      "length": 196,
+      "sha256": "b2652de757a1265b7b180edebccfc1105c96cefb730c8118b42ce493780a77d4"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2009.html",
+      "offset": 10566,
+      "length": 570,
+      "sha256": "d65519207d802b7a9facde7b1a06580d48ca1e0845f9dcc0469519896e1c00b3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1955.html",
+      "offset": 106,
+      "length": 201,
+      "sha256": "472415ba41ff1525db2bba0e6cb6a374b72e75f6dd4307f1d71a91fe0085cb29"
+     },
+     {
+      "url": "https://www.thedrive.com/news/switzerland-just-lifted-the-racing-ban-it-passed-after-the-1955-le-mans-disaster",
+      "offset": 910,
+      "length": 94,
+      "sha256": "22cdff362fa99450994080e7bf3f75602b842a84299d0d8a64a49f60b2570961"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "77ac82f1da3f2d89": {
    "en": "Safety demands grew stricter, and street circuits with little to separate cars from people came under scrutiny; Barcelona's fast Pedralbes boulevards, host of the 1954 Spanish Grand Prix, never held another.",

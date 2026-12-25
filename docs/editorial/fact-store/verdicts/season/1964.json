@@ -85,7 +85,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-7",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-do-you-remember-when-ferrari-raced-in-blue-in-mexico.14FuRhcbuDife3z4ceo7hv.14FuRhcbuDife3z4ceo7hv",
+      "offset": 1877,
+      "length": 191,
+      "sha256": "212d8ef1df7d1330fc44dae8286e517af17c5e2cd39941df2d325804c3aa0695"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-do-you-remember-when-ferrari-raced-in-blue-in-mexico.14FuRhcbuDife3z4ceo7hv.14FuRhcbuDife3z4ceo7hv",
+      "offset": 2069,
+      "length": 137,
+      "sha256": "76d874e7fd9e707e75074243e0ba8c34e0c1991fdd7c6739d13c45c91a2ee10e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-do-you-remember-when-ferrari-raced-in-blue-in-mexico.14FuRhcbuDife3z4ceo7hv.14FuRhcbuDife3z4ceo7hv",
+      "offset": 2207,
+      "length": 113,
+      "sha256": "11cd22ac877567631c75509820416f93650ef5357ae8f804326bdaf612a4faf2"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-do-you-remember-when-ferrari-raced-in-blue-in-mexico.14FuRhcbuDife3z4ceo7hv.14FuRhcbuDife3z4ceo7hv",
+      "offset": 2691,
+      "length": 84,
+      "sha256": "0811371d9a6996b547cb590eefd625287b505591cdba621052f0db231af389d2"
+     },
+     {
+      "url": "https://www.grandprix.com/races/united-states-gp-1964.html",
+      "offset": 310,
+      "length": 543,
+      "sha256": "92ea76f7f1e2c4ae8559084e5bed26903bc65cfb12c8eaa98b1c482f734417c4"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "54ff0ac465ba0cee": {
    "en": "So for the last two races the cars were entered by the North American Racing Team of Luigi Chinetti, Ferrari's importer in the United States.",
@@ -392,7 +430,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-7",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "transition sentence naming no person or consequence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1964.html",
+      "offset": 794,
+      "length": 197,
+      "sha256": "73b47e0cb96591cf6117d69a7a65153f517dede7c6def5471b90ead26cef143d"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "22fc58e67b4af00d": {
    "en": "Carel Godin de Beaufort, a Dutch aristocrat who bought, maintained and drove his own cars, went off at Bergwerk in his outdated orange Porsche, hit a tree and died of head injuries in hospital in Cologne.",
@@ -449,7 +502,63 @@
    ],
    "note": "human_review",
    "checker": "season-checker-7",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/gpe/drv-godcar.html",
+      "offset": 2193,
+      "length": 112,
+      "sha256": "e0e328ec8b2b9ee8bf4fd351177553d26605bebc59873c00fff4b624d5203b93"
+     },
+     {
+      "url": "https://www.louwmanmuseum.nl/en/beauty-of-speed/an-immortal-story",
+      "offset": 1898,
+      "length": 77,
+      "sha256": "f6cd3df67b8349f5527d4d20879e1f577b4e3d71d73c32422af74bd87ae6f751"
+     },
+     {
+      "url": "https://www.grandprix.com/gpe/drv-godcar.html",
+      "offset": 75,
+      "length": 108,
+      "sha256": "285379e22130b19b0d57e7535d4a6a722c8244f2c8add336cdb174487e7d809f"
+     },
+     {
+      "url": "https://www.grandprix.com/gpe/drv-godcar.html",
+      "offset": 2080,
+      "length": 112,
+      "sha256": "9ef0139ac3c1c29d6d25b06c6b84ab99dd0f5ff9703ca905070ff885a2091d98"
+     },
+     {
+      "url": "https://www.louwmanmuseum.nl/en/beauty-of-speed/an-immortal-story",
+      "offset": 822,
+      "length": 157,
+      "sha256": "bf10741e57f1f6f28bad0d2fa8987ef5900826bdf9eca72295f665ff2f446735"
+     },
+     {
+      "url": "https://www.louwmanmuseum.nl/en/beauty-of-speed/an-immortal-story",
+      "offset": 1021,
+      "length": 103,
+      "sha256": "f3b932315e3b9f32fa4273cc01bc0fa4e761971e6856f6b396a7fcf1a4f570b4"
+     },
+     {
+      "url": "https://www.louwmanmuseum.nl/en/beauty-of-speed/an-immortal-story",
+      "offset": 1806,
+      "length": 91,
+      "sha256": "7124ca716ec5dd3e458e7decd657ef3658183869355f29811855aab556e271e8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1964.html",
+      "offset": 794,
+      "length": 197,
+      "sha256": "73b47e0cb96591cf6117d69a7a65153f517dede7c6def5471b90ead26cef143d"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "ad4e4676a583e59c": {
    "en": "In the race itself Surtees overtook Gurney and Clark, whose engine then failed, and won for Ferrari for the first time that year.",

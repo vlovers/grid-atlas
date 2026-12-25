@@ -242,7 +242,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-7",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sporting ruling, the opinion is attributed to Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/drivers/jim-clark/",
+      "offset": 4407,
+      "length": 158,
+      "sha256": "5208a57f652fb1d15b09d770a3205ecddae7e477372008e677cfd986b15f8d2a"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "bf920858a9f02462": {
    "en": "Spa brought a damp track, gearbox trouble in qualifying and a place on the third row of the grid.",
@@ -453,7 +468,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-7",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "race result and team closure, no cause or money claim",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/gpe/con-ats.html",
+      "offset": 2422,
+      "length": 127,
+      "sha256": "47e9563d658377d04013ed6b6ada60350a4af3df5d73e1912bdd92db051d3a56"
+     },
+     {
+      "url": "https://www.grandprix.com/gpe/con-ats.html",
+      "offset": 2699,
+      "length": 218,
+      "sha256": "3d3b479b0d3bf5c608ea1592f245212359d76ffb5bac2ecf8c05a04e2b6ec0ea"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "387ba62dd87ca609": {
    "en": "The British Racing Partnership, founded by Stirling Moss's father Alfred and his manager Ken Gregory, took a thriftier road.",
@@ -635,7 +671,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-7",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine sporting disqualification",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/mexican-gp-1963.html",
+      "offset": 789,
+      "length": 149,
+      "sha256": "ee91f9f138536e95d02f58e3368491039eecc1c4b9d94a2706868572b4d828b0"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "9b5f2121a0923369": {
    "en": "On 28 December in South Africa Clark took the seventh, ahead of Dan Gurney's Brabham.",

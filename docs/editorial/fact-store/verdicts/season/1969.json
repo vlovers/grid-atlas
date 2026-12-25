@@ -192,34 +192,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
-  },
-  "de9e88c85b48a1a2": {
-   "en": "Rindt hit Hill's abandoned car and overturned, breaking his nose; Hill was unhurt.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
-     "offset": 1891,
-     "length": 41,
-     "sha256": "b998619a65be1d37aa1d1efb64a50ba71b3ca37dff350c9ddc896b00c7624f68"
-    },
-    {
-     "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
-     "offset": 1985,
-     "length": 60,
-     "sha256": "4b113566d994bb34aa298e0e5fce382723cfdc57587172f073e9aad2faca8215"
-    },
-    {
-     "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
-     "offset": 2046,
-     "length": 88,
-     "sha256": "3ff187a1689e6e6eed40f75613ffc5993eab35810eb050a4313248f96e2cfbae"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/how-f1s-high-wing-era-came-dramatic-end",
+      "offset": 200,
+      "length": 128,
+      "sha256": "69cdb61f586d5b154978369668629857765bd789894d8bb48417ca91e891661a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+      "offset": 1804,
+      "length": 86,
+      "sha256": "c305f4481810697ce8b9b168fb1b3119f795ea8390d7b083630fcedd9e678efa"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+      "offset": 1933,
+      "length": 51,
+      "sha256": "736a3ed6b7883fa59ab321a17f24afa26ffd26d41a8c581c342b4f42b963b02a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-pedralbes-to-catalunya-a-short-history-of-the-5-venues-to-have-hosted.3VMs6iFXohT6vY7cLAGfgF",
+      "offset": 3385,
+      "length": 354,
+      "sha256": "a706a5ab1331613de13137fb7b7485c53729eefa9e461daf45af572211656fd2"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "3e79c093efa7591b": {
    "en": "While recovering, Rindt wrote an open letter calling for wings to be banned, and his already strained relationship with Chapman snapped.",
@@ -643,39 +648,6 @@
    "checker": "season-checker-8",
    "checked_on": "2026-12-25"
   },
-  "b961be0c33902528": {
-   "en": "An older name went the other way: Cooper, which no longer had the means to run a team, appeared for the last time at Monaco, through a private entrant called Antique Automobiles.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/cooper.aspx",
-     "offset": 23279,
-     "length": 78,
-     "sha256": "c611be3b168cbe9ea4ba26006d45a542a2c4dec370f49a6207b25af6e611fecd"
-    },
-    {
-     "url": "https://www.statsf1.com/en/cooper.aspx",
-     "offset": 23464,
-     "length": 199,
-     "sha256": "1b6a1342d7fa497e181902ee90ca846a24ec638e7ee79f17a8f75a38aa74b02d"
-    },
-    {
-     "url": "https://www.statsf1.com/en/cooper.aspx",
-     "offset": 24404,
-     "length": 144,
-     "sha256": "705f75d84767dab23d3a8cfa595c3ebcf8f70a7795cdec6c66a7da47978ff674"
-    },
-    {
-     "url": "https://www.grandprix.com/races/monaco-gp-1969.html",
-     "offset": 261,
-     "length": 167,
-     "sha256": "a466883f9ca2843766ebbb3d76dda993106fea32610fe43bc1fe3736c8fa136c"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
-  },
   "3769bef0eacbafa1": {
    "en": "BRM, meanwhile, was coming apart: its cars were heavy and aerodynamically dated, and in the summer it dismissed Tony Rudd, who had been with the team since 1950, and withdrew from the French race.",
    "verdict": "supported",
@@ -701,7 +673,34 @@
    ],
    "note": "human_review",
    "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in 1969, at the time of the dismissal and withdrawal",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1969/16/french-grand-prix-4/",
+      "offset": 3123,
+      "length": 206,
+      "sha256": "e7db85c2e0155259c7504afbee8fee153df4e9b5ba9caf414b009c62fbec77e8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1969/16/french-grand-prix-4/",
+      "offset": 2910,
+      "length": 212,
+      "sha256": "125fb6514422af3f2eeb7e3ddcb52999d7c2cc8c53484780f18824821f7397c6"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 24829,
+      "length": 160,
+      "sha256": "a02dc61d2858b80e875ba4be522d1055fe49abce22525e7e79f5971bc739c0ea"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "1c87c08ac69662e2": {
    "en": "In Germany its number one driver, former champion John Surtees, refused to start at all because he judged the car unsafe.",
@@ -821,6 +820,124 @@
    "note": "corrected by the checker",
    "checker": "season-checker-8",
    "checked_on": "2026-12-25"
+  },
+  "0d91469419f6147c": {
+   "en": "Rindt hit Hill's abandoned car, overturned and was injured; Hill was unhurt.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+     "offset": 1891,
+     "length": 41,
+     "sha256": "b998619a65be1d37aa1d1efb64a50ba71b3ca37dff350c9ddc896b00c7624f68"
+    },
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+     "offset": 1985,
+     "length": 60,
+     "sha256": "4b113566d994bb34aa298e0e5fce382723cfdc57587172f073e9aad2faca8215"
+    },
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+     "offset": 2046,
+     "length": 88,
+     "sha256": "3ff187a1689e6e6eed40f75613ffc5993eab35810eb050a4313248f96e2cfbae"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/how-f1s-high-wing-era-came-dramatic-end",
+     "offset": 90,
+     "length": 358,
+     "sha256": "e3baa1c8f8585803c7ee8863a1a3697aa7529293d32c2100708dd82c38deda67"
+    },
+    {
+     "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-36-karl-jochen-rindt-141611/",
+     "offset": 3387,
+     "length": 438,
+     "sha256": "f18b67bad87d7ec7340cbf972db637146151cb5b36cf67f40c2c5d33f65993c4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+      "offset": 1891,
+      "length": 41,
+      "sha256": "b998619a65be1d37aa1d1efb64a50ba71b3ca37dff350c9ddc896b00c7624f68"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+      "offset": 1985,
+      "length": 60,
+      "sha256": "4b113566d994bb34aa298e0e5fce382723cfdc57587172f073e9aad2faca8215"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+      "offset": 2046,
+      "length": 88,
+      "sha256": "3ff187a1689e6e6eed40f75613ffc5993eab35810eb050a4313248f96e2cfbae"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/how-f1s-high-wing-era-came-dramatic-end",
+      "offset": 90,
+      "length": 358,
+      "sha256": "e3baa1c8f8585803c7ee8863a1a3697aa7529293d32c2100708dd82c38deda67"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-36-karl-jochen-rindt-141611/",
+      "offset": 3387,
+      "length": 438,
+      "sha256": "f18b67bad87d7ec7340cbf972db637146151cb5b36cf67f40c2c5d33f65993c4"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "6c6ad8abdbf3e958": {
+   "en": "An older name went the other way: Cooper appeared for the last time at Monaco, through a private entrant called Antique Automobiles.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/cooper.aspx",
+     "offset": 23464,
+     "length": 199,
+     "sha256": "1b6a1342d7fa497e181902ee90ca846a24ec638e7ee79f17a8f75a38aa74b02d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-1969.html",
+     "offset": 261,
+     "length": 167,
+     "sha256": "a466883f9ca2843766ebbb3d76dda993106fea32610fe43bc1fe3736c8fa136c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/cooper.aspx",
+      "offset": 23464,
+      "length": 199,
+      "sha256": "1b6a1342d7fa497e181902ee90ca846a24ec638e7ee79f17a8f75a38aa74b02d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1969.html",
+      "offset": 261,
+      "length": 167,
+      "sha256": "a466883f9ca2843766ebbb3d76dda993106fea32610fe43bc1fe3736c8fa136c"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

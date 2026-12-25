@@ -241,7 +241,57 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-7",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/drivers/hall-of-fame/Jim_Clark.html",
+      "offset": 2687,
+      "length": 67,
+      "sha256": "2a461b61192a3e3deca00ef43a8a0344f3b62003a3eed930da1bc4a7522c4a53"
+     },
+     {
+      "url": "https://www.formula1.com/en/drivers/hall-of-fame/Jim_Clark.html",
+      "offset": 2874,
+      "length": 138,
+      "sha256": "415dac5f1e9de00ef114abf161282dfd50e5d6406941ac202b8c08097c3ea4b5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1997/106/two-young-to-die/",
+      "offset": 9361,
+      "length": 495,
+      "sha256": "aaa1a851e53458db8054c11de80b07e0659a6c5bd306c8964e0433874ec6e78f"
+     },
+     {
+      "url": "https://www.formula1.com/en/drivers/hall-of-fame/Jim_Clark.html",
+      "offset": 3091,
+      "length": 93,
+      "sha256": "b9e385491c78577a20f7cce639012b9631f09381f9ddcf66995e41715404f058"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/event-coverage/goodwood-revival/jim-clarks-sublime-1965-world-championship-60-years-later/",
+      "offset": 4533,
+      "length": 126,
+      "sha256": "f229e23f5745bf1311b07059886d2a75fc7bf30232011c99b5773ac705210b5f"
+     },
+     {
+      "url": "https://www.formula1.com/en/drivers/hall-of-fame/Jim_Clark.html",
+      "offset": 2439,
+      "length": 158,
+      "sha256": "3b59435959edec95d0fa9806643b34625a3c1c7dcf53b296d2e6d8829b49fb25"
+     },
+     {
+      "url": "https://www.formula1.com/en/drivers/hall-of-fame/Jim_Clark.html",
+      "offset": 2598,
+      "length": 88,
+      "sha256": "0391e86cd548ab3b732c3938c6aaa478fb4b8fa9b16ec9905525e93f10179e2a"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "feb23c06cb393147": {
    "en": "In poor weather he took the lead from Graham Hill at the Masta Kink on the first lap, and at one stage was 80 seconds ahead of Jackie Stewart.",

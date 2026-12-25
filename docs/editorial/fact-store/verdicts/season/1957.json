@@ -148,27 +148,6 @@
    "checker": "season-checker-5",
    "checked_on": "2026-12-25"
   },
-  "6064af633c3a1151": {
-   "en": "Not every British maker survived to enjoy what followed: Connaught lost its financial backer early in the year and folded.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2010/42/1950s/",
-     "offset": 16078,
-     "length": 72,
-     "sha256": "76461bd3fe2f8b2114da8eebccb4135bc8ede24e771a5942b0e54979812e978f"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
-     "offset": 11379,
-     "length": 28,
-     "sha256": "eb5d952d9d898ae6c5b3d9afa08a75a9316e21ae9e329529006eeb9645d0d894"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
-  },
   "d9d79f12f938af64": {
    "en": "At Monaco a much smaller idea made itself noticed.",
    "verdict": "supported",
@@ -526,27 +505,6 @@
     "checker": "season-sensitive-4",
     "checked_on": "2026-12-25"
    }
-  },
-  "c48d81120146591a": {
-   "en": "Brooks arrived at the British Grand Prix in July with a serious leg injury from a crash at Le Mans and could barely climb out of his car.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/stirling-moss/32/1957-british-gp",
-     "offset": 2204,
-     "length": 102,
-     "sha256": "5f69d48acda550bc60c11bbab72f3c5dc5d97086792813d7ebcefa18574efff1"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/stirling-moss/32/1957-british-gp",
-     "offset": 2307,
-     "length": 106,
-     "sha256": "777bd65ada932345ba133c5343f138babac39d392d7958f37bb4e15509ef820b"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
   },
   "1fc0fb7d514887e2": {
    "en": "Moss led until his own Vanwall began to sound rough; Brooks was called in, and Moss took over his team-mate's car in ninth place.",
@@ -1081,6 +1039,112 @@
    "note": "corrected by the checker",
    "checker": "season-checker-5",
    "checked_on": "2026-12-25"
+  },
+  "981fb06b2f63dbf4": {
+   "en": "Not every British maker survived to enjoy what followed: Connaught ran out of money and closed in 1957.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2010/42/1950s/",
+     "offset": 16078,
+     "length": 72,
+     "sha256": "76461bd3fe2f8b2114da8eebccb4135bc8ede24e771a5942b0e54979812e978f"
+    },
+    {
+     "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
+     "offset": 4490,
+     "length": 509,
+     "sha256": "5887f0b9fc7a703b9a87e89da217a67e921e9a963cf8e3e4a941e65454846fea"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
+     "offset": 11379,
+     "length": 28,
+     "sha256": "eb5d952d9d898ae6c5b3d9afa08a75a9316e21ae9e329529006eeb9645d0d894"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2010/42/1950s/",
+      "offset": 16078,
+      "length": 72,
+      "sha256": "76461bd3fe2f8b2114da8eebccb4135bc8ede24e771a5942b0e54979812e978f"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
+      "offset": 4490,
+      "length": 509,
+      "sha256": "5887f0b9fc7a703b9a87e89da217a67e921e9a963cf8e3e4a941e65454846fea"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
+      "offset": 11379,
+      "length": 28,
+      "sha256": "eb5d952d9d898ae6c5b3d9afa08a75a9316e21ae9e329529006eeb9645d0d894"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "a8728d9ee094cba7": {
+   "en": "Brooks arrived at the British Grand Prix in July badly hurt from a crash at Le Mans and could barely climb out of his car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/special-article/stirling-moss/32/1957-british-gp",
+     "offset": 2204,
+     "length": 102,
+     "sha256": "5f69d48acda550bc60c11bbab72f3c5dc5d97086792813d7ebcefa18574efff1"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/special-article/stirling-moss/32/1957-british-gp",
+     "offset": 2307,
+     "length": 106,
+     "sha256": "777bd65ada932345ba133c5343f138babac39d392d7958f37bb4e15509ef820b"
+    },
+    {
+     "url": "https://www.goodwood.com/grr/f1/doug-nye--those-50s-heroes/",
+     "offset": 7811,
+     "length": 505,
+     "sha256": "61d6fd1df876f943ff763aec7180f8091c31456ae088b0fdae63f65650c9717a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/stirling-moss/32/1957-british-gp",
+      "offset": 2204,
+      "length": 102,
+      "sha256": "5f69d48acda550bc60c11bbab72f3c5dc5d97086792813d7ebcefa18574efff1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/stirling-moss/32/1957-british-gp",
+      "offset": 2307,
+      "length": 106,
+      "sha256": "777bd65ada932345ba133c5343f138babac39d392d7958f37bb4e15509ef820b"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye--those-50s-heroes/",
+      "offset": 7811,
+      "length": 505,
+      "sha256": "61d6fd1df876f943ff763aec7180f8091c31456ae088b0fdae63f65650c9717a"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }
