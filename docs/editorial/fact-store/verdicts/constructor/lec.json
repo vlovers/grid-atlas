@@ -49,7 +49,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lec.aspx",
+      "offset": 1512,
+      "length": 173,
+      "sha256": "4694711ec8e98aed5ead60d6713f26707244ac9d20c6842a01fc77011f1d771f"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/september-1985/41/looking-back-david-purley-gm",
+      "offset": 7787,
+      "length": 374,
+      "sha256": "d39bd60bc57ca387de447dbba9ae9d6a044bba97fe0c0139241c8007d6e8519d"
+     },
+     {
+      "url": "https://sportscardigest.com/david-purley/",
+      "offset": 190,
+      "length": 411,
+      "sha256": "358c30db97bcc397b7f9236414051acc3d2f95b557bdc95e628851e045b38ef9"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "0efd6a699ef9a3c2": {
    "en": "After winning the British Formula 5000 championship in 1976, he and his family decided to build their own Formula 1 car.",
@@ -262,7 +288,33 @@
    ],
    "note": "human_review; spelling of a name unified after the check",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lec.aspx",
+      "offset": 3625,
+      "length": 118,
+      "sha256": "88551c40a07284eb6f84a18f8d9cee217d1511cd2b4d3b232b8a9c93f655f45c"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lec.aspx",
+      "offset": 3744,
+      "length": 113,
+      "sha256": "f0e431831a5522e202cc15e3f6354c8875f398a2e1708a2e826f18dfd03f6a31"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/september-1985/41/looking-back-david-purley-gm",
+      "offset": 0,
+      "length": 360,
+      "sha256": "0caf4597ce7b4ad0745986db0da2b908308fe9991197096fbe4548af031aa993"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "f78c301dac300e11": {
    "en": "Purley returned in 1979 with a restored CRP1 in the British Aurora AFX Formula 1 championship.",

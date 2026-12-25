@@ -666,27 +666,6 @@
    "checker": "cons-checker-11",
    "checked_on": "2026-12-24"
   },
-  "33c8aa95fc5e9c63": {
-   "en": "Money troubles were acute: a deal for Mugen-Honda engines for 1995 was broken when Mugen chose Ligier, and Minardi's equipment was seized at the French Grand Prix over an unpaid 1993 bill for Ford engines.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/minardi.html",
-     "offset": 5663,
-     "length": 198,
-     "sha256": "f9bee45ca18319bcdeb297f283e452904299663a773fac55cac4ed59e5cafee8"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/minardi.html",
-     "offset": 5862,
-     "length": 195,
-     "sha256": "0e558b240b349c08b280f87ef19a36f7eedac4bb1914ba202ca89fdddc58cc23"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-n2",
-   "checked_on": "2026-12-24"
-  },
   "c05532a0c35767cb": {
    "en": "At the end of 1996 a consortium controlled by Flavio Briatore, which included Gabriele Rumi of Fondmetal, had to be brought in as owner of 70% of the team.",
    "verdict": "supported",
@@ -885,6 +864,36 @@
      }
     ],
     "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "ebed94bc85714a12": {
+   "en": "A deal for Mugen-Honda engines for 1995 was broken when Mugen chose Ligier.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/minardi.html",
+     "offset": 5663,
+     "length": 198,
+     "sha256": "f9bee45ca18319bcdeb297f283e452904299663a773fac55cac4ed59e5cafee8"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only a broken engine deal",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/minardi.html",
+      "offset": 5663,
+      "length": 198,
+      "sha256": "f9bee45ca18319bcdeb297f283e452904299663a773fac55cac4ed59e5cafee8"
+     }
+    ],
+    "checker": "sens-checker-8",
     "checked_on": "2026-12-25"
    }
   }

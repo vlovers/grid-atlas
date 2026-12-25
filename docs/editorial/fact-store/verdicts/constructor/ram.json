@@ -198,38 +198,6 @@
    "checker": "cons-checker-12",
    "checked_on": "2026-12-24"
   },
-  "fc25dcf0f0b4b01c": {
-   "en": "With debts above a million pounds the structure went into liquidation, and attempts to continue into 1986 failed.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/ram.aspx",
-     "offset": 7754,
-     "length": 96,
-     "sha256": "b821d7c14e603c4b565e1c017026953080bf917eaab32c3f202543c32eb49166"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ram.aspx",
-     "offset": 7851,
-     "length": 51,
-     "sha256": "da9b4244c7a1894f85d9f56b0d7cb558b8ce6af99fdac914543aa753742dbfa6"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ram.aspx",
-     "offset": 8032,
-     "length": 187,
-     "sha256": "090ce38d3f52eb7274b380ab901ca331b492471253f10b95eacf45efaef39a02"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ram.aspx",
-     "offset": 8220,
-     "length": 97,
-     "sha256": "a4a018d3b23fee3306e70f64f9694b91f4d6c07c657b3f41dd36a2004660e1cd"
-    }
-   ],
-   "checker": "cons-checker-12",
-   "checked_on": "2026-12-24"
-  },
   "24b0039816541dd2": {
    "en": "The RAM 03 was then adapted for Formula 3000, and Macdonald later returned to Formula 1 in 1991 as director of Brabham.",
    "verdict": "supported",
@@ -306,6 +274,60 @@
      }
     ],
     "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "40a8ccb0b3390ecd": {
+   "en": "Attempts to continue into 1986 failed, and RAM withdrew before that season's first Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/ram.aspx",
+     "offset": 7851,
+     "length": 51,
+     "sha256": "da9b4244c7a1894f85d9f56b0d7cb558b8ce6af99fdac914543aa753742dbfa6"
+    },
+    {
+     "url": "https://www.statsf1.com/en/ram.aspx",
+     "offset": 8032,
+     "length": 187,
+     "sha256": "090ce38d3f52eb7274b380ab901ca331b492471253f10b95eacf45efaef39a02"
+    },
+    {
+     "url": "https://www.statsf1.com/en/ram.aspx",
+     "offset": 8220,
+     "length": 97,
+     "sha256": "a4a018d3b23fee3306e70f64f9694b91f4d6c07c657b3f41dd36a2004660e1cd"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only says the 1986 attempt did not succeed",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ram.aspx",
+      "offset": 7851,
+      "length": 51,
+      "sha256": "da9b4244c7a1894f85d9f56b0d7cb558b8ce6af99fdac914543aa753742dbfa6"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ram.aspx",
+      "offset": 8032,
+      "length": 187,
+      "sha256": "090ce38d3f52eb7274b380ab901ca331b492471253f10b95eacf45efaef39a02"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ram.aspx",
+      "offset": 8220,
+      "length": 97,
+      "sha256": "a4a018d3b23fee3306e70f64f9694b91f4d6c07c657b3f41dd36a2004660e1cd"
+     }
+    ],
+    "checker": "sens-checker-10",
     "checked_on": "2026-12-25"
    }
   }

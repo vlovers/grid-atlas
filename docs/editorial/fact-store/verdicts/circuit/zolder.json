@@ -387,18 +387,6 @@
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
-  "8640793a3c934937": {
-   "en": "The circuit was revised after Gilles Villeneuve's fatal 1982 accident, when a chicane was added where he crashed, now named Gilles Villeneuve Bocht, and another major revision in 2002 produced the current 4.010 km Grand Prix circuit, which is shorter than the F1 layouts.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formulaonehistory.com/circuits/circuit-zolder/",
-    "offset": 5003,
-    "length": 141,
-    "sha256": "e2ea85e1df4260702cbdae22efe284bab7f285e8436d50c443fb02e9b2ea6d4e"
-   },
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "0c0d953c18ce3f80": {
    "en": "The lap used for Zolder's first Belgian Grand Prix, in 1973, was 4.22 km long with 14 turns.",
    "verdict": "supported",
@@ -596,6 +584,39 @@
      }
     ],
     "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "79f28fe5596008e8": {
+   "en": "Gilles Villeneuve suffered a fatal accident at the circuit in 1982, and later revisions, including a major one in 2002, produced the current 4.010 km Grand Prix circuit.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formulaonehistory.com/circuits/circuit-zolder/",
+    "offset": 5003,
+    "length": 141,
+    "sha256": "e2ea85e1df4260702cbdae22efe284bab7f285e8436d50c443fb02e9b2ea6d4e"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/circuits/circuit-zolder/",
+      "offset": 5003,
+      "length": 141,
+      "sha256": "e2ea85e1df4260702cbdae22efe284bab7f285e8436d50c443fb02e9b2ea6d4e"
+     },
+     {
+      "url": "https://www.iracing.com/tracks/circuit-zolder/",
+      "offset": 1045,
+      "length": 351,
+      "sha256": "2a207b9ad53954d3ab41e8d40d051a8b293ae88029d2c2ee2c162750843c11e2"
+     }
+    ],
+    "checker": "sens-checker-9",
     "checked_on": "2026-12-25"
    }
   }

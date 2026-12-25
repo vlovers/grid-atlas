@@ -615,7 +615,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the FIA's official statement on the accident",
+    "evidence": [
+     {
+      "url": "https://api.fia.com/news/accident-panel",
+      "offset": 7281,
+      "length": 416,
+      "sha256": "fa4e3c87fb83b6fcfe0330b344df381f3e58a86cfadde4b129f969f23d13bb51"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "68b0b9c591f543bb": {
    "en": "FIA race director Charlie Whiting said it was probably better to take the decision about how much to slow down away from the drivers.",

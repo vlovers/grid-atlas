@@ -180,7 +180,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://speedsport.com/insider/racing-history/winning-owner-builder-wally-meskowski/",
+      "offset": 8349,
+      "length": 72,
+      "sha256": "eeb1bc9085c916c7cd9625091a9ac70526e0e5c4788dc55a81777eace321b8c2"
+     },
+     {
+      "url": "https://speedsport.com/insider/racing-history/winning-owner-builder-wally-meskowski/",
+      "offset": 8422,
+      "length": 64,
+      "sha256": "c147bfffc56f2fa769dce8654b82f007681390ea77037fcb923da7178a08fd9c"
+     },
+     {
+      "url": "https://thisdayinmotorsporthistory.blogspot.com/2018/01/sprint-indy-car-legend-wally-meskowski.html",
+      "offset": 1122,
+      "length": 379,
+      "sha256": "ca715ac226cfc7d7ec9d8a229ad4837519b3c5df8000f1fa8aaf21e1e5835862"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

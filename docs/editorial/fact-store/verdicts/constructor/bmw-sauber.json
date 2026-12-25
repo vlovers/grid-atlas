@@ -179,7 +179,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-8",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
+      "offset": 3790,
+      "length": 91,
+      "sha256": "15eb4cd50d929431b75744bf9ebf7210aa4c7bc7cade71500b21b9ef4494c1e7"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2007/0913/222666-formulaone/",
+      "offset": 489,
+      "length": 570,
+      "sha256": "d1212e2dfa0fd13c8dfe055fad8357dff2046c9965be431f47a651efc8c0f1b2"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "706c0106133835f4": {
    "en": "Heidfeld reached the podium in Montreal and Hungary, while Kubica collected points steadily.",
@@ -204,27 +224,6 @@
      "sha256": "b0c32dd5e8cb9d49b664ca13d2f2a3fc9dc1c8e7bc06af4f477b606ddfd236d3"
     }
    ],
-   "checker": "cons-checker-8",
-   "checked_on": "2026-12-24"
-  },
-  "dc8bcb75906cf87a": {
-   "en": "Kubica emerged unhurt from a violent accident in Montreal that year, and Sebastian Vettel, the team's test driver, stood in for him at the United States Grand Prix.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
-     "offset": 4735,
-     "length": 116,
-     "sha256": "434987a6edda5d08a51396458e9ae06ae6ac07f3dd9c8c7180b8c6cc85620f92"
-    },
-    {
-     "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
-     "offset": 5041,
-     "length": 152,
-     "sha256": "240e03e05cbb00dccdb047bce870d8f9d6d8b22c5d7776aa7c3d164923f7732b"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-8",
    "checked_on": "2026-12-24"
   },
@@ -512,6 +511,59 @@
      }
     ],
     "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "644c79d48343017a": {
+   "en": "Kubica came through a violent accident in Montreal that year without serious injury, and Sebastian Vettel, the team's test driver, stood in for him at the United States Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
+     "offset": 4735,
+     "length": 116,
+     "sha256": "434987a6edda5d08a51396458e9ae06ae6ac07f3dd9c8c7180b8c6cc85620f92"
+    },
+    {
+     "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
+     "offset": 5041,
+     "length": 152,
+     "sha256": "240e03e05cbb00dccdb047bce870d8f9d6d8b22c5d7776aa7c3d164923f7732b"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-sebastian-vettels-first-formula-1-point-on.2qEV25RPKoPwKx40sNlwkZ",
+     "offset": 332,
+     "length": 405,
+     "sha256": "5ca67de7c7764db0c7adff9b2dfe4206b192045ccbcace7f7557125572c4ea91"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
+      "offset": 4735,
+      "length": 116,
+      "sha256": "434987a6edda5d08a51396458e9ae06ae6ac07f3dd9c8c7180b8c6cc85620f92"
+     },
+     {
+      "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
+      "offset": 5041,
+      "length": 152,
+      "sha256": "240e03e05cbb00dccdb047bce870d8f9d6d8b22c5d7776aa7c3d164923f7732b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-sebastian-vettels-first-formula-1-point-on.2qEV25RPKoPwKx40sNlwkZ",
+      "offset": 332,
+      "length": 405,
+      "sha256": "5ca67de7c7764db0c7adff9b2dfe4206b192045ccbcace7f7557125572c4ea91"
+     }
+    ],
+    "checker": "sens-checker-9",
     "checked_on": "2026-12-25"
    }
   }

@@ -885,7 +885,45 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/mercedes-benz.html",
+      "offset": 8981,
+      "length": 101,
+      "sha256": "94beb5d817d14e34f60e4f785784dce30b3e9a1c7712de27fb3e7f63e4bb58bf"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/mercedes-benz.html",
+      "offset": 9083,
+      "length": 135,
+      "sha256": "6cf32227673f3adf1a95be79256227e72cd919761988ab0ba7fe3f2edd443498"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/mercedes-benz.html",
+      "offset": 9268,
+      "length": 97,
+      "sha256": "b42b0baa457ef93173ba4280af263fea14206dae9e77f6206ada761a3c00846c"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/mercedes-benz.html",
+      "offset": 9366,
+      "length": 78,
+      "sha256": "0fe7fa268ce9bcdbfd49b18204773b2917f06947984fbd4a0c7fe479bc66c1b4"
+     },
+     {
+      "url": "https://www.planetf1.com/news/1999-le-mans-24-hours-mercedes-crashes-bernd-schneider",
+      "offset": 5068,
+      "length": 570,
+      "sha256": "5967cff5728c38595b9fed4d4f88e3a3edf17e79452c507717cb300cf53e9c8f"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "bc6d32c55e0510ed": {
    "en": "The modern works team came from a different line: after Brawn GP's championship season of 2009, Mercedes bought the Brackley-based outfit.",

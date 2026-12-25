@@ -90,19 +90,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "395306e385842bb5": {
-   "en": "In 1970 he qualified sixth despite a cut to the cheek from volcanic stone thrown up in practice, then took the win.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-the-wild-french-gp-circuit-that-was-too-dangerous-for-f1",
-    "offset": 5794,
-    "length": 90,
-    "sha256": "acdcc0383cce11aee90ba0f7601ffc35865304a25ece53f70748fafc7c74771d"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c2",
-   "checked_on": "2026-12-24"
-  },
   "b1dcb23c254758c1": {
    "en": "Formula 1 left Charade after 1972, and the French Grand Prix never returned.",
    "verdict": "supported",
@@ -235,6 +222,34 @@
      }
     ],
     "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "233540e6be1fc05a": {
+   "en": "In 1970 he qualified sixth and then took the win.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-the-wild-french-gp-circuit-that-was-too-dangerous-for-f1",
+    "offset": 5794,
+    "length": 90,
+    "sha256": "acdcc0383cce11aee90ba0f7601ffc35865304a25ece53f70748fafc7c74771d"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a grid position and a win only",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-the-wild-french-gp-circuit-that-was-too-dangerous-for-f1",
+      "offset": 5794,
+      "length": 90,
+      "sha256": "acdcc0383cce11aee90ba0f7601ffc35865304a25ece53f70748fafc7c74771d"
+     }
+    ],
+    "checker": "sens-checker-9",
     "checked_on": "2026-12-25"
    }
   }

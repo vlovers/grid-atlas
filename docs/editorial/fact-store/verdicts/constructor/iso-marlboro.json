@@ -255,7 +255,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-2",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/iso-marlboro.aspx",
+      "offset": 5876,
+      "length": 133,
+      "sha256": "b479d125826fb416483d3520f78eaad9b36f8b0b7f65d8df35c16a9beb1b2826"
+     },
+     {
+      "url": "https://www.statsf1.com/en/iso-marlboro.aspx",
+      "offset": 6010,
+      "length": 87,
+      "sha256": "903bd7e86ce42082764b11de255053677f060e08d6cb5d0d4ba6b5bb71272b55"
+     },
+     {
+      "url": "https://www.statsf1.com/en/iso-marlboro.aspx",
+      "offset": 6278,
+      "length": 97,
+      "sha256": "b39dbd9ca72490c1fcf934c4bc9baf24b413ffe5fcde08a5765b96d4a663e988"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/road/news/the-iso-rivolta-name-is-back/",
+      "offset": 2248,
+      "length": 501,
+      "sha256": "5b09ccd1691c74acf44055401781c9ec2e93411489f3e73c814f2ac2f62ec1f2"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

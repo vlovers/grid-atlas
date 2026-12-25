@@ -369,7 +369,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/footwork.aspx",
+      "offset": 7631,
+      "length": 254,
+      "sha256": "e0a4d8b81dbd01bf4ea6b60d7daf039a7a90863d934f57259d5103c090659b33"
+     },
+     {
+      "url": "https://www.statsf1.com/en/footwork.aspx",
+      "offset": 7886,
+      "length": 170,
+      "sha256": "f7d7c3172032eebbd15f6168f1b4b48d66ab15e2e2e0e94e3244b66141c95881"
+     },
+     {
+      "url": "https://www.statsf1.com/en/footwork.aspx",
+      "offset": 8135,
+      "length": 41,
+      "sha256": "eb0182558de6c9a7bc9504e3d9739e26c7fcd858c3de8fb8b02336f986541de6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/drivers/roland-ratzenberger/",
+      "offset": 145,
+      "length": 380,
+      "sha256": "b43400bda3ced4c73b0d8b195830556e979a508c7764928d6c228a36baecf9fc"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "3ead839e1f31976a": {
    "en": "In 1995 money was so tight that Taki Inoue's sponsorship budget helped keep the team running, and Max Papis took Morbidelli's seat in mid-season to bring in more funds.",

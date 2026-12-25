@@ -109,20 +109,27 @@
    },
    "note": "human_review",
    "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
-  "a8495270fa894869": {
-   "en": "In 1985 a tyre failed on Nigel Mansell's Williams at the same corner, and the accident kept him out of the race.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/races/french-gp-1985.html",
-    "offset": 805,
-    "length": 73,
-    "sha256": "33080c6defbf97e300ac0810546585887c55cd9039705fef7d0cde4db107d28b"
-   },
-   "note": "human_review",
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1982.html",
+      "offset": 1083,
+      "length": 373,
+      "sha256": "4db8e5b79dfbed09f46d8ec045a301bb6e8d095b7c7eb6bcfa53681e8e4ce718"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/107/french-grand-prix-17/",
+      "offset": 15547,
+      "length": 482,
+      "sha256": "480cfd22b51c5dc98c679e0330d1760808aa4bcdbb96f3af4f1b402eca47e2ac"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "377ba86e94d955c9": {
    "en": "In 1986 Elio de Angelis was killed in a testing accident at the circuit.",

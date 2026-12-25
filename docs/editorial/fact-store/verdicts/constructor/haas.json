@@ -314,45 +314,6 @@
    "checker": "cons-checker-10",
    "checked_on": "2026-12-24"
   },
-  "b3898485a3d67f8b": {
-   "en": "At the 2020 Bahrain Grand Prix Grosjean's car split in two and caught fire; he escaped with burns to his hands and ankles, and the halo was credited with almost certainly saving his life.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fire-fury-and-what-steiner-said-the-highs-and-lows-of-haass-10-years-in-f1/",
-     "offset": 3687,
-     "length": 167,
-     "sha256": "95846d2f27d01d16cdba09aeceda2bd12f6f64bd7c1dd4435a92c7a8a9250671"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fire-fury-and-what-steiner-said-the-highs-and-lows-of-haass-10-years-in-f1/",
-     "offset": 3855,
-     "length": 116,
-     "sha256": "be7e36617c27de8c6d5845c89868280244d109629c8c931e3b605a2702b21c95"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fire-fury-and-what-steiner-said-the-highs-and-lows-of-haass-10-years-in-f1/",
-     "offset": 4584,
-     "length": 49,
-     "sha256": "993d2448df63783c25ac56712e6c7482b42e675aebdf4f8698d4aceb7a532026"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fire-fury-and-what-steiner-said-the-highs-and-lows-of-haass-10-years-in-f1/",
-     "offset": 4830,
-     "length": 85,
-     "sha256": "b06735f3b9dc1c105d83b6660fd23419b6a3b3b738d68039b3b494e7e7bbaebb"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fire-fury-and-what-steiner-said-the-highs-and-lows-of-haass-10-years-in-f1/",
-     "offset": 4916,
-     "length": 73,
-     "sha256": "0cec79d23ed74530558fce9420083bd138031c36321fb2ab0a1e2d5d40442108"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
-  },
   "de436126d3fcf064": {
    "en": "For 2021 the team chose to concentrate on the coming rules, fielded the rookies Mick Schumacher and Nikita Mazepin with Uralkali as title sponsor, and scored no points.",
    "verdict": "supported",
@@ -672,6 +633,88 @@
    "checker": "cons-checker-10",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "3d5108dcc558bee4": {
+   "en": "At the 2020 Bahrain Grand Prix Grosjean had a fiery crash and was treated in hospital for his injuries.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/team/haas-formula-1-team",
+     "offset": 1559,
+     "length": 438,
+     "sha256": "2a77a348f0cf9f5217c2b70e3e1722c1ddc1c728be2c2634a2c880afdcb28442"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12237161/romain-grosjean-accident-findings-published-by-fia-with-fiery-bahrain-gp-crash-measured-at-67g",
+     "offset": 3998,
+     "length": 391,
+     "sha256": "0b5cd4250e1f50529b7aec6f56ac8a76cd1f90b3f065f7c4bd431fddfe2bd8b8"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/team/haas-formula-1-team",
+      "offset": 1559,
+      "length": 438,
+      "sha256": "2a77a348f0cf9f5217c2b70e3e1722c1ddc1c728be2c2634a2c880afdcb28442"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12237161/romain-grosjean-accident-findings-published-by-fia-with-fiery-bahrain-gp-crash-measured-at-67g",
+      "offset": 3998,
+      "length": 391,
+      "sha256": "0b5cd4250e1f50529b7aec6f56ac8a76cd1f90b3f065f7c4bd431fddfe2bd8b8"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "6bad5f269cfcca68": {
+   "en": "At the 2020 Bahrain Grand Prix Grosjean's car split in two and caught fire after piercing the barrier, and he escaped with burns to his hands.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 13206,
+     "length": 486,
+     "sha256": "7c45d6e457fe55eeba195409a8c5449e82b35f201106ab0db16c14b8550541a1"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12237161/romain-grosjean-accident-findings-published-by-fia-with-fiery-bahrain-gp-crash-measured-at-67g",
+     "offset": 669,
+     "length": 486,
+     "sha256": "d92acc835fb5801c45d229008c5e3ab4bb90c88fef8ad5ae7c9e0d337181d135"
+    }
+   ],
+   "checker": "sens-checker-11",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the FIA's official accident investigation gives the barrier penetration, fire and burns; Sky Sports adds that the car split in two",
+    "evidence": [
+     {
+      "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+      "offset": 13206,
+      "length": 486,
+      "sha256": "7c45d6e457fe55eeba195409a8c5449e82b35f201106ab0db16c14b8550541a1"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12237161/romain-grosjean-accident-findings-published-by-fia-with-fiery-bahrain-gp-crash-measured-at-67g",
+      "offset": 669,
+      "length": 486,
+      "sha256": "d92acc835fb5801c45d229008c5e3ab4bb90c88fef8ad5ae7c9e0d337181d135"
+     }
+    ],
+    "checker": "sens-checker-11",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

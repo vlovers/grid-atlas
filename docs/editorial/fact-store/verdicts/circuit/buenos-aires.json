@@ -134,32 +134,6 @@
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
-  "d9849f734e647c75": {
-   "en": "When a spectator crossed in front of Giuseppe Farina's Ferrari, Farina swerved, lost control and went into the crowd.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://f1i.com/images/290312-ascari-wins-tragedy-mars-inaugural-argentine-gp.html",
-    "offset": 707,
-    "length": 418,
-    "sha256": "8dad54b4c0d58cb4c45cc1871a0732e8504b7229d4275398a5fca18a7d1a93d2"
-   },
-   "note": "human_review",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
-  "bf7c5cc632f99a45": {
-   "en": "Accounts put the number of dead at nine or ten.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://grandprix.com/gpe/cir-013.html",
-    "offset": 1178,
-    "length": 24,
-    "sha256": "345bd618078bdd599b1e08ad199622dd1545c78f05608058e608e0221001fae6"
-   },
-   "note": "human_review",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "485b9a9b723262de": {
    "en": "Alberto Ascari won a race that was never stopped.",
    "verdict": "supported",
@@ -684,6 +658,77 @@
    },
    "checker": "checker-j",
    "checked_on": "2026-12-24"
+  },
+  "3f36fc339d7e6380": {
+   "en": "Farina's Ferrari ran into spectators during the race, and accounts of the number of dead differ, ranging from nine to as many as 30.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://grandprix.com/gpe/cir-013.html",
+    "offset": 1178,
+    "length": 24,
+    "sha256": "345bd618078bdd599b1e08ad199622dd1545c78f05608058e608e0221001fae6"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://grandprix.com/gpe/cir-013.html",
+      "offset": 1178,
+      "length": 24,
+      "sha256": "345bd618078bdd599b1e08ad199622dd1545c78f05608058e608e0221001fae6"
+     },
+     {
+      "url": "https://www.racefans.net/?p=67960",
+      "offset": 10675,
+      "length": 312,
+      "sha256": "61ac516764eef65b4586e8bf4fad5807daa915542d369580d1b148cf42144178"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "3e09ba19cb4c452f": {
+   "en": "Giuseppe Farina swerved to avoid a spectator who had walked onto the track, and his Ferrari ran into the crowd; accounts of the number of dead differ, with nine and ten both given.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://f1i.com/images/290312-ascari-wins-tragedy-mars-inaugural-argentine-gp.html",
+    "offset": 852,
+    "length": 506,
+    "sha256": "800d977fba4ed968ad1b1225fcd6f3c2e93354ebe723a13ef8899dfc75184169"
+   },
+   "checker": "sens-checker-11",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://f1i.com/images/290312-ascari-wins-tragedy-mars-inaugural-argentine-gp.html",
+      "offset": 852,
+      "length": 506,
+      "sha256": "800d977fba4ed968ad1b1225fcd6f3c2e93354ebe723a13ef8899dfc75184169"
+     },
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1953.html",
+      "offset": 1293,
+      "length": 493,
+      "sha256": "6babeeb38d63928b4923104c4f5255e96cfe79198e73f4059049b1a7ce5f3f33"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/database/circuits/94-buenos-aires",
+      "offset": 626,
+      "length": 498,
+      "sha256": "3b5007dd81939ae89feca6868382410763060be126da35e9aab026e0c1a3c801"
+     }
+    ],
+    "checker": "sens-checker-11",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

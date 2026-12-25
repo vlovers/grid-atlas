@@ -752,45 +752,6 @@
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24"
   },
-  "5ab5dda379f35cde": {
-   "en": "In 2007 ING replaced Mild Seven as the main backer, results fell away, and Renault was accused of receiving confidential McLaren information but was not penalised.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/renault-f1.html",
-     "offset": 6026,
-     "length": 180,
-     "sha256": "6224ba9fc66e4231198233cd017c724a9cab164d0918287b95dc356bde4189cc"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/renault-f1.html",
-     "offset": 6207,
-     "length": 107,
-     "sha256": "00499274395d480d000e87c3c15487c7972db220009d9991a32ef906f930f0f4"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/renault-f1.html",
-     "offset": 6315,
-     "length": 89,
-     "sha256": "15a6f7b38b92b559320e1eecc836f7d104ad8bb7ae01b8c77a7b27ab640e0284"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/renault-f1.html",
-     "offset": 6405,
-     "length": 161,
-     "sha256": "9e6d619fbc57a4d6fab7c247ba2a7ae1588ccaca01400c6f41c47ae8794d88bd"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/renault-f1.html",
-     "offset": 6567,
-     "length": 113,
-     "sha256": "c46cc66532f985972e89aafa5a04c522e20ef3ed35e8d0304275873624b1c231"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
   "57147aa6f74c2ec3": {
    "en": "Alonso came back for 2008 alongside Nelson Piquet Jr. and won in Japan, but the year is also remembered for the Crashgate scandal.",
    "verdict": "supported",
@@ -1276,6 +1237,114 @@
      }
     ],
     "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "4e5ed345efe2a619": {
+   "en": "In 2007 ING replaced Mild Seven as the main backer, and results fell away.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/renault-f1.html",
+     "offset": 6026,
+     "length": 180,
+     "sha256": "6224ba9fc66e4231198233cd017c724a9cab164d0918287b95dc356bde4189cc"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/renault-f1.html",
+     "offset": 6207,
+     "length": 107,
+     "sha256": "00499274395d480d000e87c3c15487c7972db220009d9991a32ef906f930f0f4"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/renault-f1.html",
+     "offset": 6315,
+     "length": 89,
+     "sha256": "15a6f7b38b92b559320e1eecc836f7d104ad8bb7ae01b8c77a7b27ab640e0284"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sponsor change and results only",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/renault-f1.html",
+      "offset": 6026,
+      "length": 180,
+      "sha256": "6224ba9fc66e4231198233cd017c724a9cab164d0918287b95dc356bde4189cc"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/renault-f1.html",
+      "offset": 6207,
+      "length": 107,
+      "sha256": "00499274395d480d000e87c3c15487c7972db220009d9991a32ef906f930f0f4"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/renault-f1.html",
+      "offset": 6315,
+      "length": 89,
+      "sha256": "15a6f7b38b92b559320e1eecc836f7d104ad8bb7ae01b8c77a7b27ab640e0284"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "8dd6ec96ab6edbd7": {
+   "en": "In 2007 ING replaced Mild Seven as the main backer and results fell away; that December the FIA World Motor Sport Council considered a charge that the team had unauthorised possession of confidential McLaren information and imposed no penalty.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/renault-f1.html",
+     "offset": 6097,
+     "length": 337,
+     "sha256": "74130235622a9532d9bed666e2f5f690ac93fa1f297eafe7913fa6be2dc56135"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/60626/1/the-renault-wmsc-statement",
+     "offset": 774,
+     "length": 491,
+     "sha256": "84453074d81d8c58d6bd2bac30a1e849b565a8b207bcf86e85bc0fb269af0b60"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/60626/1/the-renault-wmsc-statement",
+     "offset": 25005,
+     "length": 384,
+     "sha256": "d0ffb2822201bd988ca55e2fdd8dd50aa57e982c01a9dd94b06f00c186fea0ca"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the World Motor Sport Council decision as published; the team history for the sponsor and results",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/renault-f1.html",
+      "offset": 6097,
+      "length": 337,
+      "sha256": "74130235622a9532d9bed666e2f5f690ac93fa1f297eafe7913fa6be2dc56135"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/60626/1/the-renault-wmsc-statement",
+      "offset": 774,
+      "length": 491,
+      "sha256": "84453074d81d8c58d6bd2bac30a1e849b565a8b207bcf86e85bc0fb269af0b60"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/60626/1/the-renault-wmsc-statement",
+      "offset": 25005,
+      "length": 384,
+      "sha256": "d0ffb2822201bd988ca55e2fdd8dd50aa57e982c01a9dd94b06f00c186fea0ca"
+     }
+    ],
+    "checker": "sens-checker-10",
     "checked_on": "2026-12-25"
    }
   }

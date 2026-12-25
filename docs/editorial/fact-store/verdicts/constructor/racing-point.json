@@ -360,7 +360,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-8",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/teams/racing-point/",
+      "offset": 1441,
+      "length": 144,
+      "sha256": "62f47d5f3294c717758b14a4fd1fda63dc0ec57197f49813a4faf21dfa6345ef"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/confirmed-hulkenberg-to-stand-in-for-perez-at-racing-point-at-70th.2YNIHBSSTSPV4B83hsC5vN",
+      "offset": 0,
+      "length": 460,
+      "sha256": "9025630f2faa987214929455a156f2fd54f16b90407966c9d5a6a2b9a5354e91"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/stroll-reveals-he-tested-positive-for-covid-19-after-eifel-gp.3iQgIIGns8omeAFMnafunG",
+      "offset": 0,
+      "length": 422,
+      "sha256": "f1f1f4c1eea4b4dd220fec5f955bfecf737ad38410e3064206f82a47786d29a9"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "e40d98e4e7d32a49": {
    "en": "At the 2020 Sakhir Grand Prix, Pérez was hit by Charles Leclerc at Turn 4 on the first lap, pitted and rejoined last.",

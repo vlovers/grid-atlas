@@ -35,13 +35,13 @@ A different agent from the writer. `packet <id>` prints the displayed sentences 
 15 P <what is not supported> (U unsupported, C contradicted, N no readable source)
 ```
 
-Append ` ## UK: <correction>` for a language error and ` ## human_review` for deaths, injuries and legal matters. `findings <id>` lists what the editor must fix. The release gate accepts a circuit only when every displayed sentence is `supported`, once the circuit has been checked this way.
+Append ` ## UK: <correction>` for a language error and ` ## human_review` for deaths, injuries and legal matters: this mark sends the sentence to the second check described in [EDITORIAL_APPROVAL_POLICY.md](EDITORIAL_APPROVAL_POLICY.md). `findings <id>` lists what the editor must fix. The release gate accepts a circuit only when every displayed sentence is `supported`, once the circuit has been checked this way.
 
 The checker also writes a replacement for every sentence that is not `S` or has a language error (`[{"n": 15, "en": "…", "uk": "…"}]`, empty strings to remove it). `fixes <id> <file>` applies them, and another checker reads only the changed sentences. No separate fixing agent is needed.
 
 Five or six circuits per checker worked best: the passages stay in one reading and the agent finishes in about ten turns.
 
-`review` builds the local page `.grid-atlas/HUMAN_REVIEW.html` for the owner; `decisions <file>` records what the owner exported from it. Agents never write decisions.
+`review` builds the local page `.grid-atlas/HUMAN_REVIEW.html` with the statements that the second check left open, if any; `decisions <file>` records what the owner exported from it. Agents never write decisions.
 
 ## Constructors
 
@@ -50,9 +50,17 @@ Text lives in `docs/editorial/constructors/dossiers/<id>.json`, one source list 
 1. `pack <ids>`: archive facts and numbered source sentences. `build <file>` turns the writer's answer into dossiers.
 2. `morepack <earlier pack> <ids>`: only source sentences the writer has not seen. `extend <file>` inserts the additions; run it once per file.
 3. `checkpack <ids>`: only sentences without a verdict, with their evidence. `accept <file> <checker>` records the verdicts and applies the checker's corrections.
-4. `matrix constructors` prints the status table; `review constructors` builds the local page for the owner and `docs/editorial/constructors/HUMAN_REVIEW.csv`.
+4. `matrix constructors` prints the status table; `review constructors` lists what the second check left open in `docs/editorial/constructors/HUMAN_REVIEW.csv`.
 5. `python3 scripts/ingest-constructor-content.py` publishes a dossier to the reader only when every sentence has a `supported` verdict; until then the older manuscript stays.
 
 F1DB groups constructors for display. That grouping is not proof that one team, company or chassis maker succeeded another; a succession needs a source.
 
-Verdicts are bound to the sentence, so an edited sentence loses its verdict and only that sentence is checked again. Deaths, injuries, health and legal matters keep `human_review` in the note until a person has read them.
+Verdicts are bound to the sentence, so an edited sentence loses its verdict and only that sentence is checked again. Deaths, injuries, health and legal matters then need the second check, by an agent that neither wrote nor first checked them:
+
+```sh
+node scripts/content-factory.mjs sensitive pack constructors > pack.txt   # open statements with passages from all stored sources
+node scripts/content-factory.mjs sensitive accept answers.txt <checker>   # ok | fix | cut, or need | owner when it stays open
+node scripts/content-factory.mjs sensitive sample circuits 40 <seed>      # random shown sentences for an audit
+```
+
+The result is `AI_VERIFIED`, never a human approval. `tests/editorial-approval-policy.test.mjs` fails while a shown sensitive statement lacks it.

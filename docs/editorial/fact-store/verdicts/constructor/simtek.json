@@ -331,8 +331,28 @@
    "checker": "cons-checker-12",
    "checked_on": "2026-12-24"
   },
-  "22df0d18065c388c": {
-   "en": "Sponsorship did not cover the season, new investors were not found, and on 19 June 1995 the team went into voluntary liquidation with large debts.",
+  "6fa8bbf77421946b": {
+   "en": "Wirth later became chief designer at Benetton and founded Wirth Research in 2003.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/simtek.aspx",
+     "offset": 8131,
+     "length": 103,
+     "sha256": "c9dd5662b7325a21dd7b0f0c35926571545b5469c97aa36639cf8bd8d79c590c"
+    },
+    {
+     "url": "https://www.statsf1.com/en/simtek.aspx",
+     "offset": 8434,
+     "length": 105,
+     "sha256": "89b39bf39d3a13be8aab1c2f0d2702957fbc7daffade526ca737b3fd395c2b0c"
+    }
+   ],
+   "checker": "cons-checker-12",
+   "checked_on": "2026-12-24"
+  },
+  "b6ec4dd701fe7568": {
+   "en": "Sponsorship did not cover the season, new investors were not found, and in mid-1995 the team closed down with large debts.",
    "verdict": "supported",
    "evidence": [
     {
@@ -360,28 +380,82 @@
      "sha256": "6506d11ac53fbe46cbd93f76fb50e7d85cbe95a27c9fbf8773a8b65b6a3ad937"
     }
    ],
-   "checker": "cons-checker-12",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 7304,
+      "length": 134,
+      "sha256": "679e718d803cfd354b3a3a24152b29bca6c6232e39e92f9f572cd2cf4b3f48d7"
+     },
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 7439,
+      "length": 95,
+      "sha256": "4d14910e185e51703ead3b310cedb60bd20d66b21eb4dd121b18aa54c8709841"
+     },
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 7681,
+      "length": 159,
+      "sha256": "f1cdedcef856439531410190802af2c1913f6424044ce8a876ba1fce91f23475"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/simtek-grand-prix.html",
+      "offset": 2313,
+      "length": 58,
+      "sha256": "6506d11ac53fbe46cbd93f76fb50e7d85cbe95a27c9fbf8773a8b65b6a3ad937"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
   },
-  "6fa8bbf77421946b": {
-   "en": "Wirth later became chief designer at Benetton and founded Wirth Research in 2003.",
+  "e2aca60dae54ec8f": {
+   "en": "Sponsorship did not cover the season, no rescue package could be put together, and in June 1995 the team went into voluntary liquidation.",
    "verdict": "supported",
    "evidence": [
     {
-     "url": "https://www.statsf1.com/en/simtek.aspx",
-     "offset": 8131,
-     "length": 103,
-     "sha256": "c9dd5662b7325a21dd7b0f0c35926571545b5469c97aa36639cf8bd8d79c590c"
+     "url": "https://www.grandprix.com/ns/ns00175.html",
+     "offset": 0,
+     "length": 422,
+     "sha256": "b6aa7636461934c844eff0e65d8bfb3189f6a4af15dc902607c70a9b775fb8b9"
     },
     {
-     "url": "https://www.statsf1.com/en/simtek.aspx",
-     "offset": 8434,
-     "length": 105,
-     "sha256": "89b39bf39d3a13be8aab1c2f0d2702957fbc7daffade526ca737b3fd395c2b0c"
+     "url": "https://www.formulaonehistory.com/teams/simtek/",
+     "offset": 2145,
+     "length": 510,
+     "sha256": "55eda4239bf5be937c0ecb7234eee0700358de73f02f29a191e86c69c1a03c7c"
     }
    ],
-   "checker": "cons-checker-12",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-11",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/ns/ns00175.html",
+      "offset": 0,
+      "length": 422,
+      "sha256": "b6aa7636461934c844eff0e65d8bfb3189f6a4af15dc902607c70a9b775fb8b9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/teams/simtek/",
+      "offset": 2145,
+      "length": 510,
+      "sha256": "55eda4239bf5be937c0ecb7234eee0700358de73f02f29a191e86c69c1a03c7c"
+     }
+    ],
+    "checker": "sens-checker-11",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

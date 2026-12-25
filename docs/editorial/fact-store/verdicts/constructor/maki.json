@@ -99,7 +99,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-7",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/maki.aspx",
+      "offset": 2153,
+      "length": 131,
+      "sha256": "652deed3bcbd71118d1cb90a526b71c3c3594ca34a66f3f1ab90fa3a97ae88ad"
+     },
+     {
+      "url": "https://www.statsf1.com/en/maki.aspx",
+      "offset": 2285,
+      "length": 167,
+      "sha256": "e11fef4c04d4e0f6d84053eb6b6a7a3033849011c1e6720ed07c1d932f789aa5"
+     },
+     {
+      "url": "https://www.statsf1.com/en/maki.aspx",
+      "offset": 2453,
+      "length": 84,
+      "sha256": "99223a0bcf1f3921055a619b3033c22d85fa47667708a554e182326186ac4f58"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1998/64/worst-car-i-ever-drove-kamikaze-run",
+      "offset": 0,
+      "length": 337,
+      "sha256": "32c49eab3d369e3a0ffe56742c43ecf36aea82364e66c289b32296109404b10e"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "bd41ef566dd38228": {
    "en": "The only chassis was destroyed, and the team missed the rest of the season to rebuild and revise its car.",

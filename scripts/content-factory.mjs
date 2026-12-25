@@ -26,7 +26,7 @@ import { execFileSync } from 'node:child_process';
 import { dirname, join, resolve } from 'node:path';
 import { F1dbIndex, checkCandidate, displayedBlocks, extractClaims, findPassages, loadCorpus, missingTokens, normalizeWhitespace, sourceId, ukNameMap } from '../packages/editorial-evidence/src/index.ts';
 import { constructorTools } from './content-factory-constructors.mjs';
-import { AI_VERIFIED, sensitiveTools } from './content-factory-sensitive.mjs';
+import { AI_VERIFIED, SENSITIVE, needsSecondCheck, sensitiveTools } from './content-factory-sensitive.mjs';
 import { sha256 } from '../packages/editorial-policy/src/index.ts';
 
 const root = resolve(import.meta.dirname, '..');
@@ -267,9 +267,9 @@ function constructorSheet(id) {
 }
 
 const DECISIONS = 'docs/editorial/fact-store/human-decisions.json', NAMES = 'docs/editorial/fact-store/disputed-names.json';
-const SENSITIVE = /\b(kill(ed|ing|s)?|died|dies|deaths?|deadly|fatal\w*|injur\w+|lost (his|her|their) li(fe|ves)|casualt\w+|coma|paraly\w+|lawsuit|sued|court|judge|convict\w+|arrest\w*|bribe\w*|corrupt\w*|fraud|prosecut\w+|bankrupt\w*|illegal\w*|kidnap\w*|massacre|disaster)\b/i;
-/** Sentences only a person may accept: deaths, injuries, legal matters. Flagged by a checker or by the word list. */
-const sensitive = id => { const v = verdictsOf(id); return shown(id).flatMap(b => extractClaims(b).flatMap(c => { const key = sentenceKey(c), x = v[key]; return /human_review/.test(x?.note ?? '') || SENSITIVE.test(c.en) ? [{ circuit: id, block: b, claim: c, key, verdict: x }] : []; })); };
+/** Deaths, injuries, legal matters: flagged by a checker or by the word list, and due the second check. */
+const sensitive = id => { const v = verdictsOf(id); return shown(id).flatMap(b => extractClaims(b).flatMap(c => { const key = sentenceKey(c), x = v[key]; return needsSecondCheck(c.en, x) ? [{ circuit: id, block: b, claim: c, key, verdict: x }] : []; })); };
+const verified = s => s.verdict?.sensitive?.status === AI_VERIFIED;
 const decisions = () => existsSync(at(DECISIONS)) ? json(DECISIONS).decisions : {};
 const nameKey = n => sha256(`name:${n.en}:${n.used}`).slice(0, 16);
 
@@ -277,7 +277,7 @@ function review() {
   // Site ids are created at import, so the stable link to a circuit is its text in the repository.
   const branch = execFileSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], { cwd: root }).toString().trim(), pageOf = id => `https://github.com/vlovers/grid-atlas/blob/${branch}/${DOSSIER}${id}.json`;
   const done = decisions(), evidence = x => { if (!x?.evidence) return x?.f1db ? 'Рядок зафіксованого архіву F1DB' : ''; const t = normalizeWhitespace(snapshot(x.evidence.url) ?? ''); return t.slice(Math.max(0, x.evidence.offset - 150), x.evidence.offset + x.evidence.length + 150); };
-  const items = [...circuits.keys()].flatMap(sensitive).filter(s => !done[s.key]).map(s => ({ key: s.key, group: circuits.get(s.circuit).name, page: pageOf(s.circuit), context: s.block.uk, en: s.claim.en, uk: s.claim.uk ?? s.block.uk, url: s.verdict?.evidence?.url ?? s.block.cited_urls[0], quote: evidence(s.verdict), ai: s.verdict?.verdict ?? 'unchecked' }));
+  const items = [...circuits.keys()].flatMap(sensitive).filter(s => !done[s.key] && !verified(s)).map(s => ({ key: s.key, group: circuits.get(s.circuit).name, page: pageOf(s.circuit), context: s.block.uk, en: s.claim.en, uk: s.claim.uk ?? s.block.uk, url: s.verdict?.evidence?.url ?? s.block.cited_urls[0], quote: evidence(s.verdict), ai: s.verdict?.verdict ?? 'unchecked' }));
   const disputed = existsSync(at(NAMES)) ? json(NAMES).names.filter(n => !done[nameKey(n)]).map(n => ({ key: nameKey(n), group: 'Написання імен', page: pageOf(n.circuits[0]), context: '', en: n.en, uk: n.used, url: '', quote: `Інший варіант: ${n.alternative}. ${n.why} Траси: ${n.circuits.join(', ')}.`, ai: 'name' })) : [];
   const data = JSON.stringify([...items, ...disputed]).replace(/</g, '\\u003c');
   writeFileSync(at('.grid-atlas/HUMAN_REVIEW.html'), readFileSync(at('scripts/human-review.template.html'), 'utf8').replace('"__ITEMS__"', () => data));
@@ -287,7 +287,7 @@ function review() {
 /** The constructors' own queue: a page with the source quotes, kept out of the repository, and a list without them. */
 function reviewConstructors() {
   const c = constructors(), done = decisions(), branch = execFileSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], { cwd: root }).toString().trim(), cell = t => `"${String(t).replace(/"/g, '""')}"`;
-  const items = c.all().flatMap(id => c.sensitive(id, SENSITIVE)), open = items.filter(s => !done[s.key]);
+  const items = c.all().flatMap(id => c.sensitive(id, SENSITIVE)).filter(s => !verified(s)), open = items.filter(s => !done[s.key]);
   const quote = v => (v?.evidence ?? []).map(e => normalizeWhitespace(snapshot(e.url) ?? '').slice(e.offset, e.offset + e.length)).join(' … ') || (v?.f1db ? 'Рядок архіву F1DB' : '');
   const page = open.map(s => ({ key: s.key, group: s.name, page: `https://github.com/vlovers/grid-atlas/blob/${branch}/${CONSTRUCTORS}dossiers/${s.constructor_id}.json`, context: s.context, en: s.en, uk: s.uk, url: s.url, quote: quote(s.verdict), ai: s.verdict?.verdict ?? 'unchecked' }));
   writeFileSync(at('.grid-atlas/HUMAN_REVIEW_CONSTRUCTORS.html'), readFileSync(at('scripts/human-review.template.html'), 'utf8').replace('"__ITEMS__"', () => JSON.stringify(page).replace(/</g, '\\u003c')));
@@ -296,7 +296,7 @@ function reviewConstructors() {
 }
 function constructorMatrix() {
   const c = constructors(), done = decisions();
-  return constructorRows().map(({ row }) => { const s = c.state(row, row.constructor_id, SENSITIVE, done), [a, b] = s.human_check.split('/'); return { ...s, integration: s.structural_check !== 'passed' || s.claim_check !== 'all_supported' || s.stored_evidence !== 'matches' ? 'blocked' : a === b ? 'ready' : 'ready_after_human_review' }; });
+  return constructorRows().map(({ row }) => { const s = c.state(row, row.constructor_id, SENSITIVE, done), [a, b] = s.sensitive_check.split('/'); return { ...s, status: s.structural_check === 'passed' && s.claim_check === 'all_supported' && s.stored_evidence === 'matches' && a === b ? 'EDITORIAL_READY' : 'blocked' }; });
 }
 
 function decide(file) {
@@ -308,9 +308,9 @@ function decide(file) {
 }
 
 /** Every sensitive statement of a category, with the sentence before it, in one shape for the second check. */
-const sensitiveItems = cat => cat === 'circuits'
-  ? [...circuits.keys()].flatMap(id => sensitive(id).map(s => { const all = extractClaims(s.block), i = all.findIndex(c => sentenceKey(c) === s.key); return { key: s.key, owner: id, name: circuits.get(id).name, en: s.claim.en, uk: s.claim.uk ?? s.block.uk, aligned: Boolean(s.claim.uk), before: all[i - 1]?.en, block: s.block, verdict: s.verdict, f1db: s.verdict?.f1db, evidence: [s.verdict?.evidence].filter(Boolean) }; }))
-  : (c => c.all().flatMap(id => { const all = c.dossier(id)?.sections.flatMap(s => s.sentences) ?? []; return c.sensitive(id, SENSITIVE).map(s => ({ key: s.key, owner: id, name: s.name, en: s.en, uk: s.uk, aligned: true, before: all[all.findIndex(x => c.keyOf(x) === s.key) - 1]?.en, verdict: s.verdict, f1db: s.verdict?.f1db, evidence: s.verdict?.evidence ?? [] })); }))(constructors());
+export const sensitiveItems = (cat, every = false) => cat === 'circuits'
+  ? [...circuits.keys()].flatMap(id => (every ? shown(id).flatMap(b => extractClaims(b).map(c => ({ circuit: id, block: b, claim: c, key: sentenceKey(c), verdict: verdictsOf(id)[sentenceKey(c)] }))) : sensitive(id)).map(s => { const all = extractClaims(s.block), i = all.findIndex(c => sentenceKey(c) === s.key); return { key: s.key, owner: id, name: circuits.get(id).name, en: s.claim.en, uk: s.claim.uk ?? s.block.uk, aligned: Boolean(s.claim.uk), before: all[i - 1]?.en, block: s.block, verdict: s.verdict, f1db: s.verdict?.f1db, evidence: [s.verdict?.evidence].filter(Boolean) }; }))
+  : (c => c.all().flatMap(id => { const all = c.dossier(id)?.sections.flatMap(s => s.sentences) ?? []; return c.sensitive(id, every ? /./ : SENSITIVE, every).map(s => ({ key: s.key, owner: id, name: s.name, en: s.en, uk: s.uk, aligned: true, before: all[all.findIndex(x => c.keyOf(x) === s.key) - 1]?.en, verdict: s.verdict, f1db: s.verdict?.f1db, evidence: s.verdict?.evidence ?? [] })); }))(constructors());
 /** Same edit as `fixes`, for one statement at a time. */
 function rewriteCircuit(id, changes) {
   const paths = [`${DOSSIER}${id}.json`, 'apps/web/src/components/editorial/circuit-narratives-v3.json', 'apps/web/src/components/editorial/circuit-history-stories.tsx'], escaped = text => JSON.stringify(text).slice(1, -1), moved = new Map();
@@ -334,7 +334,7 @@ export function matrix() {
     return { circuit_id: id, tier: tierOf(id), races: races.length, words_en: en, words_uk: uk, guide: GUIDE[tierOf(id)], source_hosts: hosts, sections: [...new Set(sections)].sort().join('+'), sentences: claims.length, supported: v.filter(x => x.verdict === 'supported').length, unresolved: v.filter(x => x.verdict !== 'supported').length, unchecked: claims.length - v.length,
       // Six separate states; none of them stands in for another.
       editorial_coverage: en >= GUIDE[tierOf(id)] ? 'guide_reached' : 'below_guide', structural_check: checkCircuit(id).filter(e => !/not in any fetched source|none of its sources has readable/.test(e)).length ? 'failed' : 'passed',
-      claim_check: v.length < claims.length ? 'incomplete' : v.every(x => x.verdict === 'supported') ? 'all_supported' : 'has_unresolved', human_check: `${mine.filter(m => done[m.key]?.decision === 'approved').length}/${mine.length}`,
+      claim_check: v.length < claims.length ? 'incomplete' : v.every(x => x.verdict === 'supported') ? 'all_supported' : 'has_unresolved', sensitive_check: `${mine.filter(m => verified(m) || done[m.key]?.decision === 'approved').length}/${mine.length}`,
       open_questions: questions.filter(q => q.replace(/^"([^"]+)"/, "$1").startsWith(`${id},`)).length };
   });
 }
@@ -377,10 +377,10 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'extend') constructors().extend(resolve(args[0]));
   else if (command === 'checkpack') { const c = constructors(); console.log(args.map(c.checkpack).filter(Boolean).join('\n\n')); }
   else if (command === 'accept') constructors().accept(resolve(args[0]), args[1], today());
-  else if (command === 'sensitive') { const s = sensitiveCheck(); if (args[0] === 'pack') console.log(s.pack(args[1], args[2] && new Set(readFileSync(resolve(args[2].slice(7)), 'utf8').match(/[0-9a-f]{16}/g)))); else s.accept(resolve(args[1]), args[2], today()); }
+  else if (command === 'sensitive') { const s = sensitiveCheck(); if (args[0] === 'sample') console.log(s.sample(args[1], +args[2], args[3])); else if (args[0] === 'pack') { const keys = args[2] && JSON.parse(readFileSync(resolve(args[2].slice(7)), 'utf8')); console.log(s.pack(args[1], keys && new Set(Array.isArray(keys) ? keys : Object.keys(keys)), keys && !Array.isArray(keys) ? keys : undefined)); } else s.accept(resolve(args[1]), args[2], today()); }
   else if (command === 'review') { if (args[0] === 'constructors') reviewConstructors(); else review(); }
   else if (command === 'decisions') decide(args[0]);
   else if (command === 'store') store(args);
-  else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' && args[0] === 'constructors' ? constructorMatrix() : command === 'matrix' ? matrix().map(r => ({ ...r, integration: r.structural_check === 'passed' && r.claim_check === 'all_supported' ? r.human_check.split('/')[0] === r.human_check.split('/')[1] ? 'ready' : 'ready_after_human_review' : 'blocked' })) : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
+  else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' && args[0] === 'constructors' ? constructorMatrix() : command === 'matrix' ? matrix().map(r => ({ ...r, status: r.structural_check === 'passed' && r.claim_check === 'all_supported' && r.sensitive_check.split('/')[0] === r.sensitive_check.split('/')[1] ? 'EDITORIAL_READY' : 'blocked' })) : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
   else { console.error('see the header for commands'); process.exitCode = 2; }
 }

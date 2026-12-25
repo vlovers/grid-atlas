@@ -130,27 +130,6 @@
    "checker": "cons-checker-15",
    "checked_on": "2026-12-24"
   },
-  "787785cbedf68276": {
-   "en": "Tyrrell also ran Stewart and Jacky Ickx in Formula 2 for Cooper, and after John Cooper was badly injured in a road accident he took over the running of the Cooper Formula 1 team.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/tyrrell-racing-organisation.html",
-     "offset": 952,
-     "length": 93,
-     "sha256": "7dc25ba4d633af68e89b458a17e567dedeb4e6e35897ba1fb4f47efa9e99b4d9"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/tyrrell-racing-organisation.html",
-     "offset": 1046,
-     "length": 124,
-     "sha256": "4260479733d9deb6f3f2420e1863468a975dee3fd815d8ae54f90f5c2d138932"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-15",
-   "checked_on": "2026-12-24"
-  },
   "8f1301def2d4c8b8": {
    "en": "Tyrrell's home base was modest: a wooden shed in the Surrey hamlet of Long Reach near Ockham, at his timber yard.",
    "verdict": "supported",
@@ -1339,7 +1318,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-15",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ken-tyrrell-walked-away-from-f1-not-being-part-of-things-is-hard/",
+      "offset": 3830,
+      "length": 199,
+      "sha256": "f2519e63a18a4935646cb8428126ab3b6957acd47c229143484b65afd8ee7d75"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ken-tyrrell-walked-away-from-f1-not-being-part-of-things-is-hard/",
+      "offset": 4030,
+      "length": 23,
+      "sha256": "2b25375c26ecc78eb30a07156e48413638925e1c19cb9875c9e6a4aece53d9fa"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/formula-one-team-owner-and-inspiration-behind-jackie-stewart-1.325319",
+      "offset": 0,
+      "length": 460,
+      "sha256": "5074d33703b4554643ddaade756934664ed378643f9cf3c07b427c6565c8ac96"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "57ae4fc405741ac4": {
    "en": "The shed where his first winning Grand Prix cars were built survived for decades and was later dismantled to be rebuilt at Goodwood.",
@@ -1553,6 +1558,130 @@
      }
     ],
     "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "309851a8515c2b8a": {
+   "en": "Tyrrell also ran Stewart and Jacky Ickx in Formula 2 for Cooper, and later took over the running of the Cooper Formula 1 team.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/tyrrell-racing-organisation.html",
+     "offset": 952,
+     "length": 93,
+     "sha256": "7dc25ba4d633af68e89b458a17e567dedeb4e6e35897ba1fb4f47efa9e99b4d9"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/tyrrell-racing-organisation.html",
+     "offset": 1046,
+     "length": 124,
+     "sha256": "4260479733d9deb6f3f2420e1863468a975dee3fd815d8ae54f90f5c2d138932"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the road accident is dropped, only team management remains",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/tyrrell-racing-organisation.html",
+      "offset": 952,
+      "length": 93,
+      "sha256": "7dc25ba4d633af68e89b458a17e567dedeb4e6e35897ba1fb4f47efa9e99b4d9"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/tyrrell-racing-organisation.html",
+      "offset": 1046,
+      "length": 124,
+      "sha256": "4260479733d9deb6f3f2420e1863468a975dee3fd815d8ae54f90f5c2d138932"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "166c0f8897f81992": {
+   "en": "Tyrrell also ran Stewart and Jacky Ickx in Formula 2 for Cooper and took over the running of the Cooper Formula 1 team.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/tyrrell-racing-organisation.html",
+     "offset": 842,
+     "length": 323,
+     "sha256": "d21f44dc40fd653759cbf21a17c499ddae8431e8d81dae2201c4cc416c6c99c6"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only about who ran which team",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/tyrrell-racing-organisation.html",
+      "offset": 842,
+      "length": 323,
+      "sha256": "d21f44dc40fd653759cbf21a17c499ddae8431e8d81dae2201c4cc416c6c99c6"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "8d705fc1cbe66720": {
+   "en": "Tyrrell also ran Stewart and Jacky Ickx in Formula 2 for Cooper, and after John Cooper was badly injured in a road accident in 1963 he took over the running of the Cooper Formula 1 team.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/cooper.aspx",
+     "offset": 17207,
+     "length": 506,
+     "sha256": "86ec3beca82430e5dd1986a61897db03215d8810867acd29da8fe0bd1dde15c5"
+    },
+    {
+     "url": "https://www.grandprix.com/news/racing-legend-john-cooper-dies-aged-77.html",
+     "offset": 4160,
+     "length": 511,
+     "sha256": "720776b7e2d4b64bbd44de0de4115377704258371bac0ba2141fdb4276ca7ad1"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/tyrrell-racing-organisation.html",
+     "offset": 842,
+     "length": 323,
+     "sha256": "d21f44dc40fd653759cbf21a17c499ddae8431e8d81dae2201c4cc416c6c99c6"
+    }
+   ],
+   "checker": "sens-checker-11",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/cooper.aspx",
+      "offset": 17207,
+      "length": 506,
+      "sha256": "86ec3beca82430e5dd1986a61897db03215d8810867acd29da8fe0bd1dde15c5"
+     },
+     {
+      "url": "https://www.grandprix.com/news/racing-legend-john-cooper-dies-aged-77.html",
+      "offset": 4160,
+      "length": 511,
+      "sha256": "720776b7e2d4b64bbd44de0de4115377704258371bac0ba2141fdb4276ca7ad1"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/tyrrell-racing-organisation.html",
+      "offset": 842,
+      "length": 323,
+      "sha256": "d21f44dc40fd653759cbf21a17c499ddae8431e8d81dae2201c4cc416c6c99c6"
+     }
+    ],
+    "checker": "sens-checker-11",
     "checked_on": "2026-12-25"
    }
   }

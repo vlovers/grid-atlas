@@ -101,7 +101,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 1317,
+      "length": 147,
+      "sha256": "eb3269fbdb43a33eeebee30366209f601d785e0233b9458e341f3c95aa5182af"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 1465,
+      "length": 43,
+      "sha256": "2debedd1d002938ac8f356c73efd0ec38405abc3aa1aa72ba03b0aae8e578c7a"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 1509,
+      "length": 20,
+      "sha256": "7e4279ab039bccbf7c080fcc9da84cfd1e5aea4d44cc8b6c2d0ae0cdbd25a469"
+     },
+     {
+      "url": "https://www.ilgiorno.it/monza-brianza/cronaca/il-moschettiere-dellalfa-primo-sangue-in-pista-il-pilota-ugo-sivocci-sugli-alberi-del-parco-b922bd56",
+      "offset": 1191,
+      "length": 449,
+      "sha256": "89b28fe7ae57401215449d481affca9ce79832a52fa3bd314964d194f2f17679"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "458efb1a266094f7": {
    "en": "Enzo Ferrari, who had become an Alfa Romeo dealer, played an important part in the company's sporting life for the following 15 years.",
@@ -408,39 +440,6 @@
      "sha256": "0958021af9600bc2e8a1b277a2c94bb34a07c824a14c2be0493f66e3c2db003f"
     }
    ],
-   "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
-  },
-  "328fc338250278aa": {
-   "en": "Varzi was killed in practice at Bern in 1948 and Wimille in early 1949 in another make's car, and Alfa Romeo sat out 1949 to prepare for 1950.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
-     "offset": 5639,
-     "length": 82,
-     "sha256": "37aaea9798acf6f268bf86d66c700a3a281a6ecd362d3f862fc2998d5b1bfb32"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
-     "offset": 5722,
-     "length": 56,
-     "sha256": "c1b8e35bd33e40cfb3a8ec57b728c931ffa7ce0fd8d2313c4dc81382df919d16"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
-     "offset": 5909,
-     "length": 86,
-     "sha256": "16cbbf706e042fe521a07591b965abb608b82205406479ffe2174c84f8fbb567"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
-     "offset": 5996,
-     "length": 78,
-     "sha256": "f2a814d0e70dee48d50ca12619eb1e2e8da0e0bebd26246a771a2aff3d0b0223"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-s2a",
    "checked_on": "2026-12-24"
   },
@@ -1479,7 +1478,51 @@
    ],
    "note": "corrected by the checker; human_review; spelling of a name unified after the check",
    "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 4283,
+      "length": 68,
+      "sha256": "097f90bcfe629101a3c6f52e7ba329aad852783e4ab8cdda5dc7546f9a9232ae"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 4352,
+      "length": 105,
+      "sha256": "35f907015b8923e7f93857bfe8a34fca4daeda3cc217bab259f81b44a176dcab"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 4458,
+      "length": 44,
+      "sha256": "52ff9d37f00b0457b34f46c87aed760fc36a114d51e6299eead76e4fa52713df"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 4503,
+      "length": 154,
+      "sha256": "0274439a8712c150fedad16d1c63b44ade0c98da5975f4984dd0df8bf5ecf535"
+     },
+     {
+      "url": "https://historicracing.com/driver.cfm?otd=2017",
+      "offset": 283,
+      "length": 439,
+      "sha256": "0036859f1c8bbc3dfeed511de121983c61cf3da51f65ac032b63eac9a65f9781"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/drivers/tazio-nuvolari/",
+      "offset": 4371,
+      "length": 323,
+      "sha256": "fddfc47e5b790a4968c024380a6af3294b6cdd50f8d4b8706ea69dc26da6b7d8"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "d478c72d17d465be": {
    "en": "Under competition manager Giovanbattista Guidotti the post-war team assembled Varzi, Farina, Count Felice Trossi and Wimille, and leadership disputes between Farina and Varzi ended with Farina being dropped at the end of the year.",
@@ -1607,6 +1650,71 @@
      }
     ],
     "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "486d3ba4dfef06eb": {
+   "en": "Varzi was killed in practice at Bern in 1948, and Alfa Romeo sat out 1949 to prepare for 1950.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+     "offset": 5722,
+     "length": 56,
+     "sha256": "c1b8e35bd33e40cfb3a8ec57b728c931ffa7ce0fd8d2313c4dc81382df919d16"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+     "offset": 5996,
+     "length": 78,
+     "sha256": "f2a814d0e70dee48d50ca12619eb1e2e8da0e0bebd26246a771a2aff3d0b0223"
+    },
+    {
+     "url": "https://sportscardigest.com/july-racing-history-2",
+     "offset": 0,
+     "length": 273,
+     "sha256": "837441e8bdbce1ecff23faf7cbcf14ca13899bd8a7d1b24be16c9ddc9ce267fe"
+    },
+    {
+     "url": "https://www.pirelli.com/global/en-ww/race/ascari-and-a-destiny-foretold",
+     "offset": 2372,
+     "length": 331,
+     "sha256": "240cb1082baae52ddfd3b0645b9ccb47129a8da006c188bdc9bdc302d21bba2b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 5722,
+      "length": 56,
+      "sha256": "c1b8e35bd33e40cfb3a8ec57b728c931ffa7ce0fd8d2313c4dc81382df919d16"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 5996,
+      "length": 78,
+      "sha256": "f2a814d0e70dee48d50ca12619eb1e2e8da0e0bebd26246a771a2aff3d0b0223"
+     },
+     {
+      "url": "https://sportscardigest.com/july-racing-history-2",
+      "offset": 0,
+      "length": 273,
+      "sha256": "837441e8bdbce1ecff23faf7cbcf14ca13899bd8a7d1b24be16c9ddc9ce267fe"
+     },
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/ascari-and-a-destiny-foretold",
+      "offset": 2372,
+      "length": 331,
+      "sha256": "240cb1082baae52ddfd3b0645b9ccb47129a8da006c188bdc9bdc302d21bba2b"
+     }
+    ],
+    "checker": "sens-checker-9",
     "checked_on": "2026-12-25"
    }
   }

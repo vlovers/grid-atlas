@@ -85,7 +85,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c2",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/circuits/buddh-international-circuit/",
+      "offset": 4962,
+      "length": 503,
+      "sha256": "df2941d88cd2dcb1ed3e353a169f89246f05c22677e76c92c52e2bb35bab50ec"
+     },
+     {
+      "url": "https://thebridge.in/motorsport/current-status-buddh-international-circuit-25253",
+      "offset": 735,
+      "length": 371,
+      "sha256": "e9216a2fbd48615e4e4d75550a7e9e1692dda75b42f6e69b0f0d7eb03b8e6d1b"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "db095d2c636eda9c": {
    "en": "The track has stayed in use for domestic racing, track days, manufacturer and press events, and hosted the Indian Motorcycle Grand Prix in 2023.",
@@ -96,19 +116,6 @@
     "length": 499,
     "sha256": "adb3841bf0c55f37a3490bcca909c9ffb5898949a35398fd1e7318cec296cf6e"
    },
-   "checker": "sonnet-checker-c2",
-   "checked_on": "2026-12-24"
-  },
-  "ee929eb1c1b097d8": {
-   "en": "In early 2020 the local development authority sealed the venue over unpaid dues, although the track stayed operational while the owners challenged the action in court.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://thebridge.in/motorsport/current-status-buddh-international-circuit-25253",
-    "offset": 2537,
-    "length": 387,
-    "sha256": "4b3bdb99681991b781b80e7d6c194b2505ddac8e88e15fb1eed339eeb9276a11"
-   },
-   "note": "human_review",
    "checker": "sonnet-checker-c2",
    "checked_on": "2026-12-24"
   },

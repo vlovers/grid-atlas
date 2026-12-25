@@ -79,54 +79,6 @@
    "checker": "cons-checker-3",
    "checked_on": "2026-12-24"
   },
-  "4fb0dce219eee5d1": {
-   "en": "In July the Spanish driver Maria de Villota suffered a serious accident while testing for the team at Duxford, when her car accelerated suddenly into a lorry, and she lost her right eye.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/marussia.aspx",
-     "offset": 1870,
-     "length": 90,
-     "sha256": "7f75dd9f4fe19823d583414d315c0294b670297d534b45df049a9b54737ba9c4"
-    },
-    {
-     "url": "https://www.statsf1.com/en/marussia.aspx",
-     "offset": 1961,
-     "length": 51,
-     "sha256": "920244f18fa1a4ba62378ddc8e0a966cd504a20b1de73704634c2dc11c0f00ae"
-    },
-    {
-     "url": "https://www.statsf1.com/en/marussia.aspx",
-     "offset": 2013,
-     "length": 101,
-     "sha256": "44cad39725fe49f18e4412926dd47314e74d7f3ee862b7f8ae04f58a9b613dda"
-    },
-    {
-     "url": "https://www.statsf1.com/en/marussia.aspx",
-     "offset": 2115,
-     "length": 63,
-     "sha256": "5f87483bb0ca219780fac2060d045870e3938c4507e692afb0a476d2241efd9f"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "cons-checker-3",
-   "checked_on": "2026-12-24"
-  },
-  "3b18449674163943": {
-   "en": "She died in late 2013 as a result of those injuries.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/marussia.aspx",
-     "offset": 2783,
-     "length": 121,
-     "sha256": "eaed48bbfbef0081d1b595401205e77916e9c48e5840729e6cdbc175a5bdded4"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-3",
-   "checked_on": "2026-12-24"
-  },
   "fbaa31aacf794466": {
    "en": "Tenth place slipped away in the final race of 2012, when Petrov of Caterham passed Pic.",
    "verdict": "supported",
@@ -293,27 +245,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "a7f201d992271e8f": {
-   "en": "Days later Marussia Motors went bankrupt in Russia, and the heavily indebted team went into administration and missed the United States and Brazilian Grands Prix.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/marussia.aspx",
-     "offset": 3899,
-     "length": 175,
-     "sha256": "7c3ea26b248bfd2689643c5bbd3bf7e876a2d7c9381edc0513a23b95fe4846e3"
-    },
-    {
-     "url": "https://www.statsf1.com/en/marussia.aspx",
-     "offset": 4075,
-     "length": 68,
-     "sha256": "30d6db134b244ff8dc20c1cfe6539743d80da8fa220b4939917d1cca12fd05fc"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-3",
-   "checked_on": "2026-12-24"
-  },
   "c16f5e6fe4e0d3c3": {
    "en": "In early November the administrators announced liquidation and dismissed all staff, and the assets were put up for auction in December.",
    "verdict": "supported",
@@ -333,7 +264,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 4144,
+      "length": 122,
+      "sha256": "b36280bd3991db9f744962ed9a35dab9085f38f30408fcb705bbbde82b2c3797"
+     },
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 4267,
+      "length": 58,
+      "sha256": "6ede9f01758a5125358071f3a76a5234dab2ed29f87179bec388d7694738070b"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/17581/9588372/marussia-s-administrators-set-auction-date-for-sale-of-team-s-assets-and-equipment",
+      "offset": 338,
+      "length": 401,
+      "sha256": "c1b4dce7192b92d88d1eb8c6c96bd1d62085b87274901a6d35fe91f1289b9b45"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "abf7844db8678876": {
    "en": "The team was saved by Justin King and Stephen Fitzpatrick, and with Manor Motorsport taking part of the capital it was renamed Manor Marussia F1 Team.",
@@ -398,6 +355,177 @@
    ],
    "checker": "cons-checker-3",
    "checked_on": "2026-12-24"
+  },
+  "639073c6d5aa6ac8": {
+   "en": "In July the Spanish driver Maria de Villota suffered a serious accident while testing for the team at Duxford, when her car struck a lorry, and she lost her right eye.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/marussia.aspx",
+     "offset": 1870,
+     "length": 90,
+     "sha256": "7f75dd9f4fe19823d583414d315c0294b670297d534b45df049a9b54737ba9c4"
+    },
+    {
+     "url": "https://www.statsf1.com/en/marussia.aspx",
+     "offset": 1961,
+     "length": 51,
+     "sha256": "920244f18fa1a4ba62378ddc8e0a966cd504a20b1de73704634c2dc11c0f00ae"
+    },
+    {
+     "url": "https://www.statsf1.com/en/marussia.aspx",
+     "offset": 2013,
+     "length": 101,
+     "sha256": "44cad39725fe49f18e4412926dd47314e74d7f3ee862b7f8ae04f58a9b613dda"
+    },
+    {
+     "url": "https://www.statsf1.com/en/marussia.aspx",
+     "offset": 2115,
+     "length": 63,
+     "sha256": "5f87483bb0ca219780fac2060d045870e3938c4507e692afb0a476d2241efd9f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-2013/21/maria-de-villota",
+     "offset": 0,
+     "length": 235,
+     "sha256": "b9d77bb47442fa0529b957a9df1ad774484ab9d05bfa466ba1d566b7f165f9c8"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 1870,
+      "length": 90,
+      "sha256": "7f75dd9f4fe19823d583414d315c0294b670297d534b45df049a9b54737ba9c4"
+     },
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 1961,
+      "length": 51,
+      "sha256": "920244f18fa1a4ba62378ddc8e0a966cd504a20b1de73704634c2dc11c0f00ae"
+     },
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 2013,
+      "length": 101,
+      "sha256": "44cad39725fe49f18e4412926dd47314e74d7f3ee862b7f8ae04f58a9b613dda"
+     },
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 2115,
+      "length": 63,
+      "sha256": "5f87483bb0ca219780fac2060d045870e3938c4507e692afb0a476d2241efd9f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-2013/21/maria-de-villota",
+      "offset": 0,
+      "length": 235,
+      "sha256": "b9d77bb47442fa0529b957a9df1ad774484ab9d05bfa466ba1d566b7f165f9c8"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "a2e63cb226acca18": {
+   "en": "She died in October 2013; her family believed that her death was linked to those injuries.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/marussia.aspx",
+     "offset": 2783,
+     "length": 121,
+     "sha256": "eaed48bbfbef0081d1b595401205e77916e9c48e5840729e6cdbc175a5bdded4"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-2013/21/maria-de-villota",
+     "offset": 0,
+     "length": 235,
+     "sha256": "b9d77bb47442fa0529b957a9df1ad774484ab9d05bfa466ba1d566b7f165f9c8"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 2783,
+      "length": 121,
+      "sha256": "eaed48bbfbef0081d1b595401205e77916e9c48e5840729e6cdbc175a5bdded4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-2013/21/maria-de-villota",
+      "offset": 0,
+      "length": 235,
+      "sha256": "b9d77bb47442fa0529b957a9df1ad774484ab9d05bfa466ba1d566b7f165f9c8"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "72c121dad771ba72": {
+   "en": "Later in October the heavily indebted team went into administration and missed the United States and Brazilian Grands Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/marussia.aspx",
+     "offset": 3899,
+     "length": 175,
+     "sha256": "7c3ea26b248bfd2689643c5bbd3bf7e876a2d7c9381edc0513a23b95fe4846e3"
+    },
+    {
+     "url": "https://www.statsf1.com/en/marussia.aspx",
+     "offset": 4075,
+     "length": 68,
+     "sha256": "30d6db134b244ff8dc20c1cfe6539743d80da8fa220b4939917d1cca12fd05fc"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/marussia-reach-the-end-of-the-road.3hOQBfrcgFA1oqsVSigpbn",
+     "offset": 221,
+     "length": 458,
+     "sha256": "15f5fe153b30699ed98dcab5c0c4abb0e394c7d12e7cc4a8ba6707198b3df20b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 3899,
+      "length": 175,
+      "sha256": "7c3ea26b248bfd2689643c5bbd3bf7e876a2d7c9381edc0513a23b95fe4846e3"
+     },
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 4075,
+      "length": 68,
+      "sha256": "30d6db134b244ff8dc20c1cfe6539743d80da8fa220b4939917d1cca12fd05fc"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/marussia-reach-the-end-of-the-road.3hOQBfrcgFA1oqsVSigpbn",
+      "offset": 221,
+      "length": 458,
+      "sha256": "15f5fe153b30699ed98dcab5c0c4abb0e394c7d12e7cc4a8ba6707198b3df20b"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

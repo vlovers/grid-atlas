@@ -641,7 +641,22 @@
     "sha256": "5da8159cf5f8cc1f62428a3ba8d22a193cb5af5b969e8bb135b669d4d7a024fb"
    },
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a car stopping on track, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://f1i.com/magazine/57838-canada-1991-mansells-wave-disaster.html",
+      "offset": 2318,
+      "length": 443,
+      "sha256": "5da8159cf5f8cc1f62428a3ba8d22a193cb5af5b969e8bb135b669d4d7a024fb"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "7006d03560be9f57": {
    "en": "The official explanation was a gearbox failure, while others suspected that Mansell had let the revs fall too low.",
@@ -822,7 +837,22 @@
    },
    "note": "human_review",
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport writer's first-hand account of watching the crash",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/from-f1-disaster-to-triumph-robert-kubicas-two-monumental-montreal-years",
+      "offset": 4620,
+      "length": 78,
+      "sha256": "bf0c4e1ec90c3b9397042835e7de29416fcd9490cc06f0576fde752262e2787c"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "45a6ee7952d30218": {
    "en": "Twelve months later he won on the same track.",

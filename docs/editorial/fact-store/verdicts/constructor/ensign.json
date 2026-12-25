@@ -696,7 +696,45 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-n1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ensign.aspx",
+      "offset": 14338,
+      "length": 107,
+      "sha256": "1b229b7018b700b55541612823bf057fb5eccb58893677fdcb3503a9096e4c1e"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ensign.aspx",
+      "offset": 14446,
+      "length": 45,
+      "sha256": "a5735367e1c9071e62c04a5837848c7393af7d58301f8fec8e7b1e1026c32ba1"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ensign.aspx",
+      "offset": 14874,
+      "length": 79,
+      "sha256": "1c0b60f9eb3bd82ce93fab7804b9b0f28b379004d34aab331b99e1902ad29141"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ensign-team-ensign.html",
+      "offset": 4840,
+      "length": 408,
+      "sha256": "1d034391475824b911b350e2daf10456a3d7becc9837f72122b09a7077310006"
+     },
+     {
+      "url": "https://www.swissinfo.ch/eng/tributes-paid-to-clay-regazzoni/5631374",
+      "offset": 6212,
+      "length": 358,
+      "sha256": "403aba20775c54969f4f66835db8fb8645d8d8cad91994f62e4c93f6786c334a"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "902b0ae6023958cf": {
    "en": "After Ralph Bellamy left, Nunn had to reorganise again and relied on Nigel Bennett to turn the N180 into the N180B on a reduced budget.",

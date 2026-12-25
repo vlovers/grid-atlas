@@ -589,39 +589,6 @@
    "checker": "cons-checker-n1",
    "checked_on": "2026-12-24"
   },
-  "2733b76dbf328c21": {
-   "en": "The breach came to light at the San Marino Grand Prix, where Button finished third but his car, fully drained of fuel, was underweight; a hidden tank allowed fuel to serve as ballast, and the team was disqualified and suspended for the next two Grands Prix.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/bar.aspx",
-     "offset": 10958,
-     "length": 115,
-     "sha256": "c85cc0828b824d83045ae11f997abf3e854697730f531df349bc35fa7a12536b"
-    },
-    {
-     "url": "https://www.statsf1.com/en/bar.aspx",
-     "offset": 11074,
-     "length": 161,
-     "sha256": "218ade6d01ca9761192801eac0faad28499298024f2093b2f30760c220dd227b"
-    },
-    {
-     "url": "https://www.statsf1.com/en/bar.aspx",
-     "offset": 11236,
-     "length": 91,
-     "sha256": "25d0307dbf332ab0ef3ff575aaf750b6c309e5b800e39f8c73fd63c79475e4f0"
-    },
-    {
-     "url": "https://www.statsf1.com/en/bar.aspx",
-     "offset": 11328,
-     "length": 103,
-     "sha256": "64adf4c274ce54d3e788914fb0ef7dfc9bd7b5670ebdf0487f571d0e952f032c"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "cons-checker-n1",
-   "checked_on": "2026-12-24"
-  },
   "bf7ade5fa9685305": {
    "en": "Upgrades in midseason let Button score in ten consecutive races, but Sato managed only a single point all year.",
    "verdict": "supported",
@@ -734,6 +701,47 @@
    "checker": "cons-checker-6",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "b3bd5b45c6aca213": {
+   "en": "Over a breach at the San Marino Grand Prix, the FIA International Court of Appeal suspended the team for the next two races.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/bar-honda-banned-for-two-races.html",
+     "offset": 0,
+     "length": 387,
+     "sha256": "aeefa3906b0eb9c81a9db3365e92053c9e1d8b38d2828447bd7ce86912adfb4b"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+     "offset": 0,
+     "length": 460,
+     "sha256": "76f80c6217b8cd474b4c2108750fe56df1b6446cf40ee9abe649c8d1112d7601"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/bar-honda-banned-for-two-races.html",
+      "offset": 0,
+      "length": 387,
+      "sha256": "aeefa3906b0eb9c81a9db3365e92053c9e1d8b38d2828447bd7ce86912adfb4b"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+      "offset": 0,
+      "length": 460,
+      "sha256": "76f80c6217b8cd474b4c2108750fe56df1b6446cf40ee9abe649c8d1112d7601"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

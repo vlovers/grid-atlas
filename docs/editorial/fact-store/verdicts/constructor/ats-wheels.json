@@ -444,7 +444,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-8",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ats.aspx",
+      "offset": 8822,
+      "length": 149,
+      "sha256": "2890ba47da21e35aed55be3fe1c15dfbaf0ddf42d222aba0fa525df137e204f4"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ats.aspx",
+      "offset": 8972,
+      "length": 117,
+      "sha256": "3215c350d6f03437b82ac464fb1cc7d96b9ae0eb33f55cd8badee1a6fffce2ce"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/german-legends/108/nside-nelson-piquets-furious-1982-hockenheim-clash-with-eliseo-salazar",
+      "offset": 0,
+      "length": 344,
+      "sha256": "3745a5d2ec727bf4c2350778e6f06efad779dc46f92cb2ae091c4b96feaa9ced"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "1b235dd6a1186bab": {
    "en": "For 1983 ATS obtained BMW turbo engines, and Brunner designed the D6, the team's first car with a full carbon-fibre monocoque.",

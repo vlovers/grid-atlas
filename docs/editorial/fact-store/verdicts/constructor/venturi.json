@@ -2,21 +2,6 @@
  "constructor_id": "venturi",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "850f745a6f54c5f5": {
-   "en": "Early in 1992 court-supervised recovery proceedings for the financially troubled Larrousse team led to its transfer to Venturi-Larrousse, a company controlled by the French sports car maker Venturi.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/venturi.aspx",
-     "offset": 1106,
-     "length": 240,
-     "sha256": "400c10aa6d65939bf8669b3cd0267be6e680c4fded4bee189def81923aff1aae"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-2",
-   "checked_on": "2026-12-24"
-  },
   "937a2327f632b6c3": {
    "en": "The takeover saved Larrousse from collapse and brought a complete reorganisation: a sporting base in Toulon prepared the cars, while the English base designed the Venturi chassis.",
    "verdict": "supported",
@@ -106,33 +91,6 @@
    "checker": "cons-checker-2",
    "checked_on": "2026-12-24"
   },
-  "87d600043702ffbd": {
-   "en": "Venturi ran into money trouble, was bought by the Thai group Nakarin Benz in 1996 and was put into liquidation in 1999.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/venturi.aspx",
-     "offset": 2842,
-     "length": 152,
-     "sha256": "3980d249003346d963307b1a9b5767a7a447f3d1e2e9c40d677e58983fb537d1"
-    },
-    {
-     "url": "https://www.statsf1.com/en/venturi.aspx",
-     "offset": 2995,
-     "length": 111,
-     "sha256": "d06395c585bbda3f668f1ce084291d1a01b0904e9a3eaf1298696f8a07441ddb"
-    },
-    {
-     "url": "https://www.statsf1.com/en/venturi.aspx",
-     "offset": 3210,
-     "length": 59,
-     "sha256": "863049fd3577b9f130f765f709249ef90f9b1038d0df85509b0bd8d21fcb5188"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-2",
-   "checked_on": "2026-12-24"
-  },
   "0221e9140300648f": {
    "en": "Gildo Pastor bought it in 2000, moved its headquarters to Monaco and turned the brand towards high-performance electric vehicles.",
    "verdict": "supported",
@@ -178,6 +136,89 @@
    ],
    "checker": "cons-checker-2",
    "checked_on": "2026-12-24"
+  },
+  "47d21467d4787410": {
+   "en": "Early in 1992 the Larrousse team passed to Venturi-Larrousse, a company controlled by the French sports car maker Venturi.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/venturi.aspx",
+     "offset": 1106,
+     "length": 240,
+     "sha256": "400c10aa6d65939bf8669b3cd0267be6e680c4fded4bee189def81923aff1aae"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only the change of ownership",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/venturi.aspx",
+      "offset": 1106,
+      "length": 240,
+      "sha256": "400c10aa6d65939bf8669b3cd0267be6e680c4fded4bee189def81923aff1aae"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "26c21171a7e631f3": {
+   "en": "Venturi ran into money trouble and, while in bankruptcy proceedings, was bought by the Thai group Nakarin Benz.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/venturi.aspx",
+     "offset": 2842,
+     "length": 152,
+     "sha256": "3980d249003346d963307b1a9b5767a7a447f3d1e2e9c40d677e58983fb537d1"
+    },
+    {
+     "url": "https://www.octane-magazine.com/articles/from-french-supercars-to-the-moon-the-remarkable-reinvention-of-venturi/",
+     "offset": 4727,
+     "length": 570,
+     "sha256": "e55703a481ecde265715d29982bee6c3bc01e4a9bc90b289163ee0542858a586"
+    },
+    {
+     "url": "https://www.largus.fr/actualite-automobile/contre-vents-et-marees-3629.html",
+     "offset": 736,
+     "length": 570,
+     "sha256": "30b70afc10bc0b5e9b8f21758bc70a4ae108aa46afbbbe9c99689a47ea539d06"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/venturi.aspx",
+      "offset": 2842,
+      "length": 152,
+      "sha256": "3980d249003346d963307b1a9b5767a7a447f3d1e2e9c40d677e58983fb537d1"
+     },
+     {
+      "url": "https://www.octane-magazine.com/articles/from-french-supercars-to-the-moon-the-remarkable-reinvention-of-venturi/",
+      "offset": 4727,
+      "length": 570,
+      "sha256": "e55703a481ecde265715d29982bee6c3bc01e4a9bc90b289163ee0542858a586"
+     },
+     {
+      "url": "https://www.largus.fr/actualite-automobile/contre-vents-et-marees-3629.html",
+      "offset": 736,
+      "length": 570,
+      "sha256": "30b70afc10bc0b5e9b8f21758bc70a4ae108aa46afbbbe9c99689a47ea539d06"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

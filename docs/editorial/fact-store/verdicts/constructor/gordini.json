@@ -103,7 +103,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/gordini.aspx",
+      "offset": 1821,
+      "length": 85,
+      "sha256": "2e79a8cdf00127fab8d3932da087973e5bc6e70494777e03f43bb6f85bfb1861"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/gordini-equipe-gordini.html",
+      "offset": 811,
+      "length": 146,
+      "sha256": "c85ef588bb948baa68df32041188b0600c46836c0a62f7d97cab7397c4f52528"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/gordini-equipe-gordini.html",
+      "offset": 1045,
+      "length": 99,
+      "sha256": "ff9f52c7bfb7c50de097d0c40bd4f1aaa51eb97533f70a78d9030daff474745d"
+     },
+     {
+      "url": "https://www.universalis.fr/encyclopedie/amedee-gordini/",
+      "offset": 1821,
+      "length": 402,
+      "sha256": "a379de4714eecbe7ebe6d25b3b4a7e91abcf609e176efe3f3447768ff4d363d6"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "7e753b2ab90c41a2": {
    "en": "When the world championship began in 1950, the team entered some of its Grands Prix with a supercharged Simca engine, although the cars proved more successful in Formula 2 form.",
@@ -474,7 +506,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/gordini-equipe-gordini.html",
+      "offset": 3887,
+      "length": 179,
+      "sha256": "93ce927d45764a9a5389c581a57dce1b315336e8841e7e8de7ae6aedd6a664c8"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/gordini-equipe-gordini.html",
+      "offset": 4067,
+      "length": 21,
+      "sha256": "dd15dd5300c5d1e44b801860b6387dfa586c3089f8db2b962d4cff342cd53f7c"
+     },
+     {
+      "url": "https://www.universalis.fr/encyclopedie/amedee-gordini/",
+      "offset": 0,
+      "length": 397,
+      "sha256": "325a3d124ea59e3192cfe76f18061ff13642c39c6b0272e4d35e50f2b32c7404"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

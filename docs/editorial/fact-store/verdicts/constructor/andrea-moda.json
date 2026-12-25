@@ -174,8 +174,8 @@
    "checker": "cons-checker-5",
    "checked_on": "2026-12-24"
   },
-  "e642fc9ce606e0ee": {
-   "en": "By the Italian Grand Prix in September 1992 the FIA had excluded the team for bringing the sport into disrepute.",
+  "3d5b210f6ce213ad": {
+   "en": "By the Italian Grand Prix in September 1992 the team was out of the championship.",
    "verdict": "supported",
    "evidence": [
     {
@@ -185,9 +185,24 @@
      "sha256": "efff0f9ea087efe046f305756b66827a2bac3b7f2b4e198e17536420abdcdcf0"
     }
    ],
-   "note": "corrected by the checker; human_review",
-   "checker": "cons-checker-5",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "says only that the team was no longer competing",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/andrea-moda-formula.html",
+      "offset": 1630,
+      "length": 279,
+      "sha256": "efff0f9ea087efe046f305756b66827a2bac3b7f2b4e198e17536420abdcdcf0"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

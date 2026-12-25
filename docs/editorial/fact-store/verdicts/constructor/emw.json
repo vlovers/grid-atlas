@@ -16,21 +16,6 @@
    "checker": "cons-checker-p",
    "checked_on": "2026-12-24"
   },
-  "c521a7abfd944e61": {
-   "en": "It at first kept building vehicles under the Bavarian name, but a legal action by the Munich parent company forced a change in 1952.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/emw.aspx",
-     "offset": 779,
-     "length": 201,
-     "sha256": "e826004ad115bfdd735316dfcc5361d9ee1639db4db128eacb8ee641679a5fe1"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-p",
-   "checked_on": "2026-12-24"
-  },
   "e416ec026a0b5da7": {
    "en": "The business became Eisenacher Motorenwerk, or EMW, with a red and white propeller as its logo.",
    "verdict": "supported",
@@ -145,6 +130,36 @@
    "note": "corrected by the checker",
    "checker": "cons-checker-p",
    "checked_on": "2026-12-24"
+  },
+  "cb2c7952f49f5b2c": {
+   "en": "It at first kept building vehicles under the Bavarian name but had to change it in 1952.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/emw.aspx",
+     "offset": 779,
+     "length": 201,
+     "sha256": "e826004ad115bfdd735316dfcc5361d9ee1639db4db128eacb8ee641679a5fe1"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only a change of brand name",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/emw.aspx",
+      "offset": 779,
+      "length": 201,
+      "sha256": "e826004ad115bfdd735316dfcc5361d9ee1639db4db128eacb8ee641679a5fe1"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

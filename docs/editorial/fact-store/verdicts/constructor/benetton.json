@@ -736,33 +736,6 @@
    "checker": "cons-checker-s2a",
    "checked_on": "2026-12-24"
   },
-  "a0aa01a510dfdd02": {
-   "en": "Nannini was seriously injured in a helicopter crash late in the year, and at the next race in Japan Piquet and Roberto Moreno, who had taken Nannini's place, finished first and second.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
-     "offset": 2632,
-     "length": 134,
-     "sha256": "b0a35c760072e5830514bdf109a13d1ad5ce7a025798266cd66ea4dbc84dcef5"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
-     "offset": 2767,
-     "length": 113,
-     "sha256": "343057ab92695bb0815122733b80516b76e80a2a8176382ba6621a2a33c2444a"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
-     "offset": 2881,
-     "length": 58,
-     "sha256": "71328b148382449909320718ca27a331e5342dbcff978a59efbc6cc8c4190f1f"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
-  },
   "47184ad1ff789d40": {
    "en": "Piquet won again in Australia, and in 1991 he added a victory in Canada.",
    "verdict": "supported",
@@ -838,27 +811,6 @@
     "checker": "sens-checker-4",
     "checked_on": "2026-12-25"
    }
-  },
-  "7e823e58a31db527": {
-   "en": "The season was deeply controversial, with strong suggestions of illegal electronic systems and a refuelling fire involving Jos Verstappen that revealed tampering with the equipment.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
-     "offset": 4003,
-     "length": 119,
-     "sha256": "59ebbf0eb58632f63c184b9084bed5d8dc2adf1b1fb82e405d88262b1cc6e7a7"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
-     "offset": 4123,
-     "length": 177,
-     "sha256": "bebbb598bca6c7eb744051ba620f3c6a715a6b099cf25d9269bd244295a6ce32"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
   },
   "5f82b5d7a70f5e8f": {
    "en": "Schumacher secured the championship after a collision with Damon Hill in Adelaide.",
@@ -1979,6 +1931,142 @@
      }
     ],
     "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "4e1a6c6cf4b82db3": {
+   "en": "At the Japanese Grand Prix late in the year Piquet and Roberto Moreno, who had taken Nannini's place, finished first and second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
+     "offset": 2632,
+     "length": 134,
+     "sha256": "b0a35c760072e5830514bdf109a13d1ad5ce7a025798266cd66ea4dbc84dcef5"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
+     "offset": 2767,
+     "length": 113,
+     "sha256": "343057ab92695bb0815122733b80516b76e80a2a8176382ba6621a2a33c2444a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a team change and a race result only",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
+      "offset": 2632,
+      "length": 134,
+      "sha256": "b0a35c760072e5830514bdf109a13d1ad5ce7a025798266cd66ea4dbc84dcef5"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
+      "offset": 2767,
+      "length": 113,
+      "sha256": "343057ab92695bb0815122733b80516b76e80a2a8176382ba6621a2a33c2444a"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "9e6851305d533fd2": {
+   "en": "The season was deeply controversial, with suspicions that Benetton was using banned electronic systems.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
+     "offset": 4003,
+     "length": 119,
+     "sha256": "59ebbf0eb58632f63c184b9084bed5d8dc2adf1b1fb82e405d88262b1cc6e7a7"
+    },
+    {
+     "url": "https://www.racefans.net/2023/01/12/benetton-40-years-on-how-a-fashion-label-conquered-formula-1/",
+     "offset": 12198,
+     "length": 418,
+     "sha256": "021fd35bc75868be2d6e05924132889aacd560bdecc5a56c217a92bc50f80e0c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
+      "offset": 4003,
+      "length": 119,
+      "sha256": "59ebbf0eb58632f63c184b9084bed5d8dc2adf1b1fb82e405d88262b1cc6e7a7"
+     },
+     {
+      "url": "https://www.racefans.net/2023/01/12/benetton-40-years-on-how-a-fashion-label-conquered-formula-1/",
+      "offset": 12198,
+      "length": 418,
+      "sha256": "021fd35bc75868be2d6e05924132889aacd560bdecc5a56c217a92bc50f80e0c"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "9eb444c433a41c3d": {
+   "en": "Late in the year a helicopter accident severed Nannini's right forearm; at the next race in Japan Piquet and his replacement Roberto Moreno finished first and second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
+     "offset": 2657,
+     "length": 343,
+     "sha256": "f6ab741134ea16da908bccc8bad4f1742909a82c45a3b24c67c82f607e82c930"
+    },
+    {
+     "url": "https://www.racefans.net/2023/01/12/benetton-40-years-on-how-a-fashion-label-conquered-formula-1/",
+     "offset": 7258,
+     "length": 274,
+     "sha256": "44dec7eec30228e51d2df879500cd3739cba311655220571a9b1563e7220b999"
+    },
+    {
+     "url": "https://www.statsf1.com/en/benetton.aspx",
+     "offset": 8427,
+     "length": 340,
+     "sha256": "5e459728e0024d670956ba9b8eebd2f2d2438689acfe817a861686df84c88daa"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
+      "offset": 2657,
+      "length": 343,
+      "sha256": "f6ab741134ea16da908bccc8bad4f1742909a82c45a3b24c67c82f607e82c930"
+     },
+     {
+      "url": "https://www.racefans.net/2023/01/12/benetton-40-years-on-how-a-fashion-label-conquered-formula-1/",
+      "offset": 7258,
+      "length": 274,
+      "sha256": "44dec7eec30228e51d2df879500cd3739cba311655220571a9b1563e7220b999"
+     },
+     {
+      "url": "https://www.statsf1.com/en/benetton.aspx",
+      "offset": 8427,
+      "length": 340,
+      "sha256": "5e459728e0024d670956ba9b8eebd2f2d2438689acfe817a861686df84c88daa"
+     }
+    ],
+    "checker": "sens-checker-10",
     "checked_on": "2026-12-25"
    }
   }

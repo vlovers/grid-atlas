@@ -269,32 +269,6 @@
    "checker": "cons-checker-s2a",
    "checked_on": "2026-12-24"
   },
-  "13623c60315028ee": {
-   "en": "With money draining away, the project was close to bankruptcy when Sir Alfred Owen, head of the Rubery Owen engineering group and an early backer, bought it in 1952.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/brm.aspx",
-     "offset": 4594,
-     "length": 292,
-     "sha256": "3357d14ce354d719980baba522daf5d941f78ce7beb2e79fd79a9d8fde5dc684"
-    },
-    {
-     "url": "https://www.statsf1.com/en/brm.aspx",
-     "offset": 4887,
-     "length": 212,
-     "sha256": "e461ec5bf3800a48058a385bf4d0e292dc9a72b9204f74b919bd18beaf8fd00b"
-    },
-    {
-     "url": "https://www.statsf1.com/en/brm.aspx",
-     "offset": 5100,
-     "length": 126,
-     "sha256": "e916a94b912e8a2a1d65095abc9f0015178af44c83b2d68d367850dbb95773a3"
-    }
-   ],
-   "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
-  },
   "39425294ffc0bd09": {
    "en": "The entry later became the Owen Racing Organisation, although the cars were still called BRMs.",
    "verdict": "supported",
@@ -1194,7 +1168,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 23803,
+      "length": 143,
+      "sha256": "5a15e01b04ffa117a6568a98b9e49a4a97fc5149ee3ca06bdba9878eb0c205f6"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 23947,
+      "length": 73,
+      "sha256": "61511aec0637b490e4399829c7a28d80ecaf3d8f4f8d18b5a3492d8e4d60f3a6"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 24021,
+      "length": 167,
+      "sha256": "c59590ae87b03691110c5b21f9c5198d7bded1b68bf1494b51185a5ed2a5dda1"
+     },
+     {
+      "url": "https://indymotorspeedway.com/memorial_1968.html",
+      "offset": 3431,
+      "length": 442,
+      "sha256": "fbc2f1afb547f33812ada73da6356fe6deb5fea2d9c4cf678a7147fb0426f8a8"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "d0c9b17efc8a4d7d": {
    "en": "A mid-season reshuffle in 1969 brought in Tony Southgate to head the chassis department, while Woods took over engine development.",
@@ -1311,21 +1317,6 @@
     }
    ],
    "f1db": "pinned archive row",
-   "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
-  },
-  "458cc061c407e47f": {
-   "en": "Rubery Owen's support lasted until Owen's death in 1974, and at the end of that year BRM went into liquidation.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/brm-british-racing-motors.html",
-     "offset": 8501,
-     "length": 139,
-     "sha256": "ed374fd9c4ce80e9e79e48a361d6b13495ff44aecc777433d4c6e95a3d32ac5f"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-s2a",
    "checked_on": "2026-12-24"
   },
@@ -1893,6 +1884,100 @@
      }
     ],
     "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "2cead842bf4a9fbd": {
+   "en": "In 1952 Sir Alfred Owen, head of the Rubery Owen engineering group and an early backer, took over the project.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brm.aspx",
+     "offset": 4887,
+     "length": 212,
+     "sha256": "e461ec5bf3800a48058a385bf4d0e292dc9a72b9204f74b919bd18beaf8fd00b"
+    },
+    {
+     "url": "https://www.statsf1.com/en/brm.aspx",
+     "offset": 5100,
+     "length": 126,
+     "sha256": "e916a94b912e8a2a1d65095abc9f0015178af44c83b2d68d367850dbb95773a3"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/brm-british-racing-motors.html",
+     "offset": 8391,
+     "length": 369,
+     "sha256": "cf33e407490d9a749f0003d3907c735f58848ffe24340b8727f97f16c0ea0467"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 4887,
+      "length": 212,
+      "sha256": "e461ec5bf3800a48058a385bf4d0e292dc9a72b9204f74b919bd18beaf8fd00b"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 5100,
+      "length": 126,
+      "sha256": "e916a94b912e8a2a1d65095abc9f0015178af44c83b2d68d367850dbb95773a3"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/brm-british-racing-motors.html",
+      "offset": 8391,
+      "length": 369,
+      "sha256": "cf33e407490d9a749f0003d3907c735f58848ffe24340b8727f97f16c0ea0467"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "58f281634f4ce3fb": {
+   "en": "Rubery Owen's sponsorship kept the team going until 1974, and at the end of that year BRM went into liquidation.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/brm-british-racing-motors.html",
+     "offset": 8501,
+     "length": 139,
+     "sha256": "ed374fd9c4ce80e9e79e48a361d6b13495ff44aecc777433d4c6e95a3d32ac5f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-1975/24/formula-one-scene/",
+     "offset": 12192,
+     "length": 570,
+     "sha256": "990d358c3d63c0ea10e7517d7f3b490c57c130d3943a71e4ef00853806e7e550"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/brm-british-racing-motors.html",
+      "offset": 8501,
+      "length": 139,
+      "sha256": "ed374fd9c4ce80e9e79e48a361d6b13495ff44aecc777433d4c6e95a3d32ac5f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1975/24/formula-one-scene/",
+      "offset": 12192,
+      "length": 570,
+      "sha256": "990d358c3d63c0ea10e7517d7f3b490c57c130d3943a71e4ef00853806e7e550"
+     }
+    ],
+    "checker": "sens-checker-8",
     "checked_on": "2026-12-25"
    }
   }

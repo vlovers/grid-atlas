@@ -193,20 +193,27 @@
    },
    "note": "human_review",
    "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
-  "23ae9f0aab64a08f": {
-   "en": "Two volunteer doctors from the nearby Royal Adelaide Hospital, Jerome Cockings and Steve Lewis, reached him first, and Cockings opened his airway at the trackside.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
-    "offset": 4605,
-    "length": 449,
-    "sha256": "7048e904654f97a46568a5e70b38d8e4f10eac760e9c3937ffacde659f6bcb18"
-   },
-   "note": "human_review",
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-2025/96/adelaide-australias-200mph-streets-circuit-that-witnessed-incredible-f1-moments",
+      "offset": 9809,
+      "length": 402,
+      "sha256": "c3c6afc9e67d34e38573137c9c70faf8052366b1c92500b17c0fbff38540d956"
+     },
+     {
+      "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+      "offset": 456,
+      "length": 459,
+      "sha256": "a2976acb0d1626b8f8a0c7a4820b469ff36321dfa1b44ed6cdbf6448b6d928f5"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "af22a802c685c987": {
    "en": "Häkkinen returned to racing at the start of 1996.",
@@ -529,6 +536,34 @@
    },
    "checker": "checker-j",
    "checked_on": "2026-12-24"
+  },
+  "7a69d6f973eff45b": {
+   "en": "Häkkinen has recalled that doctors gave him an emergency tracheotomy at the trackside because he could not breathe.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+    "offset": 4605,
+    "length": 449,
+    "sha256": "7048e904654f97a46568a5e70b38d8e4f10eac760e9c3937ffacde659f6bcb18"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Häkkinen's own words quoted in the article",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+      "offset": 4605,
+      "length": 449,
+      "sha256": "7048e904654f97a46568a5e70b38d8e4f10eac760e9c3937ffacde659f6bcb18"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

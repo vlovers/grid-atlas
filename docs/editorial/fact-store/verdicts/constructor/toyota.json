@@ -109,7 +109,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-14",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/toyota-motorsport.html",
+      "offset": 1481,
+      "length": 167,
+      "sha256": "33bdd24c1d505e720e419c9a9a6e3e6e587c617c5cc36e88914361c47bb08fe2"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/toyota-motorsport.html",
+      "offset": 1764,
+      "length": 60,
+      "sha256": "0c53078500ab6e8eb3c3cc4041eff3fea73129704ccf2391420d60745aad2be9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-1996/28/rota-blades/",
+      "offset": 7259,
+      "length": 478,
+      "sha256": "d538f6c2c1a630c74f0eb4ce98e7d406535d0c8116d85a02a63c1da0549d0e85"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "c150d24898d4809d": {
    "en": "Toyota returned to the World Rally Championship in 1996 but faced much stronger opposition and could not restore its earlier dominance.",

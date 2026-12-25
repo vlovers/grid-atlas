@@ -72,29 +72,49 @@
    "checker": "cons-checker-7",
    "checked_on": "2026-12-24"
   },
-  "f55419978e9ec1bd": {
-   "en": "On 29 August 1977, during testing at Brands Hatch, the BM1 suffered a mechanical failure and left the track.",
+  "d5f37cce6104844c": {
+   "en": "On 29 August 1977 at Brands Hatch the BM1 left the track.",
    "verdict": "supported",
    "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/mcguire.aspx",
-     "offset": 1643,
-     "length": 166,
-     "sha256": "1f3d6b46fa4ab48efe4b0b0a33df48ebbb8c2d4c75f382882946c59e67fa46d7"
-    },
     {
      "url": "https://www.statsf1.com/en/mcguire.aspx",
      "offset": 1810,
      "length": 120,
      "sha256": "830882576ee2c98cf2e6c4ed9dccf164e36d0da790765734246d2190de6a78a9"
+    },
+    {
+     "url": "https://www.oldracingcars.com/driver/Brian_McGuire",
+     "offset": 93,
+     "length": 401,
+     "sha256": "63108ff02b687d53f41f714725bab9a5cdbe6f31d4aa58e9cc5eb812caa71f7f"
     }
    ],
-   "note": "human_review",
-   "checker": "cons-checker-7",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/mcguire.aspx",
+      "offset": 1810,
+      "length": 120,
+      "sha256": "830882576ee2c98cf2e6c4ed9dccf164e36d0da790765734246d2190de6a78a9"
+     },
+     {
+      "url": "https://www.oldracingcars.com/driver/Brian_McGuire",
+      "offset": 93,
+      "length": 401,
+      "sha256": "63108ff02b687d53f41f714725bab9a5cdbe6f31d4aa58e9cc5eb812caa71f7f"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
-  "1e3f9ef0d2be73d3": {
-   "en": "McGuire and a marshal were killed, and the accident ended the project and the team.",
+  "39202ead41e53855": {
+   "en": "McGuire was killed, and the accident ended the project and the team.",
    "verdict": "supported",
    "evidence": [
     {
@@ -108,11 +128,55 @@
      "offset": 1931,
      "length": 78,
      "sha256": "e27dc4089959b9a2fe053b1eb8ebd4c6cf72beb840d7eefcc879ed18ff91600a"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/mcguire.html",
+     "offset": 465,
+     "length": 342,
+     "sha256": "d01fe51db59d4d203b3b5d77e5b76d8fe360d669e49750021249890e2d0e7f99"
+    },
+    {
+     "url": "https://www.oldracingcars.com/driver/Brian_McGuire",
+     "offset": 38,
+     "length": 262,
+     "sha256": "5d864f57a5e2aab03717fd420c37cb59565832338887f607f25cfe189e499c4e"
     }
    ],
-   "note": "human_review",
-   "checker": "cons-checker-7",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/mcguire.aspx",
+      "offset": 1810,
+      "length": 120,
+      "sha256": "830882576ee2c98cf2e6c4ed9dccf164e36d0da790765734246d2190de6a78a9"
+     },
+     {
+      "url": "https://www.statsf1.com/en/mcguire.aspx",
+      "offset": 1931,
+      "length": 78,
+      "sha256": "e27dc4089959b9a2fe053b1eb8ebd4c6cf72beb840d7eefcc879ed18ff91600a"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/mcguire.html",
+      "offset": 465,
+      "length": 342,
+      "sha256": "d01fe51db59d4d203b3b5d77e5b76d8fe360d669e49750021249890e2d0e7f99"
+     },
+     {
+      "url": "https://www.oldracingcars.com/driver/Brian_McGuire",
+      "offset": 38,
+      "length": 262,
+      "sha256": "5d864f57a5e2aab03717fd420c37cb59565832338887f607f25cfe189e499c4e"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

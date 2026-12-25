@@ -74,19 +74,6 @@
    "checker": "sonnet-checker-c3",
    "checked_on": "2026-12-24"
   },
-  "194d51e14aa0b443": {
-   "en": "Motor Sport reported that the steep banking at the end of the long start-finish straight had not been used for racing since a fatal multi-car pile-up in a 1974 sports-car race.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4/",
-    "offset": 0,
-    "length": 431,
-    "sha256": "92c62e44c99309ffb2fb55468aba0beb2b62ff7734cd6a3f034c1a2feb8eb71c"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c3",
-   "checked_on": "2026-12-24"
-  },
   "c5577e828897838d": {
    "en": "The race ran for 73 laps in heavy rain, with Mario Andretti on pole in a Lotus.",
    "verdict": "supported",
@@ -170,6 +157,34 @@
    },
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
+  },
+  "1fc8fc8e8d56ce8a": {
+   "en": "Motor Sport reported that the steep banking at the end of the long start-finish straight had not been used for racing since a fatal multi-car pile-up in a 1974 sports-car race.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4/",
+    "offset": 0,
+    "length": 431,
+    "sha256": "92c62e44c99309ffb2fb55468aba0beb2b62ff7734cd6a3f034c1a2feb8eb71c"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in 1976",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4/",
+      "offset": 0,
+      "length": 431,
+      "sha256": "92c62e44c99309ffb2fb55468aba0beb2b62ff7734cd6a3f034c1a2feb8eb71c"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

@@ -62,19 +62,6 @@
    "checker": "checker-b",
    "checked_on": "2026-12-24"
   },
-  "3e263e5f9da400d6": {
-   "en": "On 12 July 1936 São Paulo staged its first international motor race in the city itself, and the French driver Hellé-Nice crashed into spectators, causing several deaths and more than 30 injuries.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/historia",
-    "offset": 2250,
-    "length": 50,
-    "sha256": "38eb17bd371da415e19fb4f9cf3a9db85565baf3fc927d5a662ed155666a25bf"
-   },
-   "note": "human_review",
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
   "16233c918d8b2ee9": {
    "en": "The city now had a pressing reason to want a purpose-built circuit, and Sanson's plan gave it one.",
    "verdict": "supported",
@@ -1194,6 +1181,40 @@
      }
     ],
     "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "b80c7b73960a1203": {
+   "en": "On 12 July 1936 São Paulo staged its first international motor race in the city itself, and the French driver Hellé-Nice crashed into spectators, injuring more than 30; accounts of the death toll differ between five and six.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/historia",
+    "offset": 2250,
+    "length": 50,
+    "sha256": "38eb17bd371da415e19fb4f9cf3a9db85565baf3fc927d5a662ed155666a25bf"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the city of São Paulo, owner of Interlagos, on the circuit's own history",
+    "evidence": [
+     {
+      "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/historia",
+      "offset": 2250,
+      "length": 50,
+      "sha256": "38eb17bd371da415e19fb4f9cf3a9db85565baf3fc927d5a662ed155666a25bf"
+     },
+     {
+      "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/linhadotempo",
+      "offset": 521,
+      "length": 300,
+      "sha256": "10011116ebc5fac45dfaa00154d6e958bc7a64905c03b63d63f6095e781f883c"
+     }
+    ],
+    "checker": "sens-checker-9",
     "checked_on": "2026-12-25"
    }
   }

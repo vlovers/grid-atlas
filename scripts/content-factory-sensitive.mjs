@@ -3,6 +3,8 @@
  * reliable ones, read by a checker who did not write the text. The result is AI_VERIFIED, never a human approval.
  *
  *   sensitive pack <circuits|constructors> [--keys=file]   numbered statements with passages from every stored source
+ *     the file is a list of keys, or {key: [[url, phrase], ...]} to name passages by hand
+ *   sensitive sample <circuits|constructors> <n> <seed> random shown sentences for the audit, repeatable by the seed
  *   sensitive accept <file> <checker>                      answers → verdicts, corrections and section sources
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -10,6 +12,9 @@ import { normalizeWhitespace } from '../packages/editorial-evidence/src/index.ts
 import { sha256 } from '../packages/editorial-policy/src/index.ts';
 
 export const AI_VERIFIED = 'AI_VERIFIED', PACK = '.grid-atlas/sensitive-pack.json';
+/** Words that make a sentence sensitive even when no checker marked it. */
+export const SENSITIVE = /\b(kill(ed|ing|s)?|died|dies|deaths?|deadly|fatal\w*|injur\w+|lost (his|her|their) li(fe|ves)|casualt\w+|coma|paraly\w+|lawsuit|sued|court|judge|convict\w+|arrest\w*|bribe\w*|corrupt\w*|fraud|prosecut\w+|bankrupt\w*|illegal\w*|kidnap\w*|massacre|disaster|dead(?! heat)|burns|severed|manslaughter|homicide|murder\w*|suicide|theft|stole\w*|spying|spied|espionage|liquidat\w+|receivership|administration order|collaborat\w+ with the (Nazi|German)\w*|doping|cheat\w*|assaulted)\b/i;
+export const needsSecondCheck = (en, verdict) => Boolean(verdict?.sensitive) || /human_review/.test(verdict?.note ?? '') || SENSITIVE.test(en);
 const SPLIT = /(?<=[.!?»”"])\s+(?=[A-ZÀ-ÝА-ЯҐЄІЇ«“"0-9])/;
 /** Sites of one publisher are one source, however many pages they have. */
 const FAMILY = { 'motorsport.com': 'motorsport-network', 'autosport.com': 'motorsport-network', 'the-race.com': 'the-race', 'formula1.com': 'formula1', 'fia.com': 'fia' };
@@ -25,7 +30,8 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, construc
       for (const s of parts) { const from = text.indexOf(s, offset); offset = from + s.length; if (s.length < 25 || s.length > 1200) continue; const set = new Set(tokens(s)); pool.rows.push({ url, from, s, set, text }); set.forEach(t => df.set(t, (df.get(t) ?? 0) + 1)); } }
     return pool; };
 
-  function passages(item) {
+  /** `hints` name passages by address and a phrase, for pages that the search does not rank high enough. */
+  function passages(item, hints = []) {
     const { rows, df } = load(), names = tokens(item.en), near = tokens(item.before ?? ''), idf = t => Math.log(rows.length / (df.get(t) ?? rows.length)), kinds = Object.values(EVENT).filter(r => r.test(item.en)), out = [], per = new Map();
     const scored = rows.map((r, i) => { let s = 0; const around = [rows[i - 1], rows[i + 1]].filter(x => x?.url === r.url);
       for (const t of names) if (r.set.has(t)) s += idf(t); else if (around.some(x => x.set.has(t))) s += idf(t) / 2;
@@ -34,21 +40,27 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, construc
       return { r, s, ok: event && [...names, ...near].some(t => !/^\d+$/.test(t) && idf(t) > 4.5 && (r.set.has(t) || around.some(x => x.set.has(t)))) }; }).filter(x => x.ok && x.s > 10).sort((a, b) => b.s - a.s);
     const push = (url, from, end, text) => { if (out.some(p => p.url === url && from < p.offset + p.length && end > p.offset)) return; out.push({ url, offset: from, length: end - from, quote: text.slice(from, end) }); per.set(publisher(url), (per.get(publisher(url)) ?? 0) + 1); };
     for (const e of item.evidence) { const text = normalizeWhitespace(snapshot(e.url) ?? ''); if (text) push(e.url, e.offset, e.offset + e.length, text); }
+    for (const [url, phrase] of hints) { const text = normalizeWhitespace(snapshot(url) ?? ''), at0 = text.indexOf(phrase); if (at0 < 0) throw new Error(`${item.key}: "${phrase}" is not on ${url}`); push(url, Math.max(0, at0 - 160), Math.min(text.length, at0 + phrase.length + 300), text); }
     const best = scored[0]?.s ?? 0;
     for (const { r, s } of scored) { if (out.length >= 6 || s < best * 0.5) break; if ((per.get(publisher(r.url)) ?? 0) >= 2) continue; push(r.url, Math.max(0, r.from - 110), Math.min(r.text.length, r.from + Math.min(r.s.length, 340) + 120), r.text); }
     return out;
   }
 
-  function pack(cat, keys) {
-    const todo = items(cat).filter(i => i.verdict?.sensitive?.status !== AI_VERIFIED && (!keys || keys.has(i.key))), saved = existsSync(at(PACK)) ? json(PACK) : {}, out = [];
-    for (const i of todo) { const found = passages(i); saved[i.key] = { cat, owner: i.owner, en: i.en, uk: i.uk, passages: found.map(({ quote, ...p }) => p) };
+  function pack(cat, keys, hints) {
+    return print(cat, items(cat, Boolean(keys)).filter(i => i.verdict?.sensitive?.status !== AI_VERIFIED && (!keys || keys.has(i.key))), hints);
+  }
+  const sample = (cat, n, seed) => print(cat, items(cat, true).map(i => [sha256(`${seed}:${i.key}`), i]).sort(([a], [b]) => a < b ? -1 : 1).slice(0, n).map(([, i]) => i));
+
+  function print(cat, todo, hints = {}) {
+    const saved = existsSync(at(PACK)) ? json(PACK) : {}, out = [];
+    for (const i of todo) { const found = passages(i, hints[i.key]); saved[i.key] = { cat, owner: i.owner, en: i.en, uk: i.uk, passages: found.map(({ url, offset, length }) => ({ url, offset, length })) };
       out.push(`\n[${i.key}] ${i.name}${i.before ? `\nBEFORE ${i.before}` : ''}\nEN ${i.en}\nUK ${i.uk}${i.f1db ? '\nF1DB: the pinned archive also supports the result data here' : ''}`, ...found.map((p, n) => `(${n + 1}) ${publisher(p.url)}${/19\d\d|20[0-2]\d/.test(p.url) ? ` ${p.url.replace(/^https?:\/\/(www\.)?/, '').slice(0, 90)}` : ''}: ${p.quote}`)); }
     save(PACK, saved); return out.join('\n');
   }
 
   function accept(file, checker, on) {
     if (!checker) throw new Error('checker is required');
-    const packed = json(PACK), current = new Map(['circuits', 'constructors'].flatMap(items).map(i => [i.key, i])), jobs = [], waiting = [];
+    const packed = json(PACK), current = new Map(['circuits', 'constructors'].flatMap(c => items(c, true)).map(i => [i.key, i])), jobs = [], waiting = [];
     for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue;
       const [, key, op, rest] = l.match(/^([0-9a-f]{16}) (ok|fix|cut|need|owner)\b\s*(.*)$/) ?? []; if (!key) throw new Error(`cannot read: ${l.slice(0, 90)}`);
       const p = packed[key], item = current.get(key); if (!p || !item) throw new Error(`${key}: not in the pack or changed since`);
@@ -67,11 +79,11 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, construc
       const moved = cat === 'constructors' ? constructors().rewrite(id, mine.filter(j => j.text !== undefined).map(j => ({ key: j.key, to: j.text }))) : applyCircuitFix(id, mine.filter(j => j.text !== undefined).map(j => ({ item: j.item, to: j.text })));
       for (const j of mine) { const next = j.text ? moved.get(j.key) : j.key, old = v.verdicts[j.key] ?? {}; tally[j.text === null ? 'cut' : j.text ? 'fixed' : j.record.basis] = (tally[j.text === null ? 'cut' : j.text ? 'fixed' : j.record.basis] ?? 0) + 1;
         if (j.text !== undefined) delete v.verdicts[j.key]; if (j.text === null) continue;
-        v.verdicts[next] = j.text ? { en: j.text.en, verdict: 'supported', evidence: cat === 'constructors' ? j.record.evidence : j.record.evidence[0], note: 'corrected in the sensitive check', checker, checked_on: on, sensitive: j.record } : { ...old, sensitive: j.record }; }
+        v.verdicts[next] = j.text ? { en: j.text.en, verdict: 'supported', evidence: cat === 'constructors' ? j.record.evidence : j.record.evidence[0], note: 'corrected in the sensitive check', checker, checked_on: on, sensitive: j.record } : old.verdict ? { ...old, sensitive: j.record } : { en: j.item.en, verdict: 'supported', evidence: cat === 'constructors' ? j.record.evidence : j.record.evidence[0], checker, checked_on: on, sensitive: j.record }; }
       save(path, v); if (cat === 'constructors') constructors().resource(id, on);
     }
     if (waiting.length) writeFileSync(at(`.grid-atlas/sensitive-open-${checker}.json`), JSON.stringify(waiting, null, 1));
     console.log(JSON.stringify({ ...tally, need: waiting.filter(w => w.op === 'need').length, owner: waiting.filter(w => w.op === 'owner').length }));
   }
-  return { pack, accept };
+  return { pack, sample, accept };
 }

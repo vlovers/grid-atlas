@@ -1145,33 +1145,6 @@
    "checker": "cons-checker-s2b",
    "checked_on": "2026-12-24"
   },
-  "83f7a778648d00f6": {
-   "en": "BRM engines were tried in 1968, when Ludovico Scarfiotti was killed in a hill climb in another make and Brian Redman crashed heavily at Spa after a suspension failure.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/cooper-car-company.html",
-     "offset": 4050,
-     "length": 137,
-     "sha256": "7729e1a2ccf3edd7a7c3270c48bd20c59ded959a8666af1fa3f0a23144cccd6a"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/cooper-car-company.html",
-     "offset": 4188,
-     "length": 175,
-     "sha256": "bb7adf432d192415d20d4f4fabe62de7d2cb48e517d665856d4d3b00dff59076"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/cooper-car-company.html",
-     "offset": 4364,
-     "length": 82,
-     "sha256": "fdceb8e465927c073b54b593c56045120eae21f05b67f8aa422f3d98d27e9c58"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s2b",
-   "checked_on": "2026-12-24"
-  },
   "295a5bf0555af8d7": {
    "en": "The works team closed at the end of that season, and a private T86 driven by Vic Elford in Monaco in 1969 was the last Cooper to start a championship race.",
    "verdict": "supported",
@@ -1693,7 +1666,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-n3",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/cooper.aspx",
+      "offset": 25714,
+      "length": 158,
+      "sha256": "ceb170fc9566975fc35d89f75fd88749b11c97ce64705a33d98c95980a748ef2"
+     },
+     {
+      "url": "https://www.statsf1.com/en/cooper.aspx",
+      "offset": 25873,
+      "length": 82,
+      "sha256": "1c3c4ef1221861ff75c0efda567f163a5e94bfcb1875d63c2eab6a259e0603d7"
+     },
+     {
+      "url": "https://www.crash.net/f1/feature/37673/1/john-newton-cooper",
+      "offset": 10326,
+      "length": 383,
+      "sha256": "38b69d3391f1a99e3257db4abba75d546ff98facf7c947a897c2bbe7b78a500e"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "862e46922933c19f": {
    "en": "Michael carried on the family business and developed John Cooper Works versions of the new car, and in 2008 BMW acquired the rights to the name and made it part of the Mini range.",
@@ -1750,6 +1749,59 @@
    "note": "corrected by the checker; spelling of a name unified after the check",
    "checker": "cons-checker-s2b",
    "checked_on": "2026-12-24"
+  },
+  "4f6051f4f1e7f07f": {
+   "en": "BRM engines were tried in 1968, the year Ludovico Scarfiotti was killed in a hill climb while driving another make.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/cooper-car-company.html",
+     "offset": 4050,
+     "length": 137,
+     "sha256": "7729e1a2ccf3edd7a7c3270c48bd20c59ded959a8666af1fa3f0a23144cccd6a"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/cooper-car-company.html",
+     "offset": 4188,
+     "length": 175,
+     "sha256": "bb7adf432d192415d20d4f4fabe62de7d2cb48e517d665856d4d3b00dff59076"
+    },
+    {
+     "url": "https://pirelli.com/global/en-ww/race/racingspot/other-competitions/on-this-week-23-ludovico-scarfiotti-132586",
+     "offset": 0,
+     "length": 460,
+     "sha256": "cfbc1b4b33476f670150a56b8d17ce106e49e2c491602613ba1361c4b24d7064"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/cooper-car-company.html",
+      "offset": 4050,
+      "length": 137,
+      "sha256": "7729e1a2ccf3edd7a7c3270c48bd20c59ded959a8666af1fa3f0a23144cccd6a"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/cooper-car-company.html",
+      "offset": 4188,
+      "length": 175,
+      "sha256": "bb7adf432d192415d20d4f4fabe62de7d2cb48e517d665856d4d3b00dff59076"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/other-competitions/on-this-week-23-ludovico-scarfiotti-132586",
+      "offset": 0,
+      "length": 460,
+      "sha256": "cfbc1b4b33476f670150a56b8d17ce106e49e2c491602613ba1361c4b24d7064"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

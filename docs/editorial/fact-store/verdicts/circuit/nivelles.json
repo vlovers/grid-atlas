@@ -81,19 +81,6 @@
    "checker": "sonnet-checker-c5",
    "checked_on": "2026-12-24"
   },
-  "c73c66fc27f626b2": {
-   "en": "Jackie Stewart missed the race with a stomach ulcer.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/races/belgian-gp-1972.html",
-    "offset": 130,
-    "length": 457,
-    "sha256": "67f343baa9d1d2d289147edd71d14811f2729d7fae7ea7b42880e4fc7391ec0c"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "d472a142616e42e9": {
    "en": "Motor Sport Magazine records that in 1980 the circuit's kart track staged the Karting World Championship, where a young Ayrton Senna finished runner-up, and that a spectator there, Michael Schumacher, is said to have first seen him race.",
    "verdict": "supported",
@@ -232,6 +219,39 @@
    },
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
+  },
+  "a935ee73c119dcfa": {
+   "en": "Jackie Stewart missed the race with an ulcer.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/belgian-gp-1972.html",
+    "offset": 130,
+    "length": 457,
+    "sha256": "67f343baa9d1d2d289147edd71d14811f2729d7fae7ea7b42880e4fc7391ec0c"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1972.html",
+      "offset": 130,
+      "length": 457,
+      "sha256": "67f343baa9d1d2d289147edd71d14811f2729d7fae7ea7b42880e4fc7391ec0c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1997/12/legends-15/",
+      "offset": 3269,
+      "length": 402,
+      "sha256": "a8370364fad080e5c4af46e83efe22033359cc2995f859d7b1f6dc93afef2743"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

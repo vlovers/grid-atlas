@@ -165,27 +165,6 @@
    "checker": "cons-checker-1",
    "checked_on": "2026-12-24"
   },
-  "98d1d363f1b00eb0": {
-   "en": "On the eighth lap a suspension or steering component broke and the car hit the barriers, badly damaging the chassis, while Pescarolo escaped with minor injuries.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/politoys.aspx",
-     "offset": 3448,
-     "length": 131,
-     "sha256": "26bbd609633f840c1a2445fdde29fed37548ede2bd0a63f32a936826742c8eb2"
-    },
-    {
-     "url": "https://www.statsf1.com/en/politoys.aspx",
-     "offset": 3580,
-     "length": 89,
-     "sha256": "c1e5cdabd0a04a14d1b336715894a187273cf1757da9550c5831099842684fb5"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-1",
-   "checked_on": "2026-12-24"
-  },
   "f5ef3c150df00947": {
    "en": "The rebuilt car did not return to the world championship that season, but Chris Amon drove it in the non-championship Victory Race in October and retired with engine trouble.",
    "verdict": "supported",
@@ -251,6 +230,59 @@
    ],
    "checker": "cons-checker-1",
    "checked_on": "2026-12-24"
+  },
+  "23e20e2b948988d2": {
+   "en": "On the eighth lap a suspension or steering component broke and the car hit the barriers, badly damaging the chassis.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/politoys.aspx",
+     "offset": 3448,
+     "length": 131,
+     "sha256": "26bbd609633f840c1a2445fdde29fed37548ede2bd0a63f32a936826742c8eb2"
+    },
+    {
+     "url": "https://www.statsf1.com/en/politoys.aspx",
+     "offset": 3580,
+     "length": 89,
+     "sha256": "c1e5cdabd0a04a14d1b336715894a187273cf1757da9550c5831099842684fb5"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-2000/74/no-special-fx/",
+     "offset": 0,
+     "length": 376,
+     "sha256": "821ecf81e69f1a6c636f61df90dcb27b80785a5d2e6519e1b751d28fa96ff004"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/politoys.aspx",
+      "offset": 3448,
+      "length": 131,
+      "sha256": "26bbd609633f840c1a2445fdde29fed37548ede2bd0a63f32a936826742c8eb2"
+     },
+     {
+      "url": "https://www.statsf1.com/en/politoys.aspx",
+      "offset": 3580,
+      "length": 89,
+      "sha256": "c1e5cdabd0a04a14d1b336715894a187273cf1757da9550c5831099842684fb5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-2000/74/no-special-fx/",
+      "offset": 0,
+      "length": 376,
+      "sha256": "821ecf81e69f1a6c636f61df90dcb27b80785a5d2e6519e1b751d28fa96ff004"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

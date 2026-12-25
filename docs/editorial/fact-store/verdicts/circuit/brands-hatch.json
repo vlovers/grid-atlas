@@ -453,19 +453,6 @@
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
-  "9d95d935e771dd50": {
-   "en": "Several fatal accidents in the mid-1960s to 1971, including Jo Siffert's in October 1971, led to safety modifications around the track.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://heritage.kent.gov.uk/Monument/MKE78692",
-    "offset": 3179,
-    "length": 62,
-    "sha256": "3d42d0152f6ad01ffc2787fa18923353b5d5ddfbe3dbf4cd882bdcb79d2f1691"
-   },
-   "note": "human_review: death or injury.",
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "5767443f0b7f7413": {
    "en": "The lap measured 4.265 km and had 9 turns.",
    "verdict": "supported",
@@ -575,6 +562,39 @@
    },
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
+  },
+  "b77986bf24a2c4d6": {
+   "en": "Several fatal accidents in the mid-1960s to 1971, including Jo Siffert's in October 1971, led to safety modifications around the track.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://heritage.kent.gov.uk/Monument/MKE78692",
+    "offset": 3179,
+    "length": 62,
+    "sha256": "3d42d0152f6ad01ffc2787fa18923353b5d5ddfbe3dbf4cd882bdcb79d2f1691"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://heritage.kent.gov.uk/Monument/MKE78692",
+      "offset": 3179,
+      "length": 62,
+      "sha256": "3d42d0152f6ad01ffc2787fa18923353b5d5ddfbe3dbf4cd882bdcb79d2f1691"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/brm-british-racing-motors.html",
+      "offset": 7820,
+      "length": 329,
+      "sha256": "ee0aa488228c93887612f707f410cdab64e9af1660334b9f1051b24f03130680"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

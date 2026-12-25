@@ -157,21 +157,6 @@
    "checker": "cons-checker-10",
    "checked_on": "2026-12-24"
   },
-  "2708b83a6ede0436": {
-   "en": "After visits from bailiffs and unpaid telephone bills, he was at times reduced to doing business from a phone box.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
-     "offset": 4439,
-     "length": 203,
-     "sha256": "3f9d489fe39a64d5cd9f0408887aac41ac33718ed64b25c3ec1c39f116d4f4e7"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
-  },
   "259f5434dedd80ec": {
    "en": "The constructor name Frank Williams Racing Cars covers the 1975 season, when the team ran the FW and FW04 with Ford engines.",
    "verdict": "supported",
@@ -271,6 +256,46 @@
    "f1db": "pinned archive row",
    "checker": "cons-checker-10",
    "checked_on": "2026-12-24"
+  },
+  "1d05af17715a5a32": {
+   "en": "With telephone bills unpaid, Williams for a time had to do business from a phone box in Reading.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2022/102/frank-williams-fighting-spirit",
+     "offset": 6546,
+     "length": 488,
+     "sha256": "e26409c5735682888225f41ec4f8ec73f95f073cff2467226c23c11acebcc678"
+    },
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 4329,
+     "length": 507,
+     "sha256": "1639a36572a46fcaaadd623971539d01cb5899e8119131288fe65708796446df"
+    }
+   ],
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2022/102/frank-williams-fighting-spirit",
+      "offset": 6546,
+      "length": 488,
+      "sha256": "e26409c5735682888225f41ec4f8ec73f95f073cff2467226c23c11acebcc678"
+     },
+     {
+      "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+      "offset": 4329,
+      "length": 507,
+      "sha256": "1639a36572a46fcaaadd623971539d01cb5899e8119131288fe65708796446df"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

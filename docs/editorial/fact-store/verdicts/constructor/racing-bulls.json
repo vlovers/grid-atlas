@@ -232,7 +232,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/racing-bulls.aspx",
+      "offset": 4392,
+      "length": 94,
+      "sha256": "a6c96a047ae847f58f10244aaaf7c44c93da03de8742ff69f29aa9bf8a658abe"
+     },
+     {
+      "url": "https://www.statsf1.com/en/racing-bulls.aspx",
+      "offset": 4487,
+      "length": 168,
+      "sha256": "f9f68ef0e55b9f60ccb881f06044363c07a22f9e59d39a5897f4bd67b71bb1e2"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-isack-hadjar-to-miss-dutch-grand-prix-as-lawson-steps-up-and-yuki-tsunoda-returns.3D3k7oc9dUwwEBZC7upjR1",
+      "offset": 0,
+      "length": 439,
+      "sha256": "3f51243d4083cf131bdc4fb0105498e582ac0a672db5c70df97a68e4df86b545"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-isack-hadjar-to-miss-dutch-grand-prix-as-lawson-steps-up-and-yuki-tsunoda-returns.3D3k7oc9dUwwEBZC7upjR1",
+      "offset": 1245,
+      "length": 475,
+      "sha256": "9dfa8f55d8d9f4a5d2c2695de0ba96afaa2dff51ad43a8ac4006bf12da917e44"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "50c359748c854a2d": {
    "en": "Racing Bulls finished the 2026 championship fifth, one place higher than in 2025.",

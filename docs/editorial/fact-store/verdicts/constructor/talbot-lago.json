@@ -424,20 +424,6 @@
    "checker": "cons-checker-14",
    "checked_on": "2026-12-24"
   },
-  "a5e25fb68e390426": {
-   "en": "The company filed for bankruptcy in 1951, and although Lago kept it operating, it remained in severe financial difficulty.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/talbot-lago.aspx",
-     "offset": 5386,
-     "length": 168,
-     "sha256": "c3c7e93e47117e4f3da37a868ba950ba5550fc6f690f0d2a5589444ea5d2d5f1"
-    }
-   ],
-   "checker": "cons-checker-14",
-   "checked_on": "2026-12-24"
-  },
   "ff1cbca800e1d464": {
    "en": "Road-car production fell sharply, and the T14 LS coupé, shown in 1955, sold poorly.",
    "verdict": "supported",
@@ -524,6 +510,47 @@
    ],
    "checker": "cons-checker-14",
    "checked_on": "2026-12-24"
+  },
+  "10de3b1681480cec": {
+   "en": "Although Lago kept the company operating into the 1950s, it remained in severe financial difficulty.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/talbot-lago.aspx",
+     "offset": 5386,
+     "length": 168,
+     "sha256": "c3c7e93e47117e4f3da37a868ba950ba5550fc6f690f0d2a5589444ea5d2d5f1"
+    },
+    {
+     "url": "https://www.pebblebeachconcours.net/?p=6989",
+     "offset": 4366,
+     "length": 484,
+     "sha256": "08bdc8737e1903b815cfe7100457bd4d118c4122caf2cf83e92cb42d363ea4db"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/talbot-lago.aspx",
+      "offset": 5386,
+      "length": 168,
+      "sha256": "c3c7e93e47117e4f3da37a868ba950ba5550fc6f690f0d2a5589444ea5d2d5f1"
+     },
+     {
+      "url": "https://www.pebblebeachconcours.net/?p=6989",
+      "offset": 4366,
+      "length": 484,
+      "sha256": "08bdc8737e1903b815cfe7100457bd4d118c4122caf2cf83e92cb42d363ea4db"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

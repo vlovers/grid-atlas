@@ -418,7 +418,22 @@
    },
    "note": "human_review",
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in June 1994",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+      "offset": 3832,
+      "length": 54,
+      "sha256": "6194a4f9920280e0f915657fde65c602f1cec7ed6dd40590f640efee0253f816"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "952dcfff1d957edd": {
    "en": "The race was restarted and run to the end, and its winner, Michael Schumacher, said there was no satisfaction in it for him.",
@@ -647,7 +662,27 @@
    },
    "note": "human_review",
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF",
+      "offset": 9559,
+      "length": 58,
+      "sha256": "0beb5909bb70e085405b70d067c36618f6d0b87dda88f702d7424669093f9e6a"
+     },
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/f1-imola-gp-history-of-the-italian-street-circuit-53001/",
+      "offset": 4385,
+      "length": 339,
+      "sha256": "9e9496d27f5b143a6451c70ee578c1865c0efdd88e0550e00b03152dafb6507e"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "7d2c7ab733b76e0f": {
    "en": "The lap became 4.959 km, down from 5.04 km.",
@@ -678,19 +713,6 @@
     "sha256": "7632b76f8fdf628b2ddc52ae29d3f0c28d7e775d821494a46a285f7b1fe0e391"
    },
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
-  "c940f273b111380a": {
-   "en": "A crash into a catch-fence that weekend left Rubens Barrichello unconscious.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF",
-    "offset": 251,
-    "length": 362,
-    "sha256": "b147d2c1137e957d89d862e2d73d02e75a63cbadc5bdee4522bf7341cab7dcea"
-   },
-   "note": "human_review",
-   "checker": "checker-j",
    "checked_on": "2026-12-24"
   },
   "79699c3377771b03": {
@@ -826,6 +848,39 @@
      }
     ],
     "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "9b143b64faf99c06": {
+   "en": "A crash that weekend left Rubens Barrichello unconscious.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF",
+    "offset": 251,
+    "length": 362,
+    "sha256": "b147d2c1137e957d89d862e2d73d02e75a63cbadc5bdee4522bf7341cab7dcea"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF",
+      "offset": 251,
+      "length": 362,
+      "sha256": "b147d2c1137e957d89d862e2d73d02e75a63cbadc5bdee4522bf7341cab7dcea"
+     },
+     {
+      "url": "https://jalopnik.com/this-violent-crash-set-the-tone-for-f1-s-darkest-weeken-1851442666",
+      "offset": 0,
+      "length": 460,
+      "sha256": "2ba6b4bd4040a7a6f502536cdbefb052445c660d8798e65e13dffaaa26832ace"
+     }
+    ],
+    "checker": "sens-checker-9",
     "checked_on": "2026-12-25"
    }
   }

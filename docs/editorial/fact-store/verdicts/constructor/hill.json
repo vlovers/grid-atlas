@@ -264,7 +264,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/hill.aspx",
+      "offset": 3135,
+      "length": 159,
+      "sha256": "7616a0e153ba71a484f366ee003f7d1643dfe1ee7336cac684f01e09ccc86c86"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/embassy-hill-racing.html",
+      "offset": 1571,
+      "length": 146,
+      "sha256": "e491cdf08ff5ffcf7e557bc6fa06d5ba879562673955532b99eb6138e039d737"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/drivers/graham-hill/",
+      "offset": 11076,
+      "length": 384,
+      "sha256": "550d3e9560910765eb5b113de4d6a3ea00891e2d4d63a0f56e3ec9097596b541"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "648309ac5135c965": {
    "en": "Hill, Brise, Smallman and three other members of the party were killed.",

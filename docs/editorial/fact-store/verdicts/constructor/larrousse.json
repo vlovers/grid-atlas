@@ -248,21 +248,6 @@
    "checker": "cons-checker-9",
    "checked_on": "2026-12-24"
   },
-  "0b71f4d68e574805": {
-   "en": "Larrousse was in bankruptcy proceedings at the end of 1994.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/larrousse.aspx",
-     "offset": 6418,
-     "length": 42,
-     "sha256": "0cad48e6cdb49cd28abc110a29fbd1b2a174ad47b7f1ee44f3084d69bf3dadd1"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
-  },
   "9a5b487e85802ce3": {
    "en": "A planned merger with the Formula 3000 team DAMS and a later approach with investors behind a Junior Team both fell through.",
    "verdict": "supported",
@@ -315,6 +300,47 @@
    "f1db": "pinned archive row",
    "checker": "cons-checker-9",
    "checked_on": "2026-12-24"
+  },
+  "2a19422ba5c9aa3a": {
+   "en": "At the end of 1994 Larrousse was in bankruptcy proceedings.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/larrousse.aspx",
+     "offset": 6418,
+     "length": 42,
+     "sha256": "0cad48e6cdb49cd28abc110a29fbd1b2a174ad47b7f1ee44f3084d69bf3dadd1"
+    },
+    {
+     "url": "https://www.grandprix.com/ns/ns00102.html",
+     "offset": 1789,
+     "length": 374,
+     "sha256": "4ea548cc4225ae89286e4897df818f7b21e748e74191a09dccbdfd590b2a9386"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/larrousse.aspx",
+      "offset": 6418,
+      "length": 42,
+      "sha256": "0cad48e6cdb49cd28abc110a29fbd1b2a174ad47b7f1ee44f3084d69bf3dadd1"
+     },
+     {
+      "url": "https://www.grandprix.com/ns/ns00102.html",
+      "offset": 1789,
+      "length": 374,
+      "sha256": "4ea548cc4225ae89286e4897df818f7b21e748e74191a09dccbdfd590b2a9386"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

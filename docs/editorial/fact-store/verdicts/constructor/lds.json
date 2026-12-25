@@ -138,8 +138,8 @@
    "checker": "cons-checker-9",
    "checked_on": "2026-12-24"
   },
-  "cd227bed1966df62": {
-   "en": "Serrurier later restored and prepared historic racing cars at his workshop near Johannesburg until his death in 2006.",
+  "d0ef206688617459": {
+   "en": "Serrurier later restored and prepared historic racing cars at his workshop near Johannesburg.",
    "verdict": "supported",
    "evidence": [
     {
@@ -155,9 +155,70 @@
      "sha256": "d3fc9e1063b0a410c618b9e9b09556a397dcb7cade568e36d1f1693d96b91cd8"
     }
    ],
-   "note": "human_review",
-   "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the death is dropped, only workshop activity remains",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lds.aspx",
+      "offset": 3101,
+      "length": 217,
+      "sha256": "ceefd92451489b02ac2307a2756d0e35f1a8e81378fc80643f3bdd12a5aac4ad"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lds.aspx",
+      "offset": 3319,
+      "length": 184,
+      "sha256": "d3fc9e1063b0a410c618b9e9b09556a397dcb7cade568e36d1f1693d96b91cd8"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "cbf905c31c17b835": {
+   "en": "Serrurier later restored and prepared historic racing cars at his workshop near Johannesburg; he died in 2006.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/lds.aspx",
+     "offset": 3171,
+     "length": 502,
+     "sha256": "fc615a0842a393ce4f1e6834dd8995a17e5fe9f5bb1c233e261c2beab0036bd4"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-2006/15/obituary-doug-serrurier",
+     "offset": 0,
+     "length": 391,
+     "sha256": "e60221cb9419c2334329568314770eb7c3abc913c9a55c18a4f576ad2a91fd2f"
+    }
+   ],
+   "checker": "sens-checker-11",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lds.aspx",
+      "offset": 3171,
+      "length": 502,
+      "sha256": "fc615a0842a393ce4f1e6834dd8995a17e5fe9f5bb1c233e261c2beab0036bd4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-2006/15/obituary-doug-serrurier",
+      "offset": 0,
+      "length": 391,
+      "sha256": "e60221cb9419c2334329568314770eb7c3abc913c9a55c18a4f576ad2a91fd2f"
+     }
+    ],
+    "checker": "sens-checker-11",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

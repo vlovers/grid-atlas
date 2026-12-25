@@ -317,7 +317,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/matra-sports-sarl.html",
+      "offset": 3528,
+      "length": 235,
+      "sha256": "d4279e094df9d4edcebd01ced18cf2fa00df9fad24f0df4dc95dcb42cefce6ed"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1967/33/le-mans-test-weekend/",
+      "offset": 5064,
+      "length": 356,
+      "sha256": "8748ec5a2cee7092547336d5729df42774da3d081e705cf5bab3312be5ff5bd9"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "6e9c8b81dd7af1cc": {
    "en": "In January 1967 Lagardère agreed with the head of Elf that the oil company would finance a Matra 3-litre V12, designed by Georges Martin at Vélizy.",

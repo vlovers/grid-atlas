@@ -43,7 +43,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/gpe/con-greif.html",
+      "offset": 271,
+      "length": 109,
+      "sha256": "5acff04f626a34e13d1a56ea0c83eca1cec79e9241d59cf76812a29dc0a653e4"
+     },
+     {
+      "url": "https://historicracing.com/driver.cfm?otd=3274",
+      "offset": 448,
+      "length": 457,
+      "sha256": "2f36435a68fd862f036775c7babb96dab6cfceabd2250a4dc542191e67287176"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "9651775f8693acdc": {
    "en": "His widow Dora entered one of the cars in the 1953 German Grand Prix for Rudolf Krause, who finished 14th.",

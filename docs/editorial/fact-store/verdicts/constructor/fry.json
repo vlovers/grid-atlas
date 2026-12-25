@@ -55,7 +55,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-p",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/fry.aspx",
+      "offset": 1031,
+      "length": 170,
+      "sha256": "590cf85432f6d4b5e287860ebd75b6f16ffdaef230e93eea86bfa771f4705d38"
+     },
+     {
+      "url": "https://www.statsf1.com/en/fry.aspx",
+      "offset": 1202,
+      "length": 104,
+      "sha256": "bf53fccf1d69c0bcda5d3134d562117b12d6939bce2c51e09c532529c4b654b9"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/september-1950/24/obituary",
+      "offset": 0,
+      "length": 329,
+      "sha256": "ce2d15cd0a9d4086a0a30bbac0a406431f9553fbccb97399f9463c3906a78633"
+     },
+     {
+      "url": "https://500race.org/people/joe-fry/",
+      "offset": 1230,
+      "length": 447,
+      "sha256": "3fc28e0ef15e6c144d74752352b1401cf22fcd6edbc71d86bda1073f237d0119"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "bc26b9c687abc1c2": {
    "en": "Returning in 1958, Fry worked with Alec Issigonis, later creator of the Mini, on a Formula 2 single-seater.",

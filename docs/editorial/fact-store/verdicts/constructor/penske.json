@@ -262,7 +262,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/penske.aspx",
+      "offset": 6547,
+      "length": 130,
+      "sha256": "e04b3c00c05b77650a7e82ffad0aa5df290498501107613030819eea559ffbb6"
+     },
+     {
+      "url": "https://www.statsf1.com/en/penske.aspx",
+      "offset": 6678,
+      "length": 67,
+      "sha256": "dbcc1dc9a960ebeded629e7641057fc5d3170fd1b28fd83c28e8781245b6a0a8"
+     },
+     {
+      "url": "https://www.planetf1.com/features/mark-donohue-death-an-end-to-penskes-formula-1-team",
+      "offset": 6165,
+      "length": 292,
+      "sha256": "508beb9655fef850006ec4a4ff8ffb9250a6822df56a615204c22f4180731838"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1975/35/austrian-grand-prix-16",
+      "offset": 9649,
+      "length": 386,
+      "sha256": "d3ce7311fe4f516ce6f6ab8bb3602e2ec5fcc18d331b81ea0fe186190ad35e4c"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "f6e70f6699962822": {
    "en": "The team suspended its Formula 1 activity and returned at the United States Grand Prix with John Watson, who finished ninth in the PC1.",

@@ -736,39 +736,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "d78a6d3b38792538": {
-   "en": "Mike Hawthorn took the 1958 title in the V6 Dino 246, but Luigi Musso and Collins were killed during that season.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
-     "offset": 10800,
-     "length": 113,
-     "sha256": "96b894e945e6bf0192283447e48a6793b84e727744ae18ec1127580458edd83c"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
-     "offset": 10914,
-     "length": 47,
-     "sha256": "37259f18b96d2dd15c616c5f2a796cc39db41233b60808724df61b5f2b8c334e"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
-     "offset": 1109,
-     "length": 136,
-     "sha256": "827b2f7bf21b65675f71737a644a4f0af75ed56b8771680c6d1212cf59a8c77c"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
-     "offset": 1246,
-     "length": 110,
-     "sha256": "c80a4b394d4ad7d411a2599b9794ada03b757a942023f7e3f8da9ed874dc47d2"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s2b",
-   "checked_on": "2026-12-24"
-  },
   "d0d9369f3735cdec": {
    "en": "Carlo Chiti, by then a rising figure at Maranello, had designed that season's new car.",
    "verdict": "supported",
@@ -1396,7 +1363,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s2b",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
+      "offset": 3018,
+      "length": 159,
+      "sha256": "ecdb334949562097b583a810f104236aff1c7b6e9171deda00dd54e26806051f"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ferrari.aspx",
+      "offset": 11686,
+      "length": 322,
+      "sha256": "148263d2433a4ac89398529110963d44de8636af26d2a4b0a977e455bbc59905"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ferrari.aspx",
+      "offset": 12106,
+      "length": 239,
+      "sha256": "df5a52c1731b66276d79e2d352e1a41db1aa7ea02380f0f00532de0ef0267ebd"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+      "offset": 29540,
+      "length": 315,
+      "sha256": "e3956311714918ca459a8dc39b6efc53d4616545e06ba616ed3351a6dee86e9e"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "f7c81843d7560e9f": {
    "en": "In 2008 Felipe Massa lost the drivers' title to Lewis Hamilton by a single point, though the team remained champion constructor.",
@@ -1450,7 +1449,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s2b",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ferrari.aspx",
+      "offset": 13047,
+      "length": 109,
+      "sha256": "64b30882fdeb037a3506870c4fb48c36f509cbd6d20a675109a22f8aa2a00196"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ferrari.aspx",
+      "offset": 13455,
+      "length": 110,
+      "sha256": "e63d54ca884a9403cedf0e8522a415e1824d7000741fcd44e667be050db946a6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/drivers/felipe-massa/",
+      "offset": 5261,
+      "length": 403,
+      "sha256": "101cf6a5b4dae838d9dc273e5f146fc540b6cebf39ede57d4288767e346f1261"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+      "offset": 7833,
+      "length": 401,
+      "sha256": "f22a482239a01ff9989dc7fce4917c85127052a23bd97d168ac1fb9f05ddd12b"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "49b99ca9dc6213cc": {
    "en": "In 2010 the team lost the championship despite Alonso starting the final race as favourite, in a season overshadowed by team orders at Hockenheim.",
@@ -1936,33 +1967,6 @@
    "checker": "cons-checker-n3",
    "checked_on": "2026-12-25"
   },
-  "025b246e0dacd949": {
-   "en": "The affair had been sparked by Nigel Stepney, a disgruntled Ferrari employee, and left considerable bitterness in the paddock, and for 2008 Jean Todt stood down as team principal in favour of Stefano Domenicali.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
-     "offset": 30164,
-     "length": 200,
-     "sha256": "84c97a17ee25963dc0bd0e658b2a6ade70a3db7f6b05bf4fa8a4858448427fa7"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
-     "offset": 30598,
-     "length": 154,
-     "sha256": "d5753cd2862a6584fbf5c480adcd2fd0b9391d5844dbf757ed5ff2be252636f1"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
-     "offset": 30801,
-     "length": 129,
-     "sha256": "1912689761191699e50598b13ef6c6d6af51f76f49fbc0c1bc7941bf8214c9d4"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-n3",
-   "checked_on": "2026-12-25"
-  },
   "274f6854b51c540c": {
    "en": "In 2010 Massa was told to let Alonso past, team orders then being banned, and Ferrari escaped with a fine.",
    "verdict": "supported",
@@ -2022,33 +2026,6 @@
     }
    ],
    "note": "corrected by the checker; spelling of a name unified after the check",
-   "checker": "cons-checker-s2b",
-   "checked_on": "2026-12-24"
-  },
-  "bba8f20389c57b36": {
-   "en": "In 1957 the team won nothing, Eugenio Castellotti died testing, and Alfonso de Portago's crash into spectators on the Mille Miglia led to Ferrari being charged with manslaughter.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
-     "offset": 10246,
-     "length": 112,
-     "sha256": "0585e0603f88ec3dd6c7cb91461fa500b51fc3bbe406e347aa04561de54abcd3"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
-     "offset": 10359,
-     "length": 152,
-     "sha256": "c90f99914f33f7319b495b1e6ada64cb493ab1950fecf911142ccd874e1fa92c"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
-     "offset": 10568,
-     "length": 43,
-     "sha256": "fb1f92b0e8b1215c1bc21bb3c55f02af63dfb20cd0ee29c1957f28924fe292d7"
-    }
-   ],
-   "note": "human_review; spelling of a name unified after the check",
    "checker": "cons-checker-s2b",
    "checked_on": "2026-12-24"
   },
@@ -2144,6 +2121,243 @@
      }
     ],
     "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "4e5f39f6c679d70a": {
+   "en": "In 1957 the team did not win a World Championship Grand Prix, Eugenio Castellotti died testing, and Alfonso de Portago's crash into spectators on the Mille Miglia led to Enzo Ferrari being charged with manslaughter, a charge of which he was later cleared.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+     "offset": 10246,
+     "length": 112,
+     "sha256": "0585e0603f88ec3dd6c7cb91461fa500b51fc3bbe406e347aa04561de54abcd3"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+     "offset": 10359,
+     "length": 152,
+     "sha256": "c90f99914f33f7319b495b1e6ada64cb493ab1950fecf911142ccd874e1fa92c"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+     "offset": 10568,
+     "length": 43,
+     "sha256": "fb1f92b0e8b1215c1bc21bb3c55f02af63dfb20cd0ee29c1957f28924fe292d7"
+    },
+    {
+     "url": "https://www.history.com/articles/the-horrific-1957-ferrari-crash-that-ended-the-mille-miglia-race",
+     "offset": 5227,
+     "length": 413,
+     "sha256": "58b2edce19a88f792f5728d6ff419acaeed80570da54b208793e1b8c5dd11ebb"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+      "offset": 10246,
+      "length": 112,
+      "sha256": "0585e0603f88ec3dd6c7cb91461fa500b51fc3bbe406e347aa04561de54abcd3"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+      "offset": 10359,
+      "length": 152,
+      "sha256": "c90f99914f33f7319b495b1e6ada64cb493ab1950fecf911142ccd874e1fa92c"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+      "offset": 10568,
+      "length": 43,
+      "sha256": "fb1f92b0e8b1215c1bc21bb3c55f02af63dfb20cd0ee29c1957f28924fe292d7"
+     },
+     {
+      "url": "https://www.history.com/articles/the-horrific-1957-ferrari-crash-that-ended-the-mille-miglia-race",
+      "offset": 5227,
+      "length": 413,
+      "sha256": "58b2edce19a88f792f5728d6ff419acaeed80570da54b208793e1b8c5dd11ebb"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "e578ec97653c3f29": {
+   "en": "Mike Hawthorn took the 1958 title in the V6 Dino 246.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
+     "offset": 1109,
+     "length": 136,
+     "sha256": "827b2f7bf21b65675f71737a644a4f0af75ed56b8771680c6d1212cf59a8c77c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
+     "offset": 1246,
+     "length": 110,
+     "sha256": "c80a4b394d4ad7d411a2599b9794ada03b757a942023f7e3f8da9ed874dc47d2"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "title and car only",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
+      "offset": 1109,
+      "length": 136,
+      "sha256": "827b2f7bf21b65675f71737a644a4f0af75ed56b8771680c6d1212cf59a8c77c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
+      "offset": 1246,
+      "length": 110,
+      "sha256": "c80a4b394d4ad7d411a2599b9794ada03b757a942023f7e3f8da9ed874dc47d2"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "ef9d4b95770237e3": {
+   "en": "The affair left considerable bitterness in the paddock, and for 2008 Jean Todt stood down as team principal in favour of Stefano Domenicali.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+     "offset": 30598,
+     "length": 154,
+     "sha256": "d5753cd2862a6584fbf5c480adcd2fd0b9391d5844dbf757ed5ff2be252636f1"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+     "offset": 30801,
+     "length": 129,
+     "sha256": "1912689761191699e50598b13ef6c6d6af51f76f49fbc0c1bc7941bf8214c9d4"
+    },
+    {
+     "url": "https://www.statsf1.com/en/ferrari.aspx",
+     "offset": 12236,
+     "length": 353,
+     "sha256": "547b81fc6b94dd2de5fc8d14a3338ffdc7bb17f6db7c68bfe5cf4bca92dc3606"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+      "offset": 30598,
+      "length": 154,
+      "sha256": "d5753cd2862a6584fbf5c480adcd2fd0b9391d5844dbf757ed5ff2be252636f1"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+      "offset": 30801,
+      "length": 129,
+      "sha256": "1912689761191699e50598b13ef6c6d6af51f76f49fbc0c1bc7941bf8214c9d4"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ferrari.aspx",
+      "offset": 12236,
+      "length": 353,
+      "sha256": "547b81fc6b94dd2de5fc8d14a3338ffdc7bb17f6db7c68bfe5cf4bca92dc3606"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "435f6c934190b211": {
+   "en": "Mike Hawthorn took the 1958 title in the Dino 246, but Luigi Musso and Peter Collins were killed during that season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.espn.com/f1/story/_/id/21408333/reminder-grim-reality-f1-left-behind",
+     "offset": 7059,
+     "length": 553,
+     "sha256": "17e7224947849c14987172dc9b2e9091220c3467f97f84c50cb4f1432cdbc2d9"
+    },
+    {
+     "url": "https://www.grandprix.com/races/portuguese-gp-1958.html",
+     "offset": 0,
+     "length": 460,
+     "sha256": "de2ea141731a8f526dcd90f2064f59f7ae55e692b08f4a7709188b28f30544a9"
+    },
+    {
+     "url": "https://www.espn.com/f1/story/_/id/21408333/reminder-grim-reality-f1-left-behind",
+     "offset": 9121,
+     "length": 404,
+     "sha256": "f3e816d0aa9e4a27d5941dbab4cbeb84929df0791f99b972ccef95f18b16af7b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/circuits/ain-diab",
+     "offset": 948,
+     "length": 441,
+     "sha256": "5b53797c38bbc43199821e69cbae51f5786d07f6aaff7fbaff2ff64e56130b82"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/charismatic-wild-and-remarkable-ferraris-fallen-f1-heroes/",
+     "offset": 847,
+     "length": 570,
+     "sha256": "138598ddf8cf579d1e4bd2b506a80722da4fa86acd210f753bcd8e6599f51c8f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21408333/reminder-grim-reality-f1-left-behind",
+      "offset": 7059,
+      "length": 553,
+      "sha256": "17e7224947849c14987172dc9b2e9091220c3467f97f84c50cb4f1432cdbc2d9"
+     },
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1958.html",
+      "offset": 0,
+      "length": 460,
+      "sha256": "de2ea141731a8f526dcd90f2064f59f7ae55e692b08f4a7709188b28f30544a9"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21408333/reminder-grim-reality-f1-left-behind",
+      "offset": 9121,
+      "length": 404,
+      "sha256": "f3e816d0aa9e4a27d5941dbab4cbeb84929df0791f99b972ccef95f18b16af7b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/ain-diab",
+      "offset": 948,
+      "length": 441,
+      "sha256": "5b53797c38bbc43199821e69cbae51f5786d07f6aaff7fbaff2ff64e56130b82"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/charismatic-wild-and-remarkable-ferraris-fallen-f1-heroes/",
+      "offset": 847,
+      "length": 570,
+      "sha256": "138598ddf8cf579d1e4bd2b506a80722da4fa86acd210f753bcd8e6599f51c8f"
+     }
+    ],
+    "checker": "sens-checker-10",
     "checked_on": "2026-12-25"
    }
   }

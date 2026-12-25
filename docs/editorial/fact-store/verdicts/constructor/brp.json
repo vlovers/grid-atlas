@@ -131,21 +131,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "da7d6310a655f2fd": {
-   "en": "Harry Schell also died that year, and the sponsor withdrew at the end of the season.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/brp.aspx",
-     "offset": 2093,
-     "length": 164,
-     "sha256": "29f045cb00a215930a27bd60522efe4abd42ca943e4d455f5d7918e698e74928"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-7",
-   "checked_on": "2026-12-24"
-  },
   "6e969baf66ed2878": {
    "en": "Backing from United Dominions Trust followed, and the team ran as UDT Laystall in 1961 and 1962 with Lotus cars.",
    "verdict": "supported",
@@ -319,6 +304,78 @@
    "note": "corrected by the checker",
    "checker": "cons-checker-7",
    "checked_on": "2026-12-24"
+  },
+  "42c8d2849cfd7195": {
+   "en": "The sponsor withdrew at the end of that season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 2093,
+     "length": 164,
+     "sha256": "29f045cb00a215930a27bd60522efe4abd42ca943e4d455f5d7918e698e74928"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only a sponsor's withdrawal, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/brp.aspx",
+      "offset": 2093,
+      "length": 164,
+      "sha256": "29f045cb00a215930a27bd60522efe4abd42ca943e4d455f5d7918e698e74928"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "618f1b3204080834": {
+   "en": "Harry Schell was killed at Silverstone during the 1960 International Trophy meeting, and the sponsor withdrew at the end of that season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/page/june-1960/15",
+     "offset": 59,
+     "length": 570,
+     "sha256": "9d71e7e09de1c08d3cda2c8e7abfc674dac657458f6aaa4fdbd14db4bde6f5e8"
+    },
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 1983,
+     "length": 394,
+     "sha256": "5d1bf383d171fa1134383453344fd7cbd19e4beadb8eb198078274cdf20597a6"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written at the time (June 1960); the team history for the sponsor",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/page/june-1960/15",
+      "offset": 59,
+      "length": 570,
+      "sha256": "9d71e7e09de1c08d3cda2c8e7abfc674dac657458f6aaa4fdbd14db4bde6f5e8"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brp.aspx",
+      "offset": 1983,
+      "length": 394,
+      "sha256": "5d1bf383d171fa1134383453344fd7cbd19e4beadb8eb198078274cdf20597a6"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

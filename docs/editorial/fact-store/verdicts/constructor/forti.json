@@ -425,7 +425,27 @@
    ],
    "note": "human_review; spelling of a name unified after the check",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
+      "offset": 3910,
+      "length": 127,
+      "sha256": "89aeb863428ef4d9177d309ab3c721a1e1248693f05a3e9f7d5a1f83eda3a1e0"
+     },
+     {
+      "url": "https://racingnews365.com/the-extraordinary-story-behind-one-of-the-worst-formula-1-teams-ever",
+      "offset": 5661,
+      "length": 316,
+      "sha256": "90bafa844f71a2cb4b73e56de1150e2d21b4ce4f042216fcddd47bf30c026224"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

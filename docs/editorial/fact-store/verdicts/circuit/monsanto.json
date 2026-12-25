@@ -206,19 +206,6 @@
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
-  "96b0b5b505378768": {
-   "en": "It had a broken surface and almost no barriers, and in 1967 the British driver Tim Cash was killed there in a Formula 3 race.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/february-2005/58/track-test-monsanto-park/",
-    "offset": 7439,
-    "length": 404,
-    "sha256": "0ca74245c544aa25ea146cc3535776d28c500a041461bc5ddd3e4d6a13956784"
-   },
-   "note": "human_review",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
   "00fea9d62c239fd6": {
    "en": "By 1971 the club had no money left and could not adapt the track to rising speeds, so racing ended.",
    "verdict": "supported",
@@ -254,6 +241,34 @@
    },
    "checker": "checker-j",
    "checked_on": "2026-12-24"
+  },
+  "f8d0efe723c8c7ec": {
+   "en": "It had a poorly kept surface and no real barrier protection.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/february-2005/58/track-test-monsanto-park/",
+    "offset": 7439,
+    "length": 404,
+    "sha256": "0ca74245c544aa25ea146cc3535776d28c500a041461bc5ddd3e4d6a13956784"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "describes only the state of the track",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2005/58/track-test-monsanto-park/",
+      "offset": 7439,
+      "length": 404,
+      "sha256": "0ca74245c544aa25ea146cc3535776d28c500a041461bc5ddd3e4d6a13956784"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

@@ -169,7 +169,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-8",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/gpe/rr180.html",
+      "offset": 336,
+      "length": 154,
+      "sha256": "871f6b12ab3c1e496e902e617b3facc2d68ad1774397e1a6e63d29ffa6892fb3"
+     },
+     {
+      "url": "https://newsroom.porsche.com/en/2019/history/porsche-works-driver-gerhard-mitter-50-death-anniversary-18284.html",
+      "offset": 2550,
+      "length": 342,
+      "sha256": "45008d452baab15dd00a1e3af00433a6f2d5a3e9640be820c59fead09d711364"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "9dfe972ad18338fc": {
    "en": "BMW withdrew the cars of Hahne and Quester, so none of its entries started.",

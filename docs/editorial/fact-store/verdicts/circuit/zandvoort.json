@@ -255,19 +255,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "3552ecf1c48af4a9": {
-   "en": "Williamson died, and Purley was later awarded the George Medal.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/races/dutch-gp-1973.html",
-    "offset": 1928,
-    "length": 342,
-    "sha256": "4fda57c0357e458072488b5ce130e0ef107a0a723429a8f3cd70308fcf50ac98"
-   },
-   "note": "human_review",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "75d33d4dd3f652e7": {
    "en": "More safety changes followed, and the Grand Prix continued until 1985.",
    "verdict": "supported",
@@ -715,6 +702,71 @@
      }
     ],
     "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "ada055a6621effe5": {
+   "en": "Williamson died, and Purley's rescue attempt was later recognised with an award for bravery.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/dutch-gp-1973.html",
+    "offset": 1928,
+    "length": 342,
+    "sha256": "4fda57c0357e458072488b5ce130e0ef107a0a723429a8f3cd70308fcf50ac98"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1973.html",
+      "offset": 1928,
+      "length": 342,
+      "sha256": "4fda57c0357e458072488b5ce130e0ef107a0a723429a8f3cd70308fcf50ac98"
+     },
+     {
+      "url": "https://sportscardigest.com/david-purley/",
+      "offset": 1327,
+      "length": 390,
+      "sha256": "06893aee75cf97c026f200dc26efeeaedc599e4e611780b9e01c1bab8b30d02a"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "3552ecf1c48af4a9": {
+   "en": "Williamson died, and Purley was later awarded the George Medal.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/dutch-gp-1973.html",
+    "offset": 1937,
+    "length": 333,
+    "sha256": "0d5f6d71dda31e95cad6567d78e65a84ee72522bf6405ed877673bb0e16fcbae"
+   },
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1973.html",
+      "offset": 1937,
+      "length": 333,
+      "sha256": "0d5f6d71dda31e95cad6567d78e65a84ee72522bf6405ed877673bb0e16fcbae"
+     },
+     {
+      "url": "https://sportscardigest.com/david-purley/",
+      "offset": 1327,
+      "length": 390,
+      "sha256": "06893aee75cf97c026f200dc26efeeaedc599e4e611780b9e01c1bab8b30d02a"
+     }
+    ],
+    "checker": "sens-checker-10",
     "checked_on": "2026-12-25"
    }
   }

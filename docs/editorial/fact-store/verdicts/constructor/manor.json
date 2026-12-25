@@ -145,27 +145,6 @@
    "checker": "cons-checker-2",
    "checked_on": "2026-12-24"
   },
-  "a699289400da11cc": {
-   "en": "Fitzpatrick looked for an investor or buyer, but despite several interested parties the team entered administration in early 2017 and was liquidated on 27 January.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/manor.aspx",
-     "offset": 3455,
-     "length": 83,
-     "sha256": "0977eb4e749fa1ec2fa262c4b8ea9f3a11156a288ccc249c85829621364f2ac1"
-    },
-    {
-     "url": "https://www.statsf1.com/en/manor.aspx",
-     "offset": 3550,
-     "length": 255,
-     "sha256": "e17d33bdef8e151ee9d0580d865d19016a815db4b393a4c1b2125c54605b1128"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-2",
-   "checked_on": "2026-12-24"
-  },
   "ab3c8416c3c547bd": {
    "en": "The Manor name continued in endurance racing through a new entity, which left the sport in early 2019 after its project was wrecked by the main sponsor's failure to pay.",
    "verdict": "supported",
@@ -219,6 +198,59 @@
    "checker": "cons-checker-2",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "3d9cec15e2d9614e": {
+   "en": "Fitzpatrick looked for an investor or buyer, but despite several interested parties the team entered administration in early 2017 and ceased trading on 27 January.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/manor.aspx",
+     "offset": 3455,
+     "length": 83,
+     "sha256": "0977eb4e749fa1ec2fa262c4b8ea9f3a11156a288ccc249c85829621364f2ac1"
+    },
+    {
+     "url": "https://www.statsf1.com/en/manor.aspx",
+     "offset": 3550,
+     "length": 255,
+     "sha256": "e17d33bdef8e151ee9d0580d865d19016a815db4b393a4c1b2125c54605b1128"
+    },
+    {
+     "url": "https://www.espn.com/f1/story/_/id/18564508/manor-f1-team-closes-failing-find-buyer",
+     "offset": 7325,
+     "length": 331,
+     "sha256": "b8840784591631d9f248d65fddd9bb05ebe0789099926f31e954e99a10316f2b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/manor.aspx",
+      "offset": 3455,
+      "length": 83,
+      "sha256": "0977eb4e749fa1ec2fa262c4b8ea9f3a11156a288ccc249c85829621364f2ac1"
+     },
+     {
+      "url": "https://www.statsf1.com/en/manor.aspx",
+      "offset": 3550,
+      "length": 255,
+      "sha256": "e17d33bdef8e151ee9d0580d865d19016a815db4b393a4c1b2125c54605b1128"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/18564508/manor-f1-team-closes-failing-find-buyer",
+      "offset": 7325,
+      "length": 331,
+      "sha256": "b8840784591631d9f248d65fddd9bb05ebe0789099926f31e954e99a10316f2b"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

@@ -350,7 +350,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/spa-circuit-how-safety-and-speed-shaped-an-f1-classic",
+      "offset": 3581,
+      "length": 488,
+      "sha256": "8cacb06bbfc17b9d9aa709074aa45d24ecfed8f5a02cf140db0535bce33d35b5"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1960.html",
+      "offset": 1644,
+      "length": 570,
+      "sha256": "de5350a3dc1300f4e6623e956902f731355c20154f3eec39a9645e8e5de67ed8"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "9e625aecb0f9251f": {
    "en": "The 1966 Belgian Grand Prix started in the dry and ran into a downpour on the far side of the circuit during the opening lap.",
@@ -453,7 +473,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/14/94th-1966-belgian-gp",
+      "offset": 1759,
+      "length": 56,
+      "sha256": "e204ee31c301059386f691cc1d952fc4098f6c29cb340bad7beec5f766f28c36"
+     },
+     {
+      "url": "https://speedcafe.com/masta-kink-the-story-of-motorsports-most-dangerous-corner/",
+      "offset": 3424,
+      "length": 376,
+      "sha256": "93f13adf764867ee3f866cba6c4cb4f8fe0de9931a258a5bc237878108f0e3f9"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "38169eb65fc0cfd5": {
    "en": "John Surtees won the race for Ferrari.",

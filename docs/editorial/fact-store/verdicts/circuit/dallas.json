@@ -181,7 +181,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-r1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/9-reasons-why-the-84-dallas-grand-prix-was-one-of-the-wildest-ra.3NyLie6SKnHuw99aNrsRtF.3NyLie6SKnHuw99aNrsRtF",
+      "offset": 5277,
+      "length": 82,
+      "sha256": "4d7bfcbe77fa80b35506955e7e3ab5e81c6d260a3519aba0ad3ebf1c045335a5"
+     },
+     {
+      "url": "https://crash.net/track/48/fair-park",
+      "offset": 1238,
+      "length": 407,
+      "sha256": "407cbd5b63b06b0bb282431cd55f4cc0ce47234fcf7f856fb1e444654d11b850"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "60f1bf96f2bc9781": {
    "en": "It was the first win for the Williams-Honda partnership.",

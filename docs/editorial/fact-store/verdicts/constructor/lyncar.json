@@ -16,27 +16,6 @@
    "checker": "cons-checker-7",
    "checked_on": "2026-12-24"
   },
-  "c5b0556d0de1c46c": {
-   "en": "The name combined those of their wives, Lyn and Carol; Coaker was killed in a racing accident at Mallory Park that April.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/lyncar.aspx",
-     "offset": 991,
-     "length": 144,
-     "sha256": "61afb381e1524ae872d0fa75b2a74cefa1a11c94a2acea92528754959a96ea77"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lyncar.aspx",
-     "offset": 1136,
-     "length": 111,
-     "sha256": "cae879ae74f0e3e236ba0a48ffed746bb8d622c55bb004d48f1460451c819c04"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-7",
-   "checked_on": "2026-12-24"
-  },
   "be0cd0a6e51b1c5e": {
    "en": "Lyncar built single-seaters for private teams, and New Zealand driver and engine preparer John Nicholson won the 1973 British Formula Atlantic title with one.",
    "verdict": "supported",
@@ -186,6 +165,36 @@
    ],
    "checker": "cons-checker-7",
    "checked_on": "2026-12-24"
+  },
+  "b38eb9a12a677300": {
+   "en": "The name combined those of their wives, Lyn and Carol.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/lyncar.aspx",
+     "offset": 991,
+     "length": 144,
+     "sha256": "61afb381e1524ae872d0fa75b2a74cefa1a11c94a2acea92528754959a96ea77"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only the origin of the name",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lyncar.aspx",
+      "offset": 991,
+      "length": 144,
+      "sha256": "61afb381e1524ae872d0fa75b2a74cefa1a11c94a2acea92528754959a96ea77"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

@@ -685,45 +685,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "b597ba8927e8927c": {
-   "en": "The team was placed in receivership in November 2001 with nearly two hundred employees, and although Prost sought investors, no rescue offered sufficient financial guarantees, so the court ordered liquidation in January 2002.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/prost.aspx",
-     "offset": 15569,
-     "length": 68,
-     "sha256": "d1c6b15edf14a42cba8b5f007aaaff13c5899f9d030ef4d4614f19659466bef0"
-    },
-    {
-     "url": "https://www.statsf1.com/en/prost.aspx",
-     "offset": 15638,
-     "length": 114,
-     "sha256": "752f1fd04bfece173031612b1e2e7ebc6add2d82740cf4c2be27ade3823ee86b"
-    },
-    {
-     "url": "https://www.statsf1.com/en/prost.aspx",
-     "offset": 15753,
-     "length": 140,
-     "sha256": "0f8f3bce1a3362e1e8176634d3f5bb68af02e3b7198005aa29c9872393268f9a"
-    },
-    {
-     "url": "https://www.statsf1.com/en/prost.aspx",
-     "offset": 15894,
-     "length": 114,
-     "sha256": "f293ecc596beecd59a009cce91f5ccfc1e0b3b371076a69fdccdf6002b927861"
-    },
-    {
-     "url": "https://www.statsf1.com/en/prost.aspx",
-     "offset": 16009,
-     "length": 98,
-     "sha256": "89b78611dd22964eb691927e022cbbf1d7b2b272bc65bea4ba811741dada9bba"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-n3",
-   "checked_on": "2026-12-25"
-  },
   "da8bcf9743783646": {
    "en": "A bid by Phoenix Finance and Charles Nickerson to use some of the assets and race in 2002 failed because the FIA did not accept the transfer of the old team's entry.",
    "verdict": "supported",
@@ -743,6 +704,35 @@
    ],
    "checker": "cons-checker-n3",
    "checked_on": "2026-12-25"
+  },
+  "50000a9880f20a68": {
+   "en": "On 28 January 2002 a court in Versailles ordered the liquidation of the team after finding that there were not enough financial guarantees for it to continue.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/news/prost-f1-team-declared-bankrupt-1.411819",
+     "offset": 104,
+     "length": 372,
+     "sha256": "bb58ddb7633c470e558de1c31ffc1ec87b40a3e8c35568ba2e3d5ae23bc08a88"
+    }
+   ],
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report of the day, quoting the president of the Versailles commercial court",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/prost-f1-team-declared-bankrupt-1.411819",
+      "offset": 104,
+      "length": 372,
+      "sha256": "bb58ddb7633c470e558de1c31ffc1ec87b40a3e8c35568ba2e3d5ae23bc08a88"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

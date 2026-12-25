@@ -194,8 +194,8 @@
    "checker": "checker-j",
    "checked_on": "2026-12-24"
   },
-  "ebcfd1915975644a": {
-   "en": "After a receivership in 1966 it was bought by Cantrack Motor Racing, whose accountant Harvey Hudes became the driving force behind the track until March 1996, and in 1997-1998 it passed through International Motorsports Group and Panoz Motorsports.",
+  "15d82d19ccac3b83": {
+   "en": "It had earlier gone into receivership and been bought by Cantrack Motor Racing.",
    "verdict": "supported",
    "evidence": {
     "url": "https://canadiantiremotorsportpark.com/pages/history",
@@ -203,8 +203,24 @@
     "length": 80,
     "sha256": "be0b34052bb9a1c22086e6644b400fea2292b8c0a27b86c933fc607d3436572d"
    },
-   "checker": "checker-j",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit's own history page",
+    "evidence": [
+     {
+      "url": "https://canadiantiremotorsportpark.com/pages/history",
+      "offset": 2970,
+      "length": 80,
+      "sha256": "be0b34052bb9a1c22086e6644b400fea2292b8c0a27b86c933fc607d3436572d"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

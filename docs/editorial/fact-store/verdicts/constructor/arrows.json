@@ -309,33 +309,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "e59cb85032ec71a3": {
-   "en": "Patrese was involved in the accident after which Ronnie Peterson died; several drivers accused him, and he was suspended from the United States Grand Prix.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/arrows.aspx",
-     "offset": 5992,
-     "length": 79,
-     "sha256": "88083265b4754425214823b844e42e41b8cb16ac986b0642a3b696285b7abc24"
-    },
-    {
-     "url": "https://www.statsf1.com/en/arrows.aspx",
-     "offset": 6170,
-     "length": 48,
-     "sha256": "8f6ad8846848533d8f0adeb9b28a1002dfe30d749781569452f2aaa8d42d349b"
-    },
-    {
-     "url": "https://www.statsf1.com/en/arrows.aspx",
-     "offset": 6219,
-     "length": 220,
-     "sha256": "d76f8f1dc9e84fe3145ffa841d28eef10bdafdcaf92087eea87794b838b03b8b"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "cons-checker-6",
-   "checked_on": "2026-12-24"
-  },
   "e5cce46bdda6c52a": {
    "en": "His responsibility was disputed, and Italian justice cleared him at the end of 1981.",
    "verdict": "supported",
@@ -349,7 +322,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-6",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 6219,
+      "length": 220,
+      "sha256": "d76f8f1dc9e84fe3145ffa841d28eef10bdafdcaf92087eea87794b838b03b8b"
+     },
+     {
+      "url": "https://racingnews365.com/throwback-f1-driver-cleared-of-manslaughter-charges-after-three-years",
+      "offset": 419,
+      "length": 443,
+      "sha256": "5c7bd3c65d4280bfa46820f251ccac12ade7ad3c976ac20758a9ad174e6d0784"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "476db96651bf4724": {
    "en": "For 1979 Patrese was joined by Jochen Mass, and a strengthened A1 filled the gap until Southgate's new A2 was ready.",
@@ -1042,32 +1035,6 @@
    "checker": "cons-checker-n1",
    "checked_on": "2026-12-24"
   },
-  "ea02cae00308a3a9": {
-   "en": "Walkinshaw still believed a buyer might appear, but none did, and the company went into liquidation at the end of the season.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/arrows.aspx",
-     "offset": 33345,
-     "length": 143,
-     "sha256": "f783df1d64ca263af8d549c54ab90f8e3a7a6644e83f4b45b77e5376ad0d9b05"
-    },
-    {
-     "url": "https://www.statsf1.com/en/arrows.aspx",
-     "offset": 33489,
-     "length": 20,
-     "sha256": "448b965a3752bd9233482bab174ad91726fd7b58ae5368c66982aa95f0d0c392"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/arrows-grand-prix.html",
-     "offset": 10551,
-     "length": 62,
-     "sha256": "feb72b6284412a01e6411f4988c38eccb92fbd7a2098f845f7270602e5debdc0"
-    }
-   ],
-   "checker": "cons-checker-n1",
-   "checked_on": "2026-12-24"
-  },
   "4616f88b7533fbdf": {
    "en": "Wass's A8 of 1985 was built entirely of carbon, but in 1986 the BMW four-cylinder turbo was a great disappointment, and Marc Surer's Formula 1 career ended when he was badly injured in a rally accident.",
    "verdict": "supported",
@@ -1130,6 +1097,143 @@
      }
     ],
     "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "36082e3d652c0652": {
+   "en": "Patrese was involved in the accident after which Ronnie Peterson died, and he faced accusations from fellow drivers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/arrows.aspx",
+     "offset": 5992,
+     "length": 79,
+     "sha256": "88083265b4754425214823b844e42e41b8cb16ac986b0642a3b696285b7abc24"
+    },
+    {
+     "url": "https://www.statsf1.com/en/arrows.aspx",
+     "offset": 6170,
+     "length": 48,
+     "sha256": "8f6ad8846848533d8f0adeb9b28a1002dfe30d749781569452f2aaa8d42d349b"
+    },
+    {
+     "url": "https://www.statsf1.com/en/arrows.aspx",
+     "offset": 6219,
+     "length": 220,
+     "sha256": "d76f8f1dc9e84fe3145ffa841d28eef10bdafdcaf92087eea87794b838b03b8b"
+    },
+    {
+     "url": "https://racingnews365.com/throwback-f1-driver-cleared-of-manslaughter-charges-after-three-years",
+     "offset": 633,
+     "length": 461,
+     "sha256": "ba301ed9457e6be55c0d2ee78eba92a16cf008263a549ceb25e493b04342eeef"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 5992,
+      "length": 79,
+      "sha256": "88083265b4754425214823b844e42e41b8cb16ac986b0642a3b696285b7abc24"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 6170,
+      "length": 48,
+      "sha256": "8f6ad8846848533d8f0adeb9b28a1002dfe30d749781569452f2aaa8d42d349b"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 6219,
+      "length": 220,
+      "sha256": "d76f8f1dc9e84fe3145ffa841d28eef10bdafdcaf92087eea87794b838b03b8b"
+     },
+     {
+      "url": "https://racingnews365.com/throwback-f1-driver-cleared-of-manslaughter-charges-after-three-years",
+      "offset": 633,
+      "length": 461,
+      "sha256": "ba301ed9457e6be55c0d2ee78eba92a16cf008263a549ceb25e493b04342eeef"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "4ad0ea1e94cffa84": {
+   "en": "Walkinshaw still believed a buyer might appear, but none did.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/arrows.aspx",
+     "offset": 33345,
+     "length": 143,
+     "sha256": "f783df1d64ca263af8d549c54ab90f8e3a7a6644e83f4b45b77e5376ad0d9b05"
+    },
+    {
+     "url": "https://www.statsf1.com/en/arrows.aspx",
+     "offset": 33489,
+     "length": 20,
+     "sha256": "448b965a3752bd9233482bab174ad91726fd7b58ae5368c66982aa95f0d0c392"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only says that no buyer appeared",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 33345,
+      "length": 143,
+      "sha256": "f783df1d64ca263af8d549c54ab90f8e3a7a6644e83f4b45b77e5376ad0d9b05"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 33489,
+      "length": 20,
+      "sha256": "448b965a3752bd9233482bab174ad91726fd7b58ae5368c66982aa95f0d0c392"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "e95d2713e82cb603": {
+   "en": "In January 2003 a court ordered the company wound up.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/arrows-is-wound-up.html",
+     "offset": 0,
+     "length": 405,
+     "sha256": "8dae9acbe443f40effe0217f28371d9e6f5130ba70674e83f9ee99dfa5d69551"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-11",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Grandprix.com news report of January 2003, written the day after the winding-up order; no passage supports the expected buyer",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/arrows-is-wound-up.html",
+      "offset": 0,
+      "length": 405,
+      "sha256": "8dae9acbe443f40effe0217f28371d9e6f5130ba70674e83f9ee99dfa5d69551"
+     }
+    ],
+    "checker": "sens-checker-11",
     "checked_on": "2026-12-25"
    }
   }

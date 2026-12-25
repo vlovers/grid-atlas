@@ -134,19 +134,6 @@
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
-  "80f2b3f0aa806601": {
-   "en": "Drivers farther back went too early, and the pile-up on the pit straight eliminated four cars without serious injury; 12 drivers were later warned for their part in it.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/hamilton-beats-bottas-to-win-crazy-tuscan-gp-as-albon-secures-maiden-podium.6TqXlnjsxf0fZ5q0tubg18",
-    "offset": 4896,
-    "length": 62,
-    "sha256": "04604e6643602bc66e0e53f4d041418a4adb9918b187a7f651c1013596a8acf1"
-   },
-   "note": "human_review",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
   "f262827ac934b83e": {
    "en": "At the second standing start Lewis Hamilton slipstreamed past Bottas to take the lead.",
    "verdict": "supported",
@@ -230,6 +217,34 @@
    },
    "checker": "checker-d",
    "checked_on": "2026-12-24"
+  },
+  "341efdae69b7e06e": {
+   "en": "Drivers farther back accelerated early, and the pile-up on the pit straight eliminated four cars without serious injury; the drivers involved were later warned.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/hamilton-beats-bottas-to-win-crazy-tuscan-gp-as-albon-secures-maiden-podium.6TqXlnjsxf0fZ5q0tubg18",
+    "offset": 4896,
+    "length": 62,
+    "sha256": "04604e6643602bc66e0e53f4d041418a4adb9918b187a7f651c1013596a8acf1"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula 1's own race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-beats-bottas-to-win-crazy-tuscan-gp-as-albon-secures-maiden-podium.6TqXlnjsxf0fZ5q0tubg18",
+      "offset": 4896,
+      "length": 62,
+      "sha256": "04604e6643602bc66e0e53f4d041418a4adb9918b187a7f651c1013596a8acf1"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

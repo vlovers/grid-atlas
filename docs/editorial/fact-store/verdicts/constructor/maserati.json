@@ -83,7 +83,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/maserati.html",
+      "offset": 699,
+      "length": 159,
+      "sha256": "ad7271eb669b2226c90f218fd435a3854325c139fb6819636612a30437b3acb0"
+     },
+     {
+      "url": "https://www.statsf1.com/en/osca.aspx",
+      "offset": 919,
+      "length": 358,
+      "sha256": "b2b84d622bdfb29a614fc8b967e28ace46693f420bcd7c633d296fb133f5cf0c"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "50728e71dd503c78": {
    "en": "Alfa Romeo and then the German teams made winning Grands Prix ever harder, and by the late 1930s financial trouble led the brothers to hand their shares to the Modena industrialist Adolfo Orsi.",
@@ -530,26 +550,6 @@
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
   },
-  "ffe8a8eb1e17d7e7": {
-   "en": "In April 1958 it went into receivership for a time, after which the Orsi family concentrated on grand touring road cars such as the 3500GT.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/maserati.html",
-     "offset": 2460,
-     "length": 193,
-     "sha256": "e21fcce58dcc9b06391023e6097de9bddb45bdf8a9853d7a0c07e274ce7decc8"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/maserati.html",
-     "offset": 2654,
-     "length": 48,
-     "sha256": "098e95beed61af442641a8a656844f4ac79cc245405e8e7cf281fc6aee080f7f"
-    }
-   ],
-   "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
-  },
   "8b2b5b9c902e1f6e": {
    "en": "The 250F stayed on the grid in private hands, among them Maria Teresa de Filippis, the first woman to compete in Formula 1.",
    "verdict": "supported",
@@ -614,32 +614,6 @@
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
   },
-  "329232460ae26c93": {
-   "en": "The company later passed through several owners, was sold by the Orsi family to Citroën in 1968 and, after liquidation in 1975, was rescued by Alejandro de Tomaso.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/maserati.html",
-     "offset": 3129,
-     "length": 110,
-     "sha256": "46c51ccf9deba621aa5897b15a224ff330927ad4abb31eb0d98c6b397c066c06"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/maserati.html",
-     "offset": 3240,
-     "length": 147,
-     "sha256": "44de49e7f729d2088c325e813892a099b5b4fc70297e8014ee5f596042a3a398"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/maserati.html",
-     "offset": 3388,
-     "length": 109,
-     "sha256": "1189133c9f2b19037d43d3287e4c6f7fb950654da61c8b99014223cf8f12459a"
-    }
-   ],
-   "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
-  },
   "baa1926bd7deff01": {
    "en": "The pre-war tradition included four consecutive Targa Florio wins, the last by Luigi Villoresi in 1940, and success at Indianapolis with the 8CTF.",
    "verdict": "supported",
@@ -694,6 +668,90 @@
      }
     ],
     "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "aa47b7d9350a16c6": {
+   "en": "From 1958 the Orsi family concentrated on grand touring road cars such as the 3500GT.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/maserati.html",
+     "offset": 2460,
+     "length": 193,
+     "sha256": "e21fcce58dcc9b06391023e6097de9bddb45bdf8a9853d7a0c07e274ce7decc8"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only about the road-car programme",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/maserati.html",
+      "offset": 2460,
+      "length": 193,
+      "sha256": "e21fcce58dcc9b06391023e6097de9bddb45bdf8a9853d7a0c07e274ce7decc8"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "bc42916134f8bb61": {
+   "en": "The company later passed through several owners: the Orsi family sold it to Citroën in 1968, and in 1975 Alejandro de Tomaso took it over.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/maserati.html",
+     "offset": 3129,
+     "length": 110,
+     "sha256": "46c51ccf9deba621aa5897b15a224ff330927ad4abb31eb0d98c6b397c066c06"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/maserati.html",
+     "offset": 3240,
+     "length": 147,
+     "sha256": "44de49e7f729d2088c325e813892a099b5b4fc70297e8014ee5f596042a3a398"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/maserati.html",
+     "offset": 3388,
+     "length": 109,
+     "sha256": "1189133c9f2b19037d43d3287e4c6f7fb950654da61c8b99014223cf8f12459a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only changes of ownership",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/maserati.html",
+      "offset": 3129,
+      "length": 110,
+      "sha256": "46c51ccf9deba621aa5897b15a224ff330927ad4abb31eb0d98c6b397c066c06"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/maserati.html",
+      "offset": 3240,
+      "length": 147,
+      "sha256": "44de49e7f729d2088c325e813892a099b5b4fc70297e8014ee5f596042a3a398"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/maserati.html",
+      "offset": 3388,
+      "length": 109,
+      "sha256": "1189133c9f2b19037d43d3287e4c6f7fb950654da61c8b99014223cf8f12459a"
+     }
+    ],
+    "checker": "sens-checker-10",
     "checked_on": "2026-12-25"
    }
   }

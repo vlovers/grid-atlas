@@ -191,19 +191,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "684092b1b83c4b8a": {
-   "en": "Flavio Briatore and Pat Symonds were handed lengthy bans from the sport.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/moments-in-time-the-singapore-grand-prix.EkbLahNFlbNLF23He5jwU",
-    "offset": 2033,
-    "length": 481,
-    "sha256": "8fb20dda2b75a08ebd36abaf88e974c11a0cad9f1fbeecca3a4dd9c4df522b0c"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-r1",
-   "checked_on": "2026-12-24"
-  },
   "61cf6751abc1a5b4": {
    "en": "F1DB still lists Alonso as the winner of the race.",
    "verdict": "supported",
@@ -272,6 +259,40 @@
    "f1db": "pinned archive row",
    "checker": "sonnet-checker-r2",
    "checked_on": "2026-12-24"
+  },
+  "9ffd6f73368c1ed2": {
+   "en": "Flavio Briatore and Pat Symonds were handed lengthy bans from the sport, which a French court overturned in January 2010; in a settlement with the FIA that April, both agreed to stay out of Formula 1 until 2013.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/moments-in-time-the-singapore-grand-prix.EkbLahNFlbNLF23He5jwU",
+    "offset": 2033,
+    "length": 481,
+    "sha256": "8fb20dda2b75a08ebd36abaf88e974c11a0cad9f1fbeecca3a4dd9c4df522b0c"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky Sports report written at the time of the April 2010 settlement",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/moments-in-time-the-singapore-grand-prix.EkbLahNFlbNLF23He5jwU",
+      "offset": 2033,
+      "length": 481,
+      "sha256": "8fb20dda2b75a08ebd36abaf88e974c11a0cad9f1fbeecca3a4dd9c4df522b0c"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/6090367/crashgate-case-settled",
+      "offset": 1020,
+      "length": 423,
+      "sha256": "c737996cd5291a65da4bfd72bf679e9ea46264ed37bcc1d6e1627d5129575683"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

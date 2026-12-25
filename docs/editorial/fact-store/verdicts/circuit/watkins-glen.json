@@ -469,7 +469,27 @@
     "sha256": "3f30550bbf415328b7635ebc89fca3c8155f7bc02cafb6c7a7e01ba835fb1726"
    },
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://jalopnik.com/the-rise-and-fall-of-the-united-states-grand-prix-at-wa-1849570682",
+      "offset": 7917,
+      "length": 436,
+      "sha256": "3f30550bbf415328b7635ebc89fca3c8155f7bc02cafb6c7a7e01ba835fb1726"
+     },
+     {
+      "url": "https://www.mountainhomemag.com/2019/05/01/196527/corning-to-the-rescue",
+      "offset": 0,
+      "length": 408,
+      "sha256": "96341c7d86f6ed90bdc9697f4b9af2333e5313e5ef2f43132989b130f20aa8b0"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "a4376012db3b8e5f": {
    "en": "Corning Enterprises and the International Speedway Corporation acquired it in 1983 and set about restoring it.",

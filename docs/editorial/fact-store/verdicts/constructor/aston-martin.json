@@ -73,7 +73,45 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-6",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/aston-martin.aspx",
+      "offset": 2237,
+      "length": 135,
+      "sha256": "4e4405ac02e38ffd0b434cd24658d7a54a999c917280e7547bcadb5dd5858911"
+     },
+     {
+      "url": "https://www.statsf1.com/en/aston-martin.aspx",
+      "offset": 2373,
+      "length": 80,
+      "sha256": "7d8eacc6f1369f600dc02aee10cccd88c8ec4f1c4d6f3803472db96020d7beee"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/aston-martin.html",
+      "offset": 513,
+      "length": 209,
+      "sha256": "bee1b95ecafe2e05763c385801bc051e5e44e2efde7c28026d8305edb70f6818"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/aston-martin.html",
+      "offset": 1535,
+      "length": 215,
+      "sha256": "0977e740eca67ae4d02501f98b67ba68e67b7a09f4982b7ce90b192bc9a4289a"
+     },
+     {
+      "url": "https://people.elmbridgehundred.org.uk/biographies/louis-zborowski/",
+      "offset": 4036,
+      "length": 442,
+      "sha256": "62b2a5cdc017a72df49ef33591bd2dbf03b5119137ed32afb44146516de25892"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "07952c97ebd66ec9": {
    "en": "After the Second World War the industrialist David Brown bought the company in 1947, together with Lagonda, and built up its sports car programme.",

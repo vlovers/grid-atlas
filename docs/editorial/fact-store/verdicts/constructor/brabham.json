@@ -1033,7 +1033,45 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-jack-brabham.3XK2XWdL0moCmnSC55m84J",
+      "offset": 413,
+      "length": 206,
+      "sha256": "f4d04b86b5de2ae6ede46636a84e56983921e1a938acc989d9cfed746010b9d6"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-jack-brabham.3XK2XWdL0moCmnSC55m84J",
+      "offset": 6612,
+      "length": 212,
+      "sha256": "c0c4993e328ceb72d162e77a68d49cae1e40642cb6c51f07cab930f0d073d4bd"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-jack-brabham.3XK2XWdL0moCmnSC55m84J",
+      "offset": 6825,
+      "length": 104,
+      "sha256": "45f042f5d4bbb44a7fed63fb0d2cb98f8c42fa237b0fae8bbcd8dd89050b42e2"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-jack-brabham.3XK2XWdL0moCmnSC55m84J",
+      "offset": 6930,
+      "length": 59,
+      "sha256": "d2f9f881f39ef08383bf7f291160205b9cb5f0483da8f4fe9b97e2870de0ca4f"
+     },
+     {
+      "url": "https://www.irishtimes.com/life-and-style/people/laconic-australian-hero-of-the-motor-racing-circuit-1.1808067",
+      "offset": 0,
+      "length": 382,
+      "sha256": "42b3770b389e399fffff2feea651c04dd2009e406c3459dc5eef85e825f8eb7e"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "6d9117bcef74bfc5": {
    "en": "Tauranac, now sole owner, ran a difficult 1971 season with Graham Hill and Tim Schenken, who scored only five points between them with cars including the twin-intake BT34.",
@@ -1571,33 +1609,6 @@
      "sha256": "b49607abe999a1d023d970da54e7158292cec3f955420aa44269a820909159fe"
     }
    ],
-   "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
-  },
-  "e959a5b9c16a85cc": {
-   "en": "Luhti was arrested in mid-season, a legal fight over a sale followed, and Middlebridge eventually bought the team.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/brabham-motor-racing-developments-ltd.html",
-     "offset": 11632,
-     "length": 131,
-     "sha256": "eada5ebeac9bdf068bbaf7a3fb37b57e9084c634cbdcf0d3351ffd2b356c3b86"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/brabham-motor-racing-developments-ltd.html",
-     "offset": 11764,
-     "length": 253,
-     "sha256": "e46c32743890d9311c316ff3316ec5054a83b68e88db8c6a9a7f2f3517f088f0"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/brabham-motor-racing-developments-ltd.html",
-     "offset": 12070,
-     "length": 93,
-     "sha256": "289afb981eb14ca83d262435bad704f0bac779259bc00394349733e8f6e5542d"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
   },
@@ -2206,27 +2217,6 @@
    "checker": "cons-checker-n1",
    "checked_on": "2026-12-24"
   },
-  "e36a691941152eb3": {
-   "en": "The title was clouded by an affair over non-conforming fuel used by Brabham late in the season, but Renault chose not to protest.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/brabham.aspx",
-     "offset": 30861,
-     "length": 108,
-     "sha256": "a9892112ad5b654b49377795d833e143a3d3d2efbfcc73e658023db984329f13"
-    },
-    {
-     "url": "https://www.statsf1.com/en/brabham.aspx",
-     "offset": 30970,
-     "length": 69,
-     "sha256": "227e2f5b2c97e71b9398d7da553af95ec18f0117ac7468542085d1a3d216ada4"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-n1",
-   "checked_on": "2026-12-24"
-  },
   "3d56abd165cd533c": {
    "en": "Refuelling stops became central to the team's strategy, contributed to the effectiveness of the BT52 and had a lasting influence on Formula 1 practice.",
    "verdict": "supported",
@@ -2466,7 +2456,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "cons-checker-n1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/brabham.aspx",
+      "offset": 37935,
+      "length": 166,
+      "sha256": "a6c74e4b83be23caa49a07bc8b957e03d6ebd065f6a997709b95aea18b6a3cbc"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brabham.aspx",
+      "offset": 38492,
+      "length": 165,
+      "sha256": "2ef735a522debf079f9a802821cd27bebaef3d2cc110560764c4f443ad2740ca"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1989/7/around-and-about-october-1989/",
+      "offset": 615,
+      "length": 365,
+      "sha256": "8b95eda6b43654473b6a310725462812e2cb2cf8bb9115e9d7bb31ba15f48c6a"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "96fc5acb0b96608d": {
    "en": "Funding problems delayed the BT59 and left too little private testing to develop it, while the inexperienced David Brabham found it very hard to qualify.",
@@ -2540,20 +2556,6 @@
    "checker": "cons-checker-n1",
    "checked_on": "2026-12-24"
   },
-  "8538b5e0f6f3e552": {
-   "en": "The company was placed in liquidation and its equipment was auctioned in 1993.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/brabham.aspx",
-     "offset": 42515,
-     "length": 148,
-     "sha256": "3b14d986786b90710bd40a1ee4a8eea3f340d7e61c80833d4bf76700a6e15b9a"
-    }
-   ],
-   "checker": "cons-checker-n1",
-   "checked_on": "2026-12-24"
-  },
   "f03533b7daf05fe9": {
    "en": "A consortium led by the British businessman Alan Randall acquired the Brabham name and certain assets and announced a return for 1993, but the promised money did not materialise, the entry was refused and the project was abandoned.",
    "verdict": "supported",
@@ -2609,27 +2611,6 @@
      "sha256": "fb4408c1bedbe33a87d24833bda35603f1b1f09b29aacaf86141605ca1dea1b2"
     }
    ],
-   "checker": "cons-checker-n1",
-   "checked_on": "2026-12-24"
-  },
-  "2ade7c2c8405fb47": {
-   "en": "Disagreements with the majority investor, Fusion Capital, led to a break in 2024, and Brabham Automotive was dissolved that year.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/brabham.aspx",
-     "offset": 44459,
-     "length": 115,
-     "sha256": "ec95e7ce556992907b213152286512db9894bb95326b726e5ff4c0c667d85a84"
-    },
-    {
-     "url": "https://www.statsf1.com/en/brabham.aspx",
-     "offset": 44575,
-     "length": 115,
-     "sha256": "a17d633945fed1a35ae5eea0687f966b8abb56a679d3e7bc583caed0585144c5"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-n1",
    "checked_on": "2026-12-24"
   },
@@ -2731,6 +2712,89 @@
      }
     ],
     "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "fc6c5b85e7371662": {
+   "en": "In 2024 David Brabham's company and the majority investor, Fusion Capital, ended their partnership in Brabham Automotive.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brabham.aspx",
+     "offset": 44459,
+     "length": 115,
+     "sha256": "ec95e7ce556992907b213152286512db9894bb95326b726e5ff4c0c667d85a84"
+    },
+    {
+     "url": "https://www.carscoops.com/2024/01/brabham-automotive-effectively-dead-following-breakup-with-majority-shareholder/",
+     "offset": 189,
+     "length": 441,
+     "sha256": "baf564907ef8f89e822d62beccf91ef65859140f0d5c312b6ba93e5e2997f4bc"
+    },
+    {
+     "url": "https://motorsportmagazine.com/archive/article/march-2024/14/brabham-supercar-future-on-hold-as-partnership-splits",
+     "offset": 190,
+     "length": 398,
+     "sha256": "e066bc2f6d6d0e91ef7e30d7243bb406f352cbf006b619040dd317b71295b10d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/brabham.aspx",
+      "offset": 44459,
+      "length": 115,
+      "sha256": "ec95e7ce556992907b213152286512db9894bb95326b726e5ff4c0c667d85a84"
+     },
+     {
+      "url": "https://www.carscoops.com/2024/01/brabham-automotive-effectively-dead-following-breakup-with-majority-shareholder/",
+      "offset": 189,
+      "length": 441,
+      "sha256": "baf564907ef8f89e822d62beccf91ef65859140f0d5c312b6ba93e5e2997f4bc"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/march-2024/14/brabham-supercar-future-on-hold-as-partnership-splits",
+      "offset": 190,
+      "length": 398,
+      "sha256": "e066bc2f6d6d0e91ef7e30d7243bb406f352cbf006b619040dd317b71295b10d"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "438e18a4957a1459": {
+   "en": "The team's equipment was sold at auction in 1993.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brabham.aspx",
+     "offset": 42515,
+     "length": 148,
+     "sha256": "3b14d986786b90710bd40a1ee4a8eea3f340d7e61c80833d4bf76700a6e15b9a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only says when the equipment was auctioned",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/brabham.aspx",
+      "offset": 42515,
+      "length": 148,
+      "sha256": "3b14d986786b90710bd40a1ee4a8eea3f340d7e61c80833d4bf76700a6e15b9a"
+     }
+    ],
+    "checker": "sens-checker-10",
     "checked_on": "2026-12-25"
    }
   }

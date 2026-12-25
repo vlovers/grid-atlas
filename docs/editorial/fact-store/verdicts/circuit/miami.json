@@ -37,7 +37,33 @@
    },
    "note": "human_review",
    "checker": "checker-i",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://cbssports.com/motor-sports/news/2022-miami-grand-prix-the-legal-journey-that-led-formula-1-to-hard-rock-stadium",
+      "offset": 6489,
+      "length": 44,
+      "sha256": "0b175865b2d837ff154cfe19c04f8994da34777af93954300eb20453bcb9c8d5"
+     },
+     {
+      "url": "https://cbssports.com/motor-sports/news/2022-miami-grand-prix-the-legal-journey-that-led-formula-1-to-hard-rock-stadium",
+      "offset": 5400,
+      "length": 404,
+      "sha256": "95f3492e5d71f64dd8fdde3455e35dd64704980a77b307d64b09d60c4fcee8c6"
+     },
+     {
+      "url": "https://www.miaminewtimes.com/?p=40455722",
+      "offset": 4631,
+      "length": 430,
+      "sha256": "a4b3081d56778cb9627b79076435a59975d38e9288bb447ee172f3476383e2e0"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "ae5c1e040608eb99": {
    "en": "The finished track mixes permanent racetrack with roads around the stadium.",

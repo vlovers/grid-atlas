@@ -239,7 +239,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/kurtis-kraft.aspx",
+      "offset": 3078,
+      "length": 106,
+      "sha256": "22df8599b1513b9527063ceb24ac2df4ca42d82895bad188352e79c6bfa17939"
+     },
+     {
+      "url": "https://www.statsf1.com/en/kurtis-kraft.aspx",
+      "offset": 3185,
+      "length": 113,
+      "sha256": "161e4180533489cc905d81f81a1a37ffe73216512e1481aa24752456600f3361"
+     },
+     {
+      "url": "https://www.foxnews.com/sports/highlights-from-the-39th-running-of-the-indianapolis-500",
+      "offset": 3644,
+      "length": 336,
+      "sha256": "674862af3d754b82e161b141b28a0a377ca3f56cb2649754488790051200acb5"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "ec4864473f99312b": {
    "en": "Bob Sweikert won that 1955 race in a Kurtis Kraft and went on to take the national title.",

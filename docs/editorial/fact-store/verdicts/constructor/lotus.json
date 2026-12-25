@@ -725,39 +725,6 @@
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24"
   },
-  "14c9c1de5b28ab60": {
-   "en": "Jochen Rindt arrived in 1969; broken wings on both cars in Spain left him with a minor skull fracture, but late in the season he won the United States Grand Prix.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 9974,
-     "length": 35,
-     "sha256": "72f580820ab3d619c8ce17e82e4f544b7b7c56b7daa2911bc7b210a13ea7dd46"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 10210,
-     "length": 158,
-     "sha256": "a03a5a0f5347bb331654946d265fd2b1c2e73c6c329e2bc5bf75f0f5f4bb74cb"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 10369,
-     "length": 113,
-     "sha256": "cf5f887a85c18681f6266e81f5ddc033d1058efe785a3baae0ea27fed24d1b05"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 10719,
-     "length": 126,
-     "sha256": "cb61337ef0b0df930fa4625620ab1d0a211e59c0c48b4e863d68eda15ea111e7"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
   "d234e6678e229fe7": {
    "en": "Not every experiment worked: the four-wheel-drive Lotus 63 was rejected by both Hill and Rindt.",
    "verdict": "supported",
@@ -801,27 +768,6 @@
      "sha256": "5377773556659dbdf98aa8543ead3d85aacf325e2be23793d18848296bc127ea"
     }
    ],
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
-  "49a79818784053f5": {
-   "en": "Rindt was killed in practice for the Italian Grand Prix when his car went under a guard rail; Chapman was charged with homicide by the Italian courts and the case was later dropped.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 11798,
-     "length": 141,
-     "sha256": "2103641c952416af988724f5be86384eac172fba9e9b71573f05f276aef360ac"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 11940,
-     "length": 100,
-     "sha256": "1b827a0c07f6c38203ba9fdfd7b6dc19a78794461bffb33988e3aca626bf9b8e"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24"
   },
@@ -1429,27 +1375,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "fe316a4ac08a1621": {
-   "en": "A scandal over Lotus's dealings with the DeLorean car company surfaced afterwards, and a judge later said that Chapman would have been imprisoned for a massive fraud had he lived.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
-     "offset": 3978,
-     "length": 161,
-     "sha256": "786081cd39f8d4c52cb80ffbd07124273232eb2f91e9ddde989f2d56ff027b9a"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
-     "offset": 4140,
-     "length": 136,
-     "sha256": "4f08f071668ab99296d7e5f403697ea560d47bbabdd99ce10d5f8228c1050f73"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
   "f360e97509ddc4cb": {
    "en": "Peter Warr took over the racing team just as it moved from the Ford-Cosworth engine to Renault turbo power.",
    "verdict": "supported",
@@ -1729,7 +1654,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+      "offset": 5972,
+      "length": 107,
+      "sha256": "f2ccd10ffb0687c7f30900be8be8f49dc77eec3f7df2548bdadd39b573cb33f9"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+      "offset": 6080,
+      "length": 89,
+      "sha256": "633790fed91d921ab21c7758ea7307cb7eacd458693447d48f419758e4ccfb6f"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+      "offset": 6170,
+      "length": 38,
+      "sha256": "24fe91bd117618435d54892c9f9e4978ed7bacc3abca9e1648970ddce179b619"
+     },
+     {
+      "url": "https://www.history.com/articles/martin-donnelly-formula-1-crash",
+      "offset": 445,
+      "length": 354,
+      "sha256": "14326df04b516f2556b72baf673a5aab0dfc42846c6491c2ddabbfc4331c206d"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "f2bcac35bbbbbc78": {
    "en": "Peter Collins and Peter Wright, both former employees, arranged to take the team over from the Chapman family, and it continued into 1991 with Mika Häkkinen.",
@@ -1818,39 +1775,6 @@
      "sha256": "45f5a2eaddb09dcbc324d12a9a066786f03cd7cdb823c90a55649be92ae26549"
     }
    ],
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
-  "7e3bc2a2fe7795b6": {
-   "en": "In 1994 the team sought an administration order; in October it was sold to David Hunt, brother of James, and in December work on a new car stopped and staff were laid off.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
-     "offset": 7298,
-     "length": 67,
-     "sha256": "b516b7b5d8e8730d8550a0a6cbcb6b0b171b0519301859a1be46ea8fb24b740a"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
-     "offset": 7616,
-     "length": 96,
-     "sha256": "369ad18275aa53dbeb474b738ce107838d7e472f108f2b29d22cc5e9d5649190"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
-     "offset": 7817,
-     "length": 62,
-     "sha256": "402fbf92b000ddc6075dfc11eaefdc59322b473b17e8779ee679d44795222dae"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
-     "offset": 7921,
-     "length": 88,
-     "sha256": "f4f3b08cd54a6e2dd028e14e9c2cf3503ae61d807ccb83feba738d0ee289e45d"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24"
   },
@@ -2198,6 +2122,194 @@
      }
     ],
     "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "4af6bdac7cea0754": {
+   "en": "Jochen Rindt arrived in 1969; wing failures on both cars in Spain led to a crash in which he was injured, but late in the season he won the United States Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 9974,
+     "length": 35,
+     "sha256": "72f580820ab3d619c8ce17e82e4f544b7b7c56b7daa2911bc7b210a13ea7dd46"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 10369,
+     "length": 113,
+     "sha256": "cf5f887a85c18681f6266e81f5ddc033d1058efe785a3baae0ea27fed24d1b05"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 10719,
+     "length": 126,
+     "sha256": "cb61337ef0b0df930fa4625620ab1d0a211e59c0c48b4e863d68eda15ea111e7"
+    },
+    {
+     "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-36-karl-jochen-rindt-141611/",
+     "offset": 3596,
+     "length": 388,
+     "sha256": "25f07933bc0c741643cbeee4e4391574a45503939e6cdd8a416ee64746ddb05a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 9974,
+      "length": 35,
+      "sha256": "72f580820ab3d619c8ce17e82e4f544b7b7c56b7daa2911bc7b210a13ea7dd46"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 10369,
+      "length": 113,
+      "sha256": "cf5f887a85c18681f6266e81f5ddc033d1058efe785a3baae0ea27fed24d1b05"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 10719,
+      "length": 126,
+      "sha256": "cb61337ef0b0df930fa4625620ab1d0a211e59c0c48b4e863d68eda15ea111e7"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-36-karl-jochen-rindt-141611/",
+      "offset": 3596,
+      "length": 388,
+      "sha256": "25f07933bc0c741643cbeee4e4391574a45503939e6cdd8a416ee64746ddb05a"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "4ed18df0874601e6": {
+   "en": "Rindt was killed in practice for the Italian Grand Prix when his car went under a guard rail.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 11798,
+     "length": 141,
+     "sha256": "2103641c952416af988724f5be86384eac172fba9e9b71573f05f276aef360ac"
+    },
+    {
+     "url": "https://www.redbullring.com/en/history/",
+     "offset": 14565,
+     "length": 361,
+     "sha256": "ea8244f198a07b0f38fc840d66a463479a9ec21c577ee1e5d471f6755d809139"
+    },
+    {
+     "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-36-karl-jochen-rindt-141611/",
+     "offset": 0,
+     "length": 460,
+     "sha256": "22a479ec9e547419e4dec4937a50a73feb711a753645af0a94a10809982a0253"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 11798,
+      "length": 141,
+      "sha256": "2103641c952416af988724f5be86384eac172fba9e9b71573f05f276aef360ac"
+     },
+     {
+      "url": "https://www.redbullring.com/en/history/",
+      "offset": 14565,
+      "length": 361,
+      "sha256": "ea8244f198a07b0f38fc840d66a463479a9ec21c577ee1e5d471f6755d809139"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-36-karl-jochen-rindt-141611/",
+      "offset": 0,
+      "length": 460,
+      "sha256": "22a479ec9e547419e4dec4937a50a73feb711a753645af0a94a10809982a0253"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "da0ba40543190294": {
+   "en": "In October 1994 the team was sold to David Hunt, brother of James.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+     "offset": 7817,
+     "length": 62,
+     "sha256": "402fbf92b000ddc6075dfc11eaefdc59322b473b17e8779ee679d44795222dae"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only the sale of the team",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+      "offset": 7817,
+      "length": 62,
+      "sha256": "402fbf92b000ddc6075dfc11eaefdc59322b473b17e8779ee679d44795222dae"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "3ccfaf316772069f": {
+   "en": "In September 1994, the day after the Italian Grand Prix, the team was granted an administration order that gave it temporary protection, and David Hunt, brother of James, then bought it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1994/22/who-ran-over-the-nun/",
+     "offset": 4069,
+     "length": 516,
+     "sha256": "fc68b17cbef2af7091d168a14fc80bbd20480c8e72dfcbe55d0b91c9710d2c5e"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 23085,
+     "length": 492,
+     "sha256": "fec43a9580cab1ab9a1db55cbdc51fb08be11f5f83b35784bcd613cd3a0afaea"
+    }
+   ],
+   "checker": "sens-checker-11",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1994/22/who-ran-over-the-nun/",
+      "offset": 4069,
+      "length": 516,
+      "sha256": "fc68b17cbef2af7091d168a14fc80bbd20480c8e72dfcbe55d0b91c9710d2c5e"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 23085,
+      "length": 492,
+      "sha256": "fec43a9580cab1ab9a1db55cbdc51fb08be11f5f83b35784bcd613cd3a0afaea"
+     }
+    ],
+    "checker": "sens-checker-11",
     "checked_on": "2026-12-25"
    }
   }

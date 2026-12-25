@@ -690,7 +690,39 @@
    ],
    "note": "human_review; spelling of a name unified after the check",
    "checker": "cons-checker-n3",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/porsche.aspx",
+      "offset": 10651,
+      "length": 136,
+      "sha256": "d69453e18009e7655693d66755310b21345ff0dd188ce579e7d443240d5f9bb6"
+     },
+     {
+      "url": "https://www.statsf1.com/en/porsche.aspx",
+      "offset": 11660,
+      "length": 79,
+      "sha256": "a053404050feca281adde508fc1d2596670c0ebc9e8be11d20912d0fe8ffd6a8"
+     },
+     {
+      "url": "https://www.louwmanmuseum.nl/en/beauty-of-speed/an-immortal-story",
+      "offset": 0,
+      "length": 268,
+      "sha256": "09a53225406913e976f589d33ef34c4bc306b73d9c493ce8578e6cf3d518015a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1964.html",
+      "offset": 684,
+      "length": 427,
+      "sha256": "c835bb8531a5a15ea598926c0885a2db25b04abb3e413b46804e337a427aa50e"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

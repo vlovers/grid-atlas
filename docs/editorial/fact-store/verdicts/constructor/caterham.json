@@ -300,7 +300,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/caterham.aspx",
+      "offset": 6353,
+      "length": 135,
+      "sha256": "cb8b36b70f523fd0a69c9587a0a74e0fe89f89f973c51bb54e37b1f32dfd4b29"
+     },
+     {
+      "url": "https://www.statsf1.com/en/caterham.aspx",
+      "offset": 6489,
+      "length": 98,
+      "sha256": "8cd80e74428420baee6af47d1f6e47f957965176ed1ca461974d43c54be5d22d"
+     },
+     {
+      "url": "https://skysports.com/f1/news/17583/9532600/caterham-to-miss-us-and-brazilian-grand-prix-with-bernie-ecclestones-permission",
+      "offset": 464,
+      "length": 515,
+      "sha256": "265d21d0d42c882eb5af668c4d9957e95264737cc9a22bb82ea3802bbd8dec37"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "d882983267bed8b0": {
    "en": "The administrator then raised money through online crowdfunding, which allowed Caterham to race in Abu Dhabi with Will Stevens in place of Ericsson.",
@@ -319,21 +345,6 @@
      "sha256": "ad550475e7cdb8367b4881df2dcff4eaf4c3a461cefee3a44bfb8753a013c7e3"
     }
    ],
-   "checker": "cons-checker-3",
-   "checked_on": "2026-12-24"
-  },
-  "c2013d30a8d4cbcd": {
-   "en": "In early 2015 the administrators auctioned the team's assets, including the cars and the equipment from the Leafield factory.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/caterham.aspx",
-     "offset": 6894,
-     "length": 179,
-     "sha256": "d65163b95135b44ad0fb05ebaaaf1d04c4ef81a184aa27023329439d60b60e32"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-3",
    "checked_on": "2026-12-24"
   },
@@ -397,6 +408,46 @@
      }
     ],
     "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "1f1770e34e90a3fe": {
+   "en": "In early 2015 the administrators put the team's assets up for auction.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/caterham.aspx",
+     "offset": 6773,
+     "length": 420,
+     "sha256": "6ea12d9317f5e24c0a11e305682ce6bd9b4c2c219d7e8e02da060643ca65d56a"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/9700603/caterhams-administrators-to-sell-off-teams-assets-from-march-11",
+     "offset": 0,
+     "length": 460,
+     "sha256": "9dc367d5d0cf697b70975b73d1d89c0c54c2f354478b65e560e1f5cfba300333"
+    }
+   ],
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/caterham.aspx",
+      "offset": 6773,
+      "length": 420,
+      "sha256": "6ea12d9317f5e24c0a11e305682ce6bd9b4c2c219d7e8e02da060643ca65d56a"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/9700603/caterhams-administrators-to-sell-off-teams-assets-from-march-11",
+      "offset": 0,
+      "length": 460,
+      "sha256": "9dc367d5d0cf697b70975b73d1d89c0c54c2f354478b65e560e1f5cfba300333"
+     }
+    ],
+    "checker": "sens-checker-10",
     "checked_on": "2026-12-25"
    }
   }

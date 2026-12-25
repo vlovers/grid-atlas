@@ -266,7 +266,27 @@
    },
    "note": "human_review",
    "checker": "checker-g",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 3852,
+      "length": 67,
+      "sha256": "739c2bdb27bb3b33506c27675b36e70d407f3c089395dc17a2f11b9168770917"
+     },
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-1999.html",
+      "offset": 2080,
+      "length": 374,
+      "sha256": "c88db920901cf717d73872e3136331c1e4df4efa0d7077ca24e16217adcac0ee"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "b4e86affa4988268": {
    "en": "Irvine went to the last race at Suzuka four points ahead, but could not stop Häkkinen there.",

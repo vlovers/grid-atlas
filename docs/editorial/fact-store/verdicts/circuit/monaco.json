@@ -392,7 +392,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1967.html",
+      "offset": 2296,
+      "length": 128,
+      "sha256": "26f496d00e1a2e3ba8d91dff5cde80c63f63d204cc367b969329a472b5598f2c"
+     },
+     {
+      "url": "https://uk.news.yahoo.com/on-this-day--lorenzo-bandini-killed-in-monaco-grand-prix-crash-101629263.html",
+      "offset": 267,
+      "length": 378,
+      "sha256": "cb97b7b686adf2f0cfba6e50ce3f68562624f19f07d1e28b015e6d47cf4bf4c0"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "03e5637ef5accc17": {
    "en": "Between 1973 and 1985 the circuit underwent major alterations to secure its future on the Formula 1 calendar.",
@@ -522,19 +542,6 @@
     "checker": "sens-checker-2",
     "checked_on": "2026-12-25"
    }
-  },
-  "0df23bfe780d0372": {
-   "en": "Rain fell in the closing stages, and on lap 74 the leader Alain Prost went off heavily at the chicane, bruising his legs.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
-    "offset": 2330,
-    "length": 314,
-    "sha256": "7f11e4a23ce49ed2460a941757e839af85664b4ec9c0a5f1e18cdf5026d824af"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
   },
   "d6f76a3f12c9f702": {
    "en": "Riccardo Patrese inherited the lead and then spun at the hotel hairpin.",
@@ -827,6 +834,39 @@
      }
     ],
     "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "991ae11f5bab1abd": {
+   "en": "Rain fell in the closing stages, and on lap 74 the leader Alain Prost crashed out at the chicane.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+    "offset": 2330,
+    "length": 314,
+    "sha256": "7f11e4a23ce49ed2460a941757e839af85664b4ec9c0a5f1e18cdf5026d824af"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+      "offset": 2330,
+      "length": 314,
+      "sha256": "7f11e4a23ce49ed2460a941757e839af85664b4ec9c0a5f1e18cdf5026d824af"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1982-monaco-grand-prix-heres-why-you-should-watch.2WIrjG5qpc0BoK0ERjab6v",
+      "offset": 1146,
+      "length": 523,
+      "sha256": "694352c83f3a802357419f8bed427ce71a36685aa782f7ed508801b8058ba2f7"
+     }
+    ],
+    "checker": "sens-checker-9",
     "checked_on": "2026-12-25"
    }
   }

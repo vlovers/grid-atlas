@@ -251,18 +251,6 @@
    "checker": "checker-h",
    "checked_on": "2026-12-24"
   },
-  "eaa5fb6ed9e8205d": {
-   "en": "After the 1993 event, financial problems and the arrest of the circuit's manager on fraud charges ended the arrangement, and in July 1993 the track was sold to the South African Automobile Association.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/circuits/kyalami.html",
-    "offset": 4599,
-    "length": 430,
-    "sha256": "94d3e41d7a649344533e29625875e25abdcc190dda00a0f98f1ce413694a5c28"
-   },
-   "checker": "checker-h",
-   "checked_on": "2026-12-24"
-  },
   "def2fda72cbd1568": {
    "en": "Kyalami's first championship race nearly went to a local privateer.",
    "verdict": "supported",
@@ -521,6 +509,34 @@
    },
    "checker": "checker-k",
    "checked_on": "2026-12-24"
+  },
+  "71cc52cb43eea31b": {
+   "en": "After the 1993 event Formula 1 looked elsewhere, and in July 1993 the track was sold to the South African Automobile Association.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/circuits/kyalami.html",
+    "offset": 4599,
+    "length": 430,
+    "sha256": "94d3e41d7a649344533e29625875e25abdcc190dda00a0f98f1ce413694a5c28"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only a change of host and a sale",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/circuits/kyalami.html",
+      "offset": 4599,
+      "length": 430,
+      "sha256": "94d3e41d7a649344533e29625875e25abdcc190dda00a0f98f1ce413694a5c28"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }
