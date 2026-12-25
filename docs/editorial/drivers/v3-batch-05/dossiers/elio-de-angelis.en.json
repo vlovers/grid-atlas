@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "driver_id": "elio-de-angelis",
+  "locale": "en",
+  "title": "Elio de Angelis — Lotus winner of 1982 and 1985",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "dea-autosport",
+      "source_url": "https://www.autosport.com/f1/feature/3508/remembering-elio-de-angelis",
+      "title": "Remembering Elio de Angelis",
+      "publisher": "Autosport",
+      "author": "Tony Dodgins",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    },
+    {
+      "source_id": "dea-motorsport-com",
+      "source_url": "https://motorsport.com/f1/news/how-the-tragedy-of-elio-de-angelis-changed-f1/4792608/",
+      "title": "How the tragedy of Elio de Angelis changed F1",
+      "publisher": "Motorsport.com",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    },
+    {
+      "source_id": "dea-motor-sport",
+      "source_url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/13/95th-1982-austrian-gp",
+      "title": "95th: De Angelis clinches victory in last-lap thriller against Rosberg (100 Greatest GPs)",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport-magazine"
+    },
+    {
+      "source_id": "dea-autosport-gold",
+      "source_url": "https://www.autosport.com/f1/feature/4708/grand-prix-gold-1982-austrian-gp",
+      "title": "Grand Prix Gold: 1982 Austrian GP",
+      "publisher": "Autosport",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "elio-de-angelis-v3-birth-family",
+      "topic": "early_career",
+      "statement": "Elio de Angelis was born in Rome on 26 March 1958. Autosport's retrospective describes him as the eldest child of a wealthy family in the construction business; his father Giulio had raced powerboats and Ferraris and took his children to watch racing.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1958-03-26, placeOfBirth=Rome; exact driverId/id=elio-de-angelis; see assertions/elio-de-angelis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "dea-autosport",
+          "locator": "Character section: eldest child, wealthy construction family, father Giulio raced powerboats and Ferraris",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "elio-de-angelis-v3-debut-shadow",
+      "topic": "early_career",
+      "statement": "Motorsport.com says de Angelis won the 1978 Formula 3 race at Monaco and made his Formula 1 debut with Shadow in 1979, shortly before turning 21, finishing fourth in the wet United States Grand Prix at Watkins Glen. The F1DB record shows 15 races for Shadow that year and 3 points, 15th in the standings. Autosport adds that his Shadow season impressed Colin Chapman.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1979 constructorId=shadow, 15 races; seasons-driver-standings 1979 position 15, 3 points; exact driverId/id=elio-de-angelis; see assertions/elio-de-angelis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "dea-motorsport-com",
+          "locator": "A promising rookie section: 1978 Monaco F3 win, Shadow debut in 1979, fourth at Watkins Glen",
+          "supports": true
+        },
+        {
+          "source_id": "dea-autosport",
+          "locator": "Lotus years section: impressed Chapman while at Shadow in 1979",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "elio-de-angelis-v3-lotus-years",
+      "topic": "teams_seasons",
+      "statement": "De Angelis joined Lotus for 1980 and finished second in Brazil in only his second race for the team. The F1DB record gives him 90 races for Lotus across 1980 to 1985, a total Motorsport.com also cites. He raced alongside Nigel Mansell, according to Autosport.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1980 round 2 positionNumber=2 constructorId=lotus; constructorId=lotus 1980-1985, 90 entries; exact driverId/id=elio-de-angelis; see assertions/elio-de-angelis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "dea-motorsport-com",
+          "locator": "A promising rookie and Challenge of Ayrton Senna sections: joined Lotus in 1980, second in Brazil, 90 Lotus starts",
+          "supports": true
+        },
+        {
+          "source_id": "dea-autosport",
+          "locator": "Lotus years section: competed with Nigel Mansell",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "elio-de-angelis-v3-austria-1982",
+      "topic": "key_events",
+      "statement": "De Angelis won his first Grand Prix at the Osterreichring on 15 August 1982, in a Ford-powered Lotus 91 that Autosport describes as the dominant non-turbo car, after the turbo leaders fell out. Keke Rosberg's Williams attacked on the last lap and finished a tiny fraction behind; Motor Sport puts the gap at five hundredths of a second and Autosport at about a tenth. It was the last win Colin Chapman saw from one of his Lotus cars before his death that December.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1982 round 13 positionNumber=1 constructorId=lotus; exact driverId/id=elio-de-angelis; see assertions/elio-de-angelis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "dea-motor-sport",
+          "locator": "Race report: Rosberg five hundredths behind, last-lap attack, DFV win, Chapman died in December",
+          "supports": true
+        },
+        {
+          "source_id": "dea-autosport-gold",
+          "locator": "Introduction and The Grand Prix sections: first win, Lotus 91 dominant non-turbo car, Rosberg's last-lap attempt, last Chapman-watched win",
+          "supports": true
+        },
+        {
+          "source_id": "dea-autosport",
+          "locator": "Lotus years section: beat Rosberg in 1982 by the narrowest margin",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "elio-de-angelis-v3-seasons-1983-84",
+      "topic": "teams_seasons",
+      "statement": "De Angelis took his first pole position at the 1983 European Grand Prix at Brands Hatch. In 1984 he finished third in the championship with 34 points and four podiums, behind the McLaren drivers Niki Lauda and Alain Prost.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1983 round 14 polePosition=true; 1984 positionNumber 2-3 rounds 1, 4, 8, 9; seasons-driver-standings 1984 (lauda 1st 72, prost 2nd 71.5, de angelis 3rd 34); exact driverId/id=elio-de-angelis; see assertions/elio-de-angelis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "dea-motorsport-com",
+          "locator": "A promising rookie section: first pole at the 1983 European GP; third in the 1984 championship with four podiums",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "elio-de-angelis-v3-1985-senna",
+      "topic": "key_events",
+      "statement": "The 1985 season brought de Angelis a second win, at San Marino, where Prost was excluded for an underweight McLaren. Motorsport.com says he took a third career pole in Canada and finished fifth in the standings, five points behind his Lotus team-mate Ayrton Senna, who it says often had the edge in one-lap pace.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1985 round 3 positionNumber=1 (prost DSQ), round 5 polePosition=true; seasons-driver-standings 1985 (de angelis 5th 33, senna 4th 38); exact driverId/id=elio-de-angelis; see assertions/elio-de-angelis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "dea-motorsport-com",
+          "locator": "The challenge of Ayrton Senna section: San Marino win after Prost's exclusion, third pole in Canada, fifth in the championship",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "elio-de-angelis-v3-brabham-1986",
+      "topic": "teams_seasons",
+      "statement": "Autosport says Senna's arrival made clear that Lotus would be built around him, so de Angelis signed for Brabham for 1986 to replace Nelson Piquet. Motorsport.com calls the Gordon Murray-designed BT55 a disappointment. The F1DB record shows four races for Brabham; the Monaco Grand Prix was his 108th and last start, according to Autosport.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1986 constructorId=brabham, 4 races; drivers row totalRaceStarts=108; exact driverId/id=elio-de-angelis; see assertions/elio-de-angelis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "dea-autosport",
+          "locator": "Lotus years and Monaco account: Senna's arrival, move to Brabham, 108th and last Grand Prix",
+          "supports": true
+        },
+        {
+          "source_id": "dea-motorsport-com",
+          "locator": "A fresh start at Brabham section: replaced Piquet alongside Patrese; BT55 disappointed",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "elio-de-angelis-v3-paul-ricard",
+      "topic": "death",
+      "statement": "De Angelis crashed during a Brabham test at Paul Ricard before the 1986 French Grand Prix when the BT55's rear wing failed; the car went over a barrier, landed upside down and caught fire. Autosport says his injuries were a broken collarbone and light burns and that he died of smoke inhalation, aged 28; Motorsport.com stresses the slow rescue, with no fire vehicle, helicopter or FIA medical official present. F1DB records his death on 15 May 1986.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfDeath=1986-05-15; exact driverId/id=elio-de-angelis; see assertions/elio-de-angelis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "dea-autosport",
+          "locator": "Opening paragraphs: rear wing failure, car upside down, fire, broken collarbone, smoke inhalation, aged 28",
+          "supports": true
+        },
+        {
+          "source_id": "dea-motorsport-com",
+          "locator": "May 14th 1986 and The lessons learned sections: rear wing, fire, no helicopter, no FIA doctor, died next day",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "elio-de-angelis-v3-character",
+      "topic": "driving_style",
+      "statement": "Autosport reports that Martin Brundle and Derek Warwick both called him a gentleman, and that during the 1986 drivers' strike at Kyalami he calmed nervous colleagues by playing classical piano. The same article notes that some said he lacked application and disliked testing, which it calls ironic given how he died.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "dea-autosport",
+          "locator": "Character section: Brundle and Warwick on his manner, piano at Kyalami, criticism of application and testing",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "elio-de-angelis-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives de Angelis 108 starts from 109 entries, 2 wins, 3 pole positions and 9 podiums, with a best championship finish of third and no fastest laps. Autosport likewise notes three poles and two wins.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=108, totalRaceEntries=109, totalRaceWins=2, totalPolePositions=3, totalPodiums=9, totalFastestLaps=0, bestChampionshipPosition=3, totalChampionshipWins=0; exact driverId/id=elio-de-angelis; see assertions/elio-de-angelis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "dea-autosport",
+          "locator": "Monaco account: three poles and two wins in his career",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Rome and the road to Formula 1",
+      "claim_ids": [
+        "elio-de-angelis-v3-birth-family",
+        "elio-de-angelis-v3-debut-shadow"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Lotus",
+      "claim_ids": [
+        "elio-de-angelis-v3-lotus-years",
+        "elio-de-angelis-v3-seasons-1983-84"
+      ]
+    },
+    {
+      "section_id": "wins",
+      "title": "Austria 1982 and the Senna years",
+      "claim_ids": [
+        "elio-de-angelis-v3-austria-1982",
+        "elio-de-angelis-v3-1985-senna"
+      ]
+    },
+    {
+      "section_id": "late",
+      "title": "Brabham and Paul Ricard",
+      "claim_ids": [
+        "elio-de-angelis-v3-brabham-1986",
+        "elio-de-angelis-v3-paul-ricard"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Character",
+      "claim_ids": [
+        "elio-de-angelis-v3-character"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Career record",
+      "claim_ids": [
+        "elio-de-angelis-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Sources conflict on details that are therefore omitted: the 1982 Austrian margin (five hundredths versus about a tenth versus a few metres), his qualifying slot there (Autosport says 11th, F1DB records 7th on the grid), the date of the Paul Ricard crash (14 or 15 May), and the length of his Lotus stay (Autosport says five seasons, F1DB shows six).",
+    "Not sourced and omitted: karting and Formula 3 results before 1978, his Formula 2 career, and the circumstances of his 1983 Lotus-Renault negotiations.",
+    "Related entities for the reader to link: drivers Ayrton Senna, Keke Rosberg, Nigel Mansell, Alain Prost and Riccardo Patrese; teams Lotus, Shadow and Brabham; 1982 Austrian Grand Prix; 1985 San Marino Grand Prix."
+  ],
+  "media": []
+}

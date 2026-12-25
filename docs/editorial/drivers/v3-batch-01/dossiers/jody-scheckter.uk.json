@@ -1,0 +1,395 @@
+{
+  "schema_version": 1,
+  "driver_id": "jody-scheckter",
+  "locale": "uk",
+  "title": "Джоді Шектер — від «дикуна» до чемпіона",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "scheckter-f1-hall",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/Jody_Scheckter.html",
+      "title": "Hall of Fame — Jody Scheckter (1979)",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "scheckter-mclaren",
+      "source_url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/jody-scheckter/",
+      "title": "Jody Scheckter — McLaren heritage profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "scheckter-sky",
+      "source_url": "https://www.skysports.com/f1/news/7762484/f1-legends-jody-scheckter",
+      "title": "F1 Legends: Jody Scheckter",
+      "publisher": "Sky Sports",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "skysports"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "jody-scheckter-v3-birth-early",
+      "topic": "early_career",
+      "statement": "Джоді Шектер народився 29 січня 1950 року в Іст-Лондоні (ПАР). За профілем Залу слави Формули-1, його батько мав дилерський центр Renault, де Шектер проходив інженерне навчання як учень, а також виступав на мотоциклах і кузовних авто. У першій національній гонці його зняли з перегонів чорним прапором за небезпечну їзду; цю деталь повторює й Sky Sports.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1950-01-29, placeOfBirth=East London; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Early life paragraph: Renault dealership, apprenticeship, motorcycle and saloon racing, black flag",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Early career section: black-flagged in first national race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-europe-scholarship",
+      "topic": "early_career",
+      "statement": "Шектер виграв південноафриканську серію Формули Ford 1970 року, що принесло йому стипендію «Водій до Європи» й переїзд до Британії; Sky Sports датує переїзд 1971 роком, а профіль McLaren повідомляє, що він швидко просувався Формулою Ford і Формулою 3. У Британії він отримав прізвисько «південноафриканський дикун» за швидку, але аварійну їзду.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Early life and Move to England paragraphs: 1970 Formula Ford series, scholarship, Wild Man nickname",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Early career section: 1970 South African Formula Ford title, scholarship, move to Britain in 1971",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Rise to McLaren paragraph: moved to the UK in 1971 and progressed through Formula Ford and F3",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-mclaren-debut",
+      "topic": "teams_seasons",
+      "statement": "Дебют Шектера в Гран-прі відбувся на Гран-прі США 1972 року в Воткінс-Глені на заводському McLaren M19A, фінішувавши дев'ятим. У 1973 році він провів ще п'ять гонок за McLaren і на початку Гран-прі Франції лідирував, доки не стався контакт з Lotus Емерсона Фіттіпальді.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1972 round 12 constructorId=mclaren positionNumber=9; 1973 constructorId=mclaren, 5 races; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Rise to McLaren paragraph: 1972 US GP in M19A; 1973 French GP lead in M23",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "McLaren debut section: ninth at the 1972 US Grand Prix",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "1973 crashes paragraph: led French GP start, collided with Fittipaldi",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-silverstone-1973",
+      "topic": "key_events",
+      "statement": "На Гран-прі Великої Британії 1973 року McLaren Шектера на першому колі винесло на виході з Вудкоту, і його розвернуло впоперек траси, що спричинило масову аварію та зупинку гонки. За профілем Формули-1, було знищено вісім болідів, а Андреа де Адаміч зламав ногу; профіль McLaren підтверджує зупинку гонки. Після цього McLaren на певний час залишила його поза гонками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "1973 crashes paragraph: Woodcote, eight cars, de Adamich, GPDA call for a ban, McLaren rested him",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "British GP 1973 paragraph: ran wide at Woodcote, multi-car crash, race stopped",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "1972 controversies section: Silverstone pile-up and suspension from four races",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-tyrrell",
+      "topic": "teams_seasons",
+      "statement": "Кен Тіррелл підписав Шектера на 1974 рік замість Джекі Стюарта, який завершив кар'єру. За профілем McLaren, наставництво Тіррелла зробило його більш зібраним, а профіль Формули-1 каже, що Тіррелл навчив його не припускатися помилок і доїжджати до фінішу. У 1974 році він виграв Гран-прі Швеції та Великої Британії й став третім у чемпіонаті, а потім переміг у ПАР 1975 року та в Швеції 1976 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=tyrrell wins 1974 rounds 7 and 10, 1975 round 3, 1976 round 7; seasons-driver-standings 1974 position 3; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Tyrrell and Cevert and Tyrrell years paragraphs: signed for 1974, mistakes reduced, win tally",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Tyrrell years paragraph: replaced Stewart, more controlled, won British and Swedish GPs in 1974",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Tyrrell (1974) section: signed to replace Stewart, consistency added to speed",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-six-wheeler",
+      "topic": "key_events",
+      "statement": "Перемога Шектера на Гран-прі Швеції 1976 року була здобута на шестиколісному Tyrrell P34. Підпис у Залі слави Формули-1 називає її єдиною перемогою в Гран-прі, здобутою на шестиколісному болідові.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1976 round 7 positionNumber=1 constructorId=tyrrell; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Tyrrell P34 photo caption: 1976 Swedish Grand Prix, only win in a six-wheeled car",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-wolf",
+      "topic": "teams_seasons",
+      "statement": "У 1977 році Шектер перейшов до нової команди Волтера Вольфа, чий болід спроєктував Гарві Постлтвейт, а керував нею Пітер Ворр. Він виграв три гонки — в Аргентині, Монако й Канаді — і став віцечемпіоном після Лауди: 55 очок проти 72. У 1978 році команда здала позиції, і він посів сьоме місце в чемпіонаті.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1977 constructorId=wolf positionNumber=1 rounds 1, 6, 16; seasons-driver-standings 1977 (lauda 1st 72, scheckter 2nd 55) and 1978 (7th, 24 points); exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Walter Wolf Racing paragraph: Postlethwaite, Warr, three wins, runner-up to Lauda",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Tyrrell years, Wolf and Ferrari paragraph: moved to Wolf, three wins, second behind Lauda",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-ferrari-1979",
+      "topic": "championships",
+      "statement": "У 1979 році Шектер перейшов до Ferrari й виграв чемпіонат світу на 312T4, набравши 51 очко — на чотири більше за напарника Жиля Вільнева. Того року він виграв три гонки — у Бельгії, Монако й Італії; за профілем Формули-1, стільки ж виграв і Вільнев.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1979 (scheckter 1st 51, villeneuve 2nd 47, championshipWon); races-race-results 1979 constructorId=ferrari positionNumber=1 rounds 6, 7, 13; drivers totalChampionshipWins=1; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Ferrari and retirement paragraph: 1979 312T4, beat Villeneuve to the title",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "1979 championship paragraph: three wins each for Scheckter and Villeneuve",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Introduction and 1979 title section: Ferrari world champion, three wins, beat Villeneuve",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-style",
+      "topic": "driving_style",
+      "statement": "Профіль Формули-1 протиставляє обережний, орієнтований на очки підхід Шектера швидшій манері Вільнева 1979 року й повідомляє, що Енцо Феррарі схвально відгукувався про його виважене керування гонкою. Профілі McLaren і Sky Sports сходяться на тому, що ранню репутацію «дикуна» під опікою Тіррелла змінила стабільність, додана до природної швидкості.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "1979 championship paragraph and Tyrrell years paragraph: points-focused approach, Ferrari's praise",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Tyrrell years paragraph: became more controlled",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Tyrrell (1974) section: consistency added to speed",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-retirement",
+      "topic": "teams_seasons",
+      "statement": "У 1980 році Ferrari 312T5 була неконкурентною: за даними F1DB, Шектер посів дев'ятнадцяте місце в чемпіонаті з двома очками. Наприкінці того сезону, у тридцять років, він завершив кар'єру, виконавши контракт із Ferrari.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1980 (19th, 2 points); races-race-results 1980 constructorId=ferrari, 14 races; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Ferrari and retirement paragraph: 312T5 uncompetitive, retired at end of 1980",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Retirement and later life paragraph: retired at 30 after fulfilling 1980 contract",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-later-life",
+      "topic": "significance",
+      "statement": "Після завершення кар'єри Шектер збудував бізнес: за профілем Формули-1, він заснував і продав високотехнологічну охоронну компанію в США, керував гоночними кар'єрами синів Томаса й Тобі, а згодом започаткував органічну ферму в Англії.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Retirement and later life paragraph: security company, sons' careers, organic farm",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Шектером 112 стартів зі 113 заявок, 10 перемог, 3 поули, 5 найшвидших кіл і 33 подіуми за один чемпіонський титул. Sky Sports зазначає, що він досі єдиний південноафриканець, який виграв титул чемпіона Формули-1.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=112, totalRaceEntries=113, totalRaceWins=10, totalPolePositions=3, totalFastestLaps=5, totalPodiums=33, totalChampionshipWins=1; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Introduction: only South African driver to win the F1 title",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Key facts infobox: 113 Grands Prix, 10 wins, one world title",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "З Південної Африки до Британії",
+      "claim_ids": [
+        "jody-scheckter-v3-birth-early",
+        "jody-scheckter-v3-europe-scholarship"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "McLaren і аварія в Сільверстоуні",
+      "claim_ids": [
+        "jody-scheckter-v3-mclaren-debut",
+        "jody-scheckter-v3-silverstone-1973"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Tyrrell і шестиколісний болід",
+      "claim_ids": [
+        "jody-scheckter-v3-tyrrell",
+        "jody-scheckter-v3-six-wheeler"
+      ]
+    },
+    {
+      "section_id": "wolf",
+      "title": "Wolf, 1977 рік",
+      "claim_ids": [
+        "jody-scheckter-v3-wolf"
+      ]
+    },
+    {
+      "section_id": "title",
+      "title": "Ferrari і титул 1979 року",
+      "claim_ids": [
+        "jody-scheckter-v3-ferrari-1979"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Манера пілотування: від «дикуна» до розрахунку на очки",
+      "claim_ids": [
+        "jody-scheckter-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Завершення кар'єри та спадщина",
+      "claim_ids": [
+        "jody-scheckter-v3-retirement",
+        "jody-scheckter-v3-later-life",
+        "jody-scheckter-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Сторінки Ferrari не вдалося отримати, тому на них немає посилань; сторінка Sky Sports — відеоматеріал із частково неузгодженим датуванням подій 1973 року й використана лише для підтвердження.",
+    "Жодне прочитане джерело не стверджує, що титул 1979 року було здобуто саме в Монці, тому цю деталь пропущено.",
+    "Без джерел і тому пропущено: пов'язані з Севером епізоди та тривалість відсторонення після Сільверстоуна 1973 року (джерела розходяться).",
+    "Пов'язані сутності для перехресних посилань: пілоти Жиль Вільнев, Нікі Лауда, Ронні Петерсон і Джекі Стюарт; команди Tyrrell, Wolf, Ferrari, McLaren; сезон 1979; Гран-прі Швеції 1976 року."
+  ],
+  "media": []
+}

@@ -1,0 +1,1320 @@
+{
+  "assertions": [
+    {
+      "id": "alain-prost-identity",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-nationality",
+        "alain-prost-birth"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "alain-prost"
+      },
+      "select": [
+        "fullName",
+        "dateOfBirth",
+        "dateOfDeath",
+        "placeOfBirth",
+        "nationalityCountryId",
+        "countryOfBirthCountryId"
+      ],
+      "expected": [
+        [
+          "Alain Marie Pascal Prost",
+          "1955-02-24",
+          null,
+          "Lorette",
+          "france",
+          "france"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-totals",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-career-totals",
+        "alain-prost-titles",
+        "alain-prost-v3-williams-1993"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "alain-prost"
+      },
+      "select": [
+        "totalRaceEntries",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPodiums",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          202,
+          199,
+          51,
+          106,
+          33,
+          41,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1980",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-mclaren-1980"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1980,
+        "round": 1
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          6,
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1980-rows",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-mclaren-1980"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1980
+      },
+      "select": "count",
+      "expected": 13
+    },
+    {
+      "id": "alain-prost-1980-standing",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-mclaren-1980"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1980
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          16,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1980-pointscoring",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-mclaren-1980"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1980,
+        "positionNumber": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "select": [
+        "round",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          11,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-dijon",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-first-victory"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1981,
+        "round": 8
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "renault"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-dijon-race",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-first-victory"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1981,
+        "round": 8
+      },
+      "select": [
+        "grandPrixId",
+        "date"
+      ],
+      "expected": [
+        [
+          "france",
+          "1981-07-05"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-renault-wins",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-renault-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "constructorId": "renault",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round"
+      ],
+      "expected": [
+        [
+          1981,
+          8
+        ],
+        [
+          1981,
+          12
+        ],
+        [
+          1981,
+          13
+        ],
+        [
+          1982,
+          1
+        ],
+        [
+          1982,
+          2
+        ],
+        [
+          1983,
+          3
+        ],
+        [
+          1983,
+          6
+        ],
+        [
+          1983,
+          9
+        ],
+        [
+          1983,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-renault-standings",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-renault-years"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "alain-prost",
+        "year": [
+          1981,
+          1982,
+          1983
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1981,
+          5
+        ],
+        [
+          1982,
+          4
+        ],
+        [
+          1983,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1983-standings",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-renault-years"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1983,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "nelson-piquet",
+          59
+        ],
+        [
+          "alain-prost",
+          57
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1983-finale",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-renault-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1983,
+        "round": 15
+      },
+      "select": [
+        "reasonRetired",
+        "positionText"
+      ],
+      "expected": [
+        [
+          "Turbo",
+          "DNF"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1983-finale-race",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-renault-years"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1983,
+        "round": 15
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "south-africa"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1982-races",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-renault-years"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1982,
+        "round": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "round",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          1,
+          "south-africa"
+        ],
+        [
+          2,
+          "brazil"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-teams",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-teams"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "constructorId": "mclaren",
+        "year": [
+          1980,
+          1984,
+          1985,
+          1986,
+          1987,
+          1988,
+          1989
+        ]
+      },
+      "select": "count",
+      "expected": 109
+    },
+    {
+      "id": "alain-prost-teams-ferrari",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-teams",
+        "alain-prost-v3-ferrari-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "constructorId": "ferrari"
+      },
+      "select": [
+        "year"
+      ],
+      "expected": [
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1990
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ],
+        [
+          1991
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-teams-williams",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-teams"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "constructorId": "williams"
+      },
+      "select": "count",
+      "expected": 16
+    },
+    {
+      "id": "alain-prost-no-1992",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-teams",
+        "alain-prost-v3-ferrari-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1992
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "alain-prost-1984",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-1984",
+        "alain-prost-v3-1984-half-point"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1984,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "niki-lauda",
+          72
+        ],
+        [
+          "alain-prost",
+          71.5
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1984-wins",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-1984"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1984,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 7
+    },
+    {
+      "id": "alain-prost-1984-monaco",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-1984-half-point"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1984,
+        "round": 6
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          4.5
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1984-monaco-race",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-1984-half-point"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1984,
+        "round": 6
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "monaco"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-titles",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-titles",
+        "alain-prost-v3-titles-85-86"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "alain-prost",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "points"
+      ],
+      "expected": [
+        [
+          1985,
+          73
+        ],
+        [
+          1986,
+          72
+        ],
+        [
+          1989,
+          76
+        ],
+        [
+          1993,
+          99
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1985-wins",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-titles-85-86"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1985,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 5
+    },
+    {
+      "id": "alain-prost-1985-europe",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-titles-85-86"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1985,
+        "round": 14
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1985-europe-race",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-titles-85-86"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1985,
+        "round": 14
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "europe"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1986-standings",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-titles-85-86"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1986,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "alain-prost",
+          72
+        ],
+        [
+          "nigel-mansell",
+          70
+        ],
+        [
+          "nelson-piquet",
+          69
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1987",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-record-87"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1987,
+        "positionNumber": 1
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          12
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1987-portugal",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-record-87"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1987,
+        "round": 12
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "portugal"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1987-standing",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-record-87"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1987
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-wins-to-1987",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-record-87"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "positionNumber": 1,
+        "year": [
+          1981,
+          1982,
+          1983,
+          1984,
+          1985,
+          1986,
+          1987
+        ]
+      },
+      "select": "count",
+      "expected": 28
+    },
+    {
+      "id": "alain-prost-1988-mclaren-wins",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-rivalry"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "constructorId": "mclaren",
+        "year": 1988,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 15
+    },
+    {
+      "id": "alain-prost-1988",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-1988-classification"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1988,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "ayrton-senna",
+          90
+        ],
+        [
+          "alain-prost",
+          87
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1988-wins",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-1988-classification"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1988,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 7
+    },
+    {
+      "id": "alain-prost-1988-senna-wins",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-1988-classification"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "ayrton-senna",
+        "year": 1988,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 8
+    },
+    {
+      "id": "alain-prost-1988-podiums",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-1988-classification"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1988,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": "count",
+      "expected": 14
+    },
+    {
+      "id": "alain-prost-1989-suzuka",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-suzuka-feud"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1989,
+        "round": 15,
+        "driverId": [
+          "ayrton-senna",
+          "alain-prost"
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionText"
+      ],
+      "expected": [
+        [
+          "ayrton-senna",
+          "DSQ"
+        ],
+        [
+          "alain-prost",
+          "DNF"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1989-standings",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-suzuka-feud"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1989,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "alain-prost",
+          76
+        ],
+        [
+          "ayrton-senna",
+          60
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1990-suzuka",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-suzuka-feud"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1990,
+        "round": 15,
+        "driverId": [
+          "ayrton-senna",
+          "alain-prost"
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionText",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "ayrton-senna",
+          "DNF",
+          "mclaren"
+        ],
+        [
+          "alain-prost",
+          "DNF",
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1990-standings",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-suzuka-feud",
+        "alain-prost-v3-ferrari-years"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1990,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "ayrton-senna",
+          78
+        ],
+        [
+          "alain-prost",
+          71
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1990-wins",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-ferrari-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1990,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 5
+    },
+    {
+      "id": "alain-prost-1991",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-ferrari-years"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1991
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          5,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1991-rows",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-ferrari-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1991
+      },
+      "select": "count",
+      "expected": 15
+    },
+    {
+      "id": "alain-prost-1991-wins",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-ferrari-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1991,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "alain-prost-1990-rows",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-ferrari-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1990
+      },
+      "select": "count",
+      "expected": 16
+    },
+    {
+      "id": "alain-prost-estoril",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-1993"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1993,
+        "round": 14,
+        "driverId": [
+          "alain-prost",
+          "damon-hill"
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          "alain-prost",
+          2,
+          "williams"
+        ],
+        [
+          "damon-hill",
+          3,
+          "williams"
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-estoril-race",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-1993"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1993,
+        "round": 14
+      },
+      "select": [
+        "grandPrixId",
+        "driversChampionshipDecider"
+      ],
+      "expected": [
+        [
+          "portugal",
+          true
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1993-wins",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-williams-1993"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1993,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 7
+    },
+    {
+      "id": "alain-prost-1993-poles",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-williams-1993"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1993,
+        "gridPositionNumber": 1
+      },
+      "select": "count",
+      "expected": 13
+    },
+    {
+      "id": "alain-prost-1993-standings",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-williams-1993"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1993,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "alain-prost",
+          99
+        ],
+        [
+          "ayrton-senna",
+          73
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1993-adelaide",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-williams-1993"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1993,
+        "round": 16
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "id": "alain-prost-1993-schumacher",
+      "driver_id": "alain-prost",
+      "claim_ids": [
+        "alain-prost-v3-williams-1993"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "michael-schumacher",
+        "year": 1993,
+        "round": 14
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1
+        ]
+      ]
+    }
+  ]
+}

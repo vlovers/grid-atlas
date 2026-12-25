@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "driver_id": "john-surtees",
+  "locale": "uk",
+  "title": "Джон Сертіс — чемпіон на двох колесах і на чотирьох",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "surtees-f1hof",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/John_Surtees.html",
+      "title": "John Surtees — Hall of Fame (HALL OF FAME - 1964)",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "surtees-f1-double",
+      "source_url": "https://www.formula1.com/en/latest/article/50-years-on-john-surtees-on-his-unique-bike-car-double.60TDlv4eb6RlRED1Vb8DYb",
+      "title": "50 years on - John Surtees on his unique bike-car double",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "surtees-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/august-2012/65/1964-john-surtees",
+      "title": "1964: John Surtees",
+      "publisher": "Motor Sport Magazine",
+      "author": "Alan Henry",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    },
+    {
+      "source_id": "surtees-racefans",
+      "source_url": "https://www.racefans.net/whos-who/whos-who-s/john-surtees/",
+      "title": "John Surtees",
+      "publisher": "RaceFans",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "racefans"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "john-surtees-v3-origins",
+      "topic": "early_career",
+      "statement": "У F1DB зазначено, що Джон Сертіс народився 11 лютого 1934 року в Тетсфілді (Велика Британія). Профіль із Залу слави Формули-1 розповідає, що він ріс серед мотоциклів, до яких його привчив батько, виступав за Norton, а потім за MV Agusta й виграв сім чемпіонатів світу з мотоспорту. RaceFans зауважує, що ці титули він здобув ще до дебюту у Формулі-1 1960 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers record id=john-surtees: dateOfBirth, placeOfBirth; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1hof",
+          "locator": "Opening paragraphs: raised around bikes by his father; Norton then MV Agusta; seven world titles",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraph 2: motorcycle world titles came before his 1960 F1 debut",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-cars",
+      "topic": "early_career",
+      "statement": "Сертіс не планував виступати на автомобілях. У ювілейній статті на сайті Формули-1 пояснюється, що MV Agusta обмежувала його мотоциклетну програму, а Кен Тіррелл заявив його на автомобільну гонку в Гудвуді, де він здобув поул і фінішував другим позаду Джима Кларка. 1960 року він виступав і на мотоциклах, і на автомобілях, а потім прийняв пропозицію Коліна Чепмена очолити команду Lotus як перший пілот.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "surtees-f1-double",
+          "locator": "Paragraphs 21-23: MV Agusta restrictions, Ken Tyrrell and Goodwood, 1960 bikes and cars, Chapman's Lotus offer",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-early-f1",
+      "topic": "teams_seasons",
+      "statement": "Першою гонкою Сертіса в F1DB є Гран-прі Монако 1960 року за Lotus, а в Гран-прі Португалії того ж сезону він стартував із поулу. Він провів чотири гонки за Lotus, посів 12-те місце в заліку і набрав 6 очок. RaceFans пише, що він залишив Lotus, не бажаючи бути другим пілотом після Джима Кларка, і перейшов у Cooper, який вела команда Yeoman Credit. За F1DB, у 1961 році він виступав за Cooper (12-й, 4 очки), а в 1962-му за Lola (четвертий, 19 очок).",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1960 race result (raceId 86 = Monaco 1960) and 1960-1962 constructorId/standings; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraphs 2-3: Lotus debut at Monaco, left rather than be second driver to Clark, Yeoman Credit Cooper",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-ferrari-hire",
+      "topic": "teams_seasons",
+      "statement": "Профіль із Залу слави каже, що Енцо Феррарі найняв Сертіса на 1963 рік. Його першу перемогу за Ferrari було здобуто того ж року на Нюрбургрингу, що фіксують і F1DB, і RaceFans. Він також здобув поул у Монці й завершив сезон 1963 року четвертим у заліку з 22 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1963 race results (win raceId 117 Germany, pole raceId 118 Italy) and standings; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1hof",
+          "locator": "Paragraph on Ferrari: hired by Enzo Ferrari for 1963",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraph 3: found success at Ferrari from 1963, first win at the Nürburgring",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-title-1964",
+      "topic": "championships",
+      "statement": "Сертіс виграв чемпіонат світу 1964 року в складі Ferrari з відривом в одне очко: у F1DB це 40 очок проти 39 у Грема Гілла, а Джим Кларк був третім із 32. Того року він перемагав у Німеччині та Італії. Алан Генрі в Motor Sport і RaceFans фіксують відрив в одне очко, а сайт Формули-1 називає його першою і єдиною людиною, яка вигравала чемпіонати світу і на двох, і на чотирьох колесах.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1964 seasons-driver-standings and winning race results; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-motorsport",
+          "locator": "Paragraph 10: won the 1964 championship by one point",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraphs 4-5: 1964 title, two wins",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1-double",
+          "locator": "Introduction: first and only to win world championships on two and four wheels",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-mexico-1964",
+      "topic": "key_events",
+      "statement": "Титул вирішився на Гран-прі Мексики 1964 року. За розповіддю на сайті Формули-1, Сертіс стартував четвертим, після першого кола був 13-м і обійшов Грема Гілла та Лоренцо Бандіні після їхнього зіткнення на шпильці. Потім у лідера, Джима Кларка, на Lotus вийшов з ладу двигун менш ніж за два кола до фінішу, і Сертіс фінішував другим. У F1DB Сертіс значиться другим зі старту з четвертого місця, а Кларк класифікований п'ятим із відмовою двигуна.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1964 Mexican Grand Prix (raceId 131) results for Surtees and Clark; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1-double",
+          "locator": "Paragraphs 13-17: start fourth, 13th after lap one, Hill/Bandini collision, Clark's engine failure, second place",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-ferrari-exit",
+      "topic": "key_events",
+      "statement": "Після 1965 року, який він завершив п'ятим із 17 очками, Сертіс залишив Ferrari у 1966-му. Профіль із Залу слави та RaceFans вказують на конфлікт із керівником команди Еудженіо Драгоні, а Алан Генрі в Motor Sport пише, що Драгоні використав травми Сертіса після аварії на Lola в Can-Am як привід, щоб витіснити його з команди. За F1DB, 1966 року він виграв Гран-прі Бельгії за Ferrari і Гран-прі Мексики за Cooper, що принесло йому друге місце в заліку з 28 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1965-1966 standings and 1966 winning race results (raceIds 143 and 150) with constructorIds; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1hof",
+          "locator": "Paragraph on leaving Ferrari: dispute with Eugenio Dragoni",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraph 6: Mosport 1965 crash, left Ferrari in 1966 after Dragoni dispute",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-motorsport",
+          "locator": "Paragraph 10: Dragoni used crash injuries as the excuse to push him out",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-honda",
+      "topic": "teams_seasons",
+      "statement": "У 1967 і 1968 роках Сертіс виступав за Honda. Його перемога на Гран-прі Італії 1967 року в Монці, за даними RaceFans, з мізерним відривом від Джека Брабема, стала останньою з його шести перемог. Той сезон він завершив четвертим із 20 очками, а 1968-й восьмим із 12 очками, здобувши поул у Монці 1968 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1967 win (raceId 159, constructorId=honda), Brabham second, 1967-1968 standings, 1968 pole raceId 170; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraph 7: Honda's new F1 team, won at Monza by a nose over Jack Brabham",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-own-team",
+      "topic": "teams_seasons",
+      "statement": "У F1DB Сертіс значиться в BRM 1969 року (10 гонок, 11-те місце, 6 очок), потім ненадовго в McLaren 1970-го, а відтак у власній команді Surtees з 1970 до 1972 року. RaceFans пише, що рік у BRM приніс один подіум, що власну команду він створив після виступів на McLaren M7C і що 1972 року він залишив місце за кермом, а команда виступала ще шість років.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1969-1972 race results by constructorId (brm, mclaren, surtees) and 1969 standing; see assertions/john-surtees.json",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-racefans",
+          "locator": "Paragraph 8: BRM year, McLaren M7C, own team, stepped back from driving in 1972, team raced six more years",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-totals",
+      "topic": "key_events",
+      "statement": "F1DB зараховує Сертісу 111 стартів, шість перемог, вісім поулів, 11 найшвидших кіл і 24 подіуми. Перемоги були в Німеччині 1963 і 1964 років, в Італії 1964-го, в Бельгії 1966-го (усі за Ferrari), в Мексиці 1966-го (Cooper) та в Італії 1967-го (Honda).",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers totals and all positionNumber=1 race results with constructorId; see assertions/john-surtees.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "john-surtees-v3-legacy",
+      "topic": "significance",
+      "statement": "Профіль Залу слави Формули-1 подає Сертіса як єдину людину, що вигравала чемпіонати світу і на мотоциклах, і на болідах Формули-1, та розповідає, що по завершенні кар'єри він працював у Фонді Генрі Сертіса після смерті сина 2009 року. У F1DB його смерть зафіксована 10 березня 2017 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "surtees-f1hof",
+          "locator": "Opening and final paragraphs: only champion on both motorcycles and cars; Henry Surtees Foundation after 2009",
+          "supports": true
+        },
+        {
+          "source_id": "surtees-f1-double",
+          "locator": "Introduction: first, and to date only, world champion on two and four wheels",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "drivers record: dateOfDeath; see assertions/john-surtees.json",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Спершу мотоцикли",
+      "claim_ids": [
+        "john-surtees-v3-origins"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Шлях до Формули-1",
+      "claim_ids": [
+        "john-surtees-v3-cars",
+        "john-surtees-v3-early-f1"
+      ]
+    },
+    {
+      "section_id": "ferrari",
+      "title": "Ferrari і титул 1964 року",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-hire",
+        "john-surtees-v3-title-1964",
+        "john-surtees-v3-mexico-1964"
+      ]
+    },
+    {
+      "section_id": "after-ferrari",
+      "title": "Відхід із Ferrari, Honda і власна команда",
+      "claim_ids": [
+        "john-surtees-v3-ferrari-exit",
+        "john-surtees-v3-honda",
+        "john-surtees-v3-own-team"
+      ]
+    },
+    {
+      "section_id": "record",
+      "title": "Статистика",
+      "claim_ids": [
+        "john-surtees-v3-totals"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Спадщина",
+      "claim_ids": [
+        "john-surtees-v3-legacy"
+      ]
+    }
+  ],
+  "gaps": [
+    "Жодне отримане джерело не описує манеру пілотування Сертіса як таку; опис манери пропущено, а не виведено з припущень.",
+    "Підрахунок очок різниться за джерелами: RaceFans згадує 41 очко Грема Гілла до відкидання результатів, тоді як F1DB рахує 39; досьє слідує F1DB і наводить лише відрив в одне очко, з яким погоджуються обидва джерела.",
+    "Подробиці із Залу слави та RaceFans прочитано через автоматичне зведення сторінок, а не людським прочитанням; прив'язки до абзаців цих сторінок відповідають нумерації зведення й потребують перевірки. Сторінку Motor Sport для фіналу в Мексиці не читали.",
+    "Сім мотоциклетних титулів підтверджено лише профілем Залу слави; другого видавця для точної кількості (і розподілу за класами) не прочитано.",
+    "Який автомобіль чи шасі Сертіс використовував у Honda та під час переходу McLaren/Surtees 1970 року, не розкрито далі ідентифікаторів конструкторів у F1DB."
+  ],
+  "media": []
+}

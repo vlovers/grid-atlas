@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "driver_id": "ronnie-peterson",
+  "locale": "uk",
+  "title": "Ронні Петерсон — «Супершвед» епохи Lotus",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "rp-f1",
+      "source_url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+      "title": "Remembering Ronnie Peterson - F1 Super Swede",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "rp-autosport",
+      "source_url": "https://www.autosport.com/f1/feature/8417/the-lotus-legend-who-lived-on-opposite-lock",
+      "title": "The Lotus legend who lived on opposite lock",
+      "publisher": "Autosport",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    },
+    {
+      "source_id": "rp-msm",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/may-1997/25/mad-ronald/",
+      "title": "'Mad Ronald' AKA Ronnie Peterson",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "ronnie-peterson-v3-origins",
+      "topic": "birth",
+      "statement": "Бенгт Ронні Петерсон народився 14 лютого 1944 року в Еребру, Швеція. Formula1.com повідомляє, що він починав ремонтником ліфтів і що гонки стали його життям від першого саморобного автомобіля.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table: dateOfBirth and placeOfBirth for driverId=ronnie-peterson; see assertions/ronnie-peterson.json",
+          "supports": true
+        },
+        {
+          "source_id": "rp-f1",
+          "locator": "Paragraph 28: lift repairman and first home-built car",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ronnie-peterson-v3-path",
+      "topic": "early_career",
+      "statement": "Autosport повідомляє, що 1969 року Петерсон їздив на Tecno у Формулі-3, а дебютував у Формулі-1 1970 року на приватному March. Formula1.com описує його як наступника Йохена Ріндта в ролі найефектнішого пілота. За F1DB, 1970 року він мав дев'ять стартів за March.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1970 results: constructorId=march; exact driverId=ronnie-peterson; see assertions/ronnie-peterson.json",
+          "supports": true
+        },
+        {
+          "source_id": "rp-autosport",
+          "locator": "Paragraph 4: Tecno F3 in 1969, 1970 debut in a privately run March",
+          "supports": true
+        },
+        {
+          "source_id": "rp-f1",
+          "locator": "Paragraph 4: 1970 debut and the Rindt comparison",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ronnie-peterson-v3-march",
+      "topic": "teams_seasons",
+      "statement": "Autosport повідомляє, що 1971 року Петерсон приєднався до заводської команди March і чотири рази фінішував другим. Він став другим у чемпіонаті з 33 очками, суттєво поступившись Джекі Стюарту з 62; F1DB фіксує п'ять подіумів. Formula1.com згадує п'ятимашинний фініш у Монці, де він мінімально поступився Пітеру Гетіну. 1972 року він був дев'ятим.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1971 standings and results (four second places, one more podium); 1972 standing; exact driverId=ronnie-peterson; see assertions/ronnie-peterson.json",
+          "supports": true
+        },
+        {
+          "source_id": "rp-autosport",
+          "locator": "Paragraph 4: works March from 1971, four second places",
+          "supports": true
+        },
+        {
+          "source_id": "rp-f1",
+          "locator": "Paragraph 5: close Monza finish behind Gethin",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ronnie-peterson-v3-lotus73",
+      "topic": "championships",
+      "statement": "У Lotus 1973 року Петерсон виграв у Франції, Австрії, Італії та США, а за F1DB того року здобув дев'ять поулів. Він став третім у чемпіонаті з 52 очками, позаду Стюарта та свого напарника Емерсона Фіттіпальді. Autosport пов'язує його першу перемогу в Lotus із Францією.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1973 results (wins rounds 8, 12, 13, 15; poles) and standings; exact driverId=ronnie-peterson; see assertions/ronnie-peterson.json",
+          "supports": true
+        },
+        {
+          "source_id": "rp-autosport",
+          "locator": "Paragraphs 4-5: move to Lotus in 1973, first win in France then three more",
+          "supports": true
+        },
+        {
+          "source_id": "rp-f1",
+          "locator": "Paragraph 6: 1973 at Lotus alongside Fittipaldi",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ronnie-peterson-v3-lotus74",
+      "topic": "key_events",
+      "statement": "1974 року Петерсон тричі вигравав за Lotus — у Монако, у Франції та в Італії — і став п'ятим у чемпіонаті з 35 очками. Autosport пов'язує перемогу в Монако з Lotus 72.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1974 results (wins rounds 6, 9, 13) and standing; exact driverId=ronnie-peterson; see assertions/ronnie-peterson.json",
+          "supports": true
+        },
+        {
+          "source_id": "rp-autosport",
+          "locator": "Paragraph 10 and caption: 1974 wins including Monaco in the Lotus 72",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ronnie-peterson-v3-lean",
+      "topic": "teams_seasons",
+      "statement": "Середина кар'єри принесла менше результатів. За F1DB, 1975 року в Lotus він не вигравав (13-те місце), 1976-го повернувся до March і виграв у Монці, а 1977-го в Tyrrell був 14-м із сімома очками. Autosport пише, що Депайє регулярно був швидшим, а шестиколісний болід Петерсону не підходив.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1975 standing; 1976 round 13 win for march; 1977 constructorId=tyrrell and standing; exact driverId=ronnie-peterson; see assertions/ronnie-peterson.json",
+          "supports": true
+        },
+        {
+          "source_id": "rp-autosport",
+          "locator": "Paragraphs 10-11: no wins in 1975, March win at Monza in 1976, disappointing Tyrrell year",
+          "supports": true
+        },
+        {
+          "source_id": "rp-msm",
+          "locator": "Paragraphs 11-13: March wins and the Tyrrell six-wheeler year",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ronnie-peterson-v3-y1978",
+      "topic": "championships",
+      "statement": "Петерсон повернувся до Lotus на 1978 рік за угодою грати другу роль після Маріо Андретті. Formula1.com пише, що він дотримувався цієї угоди; Autosport називає Lotus 79 найкращим болідом сезону. За F1DB, він виграв у Південній Африці та Австрії, а Motor Sport повідомляє, що він уже погодився перейти до McLaren на 1979 рік. У підсумковому заліку він був другим із 51 очком позаду Андретті з 64.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1978 results (wins rounds 3 and 12) and standings; exact driverId=ronnie-peterson and mario-andretti; see assertions/ronnie-peterson.json",
+          "supports": true
+        },
+        {
+          "source_id": "rp-f1",
+          "locator": "Paragraphs 8-13: second-driver contract honoured",
+          "supports": true
+        },
+        {
+          "source_id": "rp-msm",
+          "locator": "Paragraphs 15-20: Lotus 79, contract, wins at Kyalami and Zeltweg, McLaren agreement",
+          "supports": true
+        },
+        {
+          "source_id": "rp-autosport",
+          "locator": "Paragraphs 12-17: return to Lotus and the Lotus 79",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ronnie-peterson-v3-monza78",
+      "topic": "death",
+      "statement": "Петерсон отримав травми в аварії на першому колі Гран-прі Італії 1978 року в Монці 10 вересня й помер наступного ранку в Мілані. Formula1.com пов'язує його смерть із легеневою емболією після лікування травм ніг, а Motor Sport описує тромби, що потрапили в легені після операції на нозі. F1DB фіксує цю гонку як фатальне зіткнення, а датою смерті вказує 11 вересня 1978 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table dateOfDeath; 1978 round 14 reasonRetired and races table date; exact driverId=ronnie-peterson; see assertions/ronnie-peterson.json",
+          "supports": true
+        },
+        {
+          "source_id": "rp-f1",
+          "locator": "Paragraphs 14-27: first-lap accident, leg injuries, death from pulmonary embolism",
+          "supports": true
+        },
+        {
+          "source_id": "rp-msm",
+          "locator": "Paragraphs 21-24: multiple accident at the start, death in Milan from clots after surgery",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ronnie-peterson-v3-style",
+      "topic": "driving_style",
+      "statement": "Репутація Петерсона трималася на видовищному контролі автомобіля. Formula1.com згадує його ковзання на повороті Вудкот, а Motor Sport відзначає його бездоганний контроль над болідом. Колін Чепмен, якого цитує Motor Sport, називав його ненадійним тест-пілотом, який усе одно показував швидкі кола. Поза автомобілем його описують як сором'язливого й лагідного.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "rp-f1",
+          "locator": "Paragraphs 3, 30 and 31: car control, Woodcote slides, shy and gentle yet steely",
+          "supports": true
+        },
+        {
+          "source_id": "rp-msm",
+          "locator": "Paragraphs 3-5, 9 and 18: Chapman on testing; car control at Woodcote",
+          "supports": true
+        },
+        {
+          "source_id": "rp-autosport",
+          "locator": "Paragraphs 1-2 and 6-9: contrast between quiet manner and spectacular driving",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ronnie-peterson-v3-chapman",
+      "topic": "key_events",
+      "statement": "У роки в Lotus напарником Петерсона був Фіттіпальді 1973 року й Андретті 1978-го. Formula1.com описує подекуди напружені стосунки із засновником команди Коліном Чепменом, але зазначає, що він усе ж повернувся 1978 року та підтримував Андретті в кількох дублях.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1973 and 1978 lotus entries for emerson-fittipaldi and mario-andretti; exact driverId=ronnie-peterson; see assertions/ronnie-peterson.json",
+          "supports": true
+        },
+        {
+          "source_id": "rp-f1",
+          "locator": "Paragraphs 5-13: Chapman relationship, 1978 return, one-two finishes",
+          "supports": true
+        },
+        {
+          "source_id": "rp-msm",
+          "locator": "Paragraph 5: Lotus team-mates Fittipaldi and Andretti",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ronnie-peterson-v3-legacy",
+      "topic": "significance",
+      "statement": "За F1DB, Петерсон має 123 старти, 10 перемог, 26 подіумів і 14 поулів без титулу; його найкращий підсумковий результат — друге місце в 1971 і 1978 роках. Formula1.com пише, що в паддоку в нього не було ворогів і що він наставляв молодих шведських пілотів, а Autosport зазначає, що сині з жовтим шоломи Мікеле Альборето були даниною пам'яті.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table totals; 1971 and 1978 standings; exact driverId=ronnie-peterson; see assertions/ronnie-peterson.json",
+          "supports": true
+        },
+        {
+          "source_id": "rp-f1",
+          "locator": "Paragraphs 28, 32 and 33: no enemies, mentoring Swedish drivers",
+          "supports": true
+        },
+        {
+          "source_id": "rp-autosport",
+          "locator": "Paragraph 9: Alboreto's helmets as homage",
+          "supports": true
+        },
+        {
+          "source_id": "rp-msm",
+          "locator": "Paragraph 11: 10 wins from 123 Grands Prix",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Початок шляху",
+      "claim_ids": [
+        "ronnie-peterson-v3-origins",
+        "ronnie-peterson-v3-path"
+      ]
+    },
+    {
+      "section_id": "march",
+      "title": "March і друге місце 1971 року",
+      "claim_ids": [
+        "ronnie-peterson-v3-march"
+      ]
+    },
+    {
+      "section_id": "lotus",
+      "title": "Роки в Lotus",
+      "claim_ids": [
+        "ronnie-peterson-v3-lotus73",
+        "ronnie-peterson-v3-lotus74",
+        "ronnie-peterson-v3-chapman"
+      ]
+    },
+    {
+      "section_id": "lean",
+      "title": "Скромніші сезони",
+      "claim_ids": [
+        "ronnie-peterson-v3-lean"
+      ]
+    },
+    {
+      "section_id": "final",
+      "title": "1978 рік і Монца",
+      "claim_ids": [
+        "ronnie-peterson-v3-y1978",
+        "ronnie-peterson-v3-monza78"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Манера пілотування",
+      "claim_ids": [
+        "ronnie-peterson-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Спадщина",
+      "claim_ids": [
+        "ronnie-peterson-v3-legacy"
+      ]
+    }
+  ],
+  "gaps": [
+    "Місце народження Петерсона й ранні роки в картингу не висвітлено жодним прочитаним джерелом, тому картинг опущено.",
+    "Джерела суперечать у питанні повернення в Lotus у 1977-1978 роках і щодо деяких перемог 1978 року; підсумок Autosport називав гонки, що не збігаються з F1DB, а матеріал Motor Sport вказав 1977 рік для повернення. Використано лише перелік перемог F1DB і повернення 1978 року за Autosport, а про March 1976 року — лише перемогу в Монці.",
+    "Механізм аварії на старті в Монці та учасників опущено до появи окремого джерела. Точний відрив у Монці 1971 року не вказано, бо підсумок сторінки дав суперечливу цифру.",
+    "Усі уривки прочитано через підсумок сторінки від інструменту завантаження; редактори мають самі прочитати кожен процитований абзац і український переклад перед затвердженням."
+  ],
+  "media": []
+}

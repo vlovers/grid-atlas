@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "driver_id": "jo-siffert",
+  "locale": "uk",
+  "title": "Йо Зіфферт — приватник Вокера і переможець за BRM",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "sif-motor-sport",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/november-2011/64/no-ordinary-jo",
+      "title": "Flat out until the end: The relentless life of Jo Siffert (No Ordinary Jo)",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport-magazine"
+    },
+    {
+      "source_id": "sif-autosport",
+      "source_url": "https://www.autosport.com/f1/news/remembering-jo-siffert-50-years-on/6693434/",
+      "title": "Remembering Jo Siffert, 50 years on",
+      "publisher": "Autosport",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "jo-siffert-v3-birth-early",
+      "topic": "early_career",
+      "statement": "Йо Зіфферт народився 7 липня 1936 року; обидва джерела вказують місцем народження Фрібур у Швейцарії. Motor Sport описує бідну родину й каже, що в шістнадцять він залишив школу й пішов навчатися до кузовної майстерні Frangi, надихнувшись у дитинстві Гран-прі біля Берна 1948 року; Autosport повідомляє, що родина мала невелику молочну справу, а сам він ще до автомобілів став національним чемпіоном з мотоспорту.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1936-07-07; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Background section: poor family, left school at 16, Frangi apprenticeship, 1948 Grand Prix at Bremgarten",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Background section: dairy business, 1948 Berne Grand Prix, national motorcycle champion, Frangi apprentice",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-formula-junior",
+      "topic": "early_career",
+      "statement": "Обидва джерела стверджують, що Зіфферт виграв європейський титул у Формулі Юніор 1961 року; Autosport зазначає, що він розділив його з Тоні Меггсом. Motor Sport додає, що на цей сезон він купив Lotus 18 у Коліна Чапмена, а 1962 року дебютував у Формулі 1 на Lotus 24 з двигуном BRM команди Жоржа Філіпінетті. За F1DB, того року він мав п'ять заявок за Lotus.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1962 constructorId=lotus, 5 entries; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Early career section: 1961 Lotus 18 and European Formula Junior title; 1962 debut in Filipinetti's Lotus 24",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Background section: 1961 European Formula Junior title shared with Maggs; debut in 1962",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-walker-years",
+      "topic": "teams_seasons",
+      "statement": "Перший подіум Зіфферта в чемпіонаті світу — третє місце на Гран-прі США 1964 року на Brabham з двигуном BRM, що відкрило йому шлях до команди Роба Вокера з 1965 року. За F1DB, у 1964 і 1965 роках він виступав на Brabham, у 1966–1967 переважно на Cooper, а в 1968–1969 на Lotus. Motor Sport називає сезони на Cooper-Maserati невдалими, найкращим результатом було четверте місце в США 1966 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1964 round 9 positionNumber=3 constructorId=brabham; constructorId per year 1964-1969; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Rob Walker section: third at the 1964 US GP, Walker seat for 1965, poor Cooper-Maserati seasons",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Rob Walker and 1960s F1 section: first podium 1964 US GP, Walker's team 1965 to 1969",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-brands-hatch-1968",
+      "topic": "key_events",
+      "statement": "Зіфферт виграв Гран-прі Великої Британії 1968 року в Брендс-Гетчі за Lotus команди Роба Вокера, стартувавши четвертим. За Motor Sport, він випередив Ferrari Кріса Еймона на 4,5 секунди, встановив новий рекорд кола й приніс команді Вокера першу перемогу в Гран-прі за сім років; Autosport також пов'язує цю перемогу з командою Вокера.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1968 round 7 positionNumber=1 gridPositionNumber=4 constructorId=lotus; second place chris-amon; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "1968 British GP win section: Walker's Lotus 49B, 4.5 s over Amon, lap record, Walker's first win in seven years",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "1968 British GP section: win with Walker's team",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-porsche",
+      "topic": "key_events",
+      "statement": "Зіфферт був так само помітним у перегонах спортивних авто. Обидва джерела називають його провідним пілотом Porsche й кажуть, що він виграв першу велику гонку для 917 на Остеррайхрінзі 1969 року та 1000 км Спа 1970 року. Motor Sport додає 1000 км Нюрбургринга 1968 року, Таргу Фліоріо 1970 року і те, що Ле-Ман він так і не виграв: 1970 року невдало перемкнув передачу на 917, що лідирував, і пошкодив двигун.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Porsche section: 1968 Nurburgring 1000 km, 1969 Osterreichring 917, 1970 Targa Florio and Spa 1000 km, 1970 Le Mans gearshift",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Sportscar and 1970 sections: lead Porsche driver, 917's first major race at the Osterreichring, 1970 Spa 1000 km",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-march-brm",
+      "topic": "teams_seasons",
+      "statement": "У 1970 році Зіфферт провів 13 гонок Формули 1 за March без очок; за Autosport, фінансування від Porsche для цього переходу завадило йому підписати контракт із Ferrari. На 1971 рік він перейшов до BRM, де, за Motor Sport, його запросили стати напарником Педро Родрігеса, а за Autosport, він став лідером команди після загибелі Родрігеса на Норісрингу в липні.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1970 constructorId=march, 13 races, no points; 1971 constructorId=brm, 11 races; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Porsche and BRM and 1971 sections: no points with March in 1970; BRM invitation to partner Rodriguez",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Porsche and BRM sections: Porsche funded the March move; team leader after Rodriguez's death",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-austria-1971",
+      "topic": "key_events",
+      "statement": "На Гран-прі Австрії 1971 року Зіфферт узяв поул на BRM — перший для команди від 1962 року за даними Motor Sport, — очолював гонку на кожному колі й випередив Lotus Еммерсона Фіттіпальді на 4,1 секунди, здобувши другу перемогу в Гран-прі. Той сезон він закінчив п'ятим у чемпіонаті — це його найкращий результат — з 19 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1971 round 8 positionNumber=1 gridPositionNumber=1 constructorId=brm, second place emerson-fittipaldi; seasons-driver-standings 1971 position 5, 19 points; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Austria 1971 section: pole, led every lap, 4.1 s over Fittipaldi, BRM's first pole since 1962",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "BRM and the 1971 season section: dominated the Austrian GP",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-rodriguez-rivalry",
+      "topic": "key_events",
+      "statement": "Обидва джерела описують запеклу конкуренцію між Зіффертом і Педро Родрігесом; вони ж були напарниками в підтримуваній Gulf команді Porsche, а 1971 року й у BRM. Motor Sport додає, що це суперництво було шанобливим.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Porsche section: fierce but respectful rivalry with Pedro Rodriguez; BRM section: partnered in 1971",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Porsche section: fierce rivalry with Pedro Rodriguez",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-death",
+      "topic": "death",
+      "statement": "Зіфферт загинув 24 жовтня 1971 року в Перегонах Перемоги чемпіонату світу в Брендс-Гетчі у віці 35 років. Його BRM злетів з траси на повороті Готорн і загорівся. Motor Sport вважає причиною відмову підвіски, а Autosport говорить про незрозумілу поломку та пізнішу підозру конструктора BRM Тоні Саутгейта щодо розгерметизації шини; джерела не дають остаточної відповіді. На похороні у Фрібурі було близько 50 тисяч людей.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfDeath=1971-10-24; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Brands Hatch death section: Victory Race, Hawthorns, suspension failure believed, fire, funeral crowd",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Death at Brands Hatch section: pole, failure sent BRM into the bank, Southgate's tyre-bead suspicion, funeral",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Зіффертом 96 стартів зі 100 заявок, 2 перемоги, 2 поули, 4 найшвидші кола й 6 подіумів; найкращий результат у чемпіонаті — п'яте місце. Поули були здобуті в Мексиці 1968 року та в Австрії 1971 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=96, totalRaceEntries=100, totalRaceWins=2, totalPolePositions=2, totalFastestLaps=4, totalPodiums=6, bestChampionshipPosition=5; races-race-results polePosition=true 1968 round 12 and 1971 round 8; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Austria 1971 section: second major Grand Prix win after Brands Hatch 1968",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Від Фрібура до Формули Юніор",
+      "claim_ids": [
+        "jo-siffert-v3-birth-early",
+        "jo-siffert-v3-formula-junior"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Роб Вокер і 1960-ті",
+      "claim_ids": [
+        "jo-siffert-v3-walker-years",
+        "jo-siffert-v3-brands-hatch-1968"
+      ]
+    },
+    {
+      "section_id": "sports",
+      "title": "Porsche",
+      "claim_ids": [
+        "jo-siffert-v3-porsche"
+      ]
+    },
+    {
+      "section_id": "late",
+      "title": "March і BRM",
+      "claim_ids": [
+        "jo-siffert-v3-march-brm",
+        "jo-siffert-v3-austria-1971"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Суперництво з Родрігесом",
+      "claim_ids": [
+        "jo-siffert-v3-rodriguez-rivalry"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Загибель і підсумок",
+      "claim_ids": [
+        "jo-siffert-v3-death",
+        "jo-siffert-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "F1DB фіксує місце народження як Freiburg, а обидва джерела — Fribourg (те саме швейцарське місто в німецькій і французькій формах); місто наведено так, як у джерелах, і з F1DB не звірялося.",
+    "Джерела розходяться в деталях, які пропущено: точна модель Lotus Вокера 1968 року (49 чи 49B), формулювання Autosport про те, що перемога 1968 року була дев'ятою й останньою у світових гонках (суперечить двом перемогам за F1DB), кількість перемог Porsche 1969 року та причина аварії в Брендс-Гетчі.",
+    "Без джерел і тому пропущено: результати Зіфферта у Формулі 1 до 1964 року та сезони на Stanguellini у Формулі Юніор, окрім згадки в Motor Sport.",
+    "Пов'язані сутності для перехресних посилань: пілоти Педро Родрігес, Кріс Еймон, Еммерсон Фіттіпальді та Джим Кларк; команди Walker, BRM, March і Porsche; Гран-прі Великої Британії 1968; Гран-прі Австрії 1971."
+  ],
+  "media": []
+}

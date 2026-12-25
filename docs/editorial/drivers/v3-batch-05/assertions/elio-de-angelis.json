@@ -1,0 +1,338 @@
+{
+  "assertions": [
+    {
+      "id": "elio-de-angelis-identity",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-birth-family",
+        "elio-de-angelis-v3-paul-ricard"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "elio-de-angelis"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth",
+        "dateOfDeath"
+      ],
+      "expected": [
+        [
+          "1958-03-26",
+          "Rome",
+          "1986-05-15"
+        ]
+      ]
+    },
+    {
+      "id": "elio-de-angelis-totals",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-career-totals",
+        "elio-de-angelis-v3-brabham-1986"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "elio-de-angelis"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceEntries",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalPodiums",
+        "totalFastestLaps",
+        "bestChampionshipPosition",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          108,
+          109,
+          2,
+          3,
+          9,
+          0,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "elio-de-angelis-1979-shadow",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-debut-shadow"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "elio-de-angelis",
+        "year": [
+          1979
+        ],
+        "constructorId": "shadow"
+      },
+      "select": "distinct_races",
+      "expected": 15
+    },
+    {
+      "id": "elio-de-angelis-standings",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-debut-shadow",
+        "elio-de-angelis-v3-seasons-1983-84",
+        "elio-de-angelis-v3-1985-senna"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "elio-de-angelis",
+        "year": [
+          1979,
+          1984,
+          1985
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1979,
+          15,
+          3
+        ],
+        [
+          1984,
+          3,
+          34
+        ],
+        [
+          1985,
+          5,
+          33
+        ]
+      ]
+    },
+    {
+      "id": "elio-de-angelis-lotus-races",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-lotus-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "elio-de-angelis",
+        "constructorId": "lotus"
+      },
+      "select": "distinct_races",
+      "expected": 90
+    },
+    {
+      "id": "elio-de-angelis-1980-brazil",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-lotus-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "elio-de-angelis",
+        "year": 1980,
+        "round": 2
+      },
+      "select": [
+        "constructorId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "lotus",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "elio-de-angelis-wins",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-austria-1982",
+        "elio-de-angelis-v3-1985-senna",
+        "elio-de-angelis-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "elio-de-angelis",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1982,
+          13,
+          "lotus"
+        ],
+        [
+          1985,
+          3,
+          "lotus"
+        ]
+      ]
+    },
+    {
+      "id": "elio-de-angelis-poles",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-seasons-1983-84",
+        "elio-de-angelis-v3-1985-senna",
+        "elio-de-angelis-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "elio-de-angelis",
+        "polePosition": true
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1983,
+          14,
+          "lotus"
+        ],
+        [
+          1984,
+          1,
+          "lotus"
+        ],
+        [
+          1985,
+          5,
+          "lotus"
+        ]
+      ]
+    },
+    {
+      "id": "elio-de-angelis-1984-podiums",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-seasons-1983-84"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "elio-de-angelis",
+        "year": 1984,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": "count",
+      "expected": 4
+    },
+    {
+      "id": "elio-de-angelis-1984-top3",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-seasons-1983-84"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1984,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          "alain-prost",
+          2,
+          71.5
+        ],
+        [
+          "elio-de-angelis",
+          3,
+          34
+        ],
+        [
+          "niki-lauda",
+          1,
+          72
+        ]
+      ]
+    },
+    {
+      "id": "elio-de-angelis-senna-1985",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-1985-senna"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "ayrton-senna",
+        "year": 1985
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          4,
+          38
+        ]
+      ]
+    },
+    {
+      "id": "elio-de-angelis-prost-1985-sanmarino",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-1985-senna"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "alain-prost",
+        "year": 1985,
+        "round": 3
+      },
+      "select": [
+        "positionText"
+      ],
+      "expected": [
+        [
+          "DSQ"
+        ]
+      ]
+    },
+    {
+      "id": "elio-de-angelis-1986-brabham",
+      "driver_id": "elio-de-angelis",
+      "claim_ids": [
+        "elio-de-angelis-v3-brabham-1986"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "elio-de-angelis",
+        "year": 1986,
+        "constructorId": "brabham"
+      },
+      "select": "distinct_races",
+      "expected": 4
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "driver_id": "jacques-villeneuve",
+  "locale": "uk",
+  "title": "Жак Вільньов — чемпіон 1997 року, що пішов із Формули 1 зарано",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "jv-f1-hall",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/Jacques_Villeneuve.html",
+      "title": "Hall of Fame — Jacques Villeneuve (1997)",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "jv-msm",
+      "source_url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/40/54-1997-european-gp-jacques-villeneuve-emerges-champion-from-controversial-schumacher-clash",
+      "title": "54. 1997 European GP: Jacques Villeneuve emerges champion from controversial Schumacher clash",
+      "publisher": "Motor Sport Magazine",
+      "author": "Motor Sport staff",
+      "accessed_on": "2026-12-15",
+      "version": "Article credited to Motor Sport staff, dated 18 March 2025 per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportmagazine"
+    },
+    {
+      "source_id": "jv-autosport",
+      "source_url": "https://www.autosport.com/f1/news/villeneuve-1997-glory-and-the-regrets-that-followed-5109372/5109372/",
+      "title": "Villeneuve's 1997 glory and the regrets that followed",
+      "publisher": "Autosport",
+      "author": "Lawrence Barretto",
+      "accessed_on": "2026-12-15",
+      "version": "Retrospective dated 27 January 2017 per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "jacques-villeneuve-v3-early",
+      "topic": "early_career",
+      "statement": "Жак Вільньов народився 9 квітня 1971 року; закріплений запис F1DB вказує місцем народження Сен-Жан-сюр-Рішельє в Канаді. Профіль Залу слави Формули 1 описує гоночну родину: його батько Жиль Вільньов загинув на тренуванні перед Гран-прі Бельгії 1982 року. Жак навчався у Швейцарії та пройшов шлях через італійські кузовні серії, Формулу 3 в Європі та Японії, а також Formula Atlantic та IndyCar у Північній Америці. 1995 року, у 24 роки, він за даними того ж профілю став наймолодшим переможцем і «Індіанаполіс 500», і чемпіонату IndyCar.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1971-04-09, placeOfBirth=Saint-Jean-sur-Richelieu; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "Early life paragraphs: Gilles Villeneuve's death, Swiss schooling, route through saloons, F3, Atlantic and IndyCar; 1995 Indianapolis 500 and IndyCar title at 24",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-debut",
+      "topic": "teams_seasons",
+      "statement": "У Формулі 1 Вільньов дебютував з Williams у 1996 році. За профілем Формули 1, він узяв поул уже в першому Гран-прі в Австралії й лідирував, доки витік оливи не сповільнив його; він фінішував другим позаду напарника Деймона Гілла. У закріпленому наборі F1DB того року він виграв чотири зі своїх 16 стартів — Гран-прі Європи, Великої Британії, Угорщини та Португалії — і посів друге місце в чемпіонаті з 78 очками; титул узяв Гілл. Сезон завершився в Сузуці, де він зійшов з дистанції зі старту з поула через проблему з колесом.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1996: round 1 grid 1 position 2 polePosition=true; positionNumber=1 rounds 4, 10, 12, 15; round 16 reasonRetired=Wheel; seasons-driver-standings 1996 position 2, 78 points; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "1996 debut paragraph: Williams signing, Australian pole, oil leak, second to Hill",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-title",
+      "topic": "championships",
+      "statement": "Вільньов виграв чемпіонат світу Формули 1 серед пілотів 1997 року з Williams. Закріплений набір F1DB дає йому сім перемог (Бразилія, Аргентина, Іспанія, Велика Британія, Угорщина, Австрія та Люксембург) і десять поулів за 17 етапів, разом 81 очко. Ретроспектива Autosport наголошує, що він переміг попри кілька сходів з траси та боротьбу з напарником Гайнцем-Гарольдом Френтценом, а профіль Формули 1 також налічує сім перемог.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1997 positionNumber=1 rounds 2, 3, 6, 9, 11, 14, 15; polePosition=true in ten rounds; seasons-driver-standings 1997 position 1, 81 points, championshipWon=true; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "1997 paragraph: seven wins and the championship",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "1997 season section: seven wins despite retirements, rivalry with Frentzen",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-suzuka",
+      "topic": "key_events",
+      "statement": "Погоня Вільньова за титулом ледь не зірвалася в Японії. F1DB фіксує його дискваліфікацію з Гран-прі Японії 1997 року за ігнорування жовтих прапорів на тренуванні, а ретроспектива Autosport пояснює, що через це штраф він вирушив до фінального етапу в Хересі, відстаючи від Міхаеля Шумахера на одне очко.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1997 round 16: positionText=DSQ, reasonRetired=Ignored yellow flags in practice; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "1997 season section: yellow-flag penalty at Suzuka left him one point behind Schumacher before Jerez",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-jerez",
+      "topic": "key_events",
+      "statement": "Титул 1997 року вирішився в Хересі. Motor Sport Magazine повідомляє, що Шумахер приїхав на етап з перевагою в одне очко, а Вільньов, Шумахер і Френтцен показали однакові часи в кваліфікації; поул дістався Вільньову, бо той першим установив цей час. На 48-му колі, коли Вільньов пішов по внутрішній траєкторії в повороті Dry Sack, болід зачепилися; Шумахер опинився в гравії, а Вільньов доїхав третім, чого вистачило для титулу. Motor Sport додає, що згодом FIA виключила Шумахера із заліку чемпіонату 1997 року, хоча результати його гонок залишилися. Оцінки навмисності маневру Шумахера розходяться, тому в цьому досьє намір не приписується.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1997 round 17 (europe): grid 1, polePosition=true, positionNumber=3; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-msm",
+          "locator": "Qualifying, lap 48 contact and aftermath paragraphs: identical lap times, Dry Sack, third place, Schumacher removed from standings",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "1997 season section: Villeneuve tried to pass, collided, finished third",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-williams-1998",
+      "topic": "teams_seasons",
+      "statement": "Захист титулу в 1998 році згас. Autosport пише, що Renault відмовилася від офіційного постачання моторів, і Williams використовувала клієнтські агрегати; Вільньов не виграв жодної гонки, набрав 21 очко й двічі піднявся на подіум, а F1DB ставить його п'ятим у чемпіонаті. Профіль Формули 1 повідомляє, що після цього він перейшов до новоствореної команди British American Racing, яку заснував його менеджер Крейг Поллок.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1998 position 5, 21 points; races-race-results 1998 no positionNumber=1; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "Williams in 1998 and Leaving for BAR sections: Renault withdrawal, 21 points, plan to join BAR",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "BAR paragraph: left Williams for British American Racing founded by manager Craig Pollock",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-bar",
+      "topic": "teams_seasons",
+      "statement": "З 1999 по 2003 рік Вільньов виступав за BAR. Autosport пише, що перший сезон не приніс жодного очка, а F1DB не містить для нього очок чемпіонату 1999 року; у 2000 і 2001 роках він був сьомим. Профіль Формули 1 каже, що команді бракувало швидкості, його результати й мотивація знижувалися, а контракт після 2003 року не продовжили. У ретроспективі Autosport Вільньов називає своєю найдорожчою помилкою відмову в 2000 році від пропозиції Renault, яку озвучив Флавіо Бріаторе, через лояльність до Поллока; це його власна оцінка, яку наведено з атрибуцією, а не як перевірений факт.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings: no 1999 row; 2000 position 7 (17 points), 2001 position 7 (12 points); races-race-results constructorId=bar 1999-2003; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "Leaving for BAR and Regrets sections: no points in 1999, Briatore offer declined in 2000",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "BAR years paragraph: struggle, declining motivation, contract not renewed after 2003",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-late-career",
+      "topic": "teams_seasons",
+      "statement": "Останні роки Вільньова у Формулі 1 були короткими. F1DB фіксує три гонки за Renault у 2004 році без очок, 14-те місце з дев'ятьма очками за Sauber у 2005-му та 12 стартів за BMW Sauber у 2006-му. Профіль Формули 1 повідомляє, що він пропустив гонку, щоб оцінити Роберта Кубіцу, а потім залишив спорт у 35 років; Autosport додає, що Гран-прі Німеччини 2006 року, яке завершилося аварією, стало його останньою гонкою.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: renault 2004 (3 races), sauber 2005, bmw-sauber 2006 round 12 germany reasonRetired=Accident; seasons-driver-standings 2005 position 14 (9 points); exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "Later career paragraph: Renault 2004, Sauber 2005-06, Kubica evaluation, departure at 35",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "Regrets and later career section: Kubica replacement, 2006 German GP crash as final race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-personality",
+      "topic": "driving_style",
+      "statement": "Профіль Формули 1 змальовує Вільньова як агресивного пілота, що йшов на ризик і часто виходив неушкодженим із ефектних аварій, а також як відвертого, нестандартного героя, якого FIA неодноразово попереджала щодо поведінки. Та сама сторінка зазначає, що Макс Мослі, тодішній президент FIA, вважав, що спорт виграє від суперечок навколо нього. Autosport фіксує власну думку Вільньова, що в нього був лише один реальний шанс на титул, а кар'єра постраждала через те, що він не завжди слухав інстинкти.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "Driving style and personality paragraphs: aggression, crashes, FIA warnings, Mosley's view",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "Regrets and Later career sections: Villeneuve's own reflection on his chances and instincts",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB зараховує Вільньову 163 старти зі 165 заявок, 11 перемог, 13 поулів, дев'ять найшвидших кіл, 23 подіуми, 235 очок і один чемпіонський титул. Профіль Формули 1 вважає, що ці цифри — із майже чемпіонським дебютом і довгим спадом потім — недооцінюють його майстерність і яскравий вплив на спорт. Усі його перемоги припадають на 1996 та 1997 роки з Williams.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=163, totalRaceEntries=165, totalRaceWins=11, totalPolePositions=13, totalFastestLaps=9, totalPodiums=23, totalPoints=235, totalChampionshipWins=1; races-race-results positionNumber=1; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "Introduction paragraph: statistics understate ability and impact",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "З гоночної родини до чемпіона IndyCar",
+      "claim_ids": [
+        "jacques-villeneuve-v3-early"
+      ]
+    },
+    {
+      "section_id": "debut",
+      "title": "Дебют із Williams, 1996",
+      "claim_ids": [
+        "jacques-villeneuve-debut"
+      ]
+    },
+    {
+      "section_id": "title",
+      "title": "1997: від Сузуки до Хереса",
+      "claim_ids": [
+        "jacques-villeneuve-title",
+        "jacques-villeneuve-v3-suzuka",
+        "jacques-villeneuve-v3-jerez"
+      ]
+    },
+    {
+      "section_id": "decline",
+      "title": "Після титулу: Williams, BAR і вихід зі спорту",
+      "claim_ids": [
+        "jacques-villeneuve-v3-williams-1998",
+        "jacques-villeneuve-v3-bar",
+        "jacques-villeneuve-v3-late-career"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Характер і спадщина",
+      "claim_ids": [
+        "jacques-villeneuve-v3-personality",
+        "jacques-villeneuve-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Сторінка Залу слави Формули 1 каже, що Гілл виграв титул 1996 року з п'ятьма перемогами; у закріпленому наборі F1DB перемог у Гілла більше, тому цю цифру не використано. Оцінки навмисності маневру Шумахера в Хересі розходяться, тому намір не стверджується. PDF медіакіта FIA зі старої картки не перечитувався й не цитується.",
+    "Виступи Вільньова в спорткарах та інших серіях після Формули 1 описані джерелами, яких тут не читали, тому їх пропущено; його місце серед пілотів Williams не стверджується.",
+    "Пов'язані сутності для перехресних посилань: пілоти Міхаель Шумахер, Деймон Гілл, Гайнц-Гарольд Френтцен, Жиль Вільньов; команди Williams, BAR, Sauber; Гран-прі Європи 1997 року."
+  ],
+  "media": []
+}

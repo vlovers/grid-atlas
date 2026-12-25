@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "driver_id": "denny-hulme",
+  "locale": "en",
+  "title": "Denny Hulme — the reluctant champion",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "hulme-f1hof",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/Denny_Hulme.html",
+      "title": "Denny Hulme — Hall of Fame (HALL OF FAME - 1967)",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "hulme-crash",
+      "source_url": "https://www.crash.net/f1/feature/209173/1/in-memory-of-denny-hulme",
+      "title": "F1: In memory of ... Denny Hulme",
+      "publisher": "Crash.net",
+      "author": "Will Saunders",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "crashnet"
+    },
+    {
+      "source_id": "hulme-msdb",
+      "source_url": "https://motorsportmagazine.com/database/drivers/denny-hulme",
+      "title": "Denny Hulme races, wins and teams | Motorsport Database",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "denny-hulme-v3-origins",
+      "topic": "early_career",
+      "statement": "F1DB records Denny Hulme as born in Motueka, New Zealand, on 18 June 1936. The Formula 1 Hall of Fame profile places his family business in Te Puke, where his father Clive ran a farm and a trucking firm, and says Denny left school at 17 and worked hauling cargo on long-distance routes.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers record id=denny-hulme: dateOfBirth, placeOfBirth; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "Early-life paragraph: father Clive, farm and trucking business at Te Puke, left school at 17, long-distance cargo work",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-start",
+      "topic": "early_career",
+      "statement": "Hulme began in local New Zealand events in MG cars and bought a Cooper in 1959, according to the Hall of Fame profile. He reached Europe through a New Zealand scholarship scheme and funded his racing by working as a mechanic for Jack Brabham, who later became his Formula 1 team-mate.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "Early-racing paragraph: MG cars, Cooper in 1959, scholarship, mechanic for Jack Brabham",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-msdb",
+          "locator": "Biography summary: scholarship to Europe, Formula Junior/Formula 2, mechanic for Jack Brabham",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Section 'From the Farm to F1': Driver to Europe scheme, mechanic for Brabham",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-brabham",
+      "topic": "teams_seasons",
+      "statement": "In F1DB, Hulme's first Formula 1 results are for Brabham in 1965: six race entries and 11th place in the standings with 5 points. In 1966 he finished fourth with 18 points. Crash.net describes 1966 as the year he became a full-time works driver, replacing Dan Gurney.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "Race results 1965-1966 constructorId=brabham and seasons-driver-standings 1965/1966; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Section 'Instant Success': full-time Brabham works driver in 1966, replacing Dan Gurney, fourth in the championship",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-title",
+      "topic": "championships",
+      "statement": "Hulme won the 1967 world championship with Brabham, scoring 51 points to Jack Brabham's 46 and Jim Clark's 41. He won two of the season's races, at Monaco and in Germany. The Hall of Fame profile notes that the Brabham-Repco cars were reliable rather than the fastest, and Crash.net describes a three-way title fight settled at the Mexican finale.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1967 seasons-driver-standings (positions 1-3) and race-result winners; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "1967 and 'Champion' paragraphs: reliable Brabham-Repco, Monaco and Nürburgring wins, narrow margin over Brabham",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Section 'Instant Success': two wins in 11 races, three-way fight at the Mexican finale",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-mclaren-move",
+      "topic": "teams_seasons",
+      "statement": "For 1968 Hulme joined fellow New Zealander Bruce McLaren at McLaren, and F1DB lists him with that team in every season through 1974. He finished third in the 1968 standings with 33 points. Motor Sport's database also records the move and the third place.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "Race results constructorId=mclaren 1968-1974 and 1968 standing; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "'Reluctant star' paragraph: joined countryman Bruce McLaren in 1968",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-msdb",
+          "locator": "Biography summary: moved to McLaren in 1968, third in the standings",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-wins",
+      "topic": "key_events",
+      "statement": "F1DB credits Hulme with eight Grand Prix wins in total: Monaco and Germany in 1967 for Brabham, then six for McLaren, namely Italy and Canada in 1968, Mexico in 1969, South Africa in 1972, Sweden in 1973 and Argentina in 1974. The Hall of Fame profile likewise counts six McLaren wins.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "All positionNumber=1 race results for driverId=denny-hulme with races grandPrixId; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "'McLaren years' paragraph: six Grands Prix won for McLaren",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-totals",
+      "topic": "key_events",
+      "statement": "F1DB lists 112 starts, 33 podiums, 9 fastest laps and one pole position for Hulme. That single pole came in South Africa in 1973.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers totals (totalRaceStarts, totalPodiums, totalFastestLaps, totalPolePositions) and the polePosition=true result; see assertions/denny-hulme.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-canam",
+      "topic": "key_events",
+      "statement": "Motor Sport's database records Can-Am titles for Hulme in 1968 and 1970. Crash.net adds that the 1970 title followed severe burns at Indianapolis and was dedicated to Bruce McLaren, who had died in testing, a loss the Hall of Fame profile says devastated Hulme.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hulme-msdb",
+          "locator": "Biography summary: Can-Am champion in 1968 and 1970",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Section 'The McLaren Connection': 1970 Can-Am title after Indianapolis burns, dedicated to Bruce McLaren",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "'McLaren years and decline' paragraph: McLaren's death in 1970 devastated Hulme",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-last",
+      "topic": "teams_seasons",
+      "statement": "Hulme's final Formula 1 season was 1974. He opened it by winning in Argentina and finished seventh in the standings with 20 points. Crash.net says he retired after the death of his protégé Peter Revson, and the Hall of Fame profile says the deaths around him made him increasingly wary of the sport's dangers before he left at 38.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1974 seasons-driver-standings, round-1 win and last season in race results; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "McLaren section: stayed until 1974, retired after Peter Revson's death",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "'McLaren years and decline' paragraph: wary of dangers after Revson's death, retired at 38",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-character",
+      "topic": "significance",
+      "statement": "The Hall of Fame profile calls Hulme the most low-key of champions: he disliked fame and social events, and his nickname 'The Bear' reflected his rugged looks and gruff temper. Both it and Crash.net record that he twice received the journalists' 'Lemon Prize', and Crash.net says he preferred an anonymous public profile.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "Introduction and 'Reluctant star' paragraph: low-key champion, nickname, Lemon Prize",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Sections 'Instant Success' and 'The McLaren Connection': irritable with media, twice Lemon Prize, preferred anonymity",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-death",
+      "topic": "death",
+      "statement": "Hulme died on 4 October 1992 at the age of 56. The Hall of Fame profile, Crash.net and Motor Sport's database agree that he suffered a heart attack at the wheel during the Bathurst 1000 in Australia. Motor Sport's database calls him New Zealand's only Formula 1 world champion so far, and Crash.net records his posthumous induction into the New Zealand Sportsman's Hall of Fame in 1993.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers record: dateOfDeath; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "Final paragraph: died of a heart attack in his car during the 1992 Bathurst race",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Section 'Life After F1': Bathurst 1000 death, age 56, 1993 Hall of Fame induction",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-msdb",
+          "locator": "Biography summary: only New Zealand F1 world champion so far; died 1992 at Bathurst",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "From New Zealand to Europe",
+      "claim_ids": [
+        "denny-hulme-v3-origins",
+        "denny-hulme-v3-start"
+      ]
+    },
+    {
+      "section_id": "brabham",
+      "title": "Brabham years",
+      "claim_ids": [
+        "denny-hulme-v3-brabham"
+      ]
+    },
+    {
+      "section_id": "title-1967",
+      "title": "The 1967 championship",
+      "claim_ids": [
+        "denny-hulme-v3-title"
+      ]
+    },
+    {
+      "section_id": "mclaren",
+      "title": "McLaren years and Can-Am",
+      "claim_ids": [
+        "denny-hulme-v3-mclaren-move",
+        "denny-hulme-v3-wins",
+        "denny-hulme-v3-totals",
+        "denny-hulme-v3-canam"
+      ]
+    },
+    {
+      "section_id": "end",
+      "title": "The last season",
+      "claim_ids": [
+        "denny-hulme-v3-last"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Character, death and legacy",
+      "claim_ids": [
+        "denny-hulme-v3-character",
+        "denny-hulme-v3-death"
+      ]
+    }
+  ],
+  "gaps": [
+    "Upbringing is reported differently: F1DB gives birthplace Motueka, the Hall of Fame profile describes a farm and trucking business at Te Puke, and Crash.net calls it a tobacco farm. The dossier states only what each source says; an editor must resolve the family background before publication.",
+    "No fetched source states Hulme's driving style as such; driving-style coverage is omitted rather than inferred from results.",
+    "Hall of Fame and Crash.net details (scholarship year, Lemon Prize years, Lawton accident) were read through an automated fetch summary, not a human page read; passage-level review is pending.",
+    "Related-entity coverage (Bruce McLaren, Jack Brabham, Jim Clark, Peter Revson) is limited to what appears in the claims; separate profiles are not drafted here."
+  ],
+  "media": []
+}

@@ -1,0 +1,883 @@
+{
+  "assertions": [
+    {
+      "id": "gerhard-berger-identity",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-birth"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "gerhard-berger"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth",
+        "nationalityCountryId"
+      ],
+      "expected": [
+        [
+          "1959-08-27",
+          "Wörgl",
+          "austria"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-1984-starts",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-early-career"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": 1984
+      },
+      "select": "count",
+      "expected": 4
+    },
+    {
+      "id": "gerhard-berger-1984-debut",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-early-career"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": 1984,
+        "round": 12
+      },
+      "select": [
+        "raceId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          400,
+          "ats-wheels"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-1984-debut-race",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-early-career"
+      ],
+      "table": "races",
+      "where": {
+        "id": 400
+      },
+      "select": [
+        "year",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          1984,
+          "austria"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-1985-arrows",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-arrows-benetton"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": 1985,
+        "constructorId": "arrows"
+      },
+      "select": "count",
+      "expected": 16
+    },
+    {
+      "id": "gerhard-berger-1986-win",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-arrows-benetton"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": 1986,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          435,
+          "benetton"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-1986-win-race",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-arrows-benetton"
+      ],
+      "table": "races",
+      "where": {
+        "id": 435
+      },
+      "select": [
+        "year",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          1986,
+          "mexico"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-1986-standing",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-arrows-benetton"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": 1986
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          7,
+          17
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-ferrari-first-wins",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-ferrari-first"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "constructorId": "ferrari",
+        "year": [
+          1987,
+          1988,
+          1989
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "polePosition"
+      ],
+      "expected": [
+        [
+          451,
+          true
+        ],
+        [
+          452,
+          true
+        ],
+        [
+          464,
+          false
+        ],
+        [
+          481,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-ferrari-first-win-races",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-ferrari-first"
+      ],
+      "table": "races",
+      "where": {
+        "id": [
+          451,
+          452,
+          464,
+          481
+        ]
+      },
+      "select": [
+        "year",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          1987,
+          "japan"
+        ],
+        [
+          1987,
+          "australia"
+        ],
+        [
+          1988,
+          "italy"
+        ],
+        [
+          1989,
+          "portugal"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-1987-1989-standings",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-ferrari-first"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": [
+          1987,
+          1988,
+          1989
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1987,
+          5
+        ],
+        [
+          1988,
+          3
+        ],
+        [
+          1989,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-1988-ferrari-win",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-ferrari-first"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1988,
+        "positionNumber": 1,
+        "constructorId": "ferrari"
+      },
+      "select": [
+        "driverId"
+      ],
+      "expected": [
+        [
+          "gerhard-berger"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-imola-row",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-imola-1989"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "raceId": 470
+      },
+      "select": [
+        "gridPositionNumber",
+        "positionText",
+        "reasonRetired",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          5,
+          "DNF",
+          "Accident",
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-imola-race",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-imola-1989"
+      ],
+      "table": "races",
+      "where": {
+        "id": 470
+      },
+      "select": [
+        "year",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          1989,
+          "san-marino"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-imola-winner",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-imola-1989"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "raceId": 470,
+        "positionNumber": 1
+      },
+      "select": [
+        "driverId"
+      ],
+      "expected": [
+        [
+          "ayrton-senna"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-portugal-1989",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-imola-1989"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "raceId": 481
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-mclaren-wins",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-mclaren"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "constructorId": "mclaren",
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId"
+      ],
+      "expected": [
+        [
+          515
+        ],
+        [
+          523
+        ],
+        [
+          532
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-mclaren-win-races",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-mclaren"
+      ],
+      "table": "races",
+      "where": {
+        "id": [
+          515,
+          523,
+          532
+        ]
+      },
+      "select": [
+        "year",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          1991,
+          "japan"
+        ],
+        [
+          1992,
+          "canada"
+        ],
+        [
+          1992,
+          "australia"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-mclaren-standings",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-mclaren"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": [
+          1990,
+          1991,
+          1992
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1990,
+          4,
+          43
+        ],
+        [
+          1991,
+          4,
+          43
+        ],
+        [
+          1992,
+          5,
+          49
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-1990-no-win",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-mclaren"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": 1990,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "gerhard-berger-japan-1991",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-senna"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "raceId": 515
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-japan-1991-race",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-senna"
+      ],
+      "table": "races",
+      "where": {
+        "id": 515
+      },
+      "select": [
+        "year",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          1991,
+          "japan"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-ferrari-return-wins",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-ferrari-return"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "constructorId": "ferrari",
+        "year": [
+          1993,
+          1994,
+          1995
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "polePosition"
+      ],
+      "expected": [
+        [
+          557,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-ferrari-return-win-race",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-ferrari-return"
+      ],
+      "table": "races",
+      "where": {
+        "id": 557
+      },
+      "select": [
+        "year",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          1994,
+          "germany"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-ferrari-return-standings",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-ferrari-return"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": [
+          1993,
+          1994,
+          1995
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1993,
+          8,
+          12
+        ],
+        [
+          1994,
+          3,
+          41
+        ],
+        [
+          1995,
+          6,
+          31
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-1997-win",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-benetton-return"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": 1997,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "constructorId",
+        "polePosition"
+      ],
+      "expected": [
+        [
+          607,
+          "benetton",
+          true
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-1997-win-race",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-benetton-return"
+      ],
+      "table": "races",
+      "where": {
+        "id": 607
+      },
+      "select": [
+        "year",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          1997,
+          "germany"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-1997-starts",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-benetton-return"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": 1997
+      },
+      "select": "count",
+      "expected": 14
+    },
+    {
+      "id": "gerhard-berger-benetton-standings",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-benetton-return"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": [
+          1996,
+          1997
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1996,
+          6,
+          21
+        ],
+        [
+          1997,
+          5,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-final-race",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-final-race"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": 1997,
+        "round": 17
+      },
+      "select": [
+        "raceId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          614,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-final-race-gp",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-final-race"
+      ],
+      "table": "races",
+      "where": {
+        "id": 614
+      },
+      "select": [
+        "year",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          1997,
+          "europe"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-no-races-after-1997",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-final-race"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "year": [
+          1998,
+          1999,
+          2000,
+          2001,
+          2002
+        ]
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "gerhard-berger-final-race-winner",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-final-race"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "raceId": 614,
+        "positionNumber": 1
+      },
+      "select": [
+        "driverId"
+      ],
+      "expected": [
+        [
+          "mika-hakkinen"
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-career-totals",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "gerhard-berger"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPodiums",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalGrandSlams",
+        "totalChampionshipPoints",
+        "bestChampionshipPosition"
+      ],
+      "expected": [
+        [
+          210,
+          10,
+          48,
+          12,
+          21,
+          1,
+          385,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "gerhard-berger-wins-ferrari",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "constructorId": "ferrari",
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 5
+    },
+    {
+      "id": "gerhard-berger-wins-mclaren",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "constructorId": "mclaren",
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 3
+    },
+    {
+      "id": "gerhard-berger-wins-benetton",
+      "driver_id": "gerhard-berger",
+      "claim_ids": [
+        "gerhard-berger-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gerhard-berger",
+        "constructorId": "benetton",
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 2
+    }
+  ]
+}

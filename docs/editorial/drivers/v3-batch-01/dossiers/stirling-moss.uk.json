@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "driver_id": "stirling-moss",
+  "locale": "uk",
+  "title": "Стірлінг Мосс — чемпіон без корони",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "moss-f1",
+      "source_url": "https://www.formula1.com/en/latest/article/the-king-that-was-never-crowned-sir-stirling-moss-remembered.1hsgcCo24xkLW8APD4Wuy5",
+      "title": "The king that was never crowned - Sir Stirling Moss remembered",
+      "publisher": "Formula 1",
+      "author": "David Tremayne",
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "moss-espn",
+      "source_url": "https://africa.espn.com/f1/story/_/id/29025743/stirling-moss-obituary-mr-motor-racing-1929-2020",
+      "title": "Stirling Moss obituary: Mr Motor Racing, 1929-2020",
+      "publisher": "ESPN",
+      "author": "Laurence Edmondson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "espn"
+    },
+    {
+      "source_id": "moss-imshof",
+      "source_url": "https://www.motorsportshalloffame.com/inductees/stirling-moss/",
+      "title": "Stirling Moss — Class of 1990",
+      "publisher": "International Motorsports Hall of Fame",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "imshof"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "stirling-moss-v3-origins",
+      "topic": "birth",
+      "statement": "Стірлінг Мосс народився 17 вересня 1929 року у Вест-Кенсінґтоні, Лондон. Міжнародна зала слави автоспорту зазначає, що батьки не схвалювали його захоплення гонками, а батько сам колись їздив в Індіанаполісі. Дебют у змаганнях відбувся 1948 року: за даними Залу слави, у боліді Cooper Формули-3 на гірських перегонах Bugatti Owners' Club, а ESPN називає місцеві гірські перегони першим кроком у 18 років.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table: dateOfBirth and placeOfBirth for driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-imshof",
+          "locator": "Paragraphs 3-4: birth, parents' disapproval, father at Indianapolis, 1948 Bugatti Owners' Club hill climb in a Cooper F3 car",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Early-career section, paragraph 9: local hill-climbs and first professional race in 1948 at 18",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-path",
+      "topic": "early_career",
+      "statement": "Успіхи у Формулі-3 принесли Моссу місце у команді HWM у Формулі-2, і приблизно за два роки він уже їздив у Формулі-1 та спортивних автомобілях, повідомляє ESPN. Перший запис F1DB про його участь у чемпіонаті світу — HWM 1951 року; у 1952-1953 роках архів додає ERA, Connaught і Cooper. ESPN пов'язує скромні перші результати з перевагою італійських марок над британськими болідами, на яких він їздив.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: first rows 1951 constructorId=hwm; 1952 era/connaught; 1953 cooper; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Early-career section, paragraphs 9-10: Formula 3, HWM, early British cars versus Italian marques",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-mercedes",
+      "topic": "teams_seasons",
+      "statement": "1954 року Мосс їздив на Maserati, і, за версією ESPN, третє місце в Спа переконало Mercedes підписати його на 1955 рік. Усі його гран-прі 1955 року були за Mercedes, де він був напарником Хуана Мануеля Фанхіо. Мосс посів друге місце в чемпіонаті з 23 очками позаду Фанхіо та виграв Гран-прі Великої Британії в Ейнтрі — свою першу перемогу в чемпіонаті світу.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1954 Belgian GP result (maserati, third); 1955 standings and results, round 6 British GP win; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Mercedes section, paragraphs 12 and 14: Spa third place, Mercedes contract, support role to Fangio, Aintree win",
+          "supports": true
+        },
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraph 21: Moss as Fangio's Formula 1 team-mate at Mercedes-Benz in 1955",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-mille",
+      "topic": "key_events",
+      "statement": "Найвідомішим виступом Мосса поза чемпіонатом став Мілле Мілья 1955 року — італійська шосейна гонка на 1000 миль. Він переміг на Mercedes-Benz 300 SLR разом із журналістом Деннісом Дженкінсоном, який передавав інформацію про повороти жестами за нотатками на довгому паперовому сувої. ESPN наводить час 10 годин 7 хвилин 48 секунд, середня швидкість 97,96 милі на годину, і зазначає, що цей рекорд так і не був побитий.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "moss-espn",
+          "locator": "Mille Miglia passages, paragraphs 3 and 15-19: 300 SLR, Jenkinson's notes, 10h07m48s, 97.96 mph",
+          "supports": true
+        },
+        {
+          "source_id": "moss-imshof",
+          "locator": "Paragraphs 2 and 5: 1955 Mille Miglia win; co-drove a Mercedes-Benz with Jenkinson",
+          "supports": true
+        },
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraph 21 and photo caption: Mille Miglia win alongside Jenkinson in the 1955 Mercedes season",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-vanwall",
+      "topic": "teams_seasons",
+      "statement": "1957 року Мосс повернувся до британської техніки. За даними ESPN, 1957 року він виграв три гонки за Vanwall і знову став другим після Фанхіо. F1DB фіксує перемоги 1957 року в Ейнтрі, Пескарі та Монці; результат Гран-прі Великої Британії зафіксовано в спільному боліді, а Мосс утретє поспіль став віцечемпіоном.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1957 results (vanwall wins rounds 5, 7, 8; round 5 sharedCar=true) and 1957 standings; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Vanwall section, paragraph 20: returned to British machinery in 1957, three wins, second to Fangio",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-title58",
+      "topic": "championships",
+      "statement": "Сезон 1958 року приніс Моссу чотири перемоги — в Аргентині, Нідерландах, Португалії та Марокко — проти однієї в Майка Готорна. Проте чемпіоном став Готорн: 42 очки проти 41. Formula1.com пояснює, що за тодішніми правилами підрахунку 49 очок Готорна скоротили до 42, а Vanwall була швидшою за Ferrari Готорна в більшості аспектів, але підводила надійність.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1958 results (four wins) and 1958 standings; exact driverId=stirling-moss and mike-hawthorn; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraphs 9-10: four wins to one, one point margin, 49 points counted as 42, Vanwall reliability",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Vanwall section, paragraph 21: four wins in 1958, one point behind Hawthorn",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-portugal",
+      "topic": "key_events",
+      "statement": "Боротьба за титул значною мірою вирішилася на Гран-прі Португалії 1958 року. За Formula1.com, Готорн розвернувся на останньому колі, запустив двигун і ризикував бути виключеним за рух по аварійній зоні; Мосс виступив на його захист, а стюарди визнали, що Готорн не залишав траси. Готорн фінішував другим, позаду Мосса. Пізніше Мосс казав, що це втручання коштувало йому титулу.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1958 Portuguese GP results (round 9): Moss win; Hawthorn second in the race; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraphs 11-13: Hawthorn's last-lap spin, escape road, Moss's testimony and its later cost",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-independent",
+      "topic": "teams_seasons",
+      "statement": "За даними ESPN, Vanwall припинила існування 1959 року після смерті Стюарта Льюїса-Еванса, і Мосс з 1959 до 1961 року виступав за приватника Роба Вокера. F1DB зазначає участі з Cooper і BRM 1959 року, Lotus і Cooper 1960-го, Lotus і Ferguson 1961-го. 1959 року він виграв Гран-прі Італії та Португалії, у кожному з цих трьох сезонів був третім у чемпіонаті та і в 1959-му, і в 1960-му здобував по чотири поули.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1959-1961 results, grid positions and standings; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Rob Walker section, paragraph 22: Vanwall folded, privateer Rob Walker 1959-61",
+          "supports": true
+        },
+        {
+          "source_id": "moss-imshof",
+          "locator": "Paragraph 2: third in the championship 1959-61",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-monaco61",
+      "topic": "key_events",
+      "statement": "1961 року Мосс виграв у Монако та на Нюрбургрингу на Lotus, який ESPN називає застарілим. Зал слави описує перемогу в Монако як успіх над Ferrari на недостатньо потужному Lotus-Climax із відривом 3,6 секунди. За F1DB, у Монако він стартував з поула, а на Нюрбургрингу — з третього місця.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1961 rounds 1 and 6: positionNumber=1, constructorId=lotus, grid 1 and 3; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Paragraph 25: Monaco and Nürburgring wins in an outdated Lotus",
+          "supports": true
+        },
+        {
+          "source_id": "moss-imshof",
+          "locator": "Paragraphs 8-9: underpowered Lotus-Climax, beat the Ferraris by 3.6 seconds",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-crash",
+      "topic": "key_events",
+      "statement": "Кар'єру Мосса на найвищому рівні обірвала аварія на Glover Trophy у Гудвуді на Великодній понеділок 1962 року. За ESPN, він три тижні перебував у комі, а Зал слави зазначає частковий параліч лівого боку. 1 травня 1963 року він провів приватне тестування в Гудвуді й оголосив про завершення кар'єри, відчуваючи, що не зможе триматися власного рівня. У F1DB немає жодного результату Мосса в чемпіонаті світу після 1961 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: no rows for driverId=stirling-moss in 1962 or later; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Paragraphs 26-30: Easter Monday 1962, Goodwood crash, three-week coma, retirement",
+          "supports": true
+        },
+        {
+          "source_id": "moss-imshof",
+          "locator": "Paragraphs 10-12: Glover Trophy crash, left side partially paralysed, private session on 1 May 1963, retirement",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-style",
+      "topic": "driving_style",
+      "statement": "Formula1.com повідомляє, що Мосс вважав себе радше гонщиком, ніж просто водієм, і віддавав перевагу поразці на швидкості, достатній для перемоги, над повільною перемогою. ESPN характеризує його як швидкого, невтомного пілота, діапазон якого в різних дисциплінах був не менш важливим за результати в Гран-прі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraph 17: racer rather than driver, preference for racing hard",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Paragraphs 2-3 and 17: pace and all-round range",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "stirling-moss-v3-legacy",
+      "topic": "significance",
+      "statement": "Мосс помер 12 квітня 2020 року. За F1DB, на його рахунку 16 перемог, 16 поулів і 24 подіуми без чемпіонського титулу; з 1955 по 1958 рік він був другим у заліку, а з 1959 по 1961 — третім. Тому Formula1.com стверджує, що відсутній титул став частиною його спадщини, а ESPN називає його Mr Motor Racing — однією з перших спортивних знаменитостей, що лишався еталоном для спорту, доки не пішов із публічного життя в січні 2018 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table: totalRaceWins, totalPolePositions, totalPodiums, totalChampionshipWins, dateOfDeath; standings 1955-1961; exact driverId=stirling-moss; see assertions/stirling-moss.json",
+          "supports": true
+        },
+        {
+          "source_id": "moss-f1",
+          "locator": "Paragraphs 20 and 31-32: record, second 1955-58 and third 1959-61, never-won-the-title legacy",
+          "supports": true
+        },
+        {
+          "source_id": "moss-espn",
+          "locator": "Paragraphs 4, 8 and 31: Mr Motor Racing, celebrity status, retirement from public life",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Початок шляху",
+      "claim_ids": [
+        "stirling-moss-v3-origins",
+        "stirling-moss-v3-path"
+      ]
+    },
+    {
+      "section_id": "mercedes",
+      "title": "Mercedes і Мілле Мілья",
+      "claim_ids": [
+        "stirling-moss-v3-mercedes",
+        "stirling-moss-v3-mille"
+      ]
+    },
+    {
+      "section_id": "vanwall",
+      "title": "Vanwall і боротьба за титул 1958",
+      "claim_ids": [
+        "stirling-moss-v3-vanwall",
+        "stirling-moss-v3-title58",
+        "stirling-moss-v3-portugal"
+      ]
+    },
+    {
+      "section_id": "independent",
+      "title": "Роки з приватником і славетні перемоги",
+      "claim_ids": [
+        "stirling-moss-v3-independent",
+        "stirling-moss-v3-monaco61"
+      ]
+    },
+    {
+      "section_id": "crash",
+      "title": "Гудвуд і завершення кар'єри",
+      "claim_ids": [
+        "stirling-moss-v3-crash"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Манера пілотування",
+      "claim_ids": [
+        "stirling-moss-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Спадщина",
+      "claim_ids": [
+        "stirling-moss-v3-legacy"
+      ]
+    }
+  ],
+  "gaps": [
+    "Підсумки перемог Мосса за кар'єру різняться між джерелами (ESPN: 212 із 529 гонок; Зал слави: 194 із 466 стартів); жодна цифра не використана. Formula1.com наводить 20 найшвидших кіл, F1DB — 19; цю цифру опущено.",
+    "Контекст пов'язаних пілотів (Фанхіо, Готорн, Тоні Брукс, Роб Вокер) розкрито лише коротко; спільний болід Гран-прі Великої Британії 1957 року і напарника не названо, бо жодного прочитаного джерела про напарника немає.",
+    "Купівля Maserati 250F, період з Jaguar та подробиці Мілле Мілья поза ESPN потребують першоджерела або спеціалізованого видання; питання про «подарунок» Фанхіо в Ейнтрі 1955 року лишається відкритим.",
+    "Усі уривки прочитано через підсумок сторінки від інструменту завантаження; редактори мають самі прочитати кожен процитований абзац і український переклад перед затвердженням."
+  ],
+  "media": []
+}

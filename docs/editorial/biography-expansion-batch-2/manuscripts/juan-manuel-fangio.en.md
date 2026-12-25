@@ -4,7 +4,7 @@ UNPUBLISHED RESEARCH DRAFT — human review required.
 
 ## A mechanic before a world champion
 
-Juan Manuel Fangio’s route to Formula 1 began in the workshops of Balcarce, Argentina, rather than in a European junior championship. Born on 24 June 1911, he learned metalwork and vehicle maintenance while still at school. Work in local garages connected the practical business of repairing cars with the possibility of racing them. [fangio-cultura] <!-- juan-manuel-fangio-b2-balcarce -->
+Juan Manuel Fangio’s route to Formula 1 began in Balcarce, Argentina, rather than in a European junior championship. Born on 24 June 1911, he began working as a mechanic at eleven. The practical business of repairing cars preceded the racing career that would bring him to Europe. [fangio-hall] <!-- juan-manuel-fangio-b2-balcarce -->
 
 Before the world championship existed, Fangio competed in long-distance South American road races. These events demanded more than a fast lap: driver and machine had to survive journeys far longer than a Grand Prix. His background therefore joined mechanical experience to endurance before his European single-seater career brought him into the new championship. [fangio-hall] <!-- juan-manuel-fangio-b2-road-racing -->
 
@@ -12,7 +12,7 @@ Before the world championship existed, Fangio competed in long-distance South Am
 
 Fangio entered the inaugural 1950 championship with Alfa Romeo and finished runner-up to Giuseppe Farina. In 1951 he took the title himself. [f1db] <!-- juan-manuel-fangio-b2-alfa -->
 
-The advance was interrupted in 1952 by a serious accident at Monza in a non-championship race. Fangio injured his neck and missed the championship season. His return with Maserati in 1953 was consequently a return from injury as well as a change of team; he finished second in the standings and won the Italian Grand Prix. [fangio-museum] [f1db] <!-- juan-manuel-fangio-b2-injury -->
+The advance was interrupted in 1952 by a serious accident at Monza in a non-championship race. Fangio injured his neck and missed the championship season. His return with Maserati in 1953 was consequently a return from injury as well as a change of team; he finished second in the standings and won the Italian Grand Prix. [fangio-museum] [f1db] [fangio-hall] <!-- juan-manuel-fangio-b2-injury -->
 
 ## Four more titles, four distinct campaigns
 
@@ -24,7 +24,7 @@ Ferrari was his next destination, and the 1956 championship ended at Monza with 
 
 ## The Nürburgring, beyond the legend
 
-Back at Maserati for 1957, Fangio reached the German Grand Prix with another championship in view. A delayed stop left him chasing the Ferraris of Mike Hawthorn and Peter Collins. He caught and passed both. [fangio-ring] [fangio-germany] <!-- juan-manuel-fangio-b2-germany-1957 -->
+Back at Maserati for 1957, Fangio reached the German Grand Prix with another championship in view. A delayed stop left him chasing the Ferraris of Mike Hawthorn and Peter Collins. He caught and passed both. [fangio-ring] [fangio-germany] [fangio-hall] <!-- juan-manuel-fangio-b2-germany-1957 -->
 
 That German victory secured the fifth championship and proved to be his final world-championship win. His title years were 1951, 1954, 1955, 1956 and 1957. They span Alfa Romeo, the Maserati–Mercedes transition, Mercedes, Ferrari and Maserati: a record of success across changing machinery rather than the uninterrupted story of a single team. [fangio-museum] [f1db] <!-- juan-manuel-fangio-b2-final-title -->
 

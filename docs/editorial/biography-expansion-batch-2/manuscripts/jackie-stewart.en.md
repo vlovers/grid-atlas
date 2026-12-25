@@ -12,7 +12,7 @@ He joined BRM for the 1965 world championship and won the Italian Grand Prix in 
 
 After three seasons with BRM, Stewart joined Ken Tyrrell’s Formula 1 effort in 1968, driving a Matra. He won in the Netherlands, Germany and the United States and finished runner-up to Graham Hill. The constructor distinction matters: Tyrrell was running the programme, but Matra was the name of the car that produced Stewart’s first championship challenge with him. [f1db] [stewart-hall] <!-- jackie-stewart-b2-1968 -->
 
-The first title followed in 1969 with six victories in a Matra. Jacky Ickx finished second in the championship. Stewart’s winning rounds included Monaco, France and Britain as well as the opening South African race. [f1db] <!-- jackie-stewart-b2-1969 -->
+The first title followed in 1969 with six victories in a Matra. Jacky Ickx finished second in the championship. Stewart’s winning rounds included Spain, France and Britain as well as the opening South African race. [f1db] <!-- jackie-stewart-b2-1969 -->
 
 ## Two titles in Tyrrell cars
 

@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "driver_id": "jacques-villeneuve",
+  "locale": "en",
+  "title": "Jacques Villeneuve — the 1997 champion who left early",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "jv-f1-hall",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/Jacques_Villeneuve.html",
+      "title": "Hall of Fame — Jacques Villeneuve (1997)",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "jv-msm",
+      "source_url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/40/54-1997-european-gp-jacques-villeneuve-emerges-champion-from-controversial-schumacher-clash",
+      "title": "54. 1997 European GP: Jacques Villeneuve emerges champion from controversial Schumacher clash",
+      "publisher": "Motor Sport Magazine",
+      "author": "Motor Sport staff",
+      "accessed_on": "2026-12-15",
+      "version": "Article credited to Motor Sport staff, dated 18 March 2025 per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportmagazine"
+    },
+    {
+      "source_id": "jv-autosport",
+      "source_url": "https://www.autosport.com/f1/news/villeneuve-1997-glory-and-the-regrets-that-followed-5109372/5109372/",
+      "title": "Villeneuve's 1997 glory and the regrets that followed",
+      "publisher": "Autosport",
+      "author": "Lawrence Barretto",
+      "accessed_on": "2026-12-15",
+      "version": "Retrospective dated 27 January 2017 per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "jacques-villeneuve-v3-early",
+      "topic": "early_career",
+      "statement": "Jacques Villeneuve was born on 9 April 1971, and the pinned F1DB record places his birth in Saint-Jean-sur-Richelieu, Canada. Formula 1's Hall of Fame profile describes a racing family: his father Gilles Villeneuve was killed in practice for the 1982 Belgian Grand Prix. Jacques went to school in Switzerland and climbed through Italian saloon cars, Formula 3 in Europe and Japan, and Formula Atlantic and IndyCar in North America. In 1995, aged 24, he became the youngest winner of both the Indianapolis 500 and the IndyCar championship, according to the same profile.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1971-04-09, placeOfBirth=Saint-Jean-sur-Richelieu; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "Early life paragraphs: Gilles Villeneuve's death, Swiss schooling, route through saloons, F3, Atlantic and IndyCar; 1995 Indianapolis 500 and IndyCar title at 24",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-debut",
+      "topic": "teams_seasons",
+      "statement": "Villeneuve entered Formula 1 with Williams in 1996. Formula 1's profile says he took pole position on his first Grand Prix weekend in Australia and led until an oil leak slowed him, finishing second behind his team-mate Damon Hill. In the pinned F1DB record he won four of his 16 starts that year, at the European, British, Hungarian and Portuguese Grands Prix, and finished second in the championship on 78 points; Hill took the title. His season ended at Suzuka, where he retired from pole position with a wheel problem.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1996: round 1 grid 1 position 2 polePosition=true; positionNumber=1 rounds 4, 10, 12, 15; round 16 reasonRetired=Wheel; seasons-driver-standings 1996 position 2, 78 points; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "1996 debut paragraph: Williams signing, Australian pole, oil leak, second to Hill",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-title",
+      "topic": "championships",
+      "statement": "Villeneuve won the 1997 Formula 1 Drivers' World Championship with Williams. The pinned F1DB record gives him seven wins (Brazil, Argentina, Spain, Britain, Hungary, Austria and Luxembourg) and ten pole positions from 17 rounds, for 81 championship points. Autosport's retrospective stresses that he won despite several retirements and a fight with team-mate Heinz-Harald Frentzen, and Formula 1's profile counts seven wins as well.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1997 positionNumber=1 rounds 2, 3, 6, 9, 11, 14, 15; polePosition=true in ten rounds; seasons-driver-standings 1997 position 1, 81 points, championshipWon=true; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "1997 paragraph: seven wins and the championship",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "1997 season section: seven wins despite retirements, rivalry with Frentzen",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-suzuka",
+      "topic": "key_events",
+      "statement": "Villeneuve's title chase nearly slipped in Japan. F1DB records him as disqualified from the 1997 Japanese Grand Prix for ignoring yellow flags in practice, and Autosport's retrospective explains that the penalty left him one point behind Michael Schumacher heading into the final round at Jerez.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1997 round 16: positionText=DSQ, reasonRetired=Ignored yellow flags in practice; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "1997 season section: yellow-flag penalty at Suzuka left him one point behind Schumacher before Jerez",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-jerez",
+      "topic": "key_events",
+      "statement": "The 1997 title was decided at Jerez. Motor Sport Magazine reports that Schumacher arrived one point ahead and that Villeneuve, Schumacher and Heinz-Harald Frentzen set identical qualifying times, with Villeneuve given pole for setting his lap first. On lap 48, when Villeneuve dived inside at the Dry Sack corner, the two cars touched; Schumacher ended in the gravel and Villeneuve carried on to finish third, which was enough for the title. Motor Sport adds that the FIA later removed Schumacher from the 1997 standings while his race results stood. Accounts differ on how deliberate Schumacher's move was, so this dossier does not assign intent.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1997 round 17 (europe): grid 1, polePosition=true, positionNumber=3; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-msm",
+          "locator": "Qualifying, lap 48 contact and aftermath paragraphs: identical lap times, Dry Sack, third place, Schumacher removed from standings",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "1997 season section: Villeneuve tried to pass, collided, finished third",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-williams-1998",
+      "topic": "teams_seasons",
+      "statement": "The defence of the title faded in 1998. Autosport says Renault had withdrawn its engine support and Williams ran customer units; Villeneuve won no race, scored 21 points and took two podiums, and F1DB places him fifth in the standings. Formula 1's profile says he then left for the newly formed British American Racing, set up by his manager Craig Pollock.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1998 position 5, 21 points; races-race-results 1998 no positionNumber=1; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "Williams in 1998 and Leaving for BAR sections: Renault withdrawal, 21 points, plan to join BAR",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "BAR paragraph: left Williams for British American Racing founded by manager Craig Pollock",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-bar",
+      "topic": "teams_seasons",
+      "statement": "Villeneuve drove for BAR from 1999 to 2003. Autosport says the first season brought no points, and F1DB shows no championship points for him in 1999, followed by seventh place in both 2000 and 2001. Formula 1's profile says the team struggled to compete, his results and motivation fell, and his contract was not renewed after 2003. In Autosport's retrospective Villeneuve names his refusal in 2000 of a Renault offer from Flavio Briatore, out of loyalty to Pollock, as his costliest decision; that is his own account and is attributed rather than verified.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings: no 1999 row; 2000 position 7 (17 points), 2001 position 7 (12 points); races-race-results constructorId=bar 1999-2003; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "Leaving for BAR and Regrets sections: no points in 1999, Briatore offer declined in 2000",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "BAR years paragraph: struggle, declining motivation, contract not renewed after 2003",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-late-career",
+      "topic": "teams_seasons",
+      "statement": "Villeneuve's last Formula 1 years were short. F1DB lists three races for Renault in 2004 without points, 14th place with nine points for Sauber in 2005, and 12 starts for BMW Sauber in 2006. Formula 1's profile says he sat out a race so that Robert Kubica could be evaluated and walked away at 35; Autosport adds that the 2006 German Grand Prix, which ended in a crash, was his last race.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: renault 2004 (3 races), sauber 2005, bmw-sauber 2006 round 12 germany reasonRetired=Accident; seasons-driver-standings 2005 position 14 (9 points); exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "Later career paragraph: Renault 2004, Sauber 2005-06, Kubica evaluation, departure at 35",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "Regrets and later career section: Kubica replacement, 2006 German GP crash as final race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-personality",
+      "topic": "driving_style",
+      "statement": "Formula 1's profile portrays Villeneuve as an aggressive, risk-taking driver who often survived dramatic crashes, and as an outspoken, unconventional figure who drew repeated FIA warnings about his conduct. The same page notes that Max Mosley, then FIA president, argued the sport benefited from the controversy he brought. Autosport records Villeneuve's own view that he had only one realistic title chance and that his career suffered when he did not follow his instincts.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "Driving style and personality paragraphs: aggression, crashes, FIA warnings, Mosley's view",
+          "supports": true
+        },
+        {
+          "source_id": "jv-autosport",
+          "locator": "Regrets and Later career sections: Villeneuve's own reflection on his chances and instincts",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacques-villeneuve-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record credits Villeneuve with 163 starts from 165 entries, 11 wins, 13 pole positions, nine fastest laps, 23 podiums, 235 points and one world championship. Formula 1's profile argues that these numbers, with a near-title as a debutant and a long decline afterwards, understate his ability and his colourful impact on the sport. All of his wins came in 1996 and 1997 with Williams.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=163, totalRaceEntries=165, totalRaceWins=11, totalPolePositions=13, totalFastestLaps=9, totalPodiums=23, totalPoints=235, totalChampionshipWins=1; races-race-results positionNumber=1; exact driverId/id=jacques-villeneuve; see assertions/jacques-villeneuve.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jv-f1-hall",
+          "locator": "Introduction paragraph: statistics understate ability and impact",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "From a racing family to IndyCar champion",
+      "claim_ids": [
+        "jacques-villeneuve-v3-early"
+      ]
+    },
+    {
+      "section_id": "debut",
+      "title": "Williams debut, 1996",
+      "claim_ids": [
+        "jacques-villeneuve-debut"
+      ]
+    },
+    {
+      "section_id": "title",
+      "title": "1997: from Suzuka to Jerez",
+      "claim_ids": [
+        "jacques-villeneuve-title",
+        "jacques-villeneuve-v3-suzuka",
+        "jacques-villeneuve-v3-jerez"
+      ]
+    },
+    {
+      "section_id": "decline",
+      "title": "After the title: Williams, BAR and the exit",
+      "claim_ids": [
+        "jacques-villeneuve-v3-williams-1998",
+        "jacques-villeneuve-v3-bar",
+        "jacques-villeneuve-v3-late-career"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Character and legacy",
+      "claim_ids": [
+        "jacques-villeneuve-v3-personality",
+        "jacques-villeneuve-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Formula 1's Hall of Fame page says Hill won the 1996 title with five wins; the pinned F1DB record shows more victories for Hill, so that figure is not used. Accounts of how deliberate Schumacher's Jerez move was conflict and no intent is asserted. The old research card's FIA media-kit PDF was not re-read and is not cited.",
+    "Villeneuve's post-F1 sports car and other series are covered by sources not read here and are omitted; his rank among Williams drivers is not asserted.",
+    "Related entities for the reader to link: drivers Michael Schumacher, Damon Hill, Heinz-Harald Frentzen, Gilles Villeneuve; teams Williams, BAR, Sauber; 1997 European Grand Prix."
+  ],
+  "media": []
+}

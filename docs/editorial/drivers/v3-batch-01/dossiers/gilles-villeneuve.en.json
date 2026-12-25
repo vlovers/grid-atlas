@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "driver_id": "gilles-villeneuve",
+  "locale": "en",
+  "title": "Gilles Villeneuve — speed, courage and Ferrari",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "gv-cdnenc",
+      "source_url": "https://thecanadianencyclopedia.ca/en/article/gilles-villeneuve",
+      "title": "Gilles Villeneuve",
+      "publisher": "The Canadian Encyclopedia (Historica Canada)",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "historica-canada"
+    },
+    {
+      "source_id": "gv-autosport",
+      "source_url": "https://www.autosport.com/f1/feature/4424/the-moments-that-defined-gilles",
+      "title": "The moments that defined Gilles",
+      "publisher": "Autosport",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    },
+    {
+      "source_id": "gv-msm",
+      "source_url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/136/5-1979-french-gp-the-f1-race-where-everybody-forgot-the-winner",
+      "title": "5. 1979 French GP: the F1 race where everybody forgot the winner",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    },
+    {
+      "source_id": "gv-f1",
+      "source_url": "https://www.formula1.com/en/latest/article.beyond-the-grid-andretti-scheckter-arnoux-and-more-remember-gilles.7lQgrMQnxn0fijFLsQ3x8U.html",
+      "title": "BEYOND THE GRID: Andretti, Scheckter, Arnoux and more remember Gilles Villeneuve",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "gilles-villeneuve-v3-origins",
+      "topic": "birth",
+      "statement": "Gilles Villeneuve was born on 18 January 1950 in Saint-Jean-sur-Richelieu, Quebec. The Canadian Encyclopedia says his family moved to Berthierville when he was eight and that he showed an early love of cars and fearless driving on motorised sleds. In snowmobile racing it lists a North American championship in 1971, the Quebec title in 1972 and the Canadian title in 1973.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table: dateOfBirth and placeOfBirth for driverId=gilles-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 2 (body paragraphs counted from the opening): family move to Berthierville, motorised sleds, snowmobile championships 1971-73",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-path",
+      "topic": "early_career",
+      "statement": "Snowmobile earnings paid for his move into Formula Ford, where the Canadian Encyclopedia says he took the 1973 Quebec crown. After a debut at Mosport in 1974 that left him with a broken leg, he won a race in 1975, and in 1976 he won nine of ten Canadian and American Formula Atlantic races, adding another Canadian title in 1977. Autosport recalls his 1976 Trois-Rivieres win against Formula 1 drivers including James Hunt, whose reaction helped him earn a McLaren drive.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 3: Formula Ford, 1973 Quebec crown, 1974 Mosport, 1975, 1976 nine of ten, 1977 Canadian title",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 1 (Trois-Rivieres, 1976), paragraphs 1.1-1.6: win against Hunt, Jones and Brambilla; Hunt's impression led to McLaren drive",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-mclaren",
+      "topic": "teams_seasons",
+      "statement": "Villeneuve's World Championship debut came at the 1977 British Grand Prix in a third McLaren. Autosport says he qualified ninth, ran seventh until a pit stop over a faulty oil-pressure gauge, and finished eleventh, two laps down. F1DB records the result as 11th for McLaren, his only start for the team.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1977 results round 10: constructorId=mclaren, positionNumber=11; exact driverId=gilles-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 2 (1977 British GP), paragraphs 2.1-2.6: third McLaren, ninth on grid, oil-pressure gauge stop, 11th and twice lapped",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-ferrari",
+      "topic": "teams_seasons",
+      "statement": "Autosport says Ferrari signed Villeneuve with two races left in 1977, though the tifosi were not convinced and there were rumours that he could be replaced. F1DB shows those two 1977 starts for Ferrari and all 65 of his results from 1978 to 1982 for the team. His stronger years were 1979, when he was second in the championship, and 1981, when he was seventh with 25 points; in 1980 he was 14th with six.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1977 rounds 16-17 and 1978-1982 constructorId=ferrari; 1979/1980/1981 standings; exact driverId=gilles-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 3, paragraph 3.1: Ferrari signing with two races left in 1977; fans unconvinced, rumours of replacement",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-canada78",
+      "topic": "key_events",
+      "statement": "Villeneuve won his first World Championship race at Montreal in 1978, after starting third. Autosport says Jarier's oil leak handed him the lead about 20 laps from the end and that he drove carefully, listening for unusual noises from his car. The Canadian Encyclopedia names the Montreal win as the first of his Grand Prix victories.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1978 round 16: positionNumber=1, gridPositionNumber=3, constructorId=ferrari; races table grandPrixId=canada; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 4, paragraphs 4.1-4.4: Montreal win, Jarier oil leak, cautious drive",
+          "supports": true
+        },
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 4: first Grand Prix win at Montreal",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-season79",
+      "topic": "championships",
+      "statement": "In 1979 Villeneuve won in South Africa, at Long Beach and at Watkins Glen. He finished second in the championship with 47 points, four behind his Ferrari team-mate Jody Scheckter, who took the title with 51.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1979 results (rounds 3, 4, 15 wins) and 1979 standings for gilles-villeneuve and jody-scheckter; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 4: 1979 wins at Kyalami, Long Beach and Watkins Glen; second to Scheckter",
+          "supports": true
+        },
+        {
+          "source_id": "gv-f1",
+          "locator": "Paragraph 3: Scheckter as 1979 champion and Villeneuve's team-mate",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-dijon",
+      "topic": "key_events",
+      "statement": "The 1979 French Grand Prix at Dijon was won by Jean-Pierre Jabouille for Renault, but it is remembered for the closing fight for second. Motor Sport says Villeneuve, on worn tyres, and Arnoux swapped places repeatedly with wheel-to-wheel contact, and Villeneuve took the place back at the line. F1DB records Villeneuve second and Arnoux third. Formula1.com presents Arnoux as both a rival and a close friend.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1979 round 8 (raceId 321) positions 1-3: Jabouille, Villeneuve, Arnoux; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-msm",
+          "locator": "Paragraphs 8-11 and results block: last-lap battle for second; paragraphs 1-3: remembered over the winner",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 6 (1979 French GP), paragraphs 6.1-6.4: late battle for second, worn tyres",
+          "supports": true
+        },
+        {
+          "source_id": "gv-f1",
+          "locator": "Paragraph 4: Arnoux recalls the 1979 duel; rival and close friend",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-y1981",
+      "topic": "key_events",
+      "statement": "In 1981 Villeneuve won at Monaco and at Jarama. Autosport describes the Monaco qualifying lap as one of his greatest, within a tenth of Piquet's pole in a Ferrari poorly suited to the circuit. At Jarama he started seventh, took the lead when Alan Jones spun on lap 14 and held off a queue of cars led by Reutemann and including Laffite, Watson and de Angelis.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1981 rounds 6 (Monaco, grid 2) and 7 (Spain, grid 7) wins; exact driverId=gilles-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Sections 8 and 9 (1981 Monaco and Spanish GP), paragraphs 8.1-8.3 and 9.1-9.6",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-imola82",
+      "topic": "key_events",
+      "statement": "At the 1982 San Marino Grand Prix, Autosport says Ferrari asked its drivers to ease off, but Didier Pironi passed Villeneuve and won, and Villeneuve felt team orders should have applied. F1DB records Pironi first and Villeneuve second at Imola.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1982 round 4: Pironi positionNumber=1, Villeneuve positionNumber=2; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 10 (1982 San Marino GP), paragraphs 10.1-10.4: Ferrari order and Pironi's win",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-death",
+      "topic": "death",
+      "statement": "Villeneuve died on 8 May 1982. The Canadian Encyclopedia says he collided at about 250 km/h during qualifying for the Belgian Grand Prix at Zolder. F1DB records him as a non-starter in that race, with the retirement reason as a fatal accident in qualifying.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table dateOfDeath; 1982 round 5 reasonRetired; exact driverId=gilles-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 5: death on 8 May 1982 during Zolder qualifying",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-style",
+      "topic": "driving_style",
+      "statement": "The Canadian Encyclopedia says fans saw him as fast and fun to watch, and describes a take-control driving style that made him a fierce competitor, while he was approachable off the track. Autosport illustrates his refusal to give up with Zandvoort 1979, when he drove back to the pits on three wheels after a tyre failure. Formula1.com gathers peers' recollections, with Andretti on his speed and Scheckter calling him a daredevil.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 7: fast, fun to watch, take-control style, approachable",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 7 (1979 Dutch GP), paragraphs 7.1-7.5: three-wheeled return to pits",
+          "supports": true
+        },
+        {
+          "source_id": "gv-f1",
+          "locator": "Paragraphs 2-3: Andretti on speed; Scheckter's daredevil label",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-legacy",
+      "topic": "significance",
+      "statement": "F1DB gives Villeneuve 67 starts, six wins, 13 podiums and two pole positions, with no championship title. The Canadian Encyclopedia notes that the Montreal Grand Prix circuit carries his name, that a museum in Berthierville opened in 1988, and that his son Jacques became world champion in 1997, which F1DB confirms.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table totalRaceStarts, totalRaceWins, totalPodiums, totalPolePositions, totalChampionshipWins; 1997 standings for jacques-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraphs 5-8: circuit named for him, museum opened 1988, record and son Jacques's 1997 title",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "From snowmobiles to Atlantic",
+      "claim_ids": [
+        "gilles-villeneuve-v3-origins",
+        "gilles-villeneuve-v3-path"
+      ]
+    },
+    {
+      "section_id": "f1",
+      "title": "Into Formula 1 with McLaren and Ferrari",
+      "claim_ids": [
+        "gilles-villeneuve-v3-mclaren",
+        "gilles-villeneuve-v3-ferrari",
+        "gilles-villeneuve-v3-canada78"
+      ]
+    },
+    {
+      "section_id": "peak",
+      "title": "1979 and the Dijon duel",
+      "claim_ids": [
+        "gilles-villeneuve-v3-season79",
+        "gilles-villeneuve-v3-dijon"
+      ]
+    },
+    {
+      "section_id": "late",
+      "title": "1981 and 1982",
+      "claim_ids": [
+        "gilles-villeneuve-v3-y1981",
+        "gilles-villeneuve-v3-imola82",
+        "gilles-villeneuve-v3-death"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Driving style",
+      "claim_ids": [
+        "gilles-villeneuve-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Legacy",
+      "claim_ids": [
+        "gilles-villeneuve-v3-legacy"
+      ]
+    }
+  ],
+  "gaps": [
+    "The Canadian Encyclopedia gives no date for the Ferrari signing; Autosport's 'two races left in 1977' is used, and Enzo Ferrari's role is not asserted because no read source supports it.",
+    "Villeneuve's 1980 season, his Pironi relationship in detail and the Zolder accident mechanics need a dedicated source. The Autosport summary of the Imola 1982 section was unclear about the Zolder sequence and is not relied on beyond the Imola result.",
+    "Sources disagree or are silent on the Formula Atlantic title years; only the Canadian Encyclopedia's account is used. Honours such as Canada's Sports Hall of Fame induction were not read from a fetched page and are omitted.",
+    "All passages were read through a fetch tool's page summary; human editors must read each cited paragraph and the Ukrainian translation before approval."
+  ],
+  "media": []
+}

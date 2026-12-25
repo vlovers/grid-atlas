@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "driver_id": "jo-siffert",
+  "locale": "en",
+  "title": "Jo Siffert — Walker privateer and BRM winner",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "sif-motor-sport",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/november-2011/64/no-ordinary-jo",
+      "title": "Flat out until the end: The relentless life of Jo Siffert (No Ordinary Jo)",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motor-sport-magazine"
+    },
+    {
+      "source_id": "sif-autosport",
+      "source_url": "https://www.autosport.com/f1/news/remembering-jo-siffert-50-years-on/6693434/",
+      "title": "Remembering Jo Siffert, 50 years on",
+      "publisher": "Autosport",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "jo-siffert-v3-birth-early",
+      "topic": "early_career",
+      "statement": "Jo Siffert was born on 7 July 1936; both sources place his birth in Fribourg, Switzerland. Motor Sport describes a poor family and says he left school at sixteen to apprentice at the Frangi coachbuilding works, after being inspired as a boy by a Grand Prix near Bern in 1948; Autosport says the family had a small dairy business and that he became a national motorcycle champion before turning to cars.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1936-07-07; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Background section: poor family, left school at 16, Frangi apprenticeship, 1948 Grand Prix at Bremgarten",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Background section: dairy business, 1948 Berne Grand Prix, national motorcycle champion, Frangi apprentice",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-formula-junior",
+      "topic": "early_career",
+      "statement": "Both sources say Siffert won the 1961 European Formula Junior title; Autosport notes he shared it with Tony Maggs. Motor Sport adds that he bought a Lotus 18 from Colin Chapman for the season, and that in 1962 he made his Formula 1 debut in Georges Filipinetti's BRM-powered Lotus 24. The F1DB record shows five entries for Lotus that year.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1962 constructorId=lotus, 5 entries; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Early career section: 1961 Lotus 18 and European Formula Junior title; 1962 debut in Filipinetti's Lotus 24",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Background section: 1961 European Formula Junior title shared with Maggs; debut in 1962",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-walker-years",
+      "topic": "teams_seasons",
+      "statement": "Siffert's first world championship podium came at the 1964 United States Grand Prix, third in a BRM-powered Brabham, which led to a seat in Rob Walker's team from 1965. F1DB shows him in Brabhams in 1964 and 1965, mainly in a Cooper in 1966 and 1967, and in a Lotus in 1968 and 1969. Motor Sport calls the Cooper-Maserati seasons poor, with fourth in the United States in 1966 the high point.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1964 round 9 positionNumber=3 constructorId=brabham; constructorId per year 1964-1969; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Rob Walker section: third at the 1964 US GP, Walker seat for 1965, poor Cooper-Maserati seasons",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Rob Walker and 1960s F1 section: first podium 1964 US GP, Walker's team 1965 to 1969",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-brands-hatch-1968",
+      "topic": "key_events",
+      "statement": "Siffert won the 1968 British Grand Prix at Brands Hatch in Rob Walker's Lotus after qualifying fourth. Motor Sport says he beat Chris Amon's Ferrari by 4.5 seconds, set a new lap record and gave Walker's team its first Grand Prix win in seven years; Autosport also credits the win to Walker's team.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1968 round 7 positionNumber=1 gridPositionNumber=4 constructorId=lotus; second place chris-amon; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "1968 British GP win section: Walker's Lotus 49B, 4.5 s over Amon, lap record, Walker's first win in seven years",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "1968 British GP section: win with Walker's team",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-porsche",
+      "topic": "key_events",
+      "statement": "Siffert was equally prominent in sports cars. Both sources describe him as a leading Porsche driver and say he won the 917's first major race at the Osterreichring in 1969 and the Spa 1000 km in 1970. Motor Sport adds the 1968 Nurburgring 1000 km, the 1970 Targa Florio, and that he never won Le Mans, having damaged the engine of a leading 917 with a missed gearshift in 1970.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Porsche section: 1968 Nurburgring 1000 km, 1969 Osterreichring 917, 1970 Targa Florio and Spa 1000 km, 1970 Le Mans gearshift",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Sportscar and 1970 sections: lead Porsche driver, 917's first major race at the Osterreichring, 1970 Spa 1000 km",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-march-brm",
+      "topic": "teams_seasons",
+      "statement": "In 1970 Siffert drove 13 Formula 1 races for March without scoring; Autosport says Porsche funding for that move kept him from joining Ferrari. For 1971 he moved to BRM, where Motor Sport says he was invited to partner Pedro Rodriguez and Autosport says he became team leader after Rodriguez was killed at the Norisring in July.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1970 constructorId=march, 13 races, no points; 1971 constructorId=brm, 11 races; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Porsche and BRM and 1971 sections: no points with March in 1970; BRM invitation to partner Rodriguez",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Porsche and BRM sections: Porsche funded the March move; team leader after Rodriguez's death",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-austria-1971",
+      "topic": "key_events",
+      "statement": "At the 1971 Austrian Grand Prix Siffert took pole position in a BRM, the team's first since 1962 according to Motor Sport, led every lap and beat Emerson Fittipaldi's Lotus by 4.1 seconds for his second Grand Prix win. He finished that season fifth in the standings, his best, with 19 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1971 round 8 positionNumber=1 gridPositionNumber=1 constructorId=brm, second place emerson-fittipaldi; seasons-driver-standings 1971 position 5, 19 points; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Austria 1971 section: pole, led every lap, 4.1 s over Fittipaldi, BRM's first pole since 1962",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "BRM and the 1971 season section: dominated the Austrian GP",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-rodriguez-rivalry",
+      "topic": "key_events",
+      "statement": "Both sources describe a fierce rivalry between Siffert and Pedro Rodriguez, and the two were also paired at the Gulf-backed Porsche team and, in 1971, at BRM. Motor Sport says it was a respectful rivalry.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Porsche section: fierce but respectful rivalry with Pedro Rodriguez; BRM section: partnered in 1971",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Porsche section: fierce rivalry with Pedro Rodriguez",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-death",
+      "topic": "death",
+      "statement": "Siffert died on 24 October 1971 in the World Championship Victory Race at Brands Hatch, aged 35. His BRM left the road at Hawthorn Bend and caught fire. Motor Sport says suspension failure is believed to have been the cause, while Autosport records an unexplained failure and BRM designer Tony Southgate's later suspicion of tyre deflation; the sources do not settle it. Around 50,000 people attended his funeral in Fribourg.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfDeath=1971-10-24; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Brands Hatch death section: Victory Race, Hawthorns, suspension failure believed, fire, funeral crowd",
+          "supports": true
+        },
+        {
+          "source_id": "sif-autosport",
+          "locator": "Death at Brands Hatch section: pole, failure sent BRM into the bank, Southgate's tyre-bead suspicion, funeral",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jo-siffert-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Siffert 96 starts from 100 entries, 2 wins, 2 pole positions, 4 fastest laps and 6 podiums, with a best championship finish of fifth. The two poles came at Mexico in 1968 and Austria in 1971.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=96, totalRaceEntries=100, totalRaceWins=2, totalPolePositions=2, totalFastestLaps=4, totalPodiums=6, bestChampionshipPosition=5; races-race-results polePosition=true 1968 round 12 and 1971 round 8; exact driverId/id=jo-siffert; see assertions/jo-siffert.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "sif-motor-sport",
+          "locator": "Austria 1971 section: second major Grand Prix win after Brands Hatch 1968",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "From Fribourg to Formula Junior",
+      "claim_ids": [
+        "jo-siffert-v3-birth-early",
+        "jo-siffert-v3-formula-junior"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Rob Walker and the 1960s",
+      "claim_ids": [
+        "jo-siffert-v3-walker-years",
+        "jo-siffert-v3-brands-hatch-1968"
+      ]
+    },
+    {
+      "section_id": "sports",
+      "title": "Porsche",
+      "claim_ids": [
+        "jo-siffert-v3-porsche"
+      ]
+    },
+    {
+      "section_id": "late",
+      "title": "March and BRM",
+      "claim_ids": [
+        "jo-siffert-v3-march-brm",
+        "jo-siffert-v3-austria-1971"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Rivalry with Rodriguez",
+      "claim_ids": [
+        "jo-siffert-v3-rodriguez-rivalry"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Death and record",
+      "claim_ids": [
+        "jo-siffert-v3-death",
+        "jo-siffert-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "F1DB records the birthplace as Freiburg while both sources say Fribourg (the same Swiss city under its German and French names); the place is stated only as the sources give it and is not asserted against F1DB.",
+    "Sources differ on details that are omitted: the exact model of the 1968 Walker Lotus (49 or 49B), Autosport's wording that the 1968 win was his ninth and final world championship race victory (inconsistent with F1DB's two wins), the number of Porsche wins in 1969, and the cause of the Brands Hatch crash.",
+    "Not sourced and omitted: Siffert's Formula 1 results before 1964 and his Stanguellini Formula Junior seasons beyond Motor Sport's mention.",
+    "Related entities for the reader to link: drivers Pedro Rodriguez, Chris Amon, Emerson Fittipaldi and Jim Clark; teams Walker, BRM, March and Porsche; 1968 British Grand Prix; 1971 Austrian Grand Prix."
+  ],
+  "media": []
+}

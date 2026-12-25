@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "driver_id": "nico-hulkenberg",
+  "locale": "uk",
+  "title": "Ніко Гюлькенберг — довге очікування подіуму",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "hulk-motorsport",
+      "source_url": "https://motorsportmagazine.com/database/drivers/nico-hulkenberg",
+      "title": "Nico Hülkenberg — Motor Sport database profile",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    },
+    {
+      "source_id": "hulk-autosport",
+      "source_url": "https://www.autosport.com/f1/news/nico-hulkenberg-ends-unwanted-streak-with-first-podium-at-british-gp-i-was-in-denial/10739982/",
+      "title": "Nico Hulkenberg ends unwanted streak with first podium at British GP",
+      "publisher": "Autosport",
+      "author": "Lydia Mee",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "nico-hulkenberg-v3-birth-early",
+      "topic": "birth",
+      "statement": "Ніко Гюлькенберг народився 19 серпня 1987 року в Еммеріху-на-Рейні. Motor Sport пише, що він був національним чемпіоном з картингу, виграв титул німецької Формули BMW 2005 року та A1GP 2006/07 у складі збірної Німеччини.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1987-08-19, placeOfBirth=Emmerich am Rhein; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Karting and early car racing section: karting champion, 2005 Formula BMW, 2006/07 A1GP",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-junior-titles",
+      "topic": "early_career",
+      "statement": "Motor Sport зазначає, що Гюлькенберг виграв Euroseries Формули 3 2008 року з ART Grand Prix і титул GP2 2009 року з ART, а перед тим здобув поул і перемогу в головній гонці GP2 Asia в Лосаїлі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Karting and early car racing section: 2008 F3 Euroseries title with ART, Losail GP2 Asia pole and win, 2009 GP2 title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-williams-pole",
+      "topic": "key_events",
+      "statement": "Кар'єра Гюлькенберга у Формулі 1 почалася у Williams у 2010 році, коли за F1DB він посів чотирнадцяте місце з 22 очками. Того року він завоював поул на Гран-прі Бразилії, який Motor Sport називає несподіваним. У 2011-му його місце у Williams посів Пастор Мальдонадо, а сам він був тест- і резервним пілотом Force India.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: williams 2010 (19 races), round 18 (brazil) gridPositionNumber=1; seasons-driver-standings 2010 position 14, 22 points; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Formula 1 in the midfield paragraph: 2010 Williams, 14th, Brazil pole, 2011 replaced by Maldonado, Force India reserve",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-force-india-sauber",
+      "topic": "teams_seasons",
+      "statement": "У 2012 році Гюлькенберг виступав за Force India, фінішував одинадцятим із 63 очками та п'ятим на Гран-прі Бразилії, перед тим очоливши гонку, за даними Motor Sport. У 2013-му він перейшов до Sauber (десятий, 51 очко), а на 2014 рік повернувся до Force India (дев'ятий, 96 очок).",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: force-india 2012 (20 races), round 20 (brazil) positionNumber=5; sauber 2013 (19); force-india 2014 (19); seasons-driver-standings 2012 position 11, 63; 2013 position 10, 51; 2014 position 9, 96; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Formula 1 in the midfield paragraph: 2012-2014 Force India and Sauber, fifth in Brazil, 10th and 9th",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-le-mans-2015",
+      "topic": "key_events",
+      "statement": "У 2015 році Гюлькенберг виграв 24 години Ле-Мана на Porsche 919 Hybrid разом з Ерлом Бамбером і Ніком Тенді, що, за Motor Sport, зробило його першим чинним пілотом Формули 1, який виграв цю гонку від 1991 року. За F1DB того року він був десятим у заліку Формули 1 з 58 очками за Force India.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: force-india 2015 (19 races); seasons-driver-standings 2015 position 10, 58 points; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Victory at Le Mans paragraph: 2015 Porsche 919 with Bamber and Tandy, first current F1 driver since 1991",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-renault-years",
+      "topic": "teams_seasons",
+      "statement": "Гюлькенберг перейшов до Renault у 2017 році. За F1DB він був десятим у 2017-му з 43 очками, сьомим у 2018-му з 69 очками (це згадує й Motor Sport) і чотирнадцятим у 2019-му з 37 очками, після чого на 2020 рік його замінив Естебан Окон.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: renault 2017 (20), 2018 (21), 2019 (21); seasons-driver-standings 2017 position 10, 43; 2018 position 7, 69; 2019 position 14, 37; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Works Renault driver paragraph: joined 2017, seventh in 2018, replaced by Ocon for 2020",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-standins-return",
+      "topic": "teams_seasons",
+      "statement": "У 2020 році він замінював гонщиків Racing Point у трьох гонках, до яких, за Motor Sport, належали сьоме місце на Гран-прі 70-річчя та восьме на Гран-прі Айфеля. У 2022 році він також двічі стартував за Aston Martin без очок, а потім повернувся на повний сезон у Haas у 2023-му (шістнадцятий, 9 очок) і 2024-му (одинадцятий, 41 очко).",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: racing-point 2020 (3 races); aston-martin 2022 (2 races); haas 2023 (22), 2024 (24); seasons-driver-standings 2020 position 15, 10 points; 2022 position 22, 0; 2023 position 16, 9; 2024 position 11, 41; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "2020 stand-in appearances and F1 return paragraphs: Racing Point seventh and eighth, Haas from 2023, 11th in 2024",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-first-podium",
+      "topic": "key_events",
+      "statement": "Гюлькенберг фінішував третім на Гран-прі Великої Британії 2025 року за Sauber, здобувши перший подіум у Формулі 1. Autosport пише, що він стартував з кінця за порядком старту та ідеально обрав момент першого піт-стопу на проміжні шини в мінливих умовах, а потім утримав позаду Льюїса Гемілтона, і нараховує 238 попередніх стартів без подіуму; за F1DB він стартував дев'ятнадцятим. За Autosport, результат підняв його на дев'яте місце в заліку, а Sauber — на шосте в Кубку конструкторів.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: kick-sauber 2025 round 12 (great-britain) positionNumber=3 gridPositionNumber=19; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-autosport",
+          "locator": "Starting position, wet/dry strategy, record starts and Sauber context paragraphs",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Podium record and 2025 Silverstone podium section: first podium in 2025 British GP",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Гюлькенбергом 266 стартів (271 заявка), жодної перемоги, 1 подіум, 1 поул, 2 найшвидші кола та 635 очок без чемпіонських титулів. Motor Sport зазначає, що він залишив Ф1 у 2019 році з рекордом за кількістю Гран-прі без подіуму, а результат Гран-прі Великої Британії 2025 року цю серію перервав.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=266, totalRaceEntries=271, totalRaceWins=0, totalPodiums=1, totalPolePositions=1, totalFastestLaps=2, totalPoints=635, totalChampionshipWins=0; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Works Renault driver and Podium record paragraphs: record starts without a podium until 2025",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Картинг і юніорські титули",
+      "claim_ids": [
+        "nico-hulkenberg-v3-birth-early",
+        "nico-hulkenberg-v3-junior-titles"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Williams, Force India і Sauber",
+      "claim_ids": [
+        "nico-hulkenberg-v3-williams-pole",
+        "nico-hulkenberg-v3-force-india-sauber"
+      ]
+    },
+    {
+      "section_id": "wins",
+      "title": "Ле-Ман 2015",
+      "claim_ids": [
+        "nico-hulkenberg-v3-le-mans-2015"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Renault, заміни та Haas",
+      "claim_ids": [
+        "nico-hulkenberg-v3-renault-years",
+        "nico-hulkenberg-v3-standins-return"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "Сільверстоун 2025",
+      "claim_ids": [
+        "nico-hulkenberg-v3-first-podium"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Підсумки кар'єри",
+      "claim_ids": [
+        "nico-hulkenberg-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Гюлькенберг належить до діючого покоління: нічого не стверджується поза закріпленим архівом і прочитаними сторінками. Подробиці сезону 2025 року в Sauber поза Гран-прі Великої Британії та сезону 2026 року в Audi не наводяться.",
+    "Перемога в Ле-Мані 2015 року та юніорські титули походять лише зі сторінки бази даних Motor Sport; другого видавця для них не прочитано.",
+    "Назву команди його виступів 2022 року взято лише з архіву; кількість стартів без подіуму (238) за Autosport подано з атрибуцією, а не як твердження на основі F1DB.",
+    "Без джерел і тому пропущено: манеру пілотування, суперництво та обставини заміщень у Racing Point.",
+    "Пов'язані сутності для перехресних посилань: пілоти Пастор Мальдонадо, Естебан Окон і Льюїс Гемілтон; команди Williams, Force India, Sauber, Renault, Racing Point, Aston Martin і Haas; Гран-прі Великої Британії 2025 року."
+  ],
+  "media": []
+}

@@ -1,0 +1,593 @@
+{
+  "schema_version": 1,
+  "driver_id": "ayrton-senna",
+  "locale": "uk",
+  "title": "Айртон Сенна — три титули, 41 перемога та суперництво, що визначило епоху",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "senna-hall",
+      "source_url": "https://www.formula1.com/en/information/drivers-hall-of-fame-ayrton-senna.FLD7ZtO0nUn7JzLEn5rOJ",
+      "title": "Hall of Fame — Ayrton Senna",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "prost-hall",
+      "source_url": "https://www.formula1.com/en/information/drivers-hall-of-fame-alain-prost.6xkomcqkRL5K0HgmPX4zAH",
+      "title": "Hall of Fame — Alain Prost",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "senna-mclaren",
+      "source_url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/ayrton-senna/",
+      "title": "Ayrton Senna — McLaren heritage profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "senna-wiki",
+      "source_url": "https://en.wikipedia.org/wiki/Ayrton_Senna",
+      "title": "Ayrton Senna",
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "wikipedia"
+    },
+    {
+      "source_id": "senna-wiki-1988",
+      "source_url": "https://en.wikipedia.org/wiki/1988_Formula_One_World_Championship",
+      "title": "1988 Formula One World Championship",
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "wikipedia"
+    },
+    {
+      "source_id": "senna-wiki-1989jp",
+      "source_url": "https://en.wikipedia.org/wiki/1989_Japanese_Grand_Prix",
+      "title": "1989 Japanese Grand Prix",
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "wikipedia"
+    },
+    {
+      "source_id": "senna-wiki-1990jp",
+      "source_url": "https://en.wikipedia.org/wiki/1990_Japanese_Grand_Prix",
+      "title": "1990 Japanese Grand Prix",
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "ayrton-senna-v3-birth-kart",
+      "topic": "birth",
+      "statement": "Айртон Сенна да Сілва народився 21 березня 1960 року в Сан-Паулу в заможній бразильській родині. За профілем Формули 1, батько подарував йому мініатюрний картинг, коли хлопцеві було чотири роки, а Формула 1 і Вікіпедія відносять початок його картингових перегонів до тринадцяти років. Вікіпедія додає, що 1977 року він виграв чемпіонат Південної Америки з картингу, а в 1979 і 1980 роках був віцечемпіоном світу.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: fullName, dateOfBirth=1960-03-21, placeOfBirth=São Paulo; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "Early life and karting paragraph: birth date, wealthy family, kart at four, first race at 13",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki",
+          "locator": "Early life and karting section: South American title 1977, world karting runner-up 1979 and 1980",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-v3-british-ladder",
+      "topic": "early_career",
+      "statement": "У 1981 році Сенна переїхав до Англії, виграв титули у Формулі Форд із командою Van Diemen і знову домінував у Формулі Форд 1982-го. 1983 року він здобув титул чемпіона Британії у Формулі 3 після запеклої боротьби з Мартіном Брандлом, а потім виграв перший Гран-прі Макао. Профіль Формули 1 підсумовує британські роки як п'ять чемпіонств за три роки і зазначає, що заради гонок він відмовився від майбутнього в батьківському бізнесі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "senna-wiki",
+          "locator": "Lower formulae section: 1981 Formula Ford titles, 1982 dominance, 1983 British F3 over Brundle, inaugural Macau Grand Prix",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "British single-seaters paragraph: five championships in three years; gave up family business",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-opening",
+      "topic": "early_career",
+      "statement": "Сенна прийшов у Формулу 1 з Toleman у 1984 році, а 1985-го перейшов до Lotus. Перший чемпіонський титул він здобув із McLaren у 1988 році.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results constructorId=toleman 1984, lotus 1985; seasons-driver-standings 1988 position 1; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "British single-seaters, Lotus and McLaren paragraphs: Toleman debut 1984, Lotus 1985, McLaren title 1988",
+          "supports": true
+        },
+        {
+          "source_id": "senna-mclaren",
+          "locator": "Joining (1988) and 1988 title bullets",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-v3-toleman-season",
+      "topic": "teams_seasons",
+      "statement": "Сенна дебютував у Формулі 1 за Toleman на Гран-прі Бразилії 1984 року, взяв участь у всіх 15 гонках сезону і став дев'ятим у чемпіонаті з 13 очками. Профіль Формули 1 пояснює, що в команди бракувало ресурсів для його амбіцій, тож він викупив свій контракт і перейшов до Lotus на 1985 рік.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1984 constructorId=toleman 15 distinct races, round 1 first row; seasons-driver-standings 1984 position 9, 13 points; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki",
+          "locator": "Toleman (1984) section: debut at Brazilian Grand Prix, ninth with 13 points",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "British single-seaters paragraph: Toleman lacked resources, contract bought out, move to Lotus",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-monaco-1984-p2",
+      "topic": "key_events",
+      "statement": "3 червня 1984 року Айртон Сенна фінішував другим на Гран-прі Монако за Toleman-Hart, поступившись переможцю Алену Просту.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races 1984 round 6 date=1984-06-03; races-race-results 1984 round 6: Senna P2 from grid 13, Prost P1; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "British single-seaters paragraph: second at Monaco 1984 behind Prost in heavy rain",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki",
+          "locator": "Toleman (1984) section: wet-weather drive at Monaco, race stopped as he closed on Prost",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-portugal-1985-p1",
+      "topic": "key_events",
+      "statement": "21 квітня 1985 року Айртон Сенна переміг на Гран-прі Португалії за Lotus-Renault.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races 1985 round 2 date=1985-04-21; races-race-results 1985 round 2 Senna P1 from grid 1, constructorId=lotus; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki",
+          "locator": "Lotus (1985–1987) section: wet Portuguese Grand Prix won from his first pole",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-v3-lotus-years",
+      "topic": "teams_seasons",
+      "statement": "У Lotus Сенна виграв шість гонок за три сезони, по дві в 1985, 1986 і 1987 роках: Португалію та Бельгію в 1985-му, а далі перемоги в наступні два роки. У чемпіонаті він був четвертим у 1985-му й 1986-му та третім у 1987-му. Профіль Формули 1 зазначає, що саме тоді він побив рекорд за кількістю поулів, а Вікіпедія описує його темп у кваліфікації як незмінно найкращий у стартовій решітці.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results constructorId=lotus positionNumber=1 (6 rows, 1985 rounds 2 and 13); seasons-driver-standings 1985 to 1987 positions 4, 4, 3; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "Lotus and McLaren paragraph: six wins at Lotus, record poles",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki",
+          "locator": "Lotus (1985–1987) section: wins in Portugal and Belgium 1985, third in 1987, best qualifying pace",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-teams",
+      "topic": "teams_seasons",
+      "statement": "Після трьох сезонів у Lotus Сенна виступав за McLaren у 1988–1993 роках, а 1994-го приєднався до Williams.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results constructorId=lotus 1985-1987 (48 rows), mclaren 1988-1993 (96 rows), williams 1994 (3 rows); exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "Lotus and McLaren and Williams paragraphs: three Lotus seasons, six McLaren seasons, Williams in 1994",
+          "supports": true
+        },
+        {
+          "source_id": "senna-mclaren",
+          "locator": "Departure (end of 1993) bullet: leaving McLaren for Williams",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-v3-mclaren-1988",
+      "topic": "teams_seasons",
+      "statement": "Сенна перейшов до McLaren на сезон 1988 року, ставши напарником Алена Проста, який уже двічі вигравав титул, у болідові з двигуном Honda. McLaren виграла 15 з 16 гонок сезону, а єдиний виняток становило Гран-прі Італії, яке виграв Герхард Бергер на Ferrari. Сенна виграв вісім гонок, Прост — сім. У вікіпедійному описі сезону також згадано Монако, де Сенна розбився, упевнено лідируючи.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1988: Senna 8 wins, Prost 7 wins, Berger (ferrari) the other win; constructorId=mclaren; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki-1988",
+          "locator": "Summary: 90 points, eight wins to seven, only race not won by McLaren, Monaco crash",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "Lotus and McLaren paragraph: 15 of 16 wins, Senna beat Prost 8 wins to 7",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-1988-standings",
+      "topic": "championships",
+      "statement": "В офіційній підсумковій таблиці чемпіонату серед пілотів за 1988 рік Айртон Сенна посідає перше місце з 90 очками, а Ален Прост — друге з 87.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings year=1988 positions 1 and 2; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki-1988",
+          "locator": "Summary: Senna champion on 90 points, Prost runner-up three behind",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-v3-1989-suzuka",
+      "topic": "key_events",
+      "statement": "Титул 1989 року вирішився в Сузуці. На 47-му колі з 53 Сенна спробував обігнати Проста з внутрішнього боку на шикані, два McLaren зіткнулися й заглухли. Прост зійшов, Сенна рушив далі за допомогою маршалів, заїхав у боксі замінити носовий обтічник і першим перетнув фініш, але стюарди дискваліфікували його за повернення на трасу в недозволений спосіб. Апеляція не допомогла, а ще його оштрафували на 100 тисяч доларів США і наклали умовну заборону на шість місяців. Тож чемпіоном став Прост — 76 залікових очок проти 60. Профіль Сенни на сайті Формули 1 каже, що Сенна врізався в Проста, а профіль Проста — що Прост виштовхнув Сенну, тож джерела розходяться в оцінці провини.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1989 round 15 (japan, driversChampionshipDecider=true): Senna DSQ Rejoined track illegally, Prost DNF Collision; seasons-driver-standings 1989 Prost 76, Senna 60; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki-1989jp",
+          "locator": "Race and aftermath sections: lap 47 collision, disqualification, appeal, fine and suspended ban, title consequence",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "Rivalry with Prost paragraph: 1989 Suzuka chicane, Prost champion",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "Senna rivalry paragraph: Prost forced Senna off at the Suzuka chicane",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-v3-1990-suzuka",
+      "topic": "key_events",
+      "statement": "1990 року чемпіонат знову вирішився в Сузуці. Сенна здобув поул, але на брудній стороні траси, і просив перенести поул на чистішу сторону; проте в останню мить прохання відхилив президент FISA. На першому повороті Сенна, що стартував позаду Ferrari Проста, спробував пройти по внутрішній траєкторії, і обидва болід зіткнулися та зійшли. Цей результат приніс Сенні другий титул — 78 очок проти 71. За версією Вікіпедії, після третього титулу 1991 року Сенна визнав, що це був навмисний маневр помсти за 1989 рік.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1990 round 15 (japan, driversChampionshipDecider=true): Senna DNF Collision from grid 1, Prost DNF Collision from grid 2; seasons-driver-standings 1990 Senna 78, Prost 71; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki-1990jp",
+          "locator": "Pole dispute, first-corner collision, championship impact and 1991 admission paragraphs",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-championships",
+      "topic": "championships",
+      "statement": "Айртон Сенна здобув титул чемпіона світу серед пілотів у 1988, 1990 та 1991 роках, виступаючи за McLaren.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalChampionshipWins=3; seasons-driver-standings positions 1 in 1988, 1990, 1991; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "Rivalry with Prost paragraph: titles 1988, 1990 and third in 1991",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki",
+          "locator": "McLaren (1988–1993) section: titles in 1988, 1990 and 1991",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-v3-1991-title",
+      "topic": "championships",
+      "statement": "Третій титул 1991 року став найпереконливішим: Сенна набрав 96 очок, на 24 більше, ніж віцечемпіон Найджел Менселл, і виграв сім гонок, починаючи з першого етапу. Вікіпедія зазначає, що серед перемог була й домашня гонка в Бразилії.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1991 Senna 96, Mansell 72; races-race-results 1991 Senna 7 wins incl. rounds 1 and 2; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki",
+          "locator": "McLaren (1988–1993) section: 1991 title with seven wins including Brazil",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "Rivalry with Prost paragraph: third title in a season of dominance",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-v3-1992-93",
+      "topic": "teams_seasons",
+      "statement": "Після 1991 року конкурентоспроможність McLaren знизилася. У 1992 році Сенна був четвертим із 50 очками й трьома перемогами, а в 1993-му вдруге — з 73 очками й п'ятьма перемогами, позаду Проста з 99 очками на Williams. Історичний профіль McLaren виділяє дощове Гран-прі Європи 1993 року в Донінгтон-Парку, вигране на McLaren MP4/8 з двигуном Cosworth, і повідомляє, що наприкінці 1993 року Сенна оголосив про перехід до Williams.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1992 position 4, 50 points; 1993 position 2, 73 points; races-race-results wins 1992 (3) and 1993 (5); Prost 1993 99 points; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-mclaren",
+          "locator": "1993 season and Departure bullets: Donington Park European GP, MP4/8, move to Williams",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-monaco-1993-p1",
+      "topic": "key_events",
+      "statement": "23 травня 1993 року Айртон Сенна переміг на Гран-прі Монако за McLaren-Ford.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races 1993 round 6 date=1993-05-23; races-race-results 1993 round 6 Senna P1, constructorId=mclaren; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki",
+          "locator": "McLaren (1988–1993) section: record sixth Monaco win in 1993",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-v3-williams-death",
+      "topic": "death",
+      "statement": "На 1994 рік Сенна перейшов до Williams на місце Проста, який завершив кар'єру, і став напарником Деймона Гілла. У всіх трьох гонках, у яких він стартував, Сенна здобував поул, але жодної не фінішував. 1 травня 1994 року, лідируючи на Гран-прі Сан-Марино в Імолі, він розбився на повороті Тамбурелло у Williams FW16 і загинув. За профілем Формули 1, на його державних похоронах у Сан-Паулу зібралися численні діячі гоночного світу, серед яких був Прост, що супроводжував труну, а Вікіпедія повідомляє про приблизно три мільйони присутніх.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfDeath=1994-05-01; races-race-results constructorId=williams 1994 3 rows, all grid 1, none classified; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "Williams and death at Imola paragraph: 1 May 1994, Tamburello, state funeral, Prost",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki",
+          "locator": "Williams (1994) and Death at Imola sections: replaced Prost, partnered Hill, FW16, funeral crowd",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-v3-style",
+      "topic": "driving_style",
+      "statement": "Джерела сходяться в тому, що головними рисами Сенни були сира швидкість та інтенсивність. Профіль Формули 1 наголошує на виняткових майстерності й харизмі, а Вікіпедія описує безкомпромісний стиль, найкращий темп у кваліфікації та видатне пілотування на мокрій трасі, наводячи Монако 1984 року, Португалію 1985-го та Гран-прі Європи 1993 року. Його 65 поулів були рекордом на момент загибелі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalPolePositions=65; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "Legacy paragraph: skill, intensity, charisma; 65 poles",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki",
+          "locator": "Legacy and driving style paragraph: wet-weather races, uncompromising style",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-v3-legacy",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Сенною 162 заявки, 161 старт, 41 перемогу, 80 подіумів, 65 поулів, 19 найшвидших кіл і три титули. Профіль Формули 1 додає, що він віддав мільйони доларів зі статку, який оцінюють приблизно в 400 мільйонів, на допомогу знедоленим дітям Бразилії, і що його ореол зберігся після загибелі. Вікіпедія наводить його введення до Міжнародної зали слави автоспорту у 2000 році.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceEntries=162, totalRaceStarts=161, totalRaceWins=41, totalPodiums=80, totalPolePositions=65, totalFastestLaps=19, totalChampionshipWins=3; exact driverId/id=ayrton-senna; see assertions/ayrton-senna.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "senna-hall",
+          "locator": "Legacy paragraph: charity gifts, estimated fortune, enduring mystique",
+          "supports": true
+        },
+        {
+          "source_id": "senna-wiki",
+          "locator": "Legacy and driving style paragraph: 41 wins, 65 poles, International Motorsports Hall of Fame 2000",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "ayrton-senna-prost-context",
+      "topic": "significance",
+      "statement": "У ретроспективі Формули 1 Джеральд Дональдсон описує спільні виступи Сенни й Алена Проста за McLaren як суперництво, що продовжилося в чемпіонатній боротьбі в Сузуці 1989 та 1990 років. Це атрибутований ретроспективний погляд, а не доказ намірів пілотів.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "senna-hall",
+          "locator": "Rivalry with Prost paragraph: Suzuka 1989 and 1990",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Картинг і британська драбина",
+      "claim_ids": [
+        "ayrton-senna-v3-birth-kart",
+        "ayrton-senna-v3-british-ladder"
+      ]
+    },
+    {
+      "section_id": "early-f1",
+      "title": "Toleman і Lotus",
+      "claim_ids": [
+        "ayrton-senna-opening",
+        "ayrton-senna-v3-toleman-season",
+        "ayrton-senna-monaco-1984-p2",
+        "ayrton-senna-portugal-1985-p1",
+        "ayrton-senna-v3-lotus-years"
+      ]
+    },
+    {
+      "section_id": "mclaren",
+      "title": "McLaren і перший титул",
+      "claim_ids": [
+        "ayrton-senna-teams",
+        "ayrton-senna-v3-mclaren-1988",
+        "ayrton-senna-1988-standings"
+      ]
+    },
+    {
+      "section_id": "prost",
+      "title": "Суперництво з Простом у Сузуці",
+      "claim_ids": [
+        "ayrton-senna-v3-1989-suzuka",
+        "ayrton-senna-v3-1990-suzuka",
+        "ayrton-senna-prost-context"
+      ]
+    },
+    {
+      "section_id": "titles",
+      "title": "Три титули та останні роки в McLaren",
+      "claim_ids": [
+        "ayrton-senna-championships",
+        "ayrton-senna-v3-1991-title",
+        "ayrton-senna-v3-1992-93",
+        "ayrton-senna-monaco-1993-p1"
+      ]
+    },
+    {
+      "section_id": "williams",
+      "title": "Williams та Імола",
+      "claim_ids": [
+        "ayrton-senna-v3-williams-death"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Стиль і спадщина",
+      "claim_ids": [
+        "ayrton-senna-v3-style",
+        "ayrton-senna-v3-legacy"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Провину за зіткнення в Сузуці 1989 року Формула 1 в профілях Сенни та Проста описує по-різному; обидві версії подано з атрибуцією, жодна не прийнята. Умисність маневру 1990 року спирається лише на пізніше визнання самого Сенни за переказом Вікіпедії, де вказано рік, але не точну дату.",
+    "Джерела розходяться в цифрах: профіль McLaren у тексті подає 161 Гран-прі, а в статистичному блоці — 162; F1DB фіксує 162 заявки та 161 старт, і використано саме ці дані.",
+    "Профіль Формули 1 каже, що батько подарував Сенні картинг у чотири роки, а гонки почалися в тринадцять; Вікіпедія стверджує, що картингові перегони розпочалися в тринадцять на карті, збудованому батьком. Беззаперечно подано лише спільний факт про гонки з тринадцяти років.",
+    "Без джерел і тому пропущено: розслідування аварії в Імолі 1994 року та судові рішення, діяльність бразильського благодійного інституту Сенни й правило зарахування найкращих результатів, що стоїть за підсумками 90 проти 87.",
+    "Пов'язані сутності для перехресних посилань: пілоти Ален Прост, Деймон Гілл, Герхард Бергер і Найджел Менселл; команди Toleman, Lotus, McLaren, Williams; Гран-прі Японії 1989 та 1990 років і Гран-прі Сан-Марино 1994 року."
+  ],
+  "media": []
+}

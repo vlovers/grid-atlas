@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "driver_id": "pierre-gasly",
+  "locale": "en",
+  "title": "Pierre Gasly — the 2020 Monza winner",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "gasly-f1",
+      "source_url": "https://www.formula1.com/en/drivers/pierre-gasly",
+      "title": "Pierre Gasly — driver profile",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "gasly-motorsport",
+      "source_url": "https://motorsportmagazine.com/database/drivers/pierre-gasly",
+      "title": "Pierre Gasly — Motor Sport database profile",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "pierre-gasly-v3-birth-early",
+      "topic": "birth",
+      "statement": "Pierre Gasly was born on 7 February 1996 in Rouen. Motor Sport's profile describes a Normandy-born former Red Bull junior who began karting in 2006 and finished third in the 2011 French Formula 4 Championship.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1996-02-07, placeOfBirth=Rouen; exact driverId/id=pierre-gasly; see assertions/pierre-gasly.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-f1",
+          "locator": "Biography: birthplace Rouen",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-motorsport",
+          "locator": "Biography summary and Early racing career: karting from 2006, 2011 French F4 third",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "pierre-gasly-v3-junior-titles",
+      "topic": "early_career",
+      "statement": "Motor Sport records Gasly winning the 2013 Formula Renault title with Tech 1 Racing, finishing second in the 2014 Formula Renault 3.5 World Series with Arden, and winning the 2016 GP2 title with Prema with four victories. In 2017 he raced in Super Formula for Team Mugen, winning twice, before making his Formula 1 debut.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "gasly-motorsport",
+          "locator": "Early career, GP2 Series and Super Formula sections: 2013 Formula Renault title, 2014 FR3.5 runner-up, 2016 GP2 title, 2017 Super Formula wins",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "pierre-gasly-v3-debut-toro-rosso",
+      "topic": "teams_seasons",
+      "statement": "Gasly made his Formula 1 debut with Toro Rosso at the 2017 Malaysian Grand Prix, replacing Daniil Kvyat; F1DB lists five starts for him that year. In 2018 he drove a full season for Toro Rosso, finished fourth in Bahrain and was fifteenth in the standings with 29 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2017 constructorId=toro-rosso 5 races; 2018 round 2 (bahrain) positionNumber=4; seasons-driver-standings 2018 position 15, 29 points; exact driverId/id=pierre-gasly; see assertions/pierre-gasly.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-f1",
+          "locator": "Biography: debut 2017 Malaysian GP replacing Kvyat; 2018 fourth in Bahrain",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-motorsport",
+          "locator": "Super Formula and F1 debut section; promotion section: 2018 Toro Rosso, fourth in Bahrain",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "pierre-gasly-v3-red-bull-2019",
+      "topic": "teams_seasons",
+      "statement": "In 2019 Gasly was promoted to Red Bull Racing and returned to Toro Rosso from the Belgian Grand Prix; F1DB shows 12 starts for Red Bull and 9 for Toro Rosso. He finished second in Brazil, his first podium and then his career best, and was seventh in the standings with 95 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2019 constructorId=red-bull 12 races, toro-rosso 9 races; 2019 round 20 (brazil) positionNumber=2; seasons-driver-standings 2019 position 7, 95 points; exact driverId/id=pierre-gasly; see assertions/pierre-gasly.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-f1",
+          "locator": "Biography: 2019 Red Bull then Toro Rosso, second in Brazil",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-motorsport",
+          "locator": "Promotion to Red Bull section: swapped back from the Belgian GP, second in Brazil, seventh in the standings",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "pierre-gasly-v3-monza-win",
+      "topic": "key_events",
+      "statement": "Gasly won the 2020 Italian Grand Prix at Monza for AlphaTauri, his only Formula 1 victory. Motor Sport links the win to Lewis Hamilton's penalty, and Formula 1's profile notes that Monza was AlphaTauri's home race; F1DB places him tenth in the 2020 standings with 75 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2020 round 8 (italy) positionNumber=1 constructorId=alphatauri; seasons-driver-standings 2020 position 10, 75 points; exact driverId/id=pierre-gasly; see assertions/pierre-gasly.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-f1",
+          "locator": "Biography: first career win at Monza, AlphaTauri's home race",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-motorsport",
+          "locator": "Grand Prix winner for AlphaTauri section: Italian GP won after Hamilton's penalty",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "pierre-gasly-v3-alphatauri-seasons",
+      "topic": "teams_seasons",
+      "statement": "In 2021 Gasly finished third in Azerbaijan and ninth in the standings with 110 points; Formula 1's profile says that was 110 of AlphaTauri's 142 points. In 2022 he was fourteenth with 23 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2021 round 6 (azerbaijan) positionNumber=3 constructorId=alphatauri; seasons-driver-standings 2021 position 9, 110 points; 2022 position 14, 23 points; exact driverId/id=pierre-gasly; see assertions/pierre-gasly.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-f1",
+          "locator": "Biography, 2021 paragraph: podium and 110 of the team's points",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-motorsport",
+          "locator": "Grand Prix winner for AlphaTauri section: 2021 third in Azerbaijan, ninth; 2022 fourteenth",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "pierre-gasly-v3-alpine-years",
+      "topic": "teams_seasons",
+      "statement": "Gasly moved to Alpine in 2023. F1DB shows third places at Zandvoort in 2023 and São Paulo in 2024, eleventh in the 2023 standings with 62 points and tenth in 2024 with 42. Motor Sport adds that he became team leader after Esteban Ocon left. Formula 1's profile dates the Alpine move from 2022, while F1DB and Motor Sport say 2023, so the archive date is used.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=alpine 2023 round 13 (netherlands) positionNumber=3, 2024 round 21 (sao-paulo) positionNumber=3; seasons-driver-standings 2023 position 11, 62 points; 2024 position 10, 42 points; exact driverId/id=pierre-gasly; see assertions/pierre-gasly.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-motorsport",
+          "locator": "Alpine era section: 2023 joined Alpine, third at Zandvoort; 2024 third in Brazil, team leader after Ocon left",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-f1",
+          "locator": "Teams and years list: Alpine from the stated start year (differs from F1DB)",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "pierre-gasly-v3-pole-2026",
+      "topic": "key_events",
+      "statement": "F1DB records Gasly's one pole position in 2026, at the Italian Grand Prix at Monza, where he finished seventh for Alpine. Motor Sport's profile likewise describes it as his first pole and a seventh place in the race.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2026 round 13 (italy) gridPositionNumber=1 positionNumber=7 constructorId=alpine; exact driverId/id=pierre-gasly; see assertions/pierre-gasly.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-motorsport",
+          "locator": "Alpine era section, 2026 entry: first pole at Monza, seventh in the race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "pierre-gasly-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Gasly 194 starts (195 entries), 1 win, 5 podiums, 1 pole position, 3 fastest laps and no world championships. Motor Sport's profile lists the same win, podium and pole counts; Formula 1's profile gives higher entry and points totals than the archive, so the archive figures are used.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=194, totalRaceEntries=195, totalRaceWins=1, totalPolePositions=1, totalFastestLaps=3, totalPodiums=5, totalChampionshipWins=0; exact driverId/id=pierre-gasly; see assertions/pierre-gasly.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-motorsport",
+          "locator": "Career statistics and wins and podiums list: 1 win, 1 pole, podium list",
+          "supports": true
+        },
+        {
+          "source_id": "gasly-f1",
+          "locator": "Career statistics: 1 win, 5 podiums, 1 pole, higher entry and points counts",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Karting and junior ladder",
+      "claim_ids": [
+        "pierre-gasly-v3-birth-early",
+        "pierre-gasly-v3-junior-titles"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Toro Rosso and the Red Bull promotion",
+      "claim_ids": [
+        "pierre-gasly-v3-debut-toro-rosso",
+        "pierre-gasly-v3-red-bull-2019"
+      ]
+    },
+    {
+      "section_id": "wins",
+      "title": "The Monza win",
+      "claim_ids": [
+        "pierre-gasly-v3-monza-win",
+        "pierre-gasly-v3-alphatauri-seasons"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Alpine",
+      "claim_ids": [
+        "pierre-gasly-v3-alpine-years",
+        "pierre-gasly-v3-pole-2026"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Career totals",
+      "claim_ids": [
+        "pierre-gasly-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Gasly is an active-era driver: nothing is stated beyond the pinned archive and the pages read. Formula 1's profile dates the Alpine move to 2022 and gives 200 entries and 512 points, versus 2023, 195 and 499 in F1DB; the archive figures are used.",
+    "Motor Sport reports a third place at Monaco 2026 that was later demoted after penalties were reinstated on appeal; it is not asserted, because it is not in the archive podium count.",
+    "Not sourced and omitted: driving style, rivalries, and Gasly's 2020 Monza race narrative beyond Hamilton's penalty.",
+    "Related entities for the reader to link: drivers Daniil Kvyat, Lewis Hamilton and Esteban Ocon; teams Toro Rosso, Red Bull, AlphaTauri and Alpine; the 2020 Italian Grand Prix."
+  ],
+  "media": []
+}

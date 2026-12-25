@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "driver_id": "esteban-ocon",
+  "locale": "uk",
+  "title": "Естебан Окон — перший переможець Гран-прі від Alpine",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "ocon-f1",
+      "source_url": "https://www.formula1.com/en/drivers/esteban-ocon",
+      "title": "Esteban Ocon — driver profile",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "ocon-motorsport",
+      "source_url": "https://motorsportmagazine.com/database/drivers/esteban-ocon",
+      "title": "Esteban Ocon — Motor Sport database profile",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "esteban-ocon-v3-birth-early",
+      "topic": "birth",
+      "statement": "Естебан Окон народився 17 вересня 1996 року в Евре, в Нормандії. У профілі Формули 1 сказано, що батьки продали будинок і жили в каравані, роз'їжджаючи по трасах, щоб підтримати його картингову кар'єру, а Motor Sport називає його багаторазовим національним чемпіоном з картингу.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1996-09-17, placeOfBirth=Évreux; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography section, karting paragraph: parents sold their house and lived in a caravan",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "Biography summary: Normandy-born multiple national karting champion",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-junior-titles",
+      "topic": "early_career",
+      "statement": "У 2014 році Окон виграв чемпіонат Європи у Формулі 3, випередивши, за профілем Формули 1, Макса Ферстаппена, а Motor Sport зазначає, що за Prema того сезону він здобув дев'ять перемог. У 2015-му він став чемпіоном GP3 у складі ART Grand Prix за підтримки Mercedes. У 2016 році, коли він проводив частину сезону в DTM з Mercedes, Manor запропонувала йому місце у Формулі 1.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography section, junior career paragraphs: 2014 European F3 title, 2015 GP3 title, 2016 DTM then Manor offer",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "Early career subsections: champion in F3 and GP3; 2014 Prema with nine wins; 2015 ART; 2016 DTM then Manor",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-manor-2016",
+      "topic": "teams_seasons",
+      "statement": "Окон дебютував у Формулі 1 в Manor у 2016 році, замінивши Ріо Харьянто від Гран-прі Бельгії, як сказано в профілі Формули 1. За даними F1DB, того року він провів дев'ять гонок і не набрав очок у чемпіонаті.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2016 constructorId=manor 9 races; seasons-driver-standings 2016 position 23, 0 points; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography, Manor paragraph: replaced Rio Haryanto from the Belgian Grand Prix",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "Teams and years: 2016 Manor, finished all nine races",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-force-india",
+      "topic": "teams_seasons",
+      "statement": "У 2017 і 2018 роках Окон виступав за Force India. За даними F1DB, у 2017-му він був восьмим у заліку з 87 очками, а в 2018-му дванадцятим із 49. Motor Sport згадує два п'яті місця у 2017 році та чотири шості у 2018-му, а профіль Формули 1 нагадує про його боротьбу з напарником Серхіо Пересом і про те, що наприкінці 2018 року після переходу команди під контроль Лоуренса Строла його відсунули вбік. 2019 рік він провів резервним пілотом Mercedes.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=force-india 2017 (20 races), 2018 (21 races), 2017 rounds 5 and 18 positionNumber=5; seasons-driver-standings 2017 position 8, 2018 position 12; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography, Force India paragraphs: duels with Pérez, moved aside after the Stroll takeover, Mercedes reserve year",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "Teams and years: 2017-2018 Force India, best result fifth twice in 2017; 2019 Mercedes reserve",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-renault-sakhir",
+      "topic": "key_events",
+      "statement": "У 2020 році Окон повернувся до гоночного боліда в складі Renault. Він фінішував другим на Гран-прі Сахіра в Бахрейні, здобувши перший подіум у Формулі 1, і завершив сезон дванадцятим із 62 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2020 round 16 (sakhir) positionNumber=2 constructorId=renault; seasons-driver-standings 2020 position 12, 62 points; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography, Renault paragraph: returned with Renault in 2020",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "2020-2023 Renault/Alpine paragraph: maiden podium, second at Sakhir",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-hungary-win",
+      "topic": "key_events",
+      "statement": "Окон виграв Гран-прі Угорщини 2021 року за Alpine, і це його єдина перемога у Формулі 1. У профілі Формули 1 зазначено, що це була перша перемога Alpine у Ф1, а за F1DB у заліку 2021 року він посів одинадцяте місце з 74 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2021 round 11 (hungary) positionNumber=1 constructorId=alpine; seasons-driver-standings 2021 position 11, 74 points; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography, Alpine paragraph: Alpine's first F1 win scored by Ocon in 2021",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "Wins and podiums list: 1 win, Hungarian Grand Prix 2021",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-alpine-years",
+      "topic": "teams_seasons",
+      "statement": "Окон залишався в Alpine з 2021 по 2024 рік. За F1DB він був восьмим у 2022 році з 92 очками, третім у Монако у 2023-му та другим у Сан-Паулу у 2024-му. Motor Sport називає 2024 рік складним сезоном, найяскравішим моментом якого було друге місце в Бразилії.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=alpine 2021-2024; 2023 round 6 (monaco) positionNumber=3; 2024 round 21 (sao-paulo) positionNumber=2; seasons-driver-standings 2022 position 8, 92 points; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "2020-2023 and 2024 paragraphs: Monaco podium, difficult 2024 with second in Brazil as highlight",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-haas-years",
+      "topic": "teams_seasons",
+      "statement": "Окон перейшов до Haas на 2025 рік. F1DB фіксує за ним 24 гонки й п'ятнадцяте місце з 38 очками того року, а також 17 гонок за Haas у даних 2026 року з 7 очками. Профіль Формули 1 і Motor Sport по-різному описують завершення його часу в Haas, тому дату відходу тут не названо.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=haas 2025 (24 races), 2026 (17 races); seasons-driver-standings 2025 position 15, 38 points; 2026 7 points; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Biography and 2026 Season subsection: joined Haas in 2025; 2026 total 7 points",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-motorsport",
+          "locator": "2025 and 2026 entries: season-best fifth in China, 38 points",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "esteban-ocon-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Оконом 197 стартів, 1 перемогу, 4 подіуми, жодного поулу, 1 найшвидше коло й жодного чемпіонського титулу. Профіль Формули 1 збігається щодо однієї перемоги та чотирьох подіумів.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=197, totalRaceWins=1, totalPolePositions=0, totalFastestLaps=1, totalPodiums=4, totalChampionshipWins=0; exact driverId/id=esteban-ocon; see assertions/esteban-ocon.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ocon-f1",
+          "locator": "Statistics section, Career Stats: one win, four podiums, no poles or titles",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Картинг і юніорські титули",
+      "claim_ids": [
+        "esteban-ocon-v3-birth-early",
+        "esteban-ocon-v3-junior-titles"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Manor і Force India",
+      "claim_ids": [
+        "esteban-ocon-v3-manor-2016",
+        "esteban-ocon-v3-force-india"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "Renault і Alpine",
+      "claim_ids": [
+        "esteban-ocon-v3-renault-sakhir",
+        "esteban-ocon-v3-hungary-win",
+        "esteban-ocon-v3-alpine-years"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Haas",
+      "claim_ids": [
+        "esteban-ocon-v3-haas-years"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Підсумки кар'єри",
+      "claim_ids": [
+        "esteban-ocon-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Окон належить до діючого покоління: нічого не стверджується поза закріпленим архівом і прочитаними сторінками. Профіль Формули 1 і Motor Sport по-різному описують завершення виступів за Haas, а також наводять дещо інші кількість стартів і положення в заліку 2026 року, ніж закріплений архів, тому використано дані архіву.",
+    "Motor Sport у тексті називає три подіуми, тоді як підсумки F1DB і профілю Формули 1 дають чотири; результат у Лас-Вегасі 2023 та інші непризові результати не використано.",
+    "Без джерел і тому пропущено: манеру пілотування, суперництво поза дуелями з Пересом і подробиці його відходу з Alpine у 2024 році.",
+    "Пов'язані сутності для перехресних посилань: пілоти Серхіо Перес, Макс Ферстаппен і П'єр Гаслі; команди Manor, Force India, Renault, Alpine і Haas; Гран-прі Угорщини 2021 року та Гран-прі Сахіра 2020 року."
+  ],
+  "media": []
+}

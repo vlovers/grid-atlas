@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "driver_id": "riccardo-patrese",
+  "locale": "en",
+  "title": "Riccardo Patrese — six-time winner and record-starts veteran",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "patrese-motorsport",
+      "source_url": "https://motorsportmagazine.com/archive/article/july-2002/24/legends-riccardo-patrese",
+      "title": "Nigel Roebuck's F1 Legends: Riccardo Patrese",
+      "publisher": "Motor Sport Magazine",
+      "author": "Nigel Roebuck",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportmag"
+    },
+    {
+      "source_id": "patrese-autosport-1982",
+      "source_url": "https://www.autosport.com/f1/news/patrese-1982s-forgotten-hero-5098962/5098962/",
+      "title": "Patrese: 1982's forgotten hero",
+      "publisher": "Autosport",
+      "author": "Edd Straw",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    },
+    {
+      "source_id": "patrese-autosport-williams",
+      "source_url": "https://www.autosport.com/f1/news/the-no-ego-williams-ace-foiled-by-90s-f1s-technology-push/6533390/",
+      "title": "The no-ego Williams ace foiled by 90s F1's technology push",
+      "publisher": "Autosport (GP Racing)",
+      "author": "Nigel Roebuck",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "riccardo-patrese-v3-early-shadow-arrows",
+      "topic": "early_career",
+      "statement": "Riccardo Patrese was born on 17 April 1954. Motor Sport says he was karting world champion in 1974 and reached Formula 1 through Formula 3 with Shadow in 1977; Autosport says he started nine races for Shadow that year and then spent four years at Arrows from 1978, where he came close to a first win. F1DB records nine Shadow races in 1977 and 14, 15, 14 and 15 races for Arrows from 1978 to 1981.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1954-04-17; races-race-results: shadow 1977 (9 races); arrows 1978-1981 (14, 15, 14, 15 races); exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Early career paragraph: 1974 karting champion, Shadow 1977 via F3, years at Arrows",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-1982",
+          "locator": "Career background paragraph: nine Shadow starts, four years at Arrows from 1978",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-monza-1978",
+      "topic": "key_events",
+      "statement": "Both Motor Sport and Autosport record that after the 1978 Italian Grand Prix crash in which Ronnie Peterson was fatally injured, other drivers blamed Patrese for the start incident. Motor Sport adds that some drivers threatened to boycott the next race at Watkins Glen unless his entry was refused, and says Patrese rejected the blame; Autosport calls the blame unfair. The F1DB record is used only for his 1978 Arrows season.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=arrows 1978 (14 races); seasons-driver-standings 1978 position 12 (11 points); exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Early career section: Monza 1978 blame, Watkins Glen boycott threat",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-1982",
+          "locator": "Career background paragraph: unfairly blamed for the Monza accident",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-brabham-monaco",
+      "topic": "key_events",
+      "statement": "Patrese joined Brabham for 1982 as team-mate to Nelson Piquet and won his first Grand Prix at Monaco. Autosport's account says he spun on the penultimate lap, bump-started the car and regained the lead when Didier Pironi and Andrea de Cesaris ran out of fuel. F1DB confirms the win from second on the grid; he finished the season tenth in the standings.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1982 round 6 positionNumber=1 gridPositionNumber=2 constructorId=brabham; seasons-driver-standings 1982 position 10; exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-1982",
+          "locator": "Brabham season and Monaco section: joined Brabham with Piquet, spin, bump-start, rivals out of fuel",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Brabham and Monaco win paragraph: first win at Monaco in 1982",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-brabham-alfa",
+      "topic": "teams_seasons",
+      "statement": "Patrese won the 1983 South African Grand Prix for Brabham, his second victory, finishing ninth in the standings. Motor Sport says Bernie Ecclestone replaced him with Teo Fabi for 1984, after which he spent two seasons at Alfa Romeo in what Roebuck calls a wilderness, then returned to Brabham for 1986 and 1987. Ecclestone recommended him to Frank Williams in 1987, and F1DB shows him in one race for Williams that year.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1983 round 15 positionNumber=1 constructorId=brabham gridPositionNumber=3; alfa-romeo 1984 and 1985 (16 races each); brabham 1986 (16) and 1987 (15); williams 1987 (1); exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Brabham and the Monaco win paragraph: Kyalami win, Fabi replacement, Alfa Romeo years, Brabham return, Ecclestone's recommendation",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-williams-1988-91",
+      "topic": "teams_seasons",
+      "statement": "Roebuck calls Williams the most productive partnership of Patrese's career and says Patrick Head valued his unselfishness and lack of ego. F1DB records him third in the 1989 championship (40 points), seventh in 1990 and third again in 1991 (53 points). He won the 1990 San Marino Grand Prix and, in 1991, the Mexican and Portuguese Grands Prix, with four pole positions that year; both Roebuck pieces recount his Estoril pole in the spare car.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: williams 1988-1992; 1990 round 3, 1991 rounds 6 and 13 positionNumber=1; 1991 gridPositionNumber=1 (4 races); seasons-driver-standings 1989 position 3, 1990 position 7, 1991 position 3; exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-williams",
+          "locator": "Williams years (1988-92) and 1991 sections: Head's view, four poles, wins in Mexico and Portugal, Estoril spare car",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Williams years paragraph: most productive partnership, Estoril pole and win",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-1992-second",
+      "topic": "championships",
+      "statement": "In 1992 Patrese finished second in the championship with 56 points behind team-mate Nigel Mansell (108) and won the Japanese Grand Prix. Both Roebuck pieces say the active-suspension Williams suited him less because he preferred the feel of passive cars, and that he rarely matched Mansell's pace that year.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1992 positions 1-2 (Mansell 108, Patrese 56); races-race-results 1992 round 15 positionNumber=1 constructorId=williams; exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Williams years paragraph: active cars, rarely matched Mansell, second in the championship",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-williams",
+          "locator": "1992 section: active suspension, preferred passive cars, second to Mansell",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-benetton-end",
+      "topic": "teams_seasons",
+      "statement": "Patrese signed for Benetton for 1993 when Williams appeared set to run Mansell and Prost; Mansell then retired, but Roebuck says Patrese honoured his word. He partnered Michael Schumacher in a disappointing 1993 season, finishing fifth with 20 points, and his Formula 1 career ended after 256 starts.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: benetton 1993 (16 races); seasons-driver-standings 1993 position 5 (20 points); drivers row: totalRaceStarts=256; exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Benetton and end of career paragraph: signed expecting Mansell and Prost, Mansell retired, 1993 with Schumacher",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-williams",
+          "locator": "Move to Benetton section: honoured the commitment, 1993 disappointing",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-character",
+      "topic": "driving_style",
+      "statement": "Roebuck writes that Patrese was not a match for Senna or Prost week in, week out but was magnificent when motivated, and that his shyness and intensity in youth were often read as arrogance. He describes a gracious, unflashy man who loved classical music and model trains and treated his mechanics to end-of-season dinners. Autosport's piece adds that he preferred the feel of passive-suspension cars.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Style, reputation and character section: not a match for Senna or Prost every week, shyness read as arrogance, music, model trains, mechanics' dinners",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-williams",
+          "locator": "Career totals and character section: gentleman, mechanics, passive-suspension preference",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Patrese 256 starts, 6 wins, 8 pole positions, 13 fastest laps and 37 podiums, with no world championship. Autosport notes that six wins is fewer than his quality suggested, and Roebuck concludes that he got more pleasure from racing than many more celebrated colleagues.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=256, totalRaceWins=6, totalPolePositions=8, totalFastestLaps=13, totalPodiums=37, totalChampionshipWins=0; races-race-results positionNumber=1 years; exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-williams",
+          "locator": "Career totals paragraph: six wins fewer than expected",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Legacy paragraph: more pleasure from racing than many more celebrated colleagues",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Karting, Shadow and Arrows",
+      "claim_ids": [
+        "riccardo-patrese-v3-early-shadow-arrows",
+        "riccardo-patrese-v3-monza-1978"
+      ]
+    },
+    {
+      "section_id": "brabham",
+      "title": "Brabham, Alfa Romeo and a first win",
+      "claim_ids": [
+        "riccardo-patrese-v3-brabham-monaco",
+        "riccardo-patrese-v3-brabham-alfa"
+      ]
+    },
+    {
+      "section_id": "williams",
+      "title": "Williams years",
+      "claim_ids": [
+        "riccardo-patrese-v3-williams-1988-91",
+        "riccardo-patrese-v3-1992-second"
+      ]
+    },
+    {
+      "section_id": "end",
+      "title": "Benetton and the end",
+      "claim_ids": [
+        "riccardo-patrese-v3-benetton-end"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Character and style",
+      "claim_ids": [
+        "riccardo-patrese-v3-character"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Legacy",
+      "claim_ids": [
+        "riccardo-patrese-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Autosport's 2012 feature gives Patrese 23 points and tenth place for 1982, while F1DB records 21 points; only the tenth place is used. Autosport's 2021 piece and Motor Sport's 2002 piece are both by Nigel Roebuck and overlap; the independent publishers are Motor Sport and Autosport.",
+    "Blame for the Monza 1978 start accident is reported only as other drivers' view; the sources do not establish responsibility and none is asserted.",
+    "Not sourced and omitted: Patrese's Canada 1982 near-win beyond Autosport's opinion, the 1983 Imola crash, his Williams team-mate relations with Boutsen and Senna, and early life beyond karting.",
+    "Related entities for the reader to link: drivers Nigel Mansell, Nelson Piquet, Ronnie Peterson and Michael Schumacher; teams Brabham, Williams, Arrows and Benetton; the 1982 Monaco Grand Prix and the 1992 season."
+  ],
+  "media": []
+}

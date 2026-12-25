@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "driver_id": "james-hunt",
+  "locale": "en",
+  "title": "James Hunt — the 1976 champion",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "hunt-f1-hall",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/James_Hunt.html",
+      "title": "Hall of Fame — James Hunt (1976)",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "hunt-mclaren",
+      "source_url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/james-hunt/",
+      "title": "James Hunt — McLaren heritage profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "hunt-goodwood",
+      "source_url": "https://www.goodwood.com/grr/f1/remembering-james-hunts-10-f1-wins/",
+      "title": "Remembering James Hunt's 10 F1 wins",
+      "publisher": "Goodwood Road & Racing",
+      "author": "Simon Ostler",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "goodwood"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "james-hunt-v3-birth-early",
+      "topic": "early_career",
+      "statement": "James Hunt was born on 29 August 1947. Formula 1's Hall of Fame profile describes a stockbroker's son who was a restless, rebellious child and who decided at eighteen, after watching a club race at Silverstone, that he wanted to become world champion. His parents would not finance him, so he did odd jobs and spent about two years preparing a wrecked Mini.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1947-08-29; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Early life section: birth date, stockbroker family, Silverstone club race at 18, parents declined funding, wrecked Mini",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-junior-crashes",
+      "topic": "early_career",
+      "statement": "Hunt moved through Formula Ford and Formula 3 with a reputation for accidents. Formula 1's profile records that he earned the nickname Hunt the Shunt, and McLaren's heritage profile says his impulsive style brought so many crashes that by the end of 1972 he was close to being written off as a driver.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Formula Ford and Formula Three section: serious crashes and the Hunt the Shunt nickname",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Early career paragraph: Formula Ford 1600, Formula 3, impulsive style, nearly written off by end of 1972",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-hesketh-path",
+      "topic": "teams_seasons",
+      "statement": "Lord Hesketh's backing carried Hunt into Formula 2 in 1973 and then into Formula 1. In his debut season, driving a March, he finished fourth at Silverstone, third at Zandvoort and second at Watkins Glen. McLaren's profile adds that at Watkins Glen he stayed with Ronnie Peterson's Lotus for the whole race.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results rows for 1973: round 9 (4th), round 10 (3rd), round 15 (2nd), constructorId=march; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Hesketh (1973) paragraph: Formula 2, March 731, Silverstone 4th, Zandvoort 3rd, Watkins Glen 2nd",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-hesketh-win",
+      "topic": "key_events",
+      "statement": "Hesketh Racing, with a car designed by Harvey Postlethwaite, gave Hunt his breakthrough in 1975. He won the Dutch Grand Prix at Zandvoort, holding off Niki Lauda's Ferrari, and finished the season fourth in the championship. Goodwood's account says he took the lead on lap 15 after an early stop for slick tyres on a drying track.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1975 round 8 positionNumber=1 constructorId=hesketh; seasons-driver-standings 1975 position 4; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Hesketh 1974-75 paragraph: Postlethwaite-designed 308, first win at Zandvoort over Lauda",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-goodwood",
+          "locator": "Win 1 (1975 Dutch GP): early slicks, lead on lap 15, held off Lauda",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-mclaren-move",
+      "topic": "teams_seasons",
+      "statement": "When Hesketh closed at the end of 1975 for lack of money, Hunt took the McLaren seat left vacant by Emerson Fittipaldi's departure, partnering Jochen Mass in 1976. He stayed with McLaren through 1978, and the F1DB record shows him at Wolf for seven races in 1979.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=mclaren 1976-1978 (16, 17, 16 races); constructorId=wolf 1979 (7 races); exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Move to McLaren paragraph: Hesketh closure, Fittipaldi's departure, partner Jochen Mass",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Joining McLaren paragraph: replaced Fittipaldi for 1976",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-1976-wins",
+      "topic": "championships",
+      "statement": "Hunt won six races in 1976, all for McLaren: Spain, France, Germany, the Netherlands, Canada and the United States. The Spanish win was first taken away because the car was judged too wide and later restored on appeal, while a British Grand Prix result at Brands Hatch was lost to disqualification for an illegal restart and that ruling stood.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1976 positionNumber=1 rounds 4, 8, 10, 12, 14, 15, constructorId=mclaren; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "1976 title fight paragraph: six wins that season",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "McLaren and the 1976 title paragraph: Spanish disqualification and appeal, Brands Hatch disqualification upheld",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-goodwood",
+          "locator": "Wins 2 to 7 (1976): Spain reinstatement; France, Germany, Netherlands, Canada, United States",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-1976-title",
+      "topic": "championships",
+      "statement": "The 1976 championship was decided at the last round, the Japanese Grand Prix at Fuji. McLaren's profile says Hunt had to recover 17 points over the final three races; he won in Canada and the United States and then finished third in torrential rain, while Lauda withdrew after two laps. Hunt took the title with 69 points to Lauda's 68.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1976 (hunt 1st 69, lauda 2nd 68); races 1976 round 16 driversChampionshipDecider=true; race result round 16 third place; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Clinching the title paragraph: 17 points to recover, Canada and USA wins, third at Fuji, Lauda out after two laps",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "1976 title fight paragraph: third at Japan sufficed",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-lauda-rivalry",
+      "topic": "key_events",
+      "statement": "Hunt's great rival was also a close friend. Both Formula 1's profile and McLaren's describe the friendship between Hunt and Niki Lauda, and McLaren notes that after Lauda was badly burned at the German Grand Prix Hunt still refused to rely on a short points lead because he knew how determined Lauda was. Goodwood records that Hunt won the shortened, restarted German race after Lauda's accident.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "1976 title fight paragraph: closest friend among drivers was Lauda, who was injured at the Nurburgring",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Lauda rivalry paragraph: rivals and friends, burned at German GP",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-goodwood",
+          "locator": "Win 4 (1976 German GP): Lauda crash, restart, Hunt won the shortened race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-1977-wins",
+      "topic": "key_events",
+      "statement": "Hunt won three more races in 1977: the British Grand Prix at Silverstone, the United States Grand Prix and the Japanese Grand Prix at Fuji, and finished fifth in the standings. McLaren's profile attributes his weaker form to the M26, which it describes as less driver-friendly than the M23. His results then faded: he was thirteenth in 1978 with eight points, and the F1DB record has him in seven races for Wolf in 1979, after which both Formula 1's and McLaren's profiles say he retired mid-season, describing his reasons differently.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1977 positionNumber=1 rounds 10, 15, 17; seasons-driver-standings 1977 position 5 and 1978 position 13; 1979 constructorId=wolf 7 races; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Retirement and later life paragraph: retired mid-1979 after a few Wolf races",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-goodwood",
+          "locator": "Wins 8 to 10 (1977): Silverstone, Watkins Glen, Fuji",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "1977 and retirement paragraph: M26 less driver-friendly than M23",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-temper-style",
+      "topic": "driving_style",
+      "statement": "Formula 1's profile presents Hunt as an aggressive racer whose reputation ran ahead of his results, and says he became a consistent winner only once he brought his volatile temper under control. The same text says he never fully shook off his fear of racing, which showed in nerves before races. McLaren's profile likewise ties his early crashes to an impulsive style.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Formula Three and Joining McLaren paragraphs: aggressive racer, fear, temper controlled before consistent wins",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Early career paragraph: impulsive style led to crashes",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-legacy-death",
+      "topic": "death",
+      "statement": "After racing Hunt became a BBC television commentator; Formula 1's profile says he joined the broadcasts in 1980 alongside Murray Walker and became respected in the role. He died on 15 June 1993, aged 45, of a heart attack according to Formula 1's profile. The profile closes with a tribute from Lauda, who called Hunt the most charismatic personality Formula 1 had known.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfDeath=1993-06-15; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Retirement and later life paragraph and closing tribute: BBC commentary, heart attack, Lauda's remark",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Later life and death paragraph: BBC commentator, died young in 1993",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Hunt 92 starts, 10 wins, 14 pole positions, 8 fastest laps and 23 podiums, with one world championship. All ten wins came between 1975 and 1977, and Goodwood's retrospective lists each of them.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=92, totalRaceWins=10, totalPolePositions=14, totalFastestLaps=8, totalPodiums=23, totalChampionshipWins=1; races-race-results positionNumber=1 years; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-goodwood",
+          "locator": "Whole article: ten wins listed, 1975 to 1977",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "An unconventional start",
+      "claim_ids": [
+        "james-hunt-v3-birth-early",
+        "james-hunt-v3-junior-crashes"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Into Formula 1 with Hesketh",
+      "claim_ids": [
+        "james-hunt-v3-hesketh-path",
+        "james-hunt-v3-hesketh-win"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Moving to McLaren",
+      "claim_ids": [
+        "james-hunt-v3-mclaren-move"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "1976: the title",
+      "claim_ids": [
+        "james-hunt-v3-1976-wins",
+        "james-hunt-v3-1976-title"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Rival and friend",
+      "claim_ids": [
+        "james-hunt-v3-lauda-rivalry"
+      ]
+    },
+    {
+      "section_id": "wins",
+      "title": "1977 and the final seasons",
+      "claim_ids": [
+        "james-hunt-v3-1977-wins"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Temperament and style",
+      "claim_ids": [
+        "james-hunt-v3-temper-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "After racing and legacy",
+      "claim_ids": [
+        "james-hunt-v3-legacy-death",
+        "james-hunt-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Birthplace is not stated: F1DB records Belmont while Formula 1's profile says London, so neither is asserted.",
+    "Formula 1's profile and McLaren's describe the 1979 retirement differently (Wolf move versus self-preservation); only the common fact of a mid-1979 retirement is used.",
+    "Not sourced and omitted: Hunt's Formula 3 and Formula 2 results, the Hesketh team's 1974 results beyond F1DB, and Hunt's relationship with Mass.",
+    "Related entities for the reader to link: drivers Niki Lauda, Jody Scheckter and Jochen Mass; teams Hesketh, McLaren and Wolf; the 1976 Japanese Grand Prix and 1976 season."
+  ],
+  "media": []
+}

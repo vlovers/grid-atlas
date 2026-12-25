@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "driver_id": "jenson-button",
+  "locale": "en",
+  "title": "Jenson Button — from winless wonder to 2009 champion",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "jb-f1-hall",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/Jenson_Button.html",
+      "title": "Hall of Fame — Jenson Button (2009)",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "jb-fia-goodwood",
+      "source_url": "https://www.fia.com/news/fia-goodwood-brawn-bgp-001-recent-legend",
+      "title": "FIA at Goodwood: Brawn BGP 001",
+      "publisher": "FIA",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "FIA news item dated 24 June 2016, no named author per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "fia"
+    },
+    {
+      "source_id": "jb-fia-hungary",
+      "source_url": "https://www.fia.com/news/2013-hungarian-grand-prix-preview",
+      "title": "2013 Hungarian Grand Prix preview",
+      "publisher": "FIA",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "FIA preview dated 23 July 2013, no named author per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "fia"
+    },
+    {
+      "source_id": "jb-autosport",
+      "source_url": "https://www.autosport.com/f1/news/79574/button-clinches-title-as-webber-wins",
+      "title": "Button clinches title as Webber wins",
+      "publisher": "Autosport",
+      "author": "Matt Beer",
+      "accessed_on": "2026-12-15",
+      "version": "Report dated 18 October 2009 per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    },
+    {
+      "source_id": "jb-sky",
+      "source_url": "https://www.skysports.com/f1/news/5636749/button-takes-title-in-brazil",
+      "title": "Button takes title in Brazil",
+      "publisher": "Sky Sports",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Report dated 19 October 2009, no named author per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "skysports"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "jenson-button-v3-early",
+      "topic": "early_career",
+      "statement": "Jenson Button was born on 19 January 1980, and the pinned F1DB record places his birth in Frome. Formula 1's Hall of Fame profile says he won his first kart race at eight, coached and funded by his father John, took all 34 races in the British Cadet class at 11 and became the youngest European Formula Super A champion at 17. After the British Formula Ford title in 1998 he tested for Williams and was signed for 2000.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1980-01-19, placeOfBirth=Frome; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Karting and early career paragraphs 1-5: first kart win, Cadet class, Super A title, Formula Ford 1998, Williams test",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-debut-2000",
+      "topic": "teams_seasons",
+      "statement": "Button's Formula 1 career began with Williams in 2000. F1DB shows him eighth in the championship on 12 points in 17 starts; the Hall of Fame profile says he became the sport's youngest points scorer that year and was signed days after his 20th birthday.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2000 constructorId=williams, 17 races; seasons-driver-standings 2000 position 8, 12 points; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Williams debut paragraph: signing for 2000, youngest points scorer",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-benetton-renault",
+      "topic": "teams_seasons",
+      "statement": "Williams loaned Button to the Benetton-Renault team for two seasons. F1DB gives 17th place and two points in 2001 and seventh with 14 points in 2002, when the team raced as Renault. Formula 1's profile says he later admitted that his off-track lifestyle nearly cost him his career, and that the team released him to make room for Fernando Alonso.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results constructorId=benetton 2001, constructorId=renault 2002; seasons-driver-standings 2001 position 17 (2 points), 2002 position 7 (14 points); exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Benetton and Renault paragraph: loan, lifestyle admission, release for Alonso",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-bar-honda-rise",
+      "topic": "teams_seasons",
+      "statement": "From 2003 Button drove for BAR, a team that Honda later bought. The Hall of Fame profile says he beat his team-mate Jacques Villeneuve and finished third in the 2004 championship; F1DB shows 85 points, ten podium finishes and a pole position at San Marino that year. A contract dispute with Williams followed, and after Honda took over BAR he bought out the Williams contract in 2006, according to the same profile.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2004 position 3, 85 points; races-race-results 2004 positionNumber 1-3 in ten races, polePosition round 4; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "BAR-Honda paragraphs: outperformed Villeneuve, third in 2004, Williams contract dispute and buy-out",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-first-win",
+      "topic": "key_events",
+      "statement": "Button won his first Grand Prix at the 2006 Hungarian Grand Prix with Honda. The pinned F1DB record shows him starting 14th, and the FIA's 2013 preview describes a rain-affected race and the biggest climb from the grid to a win in the history of the Hungaroring. Formula 1's profile presents the result as the end of his reputation as a winless wonder.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2006 round 13 (hungary): constructorId=honda, gridPositionNumber 14, positionNumber 1; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Paragraph beginning on his reputation as a winless wonder ending with the 2006 Hungarian Grand Prix",
+          "supports": true
+        },
+        {
+          "source_id": "jb-fia-hungary",
+          "locator": "Fast Facts bullet on Button's first win from 14th on the grid in the rain",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-honda-lean",
+      "topic": "teams_seasons",
+      "statement": "Honda's cars were uncompetitive in 2007 and 2008: F1DB shows Button 15th with six points and then 18th with three points. Formula 1's profile says Honda withdrew from Formula 1 in late 2008, and that Ross Brawn then took over the team, which became Brawn GP.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2007 position 15 (6 points), 2008 position 18 (3 points); races-race-results constructorId=honda 2006-2008; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "BAR-Honda paragraph: uncompetitive 2007 and 2008, Honda withdrawal, Brawn takeover",
+          "supports": true
+        },
+        {
+          "source_id": "jb-sky",
+          "locator": "Brawn GP paragraph: formed after Honda withdrew shortly before the 2009 season opener",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-brawn",
+      "topic": "championships",
+      "statement": "Button won the 2009 Formula 1 Drivers' World Championship with Brawn GP. F1DB records 95 points, the title and six wins; the FIA's 2016 Goodwood feature calls the Brawn BGP 001 the title-winning car of that season and says the team won the constructors' title alongside him. Formula 1's profile adds that he led the standings all year.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2009 position 1, 95 points, championshipWon=true; races-race-results 2009 constructorId=brawn; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "2009 Brawn title paragraph: led the standings all season, title won with a round to spare",
+          "supports": true
+        },
+        {
+          "source_id": "jb-fia-goodwood",
+          "locator": "Paragraph on the BGP 001 as the 2009 title-winning car and constructors' title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-2009-start",
+      "topic": "key_events",
+      "statement": "Button won six of the first seven races of 2009: Australia, Malaysia, Bahrain, Spain, Monaco and Turkey, with only China missing. F1DB also records pole position for him in four of those rounds. Formula 1's profile says he became more cautious as rivals caught up, but still held the lead of the standings through the year.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2009 positionNumber=1 rounds 1, 2, 4, 5, 6, 7; polePosition=true rounds 1, 2, 5, 6; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "2009 paragraph: six of the first seven races won, growing caution",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-brazil-2009",
+      "topic": "key_events",
+      "statement": "Button clinched the 2009 title at Interlagos with a round to spare, starting 14th and finishing fifth. Autosport and Sky Sports both report that his team-mate and nearest rival Rubens Barrichello, who had taken pole, was running fourth before a puncture dropped him to eighth, and that Sebastian Vettel's fourth place was not enough. Mark Webber won the race, and the result also secured the constructors' title for Brawn in its first season. The F1DB record gives Button 89 points before the finale and 95 after a third place at Abu Dhabi.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2009 round 16 (brazil): button grid 14 positionNumber 5; barrichello grid 1 pole position 8; vettel position 4; round 17 button position 3; seasons-driver-standings 2009; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-autosport",
+          "locator": "Report on Interlagos: title sealed in fifth place, Barrichello puncture, Vettel fourth, 89 points after the race, Brawn constructors' title",
+          "supports": true
+        },
+        {
+          "source_id": "jb-sky",
+          "locator": "Report: started 14th, fifth, Barrichello pole to eighth after puncture, Webber won, Brawn constructors' title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-mclaren",
+      "topic": "teams_seasons",
+      "statement": "Button joined McLaren for 2010, where Lewis Hamilton was his team-mate. F1DB shows two wins and fifth place in 2010, three wins and second place in the 2011 championship on 270 points, and three wins (including a pole-to-flag-style Belgian Grand Prix from pole) with fifth place in 2012. Formula 1's profile also says he did well while Hamilton struggled in 2011, and that the two had a competitive but friendly rivalry.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results constructorId=mclaren 2010-2012 positionNumber=1 (2010 rounds 2, 4; 2011 rounds 7, 11, 15; 2012 rounds 1, 12, 20); seasons-driver-standings 2010 position 5, 2011 position 2 (270 points), 2012 position 5; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "McLaren paragraphs: 2010 Australian win, second in 2011, three wins in 2012, friendly rivalry with Hamilton",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-mclaren-late",
+      "topic": "teams_seasons",
+      "statement": "McLaren's competitiveness faded afterwards. F1DB shows Button ninth in 2013, eighth in 2014, 16th in 2015 and 15th in 2016 without a win. Formula 1's profile calls 2014 McLaren's winless year, says Button stayed on alongside Fernando Alonso, and describes him as a steadying presence on a struggling team.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2013 position 9, 2014 position 8, 2015 position 16, 2016 position 15; races-race-results 2013-2016 no positionNumber=1; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "McLaren paragraphs 11-12: winless 2014, staying with Alonso, steadying role in 2015",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-farewell",
+      "topic": "key_events",
+      "statement": "Button's last Formula 1 appearance came at the 2017 Monaco Grand Prix, where he substituted for Alonso and retired after a collision, according to Formula 1's profile and the F1DB record. The profile says he then moved to Japanese Super GT with Honda in 2018.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2017 round 6 (monaco): constructorId=mclaren, DNF, reasonRetired=Collision damage; only 2017 entry; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Final seasons paragraphs: 2017 Monaco deputising for Alonso, Super GT move",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record credits Button with 306 starts from 309 entries, 15 wins, eight pole positions, eight fastest laps, 50 podiums and one world championship. Formula 1's profile gives 15 wins and 50 podiums but counts 305 Grands Prix, one fewer than the archive. The profile presents him as a champion whose 2009 title crowned a long and often overlooked career, valued inside teams for loyalty and optimism.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=306, totalRaceEntries=309, totalRaceWins=15, totalPolePositions=8, totalFastestLaps=8, totalPodiums=50, totalChampionshipWins=1; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Legacy paragraphs: 15 wins and 50 podiums in 305 Grands Prix; loyalty and optimism",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Karting prodigy to Williams debutant",
+      "claim_ids": [
+        "jenson-button-v3-early",
+        "jenson-button-v3-debut-2000"
+      ]
+    },
+    {
+      "section_id": "wilderness",
+      "title": "Benetton, Renault and the BAR rise",
+      "claim_ids": [
+        "jenson-button-v3-benetton-renault",
+        "jenson-button-v3-bar-honda-rise"
+      ]
+    },
+    {
+      "section_id": "first-win",
+      "title": "The first win",
+      "claim_ids": [
+        "jenson-button-first-win",
+        "jenson-button-v3-honda-lean"
+      ]
+    },
+    {
+      "section_id": "brawn",
+      "title": "2009: Brawn and the title",
+      "claim_ids": [
+        "jenson-button-brawn",
+        "jenson-button-2009-start",
+        "jenson-button-v3-brazil-2009"
+      ]
+    },
+    {
+      "section_id": "mclaren",
+      "title": "McLaren years",
+      "claim_ids": [
+        "jenson-button-mclaren",
+        "jenson-button-v3-mclaren-late"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Farewell and legacy",
+      "claim_ids": [
+        "jenson-button-v3-farewell",
+        "jenson-button-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Formula 1's profile counts 305 Grands Prix against 306 starts in the pinned archive; both are reported. The profile does not name the race at which Button clinched the 2009 title; Autosport and Sky Sports supply Interlagos. The old research card's McLaren-pairings article was not re-read and is not cited.",
+    "Button's Super GT and later activities after 2018 are not covered by any source read here and are omitted.",
+    "Related entities for the reader to link: drivers Rubens Barrichello, Lewis Hamilton, Fernando Alonso, Jacques Villeneuve; teams Brawn GP, Honda, BAR, McLaren; 2009 Brazilian Grand Prix."
+  ],
+  "media": []
+}

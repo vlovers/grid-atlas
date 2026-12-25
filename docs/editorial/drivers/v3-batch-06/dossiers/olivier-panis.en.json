@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "driver_id": "olivier-panis",
+  "locale": "en",
+  "title": "Olivier Panis — the 1996 Monaco winner",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "panis-f1",
+      "source_url": "https://www.formula1.com/en/latest/article/olivier-panis-on-that-monaco-grand-prix-victory.3ssD41qZZk0IiGkCdA6j0Z",
+      "title": "Olivier Panis on THAT Monaco Grand Prix victory",
+      "publisher": "Formula 1",
+      "author": "Lawrence Barretto",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "panis-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/an-out-of-body-experience-panis-on-his-improbable-monaco-gp-win/",
+      "title": "'An out-of-body experience' — Panis on his improbable Monaco GP win",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    },
+    {
+      "source_id": "panis-grandprix",
+      "source_url": "https://www.grandprix.com/gpe/drv-panoli.html",
+      "title": "Olivier Panis — GrandPrix.com driver profile",
+      "publisher": "GrandPrix.com",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "grandprix-com"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "olivier-panis-v3-birth-early",
+      "topic": "birth",
+      "statement": "Olivier Panis was born on 2 September 1966 in Oullins. GrandPrix.com says he came up through karting and Elf's junior categories, finished fourth and second in French Formula 3, and then won the Formula 3000 title.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1966-09-02, placeOfBirth=Oullins; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-grandprix",
+          "locator": "Opening career paragraphs: karting, Elf juniors, French F3 fourth and second, F3000 title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-ligier-1994-95",
+      "topic": "teams_seasons",
+      "statement": "Panis entered Formula 1 with Ligier in 1994. F1DB shows him second at the German Grand Prix at Hockenheim in 1994 and second at the Australian Grand Prix in 1995, with eleventh and eighth places in the standings. GrandPrix.com also records the Hockenheim second place.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: ligier 1994 round 9 (germany) positionNumber=2; 1995 round 17 (australia) positionNumber=2; seasons-driver-standings 1994 position 11, 1995 position 8; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-grandprix",
+          "locator": "Ligier paragraph: joined Ligier for 1994, second at Hockenheim",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-monaco-1996-start",
+      "topic": "key_events",
+      "statement": "Before the 1996 Monaco Grand Prix no driver had won there from lower than eighth on the grid, Ligier had not won in 15 years and Panis had no Formula 1 win. He started 14th after an electrical problem hurt his qualifying, and both Formula 1 and Motor Sport recount that he still expected points or a podium in the rain.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "panis-f1",
+          "locator": "Background and Start and expectations paragraphs: no winner from below eighth, 14th on the grid, electronics problem",
+          "supports": true
+        },
+        {
+          "source_id": "panis-motorsport",
+          "locator": "Opening section: 14th on the grid after electrical fault, expectation of points",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-monaco-1996-win",
+      "topic": "key_events",
+      "statement": "Panis won the 1996 Monaco Grand Prix for Ligier from 14th on the grid. On a wet track he passed cars as others crashed or retired, pitted for slicks and took the lead after Damon Hill's engine failed and Jean Alesi retired. Told he lacked fuel with ten laps to go, he refused to stop and followed lap-by-lap fuel targets to stay ahead of David Coulthard. Motor Sport adds that only three cars were classified and the race was cut to 75 laps by the time limit.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1996 round 6 (monaco) positionNumber=1 constructorId=ligier; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-f1",
+          "locator": "Race and tyres and Lead and fuel paragraphs: passed seven cars, slicks after Hill, inherited lead, refused fuel stop, held off Coulthard",
+          "supports": true
+        },
+        {
+          "source_id": "panis-motorsport",
+          "locator": "Middle and later sections: slicks around lap 30, three classified finishers, race cut to 75 laps, fuel-saving technique",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-prost-1997",
+      "topic": "teams_seasons",
+      "statement": "In 1997 Panis drove for Prost Grand Prix. F1DB shows third in Brazil and second in Spain, and GrandPrix.com says he then crashed heavily in Canada and broke both legs; F1DB lists only ten starts for him that year, and he was ninth in the standings with 16 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: prost 1997 (10 races), round 2 (brazil) positionNumber=3, round 6 (spain) positionNumber=2; seasons-driver-standings 1997 position 9, 16 points; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-grandprix",
+          "locator": "Prost paragraph: strong 1997 start, Canada crash, broken legs",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-prost-decline",
+      "topic": "teams_seasons",
+      "statement": "GrandPrix.com describes 1998 and 1999 as hard years with a weak car and a quicker team-mate in Jarno Trulli, who had stood in for him. F1DB shows 16 starts in each season for Prost and only 2 points, in fifteenth place, in 1999.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: prost 1998 (16 races), 1999 (16 races); seasons-driver-standings 1999 position 15, 2 points; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-grandprix",
+          "locator": "Prost paragraph: 1998 and 1999 weak car, Trulli quicker",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-bar-toyota",
+      "topic": "teams_seasons",
+      "statement": "After a spell as a McLaren test driver, Panis raced for BAR in 2001 and 2002 and for Toyota in 2003 and 2004, according to GrandPrix.com. F1DB gives 17, 17, 16 and 17 starts and fourteenth, fourteenth, fifteenth and fourteenth in the standings; GrandPrix.com says he stepped down at the end of 2004 to become Toyota's test driver.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: bar 2001 (17), 2002 (17); toyota 2003 (16), 2004 (17); seasons-driver-standings 2001 position 14, 2002 14, 2003 15, 2004 14; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-grandprix",
+          "locator": "Later career paragraph: McLaren test driver, BAR 2001-02, Toyota 2003-04, then Toyota test role",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "olivier-panis-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Panis 157 starts (158 entries), 1 win, 5 podiums and 76 points, with no pole positions, fastest laps or world championships. The win was his only victory and came at Monaco in 1996.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=157, totalRaceEntries=158, totalRaceWins=1, totalPodiums=5, totalPoints=76, totalPolePositions=0, totalFastestLaps=0, totalChampionshipWins=0; exact driverId/id=olivier-panis; see assertions/olivier-panis.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "panis-f1",
+          "locator": "Background paragraphs: Monaco 1996 as his first win",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Origins and junior career",
+      "claim_ids": [
+        "olivier-panis-v3-birth-early"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Ligier",
+      "claim_ids": [
+        "olivier-panis-v3-ligier-1994-95"
+      ]
+    },
+    {
+      "section_id": "wins",
+      "title": "Monaco 1996",
+      "claim_ids": [
+        "olivier-panis-v3-monaco-1996-start",
+        "olivier-panis-v3-monaco-1996-win"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Prost, BAR and Toyota",
+      "claim_ids": [
+        "olivier-panis-v3-prost-1997",
+        "olivier-panis-v3-prost-decline",
+        "olivier-panis-v3-bar-toyota"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Career totals",
+      "claim_ids": [
+        "olivier-panis-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Not sourced and omitted: how Panis came to Ligier (the Formula 1 article says only that Flavio Briatore signed him), the 1998-1999 point totals beyond F1DB, his 2000 plans, and the Ligier and Mugen-Honda records mentioned only in passing.",
+    "The Motor Sport and GrandPrix.com texts were not cross-read for the exact date of the 1997 Canada crash or the return race, so only the broken legs and the ten starts are stated.",
+    "Driving style and rivalries are not sourced and are omitted; Panis's later retirement from driving is described only as the move into a test role.",
+    "Related entities for the reader to link: drivers Damon Hill, Jean Alesi, David Coulthard and Jarno Trulli; teams Ligier, Prost, BAR and Toyota; the 1996 Monaco Grand Prix."
+  ],
+  "media": []
+}

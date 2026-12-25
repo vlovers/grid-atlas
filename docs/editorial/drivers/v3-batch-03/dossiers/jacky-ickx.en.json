@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "driver_id": "jacky-ickx",
+  "locale": "en",
+  "title": "Jacky Ickx — Ferrari and Brabham winner, six-time Le Mans victor",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "ickx-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/database/drivers/jacky-ickx",
+      "title": "Jacky Ickx — Motor Sport Magazine Motorsport Database biography",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportmag"
+    },
+    {
+      "source_id": "ickx-mclaren",
+      "source_url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/jacky-ickx/",
+      "title": "Jacky Ickx — McLaren heritage profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "jacky-ickx-v3-birth-early",
+      "topic": "early_career",
+      "statement": "Jacky Ickx was born on 1 January 1945. Both sources say his father, Jacques, was a motoring journalist. Motor Sport adds that Ickx began motorcycle racing in 1960 and then moved to saloon cars, winning the over-1600cc class of the 1965 European Touring Car Championship in a Ford Mustang. McLaren's profile likewise mentions motorcycle trials followed by saloon racing in a Lotus Cortina.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1945-01-01; exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Early life paragraph: journalist father, motorcycles from 1960, 1965 touring-car class win",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "Early life paragraph: journalist father, motorcycle trials, Lotus Cortina saloons",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-path-f1",
+      "topic": "early_career",
+      "statement": "Motor Sport says Ickx drove Formula 3 and Formula 2 for Ken Tyrrell's Matra team in 1966 and won the inaugural European Formula 2 Championship in 1967. McLaren's profile says that at 22 he drove a Matra-powered Tyrrell in the 1967 German Grand Prix and ran among the leading six before a suspension failure. F1DB lists Ickx for Matra at the 1966 and 1967 German Grands Prix and for Cooper in two further races in 1967.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=matra 1966 (1 race) and 1967 (1 race, round 7); constructorId=cooper 1967 (2 races); exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Early life paragraph: 1966 Tyrrell Matra F3/F2, 1967 European F2 title",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "Path to F1 paragraph: Matra-powered Tyrrell at 1967 German GP, suspension failure",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-ferrari-1968",
+      "topic": "teams_seasons",
+      "statement": "Ferrari signed Ickx after his Formula 2 success, according to Motor Sport. In 1968 he won the wet French Grand Prix at Rouen for Ferrari and finished fourth in the championship; Motor Sport says a broken leg from a practice crash in Canada ended his title hopes. F1DB records ten races for Ferrari that year.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1968 round 6 positionNumber=1 constructorId=ferrari gridPositionNumber=3; ferrari 1968 10 races; seasons-driver-standings 1968 position 4 (27 points); exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Ferrari (1968) paragraph: signing, wet Rouen win, broken leg in Canada, fourth overall",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-brabham-1969",
+      "topic": "championships",
+      "statement": "A dispute between oil sponsors of Ferrari's Formula 1 and sports-car programmes moved Ickx to Brabham for 1969, according to Motor Sport. He won the German and Canadian Grands Prix for Brabham, fighting Jackie Stewart wheel to wheel in both, and finished the season second to Stewart in the championship. McLaren's profile also notes his Nurburgring win in 1969.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1969 positionNumber=1 rounds 7 (Germany) and 9 (Canada), constructorId=brabham; seasons-driver-standings 1969 position 2 (Ickx 37, Stewart 63); exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Brabham (1969) paragraph: sponsor dispute, German and Canadian wins, runner-up to Stewart",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "1973 McLaren paragraph: already won at the Nurburgring in 1969 and 1972",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-ferrari-1970",
+      "topic": "championships",
+      "statement": "Back at Ferrari in 1970, Ickx won the Austrian, Canadian and Mexican Grands Prix. Motor Sport describes him as the main challenger to Jochen Rindt's Lotus 72 and says he was burned in a crash with Jackie Oliver at the Spanish Grand Prix but did not miss a race. Rindt was killed at Monza and was posthumously named champion, leaving Ickx second with 40 points to Rindt's 45.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1970 positions 1-2 (Rindt 45, Ickx 40); races-race-results 1970 positionNumber=1 rounds 9, 11, 13 constructorId=ferrari; exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Ferrari 1970 title fight paragraph: Spanish GP fire, duel with Rindt, Rindt killed at Monza, posthumous champion",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-ferrari-exit",
+      "topic": "teams_seasons",
+      "statement": "Ickx finished fourth in the championship in both 1971 and 1972, winning the 1971 Dutch Grand Prix and the 1972 German Grand Prix for Ferrari; the German win from pole was his last in Formula 1. Motor Sport says he left Ferrari after 1973. McLaren's profile adds that McLaren entered him in a third works M23 at the 1973 German Grand Prix, where he finished third behind the Tyrrells of Jackie Stewart and Francois Cevert.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1971 position 4 and 1972 position 4; races-race-results 1971 round 4 and 1972 round 8 positionNumber=1 constructorId=ferrari; ferrari 1973 10 races, mclaren 1973 1 race; exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Later F1 paragraph: fourth in 1971 and 1972, left Ferrari after 1973",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "1973 McLaren paragraph: third works M23 at German GP, third place behind Stewart and Cevert",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-lotus-late",
+      "topic": "teams_seasons",
+      "statement": "Motor Sport calls Ickx's two Lotus seasons frustrating but says he won the non-championship Race of Champions in 1974, and that he raced only occasionally in Formula 1 until 1979 with Williams, Wolf, Ensign and Ligier. F1DB records 15 Lotus races in 1974 and 9 in 1975, eight entries for Wolf-Williams in 1976, Ensign entries from 1976 to 1978 and eight Ligier races in 1979. He was tenth in the 1974 standings with 12 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: lotus 1974 (15 races) and 1975 (9 races); wolf-williams 1976 (8); ensign 1976-1978; ligier 1979 (8); seasons-driver-standings 1974 position 10, 12 points; exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Later F1 paragraph: two frustrating Lotus seasons, 1974 Race of Champions, occasional F1 to 1979",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-style-endurance",
+      "topic": "driving_style",
+      "statement": "Motor Sport describes Ickx as excellent in wet conditions and a master of the Nurburgring, and as a versatile driver across Formula 1, sports cars, touring cars and rallies. It credits him with six Le Mans 24 Hours wins, the first in 1969 with Jackie Oliver, and says his sports-car career is the main source of his reputation. McLaren's profile calls him civilised, articulate and talented, a driver whose early promise of a world title was never fulfilled.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Style and Le Mans paragraphs: wet-weather skill, Nurburgring, six Le Mans wins, sports-car reputation",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "Overview paragraph: civilised, articulate, talented, never champion",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-monaco-1984",
+      "topic": "key_events",
+      "statement": "McLaren's profile records that after Ickx left racing he became Clerk of the Course at the Monaco Grand Prix and that his licence was withdrawn after the 1984 race, which Alain Prost won after Ickx red-flagged it in torrential rain. The profile says critics pointed to his links with Porsche, builder of McLaren's TAG turbo engine, and itself judges the treatment outrageous. Motor Sport says only that he later served as chief steward at Monaco.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "Later years paragraph: Clerk of the Course, licence withdrawn after 1984 Monaco GP, Porsche link criticism, profile's own judgement",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Legacy paragraph: retired after 1985, later chief steward at Monaco",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Ickx 116 starts, 8 wins, 13 pole positions, 14 fastest laps and 25 podiums, with no world championship. His eight wins came for Ferrari (1968, 1970, 1971, 1972) and Brabham (1969). Motor Sport calls eight wins a modest return given his early promise.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=116, totalRaceWins=8, totalPolePositions=13, totalFastestLaps=14, totalPodiums=25, totalChampionshipWins=0; races-race-results positionNumber=1 years and constructors; exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Legacy paragraph: eight wins, modest return given early promise",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Family and first racing",
+      "claim_ids": [
+        "jacky-ickx-v3-birth-early",
+        "jacky-ickx-v3-path-f1"
+      ]
+    },
+    {
+      "section_id": "ferrari-brabham",
+      "title": "Ferrari and Brabham, 1968-69",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-1968",
+        "jacky-ickx-v3-brabham-1969"
+      ]
+    },
+    {
+      "section_id": "title-fights",
+      "title": "1970 title fight",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-1970"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "From Ferrari to the final seasons",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-exit",
+        "jacky-ickx-v3-lotus-late"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Style and endurance racing",
+      "claim_ids": [
+        "jacky-ickx-v3-style-endurance"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Later role and legacy",
+      "claim_ids": [
+        "jacky-ickx-v3-monaco-1984",
+        "jacky-ickx-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "The two sources date Ickx's Formula 1 debut differently (McLaren: 1967 German Grand Prix; Motor Sport: Monza 1967 in a Cooper-Maserati); F1DB lists a 1966 Matra entry, so no debut date is asserted.",
+    "Only two non-F1DB publishers (Motor Sport and McLaren) were read; formula1.com's Hall of Fame page was unavailable. The Le Mans results, Race of Champions win and Monaco 1984 licence episode rest on a single source each and are attributed accordingly.",
+    "Not sourced and omitted: Ickx's rivalry detail with Stewart beyond the 1969 duels, his Ferrari team-mate relations, his later life and death (F1DB records no date of death) and birthplace.",
+    "Related entities for the reader to link: drivers Jochen Rindt, Jackie Stewart, Clay Regazzoni and Jackie Oliver; teams Ferrari, Brabham, Lotus and McLaren; the 1969 and 1970 seasons."
+  ],
+  "media": []
+}

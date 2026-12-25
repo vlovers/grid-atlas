@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "driver_id": "jenson-button",
+  "locale": "uk",
+  "title": "Дженсон Баттон — від «безпереможного дива» до чемпіона 2009 року",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "jb-f1-hall",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/Jenson_Button.html",
+      "title": "Hall of Fame — Jenson Button (2009)",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "jb-fia-goodwood",
+      "source_url": "https://www.fia.com/news/fia-goodwood-brawn-bgp-001-recent-legend",
+      "title": "FIA at Goodwood: Brawn BGP 001",
+      "publisher": "FIA",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "FIA news item dated 24 June 2016, no named author per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "fia"
+    },
+    {
+      "source_id": "jb-fia-hungary",
+      "source_url": "https://www.fia.com/news/2013-hungarian-grand-prix-preview",
+      "title": "2013 Hungarian Grand Prix preview",
+      "publisher": "FIA",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "FIA preview dated 23 July 2013, no named author per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "fia"
+    },
+    {
+      "source_id": "jb-autosport",
+      "source_url": "https://www.autosport.com/f1/news/79574/button-clinches-title-as-webber-wins",
+      "title": "Button clinches title as Webber wins",
+      "publisher": "Autosport",
+      "author": "Matt Beer",
+      "accessed_on": "2026-12-15",
+      "version": "Report dated 18 October 2009 per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    },
+    {
+      "source_id": "jb-sky",
+      "source_url": "https://www.skysports.com/f1/news/5636749/button-takes-title-in-brazil",
+      "title": "Button takes title in Brazil",
+      "publisher": "Sky Sports",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Report dated 19 October 2009, no named author per extraction. Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "skysports"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "jenson-button-v3-early",
+      "topic": "early_career",
+      "statement": "Дженсон Баттон народився 19 січня 1980 року; закріплений запис F1DB вказує місцем народження Фроум. Профіль Залу слави Формули 1 повідомляє, що першу картингову гонку він виграв у вісім років під керівництвом і за кошти батька Джона, в 11 років виграв усі 34 гонки британського класу Cadet, а в 17 став наймолодшим чемпіоном Європи у класі Formula Super A. Після британського титулу Formula Ford 1998 року він тестувався у Williams і отримав контракт на 2000 рік.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1980-01-19, placeOfBirth=Frome; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Karting and early career paragraphs 1-5: first kart win, Cadet class, Super A title, Formula Ford 1998, Williams test",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-debut-2000",
+      "topic": "teams_seasons",
+      "statement": "Кар'єра Баттона у Формулі 1 почалася з Williams у 2000 році. F1DB показує його восьмим у чемпіонаті з 12 очками за 17 стартів; профіль Залу слави каже, що того року він став наймолодшим у спорті гонщиком, який набирав очки, і що контракт підписали за кілька днів після його 20-річчя.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2000 constructorId=williams, 17 races; seasons-driver-standings 2000 position 8, 12 points; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Williams debut paragraph: signing for 2000, youngest points scorer",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-benetton-renault",
+      "topic": "teams_seasons",
+      "statement": "Williams віддала Баттона в оренду команді Benetton-Renault на два сезони. F1DB фіксує 17-те місце і два очки в 2001 році та сьоме місце з 14 очками в 2002-му, коли команда виступала як Renault. Профіль Формули 1 каже, що він пізніше визнав: позатрасовий спосіб життя ледь не коштував йому кар'єри, а команда відпустила його, щоб звільнити місце для Фернандо Алонсо.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results constructorId=benetton 2001, constructorId=renault 2002; seasons-driver-standings 2001 position 17 (2 points), 2002 position 7 (14 points); exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Benetton and Renault paragraph: loan, lifestyle admission, release for Alonso",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-bar-honda-rise",
+      "topic": "teams_seasons",
+      "statement": "З 2003 року Баттон виступав за BAR, яку згодом викупила Honda. Профіль Залу слави пише, що він випередив напарника Жака Вільньова й фінішував третім у чемпіонаті 2004 року; F1DB показує того року 85 очок, десять подіумів і поул у Сан-Марино. Далі виник контрактний спір із Williams, а після того, як Honda придбала BAR, він викупив контракт із Williams у 2006 році, йдеться в тому самому профілі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2004 position 3, 85 points; races-race-results 2004 positionNumber 1-3 in ten races, polePosition round 4; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "BAR-Honda paragraphs: outperformed Villeneuve, third in 2004, Williams contract dispute and buy-out",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-first-win",
+      "topic": "key_events",
+      "statement": "Першу перемогу в Гран-прі Баттон здобув на Гран-прі Угорщини 2006 року за Honda. Закріплений набір F1DB показує старт із 14-го місця, а превʼю FIA 2013 року описує гонку в дощових умовах і найбільший підйом із стартової решітки до перемоги в історії траси Хунгароринг. Профіль Формули 1 подає цей результат як кінець репутації «безпереможного дива».",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2006 round 13 (hungary): constructorId=honda, gridPositionNumber 14, positionNumber 1; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Paragraph beginning on his reputation as a winless wonder ending with the 2006 Hungarian Grand Prix",
+          "supports": true
+        },
+        {
+          "source_id": "jb-fia-hungary",
+          "locator": "Fast Facts bullet on Button's first win from 14th on the grid in the rain",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-honda-lean",
+      "topic": "teams_seasons",
+      "statement": "Боліди Honda були неконкурентними в 2007 і 2008 роках: F1DB показує Баттона 15-м із шістьма очками, а потім 18-м із трьома. Профіль Формули 1 каже, що наприкінці 2008 року Honda залишила Формулу 1, а команду перебрав Росс Браун, і вона стала Brawn GP.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2007 position 15 (6 points), 2008 position 18 (3 points); races-race-results constructorId=honda 2006-2008; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "BAR-Honda paragraph: uncompetitive 2007 and 2008, Honda withdrawal, Brawn takeover",
+          "supports": true
+        },
+        {
+          "source_id": "jb-sky",
+          "locator": "Brawn GP paragraph: formed after Honda withdrew shortly before the 2009 season opener",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-brawn",
+      "topic": "championships",
+      "statement": "Баттон виграв чемпіонат світу Формули 1 серед пілотів 2009 року з Brawn GP. F1DB фіксує 95 очок, титул і шість перемог; публікація FIA про Гудвуд 2016 року називає Brawn BGP 001 чемпіонським болідом того сезону й каже, що команда виграла Кубок конструкторів разом із ним. Профіль Формули 1 додає, що він очолював залік увесь рік.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2009 position 1, 95 points, championshipWon=true; races-race-results 2009 constructorId=brawn; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "2009 Brawn title paragraph: led the standings all season, title won with a round to spare",
+          "supports": true
+        },
+        {
+          "source_id": "jb-fia-goodwood",
+          "locator": "Paragraph on the BGP 001 as the 2009 title-winning car and constructors' title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-2009-start",
+      "topic": "key_events",
+      "statement": "Баттон виграв шість із перших семи гонок 2009 року: в Австралії, Малайзії, Бахрейні, Іспанії, Монако й Туреччині; не вистачило лише Китаю. F1DB також фіксує його поул у чотирьох із цих етапів. Профіль Формули 1 каже, що в міру наближення суперників він став обережнішим, але утримував лідерство в заліку весь рік.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2009 positionNumber=1 rounds 1, 2, 4, 5, 6, 7; polePosition=true rounds 1, 2, 5, 6; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "2009 paragraph: six of the first seven races won, growing caution",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-brazil-2009",
+      "topic": "key_events",
+      "statement": "Баттон забезпечив титул 2009 року на Інтерлагосі за один етап до кінця, стартувавши 14-м і фінішувавши п'ятим. Autosport і Sky Sports повідомляють, що його напарник і головний суперник Рубенс Баррікелло, який узяв поул, їхав четвертим, доки прокол не відкинув його на восьме місце, а четвертого місця Себастьяна Феттеля було замало. Гонку виграв Марк Веббер, а результат ще й дав Brawn Кубок конструкторів у перший сезон. За F1DB, у Баттона було 89 очок перед фіналом і 95 після третього місця в Абу-Дабі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2009 round 16 (brazil): button grid 14 positionNumber 5; barrichello grid 1 pole position 8; vettel position 4; round 17 button position 3; seasons-driver-standings 2009; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-autosport",
+          "locator": "Report on Interlagos: title sealed in fifth place, Barrichello puncture, Vettel fourth, 89 points after the race, Brawn constructors' title",
+          "supports": true
+        },
+        {
+          "source_id": "jb-sky",
+          "locator": "Report: started 14th, fifth, Barrichello pole to eighth after puncture, Webber won, Brawn constructors' title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-mclaren",
+      "topic": "teams_seasons",
+      "statement": "На 2010 рік Баттон перейшов до McLaren, де його напарником став Льюїс Гамільтон. F1DB показує дві перемоги й п'яте місце у 2010-му, три перемоги й друге місце в чемпіонаті 2011 року з 270 очками та три перемоги (зокрема Гран-прі Бельгії з поула) з п'ятим місцем у 2012-му. Профіль Формули 1 також каже, що він був успішнішим, коли Гамільтон мав складнощі в 2011 році, а їхнє суперництво було змагальним, але дружнім.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results constructorId=mclaren 2010-2012 positionNumber=1 (2010 rounds 2, 4; 2011 rounds 7, 11, 15; 2012 rounds 1, 12, 20); seasons-driver-standings 2010 position 5, 2011 position 2 (270 points), 2012 position 5; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "McLaren paragraphs: 2010 Australian win, second in 2011, three wins in 2012, friendly rivalry with Hamilton",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-mclaren-late",
+      "topic": "teams_seasons",
+      "statement": "Згодом конкурентоспроможність McLaren зменшилася. F1DB показує Баттона дев'ятим у 2013 році, восьмим у 2014-му, 16-м у 2015-му й 15-м у 2016-му без жодної перемоги. Профіль Формули 1 називає 2014 рік безпереможним для McLaren, каже, що Баттон залишився поруч із Фернандо Алонсо, і описує його як стабілізуючу присутність у команді, що борсалася.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2013 position 9, 2014 position 8, 2015 position 16, 2016 position 15; races-race-results 2013-2016 no positionNumber=1; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "McLaren paragraphs 11-12: winless 2014, staying with Alonso, steadying role in 2015",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-farewell",
+      "topic": "key_events",
+      "statement": "Остання поява Баттона у Формулі 1 відбулася на Гран-прі Монако 2017 року, де він замінив Алонсо й зійшов після зіткнення, повідомляють профіль Формули 1 та запис F1DB. Профіль додає, що потім він перейшов до японської серії Super GT з Honda у 2018 році.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 2017 round 6 (monaco): constructorId=mclaren, DNF, reasonRetired=Collision damage; only 2017 entry; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Final seasons paragraphs: 2017 Monaco deputising for Alonso, Super GT move",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jenson-button-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB зараховує Баттону 306 стартів із 309 заявок, 15 перемог, вісім поулів, вісім найшвидших кіл, 50 подіумів і один чемпіонський титул. Профіль Формули 1 називає 15 перемог і 50 подіумів, але нараховує 305 Гран-прі, на одне менше, ніж архів. Профіль подає його як чемпіона, чий титул 2009 року увінчав довгу й часто недооцінену кар'єру, а в командах його цінували за лояльність і оптимізм.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=306, totalRaceEntries=309, totalRaceWins=15, totalPolePositions=8, totalFastestLaps=8, totalPodiums=50, totalChampionshipWins=1; exact driverId/id=jenson-button; see assertions/jenson-button.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "jb-f1-hall",
+          "locator": "Legacy paragraphs: 15 wins and 50 podiums in 305 Grands Prix; loyalty and optimism",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Від картингового вундеркінда до дебютанта Williams",
+      "claim_ids": [
+        "jenson-button-v3-early",
+        "jenson-button-v3-debut-2000"
+      ]
+    },
+    {
+      "section_id": "wilderness",
+      "title": "Benetton, Renault і піднесення з BAR",
+      "claim_ids": [
+        "jenson-button-v3-benetton-renault",
+        "jenson-button-v3-bar-honda-rise"
+      ]
+    },
+    {
+      "section_id": "first-win",
+      "title": "Перша перемога",
+      "claim_ids": [
+        "jenson-button-first-win",
+        "jenson-button-v3-honda-lean"
+      ]
+    },
+    {
+      "section_id": "brawn",
+      "title": "2009: Brawn і титул",
+      "claim_ids": [
+        "jenson-button-brawn",
+        "jenson-button-2009-start",
+        "jenson-button-v3-brazil-2009"
+      ]
+    },
+    {
+      "section_id": "mclaren",
+      "title": "Роки в McLaren",
+      "claim_ids": [
+        "jenson-button-mclaren",
+        "jenson-button-v3-mclaren-late"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Прощання й спадщина",
+      "claim_ids": [
+        "jenson-button-v3-farewell",
+        "jenson-button-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Профіль Формули 1 нараховує 305 Гран-прі проти 306 стартів у закріпленому архіві; наведено обидві цифри. Профіль не називає гонку, де Баттон забезпечив титул 2009 року; Autosport і Sky Sports вказують Інтерлагос. Статтю про пари McLaren зі старої картки не перечитували, тому її не цитовано.",
+    "Виступи Баттона в Super GT та подальша діяльність після 2018 року не описані прочитаними джерелами й пропущені.",
+    "Пов'язані сутності для перехресних посилань: пілоти Рубенс Баррікелло, Льюїс Гамільтон, Фернандо Алонсо, Жак Вільньов; команди Brawn GP, Honda, BAR, McLaren; Гран-прі Бразилії 2009 року."
+  ],
+  "media": []
+}

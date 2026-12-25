@@ -1,0 +1,274 @@
+{
+  "assertions": [
+    {
+      "id": "phil-hill-identity",
+      "driver_id": "phil-hill",
+      "claim_ids": [
+        "phil-hill-v3-birth-early"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "phil-hill"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1927-04-20",
+          "Miami"
+        ]
+      ]
+    },
+    {
+      "id": "phil-hill-death-date",
+      "driver_id": "phil-hill",
+      "claim_ids": [
+        "phil-hill-v3-death"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "phil-hill"
+      },
+      "select": [
+        "dateOfDeath"
+      ],
+      "expected": [
+        [
+          "2008-08-28"
+        ]
+      ]
+    },
+    {
+      "id": "phil-hill-totals",
+      "driver_id": "phil-hill",
+      "claim_ids": [
+        "phil-hill-v3-career-totals",
+        "phil-hill-v3-1961-title"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "phil-hill"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceEntries",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          48,
+          52,
+          3,
+          6,
+          6,
+          16,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "phil-hill-1958-maserati",
+      "driver_id": "phil-hill",
+      "claim_ids": [
+        "phil-hill-v3-f1-entry"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "phil-hill",
+        "year": 1958,
+        "constructorId": "maserati"
+      },
+      "select": [
+        "round",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "phil-hill-1958-ferrari",
+      "driver_id": "phil-hill",
+      "claim_ids": [
+        "phil-hill-v3-f1-entry"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "phil-hill",
+        "year": [
+          1958
+        ],
+        "constructorId": "ferrari"
+      },
+      "select": "distinct_races",
+      "expected": 3
+    },
+    {
+      "id": "phil-hill-wins",
+      "driver_id": "phil-hill",
+      "claim_ids": [
+        "phil-hill-v3-monza-1960",
+        "phil-hill-v3-1961-title",
+        "phil-hill-v3-von-trips",
+        "phil-hill-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "phil-hill",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId",
+        "polePosition"
+      ],
+      "expected": [
+        [
+          1960,
+          9,
+          "ferrari",
+          true
+        ],
+        [
+          1961,
+          3,
+          "ferrari",
+          true
+        ],
+        [
+          1961,
+          7,
+          "ferrari",
+          false
+        ]
+      ]
+    },
+    {
+      "id": "phil-hill-standings",
+      "driver_id": "phil-hill",
+      "claim_ids": [
+        "phil-hill-v3-monza-1960",
+        "phil-hill-v3-1961-title",
+        "phil-hill-v3-after-ferrari"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "phil-hill"
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1958,
+          10,
+          9
+        ],
+        [
+          1959,
+          4,
+          20
+        ],
+        [
+          1960,
+          5,
+          16
+        ],
+        [
+          1961,
+          1,
+          34
+        ],
+        [
+          1962,
+          6,
+          14
+        ],
+        [
+          1964,
+          19,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "phil-hill-1961-title-table",
+      "driver_id": "phil-hill",
+      "claim_ids": [
+        "phil-hill-v3-1961-title",
+        "phil-hill-v3-von-trips"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1961,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "points",
+        "championshipWon"
+      ],
+      "expected": [
+        [
+          "phil-hill",
+          34,
+          true
+        ],
+        [
+          "wolfgang-von-trips",
+          33,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "phil-hill-ats-races",
+      "driver_id": "phil-hill",
+      "claim_ids": [
+        "phil-hill-v3-after-ferrari"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "phil-hill",
+        "year": [
+          1963
+        ],
+        "constructorId": "ats"
+      },
+      "select": "distinct_races",
+      "expected": 5
+    },
+    {
+      "id": "phil-hill-cooper-races",
+      "driver_id": "phil-hill",
+      "claim_ids": [
+        "phil-hill-v3-after-ferrari"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "phil-hill",
+        "year": [
+          1964
+        ],
+        "constructorId": "cooper"
+      },
+      "select": "distinct_races",
+      "expected": 9
+    }
+  ]
+}

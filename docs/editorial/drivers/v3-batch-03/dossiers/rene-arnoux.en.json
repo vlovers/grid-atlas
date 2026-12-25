@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "driver_id": "rene-arnoux",
+  "locale": "en",
+  "title": "René Arnoux — fast turbo-era winner with Renault and Ferrari",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "arnoux-autosport",
+      "source_url": "https://www.autosport.com/f1/feature/7720/the-ups-and-downs-of-a-french-f1-trailblazer",
+      "title": "The ups and downs of a French F1 trail-blazer",
+      "publisher": "Autosport (GP Racing)",
+      "author": "Damien Smith",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    },
+    {
+      "source_id": "arnoux-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/may-2001/78/blinded-by-the-light/",
+      "title": "René Arnoux: Blinded by the light",
+      "publisher": "Motor Sport Magazine",
+      "author": "Mark Hughes",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportmag"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "rene-arnoux-v3-early-juniors",
+      "topic": "early_career",
+      "statement": "René Arnoux was born on 4 July 1948. Both sources describe a driver who came up through French single-seater racing: Motor Sport says his father introduced him to karting, that he trained as a mechanic in an Alpine Renault garage and attended the Winfield racing school in 1972, and Autosport says he began karting at eight. Both say he narrowly lost the 1976 European Formula 2 championship to Jean-Pierre Jabouille and won the title in 1977.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1948-07-04; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Early career and junior ranks paragraphs: karting, Alpine Renault garage, Winfield 1972, 1976 F2 near miss, 1977 F2 title",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Early career and F2 section: karting at eight, 1976 title lost by one point to Jabouille, 1977 title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-martini-surtees",
+      "topic": "teams_seasons",
+      "statement": "Arnoux made his Formula 1 debut in 1978 with the underfunded Martini team, for which F1DB records seven races; both sources say the car was poor. John Surtees then gave him two late-season drives, which F1DB records in the Surtees car.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=martini 1978 (7 races); constructorId=surtees 1978 (2 races); exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Martini and Surtees (1978) section: poor untested car, Surtees rides in Canada and Watkins Glen",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Rise through the junior ranks paragraph: Martini F1 project, two late-season Surtees races",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-renault-dijon",
+      "topic": "teams_seasons",
+      "statement": "Renault took Arnoux for 1979 and he stayed four seasons, developing the turbo car. At the 1979 French Grand Prix at Dijon he fought Gilles Villeneuve wheel to wheel in one of the era's best-remembered duels; Autosport says he finished third behind team-mate Jabouille's win, while Motor Sport says his engine began cutting out when he was running third. F1DB records fifteen Renault races in 1979 and eighth place in that year's standings.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=renault 1979 (15 races) to 1982; seasons-driver-standings 1979 position 8 (17 points); exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Renault years and 1979 French GP sections: Larrousse's offer, Dijon duel with Villeneuve, third behind Jabouille",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Renault years and 1979 Dijon duel paragraph: confirmed for 1979, duel, engine cutting out",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-renault-wins",
+      "topic": "key_events",
+      "statement": "Arnoux won four Grands Prix for Renault: Brazil and South Africa in 1980, and France and Italy in 1982. He finished sixth in the championship in 1980 and again in 1982. Motor Sport mentions his 1980 Osterreichring pole as a showcase of one-lap speed, while Autosport says Renault prioritised power over reliability in those years.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: positionNumber=1 constructorId=renault 1980 rounds 2 and 3, 1982 rounds 11 and 15; seasons-driver-standings 1980 position 6 and 1982 position 6; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Renault years paragraph: 1980 Osterreichring pole, one-lap speed",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Renault years section: power prioritised over reliability",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-prost-ricard",
+      "topic": "key_events",
+      "statement": "Alain Prost joined Renault in 1981, and the two became rivals within the team. Motor Sport reports that at Paul Ricard in 1982, after Arnoux won, he was said to have agreed to let Prost pass and then reversed course, which damaged his standing at Renault; Autosport records that Arnoux defended his conduct by pointing to equal contracts and a title fight still open. The accounts differ on what was agreed, so only the shared fact of friction over the French Grand Prix is stated. Arnoux left Renault after 1982.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1982 round 11 positionNumber=1 gridPositionNumber=1 constructorId=renault; last renault season 1982; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Prost rivalry paragraph: Ricard episode, damage to position at Renault",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Prost rivalry section: equal contracts, defence of the Ricard decision",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-ferrari-1983",
+      "topic": "championships",
+      "statement": "Arnoux joined Ferrari for 1983 and won the Canadian, German and Dutch Grands Prix, finishing third in the championship with 49 points behind Nelson Piquet (59) and Alain Prost (57). He was still in contention at the final round. Both sources say electrical trouble in Detroit cost him dearly: Motor Sport says a loose ignition wire probably cost him the title while he was dominating, and Autosport lists Detroit and Austria problems.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1983 positionNumber=1 rounds 8, 10, 12 constructorId=ferrari; seasons-driver-standings 1983 positions 1-3; races 1983 round 15 driversChampionshipDecider=true; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Ferrari and the 1983 title fight paragraph: three wins, final-round contention, Detroit ignition wire",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Ferrari (1983-1984) section: strong start, Detroit and Austria problems cost the title chance",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-ferrari-exit",
+      "topic": "teams_seasons",
+      "statement": "Arnoux was sixth in the 1984 championship with 27 points; Autosport calls the car uncompetitive and praises team-mate Michele Alboreto, and Motor Sport says his form dropped though his Dallas drive from the back to second stood out. F1DB records only one Ferrari start in 1985. Both sources say he left Ferrari after that first race; Motor Sport reports Ferrari cited an unsanctioned off-season leg operation, while Autosport says Arnoux declined to explain and mentions a personal problem and an uncompetitive car. The reasons are therefore not asserted.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1984 position 6 (27 points); races-race-results: constructorId=ferrari 1984 (16 races), 1985 (1 race); exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Ferrari and 1985 departure sections: uncompetitive 1984 car, Alboreto praised, left after Brazilian GP",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Ferrari split paragraph: dismissal after first race of 1985, leg operation cited; 1984 form drop",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-ligier-years",
+      "topic": "teams_seasons",
+      "statement": "After a break Arnoux returned with Ligier, racing for the team from 1986 to 1989 (F1DB: 16, 15, 16 and 16 races). He was tenth in the 1986 standings with 14 points and 23rd in 1989 with 2 points. Motor Sport says he led at Detroit in 1986 and retired after 1989 as Ligier declined; Autosport records fifth place in Canada in 1989 as his best result of the period.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=ligier 1986-1989 (16, 15, 16, 16 races); seasons-driver-standings 1986 position 10 (14 points) and 1989 position 23 (2 points); exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Ligier and retirement paragraph: Detroit lead 1986, decline through 1989, retired",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Ligier (1986-1989) section: best result fifth in Canada 1989, retired from F1",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-style-quali",
+      "topic": "driving_style",
+      "statement": "Motor Sport describes Arnoux's approach as instinctive and aggressive rather than analytical, strongest in single-lap qualifying in the turbo era and in close racing, though sometimes untidy. It singles out his July 1983 Silverstone pole, which it says beat the field by almost 0.7 seconds. F1DB records 18 pole positions for him.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalPolePositions=18; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Introduction and driving style paragraphs: 18 poles, Silverstone 1983 pole, instinctive aggressive approach",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rene-arnoux-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Arnoux 149 starts, 7 wins, 18 pole positions, 12 fastest laps and 22 podiums, without a world championship. Four wins came for Renault and three for Ferrari. Motor Sport rates him probably the fastest driver of his era after Villeneuve and Pironi but not the best, and Autosport records that many expected more from him.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=149, totalRaceWins=7, totalPolePositions=18, totalFastestLaps=12, totalPodiums=22, totalChampionshipWins=0; races-race-results positionNumber=1 constructors; exact driverId/id=rene-arnoux; see assertions/rene-arnoux.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-motorsport",
+          "locator": "Introduction and legacy paragraphs: fastest after Villeneuve and Pironi but never the best",
+          "supports": true
+        },
+        {
+          "source_id": "arnoux-autosport",
+          "locator": "Intro paragraph: 149 starts, 7 wins, 18 poles",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Karting, juniors and Formula 2",
+      "claim_ids": [
+        "rene-arnoux-v3-early-juniors"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Martini and Surtees, 1978",
+      "claim_ids": [
+        "rene-arnoux-v3-martini-surtees"
+      ]
+    },
+    {
+      "section_id": "renault",
+      "title": "Renault, 1979-82",
+      "claim_ids": [
+        "rene-arnoux-v3-renault-dijon",
+        "rene-arnoux-v3-renault-wins"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Prost and Ricard",
+      "claim_ids": [
+        "rene-arnoux-v3-prost-ricard"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "Ferrari and the 1983 title fight",
+      "claim_ids": [
+        "rene-arnoux-v3-ferrari-1983",
+        "rene-arnoux-v3-ferrari-exit"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Ligier and retirement",
+      "claim_ids": [
+        "rene-arnoux-v3-ligier-years"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Qualifying speed",
+      "claim_ids": [
+        "rene-arnoux-v3-style-quali"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Legacy",
+      "claim_ids": [
+        "rene-arnoux-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Birthplace is not stated: F1DB records Pontcharra while Motor Sport says Grenoble, so neither is asserted.",
+    "The Ricard 1982 episode and the 1985 Ferrari dismissal are described differently by the sources and by Arnoux himself; only the shared outline is stated. The Autosport piece is an interview-based feature whose statements are Arnoux's own account.",
+    "Only two non-F1DB publishers (Autosport and Motor Sport) were read; formula1.com and Ferrari heritage pages were not found or read.",
+    "Related entities for the reader to link: drivers Alain Prost, Gilles Villeneuve, Jean-Pierre Jabouille and Michele Alboreto; teams Renault, Ferrari, Ligier, Martini and Surtees; the 1983 season and 1979 French Grand Prix."
+  ],
+  "media": []
+}
