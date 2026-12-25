@@ -67,7 +67,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-7",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/klenk.aspx",
+      "offset": 984,
+      "length": 149,
+      "sha256": "92f0cb3320c43abba8365d7d504565d497536bd2abc673e75da3d60121071f1c"
+     },
+     {
+      "url": "https://www.grandprix.com/gpe/drv-klehan.html",
+      "offset": 62,
+      "length": 167,
+      "sha256": "3aa29c512bebc930f71f9bac4a1d3a0f93ed602519106cbbd9f943070d40fe5b"
+     },
+     {
+      "url": "https://www.statsf1.com/en/klenk.aspx",
+      "offset": 1134,
+      "length": 57,
+      "sha256": "a70cbb537c1b559315b21a16ab9563870175229eb7a7fb7c65e3f6b90b0e67b5"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "9858e9a478676d9a": {
    "en": "Helfrich qualified 21st and retired after eight laps with engine failure, which was the only world championship appearance under the Klenk name.",

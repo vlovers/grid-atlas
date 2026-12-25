@@ -243,7 +243,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Automobile Club d'Italia, the official body, on Monza's history",
+    "evidence": [
+     {
+      "url": "https://www.lautomobile.aci.it/attualita/monza-il-tempio-della-velocita-un-secolo-di-miti-tragedie-e-rinascite/",
+      "offset": 1419,
+      "length": 480,
+      "sha256": "283e27141312f4372a8316a11e9e29c7105eb7096b5cc673019be2dcc5892433"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "a9b3d4e151cedbe4": {
    "en": "Materassi died, as did 22 spectators, and more than 40 people were injured.",
@@ -256,7 +271,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Automobile Club d'Italia, the official body, on Monza's history",
+    "evidence": [
+     {
+      "url": "https://www.lautomobile.aci.it/attualita/monza-il-tempio-della-velocita-un-secolo-di-miti-tragedie-e-rinascite/",
+      "offset": 1660,
+      "length": 305,
+      "sha256": "c4745eddc9d28593cf4b9380a8958a618995b92ae448dc554cbc19b319c23f16"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "b9ab38cbaa4c4b74": {
    "en": "In 1933 Campari, Borzacchini and Czaykowski lost their lives on the raised south curve, and alternative routes, including two artificial chicanes, were tried.",
@@ -269,7 +299,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit's own history",
+    "evidence": [
+     {
+      "url": "https://monzanet.it/en/history/",
+      "offset": 5324,
+      "length": 390,
+      "sha256": "8d3cca9cd6428b55e407af672a83b950af9bfb3e6cbe27dad2227eb6c404845a"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "a0685863493bee3e": {
    "en": "A large programme of changes planned at the end of 1938 included rebuilding the road circuit and demolishing the two raised curves.",
@@ -416,19 +461,6 @@
    "checker": "sonnet-checker-c9",
    "checked_on": "2026-12-24"
   },
-  "b6a349b0455c43ff": {
-   "en": "On the second lap, on the approach to the Parabolica, von Trips collided with Jim Clark's Lotus.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
-    "offset": 27326,
-    "length": 428,
-    "sha256": "87eab3ab462499bea1f116b20ee7415baf48e71bbbc086139899433163e154ef"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
-  },
   "ce7555d1b0dcd1ca": {
    "en": "His Ferrari went up into the spectators at the fence, killing more than ten of them, and von Trips died as well.",
    "verdict": "supported",
@@ -440,20 +472,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
-  },
-  "36fb7050ca5b88ea": {
-   "en": "Hill won the race, which made him unassailable as World Champion, and learned of the tragedy only after stopping.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
-    "offset": 39841,
-    "length": 373,
-    "sha256": "eab2201600c2944bb8feea49c72ed78dac937d42ebe0cf743ef292b77d737be4"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of October 1961",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+      "offset": 28284,
+      "length": 420,
+      "sha256": "d17230f205b2e89ffd3e88c4c3d46b516d0d2a5da4058aa0e86f9528d8358137"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "55f64a1f0782d06e": {
    "en": "The accident did not happen on the banking, but Formula 1 never raced on the high-speed section again.",
@@ -751,6 +785,62 @@
    },
    "checker": "opus-lead-r3",
    "checked_on": "2026-12-24"
+  },
+  "e46b5fe7dd297d02": {
+   "en": "On the approach to the Parabolica, von Trips collided with Jim Clark's Lotus.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+    "offset": 27326,
+    "length": 428,
+    "sha256": "87eab3ab462499bea1f116b20ee7415baf48e71bbbc086139899433163e154ef"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of October 1961",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+      "offset": 27326,
+      "length": 428,
+      "sha256": "87eab3ab462499bea1f116b20ee7415baf48e71bbbc086139899433163e154ef"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "277bf054b723f0dc": {
+   "en": "Hill won the race, which made him unassailable as World Champion, but the victory was overshadowed by the accident.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+    "offset": 39841,
+    "length": 373,
+    "sha256": "eab2201600c2944bb8feea49c72ed78dac937d42ebe0cf743ef292b77d737be4"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of October 1961",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+      "offset": 39841,
+      "length": 373,
+      "sha256": "eab2201600c2944bb8feea49c72ed78dac937d42ebe0cf743ef292b77d737be4"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

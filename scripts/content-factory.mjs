@@ -26,6 +26,7 @@ import { execFileSync } from 'node:child_process';
 import { dirname, join, resolve } from 'node:path';
 import { F1dbIndex, checkCandidate, displayedBlocks, extractClaims, findPassages, loadCorpus, missingTokens, normalizeWhitespace, sourceId, ukNameMap } from '../packages/editorial-evidence/src/index.ts';
 import { constructorTools } from './content-factory-constructors.mjs';
+import { AI_VERIFIED, sensitiveTools } from './content-factory-sensitive.mjs';
 import { sha256 } from '../packages/editorial-policy/src/index.ts';
 
 const root = resolve(import.meta.dirname, '..');
@@ -306,6 +307,23 @@ function decide(file) {
   console.log(JSON.stringify({ recorded: Object.keys(input.decisions).length, total: Object.keys(known).length }));
 }
 
+/** Every sensitive statement of a category, with the sentence before it, in one shape for the second check. */
+const sensitiveItems = cat => cat === 'circuits'
+  ? [...circuits.keys()].flatMap(id => sensitive(id).map(s => { const all = extractClaims(s.block), i = all.findIndex(c => sentenceKey(c) === s.key); return { key: s.key, owner: id, name: circuits.get(id).name, en: s.claim.en, uk: s.claim.uk ?? s.block.uk, aligned: Boolean(s.claim.uk), before: all[i - 1]?.en, block: s.block, verdict: s.verdict, f1db: s.verdict?.f1db, evidence: [s.verdict?.evidence].filter(Boolean) }; }))
+  : (c => c.all().flatMap(id => { const all = c.dossier(id)?.sections.flatMap(s => s.sentences) ?? []; return c.sensitive(id, SENSITIVE).map(s => ({ key: s.key, owner: id, name: s.name, en: s.en, uk: s.uk, aligned: true, before: all[all.findIndex(x => c.keyOf(x) === s.key) - 1]?.en, verdict: s.verdict, f1db: s.verdict?.f1db, evidence: s.verdict?.evidence ?? [] })); }))(constructors());
+/** Same edit as `fixes`, for one statement at a time. */
+function rewriteCircuit(id, changes) {
+  const paths = [`${DOSSIER}${id}.json`, 'apps/web/src/components/editorial/circuit-narratives-v3.json', 'apps/web/src/components/editorial/circuit-history-stories.tsx'], escaped = text => JSON.stringify(text).slice(1, -1), moved = new Map();
+  for (const { item, to } of changes) { if (!item.aligned) throw new Error(`${item.key}: EN and UK sentences are not aligned, edit by hand`);
+    for (const lang of ['en', 'uk']) { const old = escaped(item[lang]), path = paths.find(p => readFileSync(at(p), 'utf8').split(old).length === 2); if (!path) throw new Error(`${item.key}: ${lang} text not found once`);
+      const text = readFileSync(at(path), 'utf8'); if (!to && text.includes(`"${old}"`)) throw new Error(`${item.key}: the only sentence of its block`);
+      writeFileSync(at(path), to ? text.replace(old, () => escaped(to[lang])) : text.includes(` ${old}`) ? text.replace(` ${old}`, '') : text.replace(`${old} `, '')); }
+    if (to) moved.set(item.key, sentenceKey(to)); }
+  return moved;
+}
+const sensitiveCheck = () => sensitiveTools({ at, json, save, snapshot, items: sensitiveItems, constructors, applyCircuitFix: rewriteCircuit, urls: () => Object.values(statuses()).map(r => r.url).filter(Boolean),
+  verdictFile: (cat, id) => cat === 'circuits' ? `${VERDICTS}${id}.json` : `docs/editorial/fact-store/verdicts/constructor/${id}.json` });
+
 const QUESTIONS = 'docs/editorial/circuit-completion/OPEN_QUESTIONS.csv';
 export function matrix() {
   const done = decisions(), questions = existsSync(at(QUESTIONS)) ? readFileSync(at(QUESTIONS), 'utf8').split('\n').slice(1) : [];
@@ -359,6 +377,7 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'extend') constructors().extend(resolve(args[0]));
   else if (command === 'checkpack') { const c = constructors(); console.log(args.map(c.checkpack).filter(Boolean).join('\n\n')); }
   else if (command === 'accept') constructors().accept(resolve(args[0]), args[1], today());
+  else if (command === 'sensitive') { const s = sensitiveCheck(); if (args[0] === 'pack') console.log(s.pack(args[1], args[2] && new Set(readFileSync(resolve(args[2].slice(7)), 'utf8').match(/[0-9a-f]{16}/g)))); else s.accept(resolve(args[1]), args[2], today()); }
   else if (command === 'review') { if (args[0] === 'constructors') reviewConstructors(); else review(); }
   else if (command === 'decisions') decide(args[0]);
   else if (command === 'store') store(args);

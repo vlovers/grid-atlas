@@ -49,7 +49,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c8",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "exhibition race, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/nurburgring-all-you-need-to-know-about-the-german-circuit.2TAWIELS2BSX3KhWmSBCAc",
+      "offset": 449,
+      "length": 619,
+      "sha256": "876a393ea708a12ee44ad3ab419c31b73ee9f365197c375f664fff7673171e65"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "32579f4285e92347": {
    "en": "Pitpass records that Senna won ahead of Lauda.",
@@ -690,7 +705,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/it-was-the-day-niki-lauda-almost-died-who-remembers-a-frightened-james-hunts-brilliant-win/",
+      "offset": 6630,
+      "length": 379,
+      "sha256": "026bb0926bdb633b46fe8fe6591c5752a604f3af858a1fc6dc0db27806ad6b77"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1976.html",
+      "offset": 2024,
+      "length": 371,
+      "sha256": "4a00ecc19a107aac0dc279752d7562a4b39dcadd33e21e7a2b415bc4e0d86ef9"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "efb06c3f2d41eb04": {
    "en": "Guy Edwards, Brett Lunger, Harald Ertl and Arturo Merzario stopped and ran to the burning car, and together they pulled him out.",
@@ -703,7 +738,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1976.html",
+      "offset": 2399,
+      "length": 379,
+      "sha256": "2261b861c95037cdfe35f6468bf6258a4985b40ee64825098051a241699f6db1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/it-was-the-day-niki-lauda-almost-died-who-remembers-a-frightened-james-hunts-brilliant-win/",
+      "offset": 6943,
+      "length": 319,
+      "sha256": "1e70209ca13972aac17d5b27f4f84ac964aa4a0cb1f1422eb8085fbbff0eb9a9"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "b95fbe0b8e7d0d40": {
    "en": "He had suffered serious burns and spent the following days fighting for his life in hospital.",
@@ -726,19 +781,6 @@
     "offset": 12918,
     "length": 511,
     "sha256": "06fbf6bf20b0f3e3e8f0d23905411735c2a377667802483ee632e183b2902b6f"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
-  },
-  "460a509364562835": {
-   "en": "The investigation showed that the distances around the track were too long for regular fire engines and ambulances, and from 1977 the German Grand Prix went to Hockenheim.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.pitpass.com/circuits/14/nurburgring",
-    "offset": 2843,
-    "length": 335,
-    "sha256": "2eb437fe1b63c31dedb32b62e8fd2dc392f134c196cb8c1e1616b756bd52608b"
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
@@ -935,6 +977,39 @@
    },
    "checker": "sonnet-checker-r2",
    "checked_on": "2026-12-24"
+  },
+  "b034fd2d9f69a64a": {
+   "en": "After Lauda's accident, the German Grand Prix moved to Hockenheim from 1977.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.pitpass.com/circuits/14/nurburgring",
+    "offset": 2843,
+    "length": 335,
+    "sha256": "2eb437fe1b63c31dedb32b62e8fd2dc392f134c196cb8c1e1616b756bd52608b"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.pitpass.com/circuits/14/nurburgring",
+      "offset": 2843,
+      "length": 335,
+      "sha256": "2eb437fe1b63c31dedb32b62e8fd2dc392f134c196cb8c1e1616b756bd52608b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hockenheim-classic-ickx-vs-rindt-1970/",
+      "offset": 4791,
+      "length": 446,
+      "sha256": "eb1a3a1a27ba433dc0eca29bee3412a2579510371084315959921d78d8173079"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

@@ -21,7 +21,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "cons-checker-2",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://mshf.com/hall-of-fame/inductees/a-j-watson.html",
+      "offset": 0,
+      "length": 437,
+      "sha256": "083f088992fa1d3a63b5d602d27c36f6d546f12dd969bf2d40ca72edd5745478"
+     },
+     {
+      "url": "https://www.indianapolismotorspeedway.com/news-multimedia/news/2020/05/02/aj-watson-was-the-man-at-ims-indy-500",
+      "offset": 329,
+      "length": 439,
+      "sha256": "bb568c57911baf615e8a1fba67ac5b62b87b1654a5fca02af55750e17a025a7b"
+     },
+     {
+      "url": "https://www.statsf1.com/en/watson.aspx",
+      "offset": 11,
+      "length": 570,
+      "sha256": "fb0c5ed7e075e061d2cbb31e159146575f4af9132e414e076d74dc22367349f9"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "8e897ecce44f345a": {
    "en": "In the world championship his cars raced in the Indianapolis 500, which counted towards the title from 1950 to 1960.",

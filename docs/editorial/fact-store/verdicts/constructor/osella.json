@@ -316,7 +316,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/osella.aspx",
+      "offset": 6714,
+      "length": 124,
+      "sha256": "c68c23e6e4828fe3804d7d3be13209a139fa7ae895f768c4a370fe6593c58ade"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/osella-squadra-corse.html",
+      "offset": 3625,
+      "length": 443,
+      "sha256": "0649230013a638878d8cc6ce4be6edad0b9be4df7f2ea5337659e7a1021c286c"
+     },
+     {
+      "url": "https://www.statsf1.com/en/osella.aspx",
+      "offset": 6839,
+      "length": 58,
+      "sha256": "075cb3788f3a08d445a50faa7219c8839808258cb5e332c3397e14a4a99702c3"
+     },
+     {
+      "url": "https://www.statsf1.com/en/osella.aspx",
+      "offset": 6898,
+      "length": 42,
+      "sha256": "45ef70af1b9455f2bf27de77880894952e322f1c55b7dbf52338053e6ecebcf6"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "b78f5d76ec5a5912": {
    "en": "The team continued with Jarier as its only driver and ended the year thirteenth among constructors.",

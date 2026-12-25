@@ -189,7 +189,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/alfa-romeo.aspx",
+      "offset": 2505,
+      "length": 161,
+      "sha256": "39681d14d05b11d4728d303db730b595182be87b39dd877f1455a9ffc946501a"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 2005,
+      "length": 134,
+      "sha256": "e055747e9577c9a3371a3378e586267c2478e1a22747a22e6e5de8ca25adf658"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "0928b68bc8b43740": {
    "en": "Gastone Brilli-Peri and Campari saw out the season, after which the P2s were locked away and the company concentrated on sports car racing with only occasional Grand Prix outings.",
@@ -692,27 +712,6 @@
    "checker": "cons-checker-s2a",
    "checked_on": "2026-12-24"
   },
-  "804a5bb27fd0d421": {
-   "en": "The Tipo 33 programme had a hard start, with unreliable cars and fatal testing accidents, before it began to deliver good results in 1974.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
-     "offset": 7089,
-     "length": 121,
-     "sha256": "27fb805f0c464b3f2bc41a9f9a4d5a933a804cdcf001fd83724d7bc2d7cbff10"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
-     "offset": 7211,
-     "length": 318,
-     "sha256": "a9d6d5beb5319a938b6ef19975d8b59976aa60f8ab34e0f9abbd1226d173c5ba"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
-  },
   "f2e66486f9581409": {
    "en": "Alfa Romeo first came back to Formula 1 only as an engine source, with a V8 derived from the Tipo 33 used by McLaren in 1970 and March in 1971.",
    "verdict": "supported",
@@ -871,7 +870,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/alfa-romeo.aspx",
+      "offset": 7670,
+      "length": 160,
+      "sha256": "77ac9fcdad146d3b88f94d45450af66ca16377dfa61c3b95781a4c93310f099a"
+     },
+     {
+      "url": "https://www.statsf1.com/en/alfa-romeo.aspx",
+      "offset": 7919,
+      "length": 173,
+      "sha256": "506b9f73371246158f7fdeb217378219a68bea348ea59a7d4d704cde1f5e2648"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 8643,
+      "length": 340,
+      "sha256": "fb93f5f55148276c35ede74b153c8c18c926c245a10415cfd190c2ea008d2d20"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "0ca7bac0034c55a3": {
    "en": "At Watkins Glen Giacomelli took the team's first pole since 1951 and led much of the race before an electrical failure.",
@@ -1032,27 +1057,6 @@
      "sha256": "fe69eba0a78df55fdc73e4d2019cfde5d70d2ea2c1d96c964f6a1809f53340ce"
     }
    ],
-   "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
-  },
-  "7b2be79e20d2aaa4": {
-   "en": "Sixth place in the constructors' standings was the result, although the new engine remained fragile and Ducarouge was dismissed early in the year after a fire-extinguisher irregularity.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/alfa-romeo.aspx",
-     "offset": 11321,
-     "length": 244,
-     "sha256": "79c4a3d1baad6ef22b1824dbcec7f756c71e2ca2f91b53a7288dca2ac23d67a6"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
-     "offset": 10005,
-     "length": 140,
-     "sha256": "973b3cdd83d47dfb82c32caed9e7349d5da9a8afcb88afe404eca8d6f7dbc690"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-s2a",
    "checked_on": "2026-12-24"
   },
@@ -1545,6 +1549,66 @@
    "checker": "cons-checker-s2a",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "108a88cc75db94f9": {
+   "en": "The Tipo 33 programme had a hard start, with unreliable cars, before it began to deliver good results in 1974.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+     "offset": 7211,
+     "length": 318,
+     "sha256": "a9d6d5beb5319a938b6ef19975d8b59976aa60f8ab34e0f9abbd1226d173c5ba"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "testing deaths rest on one source and are dropped; the rest is sporting history",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 7211,
+      "length": 318,
+      "sha256": "a9d6d5beb5319a938b6ef19975d8b59976aa60f8ab34e0f9abbd1226d173c5ba"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "a4b8114add4f2880": {
+   "en": "Sixth place in the constructors' standings was the result, although the new engine remained fragile.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/alfa-romeo.aspx",
+     "offset": 11321,
+     "length": 244,
+     "sha256": "79c4a3d1baad6ef22b1824dbcec7f756c71e2ca2f91b53a7288dca2ac23d67a6"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "dismissal over an irregularity rests on one source and is dropped",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/alfa-romeo.aspx",
+      "offset": 11321,
+      "length": 244,
+      "sha256": "79c4a3d1baad6ef22b1824dbcec7f756c71e2ca2f91b53a7288dca2ac23d67a6"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

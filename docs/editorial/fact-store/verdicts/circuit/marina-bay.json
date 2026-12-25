@@ -169,7 +169,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-r1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/moments-in-time-the-singapore-grand-prix.EkbLahNFlbNLF23He5jwU",
+      "offset": 1611,
+      "length": 524,
+      "sha256": "7c2d753a732f1663cedf754e55eca0cb6d3390392defa3bc9bb8d2511874b0a7"
+     },
+     {
+      "url": "https://www.circuito-estoril.pt/en/history/",
+      "offset": 3433,
+      "length": 570,
+      "sha256": "2ad4a6a492ebf9f43763875dd961558b97369a3d9c23ac3ff26e122bb2f3158a"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "684092b1b83c4b8a": {
    "en": "Flavio Briatore and Pat Symonds were handed lengthy bans from the sport.",

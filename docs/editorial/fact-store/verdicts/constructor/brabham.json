@@ -1174,7 +1174,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/brabham-motor-racing-developments-ltd.html",
+      "offset": 7553,
+      "length": 83,
+      "sha256": "1bbd89242042ad64f7445e51419aba876ae1497fe5509160cedb40cb144a4ed0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1977/57/the-united-states-grand-prix-west/",
+      "offset": 1880,
+      "length": 459,
+      "sha256": "cf30264bc516abebaa7eb90a8913f9987de491df93628a797c469b3f09add3df"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "9ad6071ea2904f05": {
    "en": "A secondary team, run by RAM Racing, was also set up to field older cars for paying drivers, but neither it nor the main team was successful in 1976.",
@@ -1474,7 +1494,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/brabham-motor-racing-developments-ltd.html",
+      "offset": 10595,
+      "length": 66,
+      "sha256": "0732e46c7049789e28930425890fc4c21731cd4e95352e5f00304db0b0419d5b"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/brabham-motor-racing-developments-ltd.html",
+      "offset": 10662,
+      "length": 77,
+      "sha256": "11fc363e75d0e7fbf59fbbc0be0f89b1377b1b3681e0540f24359ebef91fcf2f"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/a-history-of-the-french-gp-in-7-circuits.4jWYb4usZay2AK6geWksCo",
+      "offset": 9400,
+      "length": 536,
+      "sha256": "2c30b179de5a4f7cd474d35aad63114480930975ed88707a752a62abfa110715"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "aa293c106bcb16af": {
    "en": "Ecclestone was increasingly occupied with selling Formula 1's television rights, Murray left for McLaren, money ran short and BMW withdrew at the end of 1987.",
@@ -2252,7 +2298,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-n1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/brabham.aspx",
+      "offset": 33198,
+      "length": 164,
+      "sha256": "d535e642bb29acc2aeeaad961b622117da26de45514f5e9cdec65032daa0362a"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brabham.aspx",
+      "offset": 33476,
+      "length": 132,
+      "sha256": "1130625692fb8a45173d15d9782fbdc442b9f37eec59feddbd3fd25893c9004c"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/brabham-motor-racing-developments-ltd.html",
+      "offset": 10072,
+      "length": 388,
+      "sha256": "308d3221c3bb5439979c40b8ea9a7b8218c19b98965ecc09aa77f304951fc028"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "c4bd16fc75b21e6c": {
    "en": "The idea of the low body was to improve airflow to the rear wing, but tilting the engine caused lubrication and running problems, and the purpose-built gearbox was fragile.",
@@ -2540,33 +2612,6 @@
    "checker": "cons-checker-n1",
    "checked_on": "2026-12-24"
   },
-  "47dcd768029d2e86": {
-   "en": "After years of effort and legal battles over the name, he launched Brabham Automotive in 2018, whose BT62 was a track car with a 5.4-litre V8 producing 700 horsepower.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/brabham.aspx",
-     "offset": 43739,
-     "length": 144,
-     "sha256": "5656616494b12e4c3eff481e9b6d98503e59e4fdd188a31a2fd373e1e82ac2e0"
-    },
-    {
-     "url": "https://www.statsf1.com/en/brabham.aspx",
-     "offset": 43884,
-     "length": 122,
-     "sha256": "e0ebdb4b6feac979ee31808e233c087d21ed0217b54e87cba05da788f52df948"
-    },
-    {
-     "url": "https://www.statsf1.com/en/brabham.aspx",
-     "offset": 44007,
-     "length": 128,
-     "sha256": "6df894a922dd553a9a5d2496adaba46830605a7444e99938306357c38e486bf3"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-n1",
-   "checked_on": "2026-12-24"
-  },
   "2ade7c2c8405fb47": {
    "en": "Disagreements with the majority investor, Fusion Capital, led to a break in 2024, and Brabham Automotive was dissolved that year.",
    "verdict": "supported",
@@ -2634,6 +2679,60 @@
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "294fd8b3e4620a2c": {
+   "en": "After years of effort, he launched Brabham Automotive in 2018, whose BT62 was a track car with a 5.4-litre V8 producing 700 horsepower.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brabham.aspx",
+     "offset": 43739,
+     "length": 144,
+     "sha256": "5656616494b12e4c3eff481e9b6d98503e59e4fdd188a31a2fd373e1e82ac2e0"
+    },
+    {
+     "url": "https://www.statsf1.com/en/brabham.aspx",
+     "offset": 43884,
+     "length": 122,
+     "sha256": "e0ebdb4b6feac979ee31808e233c087d21ed0217b54e87cba05da788f52df948"
+    },
+    {
+     "url": "https://www.statsf1.com/en/brabham.aspx",
+     "offset": 44007,
+     "length": 128,
+     "sha256": "6df894a922dd553a9a5d2496adaba46830605a7444e99938306357c38e486bf3"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "legal battles over the name rest on one source and are dropped",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/brabham.aspx",
+      "offset": 43739,
+      "length": 144,
+      "sha256": "5656616494b12e4c3eff481e9b6d98503e59e4fdd188a31a2fd373e1e82ac2e0"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brabham.aspx",
+      "offset": 43884,
+      "length": 122,
+      "sha256": "e0ebdb4b6feac979ee31808e233c087d21ed0217b54e87cba05da788f52df948"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brabham.aspx",
+      "offset": 44007,
+      "length": 128,
+      "sha256": "6df894a922dd553a9a5d2496adaba46830605a7444e99938306357c38e486bf3"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

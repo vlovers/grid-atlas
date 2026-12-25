@@ -133,7 +133,27 @@
    },
    "note": "human_review",
    "checker": "checker-i",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-2026/25/ain-diab-the-road-circuit-that-hosted-mosss-last-gasp-1958-title-bid/",
+      "offset": 2305,
+      "length": 382,
+      "sha256": "f6c3349c1fca5053546c36888bc77219d2ec554acf111f747dbdf8c0b70c1727"
+     },
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 10584,
+      "length": 329,
+      "sha256": "1ffff0fc4c62320c600592f80aa93a5d6e62695d2b054d81d242849fc59deaa4"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "ca580b5ca22d001d": {
    "en": "The 1958 race is the only World Championship Grand Prix held at Ain-Diab.",
@@ -158,7 +178,33 @@
    },
    "note": "human_review",
    "checker": "checker-i",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 10584,
+      "length": 329,
+      "sha256": "1ffff0fc4c62320c600592f80aa93a5d6e62695d2b054d81d242849fc59deaa4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/ain-diab",
+      "offset": 832,
+      "length": 345,
+      "sha256": "d50be24f0d249a5af4ca7d43b6aceba6c655ffabd4a934accde8ddcaaa333f1c"
+     },
+     {
+      "url": "https://www.crash.net/track/57/aindiab-circuit",
+      "offset": 856,
+      "length": 342,
+      "sha256": "8f663c4f3a2720652610825f8fbc664ca480c6fb3323c7139bfa0cfd8d0925c4"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "e46638577e9cad34": {
    "en": "Vanwall's owner Tony Vandervell stepped away from his team partly because of it, and Lewis-Evans's manager and friend Bernie Ecclestone left the sport and did not return to the Formula 1 paddock until 1965.",
@@ -171,7 +217,27 @@
    },
    "note": "human_review",
    "checker": "checker-i",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-2026/25/ain-diab-the-road-circuit-that-hosted-mosss-last-gasp-1958-title-bid/",
+      "offset": 2579,
+      "length": 431,
+      "sha256": "47c81b2cd3276d53d71ab35871d5a495973eeb749800169653977c75b3de5f3b"
+     },
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 10831,
+      "length": 414,
+      "sha256": "5883a26970a9f061091a21f7df2da35688ae684232c134ebf153d839ed6e8aa3"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "dec7d187098bb9e0": {
    "en": "Hawthorn retired as champion within days of the race.",

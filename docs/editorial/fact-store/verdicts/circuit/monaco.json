@@ -381,19 +381,6 @@
    "checker": "sonnet-checker-c9",
    "checked_on": "2026-12-24"
   },
-  "661e610009bf217c": {
-   "en": "The harbour chicane was still a fast left-right flick, and in 1967 Lorenzo Bandini lost control there while chasing Denny Hulme.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
-    "offset": 2536,
-    "length": 447,
-    "sha256": "ccc08c190546ebe925661c019165e46227121c98e19110ff345aedba98dc1373"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
-  },
   "990ed11fe85a2895": {
    "en": "His Ferrari overturned and caught fire, and he died of his burns some days after the race.",
    "verdict": "supported",
@@ -514,7 +501,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+      "offset": 0,
+      "length": 284,
+      "sha256": "9556f7e3ddad3a19ee3daf43b0f85b7a4eb6f2fc3827befc917604138b6bf01c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
+      "offset": 0,
+      "length": 354,
+      "sha256": "b47377ab9692a512b0a79275cdfd542c86a6913e0db40fc052c9b05e481568eb"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "0df23bfe780d0372": {
    "en": "Rain fell in the closing stages, and on lap 74 the leader Alain Prost went off heavily at the chicane, bruising his legs.",
@@ -720,7 +727,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+      "offset": 3686,
+      "length": 514,
+      "sha256": "8d644a9e4fd2093a1815bb5051e962c24a42ffbe17b12dc7ef7e0187d9bdcd29"
+     },
+     {
+      "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+      "offset": 2546,
+      "length": 437,
+      "sha256": "74b934d0d9f0aa9323e49e67f73c20c4ab4dfbc96289d16ed4f82fbbf57e17ed"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "7c3221f1e773efae": {
    "en": "In 2003 the inside barrier at Sainte Dévote was opened up to create more run-off and the left-hand kink at La Rascasse was widened; the pit area was extended further in 2004 to make room for an upgraded pit lane, with garages facing away from the circuit.",
@@ -769,6 +796,39 @@
    },
    "checker": "opus-lead-r3",
    "checked_on": "2026-12-24"
+  },
+  "0c75eb09c50cf871": {
+   "en": "The harbour chicane was still a fast left-right flick, and in 1967 Lorenzo Bandini crashed there.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+    "offset": 2536,
+    "length": 447,
+    "sha256": "ccc08c190546ebe925661c019165e46227121c98e19110ff345aedba98dc1373"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+      "offset": 2536,
+      "length": 447,
+      "sha256": "ccc08c190546ebe925661c019165e46227121c98e19110ff345aedba98dc1373"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+      "offset": 3696,
+      "length": 504,
+      "sha256": "de634fe80dde58c54218ede210d2c23aa7eef4105671c938580129063bfecc6d"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

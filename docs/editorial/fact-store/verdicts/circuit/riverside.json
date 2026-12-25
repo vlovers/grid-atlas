@@ -134,8 +134,8 @@
    "checker": "sonnet-checker-r2",
    "checked_on": "2026-12-24"
   },
-  "cf92100de54688a4": {
-   "en": "Stirling Moss, in Rob Walker's Lotus 18 and returning from serious injury, took the lead and won 38 seconds ahead of Innes Ireland, with Bruce McLaren third.",
+  "ecc8f559d59fba62": {
+   "en": "Stirling Moss, in Rob Walker's Lotus 18, took the lead and won 38 seconds ahead of Innes Ireland, with Bruce McLaren third.",
    "verdict": "supported",
    "evidence": {
     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1s-dramatic-1960-season-finale-in-its-only-visit-to-riverside/",
@@ -143,9 +143,30 @@
     "length": 385,
     "sha256": "0d39c0204174a990eb54f677bd9633d92120def82a0ddcfa2915138102e09566"
    },
-   "note": "human_review",
-   "checker": "sonnet-checker-r2",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "race result only once the unconfirmed injury remark is dropped",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1s-dramatic-1960-season-finale-in-its-only-visit-to-riverside/",
+      "offset": 4894,
+      "length": 385,
+      "sha256": "0d39c0204174a990eb54f677bd9633d92120def82a0ddcfa2915138102e09566"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1960/41/2nd-american-grand-prix/",
+      "offset": 1361,
+      "length": 454,
+      "sha256": "fe0a13a973865a711b31c416d32e33dc5eb659f88d9cae63cdf762a65c0a9a78"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

@@ -142,7 +142,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lec.aspx",
+      "offset": 2897,
+      "length": 129,
+      "sha256": "52fa322949eb5d8680191449ef8666bd950f0e12f009f3b1f9cd1d75015b3c1d"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/49173990/british-grand-prix-formula-1-half-million-fans-go-silverstone-new-f1-attendance-record",
+      "offset": 7673,
+      "length": 570,
+      "sha256": "388d3cb5f1006de3b3390740fb9a64c9831f7ad3306073c0b872dec4a646dd2f"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lec.aspx",
+      "offset": 2757,
+      "length": 139,
+      "sha256": "cd0e648681468c345664b932ce0bccd063eb4140b81f9fe2a0af071e03ab7d6a"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "1524aa83571cea94": {
    "en": "Purley survived with multiple fractures and a serious head injury, and the accident ended the team's Formula 1 season.",
@@ -163,22 +189,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
-  },
-  "964cd3f3cd4560c2": {
-   "en": "After long rehabilitation Purley returned in 1979 with a restored CRP1 in the British Aurora AFX Formula 1 championship.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/lec.aspx",
-     "offset": 3322,
-     "length": 219,
-     "sha256": "46c78e881eb69c613f965431508980ecc0a8a83926ae24c855de9bf703e8ff14"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lec.aspx",
+      "offset": 3027,
+      "length": 206,
+      "sha256": "c766d9b6b687a79eea0b120bec3bc340908b098389bc66ed4bf034d7a76fa569"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/lec-lec-refrigeration-racing.html",
+      "offset": 458,
+      "length": 373,
+      "sha256": "39eb608bc359b5fc199d5e53ca0e83fff28beb76f69d36f9795bfb3745bee3f0"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lec.aspx",
+      "offset": 3234,
+      "length": 76,
+      "sha256": "7a288ce06e3b0ee91ee6bcc7db58b14996805d2f3000796c285b2d500ada3e6a"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "4e8b0fc3c82ef221": {
    "en": "The LEC refrigeration business was bought in 2002 by Glen Dimplex, which kept the brand name.",
@@ -226,6 +263,36 @@
    "note": "human_review; spelling of a name unified after the check",
    "checker": "cons-checker-9",
    "checked_on": "2026-12-24"
+  },
+  "f78c301dac300e11": {
+   "en": "Purley returned in 1979 with a restored CRP1 in the British Aurora AFX Formula 1 championship.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/lec.aspx",
+     "offset": 3322,
+     "length": 219,
+     "sha256": "46c78e881eb69c613f965431508980ecc0a8a83926ae24c855de9bf703e8ff14"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only the return with the restored car remains; rehabilitation had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lec.aspx",
+      "offset": 3322,
+      "length": 219,
+      "sha256": "46c78e881eb69c613f965431508980ecc0a8a83926ae24c855de9bf703e8ff14"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

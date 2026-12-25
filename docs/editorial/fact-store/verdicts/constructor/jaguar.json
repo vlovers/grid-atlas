@@ -181,7 +181,28 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing retirements and an illness absence; no death, injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/jaguar.aspx",
+      "offset": 3649,
+      "length": 99,
+      "sha256": "73453b19c87e2efec5f2b2a1030eb9464562c0a38829cb88a7c5f804bb4d4c7d"
+     },
+     {
+      "url": "https://www.statsf1.com/en/jaguar.aspx",
+      "offset": 3749,
+      "length": 113,
+      "sha256": "ef8ce585acee365bfaadb5f15f889bbc4fbad871838cfb820c5ce6021f881b07"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "788c5107bf34ef21": {
    "en": "Neil Ressler took over the running of the team during the season, technical director Gary Anderson was removed, and Jaguar finished ninth.",
@@ -510,7 +531,34 @@
    ],
    "note": "human_review; spelling of a name unified after the check",
    "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "failed recruitment and management disagreement; nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/jaguar.aspx",
+      "offset": 4853,
+      "length": 117,
+      "sha256": "b70addaece37509fb40b65e8e4f0d3e88cccde6de4281a01164e020d3204d381"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/jaguar-racing.html",
+      "offset": 1279,
+      "length": 147,
+      "sha256": "9c6f8721da09420297ae8442d210bccad5799e4c3ba20f70f2186dd4d9b2b41e"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/jaguar-racing.html",
+      "offset": 1427,
+      "length": 57,
+      "sha256": "6169cabf79fc41291c71515b2366468db461b3cdada4c693bb2db73f4a8433f8"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

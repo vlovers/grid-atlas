@@ -176,8 +176,8 @@
    "checker": "cons-checker-8",
    "checked_on": "2026-12-24"
   },
-  "40261275a21f264e": {
-   "en": "Klodwig stopped racing after the 1954 season, settled in West Germany and later died in Hamburg.",
+  "cbcf549be854ead9": {
+   "en": "Klodwig stopped racing after the 1954 season and settled in West Germany.",
    "verdict": "supported",
    "evidence": [
     {
@@ -191,17 +191,31 @@
      "offset": 1955,
      "length": 46,
      "sha256": "eeabdd63a3fe2d62d1828d9eb0f92890fef601c8653067e94e501f1d971ca4d9"
-    },
-    {
-     "url": "https://historicracing.com/driver.cfm?otd=5144",
-     "offset": 2062,
-     "length": 54,
-     "sha256": "06aa1b154bd75ce36b27f986d90d2ad1135880fa55983eed11ffd2ed979e975f"
     }
    ],
-   "note": "human_review",
-   "checker": "cons-checker-8",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://formula143.org/2021/08/07/1952-heck-bmw-klodwig/",
+      "offset": 1454,
+      "length": 91,
+      "sha256": "cc38b275c41af9e9794a4bd1818752d33d8e8431e4d1cb08bfff6b03b74839a6"
+     },
+     {
+      "url": "https://historicracing.com/driver.cfm?otd=5144",
+      "offset": 1955,
+      "length": 46,
+      "sha256": "eeabdd63a3fe2d62d1828d9eb0f92890fef601c8653067e94e501f1d971ca4d9"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

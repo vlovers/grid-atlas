@@ -227,27 +227,6 @@
    "checker": "cons-checker-14",
    "checked_on": "2026-12-24"
   },
-  "576d45bd1955f9ad": {
-   "en": "Palmer broke his leg in a sports-car accident at Spa, and Christian Danner replaced him.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/zakspeed.aspx",
-     "offset": 4578,
-     "length": 185,
-     "sha256": "72995d177330121e5ea8f7febccb4447abe2100eb4d1288db2e6572d8aa64a43"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/zakspeed.html",
-     "offset": 653,
-     "length": 132,
-     "sha256": "fc6312828a50502d359e24a792f96fb3964263afd23b65a0d16481826661eacd"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-14",
-   "checked_on": "2026-12-24"
-  },
   "8ed5167f10fe62f3": {
    "en": "The team scored no points, but gained experience for its 1986 programme.",
    "verdict": "supported",
@@ -704,6 +683,47 @@
    ],
    "checker": "cons-checker-14",
    "checked_on": "2026-12-24"
+  },
+  "51968f99e9a28b2b": {
+   "en": "Palmer broke his leg in a sports-car accident at Spa, and Christian Danner replaced him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/zakspeed.aspx",
+     "offset": 4578,
+     "length": 185,
+     "sha256": "72995d177330121e5ea8f7febccb4447abe2100eb4d1288db2e6572d8aa64a43"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/zakspeed.html",
+     "offset": 653,
+     "length": 132,
+     "sha256": "fc6312828a50502d359e24a792f96fb3964263afd23b65a0d16481826661eacd"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/zakspeed.aspx",
+      "offset": 4578,
+      "length": 185,
+      "sha256": "72995d177330121e5ea8f7febccb4447abe2100eb4d1288db2e6572d8aa64a43"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/zakspeed.html",
+      "offset": 653,
+      "length": 132,
+      "sha256": "fc6312828a50502d359e24a792f96fb3964263afd23b65a0d16481826661eacd"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

@@ -286,21 +286,6 @@
    "checker": "cons-checker-14",
    "checked_on": "2026-12-24"
   },
-  "4cf2e975d01ac0e3": {
-   "en": "Hopes of winning in 2006 faded as Gascoyne's abrupt manner led to his departure early in the year.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/toyota-motorsport.html",
-     "offset": 3156,
-     "length": 227,
-     "sha256": "e6c148ad8219011f4dd78b38bd2e8a0ad9efb05d99c81d07c03f64748e9dda39"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-14",
-   "checked_on": "2026-12-24"
-  },
   "2eeebcfc3ecf84eb": {
    "en": "The drivers remained inconsistent, and 2007 brought only 13 points, after which Schumacher left and Timo Glock replaced him.",
    "verdict": "supported",
@@ -324,21 +309,6 @@
      "sha256": "47ebd0325ca214531fb03207011f0e78647338d57d0072c7a1d93ebc6f6b88f4"
     }
    ],
-   "checker": "cons-checker-14",
-   "checked_on": "2026-12-24"
-  },
-  "f8b6542c7eb39f0e": {
-   "en": "Some believed the car could have achieved more in the hands of hungrier drivers.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/toyota-motorsport.html",
-     "offset": 3384,
-     "length": 149,
-     "sha256": "36b9f2cacf8509a7f3277a5ca1247f9fdb3499b5aacf1f780bd34366455fdc39"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-14",
    "checked_on": "2026-12-24"
   },
@@ -463,6 +433,36 @@
    ],
    "checker": "cons-checker-14",
    "checked_on": "2026-12-24"
+  },
+  "44b435164506853d": {
+   "en": "Hopes of winning in 2006 faded, and Gascoyne left early in the year.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/toyota-motorsport.html",
+     "offset": 3156,
+     "length": 227,
+     "sha256": "e6c148ad8219011f4dd78b38bd2e8a0ad9efb05d99c81d07c03f64748e9dda39"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "blame on Gascoyne's manner had one publisher and no official finding",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/toyota-motorsport.html",
+      "offset": 3156,
+      "length": 227,
+      "sha256": "e6c148ad8219011f4dd78b38bd2e8a0ad9efb05d99c81d07c03f64748e9dda39"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

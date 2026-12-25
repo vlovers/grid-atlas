@@ -249,7 +249,33 @@
    ],
    "note": "human_review; spelling of a name unified after the check",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ferguson.aspx",
+      "offset": 1876,
+      "length": 121,
+      "sha256": "d0d0b22cd4638d334362df41c8aabab81f9f69ca477f2597306b1ba78fdf07ad"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/harry-ferguson-research.html",
+      "offset": 820,
+      "length": 248,
+      "sha256": "934d211200257f23d4775d21938cf38c3ec0dbbe6587c125f861c81d375c889e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-the-six-wheeled-tyrrell-to-the-dual-rear-wing-ferrari-10-of-the.1uvMU2qhHxAphWRhgjxwCj",
+      "offset": 1488,
+      "length": 365,
+      "sha256": "97f03279546310b8921a602d49eb58ef92dc1e540e17cceb0076adc6e189354e"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "bdeecdbbf0a85a9e": {
    "en": "That visit led to the Novi P104 project, overseen by Andy Granatelli and Rolt.",

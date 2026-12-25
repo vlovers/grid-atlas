@@ -71,28 +71,6 @@
    "checker": "cons-checker-13",
    "checked_on": "2026-12-24"
   },
-  "df61257e0f37ab3a": {
-   "en": "Alan Jenkins designed the SF01 for Rubens Barrichello and Jan Magnussen, who had suffered leg injuries in a testing crash before the season.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/stewart-grand-prix.html",
-     "offset": 2153,
-     "length": 98,
-     "sha256": "6e801b8e83433c7b2ef5015bceaf58a816a845e98a638c658ba81b7763c87e29"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/stewart-grand-prix.html",
-     "offset": 2252,
-     "length": 156,
-     "sha256": "365c1800c07689d67cfef229dddbc8b208635eaa81f77a80ff68ee1cebceb087"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
-  },
   "5599e182a3a64f4f": {
    "en": "Suspension failures and engine trouble undermined the car, but Barrichello finished second at Monaco, the team's only result of 1997.",
    "verdict": "supported",
@@ -494,6 +472,36 @@
    "f1db": "pinned archive row",
    "checker": "cons-checker-13",
    "checked_on": "2026-12-24"
+  },
+  "1092ca343f4e33df": {
+   "en": "Alan Jenkins designed the SF01 for Rubens Barrichello and Jan Magnussen.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/stewart-grand-prix.html",
+     "offset": 2153,
+     "length": 98,
+     "sha256": "6e801b8e83433c7b2ef5015bceaf58a816a845e98a638c658ba81b7763c87e29"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "Magnussen's testing injury had one publisher and is a side detail",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/stewart-grand-prix.html",
+      "offset": 2153,
+      "length": 98,
+      "sha256": "6e801b8e83433c7b2ef5015bceaf58a816a845e98a638c658ba81b7763c87e29"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

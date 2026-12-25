@@ -330,7 +330,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/renault-f1.html",
+      "offset": 1608,
+      "length": 161,
+      "sha256": "70d5c191237cc90942f6b19eb32993dc3bc48067b0c15d8186ef0e2ef05f0e54"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ligier.aspx",
+      "offset": 10625,
+      "length": 411,
+      "sha256": "18cca6beff7088762762738aa9ef4267d8f6171add8ba7bc1364085d0d0928e0"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/renault-f1.html",
+      "offset": 1428,
+      "length": 179,
+      "sha256": "55c1e5e1e4e84064a234e151e74b2fa9625e0cf99000532f0509ac7c4f3e749f"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "963bdac5c94828c9": {
    "en": "Alain Prost joined for 1981, and after the RE30 arrived in mid-season he won three times.",
@@ -547,33 +573,6 @@
     }
    ],
    "f1db": "pinned archive row",
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
-  "ba30deba31013c5d": {
-   "en": "Customer supply continued until the end of 1986, after which managing director Gérard Toth was arrested on embezzlement charges linked to the Tyrrell engine deal.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/renault-f1.html",
-     "offset": 4184,
-     "length": 171,
-     "sha256": "3cfa484f67315f19d98fdc4908460f70bb03021599b3a3d8fc68189f9a4d335e"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/renault-f1.html",
-     "offset": 4496,
-     "length": 109,
-     "sha256": "3ac32f1730cb005c8e506674bb0267298670c5866ed753ef5be8ba77e74cc3c0"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/renault-f1.html",
-     "offset": 4606,
-     "length": 90,
-     "sha256": "75ba2037184324f55cf151d26613d98e39a2858384010bc4b28767e3af94ab7d"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24"
   },
@@ -812,7 +811,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-2016/120/data-trace-enstone/",
+      "offset": 1045,
+      "length": 390,
+      "sha256": "0571e14312f06075cf90e2c7f9939a9e64b330b2ee1eb85166a658d784224e89"
+     },
+     {
+      "url": "https://www.bbc.co.uk/sport/formula1/45459334",
+      "offset": 760,
+      "length": 463,
+      "sha256": "ca7dac3c4ebf2cc7c6e12b6f4ea4fe5493921b78870d9d03c8d33f720e789d60"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/renault-f1.html",
+      "offset": 6681,
+      "length": 135,
+      "sha256": "09183d36730d808b6c55f9379ba1fd349be578d06cca1688d8b1a36f6a935a51"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "a23cf931d1b62779": {
    "en": "Briatore left, and in 2009 Renault sold the team to the investment fund Genii Capital while remaining an engine supplier.",
@@ -1223,6 +1248,36 @@
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "e700fe2436a9b3f9": {
+   "en": "Customer supply continued until the end of 1986, after which managing director Gérard Toth was arrested on embezzlement charges linked to the Tyrrell engine deal.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/renault-f1.html",
+     "offset": 4184,
+     "length": 171,
+     "sha256": "3cfa484f67315f19d98fdc4908460f70bb03021599b3a3d8fc68189f9a4d335e"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "Toth's arrest and charge rest on one publisher with no outcome, so the legal claim is removed",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/renault-f1.html",
+      "offset": 4184,
+      "length": 171,
+      "sha256": "3cfa484f67315f19d98fdc4908460f70bb03021599b3a3d8fc68189f9a4d335e"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

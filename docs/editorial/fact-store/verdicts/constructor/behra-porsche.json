@@ -210,7 +210,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.supercars.net/blog/behras-hybrid-1959-behra-porsche-f2/",
+      "offset": 12222,
+      "length": 155,
+      "sha256": "6a6515baf15ad687bfd049a4944ae5ee9b79bf62967571ddd4b1934a5970231c"
+     },
+     {
+      "url": "https://www.supercars.net/blog/behras-hybrid-1959-behra-porsche-f2/",
+      "offset": 12378,
+      "length": 200,
+      "sha256": "ae12159092b072df4ba1fa616271913deb560f93cc5dd346174ff959eea44429"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1959-german-grand-prix/",
+      "offset": 1972,
+      "length": 570,
+      "sha256": "d398784ef7c8ddf048d8f0ef3802dc3971bd84aed5649a422a61dce75e95dd28"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "6974071e8ccff252": {
    "en": "The American Camoradi team took over the car, and Masten Gregory drove it to 12th place in Argentina in 1960.",

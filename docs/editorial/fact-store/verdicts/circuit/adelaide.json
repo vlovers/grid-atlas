@@ -219,7 +219,27 @@
    },
    "note": "human_review",
    "checker": "checker-g",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+      "offset": 16660,
+      "length": 502,
+      "sha256": "379f6f340d294f4d44ad47517871b3283d75090ee3d3f6e80ed456d5a8636f38"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/mclaren-international.html",
+      "offset": 11171,
+      "length": 414,
+      "sha256": "d4b3f91c71145a29939fe228e434c0fba463e9cd3ebd3f5234fde7e1b1c581bd"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "5b0f4666f9542f84": {
    "en": "The farewell Grand Prix that weekend drew 210,000 people on race day.",

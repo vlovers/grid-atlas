@@ -471,33 +471,6 @@
    "checker": "cons-checker-11",
    "checked_on": "2026-12-24"
   },
-  "245f15d44842a2af": {
-   "en": "Unable to afford Ferrari again, Minardi turned to Lamborghini V12s for 1992, and Christian Fittipaldi injured his neck in a heavy crash in France before returning.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/minardi.html",
-     "offset": 4994,
-     "length": 128,
-     "sha256": "158d8998c8fdcef8a9a36678aee18b6e684df4a164b7bf5c62d6e5d4b47e98b9"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/minardi.html",
-     "offset": 5123,
-     "length": 84,
-     "sha256": "ee39c70fdac326380792b634c179411cbe925513d3954069fcfbd2a8fa49e743"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/minardi.html",
-     "offset": 5208,
-     "length": 125,
-     "sha256": "50ab8dfe46a647db39f79cd2a09ab1a3a46f6652c3714105a2247bcfdeb8763c"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
-  },
   "93ecc346a1e73171": {
    "en": "Rising costs widened the gap to richer rivals, and the team merged with BMS Scuderia Italia, whose owner Beppe Lucchini was briefly Minardi's partner.",
    "verdict": "supported",
@@ -884,6 +857,36 @@
    "checker": "cons-checker-11",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "ed834a5d5cd31c51": {
+   "en": "Unable to afford Ferrari again, Minardi turned to Lamborghini V12s for 1992 and signed Christian Fittipaldi.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/minardi.html",
+     "offset": 4994,
+     "length": 128,
+     "sha256": "158d8998c8fdcef8a9a36678aee18b6e684df4a164b7bf5c62d6e5d4b47e98b9"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "engine and driver changes only; the neck injury had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/minardi.html",
+      "offset": 4994,
+      "length": 128,
+      "sha256": "158d8998c8fdcef8a9a36678aee18b6e684df4a164b7bf5c62d6e5d4b47e98b9"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

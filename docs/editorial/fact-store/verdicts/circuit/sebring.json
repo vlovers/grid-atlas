@@ -122,19 +122,6 @@
    "checker": "sonnet-checker-c6",
    "checked_on": "2026-12-24"
   },
-  "956f617b5c4ca902": {
-   "en": "Brabham collapsed after finishing, to the crowd's cheers, and the title was his.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/january-1960/16/the-first-grand-prix-of-the-united-states/",
-    "offset": 13689,
-    "length": 418,
-    "sha256": "80544b8ec1bde1434e4d8ccbe9b11ebe7e5c3c6ae770679a0f69192e7ccdc3a0"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c6",
-   "checked_on": "2026-12-24"
-  },
   "5db2c0d838b2fcbd": {
    "en": "His team-mate Bruce McLaren won by about half a second from Maurice Trintignant, becoming the youngest Grand Prix winner to that date.",
    "verdict": "supported",
@@ -206,6 +193,34 @@
    },
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
+  },
+  "c1f64576d162b8c9": {
+   "en": "Brabham collapsed after finishing, to the crowd's cheers, and the title was his.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/january-1960/16/the-first-grand-prix-of-the-united-states/",
+    "offset": 13689,
+    "length": 418,
+    "sha256": "80544b8ec1bde1434e4d8ccbe9b11ebe7e5c3c6ae770679a0f69192e7ccdc3a0"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, January 1960",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1960/16/the-first-grand-prix-of-the-united-states/",
+      "offset": 13689,
+      "length": 418,
+      "sha256": "80544b8ec1bde1434e4d8ccbe9b11ebe7e5c3c6ae770679a0f69192e7ccdc3a0"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

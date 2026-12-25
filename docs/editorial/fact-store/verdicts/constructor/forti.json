@@ -275,7 +275,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/forti.aspx",
+      "offset": 3668,
+      "length": 222,
+      "sha256": "8af10e29ee29bde852bd2475d26fec7b6aafbe09399d43efcf6e489bc9355330"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
+      "offset": 3631,
+      "length": 124,
+      "sha256": "18093e3ddd314c519f162c3ddd0989cb499c09b802dfb203ecdec9e3cf5d793c"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
+      "offset": 3910,
+      "length": 127,
+      "sha256": "89aeb863428ef4d9177d309ab3c721a1e1248693f05a3e9f7d5a1f83eda3a1e0"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "f95807b228fbc9f1": {
    "en": "Cosworth, still unpaid, stopped supplying engines, and by the German round the cars no longer took to the track.",
@@ -322,7 +348,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/forti.aspx",
+      "offset": 4358,
+      "length": 127,
+      "sha256": "70c1fbac1ef51dd3954d32868bec5a6ff14c45bd31b5284be525d473edabba42"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
+      "offset": 4242,
+      "length": 122,
+      "sha256": "7becbde6d9262e7c7cfa6f98f0828a5dc82354833b63902b6ecfacf32d62712a"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "37a750152a948a84": {
    "en": "Guido Forti, a former driver, joined Paolo Guerci in the late 1970s to run a racing team in the junior formulae.",

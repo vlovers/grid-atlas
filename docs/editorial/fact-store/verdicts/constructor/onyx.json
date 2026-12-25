@@ -2,39 +2,6 @@
  "constructor_id": "onyx",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "e9ae7855ecfc26b6": {
-   "en": "Purley won the 1976 European Formula 5000 title, after which the crew built the LEC CRP1 for Formula 1; the programme ended after Purley's serious accident in 1977.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/onyx.aspx",
-     "offset": 1522,
-     "length": 169,
-     "sha256": "6049c92a183ddee4ae21c6e0a11d659abec06ce05539b9b6a513af23954551a4"
-    },
-    {
-     "url": "https://www.statsf1.com/en/onyx.aspx",
-     "offset": 1692,
-     "length": 173,
-     "sha256": "2c6ea4193eb1e24d79cfd331e82b2bd8e7d70bbb9fe24e3d22641e2b84fa379b"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
-     "offset": 417,
-     "length": 41,
-     "sha256": "67c358c865a3331bc8c6dde060641db0d5e33934e716292126714d7ac7894092"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
-     "offset": 459,
-     "length": 109,
-     "sha256": "aeb183524a9f7505884cdafab2739418234a2148461c1fbfb94c115ae32725fb"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
-  },
   "94df3627af79dd28": {
    "en": "Earle and Field then founded Onyx Race Engineering in southern England, which started in Formula 2 and began a relationship with March in 1980.",
    "verdict": "supported",
@@ -144,7 +111,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+      "offset": 1390,
+      "length": 131,
+      "sha256": "02ad0ff5efef3c2a637b8dd444805c3e6048b5d60651e08645e10b9c1e3b7480"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1982/48/canadian-grand-prix-14/",
+      "offset": 7923,
+      "length": 470,
+      "sha256": "b95d956a3e50f563510685f4c4ba53ae1952df1be61da49e42b96a0d4d54c476"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+      "offset": 1522,
+      "length": 92,
+      "sha256": "c0d31f54559f7acd93cf835d06b2126d86ad978114f65ec860b4b193aecd0956"
+     },
+     {
+      "url": "https://www.statsf1.com/en/onyx.aspx",
+      "offset": 2576,
+      "length": 78,
+      "sha256": "c75ebe7b8579dcaaf8c18b538377383881e81f7e44322f0fc9fa1f85e5d2bb62"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "f779294a78a5a202": {
    "en": "Ralt-Honda proved very competitive that year, and Jonathan Palmer's run of five wins took the title.",
@@ -621,21 +620,6 @@
    "checker": "cons-checker-11",
    "checked_on": "2026-12-24"
   },
-  "b7f1130411de3f2d": {
-   "en": "Monteverdi had announced that the team would move to Switzerland, but an injunction obtained by Johansson at first prevented it.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
-     "offset": 5444,
-     "length": 134,
-     "sha256": "e63d744380fd471616f75d4784117ca069935010382cacd6973ce806d6d251de"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
-  },
   "44b24d0174806ce2": {
    "en": "The ORE-1B brought little improvement, and Foitek's seventh place at Monaco fell one position short of a point.",
    "verdict": "supported",
@@ -852,6 +836,78 @@
    "checker": "cons-checker-11",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "7eb9f4197f1be508": {
+   "en": "Purley won the 1976 European Formula 5000 title, after which the crew built the LEC CRP1 for Formula 1.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 417,
+     "length": 41,
+     "sha256": "67c358c865a3331bc8c6dde060641db0d5e33934e716292126714d7ac7894092"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 459,
+     "length": 109,
+     "sha256": "aeb183524a9f7505884cdafab2739418234a2148461c1fbfb94c115ae32725fb"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "title and car build only; Purley's 1977 accident had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+      "offset": 417,
+      "length": 41,
+      "sha256": "67c358c865a3331bc8c6dde060641db0d5e33934e716292126714d7ac7894092"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+      "offset": 459,
+      "length": 109,
+      "sha256": "aeb183524a9f7505884cdafab2739418234a2148461c1fbfb94c115ae32725fb"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "ac736e6217bdedb4": {
+   "en": "Monteverdi announced that he intended to move the team to Switzerland.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 5444,
+     "length": 134,
+     "sha256": "e63d744380fd471616f75d4784117ca069935010382cacd6973ce806d6d251de"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "announced move only; the injunction had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+      "offset": 5444,
+      "length": 134,
+      "sha256": "e63d744380fd471616f75d4784117ca069935010382cacd6973ce806d6d251de"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

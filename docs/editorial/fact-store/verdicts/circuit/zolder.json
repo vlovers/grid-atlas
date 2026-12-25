@@ -157,7 +157,33 @@
    },
    "note": "human_review",
    "checker": "checker-f",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+      "offset": 6126,
+      "length": 570,
+      "sha256": "6df886987ab2ec931984ee632ea5bf86b1927e8468b0ff8bf5923dec0d37df96"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 305,
+      "length": 471,
+      "sha256": "f6451156d248b672d611d750e5988d09696b99f64c796190ea587f26eb6daac3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+      "offset": 6909,
+      "length": 82,
+      "sha256": "cdbe7bdc2d8f25c9b571a0690241c2396a29699df2400e6f3404cb0ab46605db"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "11081c41d3add080": {
    "en": "On race day the drivers staged a protest, saying their views were being ignored.",
@@ -207,19 +233,6 @@
    "checker": "checker-f",
    "checked_on": "2026-12-24"
   },
-  "79a8770333c7b82a": {
-   "en": "In December that year he learned that he had terminal cancer, and he died in 1978, aged 29.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
-    "offset": 5153,
-    "length": 466,
-    "sha256": "15c38d47e42dddef46a9cac8b8907be1c2b5d9a25a2cb8c3da05854f2c0594ff"
-   },
-   "note": "human_review",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
   "39acd21058bf8173": {
    "en": "On Saturday, in qualifying, Gilles Villeneuve's Ferrari collided with Jochen Mass's car at high speed and was launched into the air.",
    "verdict": "supported",
@@ -231,7 +244,27 @@
    },
    "note": "human_review",
    "checker": "checker-f",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1982/46/grote-prijs-van-belgie-3/",
+      "offset": 14892,
+      "length": 105,
+      "sha256": "88f1a222d03940bb412abfcbef2939c03c65b06ccaf09a76e3411e24629ebdb7"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/circuits/circuit-zolder/",
+      "offset": 3656,
+      "length": 393,
+      "sha256": "65eedfd43ab5b4fb70f71128417d3b349c15c840863f99ba863d7fd37e5a8ce1"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "03b814222ad739ce": {
    "en": "The impacts threw Villeneuve from the car, and he died of his injuries.",
@@ -244,7 +277,27 @@
    },
    "note": "human_review",
    "checker": "checker-f",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+      "offset": 6953,
+      "length": 583,
+      "sha256": "ad0e51b4d383dd53452a247fdc5163d432c0905c0cfdedf9e27a1849c3c4749b"
+     },
+     {
+      "url": "https://perencz.hu/f1/circuit/zolder/info/",
+      "offset": 1162,
+      "length": 356,
+      "sha256": "e607bbf2242369272b4363703210de034bb6bcc065e393d6f7875d0f89e89392"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "6d6c85c61d422207": {
    "en": "John Watson and Derek Warwick stopped and ran to help him.",
@@ -257,7 +310,22 @@
    },
    "note": "human_review",
    "checker": "checker-f",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport relays John Watson's own recollection of reaching Villeneuve",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+      "offset": 7425,
+      "length": 355,
+      "sha256": "73adb9a675ac49e9b5b9b1b05dffd4b062f5cedae6981f8d7045d315d03cc133"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "6f0c1d321185b51c": {
    "en": "The race went ahead the next day.",
@@ -452,7 +520,27 @@
    },
    "note": "human_review",
    "checker": "checker-j",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
+      "offset": 958,
+      "length": 409,
+      "sha256": "388bbd2638fe6bb423a0c788f44a7aaa335f95f8c68d50640863762f15751e33"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 1445,
+      "length": 428,
+      "sha256": "f54af3b2c1280e4dd1b8e603eb3f32a984b933a5da371825da5fb2b74de327a9"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "4d718ce466ce1a14": {
    "en": "Formula 1 left Zolder after the 1984 race, when Michele Alboreto won, and the Belgian Grand Prix returned to Spa in 1985.",
@@ -477,6 +565,39 @@
    },
    "checker": "checker-j",
    "checked_on": "2026-12-24"
+  },
+  "0e8761546c12b2ab": {
+   "en": "Later that year he learned that he had terminal cancer, and he died in 1978, aged 29.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+    "offset": 5153,
+    "length": 466,
+    "sha256": "15c38d47e42dddef46a9cac8b8907be1c2b5d9a25a2cb8c3da05854f2c0594ff"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+      "offset": 5153,
+      "length": 466,
+      "sha256": "15c38d47e42dddef46a9cac8b8907be1c2b5d9a25a2cb8c3da05854f2c0594ff"
+     },
+     {
+      "url": "https://www.grandprix.com/gpe/cir-006.html",
+      "offset": 1280,
+      "length": 460,
+      "sha256": "43195f8011e0b7a42f5fc33f386e810c2a731b1520f6497495c13193311a5b96"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

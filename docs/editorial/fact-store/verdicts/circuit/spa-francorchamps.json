@@ -387,7 +387,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/14/94th-1966-belgian-gp",
+      "offset": 1332,
+      "length": 121,
+      "sha256": "b94687013b80e1fb626dd32039f9b138b28d8aa6af3dae73417c57af5196e6f6"
+     },
+     {
+      "url": "https://speedcafe.com/masta-kink-the-story-of-motorsports-most-dangerous-corner/",
+      "offset": 3019,
+      "length": 365,
+      "sha256": "b79fba0264709c65be9d53d9d0391b466bdb38a4daff3eb994bf6e9948fd895c"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "8aecbd0107e181ee": {
    "en": "Hill and Bondurant freed him after 25 minutes, using a spanner borrowed from a spectator to remove the steering wheel.",
@@ -400,7 +420,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/14/94th-1966-belgian-gp",
+      "offset": 1334,
+      "length": 407,
+      "sha256": "c297ffa6c2ad9b448a1cad1d11fafbba9a70e2e2cf47af3747dcfd664391f1d0"
+     },
+     {
+      "url": "https://speedcafe.com/masta-kink-the-story-of-motorsports-most-dangerous-corner/",
+      "offset": 3294,
+      "length": 359,
+      "sha256": "75acd8c6660c1f5343d64e6a7f389285a01121fd16eafd2ce98a11a8ede61ee2"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "48f47cbd56b5bcea": {
    "en": "The ambulance taking him to hospital got lost on the way.",
@@ -410,19 +450,6 @@
     "offset": 1759,
     "length": 56,
     "sha256": "e204ee31c301059386f691cc1d952fc4098f6c29cb340bad7beec5f766f28c36"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
-  },
-  "c26574a43e226961": {
-   "en": "The experience was the start of Stewart's campaign for barriers, proper medical care and other safety measures, which was controversial at the time.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/14/94th-1966-belgian-gp",
-    "offset": 1502,
-    "length": 348,
-    "sha256": "9a196e0aeb9f6b17baca559b7fa27b214cbdaaa70824f2329d30d84e185f8305"
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
@@ -848,19 +875,6 @@
    "checker": "sonnet-checker-c10",
    "checked_on": "2026-12-24"
   },
-  "42bacd778bca68a8": {
-   "en": "After the 1994 Imola deaths a chicane was added at the Bus Stop and the Raidillon barriers were revised.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/spa-circuit-how-safety-and-speed-shaped-an-f1-classic",
-    "offset": 5680,
-    "length": 389,
-    "sha256": "c5172bff47e874344cc883a4547add39865f14d71533900c48b8d4dca12262ad"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
-  },
   "fc28868b1752a5b8": {
    "en": "The 2004-2005 layout measured 6.976 km and had 19 turns.",
    "verdict": "supported",
@@ -879,6 +893,34 @@
    },
    "checker": "sonnet-checker-r2",
    "checked_on": "2026-12-24"
+  },
+  "5ac637353dcfd5ec": {
+   "en": "The experience was the start of Stewart's safety campaign, which was controversial at the time.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/14/94th-1966-belgian-gp",
+    "offset": 1502,
+    "length": 348,
+    "sha256": "9a196e0aeb9f6b17baca559b7fa27b214cbdaaa70824f2329d30d84e185f8305"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "safety campaign only; barriers and medical care are not stated in the passage",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/14/94th-1966-belgian-gp",
+      "offset": 1502,
+      "length": 348,
+      "sha256": "9a196e0aeb9f6b17baca559b7fa27b214cbdaaa70824f2329d30d84e185f8305"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

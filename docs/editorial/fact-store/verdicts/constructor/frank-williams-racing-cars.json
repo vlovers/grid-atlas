@@ -75,7 +75,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+      "offset": 3415,
+      "length": 254,
+      "sha256": "bbcffca9376d7ad479c28be5ccffd61d6d2a6ac993d2acc3f8537c2230a7e5fe"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/de-tomaso-automobili-spa.html",
+      "offset": 2206,
+      "length": 431,
+      "sha256": "38072333f33338d087b1ed7425fbc47b30522037dee7667bf63a2e49dd635143"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/teams/williams/",
+      "offset": 131,
+      "length": 534,
+      "sha256": "83c960eff4d829e7fb1c4116f77bebf5356f345051c5379f948921d77a2c2450"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/williams-f1.html",
+      "offset": 1317,
+      "length": 361,
+      "sha256": "a2faf54ee83c7f8f4cdafc964a51f29c224cc07f9657ba5b882fd44d21d6a5a3"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "671a71dfc186e653": {
    "en": "Williams carried on and built his own Formula 1 car with money from the toy maker Politoys.",

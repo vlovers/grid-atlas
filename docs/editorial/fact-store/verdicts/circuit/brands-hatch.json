@@ -289,7 +289,33 @@
    },
    "note": "human_review: death or injury.",
    "checker": "checker-c5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/brands-hatch-f1s-beloved-countryside-amphitheatre",
+      "offset": 7820,
+      "length": 521,
+      "sha256": "e6d2aa35321ffc66e4f78558ff18cfe743a1f32fc9591411181505e8194d07fc"
+     },
+     {
+      "url": "https://www.racefans.net/?p=449760",
+      "offset": 1867,
+      "length": 342,
+      "sha256": "7a94a24e290d11818521f85110f7eaad71f50c0e59854aeb4a91c762b9bb5a48"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1986.html",
+      "offset": 1405,
+      "length": 58,
+      "sha256": "da1265d9acdc90d4d86151d3b3954b856bb3d8c44e6f3fca136c2bae4b0ed642"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "bf2cf018c44838e9": {
    "en": "Nearly an hour and a half later Mansell took the restart in the spare car, which had been set up for his team-mate Nelson Piquet.",
@@ -398,7 +424,22 @@
     "sha256": "c3a5d5931b9079e7ab4f4a2eff62f28b37cdc9ff32fa87225db98ca1a5bc29c4"
    },
    "checker": "checker-c5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "nothing sensitive in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.brandshatch.co.uk/century-of-power",
+      "offset": 13260,
+      "length": 81,
+      "sha256": "c3a5d5931b9079e7ab4f4a2eff62f28b37cdc9ff32fa87225db98ca1a5bc29c4"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "c9cd9cebd1423161": {
    "en": "The 1964 to 1974 Grand Prix circuit was the extended layout created in 1959 by adding a large loop through the woods, taking the lap to 2.65 miles, on top of the 1953 Druids hairpin.",

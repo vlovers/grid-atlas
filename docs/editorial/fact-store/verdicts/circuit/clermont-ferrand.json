@@ -73,7 +73,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c2",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "dizziness and retirement from a race, no death, injury, blame or legal matter",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-the-wild-french-gp-circuit-that-was-too-dangerous-for-f1",
+      "offset": 4635,
+      "length": 487,
+      "sha256": "c457aed642636a18259e7e87beb0193c78f98cda04f427a86b96f408e925c5af"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "395306e385842bb5": {
    "en": "In 1970 he qualified sixth despite a cut to the cheek from volcanic stone thrown up in practice, then took the win.",
@@ -195,7 +210,33 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-r1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/80-1972-french-gp/",
+      "offset": 3776,
+      "length": 397,
+      "sha256": "271ba450d2837f5f7930e30177365c656960d7d41510728a736c53294f187677"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/a-history-of-the-french-gp-in-7-circuits.4jWYb4usZay2AK6geWksCo",
+      "offset": 5786,
+      "length": 479,
+      "sha256": "19c9ca4996be8c359c8677df9e15412a42832c29a123f6c67d2b38884d298edc"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-the-wild-french-gp-circuit-that-was-too-dangerous-for-f1",
+      "offset": 6903,
+      "length": 570,
+      "sha256": "9980b88372a8c42e0dd3d3672ceb7ab2e21d9d8aa4ab888be3ae3a72e6f86864"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

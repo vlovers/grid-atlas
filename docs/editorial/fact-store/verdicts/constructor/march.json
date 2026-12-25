@@ -341,33 +341,6 @@
    "checker": "cons-checker-11",
    "checked_on": "2026-12-24"
   },
-  "492005a33775e9d0": {
-   "en": "That year Roger Williamson was killed in a fiery crash in the factory car at the Dutch Grand Prix.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/march-engineering.html",
-     "offset": 3037,
-     "length": 60,
-     "sha256": "786b66735b19c000af2bded21df3778fe06089b1d0b541e1580fc4b64ea2ac23"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/march-engineering.html",
-     "offset": 3346,
-     "length": 101,
-     "sha256": "d9966c4b07653c4e8fbaec2107c3d4e633d5bc7e70fa86d87994ad020d981afc"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/march-engineering.html",
-     "offset": 3448,
-     "length": 87,
-     "sha256": "f3b5e45ec72de17de55f49565b1db0c0a1a383fbc5d71c6f925035d73ab275b8"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
-  },
   "b5d74a09827d9a4f": {
    "en": "In 1975 the works ran Vittorio Brambilla, while Lella Lombardi drove the second car and scored half a point in Spain.",
    "verdict": "supported",
@@ -801,6 +774,59 @@
    "note": "corrected by the checker; spelling of a name unified after the check",
    "checker": "cons-checker-11",
    "checked_on": "2026-12-24"
+  },
+  "9bed2a20a5cbaad4": {
+   "en": "That year Roger Williamson was killed in a fiery crash in the factory car at the Dutch Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/march-engineering.html",
+     "offset": 3448,
+     "length": 87,
+     "sha256": "f3b5e45ec72de17de55f49565b1db0c0a1a383fbc5d71c6f925035d73ab275b8"
+    },
+    {
+     "url": "https://circuitzandvoort.nl/en/history",
+     "offset": 2561,
+     "length": 316,
+     "sha256": "5371128fb15be47189fa1abb4002b9fd541340cbb6da5827cb84d6b0acb85a02"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/march-engineering.html",
+     "offset": 3346,
+     "length": 101,
+     "sha256": "d9966c4b07653c4e8fbaec2107c3d4e633d5bc7e70fa86d87994ad020d981afc"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/march-engineering.html",
+      "offset": 3448,
+      "length": 87,
+      "sha256": "f3b5e45ec72de17de55f49565b1db0c0a1a383fbc5d71c6f925035d73ab275b8"
+     },
+     {
+      "url": "https://circuitzandvoort.nl/en/history",
+      "offset": 2561,
+      "length": 316,
+      "sha256": "5371128fb15be47189fa1abb4002b9fd541340cbb6da5827cb84d6b0acb85a02"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/march-engineering.html",
+      "offset": 3346,
+      "length": 101,
+      "sha256": "d9966c4b07653c4e8fbaec2107c3d4e633d5bc7e70fa86d87994ad020d981afc"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

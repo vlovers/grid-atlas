@@ -121,7 +121,27 @@
    },
    "note": "human_review",
    "checker": "checker-h",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/kyalami/",
+      "offset": 1141,
+      "length": 427,
+      "sha256": "1595afd9972746c909f9285532ef5c6dde6f0bf80640b09f85fd97d728e3dbb0"
+     },
+     {
+      "url": "https://www.grandprix.com/circuits/kyalami.html",
+      "offset": 3158,
+      "length": 459,
+      "sha256": "f25837668a6f6b27b2df45ee85f9158ae856b8dc58a2a23cdbfb7a763b58e47e"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "499cb814bd8f2b26": {
    "en": "In 1982 the drivers went on strike on the first day of practice at Kyalami.",

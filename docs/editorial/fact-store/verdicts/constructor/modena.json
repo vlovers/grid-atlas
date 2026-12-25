@@ -310,7 +310,33 @@
    ],
    "note": "human_review; spelling of a name unified after the check",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.italpassion.fr/en/lamborghini/modena-team-looks-back-on-lamborghinis-painful-experience-in-formula-1",
+      "offset": 2393,
+      "length": 69,
+      "sha256": "0d4225ae3007d1d9d3a700d58602f847573eb97b5a54548293d46fdcb711edb5"
+     },
+     {
+      "url": "https://grandprix.com/gpe/con-moden.html",
+      "offset": 452,
+      "length": 147,
+      "sha256": "d7cfdccf73e6b6ba08282dc70f1d2774a73b9f95d007efd3dc93308a0319bda5"
+     },
+     {
+      "url": "https://www.italpassion.fr/en/lamborghini/modena-team-looks-back-on-lamborghinis-painful-experience-in-formula-1",
+      "offset": 2569,
+      "length": 100,
+      "sha256": "b564b14a21c7d35b8ab668299ea57309c35d7d64cab1a644389edeab8e63e836"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

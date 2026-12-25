@@ -61,7 +61,22 @@
    },
    "note": "human_review",
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of November 1977",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+      "offset": 3977,
+      "length": 65,
+      "sha256": "dad2b199e394ca4c4ecc9095918b00374f6457053b727a1f7c2b807ef560088a"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "48db3431c6d66441": {
    "en": "The accident set off a chain of events that ended on the island.",
@@ -518,7 +533,27 @@
    },
    "note": "human_review",
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1982/48/canadian-grand-prix-14/",
+      "offset": 0,
+      "length": 499,
+      "sha256": "2f889d06a4e56d9023677267f16d46fe33d88451dff81f4da4e02c3a2ca582a7"
+     },
+     {
+      "url": "https://visitareimola.it/eng/enzo-e-dino-ferrari-racetrack/protagonists/",
+      "offset": 2993,
+      "length": 456,
+      "sha256": "e8f958617b8c4fd5402eeebf415eb6a8e772675371842a46d5b0f4d8c5e221cf"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "b9de6bf8bac97807": {
    "en": "Pironi's Ferrari was on pole, but its clutch began to drag while the grid waited for the green light, and he stalled.",
@@ -543,7 +578,22 @@
    },
    "note": "human_review",
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of July 1982",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1982/48/canadian-grand-prix-14/",
+      "offset": 9916,
+      "length": 421,
+      "sha256": "a00e6e8915e08b9092ba227366649fbb3201d6c2cd2cf4df80b2c30b13969c33"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "7c62b188d1b3de39": {
    "en": "The race restarted about two hours later, and Piquet's turbocharged Brabham-BMW, at last showing its potential, took a commanding lead.",
@@ -1145,7 +1195,27 @@
    },
    "note": "human_review",
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-in-montreal-how-circuit-gilles-villeneuve-was-built-in-the-middle-of-a-river",
+      "offset": 947,
+      "length": 405,
+      "sha256": "584107b4a836d90cbf1e69d66e4af93296df7410e953e691fb14a1f10ac38417"
+     },
+     {
+      "url": "https://gpcanada.ca/en/about-us/the-circuit/",
+      "offset": 1857,
+      "length": 415,
+      "sha256": "a8a1d956e70aa898dfa5ba7339955ed47d00b8d24eddd0743909f917ff8054c2"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "fe16e0f28a176ecc": {
    "en": "During the break in 1987 the start-finish line and pits were moved to the exit of the fast right-left chicane, which straightened the approach to the new first corner.",
@@ -1168,19 +1238,6 @@
     "length": 48,
     "sha256": "2115b4d68ff206f4e1dbe14367975634c1d7a4b4c83e82b7002446db4f61f1a5"
    },
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
-  "ac150fbdded99c98": {
-   "en": "After Ayrton Senna's death on 1 May 1994 a safety chicane was inserted after the Hairpin, where the old start line had been, to slow cars on the long straight.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://gpcanada.ca/en/about-us/the-circuit/",
-    "offset": 2588,
-    "length": 417,
-    "sha256": "6f8980e9c93dbe8cf0bb38a42c3009775436103e7c2a278937c28695eedd83f2"
-   },
-   "note": "human_review",
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
@@ -1279,7 +1336,22 @@
    },
    "note": "human_review",
    "checker": "checker-j",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of July 1982",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1982/48/canadian-grand-prix-14/",
+      "offset": 9459,
+      "length": 619,
+      "sha256": "fabbadc73865684c66a68ed3e5e46e7d4e983190374cb0aed175efaedfbcce1d"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "7c3f2a4429cd4ea9": {
    "en": "Jenson Button's race seemed ruined early: he knocked his team-mate Hamilton into the pit wall, and he was also given a drive-through penalty for going too fast behind the Safety Car.",
@@ -1292,6 +1364,34 @@
    },
    "checker": "checker-j",
    "checked_on": "2026-12-24"
+  },
+  "001534728e149ea2": {
+   "en": "After Ayrton Senna's death on 1 May 1994, a chicane was inserted for safety reasons after the Hairpin, where the old start line had been.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://gpcanada.ca/en/about-us/the-circuit/",
+    "offset": 2588,
+    "length": 417,
+    "sha256": "6f8980e9c93dbe8cf0bb38a42c3009775436103e7c2a278937c28695eedd83f2"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the Canadian Grand Prix organiser's own circuit history",
+    "evidence": [
+     {
+      "url": "https://gpcanada.ca/en/about-us/the-circuit/",
+      "offset": 2588,
+      "length": 417,
+      "sha256": "6f8980e9c93dbe8cf0bb38a42c3009775436103e7c2a278937c28695eedd83f2"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

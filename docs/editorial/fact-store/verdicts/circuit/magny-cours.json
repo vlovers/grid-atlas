@@ -560,7 +560,22 @@
    },
    "note": "human_review",
    "checker": "checker-j",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit's own history",
+    "evidence": [
+     {
+      "url": "https://www.circuitmagnycours.com/en/histoire-du-circuit/",
+      "offset": 1773,
+      "length": 532,
+      "sha256": "adc9b1e190679ccaf83d3d6d2b9a2debde373a4086db6e0261ec9d584ecf9a63"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "ed4bc117ef82715f": {
    "en": "The public still came: attendance on race day was put at about 100,000.",

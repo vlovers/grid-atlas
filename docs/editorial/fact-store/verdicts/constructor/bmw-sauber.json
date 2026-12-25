@@ -121,39 +121,6 @@
    "checker": "cons-checker-8",
    "checked_on": "2026-12-24"
   },
-  "b219c28a3ffb6d7f": {
-   "en": "Jacques Villeneuve, on poor terms with Theissen, gave way after a heavy crash at Hockenheim to the test driver Robert Kubica.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
-     "offset": 2980,
-     "length": 121,
-     "sha256": "a2078634befd5522212a5802117794b581269b01e3378ed994441e237833408e"
-    },
-    {
-     "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
-     "offset": 3102,
-     "length": 126,
-     "sha256": "af9f31db2ae110cefbe89f3b0789a6e265f55c129f5dfebabf85267a13483de0"
-    },
-    {
-     "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
-     "offset": 3229,
-     "length": 72,
-     "sha256": "0935c32ab723a7e6d05540b8286c8c5149ccaee845806dff91f0e6aab5c6f4bd"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/bmw-sauber.html",
-     "offset": 6809,
-     "length": 121,
-     "sha256": "228fd5c43ea734329e7427f96e0fbafbf2bf2758405acb66eb0fa019aa118a21"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-8",
-   "checked_on": "2026-12-24"
-  },
   "54a4703b3c992b2e": {
    "en": "Kubica, the first Polish Formula 1 driver, finished third at Monza in only his third race, and the team ended the year fifth.",
    "verdict": "supported",
@@ -481,6 +448,72 @@
    "note": "corrected by the checker",
    "checker": "cons-checker-8",
    "checked_on": "2026-12-24"
+  },
+  "86cd767c30d77eb3": {
+   "en": "Jacques Villeneuve, on poor terms with Theissen, gave way during the season to the test driver Robert Kubica.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
+     "offset": 2980,
+     "length": 121,
+     "sha256": "a2078634befd5522212a5802117794b581269b01e3378ed994441e237833408e"
+    },
+    {
+     "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
+     "offset": 3229,
+     "length": 72,
+     "sha256": "0935c32ab723a7e6d05540b8286c8c5149ccaee845806dff91f0e6aab5c6f4bd"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/bmw-sauber.html",
+     "offset": 6809,
+     "length": 121,
+     "sha256": "228fd5c43ea734329e7427f96e0fbafbf2bf2758405acb66eb0fa019aa118a21"
+    },
+    {
+     "url": "https://www.formula1.com/en/information/kick-sauber-year-by-year.JoWXFc6oEcNk5ozeiPxG5",
+     "offset": 5035,
+     "length": 386,
+     "sha256": "8c791d511628e6b8b677fa4c46450f72ab61d8f79795bbcbb0839541d6034d49"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the crash rests on one source and is dropped",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
+      "offset": 2980,
+      "length": 121,
+      "sha256": "a2078634befd5522212a5802117794b581269b01e3378ed994441e237833408e"
+     },
+     {
+      "url": "https://www.statsf1.com/en/bmw-sauber.aspx",
+      "offset": 3229,
+      "length": 72,
+      "sha256": "0935c32ab723a7e6d05540b8286c8c5149ccaee845806dff91f0e6aab5c6f4bd"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/bmw-sauber.html",
+      "offset": 6809,
+      "length": 121,
+      "sha256": "228fd5c43ea734329e7427f96e0fbafbf2bf2758405acb66eb0fa019aa118a21"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/kick-sauber-year-by-year.JoWXFc6oEcNk5ozeiPxG5",
+      "offset": 5035,
+      "length": 386,
+      "sha256": "8c791d511628e6b8b677fa4c46450f72ab61d8f79795bbcbb0839541d6034d49"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

@@ -400,45 +400,6 @@
    "checker": "cons-checker-s2a",
    "checked_on": "2026-12-24"
   },
-  "336e5d058cc3e201": {
-   "en": "In 1956 Mike Hawthorn and Tony Brooks found it fast but badly unreliable: Hawthorn led the British Grand Prix before an oil leak, and Brooks had a heavy crash with a stuck throttle.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/brm.aspx",
-     "offset": 6198,
-     "length": 86,
-     "sha256": "b826e973d891896d4dd06248a0e6e5a8e48815daec69b7067e3cdf056224ff6c"
-    },
-    {
-     "url": "https://www.statsf1.com/en/brm.aspx",
-     "offset": 6285,
-     "length": 95,
-     "sha256": "e1b5c383f52bb0a467d2152732528e6204cba6e6ca9e5453e344cd0c16a9a16f"
-    },
-    {
-     "url": "https://www.statsf1.com/en/brm.aspx",
-     "offset": 6381,
-     "length": 144,
-     "sha256": "e276666787539037948dc6644cbe6521657679ef806158ca01c3b60f4d094b0a"
-    },
-    {
-     "url": "https://www.statsf1.com/en/brm.aspx",
-     "offset": 6526,
-     "length": 103,
-     "sha256": "409c66389a41648e1658b8590c87ee07798944044d9c0a2c0695eb16bc2dd635"
-    },
-    {
-     "url": "https://www.statsf1.com/en/brm.aspx",
-     "offset": 6630,
-     "length": 112,
-     "sha256": "2de9f33efae1442e822e4d9c381416b100209c5cf08f0c2fb12dcb2c56e3d2d8"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
-  },
   "05d093719ace78fe": {
    "en": "Colin Chapman was asked to rework the suspension, and coil springs and telescopic dampers replaced the troublesome transverse leaf spring.",
    "verdict": "supported",
@@ -1841,7 +1802,99 @@
    ],
    "note": "human_review; spelling of a name unified after the check",
    "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/brm-british-racing-motors.html",
+      "offset": 8030,
+      "length": 175,
+      "sha256": "1ad6ab34a48902fcb467b799447d03740a86d4468310bea6bdebbc47bb6b3fb1"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 28599,
+      "length": 304,
+      "sha256": "c560a08d2b33f386eac6d20292367254448f185fcc4c5aee98498a36c4f1e1e8"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 27916,
+      "length": 302,
+      "sha256": "179cd6972bdf269c79ce5d75cd3fe4cc29ac82fe3940ce6213d034b6c4db600b"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "0aaef12fcb3fc9cc": {
+   "en": "In 1956 Mike Hawthorn and Tony Brooks found it fast but badly unreliable: Hawthorn led the British Grand Prix before an oil leak.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brm.aspx",
+     "offset": 6198,
+     "length": 86,
+     "sha256": "b826e973d891896d4dd06248a0e6e5a8e48815daec69b7067e3cdf056224ff6c"
+    },
+    {
+     "url": "https://www.statsf1.com/en/brm.aspx",
+     "offset": 6285,
+     "length": 95,
+     "sha256": "e1b5c383f52bb0a467d2152732528e6204cba6e6ca9e5453e344cd0c16a9a16f"
+    },
+    {
+     "url": "https://www.statsf1.com/en/brm.aspx",
+     "offset": 6381,
+     "length": 144,
+     "sha256": "e276666787539037948dc6644cbe6521657679ef806158ca01c3b60f4d094b0a"
+    },
+    {
+     "url": "https://www.statsf1.com/en/brm.aspx",
+     "offset": 6526,
+     "length": 103,
+     "sha256": "409c66389a41648e1658b8590c87ee07798944044d9c0a2c0695eb16bc2dd635"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "Brooks's crash rests on one source and is dropped",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 6198,
+      "length": 86,
+      "sha256": "b826e973d891896d4dd06248a0e6e5a8e48815daec69b7067e3cdf056224ff6c"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 6285,
+      "length": 95,
+      "sha256": "e1b5c383f52bb0a467d2152732528e6204cba6e6ca9e5453e344cd0c16a9a16f"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 6381,
+      "length": 144,
+      "sha256": "e276666787539037948dc6644cbe6521657679ef806158ca01c3b60f4d094b0a"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brm.aspx",
+      "offset": 6526,
+      "length": 103,
+      "sha256": "409c66389a41648e1658b8590c87ee07798944044d9c0a2c0695eb16bc2dd635"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

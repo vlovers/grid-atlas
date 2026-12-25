@@ -408,7 +408,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/honda-racing-f1.html",
+      "offset": 4921,
+      "length": 21,
+      "sha256": "1be56802595df147538e1df79cf36687caa451621b69218c9445a2ccbd3a3e80"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/a-history-of-the-french-gp-in-7-circuits.4jWYb4usZay2AK6geWksCo",
+      "offset": 3540,
+      "length": 548,
+      "sha256": "aa42e9c0c799039477e0705906761862f4d2ab12fcb7f1d2c9d6106fd6f7d0a8"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/honda-racing-f1.html",
+      "offset": 4642,
+      "length": 148,
+      "sha256": "e8847678a1258480a86ab503a83eaae6d547356a4ab0e69bf8908fe2d8810d75"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/honda-racing-f1.html",
+      "offset": 4791,
+      "length": 86,
+      "sha256": "78ffbde4a524e2651ce4eddb2dd19ddfb5afac0d60e2100b4a74f2c979e0691f"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "f4208c49f891b7f9": {
    "en": "Honda completed the season and then withdrew, having decided to concentrate on production cars.",

@@ -147,7 +147,21 @@ export function constructorTools({ at, json, save, snapshot, names, articles, so
     }
   }
 
-  /** Deaths, injuries, legal matters, and whatever a checker marked: only a person may accept these. */
+  /** Replaces or removes sentences (`to: null`) after the sensitive check; returns old key → new key. */
+  function rewrite(id, changes) {
+    const d = dossier(id), r = refs(id), moved = new Map();
+    for (const { key, to } of changes) for (const s of d.sections) { const i = s.sentences.findIndex(x => keyOf(x) === key); if (i < 0) continue;
+      if (to) { s.sentences[i] = to; moved.set(key, keyOf(to)); r[keyOf(to)] = r[key]; } else s.sentences.splice(i, 1); }
+    d.sections = d.sections.filter(s => s.sentences.length); save(`${DOSSIERS}${id}.json`, d); save(`${REFS}${id}.json`, r); return moved;
+  }
+  /** Names in each section the sources that the sensitive check added for its sentences. */
+  function resource(id, today) {
+    const d = dossier(id), v = verdicts(id);
+    for (const s of d.sections) for (const url of new Set(s.sentences.flatMap(x => (v[keyOf(x)]?.sensitive?.evidence ?? []).map(e => e.url)))) if (!s.sources.some(x => x.url === url)) s.sources.push({ url, title: `${facts[id].name}: ${publisher(url)}`, publisher: publisher(url), locator: 'Passage on the event named in this section', accessed_on: today });
+    save(`${DOSSIERS}${id}.json`, d);
+  }
+
+  /** Deaths, injuries, legal matters, and whatever a checker marked: these need the second, sensitive check. */
   const sensitive = (id, words) => { const d = dossier(id), v = verdicts(id); return d ? d.sections.flatMap(sec => sec.sentences.filter(x => /human_review/.test(v[keyOf(x)]?.note ?? '') || words.test(x.en)).map(x => ({ key: keyOf(x), constructor_id: id, name: facts[id].name, context: sec.sentences.map(y => y.uk).join(' '), en: x.en, uk: x.uk, verdict: v[keyOf(x)], url: v[keyOf(x)]?.evidence?.[0]?.url ?? '' }))) : []; };
 
   /** Six separate states for one constructor; none of them stands in for another. */
@@ -160,5 +174,5 @@ export function constructorTools({ at, json, save, snapshot, names, articles, so
   }
 
   const all = () => existsSync(at(DOSSIERS)) ? readdirSync(at(DOSSIERS)).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)) : [];
-  return { pack, build, morepack, extend, checkpack, accept, dossier, verdicts, keyOf, evidence, facts, all, sensitive, state };
+  return { pack, build, morepack, extend, checkpack, accept, dossier, verdicts, keyOf, evidence, facts, all, sensitive, state, rewrite, resource };
 }

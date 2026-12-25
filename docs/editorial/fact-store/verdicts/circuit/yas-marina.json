@@ -290,19 +290,6 @@
    "checker": "checker-k",
    "checked_on": "2026-12-24"
   },
-  "3b0bbedde0a4eb47": {
-   "en": "Mercedes lodged a protest over the result, which the FIA rejected, and the finish remained controversial.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://africa.espn.com/f1/story/_/id/32851709/how-max-verstappen-won-controversial-abu-dhabi-grand-prix",
-    "offset": 13371,
-    "length": 368,
-    "sha256": "7f0a623c9092df870a477b4f9bd73e1f8e4702f0b8adb67d314ecb339ec01f17"
-   },
-   "note": "human_review",
-   "checker": "checker-k",
-   "checked_on": "2026-12-24"
-  },
   "b09d5d240f787a09": {
    "en": "Announced on 24 June 2021, the changes were the first since the circuit was built in 2009.",
    "verdict": "supported",
@@ -338,6 +325,34 @@
    },
    "checker": "checker-k",
    "checked_on": "2026-12-24"
+  },
+  "d183530b1da91688": {
+   "en": "Mercedes lodged a protest over the result, which the FIA rejected.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://africa.espn.com/f1/story/_/id/32851709/how-max-verstappen-won-controversial-abu-dhabi-grand-prix",
+    "offset": 13371,
+    "length": 368,
+    "sha256": "7f0a623c9092df870a477b4f9bd73e1f8e4702f0b8adb67d314ecb339ec01f17"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report written at the time of the race",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/32851709/how-max-verstappen-won-controversial-abu-dhabi-grand-prix",
+      "offset": 13371,
+      "length": 368,
+      "sha256": "7f0a623c9092df870a477b4f9bd73e1f8e4702f0b8adb67d314ecb339ec01f17"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

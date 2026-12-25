@@ -645,7 +645,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/teams/red-bull-racing/",
+      "offset": 2614,
+      "length": 238,
+      "sha256": "32f3c0fb950012abc85dd6260cbd58b4584361ebf8acdc78cc3cd36261b41846"
+     },
+     {
+      "url": "https://www.cnbc.com/2021/12/12/abu-dhabi-gp-max-verstappen-takes-f1-title-from-lewis-hamilton.html",
+      "offset": 603,
+      "length": 506,
+      "sha256": "95dc9fae4daa9adf13d41b016436b0648e389498a67954ed9449d830ac0eff9d"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/brilliant-verstappen-claims-maiden-title-after-victory-in-abu-dhabi-season.22Arui4l6BKK2PUsJgKqpZ",
+      "offset": 0,
+      "length": 460,
+      "sha256": "9ba7c7fb9efd5e4235053a410b59fe444ccad4bd700f58d41c6765b09da69a2b"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "3ed3dfa46922a448": {
    "en": "The new rules of 2022 suited the design team led by Newey, and Red Bull regained the constructors' title while Verstappen stayed champion.",
@@ -692,7 +718,34 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com obituary written at the time of Mateschitz's death",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/obituary-remembering-dietrich-mateschitz-red-bull-and-alphatauris-quiet.7CNRiGEhYVanRPbQAx79y",
+      "offset": 204,
+      "length": 67,
+      "sha256": "e28ad47c82c3aa1a96bebed00ae9451cd2e12eadbfe678e3ba5eb4f1ddf9ecc7"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/obituary-remembering-dietrich-mateschitz-red-bull-and-alphatauris-quiet.7CNRiGEhYVanRPbQAx79y",
+      "offset": 272,
+      "length": 86,
+      "sha256": "1e7c1f8745a42760dfa445a57859dac1be31c41a907846ef2d4c6e771e744c28"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/obituary-remembering-dietrich-mateschitz-red-bull-and-alphatauris-quiet.7CNRiGEhYVanRPbQAx79y",
+      "offset": 668,
+      "length": 92,
+      "sha256": "39efe1787b13f77b06ae6d74fc494095338c41c1d9a0fbb94b6c4fa0c4860cec"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "70ae700f99689c9f": {
    "en": "In 2023 the team won all but one of the 22 races and took the constructors' title again.",

@@ -339,7 +339,45 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-8",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ensign.aspx",
+      "offset": 7845,
+      "length": 108,
+      "sha256": "159d0c94ba24abdc273b67b6efe633bf22c1e302986aab3c17b6a8cbcb1cc264"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ensign.aspx",
+      "offset": 8053,
+      "length": 177,
+      "sha256": "cb2a8f15e3e6a3b9b0179a7f196cc86ec948208527ba553c65802253059af639"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ensign-team-ensign.html",
+      "offset": 3411,
+      "length": 74,
+      "sha256": "3f130ad36089ea0eb645d95c3f9e2badcf37a4bc9a7374e8530f81b7b7b50441"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ensign-team-ensign.html",
+      "offset": 3573,
+      "length": 101,
+      "sha256": "faf3ace869f0e6da2fd7f98ddc99bd11c3ed43d8a264ca7d751c1e948b7a7194"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ensign.aspx",
+      "offset": 7954,
+      "length": 98,
+      "sha256": "2aa000b6c5f31eca2198154f87d94ce0459543e86f09a803c29703fb028b765c"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "24d1acbc7980138d": {
    "en": "Support from Chuck Jones and Yip made 1977 the team's best season, with the N177 driven by Clay Regazzoni and, in a second car under Theodore Racing colours, Patrick Tambay.",
@@ -543,45 +581,6 @@
      "sha256": "26dde8a4b08c1f953b5731236d1707dcfe3e818ecef69e0f85379f330305456c"
     }
    ],
-   "checker": "cons-checker-8",
-   "checked_on": "2026-12-24"
-  },
-  "b4a1c9b8388d513d": {
-   "en": "Unipart sponsorship brought the N180 and Regazzoni's return, but he suffered serious back injuries after crashing while fourth at Long Beach.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/ensign.aspx",
-     "offset": 13384,
-     "length": 159,
-     "sha256": "3b7e2ed43b8db4ebee79fc7fbf67d2a200dd26870596ac31865b9ed37e4dc539"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ensign.aspx",
-     "offset": 13972,
-     "length": 75,
-     "sha256": "ef6d12ed8e565e8a6ba3c73471aaf3b0c859cbcf9eb336fbd03adc39df4e178e"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ensign.aspx",
-     "offset": 14164,
-     "length": 173,
-     "sha256": "6f0d3c9c901ba52c7c0d20cfbbd791ae926cdeced8053a2d0d78e5a05b6b4b78"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/ensign-team-ensign.html",
-     "offset": 4950,
-     "length": 178,
-     "sha256": "558d241f0ab1ca34697253f423ad1e55d13601eb7583e75679eeccbb413944e0"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/ensign-team-ensign.html",
-     "offset": 5129,
-     "length": 166,
-     "sha256": "56e2ac63e034c325b02ba2011f27f1cf5aad80ee8a0c114956cbdde481b0a1b8"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-8",
    "checked_on": "2026-12-24"
   },
@@ -856,6 +855,83 @@
    ],
    "checker": "cons-checker-n1",
    "checked_on": "2026-12-24"
+  },
+  "2064454175fa222b": {
+   "en": "Unipart sponsorship brought the N180 and Regazzoni's return, but he crashed while running fourth at Long Beach.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/ensign.aspx",
+     "offset": 13384,
+     "length": 159,
+     "sha256": "3b7e2ed43b8db4ebee79fc7fbf67d2a200dd26870596ac31865b9ed37e4dc539"
+    },
+    {
+     "url": "https://www.statsf1.com/en/ensign.aspx",
+     "offset": 13972,
+     "length": 75,
+     "sha256": "ef6d12ed8e565e8a6ba3c73471aaf3b0c859cbcf9eb336fbd03adc39df4e178e"
+    },
+    {
+     "url": "https://www.statsf1.com/en/ensign.aspx",
+     "offset": 14164,
+     "length": 173,
+     "sha256": "6f0d3c9c901ba52c7c0d20cfbbd791ae926cdeced8053a2d0d78e5a05b6b4b78"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/ensign-team-ensign.html",
+     "offset": 4950,
+     "length": 178,
+     "sha256": "558d241f0ab1ca34697253f423ad1e55d13601eb7583e75679eeccbb413944e0"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/ensign-team-ensign.html",
+     "offset": 5129,
+     "length": 166,
+     "sha256": "56e2ac63e034c325b02ba2011f27f1cf5aad80ee8a0c114956cbdde481b0a1b8"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ensign.aspx",
+      "offset": 13384,
+      "length": 159,
+      "sha256": "3b7e2ed43b8db4ebee79fc7fbf67d2a200dd26870596ac31865b9ed37e4dc539"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ensign.aspx",
+      "offset": 13972,
+      "length": 75,
+      "sha256": "ef6d12ed8e565e8a6ba3c73471aaf3b0c859cbcf9eb336fbd03adc39df4e178e"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ensign.aspx",
+      "offset": 14164,
+      "length": 173,
+      "sha256": "6f0d3c9c901ba52c7c0d20cfbbd791ae926cdeced8053a2d0d78e5a05b6b4b78"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ensign-team-ensign.html",
+      "offset": 4950,
+      "length": 178,
+      "sha256": "558d241f0ab1ca34697253f423ad1e55d13601eb7583e75679eeccbb413944e0"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ensign-team-ensign.html",
+      "offset": 5129,
+      "length": 166,
+      "sha256": "56e2ac63e034c325b02ba2011f27f1cf5aad80ee8a0c114956cbdde481b0a1b8"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

@@ -307,7 +307,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lancia.aspx",
+      "offset": 3073,
+      "length": 240,
+      "sha256": "b6e03c043cbaa47fa93bceff1629e76e75553fab7cdb5360a829d6e2515e8abb"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/lancia.html",
+      "offset": 1580,
+      "length": 62,
+      "sha256": "3e50ed913649c39180586ac17a7615052c2154056f031f09ea9613f667fc0f30"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lancia.aspx",
+      "offset": 3314,
+      "length": 114,
+      "sha256": "ac95312c08a516a1053062810e796e0d381f5f41ce19bc19f0d8302e253a7b93"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lancia.aspx",
+      "offset": 3429,
+      "length": 88,
+      "sha256": "0b0a41303dabb14468a272e59ac12d09469b53a5b860a99ade1a2a5b61887fde"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "8965b30cc9f3a434": {
    "en": "Four days later Ascari was killed at Monza while driving a Ferrari sports car.",
@@ -328,7 +360,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lancia.aspx",
+      "offset": 3518,
+      "length": 99,
+      "sha256": "27a7acfc9f12fea8f8e8b88b1027d99a5ba031f36ab980e5be14a531ec03cc61"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lancia.aspx",
+      "offset": 3618,
+      "length": 124,
+      "sha256": "71f8b6af0b24bbde11b391c1de08f5075949bf290e319c56f140a0bd60c5c54c"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/lancia.html",
+      "offset": 1533,
+      "length": 303,
+      "sha256": "059112eb7a971d516825458737b6326bd35e4e2e52b04495ee0604f315aaa1b3"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "c579b462e3ed03ed": {
    "en": "The team was shaken, and Lancia was also in serious financial trouble because road-car sales could not fund the racing programme.",

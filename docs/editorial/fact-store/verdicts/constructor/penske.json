@@ -399,7 +399,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/penske.aspx",
+      "offset": 8537,
+      "length": 126,
+      "sha256": "3354fcd5932bffc79d1069b4bfbd2d450e2b2c46d61cc3c475758f19c1172197"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/penske-racing.html",
+      "offset": 1762,
+      "length": 115,
+      "sha256": "0fd6416a8f400f2d09ab8e1eed445fbe0cb26ade94fb48bba9bf1386f6961100"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/moments-in-time-the-austrian-grand-prix.1bMN4ItxdyDaQEObiJ3tGE.1bMN4ItxdyDaQEObiJ3tGE",
+      "offset": 3310,
+      "length": 534,
+      "sha256": "00900905a11780e484edc27f0cc1fa38a00a5e1ba482c7b38c532d5a04374987"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "2b4efc7870cb411b": {
    "en": "With that win and two other podiums, Penske finished fifth among constructors.",

@@ -201,21 +201,6 @@
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
   },
-  "7d245f680ade4a50": {
-   "en": "Juan Manuel Fangio, champion in 1951, joined in 1953 after returning from a serious accident at Monza.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/maserati.aspx",
-     "offset": 2618,
-     "length": 130,
-     "sha256": "dff604434087d873ff633b7fcbf4afb9791ea648596dc369a648d8954dd54366"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
-  },
   "cf96099036eda197": {
    "en": "The car was now reliable and quick, Fangio and González finished on the podium repeatedly, and Fangio won the season's closing race in Italy.",
    "verdict": "supported",
@@ -681,6 +666,36 @@
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "795f306b549ac8d1": {
+   "en": "Juan Manuel Fangio, champion in 1951, joined the team in 1953.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/maserati.aspx",
+     "offset": 2618,
+     "length": 130,
+     "sha256": "dff604434087d873ff633b7fcbf4afb9791ea648596dc369a648d8954dd54366"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "arrival only; the Monza accident had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/maserati.aspx",
+      "offset": 2618,
+      "length": 130,
+      "sha256": "dff604434087d873ff633b7fcbf4afb9791ea648596dc369a648d8954dd54366"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

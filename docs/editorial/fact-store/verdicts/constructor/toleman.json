@@ -388,7 +388,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-14",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/toleman-motorsport.html",
+      "offset": 2355,
+      "length": 162,
+      "sha256": "eecbbc92901fe406d29b686c92169a00e8ed429a65430b9a4b1a3100e886c1b1"
+     },
+     {
+      "url": "https://www.racefans.net/2024/04/11/from-flying-pig-to-sennas-heroics-the-short-incredible-history-of-toleman/",
+      "offset": 9027,
+      "length": 99,
+      "sha256": "03f55595eca8f9aa70bd63cf1dc153f2b38f0e55cb90fdff7f63e3e08afff11c"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/former-f1-team-boss-ted-toleman-passes-away-aged-86.6HpupgoYN7L7eV5Pb6lvz2",
+      "offset": 761,
+      "length": 204,
+      "sha256": "968e2626844c4e740e9e02bf4d4b9b641c777e55a770f2ad4c10c2c5342bef2f"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "3b3ab1a4d5b4f965": {
    "en": "When Senna signed for Lotus despite his Toleman contract, the team benched him for the Italian Grand Prix, where Stefan Johansson finished fourth.",

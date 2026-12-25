@@ -198,7 +198,45 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/jordan-grand-prix.html",
+      "offset": 3216,
+      "length": 201,
+      "sha256": "42acf25a64059257b2d582324ff00f91c289eb1549b4ca57fe53cbd646c5e1f8"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-memorable-debuts-to-unexpected-victories-jordan-grand-prixs-10-greatest.6CY81a5nTpky7ECfgfr138",
+      "offset": 8134,
+      "length": 570,
+      "sha256": "715b7f987b0bfc07d82c30c2754cd04bcbcf991b21bff0c1cbd7cf17f3887ee7"
+     },
+     {
+      "url": "https://www.statsf1.com/en/jordan.aspx",
+      "offset": 3122,
+      "length": 175,
+      "sha256": "a545ae7c113fff1cacfaab0a5b4275dbe1f51c221a019a62a48a350c81576dd3"
+     },
+     {
+      "url": "https://www.statsf1.com/en/jordan.aspx",
+      "offset": 3298,
+      "length": 222,
+      "sha256": "2e1473d918ff5bb72cb64bc17949427a533709566a6603a8f38ef5fbbcf9fa53"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/schumacher-debut-91-jordan-spa-belgium.D9U3LeioK5CKXIPUxKsUn",
+      "offset": 8424,
+      "length": 435,
+      "sha256": "d2f59679565de4e59e8c0440fa598fd02cc57a6cfa71f6298b490f2e2ddf11fb"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "1f775c4191712841": {
    "en": "Schumacher moved straight to Benetton, and Roberto Moreno and Alex Zanardi filled the seat for the rest of the year.",
@@ -777,27 +815,6 @@
    "checker": "cons-checker-n2",
    "checked_on": "2026-12-24"
   },
-  "f40723011a3d074e": {
-   "en": "He died of prostate cancer on 20 March 2025, aged 76.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/jordan.aspx",
-     "offset": 24986,
-     "length": 77,
-     "sha256": "4aa076e810aa5c64f780ce3ddf6c47fcf134c6e9fd9bd603a792c47aa9aa13d4"
-    },
-    {
-     "url": "https://www.statsf1.com/en/jordan.aspx",
-     "offset": 25064,
-     "length": 176,
-     "sha256": "f2277542e65f8a6412b5168eb8de2071382e0fab4aa1775ad40ba71e36cf0941"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-n2",
-   "checked_on": "2026-12-24"
-  },
   "f6f6eb2800b6974a": {
    "en": "Heinz-Harald Frentzen replaced Schumacher and won in France, helped by a key fuel decision, and in Italy, where the leader Mika Häkkinen made a mistake and retired.",
    "verdict": "supported",
@@ -830,6 +847,47 @@
    "checker": "cons-checker-10",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "b0c88c2ebcc3c706": {
+   "en": "He died on 20 March 2025, aged 76.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/jordan.aspx",
+     "offset": 25064,
+     "length": 176,
+     "sha256": "f2277542e65f8a6412b5168eb8de2071382e0fab4aa1775ad40ba71e36cf0941"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/from-memorable-debuts-to-unexpected-victories-jordan-grand-prixs-10-greatest.6CY81a5nTpky7ECfgfr138",
+     "offset": 794,
+     "length": 395,
+     "sha256": "93b3342e5511823ac7ceefdd8fdb522e91bf3ac6df1c83c3d6f4d6943f527295"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/jordan.aspx",
+      "offset": 25064,
+      "length": 176,
+      "sha256": "f2277542e65f8a6412b5168eb8de2071382e0fab4aa1775ad40ba71e36cf0941"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-memorable-debuts-to-unexpected-victories-jordan-grand-prixs-10-greatest.6CY81a5nTpky7ECfgfr138",
+      "offset": 794,
+      "length": 395,
+      "sha256": "93b3342e5511823ac7ceefdd8fdb522e91bf3ac6df1c83c3d6f4d6943f527295"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

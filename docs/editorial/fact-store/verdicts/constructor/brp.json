@@ -103,7 +103,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-7",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+      "offset": 1036,
+      "length": 198,
+      "sha256": "9fa99f5f5857cfcf75abf10e6b18f91352361464d2563bf4991c0496a797a865"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1976/26/looking-back-innes-ireland/",
+      "offset": 6272,
+      "length": 520,
+      "sha256": "9355a257015396dbfb1567efbb8e356514987901a54ea4d53ebc746144f20cad"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/spa-circuit-how-safety-and-speed-shaped-an-f1-classic",
+      "offset": 3590,
+      "length": 479,
+      "sha256": "c19c2281a1f196204b6eccd1ce18a15f7f5d9f44fb5e46ff6a845e6cc436ef62"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "da7d6310a655f2fd": {
    "en": "Harry Schell also died that year, and the sponsor withdrew at the end of the season.",

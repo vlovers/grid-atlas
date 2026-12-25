@@ -170,7 +170,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-12",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 4541,
+      "length": 196,
+      "sha256": "4eba842dfe1d82e1ecbbb2aee722c9ddc64240efd4784fe2fc4fc379560d470b"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/simtek-grand-prix.html",
+      "offset": 1554,
+      "length": 157,
+      "sha256": "bf98c5e7cecfc834d50a0bada1d45d8c4075ea38800b77dd6f7ce9b290926823"
+     },
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 4738,
+      "length": 106,
+      "sha256": "13ee189051a400177b7b5ed3d432ce1fc7efb646bb0d1f713fddb599b48b6c5a"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "cc9409b37260ee27": {
    "en": "Andrea Montermini was then injured in practice in Spain, and several drivers shared the second seat over the season.",
@@ -209,7 +235,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-12",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 5021,
+      "length": 130,
+      "sha256": "1daab5a9e3fee89d3843ebca0b056f36d9548624dd9f14083c40ebd7968e2071"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/simtek-grand-prix.html",
+      "offset": 1602,
+      "length": 388,
+      "sha256": "6aa8aef6adfc32e7823ccd9f13b9cea5f179664399661ccf101e74572c697204"
+     },
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 5400,
+      "length": 59,
+      "sha256": "595ba62ca7753779c34dc392195519c4fea6a2689c111c90f7e4ac25fd0c98ef"
+     },
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 5460,
+      "length": 153,
+      "sha256": "06e85a675e5fb89baa589195e421a4484bf5b130a1504de255e5a5d306bf8005"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "ca504a2d5ddba0e0": {
    "en": "Jean-Marc Gounon gave the team its best result of the year, ninth in France.",

@@ -167,8 +167,8 @@
    "checker": "cons-checker-5",
    "checked_on": "2026-12-24"
   },
-  "ba1532156742958e": {
-   "en": "The original company was eventually closed, and Taylor died in 1966.",
+  "92252ae39f94e83f": {
+   "en": "The original company was eventually closed.",
    "verdict": "supported",
    "evidence": [
     {
@@ -176,17 +176,26 @@
      "offset": 3712,
      "length": 51,
      "sha256": "7cb8d2463efaae89a137d2de53f12ac374aa16d7db2d147ae21e17823f62800f"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/alta-car-and-engineering-co.html",
-     "offset": 3764,
-     "length": 78,
-     "sha256": "a901f91aba2b421a711b5c07f1b2ca917575aee78ca273220af153c5c55c8883"
     }
    ],
-   "note": "human_review",
-   "checker": "cons-checker-5",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "year of death rests on one source and is dropped",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/alta-car-and-engineering-co.html",
+      "offset": 3712,
+      "length": 51,
+      "sha256": "7cb8d2463efaae89a137d2de53f12ac374aa16d7db2d147ae21e17823f62800f"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

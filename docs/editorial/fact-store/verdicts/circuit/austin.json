@@ -72,7 +72,28 @@
     "sha256": "d1aab8606b33c4bdf576304257ab6fa3b53ef97e2b88c84c145e685974a0adff"
    },
    "checker": "checker-i",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Austin Chronicle reported the lawsuit and settlement at the time in 2012",
+    "evidence": [
+     {
+      "url": "https://www.austinchronicle.com/news/hellmund-agrees-to-settle-f1-suit-11754849/",
+      "offset": 3094,
+      "length": 504,
+      "sha256": "5e3dc51f166a5bde58695139526f8a2b4fcde38f6338518544e1c9da568016d5"
+     },
+     {
+      "url": "https://www.austinchronicle.com/news/hellmund-agrees-to-settle-f1-suit-11754849/",
+      "offset": 2851,
+      "length": 109,
+      "sha256": "d1aab8606b33c4bdf576304257ab6fa3b53ef97e2b88c84c145e685974a0adff"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "f2703674833c4430": {
    "en": "The FIA gave the circuit its final approval in September 2012, about sixty days before the first race.",

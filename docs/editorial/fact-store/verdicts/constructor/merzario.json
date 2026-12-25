@@ -151,27 +151,6 @@
    "checker": "cons-checker-7",
    "checked_on": "2026-12-24"
   },
-  "9a025eda14e0e3bf": {
-   "en": "Merzario broke an arm in a practice accident in Belgium, and Gianfranco Brancatelli stood in at Monaco.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/merzario.aspx",
-     "offset": 4878,
-     "length": 104,
-     "sha256": "39f151bfa1a36fca4a6a36dcfb3fc437fb4c5b22c1abd3b404ffc5d1db652782"
-    },
-    {
-     "url": "https://www.statsf1.com/en/merzario.aspx",
-     "offset": 4983,
-     "length": 171,
-     "sha256": "4d168176d96493fbe9a8263201adf86709a2c71845abf8f26eec10f764de9f4b"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-7",
-   "checked_on": "2026-12-24"
-  },
   "5d967feafaade7ad": {
    "en": "He also bought the equipment of the departing Kauhsen team, whose WK Giampaolo Dallara reworked into the A4, but it was even less competitive.",
    "verdict": "supported",
@@ -261,6 +240,36 @@
    ],
    "checker": "cons-checker-7",
    "checked_on": "2026-12-24"
+  },
+  "ae557fa86d893751": {
+   "en": "At Monaco Merzario handed the car to Gianfranco Brancatelli.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/merzario.aspx",
+     "offset": 4983,
+     "length": 171,
+     "sha256": "4d168176d96493fbe9a8263201adf86709a2c71845abf8f26eec10f764de9f4b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "substitution only; Merzario's broken arm had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/merzario.aspx",
+      "offset": 4983,
+      "length": 171,
+      "sha256": "4d168176d96493fbe9a8263201adf86709a2c71845abf8f26eec10f764de9f4b"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

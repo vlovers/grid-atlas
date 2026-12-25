@@ -132,39 +132,6 @@
    "checker": "cons-checker-7",
    "checked_on": "2026-12-24"
   },
-  "f67273889a2be857": {
-   "en": "In Austria Migault qualified last but passed several rivals early on, until the rear suspension failed after 22 laps and he had a sizeable accident.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/connew.aspx",
-     "offset": 2579,
-     "length": 85,
-     "sha256": "800c411a60956827020134e443e4702e9824a05e59529a2888e837d6029f6286"
-    },
-    {
-     "url": "https://www.statsf1.com/en/connew.aspx",
-     "offset": 2665,
-     "length": 69,
-     "sha256": "8a29c68b60fd58dbef91dd550d015d9805d17eb6630d1af285ee1e3d415ea941"
-    },
-    {
-     "url": "https://www.statsf1.com/en/connew.aspx",
-     "offset": 2735,
-     "length": 84,
-     "sha256": "6feae39ad71a2b9cdf9ad37cfa44081255208c5f30d590f814f4bd1a2213b43a"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/connew-racing-team.html",
-     "offset": 508,
-     "length": 125,
-     "sha256": "9b59a8321b0ea2189a66fe47b645e63e7710fb99c13e3849ef72fbc229ece185"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "cons-checker-7",
-   "checked_on": "2026-12-24"
-  },
   "732a4f4afee564ac": {
    "en": "The car later appeared with David Purley at a non-championship race at Brands Hatch but did not start because of electrical problems.",
    "verdict": "supported",
@@ -204,6 +171,71 @@
    ],
    "checker": "cons-checker-7",
    "checked_on": "2026-12-24"
+  },
+  "a261347797611565": {
+   "en": "In Austria Migault qualified last but passed several rivals early on, until the rear suspension failed after 22 laps.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/connew.aspx",
+     "offset": 2735,
+     "length": 84,
+     "sha256": "6feae39ad71a2b9cdf9ad37cfa44081255208c5f30d590f814f4bd1a2213b43a"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/connew-racing-team.html",
+     "offset": 508,
+     "length": 125,
+     "sha256": "9b59a8321b0ea2189a66fe47b645e63e7710fb99c13e3849ef72fbc229ece185"
+    },
+    {
+     "url": "https://www.statsf1.com/en/connew.aspx",
+     "offset": 2579,
+     "length": 85,
+     "sha256": "800c411a60956827020134e443e4702e9824a05e59529a2888e837d6029f6286"
+    },
+    {
+     "url": "https://www.statsf1.com/en/connew.aspx",
+     "offset": 2665,
+     "length": 69,
+     "sha256": "8a29c68b60fd58dbef91dd550d015d9805d17eb6630d1af285ee1e3d415ea941"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/connew.aspx",
+      "offset": 2735,
+      "length": 84,
+      "sha256": "6feae39ad71a2b9cdf9ad37cfa44081255208c5f30d590f814f4bd1a2213b43a"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/connew-racing-team.html",
+      "offset": 508,
+      "length": 125,
+      "sha256": "9b59a8321b0ea2189a66fe47b645e63e7710fb99c13e3849ef72fbc229ece185"
+     },
+     {
+      "url": "https://www.statsf1.com/en/connew.aspx",
+      "offset": 2579,
+      "length": 85,
+      "sha256": "800c411a60956827020134e443e4702e9824a05e59529a2888e837d6029f6286"
+     },
+     {
+      "url": "https://www.statsf1.com/en/connew.aspx",
+      "offset": 2665,
+      "length": 69,
+      "sha256": "8a29c68b60fd58dbef91dd550d015d9805d17eb6630d1af285ee1e3d415ea941"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

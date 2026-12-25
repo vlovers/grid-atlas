@@ -117,7 +117,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-p",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/arzani-volpini.aspx",
+      "offset": 1756,
+      "length": 115,
+      "sha256": "e25f0cf49479c9b374cd9f5a5d255f870e2df314610a44caf57aaeca7e4222b3"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arzani-volpini.aspx",
+      "offset": 1872,
+      "length": 61,
+      "sha256": "ea1de49d2fd87a08ff5bce41b1e9ed0bd70bd7ced079e4cee153cbb4ed4bf56a"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/arzani-volpini.html",
+      "offset": 808,
+      "length": 377,
+      "sha256": "3cd52c2bc4562bafe09571d22e5be343a3b0b62ac6f5c24fc605d9ad7ae2ce43"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "5be583ab2983cfaf": {
    "en": "The car returned for the Italian Grand Prix at Monza that September with the experienced Luigi Piotti, but mechanical problems kept him from setting a timed lap and he did not start.",

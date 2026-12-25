@@ -91,7 +91,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ligier.aspx",
+      "offset": 2289,
+      "length": 161,
+      "sha256": "3ddcce3f011defc617fa01cbd28a821dfb05bd29f9306a6cd7ddebf92a891358"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ligier-equipe-ligier.html",
+      "offset": 595,
+      "length": 345,
+      "sha256": "7cecdf5255ff64ecc6c827715c265fecd417d789083ce4fb4984b3a7a64f8d07"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/24291228/fifty-years-jackie-stewart-legendary-nurburgring-triumph",
+      "offset": 8478,
+      "length": 484,
+      "sha256": "ca44f9613be4d24ebcf13ef193ffd7bc78888c5394305162997c83548a740afd"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "f216e959bc123a3a": {
    "en": "Ligier turned to building cars and gave his models the initials JS in Schlesser's memory, starting with the JS1 coupé designed by Michel Têtu.",
@@ -414,7 +440,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/ligier-equipe-ligier.html",
+      "offset": 2917,
+      "length": 112,
+      "sha256": "1feb6bce03675ce965239900225bee3501963808cf17dbef22f908edd81b9bbb"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ligier.aspx",
+      "offset": 7939,
+      "length": 363,
+      "sha256": "78821eb1c1b967c3ca24d2e88335a78e1a073a4176089296e8cbdbd278b6837d"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ligier-equipe-ligier.html",
+      "offset": 2846,
+      "length": 70,
+      "sha256": "d20e3e17f7e5682a5b024b381f56a01674a3551f13543b1bbd7fd1620a2140c8"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ligier-equipe-ligier.html",
+      "offset": 3030,
+      "length": 53,
+      "sha256": "d39ea82afa3c20cabc6f865cc2566419538e2b1f102145ea8a5ae85e58c27524"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "30f765dcd5f71b72": {
    "en": "The revised JS11/15 of 1980, driven by Laffite and Didier Pironi, was dominant at mid-season, with victories for Pironi in Belgium and Laffite in Germany.",
@@ -866,45 +924,6 @@
    "checker": "cons-checker-n2",
    "checked_on": "2026-12-24"
   },
-  "dd006fc9ce500ab7": {
-   "en": "Under the new owner, Brundle and Blundell took the well-balanced JS39 to several podiums and fifth in the 1993 championship, but de Rouvre ran into legal and financial trouble.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/ligier.aspx",
-     "offset": 25552,
-     "length": 109,
-     "sha256": "1b574f3b3d64b0757a67944ea6876f00571688d7d88df21490bfdfff4520c67b"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ligier.aspx",
-     "offset": 26000,
-     "length": 121,
-     "sha256": "082e2609d8200eebff9eb9225b08c3f73782ed22705d82c9039583c1e51059f8"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ligier.aspx",
-     "offset": 26122,
-     "length": 110,
-     "sha256": "c8fa772a7847fbd0054d5190f92b74c90ac25ef7c444dc75e94b0b1f18d0e3d0"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ligier.aspx",
-     "offset": 26558,
-     "length": 164,
-     "sha256": "4d3239ae13da1ca378138d15c69d37646e2a7097950365e77b5672aab6a005e1"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ligier.aspx",
-     "offset": 26723,
-     "length": 42,
-     "sha256": "eef8fb57e7df68e685f83915bf10919e8a441b1de8411057220a0de022e90aac"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-n2",
-   "checked_on": "2026-12-24"
-  },
   "e7f7f6521bc22562": {
    "en": "The resulting JS41 closely resembled the Benetton B195, and Tom Walkinshaw, Briatore's partner, was brought into the management.",
    "verdict": "supported",
@@ -996,7 +1015,81 @@
    ],
    "note": "human_review; spelling of a name unified after the check",
    "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/ligier-equipe-ligier.html",
+      "offset": 6123,
+      "length": 110,
+      "sha256": "8e9b859aa95a6f7c4ce7dd9494643724aa751d6d62208f9997b53b5feab36521"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/brands-hatch-f1s-beloved-countryside-amphitheatre",
+      "offset": 7820,
+      "length": 521,
+      "sha256": "e6d2aa35321ffc66e4f78558ff18cfe743a1f32fc9591411181505e8194d07fc"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ligier-equipe-ligier.html",
+      "offset": 6034,
+      "length": 88,
+      "sha256": "2a14c51a32f4976126bcc02dda9abcbe77d5a80c1954974ce58719d0c8b062a9"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ligier-equipe-ligier.html",
+      "offset": 6234,
+      "length": 71,
+      "sha256": "cf36f9d82955c9927655d50189a185a32bfb89a2176ff09256d18aaeed3c199b"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "634062bf3ebae855": {
+   "en": "Under the new owner, Brundle and Blundell took the well-balanced JS39 to several podiums and fifth in the 1993 championship.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/ligier.aspx",
+     "offset": 25552,
+     "length": 109,
+     "sha256": "1b574f3b3d64b0757a67944ea6876f00571688d7d88df21490bfdfff4520c67b"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/ligier-equipe-ligier.html",
+     "offset": 8496,
+     "length": 327,
+     "sha256": "3c64d1193e99bdce878ad32a92559335dee6f0b8a2cd7ac70584f27b737ae814"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sporting results only; de Rouvre's legal and financial trouble had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ligier.aspx",
+      "offset": 25552,
+      "length": 109,
+      "sha256": "1b574f3b3d64b0757a67944ea6876f00571688d7d88df21490bfdfff4520c67b"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ligier-equipe-ligier.html",
+      "offset": 8496,
+      "length": 327,
+      "sha256": "3c64d1193e99bdce878ad32a92559335dee6f0b8a2cd7ac70584f27b737ae814"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

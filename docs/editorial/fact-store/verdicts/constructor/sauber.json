@@ -140,7 +140,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/sauber.html",
+      "offset": 2667,
+      "length": 146,
+      "sha256": "d92422deb0f8534bb1e46b4a901098dd8ffba00f6ce496345060e6e53b3989e9"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF",
+      "offset": 4434,
+      "length": 383,
+      "sha256": "21b1d4ab72f89ccaa5a0f87a15023d02f9d5c3ad5062571e163ea41033151636"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/sauber.html",
+      "offset": 2814,
+      "length": 95,
+      "sha256": "a018b8f3f3a31069b7d41992cb8dfbc62e3ce8b250d98ed9f1de91d490e183dc"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "c0dda3401d670a8d": {
    "en": "Sauber secured works Ford engines for 1995 and 1996, while Dietrich Mateschitz of Red Bull bought a majority shareholding.",

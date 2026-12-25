@@ -59,7 +59,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "cons-checker-5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "widow's race entry and finishing position only; result also in F1DB",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/gpe/con-greif.html",
+      "offset": 381,
+      "length": 104,
+      "sha256": "914ac76d7c9f603c9d78c0247483661c4699e3c4f320125e20e2cb1528381ee7"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

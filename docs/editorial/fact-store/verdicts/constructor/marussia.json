@@ -229,7 +229,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 3410,
+      "length": 172,
+      "sha256": "e9492ceefb7321c93e1117779f548828913d9c5ce7b7f70d3d5b01398bc2d4b1"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/jules-bianchi-1989-2015.1giOLZ9L8Ok0BzNL4zHI8Z",
+      "offset": 3628,
+      "length": 445,
+      "sha256": "d76540b6ff75d6424c7697abc864499f4c53b62be180d7f451403553763b0ac0"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/jules-bianchi-1989-2015.1giOLZ9L8Ok0BzNL4zHI8Z",
+      "offset": 1143,
+      "length": 396,
+      "sha256": "7031649e22de9affbd2c022c6146932cc1dc1a212d600215bba93e2325eaccf3"
+     },
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 3583,
+      "length": 37,
+      "sha256": "f492829ad1647c08d224f3d2f87a1cf817431b43a1d7ee3f5414de9a6c147ce2"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "99ecb8af463b49e8": {
    "en": "At the next race, in Russia, the team entered only Chilton, leaving Bianchi's car in the garage.",
@@ -244,7 +276,22 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "says only which car the team entered",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/marussia.aspx",
+      "offset": 3711,
+      "length": 187,
+      "sha256": "68163268bd17d53fd51df5bc1afcbec24c1b891c14c9fb4033fc5a0dcbd85b60"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "a7f201d992271e8f": {
    "en": "Days later Marussia Motors went bankrupt in Russia, and the heavily indebted team went into administration and missed the United States and Brazilian Grands Prix.",

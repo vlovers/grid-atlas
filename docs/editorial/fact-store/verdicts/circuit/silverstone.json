@@ -552,7 +552,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official Formula1.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-overcomes-first-lap-collision-with-verstappen-to-hunt-down-leclerc.AgFOAxlzlpWSTiHS0Hsbe",
+      "offset": 845,
+      "length": 620,
+      "sha256": "cc391ecba5629c3921d6c4641a616fcae0aba2703d5c78a244a1683b42893ab4"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "ceae5a263c058f7e": {
    "en": "Hamilton was given a 10-second penalty for the collision.",

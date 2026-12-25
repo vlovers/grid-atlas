@@ -93,7 +93,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "cons-checker-6",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 2340,
+      "length": 120,
+      "sha256": "0a5a2f576fd6739bc8f09c28bec30433f34398e51cec6da692e6da60a26cb99a"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 2461,
+      "length": 143,
+      "sha256": "7174ce1c7a8f130242fe63508393208ab67852e7c88d2e029568e7c8b5a03204"
+     },
+     {
+      "url": "https://www.grandprix.com/gpe/cir-006.html",
+      "offset": 1511,
+      "length": 346,
+      "sha256": "8fa14f0f2b38121659b055eea5cdd858e61880cf53fc59f58b00cb00a056c9ce"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+      "offset": 5163,
+      "length": 456,
+      "sha256": "bb83ee58cb34065be9eeec651f554841425b8f62f117031f1d960204fdd7dbd4"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "bdf573bd3bb0693d": {
    "en": "Riccardo Patrese, who also came from Shadow, took his place.",
@@ -178,7 +210,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-6",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 2712,
+      "length": 165,
+      "sha256": "1b0bac40e9de9ab749ff4052441e3438b88093368991ae878e13d5da398c01a2"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 2878,
+      "length": 87,
+      "sha256": "4a898fea793189228093b7bd588639c4187344740203bc21d3d5becbfe25170d"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 5008,
+      "length": 104,
+      "sha256": "d561fe0ea5b3ff8b5c3589c384a516fa2f7539e61584f0fb4a282f4316e082a9"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/arrows-grand-prix.html",
+      "offset": 840,
+      "length": 373,
+      "sha256": "371b6733ff8e8b491ca5d7bfb6a9134f94e7e4758f2f23958e6aaf2df1c5c81e"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "d5f8be2084af7d69": {
    "en": "Arrows had to withdraw the car and hand over its parts, but had prepared the replacement A1, which appeared in Austria after being designed and built in 60 days and without testing.",
@@ -211,7 +275,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-6",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 5113,
+      "length": 66,
+      "sha256": "bf67d48cd37316c7989df01c32538f696c263b238cdb65cee0264e80efaad257"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 5180,
+      "length": 72,
+      "sha256": "8beeb8a53ba58830a1bf7ee252f1d9be69ffc78c27ee4097af89f593eaa69fad"
+     },
+     {
+      "url": "https://www.oldracingcars.com/arrows/a1/",
+      "offset": 243,
+      "length": 143,
+      "sha256": "f80876edbb16ac8d32eb2ded1e7a03f4fea55519149294a0b8b854ee2ff0facf"
+     },
+     {
+      "url": "https://www.oldracingcars.com/arrows/a1/",
+      "offset": 495,
+      "length": 179,
+      "sha256": "5246d3844586714659f9c3681c3973a99feca70af9e3e4da86b4b17489594941"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "e59cb85032ec71a3": {
    "en": "Patrese was involved in the accident after which Ronnie Peterson died; several drivers accused him, and he was suspended from the United States Grand Prix.",
@@ -672,39 +768,6 @@
    "checker": "cons-checker-n1",
    "checked_on": "2026-12-24"
   },
-  "79cc1c17172a6526": {
-   "en": "Wass's A8 of 1985 was built entirely of carbon, but in 1986 the BMW four-cylinder turbo was a great disappointment, and Marc Surer's Formula 1 career ended when he was badly injured in a rally accident that killed his co-driver.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/arrows.aspx",
-     "offset": 15191,
-     "length": 126,
-     "sha256": "e3e4a96b64832c6c37900ddb1fda76bc4a8db3947f7fee44d79df7334c275e19"
-    },
-    {
-     "url": "https://www.statsf1.com/en/arrows.aspx",
-     "offset": 16569,
-     "length": 147,
-     "sha256": "fbdb0556b8d1dfc2dab60c97921f62a32d031adbd7ac2f625249d0b6e42b04ae"
-    },
-    {
-     "url": "https://www.statsf1.com/en/arrows.aspx",
-     "offset": 17086,
-     "length": 106,
-     "sha256": "fa454e59508512a98dc7a3b26c4db857de46337edb5fc548b4902682fa290215"
-    },
-    {
-     "url": "https://www.statsf1.com/en/arrows.aspx",
-     "offset": 17193,
-     "length": 127,
-     "sha256": "94c8faa9a4addf3b8eaf49ae6dd31da170263d3aa40c4e40804d881ffaedfecb"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-n1",
-   "checked_on": "2026-12-24"
-  },
   "76ad505ecf4eec3f": {
    "en": "The Megatrons were bought-in BMW engines prepared by Heini Mader and financed by the main sponsor, USF&G.",
    "verdict": "supported",
@@ -1004,6 +1067,71 @@
    ],
    "checker": "cons-checker-n1",
    "checked_on": "2026-12-24"
+  },
+  "4616f88b7533fbdf": {
+   "en": "Wass's A8 of 1985 was built entirely of carbon, but in 1986 the BMW four-cylinder turbo was a great disappointment, and Marc Surer's Formula 1 career ended when he was badly injured in a rally accident.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/arrows.aspx",
+     "offset": 15191,
+     "length": 126,
+     "sha256": "e3e4a96b64832c6c37900ddb1fda76bc4a8db3947f7fee44d79df7334c275e19"
+    },
+    {
+     "url": "https://www.statsf1.com/en/arrows.aspx",
+     "offset": 16569,
+     "length": 147,
+     "sha256": "fbdb0556b8d1dfc2dab60c97921f62a32d031adbd7ac2f625249d0b6e42b04ae"
+    },
+    {
+     "url": "https://www.statsf1.com/en/arrows.aspx",
+     "offset": 17193,
+     "length": 127,
+     "sha256": "94c8faa9a4addf3b8eaf49ae6dd31da170263d3aa40c4e40804d881ffaedfecb"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/arrows-grand-prix.html",
+     "offset": 4237,
+     "length": 329,
+     "sha256": "6a00537a68b50765fb6692f1707988bc88a6815b618e5c73d3b279cca60d8379"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 15191,
+      "length": 126,
+      "sha256": "e3e4a96b64832c6c37900ddb1fda76bc4a8db3947f7fee44d79df7334c275e19"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 16569,
+      "length": 147,
+      "sha256": "fbdb0556b8d1dfc2dab60c97921f62a32d031adbd7ac2f625249d0b6e42b04ae"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 17193,
+      "length": 127,
+      "sha256": "94c8faa9a4addf3b8eaf49ae6dd31da170263d3aa40c4e40804d881ffaedfecb"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/arrows-grand-prix.html",
+      "offset": 4237,
+      "length": 329,
+      "sha256": "6a00537a68b50765fb6692f1707988bc88a6815b618e5c73d3b279cca60d8379"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

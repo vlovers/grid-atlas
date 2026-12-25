@@ -154,8 +154,8 @@
    "checker": "cons-checker-9",
    "checked_on": "2026-12-24"
   },
-  "ef92ea9bc9a2cadb": {
-   "en": "Naylor finished ninth in the Oulton Park Gold Cup, then retired from the sport at the end of the season because of ill health, and JBW Cars was liquidated.",
+  "b4d9da59ff0c50e0": {
+   "en": "Naylor finished ninth in the Oulton Park Gold Cup, then retired from the sport at the end of the season because of ill health.",
    "verdict": "supported",
    "evidence": [
     {
@@ -183,9 +183,41 @@
      "sha256": "6519a5b3f7dd82b31c336fd9c357f4a542a3c40805c9b3dd2f6a9fd555912508"
     }
    ],
-   "note": "human_review",
-   "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/jbw.aspx",
+      "offset": 3456,
+      "length": 231,
+      "sha256": "562021fe53c57c958a85fa8813bc104f2a33fa64fb161e1f51fe264a09368c35"
+     },
+     {
+      "url": "https://www.statsf1.com/en/jbw.aspx",
+      "offset": 3688,
+      "length": 156,
+      "sha256": "7af51cee6a098f888a24b2013f30e24b7976ad9fbeaaa8290d949379764179ac"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/jbw-cars.html",
+      "offset": 1306,
+      "length": 87,
+      "sha256": "4ee76467f03fceedd955f595f635ecbac02c64e4214417c30fe7a8485a53e599"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/jbw-cars.html",
+      "offset": 1394,
+      "length": 75,
+      "sha256": "6519a5b3f7dd82b31c336fd9c357f4a542a3c40805c9b3dd2f6a9fd555912508"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

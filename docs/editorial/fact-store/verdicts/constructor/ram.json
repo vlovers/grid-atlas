@@ -172,33 +172,6 @@
    "checker": "cons-checker-12",
    "checked_on": "2026-12-24"
   },
-  "0854920df44d8eeb": {
-   "en": "Manfred Winkelhock, Alliot's new team-mate, was killed in an accident at the Mosport 1000 km in August, and Kenny Acheson replaced him.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/ram.aspx",
-     "offset": 5691,
-     "length": 83,
-     "sha256": "92e70202b0ed5581ad957437ba118c9d9259109545c44da225d5049d0221a262"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ram.aspx",
-     "offset": 6482,
-     "length": 148,
-     "sha256": "687194dc0e4137ef41a5207cdc2b5281b781ab3f8a1cf18e591d0226ca6e136c"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ram.aspx",
-     "offset": 6631,
-     "length": 55,
-     "sha256": "afac96ac8db2e32207769286f83546f77a1a2f63c3102b7476e27de55504415a"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "cons-checker-12",
-   "checked_on": "2026-12-24"
-  },
   "8b321be4610604f6": {
    "en": "Engine and chassis repairs consumed much of the budget, Skoal Bandit withdrew, and the team missed the last two races.",
    "verdict": "supported",
@@ -282,6 +255,59 @@
    ],
    "checker": "cons-checker-12",
    "checked_on": "2026-12-24"
+  },
+  "fe781a6c2bebb631": {
+   "en": "Manfred Winkelhock, Alliot's new team-mate, was killed in an accident at the Mosport 1000 km in August, and Kenny Acheson replaced him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/ram.aspx",
+     "offset": 6482,
+     "length": 148,
+     "sha256": "687194dc0e4137ef41a5207cdc2b5281b781ab3f8a1cf18e591d0226ca6e136c"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/ram-automotive.html",
+     "offset": 3608,
+     "length": 341,
+     "sha256": "ce6f20ece47d13875956ac63aebab14c38a56f532024f641d559a53e091b26b4"
+    },
+    {
+     "url": "https://www.statsf1.com/en/ram.aspx",
+     "offset": 6631,
+     "length": 55,
+     "sha256": "afac96ac8db2e32207769286f83546f77a1a2f63c3102b7476e27de55504415a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ram.aspx",
+      "offset": 6482,
+      "length": 148,
+      "sha256": "687194dc0e4137ef41a5207cdc2b5281b781ab3f8a1cf18e591d0226ca6e136c"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ram-automotive.html",
+      "offset": 3608,
+      "length": 341,
+      "sha256": "ce6f20ece47d13875956ac63aebab14c38a56f532024f641d559a53e091b26b4"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ram.aspx",
+      "offset": 6631,
+      "length": 55,
+      "sha256": "afac96ac8db2e32207769286f83546f77a1a2f63c3102b7476e27de55504415a"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

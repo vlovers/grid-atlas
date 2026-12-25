@@ -415,7 +415,27 @@
     "sha256": "e4878580850a39dea965c67962a8d1e2318b24a2cc72ed3cdf6cad135c96d2c8"
    },
    "checker": "checker-a",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2025/21/consigned-to-history-the-fearsomely-fast-osterreichring",
+      "offset": 470,
+      "length": 482,
+      "sha256": "e4878580850a39dea965c67962a8d1e2318b24a2cc72ed3cdf6cad135c96d2c8"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/surtees-racing-organisation.html",
+      "offset": 5996,
+      "length": 405,
+      "sha256": "40f45e8c0815edf97a86c11ea53f71b1429ad5bc824a085249c16c07570b8090"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "2b6c99bb98edc544": {
    "en": "Formula 1 used this version until 1987.",
@@ -466,7 +486,22 @@
    },
    "note": "human_review",
    "checker": "checker-j",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit's own history of its race",
+    "evidence": [
+     {
+      "url": "https://www.redbullring.com/en/history/",
+      "offset": 13757,
+      "length": 319,
+      "sha256": "31c2f49c638c674bc305e156c88c7fc19414e1e4bc3d0fa5eab06e2e91a1eb55"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "58ae74d417959eb1": {
    "en": "It was resurfaced in 2015-2016 for MotoGP, and a chicane at turn 2 was added for motorcycles only in 2022.",

@@ -399,19 +399,6 @@
    "checker": "checker-b",
    "checked_on": "2026-12-24"
   },
-  "03b854d6f7b3eb41": {
-   "en": "He was killed in an aircraft accident in 1977, and in 1985 the circuit was given his name.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://global.honda/en/F1/circuit/autodromo-jose-carlos-pace/",
-    "offset": 1427,
-    "length": 84,
-    "sha256": "f1494ffc6675ba83469877766078a4144b0bab0ce7d241ef28172c0932a66b32"
-   },
-   "note": "human_review",
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
   "56c9d86ce0adce84": {
    "en": "By the end of 1989 the positions had reversed, and it was Rio's city government that could not pay for the Grand Prix.",
    "verdict": "supported",
@@ -1176,6 +1163,39 @@
    },
    "checker": "checker-j",
    "checked_on": "2026-12-24"
+  },
+  "478d38d45ba658f3": {
+   "en": "He was killed in an aircraft accident in 1977, and the circuit was later given his name.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://global.honda/en/F1/circuit/autodromo-jose-carlos-pace/",
+    "offset": 1427,
+    "length": 84,
+    "sha256": "f1494ffc6675ba83469877766078a4144b0bab0ce7d241ef28172c0932a66b32"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/circuit/autodromo-jose-carlos-pace/",
+      "offset": 1427,
+      "length": 84,
+      "sha256": "f1494ffc6675ba83469877766078a4144b0bab0ce7d241ef28172c0932a66b32"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/brabham-motor-racing-developments-ltd.html",
+      "offset": 7313,
+      "length": 359,
+      "sha256": "31401ad66afbd25ed8534926cf2f0f9ea79db92be193304938421382b15214b0"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

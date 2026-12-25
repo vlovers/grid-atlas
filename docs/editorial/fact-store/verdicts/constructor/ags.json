@@ -231,7 +231,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/ags-automobiles-gonfaronnaise-sportives.html",
+      "offset": 3863,
+      "length": 151,
+      "sha256": "cfe9ec1623d278632accafc367e5dc81f1746b7174799e58de99556f88f36af1"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ags.aspx",
+      "offset": 6049,
+      "length": 90,
+      "sha256": "d71dd88528a724c932a0b1b82da2d60641d771a7720b678c8a46a2e04650e7cf"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ags.aspx",
+      "offset": 6189,
+      "length": 177,
+      "sha256": "b42d833d3e2e048f2eef0eb9bfd8432ee2e7d5b6dde77578a916d5136b571dd1"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "9462e36f67b279e7": {
    "en": "Gabriele Tarquini's sixth place in Mexico that year brought the second and last point.",

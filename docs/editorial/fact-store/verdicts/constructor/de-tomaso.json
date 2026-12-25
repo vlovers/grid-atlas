@@ -210,7 +210,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-7",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/de-tomaso.aspx",
+      "offset": 4591,
+      "length": 142,
+      "sha256": "eac412b70808562700442e0fe242ae980934008390115de4c4d1c59e23c3c31f"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/de-tomaso-automobili-spa.html",
+      "offset": 2518,
+      "length": 85,
+      "sha256": "1a6ef6ce1ed9c965e6032744b06d32e9753bd47d95cf274da8efed706f405330"
+     },
+     {
+      "url": "https://circuitzandvoort.nl/en/history",
+      "offset": 2173,
+      "length": 307,
+      "sha256": "0ab488d17f9c8f2c28c705c80464b24cfef4039cda4928f53006decb095f92a5"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "46484c0ce310dc40": {
    "en": "Brian Redman and then Tim Schenken took over without recording a classified finish, and Williams chose March cars for 1971.",

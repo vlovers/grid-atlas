@@ -581,7 +581,28 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com, the championship's official site, account of the Suzuka accident",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/jules-bianchi-1989-2015.1giOLZ9L8Ok0BzNL4zHI8Z",
+      "offset": 3628,
+      "length": 445,
+      "sha256": "d76540b6ff75d6424c7697abc864499f4c53b62be180d7f451403553763b0ac0"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/jules-bianchi-1989-2015.1giOLZ9L8Ok0BzNL4zHI8Z",
+      "offset": 1356,
+      "length": 62,
+      "sha256": "e20d675d085a8c5f991f147e1b0d2c6d96f2af9ddf619f1268d9f0b4bc3b5dea"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "b7a19ac50e669676": {
    "en": "A recovery vehicle was at work under double yellow flags when Jules Bianchi lost control of his Marussia on the following lap and struck it.",
@@ -591,19 +612,6 @@
     "offset": 2925,
     "length": 70,
     "sha256": "8eff75d2f2ab79e244e98238c29b43e4d8005f58b6e54c88971ed792dfc51445"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
-  },
-  "bb62087925225103": {
-   "en": "He suffered serious head injuries, and he died in July 2015 at the age of 25.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/jules-bianchi-1989-2015.1giOLZ9L8Ok0BzNL4zHI8Z",
-    "offset": 1116,
-    "length": 100,
-    "sha256": "2c51b35955768f79609a079bddbb3bc02a74fb0f146cb53be02f86a9baab7e33"
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
@@ -740,6 +748,40 @@
    },
    "checker": "sonnet-checker-r2",
    "checked_on": "2026-12-24"
+  },
+  "41fc0d345d2005f2": {
+   "en": "He suffered serious injuries in the crash, and he died of them in July 2015.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/jules-bianchi-1989-2015.1giOLZ9L8Ok0BzNL4zHI8Z",
+    "offset": 1116,
+    "length": 100,
+    "sha256": "2c51b35955768f79609a079bddbb3bc02a74fb0f146cb53be02f86a9baab7e33"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com, the championship's official site, report of his death published 18 July 2015",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/jules-bianchi-1989-2015.1giOLZ9L8Ok0BzNL4zHI8Z",
+      "offset": 1116,
+      "length": 100,
+      "sha256": "2c51b35955768f79609a079bddbb3bc02a74fb0f146cb53be02f86a9baab7e33"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/jules-bianchi-1989-2015.1giOLZ9L8Ok0BzNL4zHI8Z",
+      "offset": 503,
+      "length": 555,
+      "sha256": "4ade8e33f3f68e1276cf6e686aa1f6eb319cb3cd73f906e2c61152eb103d74ff"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

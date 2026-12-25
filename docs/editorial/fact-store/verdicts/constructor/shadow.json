@@ -256,7 +256,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/shadow.aspx",
+      "offset": 6022,
+      "length": 174,
+      "sha256": "c9f57f4d25861f294bfeebea8f4bd6e5cec2eef85d84a5dbaa9dc65f98335a83"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/kyalami/",
+      "offset": 1151,
+      "length": 417,
+      "sha256": "4bbcf96e1c6fb04f17672d6a0684461dc5ffba1d4013949c8d3e3c8e8939846f"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "1b57e7d0db144bd2": {
    "en": "Brian Redman stood in before Tom Pryce took over, and Jarier's third place in Monaco was a highlight of the season.",
@@ -426,28 +446,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
-  },
-  "fc776f5d26f7435d": {
-   "en": "Pryce could not avoid him; the marshal was killed, and the extinguisher struck Pryce's helmet and killed him too.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/shadow.aspx",
-     "offset": 10668,
-     "length": 54,
-     "sha256": "3b439eacec10748a8931b6d755f5e301a83206f9183788ef8a7a0cb77501a5d4"
-    },
-    {
-     "url": "https://www.statsf1.com/en/shadow.aspx",
-     "offset": 10723,
-     "length": 138,
-     "sha256": "2321d41ae565c2b46879fe4e73d5145f3c9166f48c14ccef8eca02a07f5877ba"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/shadow.aspx",
+      "offset": 10506,
+      "length": 161,
+      "sha256": "5701cc4ce0a16d9a205713c17bfae47fc475af455252dfceae59cadcc58d4fad"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1977/57/the-united-states-grand-prix-west/",
+      "offset": 978,
+      "length": 339,
+      "sha256": "06e785e9fe9296bc21509238a746e07d1ba0c04db51c49182e948b2b18590fdd"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "24ba916b863e75a8": {
    "en": "Alan Jones joined from the United States Grand Prix West, and Riccardo Patrese later replaced Zorzi.",
@@ -562,7 +581,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/shadow.aspx",
+      "offset": 12865,
+      "length": 146,
+      "sha256": "08a62104e7c40baa48c16cd9eacf17639c3964dc71d5b470ba81587347da3ba0"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/shadow-cars-inc.html",
+      "offset": 5545,
+      "length": 390,
+      "sha256": "4ce01fa4a60a5c6931e3a5abc968292e2e31121296d8b4a02b6e383da987f4ef"
+     },
+     {
+      "url": "https://www.statsf1.com/en/shadow.aspx",
+      "offset": 11806,
+      "length": 191,
+      "sha256": "64b1f1304045610b29a08c0e904a4fef0ae5ba1f6e0cf2a502b45b13f37636ce"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "e412d9c4bda0d7a8": {
    "en": "In August 1978 the High Court in London ruled for Shadow and ordered Arrows to stop using the car.",
@@ -583,7 +628,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/shadow.aspx",
+      "offset": 13012,
+      "length": 93,
+      "sha256": "eb4155489d2b66f84dca5f98ef468e6c780242483d264814d2ce3a1a8ed1dec5"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/arrows-grand-prix.html",
+      "offset": 1178,
+      "length": 349,
+      "sha256": "7ec88694a8dc2a72501101d247fefe066ce83f7f85a22b42b7ae8a8424fbd335"
+     },
+     {
+      "url": "https://www.statsf1.com/en/shadow.aspx",
+      "offset": 13106,
+      "length": 149,
+      "sha256": "3e691750f00714fd545f616f4aae12c22bc06681777df419a587a264f125e370"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/shadow-cars-inc.html",
+      "offset": 5545,
+      "length": 390,
+      "sha256": "4ce01fa4a60a5c6931e3a5abc968292e2e31121296d8b4a02b6e383da987f4ef"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "fe9074634260de6a": {
    "en": "John Baldwin was brought in to finish the DN9, driven by Clay Regazzoni and Hans-Joachim Stuck, but money was short and ground-effect rivals moved ahead.",
@@ -767,6 +844,59 @@
    ],
    "checker": "cons-checker-n3",
    "checked_on": "2026-12-25"
+  },
+  "214fcfa69d542e47": {
+   "en": "Pryce could not avoid him; the marshal was killed, and the extinguisher struck Pryce in the head, killing him too.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/shadow.aspx",
+     "offset": 10723,
+     "length": 138,
+     "sha256": "2321d41ae565c2b46879fe4e73d5145f3c9166f48c14ccef8eca02a07f5877ba"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/shadow-cars-inc.html",
+     "offset": 4522,
+     "length": 397,
+     "sha256": "1e47952b180f2387edcca2af71b3c0d02a3253416ccd8678a05b7fcbb86205d3"
+    },
+    {
+     "url": "https://www.statsf1.com/en/shadow.aspx",
+     "offset": 10668,
+     "length": 54,
+     "sha256": "3b439eacec10748a8931b6d755f5e301a83206f9183788ef8a7a0cb77501a5d4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/shadow.aspx",
+      "offset": 10723,
+      "length": 138,
+      "sha256": "2321d41ae565c2b46879fe4e73d5145f3c9166f48c14ccef8eca02a07f5877ba"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/shadow-cars-inc.html",
+      "offset": 4522,
+      "length": 397,
+      "sha256": "1e47952b180f2387edcca2af71b3c0d02a3253416ccd8678a05b7fcbb86205d3"
+     },
+     {
+      "url": "https://www.statsf1.com/en/shadow.aspx",
+      "offset": 10668,
+      "length": 54,
+      "sha256": "3b439eacec10748a8931b6d755f5e301a83206f9183788ef8a7a0cb77501a5d4"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

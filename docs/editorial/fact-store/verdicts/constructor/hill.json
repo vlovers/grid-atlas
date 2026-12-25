@@ -177,7 +177,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/embassy-hill-racing.html",
+      "offset": 997,
+      "length": 182,
+      "sha256": "417482141199f6bc2edfc0aa5c2a809de8edd9ae95cf2211368de5359082584e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1s-one-win-wonders-how-many-do-you-remember.ACFv9zfw3goSK4FrEDz28",
+      "offset": 11917,
+      "length": 493,
+      "sha256": "9abf3f3e57047a817f4c4e4bff45ddf8d1b97037cbc79f48c2c215639f998e1b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/montjuic/",
+      "offset": 534,
+      "length": 396,
+      "sha256": "54c32f5b8e5c14dd974fe543a89af8bf6c837273c1932964031b9b150f123bf3"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "0fac3ea41c4ca2d9": {
    "en": "Young Briton Tony Brise finished sixth in Sweden, and Alan Jones took fifth in Germany.",
@@ -259,7 +285,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/hill.aspx",
+      "offset": 3295,
+      "length": 85,
+      "sha256": "90dd85e783f04b52097fe1a37d9376373a6542f8b764961c476a4191938df724"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/embassy-hill-racing.html",
+      "offset": 1718,
+      "length": 66,
+      "sha256": "655a0d6e879dd6396558b14c3d26ecada664e8f31824969c1d6aef8846f796e7"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "63603a2353c42d57": {
    "en": "The team closed, and the unraced GH2 went to the National Motor Museum.",

@@ -547,7 +547,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-incredible-success-through-formula-1-history.7yLliKc36ZI9pd7xzNYFwq.7yLliKc36ZI9pd7xzNYFwq",
+      "offset": 2500,
+      "length": 194,
+      "sha256": "61ad6be11585af4dd84eabed460adcbff542c4c60f5afd135c8b0f2f8b27412a"
+     },
+     {
+      "url": "https://www.circuitsofthepast.com/?p=2850",
+      "offset": 3487,
+      "length": 387,
+      "sha256": "5f62ce579a3b80dc1dd0f76c924d2fc021986742d39331c24410418607c164c8"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "cd3222715d111e35": {
    "en": "At the end of the year the company announced that it was leaving sportscar racing as well, and it stayed away from competition for years.",
@@ -1267,7 +1287,28 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "race wins and an absence through illness; no death, injury, blame, money or legal matter",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd",
+      "offset": 1945,
+      "length": 165,
+      "sha256": "9bc0ca933f26b620e974c9552853af61c07b87ec77b27297fec25fee7d618a57"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/mercedes-year-by-year.45gq1OShE3U1H5iEJSVtNd",
+      "offset": 2111,
+      "length": 94,
+      "sha256": "d9fc9d6d17ab223068b5e421dde3d75dc6b3c1532c26a23216ff5d079fe64179"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "dec055d7b45304f6": {
    "en": "Across their time together Hamilton claimed six drivers' titles with the team and Rosberg one.",

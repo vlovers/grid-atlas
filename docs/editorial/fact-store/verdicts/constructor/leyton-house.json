@@ -147,7 +147,28 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "staff changes and an illness absence; no death, injury, blame, money or legal matter",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/leyton-house-racing.html",
+      "offset": 771,
+      "length": 134,
+      "sha256": "130ba2613e0127f60a400058a1f31b453cbbe5e273b02ba11f55a789ad875eef"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/leyton-house-racing.html",
+      "offset": 906,
+      "length": 62,
+      "sha256": "d56c51a08d84bd4e74cec0997d84cdc8677aabf47060d05588a3879b10f84ecc"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "d4048c81af45a47f": {
    "en": "Simon Keeble, who lacked experience, ran the team in the meantime.",
@@ -420,7 +441,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/leyton-house.aspx",
+      "offset": 3950,
+      "length": 178,
+      "sha256": "e2692a1486b91615fb1ce32d0c90101932c463c3645f2adaf9525da960a61a12"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/leyton-house-racing.html",
+      "offset": 1646,
+      "length": 60,
+      "sha256": "0cde41cd2858c089d9d0ada1cf16fee9f7f0c4b94e52894312ef838d2ae66b47"
+     },
+     {
+      "url": "https://www.statsf1.com/en/leyton-house.aspx",
+      "offset": 4129,
+      "length": 74,
+      "sha256": "12b49a3dd374c72dd5ae5dc0d0d0fc5ca738bdb73d05791552c4db8e1de81386"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "30eef486f62ef57f": {
    "en": "Akagi's associate Ken Marrable ran the operation, and Karl Wendlinger replaced Capelli for the final races to bring in extra money.",

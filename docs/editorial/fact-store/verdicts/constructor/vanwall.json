@@ -1233,7 +1233,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-15",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 10694,
+      "length": 99,
+      "sha256": "e9c8b1a7d72840438e94a2bc6c0864637ccda1298aff0e24323d728b649d7c43"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-2026/25/ain-diab-the-road-circuit-that-hosted-mosss-last-gasp-1958-title-bid/",
+      "offset": 143,
+      "length": 428,
+      "sha256": "8544f41f99a751a902db3a69dc89ecbd6bb8032a93aaf10fdf6c3689317581a9"
+     },
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 10794,
+      "length": 50,
+      "sha256": "621fdc64d30cfce2a1b9fd2098ddaaf8d4ae53e6bab30753728b46e8274086dd"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "a5756c7926d8dbf7": {
    "en": "The death deeply affected Vandervell, whose health was already failing, and in January 1959 he announced that the team would leave regular competition.",
@@ -1260,7 +1286,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-15",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 10967,
+      "length": 158,
+      "sha256": "8619d64a0c0a9a898522da34f9b8035f51a2042bb4970b50250ceeb1a0b4c3fe"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/vanwall.html",
+      "offset": 3227,
+      "length": 334,
+      "sha256": "618387e2822fda93f8be0dde003dabe8f22d64ef3f3258f7b02686c3b954d164"
+     },
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 10845,
+      "length": 95,
+      "sha256": "768cafa339de81e9b40022fc0c7f36cf306051b8e76b45651e2bc820e5584b77"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "0fcc5a9bf62550e2": {
    "en": "He did not abandon development at once, and a lowered and lightened car based partly on the VW5 was prepared, which Brooks drove at the 1959 British Grand Prix until engine trouble stopped him.",
@@ -1386,39 +1438,6 @@
    "checker": "cons-checker-15",
    "checked_on": "2026-12-24"
   },
-  "72d192372b9108bb": {
-   "en": "The category failed, the project ended with it, and Vandervell gradually withdrew from racing to concentrate on his company, dying in 1967.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/vanwall.aspx",
-     "offset": 13173,
-     "length": 91,
-     "sha256": "036aedb6636ada8830aeece018717ffe0cf121ccad9c1848a15a64002560e838"
-    },
-    {
-     "url": "https://www.statsf1.com/en/vanwall.aspx",
-     "offset": 13265,
-     "length": 96,
-     "sha256": "652507ade02938cafbc099944b7ea172917571a9085c69cd27123e8deba3ee56"
-    },
-    {
-     "url": "https://www.statsf1.com/en/vanwall.aspx",
-     "offset": 13362,
-     "length": 125,
-     "sha256": "62aadf898c3bf15b584a1ae7600ae32ff44749ad39a09cc52ed9d8b1d6e1a948"
-    },
-    {
-     "url": "https://www.statsf1.com/en/vanwall.aspx",
-     "offset": 13488,
-     "length": 72,
-     "sha256": "bfb60f309f9c50095284cdf369a6f171b64018e8e75bde0f7380480f1077388f"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-15",
-   "checked_on": "2026-12-24"
-  },
   "351342eaccf51ffa": {
    "en": "The cars were preserved and some later appeared at historic events.",
    "verdict": "supported",
@@ -1459,6 +1478,60 @@
    "note": "corrected by the checker",
    "checker": "cons-checker-15",
    "checked_on": "2026-12-24"
+  },
+  "196ccaa5dca560ce": {
+   "en": "The category failed, the project ended with it, and Vandervell gradually withdrew from racing to concentrate on his company.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/vanwall.aspx",
+     "offset": 13173,
+     "length": 91,
+     "sha256": "036aedb6636ada8830aeece018717ffe0cf121ccad9c1848a15a64002560e838"
+    },
+    {
+     "url": "https://www.statsf1.com/en/vanwall.aspx",
+     "offset": 13265,
+     "length": 96,
+     "sha256": "652507ade02938cafbc099944b7ea172917571a9085c69cd27123e8deba3ee56"
+    },
+    {
+     "url": "https://www.statsf1.com/en/vanwall.aspx",
+     "offset": 13362,
+     "length": 125,
+     "sha256": "62aadf898c3bf15b584a1ae7600ae32ff44749ad39a09cc52ed9d8b1d6e1a948"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the 1967 death had one publisher and is a side detail",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 13173,
+      "length": 91,
+      "sha256": "036aedb6636ada8830aeece018717ffe0cf121ccad9c1848a15a64002560e838"
+     },
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 13265,
+      "length": 96,
+      "sha256": "652507ade02938cafbc099944b7ea172917571a9085c69cd27123e8deba3ee56"
+     },
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 13362,
+      "length": 125,
+      "sha256": "62aadf898c3bf15b584a1ae7600ae32ff44749ad39a09cc52ed9d8b1d6e1a948"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

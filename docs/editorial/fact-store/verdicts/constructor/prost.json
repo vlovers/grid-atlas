@@ -208,7 +208,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/prost.aspx",
+      "offset": 4017,
+      "length": 146,
+      "sha256": "80c6a1fe30043b79a823d21192874ef8db97f688d724f9449c721c7c609d9b5c"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/prost-grand-prix.html",
+      "offset": 487,
+      "length": 336,
+      "sha256": "02beef9528f35f256670baba1ee6bb1d42f819e932ad2c5dd60982a374085587"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "2fbd27a2475b47f3": {
    "en": "Jarno Trulli arrived from Minardi as his replacement and led in Austria before a mechanical failure.",
@@ -625,7 +645,45 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-n3",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/prost.aspx",
+      "offset": 14709,
+      "length": 157,
+      "sha256": "ad32ba7bc31e90904df070f0e0b77ebf37dc1c1d64cda9225095992c0dcd39a6"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/moments-in-time-the-german-grand-prix.2FaVX5yf48IUr6cLe1Lnyd.2FaVX5yf48IUr6cLe1Lnyd",
+      "offset": 9488,
+      "length": 394,
+      "sha256": "8033a691ed39d2d3a9b3c138fbee681fc931d47797d7638bfde95f6d4b472c7a"
+     },
+     {
+      "url": "https://www.statsf1.com/en/prost.aspx",
+      "offset": 14232,
+      "length": 194,
+      "sha256": "674a99067ebee1f122ba1d36b83825f7e16d762735198d59c575138b34c2e017"
+     },
+     {
+      "url": "https://www.statsf1.com/en/prost.aspx",
+      "offset": 14867,
+      "length": 87,
+      "sha256": "ce1d72830cdccde22f9df17f60647db904226aaf74392ede483026037a148545"
+     },
+     {
+      "url": "https://www.statsf1.com/en/prost.aspx",
+      "offset": 14955,
+      "length": 110,
+      "sha256": "c9c34f686039fe24af17aa1370da20ba0fbba805de1cc1614f0e11b81cceac16"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "b597ba8927e8927c": {
    "en": "The team was placed in receivership in November 2001 with nearly two hundred employees, and although Prost sought investors, no rescue offered sufficient financial guarantees, so the court ordered liquidation in January 2002.",

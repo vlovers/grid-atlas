@@ -132,33 +132,6 @@
    "checker": "cons-checker-8",
    "checked_on": "2026-12-24"
   },
-  "45e35248e6a517df": {
-   "en": "It lacked grip and reliability, disputes led to Jarier's dismissal after Monaco, and Jochen Mass broke a leg in private testing at Silverstone.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/ats.aspx",
-     "offset": 3501,
-     "length": 161,
-     "sha256": "10b8a95e957ae8dcf1d8454be7912a6936fe9df6a56335ebc4a5a1205a4a28b3"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ats.aspx",
-     "offset": 3663,
-     "length": 176,
-     "sha256": "665da93baed7d4e6b00f07f7656ace919b5712575160e538394d604d53472ba0"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ats.aspx",
-     "offset": 4000,
-     "length": 184,
-     "sha256": "206585c2f81010b89506cf4631cda468149b503d9f21a41f871debec14da056a"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "cons-checker-8",
-   "checked_on": "2026-12-24"
-  },
   "7287ee7b739b5ba8": {
    "en": "A long list of replacement drivers followed, including Keke Rosberg, who drove Gentry's new ground-effect D1 at the end of the year.",
    "verdict": "supported",
@@ -281,7 +254,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-8",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ats.aspx",
+      "offset": 5742,
+      "length": 96,
+      "sha256": "ed20f2239f65910a689f89e5b4a86a18e620a89555060fca72afec51eb21337a"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ats.aspx",
+      "offset": 6003,
+      "length": 172,
+      "sha256": "ca6365a4607b3bde9f3541f09c274d4c4d629fb60bf3e89371123496253cc577"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ats-auto-technisches-zubehor.html",
+      "offset": 1816,
+      "length": 84,
+      "sha256": "193597a722ff53c534daabbd5155c07ae95ef6ce6d18f5af6d4d1fd96e26c8c3"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "010794b9fd887d31": {
    "en": "Jan Lammers qualified fourth at Long Beach, yet the pace was not sustained and no points came.",
@@ -645,6 +644,48 @@
    ],
    "checker": "cons-checker-8",
    "checked_on": "2026-12-24"
+  },
+  "2cfe5879ce1c4a30": {
+   "en": "It lacked grip and reliability, and disputes led to Jarier's dismissal after Monaco.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/ats.aspx",
+     "offset": 3501,
+     "length": 161,
+     "sha256": "10b8a95e957ae8dcf1d8454be7912a6936fe9df6a56335ebc4a5a1205a4a28b3"
+    },
+    {
+     "url": "https://www.statsf1.com/en/ats.aspx",
+     "offset": 3663,
+     "length": 176,
+     "sha256": "665da93baed7d4e6b00f07f7656ace919b5712575160e538394d604d53472ba0"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "Mass's broken leg rests on one source and is dropped",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/ats.aspx",
+      "offset": 3501,
+      "length": 161,
+      "sha256": "10b8a95e957ae8dcf1d8454be7912a6936fe9df6a56335ebc4a5a1205a4a28b3"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ats.aspx",
+      "offset": 3663,
+      "length": 176,
+      "sha256": "665da93baed7d4e6b00f07f7656ace919b5712575160e538394d604d53472ba0"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

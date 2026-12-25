@@ -1441,7 +1441,45 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-n3",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/cooper.aspx",
+      "offset": 17367,
+      "length": 144,
+      "sha256": "178c418a09a8f2a20967d243a0f45191810ed8e6c0298625b5a446b1f057bf82"
+     },
+     {
+      "url": "https://www.statsf1.com/en/cooper.aspx",
+      "offset": 17512,
+      "length": 57,
+      "sha256": "f6b6b4c676d9bb78aa3065b5a036245dc019508ee948d1bc1b70121c3699a921"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/cooper-car-company.html",
+      "offset": 3175,
+      "length": 100,
+      "sha256": "b3f4313d44208bc009eead1ea0a8524f1ca75f50cc6e65b0a0de44eb37c99942"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/cooper-car-company.html",
+      "offset": 3276,
+      "length": 71,
+      "sha256": "cb805f19b162823156fbd268e8d9d7f5cb61ce3d83211fe2b666c084047f54de"
+     },
+     {
+      "url": "https://www.english-heritage.org.uk/visit/blue-plaques/cooper-car-company/",
+      "offset": 6374,
+      "length": 216,
+      "sha256": "c2c63fb12e700206a53030783e7f6902b633bc903b9f873d1b74da7fb70ac9df"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   },
   "7e8e05ed633e6c10": {
    "en": "John Cooper nevertheless kept a role in running the team, which that season also gave the young Austrian Jochen Rindt a place beside McLaren.",

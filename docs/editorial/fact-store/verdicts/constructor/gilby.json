@@ -240,8 +240,8 @@
    "checker": "cons-checker-9",
    "checked_on": "2026-12-24"
   },
-  "3c0b35313fb9de91": {
-   "en": "Sid Greene, who had lost his left arm in a road accident as a teenager, co-founded the engineering firm Gilby Engineering with Monty Gilby in 1946.",
+  "8848c098c77eb863": {
+   "en": "Sid Greene, who had lost his left arm as a teenager, co-founded the engineering firm Gilby Engineering with Monty Gilby in 1946.",
    "verdict": "supported",
    "evidence": [
     {
@@ -255,11 +255,43 @@
      "offset": 1162,
      "length": 104,
      "sha256": "cb5b28f570b7e26e5de97d881d9ff51a1a362411fcf1d6039d4b267af1d5deea"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/gilby-engineering.html",
+     "offset": 0,
+     "length": 356,
+     "sha256": "105b3e328180c0c2d24e9c81ad6fa952370d93dac03559b0602778b66297010c"
     }
    ],
-   "note": "human_review; spelling of a name unified after the check",
-   "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-5",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/gilby.aspx",
+      "offset": 782,
+      "length": 106,
+      "sha256": "462a5f9e03535c18239539c30f59c421dcdeefdf3813afc6a56c14e195fee76d"
+     },
+     {
+      "url": "https://www.statsf1.com/en/gilby.aspx",
+      "offset": 1162,
+      "length": 104,
+      "sha256": "cb5b28f570b7e26e5de97d881d9ff51a1a362411fcf1d6039d4b267af1d5deea"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/gilby-engineering.html",
+      "offset": 0,
+      "length": 356,
+      "sha256": "105b3e328180c0c2d24e9c81ad6fa952370d93dac03559b0602778b66297010c"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

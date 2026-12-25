@@ -26,19 +26,6 @@
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
-  "ca062cde6796f27d": {
-   "en": "In 1952 a car ran into the crowd, killed a seven-year-old boy and injured 12 other spectators, and the village course was never raced again.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/february-2002/77/watkins-glen",
-    "offset": 9469,
-    "length": 427,
-    "sha256": "a997939051eab65356963c36f13e1c3f9ac1cd96bdc688b3dde6f6f0bab71d33"
-   },
-   "note": "human_review",
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
   "d97a07e2f1d260fa": {
    "en": "The races moved first to a 4.6-mile circuit in the hills and then, in 1956, to a permanent track on a hilltop above the village.",
    "verdict": "supported",
@@ -169,7 +156,27 @@
     "sha256": "4d283dd0ea1b86eaa553a733c98002e726372098906308493f9334ed2eefaae4"
    },
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
+      "offset": 8355,
+      "length": 349,
+      "sha256": "4d283dd0ea1b86eaa553a733c98002e726372098906308493f9334ed2eefaae4"
+     },
+     {
+      "url": "https://jalopnik.com/the-rise-and-fall-of-the-united-states-grand-prix-at-wa-1849570682",
+      "offset": 7279,
+      "length": 570,
+      "sha256": "40199a857133a1bf446813d0c3af5bf2b18e961d8b773d55931c4508b9bbc39f"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "e658128c94bded29": {
    "en": "Formula 1 went to a temporary track in Las Vegas instead.",
@@ -194,7 +201,27 @@
    },
    "note": "human_review",
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1976/26/looking-back-innes-ireland/",
+      "offset": 8180,
+      "length": 620,
+      "sha256": "ab2a1e6d3df939482239c04f45718853e3a5bfc93c85906d20254a76958850ce"
+     },
+     {
+      "url": "https://jalopnik.com/the-rise-and-fall-of-the-united-states-grand-prix-at-wa-1849570682",
+      "offset": 3373,
+      "length": 392,
+      "sha256": "4eb976f56e742d23107bada16fd40e6a98cae0d387db83314bfe648f441701b0"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "15093799fbcc1b90": {
    "en": "Jack Brabham and Stirling Moss both dropped out, and Innes Ireland inherited the lead.",
@@ -241,19 +268,6 @@
     "length": 371,
     "sha256": "eff5b118d1260e78fb1aa979901030d99bed25dc717d901f5a97bed4e60b26f7"
    },
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
-  "33372a1974fbbb5c": {
-   "en": "Two years later, in the last minutes of a Saturday practice session, his Tyrrell struck the barrier on one side of the Esses, then hit the opposite rail at more than 130 mph, and he was killed.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/november-1973/25/15th-grand-prix-of-the-united-states",
-    "offset": 8601,
-    "length": 117,
-    "sha256": "7c1c339ced85ccfd48387be4ec3a475e75d2d142f1e6ab0bfff6272485a875b5"
-   },
-   "note": "human_review",
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
@@ -328,7 +342,22 @@
    },
    "note": "human_review",
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, November 1974",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1974/21/the-united-states-grand-prix/",
+      "offset": 18422,
+      "length": 62,
+      "sha256": "ebab363d2743d48ec880452d2e6c34a674eb5b75975426f495ccc10a5384e790"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "dbfa154448c54561": {
    "en": "Helmut Koinigg's Surtees left the track on the tenth lap, went through two catch fences and struck a guard rail that split apart, and the young Austrian was killed.",
@@ -341,7 +370,22 @@
    },
    "note": "human_review",
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, November 1974",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1974/21/the-united-states-grand-prix/",
+      "offset": 18216,
+      "length": 539,
+      "sha256": "78117525991c2bf0644c4c70a6d4d63bd7bfda48eb8449460d07e342e2f60a69"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "37493c0b9e4f0289": {
    "en": "Friday practice was so wet that most drivers stayed in the pits.",
@@ -522,7 +566,22 @@
    },
    "note": "human_review",
    "checker": "checker-c",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, November 1975",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1975/26/the-united-states-gp/",
+      "offset": 2129,
+      "length": 535,
+      "sha256": "22364b50ce202af2a6098441490dce156ae71506e25e174bad4ddd4d18ed727b"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "89576be2821e7983": {
    "en": "It was designed in consultation with the drivers' association, but its high kerbs caused many incidents in its first weekend.",
@@ -583,6 +642,72 @@
    },
    "checker": "checker-j",
    "checked_on": "2026-12-24"
+  },
+  "fc6229ecc271ba60": {
+   "en": "In 1952 a car ran into the crowd, killed a seven-year-old child and injured 12 other spectators, and the village course was never raced again.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/february-2002/77/watkins-glen",
+    "offset": 9469,
+    "length": 427,
+    "sha256": "a997939051eab65356963c36f13e1c3f9ac1cd96bdc688b3dde6f6f0bab71d33"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2002/77/watkins-glen",
+      "offset": 9469,
+      "length": 427,
+      "sha256": "a997939051eab65356963c36f13e1c3f9ac1cd96bdc688b3dde6f6f0bab71d33"
+     },
+     {
+      "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
+      "offset": 1091,
+      "length": 366,
+      "sha256": "57e65885365086ba10fcbcb4165a5899e9a8067458139ddc1f61117e3123286a"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "39c86a17916d4c3a": {
+   "en": "Two years later, during practice, his Tyrrell struck the barriers in the Esses, and he was killed.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
+    "offset": 4278,
+    "length": 327,
+    "sha256": "eec6e924acaba3a4c6024d07543205b608d22b11ce64a2527cf11231e38e1d0e"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
+      "offset": 4278,
+      "length": 327,
+      "sha256": "eec6e924acaba3a4c6024d07543205b608d22b11ce64a2527cf11231e38e1d0e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/alternative-histories-what-if-jackie-stewart-hadnt-retired-in-1973.4A6wl9tCI6PZfL54UTUReJ",
+      "offset": 3092,
+      "length": 570,
+      "sha256": "44aa781e63ddc4e6c9d9e4ef11e70c4018e4bf61411a75af1639a3eb9fae7e08"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

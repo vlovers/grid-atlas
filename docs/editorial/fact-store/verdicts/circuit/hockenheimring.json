@@ -86,7 +86,33 @@
    },
    "note": "human_review: death or injury.",
    "checker": "checker-c5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/racing/2019/germany",
+      "offset": 2010,
+      "length": 386,
+      "sha256": "b74f2a237b3789b970f8019805dd028108db30147f77edd37c6713972f8195cf"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 8391,
+      "length": 364,
+      "sha256": "95b524a0fc57772f9cc0a3dc8c93a6c64f1d22001e9a2a9e1a17b2fc254177e9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hockenheim-classic-ickx-vs-rindt-1970/",
+      "offset": 3281,
+      "length": 58,
+      "sha256": "48fca493da0b4f2a0a8a6b329ac9b03c5b2b7edb8f791ace78f40bae402a0b52"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "a1f7243a1b946db4": {
    "en": "The championship first came in 1970 only because safety work requested at the Nürburgring was not finished in time.",
@@ -411,7 +437,22 @@
    },
    "note": "human_review: death or injury.",
    "checker": "checker-c5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "visits to a memorial, no claim about an accident or blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-2026/23/hockenheims-forest-straights-the-circuit-formula-1-left-behind/",
+      "offset": 3109,
+      "length": 56,
+      "sha256": "efc040850e27e53c0c43c674aaef64eb6e2b5ae6889a0492d6063ba97bc814e4"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "504527754cb7155a": {
    "en": "The F1 debut layout was the fast forest circuit of about 6.8 km, combining long straights through the woods with the stadium Motodrom section opened in 1966.",
@@ -448,7 +489,33 @@
    },
    "note": "human_review: death or injury.",
    "checker": "checker-c5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=35357",
+      "offset": 1794,
+      "length": 108,
+      "sha256": "677954ea58139cc8d4030d2ae00af2fa3b7fbd3598e755f3d26fe647f3719e39"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 8248,
+      "length": 359,
+      "sha256": "2411b411c40d0f4224585b070a8a0d5eae4efefc2d02892e74e9aa44172ad1fa"
+     },
+     {
+      "url": "https://www.racefans.net/?p=11281",
+      "offset": 1421,
+      "length": 453,
+      "sha256": "7d24a5eac3a0d3bcc505c41a7adcff87c6f52ece11043201cc7f95689b41e0ce"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "b4d02e28d55a2726": {
    "en": "The lap went from 14 to 16 turns for 1982.",

@@ -69,33 +69,6 @@
    "checker": "cons-checker-3",
    "checked_on": "2026-12-24"
   },
-  "bfbb9b7980bc30a9": {
-   "en": "Fernandes bought Caterham in 2011, during a dispute with Proton over the Lotus name, and that December announced that his team would take the Caterham name.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/caterham.aspx",
-     "offset": 2264,
-     "length": 225,
-     "sha256": "2bf01f8d5e0d21b288d7c89b2e298515e572645e27b008036c64e58dc004e2c2"
-    },
-    {
-     "url": "https://www.statsf1.com/en/caterham.aspx",
-     "offset": 2490,
-     "length": 132,
-     "sha256": "b891e6c82dc8fd1b4f4203416ba2a425abacc9df0e6cb5f9ce6c994c37ea5aef"
-    },
-    {
-     "url": "https://www.statsf1.com/en/caterham.aspx",
-     "offset": 2623,
-     "length": 331,
-     "sha256": "6a7ca7cf9b1c3c9615d2cb05ada4ca51ecde7beb958c3cc347b08e72c9f19e4b"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-3",
-   "checked_on": "2026-12-24"
-  },
   "17231464f509108f": {
    "en": "The Renault-powered CT01 was to be driven by Heikki Kovalainen and Jarno Trulli, but in February 2012 Vitaly Petrov, who brought new sponsors, replaced the Italian.",
    "verdict": "supported",
@@ -384,6 +357,48 @@
    "note": "corrected by the checker",
    "checker": "cons-checker-3",
    "checked_on": "2026-12-24"
+  },
+  "8921978af3b7bdd2": {
+   "en": "Fernandes bought Caterham in 2011 and that December announced that his team would take the Caterham name.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/caterham.aspx",
+     "offset": 2490,
+     "length": 132,
+     "sha256": "b891e6c82dc8fd1b4f4203416ba2a425abacc9df0e6cb5f9ce6c994c37ea5aef"
+    },
+    {
+     "url": "https://www.statsf1.com/en/caterham.aspx",
+     "offset": 2623,
+     "length": 331,
+     "sha256": "6a7ca7cf9b1c3c9615d2cb05ada4ca51ecde7beb958c3cc347b08e72c9f19e4b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the legal dispute with Proton rests on one source and is dropped",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/caterham.aspx",
+      "offset": 2490,
+      "length": 132,
+      "sha256": "b891e6c82dc8fd1b4f4203416ba2a425abacc9df0e6cb5f9ce6c994c37ea5aef"
+     },
+     {
+      "url": "https://www.statsf1.com/en/caterham.aspx",
+      "offset": 2623,
+      "length": 331,
+      "sha256": "6a7ca7cf9b1c3c9615d2cb05ada4ca51ecde7beb958c3cc347b08e72c9f19e4b"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

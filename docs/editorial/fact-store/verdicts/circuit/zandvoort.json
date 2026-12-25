@@ -169,7 +169,22 @@
    },
    "note": "human_review",
    "checker": "checker-f",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit's own history",
+    "evidence": [
+     {
+      "url": "https://circuitzandvoort.nl/en/history",
+      "offset": 2163,
+      "length": 317,
+      "sha256": "7ed89adb4351c230230e1ea826adb469ef25067f041839fa1b95285fc727abf9"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "21af59769b6f923a": {
    "en": "The 1972 Grand Prix was not held because Zandvoort failed its safety inspection.",
@@ -218,20 +233,27 @@
    },
    "note": "human_review",
    "checker": "checker-f",
-   "checked_on": "2026-12-24"
-  },
-  "fffeacd0535da34a": {
-   "en": "David Purley stopped and tried to free him, but the marshals were poorly equipped and gave no help, no fire vehicles were sent and the race was not stopped.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/races/dutch-gp-1973.html",
-    "offset": 1744,
-    "length": 351,
-    "sha256": "1b0ca72b625257b6ad4bdd053ded60ea27ed565fcb61d4d4fd7788ee8c0a19f9"
-   },
-   "note": "human_review",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1973.html",
+      "offset": 1606,
+      "length": 377,
+      "sha256": "51f47c6fd9f370ef32efdd4c0367e42fa411e2671132ddfb1eba63945ff8c338"
+     },
+     {
+      "url": "https://circuitzandvoort.nl/en/history",
+      "offset": 2561,
+      "length": 316,
+      "sha256": "5371128fb15be47189fa1abb4002b9fd541340cbb6da5827cb84d6b0acb85a02"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "3552ecf1c48af4a9": {
    "en": "Williamson died, and Purley was later awarded the George Medal.",
@@ -662,6 +684,39 @@
    },
    "checker": "checker-k",
    "checked_on": "2026-12-24"
+  },
+  "065009feddbe01f6": {
+   "en": "David Purley stopped and tried to free him, but the race was not stopped and no fire vehicles were sent to the scene.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/dutch-gp-1973.html",
+    "offset": 1744,
+    "length": 351,
+    "sha256": "1b0ca72b625257b6ad4bdd053ded60ea27ed565fcb61d4d4fd7788ee8c0a19f9"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1973.html",
+      "offset": 1744,
+      "length": 351,
+      "sha256": "1b0ca72b625257b6ad4bdd053ded60ea27ed565fcb61d4d4fd7788ee8c0a19f9"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lec.aspx",
+      "offset": 1223,
+      "length": 408,
+      "sha256": "45e3f2bfd3863df89b11008456b4b474cb56ce08ec6aefc20c38ec8f8663ee5d"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

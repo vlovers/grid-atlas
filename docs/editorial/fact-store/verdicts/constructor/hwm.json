@@ -341,7 +341,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/hwm.aspx",
+      "offset": 4569,
+      "length": 133,
+      "sha256": "621d04255e6a333cb9826a090be5fc16af398a511b6bc2e794bdf9ca789652d2"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/hwm-hersham-and-walton-motors.html",
+      "offset": 3353,
+      "length": 124,
+      "sha256": "27385656e01203bd19012059a09796753dffd6ab520068a399c1684672891465"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/hwm-hersham-and-walton-motors.html",
+      "offset": 3478,
+      "length": 128,
+      "sha256": "fc759d77713d6b9bce050ff3299681f50c658b0c45ecd073d50aa0d352bf3f6c"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

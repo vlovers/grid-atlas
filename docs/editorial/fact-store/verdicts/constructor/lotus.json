@@ -592,7 +592,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 8501,
+      "length": 134,
+      "sha256": "fc1dd7944a9ee8ba3d5e8dd1f377a72ac727e7345027f1c04d4bf8414d3a0355"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/50-years-on-remembering-jackie-stewarts-epic-nurburgring-victory.10GBDb9O4aAQUS00sQmAm2",
+      "offset": 3903,
+      "length": 452,
+      "sha256": "09c6cc19c86b43ed63308a180c4c50790440a0ebbc064d3cfc5e7d4e98ff59ca"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 8315,
+      "length": 103,
+      "sha256": "cb3186198c12069600747b3d9fa34947a01e8294cb434b6cfc8afe0629a07dce"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "5099e76fbbe9ad3c": {
    "en": "A month later Mike Spence died while testing a Lotus at Indianapolis, and Chapman announced that he was leaving motor racing before reversing the decision days later.",
@@ -613,7 +639,39 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 8636,
+      "length": 130,
+      "sha256": "e1e2b4b244d1580f533602597aa9595eea3de09db9a7fec9585fce66c0e19bb1"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/24291228/fifty-years-jackie-stewart-legendary-nurburgring-triumph",
+      "offset": 8478,
+      "length": 484,
+      "sha256": "ca44f9613be4d24ebcf13ef193ffd7bc78888c5394305162997c83548a740afd"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/50-years-on-remembering-jackie-stewarts-epic-nurburgring-victory.10GBDb9O4aAQUS00sQmAm2",
+      "offset": 5014,
+      "length": 327,
+      "sha256": "da5a74129e9ce2bf3cc297ca0888de8bd02c01fdb9c838298bac8ea8cc133de7"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 8767,
+      "length": 123,
+      "sha256": "e503c5ab30c261e7f0e0c874a3fc15fdb6125808e759d434b390021d9bb1bf39"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "71552bb845e3458b": {
    "en": "Also in 1968 Team Lotus introduced commercial sponsorship to Formula 1, and its cars took the red and gold colours of Gold Leaf.",
@@ -792,40 +850,33 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
-  "386dcfb93cf852f8": {
-   "en": "The year 1971 passed without a win, with Fittipaldi recovering from a road accident and Chapman spending effort on the Lotus 56B powered by a Pratt & Whitney turbine.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 12365,
-     "length": 129,
-     "sha256": "3e5c3a29fb36dea045358593e1eaab9f510006a4795d5039ef33e2dcb506729d"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 12495,
-     "length": 122,
-     "sha256": "dbee7c13a0c2cf8bb2fb80a327b6b7128b47e28987449a328e91ce92d7adba7a"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 12618,
-     "length": 121,
-     "sha256": "62500f088988174af1bd33392473a0cd8f1a84371cf83a037aaa232693c884ad"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 12740,
-     "length": 72,
-     "sha256": "931be0c4642fae1fc55a21e7f4dcbe4c1aefaa9935113156aecc9c2f5c395d1d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 12174,
+      "length": 190,
+      "sha256": "ec298cf71fd01e6b14368e0c75e09a493c89e2f65c7578442230052df92738c7"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+      "offset": 2607,
+      "length": 174,
+      "sha256": "c6534f0f718da4e88cc07c7ce1948c4e4338faa9e7aff53988133c2fee5ae2d4"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 12041,
+      "length": 132,
+      "sha256": "6035efc6249b473a6311633c77eaf8f5389477c6f56d4f71889aaee3cc7548cf"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "9b67567fd427e7c9": {
    "en": "In 1972 the cars turned black and gold for John Player Special, and Fittipaldi won five races and the title in a revised 72.",
@@ -1166,7 +1217,45 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 16097,
+      "length": 101,
+      "sha256": "8147f66efac8289d52b4b3a64c39af6fdaa65e08f4e45423cd82457794300197"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/tech-tuesday-the-lotus-79-f1s-ground-effect-marvel.sAD9PXt7mC8iMSwwe6CCw",
+      "offset": 6531,
+      "length": 329,
+      "sha256": "7f4faa4369f76811d78e4df79992f74887d4f949bbb556444d485f4455d227c1"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 16022,
+      "length": 74,
+      "sha256": "a124c84365a4b7f5693f69279a248090346154c59b46187ca3b1fc1da6db0908"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/tech-tuesday-the-lotus-79-f1s-ground-effect-marvel.sAD9PXt7mC8iMSwwe6CCw",
+      "offset": 8370,
+      "length": 204,
+      "sha256": "1343c4639df751e8aa1af1a1522f479712e1f9242f52972837eef301173cf51b"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 15564,
+      "length": 83,
+      "sha256": "34e861a32dc0dc4b3969f76c173c26e702614c02bb6f5e1b1ef252d2d7a6aa52"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "00e2470617ba76fb": {
    "en": "Rivals copied and then improved on the principle, and in 1979 the more radical Lotus 80, which all but did away with wings, failed to restore the advantage.",
@@ -1279,27 +1368,6 @@
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24"
   },
-  "b78a4321863694fc": {
-   "en": "The same year David Thieme of Essex, the main sponsor, was jailed for tax fraud, and John Player Special stepped back in for the rest of the season.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 16959,
-     "length": 121,
-     "sha256": "d1f357dd100c6ee8512391a504b18ce1f8cfc01218525a383e967abe962c5def"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 17081,
-     "length": 79,
-     "sha256": "1a4ac6c307851d438390781fd4b584b3a0a212ec32bb99fc578966c821151719"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
   "ba8df20eb11a61dd": {
    "en": "Elio de Angelis won the 1982 Austrian Grand Prix from Keke Rosberg by five hundredths of a second, the last Lotus victory that Chapman celebrated.",
    "verdict": "supported",
@@ -1339,7 +1407,27 @@
    ],
    "note": "human_review",
    "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+      "offset": 3836,
+      "length": 141,
+      "sha256": "7b76cdfb50f55e5798e5f2146be871880d242250be79e20c1d08d13ca54738b1"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 17580,
+      "length": 97,
+      "sha256": "74d54a938ce37da4f066fdb68eafd4aac4783fb7387df01555f4c2225cb705bf"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "fe316a4ac08a1621": {
    "en": "A scandal over Lotus's dealings with the DeLorean car company surfaced afterwards, and a judge later said that Chapman would have been imprisoned for a massive fraud had he lived.",
@@ -1616,27 +1704,6 @@
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24"
   },
-  "d47ef220602ff5e8": {
-   "en": "Management changed as well: Ducarouge left, Warr departed, and Tony Rudd became chairman after Fred Bushell was arrested on charges linked to the DeLorean affair.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
-     "offset": 5412,
-     "length": 111,
-     "sha256": "71318e24d82c4308bdf447930d4f54e88ef61092b83a86262d4b772888a013b7"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
-     "offset": 5685,
-     "length": 211,
-     "sha256": "5318ec2432ca98426f6aeaccc21905649a58a70cc044cc42c0b3e8fa32101a14"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
   "4bff28eb24f21ac3": {
    "en": "The 1990 move to Lamborghini V12 engines brought little, Martin Donnelly was nearly killed in a violent accident, and Camel withdrew.",
    "verdict": "supported",
@@ -1851,34 +1918,6 @@
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24"
   },
-  "14f37b77e8d4a952": {
-   "en": "After a legal dispute over the name it became Caterham, while the former Renault team raced as Lotus from 2012; neither was Chapman's organisation.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 24727,
-     "length": 139,
-     "sha256": "7be069f0f85147f7a7d286d1dd4e6578b31499dbbf457cd8cb3840e1b02369b3"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 24867,
-     "length": 158,
-     "sha256": "aa20b4bf8bd0c9b39049189c6e16e522e45d486c1acd8e3f8213331710829037"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 25384,
-     "length": 285,
-     "sha256": "b248f138bac809c514eef67567852658a2d9e88763666303974d522302087d6d"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
   "df120f66546347ef": {
    "en": "The legacy of the original team lies in ideas: the monocoque of the 25, the stressed engine of the 49, the aerodynamics of the 72 and the ground effect of the 78 and 79.",
    "verdict": "supported",
@@ -1969,6 +2008,198 @@
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "728bc19671c25657": {
+   "en": "The year 1971 passed without a win, with Chapman spending effort on the Lotus 56B powered by a Pratt & Whitney turbine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 12365,
+     "length": 129,
+     "sha256": "3e5c3a29fb36dea045358593e1eaab9f510006a4795d5039ef33e2dcb506729d"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 12618,
+     "length": 121,
+     "sha256": "62500f088988174af1bd33392473a0cd8f1a84371cf83a037aaa232693c884ad"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/from-the-six-wheeled-tyrrell-to-the-dual-rear-wing-ferrari-10-of-the.1uvMU2qhHxAphWRhgjxwCj",
+     "offset": 6121,
+     "length": 570,
+     "sha256": "e0b8600c8270e85b52a32c1aaa1897c76dbcec191579c7e4bae737abe60fdedb"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "no accident mentioned; Fittipaldi's road accident had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 12365,
+      "length": 129,
+      "sha256": "3e5c3a29fb36dea045358593e1eaab9f510006a4795d5039ef33e2dcb506729d"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 12618,
+      "length": 121,
+      "sha256": "62500f088988174af1bd33392473a0cd8f1a84371cf83a037aaa232693c884ad"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-the-six-wheeled-tyrrell-to-the-dual-rear-wing-ferrari-10-of-the.1uvMU2qhHxAphWRhgjxwCj",
+      "offset": 6121,
+      "length": 570,
+      "sha256": "e0b8600c8270e85b52a32c1aaa1897c76dbcec191579c7e4bae737abe60fdedb"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "b72e0dc17eb86669": {
+   "en": "John Player Special took over from the main sponsor, Essex, for the rest of the season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 17081,
+     "length": 79,
+     "sha256": "1a4ac6c307851d438390781fd4b584b3a0a212ec32bb99fc578966c821151719"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 16959,
+     "length": 121,
+     "sha256": "d1f357dd100c6ee8512391a504b18ce1f8cfc01218525a383e967abe962c5def"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sponsor change only; the jailing of Thieme is a legal claim with one publisher",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 17081,
+      "length": 79,
+      "sha256": "1a4ac6c307851d438390781fd4b584b3a0a212ec32bb99fc578966c821151719"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 16959,
+      "length": 121,
+      "sha256": "d1f357dd100c6ee8512391a504b18ce1f8cfc01218525a383e967abe962c5def"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "c5def7063d8b598e": {
+   "en": "Management changed as well: Ducarouge left, Warr departed, and Tony Rudd became chairman.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+     "offset": 5412,
+     "length": 111,
+     "sha256": "71318e24d82c4308bdf447930d4f54e88ef61092b83a86262d4b772888a013b7"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+     "offset": 5685,
+     "length": 211,
+     "sha256": "5318ec2432ca98426f6aeaccc21905649a58a70cc044cc42c0b3e8fa32101a14"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "management changes only; Bushell's arrest had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+      "offset": 5412,
+      "length": 111,
+      "sha256": "71318e24d82c4308bdf447930d4f54e88ef61092b83a86262d4b772888a013b7"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+      "offset": 5685,
+      "length": 211,
+      "sha256": "5318ec2432ca98426f6aeaccc21905649a58a70cc044cc42c0b3e8fa32101a14"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "84e6bd54e4b3c251": {
+   "en": "It later became Caterham, while the former Renault team raced as Lotus from 2012; neither was Chapman's organisation.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/database/teams/3601-lotus-genii",
+     "offset": 476,
+     "length": 380,
+     "sha256": "430a703516fe4ce3d618708d52c8706f53c8c060ca04096916844e6c26484409"
+    },
+    {
+     "url": "https://www.fia.com/news/2013-indian-grand-prix-preview",
+     "offset": 11683,
+     "length": 519,
+     "sha256": "0cede6636f843cf95a4c1e9b54b9e765c90b553bac8031d06c9fde6c7480469a"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 25384,
+     "length": 285,
+     "sha256": "b248f138bac809c514eef67567852658a2d9e88763666303974d522302087d6d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "team names only; the legal dispute had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/database/teams/3601-lotus-genii",
+      "offset": 476,
+      "length": 380,
+      "sha256": "430a703516fe4ce3d618708d52c8706f53c8c060ca04096916844e6c26484409"
+     },
+     {
+      "url": "https://www.fia.com/news/2013-indian-grand-prix-preview",
+      "offset": 11683,
+      "length": 519,
+      "sha256": "0cede6636f843cf95a4c1e9b54b9e765c90b553bac8031d06c9fde6c7480469a"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 25384,
+      "length": 285,
+      "sha256": "b248f138bac809c514eef67567852658a2d9e88763666303974d522302087d6d"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }
