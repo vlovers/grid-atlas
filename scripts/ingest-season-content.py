@@ -89,7 +89,9 @@ def article(path):
     verdicts = json.loads(checked.read_text())['verdicts']
     # A sentence changed after its check has another key, so an unchecked dossier never reaches the page.
     keys = [hashlib.sha256(f"{x['en']}\n{x['uk']}".encode()).hexdigest()[:16] for s in dossier['sections'] for x in s['sentences']]
-    if not keys or not all(verdicts.get(k, {}).get('verdict') == 'supported' for k in keys):
+    # A sentence marked for the second check is shown only after it (EDITORIAL_APPROVAL_POLICY.md).
+    done = lambda v: v.get('verdict') == 'supported' and ('human_review' not in (v.get('note') or '') or (v.get('sensitive') or {}).get('status') == 'AI_VERIFIED')
+    if not keys or not all(done(verdicts.get(k, {})) for k in keys):
         return None
     sections = []
     for i, s in enumerate(dossier['sections']):

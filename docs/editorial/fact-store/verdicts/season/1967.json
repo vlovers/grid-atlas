@@ -1133,7 +1133,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-8",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "reaction and safety campaign, the death itself is stated in earlier sentences",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2007/30/good-rindt/",
+      "offset": 1224,
+      "length": 193,
+      "sha256": "f13662c1aaa5e8932f34f954582da0e1eb9192e9f260fb0e8514c732d3f55a6d"
+     }
+    ],
+    "checker": "season-sensitive-5",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }
