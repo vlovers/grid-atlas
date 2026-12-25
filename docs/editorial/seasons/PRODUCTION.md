@@ -27,7 +27,7 @@ Input: one pack a season (`content-factory.mjs pack --cap=130000 <year>`): F1DB 
 - Points, wins and dates come from F1DB lines. Do not retell tables.
 - Never state that somebody cheated, lied or is to blame as a fact of ours; say who said it. Deaths and injuries only as far as the passages go.
 - At most three short quotations in an article, exact, with the speaker named. In Ukrainian a quotation is translated.
-- Ukrainian is written, not translated: natural word order, no calques. Spelling of names as in the reader text already published: search `docs/editorial/names/uk-name-glossary.json` first (drivers by F1DB id, circuits, people), once for all names of your seasons.
+- Ukrainian is written, not translated: natural word order, no calques. `Гран-прі` is masculine (`перший Гран-прі`). Team names keep Latin letters and are feminine (`Ferrari виграла`), a car model is feminine too. Spelling of names as in the reader text already published: search `docs/editorial/names/uk-name-glossary.json` first (drivers by F1DB id, circuits, people), once for all names of your seasons.
 - Name a driver in full at the first mention in both languages (`Jochen Rindt`, `Йохен Ріндт`); the site turns that mention into a link to the driver's page. The same happens by itself with teams and circuits.
 - Mark the round: `R7` among the references of every sentence that tells something about round 7 of the season (numbers are in the F1DB lines). These marks later give each Grand Prix its own facts.
 

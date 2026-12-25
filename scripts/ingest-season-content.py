@@ -27,6 +27,19 @@ DEST = ROOT/'apps/web/src/components/editorial/season-encyclopedia.json'
 KNOWN_AS = {'nino-farina': ('Giuseppe Farina', 'Джузеппе Фаріна'), 'birabongse-bhanudej': ('Prince Bira', 'Принц Біра')}
 
 
+# A number may be a figure in one language and a word in the other: `1.5-litre` is naturally `півторалітровий`.
+WORDS = {'0': r'zero|нуль|нул', '1': r'one|first|once|single|a (?=second|point|lap|metre|mile|year)|од(?:ин|н[аоуиіе])|перш|півтор|раз', '2': r'two|second|twice|дв[аоіу]|друг|обидв|обо', '3': r'three|third|тр(?:и|ьо|ет)', '4': r'four|чотир|чверт|четвер', '5': r"five|fifth|half|п'ят|пів|половин",
+         '6': r'six|шіст|шост|шести', '7': r'seven|сім|сьом|семи', '8': r'eight|вісім|восьм|вісьм', '9': r"nine|ninth|дев'ят", '10': r"\bten|десят", '11': r'eleven|одинадцят', '12': r'twel|дванадцят|dozen|дюжин', '13': r'thirteen|тринадцят', '14': r'fourteen|чотирнадцят',
+         '15': r"fifteen|quarter|п'ятнадцят|чверть", '16': r'sixteen|шістнадцят', '17': r'seventeen|сімнадцят', '18': r'eighteen|вісімнадцят', '19': r"nineteen|дев'ятнадцят", '20': r'twent|двадцят', '24': r'twenty-four|day and night|доб|двадцят', '30': r'thirt|half past|тридцят|пів на', '40': r'forty|fortieth|сорок',
+         '50': r"fift|half a hundred|п'ятдесят|півсот", '60': r'sixt|шістдесят|годин', '100': r'hundred|сот|сто', '000': r'thousand|тисяч'}
+
+
+def unmatched(en, uk):
+    """Numbers that the other language has neither as a figure nor as a word."""
+    a, b = (shared.numbers(shared.joined(x)) for x in (en, uk))
+    return sorted(n for n in a ^ b if not (n in WORDS and re.search(WORDS[n], uk if n in a else en, re.I)))
+
+
 def declined(name):
     """A Ukrainian name in any case: each word without its last vowel, and up to four other letters."""
     words = [re.escape(re.sub(r'[аеєиіїйоуюяь]$', '', w))+r"[а-яіїєґ']{0,4}" for w in re.split(r'[ -]', name)]
@@ -41,7 +54,7 @@ def mentions(year, bodies, loc):
     for d in people['drivers']:
         if d['id'] in KNOWN_AS:
             en, uk = KNOWN_AS[d['id']]
-            found.append(('driver', d['page'], r'\b(?:'+re.escape(en)+'|'+re.escape(d['name'])+r')\b' if loc == 'en' else '(?i:'+declined(uk)+')'))
+            found.append(('driver', d['page'], r'\b(?:'+re.escape(en)+'|'+re.escape(d['name'])+r')\b' if loc == 'en' else '(?i:'+declined(uk)+'|'+declined(GLOSSARY['drivers'][d['id']])+')'))
         elif loc == 'en':
             found.append(('driver', d['page'], r'\b'+re.escape(d['name'])+r'\b'))
         elif d['id'] in GLOSSARY['drivers']:
@@ -84,9 +97,9 @@ def article(path):
     sections = []
     for i, s in enumerate(dossier['sections']):
         body = {loc: shared.chapter(s['sentences'], loc) for loc in ('en', 'uk')}
-        en, uk = (shared.numbers(shared.joined(body[loc])) for loc in ('en', 'uk'))
-        if en != uk:
-            raise ValueError(f'EN/UK numeric mismatch: {year} {i+1}: {sorted(en ^ uk)}')
+        lost = [f"{n}: {x['en'][:60]}" for x in s['sentences'] for n in unmatched(x['en'], x['uk'])]
+        if lost:
+            raise ValueError(f'EN/UK numeric mismatch: {year} {i+1}: {lost}')
         sections.append(dict(id=f'season-{year}-{i+1}', title=s['title'], body=body, sources=s['sources']))
     for loc in ('en', 'uk'):
         for section, links in zip(sections, mentions(year, [s['body'][loc] for s in sections], loc)):
