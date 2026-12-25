@@ -298,47 +298,6 @@
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
   },
-  "18a8450663873bb9": {
-   "en": "The sportscar effort also had a heavy cost: the driver Roby Weber was killed when he crashed a new MS630 at the Le Mans test weekend.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/matra-sports-sarl.html",
-     "offset": 3036,
-     "length": 167,
-     "sha256": "5aec508ae43c3275c320c01f5cc69322f2f35ae529c5f5a5e40b79cc6e204d00"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/matra-sports-sarl.html",
-     "offset": 3528,
-     "length": 235,
-     "sha256": "d4279e094df9d4edcebd01ced18cf2fa00df9fad24f0df4dc95dcb42cefce6ed"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.grandprix.com/constructors/matra-sports-sarl.html",
-      "offset": 3528,
-      "length": 235,
-      "sha256": "d4279e094df9d4edcebd01ced18cf2fa00df9fad24f0df4dc95dcb42cefce6ed"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/may-1967/33/le-mans-test-weekend/",
-      "offset": 5064,
-      "length": 356,
-      "sha256": "8748ec5a2cee7092547336d5729df42774da3d081e705cf5bab3312be5ff5bd9"
-     }
-    ],
-    "checker": "sens-checker-8",
-    "checked_on": "2026-12-25"
-   }
-  },
   "6e9c8b81dd7af1cc": {
    "en": "In January 1967 Lagardère agreed with the head of Elf that the oil company would finance a Matra 3-litre V12, designed by Georges Martin at Vélizy.",
    "verdict": "supported",
@@ -1036,6 +995,48 @@
    ],
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
+  },
+  "6148c7988c504687": {
+   "en": "The sportscar effort also had a heavy cost: the driver Roby Weber was killed when he crashed a new MS630 at the Le Mans test weekend.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/matra-sports-sarl.html",
+     "offset": 3036,
+     "length": 167,
+     "sha256": "5aec508ae43c3275c320c01f5cc69322f2f35ae529c5f5a5e40b79cc6e204d00"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/matra-sports-sarl.html",
+     "offset": 3528,
+     "length": 235,
+     "sha256": "d4279e094df9d4edcebd01ced18cf2fa00df9fad24f0df4dc95dcb42cefce6ed"
+    }
+   ],
+   "note": "corrected in the audit",
+   "checker": "cons-checker-s1",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/matra-sports-sarl.html",
+      "offset": 3528,
+      "length": 235,
+      "sha256": "d4279e094df9d4edcebd01ced18cf2fa00df9fad24f0df4dc95dcb42cefce6ed"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1967/33/le-mans-test-weekend/",
+      "offset": 5064,
+      "length": 356,
+      "sha256": "8748ec5a2cee7092547336d5729df42774da3d081e705cf5bab3312be5ff5bd9"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   },
+   "audited_by": "sens-checker-audit"
   }
  }
 }

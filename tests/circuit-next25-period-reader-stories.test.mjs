@@ -5,7 +5,7 @@ import test from 'node:test';
 const catalog = JSON.parse(readFileSync(new URL('../docs/editorial/circuit-experience-v3/next25-research-leads.json', import.meta.url), 'utf8'));
 
 const events = [
-  ['brands-hatch', 1964, 'Clark wins at Brands Hatch', 'Graham Hill', 'Ґрем Гілл', 'motorsportmagazine.com/archive/article/august-1964/58/'],
+  ['brands-hatch', 1964, 'Clark wins at Brands Hatch', 'Graham Hill', 'Грем Гілл', 'motorsportmagazine.com/archive/article/august-1964/58/'],
   ['watkins-glen', 1961, 'A memorable first winner at the Glen', '4.3 seconds', '4,3 секунди', 'grandprix.com/races/united-states-gp-1961.html'],
   ['kyalami', 1967, 'A first Kyalami winner', 'John Love', 'Джон Лав', 'motorsportmagazine.com/archive/article/february-1967/14/'],
   ['paul-ricard', 1971, "Stewart opens Paul Ricard's F1 history", 'François Cevert', 'Франсуа Севера', 'motorsportmagazine.com/archive/article/august-1971/27/'],

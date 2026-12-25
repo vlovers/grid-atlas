@@ -299,34 +299,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "6d6c85c61d422207": {
-   "en": "John Watson and Derek Warwick stopped and ran to help him.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
-    "offset": 7425,
-    "length": 355,
-    "sha256": "73adb9a675ac49e9b5b9b1b05dffd4b062f5cedae6981f8d7045d315d03cc133"
-   },
-   "note": "human_review",
-   "checker": "checker-f",
-   "checked_on": "2026-12-24",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Motor Sport relays John Watson's own recollection of reaching Villeneuve",
-    "evidence": [
-     {
-      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
-      "offset": 7425,
-      "length": 355,
-      "sha256": "73adb9a675ac49e9b5b9b1b05dffd4b062f5cedae6981f8d7045d315d03cc133"
-     }
-    ],
-    "checker": "sens-checker-3",
-    "checked_on": "2026-12-25"
-   }
-  },
   "6f0c1d321185b51c": {
    "en": "The race went ahead the next day.",
    "verdict": "supported",
@@ -497,39 +469,6 @@
    "checker": "checker-j",
    "checked_on": "2026-12-24"
   },
-  "d449673c93c9a78f": {
-   "en": "In the confusion the race was started while the mechanic Dave Luckett was on the grid trying to restart Riccardo Patrese's Arrows, and he was hurt when Siegfried Stohr's sister car ran into it.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
-    "offset": 958,
-    "length": 409,
-    "sha256": "388bbd2638fe6bb423a0c788f44a7aaa335f95f8c68d50640863762f15751e33"
-   },
-   "note": "human_review",
-   "checker": "checker-j",
-   "checked_on": "2026-12-24",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
-      "offset": 958,
-      "length": 409,
-      "sha256": "388bbd2638fe6bb423a0c788f44a7aaa335f95f8c68d50640863762f15751e33"
-     },
-     {
-      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
-      "offset": 1445,
-      "length": 428,
-      "sha256": "f54af3b2c1280e4dd1b8e603eb3f32a984b933a5da371825da5fb2b74de327a9"
-     }
-    ],
-    "checker": "sens-checker-3",
-    "checked_on": "2026-12-25"
-   }
-  },
   "4d718ce466ce1a14": {
    "en": "Formula 1 left Zolder after the 1984 race, when Michele Alboreto won, and the Belgian Grand Prix returned to Spa in 1985.",
    "verdict": "supported",
@@ -617,6 +556,68 @@
      }
     ],
     "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "6d6c85c61d422207": {
+   "en": "John Watson and Derek Warwick stopped and ran to help him.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+    "offset": 7425,
+    "length": 355,
+    "sha256": "73adb9a675ac49e9b5b9b1b05dffd4b062f5cedae6981f8d7045d315d03cc133"
+   },
+   "note": "corrected in the audit",
+   "checker": "checker-f",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "names the two drivers who came to help",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+      "offset": 7425,
+      "length": 355,
+      "sha256": "73adb9a675ac49e9b5b9b1b05dffd4b062f5cedae6981f8d7045d315d03cc133"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   },
+   "audited_by": "sens-checker-audit"
+  },
+  "38577166e7fb8af7": {
+   "en": "In the confusion the race was started while the mechanic Dave Luckett was on the grid trying to restart Riccardo Patrese's Arrows, and he was hurt when Siegfried Stohr's sister car ran into it.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
+    "offset": 958,
+    "length": 409,
+    "sha256": "388bbd2638fe6bb423a0c788f44a7aaa335f95f8c68d50640863762f15751e33"
+   },
+   "note": "human_review",
+   "checker": "checker-j",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
+      "offset": 958,
+      "length": 409,
+      "sha256": "388bbd2638fe6bb423a0c788f44a7aaa335f95f8c68d50640863762f15751e33"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 1445,
+      "length": 428,
+      "sha256": "f54af3b2c1280e4dd1b8e603eb3f32a984b933a5da371825da5fb2b74de327a9"
+     }
+    ],
+    "checker": "sens-checker-3",
     "checked_on": "2026-12-25"
    }
   }

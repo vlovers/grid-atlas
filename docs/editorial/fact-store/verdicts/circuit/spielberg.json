@@ -26,18 +26,6 @@
    "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
-  "265f06b5df50bf08": {
-   "en": "It opened in 1969 with a 1000-kilometre race won by Jo Siffert and Kurt Ahrens in a Porsche 917.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.redbullring.com/en/history/",
-    "offset": 14955,
-    "length": 310,
-    "sha256": "a621299fd613cfd1e8b8835ef0174cede7719a9b051305277d1fab8b25069403"
-   },
-   "checker": "checker-a",
-   "checked_on": "2026-12-24"
-  },
   "23a3e12e0f05ce4d": {
    "en": "The site was a natural bowl, and the lap climbed and dived through a series of fast corners.",
    "verdict": "supported",
@@ -350,18 +338,6 @@
    "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
-  "68becc1cdca5408e": {
-   "en": "Part of the track was torn down after the 2003 season, and Dietrich Mateschitz's rebuilding project had to wait until 20 October 2008 for approval.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.redbullring.com/en/history/",
-    "offset": 9472,
-    "length": 353,
-    "sha256": "c3e5649a30a4d9b53223c41fc68455108418204d96d60c88b372fffb4b8ebd12"
-   },
-   "checker": "checker-a",
-   "checked_on": "2026-12-24"
-  },
   "dd405a87a272f41a": {
    "en": "The Austrian Grand Prix came back in 2014.",
    "verdict": "supported",
@@ -405,7 +381,97 @@
    "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
-  "163e34a4f17d3f4d": {
+  "2b6c99bb98edc544": {
+   "en": "Formula 1 used this version until 1987.",
+   "verdict": "supported",
+   "f1db": "pinned archive row",
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "f32077daff5e235c": {
+   "en": "F1DB lists 4.326 km and 10 turns from 1997.",
+   "verdict": "supported",
+   "f1db": "pinned archive row",
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "36a0bef9ba48dbba": {
+   "en": "Jochen Rindt took pole position for the first Formula 1 race there in 1970, watched by more than 100,000 spectators.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.redbullring.com/en/history/",
+    "offset": 0,
+    "length": 500,
+    "sha256": "6ba0d90261b1551c846c93556ef2c1e6a7db6d41da6e438ead91f938d86f0953"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "58ae74d417959eb1": {
+   "en": "It was resurfaced in 2015-2016 for MotoGP, and a chicane at turn 2 was added for motorcycles only in 2022.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.redbullring.com/en/history/",
+    "offset": 3875,
+    "length": 90,
+    "sha256": "51048403055b87d8a1c313c2e296d14eb63d721255b31c1a6bbac5ef439274f4"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "6c8ded0c309ff5d9": {
+   "en": "It opened in 1969 with a 1000-kilometre race won by Jo Siffert and Kurt Ahrens in a Porsche 917.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.redbullring.com/en/history/",
+    "offset": 14955,
+    "length": 310,
+    "sha256": "a621299fd613cfd1e8b8835ef0174cede7719a9b051305277d1fab8b25069403"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "ecf2d38b90a7d9d7": {
+   "en": "Mark Donohue crashed in the warm-up for the 1975 race and died two days later in hospital.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.redbullring.com/en/history/",
+    "offset": 13757,
+    "length": 319,
+    "sha256": "31c2f49c638c674bc305e156c88c7fc19414e1e4bc3d0fa5eab06e2e91a1eb55"
+   },
+   "note": "human_review",
+   "checker": "checker-j",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit's own history of its race",
+    "evidence": [
+     {
+      "url": "https://www.redbullring.com/en/history/",
+      "offset": 13757,
+      "length": 319,
+      "sha256": "31c2f49c638c674bc305e156c88c7fc19414e1e4bc3d0fa5eab06e2e91a1eb55"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "04dabc405a66dcb5": {
+   "en": "Part of the track was torn down after the 2003 season, and Dietrich Mateschitz's rebuilding project had to wait until 20 October 2008 for approval.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.redbullring.com/en/history/",
+    "offset": 9472,
+    "length": 353,
+    "sha256": "c3e5649a30a4d9b53223c41fc68455108418204d96d60c88b372fffb4b8ebd12"
+   },
+   "checker": "checker-a",
+   "checked_on": "2026-12-24"
+  },
+  "6a7de3bbb94f425d": {
    "en": "After Mark Donohue's fatal accident in 1975 the first corner, the Hella-Licht right-hander, was modified for 1976 and rebuilt as a chicane in 1977.",
    "verdict": "supported",
    "evidence": {
@@ -437,21 +503,7 @@
     "checked_on": "2026-12-25"
    }
   },
-  "2b6c99bb98edc544": {
-   "en": "Formula 1 used this version until 1987.",
-   "verdict": "supported",
-   "f1db": "pinned archive row",
-   "checker": "checker-a",
-   "checked_on": "2026-12-24"
-  },
-  "f32077daff5e235c": {
-   "en": "F1DB lists 4.326 km and 10 turns from 1997.",
-   "verdict": "supported",
-   "f1db": "pinned archive row",
-   "checker": "checker-a",
-   "checked_on": "2026-12-24"
-  },
-  "96eb2dd58e1d871c": {
+  "014f8b2bc97a2b4d": {
    "en": "Part of the track was torn down after the 2003 season; it was bought by Dietrich Mateschitz and reopened as the Red Bull Ring on 15 May 2011.",
    "verdict": "supported",
    "evidence": {
@@ -461,58 +513,6 @@
     "sha256": "dc8a14769b7478c57786fc5176c410e91b30ea8ce60a7c41b2b5c47e84b484e0"
    },
    "checker": "checker-a",
-   "checked_on": "2026-12-24"
-  },
-  "36a0bef9ba48dbba": {
-   "en": "Jochen Rindt took pole position for the first Formula 1 race there in 1970, watched by more than 100,000 spectators.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.redbullring.com/en/history/",
-    "offset": 0,
-    "length": 500,
-    "sha256": "6ba0d90261b1551c846c93556ef2c1e6a7db6d41da6e438ead91f938d86f0953"
-   },
-   "checker": "checker-j",
-   "checked_on": "2026-12-24"
-  },
-  "66c79ca24b3869fb": {
-   "en": "Mark Donohue crashed in the warm-up for the 1975 race and died two days later in hospital.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.redbullring.com/en/history/",
-    "offset": 13757,
-    "length": 319,
-    "sha256": "31c2f49c638c674bc305e156c88c7fc19414e1e4bc3d0fa5eab06e2e91a1eb55"
-   },
-   "note": "human_review",
-   "checker": "checker-j",
-   "checked_on": "2026-12-24",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "the circuit's own history of its race",
-    "evidence": [
-     {
-      "url": "https://www.redbullring.com/en/history/",
-      "offset": 13757,
-      "length": 319,
-      "sha256": "31c2f49c638c674bc305e156c88c7fc19414e1e4bc3d0fa5eab06e2e91a1eb55"
-     }
-    ],
-    "checker": "sens-checker-3",
-    "checked_on": "2026-12-25"
-   }
-  },
-  "58ae74d417959eb1": {
-   "en": "It was resurfaced in 2015-2016 for MotoGP, and a chicane at turn 2 was added for motorcycles only in 2022.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.redbullring.com/en/history/",
-    "offset": 3875,
-    "length": 90,
-    "sha256": "51048403055b87d8a1c313c2e296d14eb63d721255b31c1a6bbac5ef439274f4"
-   },
-   "checker": "checker-j",
    "checked_on": "2026-12-24"
   }
  }

@@ -255,53 +255,6 @@
    "checker": "cons-checker-3",
    "checked_on": "2026-12-24"
   },
-  "fbcd660982c04798": {
-   "en": "Daniel Ricciardo replaced De Vries in July, and when Ricciardo injured his hand in practice for the Dutch Grand Prix, Liam Lawson stood in and scored his first points in Singapore.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/alphatauri.aspx",
-     "offset": 5317,
-     "length": 167,
-     "sha256": "5713da5316bc0480b6075a4ba8992424aa64a3500eee26cace67231739eabeb4"
-    },
-    {
-     "url": "https://www.statsf1.com/en/alphatauri.aspx",
-     "offset": 5485,
-     "length": 209,
-     "sha256": "94a608c7bdb00e84781a8d71085cf0799220203124a7f2a54446d20236905aa5"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "cons-checker-3",
-   "checked_on": "2026-12-24",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.statsf1.com/en/alphatauri.aspx",
-      "offset": 5317,
-      "length": 167,
-      "sha256": "5713da5316bc0480b6075a4ba8992424aa64a3500eee26cace67231739eabeb4"
-     },
-     {
-      "url": "https://www.statsf1.com/en/alphatauri.aspx",
-      "offset": 5485,
-      "length": 209,
-      "sha256": "94a608c7bdb00e84781a8d71085cf0799220203124a7f2a54446d20236905aa5"
-     },
-     {
-      "url": "https://www.formula1.com/en/information/racing-bulls-year-by-year.RsVCsWpMnPzUr7nNVSlyO",
-      "offset": 1072,
-      "length": 399,
-      "sha256": "1dc83d51860b21c2a3397e4d1f7f585347759f3d98ac29f85d8ddaf30c0dace4"
-     }
-    ],
-    "checker": "sens-checker-4",
-    "checked_on": "2026-12-25"
-   }
-  },
   "0dab37e27454e96b": {
    "en": "A late recovery, including Ricciardo's seventh place in Mexico, lifted the team to eighth in its last season as AlphaTauri.",
    "verdict": "supported",
@@ -348,6 +301,53 @@
    ],
    "checker": "cons-checker-3",
    "checked_on": "2026-12-24"
+  },
+  "32c40a09d9e279b2": {
+   "en": "Daniel Ricciardo replaced De Vries in July, and when Ricciardo injured his hand in practice for the Dutch Grand Prix, Liam Lawson stood in and scored his first points in Singapore.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/alphatauri.aspx",
+     "offset": 5317,
+     "length": 167,
+     "sha256": "5713da5316bc0480b6075a4ba8992424aa64a3500eee26cace67231739eabeb4"
+    },
+    {
+     "url": "https://www.statsf1.com/en/alphatauri.aspx",
+     "offset": 5485,
+     "length": 209,
+     "sha256": "94a608c7bdb00e84781a8d71085cf0799220203124a7f2a54446d20236905aa5"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "cons-checker-3",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/alphatauri.aspx",
+      "offset": 5317,
+      "length": 167,
+      "sha256": "5713da5316bc0480b6075a4ba8992424aa64a3500eee26cace67231739eabeb4"
+     },
+     {
+      "url": "https://www.statsf1.com/en/alphatauri.aspx",
+      "offset": 5485,
+      "length": 209,
+      "sha256": "94a608c7bdb00e84781a8d71085cf0799220203124a7f2a54446d20236905aa5"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/racing-bulls-year-by-year.RsVCsWpMnPzUr7nNVSlyO",
+      "offset": 1072,
+      "length": 399,
+      "sha256": "1dc83d51860b21c2a3397e4d1f7f585347759f3d98ac29f85d8ddaf30c0dace4"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

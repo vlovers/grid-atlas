@@ -407,34 +407,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "5ab0e15c61d6393d": {
-   "en": "On Sunday a collision on the starting grid threw wreckage into the crowd and injured spectators, and the field ran behind the safety car while the track was cleared.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
-    "offset": 3832,
-    "length": 54,
-    "sha256": "6194a4f9920280e0f915657fde65c602f1cec7ed6dd40590f640efee0253f816"
-   },
-   "note": "human_review",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Motor Sport race report written in June 1994",
-    "evidence": [
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
-      "offset": 3832,
-      "length": 54,
-      "sha256": "6194a4f9920280e0f915657fde65c602f1cec7ed6dd40590f640efee0253f816"
-     }
-    ],
-    "checker": "sens-checker-9",
-    "checked_on": "2026-12-25"
-   }
-  },
   "952dcfff1d957edd": {
    "en": "The race was restarted and run to the end, and its winner, Michael Schumacher, said there was no satisfaction in it for him.",
    "verdict": "supported",
@@ -851,7 +823,42 @@
     "checked_on": "2026-12-25"
    }
   },
-  "9b143b64faf99c06": {
+  "5ab0e15c61d6393d": {
+   "en": "On Sunday a collision on the starting grid threw wreckage into the crowd and injured spectators, and the field ran behind the safety car while the track was cleared.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+    "offset": 3832,
+    "length": 54,
+    "sha256": "6194a4f9920280e0f915657fde65c602f1cec7ed6dd40590f640efee0253f816"
+   },
+   "note": "corrected in the audit",
+   "checker": "checker-d",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in June 1994",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+      "offset": 3832,
+      "length": 54,
+      "sha256": "6194a4f9920280e0f915657fde65c602f1cec7ed6dd40590f640efee0253f816"
+     },
+     {
+      "url": "https://www.racefans.net/2014/04/29/1994-san-marino-grand-prix-friday/",
+      "offset": 17743,
+      "length": 300,
+      "sha256": "e9748588f769b2d41ca2c4d65b2cfc60e08870e3e0ec857b46fd94940e8f1636"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   },
+   "audited_by": "sens-checker-audit"
+  },
+  "663ab2940e254f71": {
    "en": "A crash that weekend left Rubens Barrichello unconscious.",
    "verdict": "supported",
    "evidence": {

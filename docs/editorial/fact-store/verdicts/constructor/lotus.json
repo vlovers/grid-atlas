@@ -117,33 +117,6 @@
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24"
   },
-  "b6a4dd6bd365a0a6": {
-   "en": "Once the Coventry Climax engines had been enlarged, Chapman moved into Grand Prix racing and ran the Lotus 12 at Monaco in 1958 for Cliff Allison and Graham Hill, a former mechanic of the team.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
-     "offset": 889,
-     "length": 192,
-     "sha256": "39e0674b135756511c76890c879eb085df71590641eabda513ff6b66aea0d3b8"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 3215,
-     "length": 114,
-     "sha256": "b64a882a029669a2604a23594cf9398a69e3a14cf0e2b212938418073cdcb07e"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lotus.aspx",
-     "offset": 3330,
-     "length": 68,
-     "sha256": "84c8f5b199351fcccb9675bdf30f215c2a74bad520b9d587afee1a25bfaab564"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
   "7ad8c34019403772": {
    "en": "The Lotus 16 that followed borrowed its bodywork ideas from the Vanwall, but the front-engined cars achieved little against stronger machinery, and Hill left for BRM after 1959.",
    "verdict": "supported",
@@ -1524,20 +1497,6 @@
    "checker": "cons-checker-s3",
    "checked_on": "2026-12-24"
   },
-  "ad2474eb96741171": {
-   "en": "Senna's talent had attracted Honda, which agreed to supply engines when Lotus took Satoru Nakajima as second driver.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
-     "offset": 5056,
-     "length": 162,
-     "sha256": "06aa7ae4d6622fd6b711b6d2e9c29feac037a60dd5effa10ef29a2c6288aecb1"
-    }
-   ],
-   "checker": "cons-checker-s3",
-   "checked_on": "2026-12-24"
-  },
   "3c9d2be314d4265b": {
    "en": "The yellow Lotus 99T of 1987 carried active suspension that was hard to set up; Senna won at Monaco and Detroit and then left for McLaren.",
    "verdict": "supported",
@@ -2312,6 +2271,47 @@
     "checker": "sens-checker-11",
     "checked_on": "2026-12-25"
    }
+  },
+  "bde1321bca019e3c": {
+   "en": "Once the Coventry Climax engines had been enlarged, Chapman moved into Grand Prix racing and ran the Lotus 12 at Monaco in 1958 for Cliff Allison and Graham Hill, a former mechanic of the team.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+     "offset": 889,
+     "length": 192,
+     "sha256": "39e0674b135756511c76890c879eb085df71590641eabda513ff6b66aea0d3b8"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 3215,
+     "length": 114,
+     "sha256": "b64a882a029669a2604a23594cf9398a69e3a14cf0e2b212938418073cdcb07e"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lotus.aspx",
+     "offset": 3330,
+     "length": 68,
+     "sha256": "84c8f5b199351fcccb9675bdf30f215c2a74bad520b9d587afee1a25bfaab564"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-s3",
+   "checked_on": "2026-12-24"
+  },
+  "840921d34119574b": {
+   "en": "Senna's talent had attracted Honda, which agreed to supply engines when Lotus took Satoru Nakajima as second driver.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/lotus-team-lotus.html",
+     "offset": 5056,
+     "length": 162,
+     "sha256": "06aa7ae4d6622fd6b711b6d2e9c29feac037a60dd5effa10ef29a2c6288aecb1"
+    }
+   ],
+   "checker": "cons-checker-s3",
+   "checked_on": "2026-12-24"
   }
  }
 }

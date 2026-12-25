@@ -1367,26 +1367,6 @@
    "checker": "cons-checker-n3",
    "checked_on": "2026-12-25"
   },
-  "e34378b1ff9a1801": {
-   "en": "The B193 of that season carried active suspension, traction control and a semi-automatic gearbox to answer the sophisticated Williams, although Riccardo Patrese struggled badly to adapt to the active suspension.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/benetton.aspx",
-     "offset": 11816,
-     "length": 248,
-     "sha256": "2db4c5fe7ee8d632837885f7e87d1a200618f4509d80852aad49796f070d2f17"
-    },
-    {
-     "url": "https://www.statsf1.com/en/benetton.aspx",
-     "offset": 12583,
-     "length": 157,
-     "sha256": "2ca28e26a3be14185bb572e5de384f870ff734a1c22da4b6b61b8428ca9a8043"
-    }
-   ],
-   "checker": "cons-checker-n3",
-   "checked_on": "2026-12-25"
-  },
   "4eb58f3f7ac427f0": {
    "en": "When RJ Reynolds ended its involvement, Japan Tobacco took over as title sponsor with its Mild Seven brand.",
    "verdict": "supported",
@@ -1976,47 +1956,6 @@
     "checked_on": "2026-12-25"
    }
   },
-  "9e6851305d533fd2": {
-   "en": "The season was deeply controversial, with suspicions that Benetton was using banned electronic systems.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
-     "offset": 4003,
-     "length": 119,
-     "sha256": "59ebbf0eb58632f63c184b9084bed5d8dc2adf1b1fb82e405d88262b1cc6e7a7"
-    },
-    {
-     "url": "https://www.racefans.net/2023/01/12/benetton-40-years-on-how-a-fashion-label-conquered-formula-1/",
-     "offset": 12198,
-     "length": 418,
-     "sha256": "021fd35bc75868be2d6e05924132889aacd560bdecc5a56c217a92bc50f80e0c"
-    }
-   ],
-   "note": "corrected in the sensitive check",
-   "checker": "sens-checker-9",
-   "checked_on": "2026-12-25",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
-      "offset": 4003,
-      "length": 119,
-      "sha256": "59ebbf0eb58632f63c184b9084bed5d8dc2adf1b1fb82e405d88262b1cc6e7a7"
-     },
-     {
-      "url": "https://www.racefans.net/2023/01/12/benetton-40-years-on-how-a-fashion-label-conquered-formula-1/",
-      "offset": 12198,
-      "length": 418,
-      "sha256": "021fd35bc75868be2d6e05924132889aacd560bdecc5a56c217a92bc50f80e0c"
-     }
-    ],
-    "checker": "sens-checker-9",
-    "checked_on": "2026-12-25"
-   }
-  },
   "9eb444c433a41c3d": {
    "en": "Late in the year a helicopter accident severed Nannini's right forearm; at the next race in Japan Piquet and his replacement Roberto Moreno finished first and second.",
    "verdict": "supported",
@@ -2069,6 +2008,74 @@
     "checker": "sens-checker-10",
     "checked_on": "2026-12-25"
    }
+  },
+  "9e6851305d533fd2": {
+   "en": "The season was deeply controversial, with suspicions that Benetton was using banned electronic systems.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
+     "offset": 4003,
+     "length": 119,
+     "sha256": "59ebbf0eb58632f63c184b9084bed5d8dc2adf1b1fb82e405d88262b1cc6e7a7"
+    },
+    {
+     "url": "https://www.racefans.net/2023/01/12/benetton-40-years-on-how-a-fashion-label-conquered-formula-1/",
+     "offset": 12198,
+     "length": 418,
+     "sha256": "021fd35bc75868be2d6e05924132889aacd560bdecc5a56c217a92bc50f80e0c"
+    }
+   ],
+   "note": "corrected in the audit",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/benetton-formula-ltd.html",
+      "offset": 4003,
+      "length": 119,
+      "sha256": "59ebbf0eb58632f63c184b9084bed5d8dc2adf1b1fb82e405d88262b1cc6e7a7"
+     },
+     {
+      "url": "https://www.racefans.net/2023/01/12/benetton-40-years-on-how-a-fashion-label-conquered-formula-1/",
+      "offset": 12198,
+      "length": 418,
+      "sha256": "021fd35bc75868be2d6e05924132889aacd560bdecc5a56c217a92bc50f80e0c"
+     },
+     {
+      "url": "https://www.racefans.net/2023/01/12/benetton-40-years-on-how-a-fashion-label-conquered-formula-1/",
+      "offset": 11472,
+      "length": 300,
+      "sha256": "c8e30fddf914c83811cb5c8d50f48eecba7926fcb578ce0ee1928ad30fdc4007"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   },
+   "audited_by": "sens-checker-audit"
+  },
+  "78b36aa17fd4edb5": {
+   "en": "The B193 of that season carried active suspension, traction control and a semi-automatic gearbox to answer the sophisticated Williams, although Riccardo Patrese struggled badly to adapt to the active suspension.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/benetton.aspx",
+     "offset": 11816,
+     "length": 248,
+     "sha256": "2db4c5fe7ee8d632837885f7e87d1a200618f4509d80852aad49796f070d2f17"
+    },
+    {
+     "url": "https://www.statsf1.com/en/benetton.aspx",
+     "offset": 12583,
+     "length": 157,
+     "sha256": "2ca28e26a3be14185bb572e5de384f870ff734a1c22da4b6b61b8428ca9a8043"
+    }
+   ],
+   "checker": "cons-checker-n3",
+   "checked_on": "2026-12-25"
   }
  }
 }

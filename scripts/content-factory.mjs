@@ -10,7 +10,7 @@
  *   verdicts <circuit> <file> [checker]  record an independent checker's verdicts, bound to sentence hashes
  *   fixes <circuit> <file>     apply the replacements a checker proposed
  *   findings <circuit>...      sentences that need an edit, with the checker's note
- *   review                     local page .grid-atlas/HUMAN_REVIEW.html: sensitive statements and disputed names for the owner
+ *   review                     local page .grid-atlas/HUMAN_REVIEW.html: sensitive statements that the second check left open
  *   decisions <file>           record the owner's exported decisions (docs/editorial/fact-store/human-decisions.json)
  *   merge-sources              fold fetched rows into docs/editorial/circuit-evidence/source-status.json
  *   store [<editorial dir>]    rebuild the reusable fact store index (circuits, constructors, drivers)
@@ -266,22 +266,20 @@ function constructorSheet(id) {
     sources: urls.map(url => ({ url, text: snapshotPath(url)?.replace(`${root}/`, '') ?? null })) };
 }
 
-const DECISIONS = 'docs/editorial/fact-store/human-decisions.json', NAMES = 'docs/editorial/fact-store/disputed-names.json';
+const DECISIONS = 'docs/editorial/fact-store/human-decisions.json';
 /** Deaths, injuries, legal matters: flagged by a checker or by the word list, and due the second check. */
 const sensitive = id => { const v = verdictsOf(id); return shown(id).flatMap(b => extractClaims(b).flatMap(c => { const key = sentenceKey(c), x = v[key]; return needsSecondCheck(c.en, x) ? [{ circuit: id, block: b, claim: c, key, verdict: x }] : []; })); };
 const verified = s => s.verdict?.sensitive?.status === AI_VERIFIED;
 const decisions = () => existsSync(at(DECISIONS)) ? json(DECISIONS).decisions : {};
-const nameKey = n => sha256(`name:${n.en}:${n.used}`).slice(0, 16);
 
 function review() {
   // Site ids are created at import, so the stable link to a circuit is its text in the repository.
   const branch = execFileSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], { cwd: root }).toString().trim(), pageOf = id => `https://github.com/vlovers/grid-atlas/blob/${branch}/${DOSSIER}${id}.json`;
   const done = decisions(), evidence = x => { if (!x?.evidence) return x?.f1db ? 'Рядок зафіксованого архіву F1DB' : ''; const t = normalizeWhitespace(snapshot(x.evidence.url) ?? ''); return t.slice(Math.max(0, x.evidence.offset - 150), x.evidence.offset + x.evidence.length + 150); };
   const items = [...circuits.keys()].flatMap(sensitive).filter(s => !done[s.key] && !verified(s)).map(s => ({ key: s.key, group: circuits.get(s.circuit).name, page: pageOf(s.circuit), context: s.block.uk, en: s.claim.en, uk: s.claim.uk ?? s.block.uk, url: s.verdict?.evidence?.url ?? s.block.cited_urls[0], quote: evidence(s.verdict), ai: s.verdict?.verdict ?? 'unchecked' }));
-  const disputed = existsSync(at(NAMES)) ? json(NAMES).names.filter(n => !done[nameKey(n)]).map(n => ({ key: nameKey(n), group: 'Написання імен', page: pageOf(n.circuits[0]), context: '', en: n.en, uk: n.used, url: '', quote: `Інший варіант: ${n.alternative}. ${n.why} Траси: ${n.circuits.join(', ')}.`, ai: 'name' })) : [];
-  const data = JSON.stringify([...items, ...disputed]).replace(/</g, '\\u003c');
+  const data = JSON.stringify(items).replace(/</g, '\\u003c');
   writeFileSync(at('.grid-atlas/HUMAN_REVIEW.html'), readFileSync(at('scripts/human-review.template.html'), 'utf8').replace('"__ITEMS__"', () => data));
-  console.log(JSON.stringify({ statements: items.length, names: disputed.length, decided: Object.keys(done).length, file: at('.grid-atlas/HUMAN_REVIEW.html') }));
+  console.log(JSON.stringify({ statements: items.length, decided: Object.keys(done).length, file: at('.grid-atlas/HUMAN_REVIEW.html') }));
 }
 
 /** The constructors' own queue: a page with the source quotes, kept out of the repository, and a list without them. */
@@ -300,7 +298,7 @@ function constructorMatrix() {
 }
 
 function decide(file) {
-  const input = JSON.parse(readFileSync(resolve(file), 'utf8')), known = decisions(), valid = new Set([...constructors().all().flatMap(id => constructors().sensitive(id, SENSITIVE)).map(s => s.key), ...[...circuits.keys()].flatMap(sensitive).map(s => s.key), ...(existsSync(at(NAMES)) ? json(NAMES).names.map(nameKey) : [])]);
+  const input = JSON.parse(readFileSync(resolve(file), 'utf8')), known = decisions(), valid = new Set([...constructors().all().flatMap(id => constructors().sensitive(id, SENSITIVE)).map(s => s.key), ...[...circuits.keys()].flatMap(sensitive).map(s => s.key)]);
   if (!input.reviewer) throw new Error('reviewer is required');
   for (const [key, d] of Object.entries(input.decisions)) { if (!valid.has(key)) throw new Error(`${key}: no such statement now`); if (!['approved', 'change'].includes(d.decision)) throw new Error(`${key}: ${d.decision}`); known[key] = { ...d, reviewer: input.reviewer, on: input.on }; }
   save(DECISIONS, { note: 'Decisions of a person, exported from HUMAN_REVIEW.html. Never written by an agent.', decisions: known });

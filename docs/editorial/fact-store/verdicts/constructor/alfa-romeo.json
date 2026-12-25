@@ -357,26 +357,6 @@
    "checker": "cons-checker-s2a",
    "checked_on": "2026-12-24"
   },
-  "52a9a10b038596f4": {
-   "en": "The car that emerged from this turbulent period was the 158, the Alfetta, designed by Gioachino Colombo in 1938 as a single-seater with a supercharged straight-eight engine.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/alfa-romeo.aspx",
-     "offset": 3053,
-     "length": 128,
-     "sha256": "96d6a11fcef0bda08c22aaf63508a5d944ef2dc9313c804fb497c4ec2b5f30e7"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
-     "offset": 4115,
-     "length": 167,
-     "sha256": "ac53058c7b705e99c315fdc7a56afb7dc57011777992eed6fdaefbc03bb1f331"
-    }
-   ],
-   "checker": "cons-checker-s2a",
-   "checked_on": "2026-12-24"
-  },
   "7f8a559b371cba22": {
    "en": "Ferrari lost the political battle with Ricart and was dismissed at the end of 1939.",
    "verdict": "supported",
@@ -1717,6 +1697,26 @@
     "checker": "sens-checker-9",
     "checked_on": "2026-12-25"
    }
+  },
+  "deecdc58b0f2edd2": {
+   "en": "The car that emerged from this turbulent period was the 158, the Alfetta, designed by Gioachino Colombo in 1938 as a single-seater with a supercharged straight-eight engine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/alfa-romeo.aspx",
+     "offset": 3053,
+     "length": 128,
+     "sha256": "96d6a11fcef0bda08c22aaf63508a5d944ef2dc9313c804fb497c4ec2b5f30e7"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+     "offset": 4115,
+     "length": 167,
+     "sha256": "ac53058c7b705e99c315fdc7a56afb7dc57011777992eed6fdaefbc03bb1f331"
+    }
+   ],
+   "checker": "cons-checker-s2a",
+   "checked_on": "2026-12-24"
   }
  }
 }

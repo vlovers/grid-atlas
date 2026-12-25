@@ -2,32 +2,6 @@
  "constructor_id": "lola",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "64655fcfc662943c": {
-   "en": "Eric Broadley worked in building as a quantity surveyor before turning to racing and, with his cousin Graham, built the Ford-engined Broadley Special in 1957.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/lola.aspx",
-     "offset": 1215,
-     "length": 132,
-     "sha256": "94479986e34850ed8ed2b3e5c2137ef472bbecac6a8f57f4f18a72afbc06a46b"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lola.aspx",
-     "offset": 1348,
-     "length": 78,
-     "sha256": "ce046c2afec69c41aebe01775aa31bc477fb0ce93c0ddd4db5f6699d1fcad2a3"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lola.aspx",
-     "offset": 1427,
-     "length": 181,
-     "sha256": "79cb7375976373dd1bead7f008082b6825709e20ebd1b6ce20800d8dc3eb8509"
-    }
-   ],
-   "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
-  },
   "2a19b20ce56c07b0": {
    "en": "He founded Lola Cars Ltd in 1958 with his savings; the name was his cousin's suggestion.",
    "verdict": "supported",
@@ -414,44 +388,6 @@
    "checker": "cons-checker-11",
    "checked_on": "2026-12-24"
   },
-  "1f3b1af7bfe36ec0": {
-   "en": "Broadley concentrated on other fields, where the T70 sports car won the first Can-Am title with Surtees and the T90 won the Indianapolis 500 miles with Graham Hill in 1966.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/lola.aspx",
-     "offset": 5789,
-     "length": 148,
-     "sha256": "700ebf7cfe0f0408b4243c0bdc6740543f5e5065c1f9a85bb6787133bc344a7a"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lola.aspx",
-     "offset": 6166,
-     "length": 153,
-     "sha256": "98f2d64f88c57ae05e14db8d123cfe6953bcf9c037753d0f7a445cc4a0acf10c"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lola.aspx",
-     "offset": 6446,
-     "length": 48,
-     "sha256": "c2b06dbd13c99939a0c565b98cd7fd75490f1650ed93b27adfe31ad3aeb80caf"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lola.aspx",
-     "offset": 6495,
-     "length": 108,
-     "sha256": "a8f4e6738416e76cc7c87780e2c1a5e76d794460716e5f348017a056d6566713"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lola.aspx",
-     "offset": 6604,
-     "length": 80,
-     "sha256": "918c46f8141ab8f6f7c06dfb6307a1f8d87a5525e961edbbe3ab12cebbd4a21c"
-    }
-   ],
-   "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
-  },
   "a4f19cabd799d045": {
    "en": "Lola also helped design the Honda RA300, its T130, in which Surtees won at Monza; that car counts for Honda, not for Lola as a constructor.",
    "verdict": "supported",
@@ -489,33 +425,6 @@
      "sha256": "7209a62798c82c461fd0c91fe828b7faa883ab0761267538f623d9551269d71b"
     }
    ],
-   "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
-  },
-  "c12347a7c0f22b46": {
-   "en": "For 1974 Graham Hill, running his own team, asked Broadley for a Formula 1 chassis able to support a two-car entry.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/lola.aspx",
-     "offset": 8573,
-     "length": 79,
-     "sha256": "0283b02c38a00d137618398c32f28b6dc338d725c69a81d371cd77ecd89778bb"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lola.aspx",
-     "offset": 8653,
-     "length": 136,
-     "sha256": "b33150c3fdc7aadbf21b27e9d41b7b3a4384d300b54b6910ab0c56d58c2c548c"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lola.aspx",
-     "offset": 8790,
-     "length": 112,
-     "sha256": "67ad5d7078a1a16a355dfe8f31c249b40966ad2fd6560985df3ac54f08a8fe4f"
-    }
-   ],
-   "note": "corrected by the checker",
    "checker": "cons-checker-11",
    "checked_on": "2026-12-24"
   },
@@ -1033,6 +942,97 @@
    "checker": "cons-checker-n2",
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
+  },
+  "18b561bc7c900afa": {
+   "en": "Eric Broadley worked in building as a quantity surveyor before turning to racing and, with his cousin Graham, built the Ford-engined Broadley Special in 1957.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/lola.aspx",
+     "offset": 1215,
+     "length": 132,
+     "sha256": "94479986e34850ed8ed2b3e5c2137ef472bbecac6a8f57f4f18a72afbc06a46b"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lola.aspx",
+     "offset": 1348,
+     "length": 78,
+     "sha256": "ce046c2afec69c41aebe01775aa31bc477fb0ce93c0ddd4db5f6699d1fcad2a3"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lola.aspx",
+     "offset": 1427,
+     "length": 181,
+     "sha256": "79cb7375976373dd1bead7f008082b6825709e20ebd1b6ce20800d8dc3eb8509"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "1183b0bc4468e32d": {
+   "en": "Broadley concentrated on other fields, where the T70 sports car won the first Can-Am title with Surtees and the T90 won the Indianapolis 500 miles with Graham Hill in 1966.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/lola.aspx",
+     "offset": 5789,
+     "length": 148,
+     "sha256": "700ebf7cfe0f0408b4243c0bdc6740543f5e5065c1f9a85bb6787133bc344a7a"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lola.aspx",
+     "offset": 6166,
+     "length": 153,
+     "sha256": "98f2d64f88c57ae05e14db8d123cfe6953bcf9c037753d0f7a445cc4a0acf10c"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lola.aspx",
+     "offset": 6446,
+     "length": 48,
+     "sha256": "c2b06dbd13c99939a0c565b98cd7fd75490f1650ed93b27adfe31ad3aeb80caf"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lola.aspx",
+     "offset": 6495,
+     "length": 108,
+     "sha256": "a8f4e6738416e76cc7c87780e2c1a5e76d794460716e5f348017a056d6566713"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lola.aspx",
+     "offset": 6604,
+     "length": 80,
+     "sha256": "918c46f8141ab8f6f7c06dfb6307a1f8d87a5525e961edbbe3ab12cebbd4a21c"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "157cffeb23d15dfc": {
+   "en": "For 1974 Graham Hill, running his own team, asked Broadley for a Formula 1 chassis able to support a two-car entry.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/lola.aspx",
+     "offset": 8573,
+     "length": 79,
+     "sha256": "0283b02c38a00d137618398c32f28b6dc338d725c69a81d371cd77ecd89778bb"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lola.aspx",
+     "offset": 8653,
+     "length": 136,
+     "sha256": "b33150c3fdc7aadbf21b27e9d41b7b3a4384d300b54b6910ab0c56d58c2c548c"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lola.aspx",
+     "offset": 8790,
+     "length": 112,
+     "sha256": "67ad5d7078a1a16a355dfe8f31c249b40966ad2fd6560985df3ac54f08a8fe4f"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
   }
  }
 }

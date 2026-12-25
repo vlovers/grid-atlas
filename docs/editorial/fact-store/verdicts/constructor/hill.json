@@ -2,32 +2,6 @@
  "constructor_id": "hill",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "b19b8769c4c6cbe6": {
-   "en": "Graham Hill, world champion in 1962 and 1968, left Brabham after 1972 and set up Embassy Hill with backing from Imperial Tobacco.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/hill.aspx",
-     "offset": 1036,
-     "length": 112,
-     "sha256": "89634cbc9cf844a7525dd18926603389ec0aa3bb5ec70f469e3c01dcad50437e"
-    },
-    {
-     "url": "https://www.statsf1.com/en/hill.aspx",
-     "offset": 1233,
-     "length": 148,
-     "sha256": "948f9d65d0dcb4f16a70ea939c87442a2c784ad695fce6d638f582c4343168f5"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/embassy-hill-racing.html",
-     "offset": 69,
-     "length": 186,
-     "sha256": "ed4a2991276660db700c910d2066693b48a250fadea80b7b892d4177b4e9b5b6"
-    }
-   ],
-   "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
-  },
   "ef052518c3e1d064": {
    "en": "The team started in 1973 with a Shadow DN1, without scoring a point.",
    "verdict": "supported",
@@ -348,6 +322,32 @@
      "offset": 1785,
      "length": 88,
      "sha256": "1d4ae1827ace40abd83b393d4ad054b2d5b81fa329a85ee89f5e03c6001db69b"
+    }
+   ],
+   "checker": "cons-checker-9",
+   "checked_on": "2026-12-24"
+  },
+  "46fabe963b7c2804": {
+   "en": "Graham Hill, world champion in 1962 and 1968, left Brabham after 1972 and set up Embassy Hill with backing from Imperial Tobacco.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/hill.aspx",
+     "offset": 1036,
+     "length": 112,
+     "sha256": "89634cbc9cf844a7525dd18926603389ec0aa3bb5ec70f469e3c01dcad50437e"
+    },
+    {
+     "url": "https://www.statsf1.com/en/hill.aspx",
+     "offset": 1233,
+     "length": 148,
+     "sha256": "948f9d65d0dcb4f16a70ea939c87442a2c784ad695fce6d638f582c4343168f5"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/embassy-hill-racing.html",
+     "offset": 69,
+     "length": 186,
+     "sha256": "ed4a2991276660db700c910d2066693b48a250fadea80b7b892d4177b4e9b5b6"
     }
    ],
    "checker": "cons-checker-9",

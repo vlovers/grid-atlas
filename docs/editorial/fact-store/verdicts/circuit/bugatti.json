@@ -2,18 +2,6 @@
  "circuit_id": "bugatti",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "a1600835d28c8f01": {
-   "en": "The Bugatti Circuit was created by the Automobile Club de l'Ouest, the organiser of the 24 Hours of Le Mans, on land beside the Sarthe circuit.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/august-1967/36/the-53rd-grand-prix-of-france/",
-    "offset": 469,
-    "length": 604,
-    "sha256": "e4d9df0644c21df196579829f71ed1841f1cd4aca3ee29d66c0b622d7746a436"
-   },
-   "checker": "sonnet-checker-c2",
-   "checked_on": "2026-12-24"
-  },
   "f1e4b3de5079d420": {
    "en": "The idea dated back to the 1950s: local racers and teams wanted a permanent track where young drivers could be trained and where constructors and equipment makers could work.",
    "verdict": "supported",
@@ -182,7 +170,33 @@
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
   },
-  "5da53e147c009ceb": {
+  "414c9bca069ffb30": {
+   "en": "Motor Sport did not consider it a Grand Prix circuit by European standards, and Formula 1 never returned.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/august-1967/36/the-53rd-grand-prix-of-france/",
+    "offset": 0,
+    "length": 399,
+    "sha256": "8505c9cf0e2b5dbb2e72beb56a29dfbc0a905bac80884d21444a8bf8ed02c127"
+   },
+   "checker": "sonnet-checker-r1",
+   "checked_on": "2026-12-24"
+  },
+  "42908ec67cdce8a0": {
+   "en": "The Bugatti Circuit was created by the Automobile Club de l'Ouest, the organiser of the 24 Hours of Le Mans, in the pit and car park area of the Sarthe circuit.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/august-1967/36/the-53rd-grand-prix-of-france/",
+    "offset": 469,
+    "length": 604,
+    "sha256": "e4d9df0644c21df196579829f71ed1841f1cd4aca3ee29d66c0b622d7746a436"
+   },
+   "checker": "sonnet-checker-c2",
+   "checked_on": "2026-12-24",
+   "note": "corrected in the audit",
+   "audited_by": "sens-checker-audit"
+  },
+  "065470d0c195411c": {
    "en": "Entries thinned before practice, only about 20,000 spectators attended, and Jim Clark, Dan Gurney, Jochen Rindt and others retired with mechanical failures.",
    "verdict": "supported",
    "evidence": {
@@ -194,22 +208,10 @@
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
   },
-  "1198583000a50649": {
+  "60f027c8839a4642": {
    "en": "Graham Hill took pole in a Lotus 49.",
    "verdict": "supported",
    "f1db": "pinned archive row",
-   "checker": "sonnet-checker-r1",
-   "checked_on": "2026-12-24"
-  },
-  "414c9bca069ffb30": {
-   "en": "Motor Sport did not consider it a Grand Prix circuit by European standards, and Formula 1 never returned.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/august-1967/36/the-53rd-grand-prix-of-france/",
-    "offset": 0,
-    "length": 399,
-    "sha256": "8505c9cf0e2b5dbb2e72beb56a29dfbc0a905bac80884d21444a8bf8ed02c127"
-   },
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
   }

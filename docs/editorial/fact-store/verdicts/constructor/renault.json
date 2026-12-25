@@ -1210,36 +1210,6 @@
    "checked_on": "2026-12-24",
    "note": "spelling of a name unified after the check"
   },
-  "e700fe2436a9b3f9": {
-   "en": "Customer supply continued until the end of 1986, after which managing director Gérard Toth was arrested on embezzlement charges linked to the Tyrrell engine deal.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/renault-f1.html",
-     "offset": 4184,
-     "length": 171,
-     "sha256": "3cfa484f67315f19d98fdc4908460f70bb03021599b3a3d8fc68189f9a4d335e"
-    }
-   ],
-   "note": "corrected in the sensitive check",
-   "checker": "sens-checker-7",
-   "checked_on": "2026-12-25",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "not_sensitive",
-    "why": "Toth's arrest and charge rest on one publisher with no outcome, so the legal claim is removed",
-    "evidence": [
-     {
-      "url": "https://www.grandprix.com/constructors/renault-f1.html",
-      "offset": 4184,
-      "length": 171,
-      "sha256": "3cfa484f67315f19d98fdc4908460f70bb03021599b3a3d8fc68189f9a4d335e"
-     }
-    ],
-    "checker": "sens-checker-7",
-    "checked_on": "2026-12-25"
-   }
-  },
   "4e5ed345efe2a619": {
    "en": "In 2007 ING replaced Mild Seven as the main backer, and results fell away.",
    "verdict": "supported",
@@ -1347,6 +1317,37 @@
     "checker": "sens-checker-10",
     "checked_on": "2026-12-25"
    }
+  },
+  "bb339ac47f4f5ca9": {
+   "en": "Customer supply continued until the end of 1986.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/renault-f1.html",
+     "offset": 4184,
+     "length": 171,
+     "sha256": "3cfa484f67315f19d98fdc4908460f70bb03021599b3a3d8fc68189f9a4d335e"
+    }
+   ],
+   "note": "corrected in the audit",
+   "checker": "sens-checker-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "Toth's arrest and charge rest on one publisher with no outcome, so the legal claim is removed",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/renault-f1.html",
+      "offset": 4184,
+      "length": 171,
+      "sha256": "3cfa484f67315f19d98fdc4908460f70bb03021599b3a3d8fc68189f9a4d335e"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   },
+   "audited_by": "sens-checker-audit"
   }
  }
 }

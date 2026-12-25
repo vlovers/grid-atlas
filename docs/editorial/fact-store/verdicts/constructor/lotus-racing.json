@@ -53,47 +53,6 @@
    "checker": "cons-checker-3",
    "checked_on": "2026-12-24"
   },
-  "3b7295a46277051f": {
-   "en": "In 2011 the team changed its name to Team Lotus, but Proton, owner of Lotus Cars, went to court to recover the Lotus name because it had also decided to enter Formula 1.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/caterham.aspx",
-     "offset": 2264,
-     "length": 225,
-     "sha256": "2bf01f8d5e0d21b288d7c89b2e298515e572645e27b008036c64e58dc004e2c2"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-3",
-   "checked_on": "2026-12-24",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.statsf1.com/en/caterham.aspx",
-      "offset": 2264,
-      "length": 225,
-      "sha256": "2bf01f8d5e0d21b288d7c89b2e298515e572645e27b008036c64e58dc004e2c2"
-     },
-     {
-      "url": "https://paultan.org/2011/05/27/group-lotus-is-the-sole-owner-of-lotus-name-in-f1-but-team-lotus-can-still-race-under-its-present-name/",
-      "offset": 0,
-      "length": 456,
-      "sha256": "b2065a0ecea4cd4e4260c13357509cba77d0bb2b56b64d460dc1a7ca14dca84d"
-     },
-     {
-      "url": "https://paultan.org/2011/05/27/group-lotus-is-the-sole-owner-of-lotus-name-in-f1-but-team-lotus-can-still-race-under-its-present-name/",
-      "offset": 6115,
-      "length": 570,
-      "sha256": "4e91d12081a24fc668d9b24dcf9525e468cb57dfa5766044b24559536415d640"
-     }
-    ],
-    "checker": "sens-checker-8",
-    "checked_on": "2026-12-25"
-   }
-  },
   "1b7110760f09c950": {
    "en": "The T128 used Renault engines, with Karun Chandhok appearing alongside the two regular drivers during the season.",
    "verdict": "supported",
@@ -138,6 +97,48 @@
    "checker": "cons-checker-3",
    "checked_on": "2026-12-24"
   },
+  "037b54d919ce16f3": {
+   "en": "In 2011 the team changed its name to Team Lotus, while Proton, the owner of Lotus Cars, which had also decided to enter Formula 1, was contesting the use of the Lotus name in court.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/caterham.aspx",
+     "offset": 2264,
+     "length": 225,
+     "sha256": "2bf01f8d5e0d21b288d7c89b2e298515e572645e27b008036c64e58dc004e2c2"
+    }
+   ],
+   "note": "corrected in the audit",
+   "checker": "cons-checker-3",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/caterham.aspx",
+      "offset": 2264,
+      "length": 225,
+      "sha256": "2bf01f8d5e0d21b288d7c89b2e298515e572645e27b008036c64e58dc004e2c2"
+     },
+     {
+      "url": "https://paultan.org/2011/05/27/group-lotus-is-the-sole-owner-of-lotus-name-in-f1-but-team-lotus-can-still-race-under-its-present-name/",
+      "offset": 0,
+      "length": 456,
+      "sha256": "b2065a0ecea4cd4e4260c13357509cba77d0bb2b56b64d460dc1a7ca14dca84d"
+     },
+     {
+      "url": "https://paultan.org/2011/05/27/group-lotus-is-the-sole-owner-of-lotus-name-in-f1-but-team-lotus-can-still-race-under-its-present-name/",
+      "offset": 6115,
+      "length": 570,
+      "sha256": "4e91d12081a24fc668d9b24dcf9525e468cb57dfa5766044b24559536415d640"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   },
+   "audited_by": "sens-checker-audit"
+  },
   "e60d8a6ad24a1d6c": {
    "en": "In April 2011 Fernandes announced that he had bought the sports car maker Caterham, and in May the British High Court ruled that his team could keep racing as Team Lotus, while Group Lotus had the right to the Lotus name alone.",
    "verdict": "supported",
@@ -155,7 +156,7 @@
      "sha256": "4e91d12081a24fc668d9b24dcf9525e468cb57dfa5766044b24559536415d640"
     }
    ],
-   "note": "corrected in the sensitive check",
+   "note": "corrected in the audit",
    "checker": "sens-checker-8",
    "checked_on": "2026-12-25",
    "sensitive": {
@@ -173,11 +174,18 @@
       "offset": 6115,
       "length": 570,
       "sha256": "4e91d12081a24fc668d9b24dcf9525e468cb57dfa5766044b24559536415d640"
+     },
+     {
+      "url": "https://paultan.org/2011/05/27/group-lotus-is-the-sole-owner-of-lotus-name-in-f1-but-team-lotus-can-still-race-under-its-present-name/",
+      "offset": 337,
+      "length": 300,
+      "sha256": "ba6ca45ca53f8740d5a0e52d345691455318961f119840d1f44e9e74bc45057a"
      }
     ],
     "checker": "sens-checker-8",
     "checked_on": "2026-12-25"
-   }
+   },
+   "audited_by": "sens-checker-audit"
   }
  }
 }

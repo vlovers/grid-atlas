@@ -29,7 +29,7 @@ const history: Record<string, LocaleStory> = {
       { year: '1988', title: 'Senna’s first title', description: 'After a poor start, Ayrton Senna recovered to win and secure his first World Championship.', url: 'https://www.formula1.com/en/latest/article/what-makes-the-japanese-grand-prix-special-and-why-you-should-see-it.eFK4inb6tYknE3luYyh8f' },
       { year: '1989', title: 'The Senna–Prost collision', description: 'Senna and Prost collided at the chicane. Senna was disqualified, leaving Prost with the championship.', url: 'https://www.formula1.com/en/latest/article/what-makes-the-japanese-grand-prix-special-and-why-you-should-see-it.eFK4inb6tYknE3luYyh8f' }
     ]},
-    uk: { title: 'Вісімка чемпіонських драм', introduction: 'Незвичне кільце Сузуки з перетином на різних рівнях стало сценою одного з найгостріших протистоянь Формули-1.', moments: [
+    uk: { title: 'Вісімка чемпіонських драм', introduction: 'Незвичне кільце Судзуки з перетином на різних рівнях стало сценою одного з найгостріших протистоянь Формули-1.', moments: [
       { year: '1988', title: 'Перший титул Сенни', description: 'Після невдалого старту Айртон Сенна відігрався, переміг і здобув свій перший чемпіонський титул.', url: 'https://www.formula1.com/en/latest/article/what-makes-the-japanese-grand-prix-special-and-why-you-should-see-it.eFK4inb6tYknE3luYyh8f' },
       { year: '1989', title: 'Зіткнення Сенни та Проста', description: 'Сенна і Прост зіткнулися в шикані. Згодом Сенну дискваліфікували, і чемпіоном став Прост.', url: 'https://www.formula1.com/en/latest/article/what-makes-the-japanese-grand-prix-special-and-why-you-should-see-it.eFK4inb6tYknE3luYyh8f' }
     ]}

@@ -305,44 +305,6 @@
    "checker": "cons-checker-13",
    "checked_on": "2026-12-24"
   },
-  "454ca21442f53310": {
-   "en": "The DN5 of 1975 was a clear step: Jarier took pole in Argentina and Brazil, but a broken transmission stopped him starting the first race and a fuel-feed failure ended his lead in the second.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/shadow.aspx",
-     "offset": 7082,
-     "length": 143,
-     "sha256": "07175818b05451122860e9b4aef53a58aaf49ec9463363947d917c7c29d9a0e6"
-    },
-    {
-     "url": "https://www.statsf1.com/en/shadow.aspx",
-     "offset": 7226,
-     "length": 97,
-     "sha256": "61dafb59fcd47f277734f39487ce767f7fcc9872e65665636e6b16e5a02b3e41"
-    },
-    {
-     "url": "https://www.statsf1.com/en/shadow.aspx",
-     "offset": 7324,
-     "length": 96,
-     "sha256": "b609d443a18203a018086fee4f3484d972d56f3e4e5ec9422178045b4e1e9c8a"
-    },
-    {
-     "url": "https://www.statsf1.com/en/shadow.aspx",
-     "offset": 7421,
-     "length": 117,
-     "sha256": "824ca6757215c381476ccdbced97f1f38efe13f0587581b397b16fb628b5794b"
-    },
-    {
-     "url": "https://www.statsf1.com/en/shadow.aspx",
-     "offset": 7539,
-     "length": 88,
-     "sha256": "5457fd16bea71fffcd08593aef837d5add87a41076799e8bc67c57ec895a90a9"
-    }
-   ],
-   "checker": "cons-checker-13",
-   "checked_on": "2026-12-24"
-  },
   "b62386f478ea8429": {
    "en": "Pryce won the non-championship Race of Champions, took pole in Britain and finished third in Austria.",
    "verdict": "supported",
@@ -897,6 +859,46 @@
     "checker": "sens-checker-7",
     "checked_on": "2026-12-25"
    }
+  },
+  "1e5b8d48beeefc9c": {
+   "en": "The DN5 of 1975 was a clear step: Jarier took pole in Argentina and Brazil, but a broken transmission stopped him starting the first race and a fuel-feed failure ended his lead in the second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/shadow.aspx",
+     "offset": 7082,
+     "length": 143,
+     "sha256": "07175818b05451122860e9b4aef53a58aaf49ec9463363947d917c7c29d9a0e6"
+    },
+    {
+     "url": "https://www.statsf1.com/en/shadow.aspx",
+     "offset": 7226,
+     "length": 97,
+     "sha256": "61dafb59fcd47f277734f39487ce767f7fcc9872e65665636e6b16e5a02b3e41"
+    },
+    {
+     "url": "https://www.statsf1.com/en/shadow.aspx",
+     "offset": 7324,
+     "length": 96,
+     "sha256": "b609d443a18203a018086fee4f3484d972d56f3e4e5ec9422178045b4e1e9c8a"
+    },
+    {
+     "url": "https://www.statsf1.com/en/shadow.aspx",
+     "offset": 7421,
+     "length": 117,
+     "sha256": "824ca6757215c381476ccdbced97f1f38efe13f0587581b397b16fb628b5794b"
+    },
+    {
+     "url": "https://www.statsf1.com/en/shadow.aspx",
+     "offset": 7539,
+     "length": 88,
+     "sha256": "5457fd16bea71fffcd08593aef837d5add87a41076799e8bc67c57ec895a90a9"
+    }
+   ],
+   "checker": "cons-checker-13",
+   "checked_on": "2026-12-24",
+   "note": "corrected in the audit",
+   "audited_by": "sens-checker-audit"
   }
  }
 }

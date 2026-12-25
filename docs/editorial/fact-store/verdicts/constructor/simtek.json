@@ -92,39 +92,6 @@
    "checker": "cons-checker-12",
    "checked_on": "2026-12-24"
   },
-  "fddcf3f1f640d397": {
-   "en": "In 1993 Wirth founded Simtek Grand Prix with support from a former three-time world champion, whose son David Brabham became a driver, and with MTV as the main partner.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/simtek.aspx",
-     "offset": 3413,
-     "length": 168,
-     "sha256": "aad1faff9406e35e6c73c7906f038f1048e5fd026846000f17c1b9bce3d5ae10"
-    },
-    {
-     "url": "https://www.statsf1.com/en/simtek.aspx",
-     "offset": 3582,
-     "length": 114,
-     "sha256": "ac15216cf61d4c6620e553c16bfa6d2a4f4665703d9d2beb92a5c4babc0a85da"
-    },
-    {
-     "url": "https://www.statsf1.com/en/simtek.aspx",
-     "offset": 3697,
-     "length": 69,
-     "sha256": "0038cb5134690a447cee68f1942fa7268bf2de3c9fa701545a7f297e5b1d590b"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/simtek-grand-prix.html",
-     "offset": 1305,
-     "length": 91,
-     "sha256": "8369adc572c2c935be063342c4aa16fdca3ea5716c75425eab85ffbf8a15f589"
-    }
-   ],
-   "note": "corrected by the checker",
-   "checker": "cons-checker-12",
-   "checked_on": "2026-12-24"
-  },
   "f9580e9ebc2d48e9": {
    "en": "The S941 used a Ford-Cosworth HB V8, with Roland Ratzenberger in the second car.",
    "verdict": "supported",
@@ -192,77 +159,6 @@
       "offset": 4738,
       "length": 106,
       "sha256": "13ee189051a400177b7b5ed3d432ce1fc7efb646bb0d1f713fddb599b48b6c5a"
-     }
-    ],
-    "checker": "sens-checker-7",
-    "checked_on": "2026-12-25"
-   }
-  },
-  "cc9409b37260ee27": {
-   "en": "Andrea Montermini was then injured in practice in Spain, and several drivers shared the second seat over the season.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/simtek.aspx",
-     "offset": 4973,
-     "length": 47,
-     "sha256": "0c2e8dc38799b0ca90d776c34d7f34fd1cc8542c2a3df572abc396dc49bd559b"
-    },
-    {
-     "url": "https://www.statsf1.com/en/simtek.aspx",
-     "offset": 5021,
-     "length": 130,
-     "sha256": "1daab5a9e3fee89d3843ebca0b056f36d9548624dd9f14083c40ebd7968e2071"
-    },
-    {
-     "url": "https://www.statsf1.com/en/simtek.aspx",
-     "offset": 5400,
-     "length": 59,
-     "sha256": "595ba62ca7753779c34dc392195519c4fea6a2689c111c90f7e4ac25fd0c98ef"
-    },
-    {
-     "url": "https://www.statsf1.com/en/simtek.aspx",
-     "offset": 5460,
-     "length": 153,
-     "sha256": "06e85a675e5fb89baa589195e421a4484bf5b130a1504de255e5a5d306bf8005"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/simtek-grand-prix.html",
-     "offset": 2009,
-     "length": 84,
-     "sha256": "c57ed98a64ada679c2c178cb9a14e54cc613344d36c14cf3f301422a5a2129bc"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-12",
-   "checked_on": "2026-12-24",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.statsf1.com/en/simtek.aspx",
-      "offset": 5021,
-      "length": 130,
-      "sha256": "1daab5a9e3fee89d3843ebca0b056f36d9548624dd9f14083c40ebd7968e2071"
-     },
-     {
-      "url": "https://www.grandprix.com/constructors/simtek-grand-prix.html",
-      "offset": 1602,
-      "length": 388,
-      "sha256": "6aa8aef6adfc32e7823ccd9f13b9cea5f179664399661ccf101e74572c697204"
-     },
-     {
-      "url": "https://www.statsf1.com/en/simtek.aspx",
-      "offset": 5400,
-      "length": 59,
-      "sha256": "595ba62ca7753779c34dc392195519c4fea6a2689c111c90f7e4ac25fd0c98ef"
-     },
-     {
-      "url": "https://www.statsf1.com/en/simtek.aspx",
-      "offset": 5460,
-      "length": 153,
-      "sha256": "06e85a675e5fb89baa589195e421a4484bf5b130a1504de255e5a5d306bf8005"
      }
     ],
     "checker": "sens-checker-7",
@@ -456,6 +352,111 @@
     "checker": "sens-checker-11",
     "checked_on": "2026-12-25"
    }
+  },
+  "10476bd50ad39221": {
+   "en": "Andrea Montermini was then injured in practice in Spain, and several drivers shared the second seat over the season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/simtek.aspx",
+     "offset": 4973,
+     "length": 47,
+     "sha256": "0c2e8dc38799b0ca90d776c34d7f34fd1cc8542c2a3df572abc396dc49bd559b"
+    },
+    {
+     "url": "https://www.statsf1.com/en/simtek.aspx",
+     "offset": 5021,
+     "length": 130,
+     "sha256": "1daab5a9e3fee89d3843ebca0b056f36d9548624dd9f14083c40ebd7968e2071"
+    },
+    {
+     "url": "https://www.statsf1.com/en/simtek.aspx",
+     "offset": 5400,
+     "length": 59,
+     "sha256": "595ba62ca7753779c34dc392195519c4fea6a2689c111c90f7e4ac25fd0c98ef"
+    },
+    {
+     "url": "https://www.statsf1.com/en/simtek.aspx",
+     "offset": 5460,
+     "length": 153,
+     "sha256": "06e85a675e5fb89baa589195e421a4484bf5b130a1504de255e5a5d306bf8005"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/simtek-grand-prix.html",
+     "offset": 2009,
+     "length": 84,
+     "sha256": "c57ed98a64ada679c2c178cb9a14e54cc613344d36c14cf3f301422a5a2129bc"
+    }
+   ],
+   "note": "corrected in the audit",
+   "checker": "cons-checker-12",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 5021,
+      "length": 130,
+      "sha256": "1daab5a9e3fee89d3843ebca0b056f36d9548624dd9f14083c40ebd7968e2071"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/simtek-grand-prix.html",
+      "offset": 1602,
+      "length": 388,
+      "sha256": "6aa8aef6adfc32e7823ccd9f13b9cea5f179664399661ccf101e74572c697204"
+     },
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 5400,
+      "length": 59,
+      "sha256": "595ba62ca7753779c34dc392195519c4fea6a2689c111c90f7e4ac25fd0c98ef"
+     },
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 5460,
+      "length": 153,
+      "sha256": "06e85a675e5fb89baa589195e421a4484bf5b130a1504de255e5a5d306bf8005"
+     }
+    ],
+    "checker": "sens-checker-7",
+    "checked_on": "2026-12-25"
+   },
+   "audited_by": "sens-checker-audit"
+  },
+  "1bdaa2e67ab5c3bf": {
+   "en": "In 1993 Wirth founded Simtek Grand Prix with support from a former three-time world champion, whose son David Brabham became a driver, and with MTV as the main partner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/simtek.aspx",
+     "offset": 3413,
+     "length": 168,
+     "sha256": "aad1faff9406e35e6c73c7906f038f1048e5fd026846000f17c1b9bce3d5ae10"
+    },
+    {
+     "url": "https://www.statsf1.com/en/simtek.aspx",
+     "offset": 3582,
+     "length": 114,
+     "sha256": "ac15216cf61d4c6620e553c16bfa6d2a4f4665703d9d2beb92a5c4babc0a85da"
+    },
+    {
+     "url": "https://www.statsf1.com/en/simtek.aspx",
+     "offset": 3697,
+     "length": 69,
+     "sha256": "0038cb5134690a447cee68f1942fa7268bf2de3c9fa701545a7f297e5b1d590b"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/simtek-grand-prix.html",
+     "offset": 1305,
+     "length": 91,
+     "sha256": "8369adc572c2c935be063342c4aa16fdca3ea5716c75425eab85ffbf8a15f589"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "cons-checker-12",
+   "checked_on": "2026-12-24"
   }
  }
 }

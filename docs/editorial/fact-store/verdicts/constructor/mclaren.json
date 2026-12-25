@@ -560,26 +560,6 @@
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
   },
-  "475f3cf12b5afe4c": {
-   "en": "Dennis then persuaded the retired champion Niki Lauda to return for 1982, and Mayer left at the end of that year.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
-     "offset": 6431,
-     "length": 116,
-     "sha256": "a828403f6c43d8163eb1625778ade049234c5273ae5563e59967f8b3074088d1"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
-     "offset": 6795,
-     "length": 63,
-     "sha256": "d86ca9bae7688c90397a031055692dcc13a5dc6b960a5863ebddbe9e909a5965"
-    }
-   ],
-   "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
-  },
   "064dde036d085834": {
    "en": "Dennis also convinced Mansour Ojjeh's TAG to fund a Porsche-built turbo engine, which arrived late in 1983 and was at first unreliable.",
    "verdict": "supported",
@@ -1537,27 +1517,6 @@
    "checker": "cons-checker-s2b",
    "checked_on": "2026-12-24"
   },
-  "1af1d90bb5b65f0d": {
-   "en": "The same period brought American success for McLaren cars, with Mark Donohue winning the Indianapolis 500 and Johnny Rutherford also successful at Indianapolis.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
-     "offset": 3771,
-     "length": 219,
-     "sha256": "98266470e3c72217aae6b912e6e3560e00397a34c8960a01a925b15fe46eaef1"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/database/teams/mclaren/",
-     "offset": 609,
-     "length": 139,
-     "sha256": "ee8f69c4726fe6fd0eb18941b420c5f07179a37875ca77881d51aeadf528bb33"
-    }
-   ],
-   "note": "corrected by the checker; spelling of a name unified after the check",
-   "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
-  },
   "0d210c29588bc16e": {
    "en": "Prost left for Ferrari, and Senna, now partnered by Gerhard Berger, was champion again in 1990 and 1991, the latter with Neil Oatley's V12-powered MP4/6.",
    "verdict": "supported",
@@ -1738,6 +1697,49 @@
     "checker": "sens-checker-6",
     "checked_on": "2026-12-25"
    }
+  },
+  "de1867aa6d580d21": {
+   "en": "Dennis then persuaded the retired champion Niki Lauda to return for 1982, and Mayer left at the end of that year.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
+     "offset": 6431,
+     "length": 116,
+     "sha256": "a828403f6c43d8163eb1625778ade049234c5273ae5563e59967f8b3074088d1"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
+     "offset": 6795,
+     "length": 63,
+     "sha256": "d86ca9bae7688c90397a031055692dcc13a5dc6b960a5863ebddbe9e909a5965"
+    }
+   ],
+   "checker": "cons-checker-s1",
+   "checked_on": "2026-12-24",
+   "note": "corrected in the audit",
+   "audited_by": "sens-checker-audit"
+  },
+  "026a4933ce8a3841": {
+   "en": "The same period brought American success for McLaren cars, with Mark Donohue winning the Indianapolis 500 and Johnny Rutherford also successful at Indianapolis.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
+     "offset": 3771,
+     "length": 219,
+     "sha256": "98266470e3c72217aae6b912e6e3560e00397a34c8960a01a925b15fe46eaef1"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/teams/mclaren/",
+     "offset": 609,
+     "length": 139,
+     "sha256": "ee8f69c4726fe6fd0eb18941b420c5f07179a37875ca77881d51aeadf528bb33"
+    }
+   ],
+   "note": "corrected by the checker; spelling of a name unified after the check",
+   "checker": "cons-checker-s1",
+   "checked_on": "2026-12-24"
   }
  }
 }

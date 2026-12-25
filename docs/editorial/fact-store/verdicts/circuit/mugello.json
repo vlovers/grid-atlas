@@ -218,8 +218,8 @@
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
-  "341efdae69b7e06e": {
-   "en": "Drivers farther back accelerated early, and the pile-up on the pit straight eliminated four cars without serious injury; the drivers involved were later warned.",
+  "01251daf0d7ba543": {
+   "en": "Some drivers farther back appeared to accelerate early, and the pile-up on the pit straight eliminated four cars without serious injury; the drivers involved were later warned.",
    "verdict": "supported",
    "evidence": {
     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-bottas-to-win-crazy-tuscan-gp-as-albon-secures-maiden-podium.6TqXlnjsxf0fZ5q0tubg18",
@@ -227,7 +227,7 @@
     "length": 62,
     "sha256": "04604e6643602bc66e0e53f4d041418a4adb9918b187a7f651c1013596a8acf1"
    },
-   "note": "corrected in the sensitive check",
+   "note": "corrected in the audit",
    "checker": "sens-checker-9",
    "checked_on": "2026-12-25",
    "sensitive": {
@@ -240,11 +240,18 @@
       "offset": 4896,
       "length": 62,
       "sha256": "04604e6643602bc66e0e53f4d041418a4adb9918b187a7f651c1013596a8acf1"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/jolyon-palmers-analysis-the-3-factors-that-caused-the-massive-restart-crash.6P4hrXL8bW61ougXII76K7.6P4hrXL8bW61ougXII76K7",
+      "offset": 2662,
+      "length": 300,
+      "sha256": "86e041a14e445828ed8d31aaa9120a7437f9dfb9a287736ce95f09278da4698c"
      }
     ],
     "checker": "sens-checker-9",
     "checked_on": "2026-12-25"
-   }
+   },
+   "audited_by": "sens-checker-audit"
   }
  }
 }

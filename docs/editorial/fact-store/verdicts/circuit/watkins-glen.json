@@ -38,18 +38,6 @@
    "checker": "checker-c",
    "checked_on": "2026-12-24"
   },
-  "552410bc97c111b1": {
-   "en": "Formula 1 had already tried Sebring and Riverside without finding a stable American home.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
-    "offset": 1913,
-    "length": 354,
-    "sha256": "cb2d1e8e36fb9bb13f2824cf61ee916a6c4e86f4e4daf0b41c38f727d7b07f90"
-   },
-   "checker": "checker-c",
-   "checked_on": "2026-12-24"
-  },
   "48aa860ed3781d90": {
    "en": "Watkins Glen was awarded the 1961 race only six weeks before it took place, yet about 60,000 people came and the event made a profit.",
    "verdict": "supported",
@@ -663,39 +651,6 @@
    "checker": "checker-j",
    "checked_on": "2026-12-24"
   },
-  "fc6229ecc271ba60": {
-   "en": "In 1952 a car ran into the crowd, killed a seven-year-old child and injured 12 other spectators, and the village course was never raced again.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/february-2002/77/watkins-glen",
-    "offset": 9469,
-    "length": 427,
-    "sha256": "a997939051eab65356963c36f13e1c3f9ac1cd96bdc688b3dde6f6f0bab71d33"
-   },
-   "note": "corrected in the sensitive check",
-   "checker": "sens-checker-3",
-   "checked_on": "2026-12-25",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/february-2002/77/watkins-glen",
-      "offset": 9469,
-      "length": 427,
-      "sha256": "a997939051eab65356963c36f13e1c3f9ac1cd96bdc688b3dde6f6f0bab71d33"
-     },
-     {
-      "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
-      "offset": 1091,
-      "length": 366,
-      "sha256": "57e65885365086ba10fcbcb4165a5899e9a8067458139ddc1f61117e3123286a"
-     }
-    ],
-    "checker": "sens-checker-3",
-    "checked_on": "2026-12-25"
-   }
-  },
   "39c86a17916d4c3a": {
    "en": "Two years later, during practice, his Tyrrell struck the barriers in the Esses, and he was killed.",
    "verdict": "supported",
@@ -728,6 +683,52 @@
     "checker": "sens-checker-3",
     "checked_on": "2026-12-25"
    }
+  },
+  "c3446d18b9ab9a6e": {
+   "en": "In 1952 a car ran into the crowd, killed a seven-year-old child and injured 12 other spectators, and the village course was never raced again.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/february-2002/77/watkins-glen",
+    "offset": 9469,
+    "length": 427,
+    "sha256": "a997939051eab65356963c36f13e1c3f9ac1cd96bdc688b3dde6f6f0bab71d33"
+   },
+   "note": "corrected in the audit",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2002/77/watkins-glen",
+      "offset": 9469,
+      "length": 427,
+      "sha256": "a997939051eab65356963c36f13e1c3f9ac1cd96bdc688b3dde6f6f0bab71d33"
+     },
+     {
+      "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
+      "offset": 1091,
+      "length": 366,
+      "sha256": "57e65885365086ba10fcbcb4165a5899e9a8067458139ddc1f61117e3123286a"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   },
+   "audited_by": "sens-checker-audit"
+  },
+  "98134bab14af09c1": {
+   "en": "Formula 1 had already tried Sebring and Riverside without finding a stable American home.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
+    "offset": 1913,
+    "length": 354,
+    "sha256": "cb2d1e8e36fb9bb13f2824cf61ee916a6c4e86f4e4daf0b41c38f727d7b07f90"
+   },
+   "checker": "checker-c",
+   "checked_on": "2026-12-24"
   }
  }
 }

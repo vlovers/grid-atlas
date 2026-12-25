@@ -236,27 +236,6 @@
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
   },
-  "538174f199b7a088": {
-   "en": "When new rules opened the way, the Orsi family invested in a new car, and Gioacchino Colombo, hired from Alfa Romeo, designed the 250F.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/maserati.html",
-     "offset": 1963,
-     "length": 199,
-     "sha256": "259a4f752a10a5d149711d94354ec4921d63613426e3cdd4872f091ba9ecdfd7"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/maserati.html",
-     "offset": 2163,
-     "length": 87,
-     "sha256": "c93eaa2bc3d9f189d07c13f1b5adbe5aa240933786ce23555fbb1668be3216e8"
-    }
-   ],
-   "note": "corrected by the checker",
-   "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
-  },
   "882dd19eee864218": {
    "en": "The first chassis, completed in December 1953, was driven by Fangio in Argentina in January 1954, where the model won on its debut.",
    "verdict": "supported",
@@ -754,6 +733,27 @@
     "checker": "sens-checker-10",
     "checked_on": "2026-12-25"
    }
+  },
+  "005b1308a80a24c8": {
+   "en": "When new rules opened the way, the Orsi family invested in a new car, and Gioacchino Colombo, hired from Alfa Romeo, designed the 250F.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/maserati.html",
+     "offset": 1963,
+     "length": 199,
+     "sha256": "259a4f752a10a5d149711d94354ec4921d63613426e3cdd4872f091ba9ecdfd7"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/maserati.html",
+     "offset": 2163,
+     "length": 87,
+     "sha256": "c93eaa2bc3d9f189d07c13f1b5adbe5aa240933786ce23555fbb1668be3216e8"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "cons-checker-s1",
+   "checked_on": "2026-12-24"
   }
  }
 }

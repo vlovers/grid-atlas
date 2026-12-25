@@ -2,18 +2,6 @@
  "circuit_id": "suzuka",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "2ab3fef8bbf9e1e0": {
-   "en": "Suzuka’s unique crossing layout became the stage for one of Formula 1’s fiercest rivalries.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/database/circuits/suzuka/",
-    "offset": 489,
-    "length": 234,
-    "sha256": "76fc0009a5e8d0d51d53f1daa77e34c54d0f61d90796399387d0b17e4e5515a8"
-   },
-   "checker": "sonnet-checker-c8",
-   "checked_on": "2026-12-24"
-  },
   "14b030b770453383": {
    "en": "After a poor start, Ayrton Senna recovered to win and secure his first World Championship.",
    "verdict": "supported",
@@ -797,6 +785,18 @@
     "checker": "sens-checker-3",
     "checked_on": "2026-12-25"
    }
+  },
+  "8738af2e4abad3c1": {
+   "en": "Suzuka’s unique crossing layout became the stage for one of Formula 1’s fiercest rivalries.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/database/circuits/suzuka/",
+    "offset": 489,
+    "length": 234,
+    "sha256": "76fc0009a5e8d0d51d53f1daa77e34c54d0f61d90796399387d0b17e4e5515a8"
+   },
+   "checker": "sonnet-checker-c8",
+   "checked_on": "2026-12-24"
   }
  }
 }

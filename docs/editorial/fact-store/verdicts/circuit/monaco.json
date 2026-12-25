@@ -333,18 +333,6 @@
    "checker": "sonnet-checker-c9",
    "checked_on": "2026-12-24"
   },
-  "f92ed1aa0a64f389": {
-   "en": "The first race ran over 100 laps and was won by William Grover, an Englishman who raced under the name Williams, in a Bugatti.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
-    "offset": 178,
-    "length": 27,
-    "sha256": "1585beaba785d5f34eec1e178fb6a64503a8635a015bc9fbbb1b69ca6d391220"
-   },
-   "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
-  },
   "738d60a0e0832ff5": {
    "en": "The first World Championship visit in 1950 was chaotic: almost half of the field was eliminated when a wave flooded the circuit at Tabac.",
    "verdict": "supported",
@@ -509,39 +497,6 @@
    },
    "checker": "sonnet-checker-c9",
    "checked_on": "2026-12-24"
-  },
-  "fa473674ee0e5098": {
-   "en": "The 1982 race came only a fortnight after Gilles Villeneuve was killed at Zolder, and Ferrari entered a single car.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
-    "offset": 0,
-    "length": 284,
-    "sha256": "9556f7e3ddad3a19ee3daf43b0f85b7a4eb6f2fc3827befc917604138b6bf01c"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
-      "offset": 0,
-      "length": 284,
-      "sha256": "9556f7e3ddad3a19ee3daf43b0f85b7a4eb6f2fc3827befc917604138b6bf01c"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
-      "offset": 0,
-      "length": 354,
-      "sha256": "b47377ab9692a512b0a79275cdfd542c86a6913e0db40fc052c9b05e481568eb"
-     }
-    ],
-    "checker": "sens-checker-2",
-    "checked_on": "2026-12-25"
-   }
   },
   "d6f76a3f12c9f702": {
    "en": "Riccardo Patrese inherited the lead and then spun at the hotel hairpin.",
@@ -804,39 +759,6 @@
    "checker": "opus-lead-r3",
    "checked_on": "2026-12-24"
   },
-  "0c75eb09c50cf871": {
-   "en": "The harbour chicane was still a fast left-right flick, and in 1967 Lorenzo Bandini crashed there.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
-    "offset": 2536,
-    "length": 447,
-    "sha256": "ccc08c190546ebe925661c019165e46227121c98e19110ff345aedba98dc1373"
-   },
-   "note": "corrected in the sensitive check",
-   "checker": "sens-checker-2",
-   "checked_on": "2026-12-25",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
-      "offset": 2536,
-      "length": 447,
-      "sha256": "ccc08c190546ebe925661c019165e46227121c98e19110ff345aedba98dc1373"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
-      "offset": 3696,
-      "length": 504,
-      "sha256": "de634fe80dde58c54218ede210d2c23aa7eef4105671c938580129063bfecc6d"
-     }
-    ],
-    "checker": "sens-checker-2",
-    "checked_on": "2026-12-25"
-   }
-  },
   "991ae11f5bab1abd": {
    "en": "Rain fell in the closing stages, and on lap 74 the leader Alain Prost crashed out at the chicane.",
    "verdict": "supported",
@@ -867,6 +789,85 @@
      }
     ],
     "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "27eb2e9973027a3e": {
+   "en": "The harbour chicane was still a fast left-right flick, and in 1967 Lorenzo Bandini crashed there.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+    "offset": 2536,
+    "length": 447,
+    "sha256": "ccc08c190546ebe925661c019165e46227121c98e19110ff345aedba98dc1373"
+   },
+   "note": "corrected in the audit",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.carthrottle.com/news/how-monaco-grand-prix-circuit-has-changed-joining-f1-calendar",
+      "offset": 2536,
+      "length": 447,
+      "sha256": "ccc08c190546ebe925661c019165e46227121c98e19110ff345aedba98dc1373"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+      "offset": 3696,
+      "length": 504,
+      "sha256": "de634fe80dde58c54218ede210d2c23aa7eef4105671c938580129063bfecc6d"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   },
+   "audited_by": "sens-checker-audit"
+  },
+  "396fd815589d8200": {
+   "en": "The first race ran over 100 laps and was won by William Grover, an Englishman who raced under the name Williams, in a Bugatti.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/monaco-grand-prix-circuit-layout-how-its-changed-since-1929",
+    "offset": 178,
+    "length": 27,
+    "sha256": "1585beaba785d5f34eec1e178fb6a64503a8635a015bc9fbbb1b69ca6d391220"
+   },
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24"
+  },
+  "3996b7d2d96e9571": {
+   "en": "The 1982 race came only a fortnight after Gilles Villeneuve was killed at Zolder, and Ferrari entered a single car.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+    "offset": 0,
+    "length": 284,
+    "sha256": "9556f7e3ddad3a19ee3daf43b0f85b7a4eb6f2fc3827befc917604138b6bf01c"
+   },
+   "note": "human_review",
+   "checker": "sonnet-checker-c9",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1982.html",
+      "offset": 0,
+      "length": 284,
+      "sha256": "9556f7e3ddad3a19ee3daf43b0f85b7a4eb6f2fc3827befc917604138b6bf01c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
+      "offset": 0,
+      "length": 354,
+      "sha256": "b47377ab9692a512b0a79275cdfd542c86a6913e0db40fc052c9b05e481568eb"
+     }
+    ],
+    "checker": "sens-checker-2",
     "checked_on": "2026-12-25"
    }
   }
