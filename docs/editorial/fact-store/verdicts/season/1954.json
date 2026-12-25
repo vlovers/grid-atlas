@@ -98,45 +98,6 @@
    "checker": "season-checker-4",
    "checked_on": "2026-12-25"
   },
-  "e83a1556a5b78bf9": {
-   "en": "Maserati built the 250F for them, while Ferrari, with less money to spend, stretched the engine of its old Formula Two car and called it the 625.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
-     "offset": 9507,
-     "length": 146,
-     "sha256": "8c7c7b6c91c4bb176755f1787896d8889498449ba0e17738be838b4ad5d3ce2a"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
-     "offset": 9654,
-     "length": 160,
-     "sha256": "4e2dc3fbed428f2b1eabee4a8dea13b5f7d92c010f81deabff007243ee65bd67"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
-     "offset": 9815,
-     "length": 191,
-     "sha256": "9eb9fd2a5e21a2d41f05c79e54054f57030c8e11a03a865dd7d2d9f9bbb6aff5"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-2001/32/gonzalez-at-silverstone-act-two/",
-     "offset": 483,
-     "length": 220,
-     "sha256": "bea1f3d2e903607a3995cf4e8633550435c31463d6a24ac22914a96b8d72467e"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-1966/48/the-250f-maserati/",
-     "offset": 456,
-     "length": 142,
-     "sha256": "e5cdaa4cc1b8e63c5f86199b1e6dd6a5fea0eb32c1df091c6e2044b41877f6eb"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "season-checker-4",
-   "checked_on": "2026-12-25"
-  },
   "943603024489ac90": {
    "en": "Mercedes-Benz, back in Grand Prix racing for the first time since the war, was not ready in January.",
    "verdict": "supported",
@@ -542,7 +503,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-4",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1954.html",
+      "offset": 581,
+      "length": 238,
+      "sha256": "8486c193915d4982efee42547121ec7f4251363b64001f2cb575e924b69635d2"
+     },
+     {
+      "url": "https://f1i.com/images/288709-a-heavy-loss-for-fangio-gonzalez-and-argentina.html",
+      "offset": 416,
+      "length": 190,
+      "sha256": "8d5abf5a916fd6166386b00754e80f07b52cf3cb7ccd257abec3a381a8ac60fe"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1954-german-grand-prix/",
+      "offset": 4517,
+      "length": 77,
+      "sha256": "570b8ed995eb35a974791cf0713fe0a4f0a7cfc732ba925744a5620688583004"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "84b06246bab1d4c5": {
    "en": "Fangio won the race.",
@@ -783,7 +770,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-4",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/41-1954-swiss-gp/",
+      "offset": 372,
+      "length": 233,
+      "sha256": "416da5bcf91cb89635b10fbd9729478e7f377aeb15d79702a87122eebc59a1b1"
+     },
+     {
+      "url": "https://www.thedrive.com/news/switzerland-just-lifted-the-racing-ban-it-passed-after-the-1955-le-mans-disaster",
+      "offset": 321,
+      "length": 426,
+      "sha256": "b7a2ecebc916d66b873af2f09b5a931e6fd8a854648b5d709f846b1cefb1afd8"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "962475a3359a7f90": {
    "en": "Fangio won again at Monza, his sixth victory of the season, counting those for Maserati.",
@@ -902,6 +909,47 @@
    "note": "corrected by the checker",
    "checker": "season-checker-4",
    "checked_on": "2026-12-25"
+  },
+  "0c7316a254efdaf7": {
+   "en": "Maserati built the 250F for them, while Ferrari stretched the engine of its old Formula Two car and called it the 625.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-2001/32/gonzalez-at-silverstone-act-two/",
+     "offset": 483,
+     "length": 220,
+     "sha256": "bea1f3d2e903607a3995cf4e8633550435c31463d6a24ac22914a96b8d72467e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1954.html",
+     "offset": 2232,
+     "length": 570,
+     "sha256": "9f7931377bbb98e828548633838cf0bc9683dad7fc77de60b9209b8674772054"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2001/32/gonzalez-at-silverstone-act-two/",
+      "offset": 483,
+      "length": 220,
+      "sha256": "bea1f3d2e903607a3995cf4e8633550435c31463d6a24ac22914a96b8d72467e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1954.html",
+      "offset": 2232,
+      "length": 570,
+      "sha256": "9f7931377bbb98e828548633838cf0bc9683dad7fc77de60b9209b8674772054"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

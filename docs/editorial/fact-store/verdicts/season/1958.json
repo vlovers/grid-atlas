@@ -55,7 +55,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Stirling Moss's own words quoted by Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/114/13-1958-argentinian-gp-wily-moss-wins-with-only-one-eye/",
+      "offset": 1739,
+      "length": 230,
+      "sha256": "5f10d84e7a0e46d565f2938232ec0e1a356a65e9b33e02ec510d8398536ed5eb"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/114/13-1958-argentinian-gp-wily-moss-wins-with-only-one-eye/",
+      "offset": 1970,
+      "length": 91,
+      "sha256": "95b1216db8c4ec43c61f750728b25772aa853b8e6356593189dfef5125845bb1"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "5c39ba3459ec26c3": {
    "en": "His car was a little Cooper entered by the private owner Rob Walker, with its engine behind the driver, down on power by half a litre and some 80 horsepower against the Ferraris and Maseratis.",
@@ -310,7 +331,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's review of Vanwall written in December 1958",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1958/17/a-tribute-to-vanwall/",
+      "offset": 2175,
+      "length": 357,
+      "sha256": "8de60aa96ce9db1eb65735f46d636f351f0b974c64264ff979560898fe02f500"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1958/17/a-tribute-to-vanwall/",
+      "offset": 2899,
+      "length": 130,
+      "sha256": "74d9c5503fb2864bdde631afb2b280d3c4b0552154a86ca3209721a95e992b57"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "751b001ca40fe683": {
    "en": "The winner was Maurice Trintignant, in another Cooper, so the small rear-engined car had now won both of the season's first two rounds.",
@@ -528,7 +570,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1958.html",
+      "offset": 1540,
+      "length": 177,
+      "sha256": "4857315751cccb8c88939e7b774238e34ce32b2554e6ff346536ff776134a975"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1958.html",
+      "offset": 1718,
+      "length": 86,
+      "sha256": "5749dbf13111d375ee090f0f5d81ad244866828ce66873a352c7987aa0198ada"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1958.html",
+      "offset": 1805,
+      "length": 70,
+      "sha256": "b5ff46ff2a255060fe72aa8c3100fd771d92ce067ef620f83ed7447991ab9be4"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1958.html",
+      "offset": 1876,
+      "length": 94,
+      "sha256": "932d1f854cce65c27033d359026797cf0d9d695c4a437fd4db3cf610c480264e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2010/42/1950s/",
+      "offset": 18773,
+      "length": 397,
+      "sha256": "14f04fded7be53caa2ada4504e1f3d673c3d36740452ac0ae29385babfdc14d0"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "1092138a1be0a841": {
    "en": "The same race was Fangio's last Grand Prix; the five-time champion, now 47, finished fourth.",
@@ -564,7 +644,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1958.html",
+      "offset": 1453,
+      "length": 112,
+      "sha256": "943ce0eb65acd5c5e6bf2bc71cd0a15bf2b7cab5e83a1851fcd93df11f4f80f4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/charismatic-wild-and-remarkable-ferraris-fallen-f1-heroes/",
+      "offset": 847,
+      "length": 570,
+      "sha256": "138598ddf8cf579d1e4bd2b506a80722da4fa86acd210f753bcd8e6599f51c8f"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye--those-50s-heroes/",
+      "offset": 1182,
+      "length": 570,
+      "sha256": "6b7a3579d1c0e54149b44c1151724f3026631494704d622caaa7e4b7bfff3f5c"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "96ec66f1acc65c5c": {
    "en": "He was thrown into a tree and died in hospital in Bonn from head injuries.",
@@ -591,7 +697,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1958.html",
+      "offset": 1566,
+      "length": 69,
+      "sha256": "4e0c1776a2220310bca2d52283945fd07f9651b0c911930c3460187e5a993c6b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1958.html",
+      "offset": 1636,
+      "length": 61,
+      "sha256": "ac72f1c2444bf3dbe685ba4b34df43dda40d006453ece21d3134103ece1d40f5"
+     },
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/mike-hawthorn-a-champion-out-of-time",
+      "offset": 3837,
+      "length": 100,
+      "sha256": "5e7bf4214c7488b255c431e740762e316de01380fe64a25413fef024c185edd1"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "878be8471573e6d0": {
    "en": "Brooks won there as he had at Spa, but the victory came under a shadow that fell heavily on Hawthorn, Collins's close friend.",
@@ -619,7 +751,33 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 1469,
+      "length": 186,
+      "sha256": "2214e78c3c2984fccd2278c49d4ce05b015b5e0226908214cb2c15b0422b0950"
+     },
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/mike-hawthorn-a-champion-out-of-time",
+      "offset": 2803,
+      "length": 155,
+      "sha256": "313cfa4c14394abde6643f0cddf8e048dabf66142f50938ad1538dfb45bbc1ea"
+     },
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/mike-hawthorn-a-champion-out-of-time",
+      "offset": 3837,
+      "length": 100,
+      "sha256": "5e7bf4214c7488b255c431e740762e316de01380fe64a25413fef024c185edd1"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "e7b5d118770261e8": {
    "en": "Ferrari, having lost two drivers within weeks, sent only two cars to Porto, a street circuit of cobbles, tram lines and lamp posts.",
@@ -646,7 +804,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1958.html",
+      "offset": 107,
+      "length": 291,
+      "sha256": "80578842eb5ff11f48adaedf3a0ea4663b9c5ed1e65902727ada54c6536c988e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1958.html",
+      "offset": 399,
+      "length": 183,
+      "sha256": "efd444cfa736e24b0654eb90da98dbd586136f3fc149af31a74616db05137ee1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1958/31/vii-grande",
+      "offset": 1360,
+      "length": 227,
+      "sha256": "d3707661046fa29b4a146cfa801b8116ecf23d469bf86a5d4acb7c3d895069aa"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1958-portuguese-grand-prix/",
+      "offset": 2940,
+      "length": 361,
+      "sha256": "2d5036af390613aa44a71d93d9bc608e2f6bc690cd7de8941f5023af11a670f0"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "cd5030fe03134e6d": {
    "en": "Moss won by more than five minutes, but the decisive moment came behind him.",
@@ -675,7 +865,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a sporting penalty only",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1958-portuguese-grand-prix/",
+      "offset": 5368,
+      "length": 69,
+      "sha256": "fba8233562bb8d5f95a56f479a3e88181b0c7a21058e229413441223bd198c26"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1958-portuguese-grand-prix/",
+      "offset": 5438,
+      "length": 156,
+      "sha256": "0647ce90d06764b5628ab398c1858906c409e53a41f1c21f1b05a3ac734da48e"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "4cfdd3542a91b2ed": {
    "en": "Moss explained to the officials that the manoeuvre had taken place off the racing surface, and the decision was reversed.",
@@ -702,7 +913,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "reversal of a sporting penalty only",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1958-portuguese-grand-prix/",
+      "offset": 5438,
+      "length": 156,
+      "sha256": "0647ce90d06764b5628ab398c1858906c409e53a41f1c21f1b05a3ac734da48e"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1958-portuguese-grand-prix/",
+      "offset": 5595,
+      "length": 83,
+      "sha256": "48695f115dc83c7ea250bbe3d8b20024b8373aa33ff618d1a34820f6b080b07f"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "836d03b17e4f0a0b": {
    "en": "That gave Hawthorn back second place and the point for the fastest lap, seven points in all.",
@@ -826,7 +1058,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "team tactics, attributed to Pirelli; no offence or blame alleged",
+    "evidence": [
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/mike-hawthorn-a-champion-out-of-time",
+      "offset": 3432,
+      "length": 131,
+      "sha256": "9277bf0e10532a8a7c5725e7e4648fa2c1370e14688a1ed3f462cba9d3793b63"
+     },
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/mike-hawthorn-a-champion-out-of-time",
+      "offset": 3564,
+      "length": 111,
+      "sha256": "190e55a5dd3c68653118764e110a15dd944256ff00fa27fc1fbc08258c7ec2a7"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "c6918580973b0e92": {
    "en": "Hawthorn finished champion by 42 points to 41, the first British driver to win the title.",
@@ -945,7 +1198,57 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 412,
+      "length": 141,
+      "sha256": "dfef220ab4bdc61145a5ce861cb329b801ddda824b37cbe136d0d4f9935d7364"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 554,
+      "length": 85,
+      "sha256": "899345442f1d72a21754aac5ffbfb3688f79504647bf7a22b2a9114eb39ef857"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 1656,
+      "length": 332,
+      "sha256": "6bf90a3f85765ec1b7748b786aa559a16ef85b1465651d44c303739105140854"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/stuart-lewis-evans.html",
+      "offset": 70,
+      "length": 125,
+      "sha256": "f189ff0c322a1301915d80ba7f4cf1aaafebfefcf74366f7e00c1c5a77e9fc48"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/stuart-lewis-evans.html",
+      "offset": 1365,
+      "length": 111,
+      "sha256": "98f701103bffa8db5b0c9801a12873f7b674031b799a07048c5d03a1719ed3e2"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/stuart-lewis-evans.html",
+      "offset": 1477,
+      "length": 170,
+      "sha256": "a551b077d62ac21f8b1b1fda80a42a34f9e6b1f565401c11c67d0c74797bf95b"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/stuart-lewis-evans.html",
+      "offset": 1648,
+      "length": 181,
+      "sha256": "51e492cfca63a840b014eef164436b5c6ed5d6b40023d596d7a020a8e13e3a8f"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "eb99aa60966a8322": {
    "en": "In January 1959 Vandervell, already in poor health and deeply affected by the loss, withdrew his team from regular competition.",
@@ -978,7 +1281,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 10845,
+      "length": 95,
+      "sha256": "768cafa339de81e9b40022fc0c7f36cf306051b8e76b45651e2bc820e5584b77"
+     },
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 10967,
+      "length": 158,
+      "sha256": "8619d64a0c0a9a898522da34f9b8035f51a2042bb4970b50250ceeb1a0b4c3fe"
+     },
+     {
+      "url": "https://www.statsf1.com/en/vanwall.aspx",
+      "offset": 11126,
+      "length": 102,
+      "sha256": "2fe192316b6f4c4b8a8ddac3921676b56eb98c89622f3a9eabc47e495417ddb7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
+      "offset": 15060,
+      "length": 390,
+      "sha256": "c8a51f5ef5c7ec3865b6907bd73a633ad5fd44aa3da9b1bd11de301de5916c6c"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "c1fd48dd38270b56": {
    "en": "Lewis-Evans's manager and close friend, one Bernie Ecclestone, also turned his back on racing for years.",
@@ -993,7 +1328,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a career fact about leaving racing; nothing sensitive is stated",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-2026/25/ain-diab-the-road-circuit-that-hosted-mosss-last-gasp-1958-title-bid/",
+      "offset": 2698,
+      "length": 192,
+      "sha256": "9e9edaf97af2591d2e4a2d54d565d691dce3691954b5fa017eed6bbe9fc3ba66"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/connaught-engineering.html",
+      "offset": 4416,
+      "length": 380,
+      "sha256": "6fa59e67a35687a348137b73ef3604d43f893898f09c769b97d30d4672bf2a60"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "b494ff0f5b5339b2": {
    "en": "Hawthorn retired as soon as he had the title, and on 22 January 1959 he died when his Jaguar hit a tree on a road near Guildford.",
@@ -1026,7 +1382,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/mike-hawthorn-a-champion-out-of-time",
+      "offset": 300,
+      "length": 167,
+      "sha256": "421b26844b8a31edb93de9d9e9d03a3c504f8a5e1c3842a112a28a4d60c91922"
+     },
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/mike-hawthorn-a-champion-out-of-time",
+      "offset": 3676,
+      "length": 160,
+      "sha256": "7ed7dd7f447f11e4e789fd22c2a05c1d9f22c5e459f6636db8598d708d1d6d5b"
+     },
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/mike-hawthorn-a-champion-out-of-time",
+      "offset": 4492,
+      "length": 196,
+      "sha256": "dd17e4189874cb0eb77ba2bc540f731646153e789fa6f6545e266b3b187c8c42"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/charismatic-wild-and-remarkable-ferraris-fallen-f1-heroes/",
+      "offset": 6378,
+      "length": 515,
+      "sha256": "c4c8e386ac0418996a41ff5500a41e0fea35117f442b244542dc44bc05c90336"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "fed2a729758a01cc": {
    "en": "He remains the last champion to have won the title in a car with its engine in front of the driver.",

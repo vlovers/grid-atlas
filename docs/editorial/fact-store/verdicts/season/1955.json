@@ -434,7 +434,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
+      "offset": 2176,
+      "length": 297,
+      "sha256": "03fc913214b7813c88a6597e649c58b098321c29e9486266c2add1606c5b3147"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lancia.aspx",
+      "offset": 2963,
+      "length": 470,
+      "sha256": "370e28eeb016e39dd7e22ddc964024201e91c36067c3b5e4c51398eea2670259"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "e31c0e862c356cd7": {
    "en": "Behind him Trintignant, driving for a Ferrari team that was struggling, had kept going and collected the victory, ahead of Eugenio Castellotti's Lancia.",
@@ -482,7 +502,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-21-alberto-ascari-130858",
+      "offset": 1969,
+      "length": 123,
+      "sha256": "4e75d126e07522521b0d8da88b87ab2df0c2a89d935d495a898aff722cb09b0a"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-21-alberto-ascari-130858",
+      "offset": 2093,
+      "length": 285,
+      "sha256": "39dd71e72524641a51772fe8ba63bcd78231ae7fabc54b808a14d02b3695306a"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/alberto-ascari-italys-greatest-formula-1-star/",
+      "offset": 5769,
+      "length": 447,
+      "sha256": "8515873adcf71eba32b7f3e87f80f6d098dbf0bc94ced0f551231c9b51188692"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "934acda8d424ef4d": {
    "en": "Why it happened was never established: some have wondered about after-effects of the Monaco plunge, while his son said years later that he believed someone had stepped onto the track.",
@@ -499,45 +545,6 @@
      "offset": 2461,
      "length": 343,
      "sha256": "95f7c94fc56ea76fbc6577e56c978149a86f1eae92b22c65d190b456860ef3a5"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
-  },
-  "653f72188b1d7b01": {
-   "en": "Lancia's finances collapsed after the loss of its leader, and in July it handed Ferrari its cars, spares and drawings; the designer Vittorio Jano went to Maranello too, and Fiat promised Ferrari money for five years.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2010/42/1950s/",
-     "offset": 13513,
-     "length": 201,
-     "sha256": "be9b548d640b913f617342906ba265f0802623a928dacccc5878041832610680"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2010/42/1950s/",
-     "offset": 13715,
-     "length": 73,
-     "sha256": "1a8989e49fbb686ef0833f906dee88446145e47f824bc672b56075564b061cbf"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lancia.aspx",
-     "offset": 4376,
-     "length": 184,
-     "sha256": "bb3bb4769e323b5c106ee67d8a54442de9c42e055647e101e6bd2a5ffdfab901"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lancia.aspx",
-     "offset": 4561,
-     "length": 54,
-     "sha256": "0bc99a3291fc7120498c52e883772cb1a8cb032c9bdf2e6e93d1dd6f04725b1c"
-    },
-    {
-     "url": "https://www.statsf1.com/en/lancia.aspx",
-     "offset": 4616,
-     "length": 76,
-     "sha256": "45dd0b6a8a10ce7f219835f47443a2068cd4b53f5b9db8d4e08406d1d561266f"
     }
    ],
    "note": "human_review",
@@ -623,7 +630,51 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.foxsports.com/stories/motor/some-of-the-worst-crashes-in-indianapolis-500-history",
+      "offset": 872,
+      "length": 94,
+      "sha256": "453920b78f6bfef77766617872516dfbbe9983c96e98ea9bb47a2396303e78a9"
+     },
+     {
+      "url": "https://www.foxsports.com/stories/motor/some-of-the-worst-crashes-in-indianapolis-500-history",
+      "offset": 967,
+      "length": 130,
+      "sha256": "b65330229f2c4e771f1562500a1d8e7de912c668e25f3f547842ffa3d8e8046d"
+     },
+     {
+      "url": "https://www.foxsports.com/stories/motor/some-of-the-worst-crashes-in-indianapolis-500-history",
+      "offset": 1098,
+      "length": 148,
+      "sha256": "93718f9e9880f3cdb424731bcd8b7109780a057b550c7bd2f02be7347f893657"
+     },
+     {
+      "url": "https://www.foxsports.com/stories/motor/some-of-the-worst-crashes-in-indianapolis-500-history",
+      "offset": 1302,
+      "length": 127,
+      "sha256": "e29b9b58ea6eb5beec666b2e25ca4454c2ec2e5f4054d982cd38639b24caff3c"
+     },
+     {
+      "url": "https://www.foxsports.com/stories/motor/some-of-the-worst-crashes-in-indianapolis-500-history",
+      "offset": 1430,
+      "length": 49,
+      "sha256": "aee72568bab9ae7085ec27b871ba36c72fc03da826b52d4d6d59f5f36a061ff9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2012/99/the-last-great-italian-gp-star",
+      "offset": 1629,
+      "length": 187,
+      "sha256": "1499e8ffcad60d8019af465975ec74032215e0b2dfc507667fd51070cf25401e"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "1c1dfd8dc6eb7bd8": {
    "en": "The race went to Bob Sweikert in a Kurtis Kraft prepared by a new chief mechanic, A. J. Watson, who would become one of the Speedway's great car builders.",
@@ -685,7 +736,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-incredible-success-through-formula-1-history.7yLliKc36ZI9pd7xzNYFwq.7yLliKc36ZI9pd7xzNYFwq",
+      "offset": 2500,
+      "length": 194,
+      "sha256": "61ad6be11585af4dd84eabed460adcbff542c4c60f5afd135c8b0f2f8b27412a"
+     },
+     {
+      "url": "https://www.watson.ch/sport/unvergessen/222120372-formel-1-gp-im-bremgartenwald-als-die-koenigsklasse-in-der-schwez-war",
+      "offset": 2380,
+      "length": 375,
+      "sha256": "c7af9223596cfea60139c7c90fc5b5f3edf4632bb3cb6070b15e2e6dbc4e6564"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2012/99/the-last-great-italian-gp-star",
+      "offset": 1629,
+      "length": 187,
+      "sha256": "1499e8ffcad60d8019af465975ec74032215e0b2dfc507667fd51070cf25401e"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "91556286fc2db9f9": {
    "en": "Racing was suddenly on trial.",
@@ -778,7 +855,40 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "circuit and safety history; no death, injury, blame or legal matter",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/circuits/circuit-de-pedralbes/",
+      "offset": 2099,
+      "length": 158,
+      "sha256": "7f67a70e66ff3ec7bc7db3a38c101a12a5e25e700c037388050463410c839925"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/circuits/circuit-de-pedralbes/",
+      "offset": 3652,
+      "length": 112,
+      "sha256": "23625065492248849986ca70b69f0f2078ff5c245c784ac795c22550f98004e7"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/circuits/circuit-de-pedralbes/",
+      "offset": 3765,
+      "length": 163,
+      "sha256": "049482f0dfafc0c76a420c6333f4b3a66765bb03e4d399e3f3e11f63bfd18465"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-pedralbes-to-catalunya-a-short-history-of-the-5-venues-to-have-hosted.3VMs6iFXohT6vY7cLAGfgF",
+      "offset": 450,
+      "length": 464,
+      "sha256": "1e457a34cc098b97a92b4b1d6b9b43cdf6b40a7035fa60d50003350d76acd197"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "cf34acdf31d7fa05": {
    "en": "Back on the Grand Prix tracks the Mercedes pair finished first and second in Belgium and again in the Netherlands, where Moss spent a hundred laps in Fangio's wheel tracks, three tenths of a second behind at the flag.",
@@ -1073,6 +1183,83 @@
    "note": "corrected by the checker",
    "checker": "season-checker-5",
    "checked_on": "2026-12-25"
+  },
+  "bfd05d03924ea5c2": {
+   "en": "After losing its leader, Lancia in July handed Ferrari its cars, spares and drawings; the designer Vittorio Jano went to Maranello too, and Fiat promised Ferrari money for five years.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2010/42/1950s/",
+     "offset": 13513,
+     "length": 201,
+     "sha256": "be9b548d640b913f617342906ba265f0802623a928dacccc5878041832610680"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2010/42/1950s/",
+     "offset": 13715,
+     "length": 73,
+     "sha256": "1a8989e49fbb686ef0833f906dee88446145e47f824bc672b56075564b061cbf"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lancia.aspx",
+     "offset": 4376,
+     "length": 184,
+     "sha256": "bb3bb4769e323b5c106ee67d8a54442de9c42e055647e101e6bd2a5ffdfab901"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lancia.aspx",
+     "offset": 4561,
+     "length": 54,
+     "sha256": "0bc99a3291fc7120498c52e883772cb1a8cb032c9bdf2e6e93d1dd6f04725b1c"
+    },
+    {
+     "url": "https://www.statsf1.com/en/lancia.aspx",
+     "offset": 4616,
+     "length": 76,
+     "sha256": "45dd0b6a8a10ce7f219835f47443a2068cd4b53f5b9db8d4e08406d1d561266f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2010/42/1950s/",
+      "offset": 13513,
+      "length": 201,
+      "sha256": "be9b548d640b913f617342906ba265f0802623a928dacccc5878041832610680"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2010/42/1950s/",
+      "offset": 13715,
+      "length": 73,
+      "sha256": "1a8989e49fbb686ef0833f906dee88446145e47f824bc672b56075564b061cbf"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lancia.aspx",
+      "offset": 4376,
+      "length": 184,
+      "sha256": "bb3bb4769e323b5c106ee67d8a54442de9c42e055647e101e6bd2a5ffdfab901"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lancia.aspx",
+      "offset": 4561,
+      "length": 54,
+      "sha256": "0bc99a3291fc7120498c52e883772cb1a8cb032c9bdf2e6e93d1dd6f04725b1c"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lancia.aspx",
+      "offset": 4616,
+      "length": 76,
+      "sha256": "45dd0b6a8a10ce7f219835f47443a2068cd4b53f5b9db8d4e08406d1d561266f"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

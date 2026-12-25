@@ -153,7 +153,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "relationship claim attributed to Motor Sport; departure confirmed by StatsF1",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
+      "offset": 12033,
+      "length": 191,
+      "sha256": "7355bd77ae7740bba60e996203e253d93d72deaf6c7224818030e745eac16e8d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
+      "offset": 18451,
+      "length": 109,
+      "sha256": "e5acb89075903a7d473997204dc1022ba5c3e577d618bbfd37ed380b528639bf"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ferrari.aspx",
+      "offset": 5485,
+      "length": 89,
+      "sha256": "2b1d4b353054e834d12f84ce0d159427e744451d29dd3e421b624414ce31ee5a"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "4e9fbd520b42982d": {
    "en": "The team gave him plenty of fast company, with Collins, Eugenio Castellotti and Luigi Musso, while Maserati's 250F was led by Stirling Moss and Jean Behra.",
@@ -379,7 +406,34 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time in August 1956",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1956/20/the-42nd-grand-prix/",
+      "offset": 900,
+      "length": 275,
+      "sha256": "18b846026b4e17bda12c71f595afd54f51bc7938d6aec8aaf9cd5b7084d14c5c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1956/20/the-42nd-grand-prix/",
+      "offset": 4170,
+      "length": 137,
+      "sha256": "1ef379bcdd02e61f986959776dda79c020ba4cab7b7006fbb9ff1383ec3fbfe6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1956/20/the-42nd-grand-prix/",
+      "offset": 4308,
+      "length": 333,
+      "sha256": "716c2e488fa76d5334051981d36976a3b4979847803ee44cc4df485856fde219"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "368d2ea9c08fdd4f": {
    "en": "At the same French meeting Bugatti, a great name of the years before the war, came back to Grand Prix racing with the T251, designed by Gioacchino Colombo with an eight-cylinder engine.",
@@ -618,7 +672,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/80/31-1956-italian-gp-fangios-fourth-title-after-collins-sportsmanship/",
+      "offset": 717,
+      "length": 102,
+      "sha256": "101c4cf6b085775ab6805b419bb0daa5736b4f83155917b5e63b4a1324905995"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1956.html",
+      "offset": 1361,
+      "length": 89,
+      "sha256": "5026dcc89d8de424334f10d300ff438ba7c35ffbc2c2e208266eb15003e9a8b4"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "e5c2de6989521b14": {
    "en": "When Fangio's steering broke, Musso stayed in his own car at his stop, and Motor Sport says he would not give it up.",
@@ -645,7 +719,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/80/31-1956-italian-gp-fangios-fourth-title-after-collins-sportsmanship/",
+      "offset": 1758,
+      "length": 120,
+      "sha256": "a9cc87fd5c978ffee01792c06fe4fa3087fe8d723603150ee24e2e1ac78e6842"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1956.html",
+      "offset": 1774,
+      "length": 139,
+      "sha256": "9fd1a3356be778ab6e60732bd2078a75928eff98126088cb0a0bdda59e3248ed"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1956.html",
+      "offset": 1914,
+      "length": 110,
+      "sha256": "1abe216153c4819ca6e0f11a0604c0ee15353a710c09a608fdf3015157a1a1d3"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "6c6b9f24219e49d6": {
    "en": "Collins did what Musso had not, a gesture the reports have praised ever since as pure sportsmanship.",
@@ -785,7 +885,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in 1956",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/page/october-1956/37",
+      "offset": 2066,
+      "length": 250,
+      "sha256": "38877580f33b9a7fc5dcd6b89fb709b272ce91c240a16d0b683b183a0ebecbf7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+      "offset": 3175,
+      "length": 155,
+      "sha256": "dfecfd4d2e766621b65e1b0013d1e490df87a6fc98b63c9deebe29682fd696f9"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

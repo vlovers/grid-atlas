@@ -227,7 +227,28 @@
     }
    ],
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a mechanical failure and a finishing position only",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
+      "offset": 13567,
+      "length": 142,
+      "sha256": "ee206fc8a1fc08d3319559aed6190ba78ad3e9bd9e9e9d9d788ab18d7eab28f7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
+      "offset": 13710,
+      "length": 46,
+      "sha256": "9038bbd255c9ccfb9255101fade2b34dfaa9c78584a4aa0a4dda43590b721559"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "a2769e0036c15fd6": {
    "en": "Ferrari spent the year without a championship win, and its spring was far worse than the results show.",
@@ -275,7 +296,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/drivers/eugenio-castellotti.html",
+      "offset": 2006,
+      "length": 209,
+      "sha256": "296c623bee660708303660b95b80416c7e142b380b59bde9f3ef190f0f854f19"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/eugenio-castellotti.html",
+      "offset": 2216,
+      "length": 92,
+      "sha256": "e300fbdf9e01272fa5b425de5bbfe27e00262d7ae1477fb491118817134b4445"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye--those-50s-heroes/",
+      "offset": 1292,
+      "length": 615,
+      "sha256": "0006b09c4d4679c7347f368e61d2da3e98c4287eadc93e7cef14e6c59b4d7ace"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "8a5e0308fb80c783": {
    "en": "In May, on the Mille Miglia, a thousand-mile race over Italy's open public roads, a tyre burst on Alfonso de Portago's Ferrari sports car close to the finish.",
@@ -302,7 +349,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye--those-50s-heroes/",
+      "offset": 1292,
+      "length": 615,
+      "sha256": "0006b09c4d4679c7347f368e61d2da3e98c4287eadc93e7cef14e6c59b4d7ace"
+     },
+     {
+      "url": "https://www.history.com/articles/the-horrific-1957-ferrari-crash-that-ended-the-mille-miglia-race",
+      "offset": 403,
+      "length": 153,
+      "sha256": "79c0e5ad7c92ce9bc38c5c14f2c236a22f0413c4a5b103cd6dbadf381c128552"
+     },
+     {
+      "url": "https://www.history.com/articles/the-horrific-1957-ferrari-crash-that-ended-the-mille-miglia-race",
+      "offset": 557,
+      "length": 135,
+      "sha256": "b7aff071a7bdafb3bb40aaddcef5ed7d8102ee13963910cab1cfbb17f5fecd0d"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "f29854f0a7647539": {
    "en": "The crash killed de Portago, his co-driver Edmund Nelson and nine spectators, five of them children.",
@@ -335,7 +408,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.history.com/articles/the-horrific-1957-ferrari-crash-that-ended-the-mille-miglia-race",
+      "offset": 693,
+      "length": 124,
+      "sha256": "438e0da0d23c8a0fdd731060a0f4d0fdae48354274bae5276f7782f0ae6bb537"
+     },
+     {
+      "url": "https://www.history.com/articles/the-horrific-1957-ferrari-crash-that-ended-the-mille-miglia-race",
+      "offset": 818,
+      "length": 67,
+      "sha256": "e792bd6842879d33a6a73349f665f5175a6ac51aacf1b5efd53485649702741b"
+     },
+     {
+      "url": "https://www.yahoo.com/lifestyle/did-crash-scene-ferrari-really-195200769.html",
+      "offset": 4533,
+      "length": 143,
+      "sha256": "1e6662ce778762e41731688002f7f3984c6d779b814d7571bbb373ab44e8bb09"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "10a29ab6333a7fde": {
    "en": "The race was never held in that form again.",
@@ -394,7 +493,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.history.com/articles/the-horrific-1957-ferrari-crash-that-ended-the-mille-miglia-race",
+      "offset": 1093,
+      "length": 156,
+      "sha256": "0988952959a1b904ca6896522113812e3aa03ebabdbf1e25bde695900d0e9a4d"
+     },
+     {
+      "url": "https://www.yahoo.com/lifestyle/did-crash-scene-ferrari-really-195200769.html",
+      "offset": 5390,
+      "length": 147,
+      "sha256": "8ec30b586cbe8b4220ca74c13acd1a290379977d70064f85343b584493a8966f"
+     },
+     {
+      "url": "https://www.yahoo.com/lifestyle/did-crash-scene-ferrari-really-195200769.html",
+      "offset": 5538,
+      "length": 131,
+      "sha256": "c8479fdf69113d0fe5cc810da6841d9effc0536f41b415915c1ed802e305868b"
+     },
+     {
+      "url": "https://www.yahoo.com/lifestyle/did-crash-scene-ferrari-really-195200769.html",
+      "offset": 5670,
+      "length": 211,
+      "sha256": "437f0e29df6afbb15886fc1a5cc20dfe36c6bae95c7caec8d44e465cd9933404"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "c48d81120146591a": {
    "en": "Brooks arrived at the British Grand Prix in July with a serious leg injury from a crash at Le Mans and could barely climb out of his car.",
@@ -822,7 +953,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-5",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a team entry decision with attributed reasons; no death, injury or money claim",
+    "evidence": [
+     {
+      "url": "https://goodwood.com/grr/race/historic/fangios-1957-part-7-pescara-grand-prix---moss-bites-back",
+      "offset": 2537,
+      "length": 247,
+      "sha256": "ac48d8901a5ec273fb37d8bd0dac6b1ef986d62348d9a4398b389e2ed0a9392e"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/circuits/pescara/",
+      "offset": 6109,
+      "length": 152,
+      "sha256": "c3a43493ea466165aeae6ca19411acdcc94c347e750b0f482112d13360ec7524"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "f2cc549a28f7dc6f": {
    "en": "Moss tried all four Vanwalls, picked the one that sat best over the bumps after a fortnight of suspension work, and beat Fangio by more than three minutes.",

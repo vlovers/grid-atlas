@@ -784,7 +784,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-4",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1951-british-grand-prix/",
+      "offset": 2626,
+      "length": 127,
+      "sha256": "a5ba28f6aa242b8faa2413cc2b7a4ef1b2f78dde56096ba60eb9b7fe5cd2539b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1951-british-grand-prix/",
+      "offset": 3931,
+      "length": 135,
+      "sha256": "3d41a995c297ab7494fa7df3911ca8816d5ac5f69910c6d131611b5f24aa14d6"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1951-british-grand-prix/",
+      "offset": 6491,
+      "length": 117,
+      "sha256": "3349cb796597d9bd602c9de5e065478465d704a71762fd73ce1b246bde5b002b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2021/118/v16-brm-p15-the-sensational-gp-car-thats-forever-england",
+      "offset": 7567,
+      "length": 341,
+      "sha256": "0428985e811e4c4e3aecb5265ae3cfcb3432030ff1028164ca09c5cd706fd939"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "f40a826fa466d9b0": {
    "en": "That same year one of the backers ran out of patience: Tony Vandervell quit the BRM trust in disgust to build a challenger of his own, the line that led to Vanwall.",

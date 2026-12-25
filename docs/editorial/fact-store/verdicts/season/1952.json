@@ -118,7 +118,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-4",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://formulascout.com/when-formula-2-ruled-the-world/111208",
+      "offset": 4187,
+      "length": 63,
+      "sha256": "5d26baa70623c6d5d5a3b33ebe2d4426f1626feada39cd52336be5511341abec"
+     },
+     {
+      "url": "https://formulascout.com/when-formula-2-ruled-the-world/111208",
+      "offset": 4251,
+      "length": 133,
+      "sha256": "01d7c071e41ce64c506890b029a6bae2cee36081a61653b1d45b5cdb54c8a08a"
+     },
+     {
+      "url": "https://formulascout.com/when-formula-2-ruled-the-world/111208",
+      "offset": 4385,
+      "length": 152,
+      "sha256": "5472e36dc595f8e3f5709511d60dc5095c2fa92b4adea866d608f7f36dcd4351"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship",
+      "offset": 1272,
+      "length": 123,
+      "sha256": "fb35f93daccf2e679cf28a6d0a563695ae24ec1a584012e6bd75ebfa6604fdc2"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "6fa945e3b07b3c55": {
    "en": "He would not race again that year, and Maserati, expected to be Ferrari's main challenger, had lost its champion before the championship had really begun.",
@@ -151,7 +183,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-4",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://formulascout.com/when-formula-2-ruled-the-world/111208",
+      "offset": 3581,
+      "length": 134,
+      "sha256": "5bbbb5b8c7e304a7241b64dcd51f9726b02db5bfae10eb1038fc166049920011"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship",
+      "offset": 1272,
+      "length": 123,
+      "sha256": "fb35f93daccf2e679cf28a6d0a563695ae24ec1a584012e6bd75ebfa6604fdc2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2014/116/three-colours-red/",
+      "offset": 17736,
+      "length": 166,
+      "sha256": "b8e252388716393f12f270c937498a46f01c80ba1056a5f10615350ff6db3f0b"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "19e70b69df2c91bc": {
    "en": "The season was already unlike the two before it, because the World Championship was no longer being run for Formula 1 cars.",
@@ -675,27 +733,6 @@
    "checker": "season-checker-4",
    "checked_on": "2026-12-25"
   },
-  "a04343c91733d9e4": {
-   "en": "The season also took Luigi Fagioli, who a year earlier had become the oldest winner of a championship race.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/drivers/luigi-fagioli.html",
-     "offset": 2563,
-     "length": 94,
-     "sha256": "6705367d605c1dded8e1a3e2430c8db543690d0c17141ca33b395b966260eef9"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/drivers/luigi-fagioli/",
-     "offset": 3559,
-     "length": 126,
-     "sha256": "6e503f50c24f02e2ed627435bc172ba4f080d81d5175ab9a89ab9f7f60c3a1cf"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "season-checker-4",
-   "checked_on": "2026-12-25"
-  },
   "0dfefceebe5a0c9d": {
    "en": "He crashed a Lancia sports car at Monaco, and injuries that did not at first seem grave led to his death three weeks later.",
    "verdict": "supported",
@@ -733,7 +770,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-4",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/drivers/luigi-fagioli.html",
+      "offset": 2783,
+      "length": 94,
+      "sha256": "386aa722ce4e949dff09e47f79d655fa020ad6f4ed52775c0932dc29314f2478"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/luigi-fagioli.html",
+      "offset": 2878,
+      "length": 61,
+      "sha256": "264806f4f6ecddee57aa2030e19560b4bb4d9c13f16993f2ab9d112f51b8e370"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/drivers/luigi-fagioli/",
+      "offset": 4713,
+      "length": 72,
+      "sha256": "7e5703bd69abe8527749aeee97d12a951ad9d6ae664f2c350a9152c723ac3bc4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/drivers/luigi-fagioli/",
+      "offset": 4786,
+      "length": 57,
+      "sha256": "82d62281f6cfbec8b079ffe93051a0c1ba0ff6a4c445785d0dd5582778b8a708"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "cebb7a3da9e5ffba": {
    "en": "According to Motor Sport, hard crash helmets were made compulsory only after that accident.",
@@ -748,7 +817,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-4",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "rule change attributed to Motor Sport; no new death or injury claim",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2020/62/the-1950s-on-the-edge/",
+      "offset": 2579,
+      "length": 170,
+      "sha256": "299bdf1ee2e5b15b66bcee9e54690aedac94d29148ecca4caf8292538dc1a8bf"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   },
   "bdd63b1406360caf": {
    "en": "Ascari ended the year as champion with 36 points to Farina's 24 and Taruffi's 22, all three of them Ferrari drivers.",
@@ -777,6 +861,47 @@
    ],
    "checker": "season-checker-4",
    "checked_on": "2026-12-25"
+  },
+  "5bfc1bb65c7e6c0d": {
+   "en": "Then there was Luigi Fagioli, who a year earlier had become the oldest winner of a championship race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/drivers/luigi-fagioli.html",
+     "offset": 2563,
+     "length": 94,
+     "sha256": "6705367d605c1dded8e1a3e2430c8db543690d0c17141ca33b395b966260eef9"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/drivers/luigi-fagioli/",
+     "offset": 3559,
+     "length": 126,
+     "sha256": "6e503f50c24f02e2ed627435bc172ba4f080d81d5175ab9a89ab9f7f60c3a1cf"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-4",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/drivers/luigi-fagioli.html",
+      "offset": 2563,
+      "length": 94,
+      "sha256": "6705367d605c1dded8e1a3e2430c8db543690d0c17141ca33b395b966260eef9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/drivers/luigi-fagioli/",
+      "offset": 3559,
+      "length": 126,
+      "sha256": "6e503f50c24f02e2ed627435bc172ba4f080d81d5175ab9a89ab9f7f60c3a1cf"
+     }
+    ],
+    "checker": "season-sensitive-4",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }
