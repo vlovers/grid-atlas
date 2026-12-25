@@ -1173,6 +1173,59 @@
     "checker": "season-sensitive-12",
     "checked_on": "2026-12-25"
    }
+  },
+  "0f86cb5055747d1e": {
+   "en": "Williams was disqualified twice in North America: in Canada, together with Toyota, for illegal brake ducts, and at Indianapolis, where Juan Pablo Montoya was disqualified for the way he had switched to the spare car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.carmag.co.za/news-blog/williams-toyota-excluded/",
+     "offset": 0,
+     "length": 478,
+     "sha256": "5e8daef889403c48086832dc199652a3a8962e0ef00d6e4e640291eec333ed55"
+    },
+    {
+     "url": "https://www.irishexaminer.com/sport/arid-30152170.html",
+     "offset": 0,
+     "length": 465,
+     "sha256": "a359b3043d5e25a22a49f50b6a810b75a8fb9530bd773f3971e50c9ef57e878e"
+    },
+    {
+     "url": "https://www.autobild.de/artikel/grosser-preis-der-usa-2004-45791.html",
+     "offset": 2934,
+     "length": 490,
+     "sha256": "7667db8354f1b0fca045a40520208b4ea93afaf013b4c66926395df4670bb6d1"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.carmag.co.za/news-blog/williams-toyota-excluded/",
+      "offset": 0,
+      "length": 478,
+      "sha256": "5e8daef889403c48086832dc199652a3a8962e0ef00d6e4e640291eec333ed55"
+     },
+     {
+      "url": "https://www.irishexaminer.com/sport/arid-30152170.html",
+      "offset": 0,
+      "length": 465,
+      "sha256": "a359b3043d5e25a22a49f50b6a810b75a8fb9530bd773f3971e50c9ef57e878e"
+     },
+     {
+      "url": "https://www.autobild.de/artikel/grosser-preis-der-usa-2004-45791.html",
+      "offset": 2934,
+      "length": 490,
+      "sha256": "7667db8354f1b0fca045a40520208b4ea93afaf013b4c66926395df4670bb6d1"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

@@ -514,7 +514,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/inside-stories-from-f1s-last-title-deciding-scandal/",
+      "offset": 2106,
+      "length": 155,
+      "sha256": "5d2c6387513927d90732db89861102a5541832144d10e15d76705e990b77e706"
+     },
+     {
+      "url": "https://www.grandprix.com/news/villeneuve-in-trouble-2.html",
+      "offset": 160,
+      "length": 488,
+      "sha256": "3cf6a4a81630c0e93fd60a7707fc6ba2f2b650b2f77a83913cc2d985141677af"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/villeneuve-fears-dirty-tricks-1.115580",
+      "offset": 394,
+      "length": 497,
+      "sha256": "c739dd9a1ffefb08659ee5eff8304a02b4727f9b67ea21476189df558b773ba6"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "7df5dc9bbf659a1b": {
    "en": "He raced under appeal and finished fifth, and Williams then dropped the appeal; according to The Race, the FIA president Max Mosley had warned that pressing it could also cost Villeneuve the finale.",
@@ -541,7 +567,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/inside-stories-from-f1s-last-title-deciding-scandal/",
+      "offset": 2262,
+      "length": 73,
+      "sha256": "fead245730b9632c44851fa2d4e15a3bff57a080aa6fcac71dc2a65f9d4be996"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/inside-stories-from-f1s-last-title-deciding-scandal/",
+      "offset": 2407,
+      "length": 133,
+      "sha256": "c36a037bc5dc71a745dc1f771ddaa753e9252e0df620f57eedc6db309af11d8c"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/inside-stories-from-f1s-last-title-deciding-scandal/",
+      "offset": 2541,
+      "length": 223,
+      "sha256": "6bcca1f527f41eed73c1d239b0d9879a8c21546d18300616653df4398ea0a9a8"
+     },
+     {
+      "url": "https://www.grandprix.com/news/williams-drops-its-appeal.html",
+      "offset": 10,
+      "length": 507,
+      "sha256": "428135796ec06c96995eb10a3eb0e5d5d0b28b4a98981dbf312927a62d1be7e3"
+     },
+     {
+      "url": "https://www.grandprix.com/news/williams-drops-its-appeal.html",
+      "offset": 1652,
+      "length": 486,
+      "sha256": "cb20ff5f8e5572f26d2fb40aa75548762747de483cd68f8d86440bb6f5590c72"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "9cc0e4841e66e7a7": {
    "en": "Schumacher had won the race, and went to Jerez with 78 points to 77.",
@@ -767,7 +831,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 1858,
+      "length": 498,
+      "sha256": "30717f8423c5263abe4eb615e29acf10dd2f7f30274fba9a72c01b03c5c9dae6"
+     },
+     {
+      "url": "https://racingnews365.com/f1-champion-excluded-from-season-after-controversial-fia-punishment",
+      "offset": 2301,
+      "length": 110,
+      "sha256": "323a1c14a23f61aabc300a2deca9dfdbf0b249ad2c70549de6f25f8aa36b5130"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "6b504b73d3c3f5d6": {
    "en": "Two weeks later the World Motor Sport Council heard the case, and Mosley announced its finding: Schumacher's move had been instinctive and deliberate, but not premeditated.",

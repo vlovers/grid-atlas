@@ -710,7 +710,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-sebastian-vettels-first-formula-1-point-on.2qEV25RPKoPwKx40sNlwkZ",
+      "offset": 1275,
+      "length": 72,
+      "sha256": "7249a98a93856e2f634c0c717a1ce55e3e516e28f6f650068417498ba647c10a"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/58851/1/kubica-update-statement-from-hospital",
+      "offset": 552,
+      "length": 495,
+      "sha256": "38a694d2c87b0802b14870fa1e7ca4eb77a6cb9dc8a2c1ffc1b4e38f7e654a73"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "afd2529bcd31c1f6": {
    "en": "He fully meant to race at Indianapolis, but failed the FIA's medical check, and Mario Theissen put the 19-year-old test driver Sebastian Vettel in the car.",

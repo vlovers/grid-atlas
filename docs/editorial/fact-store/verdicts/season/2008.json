@@ -1240,6 +1240,59 @@
     "checker": "season-sensitive-12",
     "checked_on": "2026-12-25"
    }
+  },
+  "e4b965aca2b3c38e": {
+   "en": "Massa took pole and led until Nelson Piquet Jr crashed his Renault.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://mg.co.za/article/2008-09-28-alonso-wins-dramafilled-singapore-gp/",
+     "offset": 1870,
+     "length": 501,
+     "sha256": "9172944ca0807c1331995c6d942caa19815b78728beaa2ac768c441808c29865"
+    },
+    {
+     "url": "https://www.grandprix.com/races/singapore-gp-2008-race-notes-alonso-wins-dramatic-singapore-gp-night-race.html",
+     "offset": 1519,
+     "length": 489,
+     "sha256": "215fcc13e52eb71a0540e3b8a956e3cc3a83519f64d332ac657c2b9d6599c3b2"
+    },
+    {
+     "url": "https://mg.co.za/article/2008-09-28-alonso-wins-dramafilled-singapore-gp/",
+     "offset": 956,
+     "length": 483,
+     "sha256": "65bb165da956b4e2fc4d32e721c0a6c60d573db980a4b70d79741709a17236c3"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://mg.co.za/article/2008-09-28-alonso-wins-dramafilled-singapore-gp/",
+      "offset": 1870,
+      "length": 501,
+      "sha256": "9172944ca0807c1331995c6d942caa19815b78728beaa2ac768c441808c29865"
+     },
+     {
+      "url": "https://www.grandprix.com/races/singapore-gp-2008-race-notes-alonso-wins-dramatic-singapore-gp-night-race.html",
+      "offset": 1519,
+      "length": 489,
+      "sha256": "215fcc13e52eb71a0540e3b8a956e3cc3a83519f64d332ac657c2b9d6599c3b2"
+     },
+     {
+      "url": "https://mg.co.za/article/2008-09-28-alonso-wins-dramafilled-singapore-gp/",
+      "offset": 956,
+      "length": 483,
+      "sha256": "65bb165da956b4e2fc4d32e721c0a6c60d573db980a4b70d79741709a17236c3"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

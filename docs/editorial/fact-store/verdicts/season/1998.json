@@ -503,7 +503,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-the-massive-belgian-grand-prix-pile-up.6KDdfJwzlBgGKM0BqnEew0",
+      "offset": 1320,
+      "length": 206,
+      "sha256": "791a35ee3c5c6851329c31bfd17032958db792bfe68074f53ebe1ba879af062c"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-the-massive-belgian-grand-prix-pile-up.6KDdfJwzlBgGKM0BqnEew0",
+      "offset": 1527,
+      "length": 273,
+      "sha256": "e914b01f3b507bdaa2f71e221e7da37964502715c6b3925019b9600e275371ef"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
+      "offset": 1352,
+      "length": 493,
+      "sha256": "b39be389e317be4937cea9249829aa362221c4d71d0f215c0175a50e66465d71"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
+      "offset": 472,
+      "length": 493,
+      "sha256": "fbdfcf422a18f719b158c20858be4195828aafa93a869f90f1965a84da5fb299"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "136cfca5211fc6ae": {
    "en": "In about 15 seconds 13 of the 22 starters were wrecked; the drivers escaped largely unhurt, and clearing the track took nearly an hour.",
@@ -866,6 +898,59 @@
    "note": "corrected by the checker",
    "checker": "season-checker-15",
    "checked_on": "2026-12-25"
+  },
+  "5a10fb40f15bb92e": {
+   "en": "Within seconds a dozen cars or more were wrecked, and it was almost an hour before the race could be started again.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
+     "offset": 1710,
+     "length": 494,
+     "sha256": "5e09a27c02302bb4a2f46f4302ea6bde24a38b7c8661d93a588695a8cf40ea93"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
+     "offset": 2517,
+     "length": 498,
+     "sha256": "7fea5c3ba26ca04fd701ded8f68d0dea67169e55738912f982b4af7503d8a89e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
+     "offset": 688,
+     "length": 487,
+     "sha256": "c2afddad1791811c6f236bd650e62e19ea6d790a13740f4f224f42a1f947270a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
+      "offset": 1710,
+      "length": 494,
+      "sha256": "5e09a27c02302bb4a2f46f4302ea6bde24a38b7c8661d93a588695a8cf40ea93"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
+      "offset": 2517,
+      "length": 498,
+      "sha256": "7fea5c3ba26ca04fd701ded8f68d0dea67169e55738912f982b4af7503d8a89e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
+      "offset": 688,
+      "length": 487,
+      "sha256": "c2afddad1791811c6f236bd650e62e19ea6d790a13740f4f224f42a1f947270a"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }
