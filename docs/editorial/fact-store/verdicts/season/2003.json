@@ -262,7 +262,46 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report written at the time, quoting both sides",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0305/1518772.html",
+      "offset": 4528,
+      "length": 62,
+      "sha256": "6e7723ae1f4442f3e0ecfc4b3a6f0de2bfa93c85e095465df45fc5330252a45c"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0305/1518772.html",
+      "offset": 4591,
+      "length": 62,
+      "sha256": "ee4d03e4ed3e75f861cb3de18c18224954da15562a070b8b5aa2de046fb571f8"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0305/1518772.html",
+      "offset": 4809,
+      "length": 47,
+      "sha256": "bb7b0fa846f8d8c6c14ff9b1e5fe34634d53979f3d12284f3d254a769240c8ff"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0305/1518772.html",
+      "offset": 5670,
+      "length": 63,
+      "sha256": "4e38c5fcd7be7de086203552179ef2e29adb9f7ab6b4ea0532a3a0cfddae8b4d"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0305/1518772.html",
+      "offset": 5772,
+      "length": 60,
+      "sha256": "64338da0437bbcf63b0d24b66f915ce13236180949bf5101f70d961331e258ea"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "8c56cab696e78014": {
    "en": "Whether because of them or despite them, Simon Taylor wrote in Motor Sport, it looked like becoming a vintage year: the first three Grands Prix were unpredictable, and Ferrari won none of them.",
@@ -451,39 +490,6 @@
      "sha256": "e9f87fefb2d3014c86e1daacb0427e6a9c0d75daf347d35c11009b2d9c665d5d"
     }
    ],
-   "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
-  },
-  "37eefc3e0973bc29": {
-   "en": "Then Mark Webber wrecked his Jaguar, Alonso ran into one of its loose wheels, and the race was stopped; both men were bruised but unhurt.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
-     "offset": 376,
-     "length": 104,
-     "sha256": "1131d3f7177d2af480206fa844dbbb2d748a6a2f51b68cfbcfe1976a1796207c"
-    },
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
-     "offset": 481,
-     "length": 92,
-     "sha256": "d9d5756da83ed37d38478ebd0de3d01721bbc57018d28febe820619f6feb384a"
-    },
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
-     "offset": 574,
-     "length": 48,
-     "sha256": "24f79ec64e5096033bba4876d6ae05a3c6562097a58524da0299b80a77af9404"
-    },
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
-     "offset": 623,
-     "length": 68,
-     "sha256": "ef585f47675d51805f2d2f2c1107f3a768b83aa40662638f30ffb718542490c2"
-    }
-   ],
-   "note": "human_review",
    "checker": "season-checker-15",
    "checked_on": "2026-12-25"
   },
@@ -796,7 +802,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+      "offset": 1245,
+      "length": 264,
+      "sha256": "05460a06d880393723e56311819c45ec442bcac7dea9616e75a183e567f0246c"
+     },
+     {
+      "url": "https://www.grandprix.com/news/ferrari-admits-michelin-complaint.html",
+      "offset": 279,
+      "length": 167,
+      "sha256": "369eb0ed16f55a506fb60ed0f9773474d9a3750ccb10424d29e0f096482df065"
+     },
+     {
+      "url": "https://www.grandprix.com/news/ferrari-admits-michelin-complaint.html",
+      "offset": 447,
+      "length": 123,
+      "sha256": "48507fd1bd484012b67cde63b16b3b73c99f5cef376677ce44919961600e2cc6"
+     },
+     {
+      "url": "https://www.grandprix.com/news/ferrari-admits-michelin-complaint.html",
+      "offset": 571,
+      "length": 144,
+      "sha256": "65b05a75a678db1d7c121a4e216f8846bce2f82bf9308a5cc453d9c2860c35f1"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "8c117c3a66ba009a": {
    "en": "Michelin answered that its tyres had been approved in writing, and Motor Sport pointed out that their profile had not changed since 2001 and called the protest a sign of desperation.",
@@ -817,7 +855,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "tyrepress report and Motor Sport column written at the time, each attributed",
+    "evidence": [
+     {
+      "url": "https://tyrepress.com/2003/09/f1-tyre-ruling-causes-controversy",
+      "offset": 1754,
+      "length": 111,
+      "sha256": "abc0c3f4d6b01819aa7f70ee603c0635d3adc92b3e5c459bfb50f86e000ee244"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+      "offset": 1510,
+      "length": 269,
+      "sha256": "05022a580d0055ecc06d803ee34146ff005fb8e7e71c5a81057553ecabc9eaba"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "cbbaf40a37f57c7d": {
    "en": "The FIA replied that tyres either complied or did not, and announced that tread could now be measured after a race instead of only before it.",
@@ -844,7 +903,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/ferrari-admits-michelin-complaint.html",
+      "offset": 1674,
+      "length": 71,
+      "sha256": "bc447bcc02e3351cff31547fdc5f7d485f319ca4777403e55bc8121822311892"
+     },
+     {
+      "url": "https://tyrepress.com/2003/09/f1-tyre-ruling-causes-controversy",
+      "offset": 863,
+      "length": 164,
+      "sha256": "f5448dee9f560275d6483f676e953aeea959493fa944a4199d6e3ade6d538523"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+      "offset": 1780,
+      "length": 148,
+      "sha256": "5de039a52fb1e89af9c6cd15a85576b3721ae58f39873ccd96bdb2b0664ca771"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "a9d9ef58825c2024": {
    "en": "The FIA took no action over earlier results, and Michelin designed and built a narrower front tyre within days, in time for Monza, where Schumacher led from start to finish.",
@@ -898,7 +983,34 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com analysis written at the time, attributed by name",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+      "offset": 1459,
+      "length": 122,
+      "sha256": "26fb82208627921f8a1647e73466fdb9c95373660f39fe1cb11fa8c1ac4b9179"
+     },
+     {
+      "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+      "offset": 1582,
+      "length": 351,
+      "sha256": "70a9387a59a1399cc9a8113d7d7ceed66bfc832ec262653f866c352c935696a0"
+     },
+     {
+      "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+      "offset": 2026,
+      "length": 101,
+      "sha256": "c2997809bd0a7b5b7c4ac5f6774fe83cc8d64cae6e435c4c89d82135302f5db9"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "0512ab9dcf1ec5aa": {
    "en": "With two races left Montoya was only three points behind Schumacher, and Räikkönen not far off.",
@@ -1040,6 +1152,72 @@
    ],
    "checker": "season-checker-15",
    "checked_on": "2026-12-25"
+  },
+  "282528424e1f4d5c": {
+   "en": "Then Mark Webber wrecked his Jaguar, Alonso ran into one of its loose wheels, and the race was stopped; both men were bruised but unhurt.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
+     "offset": 376,
+     "length": 104,
+     "sha256": "1131d3f7177d2af480206fa844dbbb2d748a6a2f51b68cfbcfe1976a1796207c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
+     "offset": 481,
+     "length": 92,
+     "sha256": "d9d5756da83ed37d38478ebd0de3d01721bbc57018d28febe820619f6feb384a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
+     "offset": 574,
+     "length": 48,
+     "sha256": "24f79ec64e5096033bba4876d6ae05a3c6562097a58524da0299b80a77af9404"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
+     "offset": 623,
+     "length": 68,
+     "sha256": "ef585f47675d51805f2d2f2c1107f3a768b83aa40662638f30ffb718542490c2"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
+      "offset": 376,
+      "length": 104,
+      "sha256": "1131d3f7177d2af480206fa844dbbb2d748a6a2f51b68cfbcfe1976a1796207c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
+      "offset": 481,
+      "length": 92,
+      "sha256": "d9d5756da83ed37d38478ebd0de3d01721bbc57018d28febe820619f6feb384a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
+      "offset": 574,
+      "length": 48,
+      "sha256": "24f79ec64e5096033bba4876d6ae05a3c6562097a58524da0299b80a77af9404"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
+      "offset": 623,
+      "length": 68,
+      "sha256": "ef585f47675d51805f2d2f2c1107f3a768b83aa40662638f30ffb718542490c2"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

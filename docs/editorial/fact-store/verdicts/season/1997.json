@@ -255,22 +255,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
-  },
-  "bebda52f4cccbd21": {
-   "en": "He came back 15 weeks later at the Nürburgring and drove to sixth with pain in both legs.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
-     "offset": 2966,
-     "length": 143,
-     "sha256": "75e4e887ee33d9562a2c146b9839cad8051e8b23a2a8045f628c9718866337a5"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/panis-injured-fisichella-on-podium-1.82502",
+      "offset": 272,
+      "length": 270,
+      "sha256": "a0a403066101d38dbc3f9bcb38a369a005b06116b5382d5176c315dad8f527ab"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 1183,
+      "length": 56,
+      "sha256": "bd73adec5dc9218ea50b0db66a03bac3ec3ed5499d01b3ad26bf7a0c58b206d9"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/panis-injured-fisichella-on-podium-1.82502",
+      "offset": 2406,
+      "length": 93,
+      "sha256": "e431da37f34f6e094547e8e076673c18f4733e14090acc8c4fd10b8ad7170ca8"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "32ebc4e67a73d39e": {
    "en": "Hill, meanwhile, had taken the champion's number 1 to Arrows, a team that had never won a Grand Prix.",
@@ -645,7 +656,34 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of December 1997, written at the time",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/archive/article/december-1997/38/f1-1997-same-old-story",
+      "offset": 506,
+      "length": 232,
+      "sha256": "8c0d459a23aa79467d0e08bc359de17ec9bd8e475536f7073c9581e6309ce3a0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/70/58th-1997-european-gp/",
+      "offset": 880,
+      "length": 100,
+      "sha256": "23147813f033446f2061e2708159152d8f94ca2b7e23c32c9af3d3e88e3a3a6e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/70/58th-1997-european-gp/",
+      "offset": 981,
+      "length": 127,
+      "sha256": "a4923d50ad7a132d8ecc9afdcd2fffe509acb732886bdc53402a0276de67152e"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "c6ba7b8b7cbfc5ac": {
    "en": "\"I was surprised that he turned in on me,\" Villeneuve said.",
@@ -666,7 +704,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Villeneuve's own words quoted directly",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/f1-champion-excluded-from-season-after-controversial-fia-punishment",
+      "offset": 1795,
+      "length": 42,
+      "sha256": "fa7fdd6c5c1149bbf40a1b2bd6b03387ca5a4a0745374d023a6c96ea51598452"
+     },
+     {
+      "url": "https://racingnews365.com/f1-champion-excluded-from-season-after-controversial-fia-punishment",
+      "offset": 1838,
+      "length": 27,
+      "sha256": "47c87f87ed5daa0e6d41a5e284a27a583c5012d58a34a1d1dc0b2ab69d2f5872"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "893df8134a48af63": {
    "en": "He let Häkkinen and Coulthard past near the end, finished third and was champion.",
@@ -741,7 +800,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+      "offset": 450,
+      "length": 165,
+      "sha256": "6045a11bbf7961d97d0890b2c41674a1b8145f73d0a17f1ca61c7af08fc8008e"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-gets-out-unscathed-1.125723",
+      "offset": 681,
+      "length": 204,
+      "sha256": "86316573dadd29eac0773c9934963838e62ae4535c69b3fcbe66614daf86fd64"
+     },
+     {
+      "url": "https://racingnews365.com/f1-champion-excluded-from-season-after-controversial-fia-punishment",
+      "offset": 2686,
+      "length": 107,
+      "sha256": "92eb577ff72a0ce700de3daeb7c48848c28dd4ee2608371c08e8d28541817b77"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "d19a681274f081f5": {
    "en": "He was excluded from the drivers' championship, losing second place while keeping his race results, and was to take part in an FIA road safety campaign in 1998.",
@@ -774,34 +859,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
-  },
-  "f53a2180a1dcadad": {
-   "en": "Much of the European press found the penalty far too light, and a German newspaper set it against Villeneuve's disqualification at Suzuka for a yellow flag.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/news/a-controversial-decision.html",
-     "offset": 1798,
-     "length": 69,
-     "sha256": "1aa6f99bbc75c6306f2b8c5c1c63feb44801755d07fac909555413c601b7a99e"
-    },
-    {
-     "url": "https://www.grandprix.com/news/a-controversial-decision.html",
-     "offset": 2083,
-     "length": 34,
-     "sha256": "4930abb262d0d28637391ba8ee9a4edc91302a5b94ec7af0b943f06d235894ef"
-    },
-    {
-     "url": "https://www.grandprix.com/news/a-controversial-decision.html",
-     "offset": 2287,
-     "length": 210,
-     "sha256": "dd68639bb31afd9b33392c10c47b7671eea97fc6a8f552b15e08259db52ff994"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+      "offset": 892,
+      "length": 222,
+      "sha256": "c1903083b72d2b5db687ec376a067065a8d749d8fb544dfb09661560ba58baf1"
+     },
+     {
+      "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+      "offset": 1640,
+      "length": 157,
+      "sha256": "dc0bc68dccf5ba2c00e292958ed18bace2649712ba5b6e327579378f696e1a39"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-gets-out-unscathed-1.125723",
+      "offset": 1339,
+      "length": 181,
+      "sha256": "b37bff23d1517445d6359e15fa9ead24e1f06a4fbb7fff7f1aaf581470caa293"
+     },
+     {
+      "url": "https://racingnews365.com/f1-champion-excluded-from-season-after-controversial-fia-punishment",
+      "offset": 427,
+      "length": 196,
+      "sha256": "3c05ee10563f820eaee24bc5a7dac58974f9ef1ea25733c1815f0249ad596600"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "623727a96ecb01a9": {
    "en": "Schumacher said that he accepted the penalty.",
@@ -816,7 +906,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Schumacher's own words accepting the penalty",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/32399/1/schumacher-free",
+      "offset": 1019,
+      "length": 122,
+      "sha256": "8780c678c604f5a5d68e02d34a8d73a2394025b95b76bbe1de139836a758c02f"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "7dfe340c536c1eb3": {
    "en": "The council also examined radio recordings to see whether Williams and McLaren had arranged the finish, and found no prior agreement.",
@@ -843,7 +948,34 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time of the council hearing",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-gets-out-unscathed-1.125723",
+      "offset": 2008,
+      "length": 238,
+      "sha256": "f16142b00d33ac76024739caa488803396d811d7421132e9327d1ddd31ffb52c"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-gets-out-unscathed-1.125723",
+      "offset": 2247,
+      "length": 318,
+      "sha256": "2b52a4982cf210c32ee92bf2be35c73df46f85327a33ef5633e127f774223800"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-gets-out-unscathed-1.125723",
+      "offset": 2698,
+      "length": 72,
+      "sha256": "9c7ae636c7317682d800d80c937fbdd02b8520928dc2ca0079b86366a5567456"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "f50058003d59ec0a": {
    "en": "Villeneuve, champion in only his second season, never won another Grand Prix.",
@@ -948,10 +1080,108 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time of Schumacher's Maranello news conference",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 229,
+      "length": 171,
+      "sha256": "28024ef8f194b5b053fbb9403ab4698660dd1fe5688d337570d746b54918ec2c"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 862,
+      "length": 129,
+      "sha256": "6e3adcf1765df338a3601671750e5602e79ec8a1f5a1436360b41f360a0da017"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 1768,
+      "length": 46,
+      "sha256": "4d40469f4220b885b70baa7043f774f01605647947ef3e388b8ede876538e55f"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
-  "f9a9824bcfbcee26": {
-   "en": "He called it a wrong judgement made in the wish to keep his position, but would not accept that he had tried to push his rival off the track.",
+  "7a56e3fcb4102bc0": {
+   "en": "Mosley explained why there was no race ban: any driver would accept one in 1999 if it bought the title in 1998.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+     "offset": 616,
+     "length": 261,
+     "sha256": "9b3d2a949d9ac44e4bbcfd04f48c00d7846730e0b101ec4e4ca9780ef2b8f9b2"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "season-checker-15",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+      "offset": 616,
+      "length": 261,
+      "sha256": "9b3d2a949d9ac44e4bbcfd04f48c00d7846730e0b101ec4e4ca9780ef2b8f9b2"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/inside-stories-from-f1s-last-title-deciding-scandal/",
+      "offset": 13344,
+      "length": 377,
+      "sha256": "0fbe6e8d6cedfe1aaa24179d2662010eb5acef80734ea4974ad434d729afb3b9"
+     },
+     {
+      "url": "https://racingnews365.com/f1-champion-excluded-from-season-after-controversial-fia-punishment",
+      "offset": 4084,
+      "length": 388,
+      "sha256": "7d790c53b3789e7aad5c88b1fd8bb294b87d41ea572efd6330ee1976f0b974f2"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "75faf199ecb61d58": {
+   "en": "He came back 15 weeks later at the Nürburgring and drove to sixth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+     "offset": 2966,
+     "length": 143,
+     "sha256": "75e4e887ee33d9562a2c146b9839cad8051e8b23a2a8045f628c9718866337a5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the injury detail is dropped; what remains is a comeback and a race result",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 2966,
+      "length": 143,
+      "sha256": "75e4e887ee33d9562a2c146b9839cad8051e8b23a2a8045f628c9718866337a5"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "239cf095a68c1caa": {
+   "en": "He called it a wrong judgement made in the wish to keep his position, but would not accept that he had deliberately tried to push his rival off the track.",
    "verdict": "supported",
    "evidence": [
     {
@@ -973,24 +1203,90 @@
      "sha256": "e07b6a88c27eb14f5406ecb0db1b9caeace368141d2473907c169600aa3a6d97"
     }
    ],
-   "note": "corrected by the checker; human_review",
-   "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 401,
+      "length": 124,
+      "sha256": "f88278be46393d4959d76dfcd58d94327a7911d8194350ce06a53b425614a29f"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 1659,
+      "length": 25,
+      "sha256": "852edf70a80d07669b0d520a824c32e61f9598e649ef4f0690390d698094492e"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 1685,
+      "length": 82,
+      "sha256": "e07b6a88c27eb14f5406ecb0db1b9caeace368141d2473907c169600aa3a6d97"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
-  "7a56e3fcb4102bc0": {
-   "en": "Mosley explained why there was no race ban: any driver would accept one in 1999 if it bought the title in 1998.",
+  "f374c23162d337ab": {
+   "en": "Much of the European press found the penalty far too light, and one newspaper set it against Villeneuve's disqualification at Suzuka for a yellow flag.",
    "verdict": "supported",
    "evidence": [
     {
      "url": "https://www.grandprix.com/news/a-controversial-decision.html",
-     "offset": 616,
-     "length": 261,
-     "sha256": "9b3d2a949d9ac44e4bbcfd04f48c00d7846730e0b101ec4e4ca9780ef2b8f9b2"
+     "offset": 1798,
+     "length": 69,
+     "sha256": "1aa6f99bbc75c6306f2b8c5c1c63feb44801755d07fac909555413c601b7a99e"
+    },
+    {
+     "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+     "offset": 2083,
+     "length": 34,
+     "sha256": "4930abb262d0d28637391ba8ee9a4edc91302a5b94ec7af0b943f06d235894ef"
+    },
+    {
+     "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+     "offset": 2287,
+     "length": 210,
+     "sha256": "dd68639bb31afd9b33392c10c47b7671eea97fc6a8f552b15e08259db52ff994"
     }
    ],
-   "note": "corrected by the checker; human_review",
-   "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com news report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+      "offset": 1798,
+      "length": 69,
+      "sha256": "1aa6f99bbc75c6306f2b8c5c1c63feb44801755d07fac909555413c601b7a99e"
+     },
+     {
+      "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+      "offset": 2083,
+      "length": 34,
+      "sha256": "4930abb262d0d28637391ba8ee9a4edc91302a5b94ec7af0b943f06d235894ef"
+     },
+     {
+      "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+      "offset": 2287,
+      "length": 210,
+      "sha256": "dd68639bb31afd9b33392c10c47b7671eea97fc6a8f552b15e08259db52ff994"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

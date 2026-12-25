@@ -175,7 +175,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time of the protest",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 565,
+      "length": 288,
+      "sha256": "350029c780ece0c9a0b1809b25a12eb6b161641cb5864921c4463d4d6b36217c"
+     },
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 854,
+      "length": 59,
+      "sha256": "1f60d62602026f093f4059cf36bcb2e429e16c778a78e1d432a02ca5f6a349ed"
+     },
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 914,
+      "length": 53,
+      "sha256": "54282ed3896b276105d6898a06a93b76a4930a0eb8862ff11674ce3d8de523d9"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "a4acb8ca5a2492b9": {
    "en": "McLaren replied that the FIA's own technical department had cleared it several times over six months.",
@@ -190,7 +217,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time of the protest",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 1999,
+      "length": 164,
+      "sha256": "c646a0bd3f6622cd13dbf13ea37cf7b488517be3043fe984be26c3185c507222"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "029bbdcb080eb00f": {
    "en": "The stewards ruled that the department had given opinions, not binding decisions, and banned the system as four-wheel steering, while censuring Ferrari and two other teams for suggesting it was unsafe.",
@@ -223,7 +265,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report of the stewards' decision, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 1604,
+      "length": 131,
+      "sha256": "db4543c48b97c9b61647d73c9638e397b71e5f70bb73954233d5d7a88d3ff7ec"
+     },
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 1736,
+      "length": 65,
+      "sha256": "cf0ba02722de2a095119cdcd12e2fda1412b52b0ff85e41f17b24b4db2d53645"
+     },
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 1802,
+      "length": 96,
+      "sha256": "8eb04a87a8257e5a968717795f8051a9406920ed4625dc3735c124c32b459b8b"
+     },
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 2164,
+      "length": 188,
+      "sha256": "a09c64f2accdde968dca6ac7a23586110476914b555303cbba23d3da4b2ec48f"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "41004fe45bb22a1d": {
    "en": "McLaren said it was extremely surprised, chose not to appeal, and then won in Brazil with both cars, the third-placed Schumacher a full minute behind.",
@@ -633,7 +708,33 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-sawards-review-of-1998.html",
+      "offset": 2634,
+      "length": 170,
+      "sha256": "32feadd37e4c6aba42a524c23721c35d454f9f4ff97ea65cb0450d8fe4bb166f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hakkinen-remembers-his-near-death-f1-crash-the-pain-was-unbelievable/",
+      "offset": 1522,
+      "length": 502,
+      "sha256": "c116655afc79f688cc7abf801eff0bac30df63807872a474a812b927c6d40300"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-key-regulation-changes-in-f1-history-and-the-teams-that-nailed-them.2iq8c5E6S1HOffT5PBLl6i.2iq8c5E6S1HOffT5PBLl6i",
+      "offset": 5449,
+      "length": 244,
+      "sha256": "c570b6a98887dfefd4884ee08e6dc375ff2676cd09c1de6f161b4273633dd0c6"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "989efd401b3adbdb": {
    "en": "Ken Tyrrell, meanwhile, had already left his own team.",

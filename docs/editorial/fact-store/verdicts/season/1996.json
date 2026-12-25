@@ -742,7 +742,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
+      "offset": 2443,
+      "length": 130,
+      "sha256": "a5aa96b5262cbb642b6ec7a51409cc784350fd8acccf53def39d417de888b211"
+     },
+     {
+      "url": "https://racingnews365.com/the-extraordinary-story-behind-one-of-the-worst-formula-1-teams-ever",
+      "offset": 4972,
+      "length": 485,
+      "sha256": "fbb7ce75bedd70979cf11ea56b18d9cf95e1d8d5f7a0f73d7172bbc059fd5d45"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
+      "offset": 2973,
+      "length": 82,
+      "sha256": "d32569d5b6ee50d87ac5ceeac58257ca22794fd883529cb58d2a91104d80e9f2"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "98e825b3ab6906c9": {
    "en": "Ligier itself changed shape: Tom Walkinshaw, who had been helping to run it, took control of Footwork in March and parted with Ligier during the year; at Footwork he soon stopped work on the current car and turned the factory towards 1997.",

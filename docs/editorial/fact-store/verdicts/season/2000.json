@@ -176,7 +176,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2000/10/simon-taylor-5/",
+      "offset": 1185,
+      "length": 527,
+      "sha256": "26b107329d3b6e083ffbb784b5c6c4f51b4136cc683d68937382b5a8a21029e6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2000.html",
+      "offset": 2862,
+      "length": 173,
+      "sha256": "567e30546756e479cbdc72a9ecb9a1d4ca215b522b149823e2d24d5ca135e57b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-pedralbes-to-catalunya-a-short-history-of-the-5-venues-to-have-hosted.3VMs6iFXohT6vY7cLAGfgF",
+      "offset": 3510,
+      "length": 467,
+      "sha256": "4280aebbbca33c3f6a214e6184f6495102ec8fcdafe94ec9da558822dce51008"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "d7757aeee462fe13": {
    "en": "Häkkinen arrived in 2000 as champion of the two previous seasons, chasing a third in a row.",
@@ -324,7 +350,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/fia-dampen-hakkinen-s-celebration-1.293646",
+      "offset": 695,
+      "length": 158,
+      "sha256": "182c8600846dd904e09c9423c97806a06635742ad7066587996596fb43950358"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/fia-dampen-hakkinen-s-celebration-1.293646",
+      "offset": 854,
+      "length": 152,
+      "sha256": "15478e590f4f8a483c40f9673f52592e50173b08df3cb7ea27291159acf759af"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "144505d9856de9b6": {
    "en": "The seal was fitted after the software had been checked, so its absence raised the question of whether anything had been tampered with.",
@@ -345,7 +392,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/fia-dampen-hakkinen-s-celebration-1.293646",
+      "offset": 1007,
+      "length": 168,
+      "sha256": "bfcdc6196d69d683d4d9988b5df91c7bcef387b66ad3a284f221284025e24403"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/fia-dampen-hakkinen-s-celebration-1.293646",
+      "offset": 1176,
+      "length": 192,
+      "sha256": "15170ef1588f9fad37da53d5f0bcff6c3987cb519774084e43ee7b355f51ef1f"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "8d1955b244ba85cc": {
    "en": "Nine days later Häkkinen was allowed to keep the victory, but McLaren was fined 50,000 dollars and lost the points it had scored in the race as a team; Mercedes sports director Norbert Haug called the ruling harsh for the team and said the control box had been entirely within the rules.",
@@ -402,7 +470,58 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report written on the day of the ruling, quoting Haug",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/auto/news/2000/0725/651300.html",
+      "offset": 345,
+      "length": 60,
+      "sha256": "77aa69514ea46e7e01c621529e6bcdb6dd4d4b299a3b8ed5200c6c6329d6955b"
+     },
+     {
+      "url": "https://www.espn.com/auto/news/2000/0725/651300.html",
+      "offset": 406,
+      "length": 67,
+      "sha256": "49c13e0ea77fa1a62d3ac2cd8e77b26fa1f3f0f1bd6fd65edab02f84075082e8"
+     },
+     {
+      "url": "https://www.espn.com/auto/news/2000/0725/651300.html",
+      "offset": 474,
+      "length": 63,
+      "sha256": "59c9fd1c7cef2498b931c9febf0f5ffa8d332c4054e2f83a8ccc7c1fa964bbd4"
+     },
+     {
+      "url": "https://www.espn.com/auto/news/2000/0725/651300.html",
+      "offset": 1061,
+      "length": 64,
+      "sha256": "9e20d02e25a9e84f7de24f288ec368322b73d6f8f165b5134a5115106d1fb702"
+     },
+     {
+      "url": "https://www.espn.com/auto/news/2000/0725/651300.html",
+      "offset": 1186,
+      "length": 60,
+      "sha256": "cdef0f88451bed55b74456ed03efe5212addb5842b21472ef3690be232327ed8"
+     },
+     {
+      "url": "https://www.espn.com/auto/news/2000/0725/651300.html",
+      "offset": 1247,
+      "length": 48,
+      "sha256": "02cfbb9cd915b5ca4852a0b23109a14f98dd97a21d34f2db7777a850677212a2"
+     },
+     {
+      "url": "https://www.espn.com/auto/news/2000/0725/651300.html",
+      "offset": 1314,
+      "length": 63,
+      "sha256": "b4ee1774f2e2977299924f9aad9691d855f0455429775569b1a844bb7ea13bbd"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "72143b85fc6607ac": {
    "en": "Electronics were a sore subject that season: according to Saward, once the FIA had insisted early in the year that certain wires be cut, the allegations of this and that faded away.",
@@ -458,7 +577,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 167,
+      "length": 241,
+      "sha256": "d2d05e2a77064afede8fbc0757651767cd13733e22cabc2b2afd92244c907cbc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 409,
+      "length": 66,
+      "sha256": "bbae409a2450f876eefabf6f507ffc7abd203ef50a6351f262d4c8fcc2a45e5d"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "aa8bb732f2408a50": {
    "en": "Rain followed, Häkkinen stopped for wet tyres, and Barrichello stayed out on slicks and won, from 18th on the grid.",
@@ -680,7 +820,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the attributed writer's own words, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/seasonal-review-the-horse-finally-prances.html",
+      "offset": 936,
+      "length": 206,
+      "sha256": "ef29b9b63f2fc266a2d7df3b77c5dee8ac5847513c372b0bcd2ab8313dfc6567"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/seasonal-review-the-horse-finally-prances.html",
+      "offset": 1143,
+      "length": 67,
+      "sha256": "c827e0acca19265d765809b855bd60e08c7c8247a6ac5ccb9d1e978c3c6edefa"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "8e5b310e5f78bf51": {
    "en": "Two weeks later, in front of Ferrari's own crowd, a pile-up involving five cars broke out at the second chicane on the opening lap.",
@@ -708,79 +869,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
-  },
-  "b5d22d9feb94f3da": {
-   "en": "A flying wheel struck fire marshal Paolo Ghislimberti beyond the barriers; he suffered grave head and chest injuries and died at Monza hospital.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
-     "offset": 92,
-     "length": 131,
-     "sha256": "e15ab6f343691e9042b79580d028cadc8deccfe0dcdf94ba472cf0fcb984d462"
-    },
-    {
-     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
-     "offset": 2083,
-     "length": 207,
-     "sha256": "d16105fbee0a1ecb9e82a205a35640bc73e0d0f5f80974896db1f6122a2abc17"
-    },
-    {
-     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
-     "offset": 2291,
-     "length": 154,
-     "sha256": "cc9d5cca4ce80c4c632908f9b540a9afc9336346f97cff32f7681cbce7790969"
-    },
-    {
-     "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
-     "offset": 241,
-     "length": 158,
-     "sha256": "c9e1f30abbec0f0b3f51c489e10bbe88afc8fc7d91413cfb3ab3186ba79d16ab"
-    },
-    {
-     "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
-     "offset": 400,
-     "length": 119,
-     "sha256": "aff3f99d60be3b87363bd17052f872db57c334dc6acdbdca171aa485e644f3d8"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
-  },
-  "128076cc82f5e80f": {
-   "en": "The drivers involved were unhurt, the police impounded their cars, and a judicial inquiry opened, as Italian law requires.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
-     "offset": 2083,
-     "length": 207,
-     "sha256": "d16105fbee0a1ecb9e82a205a35640bc73e0d0f5f80974896db1f6122a2abc17"
-    },
-    {
-     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
-     "offset": 2446,
-     "length": 158,
-     "sha256": "a6ff297993c399d0ce803fad17b582bcffba2e96b4596c723913e4404ea7574b"
-    },
-    {
-     "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
-     "offset": 986,
-     "length": 231,
-     "sha256": "267880131f99a73be5a21aca6305592ecee422a168cb57907996a922ba327df6"
-    },
-    {
-     "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
-     "offset": 1218,
-     "length": 175,
-     "sha256": "7a3bad68fb921a92b8b8dd9d763146c2fad1d7c0be2e5353512cc5d4af84db75"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+      "offset": 1440,
+      "length": 251,
+      "sha256": "a3d136c320786b3dd94300cc837539df4fc53e48ad48284b3448107472b688e8"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+      "offset": 1692,
+      "length": 131,
+      "sha256": "fb17d67880c217801f1bc8395b0787c98163ffa7793515e4b2866ab2003cf226"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 241,
+      "length": 158,
+      "sha256": "c9e1f30abbec0f0b3f51c489e10bbe88afc8fc7d91413cfb3ab3186ba79d16ab"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "1d5dea12760f35da": {
    "en": "Schumacher won, and Ferrari's sporting director Jean Todt dedicated the victory to the marshal, one of the people without whom, he said, there would be no motor racing.",
@@ -813,7 +928,40 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE report written at the time, quoting Todt",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 1394,
+      "length": 162,
+      "sha256": "5d29a0b264533b0490ec8a353b83d3648c0da76a57b209547c07098a1a331e31"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 1773,
+      "length": 74,
+      "sha256": "39c5ddc252d87d6d7a8ba4deb7d2d93cdde5c0f4ad40e9039caffa590a710817"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 1848,
+      "length": 76,
+      "sha256": "ae7006b78c4e022e05ebb3d0a972f4f5c57f29f4c0fa6e821d6a2aab8b6778e6"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 1925,
+      "length": 33,
+      "sha256": "e8b55093f5011adcd6f07d6a981c1442a4977b59a25008273b148113a80dfa13"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "8c21930e90be4dba": {
    "en": "The win brought Schumacher to within two points of Häkkinen, and it reduced him to tears.",
@@ -1033,6 +1181,148 @@
    "f1db": "pinned archive row",
    "checker": "season-checker-15",
    "checked_on": "2026-12-25"
+  },
+  "b699700751839716": {
+   "en": "Debris from the crash struck fire marshal Paolo Gislimberti; he suffered grave head and chest injuries and died at Monza hospital.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+     "offset": 92,
+     "length": 131,
+     "sha256": "e15ab6f343691e9042b79580d028cadc8deccfe0dcdf94ba472cf0fcb984d462"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+     "offset": 2291,
+     "length": 154,
+     "sha256": "cc9d5cca4ce80c4c632908f9b540a9afc9336346f97cff32f7681cbce7790969"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+     "offset": 400,
+     "length": 119,
+     "sha256": "aff3f99d60be3b87363bd17052f872db57c334dc6acdbdca171aa485e644f3d8"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+     "offset": 241,
+     "length": 158,
+     "sha256": "c9e1f30abbec0f0b3f51c489e10bbe88afc8fc7d91413cfb3ab3186ba79d16ab"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+     "offset": 4203,
+     "length": 427,
+     "sha256": "5a5eaf68f4a6cd4cbb7ab6fa42bc253a18954acd8226aaa3deb57746ed3d6b5f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+      "offset": 92,
+      "length": 131,
+      "sha256": "e15ab6f343691e9042b79580d028cadc8deccfe0dcdf94ba472cf0fcb984d462"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+      "offset": 2291,
+      "length": 154,
+      "sha256": "cc9d5cca4ce80c4c632908f9b540a9afc9336346f97cff32f7681cbce7790969"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 400,
+      "length": 119,
+      "sha256": "aff3f99d60be3b87363bd17052f872db57c334dc6acdbdca171aa485e644f3d8"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 241,
+      "length": 158,
+      "sha256": "c9e1f30abbec0f0b3f51c489e10bbe88afc8fc7d91413cfb3ab3186ba79d16ab"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+      "offset": 4203,
+      "length": 427,
+      "sha256": "5a5eaf68f4a6cd4cbb7ab6fa42bc253a18954acd8226aaa3deb57746ed3d6b5f"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "83906268a7e58e3a": {
+   "en": "The drivers involved were unhurt, the police impounded their cars, and a judicial inquiry opened, as Italian law requires.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+     "offset": 2446,
+     "length": 158,
+     "sha256": "a6ff297993c399d0ce803fad17b582bcffba2e96b4596c723913e4404ea7574b"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+     "offset": 986,
+     "length": 231,
+     "sha256": "267880131f99a73be5a21aca6305592ecee422a168cb57907996a922ba327df6"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+     "offset": 1218,
+     "length": 175,
+     "sha256": "7a3bad68fb921a92b8b8dd9d763146c2fad1d7c0be2e5353512cc5d4af84db75"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+     "offset": 2083,
+     "length": 207,
+     "sha256": "d16105fbee0a1ecb9e82a205a35640bc73e0d0f5f80974896db1f6122a2abc17"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+      "offset": 2446,
+      "length": 158,
+      "sha256": "a6ff297993c399d0ce803fad17b582bcffba2e96b4596c723913e4404ea7574b"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 986,
+      "length": 231,
+      "sha256": "267880131f99a73be5a21aca6305592ecee422a168cb57907996a922ba327df6"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 1218,
+      "length": 175,
+      "sha256": "7a3bad68fb921a92b8b8dd9d763146c2fad1d7c0be2e5353512cc5d4af84db75"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+      "offset": 2083,
+      "length": 207,
+      "sha256": "d16105fbee0a1ecb9e82a205a35640bc73e0d0f5f80974896db1f6122a2abc17"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

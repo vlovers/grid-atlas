@@ -87,7 +87,7 @@
      "sha256": "535c9f4f14566db9df5441fb8895917dd9016d055da84d46225f0b41ba7cde09"
     },
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 1394,
      "length": 162,
      "sha256": "74f236fe55b3f60aed0d250c4c630b7c113268c7417d6cf56c2109bb69831a5a"
@@ -233,7 +233,7 @@
    "verdict": "supported",
    "evidence": [
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 2276,
      "length": 170,
      "sha256": "4d004eef89e569cecec9a1644b55c7b894f267f6f64a43dd188a764cc781a4fc"
@@ -324,13 +324,13 @@
    "verdict": "supported",
    "evidence": [
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 2276,
      "length": 170,
      "sha256": "4d004eef89e569cecec9a1644b55c7b894f267f6f64a43dd188a764cc781a4fc"
     },
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 2447,
      "length": 206,
      "sha256": "9a62f544c2fcd14b98d8e6929b8e0a7caed87d8d5c7c1ed72f28a971bf1b6503"
@@ -345,13 +345,13 @@
    "verdict": "supported",
    "evidence": [
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 2654,
      "length": 102,
      "sha256": "e3cd33b54c59be02c10fc4cde226d32374eeb6d5f121d79ddae9a3f99c470135"
     },
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 2757,
      "length": 205,
      "sha256": "d3624fa53d316a68146fc616c95c8d4ab25b5f43884198b7e650567734b1333e"
@@ -411,7 +411,7 @@
    "verdict": "supported",
    "evidence": [
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 608,
      "length": 168,
      "sha256": "76a0581a4efa0f1352cc4ae9da7ec8972920b815ebd30cefe21a2c38682f9453"
@@ -426,7 +426,7 @@
    "verdict": "supported",
    "evidence": [
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 1394,
      "length": 162,
      "sha256": "74f236fe55b3f60aed0d250c4c630b7c113268c7417d6cf56c2109bb69831a5a"
@@ -498,19 +498,19 @@
    "verdict": "supported",
    "evidence": [
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 888,
      "length": 127,
      "sha256": "80b760bc207830ed08a6d64c6c32d01e658b78cf3f37e7edde036202e7c66299"
     },
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 1016,
      "length": 113,
      "sha256": "12a6bbf6ff3f7dc08e20a72856e74a8b2fc7acc0622cf696821ea03f1f465452"
     },
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 1130,
      "length": 145,
      "sha256": "c83745826afa068ffa6f97f4fe064371da8b6ad68d11df4e7fc0131037828aed"
@@ -633,7 +633,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/australian-gp-inquest-told-spectators-faced-death-1.406016",
+      "offset": 450,
+      "length": 145,
+      "sha256": "7a03636dbb10ea6dfde47c84e97f171ec9421f5806419aedd5aa3e1109413790"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/41077/1/beveridges-death-was-avoidable-says-coroner",
+      "offset": 138,
+      "length": 142,
+      "sha256": "fc5a84826c30bc720772e97e367f81d9a472a06a932d46a372427d626b624998"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "5794f2daaebf4d70": {
    "en": "In Melbourne Villeneuve's BAR and Ralf Schumacher's Williams collided, and a wheel torn from the BAR flew through a gap in the safety fence and struck marshal Graham Beveridge in the chest, killing him.",
@@ -672,7 +692,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/australian-gp-inquest-told-spectators-faced-death-1.406016",
+      "offset": 596,
+      "length": 208,
+      "sha256": "079821af27b0c8660bd3142ab2053ee25669ab2c79197d7500263d10482e8bba"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/41077/1/beveridges-death-was-avoidable-says-coroner",
+      "offset": 281,
+      "length": 170,
+      "sha256": "fa7ecadfa9e9e0e88cacfbb0718a3e3531b990eb32f747fdb1b0219e0c9959b2"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/australian-grand-prix-to-proceed-as-planned-1.408212",
+      "offset": 1437,
+      "length": 107,
+      "sha256": "2a0abecffda052ab3552ecb5edd45274da3ad4592871c28451cdbbdecce4ef00"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2002/0208/161956-melbourne",
+      "offset": 172,
+      "length": 450,
+      "sha256": "bc84735dae4abbaeff77638dcc6dee575eb348e9d2631e541d45fbea8c149ac3"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "286c099966ae2c2f": {
    "en": "Counsel to the coroner told the inquest that there was no evidence of fault by either driver.",
@@ -693,7 +745,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written during the inquest",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/australian-gp-inquest-told-spectators-faced-death-1.406016",
+      "offset": 805,
+      "length": 162,
+      "sha256": "24d25892023a45288757345c7bf8de5093e7f67f68a5c0934b8d9beb0f132917"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/australian-gp-inquest-told-spectators-faced-death-1.406016",
+      "offset": 1311,
+      "length": 69,
+      "sha256": "3693d00906f3f53ec1b578676002c29f1fff78a1d6c6f371912d1838fafa2067"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "c224917a88c73f17": {
    "en": "The Victorian coroner, Graeme Johnstone, concluded the following year that the death had been avoidable: the organisers had failed to manage satisfactorily the risk that the gaps posed to marshals, an issue the national motorsport body had identified years before.",
@@ -720,7 +793,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/41077/1/beveridges-death-was-avoidable-says-coroner",
+      "offset": 138,
+      "length": 142,
+      "sha256": "fc5a84826c30bc720772e97e367f81d9a472a06a932d46a372427d626b624998"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/41077/1/beveridges-death-was-avoidable-says-coroner",
+      "offset": 452,
+      "length": 261,
+      "sha256": "0bd5453292e4b5c181855acb51fda37cfdf26e6c8b04625af65d49875d5f731f"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/41077/1/beveridges-death-was-avoidable-says-coroner",
+      "offset": 714,
+      "length": 192,
+      "sha256": "599597525716a2fedf80a79682dd7d5ad284f37fee7e438a871a6f3d471def92"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2002/0208/161956-melbourne",
+      "offset": 393,
+      "length": 477,
+      "sha256": "15bf2a27661f533935489282237f8947d069e771daaca98233a614a71b57f6be"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "88f62a5cd2981ed3": {
    "en": "In Belgium Luciano Burti's Prost clipped the back of Eddie Irvine's Jaguar and hit the tyre wall at an estimated 240 km/h.",
@@ -735,34 +840,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
-  },
-  "ced6af947b57dfd1": {
-   "en": "He escaped serious injury, with concussion and bruising to the brain, but he never raced in Formula 1 again.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.irishtimes.com/news/schumacher-says-safety-must-be-improved-1.395359",
-     "offset": 735,
-     "length": 139,
-     "sha256": "b9b6eedef84613d00f0dfad078ff93fe087236536eee5ca120ed5cdb4e92c6eb"
-    },
-    {
-     "url": "https://www.irishtimes.com/news/schumacher-says-safety-must-be-improved-1.395359",
-     "offset": 875,
-     "length": 133,
-     "sha256": "626fc9d4919b062009c7d1efeddb239dda142a192442ec1daaea4d0e88923e91"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article/beyond-the-grid-luciano-burti-on-his-huge-2001-crash-how-it-led-to-improved.sA08u6csoRAFuSZqy6dN9",
-     "offset": 444,
-     "length": 123,
-     "sha256": "537b9dddf6aaa686c2f8825762e02219519cd9d8d47a9188687015182f67bcff"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-says-safety-must-be-improved-1.395359",
+      "offset": 735,
+      "length": 139,
+      "sha256": "b9b6eedef84613d00f0dfad078ff93fe087236536eee5ca120ed5cdb4e92c6eb"
+     },
+     {
+      "url": "https://www.statsf1.com/en/prost.aspx",
+      "offset": 14599,
+      "length": 387,
+      "sha256": "1adc2232cb1eb74aca4dc777941ff20ad2bd78359e0b1918c672a0b8b6c99a17"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "d9f0559968af0a12": {
    "en": "Schumacher, who said he could not celebrate with a colleague lying in hospital a few kilometres away, called for lessons to be drawn and turned into measures.",
@@ -789,54 +887,47 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
-  },
-  "559cc59041e12bcd": {
-   "en": "The Italian Grand Prix came five days after the attacks of 11 September on New York, and Ferrari ran with black nose cones and without sponsors' names as a mark of respect.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
-     "offset": 1131,
-     "length": 106,
-     "sha256": "71d0eeea39ae6e98d184cfe873678d932f73289c4741ad0454974ce51f393336"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
-     "offset": 1238,
-     "length": 165,
-     "sha256": "a2a34e552894e05ca0b78b40e69b93a0d6da13809a57fb2361b9d214a60ecb24"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
-     "offset": 1658,
-     "length": 168,
-     "sha256": "79b42e25397039ee897515b815670b4e99674c1788f4f4b50a201be10ed6896d"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
-     "offset": 1849,
-     "length": 73,
-     "sha256": "4ebfc42ec9c895d5aeab831b1e1bd4a8d6c37347e18279ac90a76ab2229c9be6"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time, quoting Schumacher",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-says-safety-must-be-improved-1.395359",
+      "offset": 603,
+      "length": 131,
+      "sha256": "17a0e5a7895abd49188d9419f9c12b4744f357069d275a27861a5d2aff3c2d6e"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-says-safety-must-be-improved-1.395359",
+      "offset": 1144,
+      "length": 164,
+      "sha256": "e6c8a7be583ab48543c066ceed67398508e99520f7d1b2bd511b5984bf8b0d9e"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-says-safety-must-be-improved-1.395359",
+      "offset": 1309,
+      "length": 103,
+      "sha256": "2d3cdaf41d5834753c3bd26aeb139d364af9c6cacc89073f85cc4d9e5fb268e6"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "3c5e253451dbe15f": {
    "en": "There Montoya finally got his victory, from pole position, with Barrichello second and Ralf Schumacher third.",
    "verdict": "supported",
    "evidence": [
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 2003,
      "length": 49,
      "sha256": "c41ec6d44644fa8c066654eb7e74069f47ef24d66ee64a59d5f774b9531e8436"
     },
     {
-     "url": "http://www.espn.com/rpm/compaq/features/1342360.html",
+     "url": "https://www.espn.com/rpm/compaq/features/1342360.html",
      "offset": 2053,
      "length": 141,
      "sha256": "b7c936b86d71cd3c9259ca97d3027e404e383347982357d076a181ecf64618c3"
@@ -886,7 +977,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written on the day the team folded",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/prost-f1-team-declared-bankrupt-1.411819",
+      "offset": 90,
+      "length": 123,
+      "sha256": "118ebfbf63e83f2757e33045309e1521e004e51804e8266b4d389fe006b74d9c"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "65ca0d3518a5b958": {
    "en": "Alain Prost, four times world champion and known on the circuits as the Professor, had bought Ligier in 1997 to build an all-French winner with Peugeot engines.",
@@ -940,7 +1046,39 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2001/11/22/alain-prost-lechec-dun-champion-6KXR653LDFF6BAK2BQ4JAHLSDM/",
+      "offset": 1988,
+      "length": 141,
+      "sha256": "d8517068ed14f8c76c101beba3776132561c5f8a6a936a6e9ed45ae933915572"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/prost-f1-team-declared-bankrupt-1.411819",
+      "offset": 1684,
+      "length": 151,
+      "sha256": "8d085f61b8250bb55e98e1daa6c7a388c1632c87162b2f68d1c36ad3c53c8a6f"
+     },
+     {
+      "url": "https://www.statsf1.com/en/prost.aspx",
+      "offset": 12597,
+      "length": 236,
+      "sha256": "23af161bdcc4493cea9dd945d9071dfc34a6051817536fd9fa85e5de273d43a8"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/prost-f1-team-declared-bankrupt-1.411819",
+      "offset": 1836,
+      "length": 122,
+      "sha256": "674b2b5ce20ec2681b0a9006b418044da3874eea03ae55d6667d9d0bb26b4f3a"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "a7257ba21e3aa0e1": {
    "en": "La Libre described a boss reduced for months to hunting for the means to survive, whose often bitter manner had helped drive away partners; his driver Jean Alesi fell out with him and left in August for Jordan.",
@@ -973,7 +1111,40 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "La Libre report written at the time, attributed by name",
+    "evidence": [
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2001/11/22/alain-prost-lechec-dun-champion-6KXR653LDFF6BAK2BQ4JAHLSDM/",
+      "offset": 1375,
+      "length": 244,
+      "sha256": "aac683bb230e6c2de9e3e075b87316e0ea48afcd4f804c5972f810d6b926993a"
+     },
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2001/11/22/alain-prost-lechec-dun-champion-6KXR653LDFF6BAK2BQ4JAHLSDM/",
+      "offset": 2261,
+      "length": 165,
+      "sha256": "f6090f4abe6b0b76ca95801723f0b3192116e19c2ea43a73ad7c38d5b30137ba"
+     },
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2001/11/22/alain-prost-lechec-dun-champion-6KXR653LDFF6BAK2BQ4JAHLSDM/",
+      "offset": 2649,
+      "length": 206,
+      "sha256": "bbb213527be0f5fafce27df5629e8994394b66a3eae5896d3bc78db325bde83f"
+     },
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2001/11/22/alain-prost-lechec-dun-champion-6KXR653LDFF6BAK2BQ4JAHLSDM/",
+      "offset": 2856,
+      "length": 65,
+      "sha256": "42bc32de58f0bb935b2cbe2c8d14454aaba53c443c871f4115ea4cf2f3f53de7"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "07c589ed6dbddf3f": {
    "en": "The company went into receivership on 22 November, and a Versailles commercial court later ordered its liquidation, finding the guarantees offered for its survival insufficient.",
@@ -1006,7 +1177,141 @@
    ],
    "note": "human_review",
    "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2001/11/22/alain-prost-lechec-dun-champion-6KXR653LDFF6BAK2BQ4JAHLSDM/",
+      "offset": 57,
+      "length": 279,
+      "sha256": "52675723803b07537351dd3a0a6759ee2b76786dea4b9947aeedf2591b8d62d2"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/prost-f1-team-declared-bankrupt-1.411819",
+      "offset": 357,
+      "length": 138,
+      "sha256": "4c140276f1fc6092d2c8d1d106f3fbae34bd40f2606b3ccd12c00d581f79d7f9"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/prost-f1-team-declared-bankrupt-1.411819",
+      "offset": 496,
+      "length": 104,
+      "sha256": "988e8080d33122e901b6bd4aec307d6affde8be570742f01826c6365a6158e26"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/prost-f1-team-declared-bankrupt-1.411819",
+      "offset": 601,
+      "length": 198,
+      "sha256": "d7f6087ce09415933ad7aa51335f8debe8a9282436cdbeb76e7e9174af337a99"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2002/0128/161681-prost",
+      "offset": 123,
+      "length": 359,
+      "sha256": "b191b2b16d3a6766eb452e19ebdf4a3e113b34333547007679d5b77038b78fee"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "03f74dbcf0c47d40": {
+   "en": "He suffered concussion and bruising to the brain and never raced in Formula 1 again.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/news/schumacher-says-safety-must-be-improved-1.395359",
+     "offset": 875,
+     "length": 133,
+     "sha256": "626fc9d4919b062009c7d1efeddb239dda142a192442ec1daaea4d0e88923e91"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/beyond-the-grid-luciano-burti-on-his-huge-2001-crash-how-it-led-to-improved.sA08u6csoRAFuSZqy6dN9",
+     "offset": 444,
+     "length": 123,
+     "sha256": "537b9dddf6aaa686c2f8825762e02219519cd9d8d47a9188687015182f67bcff"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time; formula1.com confirms it was his last race action",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-says-safety-must-be-improved-1.395359",
+      "offset": 875,
+      "length": 133,
+      "sha256": "626fc9d4919b062009c7d1efeddb239dda142a192442ec1daaea4d0e88923e91"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/beyond-the-grid-luciano-burti-on-his-huge-2001-crash-how-it-led-to-improved.sA08u6csoRAFuSZqy6dN9",
+      "offset": 444,
+      "length": 123,
+      "sha256": "537b9dddf6aaa686c2f8825762e02219519cd9d8d47a9188687015182f67bcff"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "7c1fc53f47b8cdd3": {
+   "en": "The Italian Grand Prix came five days after the attacks of 11 September in the United States, and Ferrari ran with black nose cones and without sponsors' names as a mark of respect.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
+     "offset": 1849,
+     "length": 73,
+     "sha256": "4ebfc42ec9c895d5aeab831b1e1bd4a8d6c37347e18279ac90a76ab2229c9be6"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
+     "offset": 1131,
+     "length": 106,
+     "sha256": "71d0eeea39ae6e98d184cfe873678d932f73289c4741ad0454974ce51f393336"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
+     "offset": 1238,
+     "length": 165,
+     "sha256": "a2a34e552894e05ca0b78b40e69b93a0d6da13809a57fb2361b9d214a60ecb24"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a mark of respect on the cars, no blame or claim about a person; the attacks were not only on New York",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
+      "offset": 1849,
+      "length": 73,
+      "sha256": "4ebfc42ec9c895d5aeab831b1e1bd4a8d6c37347e18279ac90a76ab2229c9be6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
+      "offset": 1131,
+      "length": 106,
+      "sha256": "71d0eeea39ae6e98d184cfe873678d932f73289c4741ad0454974ce51f393336"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
+      "offset": 1238,
+      "length": 165,
+      "sha256": "a2a34e552894e05ca0b78b40e69b93a0d6da13809a57fb2361b9d214a60ecb24"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

@@ -515,72 +515,6 @@
    "checker": "season-checker-11",
    "checked_on": "2026-12-25"
   },
-  "19751c542b9367e2": {
-   "en": "Two days later Villeneuve told the journalist Nigel Roebuck that he had been lapping slowly to save fuel, only for Pironi to speed up whenever he took the lead, and that now it was war.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
-     "offset": 2320,
-     "length": 54,
-     "sha256": "bc2ef6f456d4b58f5ef8a13af4646b16ea300b54585d5297e975e52a2f0c00ea"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
-     "offset": 2499,
-     "length": 142,
-     "sha256": "696aa57472a5883e0e6a49519d843b19fd58edb39a1d3adea613983b189e6c74"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
-     "offset": 2705,
-     "length": 24,
-     "sha256": "1baeebedf2545dfb0ee31bf42741157f8b3aa208211d216b1bbd7609bb14031e"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
-     "offset": 2730,
-     "length": 17,
-     "sha256": "69381883a4e13d224848b125f5e7b57340cece42bb95d79c435383eb042a978b"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-11",
-   "checked_on": "2026-12-25",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Villeneuve's own words as recorded by Nigel Roebuck",
-    "evidence": [
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
-      "offset": 2320,
-      "length": 54,
-      "sha256": "bc2ef6f456d4b58f5ef8a13af4646b16ea300b54585d5297e975e52a2f0c00ea"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
-      "offset": 2499,
-      "length": 142,
-      "sha256": "696aa57472a5883e0e6a49519d843b19fd58edb39a1d3adea613983b189e6c74"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
-      "offset": 2705,
-      "length": 24,
-      "sha256": "1baeebedf2545dfb0ee31bf42741157f8b3aa208211d216b1bbd7609bb14031e"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
-      "offset": 2730,
-      "length": 17,
-      "sha256": "69381883a4e13d224848b125f5e7b57340cece42bb95d79c435383eb042a978b"
-     }
-    ],
-    "checker": "season-sensitive-8",
-    "checked_on": "2026-12-25"
-   }
-  },
   "d1f3835ae0ae3fc7": {
    "en": "A fortnight after Imola, in the last minutes of qualifying at Zolder, he was trying to beat Pironi's time when he came upon Jochen Mass's slow March; both moved to the right at once, and the Ferrari was launched into the air.",
    "verdict": "supported",
@@ -1208,6 +1142,72 @@
       "offset": 152,
       "length": 419,
       "sha256": "4aaff0893eae0d06dea41c2eb2f63f376c4941f82ba7f2229547d1f89f204900"
+     }
+    ],
+    "checker": "season-sensitive-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "3bf4a7cbd3956528": {
+   "en": "Two days later Villeneuve told the journalist Nigel Roebuck that he had been lapping slowly to save fuel, only for Pironi to speed up whenever he took the lead, and that now it was war.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+     "offset": 2320,
+     "length": 54,
+     "sha256": "bc2ef6f456d4b58f5ef8a13af4646b16ea300b54585d5297e975e52a2f0c00ea"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+     "offset": 2499,
+     "length": 142,
+     "sha256": "696aa57472a5883e0e6a49519d843b19fd58edb39a1d3adea613983b189e6c74"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+     "offset": 2705,
+     "length": 24,
+     "sha256": "1baeebedf2545dfb0ee31bf42741157f8b3aa208211d216b1bbd7609bb14031e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+     "offset": 2730,
+     "length": 17,
+     "sha256": "69381883a4e13d224848b125f5e7b57340cece42bb95d79c435383eb042a978b"
+    }
+   ],
+   "note": "human_review; spelling Робак -> Роубак by the approved name table",
+   "checker": "season-checker-11",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Villeneuve's own words as recorded by Nigel Roebuck",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 2320,
+      "length": 54,
+      "sha256": "bc2ef6f456d4b58f5ef8a13af4646b16ea300b54585d5297e975e52a2f0c00ea"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 2499,
+      "length": 142,
+      "sha256": "696aa57472a5883e0e6a49519d843b19fd58edb39a1d3adea613983b189e6c74"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 2705,
+      "length": 24,
+      "sha256": "1baeebedf2545dfb0ee31bf42741157f8b3aa208211d216b1bbd7609bb14031e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 2730,
+      "length": 17,
+      "sha256": "69381883a4e13d224848b125f5e7b57340cece42bb95d79c435383eb042a978b"
      }
     ],
     "checker": "season-sensitive-8",
