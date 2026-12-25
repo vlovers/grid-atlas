@@ -62,19 +62,6 @@
    "checker": "sonnet-checker-c2",
    "checked_on": "2026-12-24"
   },
-  "1db3c0ba7aa3cd5c": {
-   "en": "Nelson Piquet, suffering with neck and back pain and heat exhaustion, finished fifth and collected the two points he needed.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
-    "offset": 13558,
-    "length": 485,
-    "sha256": "75b8a3e2a21c22a62a6deb9062e8d1376f7e5b4adb5017aa668c507bcccf63f1"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c2",
-   "checked_on": "2026-12-24"
-  },
   "a00c06dfbc644ca3": {
    "en": "His Williams rival Carlos Reutemann started from pole but lost fourth gear and ended eighth, and Piquet won the title by a single point.",
    "verdict": "supported",
@@ -218,6 +205,34 @@
    },
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
+  },
+  "bd480e6e1184e850": {
+   "en": "Nelson Piquet, exhausted by the strain on his neck and back, finished fifth and collected the two points he needed.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+    "offset": 13558,
+    "length": 485,
+    "sha256": "75b8a3e2a21c22a62a6deb9062e8d1376f7e5b4adb5017aa668c507bcccf63f1"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-1",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "contemporaneous Motor Sport race report of 1981",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 13558,
+      "length": 485,
+      "sha256": "75b8a3e2a21c22a62a6deb9062e8d1376f7e5b4adb5017aa668c507bcccf63f1"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

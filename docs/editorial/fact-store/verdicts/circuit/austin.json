@@ -72,7 +72,28 @@
     "sha256": "d1aab8606b33c4bdf576304257ab6fa3b53ef97e2b88c84c145e685974a0adff"
    },
    "checker": "checker-i",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Austin Chronicle reported the lawsuit and settlement at the time in 2012",
+    "evidence": [
+     {
+      "url": "https://www.austinchronicle.com/news/hellmund-agrees-to-settle-f1-suit-11754849/",
+      "offset": 3094,
+      "length": 504,
+      "sha256": "5e3dc51f166a5bde58695139526f8a2b4fcde38f6338518544e1c9da568016d5"
+     },
+     {
+      "url": "https://www.austinchronicle.com/news/hellmund-agrees-to-settle-f1-suit-11754849/",
+      "offset": 2851,
+      "length": 109,
+      "sha256": "d1aab8606b33c4bdf576304257ab6fa3b53ef97e2b88c84c145e685974a0adff"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "f2703674833c4430": {
    "en": "The FIA gave the circuit its final approval in September 2012, about sixty days before the first race.",
@@ -290,18 +311,6 @@
    "checker": "checker-i",
    "checked_on": "2026-12-24"
   },
-  "6b49488882742c2d": {
-   "en": "On lap 42 Vettel caught the HRT of Narain Karthikeyan, Hamilton followed him out of a corner into the DRS zone, and moved ahead.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.racefans.net/2012/11/18/2012-united-states-grand-prix-report/",
-    "offset": 5153,
-    "length": 320,
-    "sha256": "0a7c0e2799a189f8088634adb841b065d02386f35a5b7fecc7b05ca8dbf60bae"
-   },
-   "checker": "checker-k",
-   "checked_on": "2026-12-24"
-  },
   "77ec9dd82a6f915e": {
    "en": "Hamilton won for McLaren, with Vettel second and Fernando Alonso third; Vettel finished almost 40 seconds ahead of Alonso.",
    "verdict": "supported",
@@ -346,6 +355,18 @@
     "offset": 1827,
     "length": 84,
     "sha256": "c09ffa40373c956368b1165a1a0c73c565c25bd45ebd478bfd7066dd5a49b0fc"
+   },
+   "checker": "checker-k",
+   "checked_on": "2026-12-24"
+  },
+  "e1b72e7ad3f5ddcd": {
+   "en": "On lap 42 Vettel caught the HRT of Narain Karthikeyan, Hamilton followed him out of a corner into the DRS zone, and moved ahead.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.racefans.net/2012/11/18/2012-united-states-grand-prix-report/",
+    "offset": 5153,
+    "length": 320,
+    "sha256": "0a7c0e2799a189f8088634adb841b065d02386f35a5b7fecc7b05ca8dbf60bae"
    },
    "checker": "checker-k",
    "checked_on": "2026-12-24"

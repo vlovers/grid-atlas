@@ -1,0 +1,69 @@
+{
+ "constructor_id": "reif",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "c0a02721aee490e8": {
+   "en": "Rudolf Krause was an amateur from East Germany who drove BMW-engined specials in the 1952 and 1953 German Grands Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/gpe/drv-krarud.html",
+     "offset": 65,
+     "length": 97,
+     "sha256": "c22c9324b664d14df9ee39a697f6ea8d5c642acff535785b0ce76ec2a889b95f"
+    }
+   ],
+   "checker": "cons-checker-5",
+   "checked_on": "2026-12-24"
+  },
+  "d94bacca7051c602": {
+   "en": "The Reif was the one he entered himself in 1952; it retired from that race, its only world championship start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/gpe/drv-krarud.html",
+     "offset": 65,
+     "length": 97,
+     "sha256": "c22c9324b664d14df9ee39a697f6ea8d5c642acff535785b0ce76ec2a889b95f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-5",
+   "checked_on": "2026-12-24"
+  },
+  "06ec54a4183c86e6": {
+   "en": "Krause had set up his own garage business in Reichenbach in 1929 and raced a BMW sports car in some events before the Second World War.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://oldracingcars.com/driver/Rudolf_Krause",
+     "offset": 720,
+     "length": 123,
+     "sha256": "00884feaaa6444ac5d7a3d41d0b20785acf9e39d4e2480f6f6c363e42a868246"
+    }
+   ],
+   "checker": "cons-checker-5",
+   "checked_on": "2026-12-24"
+  },
+  "6982e1b35d7291e7": {
+   "en": "He won a number of Formula Two races between 1951 and 1954 and became East German champion in 1954.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://oldracingcars.com/driver/Rudolf_Krause",
+     "offset": 501,
+     "length": 114,
+     "sha256": "ca24feab4a7c60a7b850004ea7c49eec6ba181e0a90922d4f951d19d826560e5"
+    },
+    {
+     "url": "https://oldracingcars.com/driver/Rudolf_Krause",
+     "offset": 616,
+     "length": 103,
+     "sha256": "3fbdddfaaaa07566042b6a4010ae67bca1c754a1f8752a19b60d0a465b361b7e"
+    }
+   ],
+   "checker": "cons-checker-5",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

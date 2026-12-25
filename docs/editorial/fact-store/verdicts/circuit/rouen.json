@@ -61,7 +61,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c6",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-2025/25/frances-fearsome-street-circuit-rouen-les-essarts-where-fangio-gave-a-driving-lesson",
+      "offset": 1174,
+      "length": 490,
+      "sha256": "a2aa3c9a8068f86c959b13faf32b681637bbd7dc9ccac52ffa657fde3f49c976"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/circuits/rouen-les-essarts/",
+      "offset": 5725,
+      "length": 343,
+      "sha256": "22efeaa36768b272750efb8dde9e90b6260eab3c9a1ce240c9e867a77707c7fe"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "6e63c20d91715b64": {
    "en": "Formula 2 continued to race there until 1978, and the French Formula 3 Championship was then the main event.",

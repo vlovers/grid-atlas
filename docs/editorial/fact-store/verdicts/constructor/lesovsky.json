@@ -1,0 +1,158 @@
+{
+ "constructor_id": "lesovsky",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "ccc30029697dbe23": {
+   "en": "Cars bearing the Lesovsky name started in nine editions of the Indianapolis 500 between 1950 and 1960, when the race was part of the world championship, all with Offenhauser engines.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "cons-checker-6",
+   "checked_on": "2026-12-24"
+  },
+  "9a6395cd9dc13a8b": {
+   "en": "The best championship result came in 1959, when Thomson started from pole position and finished third.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-6",
+   "checked_on": "2026-12-24"
+  },
+  "d8004ef01e1756c8": {
+   "en": "Lesovsky's work continued after the race left the championship: in 1962 he bought a set of plans from A.J. Watson and was commissioned by Elmer and Mari Hulman George to build an offset Offenhauser-powered roadster.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+     "offset": 39,
+     "length": 56,
+     "sha256": "2c1b4097e0990327ec3a751870804152b30defaf875dc096d9f619f600d437ac"
+    },
+    {
+     "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+     "offset": 96,
+     "length": 110,
+     "sha256": "f9e1358208f2eac48f812d0de3ed6df31008d07c135f760820b23ed27b35d524"
+    },
+    {
+     "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+     "offset": 1330,
+     "length": 51,
+     "sha256": "270da9907c474b701ebc27426e989a173c13c2d4e845b7ba3985e2f9d7fed1a9"
+    },
+    {
+     "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+     "offset": 1382,
+     "length": 99,
+     "sha256": "f58192162c581256b6213db803aa410def9012c720aac47a503878a18b59c245"
+    }
+   ],
+   "checker": "cons-checker-6",
+   "checked_on": "2026-12-24"
+  },
+  "ef4278b983fdf6a3": {
+   "en": "Elmer George qualified it 17th for that year's 500, but an engine failure left him classified 30th.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+     "offset": 207,
+     "length": 83,
+     "sha256": "6440af1c8defdb75b17350fdb45ec2d21d2f9eeaf6e6784bc3d1f1b02bd47d42"
+    },
+    {
+     "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+     "offset": 1482,
+     "length": 137,
+     "sha256": "aaa5b2af79f76b5683df137509f70c3c7b70559326b650d6a503fbfdac3f3cbf"
+    }
+   ],
+   "checker": "cons-checker-6",
+   "checked_on": "2026-12-24"
+  },
+  "b3ce9d2bc7d6a76d": {
+   "en": "Mel Kenyon later drove the car in USAC events, including at Milwaukee in 1964.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+     "offset": 379,
+     "length": 135,
+     "sha256": "fb4f2f90cf4ab5ba7cc5e599a96b238552b8dc509d8112ddb5202bf9a35eefae"
+    },
+    {
+     "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+     "offset": 1620,
+     "length": 82,
+     "sha256": "dc1efff81ba39a1a7832af8454dbd36a5eb768460fd1987c7faa0f9fe4d41672"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "cons-checker-6",
+   "checked_on": "2026-12-24"
+  },
+  "62d851b77b53470f": {
+   "en": "After years in storage, the car was restored in the early 1990s and later displayed, including at the Petersen Automotive Museum in Los Angeles.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+     "offset": 756,
+     "length": 120,
+     "sha256": "1d657e5b14479f97b61b53fb32ddcbb60ebc94d9f22578dc05f428dbc79b8dfb"
+    },
+    {
+     "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+     "offset": 877,
+     "length": 126,
+     "sha256": "786b8e02f4cc1bbf2822fcf8619f831d9e4c9ce971e4ca2781aba550919eba67"
+    },
+    {
+     "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+     "offset": 1055,
+     "length": 140,
+     "sha256": "b74e2fd87596297c074ffa4d2a2391c846db1958b4facb0a64ae2181792b58ff"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "storage, restoration and display only; the fiery crash had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+      "offset": 756,
+      "length": 120,
+      "sha256": "1d657e5b14479f97b61b53fb32ddcbb60ebc94d9f22578dc05f428dbc79b8dfb"
+     },
+     {
+      "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+      "offset": 877,
+      "length": 126,
+      "sha256": "786b8e02f4cc1bbf2822fcf8619f831d9e4c9ce971e4ca2781aba550919eba67"
+     },
+     {
+      "url": "https://www.conceptcarz.com/w23137/lesovsky-special.aspx",
+      "offset": 1055,
+      "length": 140,
+      "sha256": "b74e2fd87596297c074ffa4d2a2391c846db1958b4facb0a64ae2181792b58ff"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "a11d55ea2fbdf0e4": {
+   "en": "Several entrants ran them, and their drivers included George Connor, Troy Ruttman, Duane Carter, Rodger Ward and Johnny Thomson.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-6",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

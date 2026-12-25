@@ -10,6 +10,7 @@
  *    circuit's current content fingerprint (see agent-source-checks.json; an agent is not a human),
  *  - when every sentence the page shows has a recorded sentence verdict (fact-store/verdicts, bound to the exact EN+UK text), those
  *    verdicts replace the two token rules above: any verdict other than `supported`, or a passage missing from the stored source, blocks, and drafts the page never shows are not judged,
+ *  - every sensitive sentence (death, injury, court, insolvency) passed the second check: AI_VERIFIED, never a human approval,
  *  - EN and UK numbers agree after format normalisation,
  *  - no dossier inconsistency is marked editor_decision_required.
  * Eligible circuits get an `automated` edition in circuit-release.json bound to the exact content digest.
@@ -20,6 +21,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { existsSync } from 'node:fs';
 import { displayedBlocks, extractClaims, loadCorpus, missingTokens, normalizeWhitespace, sourceId } from '../packages/editorial-evidence/src/index.ts';
+import { AI_VERIFIED, needsSecondCheck } from './content-factory-sensitive.mjs';
 import { circuitEditionDigest, isCircuitEditionApproved } from '../apps/web/src/components/editorial/circuit-release.ts';
 const root = resolve(import.meta.dirname, '..');
 const ev = join(root, 'docs/editorial/circuit-evidence');
@@ -70,6 +72,9 @@ for (const id of ids) {
   // A verdict counts only while its passage is still in the stored source, byte for byte.
   const lost = verdicts.filter(v => v?.evidence && sha(normalized(v.evidence.url).slice(v.evidence.offset, v.evidence.offset + v.evidence.length)) !== v.evidence.sha256).length;
   if (lost) reasons.push(`verdict_passage_not_found:${lost}`);
+  // Owner policy 2026-12-25: a death, injury or legal matter needs a primary source or two independent ones.
+  const single = (shownClaims[id] ?? []).filter((c, i) => needsSecondCheck(c.en, verdicts[i]) && verdicts[i]?.sensitive?.status !== AI_VERIFIED).length;
+  if (single) reasons.push(`sensitive_not_verified:${single}`);
   if (rejected) reasons.push(`verdict_not_supported:${rejected}`);
   const unsupported = judged ? 0 : mine.filter(c => st(c) === 'no_passage_in_live_sources' && !accepted.has(c.claim_id) && !CAVEAT.test(claimText.get(c.claim_id) ?? '')).length;
   if (unsupported) reasons.push(`unsupported:${unsupported}`);

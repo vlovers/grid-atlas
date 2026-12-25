@@ -14,30 +14,6 @@
    "checker": "sonnet-checker-c1",
    "checked_on": "2026-12-24"
   },
-  "72278bc2abffc3bc": {
-   "en": "GrandPrix.com credits the dream of a Swedish circuit to Sven 'Smokey' Asberg, while Motor Sport names Holger Eriksson and the Formula 1 driver Jo Bonnier as the designers; the sources were not reconciled.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/july-2025/25/anderstorp-raceway-site-of-brabham-f1-fan-car-win-has-now-been-virtually-silenced",
-    "offset": 778,
-    "length": 395,
-    "sha256": "c8d988dea43a4aa612ea107feac0223987121384740bdd50b0245610447cc4ef"
-   },
-   "checker": "sonnet-checker-c1",
-   "checked_on": "2026-12-24"
-  },
-  "dbc3e69cc839841a": {
-   "en": "Motor Sport reports that the first run was said to be a private practice session for the local racing club, followed the same year by a first public event, an international sports car race won by Bonnier.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/july-2025/25/anderstorp-raceway-site-of-brabham-f1-fan-car-win-has-now-been-virtually-silenced",
-    "offset": 1162,
-    "length": 117,
-    "sha256": "31b38ba65320df8db8361a4fa808daaedf1459f8adac194df31036b438cb56e0"
-   },
-   "checker": "sonnet-checker-c1",
-   "checked_on": "2026-12-24"
-  },
   "d02ec14b2b774fb1": {
    "en": "The first Formula 1 race at the circuit, in 1973, was won by Denny Hulme for McLaren.",
    "verdict": "supported",
@@ -73,7 +49,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2025/25/anderstorp-raceway-site-of-brabham-f1-fan-car-win-has-now-been-virtually-silenced",
+      "offset": 275,
+      "length": 381,
+      "sha256": "90d673f9c67fa1e8d35a1d4fda8744946886c4c87b244aef51ec672cc5131d97"
+     },
+     {
+      "url": "https://www.grandprix.com/gpe/cir-006.html",
+      "offset": 1511,
+      "length": 346,
+      "sha256": "8fa14f0f2b38121659b055eea5cdd858e61880cf53fc59f58b00cb00a056c9ce"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "83b577c7b20612ec": {
    "en": "Formula 1 arrived in 1973, five years after the opening, and stayed for six Swedish Grands Prix until 1978.",
@@ -85,6 +81,30 @@
     "sha256": "0e8bd82b43e3620691a7ab367ecf81f26d6f53e947964cfd657c220136145082"
    },
    "checker": "sonnet-checker-r1",
+   "checked_on": "2026-12-24"
+  },
+  "e9ad81b575835a47": {
+   "en": "GrandPrix.com credits the dream of a Swedish circuit to Sven 'Smokey' Asberg, while Motor Sport names Holger Eriksson and the Formula 1 driver Jo Bonnier as the designers; the sources were not reconciled.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/july-2025/25/anderstorp-raceway-site-of-brabham-f1-fan-car-win-has-now-been-virtually-silenced",
+    "offset": 778,
+    "length": 395,
+    "sha256": "c8d988dea43a4aa612ea107feac0223987121384740bdd50b0245610447cc4ef"
+   },
+   "checker": "sonnet-checker-c1",
+   "checked_on": "2026-12-24"
+  },
+  "2fd385ab9e7c0c7f": {
+   "en": "Motor Sport reports that the first run was said to be a private practice session for the local racing club, followed the same year by a first public event, an international sports car race won by Bonnier.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/july-2025/25/anderstorp-raceway-site-of-brabham-f1-fan-car-win-has-now-been-virtually-silenced",
+    "offset": 1162,
+    "length": 117,
+    "sha256": "31b38ba65320df8db8361a4fa808daaedf1459f8adac194df31036b438cb56e0"
+   },
+   "checker": "sonnet-checker-c1",
    "checked_on": "2026-12-24"
   }
  }

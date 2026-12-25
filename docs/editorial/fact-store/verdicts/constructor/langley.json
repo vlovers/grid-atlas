@@ -1,0 +1,57 @@
+{
+ "constructor_id": "langley",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "1360391b99125fbf": {
+   "en": "The American constructor Langley was founded by Joe Langley (1918-1973).",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/langley.aspx",
+     "offset": 108,
+     "length": 148,
+     "sha256": "ff475e73527212c4d4b8e7050a022254ab2f25438a2431669ecc72bd744ccf1d"
+    }
+   ],
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "49b502b982271b1c": {
+   "en": "Troy Oil entered the Offenhauser-engined Langley for Gene Hartley in the 1950 Indianapolis 500.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "052b861221dd6643": {
+   "en": "Hartley started 31st, covered 128 laps and was classified 16th.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/langley.aspx",
+     "offset": 108,
+     "length": 148,
+     "sha256": "ff475e73527212c4d4b8e7050a022254ab2f25438a2431669ecc72bd744ccf1d"
+    },
+    {
+     "url": "https://www.statsf1.com/en/langley.aspx",
+     "offset": 388,
+     "length": 18,
+     "sha256": "5eb6b283312a07c1136a1cf40a47c45659a44dbfe590991343a237ca0e0e0b4d"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "d4af11e1d5172017": {
+   "en": "That race was the only world championship start for the Langley constructor.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

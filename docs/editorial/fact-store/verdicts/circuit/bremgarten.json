@@ -48,7 +48,27 @@
     "sha256": "5c383f6d03355e9d00a80ecb0d1b4721ae21b436d351589cdd3f7b9b40e8eb70"
    },
    "checker": "sonnet-checker-c1",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.watson.ch/sport/unvergessen/222120372-formel-1-gp-im-bremgartenwald-als-die-koenigsklasse-in-der-schwez-war",
+      "offset": 2247,
+      "length": 362,
+      "sha256": "5c383f6d03355e9d00a80ecb0d1b4721ae21b436d351589cdd3f7b9b40e8eb70"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/41-1954-swiss-gp/",
+      "offset": 262,
+      "length": 463,
+      "sha256": "1c3ed08bc542f770b037592ffdff67b31bbaabb295b9d86682a0acb1a26f15a7"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "45e763be0ef700ea": {
    "en": "The 1954 Swiss Grand Prix was the last championship race at Bremgarten.",

@@ -49,7 +49,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c8",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "exhibition race, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/nurburgring-all-you-need-to-know-about-the-german-circuit.2TAWIELS2BSX3KhWmSBCAc",
+      "offset": 449,
+      "length": 619,
+      "sha256": "876a393ea708a12ee44ad3ab419c31b73ee9f365197c375f664fff7673171e65"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "32579f4285e92347": {
    "en": "Pitpass records that Senna won ahead of Lauda.",
@@ -72,19 +87,6 @@
     "length": 413,
     "sha256": "500db56d4cb812eb45bcb0d1ca64156553263218f5d5c025abe358eb224ea5fb"
    },
-   "checker": "sonnet-checker-c8",
-   "checked_on": "2026-12-24"
-  },
-  "bc1e3c42cefff6a6": {
-   "en": "After Niki Lauda's near-fatal crash at Bergwerk in 1976, the sport's governing body ruled it no longer safe for Formula 1, which ended its F1 use.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/database/circuits/418-nurburgring",
-    "offset": 1013,
-    "length": 367,
-    "sha256": "830cd35c3f44804a1ef2e5298093b03aa023653282914d478e11b424a720288d"
-   },
-   "note": "human_review",
    "checker": "sonnet-checker-c8",
    "checked_on": "2026-12-24"
   },
@@ -171,19 +173,6 @@
     "length": 474,
     "sha256": "ce953173fe8bf254fe5963a85d4bb94d3f83d316cb82773238e96b96eb111de7"
    },
-   "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
-  },
-  "b4182c5a9c9529ad": {
-   "en": "The new circuit was built to meet the highest safety standards, while the 22.81 km Nordschleife had been judged no longer safe for Formula 1 after Niki Lauda's near-fatal accident at Bergwerk in 1976.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/database/circuits/418-nurburgring",
-    "offset": 1013,
-    "length": 367,
-    "sha256": "830cd35c3f44804a1ef2e5298093b03aa023653282914d478e11b424a720288d"
-   },
-   "note": "human_review",
    "checker": "sonnet-checker-c10",
    "checked_on": "2026-12-24"
   },
@@ -523,18 +512,6 @@
    "checker": "sonnet-checker-c10",
    "checked_on": "2026-12-24"
   },
-  "5584256100bb285f": {
-   "en": "Jackie Stewart started from the third row and was third behind Graham Hill and Chris Amon at the first corner.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://africa.espn.com/f1/story/_/id/24291228/fifty-years-jackie-stewart-legendary-nurburgring-triumph",
-    "offset": 9060,
-    "length": 41,
-    "sha256": "66a97ea9f5700c0fb299475372d83154d76ba14f31ef974babc1ef9cc56df34e"
-   },
-   "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
-  },
   "3d06faf6c6ef1d73": {
    "en": "He passed both during the opening lap, and by the end of it he was eight seconds ahead.",
    "verdict": "supported",
@@ -690,7 +667,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/it-was-the-day-niki-lauda-almost-died-who-remembers-a-frightened-james-hunts-brilliant-win/",
+      "offset": 6630,
+      "length": 379,
+      "sha256": "026bb0926bdb633b46fe8fe6591c5752a604f3af858a1fc6dc0db27806ad6b77"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1976.html",
+      "offset": 2024,
+      "length": 371,
+      "sha256": "4a00ecc19a107aac0dc279752d7562a4b39dcadd33e21e7a2b415bc4e0d86ef9"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "efb06c3f2d41eb04": {
    "en": "Guy Edwards, Brett Lunger, Harald Ertl and Arturo Merzario stopped and ran to the burning car, and together they pulled him out.",
@@ -703,7 +700,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1976.html",
+      "offset": 2399,
+      "length": 379,
+      "sha256": "2261b861c95037cdfe35f6468bf6258a4985b40ee64825098051a241699f6db1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/it-was-the-day-niki-lauda-almost-died-who-remembers-a-frightened-james-hunts-brilliant-win/",
+      "offset": 6943,
+      "length": 319,
+      "sha256": "1e70209ca13972aac17d5b27f4f84ac964aa4a0cb1f1422eb8085fbbff0eb9a9"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "b95fbe0b8e7d0d40": {
    "en": "He had suffered serious burns and spent the following days fighting for his life in hospital.",
@@ -716,33 +733,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
-  },
-  "e135cd8c7f897f10": {
-   "en": "James Hunt won the restarted race, and Lauda was back in a Formula 1 cockpit six weeks after the crash.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/it-was-the-day-niki-lauda-almost-died-who-remembers-a-frightened-james-hunts-brilliant-win/",
-    "offset": 12918,
-    "length": 511,
-    "sha256": "06fbf6bf20b0f3e3e8f0d23905411735c2a377667802483ee632e183b2902b6f"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
-  },
-  "460a509364562835": {
-   "en": "The investigation showed that the distances around the track were too long for regular fire engines and ambulances, and from 1977 the German Grand Prix went to Hockenheim.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.pitpass.com/circuits/14/nurburgring",
-    "offset": 2843,
-    "length": 335,
-    "sha256": "2eb437fe1b63c31dedb32b62e8fd2dc392f134c196cb8c1e1616b756bd52608b"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c10",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1976.html",
+      "offset": 2659,
+      "length": 69,
+      "sha256": "a99f0e2410862e89a166376975230d3da5afba845b72e3fc81b74194823f6ede"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/it-was-the-day-niki-lauda-almost-died-who-remembers-a-frightened-james-hunts-brilliant-win/",
+      "offset": 6943,
+      "length": 319,
+      "sha256": "1e70209ca13972aac17d5b27f4f84ac964aa4a0cb1f1422eb8085fbbff0eb9a9"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "16c132abf7032581": {
    "en": "Pitpass, which credits it with meeting the highest safety standards, also notes that it was criticised as a shadow of its older sibling and, like many circuits of its time, offered few chances to overtake.",
@@ -934,6 +945,150 @@
     "sha256": "6f24b1090019bc96ecdc539316c434cfcb54f1ca2446c982b2d684f1b0a92fd2"
    },
    "checker": "sonnet-checker-r2",
+   "checked_on": "2026-12-24"
+  },
+  "b034fd2d9f69a64a": {
+   "en": "After Lauda's accident, the German Grand Prix moved to Hockenheim from 1977.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.pitpass.com/circuits/14/nurburgring",
+    "offset": 2843,
+    "length": 335,
+    "sha256": "2eb437fe1b63c31dedb32b62e8fd2dc392f134c196cb8c1e1616b756bd52608b"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.pitpass.com/circuits/14/nurburgring",
+      "offset": 2843,
+      "length": 335,
+      "sha256": "2eb437fe1b63c31dedb32b62e8fd2dc392f134c196cb8c1e1616b756bd52608b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hockenheim-classic-ickx-vs-rindt-1970/",
+      "offset": 4791,
+      "length": 446,
+      "sha256": "eb1a3a1a27ba433dc0eca29bee3412a2579510371084315959921d78d8173079"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "1c24fbc34c7fb8e8": {
+   "en": "The new circuit replaced the Nordschleife, which Formula 1 stopped using after Niki Lauda's near-fatal accident at Bergwerk in 1976.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/database/circuits/418-nurburgring",
+    "offset": 1013,
+    "length": 367,
+    "sha256": "830cd35c3f44804a1ef2e5298093b03aa023653282914d478e11b424a720288d"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/database/circuits/418-nurburgring",
+      "offset": 1013,
+      "length": 367,
+      "sha256": "830cd35c3f44804a1ef2e5298093b03aa023653282914d478e11b424a720288d"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+      "offset": 948,
+      "length": 422,
+      "sha256": "0972e218e44ddcd56c10dbadccc701d9dcd63773ba939f3f34879f723b8fdb5a"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "8ba2770bd51d1322": {
+   "en": "James Hunt won the restarted race, and Lauda returned to a Formula 1 cockpit later that season.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/it-was-the-day-niki-lauda-almost-died-who-remembers-a-frightened-james-hunts-brilliant-win/",
+    "offset": 12918,
+    "length": 511,
+    "sha256": "06fbf6bf20b0f3e3e8f0d23905411735c2a377667802483ee632e183b2902b6f"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/it-was-the-day-niki-lauda-almost-died-who-remembers-a-frightened-james-hunts-brilliant-win/",
+      "offset": 12918,
+      "length": 511,
+      "sha256": "06fbf6bf20b0f3e3e8f0d23905411735c2a377667802483ee632e183b2902b6f"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/9-thrilling-title-deciding-finales-from-f1-history.57lx35G8vIsWRCOL5LV6cF.57lx35G8vIsWRCOL5LV6cF",
+      "offset": 4079,
+      "length": 547,
+      "sha256": "f1d54acfe3310ad3529ac740e977d77eeb898c73ba4cb68d8f76fd9d6f5339da"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "ae5ef1244a770eec": {
+   "en": "After Niki Lauda's near-fatal crash at Bergwerk in 1976, the circuit was judged no longer safe for Formula 1, which ended its F1 use.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/database/circuits/418-nurburgring",
+    "offset": 1013,
+    "length": 367,
+    "sha256": "830cd35c3f44804a1ef2e5298093b03aa023653282914d478e11b424a720288d"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/database/circuits/418-nurburgring",
+      "offset": 1013,
+      "length": 367,
+      "sha256": "830cd35c3f44804a1ef2e5298093b03aa023653282914d478e11b424a720288d"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+      "offset": 948,
+      "length": 422,
+      "sha256": "0972e218e44ddcd56c10dbadccc701d9dcd63773ba939f3f34879f723b8fdb5a"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "a0b8668cff1ff9dc": {
+   "en": "Jackie Stewart started from the third row and was third behind Graham Hill and Chris Amon at the first corner.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://africa.espn.com/f1/story/_/id/24291228/fifty-years-jackie-stewart-legendary-nurburgring-triumph",
+    "offset": 9060,
+    "length": 41,
+    "sha256": "66a97ea9f5700c0fb299475372d83154d76ba14f31ef974babc1ef9cc56df34e"
+   },
+   "checker": "sonnet-checker-c10",
    "checked_on": "2026-12-24"
   }
  }

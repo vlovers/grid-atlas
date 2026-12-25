@@ -433,7 +433,27 @@
    },
    "note": "human_review",
    "checker": "checker-k",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.topgear.com/car-news/formula-one/formula-one-remember-when-us-gp-went-ahead-just-six-cars",
+      "offset": 1315,
+      "length": 557,
+      "sha256": "b8735aeb0d0ee7c4152adebec87de455d650ff7df3f6985969e7e900a81e9e7f"
+     },
+     {
+      "url": "https://toyotagazooracing.com/archive/ms/public/en/gp2005/09_usa/release/2_report.html",
+      "offset": 0,
+      "length": 460,
+      "sha256": "e2bdb2363c17b4699bc21e050eb7db52f7cb3df926a10389402c53b5dc57074e"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

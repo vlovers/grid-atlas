@@ -1,0 +1,37 @@
+{
+ "constructor_id": "moore",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "bcd065ac667efe65": {
+   "en": "The Moore constructor is linked to Lou Moore, and in the world championship it appeared only in the Indianapolis 500.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racingf1.it/category/indianapolis/",
+     "offset": 2480,
+     "length": 129,
+     "sha256": "4f44085575d98a1759656c5e56d39b1d33025c405e3207864b052496a7af69a1"
+    }
+   ],
+   "checker": "cons-checker-2",
+   "checked_on": "2026-12-24"
+  },
+  "e969673517842ced": {
+   "en": "The Offenhauser-powered cars were entered by Blue Crown Spark Plug in 1950 and 1951, for Lee Wallard and then Henry Banks, and each of them finished sixth.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "cons-checker-2",
+   "checked_on": "2026-12-24"
+  },
+  "2a329695dabd1dc1": {
+   "en": "A Moore chassis returned in 1959 with entrant John Zink, and Bob Veith finished 12th.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-2",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

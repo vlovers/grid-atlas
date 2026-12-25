@@ -1,0 +1,57 @@
+{
+ "constructor_id": "olson",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "c478eb180c666a41": {
+   "en": "Olson was an American constructor founded by Norm Olson.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/olson.aspx",
+     "offset": 104,
+     "length": 135,
+     "sha256": "fc927e87d06d30ff8f2c6c56b91097477e304e492a15262093eef1e5ccad3c8e"
+    }
+   ],
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "1b323e2d29f0399b": {
+   "en": "Olson also entered the car, an Offenhauser-engined Special, for Jackie Holmes in the 1950 Indianapolis 500.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "b5525857acd43c12": {
+   "en": "Holmes started 30th, completed 123 laps and was classified 23rd.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/olson.aspx",
+     "offset": 104,
+     "length": 135,
+     "sha256": "fc927e87d06d30ff8f2c6c56b91097477e304e492a15262093eef1e5ccad3c8e"
+    },
+    {
+     "url": "https://www.statsf1.com/en/olson.aspx",
+     "offset": 371,
+     "length": 18,
+     "sha256": "3f316ee1b7d0c117a1e773eb722078ec01a1da5ec7257508e8c6176090017ab6"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "c9c0335284597823": {
+   "en": "That race was the only world championship start for the Olson constructor.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

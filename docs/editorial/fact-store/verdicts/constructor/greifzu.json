@@ -1,0 +1,100 @@
+{
+ "constructor_id": "greifzu",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "c85360e0276f7308": {
+   "en": "Paul Greifzu, a racer from East Germany, built a BMW-based special for the East German Formula Two championship after the war.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/gpe/con-greif.html",
+     "offset": 57,
+     "length": 114,
+     "sha256": "89dc74ef63e4e960e7f4468d826bbe6164c2b865f4f69f0a33ec88c998865ee1"
+    }
+   ],
+   "checker": "cons-checker-5",
+   "checked_on": "2026-12-24"
+  },
+  "3ead372c1fff6d57": {
+   "en": "He became the most successful driver in that series and also raced in the West.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/gpe/con-greif.html",
+     "offset": 172,
+     "length": 98,
+     "sha256": "8841a2b5df9531ff9f795f89772a340bdfec9f7efcae82c7626b7137aaf18a87"
+    }
+   ],
+   "checker": "cons-checker-5",
+   "checked_on": "2026-12-24"
+  },
+  "4aa36e40e33df07e": {
+   "en": "Greifzu was killed in May 1952 in a practice accident before an event on the autobahn at Dessau.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/gpe/con-greif.html",
+     "offset": 271,
+     "length": 109,
+     "sha256": "5acff04f626a34e13d1a56ea0c83eca1cec79e9241d59cf76812a29dc0a653e4"
+    }
+   ],
+   "note": "human_review",
+   "checker": "cons-checker-5",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/gpe/con-greif.html",
+      "offset": 271,
+      "length": 109,
+      "sha256": "5acff04f626a34e13d1a56ea0c83eca1cec79e9241d59cf76812a29dc0a653e4"
+     },
+     {
+      "url": "https://historicracing.com/driver.cfm?otd=3274",
+      "offset": 448,
+      "length": 457,
+      "sha256": "2f36435a68fd862f036775c7babb96dab6cfceabd2250a4dc542191e67287176"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "9651775f8693acdc": {
+   "en": "His widow Dora entered one of the cars in the 1953 German Grand Prix for Rudolf Krause, who finished 14th.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/gpe/con-greif.html",
+     "offset": 381,
+     "length": 104,
+     "sha256": "914ac76d7c9f603c9d78c0247483661c4699e3c4f320125e20e2cb1528381ee7"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "cons-checker-5",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "widow's race entry and finishing position only; result also in F1DB",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/gpe/con-greif.html",
+      "offset": 381,
+      "length": 104,
+      "sha256": "914ac76d7c9f603c9d78c0247483661c4699e3c4f320125e20e2cb1528381ee7"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
+  }
+ }
+}

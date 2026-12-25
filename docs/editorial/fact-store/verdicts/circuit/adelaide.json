@@ -193,20 +193,27 @@
    },
    "note": "human_review",
    "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
-  "23ae9f0aab64a08f": {
-   "en": "Two volunteer doctors from the nearby Royal Adelaide Hospital, Jerome Cockings and Steve Lewis, reached him first, and Cockings opened his airway at the trackside.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
-    "offset": 4605,
-    "length": 449,
-    "sha256": "7048e904654f97a46568a5e70b38d8e4f10eac760e9c3937ffacde659f6bcb18"
-   },
-   "note": "human_review",
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-2025/96/adelaide-australias-200mph-streets-circuit-that-witnessed-incredible-f1-moments",
+      "offset": 9809,
+      "length": 402,
+      "sha256": "c3c6afc9e67d34e38573137c9c70faf8052366b1c92500b17c0fbff38540d956"
+     },
+     {
+      "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+      "offset": 456,
+      "length": 459,
+      "sha256": "a2976acb0d1626b8f8a0c7a4820b469ff36321dfa1b44ed6cdbf6448b6d928f5"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "af22a802c685c987": {
    "en": "Häkkinen returned to racing at the start of 1996.",
@@ -219,7 +226,27 @@
    },
    "note": "human_review",
    "checker": "checker-g",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+      "offset": 16660,
+      "length": 502,
+      "sha256": "379f6f340d294f4d44ad47517871b3283d75090ee3d3f6e80ed456d5a8636f38"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/mclaren-international.html",
+      "offset": 11171,
+      "length": 414,
+      "sha256": "d4b3f91c71145a29939fe228e434c0fba463e9cd3ebd3f5234fde7e1b1c581bd"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "5b0f4666f9542f84": {
    "en": "The farewell Grand Prix that weekend drew 210,000 people on race day.",
@@ -277,18 +304,6 @@
     "offset": 7909,
     "length": 39,
     "sha256": "1bc8dfa1eaa8e50ec6ce0ddccd4dae27031cc98524093effb5943bcd58c63e79"
-   },
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
-  "5ebb5051699f02d3": {
-   "en": "A lap later Mansell was flat out on Dequetteville Terrace, lapping Philippe Alliot, when his left-rear tyre disintegrated at 190 mph.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1-1986-australian-gp/",
-    "offset": 8390,
-    "length": 378,
-    "sha256": "643a2404dd646b87adc606eab1c8d7f4742451de18619b62f44954fa37ed38b7"
    },
    "checker": "checker-g",
    "checked_on": "2026-12-24"
@@ -508,6 +523,46 @@
     "sha256": "9f3f7bd6d62fb27b1465e306df3270dc07ccdea6a0d4e6a6281096696f11ed27"
    },
    "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "7a69d6f973eff45b": {
+   "en": "Häkkinen has recalled that doctors gave him an emergency tracheotomy at the trackside because he could not breathe.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+    "offset": 4605,
+    "length": 449,
+    "sha256": "7048e904654f97a46568a5e70b38d8e4f10eac760e9c3937ffacde659f6bcb18"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Häkkinen's own words quoted in the article",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+      "offset": 4605,
+      "length": 449,
+      "sha256": "7048e904654f97a46568a5e70b38d8e4f10eac760e9c3937ffacde659f6bcb18"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "26bf993f5ca5dc9b": {
+   "en": "A lap later Mansell was flat out on Dequetteville Terrace, lapping Philippe Alliot, when his left-rear tyre disintegrated at 190 mph.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1-1986-australian-gp/",
+    "offset": 8390,
+    "length": 378,
+    "sha256": "643a2404dd646b87adc606eab1c8d7f4742451de18619b62f44954fa37ed38b7"
+   },
+   "checker": "checker-g",
    "checked_on": "2026-12-24"
   }
  }

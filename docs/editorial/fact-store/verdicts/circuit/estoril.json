@@ -517,7 +517,28 @@
    },
    "note": "human_review",
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit company's own statements",
+    "evidence": [
+     {
+      "url": "https://www.circuito-estoril.pt/en/history/",
+      "offset": 7010,
+      "length": 410,
+      "sha256": "6b2975ef3ba1cd76c59e977443b9ef089f48d1a6f987eb8516e5084824459dcd"
+     },
+     {
+      "url": "https://www.circuito-estoril.pt/en/history/",
+      "offset": 8266,
+      "length": 58,
+      "sha256": "52174021d71b9dbe4cc27b88b0b3960d05645e07be622570c7844d1bd9378d35"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "0f145fa3d29309c2": {
    "en": "In March 2026 the operating company announced a market consultation on new ways of managing the site.",
@@ -566,7 +587,27 @@
    },
    "note": "human_review",
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/circuits/autodromo-do-estoril/",
+      "offset": 3795,
+      "length": 408,
+      "sha256": "f8fd36f50cd59f91e76d7bae1810c9207ea33c15e91df71004c4425a0b535175"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+      "offset": 0,
+      "length": 425,
+      "sha256": "e046131eca610e23c44f3e5c1e04aaa1f16f3cf3997cddf9955e82395cd1f7b3"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "5b8e23a5ca590c1b": {
    "en": "The revised lap measured 4.36 km and had 13 turns.",

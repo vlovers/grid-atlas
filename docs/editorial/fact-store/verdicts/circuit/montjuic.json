@@ -57,19 +57,6 @@
    "checker": "sonnet-checker-c5",
    "checked_on": "2026-12-24"
   },
-  "7d73815f0b109a49": {
-   "en": "Motor Sport's circuit database says the accident ended the circuit's use in Formula 1, and Nigel Roebuck wrote that it was vilified out of existence.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/database/circuits/montjuic/",
-    "offset": 842,
-    "length": 131,
-    "sha256": "eb095598dce99390f68415e5ff8f25f1556b2c648ce473a80e67bccabf06ee81"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "3ab0fc687d186bb2": {
    "en": "Grand Prix cars raced on a temporary course in Barcelona's undulating Montjuïc Park when the Penya Rhin Grand Prix was revived in 1933.",
    "verdict": "supported",
@@ -94,19 +81,6 @@
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
   },
-  "b9e0a00960570efb": {
-   "en": "On lap 26 Rolf Stommelen's rear aerofoil detached at about 150 mph on the uphill approach to the brow; the car went over the barriers and killed five people, a fire marshal among them, while Stommelen survived with many broken bones.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
-    "offset": 20688,
-    "length": 398,
-    "sha256": "b583d7e963e7996b595815fde554eb9b6e7ed73554df87c486fbaa0c028de1e3"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-r1",
-   "checked_on": "2026-12-24"
-  },
   "befe91c1f7fa484d": {
    "en": "The race was stopped, and the chequered flag was shown on lap 29.",
    "verdict": "supported",
@@ -118,6 +92,40 @@
    },
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
+  },
+  "ccec95a5f7a57147": {
+   "en": "On lap 26 Rolf Stommelen's rear wing came off at about 150 mph near a brow; the car crashed, killing five people, a fire marshal among them, while Stommelen survived with many broken bones.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+    "offset": 20688,
+    "length": 398,
+    "sha256": "b583d7e963e7996b595815fde554eb9b6e7ed73554df87c486fbaa0c028de1e3"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Jenkinson's Motor Sport race report of June 1975, with Motor Sport's retrospective for lap and speed",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+      "offset": 20688,
+      "length": 398,
+      "sha256": "b583d7e963e7996b595815fde554eb9b6e7ed73554df87c486fbaa0c028de1e3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 5850,
+      "length": 382,
+      "sha256": "4e1903316dd2cfe693f290a90267087c39144931fc9fda55a28e4c7fedba36e3"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

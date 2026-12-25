@@ -1,0 +1,913 @@
+{
+ "constructor_id": "onyx",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "94df3627af79dd28": {
+   "en": "Earle and Field then founded Onyx Race Engineering in southern England, which started in Formula 2 and began a relationship with March in 1980.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 1866,
+     "length": 118,
+     "sha256": "222058e57b1c8eb9fe744136ce2830c249a5ad6d21152b6c7c8d85d00ecf3c89"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 1985,
+     "length": 80,
+     "sha256": "847a8cc0a2ebb0bfe5f46c8e4e76488e307bc85354da253f3696cb5b40f6485f"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 2222,
+     "length": 92,
+     "sha256": "5620868779fdd3db8fa2ed5c90e9ee0b109113007b5073a123bef3af31934f18"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 801,
+     "length": 236,
+     "sha256": "0ba4353fd26982baeb049302768aaec4a1dc08f9b8e83b54468f473a7d038e97"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "f00a74fc3b5d4504": {
+   "en": "The team opened a factory in Littlehampton, and Earle aimed to build an independent outfit that would climb the single-seater ladder and eventually return to Formula 1.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 2066,
+     "length": 155,
+     "sha256": "c03d6ec2073f54d8e3f25eaf79982c0999be0adebbe97d1ab926df34d2f0575a"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 801,
+     "length": 236,
+     "sha256": "0ba4353fd26982baeb049302768aaec4a1dc08f9b8e83b54468f473a7d038e97"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "bfa19a2f67ca5c69": {
+   "en": "In 1982 Onyx tried Formula 1 with a private March 821 for Emilio de Villota, who failed to qualify at all five attempts; these are March results, not those of an Onyx chassis.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 2315,
+     "length": 147,
+     "sha256": "476684c978f33508e3797f6f122fab3ff1a5fd7dbf91e18f16ab3b5345c17a04"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 2463,
+     "length": 112,
+     "sha256": "8ea10750223b7a954a422f0d33243aee4f7c8f3746b1c599d7f7bee27d850ff9"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 1179,
+     "length": 136,
+     "sha256": "e8ed967d53701b36e213736273a0c915dd0e9d25f734e2b04c37ce0ddb5d7124"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 1316,
+     "length": 73,
+     "sha256": "e1b05bc1f15c396c058b64798b897993178849fb038bbac59dcdf767c73c82d9"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "d2f14b61b9415ea0": {
+   "en": "After Riccardo Paletti's death and Field's departure, Jo Chamberlain bought into the business.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 2576,
+     "length": 78,
+     "sha256": "c75ebe7b8579dcaaf8c18b538377383881e81f7e44322f0fc9fa1f85e5d2bb62"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 1390,
+     "length": 131,
+     "sha256": "02ad0ff5efef3c2a637b8dd444805c3e6048b5d60651e08645e10b9c1e3b7480"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 1522,
+     "length": 92,
+     "sha256": "c0d31f54559f7acd93cf835d06b2126d86ad978114f65ec860b4b193aecd0956"
+    }
+   ],
+   "note": "human_review",
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+      "offset": 1390,
+      "length": 131,
+      "sha256": "02ad0ff5efef3c2a637b8dd444805c3e6048b5d60651e08645e10b9c1e3b7480"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1982/48/canadian-grand-prix-14/",
+      "offset": 7923,
+      "length": 470,
+      "sha256": "b95d956a3e50f563510685f4c4ba53ae1952df1be61da49e42b96a0d4d54c476"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+      "offset": 1522,
+      "length": 92,
+      "sha256": "c0d31f54559f7acd93cf835d06b2126d86ad978114f65ec860b4b193aecd0956"
+     },
+     {
+      "url": "https://www.statsf1.com/en/onyx.aspx",
+      "offset": 2576,
+      "length": 78,
+      "sha256": "c75ebe7b8579dcaaf8c18b538377383881e81f7e44322f0fc9fa1f85e5d2bb62"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "f779294a78a5a202": {
+   "en": "Ralt-Honda proved very competitive that year, and Jonathan Palmer's run of five wins took the title.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 2018,
+     "length": 244,
+     "sha256": "fd2fbf162ae0b1970e0e1356d5d3d1d19f3d1477c921ecf69692c169f36bde7c"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "e30deb28b559b7e3": {
+   "en": "The partnership continued in Formula 3000 with Emanuele Pirro, and in 1987 Stefano Modena won the championship with Onyx.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 2898,
+     "length": 139,
+     "sha256": "ce490217b2914dd32b949660cc4812ba9fbc6fb27da4f1601b0e7b656b633a16"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 3038,
+     "length": 91,
+     "sha256": "57795bc4b663c62efa7f6ca5be76d775f7630cf1e530e506ee608fda6e463c93"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 3130,
+     "length": 131,
+     "sha256": "edabc52c9ee605783628a5313fb75fe4cf89127df5e5642fbddeffd2a009ae71"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 3311,
+     "length": 144,
+     "sha256": "29055b2992496f98ec1a13360eccb1814166943e12ed33512155cb821f91159c"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 3456,
+     "length": 149,
+     "sha256": "8cc8f3c8a9ff1662b0bc40c208ca4b73a964e5f46c19f230aa416f234a9263a1"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "19d8c7982e5259bd": {
+   "en": "Pirro was the fastest driver of 1986 but won only twice and lost the title to Ivan Capelli.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 3262,
+     "length": 43,
+     "sha256": "a8b78d53940e0835b2fbc1c988b9c5e6c21eba8ae7459c8df53085217d1ca536"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 2956,
+     "length": 80,
+     "sha256": "15435972c04cd20e416f8ce069b3f484c1e5a19440a92e71217c5ca7fb85146a"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 3037,
+     "length": 99,
+     "sha256": "2cd61bffcea5a32d985e2cabde308c7c810499928e47231f0040867b6f3b725f"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "8057fcd9609e9f88": {
+   "en": "The March 88B was uncompetitive in 1988, but Earle was already preparing the step to Formula 1.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 3262,
+     "length": 43,
+     "sha256": "a8b78d53940e0835b2fbc1c988b9c5e6c21eba8ae7459c8df53085217d1ca536"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 3306,
+     "length": 72,
+     "sha256": "76d38c5f16772a96cb5b679ec4682700f97637ffbfda05410e783a92e76e08b3"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 3379,
+     "length": 56,
+     "sha256": "2f9c99bebfd27dea06b1dfe1cc944963df6992dff38dbcc9f858dcc89c7549fb"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "03d4453b46067018": {
+   "en": "Former McLaren engineer Alan Jenkins designed the ORE-1 around a Ford-Cosworth DFR V8.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 3781,
+     "length": 136,
+     "sha256": "3f1bed05a19d9f2de6d1a1e9211a22b604217facc4da16474fd02bf8a5511fc9"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 3918,
+     "length": 43,
+     "sha256": "f1aa6ddf71609792a74663caf57c6c20aa2c024bbe125b1d055add87a88d3aca"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 3845,
+     "length": 118,
+     "sha256": "545a5e2417a9884a610ed947e7380e7b1bf9177bb79311e47ca70d798de8d150"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "c30a07d58c7dfd1d": {
+   "en": "Funding came with Paul Shakespeare's majority shareholding, Marlboro, and the Belgian businessman Jean-Pierre Van Rossem of Moneytron, who arrived through driver Bertrand Gachot.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 3539,
+     "length": 241,
+     "sha256": "db81d0d2528f06e910c490dbfb99f697e1a8c7d5439dbc4558ddca3aa554b095"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 3964,
+     "length": 196,
+     "sha256": "08cf52cbb1f0bf9fe0050d3c889ac17fdf275789b08509b9cc7a5ce86c993927"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4161,
+     "length": 85,
+     "sha256": "1d7d71fbb47ec293df44a7e6d2e1bc5b830711c54413946f0989572b7792bc2c"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "6b0edbfdae552011": {
+   "en": "The team moved to Westergate House in Fontwell and signed the experienced Stefan Johansson to partner Gachot.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 3962,
+     "length": 108,
+     "sha256": "1c0125c4d315f9cf5b1fca9f599edaf2e0628cb36af0eb3187f6d25b813748ec"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4161,
+     "length": 85,
+     "sha256": "1d7d71fbb47ec293df44a7e6d2e1bc5b830711c54413946f0989572b7792bc2c"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4247,
+     "length": 108,
+     "sha256": "6a53c8e38120735b6c4aa30b5ced19c770448fb0b362207b25309d9a0f92bdf4"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "3e23e9b1aa235c6e": {
+   "en": "Field came back as team manager.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4247,
+     "length": 108,
+     "sha256": "6a53c8e38120735b6c4aa30b5ced19c770448fb0b362207b25309d9a0f92bdf4"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "63d26fcd551718a6": {
+   "en": "The car was not even finished on arrival in Brazil, and both drivers failed to pre-qualify at the first three races.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 4157,
+     "length": 111,
+     "sha256": "a484ad18009cff96fe90bac539106638370181df145afe18fa96e7f1cf200fdf"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 4269,
+     "length": 123,
+     "sha256": "2c4fd4c3fd8f6f2f48fdc9c3b1c8ab8b605bf1cab29462c261e64959a835d73f"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 4393,
+     "length": 163,
+     "sha256": "947273bc1bd9fc613a79c387c650c78f2e5a5a9d0ab861a7e77b0861c0ffb474"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4356,
+     "length": 62,
+     "sha256": "3d62c545fdd7b3de0807bad97535490cfdc668800f60efb2ee4ee990255c3dc8"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "4e6f79c52ba768d0": {
+   "en": "Progress followed: Johansson qualified in Mexico and finished fifth in France.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 4557,
+     "length": 131,
+     "sha256": "2b2258a244fd2ce298b0858e6e7b531cf8c9b5affc9008bd263b996ef5b87b3b"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 4689,
+     "length": 152,
+     "sha256": "b333f549a91f46b8fec063ae29752436a70360563e910539911d51cac40e8420"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "68253909aacfd706": {
+   "en": "At Estoril he ran the whole Portuguese Grand Prix on one set of tyres and, helped by rivals' retirements, rose from twelfth on the grid to third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 4905,
+     "length": 92,
+     "sha256": "a497f54a8e5490d08454435cac8ec1c2856372293f0f088ffbc800505759a7ea"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 4998,
+     "length": 119,
+     "sha256": "5170526e90528dee4c3f9ce5cb6fd6538b9006e4d71295979310f4ad0ea36437"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 5118,
+     "length": 92,
+     "sha256": "cc5661f71da68ef590656596674542faf63c1cb709e0b4f6cc22679aa69a8db6"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "0fcd22b3c26bde11": {
+   "en": "Gachot left in September after criticising the team, JJ Lehto replaced him, and Onyx finished tenth among constructors.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 5289,
+     "length": 98,
+     "sha256": "40a52f90ce88c8a1fe44521e71e599c5603b41b91d3b97a457983d4516541667"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 5388,
+     "length": 77,
+     "sha256": "bf45ed62fd1a578e15a1ba5213a28b9a6eb0a7eeee84d7973435e87e0a12dfd4"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 5536,
+     "length": 75,
+     "sha256": "6a962018bcb955742579ffd7a7c9c52da8af10b3006b6dffb148f38f0622e389"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4627,
+     "length": 85,
+     "sha256": "410838ebdca48ac3910e321ec755cf8f37ce9b75197a7a02b7cc0ee0295f4551"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "e2f574fb09dbaf36": {
+   "en": "Lehto joined for the last four rounds, but neither he nor Johansson could add to the team's score.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 5388,
+     "length": 77,
+     "sha256": "bf45ed62fd1a578e15a1ba5213a28b9a6eb0a7eeee84d7973435e87e0a12dfd4"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 5466,
+     "length": 69,
+     "sha256": "14c6b63d0fd01ba75108f9a6eb379e32f32ad925f84375b3a7eb772f7f7c450c"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "2e92fea5af43eb67": {
+   "en": "Van Rossem had bought Shakespeare's shares early in 1989 and increasingly imposed his will; Field left again, and Earle and Chamberlain quit after disputes over the winter.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4530,
+     "length": 96,
+     "sha256": "91252b088dfba8e4b56d83cd3d9695e0970e6c07e7172db883a2ca6821fc763c"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4713,
+     "length": 33,
+     "sha256": "d78cfd25b072a59ed91f02bcd2ba52724ec29a61e0bd045a63e53f1d812e1818"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4747,
+     "length": 121,
+     "sha256": "21f348ca221beb11105a9cf3b811ca592eb3d33d2273c6cf1667a4bef9af5eaa"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 5880,
+     "length": 93,
+     "sha256": "eddd91e3f46d19979a2d40838ff2cec2fba0f063db04009846e9a342a28f30dd"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 5974,
+     "length": 96,
+     "sha256": "aca7fb903cfc3d245e533905ca7e4a78495be009fd2d327cbe11db9262e8d746"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "9e48dff3d9d33b71": {
+   "en": "Jenkins tried to keep the operation going and Peter Rheinhardt, a former Ferrari GTO organiser, was hired.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 6071,
+     "length": 49,
+     "sha256": "67a21bab2ac373c7d5cbef934622d458659a06381dac493cd1176eb58e49af24"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4869,
+     "length": 90,
+     "sha256": "d62390b30dfa41f781698a8f151f8103e40f843d431793c5b077df8de79cd6f1"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "5d6d5b04a3f4ef0c": {
+   "en": "Van Rossem wanted factory Porsche V12 engines for 1991, but when Porsche chose Arrows he withdrew his support and put the team up for sale.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 6121,
+     "length": 99,
+     "sha256": "6c21ceb813a6c3002ced06c1a07fef6b5d057401a19ce708456dfa6361e9cf0b"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 6348,
+     "length": 64,
+     "sha256": "a0cf03049e46e33539f3ff9cdefc2787ebce752c5ad6b3fd1882c0fcec021eeb"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 6413,
+     "length": 90,
+     "sha256": "27f4d6f4209a38e239676c0c0621f0d484695ab7906d55188d3b67285d0fce6d"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4960,
+     "length": 167,
+     "sha256": "e4a0d58c3cdd989c5cdd6b7d580ee29de68be70c6d824c3b3aae7de4ddcf5a01"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "d65db7ccb723ef02": {
+   "en": "Swiss businessman and former racer Peter Monteverdi took over; the 1990 season began with failures to qualify in the United States and Brazil.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 6504,
+     "length": 99,
+     "sha256": "6105062d2bc97237f1cbe8cbddf17455e666026046ef346623db1344e7bb0d4f"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 6604,
+     "length": 107,
+     "sha256": "a20c52337fa60fecb2a90d6dfc256fd4b289bee324a64bc2a0d74b477e3e1b13"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 7013,
+     "length": 102,
+     "sha256": "7efbc6e77b777d29bc6726063869dbec2dd333121085128a21d6fe780fa0111c"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 5128,
+     "length": 77,
+     "sha256": "790b95fcb1fd42d7ab4ca42e1b96f8cb7bd8dff1dbc4939163d5720049b016ca"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "d142fa39304d25f3": {
+   "en": "Johansson was dropped for Gregor Foitek, whose father Karl helped finance the team, while many staff, including the briefly returned Earle, left.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 6712,
+     "length": 240,
+     "sha256": "868093db3a0d543bff718b7c1f6d97bee76f5faf3384bbc2b97a61e4b4a4826b"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 7116,
+     "length": 183,
+     "sha256": "626022c10b5ad8cb5ca4a59d18d52c15137f17d398ac872708b0732420cbf9c7"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 5206,
+     "length": 237,
+     "sha256": "fda1c1e942a7fdcb14883f7617d50c734657dd70bb83073bb4c44027a3f402d0"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "44b24d0174806ce2": {
+   "en": "The ORE-1B brought little improvement, and Foitek's seventh place at Monaco fell one position short of a point.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 7300,
+     "length": 101,
+     "sha256": "0313239b45502aea24abbaed79aa94cf02af54f0572fb2f42516b82f05172359"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 7402,
+     "length": 167,
+     "sha256": "e384035aa72248418d54d81e42c964203e814cc5bb32e1ee5bb6e7af14d4c739"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "ce0bd4a5513d774c": {
+   "en": "Lehto was twelfth in San Marino and the team failed to qualify in France and Britain, the latter being its last Grand Prix under the Onyx name.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 7402,
+     "length": 167,
+     "sha256": "e384035aa72248418d54d81e42c964203e814cc5bb32e1ee5bb6e7af14d4c739"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 7746,
+     "length": 123,
+     "sha256": "8ce845611e757aabc387148e88faf0ca4cd088d58cdfa71ddbb009c0b485e66e"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "0fe4c7286dde95e2": {
+   "en": "In July the operation was moved to Switzerland under the Monteverdi name, and many British mechanics did not follow.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 7870,
+     "length": 119,
+     "sha256": "5bf8d80ceb6377065f3e3814218519cfd7001e02a986aef6297b7fa45ddb5fd2"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 7990,
+     "length": 118,
+     "sha256": "8935717d67d570756a2a8496cfaa456156f86c02ada579b727e6d039e89aa251"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 5697,
+     "length": 204,
+     "sha256": "6929e2c10a459ed74749ce4b3d0873111d4809206ea1762f10bfdbe4d2054cf2"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "d83ba0ba31eee343": {
+   "en": "Worn parts were no longer being replaced, and after a rear suspension failure sent Foitek off in practice in Hungary, he and his father withdrew.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 8195,
+     "length": 113,
+     "sha256": "565b76c693a4943ea145858a4bed8918cb96f749d604bdaafa432a9fb5d76963"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 8309,
+     "length": 70,
+     "sha256": "2cc014653f595e7a7fc70e53a9951f7f86708a420b2141fcc6febbba395672a0"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 8380,
+     "length": 70,
+     "sha256": "3d0d09967252c490d51e5a739a5a019430413cfe1cc41e8fc43f16bd475557dd"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 5579,
+     "length": 117,
+     "sha256": "85aa849b9b9cf466afcfaa463d21b890148912e0ed66a7bd0faf794ec3127b6c"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "cd98b4d5ab0eda28": {
+   "en": "Monteverdi ended the programme, and the team closed under a weight of unpaid bills.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 8451,
+     "length": 66,
+     "sha256": "bcfd3c45d14358ac175e39b52a19393cc7f159985ebf2803b06e84312b0df28d"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 4356,
+     "length": 62,
+     "sha256": "3d62c545fdd7b3de0807bad97535490cfdc668800f60efb2ee4ee990255c3dc8"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 5697,
+     "length": 204,
+     "sha256": "6929e2c10a459ed74749ce4b3d0873111d4809206ea1762f10bfdbe4d2054cf2"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "70351a3a0b20443c": {
+   "en": "Earle stayed in motorsport and engineering, later founding Arena Motorsport.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 8745,
+     "length": 72,
+     "sha256": "ed96bae1aca3e96458438f139069f11bcda4f13b3f2a2b9b9ea8dd498ddd06ac"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 8963,
+     "length": 112,
+     "sha256": "6cd465104c02143fe718b95eef4afa70e213340b238b136c9fcb6207a23b25c7"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 9076,
+     "length": 68,
+     "sha256": "d661edafd6afac475254be67d1888bb973fd056c2b6929648c499ec79757d364"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24"
+  },
+  "57759a7ba5f7dfcd": {
+   "en": "Mike Earle gave up driving early in favour of running teams, and from 1973 he worked with Greg Field under the Lec banner, looking after David Purley.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 997,
+     "length": 130,
+     "sha256": "ca2718cbf6bf9674ae07d95c6b96ea40cc32d5da3b4cf347f78e78bb599a08f8"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 1361,
+     "length": 160,
+     "sha256": "3d95d481599f5085a3a1c15e74b32bd593b9dbe7dfe908b682d8273057d6efea"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 71,
+     "length": 242,
+     "sha256": "368a33aa09e66ace295817adf71a280873a3da361649c601016d8c7407543fc4"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24",
+   "note": "spelling of a name unified after the check"
+  },
+  "655286a1be5c4ef2": {
+   "en": "Robin Herd asked Earle to run March's works Formula 2 team for 1983, and Beppe Gabbiani won four of the first five races before finishing third in the championship.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 2655,
+     "length": 76,
+     "sha256": "03e9051e58407fd3c848a27c7a3e82edc662a2cb6de5016bb5df47637ea4f17f"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 2732,
+     "length": 106,
+     "sha256": "6eb2c8e917b2ab7bdb34bc6b05f80494e85b3d32fdbc4757402a7adff7fcc6f9"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 1654,
+     "length": 125,
+     "sha256": "c812ada58422c8f2fa64cff26d59112a30430510c9598ca9948ed79b894da40c"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 1855,
+     "length": 162,
+     "sha256": "e89f31e380e122e0f49ca9355ccdfaf104e2504eb84df4eb40212ef40a27621d"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 2018,
+     "length": 244,
+     "sha256": "fd2fbf162ae0b1970e0e1356d5d3d1d19f3d1477c921ecf69692c169f36bde7c"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24",
+   "note": "spelling of a name unified after the check"
+  },
+  "7eb9f4197f1be508": {
+   "en": "Purley won the 1976 European Formula 5000 title, after which the crew built the LEC CRP1 for Formula 1.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 417,
+     "length": 41,
+     "sha256": "67c358c865a3331bc8c6dde060641db0d5e33934e716292126714d7ac7894092"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 459,
+     "length": 109,
+     "sha256": "aeb183524a9f7505884cdafab2739418234a2148461c1fbfb94c115ae32725fb"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "title and car build only; Purley's 1977 accident had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+      "offset": 417,
+      "length": 41,
+      "sha256": "67c358c865a3331bc8c6dde060641db0d5e33934e716292126714d7ac7894092"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+      "offset": 459,
+      "length": 109,
+      "sha256": "aeb183524a9f7505884cdafab2739418234a2148461c1fbfb94c115ae32725fb"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "ac736e6217bdedb4": {
+   "en": "Monteverdi announced that he intended to move the team to Switzerland.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 5444,
+     "length": 134,
+     "sha256": "e63d744380fd471616f75d4784117ca069935010382cacd6973ce806d6d251de"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-6",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "announced move only; the injunction had one publisher",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+      "offset": 5444,
+      "length": 134,
+      "sha256": "e63d744380fd471616f75d4784117ca069935010382cacd6973ce806d6d251de"
+     }
+    ],
+    "checker": "sens-checker-6",
+    "checked_on": "2026-12-25"
+   }
+  }
+ }
+}

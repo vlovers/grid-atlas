@@ -68,7 +68,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c2",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=32378",
+      "offset": 1540,
+      "length": 390,
+      "sha256": "ba090908d6a5c1de6dd3e832216070f0b3fb47adb3890b6878104fa6a71e0b5a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+      "offset": 0,
+      "length": 425,
+      "sha256": "e046131eca610e23c44f3e5c1e04aaa1f16f3cf3997cddf9955e82395cd1f7b3"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "72f0aa7bbfe6096b": {
    "en": "A threatened drivers' strike in 1994 forced organisers to build a temporary tyre wall in front of it, and from 1995 the Campsa corner was lengthened to bypass the chicane.",

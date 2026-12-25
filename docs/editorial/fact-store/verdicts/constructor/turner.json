@@ -1,0 +1,58 @@
+{
+ "constructor_id": "turner",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "a9f749a27bc75de4": {
+   "en": "Turner was an American constructor whose car started the 1953 Indianapolis 500.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/fr/turner.aspx",
+     "offset": 106,
+     "length": 142,
+     "sha256": "b329f9b4cac8e92eeaa45f7df079019b50b9122dbe9b69ec3e769182ab39b702"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "80892b898bcbb475": {
+   "en": "Lee Elkins entered the Offenhauser-engined Turner for Mike Nazaruk.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "fa2e3a5b2a9c2f87": {
+   "en": "Nazaruk started 23rd, completed 146 laps and was classified 21st.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/fr/turner.aspx",
+     "offset": 106,
+     "length": 142,
+     "sha256": "b329f9b4cac8e92eeaa45f7df079019b50b9122dbe9b69ec3e769182ab39b702"
+    },
+    {
+     "url": "https://www.statsf1.com/fr/turner.aspx",
+     "offset": 401,
+     "length": 23,
+     "sha256": "965ba7235ba02e081008387ce93cfdcb3c2b7fb5c778becd6ca411c6c52b4bf5"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "2970b89f874d2fa6": {
+   "en": "That race was the only world championship start for the Turner constructor.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

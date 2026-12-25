@@ -109,20 +109,27 @@
    },
    "note": "human_review",
    "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
-  "a8495270fa894869": {
-   "en": "In 1985 a tyre failed on Nigel Mansell's Williams at the same corner, and the accident kept him out of the race.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/races/french-gp-1985.html",
-    "offset": 805,
-    "length": 73,
-    "sha256": "33080c6defbf97e300ac0810546585887c55cd9039705fef7d0cde4db107d28b"
-   },
-   "note": "human_review",
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1982.html",
+      "offset": 1083,
+      "length": 373,
+      "sha256": "4db8e5b79dfbed09f46d8ec045a301bb6e8d095b7c7eb6bcfa53681e8e4ce718"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/107/french-grand-prix-17/",
+      "offset": 15547,
+      "length": 482,
+      "sha256": "480cfd22b51c5dc98c679e0330d1760808aa4bcdbb96f3af4f1b402eca47e2ac"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "377ba86e94d955c9": {
    "en": "In 1986 Elio de Angelis was killed in a testing accident at the circuit.",
@@ -135,7 +142,27 @@
    },
    "note": "human_review",
    "checker": "checker-e",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/a-history-of-the-french-gp-in-7-circuits.4jWYb4usZay2AK6geWksCo",
+      "offset": 9400,
+      "length": 536,
+      "sha256": "2c30b179de5a4f7cd474d35aad63114480930975ed88707a752a62abfa110715"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/paul-ricard/",
+      "offset": 487,
+      "length": 380,
+      "sha256": "99f7b1529fcd74396bdaa76878d01110a1081d71f9457ed458358f2ad2fce178"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "349dda13d3a216a2": {
    "en": "The lap was then cut through the racing-school track, which removed the fast esses where he had crashed and shortened the Mistral straight.",
@@ -148,7 +175,27 @@
    },
    "note": "human_review",
    "checker": "checker-e",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1986.html",
+      "offset": 0,
+      "length": 431,
+      "sha256": "dfc2054099fdf78a8285a7f58c6a935a6ff9785b6f13a9bd76df2894c217fc56"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/a-history-of-the-french-gp-in-7-circuits.4jWYb4usZay2AK6geWksCo",
+      "offset": 9237,
+      "length": 392,
+      "sha256": "5257db350b40a2cfb216b7d0ddb882de663558ced71b96e28a842bf30eda8235"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "0cdac56a415088b7": {
    "en": "All five French Grands Prix from 1986 to 1990 used this short version.",
@@ -178,19 +225,6 @@
     "length": 83,
     "sha256": "b08d4a5ab4c4641b7428b39b854141697556bae54cf216851f7019ee23fcbd1e"
    },
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
-  "acb60912593b2da4": {
-   "en": "After Ricard's death his family sold it, and Bernie Ecclestone bought it in May 1999 and had it rebuilt as a test track.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/gpe/cir-057.html",
-    "offset": 2171,
-    "length": 471,
-    "sha256": "9b587e93308b48804b2cce619983773447620ebb0791164e51f28d4c47646a1b"
-   },
-   "note": "human_review",
    "checker": "checker-e",
    "checked_on": "2026-12-24"
   },
@@ -434,18 +468,6 @@
    "checker": "checker-e",
    "checked_on": "2026-12-24"
   },
-  "4a7f82272707f8e2": {
-   "en": "Racing there was fast enough that in 1985 Marc Surer was recorded at 210 mph on the straight in a Brabham-BMW.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/a-history-of-the-french-gp-in-7-circuits.4jWYb4usZay2AK6geWksCo",
-    "offset": 8950,
-    "length": 516,
-    "sha256": "a913cddd9bb6ff82cf85df507e03a7ca5856cdf9f6d515a7281948501c98a479"
-   },
-   "checker": "checker-e",
-   "checked_on": "2026-12-24"
-  },
   "909a2b3d8d409bd7": {
    "en": "Lap times fell by around 30 seconds.",
    "verdict": "supported",
@@ -576,6 +598,46 @@
     "sha256": "65469fc2621f5cee01c6784d89e265febfb0097c1013cd339685aa2f46e141bc"
    },
    "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "2bceabcd58466543": {
+   "en": "The Ricard family sold the circuit, and Bernie Ecclestone bought it in May 1999 and had it rebuilt as a test track.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/gpe/cir-057.html",
+    "offset": 2171,
+    "length": 471,
+    "sha256": "9b587e93308b48804b2cce619983773447620ebb0791164e51f28d4c47646a1b"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sale and purchase only once the death is dropped, which had a single source",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/gpe/cir-057.html",
+      "offset": 2171,
+      "length": 471,
+      "sha256": "9b587e93308b48804b2cce619983773447620ebb0791164e51f28d4c47646a1b"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "cf2b1a58b6e63806": {
+   "en": "Racing there was fast enough that in 1985 Marc Surer was recorded at 210 mph on the straight in a Brabham-BMW.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/a-history-of-the-french-gp-in-7-circuits.4jWYb4usZay2AK6geWksCo",
+    "offset": 8950,
+    "length": 516,
+    "sha256": "a913cddd9bb6ff82cf85df507e03a7ca5856cdf9f6d515a7281948501c98a479"
+   },
+   "checker": "checker-e",
    "checked_on": "2026-12-24"
   }
  }

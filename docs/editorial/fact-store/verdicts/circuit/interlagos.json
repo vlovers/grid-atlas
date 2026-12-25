@@ -62,19 +62,6 @@
    "checker": "checker-b",
    "checked_on": "2026-12-24"
   },
-  "3e263e5f9da400d6": {
-   "en": "On 12 July 1936 São Paulo staged its first international motor race in the city itself, and the French driver Hellé-Nice crashed into spectators, causing several deaths and more than 30 injuries.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/historia",
-    "offset": 2250,
-    "length": 50,
-    "sha256": "38eb17bd371da415e19fb4f9cf3a9db85565baf3fc927d5a662ed155666a25bf"
-   },
-   "note": "human_review",
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
   "16233c918d8b2ee9": {
    "en": "The city now had a pressing reason to want a purpose-built circuit, and Sanson's plan gave it one.",
    "verdict": "supported",
@@ -363,18 +350,6 @@
    "checker": "checker-b",
    "checked_on": "2026-12-24"
   },
-  "496b1daa09767c9f": {
-   "en": "The grandstands erupted, because the new leader was Carlos Pace in a Brabham, with Emerson Fittipaldi's McLaren next.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/march-1975/39/brazilian-grand-prix-11/",
-    "offset": 16792,
-    "length": 49,
-    "sha256": "cd6f2a9f586828df0407b49e5fea4428b8c9efcc914b6e34ed61dec5a6889472"
-   },
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
   "5634bf18de09703a": {
    "en": "Fittipaldi gained about half a second a lap but never got close enough to attack.",
    "verdict": "supported",
@@ -384,31 +359,6 @@
     "length": 509,
     "sha256": "bd0ed5dfa445bcd0cb1ea51a791d2cc1c5cd8a5195668ed6458187a0dabe93c3"
    },
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
-  "14ed57f7c26a69c1": {
-   "en": "It remained Pace's only Grand Prix win.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://global.honda/en/F1/circuit/autodromo-jose-carlos-pace/",
-    "offset": 1328,
-    "length": 67,
-    "sha256": "240dc6814cb3ac11c03afc4da73dc9eccc10de0de07c2cd4b23a0832940f5f1e"
-   },
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
-  "03b854d6f7b3eb41": {
-   "en": "He was killed in an aircraft accident in 1977, and in 1985 the circuit was given his name.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://global.honda/en/F1/circuit/autodromo-jose-carlos-pace/",
-    "offset": 1427,
-    "length": 84,
-    "sha256": "f1494ffc6675ba83469877766078a4144b0bab0ce7d241ef28172c0932a66b32"
-   },
-   "note": "human_review",
    "checker": "checker-b",
    "checked_on": "2026-12-24"
   },
@@ -1175,6 +1125,97 @@
     "sha256": "69edbd1eb76ecc67ee8e7a441de289356f7d44158fc5e6b97ecd11b61afbfcca"
    },
    "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "478d38d45ba658f3": {
+   "en": "He was killed in an aircraft accident in 1977, and the circuit was later given his name.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://global.honda/en/F1/circuit/autodromo-jose-carlos-pace/",
+    "offset": 1427,
+    "length": 84,
+    "sha256": "f1494ffc6675ba83469877766078a4144b0bab0ce7d241ef28172c0932a66b32"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/circuit/autodromo-jose-carlos-pace/",
+      "offset": 1427,
+      "length": 84,
+      "sha256": "f1494ffc6675ba83469877766078a4144b0bab0ce7d241ef28172c0932a66b32"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/brabham-motor-racing-developments-ltd.html",
+      "offset": 7313,
+      "length": 359,
+      "sha256": "31401ad66afbd25ed8534926cf2f0f9ea79db92be193304938421382b15214b0"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "b80c7b73960a1203": {
+   "en": "On 12 July 1936 São Paulo staged its first international motor race in the city itself, and the French driver Hellé-Nice crashed into spectators, injuring more than 30; accounts of the death toll differ between five and six.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/historia",
+    "offset": 2250,
+    "length": 50,
+    "sha256": "38eb17bd371da415e19fb4f9cf3a9db85565baf3fc927d5a662ed155666a25bf"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the city of São Paulo, owner of Interlagos, on the circuit's own history",
+    "evidence": [
+     {
+      "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/historia",
+      "offset": 2250,
+      "length": 50,
+      "sha256": "38eb17bd371da415e19fb4f9cf3a9db85565baf3fc927d5a662ed155666a25bf"
+     },
+     {
+      "url": "https://prefeitura.sp.gov.br/web/autodromodeinterlagos/linhadotempo",
+      "offset": 521,
+      "length": 300,
+      "sha256": "10011116ebc5fac45dfaa00154d6e958bc7a64905c03b63d63f6095e781f883c"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "a2ec40d8ed40d6e7": {
+   "en": "The grandstands erupted, because the new leader was Carlos Pace in a Brabham, with Emerson Fittipaldi's McLaren next.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/march-1975/39/brazilian-grand-prix-11/",
+    "offset": 16792,
+    "length": 49,
+    "sha256": "cd6f2a9f586828df0407b49e5fea4428b8c9efcc914b6e34ed61dec5a6889472"
+   },
+   "checker": "checker-b",
+   "checked_on": "2026-12-24"
+  },
+  "0a4d4a7f7958fe54": {
+   "en": "It remained Pace's only Grand Prix win.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://global.honda/en/F1/circuit/autodromo-jose-carlos-pace/",
+    "offset": 1328,
+    "length": 67,
+    "sha256": "240dc6814cb3ac11c03afc4da73dc9eccc10de0de07c2cd4b23a0832940f5f1e"
+   },
+   "checker": "checker-b",
    "checked_on": "2026-12-24"
   }
  }

@@ -193,7 +193,27 @@
    },
    "note": "human_review",
    "checker": "checker-g",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
+      "offset": 13838,
+      "length": 524,
+      "sha256": "c7c9e7f7a38eb50c033b3fd42bbd1dd05a39dbb6f36379a232168cc9f8355838"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 0,
+      "length": 434,
+      "sha256": "cc42ce89db7456ffbbd398fad02d293dfa72228fa3335d85fd1163600cc10779"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "2a3eca501dc2bba0": {
    "en": "Irvine was the one fighting for the title, so Schumacher gave up the lead and let him win.",
@@ -218,7 +238,22 @@
    },
    "note": "human_review",
    "checker": "checker-g",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sporting technical disqualification, no accident, injury, money or court matter",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
+      "offset": 14315,
+      "length": 429,
+      "sha256": "073de78562b861714ce2045036ed674d0ac51dd3987ed362e300f441db51c8c0"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   },
   "583a8968b16dbb72": {
    "en": "Ferrari appealed, and the following week the FIA Court of Appeal ruled that the parts were within a 5 mm tolerance and restored the one-two.",
@@ -231,19 +266,27 @@
    },
    "note": "human_review",
    "checker": "checker-g",
-   "checked_on": "2026-12-24"
-  },
-  "b4e86affa4988268": {
-   "en": "Irvine went to the last race at Suzuka four points ahead, but could not stop Häkkinen there.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
-    "offset": 14658,
-    "length": 331,
-    "sha256": "cdd9301e0b5a731f88a35f318c59cd40210ded07e766b0fabb77a173d2f5ddc0"
-   },
-   "checker": "checker-g",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 3852,
+      "length": 67,
+      "sha256": "739c2bdb27bb3b33506c27675b36e70d407f3c089395dc17a2f11b9168770917"
+     },
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-1999.html",
+      "offset": 2080,
+      "length": 374,
+      "sha256": "c88db920901cf717d73872e3136331c1e4df4efa0d7077ca24e16217adcac0ee"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "a84d392b5c4c4417": {
    "en": "The 2009 race started at an hour that suited European television but coincided with the daily afternoon rain.",
@@ -387,6 +430,18 @@
     "sha256": "223732dd209c29c748e8a7346578ee1584f981d8b3743cd6ed772388a5b65f62"
    },
    "checker": "checker-k",
+   "checked_on": "2026-12-24"
+  },
+  "9267db8b2166776a": {
+   "en": "Irvine went to the last race at Suzuka four points ahead, but could not stop Häkkinen there.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
+    "offset": 14658,
+    "length": 331,
+    "sha256": "cdd9301e0b5a731f88a35f318c59cd40210ded07e766b0fabb77a173d2f5ddc0"
+   },
+   "checker": "checker-g",
    "checked_on": "2026-12-24"
   }
  }

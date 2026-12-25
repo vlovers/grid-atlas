@@ -74,19 +74,6 @@
    "checker": "sonnet-checker-c7",
    "checked_on": "2026-12-24"
   },
-  "196288209b477b2f": {
-   "en": "Remnants of the steep banking of the 1955 oval still stand within the circuit grounds, though the banking was retired from competitive use after serious accidents.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://global.honda/en/F1/circuit/autodromo-nazionale-monza/",
-    "offset": 1140,
-    "length": 322,
-    "sha256": "dad091845bd6719ff20aa8f6bfd960dcfd1087c4b71f69647b8053b02b1d41d1"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c7",
-   "checked_on": "2026-12-24"
-  },
   "bc13d0bccc452c9e": {
    "en": "After safety concerns in 1938 the high-speed oval was abandoned and part of the circuit became a 6.3 km road course, the lap used for the early World Championship races.",
    "verdict": "supported",
@@ -96,19 +83,6 @@
     "length": 398,
     "sha256": "2bdf86a79608be304b11b51de18529cce046246949b5766d9c64089bc1a0ebac"
    },
-   "checker": "sonnet-checker-c7",
-   "checked_on": "2026-12-24"
-  },
-  "7fb90dc289b4e12d": {
-   "en": "The banking reached gradients of nearly 80% (about 38 degrees), proved extremely dangerous and the oval was later permanently retired.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://global.honda/en/F1/circuit/autodromo-nazionale-monza/",
-    "offset": 1223,
-    "length": 398,
-    "sha256": "f33781747e4f4662f3c9aa2e0183bd7a9372eb809ff8097bd8147124865e53b2"
-   },
-   "note": "human_review",
    "checker": "sonnet-checker-c7",
    "checked_on": "2026-12-24"
   },
@@ -243,7 +217,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Automobile Club d'Italia, the official body, on Monza's history",
+    "evidence": [
+     {
+      "url": "https://www.lautomobile.aci.it/attualita/monza-il-tempio-della-velocita-un-secolo-di-miti-tragedie-e-rinascite/",
+      "offset": 1419,
+      "length": 480,
+      "sha256": "283e27141312f4372a8316a11e9e29c7105eb7096b5cc673019be2dcc5892433"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "a9b3d4e151cedbe4": {
    "en": "Materassi died, as did 22 spectators, and more than 40 people were injured.",
@@ -256,7 +245,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Automobile Club d'Italia, the official body, on Monza's history",
+    "evidence": [
+     {
+      "url": "https://www.lautomobile.aci.it/attualita/monza-il-tempio-della-velocita-un-secolo-di-miti-tragedie-e-rinascite/",
+      "offset": 1660,
+      "length": 305,
+      "sha256": "c4745eddc9d28593cf4b9380a8958a618995b92ae448dc554cbc19b319c23f16"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "b9ab38cbaa4c4b74": {
    "en": "In 1933 Campari, Borzacchini and Czaykowski lost their lives on the raised south curve, and alternative routes, including two artificial chicanes, were tried.",
@@ -269,7 +273,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit's own history",
+    "evidence": [
+     {
+      "url": "https://monzanet.it/en/history/",
+      "offset": 5324,
+      "length": 390,
+      "sha256": "8d3cca9cd6428b55e407af672a83b950af9bfb3e6cbe27dad2227eb6c404845a"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "a0685863493bee3e": {
    "en": "A large programme of changes planned at the end of 1938 included rebuilding the road circuit and demolishing the two raised curves.",
@@ -414,20 +433,27 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
-  },
-  "b6a349b0455c43ff": {
-   "en": "On the second lap, on the approach to the Parabolica, von Trips collided with Jim Clark's Lotus.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
-    "offset": 27326,
-    "length": 428,
-    "sha256": "87eab3ab462499bea1f116b20ee7415baf48e71bbbc086139899433163e154ef"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-monza-got-its-name.53lIthEwI2Ko9BC8YRnuZK",
+      "offset": 2788,
+      "length": 387,
+      "sha256": "fb94d4682f0122b0e341c3214534b85d04c3958bfa54ce23160c3e3f539e2e1d"
+     },
+     {
+      "url": "https://www.ilgiorno.it/monza-brianza/cronaca/il-moschettiere-dellalfa-primo-sangue-in-pista-il-pilota-ugo-sivocci-sugli-alberi-del-parco-b922bd56",
+      "offset": 3386,
+      "length": 481,
+      "sha256": "585f6b79b7c07a22f91753eba6c917957aca8eb0d90d59444a452d687e7714d3"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "ce7555d1b0dcd1ca": {
    "en": "His Ferrari went up into the spectators at the fence, killing more than ten of them, and von Trips died as well.",
@@ -440,46 +466,22 @@
    },
    "note": "human_review",
    "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
-  },
-  "36fb7050ca5b88ea": {
-   "en": "Hill won the race, which made him unassailable as World Champion, and learned of the tragedy only after stopping.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
-    "offset": 39841,
-    "length": 373,
-    "sha256": "eab2201600c2944bb8feea49c72ed78dac937d42ebe0cf743ef292b77d737be4"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
-  },
-  "55f64a1f0782d06e": {
-   "en": "The accident did not happen on the banking, but Formula 1 never raced on the high-speed section again.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
-    "offset": 21747,
-    "length": 306,
-    "sha256": "3bd4d68267520acf8d41a37f4588f7f09a71dc2fdfcb06f88ab7a1bafd7a25d2"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
-  },
-  "c7b21c5dee753158": {
-   "en": "The 1971 race took place a year after Jochen Rindt's death at Monza, and legal problems with the Italian authorities kept Team Lotus from entering officially.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.grandprix.com/races/italian-gp-1971.html",
-    "offset": 0,
-    "length": 328,
-    "sha256": "e722cb3ae64ab11dc37234cfbbf219b3c6d0466cadb973a79a5ffa67894d3ac2"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of October 1961",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+      "offset": 28284,
+      "length": 420,
+      "sha256": "d17230f205b2e89ffd3e88c4c3d46b516d0d2a5da4058aa0e86f9528d8358137"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "615a22ee8d3084e8": {
    "en": "Clay Regazzoni, Ronnie Peterson and Jackie Stewart all led during the opening phase, before Stewart and Regazzoni retired with other contenders dropping back.",
@@ -751,6 +753,179 @@
    },
    "checker": "opus-lead-r3",
    "checked_on": "2026-12-24"
+  },
+  "e46b5fe7dd297d02": {
+   "en": "On the approach to the Parabolica, von Trips collided with Jim Clark's Lotus.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+    "offset": 27326,
+    "length": 428,
+    "sha256": "87eab3ab462499bea1f116b20ee7415baf48e71bbbc086139899433163e154ef"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of October 1961",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+      "offset": 27326,
+      "length": 428,
+      "sha256": "87eab3ab462499bea1f116b20ee7415baf48e71bbbc086139899433163e154ef"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "277bf054b723f0dc": {
+   "en": "Hill won the race, which made him unassailable as World Champion, but the victory was overshadowed by the accident.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+    "offset": 39841,
+    "length": 373,
+    "sha256": "eab2201600c2944bb8feea49c72ed78dac937d42ebe0cf743ef292b77d737be4"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of October 1961",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+      "offset": 39841,
+      "length": 373,
+      "sha256": "eab2201600c2944bb8feea49c72ed78dac937d42ebe0cf743ef292b77d737be4"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "68da480d415852bd": {
+   "en": "Remnants of the steep banking of the 1955 oval still stand within the circuit grounds, though the banking is no longer used in competition.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://global.honda/en/F1/circuit/autodromo-nazionale-monza/",
+    "offset": 1140,
+    "length": 322,
+    "sha256": "dad091845bd6719ff20aa8f6bfd960dcfd1087c4b71f69647b8053b02b1d41d1"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "says only that the banking remains and is out of use",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/circuit/autodromo-nazionale-monza/",
+      "offset": 1140,
+      "length": 322,
+      "sha256": "dad091845bd6719ff20aa8f6bfd960dcfd1087c4b71f69647b8053b02b1d41d1"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "1b97b0666e89f2bd": {
+   "en": "The collision happened not on the banking but on the approach to the Parabolica.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+    "offset": 21747,
+    "length": 306,
+    "sha256": "3bd4d68267520acf8d41a37f4588f7f09a71dc2fdfcb06f88ab7a1bafd7a25d2"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in 1961",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1961/44/xxxii-italian-grand-prix/",
+      "offset": 21747,
+      "length": 306,
+      "sha256": "3bd4d68267520acf8d41a37f4588f7f09a71dc2fdfcb06f88ab7a1bafd7a25d2"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "9f53d94bc228adec": {
+   "en": "The 1971 race took place a year after Jochen Rindt's death at Monza, and Team Lotus did not enter officially.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.grandprix.com/races/italian-gp-1971.html",
+    "offset": 0,
+    "length": 328,
+    "sha256": "e722cb3ae64ab11dc37234cfbbf219b3c6d0466cadb973a79a5ffa67894d3ac2"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1971.html",
+      "offset": 0,
+      "length": 328,
+      "sha256": "e722cb3ae64ab11dc37234cfbbf219b3c6d0466cadb973a79a5ffa67894d3ac2"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-36-karl-jochen-rindt-141611/",
+      "offset": 0,
+      "length": 460,
+      "sha256": "22a479ec9e547419e4dec4937a50a73feb711a753645af0a94a10809982a0253"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "77518b81d85cda5a": {
+   "en": "The banking reached gradients of nearly 80% (about 38 degrees), and the oval was later permanently retired.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://global.honda/en/F1/circuit/autodromo-nazionale-monza/",
+    "offset": 1223,
+    "length": 398,
+    "sha256": "f33781747e4f4662f3c9aa2e0183bd7a9372eb809ff8097bd8147124865e53b2"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "track geometry and retirement of the oval only",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/circuit/autodromo-nazionale-monza/",
+      "offset": 1223,
+      "length": 398,
+      "sha256": "f33781747e4f4662f3c9aa2e0183bd7a9372eb809ff8097bd8147124865e53b2"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

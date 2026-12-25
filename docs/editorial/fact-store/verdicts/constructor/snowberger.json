@@ -1,0 +1,57 @@
+{
+ "constructor_id": "snowberger",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "8e6932cd2d01cdb9": {
+   "en": "Snowberger was an American constructor founded by Russ Snowberger (1901-1968).",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/snowberger.aspx",
+     "offset": 114,
+     "length": 152,
+     "sha256": "0d3a3530dbce20365ccad457778a2b743f17e1e477e97ea774220be72c16f249"
+    }
+   ],
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "437105def2f0e5fd": {
+   "en": "Eugene Casaroll entered the Offenhauser-engined car for Bill Schindler in the 1950 Indianapolis 500.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "181a0e15713a8eaa": {
+   "en": "Schindler started 22nd, completed 111 laps and was classified 26th.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/snowberger.aspx",
+     "offset": 114,
+     "length": 152,
+     "sha256": "0d3a3530dbce20365ccad457778a2b743f17e1e477e97ea774220be72c16f249"
+    },
+    {
+     "url": "https://www.statsf1.com/en/snowberger.aspx",
+     "offset": 453,
+     "length": 18,
+     "sha256": "e2bbf43a69899da3e876d191c28fd5321875d4b0ccd2ae8503ecb878025f0161"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "491824cd3ff9327e": {
+   "en": "That race was the only world championship start for the Snowberger constructor.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

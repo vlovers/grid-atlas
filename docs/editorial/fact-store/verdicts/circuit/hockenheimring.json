@@ -86,7 +86,33 @@
    },
    "note": "human_review: death or injury.",
    "checker": "checker-c5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/racing/2019/germany",
+      "offset": 2010,
+      "length": 386,
+      "sha256": "b74f2a237b3789b970f8019805dd028108db30147f77edd37c6713972f8195cf"
+     },
+     {
+      "url": "https://www.statsf1.com/en/lotus.aspx",
+      "offset": 8391,
+      "length": 364,
+      "sha256": "95b524a0fc57772f9cc0a3dc8c93a6c64f1d22001e9a2a9e1a17b2fc254177e9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hockenheim-classic-ickx-vs-rindt-1970/",
+      "offset": 3281,
+      "length": 58,
+      "sha256": "48fca493da0b4f2a0a8a6b329ac9b03c5b2b7edb8f791ace78f40bae402a0b52"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "a1f7243a1b946db4": {
    "en": "The championship first came in 1970 only because safety work requested at the Nürburgring was not finished in time.",
@@ -208,18 +234,6 @@
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
-  "72d2dbfef49dd25c": {
-   "en": "Jo Siffert dropped back, engine failures stopped Clay Regazzoni and Chris Amon, and Ickx's Ferrari was left alone with Jochen Rindt's Lotus.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hockenheim-classic-ickx-vs-rindt-1970/",
-    "offset": 4595,
-    "length": 48,
-    "sha256": "23440244acdf72a6a51637ccb4aa3200b0cf989a59bc6e9d4aa627ed06ccc663"
-   },
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "83d478986a1cf50a": {
    "en": "Ickx led 31 of the 50 laps, but Rindt went ahead on the 49th and won by 0.7 seconds.",
    "verdict": "supported",
@@ -328,18 +342,6 @@
    "checker": "checker-c5",
    "checked_on": "2026-12-24"
   },
-  "99c6066f3d462bf8": {
-   "en": "He gained seven places in the last 15 laps to finish second, ahead of Daniil Kvyat's Toro Rosso.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-win-in-extraordinary-rain-hit-german-gp.4tqxtGz9gKxhlk9KCf0uZZ",
-    "offset": 1825,
-    "length": 42,
-    "sha256": "39ceba9df226c07ea73446c25716a9c3a7f5862d6b2d46e40f195498d2ab1a2c"
-   },
-   "checker": "checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "f22b4aaff7d95908": {
    "en": "German interest in Formula 1 had grown with Michael Schumacher, and after he first retired in 2006 more and more grandstand seats stayed empty.",
    "verdict": "supported",
@@ -411,7 +413,22 @@
    },
    "note": "human_review: death or injury.",
    "checker": "checker-c5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "visits to a memorial, no claim about an accident or blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-2026/23/hockenheims-forest-straights-the-circuit-formula-1-left-behind/",
+      "offset": 3109,
+      "length": 56,
+      "sha256": "efc040850e27e53c0c43c674aaef64eb6e2b5ae6889a0492d6063ba97bc814e4"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "504527754cb7155a": {
    "en": "The F1 debut layout was the fast forest circuit of about 6.8 km, combining long straights through the woods with the stadium Motodrom section opened in 1966.",
@@ -448,7 +465,33 @@
    },
    "note": "human_review: death or injury.",
    "checker": "checker-c5",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=35357",
+      "offset": 1794,
+      "length": 108,
+      "sha256": "677954ea58139cc8d4030d2ae00af2fa3b7fbd3598e755f3d26fe647f3719e39"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/alfa-romeo.html",
+      "offset": 8248,
+      "length": 359,
+      "sha256": "2411b411c40d0f4224585b070a8a0d5eae4efefc2d02892e74e9aa44172ad1fa"
+     },
+     {
+      "url": "https://www.racefans.net/?p=11281",
+      "offset": 1421,
+      "length": 453,
+      "sha256": "7d24a5eac3a0d3bcc505c41a7adcff87c6f52ece11043201cc7f95689b41e0ce"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "b4d02e28d55a2726": {
    "en": "The lap went from 14 to 16 turns for 1982.",
@@ -587,6 +630,30 @@
     "sha256": "437a138a680d7fc14cf3682bb3139c97061acd9ba4927b971864b2a11407dbde"
    },
    "checker": "sonnet-checker-r1",
+   "checked_on": "2026-12-24"
+  },
+  "a30a9fe57d0466d6": {
+   "en": "Jo Siffert dropped back, engine failures stopped Clay Regazzoni and Chris Amon, and Ickx's Ferrari was left alone with Jochen Rindt's Lotus.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hockenheim-classic-ickx-vs-rindt-1970/",
+    "offset": 4595,
+    "length": 48,
+    "sha256": "23440244acdf72a6a51637ccb4aa3200b0cf989a59bc6e9d4aa627ed06ccc663"
+   },
+   "checker": "checker-c5",
+   "checked_on": "2026-12-24"
+  },
+  "e4ad44319ff58359": {
+   "en": "He gained seven places in the last 15 laps to finish second, ahead of Daniil Kvyat's Toro Rosso.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-win-in-extraordinary-rain-hit-german-gp.4tqxtGz9gKxhlk9KCf0uZZ",
+    "offset": 1825,
+    "length": 42,
+    "sha256": "39ceba9df226c07ea73446c25716a9c3a7f5862d6b2d46e40f195498d2ab1a2c"
+   },
+   "checker": "checker-c5",
    "checked_on": "2026-12-24"
   }
  }

@@ -134,18 +134,6 @@
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
-  "5aca05ab6fd3ade3": {
-   "en": "Jack Brabham led away, but Stirling Moss passed him before half of the first lap was gone and was never headed again.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/october-1959/28/viii-grand-prix-of-portugal-moss-and-cooper-walker/",
-    "offset": 9951,
-    "length": 353,
-    "sha256": "c549ab6b4dd57d3643a1696bb485c12ccb0d6abd9d0cf747a77e04f11c629f41"
-   },
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
   "ff503c8c3b4c772d": {
    "en": "By lap 10 he was 17 seconds clear, and he went on to lap most of the field.",
    "verdict": "supported",
@@ -154,18 +142,6 @@
     "offset": 12523,
     "length": 437,
     "sha256": "49ee4efed01361caa0fd3e8dc6b6b78de3ab26c38f214c415f9aa1cbd2a8b422"
-   },
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
-  "de51e35093239cf3": {
-   "en": "On lap 24 Brabham misjudged his line while lapping a slower car, hit the straw bales and a telegraph pole, and was thrown into the road, where his team-mate Masten Gregory narrowly missed him; his Cooper was wrecked, but he had a lucky escape.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/october-1959/28/viii-grand-prix-of-portugal-moss-and-cooper-walker/",
-    "offset": 14869,
-    "length": 620,
-    "sha256": "0797118937dd7648c1de10bc09dee52762b3bc2d24e5549b689b28cd1a1ad0b6"
    },
    "checker": "checker-d",
    "checked_on": "2026-12-24"
@@ -206,19 +182,6 @@
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
-  "96b0b5b505378768": {
-   "en": "It had a broken surface and almost no barriers, and in 1967 the British driver Tim Cash was killed there in a Formula 3 race.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/february-2005/58/track-test-monsanto-park/",
-    "offset": 7439,
-    "length": 404,
-    "sha256": "0ca74245c544aa25ea146cc3535776d28c500a041461bc5ddd3e4d6a13956784"
-   },
-   "note": "human_review",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
   "00fea9d62c239fd6": {
    "en": "By 1971 the club had no money left and could not adapt the track to rising speeds, so racing ended.",
    "verdict": "supported",
@@ -253,6 +216,58 @@
     "sha256": "e0b8145acc5cee8fb57474957c7098edde4b8bbf1098b42576c1da6324bdb1c1"
    },
    "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "f8d0efe723c8c7ec": {
+   "en": "It had a poorly kept surface and no real barrier protection.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/february-2005/58/track-test-monsanto-park/",
+    "offset": 7439,
+    "length": 404,
+    "sha256": "0ca74245c544aa25ea146cc3535776d28c500a041461bc5ddd3e4d6a13956784"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "describes only the state of the track",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2005/58/track-test-monsanto-park/",
+      "offset": 7439,
+      "length": 404,
+      "sha256": "0ca74245c544aa25ea146cc3535776d28c500a041461bc5ddd3e4d6a13956784"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "b2a837df8f6d29a0": {
+   "en": "Jack Brabham led away, but Stirling Moss passed him before half of the first lap was gone and was never headed again.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/october-1959/28/viii-grand-prix-of-portugal-moss-and-cooper-walker/",
+    "offset": 9951,
+    "length": 353,
+    "sha256": "c549ab6b4dd57d3643a1696bb485c12ccb0d6abd9d0cf747a77e04f11c629f41"
+   },
+   "checker": "checker-d",
+   "checked_on": "2026-12-24"
+  },
+  "694dc98715792161": {
+   "en": "On lap 24 Brabham misjudged his line while lapping a slower car, hit the straw bales and a telegraph pole, and was thrown into the road, where his team-mate Masten Gregory narrowly missed him; his Cooper was wrecked, but he had a lucky escape.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/october-1959/28/viii-grand-prix-of-portugal-moss-and-cooper-walker/",
+    "offset": 14869,
+    "length": 620,
+    "sha256": "0797118937dd7648c1de10bc09dee52762b3bc2d24e5549b689b28cd1a1ad0b6"
+   },
+   "checker": "checker-d",
    "checked_on": "2026-12-24"
   }
  }

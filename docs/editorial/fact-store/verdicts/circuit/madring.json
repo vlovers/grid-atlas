@@ -26,19 +26,6 @@
    "checker": "checker-a",
    "checked_on": "2026-12-24"
   },
-  "befa0fa6b0e30af9": {
-   "en": "Dromo was removed from the project before it was finished, and the Tilke company took over.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.lanacion.com.ar/usa/ap-interview-madring-track-creator-says-changes-by-new-designers-affected-overtaking-at-spanish-gp-nid15092026/",
-    "offset": 2045,
-    "length": 357,
-    "sha256": "58171a513a4f8d14ab5818fd6c06283c71bcfb022c9126c984b1723603316f8e"
-   },
-   "note": "human_review",
-   "checker": "checker-a",
-   "checked_on": "2026-12-24"
-  },
   "a12ce86ff6b87ab2": {
    "en": "A dual carriageway separates the two, so the track passes under it twice.",
    "verdict": "supported",
@@ -273,6 +260,34 @@
    },
    "checker": "checker-k",
    "checked_on": "2026-12-24"
+  },
+  "d2f5d83335bacd1c": {
+   "en": "Tilke later took over the project from Dromo.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.lanacion.com.ar/usa/ap-interview-madring-track-creator-says-changes-by-new-designers-affected-overtaking-at-spanish-gp-nid15092026/",
+    "offset": 2045,
+    "length": 357,
+    "sha256": "58171a513a4f8d14ab5818fd6c06283c71bcfb022c9126c984b1723603316f8e"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "AP interview with Zaffelli published at the time",
+    "evidence": [
+     {
+      "url": "https://www.lanacion.com.ar/usa/ap-interview-madring-track-creator-says-changes-by-new-designers-affected-overtaking-at-spanish-gp-nid15092026/",
+      "offset": 2045,
+      "length": 357,
+      "sha256": "58171a513a4f8d14ab5818fd6c06283c71bcfb022c9126c984b1723603316f8e"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

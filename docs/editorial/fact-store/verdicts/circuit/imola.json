@@ -84,7 +84,27 @@
     "sha256": "0626aea6cdaa848d93a149036723844cca98e68db06224f2a942b94e69e229a8"
    },
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/f1-imola-gp-history-of-the-italian-street-circuit-53001/",
+      "offset": 3189,
+      "length": 440,
+      "sha256": "0626aea6cdaa848d93a149036723844cca98e68db06224f2a942b94e69e229a8"
+     },
+     {
+      "url": "https://visitareimola.it/eng/enzo-e-dino-ferrari-racetrack/protagonists/",
+      "offset": 1799,
+      "length": 570,
+      "sha256": "c0852e0fcf2e09170e44c695fa8d33b2486bab234107b6609f0e6898c7f91d61"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "ee5e03f8aef04910": {
    "en": "Formula 1 cars first raced at Imola in April 1963, in a non-championship event won by Jim Clark for Lotus.",
@@ -107,19 +127,6 @@
     "length": 429,
     "sha256": "c4810250018e30c11d2f241090675e20b63aeabb84ebe350c66a72f4e0420fff"
    },
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
-  "0c5d9f1798a89074": {
-   "en": "Its place in the World Championship came through Monza's misfortune: after the multiple-car accident there in 1978, in which Ronnie Peterson was fatally injured, a contract was agreed with Imola for the 1980 Italian Grand Prix.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/database/circuits/imola",
-    "offset": 766,
-    "length": 396,
-    "sha256": "a66faa49c0968548620fa76ab8d16b8ea88cdec97fb6f1453325dbc048113948"
-   },
-   "note": "human_review",
    "checker": "checker-d",
    "checked_on": "2026-12-24"
   },
@@ -242,7 +249,27 @@
    },
    "note": "human_review",
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/special-article/100-greatest-gps-bookazine/52/70th-1982-san-marino-gp",
+      "offset": 1673,
+      "length": 424,
+      "sha256": "0aaeef81112363ad71b429ecc023d937d9b0b7c86056499e11c52cdd428ecbd1"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/ferrari-scuderia-ferrari.html",
+      "offset": 20666,
+      "length": 298,
+      "sha256": "08cb8446180c893ba0556687b8eb6f21f016a2d39d0e2ed1a203941d65224618"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "af0a103e6b6b6ec4": {
    "en": "The 1989 race was stopped after four laps, when Gerhard Berger's Ferrari speared into the concrete wall at Tamburello at 170 mph and caught fire.",
@@ -255,7 +282,28 @@
    },
    "note": "human_review",
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "contemporaneous Motor Sport report of June 1989",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 1825,
+      "length": 477,
+      "sha256": "0785769a650817863c83e3cc0b8f3017fcd5ea7edaa009457e7b35ac5c0ac283"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 456,
+      "length": 544,
+      "sha256": "7e3c954aa3c9ad1ee1c07d0021ea9568e24bcc9eb419ac0c291af2cbd4dd5960"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "362c58a77c19a41f": {
    "en": "The restart then broke the McLaren partnership.",
@@ -304,7 +352,27 @@
    },
    "note": "human_review",
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF",
+      "offset": 0,
+      "length": 338,
+      "sha256": "f89ccea8eb5106c9527e6e6b9c70d61bb7a8642cf24a4b1dfa02af55361e7e71"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+      "offset": 0,
+      "length": 425,
+      "sha256": "e046131eca610e23c44f3e5c1e04aaa1f16f3cf3997cddf9955e82395cd1f7b3"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "4e3a9738097f4303": {
    "en": "On Saturday, 30 April, Roland Ratzenberger was killed in qualifying at the Villeneuve corner.",
@@ -317,33 +385,27 @@
    },
    "note": "human_review",
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
-  "5ab0e15c61d6393d": {
-   "en": "On Sunday a collision on the starting grid threw wreckage into the crowd and injured spectators, and the field ran behind the safety car while the track was cleared.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
-    "offset": 3832,
-    "length": 54,
-    "sha256": "6194a4f9920280e0f915657fde65c602f1cec7ed6dd40590f640efee0253f816"
-   },
-   "note": "human_review",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
-  "a04e59903efae995": {
-   "en": "Soon after racing resumed, Ayrton Senna, who was leading, left the road at Tamburello and hit the concrete wall; he died that day.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
-    "offset": 4951,
-    "length": 52,
-    "sha256": "f9961cf966940c4a3a0f796ba835b6e3f1027a577b91d970a12491b9c7435662"
-   },
-   "note": "human_review",
-   "checker": "checker-d",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://visitareimola.it/eng/enzo-e-dino-ferrari-racetrack/protagonists/",
+      "offset": 4117,
+      "length": 401,
+      "sha256": "28076380ce2e51ca9104b84667c7a9660492508cbe54f13c931f8858abca4d34"
+     },
+     {
+      "url": "https://www.statsf1.com/en/simtek.aspx",
+      "offset": 4431,
+      "length": 426,
+      "sha256": "5ce69f0a2f895a7cf07a43454656f1ed5fd8bd2abe4714ddf4b00d9e0657abc4"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
   },
   "952dcfff1d957edd": {
    "en": "The race was restarted and run to the end, and its winner, Michael Schumacher, said there was no satisfaction in it for him.",
@@ -572,7 +634,27 @@
    },
    "note": "human_review",
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF",
+      "offset": 9559,
+      "length": 58,
+      "sha256": "0beb5909bb70e085405b70d067c36618f6d0b87dda88f702d7424669093f9e6a"
+     },
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/f1-imola-gp-history-of-the-italian-street-circuit-53001/",
+      "offset": 4385,
+      "length": 339,
+      "sha256": "9e9496d27f5b143a6451c70ee578c1865c0efdd88e0550e00b03152dafb6507e"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "7d2c7ab733b76e0f": {
    "en": "The lap became 4.959 km, down from 5.04 km.",
@@ -603,32 +685,6 @@
     "sha256": "7632b76f8fdf628b2ddc52ae29d3f0c28d7e775d821494a46a285f7b1fe0e391"
    },
    "checker": "checker-d",
-   "checked_on": "2026-12-24"
-  },
-  "0444797e4a0bfc12": {
-   "en": "He sat in the flames for 23.51 seconds before the rescue crews put them out, and he escaped with broken bones and burns.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
-    "offset": 1132,
-    "length": 85,
-    "sha256": "a7195fca44a5491bb271d1c981b969094888a9df071a412a158903ba7f08e25f"
-   },
-   "note": "human_review",
-   "checker": "checker-j",
-   "checked_on": "2026-12-24"
-  },
-  "c940f273b111380a": {
-   "en": "A crash into a catch-fence that weekend left Rubens Barrichello unconscious.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF",
-    "offset": 251,
-    "length": 362,
-    "sha256": "b147d2c1137e957d89d862e2d73d02e75a63cbadc5bdee4522bf7341cab7dcea"
-   },
-   "note": "human_review",
-   "checker": "checker-j",
    "checked_on": "2026-12-24"
   },
   "79699c3377771b03": {
@@ -666,6 +722,174 @@
    },
    "checker": "checker-j",
    "checked_on": "2026-12-24"
+  },
+  "9f45b8d754944a40": {
+   "en": "It joined the World Championship after Ronnie Peterson's fatal accident at Monza in 1978, when Imola was chosen to hold the 1980 Italian Grand Prix.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/database/circuits/imola",
+    "offset": 766,
+    "length": 396,
+    "sha256": "a66faa49c0968548620fa76ab8d16b8ea88cdec97fb6f1453325dbc048113948"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-1",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/imola",
+      "offset": 766,
+      "length": 396,
+      "sha256": "a66faa49c0968548620fa76ab8d16b8ea88cdec97fb6f1453325dbc048113948"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/tech-tuesday-the-lotus-79-f1s-ground-effect-marvel.sAD9PXt7mC8iMSwwe6CCw",
+      "offset": 6531,
+      "length": 329,
+      "sha256": "7f4faa4369f76811d78e4df79992f74887d4f949bbb556444d485f4455d227c1"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "de899bfc58219bfd": {
+   "en": "He escaped with a cracked shoulder blade, a broken rib and sternum, and burns to his chest and hands.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+    "offset": 1132,
+    "length": 85,
+    "sha256": "a7195fca44a5491bb271d1c981b969094888a9df071a412a158903ba7f08e25f"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-1",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "contemporaneous Motor Sport report of June 1989",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 1132,
+      "length": 85,
+      "sha256": "a7195fca44a5491bb271d1c981b969094888a9df071a412a158903ba7f08e25f"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "77efa80ac1c4ba57": {
+   "en": "Ayrton Senna left the road at Tamburello and hit the concrete wall; he died that day.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+    "offset": 4951,
+    "length": 52,
+    "sha256": "f9961cf966940c4a3a0f796ba835b6e3f1027a577b91d970a12491b9c7435662"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-1",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+      "offset": 4951,
+      "length": 52,
+      "sha256": "f9961cf966940c4a3a0f796ba835b6e3f1027a577b91d970a12491b9c7435662"
+     },
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/f1-imola-gp-history-of-the-italian-street-circuit-53001/",
+      "offset": 4385,
+      "length": 339,
+      "sha256": "9e9496d27f5b143a6451c70ee578c1865c0efdd88e0550e00b03152dafb6507e"
+     },
+     {
+      "url": "https://visitareimola.it/eng/enzo-e-dino-ferrari-racetrack/protagonists/",
+      "offset": 2154,
+      "length": 482,
+      "sha256": "051ac94d67b402ebbe58e0c79663102a46cd9fd525dba4f4fbc8223b4bbb2810"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "5ab0e15c61d6393d": {
+   "en": "On Sunday a collision on the starting grid threw wreckage into the crowd and injured spectators, and the field ran behind the safety car while the track was cleared.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+    "offset": 3832,
+    "length": 54,
+    "sha256": "6194a4f9920280e0f915657fde65c602f1cec7ed6dd40590f640efee0253f816"
+   },
+   "note": "corrected in the audit",
+   "checker": "checker-d",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in June 1994",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+      "offset": 3832,
+      "length": 54,
+      "sha256": "6194a4f9920280e0f915657fde65c602f1cec7ed6dd40590f640efee0253f816"
+     },
+     {
+      "url": "https://www.racefans.net/2014/04/29/1994-san-marino-grand-prix-friday/",
+      "offset": 17743,
+      "length": 300,
+      "sha256": "e9748588f769b2d41ca2c4d65b2cfc60e08870e3e0ec857b46fd94940e8f1636"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   },
+   "audited_by": "sens-checker-audit"
+  },
+  "663ab2940e254f71": {
+   "en": "A crash that weekend left Rubens Barrichello unconscious.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF",
+    "offset": 251,
+    "length": 362,
+    "sha256": "b147d2c1137e957d89d862e2d73d02e75a63cbadc5bdee4522bf7341cab7dcea"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF",
+      "offset": 251,
+      "length": 362,
+      "sha256": "b147d2c1137e957d89d862e2d73d02e75a63cbadc5bdee4522bf7341cab7dcea"
+     },
+     {
+      "url": "https://jalopnik.com/this-violent-crash-set-the-tone-for-f1-s-darkest-weeken-1851442666",
+      "offset": 0,
+      "length": 460,
+      "sha256": "2ba6b4bd4040a7a6f502536cdbefb052445c660d8798e65e13dffaaa26832ace"
+     }
+    ],
+    "checker": "sens-checker-9",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

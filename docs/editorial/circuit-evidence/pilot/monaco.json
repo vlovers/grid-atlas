@@ -32,8 +32,8 @@
   "claims_unaligned_uk": 2,
   "name_agreement": {
    "agree": 15,
-   "differ": 4,
-   "uk_unrecognised": 3,
+   "differ": 3,
+   "uk_unrecognised": 4,
    "no_names": 50
   },
   "dataset_checks": {
@@ -1227,7 +1227,7 @@
    "claim_type": "statistic",
    "importance": "critical",
    "en": "The first race ran over 100 laps and was won by William Grover, an Englishman who raced under the name Williams, in a Bugatti.",
-   "uk": "Перші перегони тривали 100 кіл, а переміг у них на Bugatti англієць Вільям Ґровер, який виступав під ім'ям Williams.",
+   "uk": "Перші перегони тривали 100 кіл, а переміг у них на Bugatti англієць Вільям Гровер, який виступав під ім'ям Williams.",
    "status": "passages_partial",
    "dataset": [],
    "passages": [
@@ -1383,8 +1383,8 @@
    "block_id": "monaco:formula1_history:2",
    "claim_type": "dated_event",
    "importance": "critical",
-   "en": "The harbour chicane was still a fast left-right flick, and in 1967 Lorenzo Bandini lost control there while chasing Denny Hulme.",
-   "uk": "Шикана біля гавані тоді ще була швидким зв'язуванням «ліворуч — праворуч», і в 1967 році Лоренцо Бандіні втратив там керування, переслідуючи Денні Галма.",
+   "en": "The harbour chicane was still a fast left-right flick, and in 1967 Lorenzo Bandini crashed there.",
+   "uk": "Шикана біля гавані тоді ще була швидкою зв'язкою «ліворуч — праворуч», і в 1967 році Лоренцо Бандіні потрапив там в аварію.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -1665,7 +1665,7 @@
    "claim_type": "dated_event",
    "importance": "critical",
    "en": "The 1982 race came only a fortnight after Gilles Villeneuve was killed at Zolder, and Ferrari entered a single car.",
-   "uk": "Гонка 1982 року відбулася лише через два тижні після загибелі Жиля Вільнева в Золдері, і Ferrari виставила тільки один болід.",
+   "uk": "Гонка 1982 року відбулася лише через два тижні після загибелі Жиля Вільнева в Зольдері, і Ferrari виставила тільки один болід.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
@@ -1701,22 +1701,11 @@
    "block_id": "monaco:defining_moment:1982",
    "claim_type": "dated_event",
    "importance": "critical",
-   "en": "Rain fell in the closing stages, and on lap 74 the leader Alain Prost went off heavily at the chicane, bruising his legs.",
-   "uk": "Наприкінці пішов дощ, і на 74-му колі лідер Ален Прост сильно вилетів на шикані, забивши ноги.",
+   "en": "Rain fell in the closing stages, and on lap 74 the leader Alain Prost crashed out at the chicane.",
+   "uk": "Наприкінці пішов дощ, і на 74-му колі лідер Ален Прост розбив машину на шикані та вибув.",
    "status": "passages_cover_numbers",
    "dataset": [],
    "passages": [
-    {
-     "source_id": "src-2cb022efb022",
-     "passage_sha256": "921311690992605bcbc3e7971c4d510cffba67dee6e882e581cae40243428a85",
-     "offset": 2450,
-     "length": 74,
-     "numbers_covered": true,
-     "names_matched": [
-      "Prost"
-     ],
-     "score": 9
-    },
     {
      "source_id": "src-2cb022efb022",
      "passage_sha256": "477d7d0327fd6f2801ece9e4a8e51d7a686b78191f79ca13f08120cdb23bcf96",
@@ -1728,6 +1717,17 @@
       "Prost"
      ],
      "score": 9
+    },
+    {
+     "source_id": "src-2cb022efb022",
+     "passage_sha256": "921311690992605bcbc3e7971c4d510cffba67dee6e882e581cae40243428a85",
+     "offset": 2450,
+     "length": 74,
+     "numbers_covered": true,
+     "names_matched": [
+      "Prost"
+     ],
+     "score": 7
     }
    ]
   },

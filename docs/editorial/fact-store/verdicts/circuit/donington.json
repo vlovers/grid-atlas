@@ -2,18 +2,6 @@
  "circuit_id": "donington",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "90e798dbc26226a0": {
-   "en": "It hosted the RAC Tourist Trophy in 1937 and 1938 and the Donington Grand Prix, won in 1937 by Bernd Rosemeyer for Auto Union and in 1938 by Nuvolari, also for Auto Union.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.goodwood.com/grr/columnists/doug-nye/doug-nye-donington-park...-when-it-was-still-a-park",
-    "offset": 7586,
-    "length": 94,
-    "sha256": "140ada2ffab497231825302b8c0f3c504e217218a6fd8841294df38ee604652d"
-   },
-   "checker": "sonnet-checker-c3",
-   "checked_on": "2026-12-24"
-  },
   "70e50f1c6108225a": {
    "en": "No Tourist Trophy was held in 1939.",
    "verdict": "supported",
@@ -108,6 +96,18 @@
     "sha256": "14d6a463b5c87079587332aedfd78deee5f1721eb73043e8b27c68d3ad596b9f"
    },
    "checker": "sonnet-checker-r1",
+   "checked_on": "2026-12-24"
+  },
+  "1314e1b9e35fa0af": {
+   "en": "It hosted the RAC Tourist Trophy in 1937 and 1938 and the Donington Grand Prix, won in 1937 by Bernd Rosemeyer for Auto Union and in 1938 by Nuvolari, also for Auto Union.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.goodwood.com/grr/columnists/doug-nye/doug-nye-donington-park...-when-it-was-still-a-park",
+    "offset": 7586,
+    "length": 94,
+    "sha256": "140ada2ffab497231825302b8c0f3c504e217218a6fd8841294df38ee604652d"
+   },
+   "checker": "sonnet-checker-c3",
    "checked_on": "2026-12-24"
   }
  }

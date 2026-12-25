@@ -134,19 +134,6 @@
    "checker": "sonnet-checker-c5",
    "checked_on": "2026-12-24"
   },
-  "87c88bb6b637b6cb": {
-   "en": "Pedralbes hosted two World Championship races, in 1951 and 1954, and then ceased to exist as a racing venue after the 1955 Le Mans 24 Hours disaster brought stricter safety standards, which the street circuit could not meet.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formulaonehistory.com/circuits/circuit-de-pedralbes/",
-    "offset": 3652,
-    "length": 111,
-    "sha256": "67f3ebba8ca8ceeb694b72ac616d425a63e9f41b831218a26114540c46e39b93"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c5",
-   "checked_on": "2026-12-24"
-  },
   "38dc6f403a77a782": {
    "en": "Spain then waited more than a decade for its next World Championship Grand Prix.",
    "verdict": "supported",
@@ -194,6 +181,45 @@
    },
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
+  },
+  "ac6f6e6fd92a61b2": {
+   "en": "Pedralbes hosted two World Championship races, in 1951 and 1954, and ceased to exist as a racing venue after the 1955 Le Mans 24 Hours disaster, which brought stricter safety standards.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formulaonehistory.com/circuits/circuit-de-pedralbes/",
+    "offset": 3652,
+    "length": 111,
+    "sha256": "67f3ebba8ca8ceeb694b72ac616d425a63e9f41b831218a26114540c46e39b93"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-3",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/circuits/circuit-de-pedralbes/",
+      "offset": 3652,
+      "length": 111,
+      "sha256": "67f3ebba8ca8ceeb694b72ac616d425a63e9f41b831218a26114540c46e39b93"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-pedralbes-to-catalunya-a-short-history-of-the-5-venues-to-have-hosted.3VMs6iFXohT6vY7cLAGfgF",
+      "offset": 1093,
+      "length": 477,
+      "sha256": "0c273913b140343849eb90699f791bf5bc1afbe32962bf8fe33627e2497bf902"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-pedralbes-to-catalunya-a-short-history-of-the-5-venues-to-have-hosted.3VMs6iFXohT6vY7cLAGfgF",
+      "offset": 450,
+      "length": 464,
+      "sha256": "1e457a34cc098b97a92b4b1d6b9b43cdf6b40a7035fa60d50003350d76acd197"
+     }
+    ],
+    "checker": "sens-checker-3",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

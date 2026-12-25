@@ -25,7 +25,27 @@
    },
    "note": "human_review",
    "checker": "checker-b",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/circuit/autodromo-hermanos-rodriguez/",
+      "offset": 501,
+      "length": 313,
+      "sha256": "79d59863fe61312d81e93a5dbb2e00dc9f5c201729e0a59ae7f903b8fde6d43f"
+     },
+     {
+      "url": "https://f1i.com/magazine/57838-canada-1991-mansells-wave-disaster.html",
+      "offset": 4742,
+      "length": 570,
+      "sha256": "e26d50aef5a9639b69b4df1262fe5f3bc530a61abf6008e8688cec2176288477"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "c808135f2d3d47c1": {
    "en": "The track was later renamed Autódromo Hermanos Rodríguez in tribute to him and to Pedro, who died in competition in 1971.",
@@ -38,7 +58,27 @@
    },
    "note": "human_review",
    "checker": "checker-b",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.mclaren.com/racing/formula-1/2018/mexican-grand-prix/peril-of-the-peraltada-2190643/",
+      "offset": 1901,
+      "length": 80,
+      "sha256": "84d30dbdf1a7661a6595f34069ba466f3d8f5b4c7508877f316990d267829511"
+     },
+     {
+      "url": "https://global.honda/en/F1/circuit/autodromo-hermanos-rodriguez/",
+      "offset": 585,
+      "length": 361,
+      "sha256": "36aa6604071b380d713c7f2e60f188857d279c23c16fa81708c8554ec6a19e0e"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
   },
   "afc07ccfb9d985a7": {
    "en": "Its final corner, the banked Peraltada, was a high-speed 180-degree right-hander with almost no run-off in the early years.",
@@ -72,18 +112,6 @@
     "offset": 778,
     "length": 388,
     "sha256": "d9e5ddddb92b5ee97f0f31b232c47d140343f503274482c36d44fd7ea8c4a2e5"
-   },
-   "checker": "checker-b",
-   "checked_on": "2026-12-24"
-  },
-  "e70ab02571e9e555": {
-   "en": "It decided the drivers' title in 1964 and again in 1968, when Graham Hill won the race and with it his second championship.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.formula1.com/en/latest/article/mexico-uncovered-the-inside-story-of-mexico-city-s-f1-return.1Wn5BBp9GHS4z6AbiAZ0C7",
-    "offset": 6333,
-    "length": 85,
-    "sha256": "76d7b5cdb4598c170c688af2f7f5f980db3a673cf2016b8f5b42871d4624b463"
    },
    "checker": "checker-b",
    "checked_on": "2026-12-24"
@@ -592,18 +620,6 @@
    "checker": "checker-j",
    "checked_on": "2026-12-24"
   },
-  "333f214e14b3385e": {
-   "en": "Graham Hill had already been spun round by Lorenzo Bandini's Ferrari, which damaged his exhaust and cost him power.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/archive/article/december-1964/25/iii-gran-premio-de-mexico/",
-    "offset": 15795,
-    "length": 441,
-    "sha256": "67ce6e368b817c8a53d4ec9785e808ab2e8f2fde5bcc1d37b1cd792a62f8ede9"
-   },
-   "checker": "checker-j",
-   "checked_on": "2026-12-24"
-  },
   "27917867c212a092": {
    "en": "Thousands broke down fences and crowded onto the safety banks, some of them sitting on the crash barrier itself.",
    "verdict": "supported",
@@ -628,19 +644,6 @@
    "checker": "checker-j",
    "checked_on": "2026-12-24"
   },
-  "55755ed9a541a8f5": {
-   "en": "The race was the season finale from 1964 and was dropped after 1970 over crowd-control problems and the death of Pedro Rodriguez in 1971.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.mclaren.com/racing/formula-1/2018/mexican-grand-prix/peril-of-the-peraltada-2190643/",
-    "offset": 1765,
-    "length": 409,
-    "sha256": "9d095b6b4cbb5beefe540c41ca7311f4f1d5f644cad413b0c13ce7c74fcee4cb"
-   },
-   "note": "human_review",
-   "checker": "checker-j",
-   "checked_on": "2026-12-24"
-  },
   "938e5440014e406b": {
    "en": "Tilke's Christian Epp said the FIA would not allow the Peraltada to be kept because it was too dangerous.",
    "verdict": "supported",
@@ -653,7 +656,64 @@
    "checker": "checker-j",
    "checked_on": "2026-12-24"
   },
-  "d31b83de8a69dc8e": {
+  "369cb5509ad148d7": {
+   "en": "According to McLaren, crowd-control problems and the death of Pedro Rodriguez in 1971 led to the race being dropped after 1970.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.mclaren.com/racing/formula-1/2018/mexican-grand-prix/peril-of-the-peraltada-2190643/",
+    "offset": 1765,
+    "length": 409,
+    "sha256": "9d095b6b4cbb5beefe540c41ca7311f4f1d5f644cad413b0c13ce7c74fcee4cb"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-2",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.mclaren.com/racing/formula-1/2018/mexican-grand-prix/peril-of-the-peraltada-2190643/",
+      "offset": 1765,
+      "length": 409,
+      "sha256": "9d095b6b4cbb5beefe540c41ca7311f4f1d5f644cad413b0c13ce7c74fcee4cb"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/brm-british-racing-motors.html",
+      "offset": 7920,
+      "length": 405,
+      "sha256": "f815eec4c6a419d94dd6890e05ebf429f55b36916e167b64cffd0697ec84d8ec"
+     }
+    ],
+    "checker": "sens-checker-2",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "78bf21c4afbd9d89": {
+   "en": "It decided the drivers' title in 1964 and again in 1968, when Graham Hill won the race and with it his second championship.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/mexico-uncovered-the-inside-story-of-mexico-city-s-f1-return.1Wn5BBp9GHS4z6AbiAZ0C7",
+    "offset": 6333,
+    "length": 85,
+    "sha256": "76d7b5cdb4598c170c688af2f7f5f980db3a673cf2016b8f5b42871d4624b463"
+   },
+   "checker": "checker-b",
+   "checked_on": "2026-12-24"
+  },
+  "abe2ce77b5c0a61b": {
+   "en": "Graham Hill had already been spun round by Lorenzo Bandini's Ferrari, which damaged his exhaust and cost him power.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/archive/article/december-1964/25/iii-gran-premio-de-mexico/",
+    "offset": 15795,
+    "length": 441,
+    "sha256": "67ce6e368b817c8a53d4ec9785e808ab2e8f2fde5bcc1d37b1cd792a62f8ede9"
+   },
+   "checker": "checker-j",
+   "checked_on": "2026-12-24"
+  },
+  "037fcabace409803": {
    "en": "Then Ferrari signalled Bandini to slow down and let John Surtees into second place behind Dan Gurney.",
    "verdict": "supported",
    "evidence": {

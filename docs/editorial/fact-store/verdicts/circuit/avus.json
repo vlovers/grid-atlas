@@ -57,19 +57,6 @@
    "checker": "sonnet-checker-c1",
    "checked_on": "2026-12-24"
   },
-  "c1b7e7f5ca92a6f5": {
-   "en": "The day before, Jean Behra was killed in a sports-car support race when his car left the northern banking.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-history-tragic-1959-german-grand-prix-avus/",
-    "offset": 5110,
-    "length": 71,
-    "sha256": "6f469bff3e568eee79772affefbe010be334433956d901382d54667d9363eb5a"
-   },
-   "note": "human_review",
-   "checker": "sonnet-checker-c1",
-   "checked_on": "2026-12-24"
-  },
   "9425d3c2ea6078e3": {
    "en": "AVUS hosted a single World Championship Grand Prix, in 1959; F1DB v2026.17.0 records no later championship race at the circuit.",
    "verdict": "supported",
@@ -96,18 +83,6 @@
    "checker": "sonnet-checker-c1",
    "checked_on": "2026-12-24"
   },
-  "26bddf5a415a5b19": {
-   "en": "Tony Brooks took pole position for Ferrari and won both heats, with Dan Gurney and Phil Hill completing a Ferrari sweep of the top three each time.",
-   "verdict": "supported",
-   "evidence": {
-    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-history-tragic-1959-german-grand-prix-avus/",
-    "offset": 3856,
-    "length": 367,
-    "sha256": "0d2c32216e595b82fa22b8ad98cb8f1a60b55f1471495442ceca870bd6623ac0"
-   },
-   "checker": "sonnet-checker-r1",
-   "checked_on": "2026-12-24"
-  },
   "c1b95fa29b595c7b": {
    "en": "Masten Gregory's Cooper ran with the Ferraris and passed Brooks on the banking, until a broken con-rod bolt damaged his engine on lap 24.",
    "verdict": "supported",
@@ -116,6 +91,57 @@
     "offset": 2716,
     "length": 128,
     "sha256": "eb9b20f682735fd64b8b3e6b93387d7e719f06c92db21613ed208629cb319b7b"
+   },
+   "checker": "sonnet-checker-r1",
+   "checked_on": "2026-12-24"
+  },
+  "dcb65505c9c2b9a2": {
+   "en": "Jean Behra was killed at the northern banking in a sports-car support race on the same weekend.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.formula1.com/en/latest/article/moments-in-time-the-german-grand-prix.2FaVX5yf48IUr6cLe1Lnyd.2FaVX5yf48IUr6cLe1Lnyd",
+    "offset": 2669,
+    "length": 506,
+    "sha256": "037c3b53eed2b77aab4f6605d3d72cef0bd47b3f63f0c723711b1f1e75bf01a4"
+   },
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-1",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/moments-in-time-the-german-grand-prix.2FaVX5yf48IUr6cLe1Lnyd.2FaVX5yf48IUr6cLe1Lnyd",
+      "offset": 2669,
+      "length": 506,
+      "sha256": "037c3b53eed2b77aab4f6605d3d72cef0bd47b3f63f0c723711b1f1e75bf01a4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1959/47/the-21st-german-grand-prix/",
+      "offset": 17165,
+      "length": 398,
+      "sha256": "2c556a41b42b9b1c1114b4bc7cc8264d9eb8f39bc411636a4d027e4c3428cd6b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1959-german-grand-prix/",
+      "offset": 1826,
+      "length": 375,
+      "sha256": "0b2be2627db07ee3e239fb02a2fcea3d6b28270af56cfeeae158e77849dddd79"
+     }
+    ],
+    "checker": "sens-checker-1",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "b2f30060f9dbda31": {
+   "en": "Tony Brooks took pole position for Ferrari and won both heats, with Dan Gurney and Phil Hill completing a Ferrari sweep of the top three each time.",
+   "verdict": "supported",
+   "evidence": {
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-history-tragic-1959-german-grand-prix-avus/",
+    "offset": 3856,
+    "length": 367,
+    "sha256": "0d2c32216e595b82fa22b8ad98cb8f1a60b55f1471495442ceca870bd6623ac0"
    },
    "checker": "sonnet-checker-r1",
    "checked_on": "2026-12-24"
