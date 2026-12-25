@@ -1,6 +1,8 @@
 import { ChampionshipTable, type ChampionshipRow } from '@/components/championship-table';
 import { EditorialHero, EditorialTabs, SourceAttribution } from '@/components/editorial/primitives';
 import { SeasonStories } from '@/components/editorial/season-stories';
+import { seasonHistory, seasonNeighbours } from '@/components/editorial/season-encyclopedia';
+import { SeasonHistory } from '@/components/editorial/season-history';
 import styles from './season.module.css';
 import { archiveCopy } from '@/components/editorial/archive-copy';
 import archiveStyles from '@/components/editorial/archive.module.css';
@@ -16,7 +18,9 @@ export const dynamic = 'force-dynamic';
 export async function generateMetadata({ params }: { params: Promise<{ year: string }> }) {
   const t = await getTranslations('UI');
   const { year } = await params;
-  return { title: t('seasonTitle', { year }) };
+  const locale = await getLocale() === 'uk' ? 'uk' : 'en';
+  const description = seasonHistory(Number(year))?.sections[0].body[locale].replace(/\s+/g, ' ').slice(0, 180).replace(/\s+\S*$/, '');
+  return { title: t('seasonTitle', { year }), ...(description ? { description } : {}) };
 }
 
 export default async function SeasonPage({ params }: { params: Promise<{ year: string }> }) {
@@ -42,6 +46,10 @@ export default async function SeasonPage({ params }: { params: Promise<{ year: s
   const uk = locale === 'uk';
   const provisional = Number(year) >= 2026 || driverStandings.some(row => row.classification_status === 'provisional');
   const leaders = driverStandings.slice(0, 3);
+  const history = seasonHistory(Number(year));
+  const { earlier, later } = seasonNeighbours(Number(year));
+  const protagonists = [...leaders.map(row => ({ row, path: 'drivers' })), ...constructorStandings.slice(0, 2).map(row => ({ row, path: 'constructors' }))]
+    .flatMap(({ row, path }) => row.entity_id && row.entity_name ? [{ href: `/${path}/${row.entity_id}`, label: row.entity_name }] : []);
   return <section className={`page ${archiveStyles.page} ${styles.season}`} data-testid="season-dossier">
     <EditorialHero title={t('seasonTitle', { year })} eyebrow={storyCopy[locale].seasonHeader} lead={t('seasonLead')}
       media={<div className={styles.cover} data-testid="season-cover"><span className={styles.coverYear}>{year}</span><h2>{provisional ? (uk ? 'Попередній залік' : 'Provisional standings') : (uk ? 'Підсумки чемпіонату' : 'Championship results')}</h2>
@@ -50,8 +58,9 @@ export default async function SeasonPage({ params }: { params: Promise<{ year: s
       actions={<><a href="#season-calendar">{a.calendar} ↓</a><Link href="/seasons">{a.decade} ↗</Link></>}
       statistics={[{ label: t('grandsPrix'), value: races.length }, { label: t('driversTitle'), value: participatingDrivers }, { label: t('constructorsTitle'), value: teams.size }]} />
     <SourceAttribution locale={locale} />
-    <EditorialTabs label={a.connections} items={[{ id: 'season-calendar', label: a.calendar }, { id: 'season-classifications', label: a.results }, { id: 'season-field', label: a.field }]} />
+    <EditorialTabs label={a.connections} items={[...(history ? [{ id: 'season-history', label: uk ? 'Історія' : 'Story' }] : []), { id: 'season-calendar', label: a.calendar }, { id: 'season-classifications', label: a.results }, { id: 'season-field', label: a.field }]} />
     {provisional && <p className={styles.provisional} role="note">{uk ? 'Цей сезон у випуску F1DB ще не завершено. Залік попередній; календар може містити гонки без результатів.' : 'This season is incomplete in the F1DB release. Standings are provisional; the calendar may include races without results.'}</p>}
+    {history && <SeasonHistory article={history} locale={locale} links={protagonists} next={[earlier, later].flatMap(y => y ? [{ href: `/seasons/${y}`, label: t('seasonTitle', { year: String(y) }) }] : [])} />}
     <SeasonStories year={Number(year)} locale={locale} />
     <section id="season-calendar" data-testid="season-calendar" tabIndex={-1} aria-labelledby="season-calendar-title">
       <h2 id="season-calendar-title">{uk ? 'Календар Гран-прі' : 'Grand Prix calendar'}</h2>
