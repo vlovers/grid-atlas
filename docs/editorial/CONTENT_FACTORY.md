@@ -2,6 +2,8 @@
 
 One tool, `scripts/content-factory.mjs`, one loop per batch: **sheet → research only the gaps → write → check → independent verdicts → fix → release gate → browser check**.
 
+Every writer and checker reads [EDITORIAL_STYLE.md](EDITORIAL_STYLE.md) first: it sets the opening, the storytelling and the final read for all new text.
+
 ## Depth
 
 S ≈ 1500–3000 words per language, A ≈ 500–1200, B ≈ 150–500. The guide is never a reason to pad. If verified material runs out, stop and say so in `limitations`.
