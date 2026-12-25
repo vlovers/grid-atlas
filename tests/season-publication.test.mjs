@@ -51,3 +51,19 @@ test('a changed, duplicated, future or unsourced article is not shown', () => {
   ]) { const b = structuredClone(bundle); change(b.articles[0]); b.editions[0].content_sha256 = digest(b.articles[0]); assert.equal(readSeasonHistory(b, year), null); }
   assert.equal(readSeasonHistory(bundle, 1949), null);
 });
+
+test('contextual links name entities of that season and text that is really there; race marks point to real rounds', () => {
+  const entities = JSON.parse(readFileSync('docs/editorial/seasons/archive/season-entities.json', 'utf8'));
+  for (const { season, sections } of bundle.articles) {
+    const e = entities[season], pages = { driver: e.drivers, constructor: e.constructors, circuit: e.circuits }, rounds = facts[season].lines.filter(l => /^R\d+ /.test(l)).length;
+    for (const s of sections) {
+      for (const lang of ['en', 'uk']) for (const link of s.links[lang]) { assert.ok(s.body[lang].includes(link.text), `${season} ${link.text}`); assert.ok(pages[link.kind].some(x => x.page === link.page), `${season} ${link.page}`); }
+      for (const n of s.rounds) assert.ok(n >= 1 && n <= rounds, `${season} R${n}`);
+    }
+  }
+});
+
+test('the name glossary keeps every spelling of the registry', () => {
+  const read = f => JSON.parse(readFileSync(`docs/editorial/names/${f}.json`, 'utf8')), glossary = read('uk-name-glossary');
+  for (const { key, uk } of read('uk-name-registry').entries) if (glossary.drivers[key]) assert.equal(glossary.drivers[key], uk);
+});

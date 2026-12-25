@@ -9,6 +9,7 @@ from datetime import date
 import hashlib
 import importlib.util
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,7 +18,55 @@ shared = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(shared)
 DOSSIERS = ROOT/'docs/editorial/seasons/dossiers'
 VERDICTS = ROOT/'docs/editorial/fact-store/verdicts/season'
+ENTITIES = json.loads((ROOT/'docs/editorial/seasons/archive/season-entities.json').read_text())
+GLOSSARY = json.loads((ROOT/'docs/editorial/names/uk-name-glossary.json').read_text())
 DEST = ROOT/'apps/web/src/components/editorial/season-encyclopedia.json'
+
+
+# Names under which a driver is better known than under the one in the archive.
+KNOWN_AS = {'nino-farina': ('Giuseppe Farina', 'Джузеппе Фаріна'), 'birabongse-bhanudej': ('Prince Bira', 'Принц Біра')}
+
+
+def declined(name):
+    """A Ukrainian name in any case: each word without its last vowel, and up to four other letters."""
+    words = [re.escape(re.sub(r'[аеєиіїйоуюяь]$', '', w))+r"[а-яіїєґ']{0,4}" for w in re.split(r'[ -]', name)]
+    return r"(?<![\w'])"+'[ -]'.join(words)+r"(?![\w-])"
+
+
+def mentions(year, bodies, loc):
+    """The first mention of each driver, team and circuit of this season, by chapter. A name that could mean two things stays plain."""
+    people = ENTITIES[year]
+    surnames = {d['name'].split(' ')[-1] for d in people['drivers']}
+    found = []
+    for d in people['drivers']:
+        if d['id'] in KNOWN_AS:
+            en, uk = KNOWN_AS[d['id']]
+            found.append(('driver', d['page'], r'\b(?:'+re.escape(en)+'|'+re.escape(d['name'])+r')\b' if loc == 'en' else '(?i:'+declined(uk)+')'))
+        elif loc == 'en':
+            found.append(('driver', d['page'], r'\b'+re.escape(d['name'])+r'\b'))
+        elif d['id'] in GLOSSARY['drivers']:
+            found.append(('driver', d['page'], declined(GLOSSARY['drivers'][d['id']])))
+    for c in people['constructors']:
+        # `Brabham` is also a man and `March` a month; in Ukrainian text only the team keeps Latin letters.
+        name, before = c['name'], r'(?<![\w-])(?<!Enzo )(?<!Енцо )'
+        if loc == 'en' and (name in surnames or name in ('March', 'Life', 'Eagle', 'Shadow', 'Stewart', 'Hill')):
+            before = r'(?<=[Tt]he )(?<![\w-])'
+        found.append(('constructor', c['page'], before+re.escape(name)+(r"(?! Grand Prix)(?!\w)(?!-[A-Z])")))
+    for c in people['circuits']:
+        if loc == 'en':
+            found.append(('circuit', c['page'], r'\b(?:'+'|'.join(dict.fromkeys(re.escape(x) for x in (c['name'], c['id'].replace('-', ' ').title(), c['id'].replace('-', ' ').title().replace(' ', '-'))))+r')\b(?! Grand Prix)'))
+        elif c['id'] in GLOSSARY['circuits']:
+            found.append(('circuit', c['page'], declined(GLOSSARY['circuits'][c['id']])))
+    links = [[] for _ in bodies]
+    for kind, page, pattern in found:
+        for i, body in enumerate(bodies):
+            hit = re.search(pattern, body)
+            if hit:
+                # The page links the first occurrence of the text, so it must be this one, and links must not overlap.
+                if body.index(hit[0]) == hit.start() and not any(hit[0] in x['text'] or x['text'] in hit[0] for x in links[i]):
+                    links[i].append(dict(text=hit[0], kind=kind, page=page))
+                    break
+    return links
 
 
 def article(path):
@@ -39,6 +88,11 @@ def article(path):
         if en != uk:
             raise ValueError(f'EN/UK numeric mismatch: {year} {i+1}: {sorted(en ^ uk)}')
         sections.append(dict(id=f'season-{year}-{i+1}', title=s['title'], body=body, sources=s['sources']))
+    for loc in ('en', 'uk'):
+        for section, links in zip(sections, mentions(year, [s['body'][loc] for s in sections], loc)):
+            section.setdefault('links', {})[loc] = links
+    for section, s in zip(sections, dossier['sections']):
+        section['rounds'] = sorted({n for x in s['sentences'] for n in x.get('rounds', [])})
     release = 'v2026.23.0' if year == '2026' else 'v2026.17.0'
     text = dict(season=int(year), dataset_release=release, sections=sections, research_limitations=dossier['research_limitations'])
     day = max([dossier['written_on'], *(verdicts[k]['checked_on'] for k in keys), *(verdicts[k].get('sensitive', {}).get('checked_on', '') for k in keys),

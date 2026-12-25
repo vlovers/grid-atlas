@@ -1,11 +1,23 @@
 import { Link } from '@/i18n/navigation';
 import { SectionHeading } from './primitives';
-import type { SeasonHistory as History } from './season-encyclopedia';
+import type { Mention, SeasonHistory as History } from './season-encyclopedia';
 import styles from './constructor-history.module.css';
 
+/** Paragraphs with the first mention of a driver, team or circuit linked to its page; everything else stays plain text. */
+function linked(body: string, mentions: Mention[], address: Map<string, string>) {
+  const spots = mentions.flatMap(m => { const href = address.get(`${m.kind}:${m.page}`), at = body.indexOf(m.text); return href && at >= 0 ? [{ ...m, href, at }] : []; }).sort((a, b) => a.at - b.at);
+  let start = 0;
+  return body.split(/\n\n+/).map((paragraph, i) => {
+    const from = body.indexOf(paragraph, start), end = from + paragraph.length; start = end; let at = from;
+    const parts = spots.filter(s => s.at >= from && s.at + s.text.length <= end).flatMap(s => { const before = body.slice(at, s.at); at = s.at + s.text.length; return [before, <Link key={s.at} href={s.href}>{s.text}</Link>]; });
+    return <p key={i}>{parts}{body.slice(at, end)}</p>;
+  });
+}
+
 /** The story of one season; plain text and references, no HTML or Markdown execution. */
-export function SeasonHistory({ article, locale, links, next }: {
+export function SeasonHistory({ article, locale, links, next, address, races }: {
   article: History; locale: 'en' | 'uk'; links: { href: string; label: string }[]; next: { href: string; label: string }[];
+  address: Map<string, string>; races: Map<number, { href: string; label: string }>;
 }) {
   const uk = locale === 'uk';
   const references = [...new Map(article.sections.flatMap(s => s.sources).map(s => [s.url, s])).values()];
@@ -15,7 +27,10 @@ export function SeasonHistory({ article, locale, links, next }: {
       <div className={styles.chapters}>
         {article.sections.map((section, index) => <article id={section.id} key={section.id} className={styles.chapter} data-testid="season-history-section">
           <header><span className={styles.number} aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><h3>{section.title[locale]}</h3></header>
-          {section.body[locale].split(/\n\n+/).map((paragraph, i) => <p key={i}>{paragraph}</p>)}
+          {linked(section.body[locale], section.links[locale], address)}
+          {section.rounds.length > 0 && section.rounds.length <= 5 && <p className={styles.citations} data-testid="season-history-races">{uk ? 'Гонки розділу' : 'Races in this chapter'}:{' '}{section.rounds.flatMap(n => races.get(n) ?? []).map((race, i) => <span key={race.href}>
+            {i > 0 ? ' · ' : ''}<Link href={race.href}>{race.label}</Link>
+          </span>)}</p>}
           <p className={styles.citations}>{uk ? 'Джерела розділу' : 'Chapter sources'}:{' '}{section.sources.map((source, i) => <span key={source.url}>
             {i > 0 ? ' · ' : ''}<a href={source.url} rel="noreferrer">{source.publisher} ↗</a>
           </span>)}</p>

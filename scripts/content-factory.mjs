@@ -15,6 +15,8 @@
  *   merge-sources              fold fetched rows into docs/editorial/circuit-evidence/source-status.json
  *   store [<editorial dir>]    rebuild the reusable fact store index (circuits, constructors, drivers)
  *   pack|build|morepack|extend|checkpack|accept  constructors, see content-factory-constructors.mjs
+ *   reuse <year>...            pages already cached for other articles that speak about these seasons
+ *   races                      checked season sentences by Grand Prix, docs/editorial/races/season-facts-by-race.json
  *   batch constructors         tiers and measured gaps of all 187 constructors
  *   matrix [constructors]      states of all 78 circuits or 187 constructors
  *   review constructors        the constructors' queue for a person
@@ -380,6 +382,27 @@ function seasonMatrix() {
       status: states.structural_check === 'passed' && states.claim_check === 'all_supported' && states.stored_evidence === 'matches' && new Set(states.sensitive_check.split('/')).size === 1 ? 'EDITORIAL_READY' : c.dossier(id) ? 'blocked' : 'not_written' }; });
 }
 
+/** Pages already read for circuits, constructors and other seasons that also speak about this year: the most relevant first. */
+function reuseSources(years) {
+  const pages = Object.values(statuses()).filter(r => r.url && r.text_chars >= 200).flatMap(r => { const text = snapshot(r.url); return text && !/wikipedia|wikimedia|github\.com|lapledger|racedatahub|gdecarli|circuitsofthepast|imdb|\/en\/racing\/|\/results?[/.]/.test(r.url) ? [{ url: r.url, text }] : []; });
+  const file = '.grid-atlas/season-reuse.json', all = existsSync(at(file)) ? json(file) : {}, own = json('.grid-atlas/season-sources.json');
+  for (const y of years) { const inText = new RegExp(`\\b${y}\\b`, 'g');
+    all[y] = pages.map(p => ({ url: p.url, n: (p.text.match(inText) ?? []).length + (p.url.includes(y) ? 8 : 0) })).filter(p => p.n >= 3 && !(own[y] ?? []).includes(p.url)).sort((a, b) => b.n - a.n).slice(0, 14).map(p => p.url);
+    console.log(`${y}: ${all[y].join(' ')}`); }
+  save(file, all);
+}
+
+const RACES = 'docs/editorial/races/season-facts-by-race.json';
+/** Checked sentences and their sources by Grand Prix, from the round marks of the season articles: the start of each race's own story. */
+function raceFacts() {
+  const c = seasons(), out = {};
+  for (const [year, f] of Object.entries(c.facts)) { const d = c.dossier(year), v = d ? json(`docs/editorial/fact-store/verdicts/season/${year}.json`).verdicts : {};
+    for (const l of f.lines) { const [, round, date, name] = l.match(/^R(\d+) (\S+) (.*?), \d+ laps/) ?? []; if (!round) continue;
+      const mine = (d?.sections ?? []).flatMap(s => s.sentences).filter(x => x.rounds?.includes(+round)).map(x => ({ x, v: v[sentenceKey(x)] })).filter(x => x.v?.verdict === 'supported');
+      out[`${year}-${round.padStart(2, '0')}`] = { date, race: name, sentences: mine.map(({ x }) => ({ en: x.en, uk: x.uk })), sources: [...new Set(mine.flatMap(m => [...(m.v.evidence ?? []), ...(m.v.sensitive?.evidence ?? [])].map(e => e.url)))] }; } }
+  save(RACES, out); const rows = Object.values(out); console.log(JSON.stringify({ races: rows.length, with_facts: rows.filter(r => r.sentences.length).length, sentences: rows.reduce((n, r) => n + r.sentences.length, 0) }));
+}
+
 const [command, ...args] = process.argv.slice(2);
 if (process.argv[1] === import.meta.filename) {
   if (command === 'sheet') console.log(JSON.stringify(args[0].startsWith('constructor:') ? constructorSheet(args[0].slice(12)) : sheet(args[0]), null, 1));
@@ -403,6 +426,8 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'review') { if (args[0] === 'constructors') reviewConstructors(); else review(); }
   else if (command === 'decisions') decide(args[0]);
   else if (command === 'store') store(args);
+  else if (command === 'reuse') reuseSources(args);
+  else if (command === 'races') raceFacts();
   else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' && args[0] === 'constructors' ? constructorMatrix() : command === 'matrix' && args[0] === 'seasons' ? seasonMatrix() : command === 'matrix' ? matrix().map(r => ({ ...r, status: r.structural_check === 'passed' && r.claim_check === 'all_supported' && r.sensitive_check.split('/')[0] === r.sensitive_check.split('/')[1] ? 'EDITORIAL_READY' : 'blocked' })) : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
   else { console.error('see the header for commands'); process.exitCode = 2; }
 }

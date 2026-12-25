@@ -2,9 +2,11 @@ import { createHash } from 'node:crypto';
 import stored from './season-encyclopedia.json' with { type: 'json' };
 
 type Bilingual = { en: string; uk: string };
+/** `page` is the full name in the archive; the season page knows its address. */
+export type Mention = { text: string; kind: string; page: string };
 export type SeasonHistory = {
   season: number; dataset_release: string; research_limitations: string;
-  sections: { id: string; title: Bilingual; body: Bilingual;
+  sections: { id: string; title: Bilingual; body: Bilingual; links: { en: Mention[]; uk: Mention[] }; rounds: number[];
     sources: { url: string; title: string; publisher: string; locator: string; accessed_on: string }[] }[];
 };
 type Edition = { season: number; content_sha256: string; actor: string; decision: string; verified_on: string; f1db_release: string };

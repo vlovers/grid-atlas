@@ -89,3 +89,13 @@ def season(year):
 
 DEST.write_text(json.dumps(dict(release=release, seasons={str(y): season(y) for y in sorted(races)}), ensure_ascii=False, indent=1)+'\n')
 print(DEST, len(races))
+
+# Names of everybody and every place in a season, so that the page can turn a first mention into a link.
+person, team, place = ({x['id']: x for x in load(n)} for n in ('drivers', 'constructors', 'circuits'))
+ENTITIES = DEST.with_name('season-entities.json')
+entities = {str(y): dict(
+    drivers=[dict(id=i, name=person[i]['name'], page=person[i]['fullName']) for i in sorted(starts[y])],
+    constructors=[dict(id=c['constructorId'], name=team[c['constructorId']]['name'], page=team[c['constructorId']]['fullName']) for c in entered[y]],
+    circuits=[dict(id=i, name=place[i]['name'], page=place[i]['fullName']) for i in dict.fromkeys(r['circuitId'] for r in races[y])]) for y in sorted(races)}
+if '--entities' in sys.argv:
+    ENTITIES.write_text(json.dumps(entities, ensure_ascii=False, separators=(',', ':'))+'\n')

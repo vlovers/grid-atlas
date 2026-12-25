@@ -50,6 +50,9 @@ export default async function SeasonPage({ params }: { params: Promise<{ year: s
   const { earlier, later } = seasonNeighbours(Number(year));
   const protagonists = [...leaders.map(row => ({ row, path: 'drivers' })), ...constructorStandings.slice(0, 2).map(row => ({ row, path: 'constructors' }))]
     .flatMap(({ row, path }) => row.entity_id && row.entity_name ? [{ href: `/${path}/${row.entity_id}`, label: row.entity_name }] : []);
+  const address = new Map([...lineups.flatMap(row => [[`driver:${row.driver_name}`, `/drivers/${row.driver_id}`], [`constructor:${row.constructor_name}`, `/constructors/${row.constructor_id}`]] as const),
+    ...races.map(race => [`circuit:${race.circuit_name}`, `/circuits/${race.circuit_id}`] as const)]);
+  const racePages = new Map(races.map(race => [race.round, { href: `/races/${race.id}`, label: race.official_name }]));
   return <section className={`page ${archiveStyles.page} ${styles.season}`} data-testid="season-dossier">
     <EditorialHero title={t('seasonTitle', { year })} eyebrow={storyCopy[locale].seasonHeader} lead={t('seasonLead')}
       media={<div className={styles.cover} data-testid="season-cover"><span className={styles.coverYear}>{year}</span><h2>{provisional ? (uk ? 'Попередній залік' : 'Provisional standings') : (uk ? 'Підсумки чемпіонату' : 'Championship results')}</h2>
@@ -60,7 +63,7 @@ export default async function SeasonPage({ params }: { params: Promise<{ year: s
     <SourceAttribution locale={locale} />
     <EditorialTabs label={a.connections} items={[...(history ? [{ id: 'season-history', label: uk ? 'Історія' : 'Story' }] : []), { id: 'season-calendar', label: a.calendar }, { id: 'season-classifications', label: a.results }, { id: 'season-field', label: a.field }]} />
     {provisional && <p className={styles.provisional} role="note">{uk ? 'Цей сезон у випуску F1DB ще не завершено. Залік попередній; календар може містити гонки без результатів.' : 'This season is incomplete in the F1DB release. Standings are provisional; the calendar may include races without results.'}</p>}
-    {history && <SeasonHistory article={history} locale={locale} links={protagonists} next={[earlier, later].flatMap(y => y ? [{ href: `/seasons/${y}`, label: t('seasonTitle', { year: String(y) }) }] : [])} />}
+    {history && <SeasonHistory article={history} locale={locale} address={address} races={racePages} links={protagonists} next={[earlier, later].flatMap(y => y ? [{ href: `/seasons/${y}`, label: t('seasonTitle', { year: String(y) }) }] : [])} />}
     <SeasonStories year={Number(year)} locale={locale} />
     <section id="season-calendar" data-testid="season-calendar" tabIndex={-1} aria-labelledby="season-calendar-title">
       <h2 id="season-calendar-title">{uk ? 'Календар Гран-прі' : 'Grand Prix calendar'}</h2>
