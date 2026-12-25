@@ -183,7 +183,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-schumacher-s-rascasse-antics-spark-outcry.3VoAv3jLGUb6nCCHqIibKu",
+      "offset": 872,
+      "length": 73,
+      "sha256": "6663b073e467ad46658c1659fdb6e5c6285f8d9d548b8ec4c9986879c8136797"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 364,
+      "length": 181,
+      "sha256": "22f375bc03249e0f646af8540fbc249fdab0848f0e193c6e4f1fcd83480a3052"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "5cb46ae07320cc8c": {
    "en": "Ahead of him, at the tight Rascasse corner near the end of the lap, Schumacher locked a wheel, ran wide and came to a stop; the yellow flags came out, Alonso had to slow and pole stayed with the Ferrari.",
@@ -222,7 +242,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-schumacher-s-rascasse-antics-spark-outcry.3VoAv3jLGUb6nCCHqIibKu",
+      "offset": 1239,
+      "length": 227,
+      "sha256": "9e2be8cf6e0f3bd1bbf7e7c250fd8f9f2c959f22c758d6f3a8fb9443cf376f59"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-schumacher-s-rascasse-antics-spark-outcry.3VoAv3jLGUb6nCCHqIibKu",
+      "offset": 1467,
+      "length": 107,
+      "sha256": "e417f86ced02f41c3aac8ab2776b411957afe722a359fccf3e9cab11659a3fcc"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 364,
+      "length": 181,
+      "sha256": "22f375bc03249e0f646af8540fbc249fdab0848f0e193c6e4f1fcd83480a3052"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 546,
+      "length": 176,
+      "sha256": "0b300bdbf3e998299123dfe1e92ff583990418a4b8494dce04e9b94a852770cc"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "0af6e89e6dc365ae": {
    "en": "Schumacher said he had simply run out of road, and that only the man in the car knew what was going on.",
@@ -243,7 +295,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE report written on the day, quoting Schumacher",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 1382,
+      "length": 169,
+      "sha256": "50469e65586b6627c46cfdbb158aefa290d0083bbeb7c85889fd8409234dc87f"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 1552,
+      "length": 99,
+      "sha256": "a99defa327b365733e526d38b54389a24102c2fab6fed11bc1eafd9f6e7975b4"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "bedd113433a5d144": {
    "en": "Renault's team principal Flavio Briatore did not believe him, and after nearly eight hours the stewards concluded that Schumacher had \"deliberately stopped his car on the circuit\".",
@@ -276,7 +349,40 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE report written on the day, quoting the stewards and Briatore",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 546,
+      "length": 176,
+      "sha256": "0b300bdbf3e998299123dfe1e92ff583990418a4b8494dce04e9b94a852770cc"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 723,
+      "length": 159,
+      "sha256": "826ed45515e8ba9f837fe5e11b03b36a8ac6b29393db6892f6f3dbf7aadad32f"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 1874,
+      "length": 171,
+      "sha256": "2d389c7f5788ed87a9e3478d00905bd050546188f73ce13cd5b65cd2c243f0d6"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 2046,
+      "length": 115,
+      "sha256": "3361406b908f63de7d417e3d02b9e1c0f4b9df7149b66efad2268cbdf9d7f1dc"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "fbd272aef26d67d4": {
    "en": "He was stripped of all his times and sent to the back of the grid; he finished fifth, and Alonso won.",
@@ -292,7 +398,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE report written on the day of the ruling",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 723,
+      "length": 159,
+      "sha256": "826ed45515e8ba9f837fe5e11b03b36a8ac6b29393db6892f6f3dbf7aadad32f"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "cec80c963ae7c6c8": {
    "en": "In the summer the Ferraris began to win.",
@@ -355,7 +476,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/the-suspension-trick-that-got-fia-to-appeal-against-its-stewards",
+      "offset": 2279,
+      "length": 164,
+      "sha256": "1cb730a97657940cd1126b7fc7b143d02a489bc9fd16a972b40a5635f3b863d9"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/the-suspension-trick-that-got-fia-to-appeal-against-its-stewards",
+      "offset": 2554,
+      "length": 332,
+      "sha256": "01b5fd059453848bbc57630807be254a0f1c2b4ca95999ad4bdcd873069feeb8"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/56722/1/court-of-appeal-rules-mass-damper-use-illegal",
+      "offset": 152,
+      "length": 375,
+      "sha256": "96aea4ad5d7988bae6aeedcd64d9da28da1f56532ee021f04f944c4ccd329496"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "1ee7fc814ad6ab4e": {
    "en": "Renault disagreed and submitted its spare car, damper fitted, for the stewards to judge; at Hockenheim they found the device permissible, chiefly because they saw no rule that outlawed it.",
@@ -388,7 +535,45 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/the-suspension-trick-that-got-fia-to-appeal-against-its-stewards",
+      "offset": 2887,
+      "length": 45,
+      "sha256": "b437ece31189a45810dc5418ca13b254eed1f79127e47431c84ab3bf70d3b350"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/the-suspension-trick-that-got-fia-to-appeal-against-its-stewards",
+      "offset": 2933,
+      "length": 146,
+      "sha256": "d010cfa5f652a6ea1e4721b93ca7e8c168f1fc6bc1c0552af4e9b03f50a84727"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/the-suspension-trick-that-got-fia-to-appeal-against-its-stewards",
+      "offset": 3080,
+      "length": 113,
+      "sha256": "d81854ebb469bd4d7cd5f6f9db86c171031a415a79d74127c377f44deb6a4f3c"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/the-suspension-trick-that-got-fia-to-appeal-against-its-stewards",
+      "offset": 3194,
+      "length": 190,
+      "sha256": "d05a2e33706997838738cbf0b4eb1806c56ec8102c45888a78a36e55bdd6fb1c"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/56722/1/court-of-appeal-rules-mass-damper-use-illegal",
+      "offset": 298,
+      "length": 331,
+      "sha256": "6984d5bee9d1337b56e5e362ae9a8a442a264fd9e94f644f753e5ad75aae97f6"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "f65ba0c51f1b6068": {
    "en": "The FIA appealed against its own officials, and on 22 August its Court of Appeal in Paris ruled that the damper did break the regulations.",
@@ -421,7 +606,40 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the Court of Appeal's own statement quoted verbatim in a report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/56722/1/court-of-appeal-rules-mass-damper-use-illegal",
+      "offset": 262,
+      "length": 145,
+      "sha256": "fbebb589b0c5ecff450ac6d45e150f795aeb66ff0f1a78adca4bc70a9eb1763b"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/56722/1/court-of-appeal-rules-mass-damper-use-illegal",
+      "offset": 510,
+      "length": 289,
+      "sha256": "97e3d50f22bf26662ec365532b7369ec24697f9ddccd37bedfa752c17950e9bd"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/56722/1/court-of-appeal-rules-mass-damper-use-illegal",
+      "offset": 839,
+      "length": 415,
+      "sha256": "c75a24549732eb9321ef56970a442ad73ada817dac6a27fc6c0a31b03229fcdb"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/56722/1/court-of-appeal-rules-mass-damper-use-illegal",
+      "offset": 1331,
+      "length": 315,
+      "sha256": "32f9434060972af7321a2294925730fab288427d8644f87fa8b6d0ba8ef8eaea"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "3d9784975848603a": {
    "en": "The Race writes that Ferrari, which gained less from its own version on stiffer Bridgestone tyres, had lobbied against the device; Motor Sport recalls a similar suspicion, and Briatore's complaint that races were being decided by the referee rather than the players.",
@@ -448,7 +666,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/the-suspension-trick-that-got-fia-to-appeal-against-its-stewards",
+      "offset": 2001,
+      "length": 147,
+      "sha256": "51fcd2c44209bb1f3b9b99d2b842648e89ff0977345b0ef7e9ce5dab309e720b"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/the-suspension-trick-that-got-fia-to-appeal-against-its-stewards",
+      "offset": 2149,
+      "length": 129,
+      "sha256": "58b3f1f5dab344cae391c91298e53a04b54a8896da512bdfbe89de43dd60d730"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/i-was-there-when-2006-hungarian-gp/",
+      "offset": 778,
+      "length": 302,
+      "sha256": "9cabbdea0c26783ca7bafcc99ddd2e693adea2ebc665b4a76b891fa5ac46fca1"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "d4a5556b857e786c": {
    "en": "Motor Sport also notes that only after the ban did doubts arise about Renault's R26, which was suddenly not as competitive as before.",

@@ -418,34 +418,46 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
-  },
-  "888d1520dd88ff77": {
-   "en": "Michael Schumacher, leading behind the safety car after a different choice of pit stops, then collided in the same tunnel with the Williams of Juan Pablo Montoya and was out.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
-     "offset": 1944,
-     "length": 157,
-     "sha256": "5cc3649823cb275306c3fbad1a56be165372c9b5db5886f7352844bbc382197b"
-    },
-    {
-     "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
-     "offset": 2733,
-     "length": 161,
-     "sha256": "748606df1755d7a80667b5b5ba20dff4ab73eb93d1e4ee5769c361aa873f0fba"
-    },
-    {
-     "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
-     "offset": 540,
-     "length": 258,
-     "sha256": "b019ec22ffe2c42116b3ba7cbdde1c7d42cff98ba2c51c1624271364cdc1653e"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
+      "offset": 1410,
+      "length": 107,
+      "sha256": "41928916f921fb6d3523670eff8fe2d454216d0e3de950a8dd9bc4e1c5361a72"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
+      "offset": 1518,
+      "length": 153,
+      "sha256": "4b519e5c0160b8e2534f5ca8f9ea3ee073e0c3142ba41e56b2dc7ce956d7a8c4"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
+      "offset": 1817,
+      "length": 126,
+      "sha256": "c2d440d69c4b4da921cce0b682f85ef52bc749ea34f91d0b07cffd22362a45db"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
+      "offset": 2294,
+      "length": 65,
+      "sha256": "47f5d87a20239193cbb41f2bf23909cb75584a4f930f72010e3b59d158969fe8"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
+      "offset": 2360,
+      "length": 110,
+      "sha256": "85b9359650447de75bdf2f7084fb4d07b34b2583e081a9cc26b6efbd8b3b624a"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "939d712ba8f1e35a": {
    "en": "He said that a backmarker had knocked out the race leader, though surely not on purpose; Montoya said that Schumacher had braked very hard to warm his brakes, he had moved right to avoid him, and the gap had closed.",
@@ -478,7 +490,40 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time, quoting both drivers",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 1060,
+      "length": 87,
+      "sha256": "057b6bccca9051dda247a4c421f01ffce07bbeb77685d6bbab150bf16bdf1a93"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 1148,
+      "length": 150,
+      "sha256": "c453a44734014a6093312d41c05927c7d2a60b1d78dd9a71d3bcad706c21e9e5"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 1299,
+      "length": 104,
+      "sha256": "333f010c6964ab506aa1d530e9df186ae2edab7b2a2fcc0ba0ce6f2d81d67750"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 1768,
+      "length": 185,
+      "sha256": "98c08bce62fec99f35b0d500ff68923ef0bc757230d242bbf005e6ac1c60aca8"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "9b8081fbe3876b8d": {
    "en": "The stewards took no action against either.",
@@ -499,7 +544,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 799,
+      "length": 68,
+      "sha256": "9c58f6ddc514fbba4abe73d4804728b5e296e61cc654005e99756fe8859772d0"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 868,
+      "length": 191,
+      "sha256": "653c57f1ff71867412ae30727ed12dfb7bbb62e576e18d88b0872f6b3b647661"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "cbf9ca25bc4e6d70": {
    "en": "Trulli held off Jenson Button by half a second for his first win, at the 117th attempt.",
@@ -669,7 +735,34 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Honda's own history of its car",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/machine/2004_BARHonda006/",
+      "offset": 1682,
+      "length": 103,
+      "sha256": "5397dc8956e500bbc620ce7081fa8542a051fd4f514aac7f6372a4ed7e6853fe"
+     },
+     {
+      "url": "https://global.honda/en/F1/machine/2004_BARHonda006/",
+      "offset": 2041,
+      "length": 291,
+      "sha256": "4a19909bd236dbfccf771cce63e74210c4a803f4c9bff2d3f7bf9bbebd8fa764"
+     },
+     {
+      "url": "https://global.honda/en/F1/machine/2004_BARHonda006/",
+      "offset": 2333,
+      "length": 105,
+      "sha256": "d8a99bb6adc06f51b29f131e2157585db3ccd7899e0eec6f18f011fc0a62499c"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "bab7c85d67a5287a": {
    "en": "BAR finished second among the constructors without a single win.",
@@ -692,7 +785,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/2004-f1-world-championship/",
+      "offset": 958,
+      "length": 222,
+      "sha256": "b33a12d0d6d0f232dbac5fe384eb35ca3e7a88cb7b11de4b088d9a51134ead50"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-jenson-button.3BuV7MDE7ykNAThxxLr8vT",
+      "offset": 4811,
+      "length": 390,
+      "sha256": "6a1fb0d7fb45fa704e17cb63bb38dc8e6a1ddf0e79e0eca0047217496dc53eb1"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "000c411d94e5e13f": {
    "en": "The teams he might have envied had troubles of their own.",
@@ -777,7 +890,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/2004-f1-world-championship/",
+      "offset": 2009,
+      "length": 106,
+      "sha256": "51564fddbbcad541026e6beb83a9d159a189dd361ead4b0b6fa38a4b4980bdf3"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/williams-year-by-year.6wHlJglT3USpmIbETtAYzW",
+      "offset": 6093,
+      "length": 308,
+      "sha256": "1f928d340b8e1713a2129a21c8d02f94c65ab27da2944deab989d36ec6cc5bef"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "1fd1824a4857ee8c": {
    "en": "Montoya's victory in the last race, in Brazil, was his farewell before joining McLaren, and Williams did not win again for eight years.",
@@ -899,7 +1032,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2004/8/ford-pulls-out-off-f1/",
+      "offset": 139,
+      "length": 228,
+      "sha256": "b46d2dc2a98d78921973c6505943809427c81309d9091bd04119fdf8383e7234"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2004/8/ford-pulls-out-off-f1/",
+      "offset": 720,
+      "length": 253,
+      "sha256": "5461b4b3b6c5eb0e1a9b922ff68d7153771d3225399d59928bf5a167f284d5fc"
+     },
+     {
+      "url": "https://www.grandprix.com/news/ford-confirms-sale-of-jaguar-and-cosworth.html",
+      "offset": 805,
+      "length": 226,
+      "sha256": "a85234e0cb50c9f187279bf59808a62841c825ebb5cdddca2772ad0be177a67c"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "d58cf5a18acd348f": {
    "en": "Richard Parry-Jones, a Ford vice-president, said that at current costs the company could not make a business case for staying in Formula 1; Jackie Stewart called the decision short-sighted.",
@@ -972,6 +1131,48 @@
    ],
    "checker": "season-checker-16",
    "checked_on": "2026-12-25"
+  },
+  "b198a1f2608a4abb": {
+   "en": "Michael Schumacher, running behind the safety car, then collided in the same tunnel with the Williams of Juan Pablo Montoya and was out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+     "offset": 540,
+     "length": 258,
+     "sha256": "b019ec22ffe2c42116b3ba7cbdde1c7d42cff98ba2c51c1624271364cdc1653e"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
+     "offset": 2733,
+     "length": 161,
+     "sha256": "748606df1755d7a80667b5b5ba20dff4ab73eb93d1e4ee5769c361aa873f0fba"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 540,
+      "length": 258,
+      "sha256": "b019ec22ffe2c42116b3ba7cbdde1c7d42cff98ba2c51c1624271364cdc1653e"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
+      "offset": 2733,
+      "length": 161,
+      "sha256": "748606df1755d7a80667b5b5ba20dff4ab73eb93d1e4ee5769c361aa873f0fba"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

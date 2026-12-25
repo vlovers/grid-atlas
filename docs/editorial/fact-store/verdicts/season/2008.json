@@ -160,7 +160,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-canadian-grand-prix-report",
+      "offset": 1411,
+      "length": 233,
+      "sha256": "c811ce31ce7bc3f0fe5411ef59c744c5a01c976825c4bfffd843c0ad74a6b8ed"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-canadian-grand-prix-report",
+      "offset": 1645,
+      "length": 142,
+      "sha256": "8b8242f67d7fd137eb1d6da131e774db220ca5f4333e04b038e5035ad467a0a6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-canadian-grand-prix-report",
+      "offset": 1788,
+      "length": 201,
+      "sha256": "ee3fbfcf87806b4a0ad50ede2a705c2ce6c8b688248249e606caedd1033c5042"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-canadian-grand-prix-report",
+      "offset": 1990,
+      "length": 181,
+      "sha256": "45b868c9d5c5794f81a7ebc19d54713fa80cf632d405a846bf79435e590f9270"
+     },
+     {
+      "url": "https://www.espn.com/racing/racing/f1/columns/story?id=3717078",
+      "offset": 9206,
+      "length": 318,
+      "sha256": "48b41b9fffb1408d2245aa4b873a7be75c0710706288133ad03d8c943450fd82"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "11c8293144fc6b99": {
    "en": "At the next race, in France, a grid penalty for that and then a disputed drive-through for gaining an advantage by missing a chicane left him without points again.",
@@ -193,7 +231,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-canadian-grand-prix-report",
+      "offset": 2932,
+      "length": 256,
+      "sha256": "8ad544b5725383364b24710375cb08338ae579546e5cc9306d03fe7164b67958"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-2008.html",
+      "offset": 2911,
+      "length": 71,
+      "sha256": "4a3e3598b89d971b401b0034c497f151da3c62a1e07f0e0ed2f8aa8fc13bb60c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-2008.html",
+      "offset": 3043,
+      "length": 52,
+      "sha256": "704f5c326fd722ae90dc512e396b7fa53a1f82b4ab04415634a66819248da4c3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-2008.html",
+      "offset": 3117,
+      "length": 238,
+      "sha256": "f743acc4ba38fab4d3413e9bfb9ae1343755097df3f8c77ee03513dce04ea89b"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "06d9d128cb0089f7": {
    "en": "Two weeks later he won at Silverstone by more than a minute.",
@@ -222,7 +292,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-canadian-grand-prix-report",
+      "offset": 55,
+      "length": 164,
+      "sha256": "d2215ceeecdf0d5ba1562b2fa4509c6d9fcc99e67e81a26b0a9bf47e41af49bb"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2009.html",
+      "offset": 374,
+      "length": 356,
+      "sha256": "3d975f6e18f39d50210b3fe6a68b13bab8300dabcc03abe6a300ef108975e649"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "e39a469073e845a1": {
    "en": "He gave BMW Sauber its first victory, became the first Pole to win a Grand Prix and took the lead of the championship.",
@@ -455,7 +545,34 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a pit-stop error, no injury, blame or legal matter",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-f1s-first-ever-night-race.40aylFbXcPZSJRGiQv5Dgh",
+      "offset": 1783,
+      "length": 108,
+      "sha256": "436cf9cd1034bf6158be4299d0411de59fc6dc247db2a8ebb34448e71443a688"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-f1s-first-ever-night-race.40aylFbXcPZSJRGiQv5Dgh",
+      "offset": 2300,
+      "length": 70,
+      "sha256": "19622651642d09e1920ca1addca5c2d578bc0d2e44f6cf725ffc073b61a334f9"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-f1s-first-ever-night-race.40aylFbXcPZSJRGiQv5Dgh",
+      "offset": 2714,
+      "length": 84,
+      "sha256": "737445510c933300d618b79a101d09c8dca67912c02446e1fd3dd2f757bd4f22"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "39977836db85eae2": {
    "en": "Fernando Alonso, Piquet's team-mate, who had started 15th and refuelled just before the crash, won.",
@@ -510,56 +627,34 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
-  },
-  "95e1643339510681": {
-   "en": "Only in September 2009, after Piquet had given evidence, did the World Motor Sport Council find that Renault's team principal Flavio Briatore, its engineering chief Pat Symonds and Piquet had conspired to cause the crash.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.skysports.com/f1/news/5574318/fia-statement",
-     "offset": 995,
-     "length": 163,
-     "sha256": "ae4d2bbd0184dbe34220b2db196e77daac3e0b4bd6b095ecd04e4a298a1badec"
-    },
-    {
-     "url": "https://www.skysports.com/f1/news/5574318/fia-statement",
-     "offset": 1220,
-     "length": 341,
-     "sha256": "896a27b9b4b1115a49507056a152461013d1f4fb2dc02ecddcd5a54af12bbd3f"
-    },
-    {
-     "url": "https://www.skysports.com/f1/news/5574318/fia-statement",
-     "offset": 2768,
-     "length": 186,
-     "sha256": "f2083a181feb88ae1161fcccd19f07b778d4d44c8549b26d4d4b8b69ca891aa3"
-    },
-    {
-     "url": "https://www.irishtimes.com/sport/renault-escape-but-future-in-doubt-1.742685",
-     "offset": 1300,
-     "length": 255,
-     "sha256": "5f407db315fe49b34ba958e494c8515ee122fc34b723a406804ff49de423ae85"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
-  },
-  "5d35a9bc352db558": {
-   "en": "The result of the 2008 race stood in the record, and in 2008 nobody outside the plot knew for certain what had happened.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.crash.net/f1/news/152586/1/full-detailed-wmsc-singapore-gate-transcript",
-     "offset": 3632,
-     "length": 135,
-     "sha256": "7648575689e0bf25d7e264d8bc9aef2f3b422044e4283ffd0c544604aad96666"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "corrected by the checker; human_review",
-   "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "World Motor Sport Council decision text",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/152586/1/full-detailed-wmsc-singapore-gate-transcript",
+      "offset": 3050,
+      "length": 231,
+      "sha256": "7aec1bcb0961ce3d0d7308899c85f1cad84e56fd88a597932d2c3907a26c35aa"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/152586/1/full-detailed-wmsc-singapore-gate-transcript",
+      "offset": 3282,
+      "length": 67,
+      "sha256": "17da98203b6aa2168ee52f923ee0ba4cae5c9a747251a5c7faf1574083a30eb1"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/152586/1/full-detailed-wmsc-singapore-gate-transcript",
+      "offset": 3632,
+      "length": 135,
+      "sha256": "7648575689e0bf25d7e264d8bc9aef2f3b422044e4283ffd0c544604aad96666"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "5020a4721598cbf1": {
    "en": "Hamilton arrived in Brazil seven points ahead.",
@@ -768,7 +863,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/news/2008/5/6/super-aguri-to-withdraw-from-f1",
+      "offset": 1014,
+      "length": 124,
+      "sha256": "4bac8759c6a5a170d597da1c5cf2dab9fee0be0773e0dc44ddf0c6caa053551e"
+     },
+     {
+      "url": "https://global.honda/en/F1/machine/2008_SuperAguriSA08/",
+      "offset": 558,
+      "length": 133,
+      "sha256": "f78e37d80d66e75e28849739cd105825cf64bca123917c9384da60216e992757"
+     },
+     {
+      "url": "https://global.honda/en/F1/machine/2008_SuperAguriSA08/",
+      "offset": 2439,
+      "length": 203,
+      "sha256": "879e2009b78cb765ac6305a416a00dd1560b29dcb9b8b0004b2d654dbcc70f61"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/super-aguri-withdraw-from-f1-1.1221496",
+      "offset": 501,
+      "length": 376,
+      "sha256": "03f3680d8a8465e254315310041d4d5f6a4f01496031a4b8f4df281f3e977aed"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "b2b6a178829afac1": {
    "en": "Suzuki also pointed to the changed climate around customer cars, chassis bought from a bigger team, and Honda's history says that their ban destroyed the team's business model.",
@@ -801,7 +928,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/super-aguri-withdraw-from-f1-1.1221496",
+      "offset": 3119,
+      "length": 61,
+      "sha256": "1caccee481337b7f8d6b1a77f908e0df998bae534eb18b808ad5da4ad6e929cb"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/super-aguri-withdraw-from-f1-1.1221496",
+      "offset": 3181,
+      "length": 67,
+      "sha256": "0a58999ed705f10df21f3ca97c4ab4c1af0a9aef1d126863ee27df52c577ec57"
+     },
+     {
+      "url": "https://global.honda/en/F1/machine/2008_SuperAguriSA08/",
+      "offset": 1007,
+      "length": 209,
+      "sha256": "3d0596f12d78ddaba9f891ed5b2eb99a8642daf08675b999b0c3785919aab397"
+     },
+     {
+      "url": "https://global.honda/en/F1/machine/2008_SuperAguriSA08/",
+      "offset": 1217,
+      "length": 172,
+      "sha256": "a8a51481930722ce7280a0e08c5a0c0bcd342e7e5e60a3790262b2cf8bb4a383"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "ddfee08094348ab4": {
    "en": "Its trucks were turned away from the paddock in Turkey, and on 6 May it withdrew.",
@@ -840,7 +999,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/super-aguri-withdraw-from-f1-1.1221496",
+      "offset": 2084,
+      "length": 63,
+      "sha256": "babdb45e7ba60795580ad6f7efb3273a2d3e43c24ede2ba6c26db4ee753d3f95"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/super-aguri-withdraw-from-f1-1.1221496",
+      "offset": 2148,
+      "length": 64,
+      "sha256": "9d2b923370702a5cb8a853f625d6739c9a3529006105b0840963905251a426b7"
+     },
+     {
+      "url": "https://www.aljazeera.com/news/2008/5/6/super-aguri-to-withdraw-from-f1",
+      "offset": 399,
+      "length": 115,
+      "sha256": "06bcbaa9f1699b15a7aa7e8ea5dc1874a910a672ba5026aa54bc388235efdf23"
+     },
+     {
+      "url": "https://global.honda/en/F1/machine/2008_SuperAguriSA08/",
+      "offset": 3183,
+      "length": 93,
+      "sha256": "01da116a33d991e9e8249c5da0259905ed894fa0dd2222c90d7c3e7889b1129a"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "67f200ef8511af53": {
    "en": "After the season Honda itself followed, giving the sudden contraction of the world economy as its reason and offering its team for sale.",
@@ -873,7 +1064,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Honda's own announcement",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/newsroom/news/2008/c081205eng.html",
+      "offset": 217,
+      "length": 155,
+      "sha256": "903a63f232f97277184273362badab085c21b3f35f4d3e87af559070f033a45b"
+     },
+     {
+      "url": "https://global.honda/en/newsroom/news/2008/c081205eng.html",
+      "offset": 373,
+      "length": 267,
+      "sha256": "69d31525f97360ebbf2f7b263f4622e6aecb24d197c1cae60ff77dbdeabf5ddd"
+     },
+     {
+      "url": "https://global.honda/en/newsroom/news/2008/c081205eng.html",
+      "offset": 1356,
+      "length": 45,
+      "sha256": "3c52798fac13b1fbf6f0b4d7355c8c8a93a6e31b64ed52344fc38b362204ed6e"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "cf4de2ccf2c3e992": {
    "en": "It had had a dismal season, finishing ninth, and had been pinning its hopes on the new rules of 2009.",
@@ -927,6 +1145,101 @@
    "note": "corrected by the checker",
    "checker": "season-checker-16",
    "checked_on": "2026-12-25"
+  },
+  "2b82292b6c9ed5a9": {
+   "en": "Only in September 2009, after Piquet had given evidence, did the World Motor Sport Council find that Renault's team principal Flavio Briatore, its engineering chief Pat Symonds and Piquet had conspired to cause the crash.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/5574318/fia-statement",
+     "offset": 995,
+     "length": 163,
+     "sha256": "ae4d2bbd0184dbe34220b2db196e77daac3e0b4bd6b095ecd04e4a298a1badec"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/5574318/fia-statement",
+     "offset": 1220,
+     "length": 341,
+     "sha256": "896a27b9b4b1115a49507056a152461013d1f4fb2dc02ecddcd5a54af12bbd3f"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/5574318/fia-statement",
+     "offset": 2768,
+     "length": 186,
+     "sha256": "f2083a181feb88ae1161fcccd19f07b778d4d44c8549b26d4d4b8b69ca891aa3"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/renault-escape-but-future-in-doubt-1.742685",
+     "offset": 4524,
+     "length": 445,
+     "sha256": "426bb73ba33fcda580595a75e0d5c12ff91e1d7e8fa65ba488d51b83ae1ce4ab"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/5574318/fia-statement",
+      "offset": 995,
+      "length": 163,
+      "sha256": "ae4d2bbd0184dbe34220b2db196e77daac3e0b4bd6b095ecd04e4a298a1badec"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/5574318/fia-statement",
+      "offset": 1220,
+      "length": 341,
+      "sha256": "896a27b9b4b1115a49507056a152461013d1f4fb2dc02ecddcd5a54af12bbd3f"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/5574318/fia-statement",
+      "offset": 2768,
+      "length": 186,
+      "sha256": "f2083a181feb88ae1161fcccd19f07b778d4d44c8549b26d4d4b8b69ca891aa3"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/renault-escape-but-future-in-doubt-1.742685",
+      "offset": 4524,
+      "length": 445,
+      "sha256": "426bb73ba33fcda580595a75e0d5c12ff91e1d7e8fa65ba488d51b83ae1ce4ab"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "3731502ba0418406": {
+   "en": "The result of the 2008 race stayed in the record.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/news/152586/1/full-detailed-wmsc-singapore-gate-transcript",
+     "offset": 3632,
+     "length": 135,
+     "sha256": "7648575689e0bf25d7e264d8bc9aef2f3b422044e4283ffd0c544604aad96666"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only the race result remains; the unprovable claim about who knew in 2008 is dropped",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/152586/1/full-detailed-wmsc-singapore-gate-transcript",
+      "offset": 3632,
+      "length": 135,
+      "sha256": "7648575689e0bf25d7e264d8bc9aef2f3b422044e4283ffd0c544604aad96666"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

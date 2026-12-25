@@ -353,7 +353,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/interview-bertrand-gachot.html",
+      "offset": 190,
+      "length": 198,
+      "sha256": "9782d99eb4b97691465a39a47d45464ea0d6deb648f428898c538317a98f1cba"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/interview-bertrand-gachot.html",
+      "offset": 389,
+      "length": 79,
+      "sha256": "50209e8a404158880c1114a0699ef4d4d4fdccb04d0187f8476d280d88e953fb"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/interview-bertrand-gachot.html",
+      "offset": 499,
+      "length": 78,
+      "sha256": "2575c4eb07fbda7350b0ceef06a9db4349409a2cfcda2ea69255693a908d7f49"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-memorable-debuts-to-unexpected-victories-jordan-grand-prixs-10-greatest.6CY81a5nTpky7ECfgfr138",
+      "offset": 8134,
+      "length": 570,
+      "sha256": "715b7f987b0bfc07d82c30c2754cd04bcbcf991b21bff0c1cbd7cf17f3887ee7"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "f25de3760c22222b": {
    "en": "The seat went to a 22-year-old sports car driver from Mercedes, Michael Schumacher.",

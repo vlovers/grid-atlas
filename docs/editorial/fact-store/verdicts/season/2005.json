@@ -388,7 +388,27 @@
     }
    ],
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 260,
+      "length": 248,
+      "sha256": "31e3a2d902077705f3b091c07a39424d0ca42a898e3a96dedd26dd1d92e95b58"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+      "offset": 364,
+      "length": 303,
+      "sha256": "3de3944a217dc2132d656b6dbdb6b44880e9c66c182425bbdd04c54d1cf83c97"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "b6cc5ab528010904": {
    "en": "Jenson Button finished third for BAR, but scrutineers checking his car found a compartment inside the fuel tank; the stewards, after six hours, let the result stand, and the FIA, the governing body, appealed against its own officials' decision.",
@@ -427,7 +447,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+      "offset": 772,
+      "length": 99,
+      "sha256": "540e3071148854f0fad39089ba0a9e4d75a3f764aedac397d472f768a56c4aa5"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+      "offset": 872,
+      "length": 188,
+      "sha256": "2502223eca3f919dbd5b788d4d9495271030925d440cfde54d10cfc55e417f84"
+     },
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 1552,
+      "length": 142,
+      "sha256": "66d1e29ad68470db6a22b4a7a142469db51acfc1368cecaa0c2fe28dd1023b68"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/bar-in-the-dock-over-secret-fuel-tank-1.437559",
+      "offset": 404,
+      "length": 155,
+      "sha256": "dae0f109099519a6d4bc943f096d27dab28c41e543979cfa81dd89e1a3fcd23b"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "c19db77f6542d4b4": {
    "en": "The FIA alleged that the compartment let the car run below the 600 kg minimum, with fuel pumped in at the last stop to bring it up to weight for the check, and accused the team of fraudulent conduct.",
@@ -454,7 +506,34 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time of the hearing",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 260,
+      "length": 248,
+      "sha256": "31e3a2d902077705f3b091c07a39424d0ca42a898e3a96dedd26dd1d92e95b58"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 1262,
+      "length": 127,
+      "sha256": "e42d1b14c31c748b5665d645b5fd197be64259bfbe73fd5eb2f6e2a46312d6a5"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 1390,
+      "length": 249,
+      "sha256": "5f4122e79a4e62e3e83319872bb1837be1a56f97c840f4a29a5d9248fee4cb7f"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "f0b6670f45890fac": {
    "en": "BAR said there was no secret tank, only a fuel collector for distributing fuel more efficiently, and its technical director Geoff Willis said the team had done nothing wrong.",
@@ -481,7 +560,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time, quoting the team",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 2726,
+      "length": 77,
+      "sha256": "9418f7b9219274bc493b8289bd40d617c94fbd2159f9c038aae2477fddcb445e"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 2804,
+      "length": 131,
+      "sha256": "c7383e03aaddf94acf4b0d019c1cfe974059ef1e591610a00d18c665dc581718"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 2936,
+      "length": 107,
+      "sha256": "88f856de9f4969a350810bbbc2b5b4873489901346ee4358d432ddeeefba8770"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "322cb2868651fd76": {
    "en": "The FIA's Court of Appeal found no proof of deliberate fraud, but did find \"a highly regrettable negligence and lack of transparency\": BAR lost its Imola points, was banned from the races in Spain and Monaco and received a further six-month ban, suspended.",
@@ -526,7 +632,51 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 2535,
+      "length": 82,
+      "sha256": "e3420bda8b2067271e091414a808354ea491c086740fece905f92d416e24742c"
+     },
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 2618,
+      "length": 138,
+      "sha256": "01754c6687135c5d1d5be86f8fdb769588a111710f2dccd418505f3ea9a79e57"
+     },
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 2757,
+      "length": 92,
+      "sha256": "0f02bb29282fb5be16cb5e2450502f4c60e80f80cf573d0e71fae3b5b5fee7b0"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+      "offset": 364,
+      "length": 303,
+      "sha256": "3de3944a217dc2132d656b6dbdb6b44880e9c66c182425bbdd04c54d1cf83c97"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+      "offset": 668,
+      "length": 103,
+      "sha256": "a98e6a0dcecb6e5e6df31679215a4a72d1bd4348aae68b9813294d1f5a271d67"
+     },
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 2424,
+      "length": 110,
+      "sha256": "6d4ac6c8e79ea572ab6a176848ceb71db59c90a002f93665d3b43c6d997aad31"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "8faa035437e918fa": {
    "en": "The team first called the judgment plainly wrong, and later said that after making enquiries of other teams it accepted the decision as fair: it had honestly believed that fuel which could not be used did not have to be drained before weighing.",
@@ -565,7 +715,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 3157,
+      "length": 153,
+      "sha256": "ec81c4edb6c33c97a17ab66a208dc972a4d2a4e3853f01aac04887f2ce01b034"
+     },
+     {
+      "url": "https://www.grandprix.com/news/bar-accepts-court-decision.html",
+      "offset": 115,
+      "length": 183,
+      "sha256": "279a8627e8239f4e2532f79d481d47589a7b2c5956f38ad2a7c9f6a5c625a1bf"
+     },
+     {
+      "url": "https://www.grandprix.com/news/bar-accepts-court-decision.html",
+      "offset": 299,
+      "length": 302,
+      "sha256": "a5706315d40f67ebe6d6b2bb0203c2a32f767423cc0e218461921c5e1139f794"
+     },
+     {
+      "url": "https://www.grandprix.com/news/bar-accepts-court-decision.html",
+      "offset": 602,
+      "length": 166,
+      "sha256": "5f55a01343930bdca974690d974db721593390de153efe8a1c1d4f4184f08f99"
+     },
+     {
+      "url": "https://www.grandprix.com/news/bar-accepts-court-decision.html",
+      "offset": 783,
+      "length": 281,
+      "sha256": "fddaea441c6730220ef80a82174cf8c0b89e8e0c1c366545a360522d98761680"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "3700718ee447bc7d": {
    "en": "Räikkönen began to hit back in Spain and Monaco, and Motor Sport's writer judges that with a more reliable Mercedes engine McLaren would surely have taken both titles.",
@@ -685,7 +873,57 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://toyotagazooracing.com/archive/ms/public/en/gp2005/09_usa/release/2_report.html",
+      "offset": 168,
+      "length": 75,
+      "sha256": "ca0a4f6bd62b6ba93deb391c8bfbc232e213f6753a1375fadc1b09d212e1fd9a"
+     },
+     {
+      "url": "https://toyotagazooracing.com/archive/ms/public/en/gp2005/09_usa/release/2_report.html",
+      "offset": 244,
+      "length": 77,
+      "sha256": "7a1c5565a1a616f472ff2c181ef919354d1d022cf0b68f4cd6a8a71df38671bb"
+     },
+     {
+      "url": "https://toyotagazooracing.com/archive/ms/public/en/gp2005/09_usa/release/2_report.html",
+      "offset": 467,
+      "length": 82,
+      "sha256": "722caf04cfccee01ff4fb88b44dbdf544bec1a669f6935e183b38e709584895b"
+     },
+     {
+      "url": "https://toyotagazooracing.com/archive/ms/public/en/gp2005/09_usa/release/2_report.html",
+      "offset": 550,
+      "length": 19,
+      "sha256": "522cc5e6b2157737f5a1d3e29fbe80cab8f3fd147578210ce4e7ae6f516958ec"
+     },
+     {
+      "url": "https://www.topgear.com/car-news/formula-one/formula-one-remember-when-us-gp-went-ahead-just-six-cars",
+      "offset": 1435,
+      "length": 317,
+      "sha256": "0287f23409f35d3de0210ca96671b62e2fe62f2df0f41035b85440a3f28466e7"
+     },
+     {
+      "url": "https://www.topgear.com/car-news/formula-one/formula-one-remember-when-us-gp-went-ahead-just-six-cars",
+      "offset": 1753,
+      "length": 186,
+      "sha256": "e25308899884d467405a2b6cdc91ee4fd6e0bd1e380f7a463fd31090dd43d514"
+     },
+     {
+      "url": "https://www.topgear.com/car-news/formula-one/formula-one-remember-when-us-gp-went-ahead-just-six-cars",
+      "offset": 1940,
+      "length": 100,
+      "sha256": "608f8f5857f244f91fc64d6b08e8bfd0536812a3dc88da12cded8cf11e1377dd"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "558c38ba40b99ec2": {
    "en": "The FIA would not allow a fresh batch of tyres under the one-set rule, and suggested that the Michelin cars simply drive more slowly, which was rejected.",
@@ -712,7 +950,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.history.com/this-day-in-history/controversy-at-u-s-grand-prix",
+      "offset": 912,
+      "length": 304,
+      "sha256": "a4c45185a6ae7d2fe1f0fa0e0e7d735f4534026b372c5fa41baa164da5ef2475"
+     },
+     {
+      "url": "https://www.history.com/this-day-in-history/controversy-at-u-s-grand-prix",
+      "offset": 1217,
+      "length": 84,
+      "sha256": "027ba95a57975dfecb9bded61f20480913bc5fa061b748bb950ecedbc5566fb2"
+     },
+     {
+      "url": "https://www.topgear.com/car-news/formula-one/formula-one-remember-when-us-gp-went-ahead-just-six-cars",
+      "offset": 2164,
+      "length": 95,
+      "sha256": "37e0cae7d69ccf4b0cd3c9da649080abc4317c6e8cb7ce26de8ff99639880236"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "c7ee31cb5e532bd8": {
    "en": "The teams asked for a chicane, a tight kink that would cut speed before the corner; the FIA refused, saying that a changed layout could not be guaranteed safe.",
@@ -731,27 +995,6 @@
      "sha256": "75fa0aa3e49f7c4b4f1727d482dac016bc7b4bcde9231165ba4f406471b4eead"
     }
    ],
-   "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
-  },
-  "03734768a81dc2b9": {
-   "en": "According to History.com, nine of the ten teams agreed that the track could be altered, the exception being Ferrari, which ran on Bridgestone.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.history.com/this-day-in-history/controversy-at-u-s-grand-prix",
-     "offset": 1302,
-     "length": 268,
-     "sha256": "2530d0fc550de9b184e44f8438b4b14a96e71bcd106389f29e2a99cde7336cea"
-    },
-    {
-     "url": "https://www.history.com/this-day-in-history/controversy-at-u-s-grand-prix",
-     "offset": 1571,
-     "length": 208,
-     "sha256": "7ab6be223cf7f5b79644d981ee79155783b3d4f636cc74063452e43a08d7b785"
-    }
-   ],
-   "note": "human_review",
    "checker": "season-checker-16",
    "checked_on": "2026-12-25"
   },
@@ -780,7 +1023,34 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Guardian report written the day after the race, quoting Mosley",
+    "evidence": [
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 1730,
+      "length": 108,
+      "sha256": "5b03563901e6a2c05f21fcee609356cb548156cd6e4e16e0258300f3b432cd4a"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 1952,
+      "length": 116,
+      "sha256": "daad463b0c27642e3dc2651778ef52ff08b6b404f7e3a8a948f816f7fa00dac8"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 2069,
+      "length": 55,
+      "sha256": "23f8c86d5f7de0820890f3537bebb1a2f97c66c2093917abfabfef4f9d708fd7"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "37d9cd530fb7b978": {
    "en": "All 14 Michelin cars lined up, drove the formation lap and turned into the pits, leaving Ferrari, Jordan and Minardi, six cars, to race.",
@@ -807,7 +1077,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.topgear.com/car-news/formula-one/formula-one-remember-when-us-gp-went-ahead-just-six-cars",
+      "offset": 3005,
+      "length": 224,
+      "sha256": "2c69b8b55f54c1830dfcf2720080bfed9661d503284f4bfdb735f4444b6f93d9"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 559,
+      "length": 302,
+      "sha256": "09054b9bf6ac47776c1e6a71059099fc2d595dc82eb4f80791dfbc5aea34e173"
+     },
+     {
+      "url": "https://www.history.com/this-day-in-history/controversy-at-u-s-grand-prix",
+      "offset": 1780,
+      "length": 154,
+      "sha256": "11b4d3f7e2a68c9f437ac3bd9358291715856c5d1b4f354c1bb8825f741a6375"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "d5a54464967dc809": {
    "en": "Schumacher won ahead of Rubens Barrichello, Tiago Monteiro of Jordan was third, the stands booed and cans flew onto the track, and Bernie Ecclestone, who ran the sport's commercial side, said that the image so recently built in America was ruined.",
@@ -847,7 +1143,45 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 343,
+      "length": 215,
+      "sha256": "6c87bcd1fd859e388c93dd864e435409e715f679097760d8e34ce62fb4364470"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 1282,
+      "length": 122,
+      "sha256": "94bc9a774ba6ac0d765b67b8169fbfa4faf456297a84351a91576b78929ff22d"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 1405,
+      "length": 178,
+      "sha256": "d196eb042887a16d2cbbbc1c00f250535024a4a0cd907b63b48ee4b7984df27b"
+     },
+     {
+      "url": "https://www.topgear.com/car-news/formula-one/formula-one-remember-when-us-gp-went-ahead-just-six-cars",
+      "offset": 3462,
+      "length": 132,
+      "sha256": "788f606e35124302d48e57d26c2277e5e5ccf3f195907dada3a8c05ec74bd3bc"
+     },
+     {
+      "url": "https://www.topgear.com/car-news/formula-one/formula-one-remember-when-us-gp-went-ahead-just-six-cars",
+      "offset": 3686,
+      "length": 197,
+      "sha256": "ac4132ed920c7a34a1486829550383be7dfac655671695fb0e26fc8fd94d34e9"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "fc9df2b2bc13b728": {
    "en": "Ten days later the World Motor Sport Council found the seven Michelin teams guilty on two of five charges: having no suitable tyres, though with strong mitigating circumstances, and refusing to start when they could have driven through the pit lane on every lap.",
@@ -892,7 +1226,51 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.european-rubber-journal.com/2005/06/30/michelin-shod-teams-guilty-but-will-appeal-as-fia-delays-any-punishment",
+      "offset": 480,
+      "length": 365,
+      "sha256": "303f1214f9a13b7cc57724387637dda9090217df44095ca9becc9b054fe4639b"
+     },
+     {
+      "url": "https://www.european-rubber-journal.com/2005/06/30/michelin-shod-teams-guilty-but-will-appeal-as-fia-delays-any-punishment",
+      "offset": 846,
+      "length": 44,
+      "sha256": "4bf5c5ba5a7e0fe7dc5e7346421981ad02bb70efdd62462a1575b97995fe356a"
+     },
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538771/fia-finds-race-teams-39guilty39-cannot-penalize-michelin-2005-06-30",
+      "offset": 1296,
+      "length": 202,
+      "sha256": "3738cddf267e71cceef9b4908319cc044ce0a1a21ef3b7a4a03711d906feb751"
+     },
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538771/fia-finds-race-teams-39guilty39-cannot-penalize-michelin-2005-06-30",
+      "offset": 1499,
+      "length": 243,
+      "sha256": "4a7fc7df8920555ca68f2387405201ab242a87922e08083e834c5fc028e4d836"
+     },
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538771/fia-finds-race-teams-39guilty39-cannot-penalize-michelin-2005-06-30",
+      "offset": 2265,
+      "length": 56,
+      "sha256": "fca3a291e541ca41a2e731e21d71d2e376f6fde235d62981b83cbcc1542f8506"
+     },
+     {
+      "url": "https://www.spokesman.com/stories/2005/jun/30/boycotting-teams-lose-ruling/",
+      "offset": 98,
+      "length": 215,
+      "sha256": "88166287430e1dac3455d73ac619fd7f743068c1b3712368f5335c196713aff5"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "52e830d0704cf612": {
    "en": "The teams appealed, and in July the verdict was overturned: PlanetF1 writes that Ron Dennis and Red Bull's Christian Horner had pointed out that under Indiana law they could have faced criminal charges for knowingly putting others at risk.",
@@ -925,7 +1303,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-16",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.spokesman.com/stories/2005/jun/30/boycotting-teams-lose-ruling/",
+      "offset": 565,
+      "length": 152,
+      "sha256": "b38c14d242e1ef7d0f9e94cc906060659b2bbba1c986c08a1e3fc4646bdeba27"
+     },
+     {
+      "url": "https://www.oneshift.com/articles/news/fia-senate-clears-michelin-teams-of-guilt/",
+      "offset": 224,
+      "length": 208,
+      "sha256": "3b1cf3da85f05632acb12cefc42a7bb4431d6b2809719752f0e84e72b7e4f318"
+     },
+     {
+      "url": "https://www.oneshift.com/articles/news/fia-senate-clears-michelin-teams-of-guilt/",
+      "offset": 486,
+      "length": 260,
+      "sha256": "07abf63066018645e1a2b523af2759d857759bd4f22b96fe2b7da1787f92b38b"
+     },
+     {
+      "url": "https://www.planetf1.com/features/f1-controversial-races-2005-united-states-grand-prix",
+      "offset": 13608,
+      "length": 292,
+      "sha256": "dfdac1a0a5c0a353c3efcd0e31537a14e07fa8a391eefa00deac4c10bba4f47e"
+     }
+    ],
+    "checker": "season-sensitive-12",
+    "checked_on": "2026-12-25"
+   }
   },
   "b8520b15eddf0023": {
    "en": "Alonso did not have to beat the McLarens to settle it.",
