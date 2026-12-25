@@ -930,6 +930,47 @@
    "f1db": "pinned archive row",
    "checker": "season-checker-12",
    "checked_on": "2026-12-25"
+  },
+  "4b231ea22dfdbb11": {
+   "en": "Nigel Mansell of Williams missed the French race after a tyre failed at high speed in practice and he took a blow to the head in the crash.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1985/35/french-grand-prix-5/",
+     "offset": 10946,
+     "length": 505,
+     "sha256": "cff5c029cfd4e3415bf04e0cf13640de1ea3bc066d70ebe51272e1d4683933e1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1985.html",
+     "offset": 719,
+     "length": 495,
+     "sha256": "101bc632bc1b436d5935ef59278308893fd9fcf6ff659feb331fc134a9926ae7"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1985/35/french-grand-prix-5/",
+      "offset": 10946,
+      "length": 505,
+      "sha256": "cff5c029cfd4e3415bf04e0cf13640de1ea3bc066d70ebe51272e1d4683933e1"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1985.html",
+      "offset": 719,
+      "length": 495,
+      "sha256": "101bc632bc1b436d5935ef59278308893fd9fcf6ff659feb331fc134a9926ae7"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

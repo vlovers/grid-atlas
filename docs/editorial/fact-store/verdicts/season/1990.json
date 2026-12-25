@@ -15,7 +15,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report of the 1990 race written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1990/6/far-eastern-fantasy/",
+      "offset": 865,
+      "length": 270,
+      "sha256": "6d32ed39ab8a258fc0d9a7bebf496a35a3c1265efdf5ed0439e0a879c9ee5706"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "557c4ed9bb52f412": {
    "en": "At the first corner of Suzuka, Ayrton Senna's McLaren and Alain Prost's Ferrari collided and spun off into the sand.",
@@ -36,7 +51,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1990/6/far-eastern-fantasy/",
+      "offset": 865,
+      "length": 270,
+      "sha256": "6d32ed39ab8a258fc0d9a7bebf496a35a3c1265efdf5ed0439e0a879c9ee5706"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
+      "offset": 2810,
+      "length": 50,
+      "sha256": "cf2ace93d174558a27846eb017b3cf48b1545d8c1a089ae1d5516173d5a33d67"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "78075db5e188ab2c": {
    "en": "Neither man could go on, and that was enough to make Senna champion.",
@@ -63,7 +98,34 @@
    ],
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only says neither car continued and the title was settled; no injury, blame or legal matter",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
+      "offset": 2810,
+      "length": 50,
+      "sha256": "cf2ace93d174558a27846eb017b3cf48b1545d8c1a089ae1d5516173d5a33d67"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
+      "offset": 2861,
+      "length": 29,
+      "sha256": "7afd996f74b01f9215f2a829ffaae3efec11055477af1c0866d9d3e614cfd6b7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
+      "offset": 2891,
+      "length": 85,
+      "sha256": "c764b1ed27dd571f9737577c5825e3cdeec68b0c8fd61d88db6809196c1d928b"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "2fb06a51b0c17b1d": {
    "en": "It was the third autumn running that the two had brought the title to the same Japanese circuit.",
@@ -126,7 +188,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the sentence itself names no penalty, injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=346",
+      "offset": 1173,
+      "length": 197,
+      "sha256": "9cda2d2d68c38e596da84cf75558084416665ca7bf3156ae5869e48d1ca97c99"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "e0d284f24f25d4e3": {
    "en": "His protest against the 1989 disqualification had earned him a suspension, lifted only on the eve of the new season, when he gave way and paid a fine of 100,000 dollars.",
@@ -580,7 +657,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-martin-donnellys-accident-at-jerez.html",
+      "offset": 68,
+      "length": 121,
+      "sha256": "6aa96c864ce58d26aebd383a03486232dc65f5323e518cd8f1d55cea827e532d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2025/61/the-real-life-lotus-horror-crash-that-plays-its-part-in-f1-movie",
+      "offset": 1492,
+      "length": 78,
+      "sha256": "8f4b3a63976d6c41a25ea430f01a76e2cdfc90c2fb36280177d92257a43402a0"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1990.html",
+      "offset": 49,
+      "length": 310,
+      "sha256": "a1f71b71d2ae1f60878f32a55b660088bf8917c2ad5d0c70247d0456973b36b7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1990.html",
+      "offset": 360,
+      "length": 67,
+      "sha256": "fdd198932e349925e3e6488069113e58266813eb69f9bd6d010976335a6362c6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1990.html",
+      "offset": 428,
+      "length": 115,
+      "sha256": "0108862cd29f39c35b557c6d4a5be07c1b9c2971607f3059e082519bd45bd797"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "9a857a051fb6d903": {
    "en": "His legs were badly broken; he survived, helped by the quick work of the FISA medical delegate Sid Watkins, but his Formula 1 career was over.",
@@ -613,7 +728,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1990.html",
+      "offset": 428,
+      "length": 115,
+      "sha256": "0108862cd29f39c35b557c6d4a5be07c1b9c2971607f3059e082519bd45bd797"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-martin-donnellys-accident-at-jerez.html",
+      "offset": 1390,
+      "length": 195,
+      "sha256": "7b0509dd7589e5f35d0d9ca36123055a461886ecfbfb1f1dbc641f6b4bc86aae"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2025/61/the-real-life-lotus-horror-crash-that-plays-its-part-in-f1-movie",
+      "offset": 1671,
+      "length": 92,
+      "sha256": "cb523b7106daa8eeacf39beb76fbc1cbbcfd75125c930fa7fd51e26146e8d14f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2025/61/the-real-life-lotus-horror-crash-that-plays-its-part-in-f1-movie",
+      "offset": 2656,
+      "length": 172,
+      "sha256": "a6e220a62947acf748452f7065ac6fd6b19a9a1f53bebb8babffc293166d8d73"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "ea22c6e561214929": {
    "en": "Senna had gone to look at the scene, then went back to his car and took pole.",
@@ -700,27 +847,6 @@
    "checker": "season-checker-13",
    "checked_on": "2026-12-25"
   },
-  "1ee41d3d2c7af1d6": {
-   "en": "Prost made the better start and was half a car's length ahead into the first corner; Senna went for the gap and did not lift.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
-     "offset": 2652,
-     "length": 112,
-     "sha256": "a763e33b245f4bdfe3bbff4d2c62627518be3905b6366bd482d064926959272c"
-    },
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
-     "offset": 2765,
-     "length": 44,
-     "sha256": "008f31a88b1ef38987a4bb494d83ae8914ee6ba551ade00beaf58dad8da90b1f"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
-  },
   "ef5e373b92738180": {
    "en": "Opinion split at once over who was to blame: John Watson said it was Senna's fault, Motor Sport's race report called it an apparent racing accident, and Senna's press conference in Adelaide then swung many people his way, Watson among them.",
    "verdict": "supported",
@@ -758,40 +884,46 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
-  },
-  "4415f2539faf3521": {
-   "en": "A year later, after winning his third title, Senna made remarks that Motor Sport read as an admission that he had taken Prost out deliberately, and he blamed Balestre and old grievances from 1989.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
-     "offset": 131,
-     "length": 152,
-     "sha256": "ec7c66160a960e79ad5199fd40d847c79f611104acefc3cf306d3ec764de3337"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
-     "offset": 284,
-     "length": 157,
-     "sha256": "3df36806f5832f6c18a24a9f74802ad00c471e38e8fb0a5cf13e9290427721a2"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
-     "offset": 442,
-     "length": 94,
-     "sha256": "6c3c1d0f31b1b051667db47387339e1d8ab4eb077ecb1d76027d9b1c36351dc8"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
-     "offset": 643,
-     "length": 62,
-     "sha256": "9c1b072a64bd727a55b63651c9ec47f854877e9471e2de1e246cf4ff7f013ab9"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time and David Tremayne's column recording what Watson said at the post-race press conference",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 1395,
+      "length": 281,
+      "sha256": "90006c20eaf0fbafc5b5a242274542b0ac251f81982bba178e2f2f0635d77953"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 1677,
+      "length": 137,
+      "sha256": "4e16b86d8e549aa4d2c56a4686482a38188f7ab5c1b5e3f731a9cdc930a3a97c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 2224,
+      "length": 37,
+      "sha256": "2a59222e7b4003485ba9209e365ce35eb81d77f9675ee5b87c4d9c9a2c61e4fe"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 2262,
+      "length": 148,
+      "sha256": "e19e4c01033a6edab4726d15f0ed66db23cd4c9a2a7f59335bea466b4ee1ae72"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1990/6/far-eastern-fantasy/",
+      "offset": 1642,
+      "length": 459,
+      "sha256": "e88bf5b09d83a2c90b5713d9d7a212ee9b028de678d90fc08d0c9c336ac75584"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "4ede75d81a839d6f": {
    "en": "With the two leaders gone, the race was open, and Berger, now in front, spun off on the second lap.",
@@ -839,7 +971,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
+      "offset": 155,
+      "length": 151,
+      "sha256": "f4396d11d76b49a0ad23b3d25ccc8edc4ae7a65c3fcddc8e81dd976b6e4c1f86"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
+      "offset": 307,
+      "length": 211,
+      "sha256": "ea110758a55196f47ca5d4b4ff9bcaad80606bd757684ca518aa98fa245ed6a2"
+     },
+     {
+      "url": "https://www.racefans.net/2010/10/21/20-years-since-senna-took-out-prost-at-suzuka-1990-japanese-gp-flashback/",
+      "offset": 6141,
+      "length": 380,
+      "sha256": "f318da6d662dae1dbd1d9dbdbf792ce2e9c1dfa0c0572f37597d19a87834bd8c"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "648d58664ff991f7": {
    "en": "Third was Aguri Suzuki, at home, for Larrousse, a small team whose cars had to get through pre-qualifying that year.",
@@ -909,6 +1067,124 @@
    "f1db": "pinned archive row",
    "checker": "season-checker-13",
    "checked_on": "2026-12-25"
+  },
+  "1348b9d858286e65": {
+   "en": "As grandprix.com describes it, Prost made the better start and was half a car's length ahead into the first corner; Senna went for the gap and did not lift.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
+     "offset": 2652,
+     "length": 112,
+     "sha256": "a763e33b245f4bdfe3bbff4d2c62627518be3905b6366bd482d064926959272c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
+     "offset": 2765,
+     "length": 44,
+     "sha256": "008f31a88b1ef38987a4bb494d83ae8914ee6ba551ade00beaf58dad8da90b1f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/march-1993/26/delirium-tremens",
+     "offset": 2663,
+     "length": 348,
+     "sha256": "69439b9a70ce8e90ce80391c8b1763a7d53c578fd6cd829ba3d6fdce1f64a276"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
+      "offset": 2652,
+      "length": 112,
+      "sha256": "a763e33b245f4bdfe3bbff4d2c62627518be3905b6366bd482d064926959272c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1990.html",
+      "offset": 2765,
+      "length": 44,
+      "sha256": "008f31a88b1ef38987a4bb494d83ae8914ee6ba551ade00beaf58dad8da90b1f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1993/26/delirium-tremens",
+      "offset": 2663,
+      "length": 348,
+      "sha256": "69439b9a70ce8e90ce80391c8b1763a7d53c578fd6cd829ba3d6fdce1f64a276"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "7216d64f130062f6": {
+   "en": "A year later, after winning his third title, Senna made remarks that Motor Sport read as an admission that he had taken Prost out deliberately, and he blamed Balestre and old grievances from 1989.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+     "offset": 131,
+     "length": 152,
+     "sha256": "ec7c66160a960e79ad5199fd40d847c79f611104acefc3cf306d3ec764de3337"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+     "offset": 284,
+     "length": 157,
+     "sha256": "3df36806f5832f6c18a24a9f74802ad00c471e38e8fb0a5cf13e9290427721a2"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+     "offset": 442,
+     "length": 94,
+     "sha256": "6c3c1d0f31b1b051667db47387339e1d8ab4eb077ecb1d76027d9b1c36351dc8"
+    },
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-ayrton-senna-attacks-jean-marie-balestre.html",
+     "offset": 110,
+     "length": 570,
+     "sha256": "480a7c6057fa5448e4bb9b117fe423157f76dfcc9b5caf6ef766453fed70460b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 131,
+      "length": 152,
+      "sha256": "ec7c66160a960e79ad5199fd40d847c79f611104acefc3cf306d3ec764de3337"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 284,
+      "length": 157,
+      "sha256": "3df36806f5832f6c18a24a9f74802ad00c471e38e8fb0a5cf13e9290427721a2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 442,
+      "length": 94,
+      "sha256": "6c3c1d0f31b1b051667db47387339e1d8ab4eb077ecb1d76027d9b1c36351dc8"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-ayrton-senna-attacks-jean-marie-balestre.html",
+      "offset": 110,
+      "length": 570,
+      "sha256": "480a7c6057fa5448e4bb9b117fe423157f76dfcc9b5caf6ef766453fed70460b"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

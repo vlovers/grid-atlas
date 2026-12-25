@@ -503,7 +503,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sporting result of a pit stop only; no injury, blame or legal matter",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1991/8/portuguese-grand-prix-6",
+      "offset": 155,
+      "length": 181,
+      "sha256": "af3b9496e9de5a3a7fbc84c920634190c78f5947847543829f4021f9cd4d3aea"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-the-wheel-fell-off-mansells-91-f1-title-challenge",
+      "offset": 397,
+      "length": 208,
+      "sha256": "065b8eb4fe2d013382b9640d7e134902e0e0e80c15a55d201af0532e2e1643bc"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "a30b9bfb1607eae4": {
    "en": "He won the next race, the first Spanish Grand Prix at the new Catalunya circuit, after running wheel to wheel with Senna down the main straight.",
@@ -618,7 +639,40 @@
    ],
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Senna's own statements at the 1991 press conference, reported by grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-ayrton-senna-attacks-jean-marie-balestre.html",
+      "offset": 73,
+      "length": 146,
+      "sha256": "ffbf75b0dba3f558d72ac4564f49d75e435bdab69016d9a8a0b3b86edfed874b"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-ayrton-senna-attacks-jean-marie-balestre.html",
+      "offset": 220,
+      "length": 439,
+      "sha256": "f363d93eb9fb36a1ff9ec7a531c0aa5377b65cea0a6e7b69b2d6b466752daee7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 1188,
+      "length": 110,
+      "sha256": "a9b47650b34803bc222c574c94586c41ce09778f488c36de01d9f63651ee16c9"
+     },
+     {
+      "url": "https://www.racefans.net/2010/10/21/20-years-since-senna-took-out-prost-at-suzuka-1990-japanese-gp-flashback/",
+      "offset": 2247,
+      "length": 303,
+      "sha256": "c6bbd303cf6e8dbb44b152ccf3e2604d212a3ab54deebdfb1daccbc5cbeeb754"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "ae39b88e2c9004c8": {
    "en": "Of the collision with Prost that followed, he said he had decided beforehand that if Prost beat him off the line he would go for the first corner and Prost had better not turn in, and that he wished it had not happened; Motor Sport took this as an admission that he had taken Prost out deliberately.",
@@ -657,7 +711,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Senna's own words from the press conference transcript and Motor Sport's column of December 1991",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-ayrton-senna-attacks-jean-marie-balestre.html",
+      "offset": 1737,
+      "length": 151,
+      "sha256": "dd5711973b32724963490995f6b25d9cb6ed4e5bf670b11d752cd37b9a0de5ca"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-ayrton-senna-attacks-jean-marie-balestre.html",
+      "offset": 1889,
+      "length": 21,
+      "sha256": "5f2fd49b40bd8f711e3ea88f0d410765740560537317bc3ae5ba6297c2fb7291"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-ayrton-senna-attacks-jean-marie-balestre.html",
+      "offset": 1911,
+      "length": 18,
+      "sha256": "ff72cb73ef5491eb98901e4a90c424a1853b7c43fd2f908937a703799baecabf"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 284,
+      "length": 157,
+      "sha256": "3df36806f5832f6c18a24a9f74802ad00c471e38e8fb0a5cf13e9290427721a2"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "e19f6f71e93579a8": {
    "en": "Prost did not get to the last race.",
@@ -743,47 +830,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
-  },
-  "89ee6a57483cf0c4": {
-   "en": "In Adelaide torrential rain brought the race to an early stop and the result was taken after 14 laps; Mansell had skidded off on the water into a wall and been taken to hospital, and half points were awarded.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
-     "offset": 1131,
-     "length": 108,
-     "sha256": "d7269b11dc8b671ff219507695fada98ad9753614c305e54d2ac55f1a325f84f"
-    },
-    {
-     "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
-     "offset": 1688,
-     "length": 150,
-     "sha256": "531b0a74e9461d19ae3906695b3c3416265b1268a06b3c41fdd983d147b5dd8b"
-    },
-    {
-     "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
-     "offset": 2030,
-     "length": 148,
-     "sha256": "343c2938085a9b61f28bef5598885739b37fc1c347b081264b29db8177d978af"
-    },
-    {
-     "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
-     "offset": 2179,
-     "length": 80,
-     "sha256": "48c28bb2a8e3a0c8f07cca8cd90ef64f43bc533e9723647e4e50eb322213b80b"
-    },
-    {
-     "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
-     "offset": 2739,
-     "length": 252,
-     "sha256": "eb9834c9d8e263bf893890054674718f062d61a06ec116e3fe7425a00600e2d9"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "corrected by the checker; human_review",
-   "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/top-10-ferrari-bombshells-in-f1.2lEYoNLqh22UwCygWqeMc6",
+      "offset": 964,
+      "length": 327,
+      "sha256": "98181da5437c847fe2e2cd558660faf52cc91b25f73b1583c2b1f63d88a1c492"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/top-10-ferrari-bombshells-in-f1.2lEYoNLqh22UwCygWqeMc6",
+      "offset": 1292,
+      "length": 189,
+      "sha256": "cd9e9d83400f219d7b1f356d62b8a639a761899f373a7e79287b6df70e74837c"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/how-vettels-ferrari-failure-followed-the-prost-blueprint.md",
+      "offset": 1283,
+      "length": 192,
+      "sha256": "c28d0ca2a4752a475de565ec6e5f7594a95ad4a0b7ab8c561bf333cc13101c92"
+     },
+     {
+      "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
+      "offset": 917,
+      "length": 138,
+      "sha256": "acb6db513baa8a55184d53b910e5981198d909f65b7d615ce39316e76f44983f"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "4c4f619c74f35cf7": {
    "en": "Senna, declared the winner, said he did not think it had been a race.",
@@ -833,6 +912,60 @@
    ],
    "checker": "season-checker-13",
    "checked_on": "2026-12-25"
+  },
+  "5ce97bef456dbfa8": {
+   "en": "In Adelaide torrential rain brought the race to an early stop, the result was taken after 14 laps, and half points were awarded.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
+     "offset": 1131,
+     "length": 108,
+     "sha256": "d7269b11dc8b671ff219507695fada98ad9753614c305e54d2ac55f1a325f84f"
+    },
+    {
+     "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
+     "offset": 2030,
+     "length": 148,
+     "sha256": "343c2938085a9b61f28bef5598885739b37fc1c347b081264b29db8177d978af"
+    },
+    {
+     "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
+     "offset": 2739,
+     "length": 252,
+     "sha256": "eb9834c9d8e263bf893890054674718f062d61a06ec116e3fe7425a00600e2d9"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "with the crash detail removed this is only weather and the sporting result",
+    "evidence": [
+     {
+      "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
+      "offset": 1131,
+      "length": 108,
+      "sha256": "d7269b11dc8b671ff219507695fada98ad9753614c305e54d2ac55f1a325f84f"
+     },
+     {
+      "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
+      "offset": 2030,
+      "length": 148,
+      "sha256": "343c2938085a9b61f28bef5598885739b37fc1c347b081264b29db8177d978af"
+     },
+     {
+      "url": "https://f1i.com/images/322719-1991-f1-caught-short-by-the-rain-in-australia.html",
+      "offset": 2739,
+      "length": 252,
+      "sha256": "eb9834c9d8e263bf893890054674718f062d61a06ec116e3fe7425a00600e2d9"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

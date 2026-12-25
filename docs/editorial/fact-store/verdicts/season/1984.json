@@ -1206,6 +1206,46 @@
    "f1db": "pinned archive row",
    "checker": "season-checker-12",
    "checked_on": "2026-12-25"
+  },
+  "59f234829e3cabe1": {
+   "en": "Ken Tyrrell rejected the charges: according to GPFans, he always maintained that the fuel content of the water was within the rules, and that shot sealed inside a tank that needed tools to open counted as fixed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1984/59/the-british-grand-prix-15/",
+     "offset": 3734,
+     "length": 570,
+     "sha256": "d6e9382e1257ea218cdf40931d16c4971054de5528d09e41ce4cbee9bf60119f"
+    },
+    {
+     "url": "https://www.gpfans.com/en/f1-news/1081441/martin-brundle-f1-disqualifications-tyrrell-scandal-1984-lost-season/",
+     "offset": 2021,
+     "length": 481,
+     "sha256": "75dbba2d461cbe3f306e324a6800cf1162f5a03dc8ae10936242bab596221774"
+    }
+   ],
+   "checker": "season-sensitive-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1984/59/the-british-grand-prix-15/",
+      "offset": 3734,
+      "length": 570,
+      "sha256": "d6e9382e1257ea218cdf40931d16c4971054de5528d09e41ce4cbee9bf60119f"
+     },
+     {
+      "url": "https://www.gpfans.com/en/f1-news/1081441/martin-brundle-f1-disqualifications-tyrrell-scandal-1984-lost-season/",
+      "offset": 2021,
+      "length": 481,
+      "sha256": "75dbba2d461cbe3f306e324a6800cf1162f5a03dc8ae10936242bab596221774"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

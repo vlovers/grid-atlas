@@ -517,21 +517,6 @@
    "checker": "season-checker-13",
    "checked_on": "2026-12-25"
   },
-  "b48d6e7806c2ee32": {
-   "en": "During qualifying in Belgium Érik Comas hit the barriers at Blanchimont and was knocked unconscious, with his foot holding the accelerator down.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.goodwood.com/grr/f1/video-when-ayrton-senna-saved-the-life-of-erik-comas-at-spa/",
-     "offset": 1712,
-     "length": 241,
-     "sha256": "bb0ae3b30b8f2ea29626e4928164eb3f48424dd10908ba45dcb2b1e71107eb15"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
-  },
   "472176c1ff5c2dcf": {
    "en": "Senna stopped on the live circuit, ran to the wreck, found the engine cut-off switch and held Comas's head until the medics arrived; Comas later said that Senna had likely saved his life.",
    "verdict": "supported",
@@ -551,7 +536,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/video-when-ayrton-senna-saved-the-life-of-erik-comas-at-spa/",
+      "offset": 1954,
+      "length": 250,
+      "sha256": "307a40ab0c3c485b2763549b348ac2ba48b507dc358879e12b6ad16abdb8aaf4"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/video-when-ayrton-senna-saved-the-life-of-erik-comas-at-spa/",
+      "offset": 2205,
+      "length": 171,
+      "sha256": "85a5a4c7b8a48a2cc9c031659d4f09b4137e791552250b92379f8d44f01a15e6"
+     },
+     {
+      "url": "https://www.racefans.net/2014/04/29/1994-san-marino-grand-prix-friday/",
+      "offset": 3580,
+      "length": 353,
+      "sha256": "d0204dbab71d122d66d0f6019cbe5e7f6f3410f13db7c99a9bd1b1c9268c3876"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/watch-senna-saves-comas-life-at-belgium-92.6Vddn4IKbFPOf9EM4ty4hv",
+      "offset": 0,
+      "length": 434,
+      "sha256": "06f19c7c0d3109de0e39266041659701a85dc66f54a01b99499678bd419ed640"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "fb9a608af5b7cd0d": {
    "en": "The race was run in changing weather, with drivers going to wet tyres and back again, and Schumacher won it, a year after his debut on the same track.",
@@ -726,7 +743,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.ilrestodelcarlino.it/fermo/cronaca/andrea-sassetti-formula-1-abb6e8f1",
+      "offset": 1755,
+      "length": 332,
+      "sha256": "c60a9947d3688d1657d5fce2207d38e70ef7e9d81308733e867f58908dbf1c75"
+     },
+     {
+      "url": "https://www.ilrestodelcarlino.it/fermo/cronaca/andrea-sassetti-formula-1-abb6e8f1",
+      "offset": 2386,
+      "length": 170,
+      "sha256": "d583e3136409677e59ed835a7c02419eeb0d71ce90068479f4e116b1196994c8"
+     },
+     {
+      "url": "https://www.statsf1.com/en/andrea-moda.aspx",
+      "offset": 2990,
+      "length": 143,
+      "sha256": "cc394fed256c17667031c6c699f1ce09739429fa791387490aac76d88ff5d5d2"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/andrea-moda-formula.html",
+      "offset": 1520,
+      "length": 509,
+      "sha256": "1b410608690f0d38f325739bd3d38bcb6001f0af2442ff7e0e975df85989f434"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "21a2281b486d628c": {
    "en": "At Monza FISA excluded the team for good, on a charge of having damaged the reputation of the sport.",
@@ -747,7 +796,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.ilrestodelcarlino.it/fermo/cronaca/andrea-sassetti-formula-1-abb6e8f1",
+      "offset": 2207,
+      "length": 178,
+      "sha256": "d4e08fa5eeb19bd42847f457acee159b914952ef74166119cc76606cd0eb6f7d"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/andrea-moda-formula.html",
+      "offset": 1520,
+      "length": 509,
+      "sha256": "1b410608690f0d38f325739bd3d38bcb6001f0af2442ff7e0e975df85989f434"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   },
   "51fe89b9c8855513": {
    "en": "Williams's success did not keep its drivers together.",
@@ -816,6 +885,47 @@
    "f1db": "pinned archive row",
    "checker": "season-checker-13",
    "checked_on": "2026-12-25"
+  },
+  "efc2dc5321f9bd43": {
+   "en": "In Belgium Érik Comas hit the barriers at Blanchimont and was knocked unconscious, with his foot holding the accelerator down.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.goodwood.com/grr/f1/video-when-ayrton-senna-saved-the-life-of-erik-comas-at-spa/",
+     "offset": 1712,
+     "length": 241,
+     "sha256": "bb0ae3b30b8f2ea29626e4928164eb3f48424dd10908ba45dcb2b1e71107eb15"
+    },
+    {
+     "url": "https://www.racefans.net/2014/04/29/1994-san-marino-grand-prix-friday/",
+     "offset": 3580,
+     "length": 353,
+     "sha256": "d0204dbab71d122d66d0f6019cbe5e7f6f3410f13db7c99a9bd1b1c9268c3876"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/video-when-ayrton-senna-saved-the-life-of-erik-comas-at-spa/",
+      "offset": 1712,
+      "length": 241,
+      "sha256": "bb0ae3b30b8f2ea29626e4928164eb3f48424dd10908ba45dcb2b1e71107eb15"
+     },
+     {
+      "url": "https://www.racefans.net/2014/04/29/1994-san-marino-grand-prix-friday/",
+      "offset": 3580,
+      "length": 353,
+      "sha256": "d0204dbab71d122d66d0f6019cbe5e7f6f3410f13db7c99a9bd1b1c9268c3876"
+     }
+    ],
+    "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }
