@@ -396,7 +396,7 @@ const RACES = 'docs/editorial/races/season-facts-by-race.json';
 /** Checked sentences and their sources by Grand Prix, from the round marks of the season articles: the start of each race's own story. */
 function raceFacts() {
   const c = seasons(), out = {};
-  for (const [year, f] of Object.entries(c.facts)) { const d = c.dossier(year), v = d ? json(`docs/editorial/fact-store/verdicts/season/${year}.json`).verdicts : {};
+  for (const [year, f] of Object.entries(c.facts)) { const d = c.dossier(year), path = `docs/editorial/fact-store/verdicts/season/${year}.json`, v = d && existsSync(at(path)) ? json(path).verdicts : {};
     for (const l of f.lines) { const [, round, date, name] = l.match(/^R(\d+) (\S+) (.*?), \d+ laps/) ?? []; if (!round) continue;
       const mine = (d?.sections ?? []).flatMap(s => s.sentences).filter(x => x.rounds?.includes(+round)).map(x => ({ x, v: v[sentenceKey(x)] })).filter(x => x.v?.verdict === 'supported');
       out[`${year}-${round.padStart(2, '0')}`] = { date, race: name, sentences: mine.map(({ x }) => ({ en: x.en, uk: x.uk })), sources: [...new Set(mine.flatMap(m => [...(m.v.evidence ?? []), ...(m.v.sensitive?.evidence ?? [])].map(e => e.url)))] }; } }

@@ -428,7 +428,39 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-9",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1971.html",
+      "offset": 210,
+      "length": 266,
+      "sha256": "00a333631a9f7abc78d049f3110ad73eb63f3d204df0a0c0b9d4966a9a095432"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1971/23/notes-on-the-cars-at-monza-5/",
+      "offset": 2028,
+      "length": 194,
+      "sha256": "5424f818ca703fbd2eb5c64e13b2b697a2a91e31c051dc2cbbad3ddae36c2d62"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1971/23/notes-on-the-cars-at-monza-5/",
+      "offset": 2223,
+      "length": 200,
+      "sha256": "273ef0b9377e9cb2e5eb8b9dc4488c0dc2504c0ae5c177786b759339f7a8e44f"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-the-six-wheeled-tyrrell-to-the-dual-rear-wing-ferrari-10-of-the.1uvMU2qhHxAphWRhgjxwCj",
+      "offset": 6949,
+      "length": 188,
+      "sha256": "57c4e26026a05e89e24f7f1d992bb88bd1f9980d9ec47d7695d44a7f1a979901"
+     }
+    ],
+    "checker": "season-sensitive-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "21432ee3cb65a9f8": {
    "en": "Monza in 1971 still had no chicanes, the tight bends put in to slow the cars down.",
@@ -629,7 +661,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-9",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/gpe/drv-sifjo.html",
+      "offset": 1275,
+      "length": 157,
+      "sha256": "046a7163ad72ddbbd06ad54acf3782d2f0ef9c3a465e38bb92c2281e31f3b84c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-2010/62/pedros-twin-peaks",
+      "offset": 82,
+      "length": 388,
+      "sha256": "1a595bdc79f064e22c34f7c68d47c3eaeb5d80735e6037a7f44d8c287ca50bf4"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/brm-british-racing-motors.html",
+      "offset": 7820,
+      "length": 329,
+      "sha256": "ee0aa488228c93887612f707f410cdab64e9af1660334b9f1051b24f03130680"
+     }
+    ],
+    "checker": "season-sensitive-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "679697bb4e847269": {
    "en": "Three weeks after finishing second at Zandvoort, Rodríguez filled a free weekend with a minor sports car race at the Norisring in a privately owned Ferrari, and was killed there on 11 July.",
@@ -651,7 +709,33 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-9",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-2010/62/pedros-twin-peaks",
+      "offset": 82,
+      "length": 388,
+      "sha256": "1a595bdc79f064e22c34f7c68d47c3eaeb5d80735e6037a7f44d8c287ca50bf4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-2010/62/pedros-twin-peaks",
+      "offset": 471,
+      "length": 254,
+      "sha256": "44d19e7e501a5c9250467810825d5e18a77bb5e176276ba0850cbb81764fb2c1"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/who-were-the-rodriguez-brothers-mexico%27s-first-f1-superstars.4ESrlUp8UMG6qsEGE8y4Uq",
+      "offset": 8720,
+      "length": 570,
+      "sha256": "272984ea14809184623ba2308c4d22c24877148112c9e3e0bb66b63e0f5b393d"
+     }
+    ],
+    "checker": "season-sensitive-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "c9936c194ad495b1": {
    "en": "To one writer who had watched him from the spectator areas in his last years, that choice of race said everything about the man: he just lived to race.",
@@ -796,7 +880,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-9",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport reports written at the time, December 1971",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1971/40/rothmans-world-championships-victory-race",
+      "offset": 719,
+      "length": 242,
+      "sha256": "19773eb61028208e2fad51de1a504464c1a5bda8efe80c6b02dfa204085c2657"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1971/31/jo-siffert-1936-1971/",
+      "offset": 58,
+      "length": 159,
+      "sha256": "5b0e512694fd3b79ef095943be6bd439c2d8a744b26bdc6e2658faaf1bf90a9a"
+     }
+    ],
+    "checker": "season-sensitive-6",
+    "checked_on": "2026-12-25"
+   }
   },
   "c66d6c9989d3537b": {
    "en": "He had been born into a poor family in Fribourg and as a boy had collected old clothes on a bicycle trailer to sell at the flea market; every cent he later earned from trading cars went into buying his first racing one.",
@@ -849,7 +954,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-9",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the Motor Sport reporter's own account of what he overheard, December 1971",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1971/31/jo-siffert-1936-1971/",
+      "offset": 819,
+      "length": 154,
+      "sha256": "19716137b770fcbb53687ca9e04bce0b9ac2a95ddc4e884ac6c295fe804fc777"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1971/31/jo-siffert-1936-1971/",
+      "offset": 974,
+      "length": 135,
+      "sha256": "fba9a904b9f5eb04aaf6841e7004383aad6b681413ea1815207e4c4cbc2f4b8c"
+     }
+    ],
+    "checker": "season-sensitive-6",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }
