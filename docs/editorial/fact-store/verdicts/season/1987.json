@@ -1044,6 +1044,58 @@
     "checker": "season-sensitive-9",
     "checked_on": "2026-12-25"
    }
+  },
+  "4e8a858aa001bcea": {
+   "en": "Piquet was left with concussion and was kept out of the race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-formula-1-drivers-coping-with-injury.html",
+     "offset": 5136,
+     "length": 486,
+     "sha256": "32811a092e6fdf0574d0ef0afa96b2eb4f70704c7c8e0bbd7682e61168fc2264"
+    },
+    {
+     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+     "offset": 571,
+     "length": 498,
+     "sha256": "9c271db8d6aa84ce0ae137da6b5b41b176359580ae78aa441ecfd8237350e2b7"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 536,
+     "length": 496,
+     "sha256": "df8a2188098a8dc8b6e35844defa0ae85f677613e7aec4a6a594e00047d784cd"
+    }
+   ],
+   "checker": "season-sensitive-11",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-formula-1-drivers-coping-with-injury.html",
+      "offset": 5136,
+      "length": 486,
+      "sha256": "32811a092e6fdf0574d0ef0afa96b2eb4f70704c7c8e0bbd7682e61168fc2264"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+      "offset": 571,
+      "length": 498,
+      "sha256": "9c271db8d6aa84ce0ae137da6b5b41b176359580ae78aa441ecfd8237350e2b7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+      "offset": 536,
+      "length": 496,
+      "sha256": "df8a2188098a8dc8b6e35844defa0ae85f677613e7aec4a6a594e00047d784cd"
+     }
+    ],
+    "checker": "season-sensitive-11",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

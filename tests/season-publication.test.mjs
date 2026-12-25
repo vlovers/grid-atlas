@@ -27,7 +27,10 @@ test('season articles ingest reproducibly and read in both languages', () => {
 test('every published statement about death, injury or a legal matter has the second check', () => {
   for (const { season } of bundle.articles) {
     const { verdicts } = JSON.parse(readFileSync(`docs/editorial/fact-store/verdicts/season/${season}.json`, 'utf8'));
-    for (const [key, v] of Object.entries(verdicts)) if (/human_review/.test(v.note ?? '')) assert.equal(v.sensitive?.status, 'AI_VERIFIED', `${season} ${key}`);
+    // Verdicts on sentences that were reworded later stay in the file as a record; only the shown ones count.
+    const shown = JSON.parse(readFileSync(`docs/editorial/seasons/dossiers/${season}.json`, 'utf8')).sections.flatMap(s => s.sentences)
+      .map(s => createHash('sha256').update(`${s.en}\n${s.uk}`).digest('hex').slice(0, 16));
+    for (const [key, v] of shown.map(key => [key, verdicts[key]])) if (assert.equal(v?.verdict, 'supported', `${season} ${key}`), /human_review/.test(v.note ?? '')) assert.equal(v.sensitive?.status, 'AI_VERIFIED', `${season} ${key}`);
   }
   assert.ok(!existsSync('docs/editorial/fact-store/verdicts/season') || !JSON.stringify(bundle).includes('HUMAN_APPROVED'));
 });

@@ -845,7 +845,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-13",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/2010/10/21/20-years-since-senna-took-out-prost-at-suzuka-1990-japanese-gp-flashback/",
+      "offset": 2060,
+      "length": 149,
+      "sha256": "f6345bcf5f541ec7fc246c3e5bf9da8b4785978bc237cd127770cc3037a2a47d"
+     },
+     {
+      "url": "https://www.racefans.net/2010/10/21/20-years-since-senna-took-out-prost-at-suzuka-1990-japanese-gp-flashback/",
+      "offset": 2210,
+      "length": 146,
+      "sha256": "977ab06ccb0cff4fd6e7095cd8e3a76855ffdb3abd46d11b4ad6a1940f10c08b"
+     },
+     {
+      "url": "https://www.racefans.net/2010/10/21/20-years-since-senna-took-out-prost-at-suzuka-1990-japanese-gp-flashback/",
+      "offset": 2357,
+      "length": 73,
+      "sha256": "716d3a2290a0b6d853e785783e7d28ad94d6d1efebae5d445dd5cf3be3168f78"
+     },
+     {
+      "url": "https://www.motor.es/formula-1/gp-japon-1990-f1-historia-202181956.html",
+      "offset": 6484,
+      "length": 482,
+      "sha256": "36f485507199ae3c2f3b3026ab96da0da63444b2813fb3d3e5d8144413f277ce"
+     },
+     {
+      "url": "https://www.motor.es/formula-1/gp-japon-1990-f1-historia-202181956.html",
+      "offset": 7983,
+      "length": 492,
+      "sha256": "ff8f941483cd5f71b2bc22347593ac9a25e4ae04ecb2cc9fafa5d975794fcb1b"
+     }
+    ],
+    "checker": "season-sensitive-11",
+    "checked_on": "2026-12-25"
+   }
   },
   "ef5e373b92738180": {
    "en": "Opinion split at once over who was to blame: John Watson said it was Senna's fault, Motor Sport's race report called it an apparent racing accident, and Senna's press conference in Adelaide then swung many people his way, Watson among them.",
@@ -1183,6 +1221,76 @@
      }
     ],
     "checker": "season-sensitive-10",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "41f9349387d871e6": {
+   "en": "His protest against the 1989 disqualification had almost cost him his licence for the new season, and the quarrel was settled only shortly before it began, after the fine had been paid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+     "offset": 5264,
+     "length": 499,
+     "sha256": "3bfb54b3c6b087ffc78f47d9898829f1c023867dc7c5e804e49b0ef1ad52e93f"
+    },
+    {
+     "url": "https://racingnews365.com/mclaren-war-decided-by-governing-body-in-major-f1-controversy",
+     "offset": 5188,
+     "length": 513,
+     "sha256": "6073204ff0744f99061190f0eb88461310385d33dd642a9d3517dd7fc8702d44"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-11",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+      "offset": 5264,
+      "length": 499,
+      "sha256": "3bfb54b3c6b087ffc78f47d9898829f1c023867dc7c5e804e49b0ef1ad52e93f"
+     },
+     {
+      "url": "https://racingnews365.com/mclaren-war-decided-by-governing-body-in-major-f1-controversy",
+      "offset": 5188,
+      "length": 513,
+      "sha256": "6073204ff0744f99061190f0eb88461310385d33dd642a9d3517dd7fc8702d44"
+     }
+    ],
+    "checker": "season-sensitive-11",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "e161d4bdaa44e58a": {
+   "en": "According to Motor Sport, FISA also published a statement from Senna, which said there was proof that neither a pressure group nor the president of FISA had influenced the decisions of 1989.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+     "offset": 6337,
+     "length": 495,
+     "sha256": "60dfe799e7caab1dbef974dcb8c694f059260b5d5222014af0e0a3d73369e69e"
+    }
+   ],
+   "checker": "season-sensitive-11",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Senna's own statement quoted verbatim by Motor Sport, and the sentence attributes it",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+      "offset": 6337,
+      "length": 495,
+      "sha256": "60dfe799e7caab1dbef974dcb8c694f059260b5d5222014af0e0a3d73369e69e"
+     }
+    ],
+    "checker": "season-sensitive-11",
     "checked_on": "2026-12-25"
    }
   }
