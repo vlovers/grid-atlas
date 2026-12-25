@@ -2,38 +2,6 @@
  "constructor_id": "ferguson",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "f25aa53eef61f712": {
-   "en": "Harry Ferguson, born in 1884, was an Ulster engineer who had built an aeroplane and later made his name with tractors.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/harry-ferguson-research.html",
-     "offset": 73,
-     "length": 112,
-     "sha256": "b036f357d43fc26a65e6788faeafb0a7c1160a84b280a64ffed9624af13da0da"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/harry-ferguson-research.html",
-     "offset": 186,
-     "length": 84,
-     "sha256": "35fe8216e18702c4d2fbd97000dee938062e191a485d5431d9b13d45ea47cac0"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/harry-ferguson-research.html",
-     "offset": 271,
-     "length": 148,
-     "sha256": "67a0d527f168108f9967a50afc0a0a2df5239fb199c78fce2ebc213f780527f8"
-    },
-    {
-     "url": "https://www.statsf1.com/en/ferguson.aspx",
-     "offset": 972,
-     "length": 149,
-     "sha256": "5c76c4f7a70d8e60a37698b777ec985c855dc42ba342f15dfc4502071f58e24a"
-    }
-   ],
-   "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
-  },
   "29b47111890ad545": {
    "en": "In 1953 his company merged with Massey to form Massey-Ferguson.",
    "verdict": "supported",
@@ -79,27 +47,6 @@
      "sha256": "623af6f32be4f50cbbab607fdb66f8799be214b2e9031b206bcf46aff4000a20"
     }
    ],
-   "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
-  },
-  "33d0a238b986bf25": {
-   "en": "Ferguson died in October 1960 and never saw the car in action.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/ferguson.aspx",
-     "offset": 1876,
-     "length": 121,
-     "sha256": "d0d0b22cd4638d334362df41c8aabab81f9f69ca477f2597306b1ba78fdf07ad"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/harry-ferguson-research.html",
-     "offset": 820,
-     "length": 248,
-     "sha256": "934d211200257f23d4775d21938cf38c3ec0dbbe6587c125f861c81d375c889e"
-    }
-   ],
-   "note": "human_review",
    "checker": "cons-checker-9",
    "checked_on": "2026-12-24"
   },
@@ -250,7 +197,61 @@
    "checker": "cons-checker-9",
    "checked_on": "2026-12-24"
   },
-  "6c38233455f7f71f": {
+  "17b26b4cb3320c73": {
+   "en": "Harry Ferguson, born in 1884, was an Ulster engineer who had built an aeroplane and later made his name with tractors.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/harry-ferguson-research.html",
+     "offset": 73,
+     "length": 112,
+     "sha256": "b036f357d43fc26a65e6788faeafb0a7c1160a84b280a64ffed9624af13da0da"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/harry-ferguson-research.html",
+     "offset": 186,
+     "length": 84,
+     "sha256": "35fe8216e18702c4d2fbd97000dee938062e191a485d5431d9b13d45ea47cac0"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/harry-ferguson-research.html",
+     "offset": 271,
+     "length": 148,
+     "sha256": "67a0d527f168108f9967a50afc0a0a2df5239fb199c78fce2ebc213f780527f8"
+    },
+    {
+     "url": "https://www.statsf1.com/en/ferguson.aspx",
+     "offset": 972,
+     "length": 149,
+     "sha256": "5c76c4f7a70d8e60a37698b777ec985c855dc42ba342f15dfc4502071f58e24a"
+    }
+   ],
+   "checker": "cons-checker-9",
+   "checked_on": "2026-12-24",
+   "note": "spelling of a name unified after the check"
+  },
+  "ac8cd6af03ddabac": {
+   "en": "Ferguson died in October 1960 and never saw the car in action.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/ferguson.aspx",
+     "offset": 1876,
+     "length": 121,
+     "sha256": "d0d0b22cd4638d334362df41c8aabab81f9f69ca477f2597306b1ba78fdf07ad"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/harry-ferguson-research.html",
+     "offset": 820,
+     "length": 248,
+     "sha256": "934d211200257f23d4775d21938cf38c3ec0dbbe6587c125f861c81d375c889e"
+    }
+   ],
+   "note": "human_review; spelling of a name unified after the check",
+   "checker": "cons-checker-9",
+   "checked_on": "2026-12-24"
+  },
+  "bdeecdbbf0a85a9e": {
    "en": "That visit led to the Novi P104 project, overseen by Andy Granatelli and Rolt.",
    "verdict": "supported",
    "evidence": [
@@ -262,7 +263,8 @@
     }
    ],
    "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-24",
+   "note": "spelling of a name unified after the check"
   }
  }
 }

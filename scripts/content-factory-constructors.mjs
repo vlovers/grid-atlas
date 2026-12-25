@@ -64,7 +64,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, so
   }
 
   const line = text => { const m = text.match(/^(.*?)\s*\|\|\s*(.*?)\s*\[([a-z0-9 ,]+)\]\s*$/); if (!m) throw new Error(`cannot read: ${text.slice(0, 120)}`); return { en: m[1].trim(), uk: m[2].trim(), ref: m[3].split(/[ ,]+/).filter(Boolean) }; };
-  const digits = s => String((s.replace(/Formula (?:1|One|2|Two|3|Three)(?!\d)|Формул[а-яіїє]+[- ][123](?!\d)|\bF[123]\b/g, '').replace(/(?<=\d)[,.\s\u00a0](?=\d{3}\b)/g, '').match(/\d+(?:[.,]\d+)?/g) ?? []).map(n => n.replace(',', '.')).sort());
+  const digits = s => String((s.replace(/Formula (?:1|One|2|Two|3|Three)(?!\d)|Формул[а-яіїє]+[- ][123](?!\d)|\bF[123]\b/g, '').replace(/(?<=\d)[,.\s\u00a0](?=\d{3}(?!\d))/g, '').match(/\d+(?:[.,]\d+)?/g) ?? []).map(n => n.replace(',', '.')).sort());
   const publisher = url => { const h = new URL(url).hostname.replace(/^www\./, ''); return { 'statsf1.com': 'STATS F1', 'grandprix.com': 'GrandPrix.com', 'oldracingcars.com': 'OldRacingCars.com', 'motorsportmagazine.com': 'Motor Sport Magazine', 'formula1.com': 'Formula1.com' }[h] ?? h; };
 
   /** Turns evidence numbers into a locator and a hash; the third-party text itself is never stored in the repository. */
@@ -104,7 +104,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, so
       ...evidence(id).flatMap(s => { const rows = s.rows.filter(r => !known.has(r.n)); return rows.length ? [`SOURCE ${s.letter} ${s.url}`, ...rows.map(r => `${r.n} ${r.text}`)] : []; })].join('\n');
   }
 
-  function extend(file, today) {
+  function extend(file) {
     const jobs = new Map(); let id, spot;
     for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue;
       if (l[0] === '@') { id = l.slice(1).trim(); jobs.set(id, []); spot = null; } else if (l[0] === '>') { const [a, b] = l.slice(1).trim().split('.').map(Number); spot = { section: a, after: b ?? null, title: null, sentences: [] }; jobs.get(id).push(spot); }

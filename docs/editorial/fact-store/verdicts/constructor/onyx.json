@@ -2,32 +2,6 @@
  "constructor_id": "onyx",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "e8b6c09b44140136": {
-   "en": "Mike Earle gave up driving early in favour of running teams, and from 1973 he worked with Greg Field under the Lec banner, looking after David Purley.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/onyx.aspx",
-     "offset": 997,
-     "length": 130,
-     "sha256": "ca2718cbf6bf9674ae07d95c6b96ea40cc32d5da3b4cf347f78e78bb599a08f8"
-    },
-    {
-     "url": "https://www.statsf1.com/en/onyx.aspx",
-     "offset": 1361,
-     "length": 160,
-     "sha256": "3d95d481599f5085a3a1c15e74b32bd593b9dbe7dfe908b682d8273057d6efea"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
-     "offset": 71,
-     "length": 242,
-     "sha256": "368a33aa09e66ace295817adf71a280873a3da361649c601016d8c7407543fc4"
-    }
-   ],
-   "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
-  },
   "e9ae7855ecfc26b6": {
    "en": "Purley won the 1976 European Formula 5000 title, after which the crew built the LEC CRP1 for Formula 1; the programme ended after Purley's serious accident in 1977.",
    "verdict": "supported",
@@ -169,44 +143,6 @@
     }
    ],
    "note": "human_review",
-   "checker": "cons-checker-11",
-   "checked_on": "2026-12-24"
-  },
-  "447c80c57ae81c73": {
-   "en": "Robin Herd asked Earle to run March's works Formula 2 team for 1983, and Beppe Gabbiani won four of the first five races before finishing third in the championship.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.statsf1.com/en/onyx.aspx",
-     "offset": 2655,
-     "length": 76,
-     "sha256": "03e9051e58407fd3c848a27c7a3e82edc662a2cb6de5016bb5df47637ea4f17f"
-    },
-    {
-     "url": "https://www.statsf1.com/en/onyx.aspx",
-     "offset": 2732,
-     "length": 106,
-     "sha256": "6eb2c8e917b2ab7bdb34bc6b05f80494e85b3d32fdbc4757402a7adff7fcc6f9"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
-     "offset": 1654,
-     "length": 125,
-     "sha256": "c812ada58422c8f2fa64cff26d59112a30430510c9598ca9948ed79b894da40c"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
-     "offset": 1855,
-     "length": 162,
-     "sha256": "e89f31e380e122e0f49ca9355ccdfaf104e2504eb84df4eb40212ef40a27621d"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
-     "offset": 2018,
-     "length": 244,
-     "sha256": "fd2fbf162ae0b1970e0e1356d5d3d1d19f3d1477c921ecf69692c169f36bde7c"
-    }
-   ],
    "checker": "cons-checker-11",
    "checked_on": "2026-12-24"
   },
@@ -850,6 +786,72 @@
    ],
    "checker": "cons-checker-11",
    "checked_on": "2026-12-24"
+  },
+  "57759a7ba5f7dfcd": {
+   "en": "Mike Earle gave up driving early in favour of running teams, and from 1973 he worked with Greg Field under the Lec banner, looking after David Purley.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 997,
+     "length": 130,
+     "sha256": "ca2718cbf6bf9674ae07d95c6b96ea40cc32d5da3b4cf347f78e78bb599a08f8"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 1361,
+     "length": 160,
+     "sha256": "3d95d481599f5085a3a1c15e74b32bd593b9dbe7dfe908b682d8273057d6efea"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 71,
+     "length": 242,
+     "sha256": "368a33aa09e66ace295817adf71a280873a3da361649c601016d8c7407543fc4"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24",
+   "note": "spelling of a name unified after the check"
+  },
+  "655286a1be5c4ef2": {
+   "en": "Robin Herd asked Earle to run March's works Formula 2 team for 1983, and Beppe Gabbiani won four of the first five races before finishing third in the championship.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 2655,
+     "length": 76,
+     "sha256": "03e9051e58407fd3c848a27c7a3e82edc662a2cb6de5016bb5df47637ea4f17f"
+    },
+    {
+     "url": "https://www.statsf1.com/en/onyx.aspx",
+     "offset": 2732,
+     "length": 106,
+     "sha256": "6eb2c8e917b2ab7bdb34bc6b05f80494e85b3d32fdbc4757402a7adff7fcc6f9"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 1654,
+     "length": 125,
+     "sha256": "c812ada58422c8f2fa64cff26d59112a30430510c9598ca9948ed79b894da40c"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 1855,
+     "length": 162,
+     "sha256": "e89f31e380e122e0f49ca9355ccdfaf104e2504eb84df4eb40212ef40a27621d"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/onyx-race-engineering.html",
+     "offset": 2018,
+     "length": 244,
+     "sha256": "fd2fbf162ae0b1970e0e1356d5d3d1d19f3d1477c921ecf69692c169f36bde7c"
+    }
+   ],
+   "checker": "cons-checker-11",
+   "checked_on": "2026-12-24",
+   "note": "spelling of a name unified after the check"
   }
  }
 }

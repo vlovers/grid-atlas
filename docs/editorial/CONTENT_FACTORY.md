@@ -43,4 +43,16 @@ Five or six circuits per checker worked best: the passages stay in one reading a
 
 `review` builds the local page `.grid-atlas/HUMAN_REVIEW.html` for the owner; `decisions <file>` records what the owner exported from it. Agents never write decisions.
 
+## Constructors
+
+Text lives in `docs/editorial/constructors/dossiers/<id>.json`, one source list per sentence. The writer and the checker each read one prepared pack and write one answer file, so an agent finishes in about five to ten turns.
+
+1. `pack <ids>`: archive facts and numbered source sentences. `build <file>` turns the writer's answer into dossiers.
+2. `morepack <earlier pack> <ids>`: only source sentences the writer has not seen. `extend <file>` inserts the additions; run it once per file.
+3. `checkpack <ids>`: only sentences without a verdict, with their evidence. `accept <file> <checker>` records the verdicts and applies the checker's corrections.
+4. `matrix constructors` prints the status table; `review constructors` builds the local page for the owner and `docs/editorial/constructors/HUMAN_REVIEW.csv`.
+5. `python3 scripts/ingest-constructor-content.py` publishes a dossier to the reader only when every sentence has a `supported` verdict; until then the older manuscript stays.
+
+F1DB groups constructors for display. That grouping is not proof that one team, company or chassis maker succeeded another; a succession needs a source.
+
 Verdicts are bound to the sentence, so an edited sentence loses its verdict and only that sentence is checked again. Deaths, injuries, health and legal matters keep `human_review` in the note until a person has read them.

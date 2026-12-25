@@ -356,7 +356,7 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'pack') { const c = constructors(), cap = args[0].startsWith('--cap=') ? +args.shift().slice(6) : undefined; console.log(args.map(id => c.pack(id, cap)).join('\n\n')); }
   else if (command === 'build') constructors().build(resolve(args[0]), today());
   else if (command === 'morepack') { const c = constructors(), seen = readFileSync(resolve(args.shift()), 'utf8'); console.log(args.map(id => c.morepack(id, seen)).join('\n\n')); }
-  else if (command === 'extend') constructors().extend(resolve(args[0]), today());
+  else if (command === 'extend') constructors().extend(resolve(args[0]));
   else if (command === 'checkpack') { const c = constructors(); console.log(args.map(c.checkpack).filter(Boolean).join('\n\n')); }
   else if (command === 'accept') constructors().accept(resolve(args[0]), args[1], today());
   else if (command === 'review') { if (args[0] === 'constructors') reviewConstructors(); else review(); }

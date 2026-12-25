@@ -2,20 +2,6 @@
  "constructor_id": "forti",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "e0a93e1c5d94b93f": {
-   "en": "Guido Forti, a former driver, joined Paolo Guerci in the late 1970s to run a racing team in the junior formulae.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
-     "offset": 67,
-     "length": 258,
-     "sha256": "326792e49da1b07b03c43f41114f966197536cc2705b03f34bc5a5abea2d4a2a"
-    }
-   ],
-   "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
-  },
   "83af5424514734c7": {
    "en": "The team won Italian Formula 3 titles and entered Formula 3000 in 1987.",
    "verdict": "supported",
@@ -87,32 +73,6 @@
      "offset": 1809,
      "length": 103,
      "sha256": "5406f8ab2a103b5c0051c24b79b19b30d3223c459e49633adb0d211032646cb5"
-    }
-   ],
-   "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
-  },
-  "d34406ce713c0e69": {
-   "en": "A deal to run the wealthy Brazilian Pedro Diniz brought Carlo Gancia into the company, who bought Guerci's shares and began work on a Formula 1 project.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
-     "offset": 1952,
-     "length": 67,
-     "sha256": "275be34cdfc74c11594d1d057d35559e247fc4680690835d65945c39d0fdbb14"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
-     "offset": 2147,
-     "length": 113,
-     "sha256": "2af3eb93f10c6fbdd2a5a0309e9e72dcfa2e03ee398ca54f9c3ba2a62eafa8ee"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
-     "offset": 2261,
-     "length": 53,
-     "sha256": "b1ba8d1f87c357957b7f073fb98822d3a446bbee3f5ccb04527414569fb1a3ba"
     }
    ],
    "checker": "cons-checker-9",
@@ -317,21 +277,6 @@
    "checker": "cons-checker-9",
    "checked_on": "2026-12-24"
   },
-  "7e10da3f935477a0": {
-   "en": "Guido Forti rejected the claim, saying no money had been received for the shares.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
-     "offset": 3910,
-     "length": 127,
-     "sha256": "89aeb863428ef4d9177d309ab3c721a1e1248693f05a3e9f7d5a1f83eda3a1e0"
-    }
-   ],
-   "note": "human_review",
-   "checker": "cons-checker-9",
-   "checked_on": "2026-12-24"
-  },
   "f95807b228fbc9f1": {
    "en": "Cosworth, still unpaid, stopped supplying engines, and by the German round the cars no longer took to the track.",
    "verdict": "supported",
@@ -376,6 +321,63 @@
     }
    ],
    "note": "corrected by the checker; human_review",
+   "checker": "cons-checker-9",
+   "checked_on": "2026-12-24"
+  },
+  "37a750152a948a84": {
+   "en": "Guido Forti, a former driver, joined Paolo Guerci in the late 1970s to run a racing team in the junior formulae.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
+     "offset": 67,
+     "length": 258,
+     "sha256": "326792e49da1b07b03c43f41114f966197536cc2705b03f34bc5a5abea2d4a2a"
+    }
+   ],
+   "checker": "cons-checker-9",
+   "checked_on": "2026-12-24",
+   "note": "spelling of a name unified after the check"
+  },
+  "8b7b896c34e497f9": {
+   "en": "A deal to run the wealthy Brazilian Pedro Diniz brought Carlo Gancia into the company, who bought Guerci's shares and began work on a Formula 1 project.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
+     "offset": 1952,
+     "length": 67,
+     "sha256": "275be34cdfc74c11594d1d057d35559e247fc4680690835d65945c39d0fdbb14"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
+     "offset": 2147,
+     "length": 113,
+     "sha256": "2af3eb93f10c6fbdd2a5a0309e9e72dcfa2e03ee398ca54f9c3ba2a62eafa8ee"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
+     "offset": 2261,
+     "length": 53,
+     "sha256": "b1ba8d1f87c357957b7f073fb98822d3a446bbee3f5ccb04527414569fb1a3ba"
+    }
+   ],
+   "checker": "cons-checker-9",
+   "checked_on": "2026-12-24",
+   "note": "spelling of a name unified after the check"
+  },
+  "75d46b15e9d423a2": {
+   "en": "Guido Forti rejected the claim, saying no money had been received for the shares.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/forti-corse-s-r-l.html",
+     "offset": 3910,
+     "length": 127,
+     "sha256": "89aeb863428ef4d9177d309ab3c721a1e1248693f05a3e9f7d5a1f83eda3a1e0"
+    }
+   ],
+   "note": "human_review; spelling of a name unified after the check",
    "checker": "cons-checker-9",
    "checked_on": "2026-12-24"
   }

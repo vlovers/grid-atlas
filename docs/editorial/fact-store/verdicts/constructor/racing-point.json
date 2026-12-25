@@ -2,28 +2,6 @@
  "constructor_id": "racing-point",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "fc65d9b1ac45ecd2": {
-   "en": "The Silverstone team had started life as Jordan Grand Prix, and Vijay Mallya later acquired it and ran it as Force India from 2008.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/database/teams/racing-point/",
-     "offset": 111,
-     "length": 153,
-     "sha256": "908f176ebb4dd188cf2f2ad44e69c91b7d1b8fea39a0e6b11e32b1d1ebbf4f0c"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/database/teams/racing-point/",
-     "offset": 265,
-     "length": 245,
-     "sha256": "71af3dbb1fe1c0705c514b9a9583ae67da105c7b3bb88aaae0bf82ec06e3ab45"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "corrected by the checker",
-   "checker": "cons-checker-6",
-   "checked_on": "2026-12-24"
-  },
   "2c80a47683e36623": {
    "en": "Force India entered administration in July 2018, and in August a consortium led by the Canadian businessman Lawrence Stroll bought the operation out of it.",
    "verdict": "supported",
@@ -369,38 +347,6 @@
    "checker": "cons-checker-6",
    "checked_on": "2026-12-24"
   },
-  "7ed8a60c9765b649": {
-   "en": "The Racing Point name had been expected from the outset to be temporary, so the constructor left the championship by being renamed while the Silverstone team carried on.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-racing-point-deal-makes-sense-for-all-concerned.5rvz1aovklvfe2kYDAHX39",
-     "offset": 954,
-     "length": 70,
-     "sha256": "2aee8d2ee0c21f983e81027dbb42acf087b0127f7efa45d15bac6ac6e0e52410"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-racing-point-deal-makes-sense-for-all-concerned.5rvz1aovklvfe2kYDAHX39",
-     "offset": 1096,
-     "length": 78,
-     "sha256": "45c847f51b4fabb96ce9e66640c07725ef6b604f63e6748047f326ad752ae9ed"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/database/teams/racing-point/",
-     "offset": 265,
-     "length": 245,
-     "sha256": "71af3dbb1fe1c0705c514b9a9583ae67da105c7b3bb88aaae0bf82ec06e3ab45"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/database/teams/racing-point/",
-     "offset": 1586,
-     "length": 120,
-     "sha256": "0d3a8e9b5d68f4876a8291108358964a8f2aeb06f6fb34641c62e83d35280c15"
-    }
-   ],
-   "checker": "cons-checker-6",
-   "checked_on": "2026-12-24"
-  },
   "8bba3444d78c2842": {
    "en": "Both regular drivers missed races because of Covid-19 infections, and Nico Hülkenberg proved an impressive substitute.",
    "verdict": "supported",
@@ -441,6 +387,61 @@
    ],
    "checker": "cons-checker-8",
    "checked_on": "2026-12-24"
+  },
+  "5680237d88b3d2ef": {
+   "en": "The Silverstone team had started life as Jordan Grand Prix, and Vijay Mallya later acquired it and ran it as Force India from 2008.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/teams/racing-point/",
+     "offset": 111,
+     "length": 153,
+     "sha256": "908f176ebb4dd188cf2f2ad44e69c91b7d1b8fea39a0e6b11e32b1d1ebbf4f0c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/teams/racing-point/",
+     "offset": 265,
+     "length": 245,
+     "sha256": "71af3dbb1fe1c0705c514b9a9583ae67da105c7b3bb88aaae0bf82ec06e3ab45"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker; spelling of a name unified after the check",
+   "checker": "cons-checker-6",
+   "checked_on": "2026-12-24"
+  },
+  "48f639d0349a3a95": {
+   "en": "The Racing Point name had been expected from the outset to be temporary, so the constructor left the championship by being renamed while the Silverstone team carried on.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-racing-point-deal-makes-sense-for-all-concerned.5rvz1aovklvfe2kYDAHX39",
+     "offset": 954,
+     "length": 70,
+     "sha256": "2aee8d2ee0c21f983e81027dbb42acf087b0127f7efa45d15bac6ac6e0e52410"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-racing-point-deal-makes-sense-for-all-concerned.5rvz1aovklvfe2kYDAHX39",
+     "offset": 1096,
+     "length": 78,
+     "sha256": "45c847f51b4fabb96ce9e66640c07725ef6b604f63e6748047f326ad752ae9ed"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/teams/racing-point/",
+     "offset": 265,
+     "length": 245,
+     "sha256": "71af3dbb1fe1c0705c514b9a9583ae67da105c7b3bb88aaae0bf82ec06e3ab45"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/teams/racing-point/",
+     "offset": 1586,
+     "length": 120,
+     "sha256": "0d3a8e9b5d68f4876a8291108358964a8f2aeb06f6fb34641c62e83d35280c15"
+    }
+   ],
+   "checker": "cons-checker-6",
+   "checked_on": "2026-12-24",
+   "note": "spelling of a name unified after the check"
   }
  }
 }

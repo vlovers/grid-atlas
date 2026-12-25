@@ -346,27 +346,6 @@
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
   },
-  "df90018f390480d4": {
-   "en": "The same period brought American success for McLaren cars, with Mark Donohue winning the Indianapolis 500 and Johnny Rutherford also successful at Indianapolis.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
-     "offset": 3771,
-     "length": 219,
-     "sha256": "98266470e3c72217aae6b912e6e3560e00397a34c8960a01a925b15fe46eaef1"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/database/teams/mclaren/",
-     "offset": 609,
-     "length": 139,
-     "sha256": "ee8f69c4726fe6fd0eb18941b420c5f07179a37875ca77881d51aeadf528bb33"
-    }
-   ],
-   "note": "corrected by the checker",
-   "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
-  },
   "38cb1d6051d0cdd3": {
    "en": "Fittipaldi left for his brother's team after 1975, and McLaren hired James Hunt.",
    "verdict": "supported",
@@ -779,39 +758,6 @@
     }
    ],
    "note": "human_review",
-   "checker": "cons-checker-s1",
-   "checked_on": "2026-12-24"
-  },
-  "e126c07642179f70": {
-   "en": "Prost left for Ferrari, and Senna, now partnered by Gerhard Berger, was champion again in 1990 and 1991, the latter with Neil Oatley's V12-powered MP4/6.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/information/mclaren-year-by-year.6Gj22qyOorq5dpniarY3rP",
-     "offset": 7309,
-     "length": 58,
-     "sha256": "6ceef52a50bd713e462526bccc3a3c529b58bc7a5dc59ae2ed8f20df6964a4be"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
-     "offset": 8577,
-     "length": 67,
-     "sha256": "4ee032ddee4a47626edaff78edcacefd4d73bbb92325e97fcee6a5db8dd1cfdc"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
-     "offset": 8719,
-     "length": 110,
-     "sha256": "932af9755968994ffd7a348e781ad24cac6bc686bd71038ff7015ee011ff7b3a"
-    },
-    {
-     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
-     "offset": 8830,
-     "length": 217,
-     "sha256": "aab073007a126991c3afaf850b4737ad5fd7900b4ecc9cf96ee7687c23a0f059"
-    }
-   ],
-   "note": "corrected by the checker",
    "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
   },
@@ -1600,6 +1546,60 @@
     }
    ],
    "checker": "cons-checker-s2b",
+   "checked_on": "2026-12-24"
+  },
+  "1af1d90bb5b65f0d": {
+   "en": "The same period brought American success for McLaren cars, with Mark Donohue winning the Indianapolis 500 and Johnny Rutherford also successful at Indianapolis.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
+     "offset": 3771,
+     "length": 219,
+     "sha256": "98266470e3c72217aae6b912e6e3560e00397a34c8960a01a925b15fe46eaef1"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/teams/mclaren/",
+     "offset": 609,
+     "length": 139,
+     "sha256": "ee8f69c4726fe6fd0eb18941b420c5f07179a37875ca77881d51aeadf528bb33"
+    }
+   ],
+   "note": "corrected by the checker; spelling of a name unified after the check",
+   "checker": "cons-checker-s1",
+   "checked_on": "2026-12-24"
+  },
+  "0d210c29588bc16e": {
+   "en": "Prost left for Ferrari, and Senna, now partnered by Gerhard Berger, was champion again in 1990 and 1991, the latter with Neil Oatley's V12-powered MP4/6.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/information/mclaren-year-by-year.6Gj22qyOorq5dpniarY3rP",
+     "offset": 7309,
+     "length": 58,
+     "sha256": "6ceef52a50bd713e462526bccc3a3c529b58bc7a5dc59ae2ed8f20df6964a4be"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
+     "offset": 8577,
+     "length": 67,
+     "sha256": "4ee032ddee4a47626edaff78edcacefd4d73bbb92325e97fcee6a5db8dd1cfdc"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
+     "offset": 8719,
+     "length": 110,
+     "sha256": "932af9755968994ffd7a348e781ad24cac6bc686bd71038ff7015ee011ff7b3a"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/mclaren-international.html",
+     "offset": 8830,
+     "length": 217,
+     "sha256": "aab073007a126991c3afaf850b4737ad5fd7900b4ecc9cf96ee7687c23a0f059"
+    }
+   ],
+   "note": "corrected by the checker; spelling of a name unified after the check",
+   "checker": "cons-checker-s1",
    "checked_on": "2026-12-24"
   }
  }
