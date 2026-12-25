@@ -64,7 +64,13 @@ def rewritten(cid):
     dossier, verdicts = json.loads(path.read_text()), json.loads(checked.read_text())['verdicts']
     # A sentence changed after its check has another key, so an unchecked dossier never reaches the page.
     keys = [hashlib.sha256(f"{x['en']}\n{x['uk']}".encode()).hexdigest()[:16] for s in dossier['sections'] for x in s['sentences']]
-    return dossier if all(verdicts.get(k, {}).get('verdict') == 'supported' for k in keys) else None
+    if not all(verdicts.get(k, {}).get('verdict') == 'supported' for k in keys):
+        return None
+    # The edition is as recent as its last check: the reader rejects a source consulted after that day.
+    dossier['last_checked_on'] = max([dossier['written_on'], *(verdicts[k]['checked_on'] for k in keys),
+                                      *(verdicts[k].get('sensitive', {}).get('checked_on', '') for k in keys),
+                                      *(x['accessed_on'] for s in dossier['sections'] for x in s['sources'])])
+    return dossier
 
 
 def build():
@@ -105,7 +111,7 @@ def build():
                        sections=sections,research_limitations=new['research_limitations'] if new else d['limitations'])
         articles.append(article)
         editions.append(dict(constructor_id=cid,content_sha256=digest(article),actor='automated',
-            decision='automated_verified',verified_on=new['written_on'] if new else observation['checked_on'],f1db_release=profiles['source']['release'],
+            decision='automated_verified',verified_on=new['last_checked_on'] if new else observation['checked_on'],f1db_release=profiles['source']['release'],
             verification_method='AI-assisted source comparison and pinned F1DB identity validation',
             checks=dict(canonical_identity=True,source_references=True,en_uk_parity=True,documented_limits=True)))
     return dict(schema_version=1,source=profiles['source'],articles=articles,editions=editions)
