@@ -1057,27 +1057,6 @@
    "checker": "season-checker-10",
    "checked_on": "2026-12-25"
   },
-  "57858fa3c4380f0b": {
-   "en": "The newcomer's second race for them, in Japan, ended when he missed his braking point, ran into Peterson and flew off the track; Villeneuve was unhurt, but a marshal and a photographer were killed.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-1977.html",
-     "offset": 1340,
-     "length": 133,
-     "sha256": "d84c40626363f4aa72462be5b5d3959056a972ea672f265b542e0602f963f1a8"
-    },
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-1977.html",
-     "offset": 1474,
-     "length": 139,
-     "sha256": "dda94adc4ba3a0bae60a7e3a1c21622725946022de82ef94b4616f64a8c1b72d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
-  },
   "1b0752f9b5b16811": {
    "en": "The champion had beaten off a new team that won at the first attempt and a Lotus that was often faster, and then walked away.",
    "verdict": "supported",
@@ -1114,6 +1093,59 @@
       "offset": 1523,
       "length": 280,
       "sha256": "09424a8dc19d4583def6281d3c51e3572f9a361fc31634ab9f56d27763b91f1f"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "201d824502c84000": {
+   "en": "The newcomer's second race for them, in Japan, ended when he missed his braking point, ran into Peterson and flew off the track; Villeneuve was unhurt, but two people beside the track, one of them a marshal, were killed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1977.html",
+     "offset": 1340,
+     "length": 133,
+     "sha256": "d84c40626363f4aa72462be5b5d3959056a972ea672f265b542e0602f963f1a8"
+    },
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1977.html",
+     "offset": 1474,
+     "length": 139,
+     "sha256": "dda94adc4ba3a0bae60a7e3a1c21622725946022de82ef94b4616f64a8c1b72d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-strange-tale-of-the-f1-podium-with-just-one-driver/",
+     "offset": 6169,
+     "length": 512,
+     "sha256": "9b4f6a61b8ee6b263d611539547e6ca890d2c39e59dc02236f3835a260e8b562"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1977.html",
+      "offset": 1340,
+      "length": 133,
+      "sha256": "d84c40626363f4aa72462be5b5d3959056a972ea672f265b542e0602f963f1a8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1977.html",
+      "offset": 1474,
+      "length": 139,
+      "sha256": "dda94adc4ba3a0bae60a7e3a1c21622725946022de82ef94b4616f64a8c1b72d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-strange-tale-of-the-f1-podium-with-just-one-driver/",
+      "offset": 6169,
+      "length": 512,
+      "sha256": "9b4f6a61b8ee6b263d611539547e6ca890d2c39e59dc02236f3835a260e8b562"
      }
     ],
     "checker": "season-sensitive-7",

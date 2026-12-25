@@ -60,7 +60,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 192,
+      "length": 170,
+      "sha256": "0ec7dce112c7da7c922f2197066d98c67e5b819425d433faeb39defcbb3d7307"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 363,
+      "length": 126,
+      "sha256": "0c5fe2df718f1beecf3c931db2679b22ba3ce429673ac8cce3aaf9151c47c5b5"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 2632,
+      "length": 120,
+      "sha256": "289b40b6e08092da26362431f8f29f47490a0abe1e2b989ee6409770ff55e928"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 4013,
+      "length": 123,
+      "sha256": "cfff4a32a8f24ab5157a5dea9b75d0289ec1df9556441e20a93a2608abbe2db9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+      "offset": 16144,
+      "length": 491,
+      "sha256": "52ebf4812330a7993a8a0b6f9bd7bf5acf0bc17dee649c35e5308ded5843e94a"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "70bad697c4df4a79": {
    "en": "The secret was under the floor.",

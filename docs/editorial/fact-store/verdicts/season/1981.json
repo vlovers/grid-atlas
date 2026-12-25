@@ -400,7 +400,28 @@
    ],
    "note": "human_review",
    "checker": "season-checker-11",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in 1981",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/72/canadian-grand-prix-12/",
+      "offset": 3510,
+      "length": 169,
+      "sha256": "2664a36e8521cf03124377fbbf36d7eaa333f311eb05e47e52f797d9235bb05c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/72/canadian-grand-prix-12/",
+      "offset": 3680,
+      "length": 412,
+      "sha256": "6bd39e9578efc4d3d4a2c5100b5d798918c47c399ec7f61afbc47c009ddcaf52"
+     }
+    ],
+    "checker": "season-sensitive-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "eb0ba1354920d19f": {
    "en": "At the Belgian Grand Prix arguments about the clearance rule gave way on Friday to something worse, when an Osella mechanic, Giovanni Amedeo, slipped from the pit wall into the path of Reutemann's car; he later died in hospital.",
@@ -421,7 +442,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-11",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 415,
+      "length": 241,
+      "sha256": "0a0c7fe7f2f67ec55a8920d9febd317319e34740d82ea48d78ce41ff1a2a075b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 657,
+      "length": 39,
+      "sha256": "3c7a3eac3e7b2ddd1746c829d698ecb4d51cff2c98c409da638b6fb18099a5ea"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+      "offset": 6126,
+      "length": 570,
+      "sha256": "6df886987ab2ec931984ee632ea5bf86b1927e8468b0ff8bf5923dec0d37df96"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
+      "offset": 871,
+      "length": 325,
+      "sha256": "48af5f1af017e8e1b2df61dc699a80cb5e2e7c9a4cc768f8132bdffebca7e54f"
+     }
+    ],
+    "checker": "season-sensitive-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "8f871ada6ce59418": {
    "en": "Drivers complained about the crowded pit lane and, before the start, staged a protest because they felt their views were being ignored.",
@@ -474,7 +527,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-11",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 1296,
+      "length": 126,
+      "sha256": "d614cf3d675b5844d7d7fe58f6086a44d6e99258637a273d14f36b80db7a9011"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 1423,
+      "length": 131,
+      "sha256": "cbbed0c2777792eae7744331cbdc681d7d7910797c99e5fc5667d2aa62acc035"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 1555,
+      "length": 198,
+      "sha256": "9d212d4639ab3073aef25943f962ebbb4a9c37912c29b7f157df4b6baabd7804"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 1754,
+      "length": 46,
+      "sha256": "281f9b2030c314d646619ed2b0ae6dbe1029f9bb3ed1f4ad5fe7391e8108ffd6"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 9917,
+      "length": 391,
+      "sha256": "f1656587310c29d1b0695fed090cd233d3fe338d60b8d26831e403b54eca017c"
+     }
+    ],
+    "checker": "season-sensitive-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "3960895141a26a49": {
    "en": "Reutemann won the restarted race, and after it he had 34 points to Piquet's 22.",
@@ -755,55 +846,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-11",
-   "checked_on": "2026-12-25"
-  },
-  "af3f2aaff7e87a19": {
-   "en": "Piquet suffered there from the first practice sessions, vomiting and later nursing a bruised back.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://the-race.com/formula-1/a-punishing-but-boring-oddity-in-a-car-park-f1s-vegas-past/",
-     "offset": 1756,
-     "length": 251,
-     "sha256": "c67ad0f564bfe99a51ccabf9859223629c90c694b419762959d74a291711bc11"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-11",
-   "checked_on": "2026-12-25"
-  },
-  "db454672656483cc": {
-   "en": "Reutemann took pole on Thursday, but on Friday he collided with Piquet in an untimed session and afterwards complained that the damage had probably not been fully cured.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
-     "offset": 2268,
-     "length": 51,
-     "sha256": "f98e4242126c71f83d6bacfb50b0fedbd7c30cfb7c137138830cd355a49a39e5"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
-     "offset": 2882,
-     "length": 170,
-     "sha256": "d54fd1879de76c27e7e56e5ad35d8699923d11355accd374bf36a74470149935"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
-     "offset": 3053,
-     "length": 159,
-     "sha256": "f15082723a5b2d05ec403495a07c83270ec6bfedec64a1842366713647d40517"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
-     "offset": 3492,
-     "length": 296,
-     "sha256": "e5335345f65a8a1f2cd580d06e5f307218bee5b469ad918a7a6f37501b2c9d28"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-11",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "The Harvard Crimson and Motor Sport, both written in 1981",
+    "evidence": [
+     {
+      "url": "https://thecrimson.com/article/1981/10/15/from-the-glen-to-the-palace",
+      "offset": 313,
+      "length": 282,
+      "sha256": "f9c5eabeb687591fb90890880f98a6b40090437b761991321b4ac89e56c6decf"
+     },
+     {
+      "url": "https://thecrimson.com/article/1981/10/15/from-the-glen-to-the-palace",
+      "offset": 2034,
+      "length": 221,
+      "sha256": "df1f8da43a37509890a0b98f93d40be4902bec7367b78674eef5ca7a27a086f4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 131,
+      "length": 181,
+      "sha256": "9d15d61e4234e1270d07b56199b19294d3ba1eda3434e6d1ba7f2841fabc83eb"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 313,
+      "length": 204,
+      "sha256": "f8cae528dd00a0143e6c2085cfd7b46cd7457f7a9aa3b0b66ec9f724b7531fd6"
+     }
+    ],
+    "checker": "season-sensitive-8",
+    "checked_on": "2026-12-25"
+   }
   },
   "7336c62e1e56a1ad": {
    "en": "In the race Reutemann sank to eighth, a lap down, for reasons never fully explained.",
@@ -834,6 +910,101 @@
    "f1db": "pinned archive row",
    "checker": "season-checker-11",
    "checked_on": "2026-12-25"
+  },
+  "c0ad1d174906fa03": {
+   "en": "Piquet struggled physically there.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://the-race.com/formula-1/a-punishing-but-boring-oddity-in-a-car-park-f1s-vegas-past/",
+     "offset": 1756,
+     "length": 251,
+     "sha256": "c67ad0f564bfe99a51ccabf9859223629c90c694b419762959d74a291711bc11"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-abrasive-joker-nelson-piquets-f1-career",
+     "offset": 1018,
+     "length": 563,
+     "sha256": "69294f558dc0a7ffce90071b18787810780c2721e1765a4ac0526e7abf028677"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://the-race.com/formula-1/a-punishing-but-boring-oddity-in-a-car-park-f1s-vegas-past/",
+      "offset": 1756,
+      "length": 251,
+      "sha256": "c67ad0f564bfe99a51ccabf9859223629c90c694b419762959d74a291711bc11"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-abrasive-joker-nelson-piquets-f1-career",
+      "offset": 1018,
+      "length": 563,
+      "sha256": "69294f558dc0a7ffce90071b18787810780c2721e1765a4ac0526e7abf028677"
+     }
+    ],
+    "checker": "season-sensitive-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "d356cdecaf513b04": {
+   "en": "Reutemann took pole, but in an untimed session before the final qualifying he had collided with Piquet and afterwards complained that the damage had probably not been fully cured.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+     "offset": 3053,
+     "length": 159,
+     "sha256": "f15082723a5b2d05ec403495a07c83270ec6bfedec64a1842366713647d40517"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+     "offset": 3492,
+     "length": 296,
+     "sha256": "e5335345f65a8a1f2cd580d06e5f307218bee5b469ad918a7a6f37501b2c9d28"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1996.html",
+     "offset": 4634,
+     "length": 415,
+     "sha256": "be52f331498d2a7a68573975d7ff22cd3842bd1ce76a3caaa13597b7786c65fc"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in 1981",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 3053,
+      "length": 159,
+      "sha256": "f15082723a5b2d05ec403495a07c83270ec6bfedec64a1842366713647d40517"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 3492,
+      "length": 296,
+      "sha256": "e5335345f65a8a1f2cd580d06e5f307218bee5b469ad918a7a6f37501b2c9d28"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1996.html",
+      "offset": 4634,
+      "length": 415,
+      "sha256": "be52f331498d2a7a68573975d7ff22cd3842bd1ce76a3caaa13597b7786c65fc"
+     }
+    ],
+    "checker": "season-sensitive-8",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }
