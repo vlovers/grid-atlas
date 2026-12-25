@@ -503,7 +503,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in 1978",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1978/25/swedish-grand-prix-6/",
+      "offset": 2743,
+      "length": 135,
+      "sha256": "82de67e30ce2b97190e7fcd1cc5e885046623af93140c65fbfa5f408fcd9f61a"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "5a2a8a6922dab803": {
    "en": "Niki Lauda hounded Andretti, went past, and after the Lotus engine blew up he cruised to victory.",
@@ -577,7 +592,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+      "offset": 1329,
+      "length": 112,
+      "sha256": "f5ef820478a8c1ebcf143db956b1914636a9a1d874146d7d9f35fcdd69cf0a32"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+      "offset": 1706,
+      "length": 122,
+      "sha256": "1b4b1f82d6128f7106e97679392cb2de005050d6718ebc80506f6184d346be55"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 5008,
+      "length": 104,
+      "sha256": "d561fe0ea5b3ff8b5c3589c384a516fa2f7539e61584f0fb4a282f4316e082a9"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/25017497/out-bad-somes-comes-good-case-ricardo-patrese",
+      "offset": 8119,
+      "length": 353,
+      "sha256": "b51d610823f32fad83d221ba5d5b92950f9e0dc77538808cd7beac3cf6ae0357"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "86b11b2cfffa3a7f": {
    "en": "Arrows had to stop using the car and hand over its parts, but its designer had seen this coming, and a replacement, the A1, was built in about sixty days and appeared in Austria.",
@@ -604,7 +651,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 5113,
+      "length": 66,
+      "sha256": "bf67d48cd37316c7989df01c32538f696c263b238cdb65cee0264e80efaad257"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 5180,
+      "length": 72,
+      "sha256": "8beeb8a53ba58830a1bf7ee252f1d9be69ffc78c27ee4097af89f593eaa69fad"
+     },
+     {
+      "url": "https://www.oldracingcars.com/arrows/a1/",
+      "offset": 243,
+      "length": 143,
+      "sha256": "f80876edbb16ac8d32eb2ded1e7a03f4fea55519149294a0b8b854ee2ff0facf"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "68f77b42df08e07a": {
    "en": "The man who should have led the team never drove for it: Gunnar Nilsson had cancer, and he died in October.",
@@ -625,7 +698,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 2461,
+      "length": 143,
+      "sha256": "7174ce1c7a8f130242fe63508393208ab67852e7c88d2e029568e7c8b5a03204"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1978/40/united-states-grand-prix-east/",
+      "offset": 573,
+      "length": 122,
+      "sha256": "13ae5eaf3f5a5c4c21abb2482ee947974ada4bbca1fab481268f8bbb2a9705e1"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "9217cf225fbec598": {
    "en": "By Monza, Andretti led Peterson by 12 points, and the Swede had agreed to help him.",
@@ -638,27 +731,6 @@
      "sha256": "0ec7dce112c7da7c922f2197066d98c67e5b819425d433faeb39defcbb3d7307"
     }
    ],
-   "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
-  },
-  "4015cb3b7e9ecf21": {
-   "en": "On race morning the rear brakes of Peterson's 79 failed and he crashed heavily, so he started in an old 78.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
-     "offset": 1357,
-     "length": 102,
-     "sha256": "c681ecfd08e312393ef9ca4026ee9288639becf8eb6826e0f1bdb29554a8acdb"
-    },
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
-     "offset": 1460,
-     "length": 44,
-     "sha256": "c7a4b850c5aba6d56afec720bb1a729d28d6859494b4549e8f73f92dcffc8450"
-    }
-   ],
-   "note": "human_review",
    "checker": "season-checker-10",
    "checked_on": "2026-12-25"
   },
@@ -699,7 +771,51 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 1885,
+      "length": 175,
+      "sha256": "98112d96066c463dae6561669f0f5e617527de80127d8d8020ff80dee24f2107"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 2098,
+      "length": 84,
+      "sha256": "b4937925ca2ac9354b37e6fcb0222bc6d5771c8466f8d1e3fa58cb186eeb277f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 2183,
+      "length": 108,
+      "sha256": "171988af2324d994a06eb1b6d756916e33621873563f5ed938ab11f13479a689"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 2575,
+      "length": 56,
+      "sha256": "6a6a5be5ed7df65e17de3075f682751a500504b89d681046d1c0ac6ad7bb3d4d"
+     },
+     {
+      "url": "https://www.statsf1.com/en/arrows.aspx",
+      "offset": 5992,
+      "length": 79,
+      "sha256": "88083265b4754425214823b844e42e41b8cb16ac986b0642a3b696285b7abc24"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+      "offset": 6915,
+      "length": 344,
+      "sha256": "446732e4bb07c1f8c5aff1066a31f0ab31c08b1fb55229cc6fed7f123234787f"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "b10dfef733f19160": {
    "en": "Hunt and Clay Regazzoni dragged him clear.",
@@ -714,34 +830,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
-  },
-  "4427b5023e1db05f": {
-   "en": "His leg injuries did not seem to threaten his life, yet he died in hospital, of an embolism.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
-     "offset": 2753,
-     "length": 37,
-     "sha256": "fa928e2a7bc500683fc9653eb949d2a536eac6762be47d646ece22218747f3d1"
-    },
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
-     "offset": 4137,
-     "length": 81,
-     "sha256": "935d33a4b0746b9535e9bcdf7f5d09c7bca1f5a10556bf891cf989f16cc99e02"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
-     "offset": 3398,
-     "length": 247,
-     "sha256": "770c3b74f3c021f89c34e0601f049b30e5864054dd714fef5b179ca955820c48"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "who pulled him out; the sentence states no death, injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 2632,
+      "length": 120,
+      "sha256": "289b40b6e08092da26362431f8f29f47490a0abe1e2b989ee6409770ff55e928"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "b98244e7c8b4b7d8": {
    "en": "Much later that afternoon the race was run again; Andretti finished first but was penalised a minute for jumping the start, dropped to sixth and was champion anyway.",
@@ -800,7 +904,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+      "offset": 4034,
+      "length": 124,
+      "sha256": "e57f4b35782eceabc56638580d3b992b85a60b2884f4d18b8184e088cab3a994"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+      "offset": 4159,
+      "length": 242,
+      "sha256": "231d5f4f09d79bdbff5b7c14881948f4bad16dcb649c64b6b38966cdeb66c20b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1978.html",
+      "offset": 652,
+      "length": 258,
+      "sha256": "6e334604067254583357e649923ac6d1ef67f2349dd3d20a2fd873a80790ff28"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/25017497/out-bad-somes-comes-good-case-ricardo-patrese",
+      "offset": 10226,
+      "length": 442,
+      "sha256": "594f89697b8bfdca084aa738ac90c5cc2145240fcff45999de1c8ea754339f8e"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "938b723c1215880f": {
    "en": "Patrese has always rejected the charge: \"I was in front of Ronnie on the grid and the crash came from behind.\"",
@@ -821,7 +957,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Patrese's own words in a Motor Sport interview",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+      "offset": 3782,
+      "length": 68,
+      "sha256": "b82bc9419456a9a5bdc296fa0880d2be71050e323c2bd1b9c3939920f2705056"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "418dc6f64ce0de75": {
    "en": "The last race moved from Mosport, where safety was not good enough, to a track laid out on an island in Montreal.",
@@ -894,6 +1045,250 @@
    ],
    "checker": "season-checker-10",
    "checked_on": "2026-12-25"
+  },
+  "298690e29f8b5dd4": {
+   "en": "It was the fan car's only race: under pressure from the other teams Ecclestone agreed to withdraw it after three more, and then the governing body banned it at once on safety grounds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 8872,
+     "length": 130,
+     "sha256": "810b6c4e05695efa0ece7e17a4b7c9c410a8cb54694d960fc778cc9a7202dc03"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 9003,
+     "length": 138,
+     "sha256": "d4db7d81d1051a388a4d1d335d2876d9382b5b390acc546dda4248dbed490b0d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 9142,
+     "length": 70,
+     "sha256": "a03a3be737a83176098264f314101db375bbcc192f9e90f734614a898b7a8565"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 9213,
+     "length": 126,
+     "sha256": "e02b6b59c890b8f29f69d24e33f9ba52dfc6aeb99143b4230780eead09a023e8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 9467,
+     "length": 195,
+     "sha256": "efc42b38a0dd83c8a23681681d8af6250888878baed3ac153c09833f965a14b1"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 10357,
+     "length": 116,
+     "sha256": "a70a5ccfbcfd99081922a2ddb830781ceea76c192406298501c302611dd02c69"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "season-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a technical and sporting ruling; no death, injury, blame, money or legal matter",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+      "offset": 8872,
+      "length": 130,
+      "sha256": "810b6c4e05695efa0ece7e17a4b7c9c410a8cb54694d960fc778cc9a7202dc03"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+      "offset": 9003,
+      "length": 138,
+      "sha256": "d4db7d81d1051a388a4d1d335d2876d9382b5b390acc546dda4248dbed490b0d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+      "offset": 9142,
+      "length": 70,
+      "sha256": "a03a3be737a83176098264f314101db375bbcc192f9e90f734614a898b7a8565"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+      "offset": 9467,
+      "length": 195,
+      "sha256": "efc42b38a0dd83c8a23681681d8af6250888878baed3ac153c09833f965a14b1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+      "offset": 10357,
+      "length": 116,
+      "sha256": "a70a5ccfbcfd99081922a2ddb830781ceea76c192406298501c302611dd02c69"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "4e05fc2638668252": {
+   "en": "In October 1981 a Milan court acquitted him of manslaughter, together with the race official who had started the field.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://racingnews365.com/throwback-f1-driver-cleared-of-manslaughter-charges-after-three-years",
+     "offset": 743,
+     "length": 231,
+     "sha256": "a00a8d1594232a22ff458a928c0e68c6bcef410de2987cdef3082b648af6351d"
+    },
+    {
+     "url": "https://racingnews365.com/throwback-f1-driver-cleared-of-manslaughter-charges-after-three-years",
+     "offset": 3254,
+     "length": 168,
+     "sha256": "329772c6e02651001d745315b09d42123af4436c5214b12b147eb6c13a411be6"
+    },
+    {
+     "url": "https://racingnews365.com/throwback-f1-driver-cleared-of-manslaughter-charges-after-three-years",
+     "offset": 3570,
+     "length": 137,
+     "sha256": "491573b271dca344fdfd7ea16c374233489307a4afdd82e1bc8db4fddb25cddf"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+     "offset": 4402,
+     "length": 176,
+     "sha256": "a98a21daaf10353a2c1bb8384a00b07ef3b102d7f3080532032f0f906c30ea05"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "season-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/throwback-f1-driver-cleared-of-manslaughter-charges-after-three-years",
+      "offset": 743,
+      "length": 231,
+      "sha256": "a00a8d1594232a22ff458a928c0e68c6bcef410de2987cdef3082b648af6351d"
+     },
+     {
+      "url": "https://racingnews365.com/throwback-f1-driver-cleared-of-manslaughter-charges-after-three-years",
+      "offset": 3254,
+      "length": 168,
+      "sha256": "329772c6e02651001d745315b09d42123af4436c5214b12b147eb6c13a411be6"
+     },
+     {
+      "url": "https://racingnews365.com/throwback-f1-driver-cleared-of-manslaughter-charges-after-three-years",
+      "offset": 3570,
+      "length": 137,
+      "sha256": "491573b271dca344fdfd7ea16c374233489307a4afdd82e1bc8db4fddb25cddf"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+      "offset": 4402,
+      "length": 176,
+      "sha256": "a98a21daaf10353a2c1bb8384a00b07ef3b102d7f3080532032f0f906c30ea05"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "99eb1baa0403e2c3": {
+   "en": "At the start Peterson was not in a 79 but in an old 78.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 1460,
+     "length": 44,
+     "sha256": "c7a4b850c5aba6d56afec720bb1a729d28d6859494b4549e8f73f92dcffc8450"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the warm-up crash and brake failure rest on one publisher and are dropped; the car he raced is sporting record",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 1460,
+      "length": 44,
+      "sha256": "c7a4b850c5aba6d56afec720bb1a729d28d6859494b4549e8f73f92dcffc8450"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "1f4b7fa8afaab090": {
+   "en": "His leg injuries did not seem to threaten his life, yet he died in hospital; Motor Sport later wrote that he died not of those injuries but of an embolism.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 2753,
+     "length": 37,
+     "sha256": "fa928e2a7bc500683fc9653eb949d2a536eac6762be47d646ece22218747f3d1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 4137,
+     "length": 81,
+     "sha256": "935d33a4b0746b9535e9bcdf7f5d09c7bca1f5a10556bf891cf989f16cc99e02"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+     "offset": 3398,
+     "length": 247,
+     "sha256": "770c3b74f3c021f89c34e0601f049b30e5864054dd714fef5b179ca955820c48"
+    },
+    {
+     "url": "https://motorgpnews.com/james-hunt-the-shunt-the-playboy-and-f1s-ultimate-rockstar/",
+     "offset": 5203,
+     "length": 300,
+     "sha256": "869c9e34de319da6d4dd660f99bb356316a7db3316dcb885f706f7494042c49b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 2753,
+      "length": 37,
+      "sha256": "fa928e2a7bc500683fc9653eb949d2a536eac6762be47d646ece22218747f3d1"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 4137,
+      "length": 81,
+      "sha256": "935d33a4b0746b9535e9bcdf7f5d09c7bca1f5a10556bf891cf989f16cc99e02"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+      "offset": 3398,
+      "length": 247,
+      "sha256": "770c3b74f3c021f89c34e0601f049b30e5864054dd714fef5b179ca955820c48"
+     },
+     {
+      "url": "https://motorgpnews.com/james-hunt-the-shunt-the-playboy-and-f1s-ultimate-rockstar/",
+      "offset": 5203,
+      "length": 300,
+      "sha256": "869c9e34de319da6d4dd660f99bb356316a7db3316dcb885f706f7494042c49b"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

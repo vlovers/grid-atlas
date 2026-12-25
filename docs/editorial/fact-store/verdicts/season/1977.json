@@ -69,40 +69,6 @@
    "checker": "season-checker-10",
    "checked_on": "2026-12-25"
   },
-  "08655c4a3f9ec72b": {
-   "en": "The champion had come back from the injuries of his crash at the Nürburgring, beaten off a new team that won at the first attempt and a Lotus that was often faster, and then walked away.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
-     "offset": 257,
-     "length": 351,
-     "sha256": "0200d7271f8e3d2a502e07653f713bc56ba25951d083b204098a476a7e81ecd9"
-    },
-    {
-     "url": "https://www.statsf1.com/en/wolf.aspx",
-     "offset": 3022,
-     "length": 211,
-     "sha256": "da9795b50b64c54c6a844180488c7dec76e2106cf81cea09dca2c1663d221d33"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
-     "offset": 1523,
-     "length": 280,
-     "sha256": "09424a8dc19d4583def6281d3c51e3572f9a361fc31634ab9f56d27763b91f1f"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
-     "offset": 1804,
-     "length": 248,
-     "sha256": "075356e6d0450f51778e1052764622b81cb70f658d373f58b67da62da6359521"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
-  },
   "f1fe3dab64917658": {
    "en": "The new team belonged to Walter Wolf, born in Austria, settled in Canada and rich from equipment for the oil industry, offshore installations above all.",
    "verdict": "supported",
@@ -277,7 +243,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 257,
+      "length": 351,
+      "sha256": "0200d7271f8e3d2a502e07653f713bc56ba25951d083b204098a476a7e81ecd9"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/niki-laudas-1976-comeback-at-monza-f1s-best-drives-7.2unsQDzPIUws9wefP9N27Y.2unsQDzPIUws9wefP9N27Y",
+      "offset": 3653,
+      "length": 390,
+      "sha256": "829f5af9708a38c89343feb6d940f68cd9214f9d6963e13fd4cd9eee8afb7f75"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "18cf062128d1b55a": {
    "en": "During it Renzo Zorzi stopped his Shadow opposite the pits because leaking fuel had caught alight, and a pair of marshals hurried over to him from the far side of the track, at a spot hidden from approaching drivers by the crest of a hill.",
@@ -310,7 +296,39 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1977.html",
+      "offset": 1447,
+      "length": 123,
+      "sha256": "a7d92ecaa37766f5804871c99725f6d78cc58a15f29c7366f12f55f4b38bae72"
+     },
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1977.html",
+      "offset": 1571,
+      "length": 161,
+      "sha256": "84aabdd71b72bd7dce83159f3f72fc52bf5ed1bb9545b6cb2d7a3cf556657804"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 770,
+      "length": 182,
+      "sha256": "977287e70f5d9877a3a1ae826ba939094b0aeb6268d22f6929dd187b15a02d94"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 953,
+      "length": 258,
+      "sha256": "a2d13a0bb16074eea3704c918baf958dfe0afd8a009564267127c4d92a22451c"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "3a79d1f882818482": {
    "en": "Tom Pryce, arriving in the other Shadow, could not avoid the second man, Frederick Jansen van Vuuren, who was 19, and the extinguisher he was carrying hit Pryce's helmet.",
@@ -343,7 +361,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1977.html",
+      "offset": 1779,
+      "length": 67,
+      "sha256": "63ed0e51cf81d7af2e167f304c019c5690e9331708b24e8433f80c3c9cdd03a4"
+     },
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1977.html",
+      "offset": 1847,
+      "length": 125,
+      "sha256": "840cd04605169e9598f4cac391ddab65de57cf90af37aaa964eda2a8451625bf"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 1212,
+      "length": 226,
+      "sha256": "c03636e6d9fc4585fb74f1667700de4f4b351c2647ba1105d020c4fdb94c673d"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 1439,
+      "length": 115,
+      "sha256": "c87ff44ca36a83515eda932d66d81b710653fa4a6b034b13723503cfc1cf3770"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+      "offset": 1096,
+      "length": 570,
+      "sha256": "0ad68277e84edd94dc3f781d66e5c5f4293a6c65d99eef3aaf231f6f99a2b4ac"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "db87873e1d235ada": {
    "en": "Both men died instantly.",
@@ -370,7 +426,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 1439,
+      "length": 115,
+      "sha256": "c87ff44ca36a83515eda932d66d81b710653fa4a6b034b13723503cfc1cf3770"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+      "offset": 1692,
+      "length": 295,
+      "sha256": "ad51a647f28d874789519dc35dcee9542c20e632e0c8c262e2dd7ea1e87206ea"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "8b7c70061140acd8": {
    "en": "Pryce was a Welshman of 27 who had trained as a tractor mechanic, and in the rain at that very meeting he had been quicker than anyone in practice, in a car that could manage only 15th once the track was dry.",
@@ -403,7 +479,40 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the sentence itself states no death, injury, blame or legal matter",
+    "evidence": [
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 2640,
+      "length": 162,
+      "sha256": "3b06dd6642b7e249376c37956b73b0d1f0d7d63031d173fe91c3a898f9099935"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+      "offset": 1990,
+      "length": 296,
+      "sha256": "b4474a923ed602150a6e34a576acbc0356b5f131695eca0dc71575a019f98e92"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+      "offset": 2364,
+      "length": 124,
+      "sha256": "ec87b43ee8b96f7674c859beece2f9768d652063935400fcdf0f1924713c23d3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+      "offset": 2489,
+      "length": 289,
+      "sha256": "6d3e6d2d2e2f6f262e080f30b7622b3e70f3fd11f27f303fb46c995cc96d57ee"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "2a12b5250ee4d528": {
    "en": "The race was not halted; Lauda learned what had happened only on the podium, and said that all joy in winning went with the news.",
@@ -418,7 +527,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the sentence states no death, injury or blame; Lauda's words as quoted in the account",
+    "evidence": [
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 1555,
+      "length": 198,
+      "sha256": "e1f13a11ba1fda2ccaa24605f800f3607fd879d3d48272064e1d5a01b41570a4"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "9ca7365c820281ea": {
    "en": "The accident led to a thorough review of the way marshals worked.",
@@ -433,7 +557,22 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a change of procedure; no death, injury or blame stated",
+    "evidence": [
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 609,
+      "length": 160,
+      "sha256": "d7b78832097515cde3ecca286822c23296698d21da85ced8a460a8e47174b4ba"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "3986c3ed03ef2b57": {
    "en": "Carlos Pace, who had qualified second at Kyalami for Brabham, went home to Brazil shaken by Pryce's death; thirteen days after it he too was dead, in the crash of a twin-engined plane near São Paulo.",
@@ -472,7 +611,45 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/archive/article/august-1998/58/carlos-pace-nearly-man",
+      "offset": 64,
+      "length": 118,
+      "sha256": "a6b458ccceaf7cb861392986d4c3fbd3f45c47c8a75449716a44826f6e77d032"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/august-1998/58/carlos-pace-nearly-man",
+      "offset": 368,
+      "length": 228,
+      "sha256": "7d780e4f871ed32fa55d88c68af33b7cadf6fb90278b5c0b75866e09412bf52c"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/august-1998/58/carlos-pace-nearly-man",
+      "offset": 1259,
+      "length": 79,
+      "sha256": "f9ab1f8150b07b157aabb06586a8196b61a0cf7e0127f0643a9ae62295ee343d"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/august-1998/58/carlos-pace-nearly-man",
+      "offset": 1950,
+      "length": 200,
+      "sha256": "c8ca6dc4cf70cf715682fe52e05d128c8015729ed314942837b290b1373bf962"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/brazils-lost-champion-david-tremayne-on-carlos-pace-the-racer-after-whom-the.3yN4z8S7PRNTYIwUvqSPJB",
+      "offset": 318,
+      "length": 187,
+      "sha256": "b8c255a6e9f127842ac0e69117a03b184fc6de8de1a3cb46b6e12c31cd0f586b"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "6237929cdd26e094": {
    "en": "Shadow gave Pryce's seat to Alan Jones, an Australian, and in Austria in August Jones won.",
@@ -900,6 +1077,48 @@
    "note": "human_review",
    "checker": "season-checker-10",
    "checked_on": "2026-12-25"
+  },
+  "1b0752f9b5b16811": {
+   "en": "The champion had beaten off a new team that won at the first attempt and a Lotus that was often faster, and then walked away.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/wolf.aspx",
+     "offset": 3022,
+     "length": 211,
+     "sha256": "da9795b50b64c54c6a844180488c7dec76e2106cf81cea09dca2c1663d221d33"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+     "offset": 1523,
+     "length": 280,
+     "sha256": "09424a8dc19d4583def6281d3c51e3572f9a361fc31634ab9f56d27763b91f1f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the injury clause rests on one publisher here and is stated in the next checked passage of the article; what remains is sporting record",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/wolf.aspx",
+      "offset": 3022,
+      "length": 211,
+      "sha256": "da9795b50b64c54c6a844180488c7dec76e2106cf81cea09dca2c1663d221d33"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+      "offset": 1523,
+      "length": 280,
+      "sha256": "09424a8dc19d4583def6281d3c51e3572f9a361fc31634ab9f56d27763b91f1f"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }

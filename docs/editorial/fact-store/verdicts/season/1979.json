@@ -151,29 +151,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
-  },
-  "ddd7b30da863b681": {
-   "en": "Ligier said he had broken the terms of his contract, brought in Jacky Ickx, and was no longer the force it had been.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=382",
-     "offset": 1638,
-     "length": 125,
-     "sha256": "e97acc0a962ff6c382e8be2fd20bc155479136219558758d575846293f535843"
-    },
-    {
-     "url": "https://www.grandprix.com/races/french-gp-1979.html",
-     "offset": 506,
-     "length": 175,
-     "sha256": "6caeecf4f2e9096480cbe9e1e9f1b389b4ba28932d0479b725ccabf9c8d1a1cc"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "season-checker-10",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=382",
+      "offset": 1543,
+      "length": 94,
+      "sha256": "75fa6d8d3ec2c08dfe638f50e859522a46373347352c8e2d1a1014cab2f21f70"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1979.html",
+      "offset": 506,
+      "length": 175,
+      "sha256": "6caeecf4f2e9096480cbe9e1e9f1b389b4ba28932d0479b725ccabf9c8d1a1cc"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+      "offset": 2052,
+      "length": 122,
+      "sha256": "b52a55c3f05eab7d00ed091d95e0bba7306ec350b7d5bfd13447879e94992e36"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   },
   "3a6a95f85f5b49f9": {
    "en": "Ferrari, meanwhile, had found its stride in South Africa, where Gilles Villeneuve won with Scheckter behind him, and they did it again in the same order at Long Beach.",
@@ -821,6 +825,36 @@
    "f1db": "pinned archive row",
    "checker": "season-checker-10",
    "checked_on": "2026-12-25"
+  },
+  "93def5f1a4fbd564": {
+   "en": "Ligier brought in Jacky Ickx in his place, and was no longer the force it had been.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1979.html",
+     "offset": 506,
+     "length": 175,
+     "sha256": "6caeecf4f2e9096480cbe9e1e9f1b389b4ba28932d0479b725ccabf9c8d1a1cc"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-7",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the contract allegation rests on one publisher and is dropped; the replacement and results are sporting record",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1979.html",
+      "offset": 506,
+      "length": 175,
+      "sha256": "6caeecf4f2e9096480cbe9e1e9f1b389b4ba28932d0479b725ccabf9c8d1a1cc"
+     }
+    ],
+    "checker": "season-sensitive-7",
+    "checked_on": "2026-12-25"
+   }
   }
  }
 }
