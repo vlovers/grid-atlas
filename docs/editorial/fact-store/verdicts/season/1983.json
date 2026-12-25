@@ -206,40 +206,6 @@
    "checker": "season-checker-11",
    "checked_on": "2026-12-25"
   },
-  "66051811c768e059": {
-   "en": "Behind him in Brazil, Keke Rosberg, the reigning champion, had to leap from his Williams when it caught fire during a pit stop, then rejoined and crossed the line second, only to be disqualified for having been push-started; the second place was left empty.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rickety-stands-riotous-nightlife-and-ronnie-biggs-when-jacarepagua-hosted-the-brazilian-gp/",
-     "offset": 5101,
-     "length": 236,
-     "sha256": "d755e007223d7aba406fc77ebc7369d9120d2e6e0f8e87dc51fbfcd5d681bf32"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rickety-stands-riotous-nightlife-and-ronnie-biggs-when-jacarepagua-hosted-the-brazilian-gp/",
-     "offset": 5338,
-     "length": 254,
-     "sha256": "2729843cd4ba6da86a74593b8cf9a5e9d15c2cdbf0c4957c7068ce980f52bf87"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rickety-stands-riotous-nightlife-and-ronnie-biggs-when-jacarepagua-hosted-the-brazilian-gp/",
-     "offset": 10426,
-     "length": 79,
-     "sha256": "a20911747486a9b8a25b63d86645fcd409a8e6b381640b1045e21fb1644ff2b6"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rickety-stands-riotous-nightlife-and-ronnie-biggs-when-jacarepagua-hosted-the-brazilian-gp/",
-     "offset": 10506,
-     "length": 65,
-     "sha256": "15e33d6094e651a2e2240d20fdcf477c269177facbea7e465100cafa50d64c97"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "season-checker-11",
-   "checked_on": "2026-12-25"
-  },
   "b4f66e5924d7e159": {
    "en": "Rosberg's Cosworth V8, without a turbo, was now far down on power, yet the old engine was not finished.",
    "verdict": "supported",
@@ -712,6 +678,100 @@
       "offset": 3849,
       "length": 74,
       "sha256": "96475b51dbcbea833849365002cdbc2e23bdce7a3713e7846c54ae744e88a450"
+     }
+    ],
+    "checker": "season-sensitive-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "eece8086b6a55ee1": {
+   "en": "Behind him in Brazil, Keke Rosberg, the reigning champion, had to leap from his Williams when it caught fire during a pit stop, then rejoined the race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/april-1983/30/brazilian-grand-prix-15/",
+     "offset": 20552,
+     "length": 511,
+     "sha256": "5f684b6971fc63201c3c3db1f9bc3ca1d7abf14ae99aa252948e590891ac45df"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rickety-stands-riotous-nightlife-and-ronnie-biggs-when-jacarepagua-hosted-the-brazilian-gp/",
+     "offset": 10426,
+     "length": 79,
+     "sha256": "a20911747486a9b8a25b63d86645fcd409a8e6b381640b1045e21fb1644ff2b6"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rickety-stands-riotous-nightlife-and-ronnie-biggs-when-jacarepagua-hosted-the-brazilian-gp/",
+     "offset": 10506,
+     "length": 65,
+     "sha256": "15e33d6094e651a2e2240d20fdcf477c269177facbea7e465100cafa50d64c97"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in 1983; the disqualification rests on one publisher and is dropped",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1983/30/brazilian-grand-prix-15/",
+      "offset": 20552,
+      "length": 511,
+      "sha256": "5f684b6971fc63201c3c3db1f9bc3ca1d7abf14ae99aa252948e590891ac45df"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rickety-stands-riotous-nightlife-and-ronnie-biggs-when-jacarepagua-hosted-the-brazilian-gp/",
+      "offset": 10426,
+      "length": 79,
+      "sha256": "a20911747486a9b8a25b63d86645fcd409a8e6b381640b1045e21fb1644ff2b6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rickety-stands-riotous-nightlife-and-ronnie-biggs-when-jacarepagua-hosted-the-brazilian-gp/",
+      "offset": 10506,
+      "length": 65,
+      "sha256": "15e33d6094e651a2e2240d20fdcf477c269177facbea7e465100cafa50d64c97"
+     }
+    ],
+    "checker": "season-sensitive-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "dc474be9afab767c": {
+   "en": "He crossed the line second, but was disqualified for having been push-started in the pits, and the second place was left empty.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1983-f1-world-championship",
+     "offset": 2279,
+     "length": 483,
+     "sha256": "66ce6e3bfdcbe2662a5bcf2aa79c6371490fdf4584fc9e1960c43213184759d5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1983.html",
+     "offset": 4013,
+     "length": 550,
+     "sha256": "33e414cce140f3b367a5b44ecb28503ba31e6ee99433cbe4d624d938faa56df5"
+    }
+   ],
+   "checker": "season-sensitive-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1983-f1-world-championship",
+      "offset": 2279,
+      "length": 483,
+      "sha256": "66ce6e3bfdcbe2662a5bcf2aa79c6371490fdf4584fc9e1960c43213184759d5"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1983.html",
+      "offset": 4013,
+      "length": 550,
+      "sha256": "33e414cce140f3b367a5b44ecb28503ba31e6ee99433cbe4d624d938faa56df5"
      }
     ],
     "checker": "season-sensitive-8",

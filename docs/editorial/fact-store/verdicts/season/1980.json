@@ -770,27 +770,6 @@
    "checker": "season-checker-11",
    "checked_on": "2026-12-25"
   },
-  "35ee9b0b6407d334": {
-   "en": "According to Motorpasión, the fines were paid in the end, but an emergency FIA meeting in Athens ruled that the race carried no championship points, and in July each driver who had started was fined 3,000 dollars.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorpasion.com/formula1/gran-premio-de-espana-de-1980-un-gran-premio-no-puntuable-fruto-de-la-guerra-entre-la-fisa-y-la-foca/amp",
-     "offset": 6418,
-     "length": 202,
-     "sha256": "f09959aa9fa4447518a04d1facc52806b370c8be0526dc7b38fba48301fdaca2"
-    },
-    {
-     "url": "https://www.motorpasion.com/formula1/gran-premio-de-espana-de-1980-un-gran-premio-no-puntuable-fruto-de-la-guerra-entre-la-fisa-y-la-foca/amp",
-     "offset": 6621,
-     "length": 124,
-     "sha256": "683e7b7d349d55d5397e280d5415e423e9fb4503211cf50bce29974f5dd7f1aa"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-11",
-   "checked_on": "2026-12-25"
-  },
   "f0164363bbaa6a3a": {
    "en": "The quarrel lasted until January 1981, when the two sides announced a peace deal in Paris.",
    "verdict": "supported",
@@ -1399,6 +1378,47 @@
       "offset": 254,
       "length": 151,
       "sha256": "bf83a2a8d4f747539b72a08bd57a501ee391eb492b46c06c5ed71d01e8e11fb4"
+     }
+    ],
+    "checker": "season-sensitive-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "3ee594f940850b73": {
+   "en": "The race was later stripped of its championship status.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorpasion.com/formula1/gran-premio-de-espana-de-1980-un-gran-premio-no-puntuable-fruto-de-la-guerra-entre-la-fisa-y-la-foca/amp",
+     "offset": 6418,
+     "length": 202,
+     "sha256": "f09959aa9fa4447518a04d1facc52806b370c8be0526dc7b38fba48301fdaca2"
+    },
+    {
+     "url": "https://www.racefans.net/?p=384191",
+     "offset": 3647,
+     "length": 511,
+     "sha256": "5d6f3bf75b9f3bb74617718dc4674529b6f1968c074cc55d224034612d8ba493"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorpasion.com/formula1/gran-premio-de-espana-de-1980-un-gran-premio-no-puntuable-fruto-de-la-guerra-entre-la-fisa-y-la-foca/amp",
+      "offset": 6418,
+      "length": 202,
+      "sha256": "f09959aa9fa4447518a04d1facc52806b370c8be0526dc7b38fba48301fdaca2"
+     },
+     {
+      "url": "https://www.racefans.net/?p=384191",
+      "offset": 3647,
+      "length": 511,
+      "sha256": "5d6f3bf75b9f3bb74617718dc4674529b6f1968c074cc55d224034612d8ba493"
      }
     ],
     "checker": "season-sensitive-8",

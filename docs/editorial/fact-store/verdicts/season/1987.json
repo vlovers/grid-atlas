@@ -1,0 +1,1049 @@
+{
+ "season_id": "1987",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "98b9d5e5dbdfd190": {
+   "en": "Nigel Mansell took eight pole positions and won six races in 1987, far more of both than his Williams team-mate Nelson Piquet managed, and Piquet was champion.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 286,
+     "length": 122,
+     "sha256": "a97e893cecc92cd9bbde92c85faf93b018f42a81485ace9f2b9b3dae93640801"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/seasons/1987-f1-world-championship/",
+     "offset": 1986,
+     "length": 196,
+     "sha256": "15efd2e78587a84608b9b79722d8a559a559d04a1ce6ea1a5b2648a06729eaf6"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "e7bbdab76b7c7fdc": {
+   "en": "Piquet won only three times but finished second seven times, and he did it while still feeling the effects of an accident that had kept him out of the second race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/F1/williams/piquet-and-honda/",
+     "offset": 1395,
+     "length": 141,
+     "sha256": "a7936069f3a3e70b31478fc6b30ea8c223fffe4b4af87a0208a0b9860a27f699"
+    },
+    {
+     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+     "offset": 2070,
+     "length": 288,
+     "sha256": "4cd471a34b138ebe92c0772402686e32ffe9cca0e97e18f64e258f03f3edf2e9"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 620,
+     "length": 113,
+     "sha256": "6910ed558ad1e6d587fd6c1c273e4f7a0a329e46a10c867f287dd08b5482d4e1"
+    }
+   ],
+   "note": "human_review",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Piquet's own later account of the effects, as reported by Motor Sport; F1DB holds the results",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+      "offset": 2070,
+      "length": 288,
+      "sha256": "4cd471a34b138ebe92c0772402686e32ffe9cca0e97e18f64e258f03f3edf2e9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+      "offset": 620,
+      "length": 113,
+      "sha256": "6910ed558ad1e6d587fd6c1c273e4f7a0a329e46a10c867f287dd08b5482d4e1"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "1bb7da441121a6dd": {
+   "en": "He had started the year in good shape, saying that he had trained harder over the winter than he normally would.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/F1/williams/piquet-and-honda/",
+     "offset": 2342,
+     "length": 104,
+     "sha256": "032040d69c2cd038f8ae1c676297bc20ccb492b1123a810317a74b654a17b97f"
+    },
+    {
+     "url": "https://global.honda/en/F1/williams/piquet-and-honda/",
+     "offset": 2447,
+     "length": 79,
+     "sha256": "b2bc0a849e3bd878412da6e2b01d6626bdeea2f2f19d035b8092cc242dd9a0fd"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "0747a0a3db6480c3": {
+   "en": "On the first day at Imola his Williams swapped ends at about 180 miles an hour, some 290 km/h, in the fast Tamburello corner and hit the wall sideways.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+     "offset": 394,
+     "length": 250,
+     "sha256": "302adbe759c959f4bcadfb37c8523e0cfbda2ef861c8ca9d0dfc394cf65d95c0"
+    },
+    {
+     "url": "https://global.honda/en/F1/williams/piquet-and-honda/",
+     "offset": 2758,
+     "length": 108,
+     "sha256": "8d1b9e58e3860b7a75180dbaf0daea748de9e6f46a21e1601d1fe979f89055bb"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+      "offset": 394,
+      "length": 250,
+      "sha256": "302adbe759c959f4bcadfb37c8523e0cfbda2ef861c8ca9d0dfc394cf65d95c0"
+     },
+     {
+      "url": "https://global.honda/en/F1/williams/piquet-and-honda/",
+      "offset": 2758,
+      "length": 108,
+      "sha256": "8d1b9e58e3860b7a75180dbaf0daea748de9e6f46a21e1601d1fe979f89055bb"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "a13ddd63112b6287": {
+   "en": "The cause was never certain; a tyre failure was suspected, and Goodyear flew in fresh tyres for Saturday.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/F1/williams/piquet-and-honda/",
+     "offset": 2867,
+     "length": 44,
+     "sha256": "048c760b360f6b77bb273257eebe55595a5ced6a5d4b518bcba83cfc11c85257"
+    },
+    {
+     "url": "https://global.honda/en/F1/williams/piquet-and-honda/",
+     "offset": 2912,
+     "length": 156,
+     "sha256": "824f1d05ae9f6588f439b944b9fc209b50d6273f38f973d14628eeec5da71ae2"
+    },
+    {
+     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+     "offset": 1929,
+     "length": 69,
+     "sha256": "72976ca75d4cdeeada738e6a931df974bd8a848290bb158a248531915fd22fef"
+    },
+    {
+     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+     "offset": 1999,
+     "length": 70,
+     "sha256": "cf031594b68a02f95a8ab3e157918e86db14eb8bacbd5581891730b08b620ccc"
+    }
+   ],
+   "note": "human_review",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/williams/piquet-and-honda/",
+      "offset": 2867,
+      "length": 44,
+      "sha256": "048c760b360f6b77bb273257eebe55595a5ced6a5d4b518bcba83cfc11c85257"
+     },
+     {
+      "url": "https://global.honda/en/F1/williams/piquet-and-honda/",
+      "offset": 2912,
+      "length": 156,
+      "sha256": "824f1d05ae9f6588f439b944b9fc209b50d6273f38f973d14628eeec5da71ae2"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+      "offset": 1929,
+      "length": 69,
+      "sha256": "72976ca75d4cdeeada738e6a931df974bd8a848290bb158a248531915fd22fef"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+      "offset": 1999,
+      "length": 70,
+      "sha256": "cf031594b68a02f95a8ab3e157918e86db14eb8bacbd5581891730b08b620ccc"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "9de799973671ba02": {
+   "en": "Piquet had concussion and could remember nothing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+     "offset": 645,
+     "length": 153,
+     "sha256": "9b66f6ae51f8e3348fb6c2b53b1d0227fef8c26597bac51dd846f0931a8a52fc"
+    },
+    {
+     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+     "offset": 1679,
+     "length": 95,
+     "sha256": "04975468b07dddc3b6dfbee046ede38f3a5f13012b0e6722c95117b40a76e35b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "e3e17701b86cd01b": {
+   "en": "Piquet later said that he had suffered headaches and double vision for the rest of the year and kept quiet for fear of being stopped from racing, and that he had lost much of his judgement of depth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+     "offset": 2070,
+     "length": 288,
+     "sha256": "4cd471a34b138ebe92c0772402686e32ffe9cca0e97e18f64e258f03f3edf2e9"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-abrasive-joker-nelson-piquets-f1-career",
+     "offset": 3133,
+     "length": 131,
+     "sha256": "431aee32af8d69b0085fa503ad3b9e8e3edec311430abed4b64cd71a4a20ed7b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Piquet's own account of his symptoms, as reported by Motor Sport",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+      "offset": 2070,
+      "length": 288,
+      "sha256": "4cd471a34b138ebe92c0772402686e32ffe9cca0e97e18f64e258f03f3edf2e9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-abrasive-joker-nelson-piquets-f1-career",
+      "offset": 3133,
+      "length": 131,
+      "sha256": "431aee32af8d69b0085fa503ad3b9e8e3edec311430abed4b64cd71a4a20ed7b"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "80fe59d1beaebcb6": {
+   "en": "The governing body was by now deliberately squeezing the turbocharged engines, whose power it thought had run away.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/80s-month-f1-turbos-defiant-last-hurrah",
+     "offset": 35,
+     "length": 156,
+     "sha256": "bb99076ce59407929681ff26d5678ba416cca50e47dd3066a158db60ccd6dddf"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/80s-month-f1-turbos-defiant-last-hurrah",
+     "offset": 192,
+     "length": 170,
+     "sha256": "afbb76d071fcea67373bcbaa0e058f8a50ae1a3213d11369088e762fe628e8fa"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/80s-month-f1-turbos-defiant-last-hurrah",
+     "offset": 363,
+     "length": 302,
+     "sha256": "b34f188ccd2c3784b699a3d3d62408b3575d857fd5e65afb52aa84a98e34b657"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/april-1987/14/stifled-progress/",
+     "offset": 2039,
+     "length": 162,
+     "sha256": "1175234a421196d8f7084f5df23288d2979b028a77b6c2caa412d907f747ac63"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "81b7f0530f4eb212": {
+   "en": "A valve issued by FISA limited boost, the pressure at which the turbo fed the engine, to 4 bar, and the race fuel stayed at 195 litres.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/april-1987/14/stifled-progress/",
+     "offset": 1337,
+     "length": 182,
+     "sha256": "76c264c9455e89654422f107ad302c360dd95e8a0052afbb248f3a060a959a05"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/april-1987/14/stifled-progress/",
+     "offset": 1915,
+     "length": 123,
+     "sha256": "5617102f3a4a939b7ee2f5b4e213c615bfcdb591da8825f47076f24220a7464a"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/april-1987/14/stifled-progress/",
+     "offset": 2202,
+     "length": 177,
+     "sha256": "17459f33d68ef29b9da84433e430c94ecdf15584640ab808bdfb34408635aabf"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "52205ce5ef97246f": {
+   "en": "Even so Honda's V6, which now powered Lotus as well as Williams, was reported to give more than 1,000 horsepower.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/80s-month-f1-turbos-defiant-last-hurrah",
+     "offset": 1676,
+     "length": 172,
+     "sha256": "c5a2ddbda686e510eeaab97da9051747d86fb14ba8b02e9482dd2422c6922b95"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd7_England/",
+     "offset": 684,
+     "length": 147,
+     "sha256": "2bec9bfeed384d2927031116696c93171780b0e82f248068945a7bf03d964cb0"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "f73a74577279bc7d": {
+   "en": "Alongside the turbos, engines of 3.5 litres without forced induction were allowed back, the first step towards a formula in which turbos would be banned from 1989.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/april-1987/14/stifled-progress/",
+     "offset": 465,
+     "length": 135,
+     "sha256": "42e9f7d9c7bf620512f9b4cad362ccb5a6d568d71dfe4d6bdd0df6a7d98ca475"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/april-1987/14/stifled-progress/",
+     "offset": 601,
+     "length": 161,
+     "sha256": "4f504d4c941586e134aec60591261f3ee498baef536fddca1d9f54a672bd94cf"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/80s-month-f1-turbos-defiant-last-hurrah",
+     "offset": 363,
+     "length": 302,
+     "sha256": "b34f188ccd2c3784b699a3d3d62408b3575d857fd5e65afb52aa84a98e34b657"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "c1e01d6c59a122d3": {
+   "en": "With no more than 580 horsepower expected of them against 800 or 900 for the turbos in race trim, their users got prizes of their own, and Jonathan Palmer of Tyrrell won the Jim Clark Cup for drivers ahead of his team-mate Philippe Streiff.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/april-1987/14/stifled-progress/",
+     "offset": 920,
+     "length": 193,
+     "sha256": "e84f317c27a2f37261f240b93bc5f5f56641601c7311fb442f28f765a00ce13f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/april-1987/14/stifled-progress/",
+     "offset": 1114,
+     "length": 222,
+     "sha256": "24c96daab7b5b3fcee57feb2c13780d2c93b1691aea98798e576e3dcd195dc2e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1987/7/palmer-clinches-clark-cup",
+     "offset": 63,
+     "length": 189,
+     "sha256": "424df26374439146954600219fcb52c79b307cc2418fe494bbd4e0254da4c67b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1987/7/palmer-clinches-clark-cup",
+     "offset": 253,
+     "length": 181,
+     "sha256": "3b0e5801be5335590ab20d4020626d5a29ca468f11d719ea6e5900ba6b2b97c7"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 2355,
+     "length": 95,
+     "sha256": "ad6a518ff929fa93075d251bbf8bfaf24ed6c7f98c82d1c6c3daa4112f16c8b8"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "6226e799253c384e": {
+   "en": "The other new idea was active suspension: instead of leaving the car to bounce on its springs, computer-controlled hydraulics worked to hold it at the chosen height, which kept the downforce pressing it to the road steady.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 1576,
+     "length": 127,
+     "sha256": "3b37f198201737eb45eec71e486d1cca74c8275ee7d2e3890b3f546e599f7f1a"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-2001/69/active-suspension",
+     "offset": 2810,
+     "length": 214,
+     "sha256": "19bc3fdf2fba3d8db75c930c6fa536d485893729d6ff2287767c1c4a3eff23bc"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-2001/69/active-suspension",
+     "offset": 3025,
+     "length": 184,
+     "sha256": "2a6d0d8a135397ec2f0ad236b37191a4a8e819010f6058618b293ff107a8d101"
+    },
+    {
+     "url": "https://global.honda/en/F1/machine/1987_Lotus99T/",
+     "offset": 1639,
+     "length": 307,
+     "sha256": "128daa87516295c5097ebb65d1a8defa16b1edcc5524788151cc4c7bb2659b28"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/march-2006/64/grand-designs-1987/",
+     "offset": 980,
+     "length": 67,
+     "sha256": "aa312bb3cf3bf70464dce679e43a4351d7e6a24858e440ed3fa817d78dcc0001"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "a457886eb1470294": {
+   "en": "Lotus ran the more ambitious version, which controlled the movement of the wheels as well, while the Williams system was far simpler and concerned itself with ride height.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/march-2006/64/grand-designs-1987/",
+     "offset": 838,
+     "length": 105,
+     "sha256": "8e923cb44cd0dbba26c439fdd84e1dc860367b209a63d1e13c24bb90c5fa0c7e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/march-2006/64/grand-designs-1987/",
+     "offset": 944,
+     "length": 35,
+     "sha256": "b55639a00f0e432e90cc68ea8eb2c01a47f2ff2ee133483358990a260af1cc8b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/march-2006/64/grand-designs-1987/",
+     "offset": 980,
+     "length": 67,
+     "sha256": "aa312bb3cf3bf70464dce679e43a4351d7e6a24858e440ed3fa817d78dcc0001"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/march-2006/64/grand-designs-1987/",
+     "offset": 1048,
+     "length": 142,
+     "sha256": "3990c22e918c4532e1a2a252797855a1147126c4b9e9a5cece6be06a030f15e5"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "e578f5c9d920c633": {
+   "en": "Ayrton Senna won with the Lotus at Monaco and Detroit, both bumpy street circuits, the first victories for the Lotus system.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 1576,
+     "length": 127,
+     "sha256": "3b37f198201737eb45eec71e486d1cca74c8275ee7d2e3890b3f546e599f7f1a"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd7_England/",
+     "offset": 973,
+     "length": 135,
+     "sha256": "4e5bc61c08c3f6f3ba34bdc3e5b421ccc848baf8fb4c31a7d94b53aca36e20b8"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "9efd3fe8b21dea96": {
+   "en": "It did not turn the Lotus into a championship car, and its hunger for money and its quirks made life hard, especially for Satoru Nakajima, the first Japanese full-time driver in Formula 1.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 1704,
+     "length": 129,
+     "sha256": "e788e81193faa5e6595b316e655cd68b4ad5d21f0128fa9285785c38163a58bd"
+    },
+    {
+     "url": "https://global.honda/en/F1/machine/1987_Lotus99T/",
+     "offset": 316,
+     "length": 71,
+     "sha256": "524fecc983af10b73aeb1f686e4a1784cd60103a0e5be9cc693a79fdfbbceed5"
+    },
+    {
+     "url": "https://global.honda/en/F1/machine/1987_Lotus99T/",
+     "offset": 2033,
+     "length": 105,
+     "sha256": "74bf79679446b5b8628cb4eb62445778acc50503151eac8cb3fb7dabaccc2ac3"
+    },
+    {
+     "url": "https://global.honda/en/F1/machine/1987_Lotus99T/",
+     "offset": 2139,
+     "length": 239,
+     "sha256": "717ecdab161cd6bb50b96714b84057d08b976c258ad380c7ddb3faa7ff3f5042"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "8617216adb13d1e7": {
+   "en": "Within Williams the fight was fierce, and at Silverstone in July it produced one of the great battles of the season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 888,
+     "length": 179,
+     "sha256": "b57efb18329a71d6b8c8de2ad86c831a39f9107da7b9ba801611e7dfb30f4753"
+    },
+    {
+     "url": "https://www.racefans.net/?p=966",
+     "offset": 1815,
+     "length": 113,
+     "sha256": "713386b9571aa5009fab66e1169499a8a1ac9d432b03e243282bc0344b9446fd"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "a48bd53019b39976": {
+   "en": "Mansell had to pit after a balance weight flew off a front wheel and found himself 28 seconds behind Piquet, who stayed out on his old tyres.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd7_England/",
+     "offset": 1860,
+     "length": 103,
+     "sha256": "6b3704328449e21a7811d4bbe74ddd6750fba42184bfc59c9f5d2f8c244217b0"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd7_England/",
+     "offset": 2013,
+     "length": 55,
+     "sha256": "7680203834df7cb52e558e1b49f4681aeb78507edc54d9d8962ec77176c65514"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd7_England/",
+     "offset": 2161,
+     "length": 98,
+     "sha256": "47fbe9b0f953d0230d93a7f4db8ee81c2cfc994d7c88753b1cdb46a73959ecb4"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd7_England/",
+     "offset": 2380,
+     "length": 61,
+     "sha256": "0fe00287b37741535a747c6faa6805bd54c01d02861da06b1f18fa5713955172"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "bc2ca9dba5852943": {
+   "en": "Lap after lap the gap shrank, and on lap 63 of 65, on the Hangar Straight, Mansell feinted to the left, Piquet moved to cover, and Mansell dived to the right into Stowe corner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd7_England/",
+     "offset": 2442,
+     "length": 98,
+     "sha256": "6d88450a6f09d2e39de3442a9a364af7384db86775e443c6cc8f3a9f2ee56584"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd7_England/",
+     "offset": 2594,
+     "length": 98,
+     "sha256": "e9e98a1ed2baa70fafc9f38d64152f6101f038c28bf5c833a20dbeb9aafb9c07"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd7_England/",
+     "offset": 2693,
+     "length": 131,
+     "sha256": "c87dc89917042b4307dd659f8a4834aa781b3b1dd091a245ffe0f602f63f3764"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd7_England/",
+     "offset": 2825,
+     "length": 91,
+     "sha256": "8fcc38f2771a419314bffbcdf74d1cdd630cde2cd02839df5109de3171c6c05c"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd7_England/",
+     "offset": 2917,
+     "length": 132,
+     "sha256": "014b87bfe7f42555b2d4c969ea39e9db499b7e91c055fe9df717e2692881830b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1987.html",
+     "offset": 1274,
+     "length": 222,
+     "sha256": "1004b65761d4b000efde0bf489d393dfa555936fe1837f7ad264c28e9e2f40e6"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "d0c8f95522bc58b8": {
+   "en": "He won, and ran out of fuel on the slowing-down lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1987.html",
+     "offset": 1274,
+     "length": 222,
+     "sha256": "1004b65761d4b000efde0bf489d393dfa555936fe1837f7ad264c28e9e2f40e6"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1987.html",
+     "offset": 1497,
+     "length": 48,
+     "sha256": "93e6f04df99268215d1215cf106ce78160c929c4baf0664233eb7dfa85ce50f4"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "accaf5b209257bfa": {
+   "en": "Piquet's answer was to be there when things went wrong for others.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 409,
+     "length": 210,
+     "sha256": "c76a2db448df507b204bd5693aaf4adf3b0690991730e389bc4e8903f7ce95f7"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 734,
+     "length": 153,
+     "sha256": "b1f465ef35319ae105203169c52726dcb5fded7c0c4a26b414e415a8446a3b05"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "d3bdb523deb44dc3": {
+   "en": "Motor Sport called his wins in Germany and Hungary lucky and his display at Monza more convincing, and after Monza he had 63 points to Senna's 49 and Mansell's 43.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 734,
+     "length": 153,
+     "sha256": "b1f465ef35319ae105203169c52726dcb5fded7c0c4a26b414e415a8446a3b05"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "96be944879431f88": {
+   "en": "The champion of the previous two years, Alain Prost, was not really in the fight: his McLaren had the last of the TAG Porsche engines, whose development had slowed, although he still won three times, and in Portugal took his 28th victory, a new record, when Gerhard Berger's Ferrari spun under his pressure three laps from the end.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 1068,
+     "length": 102,
+     "sha256": "755979a7394646fdc9a000a2356843b24d159e0f15e005c52ab91250b540c5f9"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 1171,
+     "length": 161,
+     "sha256": "d626fdadd161b6ceff2e407d7a10dc7904d15ec8c021d840c8e2e1c65dfba89d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 1333,
+     "length": 142,
+     "sha256": "13b3ddaeab93c588b33a181aebff7f233f950ee53d0d838ce4fbfa1f327cd114"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/seasons/1987-f1-world-championship/",
+     "offset": 1834,
+     "length": 151,
+     "sha256": "ac0bc0fef14de3c806861b00fa3bef2cdec061bee3fa3567d9af6d6e86960230"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "8188795b52bb561b": {
+   "en": "Mansell kept coming, with wins in Spain and Mexico, but arrived in Japan 12 points behind and, by Honda's account, needing to win both of the remaining races.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 880,
+     "length": 309,
+     "sha256": "ddf2e6c1b134719d8ca634b58e275bc19c6c1f0e9423f68391ea2a9dcfbba2e2"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 1190,
+     "length": 118,
+     "sha256": "75bfe4b87933bfa4ae64a065b211e5ee98c2ac7178a9d16bf615562f47852489"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "61c87ad4c90c08d3": {
+   "en": "In Austria Mansell won a race that had to be stopped twice because of accidents at the start on the narrow pit straight, and it was the last Grand Prix on the old Österreichring.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 1955,
+     "length": 141,
+     "sha256": "021a9dc9a310520d3199219124cbb00f7da576e94dd9c0fee94745e53f2290d8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 2097,
+     "length": 138,
+     "sha256": "e7f48c8a9eb41fe96ab97733b3405da480703739a6964121f56cde7521c3e432"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a race stopped twice and a circuit dropped; no injury, blame or legal matter",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+      "offset": 1955,
+      "length": 141,
+      "sha256": "021a9dc9a310520d3199219124cbb00f7da576e94dd9c0fee94745e53f2290d8"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "88ee2070895ee841": {
+   "en": "The same weekend brought Stefan Johansson of McLaren an ugly accident with a deer, from which the driver emerged unhurt and the animal did not survive.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=966",
+     "offset": 1929,
+     "length": 139,
+     "sha256": "327d4cfac642bf44d228dd7964dfef2477619446e13efcbff3ffd2bcbf26de4e"
+    },
+    {
+     "url": "https://www.racefans.net/?p=966",
+     "offset": 2069,
+     "length": 45,
+     "sha256": "5244103623680443243c3c50d566e2775d70c2d77ed23355ab9e4709aa037afa"
+    }
+   ],
+   "note": "human_review",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=966",
+      "offset": 1929,
+      "length": 139,
+      "sha256": "327d4cfac642bf44d228dd7964dfef2477619446e13efcbff3ffd2bcbf26de4e"
+     },
+     {
+      "url": "https://www.racefans.net/?p=966",
+      "offset": 2069,
+      "length": 45,
+      "sha256": "5244103623680443243c3c50d566e2775d70c2d77ed23355ab9e4709aa037afa"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2025/21/consigned-to-history-the-fearsomely-fast-osterreichring",
+      "offset": 1140,
+      "length": 388,
+      "sha256": "eb73456e28388a92b66da1ffa39f1ca56495e359ad6bd2661117d68dbe265f97"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "0fbc82164510aa0a": {
+   "en": "Suzuka was staging its first Formula 1 Grand Prix, and Mansell, who knew the track from testing for Honda, was fastest on it from the start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 326,
+     "length": 117,
+     "sha256": "eea8bf817167baf3b47c1b0189524df82f987323e2b3aa3d32eeac0b06168b74"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 1682,
+     "length": 137,
+     "sha256": "00794eeaa1b0e9c4b3d901edae16c50f8c0102a7bcbc5038c1a28eeea7d0243f"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 1820,
+     "length": 127,
+     "sha256": "8c79a93537f3bbf0d0d38a0291cf0d71b69a329384fa151c3040330fbabaf00f"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "23167e7bd919b850": {
+   "en": "Mansell had badly hurt his back, although nothing was broken, and he flew home without racing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/seasons/1987-f1-world-championship/",
+     "offset": 2183,
+     "length": 311,
+     "sha256": "29b7b79dd7d821c64bdbd1a14921372658ddfacb896be6b37a39aec94fde6513"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 2878,
+     "length": 168,
+     "sha256": "c39ea1130013d378715c69aac8b9f3be66dacc780bece56b0f877f7750ec1ec0"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 3047,
+     "length": 100,
+     "sha256": "ece238d66578cb49b52c7d023d7a0837f6d5d88c281bd76f3ab6bcc9701fdace"
+    }
+   ],
+   "note": "human_review",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/seasons/1987-f1-world-championship/",
+      "offset": 2183,
+      "length": 311,
+      "sha256": "29b7b79dd7d821c64bdbd1a14921372658ddfacb896be6b37a39aec94fde6513"
+     },
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 2878,
+      "length": 168,
+      "sha256": "c39ea1130013d378715c69aac8b9f3be66dacc780bece56b0f877f7750ec1ec0"
+     },
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 3047,
+      "length": 100,
+      "sha256": "ece238d66578cb49b52c7d023d7a0837f6d5d88c281bd76f3ab6bcc9701fdace"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "c2dfab33de5cd074": {
+   "en": "With that Piquet had his third title.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 3148,
+     "length": 137,
+     "sha256": "648a4edd6e0b8aa315899db97dffc9b8e7fb5fbd2ba32edda4ac955d61226686"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 409,
+     "length": 210,
+     "sha256": "c76a2db448df507b204bd5693aaf4adf3b0690991730e389bc4e8903f7ce95f7"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "da9b65fb7a586d7e": {
+   "en": "Williams had already secured the constructors' cup, but the partnership that had won it was breaking up: Honda was leaving the team, and Piquet was off to Lotus, while Senna was leaving Lotus for McLaren.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 1309,
+     "length": 151,
+     "sha256": "55f8d775f3eb71e6d4e63f5178d327b8759e27e77a410e6660208000c4bdab03"
+    },
+    {
+     "url": "https://automedia.revsinstitute.org/mclaren-mp4-4-honda-a-success-with-many-fathers",
+     "offset": 3630,
+     "length": 120,
+     "sha256": "0488d566d101154257c8bd9ce159e00952b62cc0dbb0b9cdb518e48a9e410dd1"
+    },
+    {
+     "url": "https://global.honda/en/F1/williams/piquet-and-honda/",
+     "offset": 1728,
+     "length": 84,
+     "sha256": "430b9a8e814a14ff369798a5326e7272f5be157381c39ed4e9cacbc199870af8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 1834,
+     "length": 120,
+     "sha256": "0cfd6a71681685e137dc5e4a9099994d948655d135643d2ae0c181880ca5d16d"
+    }
+   ],
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25"
+  },
+  "90e840c7f1468c65": {
+   "en": "Berger won the two races that remained, in Japan and in Adelaide, where Senna was disqualified for illegal brake ducts, and Ferrari could look to 1988 with hope.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+     "offset": 1476,
+     "length": 99,
+     "sha256": "d9797c7d315bdd6158402e5f6eeaac4bbebb1cb534e824334bde8937b9fb80b9"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "season-checker-12",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a sporting result; F1DB records Senna's disqualification for illegal brake ducts, no injury, money or court matter",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1987-f1-world-championship",
+      "offset": 1476,
+      "length": 99,
+      "sha256": "d9797c7d315bdd6158402e5f6eeaac4bbebb1cb534e824334bde8937b9fb80b9"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "5c5edf5ae1446efa": {
+   "en": "In Friday's first qualifying session, after Piquet had beaten his time, he went out again, spun on the dirty part of the track in the S-curves and hit the tyre barrier backwards; the car was thrown into the air and crashed back down.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 2238,
+     "length": 98,
+     "sha256": "e46e180b4bd42b2c24ae3474ffbf7566acb4cbf54f9b7014f73bf03b0fd9a85f"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 2337,
+     "length": 128,
+     "sha256": "7b31eed0d32e0ef7888395f0730bc4e6b79395d90df919629ea8cc70d83b23eb"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 2466,
+     "length": 117,
+     "sha256": "91ecf7f9bb7f5e32d1bd0a926d40c35600d3eef8d992b88f89436f61da385156"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 2584,
+     "length": 241,
+     "sha256": "32e4a14b7c1915a96b010af15ef5f42045e369cc5ef605a3cbe51c0be59ed4f0"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "season-sensitive-9",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Honda, the team's engine partner, on its own history",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 2238,
+      "length": 98,
+      "sha256": "e46e180b4bd42b2c24ae3474ffbf7566acb4cbf54f9b7014f73bf03b0fd9a85f"
+     },
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 2337,
+      "length": 128,
+      "sha256": "7b31eed0d32e0ef7888395f0730bc4e6b79395d90df919629ea8cc70d83b23eb"
+     },
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 2466,
+      "length": 117,
+      "sha256": "91ecf7f9bb7f5e32d1bd0a926d40c35600d3eef8d992b88f89436f61da385156"
+     },
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 2584,
+      "length": 241,
+      "sha256": "32e4a14b7c1915a96b010af15ef5f42045e369cc5ef605a3cbe51c0be59ed4f0"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
+  }
+ }
+}

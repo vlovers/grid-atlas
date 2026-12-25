@@ -272,7 +272,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-12",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/remembering-alain-prosts-first-world-championship-in-1985/",
+      "offset": 3541,
+      "length": 194,
+      "sha256": "6fa549c126f7132de3b57c4f8777ab8fa8ae16fa23a9d2ef6db2870dfa893541"
+     },
+     {
+      "url": "https://ferraris-online.com/ferrari-f1-5-the-turbo-era-1985-1988/",
+      "offset": 3064,
+      "length": 96,
+      "sha256": "8bd83f32dc7fc6218209433681b0fa448f433c4ce0e88534a1825989bd7a2984"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "a8720584f5a630e5": {
    "en": "Prost answered in Monaco, where he started only fifth, worked his way forward on a circuit that hardly allows passing, and won.",
@@ -566,27 +586,6 @@
    "checker": "season-checker-12",
    "checked_on": "2026-12-25"
   },
-  "524a16563d37b60f": {
-   "en": "Within three weeks of each other, two of the paddock's own were lost in sports car races.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://ferraris-online.com/ferrari-f1-5-the-turbo-era-1985-1988/",
-     "offset": 2475,
-     "length": 120,
-     "sha256": "7e9d7e26372643a130ea385474b3ba8dab98c23bc3b62a8f828695836c535343"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-1985/42/spa-1000kms/",
-     "offset": 351,
-     "length": 239,
-     "sha256": "0c354eae6d5546a075a4277f723efb383a296ca52ecfbd41ac26a53322685bf7"
-    }
-   ],
-   "note": "human_review",
-   "checker": "season-checker-12",
-   "checked_on": "2026-12-25"
-  },
   "1f74e9cbf1444de4": {
    "en": "Manfred Winkelhock, who drove for the small RAM team, crashed at Mosport in Canada and died on 12 August; Motor Sport reported that no fault was found in the car and that a blackout was supposed.",
    "verdict": "supported",
@@ -612,7 +611,45 @@
    ],
    "note": "human_review",
    "checker": "season-checker-12",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix247.com/2024/08/14/unforgettable-manfred-winklehock-1951-1985/",
+      "offset": 0,
+      "length": 112,
+      "sha256": "0b8b069432cf9e9b7ff9396aa9809192ce713d4d3c7e654a33318d3792830cb4"
+     },
+     {
+      "url": "https://www.grandprix247.com/2024/08/14/unforgettable-manfred-winklehock-1951-1985/",
+      "offset": 2851,
+      "length": 88,
+      "sha256": "57e2f6440cdf2afd24e8fabc0edada8c7ded44fe7aeab163b0248f8b3f20c047"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1985/42/spa-1000kms/",
+      "offset": 1046,
+      "length": 175,
+      "sha256": "1c400c44832f57de776d4057e02bd225e9255a2847a80ee4778014dd521e3b94"
+     },
+     {
+      "url": "https://www.statsf1.com/en/ram.aspx",
+      "offset": 6372,
+      "length": 378,
+      "sha256": "57145eb1d0905dfa3569f7ab6e1ed9d598f273f85c29db4119f7a40639a4be8e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1985/42/spa-1000kms/",
+      "offset": 241,
+      "length": 469,
+      "sha256": "904df098778317a8e48806b5d1a1b24fd806e98c9cbe2440b671e7c524b2004e"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "1a216e5da5857dba": {
    "en": "On 1 September Stefan Bellof, Tyrrell's young German and reigning World Endurance Champion, hit Jacky Ickx's car at Eau Rouge as the two fought for second place in the Spa 1000 Kilometres, and was killed.",
@@ -645,7 +682,46 @@
    ],
    "note": "human_review",
    "checker": "season-checker-12",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report of the Spa 1000 Kilometres written in 1985",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1985/42/spa-1000kms/",
+      "offset": 79,
+      "length": 271,
+      "sha256": "a61494f06933cd568c0bc0940748b0f16a481a1ed038ad2bac5e6bdec1684576"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1985/42/spa-1000kms/",
+      "offset": 591,
+      "length": 128,
+      "sha256": "f13c70452de983cafe0b38dbb12c97d3316b3c470c2079d2987cfa6274a54655"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1985/42/spa-1000kms/",
+      "offset": 2221,
+      "length": 163,
+      "sha256": "6634c83ef6d7ff50fb2e4bc46801e24a23c40ecc73cb08a4b7d00c25d291d231"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1985/42/spa-1000kms/",
+      "offset": 2385,
+      "length": 153,
+      "sha256": "909d4d15b61e1fe33e2dc8eb167b1f71a594a0ab68359bc7deea134004c79798"
+     },
+     {
+      "url": "https://ferraris-online.com/ferrari-f1-5-the-turbo-era-1985-1988/",
+      "offset": 2365,
+      "length": 350,
+      "sha256": "7ce4428b5747a194d45857225c602b4da625835bbda2ffc84b80e8cd7341d303"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "6af1e3b0b83db01f": {
    "en": "After Austria the fight turned one-sided.",

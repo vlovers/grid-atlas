@@ -589,7 +589,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-12",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1984/30/formula-one-scene/",
+      "offset": 1008,
+      "length": 287,
+      "sha256": "2a751055a22673bb6e3b46abf93a8938ee909d21574f14e7c61dd8238736f2c1"
+     },
+     {
+      "url": "https://www.gpfans.com/en/f1-news/1081441/martin-brundle-f1-disqualifications-tyrrell-scandal-1984-lost-season/",
+      "offset": 1687,
+      "length": 166,
+      "sha256": "d98fbc37bd48ee400ae82f7964c52ced6448ad8e5f7b2b22061f8d1f0744c3df"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1984-f1-world-championship",
+      "offset": 2027,
+      "length": 199,
+      "sha256": "16885e5611dfdfda998e750a48ebedb71ac73afae30682ed71becf34d5f6d5d7"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "d22d2afd040570c5": {
    "en": "FISA concluded that this amounted to illegal refuelling and ballast that was not properly fixed, expelled Tyrrell from the championship and struck out all its results of the year.",
@@ -616,7 +642,33 @@
    ],
    "note": "human_review",
    "checker": "season-checker-12",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.gpfans.com/en/f1-news/1081441/martin-brundle-f1-disqualifications-tyrrell-scandal-1984-lost-season/",
+      "offset": 1854,
+      "length": 276,
+      "sha256": "a086bb1b05ab5fa89ad136318cbdcd478374f865ce5d83fab43be6b3a63e5370"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1984-f1-world-championship",
+      "offset": 2227,
+      "length": 85,
+      "sha256": "a736b10e5f47b827797885cec360e70bc358c612d40c5d68cc528d1eac1b7d8d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1984/30/formula-one-scene/",
+      "offset": 206,
+      "length": 234,
+      "sha256": "26b06a493f38bd622f174fc1203c5f2577169808a591b045e28a50f5059ef247"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "67fb5ca6ddef149e": {
    "en": "Ken Tyrrell rejected the charges, saying that the fuel content of the water was within the rules and that shot sealed inside a tank that needed tools to open counted as fixed.",
@@ -658,7 +710,34 @@
    ],
    "note": "human_review",
    "checker": "season-checker-12",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the sentence reports what Motor Sport itself wrote, in 1984 and in 2021",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1984/30/formula-one-scene/",
+      "offset": 2570,
+      "length": 380,
+      "sha256": "15fe0a34a1ba86fd9576c1f4b41a80164b7e39e51662852de39e5c015900e76b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1984/30/formula-one-scene/",
+      "offset": 3143,
+      "length": 132,
+      "sha256": "2dd0e80dd8d5b7e9cbc2ceefd4dcc02ab9e15de53715dd8ebc4a8fcca6495de9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-2021/45/martin-brundle-at-the-1984-detroit-grand-prix-flashback",
+      "offset": 2140,
+      "length": 162,
+      "sha256": "2717015a861beb9c4ce4e79cc530fa725a912e2e4833001b71df6d4fac8d399a"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "7475123a7e609121": {
    "en": "Brundle heard that his Detroit drive no longer counted while he was recovering from a heavy crash at Dallas that had smashed his ankles.",
@@ -685,7 +764,27 @@
    ],
    "note": "human_review",
    "checker": "season-checker-12",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-2021/45/martin-brundle-at-the-1984-detroit-grand-prix-flashback",
+      "offset": 1885,
+      "length": 111,
+      "sha256": "c75d5f52ac6916978902e9878a109ebd813e2461674d37364e906c0d1d0723b5"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+      "offset": 9431,
+      "length": 468,
+      "sha256": "4fc1d3c6aaaaf2ed2c7c763258df5c2f67e422a9a4af5db1c9f5a854fd358c4c"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "9c73dab7a5eb1ce2": {
    "en": "McLaren's rivals had their days.",
@@ -801,7 +900,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "season-checker-12",
-   "checked_on": "2026-12-25"
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=984",
+      "offset": 1315,
+      "length": 162,
+      "sha256": "9f44e873dde5d3cd187640de3989aa05ed0397d4f10c7ddbd0d81f205a32cfd9"
+     },
+     {
+      "url": "https://crash.net/track/48/fair-park",
+      "offset": 1238,
+      "length": 407,
+      "sha256": "407cbd5b63b06b0bb282431cd55f4cc0ce47234fcf7f856fb1e444654d11b850"
+     }
+    ],
+    "checker": "season-sensitive-9",
+    "checked_on": "2026-12-25"
+   }
   },
   "f308354c1e7036c7": {
    "en": "After Dallas Prost had 35.5 points and Lauda 24.",
