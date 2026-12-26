@@ -1,0 +1,92 @@
+{
+ "race_id": "1969-09",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "3c7599cd3eb61326": {
+   "en": "Al Pease, a local driver, brought an old car to Mosport Park, one of 20 entries, the biggest field of the season so far.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1969/44/the-canadian-grand-prix-2/",
+     "offset": 278,
+     "length": 227,
+     "sha256": "0a279994e577b1026def370110ed327dbf645e8415bf468512f1a0cd13b0d856"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1969.html",
+     "offset": 361,
+     "length": 123,
+     "sha256": "d20c361f7523a5a7e54d24e096965b78ab8e98ca6ffb15bd02afa81ec4a0c6ba"
+    }
+   ],
+   "checker": "race-checker-14",
+   "checked_on": "2026-12-26"
+  },
+  "248279ccf31d4928": {
+   "en": "The two Canadian privateers were short of power, and the leaders soon began lapping Pease.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1969/44/the-canadian-grand-prix-2/",
+     "offset": 9945,
+     "length": 187,
+     "sha256": "06de25a6295eeb76499916af6a4251ed05f53fb8cc7c9054b50a630de735459a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1969.html",
+     "offset": 1275,
+     "length": 137,
+     "sha256": "a0becaefe171108cf7a7f602514a6ac0b08dcf90e3ee13df5a2d7c0dcb20500a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1969.html",
+     "offset": 1413,
+     "length": 96,
+     "sha256": "b8c93b242b1953a1ccba8b1f45613daa067ba22684663cf068c13554c613ff5b"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-14",
+   "checked_on": "2026-12-26"
+  },
+  "08976ebaac5e2c29": {
+   "en": "Jean-Pierre Beltoise, lapping him for the second time, collided with him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1969.html",
+     "offset": 1275,
+     "length": 137,
+     "sha256": "a0becaefe171108cf7a7f602514a6ac0b08dcf90e3ee13df5a2d7c0dcb20500a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-14",
+   "checked_on": "2026-12-26"
+  },
+  "a531beb3681b1f31": {
+   "en": "Eventually officials showed Pease the black flag, the order to come in and stop, because he was not competitive.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1969.html",
+     "offset": 1724,
+     "length": 59,
+     "sha256": "1fff6da04e6ae501a3a517a4aad3837ee85001fc921848c849ff831140af6aa2"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-14",
+   "checked_on": "2026-12-26"
+  },
+  "02bb29a10352078b": {
+   "en": "The results record him as disqualified after 22 laps, with the reason beside the name: driving too slowly.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-14",
+   "checked_on": "2026-12-26"
+  }
+ }
+}
