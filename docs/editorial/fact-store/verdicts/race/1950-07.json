@@ -1,0 +1,434 @@
+{
+ "race_id": "1950-07",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "ee44a63fa3291683": {
+   "en": "Three Alfa Romeo drivers could become the first world champion at Monza, but their cars may not have been equal.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farina-stylish-daredevil-who-snatched-f1s-first-world-title/",
+     "offset": 1095,
+     "length": 75,
+     "sha256": "1677961b224090e30257139aada637cfdc5a6adf7999a9077ab5f771fc7b1fb1"
+    },
+    {
+     "url": "https://www.racefans.net/?p=427769",
+     "offset": 9127,
+     "length": 141,
+     "sha256": "3544e8edf2d62b9b38c8d3d4d1227f14599b97f5f846948caf45597da3d9d65b"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "e7fdf9b00e410005": {
+   "en": "By the account of the website RaceFans, the company's management appeared to favour Nino Farina, third in the standings, and he had an upgraded engine worth an extra 20 bhp.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=427769",
+     "offset": 9127,
+     "length": 141,
+     "sha256": "3544e8edf2d62b9b38c8d3d4d1227f14599b97f5f846948caf45597da3d9d65b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farina-stylish-daredevil-who-snatched-f1s-first-world-title/",
+     "offset": 1719,
+     "length": 48,
+     "sha256": "1141dbc11b24799563f356d0241f191f45bfe094fd29b5c0cb0a032d0f9f7f33"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "engine and team preference, attributed to RaceFans; no death, injury, money or ruling",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=427769",
+      "offset": 9127,
+      "length": 141,
+      "sha256": "3544e8edf2d62b9b38c8d3d4d1227f14599b97f5f846948caf45597da3d9d65b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farina-stylish-daredevil-who-snatched-f1s-first-world-title/",
+      "offset": 1719,
+      "length": 48,
+      "sha256": "1141dbc11b24799563f356d0241f191f45bfe094fd29b5c0cb0a032d0f9f7f33"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "933ebac63d336488": {
+   "en": "What to call that car is still argued over.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1950/",
+     "offset": 17157,
+     "length": 131,
+     "sha256": "fe71e77fd4c133ad4cd314da874fd360d96c764d47a33f1573db81e9f3726db5"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "4328fa1b74e0a03b": {
+   "en": "Alfa's present owner, Stellantis, says the Monza race was used to try out the 159 being developed for 1951; F1DB lists a 158, and Alfa's racing manager Giovanni Battista Guidotti was quoted as saying that the real 159 first raced in Germany a year later.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.media.stellantis.com/em-en/alfa-romeo/press/storie-alfa-romeo-fourth-episode-alfa-romeo-becomes-first-constructor-to-win-formula-1-championship",
+     "offset": 6858,
+     "length": 176,
+     "sha256": "4a8db5330e4cd1824243960002345e7bb1ceb6e73a4d4185b186dab0234c0582"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1950/",
+     "offset": 17157,
+     "length": 131,
+     "sha256": "fe71e77fd4c133ad4cd314da874fd360d96c764d47a33f1573db81e9f3726db5"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1950/",
+     "offset": 17289,
+     "length": 99,
+     "sha256": "2f66f62ccf8c51f7d4c6910e4658654232caf0dcc116ca438f424718fa36573a"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "d403652c1602a257": {
+   "en": "Alfa had a reason to look for more power.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+     "offset": 1307,
+     "length": 130,
+     "sha256": "6113d3cde2b245fd57e761ae7081fdac92885d1368f28424ceaf66a4cca25f88"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "1b4641de492a174e": {
+   "en": "Ferrari brought two new 375s with 4.5-litre engines and no supercharger, a different answer to the rules from Alfa's supercharged 1.5-litre cars, and gave them to Alberto Ascari and Dorino Serafini.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=427769",
+     "offset": 12860,
+     "length": 158,
+     "sha256": "367eeabf609876cc6cc94edd89c945446ca441d1b06e306923ddec8906cebdec"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+     "offset": 470,
+     "length": 91,
+     "sha256": "0c51ac88775aa0d30377f87bfff112d9dbaad69ff1404b8c4c4fd4cbb5629e22"
+    },
+    {
+     "url": "https://www.racefans.net/?p=427769",
+     "offset": 1659,
+     "length": 158,
+     "sha256": "512fdf301445323c86863419be4c3802655d1da32b9d6599de513c1604f85dd2"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "115493c17a5c5ad5": {
+   "en": "Serafini was in that car because Luigi Villoresi had been badly injured racing in Geneva.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+     "offset": 310,
+     "length": 159,
+     "sha256": "baf5ce2f982ecb710a969a95b86394d6d33cc7bf183d6a35c289e0d68cb926d3"
+    },
+    {
+     "url": "https://www.racefans.net/?p=427769",
+     "offset": 13250,
+     "length": 94,
+     "sha256": "79c2a5e68ca4d60f8ce97a6e327d137cf46f755243216f00de66ce623f49ba89"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+      "offset": 310,
+      "length": 159,
+      "sha256": "baf5ce2f982ecb710a969a95b86394d6d33cc7bf183d6a35c289e0d68cb926d3"
+     },
+     {
+      "url": "https://www.racefans.net/?p=427769",
+      "offset": 13250,
+      "length": 94,
+      "sha256": "79c2a5e68ca4d60f8ce97a6e327d137cf46f755243216f00de66ce623f49ba89"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "09c46425d2ec7033": {
+   "en": "Ascari qualified second, 0.2 seconds behind Fangio and ahead of Farina.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+     "offset": 1006,
+     "length": 111,
+     "sha256": "f0a234a1f01456a7aabece1657f52505bec1f98a8a4b956e83797a4ea5409eb0"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "f7a465122b04501c": {
+   "en": "Behind the leading cars the drop was steep: Raymond Sommer's Talbot-Lago started eighth, yet was 10 seconds a lap slower than Fangio.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+     "offset": 1235,
+     "length": 71,
+     "sha256": "81059c43876c3c4c880c8b528de9603bdb4555fd3d787b862f3e2a68036699df"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "8b76b76dd66e1882": {
+   "en": "In the race Ascari fought the two Alfa drivers in what was the first serious challenge the team had met in a championship event.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+     "offset": 1307,
+     "length": 130,
+     "sha256": "6113d3cde2b245fd57e761ae7081fdac92885d1368f28424ceaf66a4cca25f88"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "7aac8502febc489d": {
+   "en": "It lasted 21 laps, until his engine overheated and failed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+     "offset": 1438,
+     "length": 115,
+     "sha256": "3b647eb227163edeb1e1c86a58220a249eed77b79d57082cf125bd15e9af4987"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "0a8bd0babe818c41": {
+   "en": "Juan Manuel Fangio had come to Monza leading the standings and started from pole.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farina-stylish-daredevil-who-snatched-f1s-first-world-title/",
+     "offset": 1719,
+     "length": 48,
+     "sha256": "1141dbc11b24799563f356d0241f191f45bfe094fd29b5c0cb0a032d0f9f7f33"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farina-stylish-daredevil-who-snatched-f1s-first-world-title/",
+     "offset": 2346,
+     "length": 64,
+     "sha256": "a367a0c51944f125c801af7364dab2064f559e1cb325db70c1adcb000367fb03"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "e43ab7b956930c4b": {
+   "en": "His own Alfa stopped two laps after Ascari's Ferrari: the records say gearbox, while Motor Sport reported a dropped valve.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1950/",
+     "offset": 12993,
+     "length": 113,
+     "sha256": "38aecbbcc223db3f9e7f12dc647cb86171046289b1363d8e375f96ea60754a07"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "4033a4cc5d3a02fb": {
+   "en": "The rules of the day let him take over a teammate's car, and he took Piero Taruffi's.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1950/",
+     "offset": 13107,
+     "length": 70,
+     "sha256": "3c6a3db163305828379297fd0d77effc0649b893e9ee3a86f6dffb0a0df8cdb4"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+     "offset": 1554,
+     "length": 56,
+     "sha256": "d9797dd51295763afe627b170088ab62fb44fb712ae0a07d6b28cfc1fcca4036"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "b2e666f8d364d2f4": {
+   "en": "That one broke its engine as well, though Fangio kept the point for the fastest lap he had set early on.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1950/",
+     "offset": 13107,
+     "length": 70,
+     "sha256": "3c6a3db163305828379297fd0d77effc0649b893e9ee3a86f6dffb0a0df8cdb4"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1950-italian-grand-prix/",
+     "offset": 6250,
+     "length": 94,
+     "sha256": "e0217555f1302dc412eacfabd0bcfc95498cc201dec14ee87ff1c475a5c6cfc2"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "97b06a0f977709ba": {
+   "en": "Ascari used the same rule more profitably, climbing into Serafini's Ferrari and bringing it home second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+     "offset": 1611,
+     "length": 88,
+     "sha256": "e6db7cb02f70e8f52eda170053ad7a9ce6cfe029e2b95fe3da25ae3b4b6b3365"
+    },
+    {
+     "url": "https://www.racefans.net/?p=427769",
+     "offset": 13345,
+     "length": 69,
+     "sha256": "7b352b2e6f3488c75fa7cf13240793904bd0d5fe577f7ad51abb1ddf45c135e8"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "11de3425b5305e19": {
+   "en": "Farina needed nothing of the kind.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1950-italian-grand-prix/",
+     "offset": 7826,
+     "length": 125,
+     "sha256": "5efc7733d6c91b46d6ecfb91eb0f48bc14033ab6561bc45ed73088f95be7e430"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "367fb26ef47580b7": {
+   "en": "He won by 1 minute 18.6 seconds and finished the season with 30 points to Fangio's 27, champion at the age of 43, in an Italian car and on an Italian circuit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farina-stylish-daredevil-who-snatched-f1s-first-world-title/",
+     "offset": 1171,
+     "length": 547,
+     "sha256": "ed6cac4119c8737b1090fcffd217eee9eb6a1c34082e787f21c8f69b0874684b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farina-stylish-daredevil-who-snatched-f1s-first-world-title/",
+     "offset": 9239,
+     "length": 241,
+     "sha256": "0f53583795deb4c08b9ac6bb9608744dbaea4c8c122c18b3a34011f9161b5246"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "2e3ed9afae393b44": {
+   "en": "Luigi Fagioli, the third contender, finished third at 52, but under the rule counting only the best four results that place added nothing to his total.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farina-stylish-daredevil-who-snatched-f1s-first-world-title/",
+     "offset": 1171,
+     "length": 547,
+     "sha256": "ed6cac4119c8737b1090fcffd217eee9eb6a1c34082e787f21c8f69b0874684b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1950-italian-grand-prix/",
+     "offset": 6128,
+     "length": 121,
+     "sha256": "db6ee6974a6291a52a49ea95a50e7e5e05e048b1e377d2e34b9fe536c87e70d5"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "2a922838c4082d0f": {
+   "en": "For a country still recovering from war and Mussolini, a Motor Sport article argues, he was a hero it had been looking for.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farina-stylish-daredevil-who-snatched-f1s-first-world-title/",
+     "offset": 9239,
+     "length": 241,
+     "sha256": "0f53583795deb4c08b9ac6bb9608744dbaea4c8c122c18b3a34011f9161b5246"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "605b51fba632c67b": {
+   "en": "Ferrari, meanwhile, had shown in its first afternoon with the new 375s that the Alfas could be challenged.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=427769",
+     "offset": 12860,
+     "length": 158,
+     "sha256": "367eeabf609876cc6cc94edd89c945446ca441d1b06e306923ddec8906cebdec"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+     "offset": 1307,
+     "length": 130,
+     "sha256": "6113d3cde2b245fd57e761ae7081fdac92885d1368f28424ceaf66a4cca25f88"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  }
+ }
+}

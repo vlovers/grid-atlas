@@ -840,7 +840,7 @@
       "sha256": "aa8a0963b62d081fd834ab1e91370b54197f143b16ba2f44645c09cc1caa52b0"
      }
     ],
-    "checker": "race-sensitive-1",
+    "checker": "race-confirm-1",
     "checked_on": "2026-12-26"
    }
   },
@@ -869,19 +869,25 @@
     "basis": "two_independent",
     "evidence": [
      {
-      "url": "https://www.grandprix.com/races/san-marino-gp-1994.html",
-      "offset": 3708,
-      "length": 209,
-      "sha256": "151eafc3487857d3cfef8a0bc4b4e652cee19acfc07288917927f2d9f96e85ac"
-     },
-     {
       "url": "https://www.motorsportmagazine.com/archive/article/may-2019/88/you-were-all-there",
       "offset": 3668,
       "length": 216,
       "sha256": "fcd92b4eb255be3cd29e45b6681fab70b3dbb658e0041286014c95880ba71c69"
+     },
+     {
+      "url": "https://www.racefans.net/?p=258405",
+      "offset": 16437,
+      "length": 389,
+      "sha256": "1e2e27c026227ad0d61c73e16556a3dcfa03e2637038ea7012c728fb7ea7ad4b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/memories-of-imola-94-by-david-tremayne.3TAfAr9DIfuKevdoHbv3R1",
+      "offset": 3429,
+      "length": 570,
+      "sha256": "509cf44df9758d40410d620e1be66b441ab7023505e50bb77db997fabb6a65ce"
      }
     ],
-    "checker": "race-sensitive-1",
+    "checker": "race-confirm-1",
     "checked_on": "2026-12-26"
    }
   },
@@ -914,7 +920,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "attributed to the one publisher",
+    "why": "uncontroversial, attributed to RaceFans",
     "evidence": [
      {
       "url": "https://www.racefans.net/?p=258404",
@@ -935,7 +941,7 @@
       "sha256": "c0cf882db8e49d90adb0e26967ea78c533cdea2ad9216d68f212235a9844a386"
      }
     ],
-    "checker": "race-sensitive-3",
+    "checker": "race-confirm-1",
     "checked_on": "2026-12-26"
    }
   },
@@ -962,7 +968,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "cause of death attributed to the one publisher",
+    "why": "attributed to Formula1.com; the HANS link is in the stored snapshot of the same article",
     "evidence": [
      {
       "url": "https://www.formula1.com/en/latest/article.imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF.html",
@@ -977,7 +983,7 @@
       "sha256": "13a3f54fb4e4efa332bbf696e193e9ef10f8ef99676e04d62d70a6eb7342332c"
      }
     ],
-    "checker": "race-sensitive-3",
+    "checker": "race-confirm-1",
     "checked_on": "2026-12-26"
    }
   },
@@ -1009,8 +1015,8 @@
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "not_sensitive",
-    "why": "uncontroversial death; end of the legal dispute attributed to RacingNews365",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report; the legal date is attributed to RacingNews365",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/san-marino-gp-1994.html",
@@ -1031,11 +1037,11 @@
       "sha256": "6f354743a6f813d97c16c67da8a53b6710021c4f42db7191fd26b1bd7b90b13a"
      }
     ],
-    "checker": "race-sensitive-3",
+    "checker": "race-confirm-1",
     "checked_on": "2026-12-26"
    }
   },
-  "e947ea8ff5cd5d47": {
+  "9352292939ae5e09": {
    "en": "After an appeal and a reopening of the case, a 2005 ruling cleared Newey again but, according to RacingNews365, held Head responsible for the faulty modification, with no conviction because the time limit had expired.",
    "verdict": "supported",
    "evidence": [
@@ -1059,7 +1065,7 @@
     }
    ],
    "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-3",
+   "checker": "race-confirm-1",
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
@@ -1084,7 +1090,7 @@
       "sha256": "cd3d47d26180961583837b613a951390ef4cd29c5d2331d235a727ae59368e23"
      }
     ],
-    "checker": "race-sensitive-3",
+    "checker": "race-sensitive-4",
     "checked_on": "2026-12-26"
    }
   }

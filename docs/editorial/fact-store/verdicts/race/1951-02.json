@@ -1,0 +1,114 @@
+{
+ "race_id": "1951-02",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "047e67da7d04e428": {
+   "en": "The hardest part of Lee Wallard's Indianapolis 500 was holding on to a car that was coming apart under him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1951-indianapolis-500/",
+     "offset": 8743,
+     "length": 89,
+     "sha256": "9a6ce219fe18cc9f604e46d8fbcf31ef20f376196fbb8f2f3fe5b418312c1f7d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1951-indianapolis-500/",
+     "offset": 8833,
+     "length": 131,
+     "sha256": "f75a65e2c940d7089cb2adec9d9ab46e7f575908e22699e108af2e0b3f848fb7"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "7836ab32e4c4c949": {
+   "en": "His Kurtis Kraft lost its brakes and developed trouble with both the exhaust and the suspension.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1951-indianapolis-500/",
+     "offset": 8743,
+     "length": 89,
+     "sha256": "9a6ce219fe18cc9f604e46d8fbcf31ef20f376196fbb8f2f3fe5b418312c1f7d"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "f6899d61ba806452": {
+   "en": "Wallard carried on in uncomfortable protective clothing, and the damaged car made the closing laps physically punishing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1951-indianapolis-500/",
+     "offset": 8833,
+     "length": 131,
+     "sha256": "f75a65e2c940d7089cb2adec9d9ab46e7f575908e22699e108af2e0b3f848fb7"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "ae4a771ed18f9b04": {
+   "en": "The race lasted just under four hours.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "cf216453e5a28014": {
+   "en": "Wallard, who had started second on the grid, was still in front at the finish and had set the fastest lap as well.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1951-indianapolis-500/",
+     "offset": 8833,
+     "length": 131,
+     "sha256": "f75a65e2c940d7089cb2adec9d9ab46e7f575908e22699e108af2e0b3f848fb7"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1951-indianapolis-500/",
+     "offset": 8965,
+     "length": 47,
+     "sha256": "855ccfcf874f8cb9de8d143340027f76ccaea9ac607468b58e45dabdce4cae4f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "48f95383f87d6b89": {
+   "en": "According to Formula One History, he needed treatment afterwards for the effects of the effort.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1951-indianapolis-500/",
+     "offset": 9105,
+     "length": 89,
+     "sha256": "1dbd33a47080f480236374ef0446ea4ace534c8e771e04fc6656e982a765e305"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1951-indianapolis-500/",
+      "offset": 9105,
+      "length": 89,
+      "sha256": "1dbd33a47080f480236374ef0446ea4ace534c8e771e04fc6656e982a765e305"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}

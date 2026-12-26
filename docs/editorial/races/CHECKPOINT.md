@@ -2,9 +2,9 @@
 
 Branch `content/races-pilot-54`, draft PR with base `content/seasons-77` (PR #443). No merge, no deploy, no driver articles (Codex).
 
-## State, 2026-12-26
+## State
 
-The pilot, 54 races of 1976, 1994 and 2021, is written in both languages and through both checks (`RACES.csv`: 54 `EDITORIAL_READY`). Costs, forecast and lessons: [PILOT_2026-12.md](PILOT_2026-12.md). The other 1,118 races wait for the owner's decision.
+Done and published in the bundles: the pilot (1976, 1994, 2021) and 1950-1959, through all checks. Branches are stacked: `content/races-pilot-54` (PR #444), `content/races-1950s`, then one a decade. What is written but not checked shows in `RACES.csv` as `blocked`.
 
 ## For the next season of races
 

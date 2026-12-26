@@ -48,15 +48,27 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
    * and the passages behind the checked season sentences. Hidden lines keep their numbers and may still be cited.
    */
   function raceEvidence(id) {
-    const file = `${LETTERS}${id}.json`, known = existsSync(at(file)) ? json(file) : [], { tier, near, proofs } = context(id), own = extra[id] ?? [];
+    const file = `${LETTERS}${id}.json`, known = existsSync(at(file)) ? json(file) : [], { tier, near, proofs, angle } = context(id), own = extra[id] ?? [];
     const urls = [...new Set([...known, ...own, ...near, ...(dossier(id)?.sections.flatMap(s => s.sources.map(x => x.url)) ?? [])])].filter(u => known.includes(u) || (!/wikipedia\.org|github\.com/.test(u) && snapshot(u))).slice(0, LETTER.length);
     if (urls.length > known.length) save(file, urls);
-    const page = { A: 14000, B: 9000, C: 6000 }[tier], about = new RegExp(`\\b(${facts[id].terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'i'), seen = new Set(); let rest = { A: 14000, B: 7000, C: 3500 }[tier];
+    // The own pages share one budget: what a short page leaves goes to the next. A long page gives its opening and the lines nearest to the scout's angle.
+    let purse = { A: 30000, B: 15000, C: 8000 }[tier], left = own.filter(u => urls.includes(u)).length;
+    const words = [...new Set((angle ?? '').match(/[A-ZÀ-Ý][\p{L}'-]{3,}|\p{L}{6,}|\d{2,}/gu) ?? [])].map(w => w.toLowerCase().slice(0, 7)), about = new RegExp(`\\b(${facts[id].terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'i'), seen = new Set(); let rest = { A: 7000, B: 3000, C: 1500 }[tier];
     return urls.flatMap((url, at0) => { const raw = snapshot(url); if (!raw || seen.has(sourceId(url))) return []; seen.add(sourceId(url));
-      const text = normalizeWhitespace(raw), marks = proofs.filter(e => e.url === url), mine = own.includes(url), rows = []; let count = 0, size = 0, last = -9, offset = 0;
+      const text = normalizeWhitespace(raw), marks = proofs.filter(e => e.url === url), mine = own.includes(url), rows = []; let count = 0, last = -9, offset = 0;
       for (const line of raw.split('\n').map(normalizeWhitespace).filter(l => l.length >= 40 && !/cookie|newsletter|subscribe|copyright|^READ MORE|AdSense|^Betting /i.test(l))) for (const s of line.split(SPLIT)) { if (s.length <= 15) continue; count++;
-        const from = text.indexOf(s, offset); if (from >= 0) offset = from; const proof = from >= 0 && marks.some(e => e.offset < from + s.length && e.offset + e.length > from); if (about.test(s)) last = count;
-        const show = !/optional analytics|privacy choices|Amazon Associate|gift guide|Shopping for an F1|The Official History: Revised/i.test(s) && (proof || (mine && size + s.length <= page) || (count - last <= 1 && (mine || s.length <= rest))); rows.push({ n: `${LETTER[at0]}${count}`, text: s, off: !show, from }); if (show) { size += s.length; if (!mine) rest -= s.length; } }
+        const from = text.indexOf(s, offset); if (from >= 0) offset = from; if (about.test(s)) last = count;
+        const junk = /optional analytics|privacy choices|Amazon Associate|gift guide|Shopping for an F1|The Official History: Revised/i.test(s), low = s.toLowerCase();
+        rows.push({ n: `${LETTER[at0]}${count}`, text: s, from, off: true, junk, proof: from >= 0 && marks.some(e => e.offset < from + s.length && e.offset + e.length > from), near: count - last <= 1, hits: words.filter(w => low.includes(w)).length }); }
+      const share = mine ? purse / left : 0; let size = 0; const take = r => { if (r.off && !r.junk) { r.off = false; size += r.text.length; } };
+      rows.filter(r => r.proof).forEach(take);
+      if (mine) { const whole = rows.reduce((n, r) => n + (r.junk ? 0 : r.text.length), 0);
+        if (whole <= share) rows.forEach(take); else { for (const r of rows) { if (size > share * 0.3) break; take(r); }
+          const rank = rows.map((r, i) => ({ i, s: r.hits * 2 + (rows[i - 1]?.hits ?? 0) + (rows[i + 1]?.hits ?? 0) + (r.near ? 1 : 0) })).filter(x => x.s > 1).sort((a, b) => b.s - a.s || a.i - b.i);
+          for (const { i } of rank) { if (size > share) break; [i - 1, i, i + 1].forEach(k => rows[k] && take(rows[k])); }
+          for (const r of rows) { if (size > share) break; take(r); } }
+        purse -= size; left--; }
+      else for (const r of rows) if (r.near && r.off && r.text.length <= rest) { take(r); rest -= r.text.length; }
       return rows.length ? [{ url, letter: LETTER[at0], rows }] : []; });
   }
 
@@ -91,8 +103,12 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
     return [...context(id).season.map(s => `SEASON ${s.en} || ${s.uk} [${[...codes(s.proofs), ...(s.f1db ? ['f1db'] : [])].join(' ')}]`), ...context(id).elsewhere.map(f => `KNOWN ${f.en} (${[...new Set(f.urls.flatMap(u => pages.find(p => p.url === u)?.letter ?? []))].join(' ')})`)];
   }
 
+  /** The approved Ukrainian spelling of everybody in the race, so that a writer looks nothing up. */
+  const slug = s => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/ł/g, 'l').replace(/ø/g, 'o').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const ukNames = id => { const g = json('docs/editorial/names/uk-name-glossary.json'), f = facts[id], found = f.drivers.map(d => [d, g.drivers[slug(d)]]).filter(x => x[1]); return `UK NAMES ${[...found.map(([d, u]) => `${d} = ${u}`), g.circuits[f.circuit] && `${f.circuit} = ${g.circuits[f.circuit]}`].filter(Boolean).join('; ')}`; };
+
   function pack(id, cap) {
-    if (kind === 'race') { const pages = evidence(id), c = context(id); return [`@${id} tier ${c.tier}`, factLines(id), c.angle && `ANGLE ${c.angle}`, ...already(id, pages), ...pages.flatMap(s => { const rows = s.rows.filter(r => !r.off); return rows.length ? [`SOURCE ${s.letter} ${s.url}`, ...rows.map(r => `${r.n} ${r.text}`)] : []; })].filter(Boolean).join('\n'); }
+    if (kind === 'race') { const pages = evidence(id), c = context(id); return [`@${id} tier ${c.tier}`, factLines(id), c.angle && `ANGLE ${c.angle}`, ukNames(id), ...already(id, pages), ...pages.flatMap(s => { const rows = s.rows.filter(r => !r.off); return rows.length ? [`SOURCE ${s.letter} ${s.url}`, ...rows.map(r => `${r.n} ${r.text}`)] : []; })].filter(Boolean).join('\n'); }
     const a = articles.get(id), d = dossier(id), used = names.filter(n => (facts[id].drivers ?? Object.values(facts[id].years).flatMap(y => y.drivers ?? [])).some(x => n.en.includes(x.split(' ').at(-1))));
     return [`@${id}`, factLines(id), used.length && `UK names: ${list(used.map(n => n.uk))}`,
       ...(d ? d.sections.flatMap(s => [`NOW # ${s.title.en} | ${s.title.uk}`, ...s.sentences.map(x => `NOW ${x.en} || ${x.uk}`)]) : a.sections.flatMap(s => [`NOW EN: ${s.body.en}`, `NOW UK: ${s.body.uk}`])), `LIMITS: ${a.research_limitations}`,
@@ -164,19 +180,20 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
   function checkpack(id) {
     const r = refs(id), items = open(id).map(s => ({ ...s, ref: r[keyOf(s)] })), used = new Map(); if (!items.length) return '';
     const out = items.map((s, i) => { const found = locate(id, s); found.passages.forEach(p => used.set(p.ref, p.text)); const w = warn(id, s, found); return `[${i + 1}] ${s.en} || ${s.uk} [${s.ref.join(' ')}]${w ? `\n    ! ${w}` : ''}`; });
-    return [`@${id}`, factLines(id), ...out, ...[...used].sort((x, y) => x[0][0].localeCompare(y[0][0]) || x[0].slice(1) - y[0].slice(1)).map(([n, t]) => `${n} ${t}`)].join('\n');
+    return [`@${id}`, factLines(id), ...(kind === 'race' ? dossier(id).sections.map((s, i) => `TITLE ${i + 1} | ${s.title.en} | ${s.title.uk}`) : []), ...out, ...[...used].sort((x, y) => x[0][0].localeCompare(y[0][0]) || x[0].slice(1) - y[0].slice(1)).map(([n, t]) => `${n} ${t}`)].join('\n');
   }
 
   function accept(file, checker, today) {
     const jobs = new Map(); let id;
     for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue; if (l[0] === '@') { id = l.slice(1).trim(); jobs.set(id, []); } else jobs.get(id).push(l); }
     for (const [cid, lines] of jobs) {
-      const d = dossier(cid), items = open(cid), known = verdicts(cid), r = refs(cid), state = new Map(), human = new Set(); let fixed = 0, dropped = 0;
+      const d = dossier(cid), items = open(cid), known = verdicts(cid), r = refs(cid), state = new Map(), human = new Set(), retitled = []; let fixed = 0, dropped = 0;
       const numbers = t => t.split(/[ ,]+/).filter(Boolean).flatMap(x => { const [a, b = a] = x.split('-').map(Number); return Array.from({ length: b - a + 1 }, (_, i) => a + i); });
-      for (const l of lines) { const [, op, rest] = l.match(/^(ok|h|fix|drop|\?)\s*(.*)$/) ?? []; if (!op) throw new Error(`${cid}: cannot read ${l}`);
-        if (op === 'ok') numbers(rest).forEach(n => state.set(n, { op })); else if (op === 'h') numbers(rest).forEach(n => human.add(n)); else if (op === 'drop') numbers(rest).forEach(n => state.set(n, { op }));
+      for (const l of lines) { const [, op, rest] = l.match(/^(ok|h|fix|drop|title|\?)\s*(.*)$/) ?? []; if (!op) throw new Error(`${cid}: cannot read ${l}`);
+        if (op === 'ok') numbers(rest).forEach(n => state.set(n, { op })); else if (op === 'h') numbers(rest).forEach(n => human.add(n)); else if (op === 'title') { const [n, en, uk] = rest.split('|').map(x => x.trim()); if (!uk || !d.sections[n - 1]) throw new Error(`${cid}: ${l}`); retitled.push([d.sections[n - 1], { en, uk }]); } else if (op === 'drop') numbers(rest).forEach(n => state.set(n, { op }));
         else if (op === '?') d.open_questions.push(rest); else { const [, n, text] = rest.match(/^(\d+)\s*\|\s*(.*)$/) ?? []; if (!n) throw new Error(`${cid}: ${l}`); state.set(+n, { op, s: line(text) }); } }
       const missing = items.map((_, i) => i + 1).filter(n => !state.has(n)); if (missing.length) throw new Error(`${cid}: no decision for ${missing}`);
+      for (const [s, title] of retitled) s.title = title;
       const record = (s, ref, n, note) => { const found = locate(cid, { ...s, ref }); known[keyOf(s)] = { en: s.en, verdict: 'supported', evidence: found.evidence, ...(found.f1db ? { f1db: 'pinned archive row' } : {}), ...(human.has(n) || note ? { note: [note, human.has(n) && 'human_review'].filter(Boolean).join('; ') } : {}), checker, checked_on: today }; };
       items.forEach((s, i) => { const n = i + 1, x = state.get(n), k = keyOf(s), sec = d.sections.find(q => q.sentences.some(y => keyOf(y) === k)), at0 = sec.sentences.findIndex(y => keyOf(y) === k);
         if (x.op === 'ok') record(s, r[k], n); else if (x.op === 'drop') { sec.sentences.splice(at0, 1); dropped++; }

@@ -1,0 +1,282 @@
+{
+ "race_id": "1956-06",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "537268ed29e2b5eb": {
+   "en": "Tony Brooks's throttle linkage, the connection between pedal and engine, broke out on the Silverstone circuit, and he repaired it with a pen borrowed from a marshal.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 5269,
+     "length": 153,
+     "sha256": "c9d8e7b432fd0bf3702340e88658e6a6996f98c056014047020c9f4bbfee60dc"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 5423,
+     "length": 136,
+     "sha256": "8bc9c98d8dc6d4ecaadd263d896589621a596a1af36d21a849546da5c8b0a1b6"
+    }
+   ],
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26"
+  },
+  "e26bf279fc469346": {
+   "en": "The fix let him crawl back to the pits, where he hoped for something sturdier.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 5423,
+     "length": 136,
+     "sha256": "8bc9c98d8dc6d4ecaadd263d896589621a596a1af36d21a849546da5c8b0a1b6"
+    }
+   ],
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26"
+  },
+  "14dec0937c0e037a": {
+   "en": "He went out again, but a few laps later the throttle stuck at Abbey.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 5560,
+     "length": 95,
+     "sha256": "0c2b1631ecf9c83780142c5f72ea3544b7f027ed1735114e505f8f3ff794b591"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1956.html",
+     "offset": 1459,
+     "length": 89,
+     "sha256": "f58b65692fd3238b4d55a89dcffe1317563268a37cee6ac7463ed466c784120f"
+    }
+   ],
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26"
+  },
+  "4e51ee36dd083bdf": {
+   "en": "The BRM rolled, threw its driver out and burned.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 5560,
+     "length": 95,
+     "sha256": "0c2b1631ecf9c83780142c5f72ea3544b7f027ed1735114e505f8f3ff794b591"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1956.html",
+     "offset": 1549,
+     "length": 76,
+     "sha256": "2ac8f4f14a2df46cddd5a1c1769c01c52d80599848de7a9920a76fa510841d12"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 5656,
+     "length": 132,
+     "sha256": "5e296fcec8b9f8edf2e9115190fd8e1587c314695446a2ac841e7b510de67b36"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+      "offset": 5560,
+      "length": 95,
+      "sha256": "0c2b1631ecf9c83780142c5f72ea3544b7f027ed1735114e505f8f3ff794b591"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1956.html",
+      "offset": 1549,
+      "length": 76,
+      "sha256": "2ac8f4f14a2df46cddd5a1c1769c01c52d80599848de7a9920a76fa510841d12"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+      "offset": 5656,
+      "length": 132,
+      "sha256": "5e296fcec8b9f8edf2e9115190fd8e1587c314695446a2ac841e7b510de67b36"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "593c87a9649dea68": {
+   "en": "Motor Sport records that Brooks was lucky to get away with a broken jaw and a chipped ankle.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 5656,
+     "length": 132,
+     "sha256": "5e296fcec8b9f8edf2e9115190fd8e1587c314695446a2ac841e7b510de67b36"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+      "offset": 5656,
+      "length": 132,
+      "sha256": "5e296fcec8b9f8edf2e9115190fd8e1587c314695446a2ac841e7b510de67b36"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "b9721188872d9af6": {
+   "en": "It was a brutal end to a bright start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1956.html",
+     "offset": 827,
+     "length": 143,
+     "sha256": "1fa8121dab06ac48838a5cb251e3a0a9365deebe18ff40991b3644514d71d7b4"
+    }
+   ],
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26"
+  },
+  "073c2cd6b6715499": {
+   "en": "Mike Hawthorn had taken the other BRM into the lead, Brooks had quickly slotted into second, and home crowds watched British drivers fill the first five places for a while.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1956.html",
+     "offset": 827,
+     "length": 143,
+     "sha256": "1fa8121dab06ac48838a5cb251e3a0a9365deebe18ff40991b3644514d71d7b4"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 4421,
+     "length": 227,
+     "sha256": "949b61db1d73a0f2125a4034b580707c4d97acf502f41e7e8815eae894fe9a74"
+    }
+   ],
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26"
+  },
+  "2dfce966977eb787": {
+   "en": "Even Fangio, perhaps feeling the pressure, spun his Ferrari at Becketts.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 4421,
+     "length": 227,
+     "sha256": "949b61db1d73a0f2125a4034b580707c4d97acf502f41e7e8815eae894fe9a74"
+    }
+   ],
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26"
+  },
+  "c9fe5e8b2e3ee6b3": {
+   "en": "The P25, as this BRM was called, was astonishingly quick and just as fickle.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 1648,
+     "length": 217,
+     "sha256": "a34ee548aa1aa5738412bcf6fa4feb5e7ffcca457af2b76066570ef8bb9281af"
+    }
+   ],
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26"
+  },
+  "d7e5ffa8bd4fb879": {
+   "en": "At Silverstone he stopped on lap 23, which Motor Sport considered just as well.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 5209,
+     "length": 59,
+     "sha256": "0381c6f105bf7fb33a64ee1e66784b135b87008525ddea7fbddf89179b5343bd"
+    }
+   ],
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26"
+  },
+  "ea249c8ea6926324": {
+   "en": "The British cars now had speed to spare at home, but, as Motor Sport puts it, they clearly remained short of stamina.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 4330,
+     "length": 90,
+     "sha256": "d7f7f1359094223c5792ae25d70ed59c387c49ac7d675fdb0ce6bf7ee29d0ed6"
+    }
+   ],
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26"
+  },
+  "0a3a5a3f9fa07019": {
+   "en": "Brooks, the man with the pen, had stunned a phalanx of Maseratis at Syracuse the previous October, winning for Connaught.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 618,
+     "length": 222,
+     "sha256": "9942ed3a7bae8a36381f591966ceffc664c8cb8cf4ce5b2eb670cced0a65a338"
+    }
+   ],
+   "checker": "race-checker-6",
+   "checked_on": "2026-12-26"
+  },
+  "cba421437b4a0dfb": {
+   "en": "According to Motor Sport, a seized universal joint had already rolled one over earlier at Goodwood and thrown Hawthorn out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 1648,
+     "length": 217,
+     "sha256": "a34ee548aa1aa5738412bcf6fa4feb5e7ffcca457af2b76066570ef8bb9281af"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+      "offset": 1648,
+      "length": 217,
+      "sha256": "a34ee548aa1aa5738412bcf6fa4feb5e7ffcca457af2b76066570ef8bb9281af"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye--those-50s-heroes/",
+      "offset": 5498,
+      "length": 537,
+      "sha256": "35f7234fe2ac7df086dfe91315bf5bdf9679238c8731b347db2a06a8bdf3805c"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}

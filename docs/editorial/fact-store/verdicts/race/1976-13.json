@@ -512,7 +512,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "authoritative_primary",
-    "why": "Motor Sport race report written at the time",
+    "why": "Motor Sport report written at the time, October 1976",
     "evidence": [
      {
       "url": "https://www.motorsportmagazine.com/archive/article/october-1976/23/italian-grand-prix-10/",
@@ -521,7 +521,7 @@
       "sha256": "7b7c03cdab5f0d8e539e296f51cbe8b9966d3bb53acc30ec40b75ade938dc275"
      }
     ],
-    "checker": "race-sensitive-1",
+    "checker": "race-confirm-1",
     "checked_on": "2026-12-26"
    }
   },
@@ -553,8 +553,8 @@
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "McLaren participant's own words; the passages do not name the speaker",
+    "basis": "not_sensitive",
+    "why": "attributed account of the team's side",
     "evidence": [
      {
       "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/laudas-comeback",
@@ -575,7 +575,7 @@
       "sha256": "a69af0b8881d181f38509a1f8888276787e7d24ad1be09d96e326a7b5e784968"
      }
     ],
-    "checker": "race-sensitive-1",
+    "checker": "race-confirm-1",
     "checked_on": "2026-12-26"
    }
   },
@@ -602,7 +602,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "ruling attributed to the one publisher",
+    "why": "attributed to Motor Sport",
     "evidence": [
      {
       "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/laudas-comeback",
@@ -617,7 +617,7 @@
       "sha256": "59842ce74ff1dd1e9532475cb6d202d3d25786737e2a50dcbc19d2f9660edcac"
      }
     ],
-    "checker": "race-sensitive-3",
+    "checker": "race-confirm-1",
     "checked_on": "2026-12-26"
    }
   }

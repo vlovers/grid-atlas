@@ -1,0 +1,420 @@
+{
+ "race_id": "1954-06",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "c5dec01606764370": {
+   "en": "On the Friday at the Nürburgring, Onofre Marimón was lapping about 10 seconds outside 10 minutes.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 10191,
+     "length": 194,
+     "sha256": "64296832512fce4a1daabdd27f448d193f1ac956b3592f60573fc2a68e9983ea"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "practice lap time only",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 10191,
+      "length": 194,
+      "sha256": "64296832512fce4a1daabdd27f448d193f1ac956b3592f60573fc2a68e9983ea"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "96201c8b650a018a": {
+   "en": "According to a biography site devoted to Juan Manuel Fangio, the older man told him to wait, so that they could go round together the next day and he could show him the lines.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 10191,
+     "length": 194,
+     "sha256": "64296832512fce4a1daabdd27f448d193f1ac956b3592f60573fc2a68e9983ea"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "advice between drivers, attributed to the biography site",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 10191,
+      "length": 194,
+      "sha256": "64296832512fce4a1daabdd27f448d193f1ac956b3592f60573fc2a68e9983ea"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "d426f3b3c28b0b2e": {
+   "en": "The two Argentines had raced side by side at Maserati since the summer of 1953, before Fangio moved to Mercedes.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 10037,
+     "length": 153,
+     "sha256": "abb1233be5295c5687f12df769cd640c2d5b24e559326f45c700d0a0667486f4"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 632,
+     "length": 76,
+     "sha256": "99bf9c5211bf402cd068ee22ec2b54df495522e2c112e8b40e8171e8e9cf93d4"
+    }
+   ],
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26"
+  },
+  "96ba9e969eac2370": {
+   "en": "On the Saturday morning, the site's account goes on, Marimón went out early, with his father Domingo timing him from the pits.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 10386,
+     "length": 57,
+     "sha256": "d98ee9e06c023095f362f67115d9b5e6dff0dc4953748717ff68ba81d38cbe43"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 10444,
+     "length": 113,
+     "sha256": "56296893a6cbc7954e79f18ece4f56c9c265c092e212134b3cfb4cb50374abc0"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "going out early and being timed, attributed; no harm stated",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 10386,
+      "length": 57,
+      "sha256": "d98ee9e06c023095f362f67115d9b5e6dff0dc4953748717ff68ba81d38cbe43"
+     },
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 10444,
+      "length": 113,
+      "sha256": "56296893a6cbc7954e79f18ece4f56c9c265c092e212134b3cfb4cb50374abc0"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "f49093ac46cc8a56": {
+   "en": "The same account says he wanted to get under 10 minutes before the rain came.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 10444,
+     "length": 113,
+     "sha256": "56296893a6cbc7954e79f18ece4f56c9c265c092e212134b3cfb4cb50374abc0"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "lap-time aim, attributed to the same account",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 10444,
+      "length": 113,
+      "sha256": "56296893a6cbc7954e79f18ece4f56c9c265c092e212134b3cfb4cb50374abc0"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "807d5fa8c3324457": {
+   "en": "He crashed on the fast downhill section before the bridge at Adenau, near Wehrseifen, and was killed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1954.html",
+     "offset": 581,
+     "length": 238,
+     "sha256": "8486c193915d4982efee42547121ec7f4251363b64001f2cb575e924b69635d2"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1954-german-grand-prix/",
+     "offset": 4517,
+     "length": 77,
+     "sha256": "570b8ed995eb35a974791cf0713fe0a4f0a7cfc732ba925744a5620688583004"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1954.html",
+      "offset": 581,
+      "length": 238,
+      "sha256": "8486c193915d4982efee42547121ec7f4251363b64001f2cb575e924b69635d2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1954-german-grand-prix/",
+      "offset": 4517,
+      "length": 77,
+      "sha256": "570b8ed995eb35a974791cf0713fe0a4f0a7cfc732ba925744a5620688583004"
+     },
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 10448,
+      "length": 371,
+      "sha256": "c863ac6e5198154b4963ff2de7f7a6644a9b52136f6df002a3ed3da1fe9dc4c6"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "61ef84d6cbb6cdfb": {
+   "en": "His death led to withdrawals, and Maserati's Luigi Villoresi and Ken Wharton did not start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1954-german-grand-prix/",
+     "offset": 3543,
+     "length": 85,
+     "sha256": "677f4e55b7ecbaaf93111ecc55164d826302e4646b186a0850c54728b417429d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1954.html",
+     "offset": 2637,
+     "length": 46,
+     "sha256": "8a6c5aa5084f50140740d48a86a869053735ce345de490af7a9a8dfa12e88ade"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1954.html",
+     "offset": 2684,
+     "length": 43,
+     "sha256": "37c7bde6528671244df767de2ef5b2e3b6d6fe44eec96f80c3e8b6ee63e108ba"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1954-german-grand-prix/",
+      "offset": 3543,
+      "length": 85,
+      "sha256": "677f4e55b7ecbaaf93111ecc55164d826302e4646b186a0850c54728b417429d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1954.html",
+      "offset": 2637,
+      "length": 46,
+      "sha256": "8a6c5aa5084f50140740d48a86a869053735ce345de490af7a9a8dfa12e88ade"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1954.html",
+      "offset": 2684,
+      "length": 43,
+      "sha256": "37c7bde6528671244df767de2ef5b2e3b6d6fe44eec96f80c3e8b6ee63e108ba"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "b0c8b3bfbed66eec": {
+   "en": "Fangio did race.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26"
+  },
+  "f4b89d1c6182ba57": {
+   "en": "In the new open-wheeled Mercedes, over 22 laps and more than three and three-quarter hours, he won from pole position.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1954-german-grand-prix/",
+     "offset": 3320,
+     "length": 142,
+     "sha256": "4bea2dae2e3f772cf0ff20d871700e452bce7be5a464c26198a532d205aa1d3e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26"
+  },
+  "7a8c129cf54010fc": {
+   "en": "José Froilán González, a close friend of Marimón, gave up his Ferrari to Mike Hawthorn during the race; one account says he was deeply affected by the death.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://f1i.com/images/288709-a-heavy-loss-for-fangio-gonzalez-and-argentina.html",
+     "offset": 416,
+     "length": 190,
+     "sha256": "8d5abf5a916fd6166386b00754e80f07b52cf3cb7ccd257abec3a381a8ac60fe"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1954.html",
+     "offset": 1255,
+     "length": 88,
+     "sha256": "cf355d59043bba0a9e7c9a4ef321d3f14037d8254c938c5a27bc6ce12ac81c2e"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1954-german-grand-prix/",
+     "offset": 6157,
+     "length": 77,
+     "sha256": "d08f1435a0af6946c5497c472281e280f265fd7f27173d6309091dad1fd9857f"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://f1i.com/images/288709-a-heavy-loss-for-fangio-gonzalez-and-argentina.html",
+      "offset": 416,
+      "length": 190,
+      "sha256": "8d5abf5a916fd6166386b00754e80f07b52cf3cb7ccd257abec3a381a8ac60fe"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1954.html",
+      "offset": 1255,
+      "length": 88,
+      "sha256": "cf355d59043bba0a9e7c9a4ef321d3f14037d8254c938c5a27bc6ce12ac81c2e"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1954-german-grand-prix/",
+      "offset": 6157,
+      "length": 77,
+      "sha256": "d08f1435a0af6946c5497c472281e280f265fd7f27173d6309091dad1fd9857f"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "485d8b08c182e87d": {
+   "en": "Fifteen years later Fangio wrote in the magazine El Gráfico about being crowned the winner by West Germany's president, and said he had not been happy at all.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 12685,
+     "length": 91,
+     "sha256": "bc570ee8cf448517101536213c78e0c6cf6bb9f07f9a9322fa1645ad1d1ab745"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 12777,
+     "length": 77,
+     "sha256": "99ea178ab28ffec3f1cc8be4378451df3b23f2335d3e0e8556548394b784b328"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 12855,
+     "length": 86,
+     "sha256": "6056158d65f3791f6fd75f628803fa66e0fff7650439855aba896372c55c24ab"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Fangio's own signed article in El Grafico, 1969, as quoted",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 12685,
+      "length": 91,
+      "sha256": "bc570ee8cf448517101536213c78e0c6cf6bb9f07f9a9322fa1645ad1d1ab745"
+     },
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 12777,
+      "length": 77,
+      "sha256": "99ea178ab28ffec3f1cc8be4378451df3b23f2335d3e0e8556548394b784b328"
+     },
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 12855,
+      "length": 86,
+      "sha256": "6056158d65f3791f6fd75f628803fa66e0fff7650439855aba896372c55c24ab"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "4564fba97e88634c": {
+   "en": "\"The day before, there, we had lost 'Pinocho' Marimón,\" he wrote.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 12777,
+     "length": 77,
+     "sha256": "99ea178ab28ffec3f1cc8be4378451df3b23f2335d3e0e8556548394b784b328"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Fangio's own words from his signed article",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 12777,
+      "length": 77,
+      "sha256": "99ea178ab28ffec3f1cc8be4378451df3b23f2335d3e0e8556548394b784b328"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}

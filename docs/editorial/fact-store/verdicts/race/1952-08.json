@@ -1,0 +1,296 @@
+{
+ "race_id": "1952-08",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "08c7c9502114ab54": {
+   "en": "On 7 June he raced a BRM at Dundrod in Northern Ireland, with a Maserati waiting for him at Monza the next afternoon.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 1996,
+     "length": 133,
+     "sha256": "664817f9e1a2aaca55f363e9090025666a6dc8284fa87eda0e7d0ead7e95a928"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 2130,
+     "length": 149,
+     "sha256": "0f51ee8af827a9aeeee57d7726e3e96905a0d7d8fc722d9ea4b4b655f49c304c"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1952/",
+     "offset": 11255,
+     "length": 53,
+     "sha256": "454cdc3e5781a1246dd5a648b0a6a192daac8b982b62eb10139788d3597bab3a"
+    }
+   ],
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26"
+  },
+  "1c5bed26a4ce3e7d": {
+   "en": "A promised lift in a private plane fell through, and he made the journey overnight by air and road.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 2280,
+     "length": 197,
+     "sha256": "afdc4272db4d54a02c32c42ff34455b06e3716383325ebad87e52f81544e0173"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 2478,
+     "length": 162,
+     "sha256": "1ab0f203f5f142790cb0c955a5096afcfa7a96a9dc9b3d2012d4c9938ae040ea"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1952/",
+     "offset": 11309,
+     "length": 198,
+     "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+    }
+   ],
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26"
+  },
+  "52269aad1b12f967": {
+   "en": "\"I got to the Monza Autodrome at two in the afternoon, at 2.30 I was racing and at three I was in hospital,\" Fangio recalled.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 3754,
+     "length": 107,
+     "sha256": "04a4f80be617a1b0e9b1216304bd2d1296305c3b21307c0c9a63573497d02c7b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Fangio's own words, quoted by Doug Nye",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+      "offset": 3754,
+      "length": 107,
+      "sha256": "04a4f80be617a1b0e9b1216304bd2d1296305c3b21307c0c9a63573497d02c7b"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "ded49068ef04e7a4": {
+   "en": "Without having practised, he started from the back, crashed at Lesmo on the second lap of that non-championship race and broke his neck.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 3862,
+     "length": 311,
+     "sha256": "184f56fee845ba96e50f097893294ea1f0eaf8b354cf9c8ca56cb8807943b765"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1952/",
+     "offset": 11309,
+     "length": 198,
+     "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1952/",
+      "offset": 11309,
+      "length": 198,
+      "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+     },
+     {
+      "url": "https://formulascout.com/when-formula-2-ruled-the-world/111208",
+      "offset": 4141,
+      "length": 363,
+      "sha256": "fa8810b6ae762959507e464e99faee4721e9d3468dae4a2b8563dd5d04bb207e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+      "offset": 3862,
+      "length": 311,
+      "sha256": "184f56fee845ba96e50f097893294ea1f0eaf8b354cf9c8ca56cb8807943b765"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "a31a47f6b44aebfb": {
+   "en": "So in September he sent the field away, and it was José Froilán González who showed what the Maserati that Fangio had signed to drive could do there, leading for 36 laps and finishing second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1952/",
+     "offset": 2516,
+     "length": 204,
+     "sha256": "ca26551ac758d027d2035db9a7ff711ba7895c7557c8fa633664c64c53e24e80"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship",
+     "offset": 1513,
+     "length": 73,
+     "sha256": "7b08ab59904729ba1576bc7f58daebe4721ca0471ef4a2b00348305feb64e1b5"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26"
+  },
+  "9d8684c241c61f47": {
+   "en": "Fangio drew his own lesson from June and vowed never again to start a race without proper rest and sleep.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 5787,
+     "length": 143,
+     "sha256": "0b5acf4d057bb795d0ff321363b7ef2d521639225816da7b2b3dd29481672b18"
+    }
+   ],
+   "checker": "race-checker-5",
+   "checked_on": "2026-12-26"
+  },
+  "35dd8344e33defa9": {
+   "en": "By Doug Nye's account in Motor Sport, the plaster cast that had held Juan Manuel Fangio from torso to neck came off on 3 September, and four days later he was at Monza as honorary starter of the Italian Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 5542,
+     "length": 98,
+     "sha256": "8427d6b5207e6aae887e4f406b6ac2b29408680578d24055d87288f9ccbde612"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 5641,
+     "length": 145,
+     "sha256": "2bb24e5e4e5e5dd1ff76a6d3e06823b888ed3fddc60ccaa40c4dd009a0e6e9ba"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Doug Nye in Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+      "offset": 5542,
+      "length": 98,
+      "sha256": "8427d6b5207e6aae887e4f406b6ac2b29408680578d24055d87288f9ccbde612"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+      "offset": 5641,
+      "length": 145,
+      "sha256": "2bb24e5e4e5e5dd1ff76a6d3e06823b888ed3fddc60ccaa40c4dd009a0e6e9ba"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "40244b35a1a92c81": {
+   "en": "According to a biography site devoted to Fangio, it was the same circuit that had put him in the cast three months earlier.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1952/",
+     "offset": 11309,
+     "length": 198,
+     "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1952/",
+     "offset": 9469,
+     "length": 362,
+     "sha256": "3a83e9fc0c40dcb518a4a54d1d66a2039a274c028f67c410d5ba674fdbe6e76f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "juanmanuelfangio.org",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1952/",
+      "offset": 11309,
+      "length": 198,
+      "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+     },
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1952/",
+      "offset": 9469,
+      "length": 362,
+      "sha256": "3a83e9fc0c40dcb518a4a54d1d66a2039a274c028f67c410d5ba674fdbe6e76f"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "2f5da4a8c125e997": {
+   "en": "A biography site devoted to Fangio records that the injury cost the reigning champion the rest of the season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1952/",
+     "offset": 11508,
+     "length": 130,
+     "sha256": "ce48958d92e1cc6628b1637c0b13c19f5e47d62981dca1659ac9c9e0768b4b02"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1952/",
+      "offset": 11508,
+      "length": 130,
+      "sha256": "ce48958d92e1cc6628b1637c0b13c19f5e47d62981dca1659ac9c9e0768b4b02"
+     },
+     {
+      "url": "https://formulascout.com/when-formula-2-ruled-the-world/111208",
+      "offset": 4275,
+      "length": 382,
+      "sha256": "dd6069b5069741c8fd3d9e5c0522bacb53dd09265705834f40297870a6cd3801"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+      "offset": 6525,
+      "length": 405,
+      "sha256": "8256cf081b576f22f8960349535b7f614aad46e005cea508660c0ce7f4757f74"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}
