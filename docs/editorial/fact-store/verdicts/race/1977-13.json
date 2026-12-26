@@ -49,7 +49,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "pre-qualifying objection; nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1977.html",
+      "offset": 202,
+      "length": 133,
+      "sha256": "5a6e6f301288a82992e8c29fb4a7bb1e591ef20c1005501217e4beca4b389fb1"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "bffa9ea11ec6b715": {
    "en": "The results of the Tuesday session were annulled, and all 34 drivers took part in official practice.",
@@ -70,7 +85,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "pre-qualifying results annulled; nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1977.html",
+      "offset": 336,
+      "length": 38,
+      "sha256": "e80da63369aca391f75ae73d6ffbb6c723c0308c39181c4c9169921c032ddafd"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1977-dutch-grand-prix/",
+      "offset": 2793,
+      "length": 79,
+      "sha256": "d6b467df3385beb779ecc3467fe41302620eb764b309152db61a23ee1345fcc2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1977-dutch-grand-prix/",
+      "offset": 3793,
+      "length": 366,
+      "sha256": "f681edf78746af4235a49bdfb4362675a642c473374bda8f4c26312dba599429"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "5c4194ea604d3927": {
    "en": "Having won the argument, Merzario then failed to qualify for the race anyway.",

@@ -35,7 +35,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1977/56/south-african-grand-prix-12/",
+      "offset": 20670,
+      "length": 242,
+      "sha256": "84cd21ae34f4e174f4fd3f0a8bc0f42c1e7d3de2fcde5244e8c7f2575a54e65c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1977-south-african-grand-prix/",
+      "offset": 2001,
+      "length": 117,
+      "sha256": "2d8af1575c2eaf8bc3114a6f403e89021c9fa7829da3be4673991728b5b68f26"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "ad3a6a2bc2bce4d6": {
    "en": "Outside the cockpit hardly anyone had guessed how close he was to losing it.",
@@ -184,7 +204,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1977.html",
+      "offset": 1571,
+      "length": 161,
+      "sha256": "84aabdd71b72bd7dce83159f3f72fc52bf5ed1bb9545b6cb2d7a3cf556657804"
+     },
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1977.html",
+      "offset": 1447,
+      "length": 123,
+      "sha256": "a7d92ecaa37766f5804871c99725f6d78cc58a15f29c7366f12f55f4b38bae72"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 660,
+      "length": 412,
+      "sha256": "5db464665958125d067df6c0038b321ce56380120889e3eb91259bc79c48ba9a"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "a876407396b8582e": {
    "en": "Pryce could not avoid the second of them, 19-year-old Frederik Jansen van Vuuren, who was carrying a fire extinguisher.",
@@ -217,7 +263,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1977.html",
+      "offset": 1779,
+      "length": 67,
+      "sha256": "63ed0e51cf81d7af2e167f304c019c5690e9331708b24e8433f80c3c9cdd03a4"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 1212,
+      "length": 226,
+      "sha256": "c03636e6d9fc4585fb74f1667700de4f4b351c2647ba1105d020c4fdb94c673d"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "0c78ddd9d576a049": {
    "en": "The marshal was killed instantly, and so was Pryce, struck on the helmet by the extinguisher.",
@@ -238,7 +304,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1977.html",
+      "offset": 1847,
+      "length": 125,
+      "sha256": "840cd04605169e9598f4cac391ddab65de57cf90af37aaa964eda2a8451625bf"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 1439,
+      "length": 115,
+      "sha256": "c87ff44ca36a83515eda932d66d81b710653fa4a6b034b13723503cfc1cf3770"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "021228de6578419f": {
    "en": "His Shadow ran on down the hill and collided with Jacques Laffite's Ligier; the Frenchman escaped with minor bruises, and the race was not stopped.",
@@ -265,7 +351,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, April 1977, contemporary report; the same article has the Shadow careering over the brow and down the hill",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1977/56/south-african-grand-prix-12/",
+      "offset": 15490,
+      "length": 221,
+      "sha256": "b588c34868c64ea74262840df063de3945b0780376fd08c824ad866b942de7c2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1977/56/south-african-grand-prix-12/",
+      "offset": 15712,
+      "length": 88,
+      "sha256": "79e6817a98bb4778895b4fa36953f967fa55eb208c7f6fd34984f3d49b8ecde6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1977.html",
+      "offset": 2248,
+      "length": 121,
+      "sha256": "d3682cf4b6b41a7e4998b21e4f23b7bebebb25a4ddfd32b747f00f62a6efa885"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "72dcc9f5efccda1f": {
    "en": "As Lauda passed the scene, part of the wrecked Shadow lodged under the left side of his Ferrari and punctured the water system; grandprix.com identifies it as part of Pryce's roll bar.",
@@ -286,7 +399,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1977/56/south-african-grand-prix-12/",
+      "offset": 15918,
+      "length": 147,
+      "sha256": "0b8616f325cd6bbf893d34b9d16aeddccb2071daaa9031cbba1d49e5fadff624"
+     },
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1977.html",
+      "offset": 2370,
+      "length": 194,
+      "sha256": "ccdc5bebbb671d40bef964cde9f79dd55862d98d95787b34814eff8cd6a132d6"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "25f6acac72d63c28": {
    "en": "The accident had slowed the leader's pace and brought Scheckter, Hunt and Patrick Depailler up to him.",
@@ -398,21 +531,6 @@
    "checker": "race-checker-21",
    "checked_on": "2026-12-26"
   },
-  "9f6cede344b6b457": {
-   "en": "He heard about the deaths on the podium, and said afterwards that \"there was no joy after that\".",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
-     "offset": 1555,
-     "length": 198,
-     "sha256": "e1f13a11ba1fda2ccaa24605f800f3607fd879d3d48272064e1d5a01b41570a4"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
-  },
   "6e619cab0cfef0e4": {
    "en": "As people left, the sky darkened and the rain came back; a young colleague of Motor Sport's reporter remarked that \"the weather reflects the mood of the meeting\".",
    "verdict": "supported",
@@ -426,6 +544,36 @@
    ],
    "checker": "race-checker-21",
    "checked_on": "2026-12-26"
+  },
+  "67fb98a59cad07d7": {
+   "en": "According to Pirelli, he was told of the accident on the podium and said that \"there was no joy after that\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+     "offset": 1555,
+     "length": 198,
+     "sha256": "e1f13a11ba1fda2ccaa24605f800f3607fd879d3d48272064e1d5a01b41570a4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-13",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Pirelli",
+    "evidence": [
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 1555,
+      "length": 198,
+      "sha256": "e1f13a11ba1fda2ccaa24605f800f3607fd879d3d48272064e1d5a01b41570a4"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

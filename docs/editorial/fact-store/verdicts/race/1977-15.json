@@ -118,7 +118,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, November 1977, contemporary report",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/51/the-united-states-grand-prix-2/",
+      "offset": 14946,
+      "length": 231,
+      "sha256": "8214f0110758b00bd29e794e54a50781ff68f10f8de763d0794c42f661a78048"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "16641ecc82ba305b": {
    "en": "Half-way round the 15th lap the Brabham apparently jumped out of gear and was instantly off the road in the catch fencing.",

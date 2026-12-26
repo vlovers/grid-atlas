@@ -114,7 +114,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, July 1977, contemporary report of the opening lap",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1977/43/1977-belgian-grand-prix-report/",
+      "offset": 17720,
+      "length": 96,
+      "sha256": "ce09152e236cdbbc477f7ad73765731385e4cfc184912a5a5c3e8cc47530fda0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1977/43/1977-belgian-grand-prix-report/",
+      "offset": 17817,
+      "length": 79,
+      "sha256": "a353f761189ca2f882a98201cc4f7e0dc731178c7fc7de3b9328e8b36760da88"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1977.html",
+      "offset": 625,
+      "length": 199,
+      "sha256": "1d9ace68db81bed7763fd5a4dab8bc8bbd1e0fed709784ad191317de4e4681ea"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "339b0ab0f7f0daca": {
    "en": "Hunt fell from ninth to 18th at once, yet on slicks he was still quicker than some aspiring champions on rain tyres.",

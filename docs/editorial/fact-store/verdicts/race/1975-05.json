@@ -72,23 +72,23 @@
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Motor Sport, report written at the time; passages here do not mention the deaths",
+    "basis": "not_sensitive",
+    "why": "lobbying over grid size; no death, injury, blame or money",
     "evidence": [
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
-      "offset": 108,
-      "length": 177,
-      "sha256": "8e8043e99e1c96bcf4aa19a95b3e555b41e26cf51c0c9c232da110084b64f887"
-     },
      {
       "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
       "offset": 1070,
       "length": 242,
       "sha256": "18aa857d40323c36948e37119ac1c99aa4f12627e71b7e3cade7e7ff7870ae84"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+      "offset": 108,
+      "length": 177,
+      "sha256": "8e8043e99e1c96bcf4aa19a95b3e555b41e26cf51c0c9c232da110084b64f887"
      }
     ],
-    "checker": "race-sensitive-12",
+    "checker": "race-sensitive-13",
     "checked_on": "2026-12-26"
    }
   }

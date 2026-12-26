@@ -209,7 +209,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, November 1974, contemporary report of the FIA Court of Appeal decision",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1974/47/the-british-grand-prix-19/",
+      "offset": 16453,
+      "length": 568,
+      "sha256": "ea3d6d637bcbcde60701a16304e5e9b3bee2583f4e7607c5616122840cee07b2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1974-british-grand-prix/",
+      "offset": 2072,
+      "length": 162,
+      "sha256": "80f477e9b3e96b0e4e760690751db0c077be28d7f33a9c6ba5fad6924cbd5b56"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

@@ -393,8 +393,14 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "Motor Sport, the only publisher of the money reason, now named",
+    "why": "Motor Sport",
     "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship",
+      "offset": 1878,
+      "length": 193,
+      "sha256": "2b5b4a9b12de62940aff0914388f611f1ca2d00a950640fcf40d9ca4a5eb7350"
+     },
      {
       "url": "https://www.heskethracing.co.uk/zandvoort-1975/",
       "offset": 4371,
@@ -406,15 +412,9 @@
       "offset": 4422,
       "length": 74,
       "sha256": "1b7e7176249116619229d1e0262d54666bd4af69c27fa335e77dba2a4d8cba92"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship",
-      "offset": 1878,
-      "length": 193,
-      "sha256": "2b5b4a9b12de62940aff0914388f611f1ca2d00a950640fcf40d9ca4a5eb7350"
      }
     ],
-    "checker": "race-sensitive-12",
+    "checker": "race-sensitive-13",
     "checked_on": "2026-12-26"
    }
   }

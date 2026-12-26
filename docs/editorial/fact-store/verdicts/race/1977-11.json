@@ -16,7 +16,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "undisputed classification: disqualified for an illegal race entry after 9 laps",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1977-german-grand-prix/",
+      "offset": 8985,
+      "length": 62,
+      "sha256": "60a1ab0152b639a0c9360a1b13fcea8bba321896bfcf4637e0da0aaaab62ba17"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "ea4986b836085c4d": {
    "en": "The ATS team had expanded to two cars and brought him in to run a second Penske alongside Jean-Pierre Jarier.",
@@ -53,7 +68,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "undisputed classification: pit-lane start, gear linkage, illegal entry",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1977-german-grand-prix/",
+      "offset": 8985,
+      "length": 62,
+      "sha256": "60a1ab0152b639a0c9360a1b13fcea8bba321896bfcf4637e0da0aaaab62ba17"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

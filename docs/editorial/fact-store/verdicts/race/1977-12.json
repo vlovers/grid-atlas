@@ -163,7 +163,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1977/74/austrian-grand-prix-6/",
+      "offset": 952,
+      "length": 340,
+      "sha256": "2be8c9e8b83e633a4f2ffa2e7007909e8fb426c030e62657d17f78151139ad39"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 3611,
+      "length": 205,
+      "sha256": "966441ebd6786a6beabf44ff37ff614551418715bf6f7cdbfd6ef7de5ed0fd0c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1977/57/the-united-states-grand-prix-west/",
+      "offset": 1088,
+      "length": 419,
+      "sha256": "a5da71b29e6a714cc7e79d33bb7ad603fc51d08a35ee12555d84c73f55b5acb7"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "39620e6506334ab6": {
    "en": "At the finish the Shadow crew leapt over the pit wall to welcome him.",

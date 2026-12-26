@@ -119,7 +119,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, November 1977, contemporary report",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+      "offset": 10737,
+      "length": 247,
+      "sha256": "91784834e0bc7099006365cc314a6f16c86a95b2e704a0cd082c969479e6af6c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+      "offset": 10985,
+      "length": 175,
+      "sha256": "9131520c3f5fc83b7824d4fd33079f8358773e45e0af7eab33cbd7200102c25b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+      "offset": 11161,
+      "length": 116,
+      "sha256": "35e50e076325d23bd7fee6f9f5b368bde79bab7022c7540503479b988c8c4d3d"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "e14dabeee7be6fd5": {
    "en": "Hunt had been briefly trapped in the wreckage, and what might well have been a McLaren one-two was gone.",
@@ -148,7 +175,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, November 1977, contemporary report, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+      "offset": 11278,
+      "length": 279,
+      "sha256": "27972e8f611d5ddc83ddfa3fbbad1f12bc85ba5c57e6fd659763892e1e30dcaa"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   },
   "de7857ea11976677": {
    "en": "With fewer than 20 laps left Andretti had lapped the entire field; he lowered his rev limit to 9,500 and even let Scheckter's Wolf unlap itself.",
@@ -233,7 +275,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, November 1977, contemporary report",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+      "offset": 12504,
+      "length": 199,
+      "sha256": "5fe8aab064aecdb6a72d59a670c5b654b802b37b4d97c1bfcc540159ce3bb9b9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+      "offset": 12704,
+      "length": 91,
+      "sha256": "9239f0287ee1eaec08a5b212f00f0cf572b67ff7f158c8b6ff43c830934c4f68"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+      "offset": 12796,
+      "length": 159,
+      "sha256": "1e3e0859547c35a4aab0805c3a3e0373b83849cd2a2d8a2833b9cf980e039545"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }
