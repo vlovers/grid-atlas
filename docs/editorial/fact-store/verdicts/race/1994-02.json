@@ -1,0 +1,318 @@
+{
+ "race_id": "1994-02",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "dfeb2801cbbf5713": {
+   "en": "Charlie Whiting of the FIA spent part of the build-up at the new Aida circuit simply listening to cars pulling out of its endless slow corners and hairpins.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 2150,
+     "length": 139,
+     "sha256": "32088914d0a601bb10c96d2782a3586f0a8aa7ee3d0e08e69d7b065a7b5e8045"
+    },
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 2290,
+     "length": 219,
+     "sha256": "bd0fae629d6f0506b99b4935c867faa97a1be57f1748d27889e2e46f153f28fe"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "348b34dcefbe82cd": {
+   "en": "He was waiting for the popping of engine cylinders being cut, a possible sign of traction control, the electronics that stop the rear wheels spinning and that had just been banned with other driver aids.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 2510,
+     "length": 162,
+     "sha256": "2c8d12909e69ba48d6ed626e3db12cc1e17cac2908e8d8ea4861ad882917dfb6"
+    },
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 3355,
+     "length": 172,
+     "sha256": "8a9780a5fc57ef652e7cf415b2069eca4fd84b57ffeae267f670b9a1ac954ec1"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "f2bfbe8aa1b19f25": {
+   "en": "One car in particular caught his attention.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 2673,
+     "length": 75,
+     "sha256": "3bf0e6e8b2db122e20c43cbeadb356a8509e6dfb268c14cbe60100c1be88cd3c"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "015f91ba97184e36": {
+   "en": "Then, as RaceFans tells it, Nicola Larini, standing in at Ferrari for the injured Jean Alesi, told the Italian press that the team was running a form of the banned system, and Ferrari quickly issued a denial.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 2846,
+     "length": 198,
+     "sha256": "a869e049d556e07dac4dc5a1834022c952b07c7c7bf339142aad7f79bc61244a"
+    },
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 3045,
+     "length": 191,
+     "sha256": "063a407baa563edcc1c73902b7b5edc2b4c71ed80dd176ca2144faa66b42c194"
+    },
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 3237,
+     "length": 117,
+     "sha256": "4a3cb86e70026a8693e0b3da8c1bf77e87c2b4a135f30d16b404e9a9d4bac40a"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=256974",
+      "offset": 2846,
+      "length": 198,
+      "sha256": "a869e049d556e07dac4dc5a1834022c952b07c7c7bf339142aad7f79bc61244a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1994.html",
+      "offset": 1729,
+      "length": 390,
+      "sha256": "b4787800c269465a145f38add4dec860dc1a197145aa42cfc255c6e509c3fb20"
+     },
+     {
+      "url": "https://www.racefans.net/?p=256974",
+      "offset": 3045,
+      "length": 191,
+      "sha256": "063a407baa563edcc1c73902b7b5edc2b4c71ed80dd176ca2144faa66b42c194"
+     },
+     {
+      "url": "https://www.racefans.net/?p=256974",
+      "offset": 3237,
+      "length": 117,
+      "sha256": "4a3cb86e70026a8693e0b3da8c1bf77e87c2b4a135f30d16b404e9a9d4bac40a"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "b6cce19e60a5f88d": {
+   "en": "Team boss Jean Todt maintained that Whiting had approved a \"variable rev limiter\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 3528,
+     "length": 189,
+     "sha256": "0453800f1b0abc3fd76ac5b389686ddb142db5126d5399d02f3f87f686742dec"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the team boss's own defence, covered by the RaceFans attribution of the preceding sentence",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=256974",
+      "offset": 3528,
+      "length": 189,
+      "sha256": "0453800f1b0abc3fd76ac5b389686ddb142db5126d5399d02f3f87f686742dec"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "d9d5e4e90e847a34": {
+   "en": "The FIA's statement said that both cars had carried, in Saturday's free practice, a device which in certain circumstances limited engine power; its technical delegate was not satisfied that it was fully legal, and Ferrari, advised not to use it, complied.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 3718,
+     "length": 263,
+     "sha256": "69a354e5f99305d76a8f2dde7c45ea0d63e0f65ce2ffb26c7f38c95c27de1785"
+    },
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 3982,
+     "length": 147,
+     "sha256": "4beeac6d9d028da2157f5335620081128d189ac084efd7a4747c337c50bd07dc"
+    },
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 4130,
+     "length": 31,
+     "sha256": "b2e13dbe06eca91427a4595c2ee046a339f63fd779f870215e9eface2b9b93ea"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA statement quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=256974",
+      "offset": 3718,
+      "length": 263,
+      "sha256": "69a354e5f99305d76a8f2dde7c45ea0d63e0f65ce2ffb26c7f38c95c27de1785"
+     },
+     {
+      "url": "https://www.racefans.net/?p=256974",
+      "offset": 3982,
+      "length": 147,
+      "sha256": "4beeac6d9d028da2157f5335620081128d189ac084efd7a4747c337c50bd07dc"
+     },
+     {
+      "url": "https://www.racefans.net/?p=256974",
+      "offset": 4130,
+      "length": 31,
+      "sha256": "b2e13dbe06eca91427a4595c2ee046a339f63fd779f870215e9eface2b9b93ea"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "6c18f693d6ba824d": {
+   "en": "Max Mosley had promised draconian penalties for breaking the ban, a pledge that RaceFans says now rang hollow.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 4162,
+     "length": 120,
+     "sha256": "0d0551249cada45b7b1b8067377707bc592cc1ec05057f1c90a20ad63ef7854e"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=256974",
+      "offset": 4162,
+      "length": 120,
+      "sha256": "0d0551249cada45b7b1b8067377707bc592cc1ec05057f1c90a20ad63ef7854e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1994/14/benetton-in-the-dock/",
+      "offset": 1703,
+      "length": 436,
+      "sha256": "8b18223061779782a18a27ca5b05a9fefa3181f2eccd390d88cf10f77048b647"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "72fedf102935eb11": {
+   "en": "Ayrton Senna's race ended at the first corner, where Mika Häkkinen tapped the back of his Williams into a spin and Larini then hit it in the gravel.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 9157,
+     "length": 137,
+     "sha256": "596a82c93ddd7df23f778801b77d809288d4fe8e40eb277ba0e14d85f51b0874"
+    },
+    {
+     "url": "https://www.racefans.net/?p=256974",
+     "offset": 9295,
+     "length": 109,
+     "sha256": "12ceefef614e90b469accc8bfe6e26a60c7a45a9dff60aaa7c37d370153a5396"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "78e138fb239587ab": {
+   "en": "Senna then stood beside the track, watching and listening for traction control as Schumacher pulled clear of the field.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/pacific-gp-1994.html",
+     "offset": 1784,
+     "length": 179,
+     "sha256": "b6ec72e28f875588abe4c96c04a48ef436da1a13392d0339c9bd2b9536c73e49"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "nothing about death, injury, blame or money",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/pacific-gp-1994.html",
+      "offset": 1784,
+      "length": 179,
+      "sha256": "b6ec72e28f875588abe4c96c04a48ef436da1a13392d0339c9bd2b9536c73e49"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "e0440af6b008ca7f": {
+   "en": "Suspicion did not stop at Ferrari: grandprix.com wrote of growing discontent over allegations that some teams were using traction control and automatic starting systems.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/pacific-gp-1994.html",
+     "offset": 432,
+     "length": 171,
+     "sha256": "c8de875cd10ec1f5e077be9568d0f1f7d4094efa618e711a8b09a78fd876bf70"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "attributed report of allegations",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/pacific-gp-1994.html",
+      "offset": 432,
+      "length": 171,
+      "sha256": "c8de875cd10ec1f5e077be9568d0f1f7d4094efa618e711a8b09a78fd876bf70"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}

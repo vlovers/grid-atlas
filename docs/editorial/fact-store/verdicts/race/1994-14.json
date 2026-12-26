@@ -1,0 +1,234 @@
+{
+ "race_id": "1994-14",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "db6eff47d738e4d2": {
+   "en": "The red lights stayed on unusually long, Michael Schumacher's clutch began to drag, and Damon Hill beat him to the first corner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=278421",
+     "offset": 5488,
+     "length": 42,
+     "sha256": "e3c0ec7d39e1e7357fa28a374efec6b1a68d18f3e9419bfd794a212f9c4d9728"
+    },
+    {
+     "url": "https://www.racefans.net/?p=278421",
+     "offset": 5531,
+     "length": 154,
+     "sha256": "98e3eb1fe71c5161d1792daf4e8b73eec92bea721692af5a64385ff68ef8fbe7"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+     "offset": 1275,
+     "length": 62,
+     "sha256": "c1377a1865ff688adff9128b95c9a59453243f5654d9f7b6d021f885878f3e86"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+     "offset": 1382,
+     "length": 92,
+     "sha256": "611c835e79d234f2490d81039ade6450a44692e624a3bdf9ecc79c07f9d9ee41"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "91302145e316a6e2": {
+   "en": "It was a valuable gain: Motor Sport found nowhere to overtake on this track, and Schumacher, back from a two-race ban, led the championship by only a point.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-1994.html",
+     "offset": 50,
+     "length": 229,
+     "sha256": "a784cfb75e7130a5a3141d2920628d1695c5d29c0aab042637564047f7a786a5"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+     "offset": 323,
+     "length": 266,
+     "sha256": "c19b8441ff6879c67dc349bac0304e4c5503bb8659962dd577f2f46b52d85037"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1994.html",
+      "offset": 50,
+      "length": 229,
+      "sha256": "a784cfb75e7130a5a3141d2920628d1695c5d29c0aab042637564047f7a786a5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1994/20/diary-of-a-somebody/",
+      "offset": 0,
+      "length": 460,
+      "sha256": "62ea3cbb80c40fd1430721354f1c9dc1259caaf8d4cff27c7c439911d05483b8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+      "offset": 323,
+      "length": 266,
+      "sha256": "c19b8441ff6879c67dc349bac0304e4c5503bb8659962dd577f2f46b52d85037"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "7573d7439fe81639": {
+   "en": "Ross Brawn admitted that Schumacher was at his limit behind the Williams.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+     "offset": 1919,
+     "length": 138,
+     "sha256": "ec4252c1cec9bb5876a9b6b8bdfb03bb85f46f2522092ce0465dba289301267e"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "3f0088666cfcec9c": {
+   "en": "But he stopped first, pushed extremely hard and got ahead as Hill came in three laps later.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=278421",
+     "offset": 6048,
+     "length": 110,
+     "sha256": "fec71a8ac925d177bb4a6fecc3f80b2cee613acdd7bd35786d763babf95adc1d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+     "offset": 2169,
+     "length": 178,
+     "sha256": "9028dc4660785c643a8098c3f2388f6714c418979772c5589da87252a70fede0"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "b2e7a5e337e53639": {
+   "en": "Williams had a problem with its refuelling equipment and brought Hill in early both times.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+     "offset": 3440,
+     "length": 126,
+     "sha256": "7459993577466506a5eaa0e52da7b0bad4731948c054938df8e56c46148719e8"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "05fc6dc24f30d981": {
+   "en": "On what happened at the first stop accounts differ: Motor Sport says too little fuel went in, RaceFans that the fault only led the team to think so.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+     "offset": 3567,
+     "length": 124,
+     "sha256": "2ba31a0e4dd16b9b2d09f6d794f500acab3944e1c1c4a2d68f00e8e157301fb0"
+    },
+    {
+     "url": "https://www.racefans.net/?p=278421",
+     "offset": 6334,
+     "length": 137,
+     "sha256": "c87dbf434ed18ba592dc3a086f66462aff59e9ff9037c259ecbab481942660ca"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "c5ce3ae6b48549cb": {
+   "en": "At the second, a massive 95 litres went into the car, and while Hill lugged that weight around, the lighter Benetton disappeared up the road.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+     "offset": 3567,
+     "length": 124,
+     "sha256": "2ba31a0e4dd16b9b2d09f6d794f500acab3944e1c1c4a2d68f00e8e157301fb0"
+    },
+    {
+     "url": "https://www.racefans.net/?p=278421",
+     "offset": 6555,
+     "length": 109,
+     "sha256": "fc3f3e185f4fd8da5f68a67ed7882c2d778fc9c2469a8a5eea8826163f8f6545"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "493b0aec9a21bab1": {
+   "en": "\"It is much more difficult to pass with more fuel in the car,\" Hill said of his struggle among the backmarkers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+     "offset": 3692,
+     "length": 62,
+     "sha256": "d67e4aa762af97ea7419e01c00742ec07c9dea42f26e058315c4c2f02e2b2a9c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+     "offset": 3755,
+     "length": 155,
+     "sha256": "7a89260f6a46a97bd3ee21bb6656b99afb9d1614fe3a849354ce280c5378506d"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "c248cd7d79daa258": {
+   "en": "Benetton's three stops against two might have been enough anyway, RaceFans suggested, pointing to how often Williams' strategy had fallen short.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=278421",
+     "offset": 5791,
+     "length": 180,
+     "sha256": "ecb1b900383480da02b2f913800a62ac1c0cd040788bd29a1f7b1d2f99098398"
+    },
+    {
+     "url": "https://www.racefans.net/?p=278421",
+     "offset": 5972,
+     "length": 75,
+     "sha256": "53198afea285085f319d2642940fd6cf3154b130b47ecb650356b1da6750ece3"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+     "offset": 2584,
+     "length": 192,
+     "sha256": "7a967d1210a0d686514e8897905248e19cea110d13807c1363ba99652393390b"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "7a09786ca3c57b01": {
+   "en": "Yet it also judged that the final margin flattered the Benetton against an ever-improving Williams.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=278421",
+     "offset": 10256,
+     "length": 125,
+     "sha256": "d2949e67e6196fd31e553726aed0221a9972616027f4117ce9a411837115f958"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  }
+ }
+}

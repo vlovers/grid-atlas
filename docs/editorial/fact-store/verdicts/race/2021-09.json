@@ -1,0 +1,254 @@
+{
+ "race_id": "2021-09",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "2795541f7736e767": {
+   "en": "Later, with Pérez on the inside, it was Charles Leclerc who ended up off the road, first at Turn 4 and then at Turn 6.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 579,
+     "length": 366,
+     "sha256": "cd734a0c64972da482f1e7a7f5802b30f3ad38524cdb3cb41a016e5aa22e20ad"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 1595,
+     "length": 86,
+     "sha256": "07aae4a0ac484f5b96d3d2a8a5d684544880de304be6620aa1476f5b33d55488"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 1682,
+     "length": 280,
+     "sha256": "fef532acc7d2b1320fa493e198f885eb52ade0f5e6db2dab5bbd12c95389c235"
+    }
+   ],
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26"
+  },
+  "3ee3a3226b786349": {
+   "en": "Each time the Mexican got five seconds too.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 1053,
+     "length": 340,
+     "sha256": "902e4990662bccfc7351352743a309cac1e8542628da59fab5619b75115e3860"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/verdict-were-stewards-right-to-penalise-norris-and-perez/",
+     "offset": 330,
+     "length": 246,
+     "sha256": "b39044dbb1eee636fd7bd43e5ae69059fa39f3c1b348e0130fc1d6d425eae51a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+      "offset": 1053,
+      "length": 340,
+      "sha256": "902e4990662bccfc7351352743a309cac1e8542628da59fab5619b75115e3860"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/verdict-were-stewards-right-to-penalise-norris-and-perez/",
+      "offset": 330,
+      "length": 246,
+      "sha256": "b39044dbb1eee636fd7bd43e5ae69059fa39f3c1b348e0130fc1d6d425eae51a"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "b53ff866b09ada81": {
+   "en": "Race director Michael Masi said the stewards applied one test to all three: when two cars are alongside, a car's width must be left to the edge of the track.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 1455,
+     "length": 139,
+     "sha256": "a5a79b851aa267a5ecbcefdc0bbaf40e32883be149a97916019d3e9f1f94550d"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 1682,
+     "length": 280,
+     "sha256": "fef532acc7d2b1320fa493e198f885eb52ade0f5e6db2dab5bbd12c95389c235"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Masi's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+      "offset": 1455,
+      "length": 139,
+      "sha256": "a5a79b851aa267a5ecbcefdc0bbaf40e32883be149a97916019d3e9f1f94550d"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+      "offset": 1682,
+      "length": 280,
+      "sha256": "fef532acc7d2b1320fa493e198f885eb52ade0f5e6db2dab5bbd12c95389c235"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "aefe4a62d4f3ce6b": {
+   "en": "The gravel on those exits, he agreed, made the offence matter more.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 1963,
+     "length": 187,
+     "sha256": "9005d9a2c98553850b31556d3945da7e7a8ed512734c9fbcca81c3ee83c09315"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 2151,
+     "length": 44,
+     "sha256": "44f46b97dbdf54a20977c16d2c201b7d831ef7da987d1c26e8e54b566aefbbd4"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Masi's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+      "offset": 1963,
+      "length": 187,
+      "sha256": "9005d9a2c98553850b31556d3945da7e7a8ed512734c9fbcca81c3ee83c09315"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+      "offset": 2151,
+      "length": 44,
+      "sha256": "44f46b97dbdf54a20977c16d2c201b7d831ef7da987d1c26e8e54b566aefbbd4"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "8d6437f16d488601": {
+   "en": "Norris served his penalty at his pit stop, which let Valtteri Bottas past, and also collected two licence points, leaving him two short of an automatic one-race ban.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 1053,
+     "length": 340,
+     "sha256": "902e4990662bccfc7351352743a309cac1e8542628da59fab5619b75115e3860"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 3493,
+     "length": 299,
+     "sha256": "811213d8e8d014f05015ed727b857d4644f8d82957551914623d6aa3e8fbd208"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+      "offset": 1053,
+      "length": 340,
+      "sha256": "902e4990662bccfc7351352743a309cac1e8542628da59fab5619b75115e3860"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+      "offset": 3493,
+      "length": 299,
+      "sha256": "811213d8e8d014f05015ed727b857d4644f8d82957551914623d6aa3e8fbd208"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "23823ab64c8a0709": {
+   "en": "Early on he tried to pass Lando Norris, ran out of road and dropped to 10th place, and the stewards gave the McLaren driver five seconds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 579,
+     "length": 366,
+     "sha256": "cd734a0c64972da482f1e7a7f5802b30f3ad38524cdb3cb41a016e5aa22e20ad"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/verdict-were-stewards-right-to-penalise-norris-and-perez/",
+     "offset": 330,
+     "length": 246,
+     "sha256": "b39044dbb1eee636fd7bd43e5ae69059fa39f3c1b348e0130fc1d6d425eae51a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+      "offset": 579,
+      "length": 366,
+      "sha256": "cd734a0c64972da482f1e7a7f5802b30f3ad38524cdb3cb41a016e5aa22e20ad"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/verdict-were-stewards-right-to-penalise-norris-and-perez/",
+      "offset": 330,
+      "length": 246,
+      "sha256": "b39044dbb1eee636fd7bd43e5ae69059fa39f3c1b348e0130fc1d6d425eae51a"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "f08398f542feae76": {
+   "en": "Sergio Pérez learnt one rule from both sides at Turn 4 of the Red Bull Ring.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 579,
+     "length": 366,
+     "sha256": "cd734a0c64972da482f1e7a7f5802b30f3ad38524cdb3cb41a016e5aa22e20ad"
+    }
+   ],
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26"
+  }
+ }
+}

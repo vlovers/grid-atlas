@@ -2,9 +2,9 @@
  * Second check of sensitive statements (owner policy 2026-12-25): an authoritative primary source or two independent
  * reliable ones, read by a checker who did not write the text. The result is AI_VERIFIED, never a human approval.
  *
- *   sensitive pack <circuits|constructors|seasons> [--keys=file]   numbered statements with passages from every stored source
+ *   sensitive pack <circuits|constructors|seasons|races> [--keys=file]   numbered statements with passages from every stored source
  *     the file is a list of keys, or {key: [[url, phrase], ...]} to name passages by hand
- *   sensitive sample <circuits|constructors|seasons> <n> <seed> random shown sentences for the audit, repeatable by the seed
+ *   sensitive sample <circuits|constructors|seasons|races> <n> <seed> random shown sentences for the audit, repeatable by the seed
  *   sensitive accept <file> <checker>                      answers → verdicts, corrections and section sources
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -36,18 +36,19 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, tools, a
     const scored = rows.map((r, i) => { let s = 0; const around = [rows[i - 1], rows[i + 1]].filter(x => x?.url === r.url);
       for (const t of names) if (r.set.has(t)) s += idf(t); else if (around.some(x => x.set.has(t))) s += idf(t) / 2;
       for (const t of near) if (!names.includes(t) && (r.set.has(t) || around.some(x => x.set.has(t)))) s += idf(t) / 3;
+      if (item.pages?.has(r.url)) s *= 1.7; // a race's own pages before everything else that shares its names
       const event = !kinds.length || kinds.some(k => k.test(r.s) || around.some(x => k.test(x.s))); if (event) s += 4;
       return { r, s, ok: event && [...names, ...near].some(t => !/^\d+$/.test(t) && idf(t) > 4.5 && (r.set.has(t) || around.some(x => x.set.has(t)))) }; }).filter(x => x.ok && x.s > 10).sort((a, b) => b.s - a.s);
     const push = (url, from, end, text) => { if (out.some(p => p.url === url && from < p.offset + p.length && end > p.offset)) return; out.push({ url, offset: from, length: end - from, quote: text.slice(from, end) }); per.set(publisher(url), (per.get(publisher(url)) ?? 0) + 1); };
     for (const e of item.evidence) { const text = normalizeWhitespace(snapshot(e.url) ?? ''); if (text) push(e.url, e.offset, e.offset + e.length, text); }
     for (const [url, phrase] of hints) { const text = normalizeWhitespace(snapshot(url) ?? ''), at0 = text.indexOf(phrase); if (at0 < 0) throw new Error(`${item.key}: "${phrase}" is not on ${url}`); push(url, Math.max(0, at0 - 160), Math.min(text.length, at0 + phrase.length + 300), text); }
     const best = scored[0]?.s ?? 0;
-    for (const { r, s } of scored) { if (out.length >= 6 || s < best * 0.5) break; if ((per.get(publisher(r.url)) ?? 0) >= 2) continue; push(r.url, Math.max(0, r.from - 110), Math.min(r.text.length, r.from + Math.min(r.s.length, 340) + 120), r.text); }
+    for (const { r, s } of scored) { if (out.length >= (item.pages ? 7 : 6) || s < best * (item.pages ? 0.35 : 0.5)) break; if ((per.get(publisher(r.url)) ?? 0) >= 2) continue; push(r.url, Math.max(0, r.from - 110), Math.min(r.text.length, r.from + Math.min(r.s.length, 340) + 120), r.text); }
     return out;
   }
 
   function pack(cat, keys, hints) {
-    return print(cat, items(cat, Boolean(keys)).filter(i => i.verdict?.sensitive?.status !== AI_VERIFIED && (!keys || keys.has(i.key))), hints);
+    return print(cat, items(cat, Boolean(keys)).filter(i => keys ? keys.has(i.key) : i.verdict?.sensitive?.status !== AI_VERIFIED), hints);
   }
   const sample = (cat, n, seed) => print(cat, items(cat, true).map(i => [sha256(`${seed}:${i.key}`), i]).sort(([a], [b]) => a < b ? -1 : 1).slice(0, n).map(([, i]) => i));
 
@@ -60,7 +61,7 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, tools, a
 
   function accept(file, checker, on) {
     if (!checker) throw new Error('checker is required');
-    const packed = json(PACK), current = new Map(['circuits', 'constructors', 'seasons'].flatMap(c => items(c, true)).map(i => [i.key, i])), jobs = [], waiting = [];
+    const packed = json(PACK), current = new Map(['circuits', 'constructors', 'seasons', 'races'].flatMap(c => items(c, true)).map(i => [i.key, i])), jobs = [], waiting = [];
     for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue;
       const [, key, op, rest] = l.match(/^([0-9a-f]{16}) (ok|fix|cut|need|owner)\b\s*(.*)$/) ?? []; if (!key) throw new Error(`cannot read: ${l.slice(0, 90)}`);
       const p = packed[key], item = current.get(key); if (!p || !item) throw new Error(`${key}: not in the pack or changed since`);

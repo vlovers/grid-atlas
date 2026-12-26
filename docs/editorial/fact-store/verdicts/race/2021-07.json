@@ -1,0 +1,271 @@
+{
+ "race_id": "2021-07",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "7bca684f6f7f4256": {
+   "en": "Sergio Pérez never got near Lewis Hamilton's lead in the first half of this race, yet he had a large part in Hamilton's defeat.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.the-race.com/formula-1/mark-hughes-boldness-pace-and-perez-led-to-red-bulls-win/",
+     "offset": 5077,
+     "length": 240,
+     "sha256": "a824a965c2d6a1babfdcecf2268559d1a4294bcd8aec5840e8ea89367d53edb2"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/mark-hughes-boldness-pace-and-perez-led-to-red-bulls-win/",
+     "offset": 5550,
+     "length": 151,
+     "sha256": "34fdcc933d521a94eb192e39d6cd14e8ff2bd442837ea76fde895bbf4e43fc64"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "fe6a92ef305d9744": {
+   "en": "Rain before the start had washed the rubber off Paul Ricard and left an abrasive surface on which the front tyres grained: their surface tore into little rolls and lost grip.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.the-race.com/formula-1/mark-hughes-boldness-pace-and-perez-led-to-red-bulls-win/",
+     "offset": 330,
+     "length": 167,
+     "sha256": "9cb3a49d6c7b68987c9082b5180e8371f3c30ac94de5fb2873ef416837a0b0ae"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/mark-hughes-boldness-pace-and-perez-led-to-red-bulls-win/",
+     "offset": 1918,
+     "length": 122,
+     "sha256": "c648d3a890f9f59f4577d56ea7762629a9082826946ae14795fc71929b1f89bf"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 610,
+     "length": 206,
+     "sha256": "fc104e6ca7ac97de88a1f1098063f6e30ec31c8e0f3416fa342da2bc5b4b3778"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "b899c4a36c25d015": {
+   "en": "Red Bull had already stolen the lead from Mercedes with an undercut, stopping Max Verstappen first: his in-lap and above all his out-lap on new hard tyres were quick enough to wipe out Hamilton's advantage of 3.1 seconds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-2021/38/undercut-strategy-that-won-red-bull-the-2021-french-grand-prix",
+     "offset": 714,
+     "length": 238,
+     "sha256": "4d73780876f5d479ec001c7abd1a6d9a411724ae00c97d3eba26b08356d19a4c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 5252,
+     "length": 178,
+     "sha256": "6b457a3ef5fbf41bf8e0b69e7850e77e887d2ed861352e69e3a26f82055d1ad8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 5431,
+     "length": 171,
+     "sha256": "6c18360748dedfaa5d2a173fb759bd9dfa395b0495be71ada56c64ca4ce29b34"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "pit strategy, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-2021/38/undercut-strategy-that-won-red-bull-the-2021-french-grand-prix",
+      "offset": 714,
+      "length": 238,
+      "sha256": "4d73780876f5d479ec001c7abd1a6d9a411724ae00c97d3eba26b08356d19a4c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+      "offset": 5252,
+      "length": 178,
+      "sha256": "6b457a3ef5fbf41bf8e0b69e7850e77e887d2ed861352e69e3a26f82055d1ad8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+      "offset": 5431,
+      "length": 171,
+      "sha256": "6c18360748dedfaa5d2a173fb759bd9dfa395b0495be71ada56c64ca4ce29b34"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "ca43ea1a8fe22568": {
+   "en": "Then the hard tyres began to suffer too, and both leading drivers reported that they might not reach the finish.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 6849,
+     "length": 115,
+     "sha256": "da21064293f1fbc3f3fab06ee48c7259bb0c0a9960d2284f58eebf7ac6bbc2e8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 6965,
+     "length": 118,
+     "sha256": "a528adb4f6eba8ba90af4af80edb694f099a3422fc9f43d22641173f7646ef42"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 7084,
+     "length": 28,
+     "sha256": "c1a7f66241c86aeb89a683eab2cbf8041589449c5926ec0d5a4308d12a7d3691"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "ede4b1d6ae49e86c": {
+   "en": "Hamilton wanted a second stop before Red Bull made one.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.the-race.com/formula-1/mark-hughes-boldness-pace-and-perez-led-to-red-bulls-win/",
+     "offset": 1335,
+     "length": 34,
+     "sha256": "d073a38fd666cb5427e15e859e140064b00cf2a92e4757e20dd88399e077c2c5"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 7113,
+     "length": 35,
+     "sha256": "3b7995a3220bf7fe6ae33905686b1e4052aadf0bb2e9f3460efce70381dd7cc1"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "a19430ca6c62de9b": {
+   "en": "Here Pérez mattered.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-2021/38/undercut-strategy-that-won-red-bull-the-2021-french-grand-prix",
+     "offset": 2855,
+     "length": 150,
+     "sha256": "d9099b07d3c3933592e1ed9e091557ad43286f17b679282ebc9ed1838dcac6d1"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 7429,
+     "length": 67,
+     "sha256": "a54cfc396bb86dae0dd36e89bd93523b2b797ff531246d42b72bf59dec0cf611"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "c9b6c0fe37075636": {
+   "en": "Running long on one stop in a car he did not enjoy, he sat where a returning Hamilton would have come out behind him, and Mercedes, slower down the straights, feared its man would be stuck in fourth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-2021/38/undercut-strategy-that-won-red-bull-the-2021-french-grand-prix",
+     "offset": 2855,
+     "length": 150,
+     "sha256": "d9099b07d3c3933592e1ed9e091557ad43286f17b679282ebc9ed1838dcac6d1"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-2021/38/undercut-strategy-that-won-red-bull-the-2021-french-grand-prix",
+     "offset": 3006,
+     "length": 91,
+     "sha256": "4d48d9c1316f334166bfa307b2d093628a6b1b5bd8eb729ce8904fa33fee7755"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-2021/38/undercut-strategy-that-won-red-bull-the-2021-french-grand-prix",
+     "offset": 3098,
+     "length": 41,
+     "sha256": "6358feb44e177fe48ccddb32603e60b559c76efff7b58f88612aed280afff6b0"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/mark-hughes-boldness-pace-and-perez-led-to-red-bulls-win/",
+     "offset": 5077,
+     "length": 240,
+     "sha256": "a824a965c2d6a1babfdcecf2268559d1a4294bcd8aec5840e8ea89367d53edb2"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/mark-hughes-boldness-pace-and-perez-led-to-red-bulls-win/",
+     "offset": 5318,
+     "length": 121,
+     "sha256": "4f411c256231b9ec695cb104d32f6e63c79914b3ffb3f95349cea0dd53dc5233"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "250e30c7de51befa": {
+   "en": "While the team debated, Verstappen pitted from the lead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 7689,
+     "length": 159,
+     "sha256": "4152a0ecb290ea1035e80c7dfeda20c21c2ba173e58c3fda87667478e9699853"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "6cc2f01b2ff3a915": {
+   "en": "The gamble gave him 20 laps to make up about 18 seconds, and he did it on the penultimate lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 7849,
+     "length": 92,
+     "sha256": "c2da726c6bb072f525be7eba53397d11ce5f15368c13cd5cba244e2ce062752b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 8470,
+     "length": 132,
+     "sha256": "568ef92fc03819c252105fe2ca4a4b0f6b041d68d82df00dcb142c3583070640"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/how-hamilton-and-verstappens-battle-evolved-over-the-2021-season.733vQgLMqampix5fLefN62",
+     "offset": 2061,
+     "length": 278,
+     "sha256": "4481dbf732039ef91a978d6c7765263c135a94d1f5cb0b9e67e9900a3e07a159"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  },
+  "351354e119639773": {
+   "en": "Valtteri Bottas, who had asked for two stops himself, ended up losing third place to Pérez and let the team know how he felt.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 7149,
+     "length": 69,
+     "sha256": "4e9820a11e5a742925431d70e052de30fc89ed71cdd53fe6634e75b3fecbed58"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+     "offset": 8654,
+     "length": 176,
+     "sha256": "bbf483dff1ce96d09d4637fd39e4dd5b48a2c30faa49b553f2e77cf7b3e20418"
+    }
+   ],
+   "checker": "race-checker-3",
+   "checked_on": "2026-12-26"
+  }
+ }
+}
