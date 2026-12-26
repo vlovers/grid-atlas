@@ -147,21 +147,6 @@
    "checker": "race-checker-10",
    "checked_on": "2026-12-26"
   },
-  "f6d6c9429c695bbc": {
-   "en": "By what one account calls a miracle the American was unhurt, but the brand-new car was destroyed.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-1966.html",
-     "offset": 2158,
-     "length": 69,
-     "sha256": "68b9adfb1af042e47f6f95b6136dff5fa59938db517b537ef9efd1f087d5336d"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-10",
-   "checked_on": "2026-12-26"
-  },
   "a986555a6025700d": {
    "en": "Honda did not have to wait long at this circuit: a year later, in September 1967, John Surtees won the Italian Grand Prix for the team with a lighter chassis developed together with Lola.",
    "verdict": "supported",
@@ -181,6 +166,36 @@
    ],
    "checker": "race-checker-10",
    "checked_on": "2026-12-26"
+  },
+  "009c9db9d8489209": {
+   "en": "By what grandprix.com calls a miracle the American was unhurt, but the brand-new car was destroyed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1966.html",
+     "offset": 2158,
+     "length": 69,
+     "sha256": "68b9adfb1af042e47f6f95b6136dff5fa59938db517b537ef9efd1f087d5336d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-8",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1966.html",
+      "offset": 2158,
+      "length": 69,
+      "sha256": "68b9adfb1af042e47f6f95b6136dff5fa59938db517b537ef9efd1f087d5336d"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

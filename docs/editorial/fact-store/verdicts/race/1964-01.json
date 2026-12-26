@@ -75,7 +75,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-11",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "black flag deliberation, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1964/11/xxii-monaco-grand-prix/",
+      "offset": 15809,
+      "length": 325,
+      "sha256": "7a8adcca213f9966da6f3f0bd618ed20ad780867c720affd3bab57ce86b24fc3"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   },
   "98f4a64b2e3e54a0": {
    "en": "Most of the bar fell off harmlessly on the way, leaving a single link to remove on lap 37, yet the stop was long enough for Gurney and Graham Hill to get past.",

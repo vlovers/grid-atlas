@@ -85,7 +85,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-11",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1964/19/belgian-grand-prix-4/",
+      "offset": 13042,
+      "length": 118,
+      "sha256": "afcdc45abfc68fdf1890afaca1cbe677c6bf1ab23ae0d14e6242f66a6848543a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1964/19/belgian-grand-prix-4/",
+      "offset": 13161,
+      "length": 336,
+      "sha256": "b96b8a386b47bd6cc1822ad8f225bd3a815eeabac0961c06809e406c898093e9"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   },
   "786972a96ac50e42": {
    "en": "Up front Gurney, by now more than 20 seconds to the good, seemed to be having an almost ridiculously easy time.",

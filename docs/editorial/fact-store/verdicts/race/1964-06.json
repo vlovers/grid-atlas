@@ -179,7 +179,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-11",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1964.html",
+      "offset": 794,
+      "length": 197,
+      "sha256": "73b47e0cb96591cf6117d69a7a65153f517dede7c6def5471b90ead26cef143d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1964.html",
+      "offset": 1651,
+      "length": 49,
+      "sha256": "7d62c5bef57319984fa3ed0e200ee811e166dc837a08f0ebf06868aee686896d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1964-german-grand-prix/",
+      "offset": 1957,
+      "length": 313,
+      "sha256": "ad6dbbe619bafde5ed2721ab425e1648d896cbf5d8909150f1457e4d89fee9df"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

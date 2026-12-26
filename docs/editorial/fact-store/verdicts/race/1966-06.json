@@ -118,7 +118,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-10",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1966.html",
+      "offset": 1156,
+      "length": 238,
+      "sha256": "9ca0bb114d23de28c8043b0510cb14b8712f05081f7873ddee69550395f12c24"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1966.html",
+      "offset": 1395,
+      "length": 50,
+      "sha256": "84c6ca3e0dd9b4854e8dd5d0e6de92cabc92bf279aed3d5517d56433f725c702"
+     },
+     {
+      "url": "https://www.historicracing.com/driver.cfm?otd=1322",
+      "offset": 2094,
+      "length": 432,
+      "sha256": "5f12a9009e04ab1894915c00c432eadf3a8b78c424313c9dd1bfd66e86b5cd58"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   },
   "8bc73f316e17d1ca": {
    "en": "Ickx went off the road, helped Taylor, and only then drove on to retire at the pits.",
@@ -139,7 +165,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-10",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1966/15/the-german-grand-prix-4/",
+      "offset": 12762,
+      "length": 216,
+      "sha256": "b3ca1537fe795e97db92e1611068352d77f0d11d48dd238c77318e42f5bcb06c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1966/15/the-german-grand-prix-4/",
+      "offset": 13389,
+      "length": 231,
+      "sha256": "1b4dbf9fc9ebc1cc62d3ef97b610edde821239d609bb840980717533d9cb5a6a"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   },
   "9c0528b7d38446d4": {
    "en": "Taylor died of his burns a month later in hospital in Koblenz.",
@@ -160,7 +207,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-10",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1966.html",
+      "offset": 1446,
+      "length": 100,
+      "sha256": "8b351921f313bf74ada77dea29c046e8b0e2b87521c59a8a93eb5c53fd46a3e9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1966-german-grand-prix/",
+      "offset": 6283,
+      "length": 50,
+      "sha256": "09f1281580e3b567ebf9c885583528e14b17a2c775b0d1f52e26fa97ff881499"
+     },
+     {
+      "url": "https://www.historicracing.com/driver.cfm?otd=1322",
+      "offset": 2352,
+      "length": 295,
+      "sha256": "90d6ad88bf3ce0418e6ee28cf9d5b381eadd5abef2f5e9ef253be43c94f295d6"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   },
   "6d34ae64c5ce26de": {
    "en": "In the junior contest, meanwhile, Jean-Pierre Beltoise ran away from the rest.",
@@ -238,7 +311,22 @@
     }
    ],
    "checker": "race-checker-10",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "clutch failure and handling, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1966/15/the-german-grand-prix-4/",
+      "offset": 17954,
+      "length": 418,
+      "sha256": "0e860b10ac6d860f44779769372d91a015e0a0592d4d7a0b7dccc5c766b22cf1"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

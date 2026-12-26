@@ -253,7 +253,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-11",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1964/25/iii-gran-premio-de-mexico/",
+      "offset": 14847,
+      "length": 145,
+      "sha256": "e7557102f987537662773a7198fa2451ebfb02e689e54885825320a49e19394d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1964/25/iii-gran-premio-de-mexico/",
+      "offset": 15753,
+      "length": 161,
+      "sha256": "76818f2990bd9f18b13f4ba7adbfd22c41ac82462dbddb0f240553094d0004f4"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   },
   "510baf62f83c0c11": {
    "en": "On lap 31, as Motor Sport told it, neither would give way there; Goodwood's columnist calls Bandini's move quite ambitious, but not dirty or dangerous.",
@@ -274,7 +295,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-11",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport report and Goodwood columnist, both named",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1964/25/iii-gran-premio-de-mexico/",
+      "offset": 15915,
+      "length": 201,
+      "sha256": "6faf94f315bbd7287852ff3c168baf3e2472fd6bc845497e9f7250803e4d966d"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/when-the-f1-title-decider-was-the-last-lap-of-the-last-race--thank-frankel-its-friday/",
+      "offset": 3202,
+      "length": 221,
+      "sha256": "a2ca0f3752747c00ec51fbe191c79cef9cfdfcc0638cd14ba01843bb61cae13e"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   },
   "f408a0dcdacc5725": {
    "en": "A Ferrari wheel folded Hill's exhaust pipes and both cars spun; the BRM, now choked, had to stop to have the ends cut off.",
@@ -379,7 +421,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-11",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/48/48-1964-mexican-gp-surtees-wins-f1-title-on-last-lap",
+      "offset": 1153,
+      "length": 185,
+      "sha256": "43b6a353f3b8f3a92a0984de692343bf37413510079b2f21d23086d017124e3d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/mexican-gp-1964.html",
+      "offset": 2072,
+      "length": 113,
+      "sha256": "c84dff4b68544bcedb6cea01889e0c58767a876bc1d1063328a2a55733d8b87d"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   },
   "a0e866ebdb8d5da8": {
    "en": "He let Surtees into second place, \"as had been planned previously\", in the words of Motor Sport's race report.",
@@ -400,7 +463,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-11",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1964/25/iii-gran-premio-de-mexico/",
+      "offset": 18640,
+      "length": 102,
+      "sha256": "c45f724b8c5c2885b29c2788abfe04bb2a915a338f6d9d68283c82b8590c6a69"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   },
   "799bc79ff31b3e6c": {
    "en": "Second place was worth 6 points and made Surtees champion, 40 to Hill's 39; third, worth 4, would have left him on 38.",
@@ -452,7 +530,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-11",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Goodwood columnist, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/when-the-f1-title-decider-was-the-last-lap-of-the-last-race--thank-frankel-its-friday/",
+      "offset": 5132,
+      "length": 121,
+      "sha256": "2038b3cba9b7d32b0f58f35fc18e9d598edfe85ad2ac1c560d4901dd7d95878c"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   },
   "aa9de05933017d93": {
    "en": "Gurney's brilliant drive ended to near silence, while half the crowd, like the Mexican officials, were still puzzling over why the runner-up was being made more of than the winner.",

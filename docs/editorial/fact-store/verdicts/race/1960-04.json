@@ -242,7 +242,7 @@
       "sha256": "4538fc7607dfb6a78b4dd5915e90843dbde3b76d4ade2a7f1648f8f697062f61"
      }
     ],
-    "checker": "race-confirm-2",
+    "checker": "race-sensitive-8",
     "checked_on": "2026-12-26"
    }
   },
@@ -274,7 +274,8 @@
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "two_independent",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/1960-dutch-grand-prix/",
@@ -295,7 +296,7 @@
       "sha256": "9d575a7272eb71972802d1f40cb6f74df010182f38f482f2394f47b91cacebcd"
      }
     ],
-    "checker": "race-confirm-2",
+    "checker": "race-sensitive-8",
     "checked_on": "2026-12-26"
    }
   }

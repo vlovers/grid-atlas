@@ -207,7 +207,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-10",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the magazine's own opinion in its 1966 column",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1966/19/reflections-on-the-french-grand-prix/",
+      "offset": 7816,
+      "length": 155,
+      "sha256": "17b50e2547307886eb59bf91ca7342d314673f44458d08d36594ce6abe635a81"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1966/19/reflections-on-the-french-grand-prix/",
+      "offset": 7972,
+      "length": 50,
+      "sha256": "1845d8b376fe7fefccc2354dcf0d27760cee5913a2d74b7f765c14ff1772ac1a"
+     }
+    ],
+    "checker": "race-sensitive-8",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }
