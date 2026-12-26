@@ -542,7 +542,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-sensitive-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Goodwood's columnist, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/when-the-f1-title-decider-was-the-last-lap-of-the-last-race--thank-frankel-its-friday/",
+      "offset": 5132,
+      "length": 121,
+      "sha256": "2038b3cba9b7d32b0f58f35fc18e9d598edfe85ad2ac1c560d4901dd7d95878c"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

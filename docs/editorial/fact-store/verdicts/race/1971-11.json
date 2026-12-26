@@ -142,7 +142,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-16",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's own contemporary judgement, attributed to it",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1971/23/13th-united-states-grand-prix/",
+      "offset": 19300,
+      "length": 190,
+      "sha256": "f3781bd9f649c3ab3db63f5aef462a4f2c92360d8fb845451aad36bb21d4075f"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "855608cec15b986d": {
    "en": "Those on the grid were racing for money Europe never offered, $50,000 to the winner and $6,000 even to the first man to retire.",

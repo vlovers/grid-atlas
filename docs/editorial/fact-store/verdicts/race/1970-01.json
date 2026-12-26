@@ -56,7 +56,33 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1970/36/reflections-on-the-south-african-grand-prix/",
+      "offset": 11905,
+      "length": 520,
+      "sha256": "784e040337357dfc1bff9f6fe67e1cabc80622a250610af6869a702da0c0cf99"
+     },
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1970.html",
+      "offset": 1239,
+      "length": 308,
+      "sha256": "18d14cbc614f562551340c0f2ee0a04992fbf1d417c4107142189fed654ac712"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1970-south-african-grand-prix/",
+      "offset": 3455,
+      "length": 328,
+      "sha256": "abbd7d3743a43cbbca11ca926e9d8e5dc972ff56f0c2a5b5c5e096ce7183c619"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "64055a2209f80e20": {
    "en": "At the prize-giving, a garden-party lunch at the home of the clerk of the course, he walked to the rostrum slowly and with great difficulty, and Motor Sport's writer called that the most emotional moment of the occasion.",
@@ -83,7 +109,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1970/36/reflections-on-the-south-african-grand-prix/",
+      "offset": 11603,
+      "length": 166,
+      "sha256": "7d1af031cb6f917e8f02d173ee30e33b6e6500b45898b228df95e389fc0c3e6b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1970/36/reflections-on-the-south-african-grand-prix/",
+      "offset": 11770,
+      "length": 134,
+      "sha256": "6fcbc23e716a63a79b016ca633a9ace506d63a0870888aab170cba65f571362d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1970/36/reflections-on-the-south-african-grand-prix/",
+      "offset": 11905,
+      "length": 520,
+      "sha256": "784e040337357dfc1bff9f6fe67e1cabc80622a250610af6869a702da0c0cf99"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "6f3de51930882926": {
    "en": "Brabham's own day had started badly: Jochen Rindt tangled with Chris Amon at the first corner and spun across into him, which let several drivers past.",

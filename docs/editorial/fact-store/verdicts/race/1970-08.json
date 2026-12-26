@@ -15,7 +15,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1970/26/continental-notes-4/",
+      "offset": 211,
+      "length": 274,
+      "sha256": "277d03d7a98680926da2c351262f69f51d7098d7e82d5365bbece072e142300f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1970.html",
+      "offset": 0,
+      "length": 444,
+      "sha256": "cfe6934232d8f37ad974fc4f6b5c72441679873ff3f8709e2d69e1d30c750913"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "425342ddf232f1b6": {
    "en": "Its complaints included inadequate fire-fighting equipment and poor protection for the public, with a risk of a car flying into the crowd.",
@@ -88,7 +108,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the Motor Sport writer's own words in September 1970",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1970/26/continental-notes-4/",
+      "offset": 72,
+      "length": 138,
+      "sha256": "a8e1d67d405d1e170a1c1e917a2465b0c901f270a356671f19f2ecf885314ef2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1970/26/continental-notes-4/",
+      "offset": 5553,
+      "length": 395,
+      "sha256": "88cf7cecb4c2ff197a3c4adb8907e1426b416867fd3d72b0528daa9bfd687089"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "5d2c9bb5ba907c42": {
    "en": "He had no love for the replacement either: that day he went off to do something else.",

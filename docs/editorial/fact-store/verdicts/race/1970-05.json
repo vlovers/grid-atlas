@@ -128,7 +128,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1970.html",
+      "offset": 2146,
+      "length": 101,
+      "sha256": "3479834bb2f5911d46434691924417198031f277db9e5af6ea9a30e9602547ac"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1984/26/looking-back-on-piers-courage",
+      "offset": 13788,
+      "length": 217,
+      "sha256": "dba152617b2cb798c7d45561b28e65b129a0faa0e0eae15897391192b4a5f80b"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "dfff33050f11e7b1": {
    "en": "The car hit a sand bank, struck a post, overturned and caught fire with him trapped underneath, and he was killed.",
@@ -155,7 +175,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1970.html",
+      "offset": 2146,
+      "length": 101,
+      "sha256": "3479834bb2f5911d46434691924417198031f277db9e5af6ea9a30e9602547ac"
+     },
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1970.html",
+      "offset": 2248,
+      "length": 52,
+      "sha256": "08604712971be6547b118505afe11180edb978ad711b3558cdf840c754518412"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1984/26/looking-back-on-piers-courage",
+      "offset": 13896,
+      "length": 378,
+      "sha256": "32771987897705ccf728a42247518b49ad908dd06e0bb40800e2744811f04b10"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1970-dutch-grand-prix/",
+      "offset": 7676,
+      "length": 332,
+      "sha256": "24a7a1ef564b021386eb4ca17e535a74303de64efc0b61a88de591a225db29f7"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "fc1fd2c1dbec27c9": {
    "en": "Why it left the road was never established from the wreck: the fire consumed the car and, as Motor Sport later wrote, destroyed any evidence of the real cause.",
@@ -170,7 +222,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1984/26/looking-back-on-piers-courage",
+      "offset": 14006,
+      "length": 148,
+      "sha256": "4a8c50ee1971dca751745ceb75afe36de8e67a078292b3a0af16f656be9b74e7"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "4e208586edc4ac5c": {
    "en": "It was the second death of a Grand Prix driver in 19 days, after Bruce McLaren's.",
@@ -197,7 +264,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1970.html",
+      "offset": 2301,
+      "length": 46,
+      "sha256": "8181b63df4a417c4a765f0ac6011dd98856c6e4aba654ce694fd4237f22bb5c5"
+     },
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 1246,
+      "length": 326,
+      "sha256": "31b3e658f49f6e679113025ba315807d70b0f213e3fbf64cf7b9b199a74586bd"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "862b4812417b3b2b": {
    "en": "The race was not stopped, and the first victory for the Lotus 72 counted for little.",
@@ -218,7 +305,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "says only that the race went on and how the win was regarded",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1970.html",
+      "offset": 2348,
+      "length": 51,
+      "sha256": "2110ae1ceb61fd6363664012032b0571b1d1001d4fa2d7052293bb5430e28374"
+     },
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1970.html",
+      "offset": 2564,
+      "length": 74,
+      "sha256": "e99b4c940d31a46a6a2bc0c516d2187975520cfb4921cf59341992455846e8e2"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

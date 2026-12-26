@@ -61,7 +61,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a minor practice incident with no injury, blame or ruling stated",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1970.html",
+      "offset": 740,
+      "length": 159,
+      "sha256": "6c137d265db73e2b7a16d223927a58785a9a2520c4b64243c4f4d6ad243ec927"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "234aba4b20172893": {
    "en": "He arrived plainly uninterested, started sixth, and on lap seven seemed to wake up, passing Chris Amon to head the cars with Cosworth engines.",

@@ -55,7 +55,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a part failure in practice with no injury",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1970-mexican-grand-prix/",
+      "offset": 3839,
+      "length": 164,
+      "sha256": "c52173148c235e1f70a2577ae2f7c2b21e56b2167c091e36c2673d4fd230282c"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "74d1cd273000107a": {
    "en": "It was no ordinary afternoon to bow out on: a crowd estimated at up to 200,000 had pulled down fences, the start was an hour late, and by the last laps the spectators were pressing so close that the road kept narrowing.",
@@ -82,7 +97,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/mexican-gp-1970.html",
+      "offset": 1008,
+      "length": 181,
+      "sha256": "c27c5a2ab0e7acd454f1b8c4f8946215ce7c5810226b2aa2e84b6f80f2066520"
+     },
+     {
+      "url": "https://www.grandprix.com/races/mexican-gp-1970.html",
+      "offset": 1190,
+      "length": 201,
+      "sha256": "876de3adc1c70dc0108554c9c1e328b67fe6fc020394308b6a615a824e608bc0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+      "offset": 14905,
+      "length": 101,
+      "sha256": "73a6f7cf28f0fe932f8f0a9650e0aead56430604bf4c5c943e4f3ef0202a72ce"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "7dfadfa59b529056": {
    "en": "By the time Jackie Stewart dived into the pits with a steering column that had shaken loose, Brabham had overtaken Jean-Pierre Beltoise's Matra and was running third behind the two Ferraris.",

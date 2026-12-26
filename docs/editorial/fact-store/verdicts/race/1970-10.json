@@ -60,22 +60,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
-  },
-  "750cfd5cd17dd5f8": {
-   "en": "Denny Hulme, following close behind, saw the car swerve first one way and then the other.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=36609",
-     "offset": 3013,
-     "length": 157,
-     "sha256": "bef9199d7f4ee2e019541a774e1a87a34657ac6e9bc4b075ded7888c95f6cad3"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+      "offset": 987,
+      "length": 146,
+      "sha256": "b5a15a091a9b4c2b840a71302d6c1d808c536bc26f26f5ff67298c5c2b19eda5"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+      "offset": 1279,
+      "length": 407,
+      "sha256": "dc1d6b630931f921c90925a115e07c84547ac027d424768868b461be39fd146c"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "26881592f33af306": {
    "en": "The barrier gave way and the car's nose was torn off; Rindt, the championship leader, was dead on arrival at hospital.",
@@ -102,7 +107,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 3171,
+      "length": 134,
+      "sha256": "9ebbc13b07f53efef7636cf4d68a38767445642edd218376a3f363fb9f486b76"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+      "offset": 1134,
+      "length": 85,
+      "sha256": "c37f69b45ec5b6420dc7b85f11c1f0a73f5a6a34d13b9d60dc4c889395cf6445"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1970-italian-grand-prix/",
+      "offset": 6680,
+      "length": 342,
+      "sha256": "d35d598ff2c94d99e14b173eb79a4693027e59f94dc70f44a1b6679c45869d21"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "304e79e1866d1bdd": {
    "en": "Like several rivals at this very fast track, he was running without wings to gain speed on the straights, at the cost of stability.",
@@ -123,7 +154,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "car setup, no death, blame or cause stated",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1970-italian-grand-prix/",
+      "offset": 3888,
+      "length": 87,
+      "sha256": "74d8308ee46693dd9efbcb866d2a428e547f73421c779dd62f2b92a02e33779f"
+     },
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 2933,
+      "length": 79,
+      "sha256": "4e4afb158ea49163677f6348440056aed9caf198bd83c9793c708b91323fe6f6"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "ae4f47c3491149cd": {
    "en": "RaceFans writes that an investigation later showed a brake shaft had failed: the 72 carried its front brakes inboard, inside the body, with a shaft joining each to its wheel.",
@@ -144,7 +196,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 3013,
+      "length": 157,
+      "sha256": "bef9199d7f4ee2e019541a774e1a87a34657ac6e9bc4b075ded7888c95f6cad3"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+      "offset": 1772,
+      "length": 144,
+      "sha256": "32dd3f96831c671692ff5b499df99fceb191a86dcea3e8a06b4f959e871cffe2"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "b6c80fedffbb8b7a": {
    "en": "ESPN's account, by contrast, says the reason was never made clear and names both the missing wings and the shaft as possibilities.",
@@ -159,7 +232,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "ESPN, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/29816915/remembering-jochen-rindt-50-years-death-monza",
+      "offset": 8074,
+      "length": 186,
+      "sha256": "71929223a170266898cec7af18a807c9f3fd4b242c0ef492db4170b2d35a071e"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "0b6a911178e2c729": {
    "en": "Goodwood's columnist adds that without wings the 72 was so unstable that Rindt's team-mate John Miles described it as \"the most awful race car I've ever driven\".",
@@ -174,7 +262,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Goodwood's columnist, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+      "offset": 2275,
+      "length": 296,
+      "sha256": "8bd1eea217cf041fb1cf69e0f05638302290c949262dc89d1d5b1ab8b3df52b7"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "6a95ffc361cf888c": {
    "en": "According to RaceFans, Rindt had left the crotch straps of his harness undone, as was his habit, and slid down into the cockpit on impact; Goodwood's columnist writes that what he feared most in an accident was fire, and that he wanted to be able to get out quickly.",
@@ -195,7 +298,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans and Goodwood's columnist, both named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 3306,
+      "length": 149,
+      "sha256": "4011e824e80ede758c27fe15e172010b0b709f7837f4673eb814fcf38e3b0f2e"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+      "offset": 1917,
+      "length": 196,
+      "sha256": "5c0ae03375b762e008317e4ecbd8fb308661e25c4bc291b8d0d88dec52746447"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "c83a736172a45eaa": {
    "en": "Team Lotus withdrew all its cars, and Rob Walker withdrew the Lotus he had entered for Graham Hill.",
@@ -216,7 +340,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+      "offset": 1343,
+      "length": 33,
+      "sha256": "42df5b0e0e879cdfa0234b52adabfc699420d64943f5aebbd12e54dea2f90419"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+      "offset": 9687,
+      "length": 542,
+      "sha256": "8de4098f17024b7a931ab5e798dc44d514b5bac5fc39e92b3a01260ed5893997"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "8d765b5fa8872fc5": {
    "en": "The race that followed was a slipstream fight in which the leader changed again and again, because the car behind could simply be towed past.",
@@ -429,6 +573,36 @@
    "note": "corrected by the checker",
    "checker": "race-checker-15",
    "checked_on": "2026-12-26"
+  },
+  "7ad4f3f40d642861": {
+   "en": "According to RaceFans, Denny Hulme, who was following close behind, saw the car swerve first one way and then the other.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=36609",
+     "offset": 3013,
+     "length": 157,
+     "sha256": "bef9199d7f4ee2e019541a774e1a87a34657ac6e9bc4b075ded7888c95f6cad3"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-10",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only RaceFans among these passages reports what Hulme saw",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 3013,
+      "length": 157,
+      "sha256": "bef9199d7f4ee2e019541a774e1a87a34657ac6e9bc4b075ded7888c95f6cad3"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

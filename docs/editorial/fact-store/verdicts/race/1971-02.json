@@ -55,7 +55,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-16",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "crashes with no death, injury or blame stated",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1971/61/spanish-grand-prix-3/",
+      "offset": 243,
+      "length": 165,
+      "sha256": "8097bc046d40d01fcac97c0946d28e5d09cadc475b40217d36fee648742402f8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1969-spanish-grand-prix/",
+      "offset": 2118,
+      "length": 570,
+      "sha256": "b31bcb61f268a043ed3558be34ddafae6b8b9b19fae020776c9a2f0d7262cc12"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "f43fc593b20bfd96": {
    "en": "So the doubters argued that the new rules were holding progress back, and that Rindt's 1 min 28.3 sec would be the ceiling.",

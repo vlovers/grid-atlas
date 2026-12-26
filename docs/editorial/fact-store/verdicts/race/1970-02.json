@@ -89,7 +89,22 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a practice crash with no death, injury or blame stated; F1DB supports the non-start",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1970-spanish-grand-prix/",
+      "offset": 5542,
+      "length": 86,
+      "sha256": "133b7f6e48b80af56c165cb08134d3fff055caa485787c361f72e1f89939da60"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "eec521f3a82dc0ff": {
    "en": "Confusion grew around an extra session added after a row over the timetable: some teams believed its times would count for the grid, others treated it as untimed and stayed in the pits.",
@@ -144,28 +159,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
-  },
-  "c8b250c37190fcd1": {
-   "en": "Ickx suffered burns and a marshal was also hurt, while the race went on past the burning wrecks.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1970-spanish-grand-prix/",
-     "offset": 6925,
-     "length": 48,
-     "sha256": "0d56cec0e78773a59bfdaad2e46687c57b4a7a4de85ac02d04f4ecad320d2309"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1970-spanish-grand-prix/",
-     "offset": 6974,
-     "length": 126,
-     "sha256": "0c0c78c772addb5db0fed69363baeaddaf73275bc36f1777d629dee710240fdb"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1970-spanish-grand-prix/",
+      "offset": 6822,
+      "length": 102,
+      "sha256": "98d7dc5e0048f0eca88be5a481cb5969c2cb22e693c9fe11feead284d2d6f724"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1970.html",
+      "offset": 875,
+      "length": 436,
+      "sha256": "50eb1e30eaab916d22b3b4582e4705588c3805199da3321d099a9ec467eb99b6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1970.html",
+      "offset": 1463,
+      "length": 95,
+      "sha256": "de2cb80921f1ecaa0c134e262b06ed0f59e87fca240b1d5611bb3a35dbba428c"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "30a010c75f07e258": {
    "en": "BRM called in Pedro Rodríguez to check his suspension, and his car was withdrawn.",
@@ -220,6 +240,48 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-15",
    "checked_on": "2026-12-26"
+  },
+  "9cc78174a26de6af": {
+   "en": "According to the website Formula One History, Ickx suffered burns and a marshal was also hurt, while the race went on past the burning wrecks.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1970-spanish-grand-prix/",
+     "offset": 6925,
+     "length": 48,
+     "sha256": "0d56cec0e78773a59bfdaad2e46687c57b4a7a4de85ac02d04f4ecad320d2309"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1970-spanish-grand-prix/",
+     "offset": 6974,
+     "length": 126,
+     "sha256": "0c0c78c772addb5db0fed69363baeaddaf73275bc36f1777d629dee710240fdb"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-10",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only Formula One History states the burns and the marshal",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1970-spanish-grand-prix/",
+      "offset": 6925,
+      "length": 48,
+      "sha256": "0d56cec0e78773a59bfdaad2e46687c57b4a7a4de85ac02d04f4ecad320d2309"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1970-spanish-grand-prix/",
+      "offset": 6974,
+      "length": 126,
+      "sha256": "0c0c78c772addb5db0fed69363baeaddaf73275bc36f1777d629dee710240fdb"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

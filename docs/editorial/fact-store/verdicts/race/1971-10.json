@@ -41,7 +41,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-16",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1971/50/the-fifth-canadian-grand-prix/",
+      "offset": 9258,
+      "length": 205,
+      "sha256": "0a588cd79b5bde705fa382cdc3bf825e9e18b228bd1e2798fbc4c932fb46c4a7"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "c49e8c8b9f0d64ed": {
    "en": "Canadian law held up proceedings, and by the time things had been settled quite heavy rain was setting in.",
@@ -56,7 +71,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-16",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1971/50/the-fifth-canadian-grand-prix/",
+      "offset": 9464,
+      "length": 148,
+      "sha256": "498b6313c66ccc7adc5bd36abd74fbedf83f9fc242fa3cd157d558dd5c526e35"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "479ee437d7787f18": {
    "en": "The drivers were allowed some five laps to get the feel of the wet, and spins were reported all over the circuit.",

@@ -127,7 +127,28 @@
     }
    ],
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a lead change and a fuel stop",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1970/36/12th-united-states-grand-prix/",
+      "offset": 19612,
+      "length": 200,
+      "sha256": "de528e712bb28882652cf1c97ba741497218a3c0b7ba69d5f58fdb09a6e18de8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1970/36/12th-united-states-grand-prix/",
+      "offset": 19813,
+      "length": 90,
+      "sha256": "64686e2f3d04c169456ba986e5452c9cc903da1bc1396965fcee1bad447b61d9"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "bc5118bbb735ef02": {
    "en": "Fittipaldi drove the last eight laps in the lead to win his first Grand Prix, and that put the championship beyond Ickx's reach.",

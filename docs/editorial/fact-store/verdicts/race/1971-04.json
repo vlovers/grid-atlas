@@ -70,7 +70,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-16",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an undisputed rule applied",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1971/59/the-19th-dutch-grand-prix/",
+      "offset": 10893,
+      "length": 90,
+      "sha256": "aa63c5f270d46f6969ea7023a112f269eb4cd2661fdce5712581bac99deeff6f"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "2b275a381ffc17bd": {
    "en": "It was a wretched day for Team Lotus, whose debutant David Walker had already gone over the bank and torn the nose off the gas turbine car.",

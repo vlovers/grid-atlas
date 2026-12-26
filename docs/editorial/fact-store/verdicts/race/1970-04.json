@@ -135,7 +135,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1970/36/the-belgian-grand-prix-6/",
+      "offset": 261,
+      "length": 188,
+      "sha256": "b8ee78accf8bd8f2f6315230779482f9c0300f4fb01ce9bd3e03f399813c9810"
+     },
+     {
+      "url": "https://www.mclaren.com/racing/heritage/bruce-mclarens-death-courage-in-the-face-of-adversity-27789266/",
+      "offset": 0,
+      "length": 526,
+      "sha256": "745689bb9fffcca19a350b99ff4b2d41c3109e53a2d7455c10b4ec2b6801d62a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1970.html",
+      "offset": 0,
+      "length": 454,
+      "sha256": "43fd11fd12b662d3d2c773d2e37e50f2ea12f34f02bd9f0fda96484665be5ccc"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "3d0d517873e8cbef": {
    "en": "There was commotion of another kind just before the start, when Ronnie Peterson was held by police after a traffic incident on the way to the circuit; officials got him released only minutes before the warm-up lap.",
@@ -156,7 +182,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-15",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1970/36/the-belgian-grand-prix-6/",
+      "offset": 16208,
+      "length": 235,
+      "sha256": "b5b5df5e0def3d0be3d20731fa97d9e6b7ab9b4002da617472a80dbf582af676"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1970/36/the-belgian-grand-prix-6/",
+      "offset": 16444,
+      "length": 141,
+      "sha256": "af7800471a0983ad177a7096ed65091c66b7cd57dfa9184701d5cb19cb92828d"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "54ef36b2d8a5a15a": {
    "en": "It was the last Formula One Grand Prix on the old, long Spa.",
