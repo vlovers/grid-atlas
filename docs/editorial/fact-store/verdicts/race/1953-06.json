@@ -2,27 +2,6 @@
  "race_id": "1953-06",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "d3db75d26906bf7a": {
-   "en": "Alberto Ascari left Silverstone with 8.5 points and a championship total of 33.5, and the odd half came from a tie.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1953-british-grand-prix/",
-     "offset": 4562,
-     "length": 75,
-     "sha256": "0be8039375497995f062b1c5d6ee76024020ea442e3c640895784c787881f7e7"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1953-british-grand-prix/",
-     "offset": 6746,
-     "length": 41,
-     "sha256": "76596c76ae6fbaa26e41a4657e424327e98c7e40aeb46c590c00b8a81f3164d6"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "checker": "race-checker-4",
-   "checked_on": "2026-12-26"
-  },
   "d85418a9add12037": {
    "en": "The fastest race lap was worth one championship point, and two drivers were credited with exactly the same time, 1:50.",
    "verdict": "supported",
@@ -89,7 +68,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-4",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1953.html",
+      "offset": 978,
+      "length": 135,
+      "sha256": "cc9e56e81c120fb0a08dbee796c2e1f79e3cc641e58600bdba2a9f68a7c5e0cc"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1953-british-grand-prix/",
+      "offset": 5893,
+      "length": 102,
+      "sha256": "13089ef8f45afbd749320b3a2dc39dc291e403c148c204bb07473a715b2267c3"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "98b20d0844246b6e": {
    "en": "They shared the point, half each.",
@@ -109,6 +108,27 @@
     }
    ],
    "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "5d0fced3174724d2": {
+   "en": "Alberto Ascari left Silverstone with 8.5 points, and the odd half came from a tie.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1953-british-grand-prix/",
+     "offset": 4562,
+     "length": 75,
+     "sha256": "0be8039375497995f062b1c5d6ee76024020ea442e3c640895784c787881f7e7"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1953-british-grand-prix/",
+     "offset": 6746,
+     "length": 41,
+     "sha256": "76596c76ae6fbaa26e41a4657e424327e98c7e40aeb46c590c00b8a81f3164d6"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-sensitive-4",
    "checked_on": "2026-12-26"
   }
  }

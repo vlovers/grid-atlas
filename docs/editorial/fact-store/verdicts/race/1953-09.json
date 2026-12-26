@@ -137,7 +137,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-4",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, October 1953; the view is attributed to it",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1953/11/the-italian-grand/",
+      "offset": 17789,
+      "length": 255,
+      "sha256": "80ee5472d85dd91412c9e04a1436557b1e70d4d36d1acb1490b7d0dacc9801d4"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "b61350b2afaba4e8": {
    "en": "Farina had to look after himself.",
@@ -220,7 +235,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-4",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport eyewitness race report written at the time, October 1953",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1953/11/the-italian-grand/",
+      "offset": 19086,
+      "length": 77,
+      "sha256": "d9dea9144febfe9a3d0b3654929094430f61968591c4afb015c971a01a1fd00b"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "b490c58b5444b58c": {
    "en": "The usual outline is that Ascari spun, apparently on oil, that Farina took to the grass to avoid him and that Marimón hit Ascari.",

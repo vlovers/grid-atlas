@@ -31,7 +31,9 @@ def story(path):
         return None
     verdicts = json.loads(checked.read_text())['verdicts']
     keys = [hashlib.sha256(f"{x['en']}\n{x['uk']}".encode()).hexdigest()[:16] for s in dossier['sections'] for x in s['sentences']]
-    done = lambda v: v.get('verdict') == 'supported' and ('human_review' not in (v.get('note') or '') or (v.get('sensitive') or {}).get('status') == 'AI_VERIFIED')
+    # Whoever rewrites a sensitive sentence never confirms it: another checker reads it first (owner, 2026-12-26).
+    done = lambda v: v.get('verdict') == 'supported' and ('human_review' not in (v.get('note') or '') or (v.get('sensitive') or {}).get('status') == 'AI_VERIFIED')\
+        and (not v.get('sensitive') or v['sensitive'].get('checker') != v.get('checker'))
     if not keys or not all(done(verdicts.get(k, {})) for k in keys):
         return None
     sections = []

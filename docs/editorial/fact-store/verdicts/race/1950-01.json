@@ -176,7 +176,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-4",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, June 1950; the claim is attributed to its reporter",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1950/7/the-royal-silverstone-meeting/",
+      "offset": 17840,
+      "length": 264,
+      "sha256": "d51604b5638b13a28d2597d78bc97653ae50e50dc7f758bd9500333f9f5aaca8"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "2c3c4cdda389f191": {
    "en": "That is one observer's reading rather than a documented order, but the script, if there was one, did not survive intact.",

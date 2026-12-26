@@ -67,13 +67,13 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, tools, a
       const p = packed[key], item = current.get(key); if (!p || !item) throw new Error(`${key}: not in the pack or changed since`);
       if (op === 'need' || op === 'owner') { waiting.push({ key, op, owner: item.owner, why: rest }); continue; }
       if (op === 'cut') { jobs.push({ key, item, p, text: null }); continue; }
-      const [, basis, refs, tail = ''] = rest.match(/^(primary|two|plain)\s+([\d ,f]+?)\s*(?:\|\s*(.*))?$/) ?? []; if (!basis) throw new Error(`${key}: basis`);
+      const [, basis, refs, tail = ''] = rest.match(/^(primary|two|plain|named)\s+([\d ,f]+?)\s*(?:\|\s*(.*))?$/) ?? []; if (!basis) throw new Error(`${key}: basis`);
       const evidence = refs.split(/[ ,]+/).filter(r => r && r !== 'f').map(n => { const e = p.passages[n - 1]; if (!e) throw new Error(`${key}: no passage ${n}`); return { ...e, sha256: sha256(normalizeWhitespace(snapshot(e.url)).slice(e.offset, e.offset + e.length)) }; });
       if (basis === 'two' && new Set(evidence.map(e => publisher(e.url))).size < 2) throw new Error(`${key}: two publishers are needed`);
       const parts = tail.split('|').map(x => x.trim()), why = parts[0];
       if (basis !== 'two' && !why) throw new Error(`${key}: say why this source is primary, or why the statement is plain`);
       let text; if (op === 'fix') { const m = (basis === 'two' && parts.length === 1 ? tail : parts.slice(1).join('|')).split('=>').map(x => x.trim()); if (m.length !== 2 || !m[0] || !m[1]) throw new Error(`${key}: write EN => UK`); text = { en: m[0], uk: m[1] }; }
-      jobs.push({ key, item, p, text, record: { status: AI_VERIFIED, basis: { primary: 'authoritative_primary', two: 'two_independent', plain: 'not_sensitive' }[basis], ...(why && !(text && basis === 'two') ? { why } : {}), evidence, checker, checked_on: on } }); }
+      jobs.push({ key, item, p, text, record: { status: AI_VERIFIED, basis: { primary: 'authoritative_primary', two: 'two_independent', plain: 'not_sensitive', named: 'single_publisher_named' }[basis], ...(why && !(text && basis === 'two') ? { why } : {}), evidence, checker, checked_on: on } }); }
     const tally = {};
     for (const [owner, mine] of Object.entries(Object.groupBy(jobs, j => `${j.p.cat}/${j.item.owner}`))) {
       const [cat, id] = owner.split('/'), path = verdictFile(cat, id), v = json(path);

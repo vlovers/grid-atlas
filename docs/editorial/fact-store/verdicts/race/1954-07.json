@@ -2,21 +2,6 @@
  "race_id": "1954-07",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "1cb2e7b22ca604d3": {
-   "en": "Ferrari's plans for Bremgarten went wrong in practice, when Robert Manzon crashed.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
-     "offset": 3253,
-     "length": 136,
-     "sha256": "f46f32709627ee247a80cbced238adb13dd3cf0a30ad2fb3349c30fb4c98d77a"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-4",
-   "checked_on": "2026-12-26"
-  },
   "8515e56b18c32b0c": {
    "en": "The team reshuffled its cars, and José Froilán González and Mike Hawthorn ended up in earlier models.",
    "verdict": "supported",
@@ -98,6 +83,36 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-4",
    "checked_on": "2026-12-26"
+  },
+  "851b65841b83aa1e": {
+   "en": "As Formula One History tells it, Ferrari's plans for Bremgarten went wrong in practice, when Robert Manzon crashed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+     "offset": 3253,
+     "length": 136,
+     "sha256": "f46f32709627ee247a80cbced238adb13dd3cf0a30ad2fb3349c30fb4c98d77a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "single publisher, named in the sentence: Formula One History's own account",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+      "offset": 3253,
+      "length": 136,
+      "sha256": "f46f32709627ee247a80cbced238adb13dd3cf0a30ad2fb3349c30fb4c98d77a"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

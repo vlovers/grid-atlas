@@ -80,8 +80,8 @@
    "checker": "race-checker-4",
    "checked_on": "2026-12-26"
   },
-  "c27ac527b19d0889": {
-   "en": "Afterwards he needed treatment for the effects of the effort.",
+  "48f95383f87d6b89": {
+   "en": "According to Formula One History, he needed treatment afterwards for the effects of the effort.",
    "verdict": "supported",
    "evidence": [
     {
@@ -91,9 +91,24 @@
      "sha256": "1dbd33a47080f480236374ef0446ea4ace534c8e771e04fc6656e982a765e305"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-4",
-   "checked_on": "2026-12-26"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "single publisher, named in the sentence: Formula One History's own account",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1951-indianapolis-500/",
+      "offset": 9105,
+      "length": 89,
+      "sha256": "1dbd33a47080f480236374ef0446ea4ace534c8e771e04fc6656e982a765e305"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

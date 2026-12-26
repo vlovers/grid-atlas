@@ -96,7 +96,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-4",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1953.html",
+      "offset": 1202,
+      "length": 151,
+      "sha256": "88658a5cc77c0baa944490cbc080587f0a9185c9496d74565462df94bdc03735"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1953-belgian-grand-prix/",
+      "offset": 5808,
+      "length": 74,
+      "sha256": "331ab616710b575091df73129e538f5e705e364042f825ea245ce58d7b5f9f48"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "600f54c83885e0a5": {
    "en": "Third place passed to another Maserati driver, Onofre Marimón, who was himself struggling with a loss of power.",

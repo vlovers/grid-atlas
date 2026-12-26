@@ -21,7 +21,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 3865,
+      "length": 177,
+      "sha256": "28384e1e40977a2f57885e89a42235396e775d519be225883e66f4481f4d92c8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1954-argentine-grand-prix/",
+      "offset": 5475,
+      "length": 105,
+      "sha256": "c1eb46fe78aeb226e0d1bea6a7c8642bddca4de0fc8363854d65c5bf6b9ef399"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "e40e0a3b503bb94f": {
    "en": "The man who profited was Juan Manuel Fangio, driving Maserati's new 250F, a car so fresh that the works had spent Christmas morning finishing it for the boat to Argentina.",
@@ -180,7 +200,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 3865,
+      "length": 177,
+      "sha256": "28384e1e40977a2f57885e89a42235396e775d519be225883e66f4481f4d92c8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1954-argentine-grand-prix/",
+      "offset": 5367,
+      "length": 107,
+      "sha256": "624775e23a2fab7f4f05cfc6ae8c812b534ee51c9a8e1947dfc3aa142fd1b3ea"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "6c0a3d4370abaa8c": {
    "en": "Sure that the result would be overturned, the team told its drivers there was no need to gamble on a slippery track.",
@@ -207,7 +247,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 3865,
+      "length": 177,
+      "sha256": "28384e1e40977a2f57885e89a42235396e775d519be225883e66f4481f4d92c8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1954-argentine-grand-prix/",
+      "offset": 5475,
+      "length": 105,
+      "sha256": "c1eb46fe78aeb226e0d1bea6a7c8642bddca4de0fc8363854d65c5bf6b9ef399"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "ad03c1a560ce7f95": {
    "en": "Fangio passed them both.",
@@ -220,21 +280,6 @@
      "sha256": "725b7d9c611842b586ef32a35157ba40ef34514bed803c821d02700266bb3333"
     }
    ],
-   "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
-  },
-  "562480c2cd8167f7": {
-   "en": "The organisers threw the protest out, and later the FIA, the sport's governing body, did the same.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://juanmanuelfangio.org/seasons/1954/",
-     "offset": 4068,
-     "length": 64,
-     "sha256": "bd3d1ac56f9ca51599c5e696a3083babf1ab509d177fe381df79f915f6d65573"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-5",
    "checked_on": "2026-12-26"
   },
@@ -257,6 +302,36 @@
    ],
    "checker": "race-checker-5",
    "checked_on": "2026-12-26"
+  },
+  "32f98a2ef21926bb": {
+   "en": "According to a biography site devoted to Juan Manuel Fangio, the organisers threw the protest out, and later the FIA, the sport's governing body, did the same.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1954/",
+     "offset": 4068,
+     "length": 64,
+     "sha256": "bd3d1ac56f9ca51599c5e696a3083babf1ab509d177fe381df79f915f6d65573"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "single publisher, named in the sentence: the Fangio biography site's own account",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 4068,
+      "length": 64,
+      "sha256": "bd3d1ac56f9ca51599c5e696a3083babf1ab509d177fe381df79f915f6d65573"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

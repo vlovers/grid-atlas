@@ -678,22 +678,22 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "authoritative_primary",
-    "why": "Hill's own disclosure as reported by RaceFans, attributed",
+    "why": "Hill's own words and disclosure as reported by RaceFans, attributed",
     "evidence": [
-     {
-      "url": "https://www.racefans.net/?p=268995",
-      "offset": 3367,
-      "length": 196,
-      "sha256": "45dd1a8409178ac80d633235a8d311030a369c8ddb38b6782c2cfa316ec0e97b"
-     },
      {
       "url": "https://www.racefans.net/?p=268995",
       "offset": 3564,
       "length": 95,
       "sha256": "5f1082fda6c5123c9216215cfb5434cfcef883f4a2b781373febc0368f23cc1c"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 3367,
+      "length": 196,
+      "sha256": "45dd1a8409178ac80d633235a8d311030a369c8ddb38b6782c2cfa316ec0e97b"
      }
     ],
-    "checker": "race-confirm-1",
+    "checker": "race-sensitive-4",
     "checked_on": "2026-12-26"
    }
   }

@@ -118,7 +118,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1952.html",
+      "offset": 1262,
+      "length": 92,
+      "sha256": "7bc7be8ffdbf2cec9a725e1e3a681d36073a6720b4f5112659e1811d4726ee65"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1952-german-grand-prix/",
+      "offset": 6264,
+      "length": 71,
+      "sha256": "d172a3a646e77dc4c6b0f59da838869677c6c71e216979b059fe619cdbe1fddb"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "1acab3c0d2f39c79": {
    "en": "The other two cars belonged to Escuderia Bandeirantes.",

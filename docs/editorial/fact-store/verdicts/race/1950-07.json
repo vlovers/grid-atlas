@@ -41,7 +41,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-4",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "engine and team preference, attributed to RaceFans; no death, injury, money or ruling",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=427769",
+      "offset": 9127,
+      "length": 141,
+      "sha256": "3544e8edf2d62b9b38c8d3d4d1227f14599b97f5f846948caf45597da3d9d65b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farina-stylish-daredevil-who-snatched-f1s-first-world-title/",
+      "offset": 1719,
+      "length": 48,
+      "sha256": "1141dbc11b24799563f356d0241f191f45bfe094fd29b5c0cb0a032d0f9f7f33"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "933ebac63d336488": {
    "en": "What to call that car is still argued over.",
@@ -142,7 +163,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-4",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1950.html",
+      "offset": 310,
+      "length": 159,
+      "sha256": "baf5ce2f982ecb710a969a95b86394d6d33cc7bf183d6a35c289e0d68cb926d3"
+     },
+     {
+      "url": "https://www.racefans.net/?p=427769",
+      "offset": 13250,
+      "length": 94,
+      "sha256": "79c2a5e68ca4d60f8ce97a6e327d137cf46f755243216f00de66ce623f49ba89"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "09c46425d2ec7033": {
    "en": "Ascari qualified second, 0.2 seconds behind Fangio and ahead of Farina.",

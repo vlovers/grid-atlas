@@ -16,7 +16,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "qualifying time and a refused entry over a licence; no death, injury, blame or money",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1951-italian-grand-prix/",
+      "offset": 4961,
+      "length": 205,
+      "sha256": "3d2ab6c662caf96df589574b811d08e238a189532ba8e79480e2de183a91a2df"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1951-italian-grand-prix/",
+      "offset": 5215,
+      "length": 570,
+      "sha256": "0e50a5e144b55eb778c94020c70ab8492ee27e9e748ac0038f80bbcd15466be2"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "076075a4cbfcbd19": {
    "en": "He did not hold the international licence required.",
@@ -31,7 +52,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "licence requirement only",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1951-italian-grand-prix/",
+      "offset": 4961,
+      "length": 205,
+      "sha256": "3d2ab6c662caf96df589574b811d08e238a189532ba8e79480e2de183a91a2df"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "d7ca6e64901ad227": {
    "en": "The team thought of putting Hans Stuck in his place, but mechanical trouble settled the matter: neither his car nor Reg Parnell's started the Italian Grand Prix.",
@@ -73,7 +109,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's own verdict, quoted as such and attributed to it",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2021/118/v16-brm-p15-the-sensational-gp-car-thats-forever-england/",
+      "offset": 7789,
+      "length": 50,
+      "sha256": "5a2454db3efe474b5a18542e9825f506207408ab896e481bacfcfde5126ccc0f"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "afca92352f083fa5": {
    "en": "It hurt all the more because of what had been promised.",
@@ -161,21 +212,6 @@
    "checker": "race-checker-5",
    "checked_on": "2026-12-26"
   },
-  "696863420868e70c": {
-   "en": "At Silverstone Parnell and Peter Walker had at least finished, fifth and seventh, with their shins burned by the heat in the cockpit.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/february-2021/118/v16-brm-p15-the-sensational-gp-car-thats-forever-england/",
-     "offset": 7677,
-     "length": 111,
-     "sha256": "d5459f31a94704f5c22c761ac3075539fddf5770850155871ac3038149db77b3"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
-  },
   "b7481ec55804f8af": {
    "en": "Monza was the second appearance, and it ended before the race had begun.",
    "verdict": "supported",
@@ -210,6 +246,36 @@
    "note": "corrected by the checker",
    "checker": "race-checker-5",
    "checked_on": "2026-12-26"
+  },
+  "bc91d100616d266e": {
+   "en": "At Silverstone, Motor Sport writes, Parnell and Peter Walker had at least finished, fifth and seventh, with their shins burned by the heat in the cockpit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2021/118/v16-brm-p15-the-sensational-gp-car-thats-forever-england/",
+     "offset": 7677,
+     "length": 111,
+     "sha256": "d5459f31a94704f5c22c761ac3075539fddf5770850155871ac3038149db77b3"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "single publisher, named in the sentence: Motor Sport's own retrospective account",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2021/118/v16-brm-p15-the-sensational-gp-car-thats-forever-england/",
+      "offset": 7677,
+      "length": 111,
+      "sha256": "d5459f31a94704f5c22c761ac3075539fddf5770850155871ac3038149db77b3"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

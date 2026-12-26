@@ -38,3 +38,5 @@ F1DB counts stops during a red flag as pit stops, and its cause of retirement is
 ## Roles
 
 Scout, writer, literary editor, checker, second checker, as for the seasons ([PRODUCTION.md](../seasons/PRODUCTION.md)). Nobody checks a text they wrote or edited. One agent works on one tier at a time, so that the cost of a tier is measured.
+
+A sensitive sentence that the second checker rewrote is read by a third one before it is published; the ingest enforces it. A sensitive detail that only one publisher carries names that publisher (`named`); the core of a death, a guilt or an accusation always needs a primary source or two publishers.

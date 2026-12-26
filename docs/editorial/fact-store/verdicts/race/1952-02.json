@@ -185,27 +185,6 @@
    "checker": "race-checker-5",
    "checked_on": "2026-12-26"
   },
-  "b74f269dccc313b0": {
-   "en": "Ascari spun, steered the Ferrari down into the infield and climbed out unhurt.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://velocetoday.com/ferrari-at-indy/",
-     "offset": 10231,
-     "length": 54,
-     "sha256": "48fafa07a0baca59856b245919548c2a3aad9c10a3375d7d4ce849d53cd273b4"
-    },
-    {
-     "url": "https://velocetoday.com/ferrari-at-indy/",
-     "offset": 10286,
-     "length": 16,
-     "sha256": "eb690126d044df99a5e1644fbf75212074a62312aee051c80246819310f85b02"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
-  },
   "54edc19f7b12e257": {
    "en": "Enzo Ferrari, VeloceToday reports, then took the matter up with Borrani, the wheels' maker, in no uncertain terms.",
    "verdict": "supported",
@@ -225,7 +204,52 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "complaint to a supplier, attributed to VeloceToday; no death, injury, money or ruling",
+    "evidence": [
+     {
+      "url": "https://velocetoday.com/ferrari-at-indy/",
+      "offset": 10552,
+      "length": 109,
+      "sha256": "a8f700d3f601943b4327a2340045532305091b233f521c3a84b61f58dbe2c4b3"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "99b0741ad2b18143": {
+   "en": "Ascari spun and steered the Ferrari down into the infield.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://velocetoday.com/ferrari-at-indy/",
+     "offset": 10231,
+     "length": 54,
+     "sha256": "48fafa07a0baca59856b245919548c2a3aad9c10a3375d7d4ce849d53cd273b4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the remark about being unhurt rests on one source and is dropped",
+    "evidence": [
+     {
+      "url": "https://velocetoday.com/ferrari-at-indy/",
+      "offset": 10231,
+      "length": 54,
+      "sha256": "48fafa07a0baca59856b245919548c2a3aad9c10a3375d7d4ce849d53cd273b4"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

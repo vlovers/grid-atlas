@@ -147,7 +147,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://f1i.com/images/290312-ascari-wins-tragedy-mars-inaugural-argentine-gp.html",
+      "offset": 827,
+      "length": 178,
+      "sha256": "06d276a0abc20c94910582c6e6e9417f74a97cb64cdd9918d0895335aaed0f4c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1953.html",
+      "offset": 1364,
+      "length": 178,
+      "sha256": "ab2ccb909b453c0389c1dd5e67d6f91c4b964931912bbd20122a1010543016fe"
+     },
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1953.html",
+      "offset": 1543,
+      "length": 43,
+      "sha256": "a40ca9aba510e4ad327ae5b1acae4c675738ab1db9ca8078628c62b553232430"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1953-argentine-grand-prix/",
+      "offset": 2582,
+      "length": 136,
+      "sha256": "67b7ceaadda98f83e30b1cd089b112357cf178fc3c9c211ad6b770bd9a7666f5"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "c649eafb95aba071": {
    "en": "How many people died is still not agreed.",
@@ -174,7 +206,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1953.html",
+      "offset": 1587,
+      "length": 54,
+      "sha256": "55369a11714f74ab3ce9ff756a1db08da79384d250bd345ba5df0f8d0d5c4038"
+     },
+     {
+      "url": "https://f1i.com/images/290312-ascari-wins-tragedy-mars-inaugural-argentine-gp.html",
+      "offset": 1006,
+      "length": 77,
+      "sha256": "d66af310d8f4076bf50d71279383411c41ac13e4cf31043614cd1e40bdcbdff0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/database/circuits/94-buenos-aires",
+      "offset": 751,
+      "length": 113,
+      "sha256": "6f29a357d30af89dbbaa8e80860570382a42cf09e24c3ad516e509432a13650e"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "3931e0b71c6bd0e4": {
    "en": "Grandprix.com says only that at least one spectator, and probably more, was killed; Motor Sport's circuit database puts the figure at nine, and F1i at ten.",
@@ -201,7 +259,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1953.html",
+      "offset": 1587,
+      "length": 54,
+      "sha256": "55369a11714f74ab3ce9ff756a1db08da79384d250bd345ba5df0f8d0d5c4038"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/database/circuits/94-buenos-aires",
+      "offset": 751,
+      "length": 113,
+      "sha256": "6f29a357d30af89dbbaa8e80860570382a42cf09e24c3ad516e509432a13650e"
+     },
+     {
+      "url": "https://f1i.com/images/290312-ascari-wins-tragedy-mars-inaugural-argentine-gp.html",
+      "offset": 1006,
+      "length": 77,
+      "sha256": "d66af310d8f4076bf50d71279383411c41ac13e4cf31043614cd1e40bdcbdff0"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "671bdad3c4bfd7de": {
    "en": "The race was not stopped.",
@@ -222,7 +306,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1953-argentine-grand-prix/",
+      "offset": 6212,
+      "length": 72,
+      "sha256": "a8d741cb54c9a0fb0d3f777097dbfac2e52bcbdbb0b6879c2af3793b7f06c207"
+     },
+     {
+      "url": "https://f1i.com/images/290312-ascari-wins-tragedy-mars-inaugural-argentine-gp.html",
+      "offset": 1084,
+      "length": 88,
+      "sha256": "79e0dd65b6a033054f02de36631188cfdeaec86edb13be13d69080a706980be4"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "7ef7ba32d9f039ec": {
    "en": "It ran to its full distance of 97 laps, a little over three hours, and Alberto Ascari won it for Ferrari from pole position.",

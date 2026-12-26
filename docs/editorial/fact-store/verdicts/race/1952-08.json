@@ -2,48 +2,6 @@
  "race_id": "1952-08",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "505377e2086167e4": {
-   "en": "The plaster cast that had held Juan Manuel Fangio from torso to neck came off on 3 September, and four days later he was at Monza as honorary starter of the Italian Grand Prix.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
-     "offset": 5542,
-     "length": 98,
-     "sha256": "8427d6b5207e6aae887e4f406b6ac2b29408680578d24055d87288f9ccbde612"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
-     "offset": 5641,
-     "length": 145,
-     "sha256": "2bb24e5e4e5e5dd1ff76a6d3e06823b888ed3fddc60ccaa40c4dd009a0e6e9ba"
-    },
-    {
-     "url": "https://juanmanuelfangio.org/seasons/1952/",
-     "offset": 11508,
-     "length": 130,
-     "sha256": "ce48958d92e1cc6628b1637c0b13c19f5e47d62981dca1659ac9c9e0768b4b02"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
-  },
-  "b4e3f0331abb1420": {
-   "en": "It was the same circuit that had put him in the cast three months earlier.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://juanmanuelfangio.org/seasons/1952/",
-     "offset": 11309,
-     "length": 198,
-     "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
-  },
   "08c7c9502114ab54": {
    "en": "On 7 June he raced a BRM at Dundrod in Northern Ireland, with a Maserati waiting for him at Monza the next afternoon.",
    "verdict": "supported",
@@ -109,7 +67,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Fangio's own words, quoted by Doug Nye",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+      "offset": 3754,
+      "length": 107,
+      "sha256": "04a4f80be617a1b0e9b1216304bd2d1296305c3b21307c0c9a63573497d02c7b"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "ded49068ef04e7a4": {
    "en": "Without having practised, he started from the back, crashed at Lesmo on the second lap of that non-championship race and broke his neck.",
@@ -130,28 +103,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
-  },
-  "4ccf85dbc588b2d3": {
-   "en": "The injury cost the reigning champion his entire championship season.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://juanmanuelfangio.org/seasons/1952/",
-     "offset": 6630,
-     "length": 54,
-     "sha256": "1efe88a89a872e131ac1e7cc967aa138ef6b1c8c1531280dea72ebf2ca8c634a"
-    },
-    {
-     "url": "https://juanmanuelfangio.org/seasons/1952/",
-     "offset": 11508,
-     "length": 130,
-     "sha256": "ce48958d92e1cc6628b1637c0b13c19f5e47d62981dca1659ac9c9e0768b4b02"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1952/",
+      "offset": 11309,
+      "length": 198,
+      "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+     },
+     {
+      "url": "https://formulascout.com/when-formula-2-ruled-the-world/111208",
+      "offset": 4141,
+      "length": 363,
+      "sha256": "fa8810b6ae762959507e464e99faee4721e9d3468dae4a2b8563dd5d04bb207e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+      "offset": 3862,
+      "length": 311,
+      "sha256": "184f56fee845ba96e50f097893294ea1f0eaf8b354cf9c8ca56cb8807943b765"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   },
   "a31a47f6b44aebfb": {
    "en": "So in September he sent the field away, and it was José Froilán González who showed what the Maserati that Fangio had signed to drive could do there, leading for 36 laps and finishing second.",
@@ -188,6 +166,108 @@
    ],
    "checker": "race-checker-5",
    "checked_on": "2026-12-26"
+  },
+  "35dd8344e33defa9": {
+   "en": "By Doug Nye's account in Motor Sport, the plaster cast that had held Juan Manuel Fangio from torso to neck came off on 3 September, and four days later he was at Monza as honorary starter of the Italian Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 5542,
+     "length": 98,
+     "sha256": "8427d6b5207e6aae887e4f406b6ac2b29408680578d24055d87288f9ccbde612"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 5641,
+     "length": 145,
+     "sha256": "2bb24e5e4e5e5dd1ff76a6d3e06823b888ed3fddc60ccaa40c4dd009a0e6e9ba"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "single publisher for the visit, named in the sentence: Doug Nye's account in Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+      "offset": 5542,
+      "length": 98,
+      "sha256": "8427d6b5207e6aae887e4f406b6ac2b29408680578d24055d87288f9ccbde612"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+      "offset": 5641,
+      "length": 145,
+      "sha256": "2bb24e5e4e5e5dd1ff76a6d3e06823b888ed3fddc60ccaa40c4dd009a0e6e9ba"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "69cd1f4017be176b": {
+   "en": "According to a biography site devoted to Fangio, it was the same circuit that had put him in the cast three months earlier.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1952/",
+     "offset": 11309,
+     "length": 198,
+     "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "single publisher in this item, named in the sentence: the Fangio biography site's own account",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1952/",
+      "offset": 11309,
+      "length": 198,
+      "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "acf6ad1cebf2433c": {
+   "en": "A biography site devoted to Fangio records that the injury cost the reigning champion his entire championship season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1952/",
+     "offset": 11508,
+     "length": 130,
+     "sha256": "ce48958d92e1cc6628b1637c0b13c19f5e47d62981dca1659ac9c9e0768b4b02"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-4",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "single publisher, named in the sentence: the Fangio biography site's own account",
+    "evidence": [
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1952/",
+      "offset": 11508,
+      "length": 130,
+      "sha256": "ce48958d92e1cc6628b1637c0b13c19f5e47d62981dca1659ac9c9e0768b4b02"
+     }
+    ],
+    "checker": "race-sensitive-4",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }
