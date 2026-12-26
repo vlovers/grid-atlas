@@ -1,0 +1,158 @@
+{
+ "race_id": "1967-10",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "4e2719bb569a1223": {
+   "en": "Moisés Solana's Lotus came back to life thanks to two mechanics, and that was the problem.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+     "offset": 12047,
+     "length": 97,
+     "sha256": "6028074a457d42d2f6ff1dd60106db58c87c102b3f0a83d5bde782145368f7d8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+     "offset": 12145,
+     "length": 175,
+     "sha256": "1bece212a646688141bb0e598b40014be2b0ca66077516cc44605caee13bf48a"
+    }
+   ],
+   "checker": "race-checker-12",
+   "checked_on": "2026-12-26"
+  },
+  "538c9282a976b8f5": {
+   "en": "The Mexican, in the team's third car, had completed only three laps at Watkins Glen when he vanished: the engine had died out on the circuit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1967/34/sixth-grand-prix-of-mexico/",
+     "offset": 836,
+     "length": 85,
+     "sha256": "983c3ac09deba2fb9b1d2ab037386a02a124a6faad56b670d22a552d1ff75dde"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+     "offset": 11914,
+     "length": 66,
+     "sha256": "f4741d8f423d0b3a036298da1877eae139f4c52f9ee1dfb5e888d62ab639e9c8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+     "offset": 11981,
+     "length": 65,
+     "sha256": "35b1c64291c31fe8f489ced0e52136f8aa95ce5eeba00d8fe9d81b73e9a16359"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-12",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "engine stoppage, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+      "offset": 11914,
+      "length": 66,
+      "sha256": "f4741d8f423d0b3a036298da1877eae139f4c52f9ee1dfb5e888d62ab639e9c8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+      "offset": 11981,
+      "length": 65,
+      "sha256": "35b1c64291c31fe8f489ced0e52136f8aa95ce5eeba00d8fe9d81b73e9a16359"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1967/34/sixth-grand-prix-of-mexico/",
+      "offset": 836,
+      "length": 85,
+      "sha256": "983c3ac09deba2fb9b1d2ab037386a02a124a6faad56b670d22a552d1ff75dde"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "2391cf2ca6302ac5": {
+   "en": "The mechanics went out to him and worked away at the electrics until the engine abruptly fired.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+     "offset": 12047,
+     "length": 97,
+     "sha256": "6028074a457d42d2f6ff1dd60106db58c87c102b3f0a83d5bde782145368f7d8"
+    }
+   ],
+   "checker": "race-checker-12",
+   "checked_on": "2026-12-26"
+  },
+  "fa67d4f88d3d0099": {
+   "en": "He was missing for some 40 laps, and by the time he reappeared on the lap charts the race was almost half run.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+     "offset": 11914,
+     "length": 66,
+     "sha256": "f4741d8f423d0b3a036298da1877eae139f4c52f9ee1dfb5e888d62ab639e9c8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+     "offset": 12145,
+     "length": 175,
+     "sha256": "1bece212a646688141bb0e598b40014be2b0ca66077516cc44605caee13bf48a"
+    }
+   ],
+   "checker": "race-checker-12",
+   "checked_on": "2026-12-26"
+  },
+  "1ea6f29d24af9a83": {
+   "en": "Colin Chapman promptly called him in.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+     "offset": 12145,
+     "length": 175,
+     "sha256": "1bece212a646688141bb0e598b40014be2b0ca66077516cc44605caee13bf48a"
+    }
+   ],
+   "checker": "race-checker-12",
+   "checked_on": "2026-12-26"
+  },
+  "723b59533a1b6633": {
+   "en": "Help received outside the pit area meant disqualification anyway.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+     "offset": 12145,
+     "length": 175,
+     "sha256": "1bece212a646688141bb0e598b40014be2b0ca66077516cc44605caee13bf48a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-12",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "statement of the rule, no dispute",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1967/42/united-states-gp/",
+      "offset": 12145,
+      "length": 175,
+      "sha256": "1bece212a646688141bb0e598b40014be2b0ca66077516cc44605caee13bf48a"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}

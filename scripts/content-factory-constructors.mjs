@@ -49,10 +49,11 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
    */
   function raceEvidence(id) {
     const file = `${LETTERS}${id}.json`, known = existsSync(at(file)) ? json(file) : [], { tier, near, proofs, angle } = context(id), own = extra[id] ?? [];
-    const urls = [...new Set([...known, ...own, ...near, ...(dossier(id)?.sections.flatMap(s => s.sources.map(x => x.url)) ?? [])])].filter(u => known.includes(u) || (!/wikipedia\.org|github\.com/.test(u) && snapshot(u))).slice(0, LETTER.length);
+    const urls = [...new Set([...known, ...own, ...near, ...(dossier(id)?.sections.flatMap(s => s.sources.map(x => x.url)) ?? [])])].filter(u => known.includes(u) || (u.startsWith('https:') && !/wikipedia\.org|github\.com/.test(u) && snapshot(u))).slice(0, LETTER.length);
     if (urls.length > known.length) save(file, urls);
     // The own pages share one budget: what a short page leaves goes to the next. A long page gives its opening and the lines nearest to the scout's angle.
-    let purse = { A: 30000, B: 15000, C: 8000 }[tier], left = own.filter(u => urls.includes(u)).length;
+    const weight = u => /motorsportmagazine\.com\/archive\/article\/[a-z]+-(\d{4})/.exec(u)?.[1] === id.slice(0, 4) ? 2.5 : 1; // a report written at the time
+    let purse = { A: 34000, B: 20000, C: 9000 }[tier], left = own.filter(u => urls.includes(u)).reduce((n, u) => n + weight(u), 0);
     const words = [...new Set((angle ?? '').match(/[A-ZÀ-Ý][\p{L}'-]{3,}|\p{L}{6,}|\d{2,}/gu) ?? [])].map(w => w.toLowerCase().slice(0, 7)), about = new RegExp(`\\b(${facts[id].terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'i'), seen = new Set(); let rest = { A: 7000, B: 3000, C: 1500 }[tier];
     return urls.flatMap((url, at0) => { const raw = snapshot(url); if (!raw || seen.has(sourceId(url))) return []; seen.add(sourceId(url));
       const text = normalizeWhitespace(raw), marks = proofs.filter(e => e.url === url), mine = own.includes(url), rows = []; let count = 0, last = -9, offset = 0;
@@ -60,14 +61,15 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
         const from = text.indexOf(s, offset); if (from >= 0) offset = from; if (about.test(s)) last = count;
         const junk = /optional analytics|privacy choices|Amazon Associate|gift guide|Shopping for an F1|The Official History: Revised/i.test(s), low = s.toLowerCase();
         rows.push({ n: `${LETTER[at0]}${count}`, text: s, from, off: true, junk, proof: from >= 0 && marks.some(e => e.offset < from + s.length && e.offset + e.length > from), near: count - last <= 1, hits: words.filter(w => low.includes(w)).length }); }
-      const share = mine ? purse / left : 0; let size = 0; const take = r => { if (r.off && !r.junk) { r.off = false; size += r.text.length; } };
+      const share = mine ? purse * weight(url) / left : 0; let size = 0; const take = r => { if (r.off && !r.junk) { r.off = false; size += r.text.length; } };
       rows.filter(r => r.proof).forEach(take);
       if (mine) { const whole = rows.reduce((n, r) => n + (r.junk ? 0 : r.text.length), 0);
         if (whole <= share) rows.forEach(take); else { for (const r of rows) { if (size > share * 0.3) break; take(r); }
           const rank = rows.map((r, i) => ({ i, s: r.hits * 2 + (rows[i - 1]?.hits ?? 0) + (rows[i + 1]?.hits ?? 0) + (r.near ? 1 : 0) })).filter(x => x.s > 1).sort((a, b) => b.s - a.s || a.i - b.i);
           for (const { i } of rank) { if (size > share) break; [i - 1, i, i + 1].forEach(k => rows[k] && take(rows[k])); }
-          for (const r of rows) { if (size > share) break; take(r); } }
-        purse -= size; left--; }
+          // A race report tells practice first: what is left of the budget goes to its second half, the race itself.
+          for (const r of [...rows.slice(Math.floor(rows.length / 2)), ...rows]) { if (size > share) break; take(r); } }
+        purse -= size; left -= weight(url); }
       else for (const r of rows) if (r.near && r.off && r.text.length <= rest) { take(r); rest -= r.text.length; }
       return rows.length ? [{ url, letter: LETTER[at0], rows }] : []; });
   }
@@ -152,7 +154,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
       if (l[0] === '@') { flush(); id = l.slice(1).trim(); if (!facts[id]) throw new Error(`unknown ${id}`); sections = []; notes = { limitations: '', questions: [] }; }
       else if (l[0] === '#') { const [en, uk] = l.slice(1).split('|').map(x => x.trim()); if (!uk) throw new Error(`${id}: title ${l}`); sections.push({ title: { en, uk }, sentences: [] }); }
       else if (l[0] === '?') notes.questions.push(l.slice(1).trim()); else if (l[0] === '!') notes.limitations = `${notes.limitations} ${l.slice(1).trim()}`.trim();
-      else { const s = line(l); sections.at(-1).sentences.push(s); const w = warn(id, s, locate(id, s)); if (w) console.log(`${id}: ${w} — ${s.en.slice(0, 70)}`); } }
+      else { const s = line(l); if (kind === 'race' && (s.en.match(/[.!?]["”]? (?=[A-Z“"])/g) ?? []).length > 1) console.log(`${id}: several sentences in one line: ${s.en.slice(0, 60)}`); sections.at(-1).sentences.push(s); const w = warn(id, s, locate(id, s)); if (w) console.log(`${id}: ${w} — ${s.en.slice(0, 70)}`); } }
     flush(); console.log(done.join('\n'));
   }
 

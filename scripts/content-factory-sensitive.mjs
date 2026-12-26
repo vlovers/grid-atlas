@@ -25,7 +25,7 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, tools, a
   const tokens = t => [...new Set(normalizeWhitespace(t).replace(/['’]s\b/g, '').match(/[A-ZÀ-Ý][\p{L}-]{2,}|\d{2,}/gu) ?? [])].map(w => w.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase());
   let pool;
   const load = () => { if (pool) return pool; const seen = new Set(), df = new Map(); pool = { rows: [], df };
-    for (const url of urls()) { if (/wikipedia\.org|wikiwand|fandom|race-result/.test(url)) continue; const raw = snapshot(url); if (!raw) continue; const text = normalizeWhitespace(raw), h = sha256(text); if (seen.has(h)) continue; seen.add(h);
+    for (const url of urls()) { if (!url.startsWith('https:') || /wikipedia\.org|wikiwand|fandom|race-result/.test(url)) continue; const raw = snapshot(url); if (!raw) continue; const text = normalizeWhitespace(raw), h = sha256(text); if (seen.has(h)) continue; seen.add(h);
       const parts = text.split(SPLIT); let offset = 0;
       for (const s of parts) { const from = text.indexOf(s, offset); offset = from + s.length; if (s.length < 25 || s.length > 1200) continue; const set = new Set(tokens(s)); pool.rows.push({ url, from, s, set, text }); set.forEach(t => df.set(t, (df.get(t) ?? 0) + 1)); } }
     return pool; };
