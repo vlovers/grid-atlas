@@ -4,6 +4,8 @@ import { ArchiveJourney } from '@/components/stories/archive-journey';
 import { EditorialHero, EditorialTabs, SourceAttribution } from '@/components/editorial/primitives';
 import { ArchivePlate } from '@/components/editorial/archive-plate';
 import { RecordReadingNote } from '@/components/editorial/record-reading-note';
+import { RaceStory } from '@/components/editorial/race-story';
+import { raceStory } from '@/components/editorial/race-story-data';
 import { archiveCopy } from '@/components/editorial/archive-copy';
 import archiveStyles from '@/components/editorial/archive.module.css';
 import { storyCopy } from '@/components/stories/copy';
@@ -11,7 +13,7 @@ import { getLocale, getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { getData, type RaceProfile, type Result } from '@/lib/api';
+import { getData, getOptionalArchiveData, type Race, type RaceProfile, type Result } from '@/lib/api';
 import { validId } from '@/lib/catalogue';
 
 export const dynamic = 'force-dynamic';
@@ -34,6 +36,12 @@ export default async function RacePage({ params }: Props) {
     getData<Result>(`/api/races/${id}/results?limit=100`),
   ]);
   if (!race) notFound();
+  const told = await raceStory(race.season_year, race.round);
+  // Only a race with a story needs the calendar: for the circuits it names and the neighbouring stories.
+  const calendar = told ? await getOptionalArchiveData<Race>(`/api/seasons/${race.season_year}/races?limit=100`) : null;
+  const rounds = calendar?.status === 'available' ? calendar.value : [];
+  const address = new Map([...results.flatMap(row => [[`driver:${row.driver}`, `/drivers/${row.driver_id}`], [`constructor:${row.constructor}`, `/constructors/${row.constructor_id}`]] as const),
+    ...[race, ...rounds].flatMap(row => row.circuit_id && row.circuit_name ? [[`circuit:${row.circuit_name}`, `/circuits/${row.circuit_id}`] as const] : [])]);
   const podium = results.filter(r => ['1', '2', '3'].includes(r.position_text));
   const sharedCount = results.filter(r => r.shared_car).length;
   const retirements = results.filter(r => Boolean(r.reason_retired)).length;
@@ -47,7 +55,10 @@ export default async function RacePage({ params }: Props) {
       statistics={[{ label: locale === 'uk' ? 'Показані записи' : 'Displayed entries', value: results.length }, { label: t('driversTitle'), value: new Set(results.map(result => result.driver_id)).size }, { label: t('constructorsTitle'), value: new Set(results.map(result => result.constructor_id)).size }]}
       scope={a.scope} actions={<><a href="#race-classification">{a.results} ↓</a><Link href={`/seasons/${race.season_year}`}>{t('seasonTitle', { year: race.season_year })} ↗</Link></>} />
     <SourceAttribution locale={locale} />
-    <EditorialTabs label={a.connections} items={[{ id: 'race-classification', label: a.results }, { id: 'race-connections', label: a.connections }, { id: 'race-context', label: a.editorial }]} />
+    <EditorialTabs label={a.connections} items={[...(told ? [{ id: 'race-story', label: locale === 'uk' ? 'Історія' : 'Story' }] : []), { id: 'race-classification', label: a.results }, { id: 'race-connections', label: a.connections }, { id: 'race-context', label: a.editorial }]} />
+    {told && <RaceStory story={told.story} locale={locale} address={address}
+      links={[{ href: `/seasons/${race.season_year}`, label: t('seasonTitle', { year: race.season_year }) }, ...(race.circuit_id && race.circuit_name ? [{ href: `/circuits/${race.circuit_id}`, label: race.circuit_name }] : [])]}
+      next={[told.earlier, told.later].flatMap(n => rounds.filter(row => row.round === n).map(row => ({ href: `/races/${row.id}`, label: row.official_name })))} />}
     <RecordReadingNote kind="race" locale={locale} />
     <div id="race-connections">
     <ArchiveJourney testId="race-visual-journey" locale={locale} title={locale === 'uk' ? 'Шлях за межі гонки' : 'Beyond this Grand Prix'} description={locale === 'uk' ? 'Перейдіть від конкретного результату до сезону, траси та записів пілотів.' : 'Follow this race into its season, venue and recorded driver histories.'} items={[{ id: 'season', href: `/seasons/${race.season_year}`, year: race.season_year, overline: locale === 'uk' ? 'Чемпіонат' : 'Championship', title: `${race.season_year}` }, ...(race.circuit_id ? [{ id: 'circuit', href: `/circuits/${race.circuit_id}`, year: race.season_year, overline: locale === 'uk' ? 'Траса' : 'Circuit', title: race.circuit_name ?? race.circuit_id }] : []), ...results.filter(result => result.position_text === '1').slice(0, 1).map(result => ({ id: `driver-${result.driver_id}`, href: `/drivers/${result.driver_id}`, year: race.season_year, overline: locale === 'uk' ? 'Перша позиція у протоколі' : 'First-position result entry', title: result.driver, detail: result.constructor }))]} />

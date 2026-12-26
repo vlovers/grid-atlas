@@ -4,7 +4,7 @@ import type { Mention, SeasonHistory as History } from './season-encyclopedia';
 import styles from './constructor-history.module.css';
 
 /** Paragraphs with the first mention of a driver, team or circuit linked to its page; everything else stays plain text. */
-function linked(body: string, mentions: Mention[], address: Map<string, string>) {
+export function linked(body: string, mentions: Mention[], address: Map<string, string>) {
   const spots = mentions.flatMap(m => { const href = address.get(`${m.kind}:${m.page}`), at = body.indexOf(m.text); return href && at >= 0 ? [{ ...m, href, at }] : []; }).sort((a, b) => a.at - b.at);
   let start = 0;
   return body.split(/\n\n+/).map((paragraph, i) => {

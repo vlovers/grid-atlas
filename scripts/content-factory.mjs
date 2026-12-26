@@ -237,8 +237,20 @@ function seasonDrafts() {
 }
 const seasons = () => { const drafts = seasonDrafts(); return constructorTools({ at, json, save, snapshot, names, kind: 'season',
   articles: new Map(Array.from({ length: 77 }, (_, i) => String(1950 + i)).map(y => [y, { sections: drafts.has(y) ? [drafts.get(y)] : [], research_limitations: 'The article names the sources it rests on; events they do not describe are left out.' }])) }); };
-/** Seasons are named by their year, so one command serves both categories. */
-const toolsFor = id => /^\d{4}$/.test(id) ? seasons() : constructors();
+/** Single races: the checked season sentences, facts of other articles that name the race and year, and the season's pages are its starting stock. */
+const RACE_TIERS = 'docs/editorial/races/tiers.json', RACE_GUIDE = { A: 400, B: 200, C: 80 };
+const races = () => { const tiers = json(RACE_TIERS), base = seasons(), pages = existsSync(at('.grid-atlas/season-sources.json')) ? json('.grid-atlas/season-sources.json') : {}, angles = existsSync(at('.grid-atlas/races/angles.json')) ? json('.grid-atlas/races/angles.json') : {}, cache = new Map();
+  const stored = readFileSync(at('docs/editorial/fact-store/facts.jsonl'), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)).filter(f => !f.owner.startsWith('driver:') && !['unsupported', 'contradicted'].includes(f.state));
+  const list = json('docs/editorial/races/archive/f1db-v2026.23.0-race-facts.json').races;
+  const context = id => { if (cache.has(id)) return cache.get(id); const year = id.slice(0, 4), round = +id.slice(5), v = base.verdicts(year), f = list[id], named = new RegExp(`\\b(${[f.name.slice(5), ...f.terms.slice(3)].join('|')})\\b`);
+    const season = (base.dossier(year)?.sections ?? []).flatMap(s => s.sentences).filter(x => x.rounds?.includes(round) && v[base.keyOf(x)]?.verdict === 'supported').map(x => ({ en: x.en, uk: x.uk, f1db: v[base.keyOf(x)].f1db, proofs: [...v[base.keyOf(x)].evidence ?? [], ...v[base.keyOf(x)].sensitive?.evidence ?? []] }));
+    const elsewhere = stored.filter(x => x.en.includes(year) && named.test(x.en)).slice(0, 6);
+    const value = { tier: tiers[id], angle: angles[id], season, elsewhere, proofs: season.flatMap(s => s.proofs), near: [...new Set([...season.flatMap(s => s.proofs.map(e => e.url)), ...elsewhere.flatMap(x => x.urls), ...(pages[year] ?? [])])] };
+    cache.set(id, value); return value; };
+  return constructorTools({ at, json, save, snapshot, names, kind: 'race', context, articles: new Map(Object.keys(list).map(id => [id, { sections: [], research_limitations: 'The story names the sources it rests on; events they do not describe are left out.' }])) }); };
+/** Seasons are named by their year and races by year and round, so one command serves every category. */
+const toolsFor = id => /^\d{4}$/.test(id) ? seasons() : /^\d{4}-\d{2}$/.test(id) ? races() : constructors();
+const toolsOfCategory = cat => cat === 'seasons' ? seasons() : cat === 'races' ? races() : constructors();
 const toolsOf = file => toolsFor(readFileSync(resolve(file), 'utf8').match(/^@(\S+)/m)?.[1] ?? '');
 const today = () => new Date().toISOString().slice(0, 10);
 
@@ -324,7 +336,7 @@ function decide(file) {
 /** Every sensitive statement of a category, with the sentence before it, in one shape for the second check. */
 export const sensitiveItems = (cat, every = false) => cat === 'circuits'
   ? [...circuits.keys()].flatMap(id => (every ? shown(id).flatMap(b => extractClaims(b).map(c => ({ circuit: id, block: b, claim: c, key: sentenceKey(c), verdict: verdictsOf(id)[sentenceKey(c)] }))) : sensitive(id)).map(s => { const all = extractClaims(s.block), i = all.findIndex(c => sentenceKey(c) === s.key); return { key: s.key, owner: id, name: circuits.get(id).name, en: s.claim.en, uk: s.claim.uk ?? s.block.uk, aligned: Boolean(s.claim.uk), before: all[i - 1]?.en, block: s.block, verdict: s.verdict, f1db: s.verdict?.f1db, evidence: [s.verdict?.evidence].filter(Boolean) }; }))
-  : (c => c.all().flatMap(id => { const all = c.dossier(id)?.sections.flatMap(s => s.sentences) ?? []; return c.sensitive(id, every ? /./ : SENSITIVE, every).map(s => ({ key: s.key, owner: id, name: s.name, en: s.en, uk: s.uk, aligned: true, before: all[all.findIndex(x => c.keyOf(x) === s.key) - 1]?.en, verdict: s.verdict, f1db: s.verdict?.f1db, evidence: s.verdict?.evidence ?? [] })); }))(cat === 'seasons' ? seasons() : constructors());
+  : (c => c.all().flatMap(id => { const all = c.dossier(id)?.sections.flatMap(s => s.sentences) ?? []; return c.sensitive(id, every ? /./ : SENSITIVE, every).map(s => ({ key: s.key, owner: id, name: s.name, en: s.en, uk: s.uk, aligned: true, before: all[all.findIndex(x => c.keyOf(x) === s.key) - 1]?.en, verdict: s.verdict, f1db: s.verdict?.f1db, evidence: s.verdict?.evidence ?? [] })); }))(toolsOfCategory(cat));
 /** Same edit as `fixes`, for one statement at a time. */
 function rewriteCircuit(id, changes) {
   const paths = [`${DOSSIER}${id}.json`, 'apps/web/src/components/editorial/circuit-narratives-v3.json', 'apps/web/src/components/editorial/circuit-history-stories.tsx'], escaped = text => JSON.stringify(text).slice(1, -1), moved = new Map();
@@ -335,7 +347,7 @@ function rewriteCircuit(id, changes) {
     if (to) moved.set(item.key, sentenceKey(to)); }
   return moved;
 }
-const sensitiveCheck = () => sensitiveTools({ at, json, save, snapshot, items: sensitiveItems, tools: cat => cat === 'seasons' ? seasons() : constructors(), applyCircuitFix: rewriteCircuit, urls: () => Object.values(statuses()).map(r => r.url).filter(Boolean),
+const sensitiveCheck = () => sensitiveTools({ at, json, save, snapshot, items: sensitiveItems, tools: toolsOfCategory, applyCircuitFix: rewriteCircuit, urls: () => Object.values(statuses()).map(r => r.url).filter(Boolean),
   verdictFile: (cat, id) => cat === 'circuits' ? `${VERDICTS}${id}.json` : `docs/editorial/fact-store/verdicts/${cat.slice(0, -1)}/${id}.json` });
 
 const QUESTIONS = 'docs/editorial/circuit-completion/OPEN_QUESTIONS.csv';
@@ -380,6 +392,12 @@ function seasonMatrix() {
   return Object.entries(c.facts).map(([id, f]) => { const all = c.state({ tier: '', guide: GREAT_SEASONS.has(id) ? 2000 : 1000 }, id, SENSITIVE, done), states = Object.fromEntries(Object.entries(all).filter(([k]) => !shared.has(k)));
     return { season: id, races: f.lines.filter(l => /^R\d+ /.test(l)).length, research_draft: drafts.has(id) ? 'yes' : 'no', ...states,
       status: states.structural_check === 'passed' && states.claim_check === 'all_supported' && states.stored_evidence === 'matches' && new Set(states.sensitive_check.split('/')).size === 1 ? 'EDITORIAL_READY' : c.dossier(id) ? 'blocked' : 'not_written' }; });
+}
+
+function raceMatrix() {
+  const c = races(), done = decisions(), tiers = json(RACE_TIERS);
+  return Object.entries(c.facts).map(([id, f]) => { const hidden = new Set(['constructor_id', 'race_id', 'starts', 'wins', 'titles']), s = Object.fromEntries(Object.entries(c.state({ tier: tiers[id], guide: RACE_GUIDE[tiers[id]] }, id, SENSITIVE, done)).filter(([k]) => !hidden.has(k)));
+    return { race: id, name: f.name.slice(5), ...s, status: s.structural_check === 'passed' && s.claim_check === 'all_supported' && s.stored_evidence === 'matches' && new Set(s.sensitive_check.split('/')).size === 1 ? 'EDITORIAL_READY' : c.dossier(id) ? 'blocked' : 'not_written' }; });
 }
 
 /** Pages already read for circuits, constructors and other seasons that also speak about this year: the most relevant first. */
@@ -428,6 +446,6 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'store') store(args);
   else if (command === 'reuse') reuseSources(args);
   else if (command === 'races') raceFacts();
-  else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' && args[0] === 'constructors' ? constructorMatrix() : command === 'matrix' && args[0] === 'seasons' ? seasonMatrix() : command === 'matrix' ? matrix().map(r => ({ ...r, status: r.structural_check === 'passed' && r.claim_check === 'all_supported' && r.sensitive_check.split('/')[0] === r.sensitive_check.split('/')[1] ? 'EDITORIAL_READY' : 'blocked' })) : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
+  else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' && args[0] === 'constructors' ? constructorMatrix() : command === 'matrix' && args[0] === 'seasons' ? seasonMatrix() : command === 'matrix' && args[0] === 'races' ? raceMatrix() : command === 'matrix' ? matrix().map(r => ({ ...r, status: r.structural_check === 'passed' && r.claim_check === 'all_supported' && r.sensitive_check.split('/')[0] === r.sensitive_check.split('/')[1] ? 'EDITORIAL_READY' : 'blocked' })) : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
   else { console.error('see the header for commands'); process.exitCode = 2; }
 }

@@ -2,9 +2,9 @@
  * Second check of sensitive statements (owner policy 2026-12-25): an authoritative primary source or two independent
  * reliable ones, read by a checker who did not write the text. The result is AI_VERIFIED, never a human approval.
  *
- *   sensitive pack <circuits|constructors|seasons> [--keys=file]   numbered statements with passages from every stored source
+ *   sensitive pack <circuits|constructors|seasons|races> [--keys=file]   numbered statements with passages from every stored source
  *     the file is a list of keys, or {key: [[url, phrase], ...]} to name passages by hand
- *   sensitive sample <circuits|constructors|seasons> <n> <seed> random shown sentences for the audit, repeatable by the seed
+ *   sensitive sample <circuits|constructors|seasons|races> <n> <seed> random shown sentences for the audit, repeatable by the seed
  *   sensitive accept <file> <checker>                      answers → verdicts, corrections and section sources
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -60,7 +60,7 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, tools, a
 
   function accept(file, checker, on) {
     if (!checker) throw new Error('checker is required');
-    const packed = json(PACK), current = new Map(['circuits', 'constructors', 'seasons'].flatMap(c => items(c, true)).map(i => [i.key, i])), jobs = [], waiting = [];
+    const packed = json(PACK), current = new Map(['circuits', 'constructors', 'seasons', 'races'].flatMap(c => items(c, true)).map(i => [i.key, i])), jobs = [], waiting = [];
     for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue;
       const [, key, op, rest] = l.match(/^([0-9a-f]{16}) (ok|fix|cut|need|owner)\b\s*(.*)$/) ?? []; if (!key) throw new Error(`cannot read: ${l.slice(0, 90)}`);
       const p = packed[key], item = current.get(key); if (!p || !item) throw new Error(`${key}: not in the pack or changed since`);
