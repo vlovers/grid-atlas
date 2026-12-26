@@ -213,7 +213,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-12",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of June 1967, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1967/35/xxv-monaco-grand-prix/",
+      "offset": 20779,
+      "length": 114,
+      "sha256": "8b7d24510f8638fa86e849ef2e8589bc3470b2c3046c7751a9b7e4277cc80fab"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1967/35/xxv-monaco-grand-prix/",
+      "offset": 20894,
+      "length": 173,
+      "sha256": "e125c5466ec846c346a5149c827d2c520b5df61386524435c366c8cf6a13be8f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1967/35/xxv-monaco-grand-prix/",
+      "offset": 21068,
+      "length": 182,
+      "sha256": "b2e6c365fe2aed177294a4eb672c1f33b96f7610a8499f8ee9d089d4b232a4c8"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "d8108dd7ee581ace": {
    "en": "He was taken to hospital badly burned and died three days later.",
@@ -240,7 +267,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-12",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1967.html",
+      "offset": 2719,
+      "length": 62,
+      "sha256": "0a46af32873b72a2efbbfdd5c60a0ac26742f9ee709bfc4cdf3321208901df87"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/16/legends-10/",
+      "offset": 3126,
+      "length": 340,
+      "sha256": "af3c61cdcaedb7f3a5f6be56fa2ac46c307e49525959556aa874a264e4b97f2b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1967.html",
+      "offset": 2425,
+      "length": 64,
+      "sha256": "b04178d34a6f3b09893561acf366bb7cc88e5b2f4bfbfde8180436eee0f780ab"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/lorenzo-bandini.html",
+      "offset": 2783,
+      "length": 95,
+      "sha256": "6fd0969f825b59ca68882ca976936d71e9a0d675d81ac20b033d92e655eaaaf1"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "faf215f45a357e67": {
    "en": "The race went on.",
@@ -301,7 +360,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-12",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/drivers/hall-of-fame/Denny_Hulme.html",
+      "offset": 3344,
+      "length": 343,
+      "sha256": "993e3c7c75aa17cc74b80da6a622eaa9b0a38f153f001587e13601563360a1a9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1967-monaco-grand-prix/",
+      "offset": 1974,
+      "length": 343,
+      "sha256": "ed5169f5da5f85f8c40937e46aae00a1de3ce2299da10639a984e7ec9e37676b"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

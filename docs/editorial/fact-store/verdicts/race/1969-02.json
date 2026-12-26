@@ -56,7 +56,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+      "offset": 1804,
+      "length": 86,
+      "sha256": "c305f4481810697ce8b9b168fb1b3119f795ea8390d7b083630fcedd9e678efa"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2018/88/gripping-yarns/",
+      "offset": 8123,
+      "length": 336,
+      "sha256": "9cde0fd3f329e6c82523eaece64f5de21adb0d063b4e5358cab8ac63cbd803fb"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "a57551607a8781d0": {
    "en": "Hill's car bounced between the barriers but stayed upright, and he got out shaken and unhurt.",
@@ -77,7 +97,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/how-f1s-high-wing-era-came-dramatic-end",
+      "offset": 329,
+      "length": 89,
+      "sha256": "356c5e51523110a974c2d9998e71c55468984e43f6fa02abb515b5b51081c786"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+      "offset": 1891,
+      "length": 41,
+      "sha256": "b998619a65be1d37aa1d1efb64a50ba71b3ca37dff350c9ddc896b00c7624f68"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "1681440b5d72db2a": {
    "en": "The wreck stayed where it was.",
@@ -124,7 +164,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+      "offset": 1933,
+      "length": 51,
+      "sha256": "736a3ed6b7883fa59ab321a17f24afa26ffd26d41a8c581c342b4f42b963b02a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1969-spanish-grand-prix/",
+      "offset": 5632,
+      "length": 145,
+      "sha256": "0cee3792085cd2c2e1289118014a726b17d3bf99747092ae5482efd38a1f9bae"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+      "offset": 1985,
+      "length": 60,
+      "sha256": "4b113566d994bb34aa298e0e5fce382723cfdc57587172f073e9aad2faca8215"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "4eb3dc584399f1b7": {
    "en": "He survived, though accounts of his injuries differ, from cuts, bruises and a broken nose to concussion and a broken jaw.",
@@ -145,7 +211,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1969.html",
+      "offset": 2046,
+      "length": 88,
+      "sha256": "3ff187a1689e6e6eed40f75613ffc5993eab35810eb050a4313248f96e2cfbae"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-36-karl-jochen-rindt-141611/",
+      "offset": 3497,
+      "length": 208,
+      "sha256": "11933e5f76245331cc2f6f3a30bc35bda22ef9b83eea7d640687b32603a1051f"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "69b37adc60f6e168": {
    "en": "The struts appeared to be what had failed.",

@@ -502,51 +502,6 @@
    "checker": "race-checker-11",
    "checked_on": "2026-12-26"
   },
-  "e6c46aa7f1a19a27": {
-   "en": "Afterwards some suggested that Bandini's two interventions had been a stitch-up to give Ferrari the title.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.goodwood.com/grr/f1/when-the-f1-title-decider-was-the-last-lap-of-the-last-race--thank-frankel-its-friday/",
-     "offset": 4934,
-     "length": 197,
-     "sha256": "8ee78de5c6d64f8520b004daa2a2d7ef2a288a840fe2aff071714078621b6719"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-11",
-   "checked_on": "2026-12-26"
-  },
-  "bcd7733aa10a1ffd": {
-   "en": "Goodwood's columnist records that Surtees was adamant his teammate's car really was in trouble, but thinks few others saw it that way.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.goodwood.com/grr/f1/when-the-f1-title-decider-was-the-last-lap-of-the-last-race--thank-frankel-its-friday/",
-     "offset": 5132,
-     "length": 121,
-     "sha256": "2038b3cba9b7d32b0f58f35fc18e9d598edfe85ad2ac1c560d4901dd7d95878c"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-11",
-   "checked_on": "2026-12-26",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "Goodwood columnist, named in the sentence",
-    "evidence": [
-     {
-      "url": "https://www.goodwood.com/grr/f1/when-the-f1-title-decider-was-the-last-lap-of-the-last-race--thank-frankel-its-friday/",
-      "offset": 5132,
-      "length": 121,
-      "sha256": "2038b3cba9b7d32b0f58f35fc18e9d598edfe85ad2ac1c560d4901dd7d95878c"
-     }
-    ],
-    "checker": "race-sensitive-8",
-    "checked_on": "2026-12-26"
-   }
-  },
   "aa9de05933017d93": {
    "en": "Gurney's brilliant drive ended to near silence, while half the crowd, like the Mexican officials, were still puzzling over why the runner-up was being made more of than the winner.",
    "verdict": "supported",
@@ -566,6 +521,27 @@
    ],
    "note": "corrected by the checker",
    "checker": "race-checker-11",
+   "checked_on": "2026-12-26"
+  },
+  "b13554a405a7707d": {
+   "en": "Surtees, as Goodwood's columnist records, was adamant that his teammate's car really was in trouble, though the columnist thinks few others saw it that way.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.goodwood.com/grr/f1/when-the-f1-title-decider-was-the-last-lap-of-the-last-race--thank-frankel-its-friday/",
+     "offset": 5132,
+     "length": 121,
+     "sha256": "2038b3cba9b7d32b0f58f35fc18e9d598edfe85ad2ac1c560d4901dd7d95878c"
+    },
+    {
+     "url": "https://www.goodwood.com/grr/f1/when-the-f1-title-decider-was-the-last-lap-of-the-last-race--thank-frankel-its-friday/",
+     "offset": 0,
+     "length": 100,
+     "sha256": "6dc3ca230a25bc3441c85f98b905a1d4d9cd2390293b87fea3c6f346de63954e"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-sensitive-9",
    "checked_on": "2026-12-26"
   }
  }

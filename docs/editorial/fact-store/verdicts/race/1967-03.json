@@ -443,7 +443,22 @@
     }
    ],
    "checker": "race-checker-12",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "engine failure only, no death, injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/race/historic/lotus-49-and-cosworth-dfv-delight-and-drama-in-1967/",
+      "offset": 5133,
+      "length": 193,
+      "sha256": "68c85da435a5ab63ed5c6a38ece0bf9e5b92800618128771fc54d69b6c05c254"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "2aab11eb0278c18c": {
    "en": "Ford's men Walter Hayes and Harley Copp, who had thought it wise to keep a low profile, clinked bottles of beer on the way back to their private plane.",

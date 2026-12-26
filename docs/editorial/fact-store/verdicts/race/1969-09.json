@@ -62,7 +62,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "collision with no injury and no finding of fault",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1969.html",
+      "offset": 1275,
+      "length": 137,
+      "sha256": "a0becaefe171108cf7a7f602514a6ac0b08dcf90e3ee13df5a2d7c0dcb20500a"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "a531beb3681b1f31": {
    "en": "Eventually officials showed Pease the black flag, the order to come in and stop, because he was not competitive.",
@@ -77,7 +92,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "undisputed black flag for slowness",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1969.html",
+      "offset": 1724,
+      "length": 59,
+      "sha256": "1fff6da04e6ae501a3a517a4aad3837ee85001fc921848c849ff831140af6aa2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1969/44/the-canadian-grand-prix-2/",
+      "offset": 12490,
+      "length": 392,
+      "sha256": "93a6490b0180586bfc355bb3010c50f44018c153b72bc6d160f8fc86ca66bef6"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "02bb29a10352078b": {
    "en": "The results record him as disqualified after 22 laps, with the reason beside the name: driving too slowly.",
@@ -86,7 +122,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "undisputed classification recorded in F1DB",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1969/44/the-canadian-grand-prix-2/",
+      "offset": 13300,
+      "length": 406,
+      "sha256": "41d46e26a55d28bd4cbab5a1a8fd21c3aa6f6ee32f19927b2c8057171e24fc65"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

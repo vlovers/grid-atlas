@@ -2,26 +2,6 @@
  "race_id": "1966-02",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "1dcde0b06cc8d798": {
-   "en": "Denis Jenkinson of Motor Sport did not put the wreckage of the opening lap at Spa down to water alone: he believed that the cinema had a hand in it.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
-     "offset": 937,
-     "length": 230,
-     "sha256": "6d0f345cf09fc7af3171b69f6e2342acf5e58e790278969da8bc878db33c3460"
-    },
-    {
-     "url": "https://speedcafe.com/masta-kink-the-story-of-motorsports-most-dangerous-corner/",
-     "offset": 4222,
-     "length": 330,
-     "sha256": "c3632492ca1827b42049edb12bc075fbe8764c894b10ef4b7670313393a96747"
-    }
-   ],
-   "checker": "race-checker-10",
-   "checked_on": "2026-12-26"
-  },
   "08d8bbb3f8d1a528": {
    "en": "Metro-Goldwyn-Mayer was making a film about Grand Prix racing, and John Frankenheimer, its director, was collecting footage at the circuit.",
    "verdict": "supported",
@@ -181,20 +161,6 @@
   },
   "3b998a5cad08a826": {
    "en": "In the long, fast right-hander at Burnenville the back half of the field ran into a stream of water across the road.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
-     "offset": 5586,
-     "length": 493,
-     "sha256": "4badf8e395f51230ab80ad93bf2fc5ef5b58a5c9101da9cd19cf0c7c0ca7762b"
-    }
-   ],
-   "checker": "race-checker-10",
-   "checked_on": "2026-12-26"
-  },
-  "5d81803c2a317b5e": {
-   "en": "Jenkinson blamed slowed reactions: drivers were on edge about the weather, and some of the tension, in his view, had been manufactured for them.",
    "verdict": "supported",
    "evidence": [
     {
@@ -436,36 +402,6 @@
    "checker": "race-checker-10",
    "checked_on": "2026-12-26"
   },
-  "9b4ab32d64592adb": {
-   "en": "By Jenkinson's reckoning it was close to a miracle that Bondurant's cuts and bruises and Stewart's shoulder were the whole toll.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
-     "offset": 8929,
-     "length": 129,
-     "sha256": "ca93e1fe5769a6eefa5dd80012d3b671c83308142471f751800dd3130d318943"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-10",
-   "checked_on": "2026-12-26",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Motor Sport column written at the time",
-    "evidence": [
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
-      "offset": 8929,
-      "length": 129,
-      "sha256": "ca93e1fe5769a6eefa5dd80012d3b671c83308142471f751800dd3130d318943"
-     }
-    ],
-    "checker": "race-sensitive-8",
-    "checked_on": "2026-12-26"
-   }
-  },
   "0c5978f47074620b": {
    "en": "What remained was a long, thin race.",
    "verdict": "supported",
@@ -549,6 +485,62 @@
     }
    ],
    "checker": "race-checker-10",
+   "checked_on": "2026-12-26"
+  },
+  "d69210775db7bd28": {
+   "en": "Motor Sport's reporter did not put the wreckage of the opening lap at Spa down to water alone: he believed that the cinema had a hand in it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+     "offset": 937,
+     "length": 230,
+     "sha256": "6d0f345cf09fc7af3171b69f6e2342acf5e58e790278969da8bc878db33c3460"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+     "offset": 1168,
+     "length": 210,
+     "sha256": "2abd97e7998ad91b5a5310efaad4f2445976cbf5bc0d346be45b54bb85497651"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+     "offset": 278,
+     "length": 355,
+     "sha256": "cb3895911ff051018f7f01da956166620a27d329baff8ed1e6cd37d22937967c"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-sensitive-9",
+   "checked_on": "2026-12-26"
+  },
+  "474c5f8e82f1e8a1": {
+   "en": "The reporter blamed slowed reactions: drivers were on edge about the weather, and some of the tension, in his view, had been manufactured for them.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+     "offset": 5586,
+     "length": 493,
+     "sha256": "4badf8e395f51230ab80ad93bf2fc5ef5b58a5c9101da9cd19cf0c7c0ca7762b"
+    }
+   ],
+   "checker": "race-sensitive-9",
+   "checked_on": "2026-12-26"
+  },
+  "d38ae3fc0e28ca1f": {
+   "en": "By the reporter's reckoning it was close to a miracle that Bondurant's cuts and bruises and Stewart's shoulder were the whole toll.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+     "offset": 8929,
+     "length": 129,
+     "sha256": "ca93e1fe5769a6eefa5dd80012d3b671c83308142471f751800dd3130d318943"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-sensitive-9",
    "checked_on": "2026-12-26"
   }
  }

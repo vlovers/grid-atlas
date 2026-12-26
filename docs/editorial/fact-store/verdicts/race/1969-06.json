@@ -141,7 +141,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of August 1969, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1969/14/british-grand-prix-2/",
+      "offset": 8081,
+      "length": 44,
+      "sha256": "30f857bd58c56a24d8498fc816f885598840ca951f39f4810d0af2046fd52928"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "e4c9fb323e14d40e": {
    "en": "Stewart took over Jean-Pierre Beltoise's Matra, whose older engine limited him to 9,500 rpm against the 10,000 of his own, and the Frenchman was moved to the four-wheel-drive car.",

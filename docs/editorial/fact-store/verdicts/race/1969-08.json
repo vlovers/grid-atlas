@@ -330,7 +330,45 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1969-italian-grand-prix/",
+      "offset": 3215,
+      "length": 45,
+      "sha256": "acacd8986dd7de85360a5bff4ac19fb4da771074dffc87d472652beba05edf1e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1969.html",
+      "offset": 562,
+      "length": 394,
+      "sha256": "2651826a5a67d70e1e701646c88ef9b061cce278bda00b68735c41b2fd6c9bba"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1969/36/the-40th-italian-grand-prix/",
+      "offset": 12819,
+      "length": 143,
+      "sha256": "cd52746cf6fe6f42503e33df31ac07fc23cd33dba0dc84abb05582e5326be9a0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1969/36/the-40th-italian-grand-prix/",
+      "offset": 15562,
+      "length": 167,
+      "sha256": "77b1f192657608b4f3302e264f50bcde01aab3c33cc280c48348895b906d3250"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1969/36/the-40th-italian-grand-prix/",
+      "offset": 15730,
+      "length": 208,
+      "sha256": "22fd8aba3d92d3a97ac77a3a4ad835282f8eb72d0e149f5d4c422e67fc55662e"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "c4ce1608fe2f075e": {
    "en": "Denny Hulme's brakes faded away until he gave up pressing the pedal and slowed the McLaren on the gearbox, lifting off at 500 metres on the back straight instead of braking 150 metres before the Parabolica.",

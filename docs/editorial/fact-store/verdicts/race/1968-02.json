@@ -35,7 +35,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-13",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1968.html",
+      "offset": 749,
+      "length": 144,
+      "sha256": "da226f251352260c2d253c4dc7df7740ab009acb6fae609e3bc9411cd1f60ffa"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1968-spanish-grand-prix/",
+      "offset": 3425,
+      "length": 309,
+      "sha256": "811a24728367eade33ddd56842f404a79967a2dad09efd75cf00d946a9313fb4"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1968.html",
+      "offset": 1356,
+      "length": 93,
+      "sha256": "f2a8b5ed9b6449491171cfa69eef9b6d2892313e661f93b9e8a8f696c3e840f8"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "562480a2dcab005d": {
    "en": "As the leaders came down the hill at the end of lap 11, Beltoise pulled out of Pedro Rodríguez's slipstream, the pocket of thinner air behind a car, and passed the BRM under braking while smoke trailed from his own engine.",
@@ -168,7 +194,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-13",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1968-spanish-grand-prix/",
+      "offset": 1975,
+      "length": 132,
+      "sha256": "9ad257a0583e1ab117147e4bba737085309873a1107a435bd6c3ca6d418af727"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1968.html",
+      "offset": 60,
+      "length": 461,
+      "sha256": "823247c85a7b3d11c28fe04f9c41f30e99d1fc7075cf66fb7260af2e4567f786"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

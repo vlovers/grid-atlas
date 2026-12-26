@@ -200,7 +200,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of June 1969, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1969/26/the-monaco-grand-prix-4/",
+      "offset": 18148,
+      "length": 123,
+      "sha256": "ac7287f533a31500378362c0db7d5647198960e04e4957a05ec1554a850605b2"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1969.html",
+      "offset": 1496,
+      "length": 28,
+      "sha256": "92fa8dd3e7069d24a2dddfff2ee77757e751722a81844ce548ff5c7f98beb30a"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "21111e3cc2f90747": {
    "en": "After both Matras had broken halfshafts, Hill inherited the lead and his fifth Monaco win.",

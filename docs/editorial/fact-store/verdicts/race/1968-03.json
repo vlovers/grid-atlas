@@ -49,7 +49,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-13",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1968.html",
+      "offset": 646,
+      "length": 309,
+      "sha256": "3f6379b5cbdc0cff273cd750a33d398cd03d866a9f3a242c906df9f9070013c9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1968-monaco-grand-prix/",
+      "offset": 3542,
+      "length": 313,
+      "sha256": "d8948e1b48d24f7e7f1178d8a1bd0fc18a8eff3422456e0dc4ed6040281aed5b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1968.html",
+      "offset": 97,
+      "length": 139,
+      "sha256": "260bfaaf1fa2da17ddc510a8ccc9fd9fb1674fdbc4e4945a480bcd6efd2ad6ae"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "9b1a20b013e51648": {
    "en": "So Attwood was promoted from Reg Parnell's private team into the car that would have been Spence's.",
@@ -113,7 +139,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-13",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1968.html",
+      "offset": 956,
+      "length": 194,
+      "sha256": "8148d110d391d07e728b23061c6b88434a728dea2e7c5ddccfbc652c8e461b3d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1968-monaco-grand-prix/",
+      "offset": 3361,
+      "length": 410,
+      "sha256": "393c954c1b16d8476bf31c682d817c4d436c2ab6e408fbf79fe62535ac260519"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1968.html",
+      "offset": 1814,
+      "length": 106,
+      "sha256": "afa7c9922e15d1a5bdf24c20f46aaf845a3d693e96383f948eae13b7cc744b91"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "2416e6875e19cc56": {
    "en": "Collisions and mechanical failures took so many others that just after half distance Motor Sport counted only two serious competitors still running.",

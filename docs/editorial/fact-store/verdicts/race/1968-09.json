@@ -97,7 +97,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-13",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of October 1968, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1968/15/the-39th-italian-grand-prix/",
+      "offset": 1797,
+      "length": 286,
+      "sha256": "c68ce35534da2d10d3b565aa82fd9dec98b3fffe9facdf8834217fdf71cb78db"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "90d85a37dc9916ea": {
    "en": "The Americans did a minimum of practice on Friday and flew off regardless, planning to be back in time.",
@@ -118,7 +133,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-13",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of October 1968, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1968/15/the-39th-italian-grand-prix/",
+      "offset": 2149,
+      "length": 269,
+      "sha256": "78e428b00f619ab8087f0e463b1a01d134dd57d419226bc68afa05f23887416a"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "766dee00b2329006": {
    "en": "There was much lobbying on their behalf, but the Italian federation held to its rule.",
@@ -133,7 +163,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-13",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of October 1968, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1968/15/the-39th-italian-grand-prix/",
+      "offset": 2149,
+      "length": 269,
+      "sha256": "78e428b00f619ab8087f0e463b1a01d134dd57d419226bc68afa05f23887416a"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "485af072fa9b4df9": {
    "en": "They reappeared just after lunch on Sunday.",
@@ -177,7 +222,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-13",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of October 1968 on Attwood being dropped without warning",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1968/15/the-39th-italian-grand-prix/",
+      "offset": 673,
+      "length": 254,
+      "sha256": "7fe9f0705ef0e5b28aa2e6919e3495991f1414111ac2e1c44a02c4af30ee6fe3"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1968-italian-grand-prix/",
+      "offset": 3132,
+      "length": 390,
+      "sha256": "7f6ac0660a5ccdb408b6dbc1e7eb98fbb7fe24da0af6c2638b338963ba6bfa65"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

@@ -111,7 +111,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-13",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of September 1968, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1968/46/the-german-grand-prix-11/",
+      "offset": 3667,
+      "length": 337,
+      "sha256": "8bb0c8cf801249ee6c37e462de9b159d06fd751782a27096ab2d3d0fbdb41942"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "514a0da2ab4b3b25": {
    "en": "On Friday he did not try the full 22.8-kilometre lap at all, preferring to bed in brakes and tyres on a short loop behind the pits.",

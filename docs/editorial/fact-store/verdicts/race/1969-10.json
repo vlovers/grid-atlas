@@ -210,22 +210,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
-  },
-  "36177137770180a7": {
-   "en": "According to the website Formula One History, a tyre later failed and sent the Lotus off the track, and Hill broke both legs.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1969-united-states-grand-prix/",
-     "offset": 5994,
-     "length": 91,
-     "sha256": "6db3f68a253a82074699f5e6cf14dc92ba00f4a235adba50e54e34ba98ab21ad"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of November 1969, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1969/48/the-11th-grand-prix-of-the-united-states-of-america/",
+      "offset": 19669,
+      "length": 208,
+      "sha256": "9a81d64533628c899d816040c10ccded44bed8546f84c0bf092c56c1d443a960"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "c1509d8faed162b8": {
    "en": "Concern for him overshadowed the win Lotus had wanted so much.",
@@ -240,7 +240,52 @@
    ],
    "note": "human_review",
    "checker": "race-checker-14",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "mood after the race, no injury detail or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1969-united-states-grand-prix/",
+      "offset": 6313,
+      "length": 86,
+      "sha256": "dd582efa24b911e772adab60fa0b47233fecd39bda81c61cdb72650c8ee342ae"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "62492d3050d15a69": {
+   "en": "According to the website Formula One History, a tyre later failed and sent the Lotus off the track, and Hill suffered serious injuries to both legs.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1969-united-states-grand-prix/",
+     "offset": 5994,
+     "length": 91,
+     "sha256": "6db3f68a253a82074699f5e6cf14dc92ba00f4a235adba50e54e34ba98ab21ad"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-9",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History; wording of the leg injuries made safe, as accounts of the exact damage vary",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1969-united-states-grand-prix/",
+      "offset": 5994,
+      "length": 91,
+      "sha256": "6db3f68a253a82074699f5e6cf14dc92ba00f4a235adba50e54e34ba98ab21ad"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

@@ -199,7 +199,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-12",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1967.html",
+      "offset": 1363,
+      "length": 196,
+      "sha256": "70f1fc5758d8eaf12dd524c132bc544c2775f83770663ae1f942b52a231bcd1b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1967-belgian-grand-prix/",
+      "offset": 5093,
+      "length": 328,
+      "sha256": "38361380729b7d79edcb29be7f96417b786069afe0eaccf9eeb38cb23109715f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1967/22/the-belgian-grand-prix-5/",
+      "offset": 7110,
+      "length": 114,
+      "sha256": "f341a181297fab1445b64aae54c6aa4453e61e20abd5174f9670a1e514f9bf54"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1967.html",
+      "offset": 1244,
+      "length": 118,
+      "sha256": "92aad0b4f89d24bd78e7d647e1412312d56029aeb85f8aefec952f09b7ec7ae1"
+     }
+    ],
+    "checker": "race-sensitive-9",
+    "checked_on": "2026-12-26"
+   }
   },
   "aea923ac46a19169": {
    "en": "Clark led, but on lap 12 he had to stop with a broken spark plug.",
