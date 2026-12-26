@@ -267,7 +267,45 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-22",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1978/25/swedish-grand-prix-6/",
+      "offset": 2435,
+      "length": 151,
+      "sha256": "a7de9b0910fcc4bfce517001fc14321da0009d2f49ce508880427d98881c796c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1978/25/swedish-grand-prix-6/",
+      "offset": 2587,
+      "length": 98,
+      "sha256": "43716b78c6b9902853f98641f6b89aa64f07320ddeeef3354e80c7d6d2340b2b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1978/25/swedish-grand-prix-6/",
+      "offset": 2692,
+      "length": 50,
+      "sha256": "a53ccdb8ed4f09621cd17ce2489143a725d856e62dfd8ffd5da4fb741e9187eb"
+     },
+     {
+      "url": "https://www.grandprix.com/races/swedish-gp-1978.html",
+      "offset": 467,
+      "length": 98,
+      "sha256": "7d9245b09a27f1bc4f7d1a6742af12a92a9f6a63691db3cf1e7f75b07864f203"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+      "offset": 6244,
+      "length": 77,
+      "sha256": "33e74846ad18679bde1bdafc270742f9762360d3140aa1c4930086ef129e940e"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
   },
   "7ed3a2bacd37e80f": {
    "en": "The cars also had a habit of throwing stones at whoever followed them.",
@@ -296,7 +334,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-22",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1978/25/swedish-grand-prix-6/",
+      "offset": 2743,
+      "length": 135,
+      "sha256": "82de67e30ce2b97190e7fcd1cc5e885046623af93140c65fbfa5f408fcd9f61a"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
   },
   "cccbfb6c36a523ac": {
    "en": "Brabham had not looked special until late in practice, having spent long hours adjusting the fan and the skirts.",
@@ -419,34 +472,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-22",
-   "checked_on": "2026-12-26"
-  },
-  "2f22c8c292b4b525": {
-   "en": "The win was allowed to stand, yet the BT46B never started another championship race: by one later account Brabham pulled it out under political pressure and the rule-makers then shut the door on the idea, while Murray himself speaks of a ban.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1978-swedish-grand-prix/",
-     "offset": 7346,
-     "length": 178,
-     "sha256": "49e2b523c9888b59d582870b0d587b6ef3575690411d309dc1e014a52dda268f"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
-     "offset": 141,
-     "length": 137,
-     "sha256": "8e5f14f39b3f128650976a8c3746790a6e3da0b7f0442954a5fe49c21dab54c2"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
-     "offset": 11944,
-     "length": 73,
-     "sha256": "10475e7a5034708229ee8652d3e105502c0eb121bd2499247ac5f828ed4c834a"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-22",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time, the judgement attributed to the reporter",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1978/25/swedish-grand-prix-6/",
+      "offset": 4509,
+      "length": 208,
+      "sha256": "5ba8414bc5243b84973213e49fa08009af685582f124588ba81bf3aa93f25f95"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1978/25/swedish-grand-prix-6/",
+      "offset": 4718,
+      "length": 174,
+      "sha256": "a374d91e4ec01301fc8b4539eafe87d2f7a9a64430d183244e2a8d47f1d8f32f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1978/25/swedish-grand-prix-6/",
+      "offset": 4893,
+      "length": 267,
+      "sha256": "2d8f1b5b9505452ac152983c006bb0d34abd2647bacd9e58badd232d052894b1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1978/25/swedish-grand-prix-6/",
+      "offset": 6757,
+      "length": 229,
+      "sha256": "252c9bfcaa5c59a2e0efb63fdf662ce9c0ceb7fe6caf170b997f074100f1e10c"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
   },
   "236de423f05e401d": {
    "en": "Murray had not even had time to assemble his third fan car before Sweden, so it travelled in the truck as spares, brand new and unbuilt.",
@@ -466,6 +525,122 @@
     }
    ],
    "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "334d1d76570ea47e": {
+   "en": "The next day, as Motor Sport later told it, Ecclestone flew to Paris with Chapman to have the deal approved, and the CSI banned the car at once instead, on \"safety grounds\", without declaring it illegal and without a word about primary functions.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 9357,
+     "length": 425,
+     "sha256": "5c028525bc84f6f2061b1e89652547cb11de5dbfe689758dc4203518bef9094f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-14",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, a retrospective of 1998",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+      "offset": 9357,
+      "length": 425,
+      "sha256": "5c028525bc84f6f2061b1e89652547cb11de5dbfe689758dc4203518bef9094f"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "b1ab830db78d51c8": {
+   "en": "The win was allowed to stand, but the car's future was argued over for days, as Motor Sport reconstructed twenty years later.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1978-swedish-grand-prix/",
+     "offset": 7346,
+     "length": 178,
+     "sha256": "49e2b523c9888b59d582870b0d587b6ef3575690411d309dc1e014a52dda268f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 141,
+     "length": 137,
+     "sha256": "8e5f14f39b3f128650976a8c3746790a6e3da0b7f0442954a5fe49c21dab54c2"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 8728,
+     "length": 111,
+     "sha256": "70f3ae3ea612893b3c37fe8889cb2d72ef2161346350182b7bb8c283fd698e86"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 8872,
+     "length": 130,
+     "sha256": "810b6c4e05695efa0ece7e17a4b7c9c410a8cb54694d960fc778cc9a7202dc03"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 9340,
+     "length": 126,
+     "sha256": "febcb90dff532e143eca08ed5382d9c9a97550e77f374bc56383489614a150c9"
+    }
+   ],
+   "checker": "race-sensitive-14",
+   "checked_on": "2026-12-26"
+  },
+  "cf11b4e1924d1f26": {
+   "en": "On the Thursday, after a stormy meeting of his fellow constructors that lasted more than six hours, Brabham's boss Bernie Ecclestone gave in and agreed to a compromise: the protests would be dropped, the fan car could run in three more races, and after 1 August he would quietly withdraw it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 8872,
+     "length": 130,
+     "sha256": "810b6c4e05695efa0ece7e17a4b7c9c410a8cb54694d960fc778cc9a7202dc03"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 9003,
+     "length": 138,
+     "sha256": "d4db7d81d1051a388a4d1d335d2876d9382b5b390acc546dda4248dbed490b0d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 9142,
+     "length": 70,
+     "sha256": "a03a3be737a83176098264f314101db375bbcc192f9e90f734614a898b7a8565"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 664,
+     "length": 132,
+     "sha256": "dccfa6537494df38a5c60742f2a040d96fe9f95f6ecc2e82c4326260d684bcca"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-sensitive-14",
+   "checked_on": "2026-12-26"
+  },
+  "dfcc2f93044d8d18": {
+   "en": "That reprieve offered Lauda, 11 points behind Andretti, half a chance of the title.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 9213,
+     "length": 126,
+     "sha256": "e02b6b59c890b8f29f69d24e33f9ba52dfc6aeb99143b4230780eead09a023e8"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-sensitive-14",
    "checked_on": "2026-12-26"
   }
  }

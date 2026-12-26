@@ -89,7 +89,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-22",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time, the judgement attributed to the reporter",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1978/21/austrian-grand-prix-15/",
+      "offset": 19466,
+      "length": 331,
+      "sha256": "754f9597c093e41ff6d8247217e1061c3018b3faa138b5e9f423808ab2d7e51c"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
   },
   "229599972dd470d2": {
    "en": "Jackie Oliver, one of the team's bosses, then slipped the car into the line-up ahead of Harald Ertl, and officials with bigger problems on their hands did not stop him.",
@@ -110,7 +125,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-22",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1978/21/austrian-grand-prix-15/",
+      "offset": 19466,
+      "length": 331,
+      "sha256": "754f9597c093e41ff6d8247217e1061c3018b3faa138b5e9f423808ab2d7e51c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1978/21/austrian-grand-prix-15/",
+      "offset": 21047,
+      "length": 106,
+      "sha256": "7374fc67e0ebb70cfc86301fd5cc66f2214520905c931401142bf0539a99f452"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
   },
   "4629ce5be99c3580": {
    "en": "There were doubts as well about outside help for Peterson, who had spun on to the grass after the decision to stop the race, and for Reutemann: both had been extricated and had driven back, and in the end both were allowed to start, Reutemann counted two laps down.",
@@ -143,7 +179,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-22",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1978/21/austrian-grand-prix-15/",
+      "offset": 18424,
+      "length": 215,
+      "sha256": "b2730b1b0573eabce5f5eb3e547414b83e3a1a876232be970fd61aa9cb3d998c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1978/21/austrian-grand-prix-15/",
+      "offset": 19262,
+      "length": 203,
+      "sha256": "a509ea3f5f53e8064ec01a7a34720b708388fdbb3be96e61cf5c6f93294afb07"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1978/21/austrian-grand-prix-15/",
+      "offset": 20120,
+      "length": 215,
+      "sha256": "680fc81b51fc97514b3b488f2d4a0cb77ec1e3437dfcf49905c3fd9ed8d3714b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1978/21/austrian-grand-prix-15/",
+      "offset": 20336,
+      "length": 260,
+      "sha256": "1ee02669c72242504f3bfd7ebe4282f6ef4aca8ae69ada96071fa30e4517e6dc"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
   },
   "0c0dcb660ce68a18": {
    "en": "The extra car did not get far.",

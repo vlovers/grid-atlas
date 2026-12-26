@@ -562,16 +562,22 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "Pirelli",
+    "why": "Pirelli, named in the sentence",
     "evidence": [
      {
       "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
       "offset": 1555,
       "length": 198,
       "sha256": "e1f13a11ba1fda2ccaa24605f800f3607fd879d3d48272064e1d5a01b41570a4"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-10-remembering-a-fallen-hero-121653",
+      "offset": 0,
+      "length": 460,
+      "sha256": "2d138008538a57f56830646d115efdb486a55360ce38536686b8e5818361ca57"
      }
     ],
-    "checker": "race-sensitive-13",
+    "checker": "race-sensitive-14",
     "checked_on": "2026-12-26"
    }
   }

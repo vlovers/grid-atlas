@@ -21,7 +21,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-22",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's French Grand Prix report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1978/68/french-grand-prix-9/",
+      "offset": 309,
+      "length": 192,
+      "sha256": "6ce7153fe499faa5d7f36893283e3d8764a5a3a0c545b30129d3cb75d80b900d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1978/68/french-grand-prix-9/",
+      "offset": 502,
+      "length": 238,
+      "sha256": "49e176e7eaed9cec54e982916d9987d1f99732f00b6ebd0b4b297fdda15807fa"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
   },
   "ca13cc493d096416": {
    "en": "Watson then took pole position all the same, five hundredths of a second ahead of Andretti's Lotus.",
