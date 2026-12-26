@@ -1,7 +1,7 @@
 import { ChampionshipTable, type ChampionshipRow } from '@/components/championship-table';
 import { EditorialHero, EditorialTabs, SourceAttribution } from '@/components/editorial/primitives';
 import { SeasonStories } from '@/components/editorial/season-stories';
-import { seasonHistory, seasonNeighbours } from '@/components/editorial/season-encyclopedia';
+import { seasonDescription, seasonHistory, seasonNeighbours } from '@/components/editorial/season-encyclopedia';
 import { SeasonHistory } from '@/components/editorial/season-history';
 import styles from './season.module.css';
 import { archiveCopy } from '@/components/editorial/archive-copy';
@@ -18,8 +18,7 @@ export const dynamic = 'force-dynamic';
 export async function generateMetadata({ params }: { params: Promise<{ year: string }> }) {
   const t = await getTranslations('UI');
   const { year } = await params;
-  const locale = await getLocale() === 'uk' ? 'uk' : 'en';
-  const description = seasonHistory(Number(year))?.sections[0].body[locale].replace(/\s+/g, ' ').slice(0, 180).replace(/\s+\S*$/, '');
+  const description = seasonDescription(Number(year), await getLocale());
   return { title: t('seasonTitle', { year }), ...(description ? { description } : {}) };
 }
 
@@ -62,7 +61,7 @@ export default async function SeasonPage({ params }: { params: Promise<{ year: s
       statistics={[{ label: t('grandsPrix'), value: races.length }, { label: t('driversTitle'), value: participatingDrivers }, { label: t('constructorsTitle'), value: teams.size }]} />
     <SourceAttribution locale={locale} />
     <EditorialTabs label={a.connections} items={[...(history ? [{ id: 'season-history', label: uk ? 'Історія' : 'Story' }] : []), { id: 'season-calendar', label: a.calendar }, { id: 'season-classifications', label: a.results }, { id: 'season-field', label: a.field }]} />
-    {provisional && <p className={styles.provisional} role="note">{uk ? 'Цей сезон у випуску F1DB ще не завершено. Залік попередній; календар може містити гонки без результатів.' : 'This season is incomplete in the F1DB release. Standings are provisional; the calendar may include races without results.'}</p>}
+    {provisional && <p className={styles.provisional} role="note">{uk ? 'Цей сезон у випуску F1DB ще не завершено. Залік попередній; календар може містити гонки без результатів.' : 'This season is incomplete in the F1DB release. Standings are provisional; the calendar may include races without results.'}{history?.dataset_release === 'v2026.23.0' && (uk ? ' Історію сезону написано за повнішим випуском F1DB v2026.23.0, тож її підсумки можуть відрізнятися від таблиць нижче.' : ' The season story follows the fuller F1DB release v2026.23.0, so its final figures may differ from the tables below.')}</p>}
     {history && <SeasonHistory article={history} locale={locale} address={address} races={racePages} links={protagonists} next={[earlier, later].flatMap(y => y ? [{ href: `/seasons/${y}`, label: t('seasonTitle', { year: String(y) }) }] : [])} />}
     <SeasonStories year={Number(year)} locale={locale} />
     <section id="season-calendar" data-testid="season-calendar" tabIndex={-1} aria-labelledby="season-calendar-title">

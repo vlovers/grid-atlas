@@ -40,3 +40,6 @@ export const seasonNeighbours = (year: number) => {
   const years = publication.articles.map(a => a.season).filter(y => seasonHistory(y)).sort((a, b) => a - b);
   return { earlier: years.filter(y => y < year).at(-1), later: years.find(y => y > year) };
 };
+/** The page description and the structured data must say the same: the opening of the article, or nothing. */
+export const seasonDescription = (year: number, locale: string) =>
+  seasonHistory(year)?.sections[0].body[locale === 'uk' ? 'uk' : 'en'].replace(/\s+/g, ' ').slice(0, 180).replace(/\s+\S*$/, '');
