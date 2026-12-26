@@ -264,7 +264,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "only Formula One History states the burns and the marshal",
+    "why": "Formula One History, named in the sentence; grandprix.com for the fire",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/1970-spanish-grand-prix/",
@@ -277,9 +277,15 @@
       "offset": 6974,
       "length": 126,
       "sha256": "0c0c78c772addb5db0fed69363baeaddaf73275bc36f1777d629dee710240fdb"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1970.html",
+      "offset": 875,
+      "length": 436,
+      "sha256": "50eb1e30eaab916d22b3b4582e4705588c3805199da3321d099a9ec467eb99b6"
      }
     ],
-    "checker": "race-sensitive-10",
+    "checker": "race-sensitive-11",
     "checked_on": "2026-12-26"
    }
   }

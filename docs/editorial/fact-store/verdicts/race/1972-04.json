@@ -374,7 +374,22 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-17",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, attributed in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1972/30/the-30th-monaco-gp/",
+      "offset": 18101,
+      "length": 378,
+      "sha256": "c66386d183781b7cf67d7c4b82b3e8bd8f940ee39d9dec8881abb7aec7f995ee"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "52f49c5e6502bcd0": {
    "en": "Beltoise, whose lap as early as the ninth remained the fastest of the race, kept going to the end and won his only world championship Grand Prix.",

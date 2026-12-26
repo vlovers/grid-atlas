@@ -36,7 +36,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1973/29/german-grand-prix-20/",
+      "offset": 130,
+      "length": 191,
+      "sha256": "9b1adad55c85862380207fe563a7e92d49c5b5477bc9cdb3d966511079414d3c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1973/29/german-grand-prix-20/",
+      "offset": 459,
+      "length": 406,
+      "sha256": "73416f4792a05c5ffda86bff0592693f79858f300bcbc202bb328cec95f98619"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "c404c5fc14c94d38": {
    "en": "For BRM, Lotus, Frank Williams and Graham Hill the job went well beyond the cars: sponsors' names had to vanish from the transporters and the team's clothing too, down to the overalls of drivers and mechanics.",
@@ -127,7 +148,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the reporter's own words written at the time, attributed",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1973/29/german-grand-prix-20/",
+      "offset": 866,
+      "length": 237,
+      "sha256": "b7ea3a72352208c38c93f2ed93cb48ff992e4471772c254f27c187dcca1d41e0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1973/29/german-grand-prix-20/",
+      "offset": 1400,
+      "length": 184,
+      "sha256": "ae7d53f45e1b111bc67d656f8e5386e3c22af8861de35dcc73fce0aefee51921"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "2970e9c94e4ee5bd": {
    "en": "Not everybody had work to do.",

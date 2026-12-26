@@ -42,34 +42,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
-  },
-  "bc835506e06f6d43": {
-   "en": "His car rolled several times and hit the barriers with great force, and he was killed instantly.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/francois-cevert-143868/",
-     "offset": 3877,
-     "length": 114,
-     "sha256": "50a158332012eb8aecba0dcd944f9ee1d151cedd13ea38ac170a0932c9762a89"
-    },
-    {
-     "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/francois-cevert-143868/",
-     "offset": 3992,
-     "length": 51,
-     "sha256": "35139cbd8c44d9345cf6041589971b8a7c627887e5ed22f6b692a9758fdbfcf7"
-    },
-    {
-     "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
-     "offset": 4486,
-     "length": 64,
-     "sha256": "9fba24833c9d499e248e7f38f19baa206e3ba3105497eba22eb295fdb1196bb1"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1973-united-states-grand-prix/",
+      "offset": 4351,
+      "length": 72,
+      "sha256": "6d4c102c2b8422cca02ae2bc017a88a8d2d4c1a9e7fb4788f8260f06453e7789"
+     },
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/francois-cevert-143868/",
+      "offset": 255,
+      "length": 122,
+      "sha256": "2ce4b0d88d4511d1283979582ce758858e575591b930d41f6a94cbe9eea109e0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1973/25/15th-grand-prix-of-the-united-states",
+      "offset": 8609,
+      "length": 302,
+      "sha256": "1c0511b19787a248d787ee7f84e286c22a4232502c2e3d81e3b36c70a9737ef9"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "fdd26c11a68deec2": {
    "en": "Running stopped, and when it resumed the mood was subdued.",
@@ -90,7 +89,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "session stoppage and mood",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1973-united-states-grand-prix/",
+      "offset": 4424,
+      "length": 111,
+      "sha256": "8838dd53ed3eaf5d0587291d863d27785f9e849e7287147bfadb4fda15488d24"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1973-united-states-grand-prix/",
+      "offset": 4562,
+      "length": 73,
+      "sha256": "517eba7d83e21cb4fa16b467d77a46c242d059a01467e7bdaf01f0baab42f117"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "400bb7bda34ed070": {
    "en": "Cevert's qualifying time, the fourth fastest, stayed in the records, while his place and those of his two team-mates were not filled.",
@@ -112,7 +132,34 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "qualifying record and empty grid places",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1973-united-states-grand-prix/",
+      "offset": 4843,
+      "length": 63,
+      "sha256": "ce979bc3ebe9a91fb2e4236f3eb7bc07750fdc2c8869d57a11a7055a3c984d61"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1973-united-states-grand-prix/",
+      "offset": 4977,
+      "length": 131,
+      "sha256": "6975b71f6227a2e80b216ce070d47bef39455373770bd409a51c1ff2c5729775"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1973/25/15th-grand-prix-of-the-united-states",
+      "offset": 8366,
+      "length": 354,
+      "sha256": "f649bc1e50395d4e649e59d9793b621abf32c26c69a1b9e14a40861aae529878"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "493b34fdcfef55ae": {
    "en": "Jackie Stewart and Chris Amon went out briefly, and that evening Tyrrell withdrew both its remaining cars.",
@@ -127,7 +174,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "team withdrawal, nothing sensitive stated",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1973-united-states-grand-prix/",
+      "offset": 4755,
+      "length": 87,
+      "sha256": "5f932de28856228a57210d550dc1b16785446685617d4f360324ad792bfee189"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "d38a34d73bbb0622": {
    "en": "Cevert had been the man Stewart was ready to hand the team's leadership to.",
@@ -388,7 +450,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport reports written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1973/25/15th-grand-prix-of-the-united-states",
+      "offset": 12085,
+      "length": 128,
+      "sha256": "63a1afa12445903eca1b78c020db274e845741d94cfd93e37709b79dc94ca309"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1973/25/15th-grand-prix-of-the-united-states",
+      "offset": 12410,
+      "length": 80,
+      "sha256": "3e1fd83fab44cb094e6b2f3305f0828ec426b1fc0b5c81685e564df86ce55d6d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1973/25/15th-grand-prix-of-the-united-states",
+      "offset": 12491,
+      "length": 149,
+      "sha256": "1f15648da2aab6dadd5aa3dc71f81aa24c4804f5911657ea51770e0263ebdd91"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1973/66/united-states-grand-prix-6/",
+      "offset": 2039,
+      "length": 165,
+      "sha256": "021db083d4b0b41fd5ff8805a0f3da53698ca39ec2814c4454bb54a012bf4ec9"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "d0322949820157d0": {
    "en": "Arturo Merzario's Ferrari lost its rear wing when the central mounting broke, spun, and later had the front wing taken off as well to restore some balance.",
@@ -482,6 +577,47 @@
    "note": "corrected by the checker",
    "checker": "race-checker-18",
    "checked_on": "2026-12-26"
+  },
+  "1b8f3dbe0fa4584b": {
+   "en": "His car hit the barriers with great force, and he was killed instantly.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/francois-cevert-143868/",
+     "offset": 3992,
+     "length": 51,
+     "sha256": "35139cbd8c44d9345cf6041589971b8a7c627887e5ed22f6b692a9758fdbfcf7"
+    },
+    {
+     "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
+     "offset": 4486,
+     "length": 64,
+     "sha256": "9fba24833c9d499e248e7f38f19baa206e3ba3105497eba22eb295fdb1196bb1"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-11",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/francois-cevert-143868/",
+      "offset": 3992,
+      "length": 51,
+      "sha256": "35139cbd8c44d9345cf6041589971b8a7c627887e5ed22f6b692a9758fdbfcf7"
+     },
+     {
+      "url": "https://www.grandprix247.com/2025/04/28/before-miami-there-was-watkins-glen-flashback-united-states-grand-prix-f1-usa/",
+      "offset": 4486,
+      "length": 64,
+      "sha256": "9fba24833c9d499e248e7f38f19baa206e3ba3105497eba22eb295fdb1196bb1"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

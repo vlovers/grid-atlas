@@ -141,7 +141,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing collision, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1973/50/canadian-grand-prix-8/",
+      "offset": 17549,
+      "length": 122,
+      "sha256": "9c6204e8a7927c32974be31f0975637848d84229e6d243476d8f9fc75918eaea"
+     },
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1974.html",
+      "offset": 235,
+      "length": 428,
+      "sha256": "d17a074b2d86202ee7bec67f82587622f38ff0623cdb209c35a1f828d3d35260"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "e3e02b1db77872c8": {
    "en": "Cevert's car went head-on into the barrier, and he set off down the track to thump the South African until marshals restrained him, at which point his leg began to hurt badly.",
@@ -168,7 +189,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1973/50/canadian-grand-prix-8/",
+      "offset": 17672,
+      "length": 166,
+      "sha256": "da30ffc1f0358c72d3fc8e24d4092f56ed3e034575588d7ae457ae42780aa3cb"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1973/50/canadian-grand-prix-8/",
+      "offset": 17839,
+      "length": 93,
+      "sha256": "f542bc14c854278b0c4f49b6deb50107145ca96a044f18dec035d391ad7f5aab"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1973/50/canadian-grand-prix-8/",
+      "offset": 18016,
+      "length": 94,
+      "sha256": "dae405983ad8e8d67a016f9a43bef21a74586098e9e3bc1e185511abe723c0c5"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "a59233db9814355c": {
    "en": "Two ambulances and a breakdown truck went out.",

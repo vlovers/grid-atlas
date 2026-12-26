@@ -76,7 +76,28 @@
     }
    ],
    "checker": "race-checker-17",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "start-line contact, nobody hurt and no blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+      "offset": 13657,
+      "length": 214,
+      "sha256": "76cb90eb6183617167eafa09d8c4ff544c733be674a1e52ad7925eeb1bfbe133"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+      "offset": 13872,
+      "length": 112,
+      "sha256": "20cc902e208c5fad17350f0944f68f5c39a150092da55bc3c3523d4b0fb4f137"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "b3bd17f85dd0ae2d": {
    "en": "Hulme's flying start kept him ahead only until lap five.",

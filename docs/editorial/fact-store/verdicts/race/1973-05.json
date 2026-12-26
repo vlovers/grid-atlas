@@ -99,7 +99,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1973/54/grote-prijsvan-belgie/",
+      "offset": 12395,
+      "length": 222,
+      "sha256": "075451ff8255ad13bc102c74dde8fe7f0d0cc10dfd37fbca8eaa039e856b5c88"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "29cb56df7eabc872": {
    "en": "Jarier's March even gathered up Peter Revson's abandoned McLaren on the way.",

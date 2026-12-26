@@ -30,7 +30,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-17",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport notes written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1972/28/notes-on-the-cars-at-monza-2/",
+      "offset": 8795,
+      "length": 189,
+      "sha256": "fd58d0ef4e7e208cad50b1045aae23fcf75055b69323b5358e24681bace2a2d1"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "be28c479fb7116a8": {
    "en": "That car was the only one Lotus meant to have in Italy.",
@@ -71,7 +86,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-17",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport notes written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1972/28/notes-on-the-cars-at-monza-2/",
+      "offset": 7948,
+      "length": 340,
+      "sha256": "3b75007f295dcb94c66aa44717e5a2c8714f127509290ee342b1de6cd52fdced"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1972/28/notes-on-the-cars-at-monza-2/",
+      "offset": 8289,
+      "length": 99,
+      "sha256": "5118c1f23a412104b455c296306316daf0689cac0cab0c1681f3346469aeb6de"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "043eaf4ccde8c602": {
    "en": "It had also left a spare 72D in France, in another transporter just short of the Mont Blanc tunnel, in case something irreparable happened in practice.",

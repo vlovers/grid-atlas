@@ -101,28 +101,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
-  },
-  "51092e2700f7efd8": {
-   "en": "The same account says Scheckter hesitated and then would not give way.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/french-gp-1973.html",
-     "offset": 2130,
-     "length": 94,
-     "sha256": "774e7468922018b2d8f4a069b1d7b5881a8ebba051a0f9898fcb345675d43c09"
-    },
-    {
-     "url": "https://www.grandprix.com/races/french-gp-1973.html",
-     "offset": 2225,
-     "length": 56,
-     "sha256": "a320963ab3236e7092ff48e3f7aeac70ccb5d353c7082c06c9ef462649263617"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-18",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing collision, no injury or finding",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1973.html",
+      "offset": 2130,
+      "length": 94,
+      "sha256": "774e7468922018b2d8f4a069b1d7b5881a8ebba051a0f9898fcb345675d43c09"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1973.html",
+      "offset": 2225,
+      "length": 56,
+      "sha256": "a320963ab3236e7092ff48e3f7aeac70ccb5d353c7082c06c9ef462649263617"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "caa632b4aa6de65a": {
    "en": "Both retired, and the man who had stepped aside was in the lead.",

@@ -111,7 +111,22 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-17",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time; F1DB carries the classification reason",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1972/56/the-argentine-grand-prix-2/",
+      "offset": 16892,
+      "length": 109,
+      "sha256": "8d15ae77644562dde38d86a52e556a1488ec2fc238835e220acb04b0befbc237"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
   },
   "138d1c6752514b8f": {
    "en": "The crowd in the stands had its eyes on another driver.",
