@@ -42,7 +42,22 @@
     }
    ],
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "car configurations only",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1955-dutch-grand-prix/",
+      "offset": 3654,
+      "length": 121,
+      "sha256": "505b88b9e0023f055b3753f40c0ed0f0157715fee05ac6c7cbd0402199d1a7fb"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "f31adbe4ff1ec29a": {
    "en": "All this came in a week overshadowed by the Le Mans disaster, when the Dutch organisers felt they had to press on despite the outcry.",
@@ -57,7 +72,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1955.html",
+      "offset": 47,
+      "length": 272,
+      "sha256": "3d52480be7dd07c3b23eda7d6ec61b9a258cbae30729254a1624438f3be3b42e"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1955-dutch-grand-prix/",
+      "offset": 3071,
+      "length": 369,
+      "sha256": "c3fae241b6e45fd101b9778ba3549530d108d56386cf40511c0f04f959c77532"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "83e1455802d39392": {
    "en": "When official practice was over, Fangio, Stirling Moss and Karl Kling filled the whole front row for Mercedes.",

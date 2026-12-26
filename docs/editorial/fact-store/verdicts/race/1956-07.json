@@ -135,7 +135,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1956.html",
+      "offset": 1083,
+      "length": 138,
+      "sha256": "e119e94dcb6fae380a5228f946bbbe6955d8138c75d19582147ad1a785e03da4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1956-german-grand-prix/",
+      "offset": 5333,
+      "length": 61,
+      "sha256": "45dd0b1f03405dcc064a0a311fcc154bab18d631aee548750badfc4d1d2fc141"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "534d1ed3b24c8272": {
    "en": "Fangio, meanwhile, ran away alone, breaking the lap record as Moss tried to keep up.",

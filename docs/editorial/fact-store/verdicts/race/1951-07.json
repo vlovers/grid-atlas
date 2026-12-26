@@ -263,17 +263,23 @@
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "single publisher, named in the sentence: Motor Sport's own retrospective account",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
     "evidence": [
      {
       "url": "https://www.motorsportmagazine.com/archive/article/february-2021/118/v16-brm-p15-the-sensational-gp-car-thats-forever-england/",
       "offset": 7677,
       "length": 111,
       "sha256": "d5459f31a94704f5c22c761ac3075539fddf5770850155871ac3038149db77b3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2021/118/v16-brm-p15-the-sensational-gp-car-thats-forever-england",
+      "offset": 7567,
+      "length": 341,
+      "sha256": "0428985e811e4c4e3aecb5265ae3cfcb3432030ff1028164ca09c5cd706fd939"
      }
     ],
-    "checker": "race-sensitive-4",
+    "checker": "race-sensitive-5",
     "checked_on": "2026-12-26"
    }
   }

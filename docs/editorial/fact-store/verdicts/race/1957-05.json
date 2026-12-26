@@ -2,27 +2,6 @@
  "race_id": "1957-05",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "c6c0e2936fd464c7": {
-   "en": "At Le Mans Tony Brooks was trapped under his overturned Aston Martin until a Porsche crashed into it and knocked it off him.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
-     "offset": 5056,
-     "length": 119,
-     "sha256": "e3d76e91e0ca312b5d4ebefe31f3c03fbc12518fcbac59f3d4735936d67e0235"
-    },
-    {
-     "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
-     "offset": 5176,
-     "length": 210,
-     "sha256": "cdc2e57b63caa6209bfc62a4703df342958aef8e1715beeb6b4eb213c4f87103"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
   "d285c26d4818afb9": {
    "en": "The journalist Doug Nye writes that Brooks reported for the British Grand Prix with a hole in his hip the size of his fist, a stone under his usual racing weight, bandaged and padded.",
    "verdict": "supported",
@@ -42,7 +21,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Doug Nye, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
+      "offset": 4880,
+      "length": 175,
+      "sha256": "fba3e45b4e2c62f1f11ffe1353ff85291aecd7013315613a33ee525dce320ca0"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
+      "offset": 5176,
+      "length": 210,
+      "sha256": "cdc2e57b63caa6209bfc62a4703df342958aef8e1715beeb6b4eb213c4f87103"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "5cf186040c06d464": {
    "en": "Motor Sport judged that he really should not have been driving so soon.",
@@ -63,7 +63,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/stirling-moss/32/1957-british-gp/",
+      "offset": 2204,
+      "length": 102,
+      "sha256": "5f69d48acda550bc60c11bbab72f3c5dc5d97086792813d7ebcefa18574efff1"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "2789d45f498857af": {
    "en": "He nevertheless qualified his Vanwall third, on the front row, with the same time as Jean Behra's Maserati.",
@@ -242,7 +257,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing incident only",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
+      "offset": 7300,
+      "length": 193,
+      "sha256": "4904d0fe8203bc02f4f9ea75404558a91e2c18a5e614f7aba8be5b38a4b10a84"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1957.html",
+      "offset": 1647,
+      "length": 95,
+      "sha256": "3c83506e8f7c83300e98ba947b53cba2667db7f23729584c55da5bec311e272c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1957.html",
+      "offset": 1743,
+      "length": 63,
+      "sha256": "604296911e56c23da5bcb820818fb0bb71b0f40aee0e490c38c653b294021fb1"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "e4b727133a33c695": {
    "en": "That put Vanwalls first and second, until Stuart Lewis-Evans, in the third car, stopped with a loose throttle linkage.",
@@ -361,6 +403,48 @@
    ],
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
+  },
+  "8aeb52cfb75621e8": {
+   "en": "According to Goodwood, at Le Mans Tony Brooks was trapped under his overturned Aston Martin until a Porsche crashed into it and knocked it off him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
+     "offset": 5056,
+     "length": 119,
+     "sha256": "e3d76e91e0ca312b5d4ebefe31f3c03fbc12518fcbac59f3d4735936d67e0235"
+    },
+    {
+     "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
+     "offset": 5176,
+     "length": 210,
+     "sha256": "cdc2e57b63caa6209bfc62a4703df342958aef8e1715beeb6b4eb213c4f87103"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Goodwood",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
+      "offset": 5056,
+      "length": 119,
+      "sha256": "e3d76e91e0ca312b5d4ebefe31f3c03fbc12518fcbac59f3d4735936d67e0235"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
+      "offset": 5176,
+      "length": 210,
+      "sha256": "cdc2e57b63caa6209bfc62a4703df342958aef8e1715beeb6b4eb213c4f87103"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

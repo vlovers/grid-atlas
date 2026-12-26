@@ -325,7 +325,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, January 1960",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1960/16/the-first-grand-prix-of-the-united-states/",
+      "offset": 13504,
+      "length": 303,
+      "sha256": "1113ad85fcbd3fa0ca8553885c8632b0c6d6de8072419cb80ee1230b8eb58f37"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "b63133f52c27bf1b": {
    "en": "Brabham reached the line fourth and collapsed, to the cheers that McLaren had not had.",
@@ -346,7 +361,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, January 1960",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1960/16/the-first-grand-prix-of-the-united-states/",
+      "offset": 13808,
+      "length": 179,
+      "sha256": "9cf34f2a0d4346b8d475367b350422d8a1797d2b9b3bcfc0b007cc7205f6c19b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1960/16/the-first-grand-prix-of-the-united-states/",
+      "offset": 13203,
+      "length": 178,
+      "sha256": "622f7f9cddf2a2436fef50213c9d74af84f7431f373bd817a518f363cd7bf150"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "ba1bc0d73131daa3": {
    "en": "Neither Moss nor Brooks could now catch him, and he was world champion.",

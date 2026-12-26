@@ -27,7 +27,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "childhood health and build, no death, injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 3247,
+      "length": 40,
+      "sha256": "c301584b3f4948e6a43022adb3f5c5e85f635e1b5c0145d7c144a8142f6a6a1b"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/stuart-lewis-evans.html",
+      "offset": 70,
+      "length": 125,
+      "sha256": "f189ff0c322a1301915d80ba7f4cf1aaafebfefcf74366f7e00c1c5a77e9fc48"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "4ae931bf09d24811": {
    "en": "None of that showed in his speed.",
@@ -224,28 +245,6 @@
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
   },
-  "155d9a00fcecba5c": {
-   "en": "After 41 laps a mechanical failure sent Lewis-Evans off the road.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
-     "offset": 412,
-     "length": 141,
-     "sha256": "dfef220ab4bdc61145a5ce861cb329b801ddda824b37cbe136d0d4f9935d7364"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-2026/25/ain-diab-the-road-circuit-that-hosted-mosss-last-gasp-1958-title-bid/",
-     "offset": 2425,
-     "length": 142,
-     "sha256": "a16398b696bbe6642965ff529fc1d622340cdb6c907809b7bb18c54e2231f627"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
   "6119fc00611d778d": {
    "en": "Accounts differ on whether the engine broke or the transmission locked.",
    "verdict": "supported",
@@ -265,7 +264,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1958/14/grand-prix-du-maroc-2/",
+      "offset": 15247,
+      "length": 235,
+      "sha256": "28ecad63e41ed4ed9416d7086384419d7245de9dbdf62d8b11148af77f69e186"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/stuart-lewis-evans.html",
+      "offset": 1477,
+      "length": 170,
+      "sha256": "a551b077d62ac21f8b1b1fda80a42a34f9e6b1f565401c11c67d0c74797bf95b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1958-moroccan-grand-prix/",
+      "offset": 6139,
+      "length": 324,
+      "sha256": "1ae9ba7a8b308f1f312419806cea56224d602bb0b25c39ab7055a20b4a7ee61d"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "62ad3e0e17615eb9": {
    "en": "The car caught fire, and he suffered serious burns as he scrambled out.",
@@ -280,7 +305,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, November 1958",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1958/14/grand-prix-du-maroc-2/",
+      "offset": 15247,
+      "length": 235,
+      "sha256": "28ecad63e41ed4ed9416d7086384419d7245de9dbdf62d8b11148af77f69e186"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "75462be42c268aa9": {
    "en": "Vandervell had chartered an airliner, and the flight back on 20 October carried both new champions, Hawthorn and Vandervell himself, in a subdued cabin.",
@@ -313,7 +353,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the flight and who was aboard",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 980,
+      "length": 80,
+      "sha256": "34de8bf3266026ccdaa462fd52f506dbd8b3d8e1bd069437bf6e027ef0f88fb8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 1305,
+      "length": 100,
+      "sha256": "08294f4c0c0b82f4a49c8590c5d9a75e901978867bc377a4315bfc970fabde5a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 1656,
+      "length": 332,
+      "sha256": "6bf90a3f85765ec1b7748b786aa559a16ef85b1465651d44c303739105140854"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 1989,
+      "length": 69,
+      "sha256": "c922cf1805e788bdd70700b60453745585b90b791e514e9e0815bc9dc325dbf7"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "f0abde6ac83acf90": {
    "en": "Seats had been removed at the rear to make room for a stretcher.",
@@ -326,27 +399,6 @@
      "sha256": "6bf90a3f85765ec1b7748b786aa559a16ef85b1465651d44c303739105140854"
     }
    ],
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
-  "faea179ac8a36886": {
-   "en": "Lewis-Evans lay on it, swathed in bandages, sipping tea and talking with the other passengers as best he could.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
-     "offset": 1656,
-     "length": 332,
-     "sha256": "6bf90a3f85765ec1b7748b786aa559a16ef85b1465651d44c303739105140854"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
-     "offset": 1989,
-     "length": 69,
-     "sha256": "c922cf1805e788bdd70700b60453745585b90b791e514e9e0815bc9dc325dbf7"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
   },
@@ -363,7 +415,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 2215,
+      "length": 61,
+      "sha256": "545d623ae337c9fe71b1fed61bccc8b4880e198d44195328a22876a07213f997"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "a7f8468d3efc0c47": {
    "en": "He was taken to the burns unit at East Grinstead, into the care of the pioneering consultant Sir Archibald McIndoe, and died on 25 October.",
@@ -390,7 +457,33 @@
    ],
    "note": "corrected by the checker",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 2059,
+      "length": 155,
+      "sha256": "a123b50d5ddfa924d1959af2c05021df1cf5db9be02d57cc5e94e41d3c113457"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/stuart-lewis-evans.html",
+      "offset": 1648,
+      "length": 181,
+      "sha256": "51e492cfca63a840b014eef164436b5c6ed5d6b40023d596d7a020a8e13e3a8f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 15591,
+      "length": 94,
+      "sha256": "8907329e89addcce743f016f8ec9ce5981191205fde0af1b5ea3147be45bc512"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "107f23914849e1ff": {
    "en": "For Vandervell it was a personal crisis at the height of his success.",
@@ -436,7 +529,117 @@
     }
    ],
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 640,
+      "length": 85,
+      "sha256": "0d429892a91806d02d60954a98100c501236b1d3373f3a56ed1cd16614c693f8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 16009,
+      "length": 303,
+      "sha256": "558d2dbdd2e87719863c3c5ebdcc22ff2bf6da2147e22e40e50a6d565fbf3a8a"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "b1c599e517b32003": {
+   "en": "According to Motor Sport, after 41 laps a mechanical failure sent Lewis-Evans off the road.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+     "offset": 412,
+     "length": 141,
+     "sha256": "dfef220ab4bdc61145a5ce861cb329b801ddda824b37cbe136d0d4f9935d7364"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-2026/25/ain-diab-the-road-circuit-that-hosted-mosss-last-gasp-1958-title-bid/",
+     "offset": 2425,
+     "length": 142,
+     "sha256": "a16398b696bbe6642965ff529fc1d622340cdb6c907809b7bb18c54e2231f627"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 412,
+      "length": 141,
+      "sha256": "dfef220ab4bdc61145a5ce861cb329b801ddda824b37cbe136d0d4f9935d7364"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-2026/25/ain-diab-the-road-circuit-that-hosted-mosss-last-gasp-1958-title-bid/",
+      "offset": 2425,
+      "length": 142,
+      "sha256": "a16398b696bbe6642965ff529fc1d622340cdb6c907809b7bb18c54e2231f627"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1958-moroccan-grand-prix/",
+      "offset": 6139,
+      "length": 324,
+      "sha256": "1ae9ba7a8b308f1f312419806cea56224d602bb0b25c39ab7055a20b4a7ee61d"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "148147bcc5c8b402": {
+   "en": "By Motor Sport's account, Lewis-Evans lay on it, swathed in bandages, sipping tea and talking with the other passengers as best he could.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+     "offset": 1656,
+     "length": 332,
+     "sha256": "6bf90a3f85765ec1b7748b786aa559a16ef85b1465651d44c303739105140854"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+     "offset": 1989,
+     "length": 69,
+     "sha256": "c922cf1805e788bdd70700b60453745585b90b791e514e9e0815bc9dc325dbf7"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 1656,
+      "length": 332,
+      "sha256": "6bf90a3f85765ec1b7748b786aa559a16ef85b1465651d44c303739105140854"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1997/48/the-road-to-morocco/",
+      "offset": 1989,
+      "length": 69,
+      "sha256": "c922cf1805e788bdd70700b60453745585b90b791e514e9e0815bc9dc325dbf7"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

@@ -84,7 +84,7 @@
    "checker": "race-checker-4",
    "checked_on": "2026-12-26"
   },
-  "851b65841b83aa1e": {
+  "555cd3663d676a71": {
    "en": "As Formula One History tells it, Ferrari's plans for Bremgarten went wrong in practice, when Robert Manzon crashed.",
    "verdict": "supported",
    "evidence": [
@@ -96,12 +96,12 @@
     }
    ],
    "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-4",
+   "checker": "race-sensitive-5",
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "single publisher, named in the sentence: Formula One History's own account",
+    "basis": "single_publisher_named",
+    "why": "Formula One History",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
@@ -110,7 +110,7 @@
       "sha256": "f46f32709627ee247a80cbced238adb13dd3cf0a30ad2fb3349c30fb4c98d77a"
      }
     ],
-    "checker": "race-sensitive-4",
+    "checker": "race-sensitive-6",
     "checked_on": "2026-12-26"
    }
   }

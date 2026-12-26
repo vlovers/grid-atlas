@@ -296,28 +296,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
-  "89fe50a7dbc4d76a": {
-   "en": "Enzo Ferrari, who lost his own son Dino in 1956, came to speak of the Englishman as if he were a son, and wrote after his death that it was like losing a son for the second time.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.goodwood.com/grr/event-coverage/members-meeting/the-name-behind-the-race-peter-collins/",
-     "offset": 3927,
-     "length": 101,
-     "sha256": "d60e2fa57fc4ce8ff461a5d46b3a7cf74a1f4b7a61ac441c9d72535c889244f0"
-    },
-    {
-     "url": "https://www.goodwood.com/grr/event-coverage/members-meeting/the-name-behind-the-race-peter-collins/",
-     "offset": 6143,
-     "length": 114,
-     "sha256": "ce6bc31ee7be7af0b57ece6b501e6aef1df48e01f18976fd5fe039d3c77c98e6"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/event-coverage/members-meeting/the-name-behind-the-race-peter-collins/",
+      "offset": 5767,
+      "length": 193,
+      "sha256": "ece9d7372527e7bbf0d5b071729c920ff79e156a273a9cdc49b6511ff93587d3"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1958-german-grand-prix/",
+      "offset": 1777,
+      "length": 461,
+      "sha256": "4a8ca7ed0fe21cd76ed0209d35472fe0e21365c6f97298114094c098bbefdfbc"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "4dc703a861004872": {
    "en": "If the account of the telephone call is right, it was not quite a sudden impulse: Collins had said what he was prepared to do before the engines started.",
@@ -344,6 +343,59 @@
    ],
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
+  },
+  "0208d2493d41a2d0": {
+   "en": "Enzo Ferrari, who lost his own son Dino in 1956, came to speak of the Englishman as if he were a son, and, Goodwood writes, wrote after his death that it was like losing a son for the second time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.goodwood.com/grr/event-coverage/members-meeting/the-name-behind-the-race-peter-collins/",
+     "offset": 3927,
+     "length": 101,
+     "sha256": "d60e2fa57fc4ce8ff461a5d46b3a7cf74a1f4b7a61ac441c9d72535c889244f0"
+    },
+    {
+     "url": "https://www.goodwood.com/grr/event-coverage/members-meeting/the-name-behind-the-race-peter-collins/",
+     "offset": 6143,
+     "length": 114,
+     "sha256": "ce6bc31ee7be7af0b57ece6b501e6aef1df48e01f18976fd5fe039d3c77c98e6"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
+     "offset": 1136,
+     "length": 340,
+     "sha256": "713c2869f86b3e8ec228aa007c44e41bf5ac230854a540ddd88b42c286b61854"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/event-coverage/members-meeting/the-name-behind-the-race-peter-collins/",
+      "offset": 3927,
+      "length": 101,
+      "sha256": "d60e2fa57fc4ce8ff461a5d46b3a7cf74a1f4b7a61ac441c9d72535c889244f0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/noble-peter-collins",
+      "offset": 1033,
+      "length": 403,
+      "sha256": "a6b2c6c8351a40b4da39ec34bcbee329633178263f92594d1c5dcf38bcda36f6"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/event-coverage/members-meeting/the-name-behind-the-race-peter-collins/",
+      "offset": 6143,
+      "length": 114,
+      "sha256": "ce6bc31ee7be7af0b57ece6b501e6aef1df48e01f18976fd5fe039d3c77c98e6"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

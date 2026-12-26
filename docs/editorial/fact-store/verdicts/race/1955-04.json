@@ -42,28 +42,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
-  "82e1898749783503": {
-   "en": "The company was also in financial trouble and had been sold, and its new owner had no interest in Grand Prix racing.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1955.html",
-     "offset": 177,
-     "length": 168,
-     "sha256": "77d8222fb8aa1ccf20a8f8bcf4aa166e651151a00e00849fa0553c6a1810cdd5"
-    },
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1955.html",
-     "offset": 346,
-     "length": 54,
-     "sha256": "24bb0d7a8ef5239a2be2bcec0f18fff597a817698fbf46a4b18e941068480720"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1955.html",
+      "offset": 177,
+      "length": 168,
+      "sha256": "77d8222fb8aa1ccf20a8f8bcf4aa166e651151a00e00849fa0553c6a1810cdd5"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-21-alberto-ascari-130858",
+      "offset": 1859,
+      "length": 353,
+      "sha256": "c99e1496c064c25c0b2e40f13bb44dea7d0448e5e9fcf6161538d4586820b765"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1955-belgian-grand-prix/",
+      "offset": 3082,
+      "length": 418,
+      "sha256": "13f917e06330fb8157ebbefffbd7269362f8e1251b9620a3d8bb1bd2cb6ff6d3"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "f74cca0cd896c3ec": {
    "en": "Castellotti got one D50 and put it on pole, half a second ahead of Juan Manuel Fangio's Mercedes.",
@@ -125,6 +130,48 @@
    ],
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
+  },
+  "60ee549ddb1683af": {
+   "en": "According to grandprix.com, the company was also in financial trouble and had been sold, and its new owner had no interest in Grand Prix racing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1955.html",
+     "offset": 177,
+     "length": 168,
+     "sha256": "77d8222fb8aa1ccf20a8f8bcf4aa166e651151a00e00849fa0553c6a1810cdd5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1955.html",
+     "offset": 346,
+     "length": 54,
+     "sha256": "24bb0d7a8ef5239a2be2bcec0f18fff597a817698fbf46a4b18e941068480720"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1955.html",
+      "offset": 177,
+      "length": 168,
+      "sha256": "77d8222fb8aa1ccf20a8f8bcf4aa166e651151a00e00849fa0553c6a1810cdd5"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1955.html",
+      "offset": 346,
+      "length": 54,
+      "sha256": "24bb0d7a8ef5239a2be2bcec0f18fff597a817698fbf46a4b18e941068480720"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

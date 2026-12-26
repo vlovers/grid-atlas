@@ -2,48 +2,6 @@
  "race_id": "1955-02",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "682cb84c8df89cd6": {
-   "en": "The day after winning the Monaco Grand Prix, Maurice Trintignant went to hospital to visit the man whose crash had left him in front.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
-     "offset": 2474,
-     "length": 192,
-     "sha256": "523a8cfe4b22acdd07eb602667a0285d98e424272f28bedaec90eb24d85a89d3"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
-  "9b26307a553207b8": {
-   "en": "Alberto Ascari was sitting up in bed, sucking oranges and in great form, with nothing but a small bandage on his nose to suggest that he had just taken a Lancia into the harbour.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
-     "offset": 2667,
-     "length": 66,
-     "sha256": "2d2579bad65c2caa7a92e2c4a0f38b0a5352c38c13a35dfda31135e445453dbd"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
-     "offset": 2747,
-     "length": 183,
-     "sha256": "a258d4f1c18a62435ed8cde992398a526737759bc6b00854988d12caed863ae4"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
-     "offset": 2176,
-     "length": 297,
-     "sha256": "03fc913214b7813c88a6597e649c58b098321c29e9486266c2add1606c5b3147"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
   "1babf827696bd686": {
    "en": "Trintignant later recounted what he was told.",
    "verdict": "supported",
@@ -104,7 +62,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ascari's own words as quoted by Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
+      "offset": 3149,
+      "length": 134,
+      "sha256": "eb84caaa73bf98062af9d72a9fd1f4629a1ac672386c7af3d35bf1bc825d8510"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
+      "offset": 3284,
+      "length": 122,
+      "sha256": "011f8c0cd7b86b8773f41d9dfd1ec0c91a051b35faf9bdd346ff4e35ce0c3774"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "92175ae672ebe437": {
    "en": "Trintignant had started ninth, in a Ferrari 625, at a time when the team was struggling to match its rivals.",
@@ -324,7 +303,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, June 1955",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1955/36/xiii-grand-prix-de-monaco",
+      "offset": 13417,
+      "length": 438,
+      "sha256": "9ec9bbf2673dd0900f5a429e12130e07b334b4c55b9365a42aed02472ceb0b8c"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "3f63aaada26fe06e": {
    "en": "A cloud of steam rose from the hot engine, frogmen swam to the spot, and Ascari surfaced.",
@@ -377,7 +371,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
+      "offset": 1703,
+      "length": 128,
+      "sha256": "84aabf7972a718ff7cd785a82b1b2bc7a705f013ce46df606825c94447be5df5"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/alberto-ascari-italys-greatest-formula-1-star/",
+      "offset": 4992,
+      "length": 250,
+      "sha256": "1422e807132e54fa89a90fd6a5a5a66b3141c44ff92894d29cf5d862c4020f42"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1955.html",
+      "offset": 1589,
+      "length": 162,
+      "sha256": "ffc8349a096a50d8896ca7664430dbf03cbe9e91a655213027ab41fe94b28334"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "3099d2ac410c635d": {
    "en": "Trintignant completed the remaining laps and won by 20.3 seconds from Eugenio Castellotti in a Lancia.",
@@ -421,7 +441,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
+      "offset": 387,
+      "length": 226,
+      "sha256": "9361a76fd0cd75584168ad8755e272ca0009db603579a8338b3c02433ace3e2a"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/alberto-ascari-italys-greatest-formula-1-star/",
+      "offset": 5520,
+      "length": 83,
+      "sha256": "aa103923717eb25c9af1ce25dbe7625801ee7a39344abc4be085dd3c5dcc4e5f"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "56080893ce7bff98": {
    "en": "Four days after the race, on 26 May, he went to Monza, took a few laps in a Ferrari sports car that Castellotti was testing, and was killed.",
@@ -466,7 +506,105 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/alberto-ascari-italys-greatest-formula-1-star/",
+      "offset": 5879,
+      "length": 217,
+      "sha256": "91366c21d8d0d7ca04b9f9a0b7dd9c01a469640b61821a93b3b999872178644f"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/alberto-ascari-italys-greatest-formula-1-star/",
+      "offset": 6243,
+      "length": 171,
+      "sha256": "5dde949b18f348495d7d3c93baccf31bffb7200b0685b362bc426bee05ecaab8"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-21-alberto-ascari-130858",
+      "offset": 1969,
+      "length": 123,
+      "sha256": "4e75d126e07522521b0d8da88b87ab2df0c2a89d935d495a898aff722cb09b0a"
+     },
+     {
+      "url": "https://pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-21-alberto-ascari-130858",
+      "offset": 2093,
+      "length": 285,
+      "sha256": "39dd71e72524641a51772fe8ba63bcd78231ae7fabc54b808a14d02b3695306a"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "1f5b467e4b5247fd": {
+   "en": "According to Motor Sport, the day after winning the Monaco Grand Prix, Maurice Trintignant went to hospital to visit the man whose crash had left him in front.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
+     "offset": 2474,
+     "length": 192,
+     "sha256": "523a8cfe4b22acdd07eb602667a0285d98e424272f28bedaec90eb24d85a89d3"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
+      "offset": 2474,
+      "length": 192,
+      "sha256": "523a8cfe4b22acdd07eb602667a0285d98e424272f28bedaec90eb24d85a89d3"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "504b4de12c4b495e": {
+   "en": "According to a recollection quoted by Motor Sport, Alberto Ascari was sitting up in bed, sucking oranges and in great form, with nothing but a small bandage on his nose to suggest that he had just taken a Lancia into the harbour.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
+     "offset": 2747,
+     "length": 183,
+     "sha256": "a258d4f1c18a62435ed8cde992398a526737759bc6b00854988d12caed863ae4"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
+     "offset": 2176,
+     "length": 297,
+     "sha256": "03fc913214b7813c88a6597e649c58b098321c29e9486266c2add1606c5b3147"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/history/how-ascaris-final-f1-race-ended-with-a-dramatic-visit-into-the-monaco-harbour",
+      "offset": 2747,
+      "length": 183,
+      "sha256": "a258d4f1c18a62435ed8cde992398a526737759bc6b00854988d12caed863ae4"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

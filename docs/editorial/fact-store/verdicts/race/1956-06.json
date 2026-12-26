@@ -81,7 +81,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+      "offset": 5560,
+      "length": 95,
+      "sha256": "0c2b1631ecf9c83780142c5f72ea3544b7f027ed1735114e505f8f3ff794b591"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1956.html",
+      "offset": 1549,
+      "length": 76,
+      "sha256": "2ac8f4f14a2df46cddd5a1c1769c01c52d80599848de7a9920a76fa510841d12"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+      "offset": 5656,
+      "length": 132,
+      "sha256": "5e296fcec8b9f8edf2e9115190fd8e1587c314695446a2ac841e7b510de67b36"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "593c87a9649dea68": {
    "en": "Motor Sport records that Brooks was lucky to get away with a broken jaw and a chipped ankle.",
@@ -96,7 +122,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+      "offset": 5656,
+      "length": 132,
+      "sha256": "5e296fcec8b9f8edf2e9115190fd8e1587c314695446a2ac841e7b510de67b36"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "b9721188872d9af6": {
    "en": "It was a brutal end to a bright start.",
@@ -160,21 +201,6 @@
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
   },
-  "c14abfcf2f851282": {
-   "en": "Earlier at Goodwood a seized universal joint had already rolled one over and thrown Hawthorn out.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
-     "offset": 1648,
-     "length": 217,
-     "sha256": "a34ee548aa1aa5738412bcf6fa4feb5e7ffcca457af2b76066570ef8bb9281af"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
   "d7e5ffa8bd4fb879": {
    "en": "At Silverstone he stopped on lap 23, which Motor Sport considered just as well.",
    "verdict": "supported",
@@ -216,6 +242,41 @@
    ],
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
+  },
+  "cba421437b4a0dfb": {
+   "en": "According to Motor Sport, a seized universal joint had already rolled one over earlier at Goodwood and thrown Hawthorn out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 1648,
+     "length": 217,
+     "sha256": "a34ee548aa1aa5738412bcf6fa4feb5e7ffcca457af2b76066570ef8bb9281af"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+      "offset": 1648,
+      "length": 217,
+      "sha256": "a34ee548aa1aa5738412bcf6fa4feb5e7ffcca457af2b76066570ef8bb9281af"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/doug-nye--those-50s-heroes/",
+      "offset": 5498,
+      "length": 537,
+      "sha256": "35f7234fe2ac7df086dfe91315bf5bdf9679238c8731b347db2a06a8bdf3805c"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

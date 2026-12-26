@@ -107,7 +107,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1957/16/xxv-gran-premio-pescara/",
+      "offset": 12019,
+      "length": 223,
+      "sha256": "28106ba2ba5330c37fa7aab9b51684e07adaabe606a84030be7e4380e2a91393"
+     },
+     {
+      "url": "https://www.grandprix.com/races/pescara-gp-1957.html",
+      "offset": 1191,
+      "length": 138,
+      "sha256": "b352c7ef102e102bca4933714e158f67b3048cd8878c804f10e632a1ad809199"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "ac7ca2e3b57e3029": {
    "en": "Out in the country Moss was sliding the Vanwall through the corners as had not seemed possible in practice, and from a high bank one could see how hard he was working at the wheel.",

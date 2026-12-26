@@ -35,55 +35,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
-  "841ab49136394e36": {
-   "en": "Jerry Unser crashed in early practice and later died of complications from his burns, and the rookie Bob Cortner was also killed in an accident.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1959-indianapolis-500/",
-     "offset": 3895,
-     "length": 139,
-     "sha256": "11c1b72adf853ffdd9d66fd2b40a7cf6de5c494c80a8c2f0e3f8a1eb6f2a8bd4"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1959-indianapolis-500/",
-     "offset": 4703,
-     "length": 115,
-     "sha256": "30d241b6a77e2b16205b24bdf975dc00155b6b233c7bf1cd8c801ff327f00ebe"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1959-indianapolis-500/",
-     "offset": 5100,
-     "length": 140,
-     "sha256": "bd3d1cdf5e8a125e3ccedd5c9991b0495f05009e478eff56dbc0437ffd832a19"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
-  "ed6da2fa5f6d2b68": {
-   "en": "Tony Bettenhausen had a major crash on the morning of the first qualifying day, yet returned to earn his place a week later.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1959-indianapolis-500/",
-     "offset": 3895,
-     "length": 139,
-     "sha256": "11c1b72adf853ffdd9d66fd2b40a7cf6de5c494c80a8c2f0e3f8a1eb6f2a8bd4"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1959-indianapolis-500/",
-     "offset": 5012,
-     "length": 87,
-     "sha256": "468a14c0dfa403c1643038fab26eec808126aae7bd45c797ee18d13d73398c4a"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "general remark about practice, no casualty or blame stated",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1959-indianapolis-500/",
+      "offset": 3895,
+      "length": 139,
+      "sha256": "11c1b72adf853ffdd9d66fd2b40a7cf6de5c494c80a8c2f0e3f8a1eb6f2a8bd4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1959-indianapolis-500/",
+      "offset": 4035,
+      "length": 102,
+      "sha256": "c29bdeeb34357b1aad82850d3ddcca31a5306987f1e7e860062335fedc101786"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "4f2f8a7f6ad0db1a": {
    "en": "Race day then brought a record: 16 cars covered the full 500 miles.",
@@ -104,6 +77,48 @@
    ],
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
+  },
+  "51267873414a1bc1": {
+   "en": "According to Formula One History, Tony Bettenhausen had a major crash on the morning of the first qualifying day, yet returned to earn his place a week later.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1959-indianapolis-500/",
+     "offset": 3895,
+     "length": 139,
+     "sha256": "11c1b72adf853ffdd9d66fd2b40a7cf6de5c494c80a8c2f0e3f8a1eb6f2a8bd4"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1959-indianapolis-500/",
+     "offset": 5012,
+     "length": 87,
+     "sha256": "468a14c0dfa403c1643038fab26eec808126aae7bd45c797ee18d13d73398c4a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1959-indianapolis-500/",
+      "offset": 3895,
+      "length": 139,
+      "sha256": "11c1b72adf853ffdd9d66fd2b40a7cf6de5c494c80a8c2f0e3f8a1eb6f2a8bd4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1959-indianapolis-500/",
+      "offset": 5012,
+      "length": 87,
+      "sha256": "468a14c0dfa403c1643038fab26eec808126aae7bd45c797ee18d13d73398c4a"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

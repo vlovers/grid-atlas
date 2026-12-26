@@ -21,7 +21,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1956-argentine-grand-prix/",
+      "offset": 2150,
+      "length": 177,
+      "sha256": "939121b06e294c7f3c02346f72dc17ee5f6671fe410c2436db80c5d838b77f5d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1956.html",
+      "offset": 2189,
+      "length": 130,
+      "sha256": "79be6e7a2a8f24bc57372e0b088181a1f09bcdd1f0a1c9663c49df51e546d454"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "0a27c5cc18bef09a": {
    "en": "His own car had a failing fuel pump, so Luigi Musso was called into the pits and told to give up his.",
@@ -69,28 +89,6 @@
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
   },
-  "299162763774c432": {
-   "en": "That spin was the heart of the dispute: Maserati, whose driver Jean Behra had finished second, argued that Fangio had been push-started afterwards.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/argentine-gp-1956.html",
-     "offset": 2048,
-     "length": 140,
-     "sha256": "7e4eb2d4c4bc83e107b687fb10e896b2dc883dfb895d840fe09f6e7cb7b68513"
-    },
-    {
-     "url": "https://www.grandprix.com/races/argentine-gp-1956.html",
-     "offset": 2189,
-     "length": 130,
-     "sha256": "79be6e7a2a8f24bc57372e0b088181a1f09bcdd1f0a1c9663c49df51e546d454"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
   "90acf43b446ee3a9": {
    "en": "The officials rejected the protest, and a later appeal failed too.",
    "verdict": "supported",
@@ -110,7 +108,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1956.html",
+      "offset": 2320,
+      "length": 46,
+      "sha256": "c6fa8410231560040a63d33145dbf735d782acdbb3659b16d9c19ea4db63ccc4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1956-argentine-grand-prix/",
+      "offset": 5089,
+      "length": 100,
+      "sha256": "93979470b97fe57380b125389c57a63477b1a5577daac5a5e7687eda0432515e"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "df29afe22362313c": {
    "en": "The win stayed shared between Fangio and Musso.",
@@ -119,6 +137,42 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
+  },
+  "f0a2268467988571": {
+   "en": "That spin was the heart of the dispute: as grandprix.com records it, Maserati, whose driver Jean Behra had finished second, argued that Fangio had been push-started afterwards.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/argentine-gp-1956.html",
+     "offset": 2189,
+     "length": 130,
+     "sha256": "79be6e7a2a8f24bc57372e0b088181a1f09bcdd1f0a1c9663c49df51e546d454"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com for the protest",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1956.html",
+      "offset": 2189,
+      "length": 130,
+      "sha256": "79be6e7a2a8f24bc57372e0b088181a1f09bcdd1f0a1c9663c49df51e546d454"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1956-argentine-grand-prix/",
+      "offset": 2040,
+      "length": 407,
+      "sha256": "2c810310dd827f394d8eb2257267cae3a44538a9ba0cbf529c9fe8065b28df75"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

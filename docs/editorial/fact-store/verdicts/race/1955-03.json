@@ -22,27 +22,6 @@
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
   },
-  "7ae850b2adb0bd10": {
-   "en": "A. J. Watson's pregnant wife had lost their son.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://speedsport.com/insider/history/sweikert-from-singing-lessons-to-indy-greatness",
-     "offset": 7453,
-     "length": 63,
-     "sha256": "b01310cae62245b2a07b8a1b64428b5be647348dafc701c4a286571a03d68fcb"
-    },
-    {
-     "url": "https://speedsport.com/insider/history/sweikert-from-singing-lessons-to-indy-greatness",
-     "offset": 7517,
-     "length": 37,
-     "sha256": "c68fb55a4128877f855d0190ac05bc92b96e0da205191b34759b6d0e6c3812a8"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
   "9631a40a90acdc57": {
    "en": "Watson had taken over that year as chief mechanic for John Zink's entry, and Sweikert was his driver.",
    "verdict": "supported",
@@ -164,7 +143,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1955-indianapolis-500/",
+      "offset": 2115,
+      "length": 124,
+      "sha256": "ac0b426a381b2198f745f4ea6a42cdc6a711c6ca9b8538928b78a50af90adfb2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2012/99/the-last-great-italian-gp-star",
+      "offset": 1629,
+      "length": 187,
+      "sha256": "1499e8ffcad60d8019af465975ec74032215e0b2dfc507667fd51070cf25401e"
+     },
+     {
+      "url": "https://www.foxnews.com/sports/highlights-from-the-39th-running-of-the-indianapolis-500",
+      "offset": 3644,
+      "length": 336,
+      "sha256": "674862af3d754b82e161b141b28a0a377ca3f56cb2649754488790051200acb5"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "8de2655a54c361a4": {
    "en": "Sweikert took the lead for the last time on lap 160 and managed the remaining distance to the flag.",
@@ -220,47 +225,47 @@
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
   },
-  "f3b434e98eab2317": {
-   "en": "Sweikert was later killed in a sprint car race at Salem, one of the very banks on which he had made his name.",
+  "a37c20a4d9da8de4": {
+   "en": "According to SPEED SPORT, A. J. Watson's pregnant wife had lost their son.",
    "verdict": "supported",
    "evidence": [
     {
      "url": "https://speedsport.com/insider/history/sweikert-from-singing-lessons-to-indy-greatness",
-     "offset": 5653,
-     "length": 190,
-     "sha256": "5b9820e6782f6b62bbaf0a6e42acdfdddad6bb932a0b8da2b3a65ed15321066b"
+     "offset": 7453,
+     "length": 63,
+     "sha256": "b01310cae62245b2a07b8a1b64428b5be647348dafc701c4a286571a03d68fcb"
     },
     {
      "url": "https://speedsport.com/insider/history/sweikert-from-singing-lessons-to-indy-greatness",
-     "offset": 8103,
-     "length": 129,
-     "sha256": "232db17c5a1be4bf2a3b3e5005f31db9369bc9aa1ad6c61a94f3043569f29431"
-    },
-    {
-     "url": "https://speedsport.com/insider/history/sweikert-from-singing-lessons-to-indy-greatness",
-     "offset": 8337,
-     "length": 28,
-     "sha256": "0cc94b8513dde2a77e85aca5fc5fc0c57d595ed7cef7394ed3bd87b2610804b4"
+     "offset": 7517,
+     "length": 37,
+     "sha256": "c68fb55a4128877f855d0190ac05bc92b96e0da205191b34759b6d0e6c3812a8"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
-  "e0a5c2913a345008": {
-   "en": "He was 30.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://speedsport.com/insider/history/sweikert-from-singing-lessons-to-indy-greatness",
-     "offset": 8366,
-     "length": 20,
-     "sha256": "00f061813ced3a31dfdb7fbb74184245bc09cd1c89f73045a653633cd5c0112a"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "SPEED SPORT",
+    "evidence": [
+     {
+      "url": "https://speedsport.com/insider/history/sweikert-from-singing-lessons-to-indy-greatness",
+      "offset": 7453,
+      "length": 63,
+      "sha256": "b01310cae62245b2a07b8a1b64428b5be647348dafc701c4a286571a03d68fcb"
+     },
+     {
+      "url": "https://speedsport.com/insider/history/sweikert-from-singing-lessons-to-indy-greatness",
+      "offset": 7517,
+      "length": 37,
+      "sha256": "c68fb55a4128877f855d0190ac05bc92b96e0da205191b34759b6d0e6c3812a8"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

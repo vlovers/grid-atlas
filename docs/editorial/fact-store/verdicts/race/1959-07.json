@@ -63,37 +63,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
-  "fa0b01075bc9dfaf": {
-   "en": "The blow launched his Cooper back onto the track and threw him out.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/portuguese-gp-1959.html",
-     "offset": 981,
-     "length": 69,
-     "sha256": "1f7b1a190ff5f69fcbd8ff5e08e4de1947e73723cf8d33ae4f3de31cc9513c2a"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
-  "5e689c40e7d29ae7": {
-   "en": "He landed in the middle of the road, and his team-mate Masten Gregory, coming upon the scene, only just missed him.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/portuguese-gp-1959.html",
-     "offset": 1051,
-     "length": 100,
-     "sha256": "129bb67a6c3d49edd5fd0a1258047d4cd40abd991a003cc1d0a64cbe24234717"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1959.html",
+      "offset": 856,
+      "length": 124,
+      "sha256": "93fb07fd029a80b827e4ab6e4ca879be0d773bd7e3f6b67c0739205aabff1ef6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2005/58/track-test-monsanto-park/",
+      "offset": 4107,
+      "length": 373,
+      "sha256": "b5f1a1b58c6dd3158a1fbf764568e9ea59b4c741b284ae1cd08d923fb6f9e110"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "4c09587439100d91": {
    "en": "Brabham escaped serious injury.",
@@ -108,7 +98,82 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, October 1959",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1959/28/viii-grand-prix-of-portugal-moss-and-cooper-walker/",
+      "offset": 15335,
+      "length": 365,
+      "sha256": "590308de77ea0e5224ce7d927eec4261037cea8a5dba67b848c37e529129d056"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "17be6ebec3f24b3e": {
+   "en": "According to grandprix.com, the blow launched his Cooper back onto the track and threw him out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/portuguese-gp-1959.html",
+     "offset": 981,
+     "length": 69,
+     "sha256": "1f7b1a190ff5f69fcbd8ff5e08e4de1947e73723cf8d33ae4f3de31cc9513c2a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1959.html",
+      "offset": 981,
+      "length": 69,
+      "sha256": "1f7b1a190ff5f69fcbd8ff5e08e4de1947e73723cf8d33ae4f3de31cc9513c2a"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "a81caffe540115aa": {
+   "en": "He landed in the middle of the road, grandprix.com adds, and his team-mate Masten Gregory, coming upon the scene, only just missed him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/portuguese-gp-1959.html",
+     "offset": 1051,
+     "length": 100,
+     "sha256": "129bb67a6c3d49edd5fd0a1258047d4cd40abd991a003cc1d0a64cbe24234717"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1959.html",
+      "offset": 1051,
+      "length": 100,
+      "sha256": "129bb67a6c3d49edd5fd0a1258047d4cd40abd991a003cc1d0a64cbe24234717"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

@@ -144,33 +144,6 @@
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
   },
-  "7fa1e3779cf15e70": {
-   "en": "The same happened at Ferrari, where José Froilán González, still troubled by a back injury from the previous year, took a spell out of the cockpit, and Maurice Trintignant at one point had to be carried to the showers to recover.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
-     "offset": 1190,
-     "length": 129,
-     "sha256": "f551719e7ffa544e232d5886c4c2be9e214d73c28672ca890340e40bd7dc8baf"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
-     "offset": 6494,
-     "length": 98,
-     "sha256": "0597befaa732a0f40f288313b14f04c73a209d7a70b0d5cac79b681027917db5"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
-     "offset": 8142,
-     "length": 56,
-     "sha256": "820941ea91e163dc9a056cee22bfc96c71857691d825250b125d6402043c5933"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
   "1615bd7f00ac9b34": {
    "en": "Men whose own cars had dropped out early came in useful: Jean Behra, gone after two laps, later took over Harry Schell's Maserati.",
    "verdict": "supported",
@@ -264,7 +237,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Moss's own words quoted by Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
+      "offset": 7153,
+      "length": 222,
+      "sha256": "f199070a76b0f395eff820c74b154251984ff2c5cb57ae799dbefdb60f2782f6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
+      "offset": 7376,
+      "length": 263,
+      "sha256": "cf7ae7ca71d16573aae3b468f4c31b656f4f2d6315032c0edacd7e4dda71ad5f"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
   },
   "35440be747283070": {
    "en": "By the finish, the cars placed second, third and fourth had each passed through the hands of three drivers.",
@@ -278,27 +272,6 @@
     }
    ],
    "f1db": "pinned archive row",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
-  },
-  "515f065600b3dc27": {
-   "en": "Juan Manuel Fangio was not spared: he suffered burns to a leg, and at his stop for fuel and refreshment buckets of water were poured over him.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1955-argentine-grand-prix/",
-     "offset": 5125,
-     "length": 143,
-     "sha256": "4a0b2793e52c8171abf977d5898028780415a8dc4f68b5306f299f6e4eddf993"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
-     "offset": 7732,
-     "length": 243,
-     "sha256": "e59b0a1b64725edfae1ddd272eea4c33b2e96fe4d008041b3597b419c618ecb6"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-6",
    "checked_on": "2026-12-26"
   },
@@ -421,7 +394,118 @@
    ],
    "note": "human_review",
    "checker": "race-checker-6",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "exhaustion only, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
+      "offset": 10962,
+      "length": 183,
+      "sha256": "4f2c2c8b8ff4fe79c2544f86717480412d022333afe56a9fc7c91127a6af8f76"
+     }
+    ],
+    "checker": "race-sensitive-5",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "a032bced079425a6": {
+   "en": "The same happened at Ferrari, where, by Motor Sport's account, José Froilán González, still troubled by a back injury from the previous year, took a spell out of the cockpit, and Maurice Trintignant at one point had to be carried to the showers to recover.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
+     "offset": 1190,
+     "length": 129,
+     "sha256": "f551719e7ffa544e232d5886c4c2be9e214d73c28672ca890340e40bd7dc8baf"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
+     "offset": 6494,
+     "length": 98,
+     "sha256": "0597befaa732a0f40f288313b14f04c73a209d7a70b0d5cac79b681027917db5"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
+     "offset": 8142,
+     "length": 56,
+     "sha256": "820941ea91e163dc9a056cee22bfc96c71857691d825250b125d6402043c5933"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
+      "offset": 1190,
+      "length": 129,
+      "sha256": "f551719e7ffa544e232d5886c4c2be9e214d73c28672ca890340e40bd7dc8baf"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
+      "offset": 6494,
+      "length": 98,
+      "sha256": "0597befaa732a0f40f288313b14f04c73a209d7a70b0d5cac79b681027917db5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
+      "offset": 8142,
+      "length": 56,
+      "sha256": "820941ea91e163dc9a056cee22bfc96c71857691d825250b125d6402043c5933"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "b636c9fef8e1d143": {
+   "en": "Juan Manuel Fangio was not spared: Formula One History records that he suffered burns to a leg, and at his stop for fuel and refreshment buckets of water were poured over him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1955-argentine-grand-prix/",
+     "offset": 5125,
+     "length": 143,
+     "sha256": "4a0b2793e52c8171abf977d5898028780415a8dc4f68b5306f299f6e4eddf993"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
+     "offset": 7732,
+     "length": 243,
+     "sha256": "e59b0a1b64725edfae1ddd272eea4c33b2e96fe4d008041b3597b419c618ecb6"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History for the burns",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1955-argentine-grand-prix/",
+      "offset": 5125,
+      "length": 143,
+      "sha256": "4a0b2793e52c8171abf977d5898028780415a8dc4f68b5306f299f6e4eddf993"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1999/36/dont-fry-for-me/",
+      "offset": 7732,
+      "length": 243,
+      "sha256": "e59b0a1b64725edfae1ddd272eea4c33b2e96fe4d008041b3597b419c618ecb6"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

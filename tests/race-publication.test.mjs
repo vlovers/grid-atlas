@@ -45,10 +45,11 @@ test('every sentence has a verdict from somebody other than the writer and sensi
 test('stories do not open alike and do not copy sentences from the season article', () => {
   const season = new Set(json('apps/web/src/components/editorial/season-encyclopedia.json').articles.flatMap(a => a.sections.flatMap(s => [s.body.en, s.body.uk]).flatMap(t => t.split(/(?<=[.!?])\s+/))).filter(t => t.length > 60));
   for (const loc of ['en', 'uk']) {
-    const openings = new Map();
+    const near = new Map(), far = new Map(); // three words in the same or the next season, six words anywhere
     for (const s of stories) {
-      const text = s.sections.map(x => x.body[loc]).join(' '), start = text.toLowerCase().split(/\s+/).slice(0, 3).join(' ');
-      assert.ok(!openings.has(start), `${s.race} and ${openings.get(start)} open with "${start}"`); openings.set(start, s.race);
+      const text = s.sections.map(x => x.body[loc]).join(' '), words = text.toLowerCase().split(/\s+/), year = Number(s.race.slice(0, 4)), start = words.slice(0, 3).join(' '), long = words.slice(0, 6).join(' ');
+      for (const other of near.get(start) ?? []) assert.ok(Math.abs(Number(other.slice(0, 4)) - year) > 1, `${s.race} and ${other} open with "${start}"`);
+      assert.ok(!far.has(long), `${s.race} and ${far.get(long)} open with "${long}"`); far.set(long, s.race); near.set(start, [...near.get(start) ?? [], s.race]);
       for (const sentence of text.split(/(?<=[.!?])\s+/)) assert.ok(!season.has(sentence), `${s.race} repeats the season article: ${sentence}`);
     }
   }

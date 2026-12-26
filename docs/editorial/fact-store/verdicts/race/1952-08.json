@@ -189,8 +189,8 @@
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "single publisher for the visit, named in the sentence: Doug Nye's account in Motor Sport",
+    "basis": "single_publisher_named",
+    "why": "Doug Nye in Motor Sport",
     "evidence": [
      {
       "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
@@ -205,11 +205,11 @@
       "sha256": "2bb24e5e4e5e5dd1ff76a6d3e06823b888ed3fddc60ccaa40c4dd009a0e6e9ba"
      }
     ],
-    "checker": "race-sensitive-4",
+    "checker": "race-sensitive-5",
     "checked_on": "2026-12-26"
    }
   },
-  "69cd1f4017be176b": {
+  "40244b35a1a92c81": {
    "en": "According to a biography site devoted to Fangio, it was the same circuit that had put him in the cast three months earlier.",
    "verdict": "supported",
    "evidence": [
@@ -218,29 +218,41 @@
      "offset": 11309,
      "length": 198,
      "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1952/",
+     "offset": 9469,
+     "length": 362,
+     "sha256": "3a83e9fc0c40dcb518a4a54d1d66a2039a274c028f67c410d5ba674fdbe6e76f"
     }
    ],
    "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-4",
+   "checker": "race-sensitive-5",
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "single publisher in this item, named in the sentence: the Fangio biography site's own account",
+    "basis": "single_publisher_named",
+    "why": "juanmanuelfangio.org",
     "evidence": [
      {
       "url": "https://juanmanuelfangio.org/seasons/1952/",
       "offset": 11309,
       "length": 198,
       "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+     },
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1952/",
+      "offset": 9469,
+      "length": 362,
+      "sha256": "3a83e9fc0c40dcb518a4a54d1d66a2039a274c028f67c410d5ba674fdbe6e76f"
      }
     ],
-    "checker": "race-sensitive-4",
+    "checker": "race-sensitive-6",
     "checked_on": "2026-12-26"
    }
   },
-  "acf6ad1cebf2433c": {
-   "en": "A biography site devoted to Fangio records that the injury cost the reigning champion his entire championship season.",
+  "2f5da4a8c125e997": {
+   "en": "A biography site devoted to Fangio records that the injury cost the reigning champion the rest of the season.",
    "verdict": "supported",
    "evidence": [
     {
@@ -251,21 +263,32 @@
     }
    ],
    "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-4",
+   "checker": "race-sensitive-5",
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "single publisher, named in the sentence: the Fangio biography site's own account",
+    "basis": "two_independent",
     "evidence": [
      {
       "url": "https://juanmanuelfangio.org/seasons/1952/",
       "offset": 11508,
       "length": 130,
       "sha256": "ce48958d92e1cc6628b1637c0b13c19f5e47d62981dca1659ac9c9e0768b4b02"
+     },
+     {
+      "url": "https://formulascout.com/when-formula-2-ruled-the-world/111208",
+      "offset": 4275,
+      "length": 382,
+      "sha256": "dd6069b5069741c8fd3d9e5c0522bacb53dd09265705834f40297870a6cd3801"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+      "offset": 6525,
+      "length": 405,
+      "sha256": "8256cf081b576f22f8960349535b7f614aad46e005cea508660c0ce7f4757f74"
      }
     ],
-    "checker": "race-sensitive-4",
+    "checker": "race-sensitive-6",
     "checked_on": "2026-12-26"
    }
   }
