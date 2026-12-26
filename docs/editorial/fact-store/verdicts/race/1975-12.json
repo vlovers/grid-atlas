@@ -102,7 +102,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1975/35/austrian-grand-prix-16",
+      "offset": 9187,
+      "length": 187,
+      "sha256": "71db80e7e806c721c50305d1a05e5750b804e4295d8805a362b1f9aa8964d9c0"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1975.html",
+      "offset": 1418,
+      "length": 249,
+      "sha256": "fef796aaed0565f9473b07645ac663f3fa8741bdbaae92f0761b17bbccf652f6"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "e5d530fd865fb451": {
    "en": "The car ran into the catch netting, which bunched up under it and launched it over the steel barrier, and it struck two marshals, one of whom later died.",
@@ -135,7 +156,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1975/35/austrian-grand-prix-16",
+      "offset": 9456,
+      "length": 103,
+      "sha256": "0c2d331b8d1e1c2a1e0e4246b9fdaac3d856f7db7bd4fc869e21d6b699b838ea"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1975/35/austrian-grand-prix-16",
+      "offset": 9670,
+      "length": 88,
+      "sha256": "44d0071ece460cfdbb1be250a11bf82b1675a919f3b246141777dc429af7ac24"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1975.html",
+      "offset": 1668,
+      "length": 139,
+      "sha256": "ec2f12090abcce8325417a361088c3f4da80adcd3dd364a72d112d09077e7de9"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "bf1f59202f6c9269": {
    "en": "Donohue at first seemed little hurt and was talking, but a head injury took hold on the way to hospital in Graz; despite an operation he died on the Tuesday after the race.",
@@ -168,7 +215,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1975/35/austrian-grand-prix-16",
+      "offset": 9560,
+      "length": 109,
+      "sha256": "608c766f36da37f36b365cf3b38cee505f0866ef8e9f50b1a0f4c5b52f73fb92"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1975/35/austrian-grand-prix-16",
+      "offset": 9759,
+      "length": 156,
+      "sha256": "c589176e31342698241b05d70ddbaea76293b195361ef08f70a3141b3b7d5b57"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1975/35/austrian-grand-prix-16",
+      "offset": 9916,
+      "length": 82,
+      "sha256": "8149f999dc7923dd716f4d575c081e0a12406570a646fd4a3effdb5e6153fb74"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1975.html",
+      "offset": 1808,
+      "length": 182,
+      "sha256": "05b719af6aa8ba206a426d7527b7a7ff3b6880764fe3deee52846c9cba9ceac7"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "f0252f56ea753272": {
    "en": "The repairs to the catch fences held up the programme, the clouds gathered, and the waiting crowd grew restive.",

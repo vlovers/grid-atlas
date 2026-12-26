@@ -142,7 +142,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "puncture and a blocked pit exit, no injury, blame or money",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1974-british-grand-prix/",
+      "offset": 1967,
+      "length": 104,
+      "sha256": "5985169e6be32660229ae087ca286c611943a00cedf0a97a3abd45261538dbaf"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1974-british-grand-prix/",
+      "offset": 2072,
+      "length": 162,
+      "sha256": "80f477e9b3e96b0e4e760690751db0c077be28d7f33a9c6ba5fad6924cbd5b56"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "79119249fe6762b3": {
    "en": "Motor Sport was scathing about the closing stages, saying the Royal Automobile Club had put on \"an unparalleled display of incompetence\".",
@@ -157,7 +178,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's own 1974 report, quoted and attributed",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1974/47/the-british-grand-prix-19/",
+      "offset": 799,
+      "length": 342,
+      "sha256": "96ac7cf2741951cbfed5968a8b22d39b687b25baec3db2b693e20055b8bdf1bd"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "95ddc492ffcd4937": {
    "en": "Ferrari appealed, and the appeal later restored Lauda to fifth place, a lap behind the winner, Scheckter.",

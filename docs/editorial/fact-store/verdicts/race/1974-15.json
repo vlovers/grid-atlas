@@ -188,7 +188,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1974/21/the-united-states-grand-prix/",
+      "offset": 16405,
+      "length": 124,
+      "sha256": "f7e348042db076556c77e2c8cec775ed4854db124d6782a31b9658edc43b7876"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1974/21/the-united-states-grand-prix/",
+      "offset": 16530,
+      "length": 66,
+      "sha256": "2fd3c0ea30f039160a7774d2f355e9016eb4b4382c36a42154accb21dda67b24"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "bb955428529db01e": {
    "en": "Meanwhile mechanics pushed the Parnelli to the end of the pits, where Dick Scammell cleared what seemed to be a vapour lock, fuel boiled into bubbles that block the flow.",
@@ -217,7 +238,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1974/21/the-united-states-grand-prix/",
+      "offset": 16825,
+      "length": 193,
+      "sha256": "8268a0f33549a3d44ff1fea5ebf74004418788a9bf77764ee5091a0cb5515b6d"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "c219d22c25a59815": {
    "en": "Carlos Reutemann and James Hunt pulled away at the front, leaving the title contenders behind.",
@@ -366,7 +402,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "says only that the car did not come round",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1974/21/the-united-states-grand-prix/",
+      "offset": 18136,
+      "length": 199,
+      "sha256": "df030b59b94060a5f1480baa1054767236ae4d3d8005a5e29a28373bf09dd367"
+     },
+     {
+      "url": "https://f1chronicle.com/helmuth-koinigg-crash",
+      "offset": 580,
+      "length": 182,
+      "sha256": "d7211fcaaa16329fae3851cdfb88eb54453ade33b7fafd6202ca2bacc469aa85"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "007d2993fa990325": {
    "en": "His car had left the road, gone headlong through two catch fences and struck the guard rail at right angles.",
@@ -381,7 +438,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1974/21/the-united-states-grand-prix/",
+      "offset": 18336,
+      "length": 299,
+      "sha256": "f23845a855f47d37008b3a59ba05d33c22055f3baf2f7bdef8d29bddae511434"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "bcac46e335862e7c": {
    "en": "According to F1 Chronicle, the lower part of the barrier gave way while the upper rail held; Koinigg was killed instantly.",
@@ -408,28 +480,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
-  },
-  "198dfff97ed3f3fd": {
-   "en": "What made the car fail to turn is not certain: a rear suspension failure is suspected, though some accounts point to a deflating rear tyre.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://f1chronicle.com/helmuth-koinigg-crash",
-     "offset": 4056,
-     "length": 143,
-     "sha256": "818d11ebdc962c8bb10113c73985858556160fe97c277e0e7b209b92cb8898a7"
-    },
-    {
-     "url": "https://f1chronicle.com/helmuth-koinigg-crash",
-     "offset": 4200,
-     "length": 46,
-     "sha256": "508261ba9a05e931d6c5e19e2f76a0f9095ec9b5396f6782e86003eea7d7dbbb"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://f1chronicle.com/helmuth-koinigg-crash",
+      "offset": 4722,
+      "length": 24,
+      "sha256": "b59a1833cfe48eff47b6b28d52ea96e80da0c82c22a31b4e39c2afe8e08473fb"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/9-thrilling-title-deciding-finales-from-f1-history.57lx35G8vIsWRCOL5LV6cF.57lx35G8vIsWRCOL5LV6cF",
+      "offset": 3922,
+      "length": 215,
+      "sha256": "4c5cf615e7dec9c80c410df52d29823b2ebd27858065b62c2663cc57b5d0a0a6"
+     },
+     {
+      "url": "https://f1chronicle.com/helmuth-koinigg-crash",
+      "offset": 4503,
+      "length": 117,
+      "sha256": "d7edd4af6fc013abb72af6c685b7b89ee98a2e759cbc61e0949aeef481dd15f1"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "e5fe8c4c3b3915c8": {
    "en": "Most people in the pits heard only much later, and Surtees withdrew José Dolhem.",
@@ -450,7 +527,70 @@
    ],
    "note": "human_review",
    "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1974/21/the-united-states-grand-prix/",
+      "offset": 18336,
+      "length": 299,
+      "sha256": "f23845a855f47d37008b3a59ba05d33c22055f3baf2f7bdef8d29bddae511434"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1974-united-states-grand-prix/",
+      "offset": 7344,
+      "length": 54,
+      "sha256": "f5c8dc3f49115a6f3560fe70a975c52334d5a0132828f7ab9a9df0f0004ad868"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "6c57865a5957f04e": {
+   "en": "What made the car fail to turn is not certain: F1 Chronicle considers a rear suspension failure most likely, though some accounts point to a deflating rear tyre.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://f1chronicle.com/helmuth-koinigg-crash",
+     "offset": 4056,
+     "length": 143,
+     "sha256": "818d11ebdc962c8bb10113c73985858556160fe97c277e0e7b209b92cb8898a7"
+    },
+    {
+     "url": "https://f1chronicle.com/helmuth-koinigg-crash",
+     "offset": 4200,
+     "length": 46,
+     "sha256": "508261ba9a05e931d6c5e19e2f76a0f9095ec9b5396f6782e86003eea7d7dbbb"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-12",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "F1 Chronicle, the only publisher of the cause, now named",
+    "evidence": [
+     {
+      "url": "https://f1chronicle.com/helmuth-koinigg-crash",
+      "offset": 4056,
+      "length": 143,
+      "sha256": "818d11ebdc962c8bb10113c73985858556160fe97c277e0e7b209b92cb8898a7"
+     },
+     {
+      "url": "https://f1chronicle.com/helmuth-koinigg-crash",
+      "offset": 4200,
+      "length": 46,
+      "sha256": "508261ba9a05e931d6c5e19e2f76a0f9095ec9b5396f6782e86003eea7d7dbbb"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

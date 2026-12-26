@@ -97,7 +97,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time in 1974",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1974/25/8th-south-african-grand-prix/",
+      "offset": 1171,
+      "length": 164,
+      "sha256": "eb7b2c4fc1d8b789b8c1fc9eeae2df884a69ca368eb852a59732b98821a1e14d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1974/25/8th-south-african-grand-prix/",
+      "offset": 2191,
+      "length": 207,
+      "sha256": "f2d407d8bb93c29a43335ef4cc57aab4aac0fb32a93bac815557eddcfb9ba112"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "760ac321864be297": {
    "en": "The ban on motor racing was gone, but petrol still could not be sold from Friday evening to Monday morning, and South Africa did not yet have television.",

@@ -141,7 +141,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time; lap count from F1DB",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1974/34/swedish-grand-prix-2/",
+      "offset": 16088,
+      "length": 256,
+      "sha256": "b0540c246ec2b8618289dc746901f03df864cd29ef11384d11e2b34e5ba4bc2c"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "6bdf6b667ff91450": {
    "en": "At the front it was a far tidier day for Tyrrell, whose pit signals told Jody Scheckter and Patrick Depailler to take it easy and drop their rev limit by 1,000 rpm.",

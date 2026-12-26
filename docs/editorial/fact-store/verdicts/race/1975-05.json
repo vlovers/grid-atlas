@@ -22,33 +22,6 @@
    "checker": "race-checker-20",
    "checked_on": "2026-12-26"
   },
-  "8e1af53483364744": {
-   "en": "The lobbying, led by Enzo Ferrari's spokesman, came in the days after the deaths at Montjuïc, a circuit very like this one.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
-     "offset": 108,
-     "length": 177,
-     "sha256": "8e8043e99e1c96bcf4aa19a95b3e555b41e26cf51c0c9c232da110084b64f887"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
-     "offset": 1070,
-     "length": 242,
-     "sha256": "18aa857d40323c36948e37119ac1c99aa4f12627e71b7e3cade7e7ff7870ae84"
-    },
-    {
-     "url": "https://www.grandprix.com/races/monaco-gp-1975.html",
-     "offset": 48,
-     "length": 262,
-     "sha256": "894da8f609304a484c86e0bdab2a27a00287bc57d4039e06b1c93ac4f2ff85c6"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
-  },
   "f6fbee63ff89eda6": {
    "en": "The organisers tightened their bolts, added a third rail in places and clamped the lower two together with heavy steel plates, so that a car could not so easily force them apart.",
    "verdict": "supported",
@@ -76,6 +49,48 @@
    ],
    "checker": "race-checker-20",
    "checked_on": "2026-12-26"
+  },
+  "02e0916712720f1b": {
+   "en": "The lobbying, led by Enzo Ferrari's spokesman, came soon after the race at Montjuïc, a circuit very like this one.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+     "offset": 108,
+     "length": 177,
+     "sha256": "8e8043e99e1c96bcf4aa19a95b3e555b41e26cf51c0c9c232da110084b64f887"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+     "offset": 1070,
+     "length": 242,
+     "sha256": "18aa857d40323c36948e37119ac1c99aa4f12627e71b7e3cade7e7ff7870ae84"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-12",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time; passages here do not mention the deaths",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+      "offset": 108,
+      "length": 177,
+      "sha256": "8e8043e99e1c96bcf4aa19a95b3e555b41e26cf51c0c9c232da110084b64f887"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+      "offset": 1070,
+      "length": 242,
+      "sha256": "18aa857d40323c36948e37119ac1c99aa4f12627e71b7e3cade7e7ff7870ae84"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

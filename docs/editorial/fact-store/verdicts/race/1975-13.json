@@ -89,7 +89,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1975/21/italian-grand-prix-11/",
+      "offset": 9240,
+      "length": 138,
+      "sha256": "16ed6eed1b6b90a6a0768e0af921c08c464f3ead7167f14233e5a6faf5845c64"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1975/21/italian-grand-prix-11/",
+      "offset": 10091,
+      "length": 230,
+      "sha256": "ae9842812186841507f4dd49ae72156591e5cd8b6a90d6dfe66ac3c2309c5eb2"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "69555ad10df751eb": {
    "en": "Regazzoni stretched his lead over Lauda from three seconds to six, then ten, setting one fastest lap after another.",

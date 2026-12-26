@@ -36,7 +36,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1975/26/the-united-states-gp/",
+      "offset": 12839,
+      "length": 230,
+      "sha256": "be0344d51a7ff1aa38603791aeecefd5f575e22247d4d80373ae2c854e0e39ac"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "515a5eb55da024e9": {
    "en": "It was a bad day all round for Frank Williams: both his cars had qualified near the back, and the other, driven by Lella Lombardi, developed a serious misfire on the warm-up lap, so neither got into the race.",
@@ -77,7 +92,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1975/26/the-united-states-gp/",
+      "offset": 13070,
+      "length": 185,
+      "sha256": "adccc5ce8a76debaa64e6e1fb422aab353a7943e0f8bab3b53a95a538033c835"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

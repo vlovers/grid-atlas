@@ -42,7 +42,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written in 1975",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1975/36/south-african-grand-prix-10/",
+      "offset": 12145,
+      "length": 121,
+      "sha256": "c5841e6f9bec8dbf8ab809cb1f70c2f0a1234aae2ad94223cb2c2cd6f8fbc1ce"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "fb0a44e4cab77e20": {
    "en": "Scheckter climbed out, made no excuses, and the mechanics hurried to prepare the spare car; the lap he had set before the accident was still good for third on the grid.",

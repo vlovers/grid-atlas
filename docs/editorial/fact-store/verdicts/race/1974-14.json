@@ -2,27 +2,6 @@
  "race_id": "1974-14",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "dd076147d1c7a949": {
-   "en": "Ferrari had just won a highly controversial appeal over the British result, yet that was not what the Mosport paddock was talking about.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/november-1974/42/canadian-grand-prix-13/",
-     "offset": 122,
-     "length": 319,
-     "sha256": "f7c23469dacf3ea7c28cf7e11cb7187513cc1733b458bf781783005461ebb995"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/november-1974/42/canadian-grand-prix-13/",
-     "offset": 1261,
-     "length": 184,
-     "sha256": "8f20a054bdfd524132fbc7186c247e2af018d1bf023a08a749fe58b7efa4e100"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-19",
-   "checked_on": "2026-12-26"
-  },
   "fdedc5d59530a9e1": {
    "en": "The talk was of two American teams about to start their first Formula 1 race, Penske and Parnelli.",
    "verdict": "supported",
@@ -187,6 +166,48 @@
    ],
    "checker": "race-checker-19",
    "checked_on": "2026-12-26"
+  },
+  "4f742d8b71af6670": {
+   "en": "An international court of appeal had just taken a highly controversial decision on a Ferrari appeal, yet that was not what the Mosport paddock was talking about.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1974/42/canadian-grand-prix-13/",
+     "offset": 122,
+     "length": 319,
+     "sha256": "f7c23469dacf3ea7c28cf7e11cb7187513cc1733b458bf781783005461ebb995"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1974/42/canadian-grand-prix-13/",
+     "offset": 1261,
+     "length": 184,
+     "sha256": "8f20a054bdfd524132fbc7186c247e2af018d1bf023a08a749fe58b7efa4e100"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-12",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time; passages do not say Ferrari won or that it concerned the British race",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1974/42/canadian-grand-prix-13/",
+      "offset": 122,
+      "length": 319,
+      "sha256": "f7c23469dacf3ea7c28cf7e11cb7187513cc1733b458bf781783005461ebb995"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1974/42/canadian-grand-prix-13/",
+      "offset": 1261,
+      "length": 184,
+      "sha256": "8f20a054bdfd524132fbc7186c247e2af018d1bf023a08a749fe58b7efa4e100"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

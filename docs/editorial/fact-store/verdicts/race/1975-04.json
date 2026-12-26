@@ -233,7 +233,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, Jenkinson's report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+      "offset": 15478,
+      "length": 328,
+      "sha256": "9f1024b78e014be84db10ae60d316d39c4499281f7b7f4ca8192f3d0f4069d2c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+      "offset": 16600,
+      "length": 187,
+      "sha256": "f84601d9c7f244f0fcfe053e272ca3fc4d5b6258fbb17127480f69409186f0c0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 5006,
+      "length": 99,
+      "sha256": "8c59dde25d7ac94a399db1ee5b9667e7f558f2f9f5302d9e741ecf192a40ed31"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "70db5cd9c5f3a5e7": {
    "en": "The attrition left Rolf Stommelen, in Graham Hill's new car, leading a Grand Prix for the first time, with Carlos Pace right behind.",
@@ -260,7 +287,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "race order only",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 5800,
+      "length": 137,
+      "sha256": "9da5770021178751a5c25781f6d1178045487f5d19b3595ec3b7a0cb0ffd38aa"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+      "offset": 16451,
+      "length": 148,
+      "sha256": "0467e850d28a90bfcf74f29dbd626851db931c4a72efd72a728aa952a60665e0"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "d68b0fff355de5f9": {
    "en": "On lap 26, at about 150 mph (241 km/h) on the approach to a brow where the cars went almost airborne, the rear wing came off his Hill.",
@@ -281,7 +329,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+      "offset": 19587,
+      "length": 179,
+      "sha256": "f557befd105f8a8044827950c3f83c5317d564b955b2638f4166fdd66be493b9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 5960,
+      "length": 152,
+      "sha256": "7b73c6552822f6ada55b08ca1c303293428eaec5aad82d9300206820482126bd"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "096329e8ce571e56": {
    "en": "It swerved into the left-hand barrier, which did not give way and threw the car back across the road.",
@@ -308,7 +377,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+      "offset": 19930,
+      "length": 256,
+      "sha256": "2576bddb70eb51ae0f3470d1b17a5cdc5c70a46cc1dfc7e956292593c3f0eac7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+      "offset": 19767,
+      "length": 162,
+      "sha256": "83307242b19f4bb87ef52c652be71317f2aa77b535e448b13bb751960d63f11f"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "a3550c4f31c7d170": {
    "en": "By the time it reached the other side the ground had dropped away beyond the crest, so the barrier stood low relative to the car, which skated along the top rail and went over among people beside the circuit.",
@@ -335,7 +425,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+      "offset": 20187,
+      "length": 396,
+      "sha256": "6b16790106c3c7d5548796aa78d2426da96f569b6e3bec3d7c43b76d6c435432"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 6113,
+      "length": 235,
+      "sha256": "2a6bf4de242fef04c31d8ddb551c98901a8e7894fa9575fd077c8458f440cc7f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1975-spanish-grand-prix/",
+      "offset": 6672,
+      "length": 122,
+      "sha256": "49f1cd019bd33c9ba390ae5fa78bb53a0f9c574fbf8b471aa7efc576fbc3fd6d"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "96243c2f00b8df14": {
    "en": "Accounts differ on the toll: four or five people were killed, among them a fire marshal, and Stommelen survived with broken legs, a broken wrist and broken ribs.",
@@ -380,7 +497,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+      "offset": 20808,
+      "length": 158,
+      "sha256": "77087d0aa41116a6c9d204c589b6f6d1c0a16dd44d8b4b20cf1fe1f218233df8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1975-spanish-grand-prix/",
+      "offset": 6795,
+      "length": 60,
+      "sha256": "a68a3861d781975f8731cb53fdcd96967c1d44969fc0ceec6c322f0ca01ccb43"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1975.html",
+      "offset": 3672,
+      "length": 65,
+      "sha256": "a7f30b68afd34beae8f9bcbd3de8342a28509c373ec9fc457423e129fde101b9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 6398,
+      "length": 67,
+      "sha256": "eb598eca05d3ecd3e8eb0ee03fbcaf4bd2ac53d5f02d32bbe497dfc1341e5d35"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "992a16d7ba423ca9": {
    "en": "Jenkinson insisted that the guard-rails all round the lap had been tried and not found wanting.",
@@ -395,7 +544,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Jenkinson's own words in his 1975 report",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+      "offset": 20712,
+      "length": 95,
+      "sha256": "456fa539596ba63643e515f295c5e43278a01458a4047d8f2c8bf40f10299fa5"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "f9921507cc51eff9": {
    "en": "Motor Sport's later retrospective quoted the view that by a supreme irony Stommelen had hit rails secured by his own mechanics, and that without that work the carnage would have been beyond imagining, with a spectator enclosure just past the marshals' area.",
@@ -428,7 +592,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 6535,
+      "length": 60,
+      "sha256": "154bf86a76767e0862b8aa7595e49bcd274d2a26bbeabf467c7a04ca04601596"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 6596,
+      "length": 82,
+      "sha256": "972bd5d45a06e39a529c5a2a27e5924d920bcd1e69c121e7ad72edc9413c43fa"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 6694,
+      "length": 111,
+      "sha256": "761c126c99b8ee39fbddfbb3fc941991737908431cec34d8ef58e9e122ae8624"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 6806,
+      "length": 65,
+      "sha256": "7d64cda2774e1f6e4015565006f990b6010034e10a499162e08dedbb70472dc1"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "3d7101a6745c3d4e": {
    "en": "The race ran on for four more laps before it was stopped, chiefly to get ambulances through, and Jochen Mass, then in front, took the only Grand Prix win of his career, with half points.",
@@ -473,7 +670,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/36/the-spanish-grand-prix-catastrophic/",
+      "offset": 20967,
+      "length": 189,
+      "sha256": "857c5d19a328f315cc79ec167df5f854a95886d786a53e0f44289de2238e017d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 6872,
+      "length": 77,
+      "sha256": "6ba06e1f89ec56e9882cef434c1bca4b21431e3c5517c080b5f5e0a29a22e521"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 7172,
+      "length": 259,
+      "sha256": "461bb32777d86f00fd53c0f8785bdd93a95cfaf11cbd7820a2c1a5fac3aa2083"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1975.html",
+      "offset": 4008,
+      "length": 122,
+      "sha256": "cf1eb7e0ba659bc6908d4c87d6e9d5d4ff5615d5f81e54e71cc4f695bbe4621d"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "79854f74669fb346": {
    "en": "Drivers had often had races called off over safety before, but this time, as Peter Windsor observed at the end of the year, they lost: the constructors were bound by appearance contracts they could not break and had enough power to make the drivers feel obliged to race.",
@@ -500,7 +730,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Peter Windsor's words from the end of 1975, quoted by Motor Sport and attributed",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 7490,
+      "length": 70,
+      "sha256": "ed5b9f2f38186a00266b8fc760b9d062b9f56939a47e8e27b9f91d8b4310c5ec"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 7561,
+      "length": 88,
+      "sha256": "8275d3060762093973e20b17d6f99000dbc40cc2a3ae6266204fcfe801545964"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/paradise-lost-montjuic-and-the-1975-spanish-grand-prix/",
+      "offset": 7650,
+      "length": 159,
+      "sha256": "5a4490667717d934aef71431361a5e0627baae3ac2e0637b1ab0e148da6e0342"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "3844d3a3a806234f": {
    "en": "Formula 1 never raced at Montjuïc again.",

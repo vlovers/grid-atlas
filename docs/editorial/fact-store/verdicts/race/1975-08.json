@@ -103,7 +103,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-hunt-the-underdog-bit-back-with-a-shock-maiden-f1-victory",
+      "offset": 3936,
+      "length": 179,
+      "sha256": "e4444e81ead1c0a042d0076d69fb3b3f0a0d1faa0c08cf6680e5834b1a72bde5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1975/44/1975-dutch-grand-prix-report/",
+      "offset": 12362,
+      "length": 218,
+      "sha256": "e0ecef41d9557d30109f8cb43d0d0a06b7f2303d5cfc6e415b32c31a0cd82fee"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1975/44/1975-dutch-grand-prix-report/",
+      "offset": 12581,
+      "length": 146,
+      "sha256": "e82202702e8ff5c4af2e34ec0a82830bda28c769fe0a7ec6a0df1ed72c34fe9a"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   },
   "e6f20deec50ba415": {
    "en": "Lauda came in at the end of lap 13 and rejoined behind Hunt, and while he was still getting used to his dry tyres Jean-Pierre Jarier's Shadow, another early stopper, slipped past him.",
@@ -337,8 +364,8 @@
    "checker": "race-checker-20",
    "checked_on": "2026-12-26"
   },
-  "b7b2b8b5fadd4093": {
-   "en": "Afterwards the team did a lap of honour on a lorry past sand dunes covered in Union Jacks; by the end of the year Lord Hesketh, short of a major sponsor, had left Formula 1.",
+  "9c876779afbc0535": {
+   "en": "Afterwards the team did a lap of honour on a lorry past sand dunes covered in Union Jacks; by the end of the year, according to Motor Sport, the financial burden of running without a major sponsor had forced Lord Hesketh out of Formula 1.",
    "verdict": "supported",
    "evidence": [
     {
@@ -360,9 +387,36 @@
      "sha256": "2b5b4a9b12de62940aff0914388f611f1ca2d00a950640fcf40d9ca4a5eb7350"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-20",
-   "checked_on": "2026-12-26"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-12",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, the only publisher of the money reason, now named",
+    "evidence": [
+     {
+      "url": "https://www.heskethracing.co.uk/zandvoort-1975/",
+      "offset": 4371,
+      "length": 50,
+      "sha256": "7041f893af516ea48da2a0f6084cf3ef3fb0383cd3cc641dcb78c771ec8f7d3f"
+     },
+     {
+      "url": "https://www.heskethracing.co.uk/zandvoort-1975/",
+      "offset": 4422,
+      "length": 74,
+      "sha256": "1b7e7176249116619229d1e0262d54666bd4af69c27fa335e77dba2a4d8cba92"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship",
+      "offset": 1878,
+      "length": 193,
+      "sha256": "2b5b4a9b12de62940aff0914388f611f1ca2d00a950640fcf40d9ca4a5eb7350"
+     }
+    ],
+    "checker": "race-sensitive-12",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }
