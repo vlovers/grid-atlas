@@ -4,6 +4,19 @@ Branch `content/races-pilot-54`, draft PR with base `content/seasons-77` (PR #44
 
 ## State
 
+<!-- state -->
+| Decade | Races with facts | Ready | In work | Not written |
+|---|---|---|---|---|
+| 1950s | 84 | 84 | 0 | 0 |
+| 1960s | 100 | 100 | 0 | 0 |
+| 1970s | 144 | 124 | 20 | 0 |
+| 1980s | 156 | 0 | 14 | 142 |
+| 1990s | 80 | 16 | 0 | 64 |
+| 2020s | 22 | 22 | 0 | 0 |
+
+**346 of 1,172 ready.** Written but not through every check: 1978 (5); 1979 (15); 1980 (14).
+<!-- /state -->
+
 Done and published in the bundles: the pilot (1976, 1994, 2021) 1950-1959 and 1960-1969, through all checks. Branches are stacked: `content/races-pilot-54` (PR #444), `content/races-1950s` (PR #445), `content/races-1960s`, `content/races-1970s`. What is written but not checked shows in `RACES.csv` as `blocked`.
 
 ## For the next season of races
