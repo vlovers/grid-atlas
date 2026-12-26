@@ -1,34 +1,19 @@
 # Seasons: checkpoint for a clean session
 
-Read this first, then only what the next step needs. Do not reread finished seasons. Branch `content/seasons-77`, draft PR #443 (base `content/constructors-187`). No merge, no deploy, no driver articles (Codex), no race articles before all 77 seasons are done.
+Read this first, then only what the next step needs. Branch `content/seasons-77`, draft PR #443 (base `content/constructors-187`). No merge, no deploy, no driver articles (Codex).
 
 ## State, 2026-12-26
 
-| Seasons | State |
-|---|---|
-| 1950-2009, 2021 (61) | done, both checks; do not touch without a concrete reason |
-| 2010 | written, claim-checked; sensitive check open |
-| 2011-2017 | written; literary edit, claim check, sensitive check open |
-| 2018, 2019 | written; literary edit and both checks open |
-| 2020 | pack ready, not written |
-| 2022, 2023, 2026 | sources collected, not packed |
-| 2024, 2025 | sources not collected |
+**All 77 seasons, 1950-2026, are written in English and Ukrainian and passed both checks** (`SEASONS_77.csv`: 77 `EDITORIAL_READY`). Do not reopen a season without a concrete reason. Totals, costs and corrections: [PACKAGE_2026-12.md](PACKAGE_2026-12.md). Open questions: `OPEN_QUESTIONS.csv`.
 
-`node scripts/content-factory.mjs matrix seasons` shows the live state.
+## Next
 
-## Order of work for a season
+1. The owner decides on the pilot in [PLAN_1172.md](../races/PLAN_1172.md): 1976, 1994 and 2021, 54 races. Nothing for races is built yet.
+2. After the encyclopedia is filled: one compact literary reading of 1950-2009 and 2021 (written before the native-language standard), without new research.
+3. 2026: the article follows F1DB v2026.23.0, the site tables v2026.17.0; the page says so. When the site moves to the fuller release, the note goes away and the figures are compared once.
 
-1. Scout: `.grid-atlas/season-sources-<n>.json`, merged into `.grid-atlas/season-sources.json`; notes `.grid-atlas/seasons/scout-<n>.txt`.
-2. `pack --cap=85000 <year>` to `p<year>.txt`; writer (`WRITER.md`) writes `w<year>.txt` and builds.
-3. Literary editor (`EDITOR.md`), then the first checker (`CHECKER.md`; `checkpack`, `accept <file> <name>`), then the second checker of sensitive sentences (`.grid-atlas/sens/STEPS.md`, `CHECK.md`; pack with `sens.py`). Four different roles; nobody checks their own text, and nobody edits a checker's answer.
-4. `zsh .grid-atlas/seasons/save.sh "<subject>"`: ingest, matrix, race facts, tests, commit, push.
+## If a season has to change
 
-Never run `build` or `fixref.py` for a season that is being checked. A changed sentence loses its verdict. Next checker names: `season-checker-17`, `season-sensitive-13`.
+Edit the sentence in `dossiers/<year>.json`; it loses its verdict and the season leaves the page until it is checked again: `checkpack <year>` and `accept` by a checker who did not write it, or `sensitive pack seasons --keys=<file>` and `sensitive accept` for a sensitive one. Then `zsh .grid-atlas/seasons/save.sh "<subject>"`: ingest, matrix, race facts, tests, commit, push. Nobody edits a checker's answer. Next checker names: `season-checker-20`, `season-sensitive-16`.
 
-Local only (git-ignored, `.grid-atlas/`): packs, page texts, notes and helper scripts. Fetch with `SOURCE_FETCH_UA='source-check/0.1'`.
-
-## Notes
-
-- 2026 uses F1DB v2026.23.0; everything else the pinned v2026.17.0.
-- Open questions: `OPEN_QUESTIONS.csv`. Package report and token costs: `PACKAGE_2026-12.md`.
-- After the last season: full tests, lint, typecheck, build, page check of all 77 in both languages, PR description, then the plan for the 1172 race stories.
+Local only (git-ignored, `.grid-atlas/`): packs, page texts, notes, role steps (`WRITER.md`, `EDITOR.md`, `CHECKER.md`, `sens/STEPS.md`) and helper scripts. Fetch with `SOURCE_FETCH_UA='source-check/0.1'`.
