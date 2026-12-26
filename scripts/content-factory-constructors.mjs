@@ -180,19 +180,20 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
   function checkpack(id) {
     const r = refs(id), items = open(id).map(s => ({ ...s, ref: r[keyOf(s)] })), used = new Map(); if (!items.length) return '';
     const out = items.map((s, i) => { const found = locate(id, s); found.passages.forEach(p => used.set(p.ref, p.text)); const w = warn(id, s, found); return `[${i + 1}] ${s.en} || ${s.uk} [${s.ref.join(' ')}]${w ? `\n    ! ${w}` : ''}`; });
-    return [`@${id}`, factLines(id), ...out, ...[...used].sort((x, y) => x[0][0].localeCompare(y[0][0]) || x[0].slice(1) - y[0].slice(1)).map(([n, t]) => `${n} ${t}`)].join('\n');
+    return [`@${id}`, factLines(id), ...(kind === 'race' ? dossier(id).sections.map((s, i) => `TITLE ${i + 1} | ${s.title.en} | ${s.title.uk}`) : []), ...out, ...[...used].sort((x, y) => x[0][0].localeCompare(y[0][0]) || x[0].slice(1) - y[0].slice(1)).map(([n, t]) => `${n} ${t}`)].join('\n');
   }
 
   function accept(file, checker, today) {
     const jobs = new Map(); let id;
     for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue; if (l[0] === '@') { id = l.slice(1).trim(); jobs.set(id, []); } else jobs.get(id).push(l); }
     for (const [cid, lines] of jobs) {
-      const d = dossier(cid), items = open(cid), known = verdicts(cid), r = refs(cid), state = new Map(), human = new Set(); let fixed = 0, dropped = 0;
+      const d = dossier(cid), items = open(cid), known = verdicts(cid), r = refs(cid), state = new Map(), human = new Set(), retitled = []; let fixed = 0, dropped = 0;
       const numbers = t => t.split(/[ ,]+/).filter(Boolean).flatMap(x => { const [a, b = a] = x.split('-').map(Number); return Array.from({ length: b - a + 1 }, (_, i) => a + i); });
-      for (const l of lines) { const [, op, rest] = l.match(/^(ok|h|fix|drop|\?)\s*(.*)$/) ?? []; if (!op) throw new Error(`${cid}: cannot read ${l}`);
-        if (op === 'ok') numbers(rest).forEach(n => state.set(n, { op })); else if (op === 'h') numbers(rest).forEach(n => human.add(n)); else if (op === 'drop') numbers(rest).forEach(n => state.set(n, { op }));
+      for (const l of lines) { const [, op, rest] = l.match(/^(ok|h|fix|drop|title|\?)\s*(.*)$/) ?? []; if (!op) throw new Error(`${cid}: cannot read ${l}`);
+        if (op === 'ok') numbers(rest).forEach(n => state.set(n, { op })); else if (op === 'h') numbers(rest).forEach(n => human.add(n)); else if (op === 'title') { const [n, en, uk] = rest.split('|').map(x => x.trim()); if (!uk || !d.sections[n - 1]) throw new Error(`${cid}: ${l}`); retitled.push([d.sections[n - 1], { en, uk }]); } else if (op === 'drop') numbers(rest).forEach(n => state.set(n, { op }));
         else if (op === '?') d.open_questions.push(rest); else { const [, n, text] = rest.match(/^(\d+)\s*\|\s*(.*)$/) ?? []; if (!n) throw new Error(`${cid}: ${l}`); state.set(+n, { op, s: line(text) }); } }
       const missing = items.map((_, i) => i + 1).filter(n => !state.has(n)); if (missing.length) throw new Error(`${cid}: no decision for ${missing}`);
+      for (const [s, title] of retitled) s.title = title;
       const record = (s, ref, n, note) => { const found = locate(cid, { ...s, ref }); known[keyOf(s)] = { en: s.en, verdict: 'supported', evidence: found.evidence, ...(found.f1db ? { f1db: 'pinned archive row' } : {}), ...(human.has(n) || note ? { note: [note, human.has(n) && 'human_review'].filter(Boolean).join('; ') } : {}), checker, checked_on: today }; };
       items.forEach((s, i) => { const n = i + 1, x = state.get(n), k = keyOf(s), sec = d.sections.find(q => q.sentences.some(y => keyOf(y) === k)), at0 = sec.sentences.findIndex(y => keyOf(y) === k);
         if (x.op === 'ok') record(s, r[k], n); else if (x.op === 'drop') { sec.sentences.splice(at0, 1); dropped++; }
