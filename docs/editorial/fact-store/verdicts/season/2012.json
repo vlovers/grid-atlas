@@ -404,26 +404,6 @@
    "checker": "season-checker-17",
    "checked_on": "2026-12-26"
   },
-  "bb295797184a7e18": {
-   "en": "Reviewing the year, Motor Sport's Nigel Roebuck wrote that Alonso was simply the best driver in the world.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fernando-alonsos-greatest-drive-2012-european-grand-prix/",
-     "offset": 469,
-     "length": 99,
-     "sha256": "bf840e4e7107581cdba00703f3a1824a459ab690864bef1f7beb043723db0b84"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fernando-alonsos-greatest-drive-2012-european-grand-prix/",
-     "offset": 957,
-     "length": 68,
-     "sha256": "eda78eae7922cbb4fd9b3c01efeb7b1aca8cfe8c908b60dd60ca16a815524530"
-    }
-   ],
-   "checker": "season-checker-17",
-   "checked_on": "2026-12-26"
-  },
   "01f7f4a81a99c6d7": {
    "en": "Others had their moments too: Hamilton took 7 poles and 4 wins and ended fourth, while Kimi Räikkönen, back in Formula 1 with Lotus, finished third overall with 207 points.",
    "verdict": "supported",
@@ -1009,6 +989,27 @@
     "checker": "season-sensitive-13",
     "checked_on": "2026-12-26"
    }
+  },
+  "4852c215615cc506": {
+   "en": "Reviewing the year, Motor Sport's Nigel Roebuck wrote that Alonso was simply the best driver in the world.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fernando-alonsos-greatest-drive-2012-european-grand-prix/",
+     "offset": 469,
+     "length": 99,
+     "sha256": "bf840e4e7107581cdba00703f3a1824a459ab690864bef1f7beb043723db0b84"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fernando-alonsos-greatest-drive-2012-european-grand-prix/",
+     "offset": 957,
+     "length": 68,
+     "sha256": "eda78eae7922cbb4fd9b3c01efeb7b1aca8cfe8c908b60dd60ca16a815524530"
+    }
+   ],
+   "checker": "season-checker-17",
+   "checked_on": "2026-12-26",
+   "note": "spelling Робак -> Роубак by the approved name table"
   }
  }
 }
