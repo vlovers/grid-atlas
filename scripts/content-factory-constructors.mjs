@@ -49,7 +49,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
    */
   function raceEvidence(id) {
     const file = `${LETTERS}${id}.json`, known = existsSync(at(file)) ? json(file) : [], { tier, near, proofs, angle } = context(id), own = extra[id] ?? [];
-    const urls = [...new Set([...known, ...own, ...near, ...(dossier(id)?.sections.flatMap(s => s.sources.map(x => x.url)) ?? [])])].filter(u => known.includes(u) || (!/wikipedia\.org|github\.com/.test(u) && snapshot(u))).slice(0, LETTER.length);
+    const urls = [...new Set([...known, ...own, ...near, ...(dossier(id)?.sections.flatMap(s => s.sources.map(x => x.url)) ?? [])])].filter(u => known.includes(u) || (u.startsWith('https:') && !/wikipedia\.org|github\.com/.test(u) && snapshot(u))).slice(0, LETTER.length);
     if (urls.length > known.length) save(file, urls);
     // The own pages share one budget: what a short page leaves goes to the next. A long page gives its opening and the lines nearest to the scout's angle.
     const weight = u => /motorsportmagazine\.com\/archive\/article\/[a-z]+-(\d{4})/.exec(u)?.[1] === id.slice(0, 4) ? 2.5 : 1; // a report written at the time
@@ -154,7 +154,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
       if (l[0] === '@') { flush(); id = l.slice(1).trim(); if (!facts[id]) throw new Error(`unknown ${id}`); sections = []; notes = { limitations: '', questions: [] }; }
       else if (l[0] === '#') { const [en, uk] = l.slice(1).split('|').map(x => x.trim()); if (!uk) throw new Error(`${id}: title ${l}`); sections.push({ title: { en, uk }, sentences: [] }); }
       else if (l[0] === '?') notes.questions.push(l.slice(1).trim()); else if (l[0] === '!') notes.limitations = `${notes.limitations} ${l.slice(1).trim()}`.trim();
-      else { const s = line(l); sections.at(-1).sentences.push(s); const w = warn(id, s, locate(id, s)); if (w) console.log(`${id}: ${w} — ${s.en.slice(0, 70)}`); } }
+      else { const s = line(l); if (kind === 'race' && (s.en.match(/[.!?]["”]? (?=[A-Z“"])/g) ?? []).length > 1) console.log(`${id}: several sentences in one line: ${s.en.slice(0, 60)}`); sections.at(-1).sentences.push(s); const w = warn(id, s, locate(id, s)); if (w) console.log(`${id}: ${w} — ${s.en.slice(0, 70)}`); } }
     flush(); console.log(done.join('\n'));
   }
 

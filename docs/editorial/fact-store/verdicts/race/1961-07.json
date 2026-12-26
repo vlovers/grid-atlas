@@ -346,15 +346,9 @@
       "offset": 7169,
       "length": 301,
       "sha256": "90b01dcdd244789b6b75d36319dd0d29954e1ad1eac1c960274e9018c4f0f439"
-     },
-     {
-      "url": "http://en.espn.co.uk/f1/motorsport/story/43214.html",
-      "offset": 1633,
-      "length": 355,
-      "sha256": "55c2e88545835e4146c9bc4d5aba645b959f4d6972af63d80565b714f1656c95"
      }
     ],
-    "checker": "race-sensitive-7",
+    "checker": "race-confirm-2",
     "checked_on": "2026-12-26"
    }
   },
@@ -445,8 +439,7 @@
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "not_sensitive",
-    "why": "collision and retirement, no injury or blame",
+    "basis": "two_independent",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/italian-gp-1961.html",
@@ -459,15 +452,9 @@
       "offset": 29342,
       "length": 570,
       "sha256": "b94f90c120e22f814de79222750c3b221da8eca23efeb1eb37582bd273bc46ad"
-     },
-     {
-      "url": "http://en.espn.co.uk/f1/motorsport/story/43214.html",
-      "offset": 2258,
-      "length": 388,
-      "sha256": "ed57edb8bf31bca9bb897ad365048d85ab40e2d407c846b57d9f1dfb93ea67c7"
      }
     ],
-    "checker": "race-sensitive-7",
+    "checker": "race-confirm-2",
     "checked_on": "2026-12-26"
    }
   },

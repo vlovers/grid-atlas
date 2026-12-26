@@ -204,7 +204,7 @@
     "checked_on": "2026-12-26"
    }
   },
-  "715c4ad3f9e72d78": {
+  "91c644df6e2e8b74": {
    "en": "The room for more cars did not settle everything: Formula One History reports that starting money was limited, and that arguments over it, made worse by disputed timing figures, led to withdrawals.",
    "verdict": "supported",
    "evidence": [
@@ -222,12 +222,12 @@
     }
    ],
    "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-7",
+   "checker": "race-confirm-2",
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "only Formula One History carries the money dispute and the timing figures",
+    "why": "Formula One History, named in the sentence",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/1960-dutch-grand-prix/",
@@ -242,12 +242,12 @@
       "sha256": "4538fc7607dfb6a78b4dd5915e90843dbde3b76d4ade2a7f1648f8f697062f61"
      }
     ],
-    "checker": "race-sensitive-7",
+    "checker": "race-confirm-2",
     "checked_on": "2026-12-26"
    }
   },
-  "450374dc6ada5099": {
-   "en": "Amid disputes over prize money that grandprix.com records, Scarab and Aston Martin pulled out: Roy Salvadori, Masten Gregory, Lance Reventlow and Chuck Daigh all stayed off the grid, and 17 cars started, among them Carel Godin de Beaufort's smaller Formula Two Cooper.",
+  "8fcbb0babb4fc356": {
+   "en": "Amid disputes over prize money that grandprix.com records, Scarab and Aston Martin pulled out: Roy Salvadori, Lance Reventlow and Chuck Daigh stayed off the grid, as did Cooper driver Masten Gregory, and 17 cars started, among them Carel Godin de Beaufort's smaller Formula Two Cooper.",
    "verdict": "supported",
    "evidence": [
     {
@@ -270,12 +270,11 @@
     }
    ],
    "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-7",
+   "checker": "race-confirm-2",
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "only grandprix.com states a money dispute here, and it does not tie it to the four named drivers",
+    "basis": "two_independent",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/1960-dutch-grand-prix/",
@@ -296,7 +295,7 @@
       "sha256": "9d575a7272eb71972802d1f40cb6f74df010182f38f482f2394f47b91cacebcd"
      }
     ],
-    "checker": "race-sensitive-7",
+    "checker": "race-confirm-2",
     "checked_on": "2026-12-26"
    }
   }
