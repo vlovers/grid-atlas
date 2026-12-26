@@ -34,33 +34,6 @@
    "checker": "race-checker-1",
    "checked_on": "2026-12-26"
   },
-  "8ec469661bb22624": {
-   "en": "The offence was plain enough: on the formation lap, when drivers must hold their grid order, he pulled ahead of pole-sitter Damon Hill, and then did it again on the second formation lap.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=266310",
-     "offset": 7819,
-     "length": 127,
-     "sha256": "2691faae7c3d28a78474d90383a4406407b1bdc426f1b38eae06a081b0a9243d"
-    },
-    {
-     "url": "https://www.racefans.net/?p=266310",
-     "offset": 7947,
-     "length": 120,
-     "sha256": "9d243dbbbd3edd2462dfedc53e42363317b65237d84ff22359aca31014e5f5ae"
-    },
-    {
-     "url": "https://www.racefans.net/?p=266310",
-     "offset": 8068,
-     "length": 147,
-     "sha256": "f2eb02ee05f19b86792275d0859883d71b84337402bc68a305ca6428573d20d8"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
-  },
   "257b65f7852cc20e": {
    "en": "That second lap existed because David Coulthard had stalled his Williams on the grid.",
    "verdict": "supported",
@@ -78,33 +51,6 @@
      "sha256": "32fe6972cdd8ca8857868ea9ee403781474ab9e864188731adf4612fc08291b3"
     }
    ],
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
-  },
-  "ba93e24df960d281": {
-   "en": "Under the rule, the culprit should have started from the back, but by the time the stewards acted the race was under way, so they chose a five-second stop-go.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=266310",
-     "offset": 8068,
-     "length": 147,
-     "sha256": "f2eb02ee05f19b86792275d0859883d71b84337402bc68a305ca6428573d20d8"
-    },
-    {
-     "url": "https://www.racefans.net/?p=266310",
-     "offset": 8216,
-     "length": 69,
-     "sha256": "78be6af82177f6733c7898cbb498baac1ac73829839c830ec1a913431303f247"
-    },
-    {
-     "url": "https://www.racefans.net/?p=266310",
-     "offset": 8286,
-     "length": 108,
-     "sha256": "c21f79a2c9813d19740781ad7bcf848e809a69d545b2bba0f8a621941a8bdc3d"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-1",
    "checked_on": "2026-12-26"
   },
@@ -225,7 +171,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "flag procedure during the race, nothing about death or money",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1994.html",
+      "offset": 1751,
+      "length": 80,
+      "sha256": "a8c4b2f4b9a3df67542a945910b2b350aae45de839a70c89a640dc30e17baa9c"
+     },
+     {
+      "url": "https://www.racefans.net/?p=266310",
+      "offset": 10046,
+      "length": 87,
+      "sha256": "ec683af75fe0055a538a7a254a9976614c1fb3418303acdcea7d18028ebb2687"
+     },
+     {
+      "url": "https://www.racefans.net/?p=266310",
+      "offset": 10134,
+      "length": 71,
+      "sha256": "db8f0d5896ff53dcc80ff819fe371c52f5eebcb5cf52ffb9e3ba957eaa539ffa"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "a349de790549d256": {
    "en": "The team kept arguing, the flag was eventually withdrawn, and on lap 27 Schumacher finally served the stop-go with Bruynseraede looking on.",
@@ -353,27 +326,6 @@
     "checker": "race-sensitive-1",
     "checked_on": "2026-12-26"
    }
-  },
-  "ef4ea5b7298933c4": {
-   "en": "It was not satisfied with its own officials either, suspending the superlicence of clerk of the course Pierre Aumonier for the rest of the year.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=266310",
-     "offset": 13902,
-     "length": 178,
-     "sha256": "3b5c1099a6c02f2e013cd8fd0c40241a3204e2f969276e3db4a897cb8bcca9aa"
-    },
-    {
-     "url": "https://www.racefans.net/?p=266310",
-     "offset": 14081,
-     "length": 173,
-     "sha256": "16a99f979986f61059baeac4aba80eb8f666448a3b2d13253808ca494128ef84"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
   },
   "22fa2a50c3576fa3": {
    "en": "Schumacher said he had not seen the flag and years later called the affair a set-up in which he was made the scapegoat, while admitting that Flavio Briatore's handling of it had not helped.",
@@ -552,6 +504,144 @@
      }
     ],
     "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "5a2fa84158932a48": {
+   "en": "The offence, as RaceFans described it, was plain enough: on the formation lap, when drivers must hold their grid order, he pulled ahead of pole-sitter Damon Hill, and then did it again on the second formation lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=266310",
+     "offset": 7819,
+     "length": 127,
+     "sha256": "2691faae7c3d28a78474d90383a4406407b1bdc426f1b38eae06a081b0a9243d"
+    },
+    {
+     "url": "https://www.racefans.net/?p=266310",
+     "offset": 7947,
+     "length": 120,
+     "sha256": "9d243dbbbd3edd2462dfedc53e42363317b65237d84ff22359aca31014e5f5ae"
+    },
+    {
+     "url": "https://www.racefans.net/?p=266310",
+     "offset": 8068,
+     "length": 147,
+     "sha256": "f2eb02ee05f19b86792275d0859883d71b84337402bc68a305ca6428573d20d8"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "offence attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=266310",
+      "offset": 7819,
+      "length": 127,
+      "sha256": "2691faae7c3d28a78474d90383a4406407b1bdc426f1b38eae06a081b0a9243d"
+     },
+     {
+      "url": "https://www.racefans.net/?p=266310",
+      "offset": 7947,
+      "length": 120,
+      "sha256": "9d243dbbbd3edd2462dfedc53e42363317b65237d84ff22359aca31014e5f5ae"
+     },
+     {
+      "url": "https://www.racefans.net/?p=266310",
+      "offset": 8068,
+      "length": 147,
+      "sha256": "f2eb02ee05f19b86792275d0859883d71b84337402bc68a305ca6428573d20d8"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "3aa421f3c915f680": {
+   "en": "Under the rule, RaceFans explained, the culprit should have started from the back, but by the time the stewards acted the race was under way, so they chose a five-second stop-go.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=266310",
+     "offset": 8068,
+     "length": 147,
+     "sha256": "f2eb02ee05f19b86792275d0859883d71b84337402bc68a305ca6428573d20d8"
+    },
+    {
+     "url": "https://www.racefans.net/?p=266310",
+     "offset": 8216,
+     "length": 69,
+     "sha256": "78be6af82177f6733c7898cbb498baac1ac73829839c830ec1a913431303f247"
+    },
+    {
+     "url": "https://www.racefans.net/?p=266310",
+     "offset": 8286,
+     "length": 108,
+     "sha256": "c21f79a2c9813d19740781ad7bcf848e809a69d545b2bba0f8a621941a8bdc3d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "ruling attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=266310",
+      "offset": 8068,
+      "length": 147,
+      "sha256": "f2eb02ee05f19b86792275d0859883d71b84337402bc68a305ca6428573d20d8"
+     },
+     {
+      "url": "https://www.racefans.net/?p=266310",
+      "offset": 8216,
+      "length": 69,
+      "sha256": "78be6af82177f6733c7898cbb498baac1ac73829839c830ec1a913431303f247"
+     },
+     {
+      "url": "https://www.racefans.net/?p=266310",
+      "offset": 8286,
+      "length": 108,
+      "sha256": "c21f79a2c9813d19740781ad7bcf848e809a69d545b2bba0f8a621941a8bdc3d"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "10d8a1b1c59be447": {
+   "en": "It was not satisfied with its own officials either: according to RaceFans, clerk of the course Pierre Aumonier had his superlicence suspended for the rest of the year.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=266310",
+     "offset": 14081,
+     "length": 173,
+     "sha256": "16a99f979986f61059baeac4aba80eb8f666448a3b2d13253808ca494128ef84"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sanction attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=266310",
+      "offset": 14081,
+      "length": 173,
+      "sha256": "16a99f979986f61059baeac4aba80eb8f666448a3b2d13253808ca494128ef84"
+     }
+    ],
+    "checker": "race-sensitive-3",
     "checked_on": "2026-12-26"
    }
   }

@@ -354,27 +354,6 @@
     "checked_on": "2026-12-26"
    }
   },
-  "ef8da15eb4bb8d81": {
-   "en": "A few weeks after the race the testing method was judged inadequate and McLaren was cleared, but the grid could not be run again.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/laudas-comeback",
-     "offset": 4582,
-     "length": 94,
-     "sha256": "1a1c43d870bc3a01507e6988ca2b9123c1ae7ff014e7a4a7eebd603848540e2c"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/laudas-comeback",
-     "offset": 4677,
-     "length": 45,
-     "sha256": "59842ce74ff1dd1e9532475cb6d202d3d25786737e2a50dcbc19d2f9660edcac"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
-  },
   "7731be17950fe132": {
    "en": "Hunt spun out on lap 12 while charging through the field, and Mass was slowed by a misfire on lap two.",
    "verdict": "supported",
@@ -597,6 +576,48 @@
      }
     ],
     "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "61b8ec41d7e96bec": {
+   "en": "According to Motor Sport, a few weeks after the race the testing method was judged inadequate and McLaren was cleared, but the grid could not be run again.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/laudas-comeback",
+     "offset": 4582,
+     "length": 94,
+     "sha256": "1a1c43d870bc3a01507e6988ca2b9123c1ae7ff014e7a4a7eebd603848540e2c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/laudas-comeback",
+     "offset": 4677,
+     "length": 45,
+     "sha256": "59842ce74ff1dd1e9532475cb6d202d3d25786737e2a50dcbc19d2f9660edcac"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "ruling attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/laudas-comeback",
+      "offset": 4582,
+      "length": 94,
+      "sha256": "1a1c43d870bc3a01507e6988ca2b9123c1ae7ff014e7a4a7eebd603848540e2c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/laudas-comeback",
+      "offset": 4677,
+      "length": 45,
+      "sha256": "59842ce74ff1dd1e9532475cb6d202d3d25786737e2a50dcbc19d2f9660edcac"
+     }
+    ],
+    "checker": "race-sensitive-3",
     "checked_on": "2026-12-26"
    }
   }

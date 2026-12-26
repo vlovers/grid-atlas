@@ -136,21 +136,6 @@
    "checker": "race-checker-3",
    "checked_on": "2026-12-26"
   },
-  "94e19ae52b033037": {
-   "en": "The company linked this to the conditions in which the tyres were running, although the prescribed starting values, a minimum pressure and a maximum blanket temperature, had been respected.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://press.pirelli.com/the-reasons-behind-the-tyre-failures-in-baku-identified/",
-     "offset": 873,
-     "length": 257,
-     "sha256": "b1d9cbc7c6c1238aa089bf2204bf18123213df94bc9d8cc3f97a27f7c73e6a1e"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
-  },
   "4e205274dc34a0bd": {
    "en": "Motor Sport reported that teams were suspected of pushing those rules, for instance by letting tyres cool after the pressure check so that they left the pits under-inflated, which could help performance.",
    "verdict": "supported",
@@ -164,7 +149,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "suspicion attributed to Motor Sport in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/tyre-failure-caused-baku-blowouts-not-debris-says-pirelli",
+      "offset": 958,
+      "length": 291,
+      "sha256": "4a397ab5fcc96f428e9fa07e9e5b1e15fb4b4e4079a7051fec382b8d211e2408"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "0e6f53e9ce80be41": {
    "en": "Red Bull said it had always complied.",
@@ -185,7 +185,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the team's own statement quoted",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/tyre-failure-caused-baku-blowouts-not-debris-says-pirelli",
+      "offset": 1250,
+      "length": 66,
+      "sha256": "8b31b25af986da49fa9401f62221a201f958bc7217753e643cfc98fa7f0e6330"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/tyre-failure-caused-baku-blowouts-not-debris-says-pirelli",
+      "offset": 1805,
+      "length": 97,
+      "sha256": "412da8dedb42bdf13b0e3e899703a6a3b6cc07e477f3dd017bfc5a4284f4820b"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "9b5e725636fc3e27": {
    "en": "The FIA and Pirelli answered with new monitoring procedures, applied from the French Grand Prix.",
@@ -206,6 +227,36 @@
    ],
    "checker": "race-checker-3",
    "checked_on": "2026-12-26"
+  },
+  "697bf6194aa521de": {
+   "en": "The company linked this to the conditions in which the tyres were running, although the prescribed starting values, a minimum pressure and a maximum blanket temperature, had been respected.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://press.pirelli.com/the-reasons-behind-the-tyre-failures-in-baku-identified/",
+     "offset": 873,
+     "length": 257,
+     "sha256": "b1d9cbc7c6c1238aa089bf2204bf18123213df94bc9d8cc3f97a27f7c73e6a1e"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Pirelli's own statement",
+    "evidence": [
+     {
+      "url": "https://press.pirelli.com/the-reasons-behind-the-tyre-failures-in-baku-identified/",
+      "offset": 873,
+      "length": 257,
+      "sha256": "b1d9cbc7c6c1238aa089bf2204bf18123213df94bc9d8cc3f97a27f7c73e6a1e"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

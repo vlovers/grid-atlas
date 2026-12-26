@@ -2,20 +2,6 @@
  "race_id": "2021-09",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "0ed9b28507ec14fa": {
-   "en": "At Turn 4 of the Red Bull Ring, Sergio Pérez learnt one rule from both sides.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
-     "offset": 579,
-     "length": 366,
-     "sha256": "cd734a0c64972da482f1e7a7f5802b30f3ad38524cdb3cb41a016e5aa22e20ad"
-    }
-   ],
-   "checker": "race-checker-2",
-   "checked_on": "2026-12-26"
-  },
   "2795541f7736e767": {
    "en": "Later, with Pérez on the inside, it was Charles Leclerc who ended up off the road, first at Turn 4 and then at Turn 6.",
    "verdict": "supported",
@@ -249,6 +235,20 @@
     "checker": "race-sensitive-1",
     "checked_on": "2026-12-26"
    }
+  },
+  "f08398f542feae76": {
+   "en": "Sergio Pérez learnt one rule from both sides at Turn 4 of the Red Bull Ring.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
+     "offset": 579,
+     "length": 366,
+     "sha256": "cd734a0c64972da482f1e7a7f5802b30f3ad38524cdb3cb41a016e5aa22e20ad"
+    }
+   ],
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26"
   }
  }
 }

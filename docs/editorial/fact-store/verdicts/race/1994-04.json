@@ -64,7 +64,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=260475",
+      "offset": 5341,
+      "length": 128,
+      "sha256": "c08f4924bfacf9ea497f3917f431f6e2162885c02681037ac35a9d35e63b4c15"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1994.html",
+      "offset": 21,
+      "length": 560,
+      "sha256": "4a7c87b40785bea5b2eab0a491dc765592117a7302f1dd9b4b3924b450a1860c"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "ebaa8b4a8c5aa3cb": {
    "en": "Brundle used the first-corner collisions to climb to fifth, and McLaren then called him in before the leaders, a move Motor Sport judged clever, which put him up to third.",

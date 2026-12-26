@@ -88,27 +88,6 @@
    "checker": "race-checker-3",
    "checked_on": "2026-12-26"
   },
-  "e56ef066eff5bbe2": {
-   "en": "Berger had already had a rough morning, crashing backwards into the tyres in the warm-up, going to hospital and then switching to a spare car without Ferrari's latest engine.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/2014/09/11/1994-italian-grand-prix-flashback/",
-     "offset": 7113,
-     "length": 143,
-     "sha256": "242dacb83a9fb38b7edcb924d97778144fe33c7c91ae6f158f0cb14c1dcfafef"
-    },
-    {
-     "url": "https://www.racefans.net/2014/09/11/1994-italian-grand-prix-flashback/",
-     "offset": 7458,
-     "length": 157,
-     "sha256": "b41e58904e4a8d05bfac927343dc81166864fc2f388291207332079686194bdd"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
-  },
   "f9dd6113655df27c": {
    "en": "Even so, he was leading when his turn to stop came.",
    "verdict": "supported",
@@ -202,6 +181,48 @@
    ],
    "checker": "race-checker-3",
    "checked_on": "2026-12-26"
+  },
+  "2cb67b8bbadfa0b5": {
+   "en": "Berger had already had a rough morning: as RaceFans told it, he crashed backwards into the tyres in the warm-up, went to hospital and then switched to a spare car without Ferrari's latest engine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/2014/09/11/1994-italian-grand-prix-flashback/",
+     "offset": 7113,
+     "length": 143,
+     "sha256": "242dacb83a9fb38b7edcb924d97778144fe33c7c91ae6f158f0cb14c1dcfafef"
+    },
+    {
+     "url": "https://www.racefans.net/2014/09/11/1994-italian-grand-prix-flashback/",
+     "offset": 7458,
+     "length": 157,
+     "sha256": "b41e58904e4a8d05bfac927343dc81166864fc2f388291207332079686194bdd"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "accident attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/2014/09/11/1994-italian-grand-prix-flashback/",
+      "offset": 7113,
+      "length": 143,
+      "sha256": "242dacb83a9fb38b7edcb924d97778144fe33c7c91ae6f158f0cb14c1dcfafef"
+     },
+     {
+      "url": "https://www.racefans.net/2014/09/11/1994-italian-grand-prix-flashback/",
+      "offset": 7458,
+      "length": 157,
+      "sha256": "b41e58904e4a8d05bfac927343dc81166864fc2f388291207332079686194bdd"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

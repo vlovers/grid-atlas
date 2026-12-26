@@ -568,8 +568,8 @@
    "checker": "race-checker-1",
    "checked_on": "2026-12-26"
   },
-  "f381285ba14ff65e": {
-   "en": "The appeal was heard on 7 September and failed, cutting Schumacher's championship lead to 21 points with his two-race ban still to be served.",
+  "8497cee3cc054b77": {
+   "en": "The appeal was heard on 7 September and, RaceFans wrote, failed, cutting Schumacher's championship lead to 21 points with his two-race ban still to be served.",
    "verdict": "supported",
    "evidence": [
     {
@@ -597,9 +597,42 @@
      "sha256": "4f6ec06180645a35557aa354e965f9b554e85053e53ebad38b41bcc2ff46460b"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "ruling attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=272504",
+      "offset": 15880,
+      "length": 169,
+      "sha256": "649b042445ebe302d2dc9cadcffb57df16f70a5a567d7764fe3dc0d7c7f2ddf6"
+     },
+     {
+      "url": "https://www.racefans.net/?p=272504",
+      "offset": 16297,
+      "length": 76,
+      "sha256": "b045da36bf9500ec46a0e2eb97e3befd829c1161ccf38b05c190c64144fcba07"
+     },
+     {
+      "url": "https://www.racefans.net/?p=272504",
+      "offset": 16374,
+      "length": 40,
+      "sha256": "927cbfc6065b65feba6149ae6cb3b67a5115e7768fd374ef7c54bcec77fab89b"
+     },
+     {
+      "url": "https://www.racefans.net/?p=272504",
+      "offset": 16415,
+      "length": 193,
+      "sha256": "4f6ec06180645a35557aa354e965f9b554e85053e53ebad38b41bcc2ff46460b"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

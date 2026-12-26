@@ -566,8 +566,8 @@
     "checked_on": "2026-12-26"
    }
   },
-  "8e6d328aa50abec2": {
-   "en": "Spain's motor sport authorities rejected the appeal, but on 5 July the FIA's court in Paris gave Hunt the victory back and fined McLaren $3,000 instead.",
+  "d1dfbdebf9869312": {
+   "en": "As Motor Sport tells it, Spain's motor sport authorities rejected the appeal, but on 5 July the FIA's court in Paris gave Hunt the victory back and fined McLaren $3,000 instead.",
    "verdict": "supported",
    "evidence": [
     {
@@ -601,9 +601,48 @@
      "sha256": "b2ee3466ec46bf3ef956577f38aa30399689a554229678fd45df77f0482468fe"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "court outcome attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fia-error-that-changed-f1-title-race-why-james-hunt-shouldnt-have-been-champion/",
+      "offset": 8116,
+      "length": 104,
+      "sha256": "d79104c7c4ce26817a3a620456c71c4b43b8ba6c818eb4abf7eeaafe84915d4f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fia-error-that-changed-f1-title-race-why-james-hunt-shouldnt-have-been-champion/",
+      "offset": 8221,
+      "length": 127,
+      "sha256": "1869dca3b7ce05dbcbb4adb4aec4020d6d65a318aa3471427dcd1798add57b5e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fia-error-that-changed-f1-title-race-why-james-hunt-shouldnt-have-been-champion/",
+      "offset": 8349,
+      "length": 74,
+      "sha256": "01f095842317e989c459515f19149495053e1fce3747f29eeb21239dac888ccb"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fia-error-that-changed-f1-title-race-why-james-hunt-shouldnt-have-been-champion/",
+      "offset": 8424,
+      "length": 250,
+      "sha256": "d264109e901692a5ac9bad070d5c3671092c280ec43503e3b2c6b4ddbd7f97f6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fia-error-that-changed-f1-title-race-why-james-hunt-shouldnt-have-been-champion/",
+      "offset": 8930,
+      "length": 120,
+      "sha256": "b2ee3466ec46bf3ef956577f38aa30399689a554229678fd45df77f0482468fe"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

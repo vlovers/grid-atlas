@@ -27,7 +27,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a rule of the track, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 4570,
+      "length": 343,
+      "sha256": "261e76879f2da5a2efc5370ba8d5dc7ac9a8a5e3edb8ce803f314cc0dd7d1384"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 4914,
+      "length": 63,
+      "sha256": "e908725616a1379ce5be6dfbcea48792c53018480dcf9697a291f233b139509e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 4978,
+      "length": 48,
+      "sha256": "ebc668e883d8959a748d7cb92c9068e24f81bd37c77b912bb61a558935cd418b"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "6d424e3397ad5dcb": {
    "en": "Running wide there had been banned until then, but before the start the race director Michael Masi said that only a lasting advantage gained out there would be punished, which in effect meant overtaking.",
@@ -54,22 +81,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
-  },
-  "0c6ab04f7b9c7f6e": {
-   "en": "Lewis Hamilton took the hint: by mid-race he had run all four wheels over the line 29 times, gaining roughly 0.1 seconds a lap, and on lap 32 Red Bull told Max Verstappen he could do the same.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
-     "offset": 5027,
-     "length": 198,
-     "sha256": "56b235f26265ec0e30299d7c4a4aa073ac774a3d1dc395145873a2a7a919f5ab"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the race director's pre-race rule, nothing about death, blame or money",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 4570,
+      "length": 343,
+      "sha256": "261e76879f2da5a2efc5370ba8d5dc7ac9a8a5e3edb8ce803f314cc0dd7d1384"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 4914,
+      "length": 63,
+      "sha256": "e908725616a1379ce5be6dfbcea48792c53018480dcf9697a291f233b139509e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 4978,
+      "length": 48,
+      "sha256": "ebc668e883d8959a748d7cb92c9068e24f81bd37c77b912bb61a558935cd418b"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "fefb4721de8bcc92": {
    "en": "Then the FIA appeared to change its mind and had Mercedes warn its driver, who answered that he thought there were no track limits.",
@@ -90,7 +129,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the driver's radio reply quoted verbatim; the reading of the FIA falls under the preceding Motor Sport attribution",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 5659,
+      "length": 112,
+      "sha256": "d8eef5d0b9f653ffa6515f17a6f03314751343b7064955837584e81ee645fa4f"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "8bf556586fe4fddb": {
    "en": "Those inches came to matter because of an early call by Mercedes.",
@@ -170,7 +224,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/how-mercedes-aggressive-tactics-helped-them-beat-red-bull-in-bahrain-despite.34dWh4rZiFupPmJq3bMVSo",
+      "offset": 6277,
+      "length": 82,
+      "sha256": "dc4dbd912b5c2dd76f4a45b1e4d7d430f774ef402fe8c6c5383b0e40f33d60ce"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 6102,
+      "length": 89,
+      "sha256": "08ea8ce0f5edeaa1ae9cec8ae1e62a8618980eccd0a2c434d96c8cddd8fb9189"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 5772,
+      "length": 158,
+      "sha256": "7d41bfd2c6c2a51b2eb4ab47ba60e3ddb12062eebda17948dacf80434b56f4d4"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "5008f214c4b1952b": {
    "en": "That was the one thing the race director had ruled out, and Red Bull was told to hand the place back.",
@@ -191,7 +271,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "uncontested race instruction, nothing about death, blame or money",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 6285,
+      "length": 182,
+      "sha256": "420f2af2bc7622b3192e07c4680cc3d5b3817de143fe325173a8e54881297b65"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 4570,
+      "length": 343,
+      "sha256": "261e76879f2da5a2efc5370ba8d5dc7ac9a8a5e3edb8ce803f314cc0dd7d1384"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "a7c552b913ba2c60": {
    "en": "Team principal Christian Horner wanted the line to be \"black or white\", not \"shaded grey\"; Masi replied that nothing had changed during the race.",
@@ -212,7 +313,58 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "words of Horner and Masi quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 7012,
+      "length": 139,
+      "sha256": "4adebe40b1850f86f9e2add30e20eb625d0d8d89fca733f45d3c4525018e26e3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 7227,
+      "length": 127,
+      "sha256": "eddf9537b9c028d0e951a6327fdd5bc93bb243c6cd9c772cdc3e6dcf4b7f667e"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "fda33e50f5f8b809": {
+   "en": "Lewis Hamilton took the hint: according to Motor Sport, by mid-race he had run all four wheels over the line 29 times, gaining roughly 0.1 seconds a lap, and on lap 32 Red Bull told Max Verstappen he could do the same.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+     "offset": 5027,
+     "length": 198,
+     "sha256": "56b235f26265ec0e30299d7c4a4aa073ac774a3d1dc395145873a2a7a919f5ab"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "count attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/bahrain-2021-the-grand-prix-that-set-up-f1s-greatest-title-battle/",
+      "offset": 5027,
+      "length": 198,
+      "sha256": "56b235f26265ec0e30299d7c4a4aa073ac774a3d1dc395145873a2a7a919f5ab"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

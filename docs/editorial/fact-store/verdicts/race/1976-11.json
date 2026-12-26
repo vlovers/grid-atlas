@@ -134,7 +134,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Team Penske on its own history",
+    "evidence": [
+     {
+      "url": "https://www.teampenske.com/news/index.cfm/a/709/54559/Reflecting_Back_on_Team_Penskes_Historic_F1_Win",
+      "offset": 1232,
+      "length": 169,
+      "sha256": "07b12ec5684b945d4ba4bfe919705a73ae77c796e06d761353adc1e89d17bbc5"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "71221566d47d9692": {
    "en": "The track was damp at the start, Watson was on slicks, and he forced his way up the inside of James Hunt to lead.",

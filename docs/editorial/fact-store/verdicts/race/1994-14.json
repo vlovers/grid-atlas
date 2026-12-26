@@ -54,7 +54,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1994.html",
+      "offset": 50,
+      "length": 229,
+      "sha256": "a784cfb75e7130a5a3141d2920628d1695c5d29c0aab042637564047f7a786a5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1994/20/diary-of-a-somebody/",
+      "offset": 0,
+      "length": 460,
+      "sha256": "62ea3cbb80c40fd1430721354f1c9dc1259caaf8d4cff27c7c439911d05483b8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1994/18/european-grand-prix-3/",
+      "offset": 323,
+      "length": 266,
+      "sha256": "c19b8441ff6879c67dc349bac0304e4c5503bb8659962dd577f2f46b52d85037"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "7573d7439fe81639": {
    "en": "Ross Brawn admitted that Schumacher was at his limit behind the Williams.",

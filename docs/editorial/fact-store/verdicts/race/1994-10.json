@@ -2,22 +2,6 @@
  "race_id": "1994-10",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "aa05adf38c924cae": {
-   "en": "A refuelling fire at the previous race in Germany had injured Jos Verstappen and several Benetton mechanics, yet in Hungary Verstappen sat through two more stops and his team-mate Michael Schumacher through three.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
-     "offset": 1387,
-     "length": 110,
-     "sha256": "2600ee0efde678de6f940b42dab67cda3c9513e7e0e2392b196b61cfbfd083ee"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
-  },
   "0ec94e92cf1bb4dd": {
    "en": "The mood had worsened two days before practice, when the FIA claimed that the fire had started because the team had tampered with its rig to speed up stops.",
    "verdict": "supported",
@@ -31,7 +15,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 1672,
+      "length": 181,
+      "sha256": "f92d9531c1cfb4022d267bd95c59947c74bcc38bc11dd86a39ef08129f18a18e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1994/5/matters-of-moment-september-1994/",
+      "offset": 185,
+      "length": 570,
+      "sha256": "02951b9eda530e72f2feb36ef21abc20298e9fb7579f06dc00473884fa6c0fb2"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "cb36d2912fb1401f": {
    "en": "A filter had been removed, the federation said, raising the fuel flow by more than 12 per cent; by RaceFans's reckoning, that could have been worth about a second a stop.",
@@ -58,7 +62,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA announcement quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 2397,
+      "length": 209,
+      "sha256": "615b8272495c52af32c625e3674b2987d5be44de51ff0b136589ba74b847dec4"
+     },
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 1988,
+      "length": 197,
+      "sha256": "a67f8c7e48748f0d3f016c5a558a4940057ec60501199800acb06b3d1d36bc30"
+     },
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 2607,
+      "length": 197,
+      "sha256": "02ac1e1abd9fd5ef768ac61ed07d3ad7433e4940c2fc38527e6398b87ab23e88"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "f932fd09835c4fb1": {
    "en": "Benetton rejected this vigorously, citing an expert report critical of the rig's design and saying the manufacturer had allowed teams to remove the filter.",
@@ -91,7 +122,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the team's own defence, under the RaceFans attribution of the preceding sentence",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 2805,
+      "length": 50,
+      "sha256": "f29475b0316639195eb12763870c2f237474388627f214a7ef0c29f6b31018ad"
+     },
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 2856,
+      "length": 174,
+      "sha256": "d86f87950aa9eb8573a077c29e409e6288ba746039f3aee2f8d1ec61f137994c"
+     },
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 3031,
+      "length": 123,
+      "sha256": "c05be2cbdc8f5ea6b56014b4b78e23239ae67fc8dfbdbd03c368b838cc6c7c05"
+     },
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 3444,
+      "length": 234,
+      "sha256": "9a3e17c8d458394e2f7a11dddde3e9c94b6447824bf5884bcbcb2408932f79d4"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "5d26883d743d3159": {
    "en": "Schumacher's three stops to Damon Hill's two did him no harm: he handled the traffic far better than the Williams driver and built a big lead.",
@@ -129,27 +193,6 @@
    "checker": "race-checker-3",
    "checked_on": "2026-12-26"
   },
-  "8ca2ea5a2e6363aa": {
-   "en": "The affair ended in September with Benetton pleading guilty.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
-     "offset": 3679,
-     "length": 337,
-     "sha256": "fc72e4ca0f2cc74c29b781b3951c43f9b2c11f7af3577c16f4a18876d2b96479"
-    },
-    {
-     "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
-     "offset": 4017,
-     "length": 176,
-     "sha256": "e7a532ca729cbb00e36ae3a673d31b06c24b15bd7d1c068fd7732c7f8471b99a"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
-  },
   "834aab6388302f36": {
    "en": "The World Motor Sport Council accepted that a junior member of the team had removed the filter on his own initiative and without trying to hide it, and imposed no new penalty.",
    "verdict": "supported",
@@ -169,7 +212,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "World Motor Sport Council decision quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 4930,
+      "length": 282,
+      "sha256": "bd963a3c2a63f380566dd68d35c7343799a2c4918055d98788bfad57bc9c14ed"
+     },
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 4653,
+      "length": 84,
+      "sha256": "07146a76defc684a7efabff91039b8339b9cf7ef936f198db12dd99165af2daf"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "9fe37d2b2bd0bb14": {
    "en": "Benetton also undertook to make substantial management changes.",
@@ -184,7 +248,94 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "World Motor Sport Council decision quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 5213,
+      "length": 135,
+      "sha256": "9ea824d528be857af966c17d773de3242d2bc5f9a061511a241910d04456052f"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "beb956a28effccc2": {
+   "en": "According to RaceFans, a refuelling fire at the previous race in Germany had injured Jos Verstappen and several Benetton mechanics, yet in Hungary Verstappen sat through two more stops and his team-mate Michael Schumacher through three.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+     "offset": 1387,
+     "length": 110,
+     "sha256": "2600ee0efde678de6f940b42dab67cda3c9513e7e0e2392b196b61cfbfd083ee"
+    },
+    {
+     "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+     "offset": 11346,
+     "length": 307,
+     "sha256": "a4d530f671cacdb0040c9669705c2e2769e33224bf387153e375e2a57b14203d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "uncontroversial fact attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 1387,
+      "length": 110,
+      "sha256": "2600ee0efde678de6f940b42dab67cda3c9513e7e0e2392b196b61cfbfd083ee"
+     },
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 11346,
+      "length": 307,
+      "sha256": "a4d530f671cacdb0040c9669705c2e2769e33224bf387153e375e2a57b14203d"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "2c947cf49cf4f715": {
+   "en": "According to RaceFans, the affair ended in September with Benetton pleading guilty.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+     "offset": 4017,
+     "length": 176,
+     "sha256": "e7a532ca729cbb00e36ae3a673d31b06c24b15bd7d1c068fd7732c7f8471b99a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/2014/08/14/1994-hungarian-grand-prix-flashback/",
+      "offset": 4017,
+      "length": 176,
+      "sha256": "e7a532ca729cbb00e36ae3a673d31b06c24b15bd7d1c068fd7732c7f8471b99a"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

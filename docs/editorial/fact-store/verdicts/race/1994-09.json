@@ -88,7 +88,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an appeal that let a driver race, uncontroversial",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 2326,
+      "length": 127,
+      "sha256": "e3a1305c9ee7ce8a5fefaf5e6b798fd09df375497b0135bcb0b5cdec1eb40be8"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 3099,
+      "length": 96,
+      "sha256": "3dd8a4b0ef2dd01487738239e478860690a01ce461c58428a4cf0e6ec2816f5b"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 3196,
+      "length": 150,
+      "sha256": "bcf04db86843925efbb7d089d0441e8c3dd7640a0bed3dc381e7aeead4792f49"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "b9a54befc13f140d": {
    "en": "Hill used a back entrance, travelled with a police escort and had a guard outside his bedroom door.",
@@ -230,27 +257,6 @@
    "checker": "race-checker-1",
    "checked_on": "2026-12-26"
   },
-  "e22701f073bc65bf": {
-   "en": "Normally a safety car might have been sent out, but RaceFans noted that questions remained over its part in the crash that killed Senna, and it had not been used in a race since.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=268995",
-     "offset": 11389,
-     "length": 125,
-     "sha256": "f699710bcaf4362a4fe3cd3aff8dbd228b7e35d71d8f6d7f35585d968c08cdcf"
-    },
-    {
-     "url": "https://www.racefans.net/?p=268995",
-     "offset": 11515,
-     "length": 213,
-     "sha256": "cb1e9e0212307f9012c4637bafe70b7112c84463fd97613a0bec7c69edbdaeae"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
-  },
   "a6d0e1fbdc36c59f": {
    "en": "Gerhard Berger, leading, did not want a red flag: \"I saw all the smoke and stuff, and I hoped they weren't going to stop it.\"",
    "verdict": "supported",
@@ -315,39 +321,6 @@
      "sha256": "3fc89941ae55683a883e3efdbc4cee67d3c6db4c91a42f71d868861de12ac8c8"
     }
    ],
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
-  },
-  "d4a8c3ad6298ebf3": {
-   "en": "On lap 15 it was the turn of Jos Verstappen in the other Benetton: fuel sprayed from the hose, met the heat of the car and turned car, driver and crew into a fireball.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=268995",
-     "offset": 12278,
-     "length": 82,
-     "sha256": "8fd99fa784d59823591f536290ae76e840ecdc2cadb4e1f9a84897a7b2b69608"
-    },
-    {
-     "url": "https://www.racefans.net/?p=268995",
-     "offset": 12693,
-     "length": 70,
-     "sha256": "4f755858bb89cc970998c8d315d3afd040991a5e089a7bfacde28333cbc040c3"
-    },
-    {
-     "url": "https://www.racefans.net/?p=268995",
-     "offset": 12764,
-     "length": 146,
-     "sha256": "cbec88b057649a1938f1d6de73777cec5177ca7fd08131f04444f27c92370c2f"
-    },
-    {
-     "url": "https://www.racefans.net/?p=268995",
-     "offset": 12911,
-     "length": 68,
-     "sha256": "5563fdcc326f8d823133a0e473ef9e3d0c3a2904cda39df82e2db856260be4a5"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-1",
    "checked_on": "2026-12-26"
   },
@@ -558,7 +531,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 14615,
+      "length": 168,
+      "sha256": "0b31621e70295601b5d3ec9980faf14ce6d215a5ade8e0110c8c704aea1069be"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+      "offset": 0,
+      "length": 425,
+      "sha256": "e046131eca610e23c44f3e5c1e04aaa1f16f3cf3997cddf9955e82395cd1f7b3"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "37e3dd21cc80d657": {
    "en": "Some blamed Damon Hill, who was told that he had been sent a death threat to be carried out if he qualified ahead of Schumacher.",
@@ -599,6 +592,114 @@
      }
     ],
     "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "0b8bbd8ec79e8a65": {
+   "en": "Normally a safety car might have been sent out, but RaceFans noted that questions remained over whether its use had contributed to the crash that killed Senna, and it had not been used in a race since.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 11515,
+     "length": 213,
+     "sha256": "cb1e9e0212307f9012c4637bafe70b7112c84463fd97613a0bec7c69edbdaeae"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 11389,
+     "length": 125,
+     "sha256": "f699710bcaf4362a4fe3cd3aff8dbd228b7e35d71d8f6d7f35585d968c08cdcf"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "attributed to RaceFans in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 11515,
+      "length": 213,
+      "sha256": "cb1e9e0212307f9012c4637bafe70b7112c84463fd97613a0bec7c69edbdaeae"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 11389,
+      "length": 125,
+      "sha256": "f699710bcaf4362a4fe3cd3aff8dbd228b7e35d71d8f6d7f35585d968c08cdcf"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "7d94e2ffbb4c8ca3": {
+   "en": "Then it was the turn of Jos Verstappen in the other Benetton: as RaceFans described it, fuel sprayed from the hose, met the heat of the car and turned car, driver and crew into a fireball.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 12278,
+     "length": 82,
+     "sha256": "8fd99fa784d59823591f536290ae76e840ecdc2cadb4e1f9a84897a7b2b69608"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 12693,
+     "length": 70,
+     "sha256": "4f755858bb89cc970998c8d315d3afd040991a5e089a7bfacde28333cbc040c3"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 12764,
+     "length": 146,
+     "sha256": "cbec88b057649a1938f1d6de73777cec5177ca7fd08131f04444f27c92370c2f"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 12911,
+     "length": 68,
+     "sha256": "5563fdcc326f8d823133a0e473ef9e3d0c3a2904cda39df82e2db856260be4a5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "accident attributed to the one publisher; lap number not in the passages",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 12278,
+      "length": 82,
+      "sha256": "8fd99fa784d59823591f536290ae76e840ecdc2cadb4e1f9a84897a7b2b69608"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 12693,
+      "length": 70,
+      "sha256": "4f755858bb89cc970998c8d315d3afd040991a5e089a7bfacde28333cbc040c3"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 12764,
+      "length": 146,
+      "sha256": "cbec88b057649a1938f1d6de73777cec5177ca7fd08131f04444f27c92370c2f"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 12911,
+      "length": 68,
+      "sha256": "5563fdcc326f8d823133a0e473ef9e3d0c3a2904cda39df82e2db856260be4a5"
+     }
+    ],
+    "checker": "race-sensitive-3",
     "checked_on": "2026-12-26"
    }
   }

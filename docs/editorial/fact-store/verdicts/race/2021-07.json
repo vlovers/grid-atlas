@@ -74,7 +74,34 @@
    ],
    "note": "corrected by the checker",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "pit strategy, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-2021/38/undercut-strategy-that-won-red-bull-the-2021-french-grand-prix",
+      "offset": 714,
+      "length": 238,
+      "sha256": "4d73780876f5d479ec001c7abd1a6d9a411724ae00c97d3eba26b08356d19a4c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+      "offset": 5252,
+      "length": 178,
+      "sha256": "6b457a3ef5fbf41bf8e0b69e7850e77e887d2ed861352e69e3a26f82055d1ad8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-blurred-lines-that-gave-us-paul-ricards-best-ever-french-grand-prix",
+      "offset": 5431,
+      "length": 171,
+      "sha256": "6c18360748dedfaa5d2a173fb759bd9dfa395b0495be71ada56c64ca4ce29b34"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "ca43ea1a8fe22568": {
    "en": "Then the hard tyres began to suffer too, and both leading drivers reported that they might not reach the finish.",

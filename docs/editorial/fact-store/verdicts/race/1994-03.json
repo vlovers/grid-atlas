@@ -89,33 +89,6 @@
     "checked_on": "2026-12-26"
    }
   },
-  "4bd6c1a8b3ab7951": {
-   "en": "He spent the night in the Maggiore hospital in Bologna and was back at the circuit on Saturday, though not in a car.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=258404",
-     "offset": 842,
-     "length": 150,
-     "sha256": "3a78b68c9f85c7a5f090447ab4c19350361d373f69e9930830e9749189ff6af1"
-    },
-    {
-     "url": "https://www.racefans.net/?p=258404",
-     "offset": 1034,
-     "length": 123,
-     "sha256": "227db850c4858ce9a563b620a1b62709808784c16b37845b2abdded5a2d58847"
-    },
-    {
-     "url": "https://www.racefans.net/?p=258404",
-     "offset": 1158,
-     "length": 117,
-     "sha256": "c0cf882db8e49d90adb0e26967ea78c533cdea2ad9216d68f212235a9844a386"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
-  },
   "f215986785ad8b1d": {
    "en": "His absence mattered at the back of the grid, where Simtek and Pacific, two new teams with about two dozen people each at the track, had been fighting for the last places.",
    "verdict": "supported",
@@ -204,40 +177,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
-  },
-  "ddaf2a7bb49ba998": {
-   "en": "Ratzenberger's death was attributed to a basilar skull fracture, an injury to the base of the skull that the HANS head and neck restraint, made compulsory in 2003, was later adopted to prevent.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article.imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF.html",
-     "offset": 1377,
-     "length": 115,
-     "sha256": "884cf3df9b4d3c77e94767522541dc79fa81555448ff034a6c90d73490d7c8e8"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article.imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF.html",
-     "offset": 1623,
-     "length": 80,
-     "sha256": "fe3d8124564d3cc13e28537ca185365590b4b2e1fa7b30286470411f54bd3935"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article.imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF.html",
-     "offset": 1704,
-     "length": 173,
-     "sha256": "7876d86d035fea134e52e27354a08eae26c00615f4b6c58259f3bfbd285e134e"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article.imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF.html",
-     "offset": 3446,
-     "length": 104,
-     "sha256": "13a3f54fb4e4efa332bbf696e193e9ef10f8ef99676e04d62d70a6eb7342332c"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "attributed to RaceFans in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=258404",
+      "offset": 6600,
+      "length": 166,
+      "sha256": "7a54adb1d1342ed43078951a234e5539eca8e552a344eaba4712ccfeb5ce75a0"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "799fd89a258df8d3": {
    "en": "Ayrton Senna commandeered a course car to see the scene for himself.",
@@ -628,33 +583,6 @@
     "checked_on": "2026-12-26"
    }
   },
-  "9a6c2ac4c14e370d": {
-   "en": "Senna died that evening, and the legal argument over why his Williams left the road lasted until 2007.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/san-marino-gp-1994.html",
-     "offset": 3266,
-     "length": 31,
-     "sha256": "2f3c866a6331cf16ff1d7b5aed8b8354b13aeb51275f82e7d3f793d463f805b7"
-    },
-    {
-     "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
-     "offset": 4836,
-     "length": 93,
-     "sha256": "f478b834f5aa89b5e098144e7a4e6bb1717448b9ed4513b9c83e7ffc5d0b6931"
-    },
-    {
-     "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
-     "offset": 5134,
-     "length": 73,
-     "sha256": "6f354743a6f813d97c16c67da8a53b6710021c4f42db7191fd26b1bd7b90b13a"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
-  },
   "ad646f802e437815": {
    "en": "The prosecution blamed a failure in the modified steering column, while Williams argued that other factors could explain the crash; all six defendants, among them Frank Williams, Patrick Head and Adrian Newey, were acquitted in 1997.",
    "verdict": "supported",
@@ -698,46 +626,51 @@
    ],
    "note": "human_review",
    "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
-  },
-  "46634ec66b4372d0": {
-   "en": "After an appeal and a reopening of the case, a 2005 ruling cleared Newey again but held Head responsible for the faulty modification, with no conviction because the time limit had expired.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
-     "offset": 4217,
-     "length": 93,
-     "sha256": "e9a789d000bd894139f6843ff59de0891d090b867274dbc6c591da040c1593b0"
-    },
-    {
-     "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
-     "offset": 4348,
-     "length": 97,
-     "sha256": "484b83090736ebb3544242b2275e00b9bd239a7905844e488c1b7bac33a03c17"
-    },
-    {
-     "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
-     "offset": 4564,
-     "length": 38,
-     "sha256": "21d0d815786335ec322b159a76d0dc85ed695fb47275cf7ae7900100cf8dedcb"
-    },
-    {
-     "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
-     "offset": 4603,
-     "length": 120,
-     "sha256": "08b20c509c6ebb29565eaa5a218d21228daa96f7510333ef782d5acef4b6f78c"
-    },
-    {
-     "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
-     "offset": 4724,
-     "length": 75,
-     "sha256": "44a6a6da6a953ba06f8b6f7aacdbd0578459e100c3f892cc1c648440b6f5e115"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+      "offset": 3947,
+      "length": 200,
+      "sha256": "d0d7f8e48577a2a283b744633966827332c5ffa18eb846b51e0cc118234cbb52"
+     },
+     {
+      "url": "https://www.grandprix.com/news/williams-cleared-at-senna-trial.html",
+      "offset": 0,
+      "length": 336,
+      "sha256": "c8c428929fd1e517063479c49c84a3e0cd89b06b1e16649e7f2cac2bd345b95e"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/williams-acquitted-as-senna-trial-ends-1.138353",
+      "offset": 706,
+      "length": 194,
+      "sha256": "48874aa5f8d54547ee0c8c1ba09841bafe7bb1e2e6e03630e1bc04d591e738d9"
+     },
+     {
+      "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+      "offset": 2243,
+      "length": 151,
+      "sha256": "f6c87e8caa6324f60c61fbfa225837a2bd79849f2a84b45d98ce59c0ba5a4b25"
+     },
+     {
+      "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+      "offset": 2707,
+      "length": 203,
+      "sha256": "65436256398c45bcc520f53b1c5151e3689490e33769debff9a9851e84834c57"
+     },
+     {
+      "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+      "offset": 812,
+      "length": 224,
+      "sha256": "23cf5eeaa8a835a585fd752e59c296bec8d5ed62788aba7fce2e3fb0af5dc2c1"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "82ad3e957782919c": {
    "en": "Italy's Court of Cassation rejected Head's appeal in 2007 and left that finding in place.",
@@ -764,7 +697,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-1",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "court outcome under the RacingNews365 attribution of the preceding sentence",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+      "offset": 4836,
+      "length": 93,
+      "sha256": "f478b834f5aa89b5e098144e7a4e6bb1717448b9ed4513b9c83e7ffc5d0b6931"
+     },
+     {
+      "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+      "offset": 4930,
+      "length": 62,
+      "sha256": "981b88a24a1eddea4169e13e3e07d0d54672b862c4293f14c6ace4e45eb15369"
+     },
+     {
+      "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+      "offset": 4993,
+      "length": 140,
+      "sha256": "b47a8a3d276800301224a007bb61c771944e575d635f6c53ba05de23dbe9005f"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "a0e9bf7dd3004066": {
    "en": "Rubens Barrichello came to the Variante Bassa chicane 15kph faster than on the lap before, and felt his Jordan working well beneath him.",
@@ -782,7 +742,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "the sentence states only approach speed and the car's feel, no accident or blame",
+    "why": "approach speed and the feel of the car only; the sentence states no accident, injury or blame",
     "evidence": [
      {
       "url": "https://www.racefans.net/2014/04/29/1994-san-marino-grand-prix-friday/",
@@ -791,7 +751,7 @@
       "sha256": "49eec83d20018392d377bcb5f66c1da675f8b33697a66362f100daa10681e329"
      }
     ],
-    "checker": "race-sensitive-2",
+    "checker": "race-checker-2",
     "checked_on": "2026-12-26"
    }
   },
@@ -922,6 +882,209 @@
      }
     ],
     "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "a54a83fbce3cef8e": {
+   "en": "He spent the night in the Maggiore hospital in Bologna and, RaceFans wrote, was back at the circuit on Saturday, though not in a car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=258404",
+     "offset": 842,
+     "length": 150,
+     "sha256": "3a78b68c9f85c7a5f090447ab4c19350361d373f69e9930830e9749189ff6af1"
+    },
+    {
+     "url": "https://www.racefans.net/?p=258404",
+     "offset": 1034,
+     "length": 123,
+     "sha256": "227db850c4858ce9a563b620a1b62709808784c16b37845b2abdded5a2d58847"
+    },
+    {
+     "url": "https://www.racefans.net/?p=258404",
+     "offset": 1158,
+     "length": 117,
+     "sha256": "c0cf882db8e49d90adb0e26967ea78c533cdea2ad9216d68f212235a9844a386"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=258404",
+      "offset": 842,
+      "length": 150,
+      "sha256": "3a78b68c9f85c7a5f090447ab4c19350361d373f69e9930830e9749189ff6af1"
+     },
+     {
+      "url": "https://www.racefans.net/?p=258404",
+      "offset": 1034,
+      "length": 123,
+      "sha256": "227db850c4858ce9a563b620a1b62709808784c16b37845b2abdded5a2d58847"
+     },
+     {
+      "url": "https://www.racefans.net/?p=258404",
+      "offset": 1158,
+      "length": 117,
+      "sha256": "c0cf882db8e49d90adb0e26967ea78c533cdea2ad9216d68f212235a9844a386"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "e09a55ec5a0c791d": {
+   "en": "According to Formula1.com, Ratzenberger's death was attributed to a basilar skull fracture, an injury to the base of the skull that the HANS head and neck restraint, made compulsory in 2003, was later adopted to prevent.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article.imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF.html",
+     "offset": 1377,
+     "length": 115,
+     "sha256": "884cf3df9b4d3c77e94767522541dc79fa81555448ff034a6c90d73490d7c8e8"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article.imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF.html",
+     "offset": 3446,
+     "length": 104,
+     "sha256": "13a3f54fb4e4efa332bbf696e193e9ef10f8ef99676e04d62d70a6eb7342332c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "cause of death attributed to the one publisher",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article.imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF.html",
+      "offset": 1377,
+      "length": 115,
+      "sha256": "884cf3df9b4d3c77e94767522541dc79fa81555448ff034a6c90d73490d7c8e8"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article.imola-94-and-the-legacy-of-improved-safety.5P8zqEzNjKzYw8qdckoYFF.html",
+      "offset": 3446,
+      "length": 104,
+      "sha256": "13a3f54fb4e4efa332bbf696e193e9ef10f8ef99676e04d62d70a6eb7342332c"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "d8b22c0e14ecba4e": {
+   "en": "Senna died that evening, and, according to RacingNews365, the legal argument over why his Williams left the road lasted until 2007.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1994.html",
+     "offset": 3266,
+     "length": 31,
+     "sha256": "2f3c866a6331cf16ff1d7b5aed8b8354b13aeb51275f82e7d3f793d463f805b7"
+    },
+    {
+     "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+     "offset": 4836,
+     "length": 93,
+     "sha256": "f478b834f5aa89b5e098144e7a4e6bb1717448b9ed4513b9c83e7ffc5d0b6931"
+    },
+    {
+     "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+     "offset": 5134,
+     "length": 73,
+     "sha256": "6f354743a6f813d97c16c67da8a53b6710021c4f42db7191fd26b1bd7b90b13a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "uncontroversial death; end of the legal dispute attributed to RacingNews365",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1994.html",
+      "offset": 3266,
+      "length": 31,
+      "sha256": "2f3c866a6331cf16ff1d7b5aed8b8354b13aeb51275f82e7d3f793d463f805b7"
+     },
+     {
+      "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+      "offset": 4836,
+      "length": 93,
+      "sha256": "f478b834f5aa89b5e098144e7a4e6bb1717448b9ed4513b9c83e7ffc5d0b6931"
+     },
+     {
+      "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+      "offset": 5134,
+      "length": 73,
+      "sha256": "6f354743a6f813d97c16c67da8a53b6710021c4f42db7191fd26b1bd7b90b13a"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "e947ea8ff5cd5d47": {
+   "en": "After an appeal and a reopening of the case, a 2005 ruling cleared Newey again but, according to RacingNews365, held Head responsible for the faulty modification, with no conviction because the time limit had expired.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+     "offset": 4603,
+     "length": 120,
+     "sha256": "08b20c509c6ebb29565eaa5a218d21228daa96f7510333ef782d5acef4b6f78c"
+    },
+    {
+     "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+     "offset": 4724,
+     "length": 75,
+     "sha256": "44a6a6da6a953ba06f8b6f7aacdbd0578459e100c3f892cc1c648440b6f5e115"
+    },
+    {
+     "url": "https://www.grandprix.com/ns/ns14909.html",
+     "offset": 111,
+     "length": 471,
+     "sha256": "cd3d47d26180961583837b613a951390ef4cd29c5d2331d235a727ae59368e23"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+      "offset": 4603,
+      "length": 120,
+      "sha256": "08b20c509c6ebb29565eaa5a218d21228daa96f7510333ef782d5acef4b6f78c"
+     },
+     {
+      "url": "https://racingnews365.com/adrian-newey-and-others-acquitted-over-ayrton-sennas-fatal-crash-throwback",
+      "offset": 4724,
+      "length": 75,
+      "sha256": "44a6a6da6a953ba06f8b6f7aacdbd0578459e100c3f892cc1c648440b6f5e115"
+     },
+     {
+      "url": "https://www.grandprix.com/ns/ns14909.html",
+      "offset": 111,
+      "length": 471,
+      "sha256": "cd3d47d26180961583837b613a951390ef4cd29c5d2331d235a727ae59368e23"
+     }
+    ],
+    "checker": "race-sensitive-3",
     "checked_on": "2026-12-26"
    }
   }

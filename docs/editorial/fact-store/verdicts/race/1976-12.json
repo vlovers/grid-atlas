@@ -67,7 +67,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1976.html",
+      "offset": 253,
+      "length": 200,
+      "sha256": "5073922a66d812c1f7197ea8d759fd98a0c8d2fe31f76f0a86465b496ee9127c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1976/44/dutch-grand-prix-18/",
+      "offset": 114,
+      "length": 494,
+      "sha256": "66442a1c79c0bd2badfa0ca5beeb529b41b72082670730f2c02474b83bcbdbda"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2001/31/first-blood/",
+      "offset": 7753,
+      "length": 200,
+      "sha256": "8b6aa5b0c08171eff75103156edee61dce80676be87d06291b41cb8a4c550354"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "6b7db8ff8f5cecff": {
    "en": "Without Lauda to guide him, the paddock reckoned, the Swiss would be lost.",
@@ -122,7 +148,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written in 1976",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1976/44/dutch-grand-prix-18/",
+      "offset": 10110,
+      "length": 140,
+      "sha256": "e6b54f92995e2d43c1b98fcb208bb2664cc61cb83011efbc091ea670a2c3b5d9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1976/44/dutch-grand-prix-18/",
+      "offset": 10251,
+      "length": 193,
+      "sha256": "4aade6880c680209113a3669e7ca516e5c97e9e98cfcca03aa12b51e547d0b16"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2001/31/first-blood/",
+      "offset": 7753,
+      "length": 200,
+      "sha256": "8b6aa5b0c08171eff75103156edee61dce80676be87d06291b41cb8a4c550354"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "2464db6111b81e63": {
    "en": "Regazzoni started fifth, worked his way past Tom Pryce and Mario Andretti, and by lap 18 had also got ahead of Ronnie Peterson's ailing March.",

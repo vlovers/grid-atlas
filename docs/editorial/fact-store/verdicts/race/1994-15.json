@@ -105,7 +105,51 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1994/10/down-wire",
+      "offset": 7429,
+      "length": 178,
+      "sha256": "371a7a163ce694b3a6d6d5f0dd63e440fc14cab8d3a33f0b630127b41fee022b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1994/10/down-wire",
+      "offset": 7608,
+      "length": 88,
+      "sha256": "48f6bf300bde44deb1a8bb7f51461f036c951a473c8347270fb2d153720c93e3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1994/10/down-wire",
+      "offset": 7697,
+      "length": 95,
+      "sha256": "5e4ec84524e5a7f4eb6e895a6e8d4a2b7ae4b3c59a5fd6687796eab660f1deb9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1994/10/down-wire",
+      "offset": 7942,
+      "length": 145,
+      "sha256": "ca9de216cc86d7d7d830c80e9c0c95c0daff06abceefed2397f255594aba3719"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1994/10/down-wire",
+      "offset": 8487,
+      "length": 114,
+      "sha256": "8468d8b47340763d0c4f930de65d4955c311bc5d54f6ac555fafe9d3bb04cd76"
+     },
+     {
+      "url": "https://www.racefans.net/?p=280488",
+      "offset": 1249,
+      "length": 392,
+      "sha256": "fdf9c0b4571f08c47c3444d72df898f1c46339c8a3aacf6bec49326de704c544"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "4936ff081cd95156": {
    "en": "That very morning Brundle had warned the drivers' briefing about such vehicles.",

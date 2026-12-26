@@ -179,7 +179,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the driver's own words quoted by Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-f1-really-was-better-mosport-watkins-glen-and-hunts-great-double/",
+      "offset": 4895,
+      "length": 94,
+      "sha256": "052044f78439cf642c40f19382f07b6d7586de809393052d1f7da246a16cadcc"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "31806ebfc51cb127": {
    "en": "In the end he slipped back a little and was six seconds behind after 80 laps.",

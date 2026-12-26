@@ -48,7 +48,7 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, tools, a
   }
 
   function pack(cat, keys, hints) {
-    return print(cat, items(cat, Boolean(keys)).filter(i => i.verdict?.sensitive?.status !== AI_VERIFIED && (!keys || keys.has(i.key))), hints);
+    return print(cat, items(cat, Boolean(keys)).filter(i => keys ? keys.has(i.key) : i.verdict?.sensitive?.status !== AI_VERIFIED), hints);
   }
   const sample = (cat, n, seed) => print(cat, items(cat, true).map(i => [sha256(`${seed}:${i.key}`), i]).sort(([a], [b]) => a < b ? -1 : 1).slice(0, n).map(([, i]) => i));
 

@@ -55,7 +55,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written in 1976",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1976/56/ricard-aftermath",
+      "offset": 185,
+      "length": 334,
+      "sha256": "fc5686a189f11fa755ba5668b3e70e4e917bad355f83bf46fcbc37144a4fd5a1"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "9400f6f3a776ec86": {
    "en": "According to Motor Sport, they had been prepared to let the team off with a reprimand until a fellow member of the constructors' association lodged an official protest, because third place would then pass to his own car.",
@@ -70,7 +85,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written in 1976, attributed in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1976/56/ricard-aftermath",
+      "offset": 1015,
+      "length": 367,
+      "sha256": "b73a24b4ff79f2bb7ab886b535b20112e0a92313da397e4737108bd24198ea67"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "f66815e2dbbad333": {
    "en": "Had he stayed quiet, the magazine wrote, Peter Warr would have protested for Lotus, and behind him Alan Rees for Shadow.",
@@ -85,22 +115,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
-  },
-  "fa0d40d425881d36": {
-   "en": "The magazine refused to accept the verdict and declared that for its readers Watson had finished third.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/august-1976/56/ricard-aftermath",
-     "offset": 1859,
-     "length": 334,
-     "sha256": "aadd81d9b6f153b01387dd66f690afb308d00d67d4d25e58c6b7e64c6acb8d05"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-3",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written in 1976, attributed in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1976/56/ricard-aftermath",
+      "offset": 1383,
+      "length": 187,
+      "sha256": "65d991bd49a07d475065379227cd9836a59fe2b62d47db38f06bf895e951542d"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   },
   "f5363e542674e34b": {
    "en": "The official classification today agrees.",
@@ -162,6 +192,36 @@
    ],
    "checker": "race-checker-3",
    "checked_on": "2026-12-26"
+  },
+  "82ccb1f37c111158": {
+   "en": "The magazine refused to accept the verdict and declared that, as far as it and its readers were concerned, Watson had finished third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1976/56/ricard-aftermath",
+     "offset": 1859,
+     "length": 334,
+     "sha256": "aadd81d9b6f153b01387dd66f690afb308d00d67d4d25e58c6b7e64c6acb8d05"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-3",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's own words written in 1976",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1976/56/ricard-aftermath",
+      "offset": 1859,
+      "length": 334,
+      "sha256": "aadd81d9b6f153b01387dd66f690afb308d00d67d4d25e58c6b7e64c6acb8d05"
+     }
+    ],
+    "checker": "race-sensitive-3",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }
