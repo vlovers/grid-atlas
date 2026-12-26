@@ -63,7 +63,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1963.html",
+      "offset": 1004,
+      "length": 241,
+      "sha256": "9429cd7bbec6be317320babf2712003b6dbab55c14a55712ccfe9d45fb8a1983"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1963-french-grand-prix/",
+      "offset": 1942,
+      "length": 322,
+      "sha256": "5c719a0cb3f19861cb8ff06e64bb928fe7d2b52018523e3eb56f3dbc71a76a1f"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   },
   "9a6ec5039d5ca553": {
    "en": "Despite a slipping clutch he finished third, having lost second to Tony Maggs on the penultimate lap.",
@@ -93,7 +113,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1963.html",
+      "offset": 1771,
+      "length": 128,
+      "sha256": "1ca8a5b87f53b5989cbb81bf8059363e1a9300abc444075fecc1edee1aa086b6"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1963-french-grand-prix/",
+      "offset": 1773,
+      "length": 398,
+      "sha256": "6f089b367fbf44500cef6143b2faf2d8fe05d8dab3ce69c5e1fa3cf0ca22f878"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

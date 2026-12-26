@@ -62,7 +62,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1962.html",
+      "offset": 586,
+      "length": 129,
+      "sha256": "66613c4886bfb4c482fcaea4f32e8ae539d0bbbf8133ec5f6842ed70fac21616"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1962-german-grand-prix/",
+      "offset": 4057,
+      "length": 124,
+      "sha256": "dd25e1a225b6ca4c18c09b9223da14f1c1aea08f9ef28a903390a2111e7ed3e0"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   },
   "e5b51615f6c53dde": {
    "en": "Neither man was badly hurt, unlike their cars.",
@@ -83,7 +103,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1962.html",
+      "offset": 716,
+      "length": 85,
+      "sha256": "0465bafe2f433f75d2e0fdf6fdd05db81b9ad9c822f7a4032d23666d13342b74"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1962-german-grand-prix/",
+      "offset": 4182,
+      "length": 71,
+      "sha256": "9161f0ed48965d9a5c21f8ed05146741a796ea36d37ebb9f14abcdbc8b1e666c"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   },
   "6885f6df18eee6a2": {
    "en": "Hill still took second on the grid behind Dan Gurney.",

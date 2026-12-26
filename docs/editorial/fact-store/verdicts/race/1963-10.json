@@ -89,8 +89,8 @@
    "checker": "race-checker-9",
    "checked_on": "2026-12-26"
   },
-  "14b78b166c047aef": {
-   "en": "It did him no good: a steering failure put him into a crash, and he could not race.",
+  "e5ae20fe42159ff7": {
+   "en": "It did him no good: according to Formula One History, a steering failure put him into a crash, and he could not race.",
    "verdict": "supported",
    "evidence": [
     {
@@ -106,9 +106,30 @@
      "sha256": "2be2672b17f5a3f6a0b21887970b4f550e8620955a13da54d25720cad2a0e093"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-9",
-   "checked_on": "2026-12-26"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-7",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only Formula One History gives the cause of the accident",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1963-south-african-grand-prix/",
+      "offset": 3983,
+      "length": 82,
+      "sha256": "6f3cc11d10c5ad676fb44a251d29566abdefdedf073377c3abde63069edba1a4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1963-south-african-grand-prix/",
+      "offset": 7168,
+      "length": 45,
+      "sha256": "2be2672b17f5a3f6a0b21887970b4f550e8620955a13da54d25720cad2a0e093"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

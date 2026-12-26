@@ -288,7 +288,28 @@
     }
    ],
    "checker": "race-checker-8",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "pre-race expectation and running order",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1961/28/the-47th-french-grand-prix/",
+      "offset": 6051,
+      "length": 278,
+      "sha256": "e2614d3e8b7ef43d250c824c5d0bedadb775a13bcfdb60082d3c32778039f6ac"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1961.html",
+      "offset": 886,
+      "length": 156,
+      "sha256": "49f56ad032c4b4d66608ffdb80debe4cfe141a0daf3641ca83814fbeec9c8456"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   },
   "f81910091d5b8d15": {
    "en": "Then Wolfgang von Trips lost his engine, Phil Hill spun and stalled, losing a lap, and Richie Ginther's car gave up with 40 laps done.",

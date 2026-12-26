@@ -137,27 +137,6 @@
    "checker": "race-checker-8",
    "checked_on": "2026-12-26"
   },
-  "c91b316d0efac197": {
-   "en": "Behind Clark, Taylor and Willy Mairesse collided while racing each other, and both cars left the road violently; both drivers survived.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1962-belgian-grand-prix/",
-     "offset": 5539,
-     "length": 98,
-     "sha256": "687b807c9bb66b34c53080c00a467b2dd3458b78d403f30adf7eea1df406617b"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1962-belgian-grand-prix/",
-     "offset": 5638,
-     "length": 100,
-     "sha256": "6571b5a595a4a4f1bd737ef22cff168f2e124ae31bf83fa46a46f62ffb70d40d"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-8",
-   "checked_on": "2026-12-26"
-  },
   "cfc6d2efacef428d": {
    "en": "The win was Clark's first in the championship and the first for a monocoque Grand Prix car, the Lotus 25, whose body doubles as its chassis.",
    "verdict": "supported",
@@ -199,6 +178,48 @@
    ],
    "checker": "race-checker-8",
    "checked_on": "2026-12-26"
+  },
+  "b57aedf4a0c10ea4": {
+   "en": "According to Formula One History, behind Clark, Taylor and Willy Mairesse collided while racing each other, and both cars left the road violently, though both drivers survived.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1962-belgian-grand-prix/",
+     "offset": 5539,
+     "length": 98,
+     "sha256": "687b807c9bb66b34c53080c00a467b2dd3458b78d403f30adf7eea1df406617b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1962-belgian-grand-prix/",
+     "offset": 5638,
+     "length": 100,
+     "sha256": "6571b5a595a4a4f1bd737ef22cff168f2e124ae31bf83fa46a46f62ffb70d40d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-7",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only Formula One History describes this accident",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1962-belgian-grand-prix/",
+      "offset": 5539,
+      "length": 98,
+      "sha256": "687b807c9bb66b34c53080c00a467b2dd3458b78d403f30adf7eea1df406617b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1962-belgian-grand-prix/",
+      "offset": 5638,
+      "length": 100,
+      "sha256": "6571b5a595a4a4f1bd737ef22cff168f2e124ae31bf83fa46a46f62ffb70d40d"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

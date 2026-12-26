@@ -194,7 +194,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1962.html",
+      "offset": 2062,
+      "length": 201,
+      "sha256": "fc5df59207d2b0d7e7134aa6a83e093be854acfc8ee493219f3227491a045380"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1962.html",
+      "offset": 2264,
+      "length": 150,
+      "sha256": "157973dc852244e46b75c03908e19f9396cfdb305a98e2c1e3bf08e8c96cf06e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1962/54/48th-french-grand-prix/",
+      "offset": 21840,
+      "length": 471,
+      "sha256": "100aa14f3a07e06cc7a21a44bd9a7b42a65f08338ca5cb4722969d07c872f3e6"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   }
  }
 }

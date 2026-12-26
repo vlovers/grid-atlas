@@ -36,7 +36,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport article of July 1963, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1963/38/three-new-grand-prix-cars-2/",
+      "offset": 569,
+      "length": 331,
+      "sha256": "0644ba9b8e866f06f4dc31ef6fb1685530db071d6db80a4e7dacc24de5db4b99"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   },
   "994f3315f8fd7b3a": {
    "en": "No new Lotus chassis were coming for 1963, so it decided to make one.",

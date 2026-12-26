@@ -109,7 +109,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1963-italian-grand-prix/",
+      "offset": 4130,
+      "length": 118,
+      "sha256": "1fe46dff72aed0dc134befbc9f51d7769d12bac4d1c8072b3f83fe5aa1ab48a3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-2013/58/jim-clark-2/",
+      "offset": 19060,
+      "length": 118,
+      "sha256": "872d22cab72b4b6e943f1499d7e4ac7562f3b18d1dbc62db5963033f678e68d3"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   },
   "20857f42beee61ee": {
    "en": "The retreat had a price for the smaller entrants, because the shorter track could take only 20 starters instead of 30.",
@@ -178,7 +198,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "grid and qualifying fact",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1963-italian-grand-prix/",
+      "offset": 6996,
+      "length": 110,
+      "sha256": "e58e212d26e57e7e6c2808e0eb6acc05f75aada55aba9c93444137be50412279"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   },
   "248e43ec5c7eb4e6": {
    "en": "F1 History cites a report of the time which speculated that the organisers wanted another Italian in the race.",
@@ -193,7 +228,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "F1 History, explicitly reported as speculation",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1963-italian-grand-prix/",
+      "offset": 7107,
+      "length": 179,
+      "sha256": "af4cce8eca4c9b0c379649b86541256fc50abc514bd7087f5c7ebe24420146d3"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   },
   "a1115a05fd8c907d": {
    "en": "The race that remained, on the road course alone, gave Jim Clark victory and the title.",

@@ -135,7 +135,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "spin and contact, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1963-german-grand-prix/",
+      "offset": 6459,
+      "length": 107,
+      "sha256": "dbabec0f5dd37edf341062a2c0ea9d3d706bbe9b48689bb4c666f857acf07f2b"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   },
   "2797fc5949dfa673": {
    "en": "A dud spark plug had left his V8 running on seven cylinders.",

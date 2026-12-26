@@ -182,7 +182,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-8",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine disqualification for a push start, not disputed",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1961.html",
+      "offset": 1311,
+      "length": 145,
+      "sha256": "3db096fb2ba125c3647a3fe36b60f75f56203a277d590abb9658dd0ba0019ff7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-day-von-trips-painted-liverpool-red-but-crowds-didnt-realise-f1-history-was-being-made/",
+      "offset": 1066,
+      "length": 525,
+      "sha256": "2018c19ea010efbc1f47635f5aba8af960ec7c7832a4ae45e09f1e6d8e098e87"
+     }
+    ],
+    "checker": "race-sensitive-7",
+    "checked_on": "2026-12-26"
+   }
   },
   "8ea69287db8a4529": {
    "en": "Von Trips finished 46 seconds clear of Hill, with Ginther less than a second further back.",
