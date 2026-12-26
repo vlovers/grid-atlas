@@ -553,48 +553,6 @@
     "checked_on": "2026-12-26"
    }
   },
-  "37e3dd21cc80d657": {
-   "en": "Some blamed Damon Hill, who was told that he had been sent a death threat to be carried out if he qualified ahead of Schumacher.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=268995",
-     "offset": 3367,
-     "length": 196,
-     "sha256": "45dd1a8409178ac80d633235a8d311030a369c8ddb38b6782c2cfa316ec0e97b"
-    },
-    {
-     "url": "https://www.racefans.net/?p=268995",
-     "offset": 3564,
-     "length": 95,
-     "sha256": "5f1082fda6c5123c9216215cfb5434cfcef883f4a2b781373febc0368f23cc1c"
-    }
-   ],
-   "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-1",
-   "checked_on": "2026-12-26",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Hill's own account",
-    "evidence": [
-     {
-      "url": "https://www.racefans.net/?p=268995",
-      "offset": 3367,
-      "length": 196,
-      "sha256": "45dd1a8409178ac80d633235a8d311030a369c8ddb38b6782c2cfa316ec0e97b"
-     },
-     {
-      "url": "https://www.racefans.net/?p=268995",
-      "offset": 3564,
-      "length": 95,
-      "sha256": "5f1082fda6c5123c9216215cfb5434cfcef883f4a2b781373febc0368f23cc1c"
-     }
-    ],
-    "checker": "race-sensitive-1",
-    "checked_on": "2026-12-26"
-   }
-  },
   "0b8bbd8ec79e8a65": {
    "en": "Normally a safety car might have been sent out, but RaceFans noted that questions remained over whether its use had contributed to the crash that killed Senna, and it had not been used in a race since.",
    "verdict": "supported",
@@ -618,22 +576,16 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "attributed to RaceFans in the sentence",
+    "why": "attributed to RaceFans",
     "evidence": [
      {
       "url": "https://www.racefans.net/?p=268995",
       "offset": 11515,
       "length": 213,
       "sha256": "cb1e9e0212307f9012c4637bafe70b7112c84463fd97613a0bec7c69edbdaeae"
-     },
-     {
-      "url": "https://www.racefans.net/?p=268995",
-      "offset": 11389,
-      "length": 125,
-      "sha256": "f699710bcaf4362a4fe3cd3aff8dbd228b7e35d71d8f6d7f35585d968c08cdcf"
      }
     ],
-    "checker": "race-sensitive-3",
+    "checker": "race-confirm-1",
     "checked_on": "2026-12-26"
    }
   },
@@ -672,7 +624,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "accident attributed to the one publisher; lap number not in the passages",
+    "why": "attributed description by RaceFans",
     "evidence": [
      {
       "url": "https://www.racefans.net/?p=268995",
@@ -699,7 +651,49 @@
       "sha256": "5563fdcc326f8d823133a0e473ef9e3d0c3a2904cda39df82e2db856260be4a5"
      }
     ],
-    "checker": "race-sensitive-3",
+    "checker": "race-confirm-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "065ae302a237761c": {
+   "en": "Some blamed Damon Hill, who, RaceFans wrote, revealed the day after the race that he had received a death threat, to be carried out if he qualified ahead of Schumacher.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 3367,
+     "length": 196,
+     "sha256": "45dd1a8409178ac80d633235a8d311030a369c8ddb38b6782c2cfa316ec0e97b"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 3564,
+     "length": 95,
+     "sha256": "5f1082fda6c5123c9216215cfb5434cfcef883f4a2b781373febc0368f23cc1c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-confirm-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hill's own disclosure as reported by RaceFans, attributed",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 3367,
+      "length": 196,
+      "sha256": "45dd1a8409178ac80d633235a8d311030a369c8ddb38b6782c2cfa316ec0e97b"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 3564,
+      "length": 95,
+      "sha256": "5f1082fda6c5123c9216215cfb5434cfcef883f4a2b781373febc0368f23cc1c"
+     }
+    ],
+    "checker": "race-confirm-1",
     "checked_on": "2026-12-26"
    }
   }

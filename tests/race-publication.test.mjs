@@ -37,7 +37,7 @@ test('every sentence has a verdict from somebody other than the writer and sensi
     for (const s of d.sections.flatMap(x => x.sentences)) {
       const verdict = v[sha256(`${s.en}\n${s.uk}`).slice(0, 16)];
       assert.equal(verdict?.verdict, 'supported', `${race}: ${s.en}`);
-      if (needsSecondCheck(s.en, verdict)) { assert.equal(verdict.sensitive?.status, 'AI_VERIFIED', `${race}: ${s.en}`); assert.ok(verdict.sensitive.checker !== verdict.checker || /corrected in the sensitive check/.test(verdict.note ?? ''), `${race}: ${s.en}`); }
+      if (needsSecondCheck(s.en, verdict)) { assert.equal(verdict.sensitive?.status, 'AI_VERIFIED', `${race}: ${s.en}`); assert.notEqual(verdict.sensitive.checker, verdict.checker, `${race}: ${s.en}`); }
     }
   }
 });

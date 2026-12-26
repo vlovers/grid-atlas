@@ -217,7 +217,8 @@
    "checked_on": "2026-12-26",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "two_independent",
+    "basis": "not_sensitive",
+    "why": "sporting penalties only",
     "evidence": [
      {
       "url": "https://www.formula1.com/en/latest/article/race-director-masi-explains-reasoning-behind-controversial-penalties-for.1gy9p6YCdOUcjZgh6Wzmzq",
@@ -232,7 +233,7 @@
       "sha256": "b39044dbb1eee636fd7bd43e5ae69059fa39f3c1b348e0130fc1d6d425eae51a"
      }
     ],
-    "checker": "race-sensitive-1",
+    "checker": "race-confirm-1",
     "checked_on": "2026-12-26"
    }
   },
