@@ -217,5 +217,6 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
   }
 
   const all = () => existsSync(at(DOSSIERS)) ? readdirSync(at(DOSSIERS)).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)) : [];
-  return { pack, build, morepack, extend, checkpack, accept, dossier, verdicts, keyOf, evidence, facts, all, sensitive, state, rewrite, resource };
+  const pagesOf = id => new Set([...(extra[id] ?? []), ...(context?.(id).near ?? [])]);
+  return { pagesOf, pack, build, morepack, extend, checkpack, accept, dossier, verdicts, keyOf, evidence, facts, all, sensitive, state, rewrite, resource };
 }

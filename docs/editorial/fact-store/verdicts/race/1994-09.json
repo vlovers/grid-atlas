@@ -1,0 +1,606 @@
+{
+ "race_id": "1994-09",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "9b86ccd430274783": {
+   "en": "Piles of wood appeared around Hockenheim before the German Grand Prix, and fire crews were sent to take them apart for fear that angry fans meant to set the thick forest alight.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 2117,
+     "length": 208,
+     "sha256": "9769a1dc8e58bad6a54a658485da5b714a531d16087096064570849104813677"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "bc3e99a6a42b2a9b": {
+   "en": "The reason was Michael Schumacher, whose two-race ban for Silverstone, announced three days before practice, was due to begin at his home race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 1790,
+     "length": 129,
+     "sha256": "aafc79b8ad342f385019b2d37e8eefeebf4ef5505089b15725e673ebf1b32258"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 1920,
+     "length": 137,
+     "sha256": "cdb49ec424dc1980937799c6a4feb40d696acb805d6712735f6a90cd664f0be2"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 1920,
+      "length": 137,
+      "sha256": "cdb49ec424dc1980937799c6a4feb40d696acb805d6712735f6a90cd664f0be2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2006/62/grand-designs-1994/",
+      "offset": 318,
+      "length": 570,
+      "sha256": "6495c65f5833135143ee6015005811ef9e412c0a032ef30f5e16fc05541ab06d"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 1790,
+      "length": 129,
+      "sha256": "aafc79b8ad342f385019b2d37e8eefeebf4ef5505089b15725e673ebf1b32258"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "bc16226575147454": {
+   "en": "Even the mayor of Hockenheim appealed for him to be allowed to drive, and Benetton's decision to appeal the ban let him do so.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 2326,
+     "length": 127,
+     "sha256": "e3a1305c9ee7ce8a5fefaf5e6b798fd09df375497b0135bcb0b5cdec1eb40be8"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 3099,
+     "length": 96,
+     "sha256": "3dd8a4b0ef2dd01487738239e478860690a01ce461c58428a4cf0e6ec2816f5b"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 3196,
+     "length": 150,
+     "sha256": "bcf04db86843925efbb7d089d0441e8c3dd7640a0bed3dc381e7aeead4792f49"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "b9a54befc13f140d": {
+   "en": "Hill used a back entrance, travelled with a police escort and had a guard outside his bedroom door.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 3997,
+     "length": 125,
+     "sha256": "74d744934bf4a11620142cc3c5f7aa4c8b32d6717599bcd9f7971989ae6e398d"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 4123,
+     "length": 68,
+     "sha256": "036e4992054e991da17b67ad6447199f92ed5bf1818bf15e2e6257d16afafd46"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hill's own words",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 3997,
+      "length": 125,
+      "sha256": "74d744934bf4a11620142cc3c5f7aa4c8b32d6717599bcd9f7971989ae6e398d"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 4123,
+      "length": 68,
+      "sha256": "036e4992054e991da17b67ad6447199f92ed5bf1818bf15e2e6257d16afafd46"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "7184afaa706eba85": {
+   "en": "Contact in the midfield off the line and another collision before the first corner set off a chain of damage, and Jean Alesi's engine failed just after it: eleven cars did not complete a lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1994.html",
+     "offset": 1646,
+     "length": 143,
+     "sha256": "ef6d6cb1af99ae29c448fccae7f5b4d20c1900325c06cf32ede9e375a04eee12"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1994.html",
+     "offset": 1970,
+     "length": 273,
+     "sha256": "e673da8850188cc33699f19deca83f6344b8fddc71876c7b15c71c8eb4e0169a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1994.html",
+     "offset": 2575,
+     "length": 78,
+     "sha256": "865d0b731c8ac014f87f8c32c39ee4252e8fac6b6e081e166a289e09a097526b"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 9763,
+     "length": 232,
+     "sha256": "1e33e3f0813e38d8f6f7605a8d8fb6c0aa982b33ca34f03a6b26aea587042179"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 9996,
+     "length": 182,
+     "sha256": "26d502fec15e5075fcbe656e53dafcf7ee5c708596e3472d635c418509aa4400"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1994.html",
+      "offset": 1646,
+      "length": 143,
+      "sha256": "ef6d6cb1af99ae29c448fccae7f5b4d20c1900325c06cf32ede9e375a04eee12"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 9763,
+      "length": 232,
+      "sha256": "1e33e3f0813e38d8f6f7605a8d8fb6c0aa982b33ca34f03a6b26aea587042179"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1994.html",
+      "offset": 1970,
+      "length": 273,
+      "sha256": "e673da8850188cc33699f19deca83f6344b8fddc71876c7b15c71c8eb4e0169a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1994.html",
+      "offset": 2575,
+      "length": 78,
+      "sha256": "865d0b731c8ac014f87f8c32c39ee4252e8fac6b6e081e166a289e09a097526b"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 9996,
+      "length": 182,
+      "sha256": "26d502fec15e5075fcbe656e53dafcf7ee5c708596e3472d635c418509aa4400"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "c268f6ad536e3d00": {
+   "en": "The race carried on under waved yellow flags, with wrecks still being cleared beside the pit straight as the leaders came round.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 11174,
+     "length": 214,
+     "sha256": "31dc5d233d30c092b8fe3632a9dd73bf254c6e825b6b6afdf0d231444958420f"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 11729,
+     "length": 52,
+     "sha256": "4f3b07fc967f787cd2ec17ed545475525e567f013f53ab0476e84ffec1365ae9"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "e22701f073bc65bf": {
+   "en": "Normally a safety car might have been sent out, but RaceFans noted that questions remained over its part in the crash that killed Senna, and it had not been used in a race since.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 11389,
+     "length": 125,
+     "sha256": "f699710bcaf4362a4fe3cd3aff8dbd228b7e35d71d8f6d7f35585d968c08cdcf"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 11515,
+     "length": 213,
+     "sha256": "cb1e9e0212307f9012c4637bafe70b7112c84463fd97613a0bec7c69edbdaeae"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "a6d0e1fbdc36c59f": {
+   "en": "Gerhard Berger, leading, did not want a red flag: \"I saw all the smoke and stuff, and I hoped they weren't going to stop it.\"",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1994/10/seeing-red-2/",
+     "offset": 7927,
+     "length": 74,
+     "sha256": "b389c9ae2e6730c7b1e9a68e4af49fc1e5f7f753c7f1665683f228725277bbce"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "efeca4e02a79568c": {
+   "en": "Schumacher was soon in his mirrors, running a small rear wing and a light fuel load because Benetton planned two stops.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 11842,
+     "length": 183,
+     "sha256": "904c2c650341b2461db1199ae4ddaab6d977d961a31a08605a3c9366d4e7b11d"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 12043,
+     "length": 125,
+     "sha256": "9dad2a3053f99c55196dd6f9efde1b125251b3ec34879be42dd818c4b29f88fb"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1994/10/seeing-red-2/",
+     "offset": 8993,
+     "length": 85,
+     "sha256": "ff9d379f5f0feb60680a57d6d8d4e2f9fe1cd591a9fc78f01dd404004e529937"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1994/10/seeing-red-2/",
+     "offset": 9079,
+     "length": 48,
+     "sha256": "fc5fa53b4f7afb260bb53e63b790c8a1fd089de151c880a08ff72e133168ed47"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "21b234391efa1fed": {
+   "en": "Berger later said that he had managed to hold him off until the German stopped for fuel.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1994/10/seeing-red-2/",
+     "offset": 8275,
+     "length": 119,
+     "sha256": "e45785ee1875704100d696345d3b1e38ac18c7e99bed08e11b33432be1948df2"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1994/10/seeing-red-2/",
+     "offset": 9340,
+     "length": 51,
+     "sha256": "3fc89941ae55683a883e3efdbc4cee67d3c6db4c91a42f71d868861de12ac8c8"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "d4a8c3ad6298ebf3": {
+   "en": "On lap 15 it was the turn of Jos Verstappen in the other Benetton: fuel sprayed from the hose, met the heat of the car and turned car, driver and crew into a fireball.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 12278,
+     "length": 82,
+     "sha256": "8fd99fa784d59823591f536290ae76e840ecdc2cadb4e1f9a84897a7b2b69608"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 12693,
+     "length": 70,
+     "sha256": "4f755858bb89cc970998c8d315d3afd040991a5e089a7bfacde28333cbc040c3"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 12764,
+     "length": 146,
+     "sha256": "cbec88b057649a1938f1d6de73777cec5177ca7fd08131f04444f27c92370c2f"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 12911,
+     "length": 68,
+     "sha256": "5563fdcc326f8d823133a0e473ef9e3d0c3a2904cda39df82e2db856260be4a5"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "64ee2326e4ec7572": {
+   "en": "Extinguishers put out the worst within seconds, and nobody was seriously injured, though Verstappen and members of the crew suffered burns.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 12980,
+     "length": 164,
+     "sha256": "0ca67e3d45779e633ac15cca839a3413f2a1328842c146e4f75159d20d18bd14"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1994/10/seeing-red-2/",
+     "offset": 11087,
+     "length": 199,
+     "sha256": "986df3c037087da9d21ffebd6945955e2c33fbb6cb208c9ed886ce1e48afc1b5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1994.html",
+     "offset": 3488,
+     "length": 55,
+     "sha256": "5dee0e1c679e3d5728026e82fcaff8e9bb35cd5e7957f5ea3cd413795e1cd657"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1994/10/seeing-red-2/",
+      "offset": 11087,
+      "length": 199,
+      "sha256": "986df3c037087da9d21ffebd6945955e2c33fbb6cb208c9ed886ce1e48afc1b5"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1994.html",
+      "offset": 3488,
+      "length": 55,
+      "sha256": "5dee0e1c679e3d5728026e82fcaff8e9bb35cd5e7957f5ea3cd413795e1cd657"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 12980,
+      "length": 164,
+      "sha256": "0ca67e3d45779e633ac15cca839a3413f2a1328842c146e4f75159d20d18bd14"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "408cf402c0ebcaca": {
+   "en": "The FIA later found that the team had removed a filter from its refuelling equipment, and who at Benetton was responsible was argued before the World Council in September.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=270298",
+     "offset": 1988,
+     "length": 197,
+     "sha256": "a67f8c7e48748f0d3f016c5a558a4940057ec60501199800acb06b3d1d36bc30"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1994/20/diary-of-a-somebody/",
+     "offset": 4711,
+     "length": 498,
+     "sha256": "f1f1c8fd34fcef5db480d9afc47dba5690cb248d0a464c7049db89f1af3e303b"
+    },
+    {
+     "url": "https://www.racefans.net/?p=270298",
+     "offset": 3679,
+     "length": 337,
+     "sha256": "fc72e4ca0f2cc74c29b781b3951c43f9b2c11f7af3577c16f4a18876d2b96479"
+    },
+    {
+     "url": "https://www.racefans.net/?p=270298",
+     "offset": 4017,
+     "length": 176,
+     "sha256": "e7a532ca729cbb00e36ae3a673d31b06c24b15bd7d1c068fd7732c7f8471b99a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=270298",
+      "offset": 1988,
+      "length": 197,
+      "sha256": "a67f8c7e48748f0d3f016c5a558a4940057ec60501199800acb06b3d1d36bc30"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1994/20/diary-of-a-somebody/",
+      "offset": 4711,
+      "length": 498,
+      "sha256": "f1f1c8fd34fcef5db480d9afc47dba5690cb248d0a464c7049db89f1af3e303b"
+     },
+     {
+      "url": "https://www.racefans.net/?p=270298",
+      "offset": 3679,
+      "length": 337,
+      "sha256": "fc72e4ca0f2cc74c29b781b3951c43f9b2c11f7af3577c16f4a18876d2b96479"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "876cc38d7940537a": {
+   "en": "Schumacher, who still had to stop again, coasted to a halt on lap 21 with a dead engine at the team's scorched pit box.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 13557,
+     "length": 170,
+     "sha256": "ffc90c4a4c2e25e2f93db257f194aee5812ee1c6696a0f13c85c195d2fdbadb6"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 13728,
+     "length": 110,
+     "sha256": "244e461f31f29f5eec309f650ac77021e68d1b90a70502c99414d59801ac8797"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "retirement at the pit box, confirmed by RaceFans",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 13557,
+      "length": 170,
+      "sha256": "ffc90c4a4c2e25e2f93db257f194aee5812ee1c6696a0f13c85c195d2fdbadb6"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 13728,
+      "length": 110,
+      "sha256": "244e461f31f29f5eec309f650ac77021e68d1b90a70502c99414d59801ac8797"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "240fc2864b3c027c": {
+   "en": "From there Berger only had to look after the car, and behind him the two Ligiers, 12th and 14th on the grid, rose to second and third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1994/10/seeing-red-2/",
+     "offset": 13211,
+     "length": 182,
+     "sha256": "23830887172716a2490a0bfc7640faaa5824e036f06c63d7d47cc5242300b692"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 13839,
+     "length": 141,
+     "sha256": "ec63f898da47bdbecf9fe0478829960fdbf7c372806b10104c3e1e69d4af99c5"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "25e3f29a2bbc2f73": {
+   "en": "Ferrari had not won since Alain Prost at Jerez almost four years earlier, the longest such drought in its history.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 14195,
+     "length": 100,
+     "sha256": "c861d0034425e648eca2b59573e68f2f1d192e88ba9a3ebf27f428d43942b1a7"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 1397,
+     "length": 174,
+     "sha256": "3430c5543081fcac5f4b35a6d97fe038d0100a38ca23cbfce6202edb543301f7"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "7f541dc4382f2afa": {
+   "en": "It meant something to Berger too, who had been hit hard by the loss of his countryman Roland Ratzenberger and his friend Senna.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 14615,
+     "length": 168,
+     "sha256": "0b31621e70295601b5d3ec9980faf14ce6d215a5ade8e0110c8c704aea1069be"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "37e3dd21cc80d657": {
+   "en": "Some blamed Damon Hill, who was told that he had been sent a death threat to be carried out if he qualified ahead of Schumacher.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 3367,
+     "length": 196,
+     "sha256": "45dd1a8409178ac80d633235a8d311030a369c8ddb38b6782c2cfa316ec0e97b"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 3564,
+     "length": 95,
+     "sha256": "5f1082fda6c5123c9216215cfb5434cfcef883f4a2b781373febc0368f23cc1c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hill's own account",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 3367,
+      "length": 196,
+      "sha256": "45dd1a8409178ac80d633235a8d311030a369c8ddb38b6782c2cfa316ec0e97b"
+     },
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 3564,
+      "length": 95,
+      "sha256": "5f1082fda6c5123c9216215cfb5434cfcef883f4a2b781373febc0368f23cc1c"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}

@@ -1,0 +1,635 @@
+{
+ "race_id": "2021-19",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "9ac3bc4a44f1783d": {
+   "en": "The test is simple: with the DRS flap open to cut drag, an 85mm gauge is pushed at the slot in the rear wing, and it must not go through.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+     "offset": 1658,
+     "length": 128,
+     "sha256": "6fc1663137542081c4117da19181086745e4ac2e3921f8e43961d547f90d9a17"
+    },
+    {
+     "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+     "offset": 1787,
+     "length": 201,
+     "sha256": "518dfd7fc0d1d19b5566bb9d031d19522be626548324a814a90bf724d7799db5"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "describes the technical test only",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+      "offset": 1658,
+      "length": 128,
+      "sha256": "6fc1663137542081c4117da19181086745e4ac2e3921f8e43961d547f90d9a17"
+     },
+     {
+      "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+      "offset": 1787,
+      "length": 201,
+      "sha256": "518dfd7fc0d1d19b5566bb9d031d19522be626548324a814a90bf724d7799db5"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "193a2e8db5505157": {
+   "en": "In theory that was worth about a thousandth of a second a lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 9637,
+     "length": 216,
+     "sha256": "20a141c4ce2a622e93e740e4397290594765929ae3a2ed3c11297facd430b68d"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "99bbdee1e08b2f40": {
+   "en": "The stewards accepted that something had gone wrong rather than been designed that way, but the car did not comply, and the code says a lack of advantage is no defence, so he was sent to the back for the Sprint.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+     "offset": 477,
+     "length": 133,
+     "sha256": "c478853cc6af9144e27db04abce54b7a43f1915357b93b084b7b75fbad4d0f78"
+    },
+    {
+     "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+     "offset": 6905,
+     "length": 104,
+     "sha256": "8fe531eaa25428867c6bd0710a6b7a5072c3561177676f34ea7de286f7519ac5"
+    },
+    {
+     "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+     "offset": 8015,
+     "length": 169,
+     "sha256": "36a56ece3ea426d81942850428c5d228dbedb93ff4c06bfd450da4030c82daab"
+    },
+    {
+     "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+     "offset": 8185,
+     "length": 143,
+     "sha256": "b0308643d693460ac38dd2bdc2e2c8d90b86bac7a035a4c21f8b1fcde6e7b18f"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+      "offset": 477,
+      "length": 133,
+      "sha256": "c478853cc6af9144e27db04abce54b7a43f1915357b93b084b7b75fbad4d0f78"
+     },
+     {
+      "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+      "offset": 6905,
+      "length": 104,
+      "sha256": "8fe531eaa25428867c6bd0710a6b7a5072c3561177676f34ea7de286f7519ac5"
+     },
+     {
+      "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+      "offset": 8015,
+      "length": 169,
+      "sha256": "36a56ece3ea426d81942850428c5d228dbedb93ff4c06bfd450da4030c82daab"
+     },
+     {
+      "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+      "offset": 8185,
+      "length": 143,
+      "sha256": "b0308643d693460ac38dd2bdc2e2c8d90b86bac7a035a4c21f8b1fcde6e7b18f"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "ab9955ff29d489f3": {
+   "en": "Max Verstappen, filmed touching that wing in parc fermé, where cars are held after a session, was fined €50,000, though the stewards found it had no bearing on the failure.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 8564,
+     "length": 92,
+     "sha256": "533038f298a6a034fe9b3a65b51a3da047ef5523a2d3a0beaf2715208b01d146"
+    },
+    {
+     "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+     "offset": 7010,
+     "length": 121,
+     "sha256": "50652a6f04cff0d70e05998cae21b21b90ffaa3f9d5f9e9c5657f4c7f80f5640"
+    },
+    {
+     "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+     "offset": 7673,
+     "length": 164,
+     "sha256": "37a65238bb11b0931884f65e6594f37fa6f9f80b7d4a9fb867f74ed2bcb9b80c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+      "offset": 8564,
+      "length": 92,
+      "sha256": "533038f298a6a034fe9b3a65b51a3da047ef5523a2d3a0beaf2715208b01d146"
+     },
+     {
+      "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+      "offset": 7010,
+      "length": 121,
+      "sha256": "50652a6f04cff0d70e05998cae21b21b90ffaa3f9d5f9e9c5657f4c7f80f5640"
+     },
+     {
+      "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+      "offset": 7673,
+      "length": 164,
+      "sha256": "37a65238bb11b0931884f65e6594f37fa6f9f80b7d4a9fb867f74ed2bcb9b80c"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "e3b52ce70224d1d7": {
+   "en": "That engine mattered: Wolff acknowledged that Mercedes units were losing power as they aged, while Red Bull's Christian Horner said Honda's barely did.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 2225,
+     "length": 36,
+     "sha256": "51da4df1542eb2fd7b663734ba0b9710203ba677bddf049ad015265aaded4d2c"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 2262,
+     "length": 94,
+     "sha256": "1d6344319c985280fdac2fc15d1daf207af8b812c09d9f1e96d267a25a05988c"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 3186,
+     "length": 253,
+     "sha256": "0ccf64727a5d31e2012405a1100afecb258d225e60b7c350798bf877b434b50d"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "fe9be24787715ac4": {
+   "en": "The team could therefore carry its high-downforce wing at maximum flap area without paying so much for it on the long climb to the first corner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 5880,
+     "length": 151,
+     "sha256": "fbf09a9cab6c1e90af27d5b0b0f96be584302c9b0c161bdc3c873744a93a6b9f"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 6032,
+     "length": 165,
+     "sha256": "0115e21ffeae1903dafd130075fede87c819f0e973aa8a1ee9e6a2a8aff441e4"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 6198,
+     "length": 208,
+     "sha256": "e44e293c4a18b76f10b0bf420618655d32bb994526f95fa34f03e61c18c520cb"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "58c60fd35fd27431": {
+   "en": "Sergio Pérez put it more simply: the straight-line speed of the Mercedes was \"on another planet\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.the-race.com/formula-1/on-another-planet-mercedes-straightline-speed-unnerves-rbr/",
+     "offset": 1732,
+     "length": 60,
+     "sha256": "794bc3dfcc9b4573b8da7cbe58b37740f0789c5e277aa7cd53d2f9c5c69080b1"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "6997a1a23733af72": {
+   "en": "Red Bull also suspected the Mercedes rear wing of flexing to its advantage, a theory quite separate from the fault that had disqualified Hamilton.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 8187,
+     "length": 139,
+     "sha256": "f7facf4fa620596e1fc3895227f31c11c377de76d7f186457a2e3445107664c3"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 9253,
+     "length": 136,
+     "sha256": "5408d6f0d89383862808f06a036da4c99c00eeda64fb827537218521ec682baa"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time of Red Bull's suspicion",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+      "offset": 8187,
+      "length": 139,
+      "sha256": "f7facf4fa620596e1fc3895227f31c11c377de76d7f186457a2e3445107664c3"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+      "offset": 9253,
+      "length": 136,
+      "sha256": "5408d6f0d89383862808f06a036da4c99c00eeda64fb827537218521ec682baa"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "fc6d83c6189b1380": {
+   "en": "Hamilton started the Grand Prix tenth and had cleared Pérez for second by lap 19.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-victory-in-brazil-after-stunning-drive-from-p10-and-pass-on.6svQJahOZ1FjwZHX0Zm3Bx",
+     "offset": 705,
+     "length": 105,
+     "sha256": "ec769d00087dc81107adb9195539e070cfad69fda780eee79c718765b84316f0"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "6613d57dab693bdb": {
+   "en": "On lap 48 he tried Verstappen around the outside at the fourth corner and was run wide off the track; the stewards noted it and ruled that no investigation was necessary.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-victory-in-brazil-after-stunning-drive-from-p10-and-pass-on.6svQJahOZ1FjwZHX0Zm3Bx",
+     "offset": 8417,
+     "length": 205,
+     "sha256": "450d43739b9f701d290c2c2483d98ba4f3cc9defe386ebf7a46a0d9c1940e1a5"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-victory-in-brazil-after-stunning-drive-from-p10-and-pass-on.6svQJahOZ1FjwZHX0Zm3Bx",
+     "offset": 8623,
+     "length": 87,
+     "sha256": "a4866b838e9c67b8e06a89511118f02907ab9d59a5b8bf5d028d4b094cf441e0"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-victory-in-brazil-after-stunning-drive-from-p10-and-pass-on.6svQJahOZ1FjwZHX0Zm3Bx",
+     "offset": 8711,
+     "length": 56,
+     "sha256": "ea0b5c8eb6c2c6cb8deee4a264c3c3ebba136a9737c3c8f902eac25931c6fe0b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-takes-victory-in-brazil-after-stunning-drive-from-p10-and-pass-on.6svQJahOZ1FjwZHX0Zm3Bx",
+      "offset": 8417,
+      "length": 205,
+      "sha256": "450d43739b9f701d290c2c2483d98ba4f3cc9defe386ebf7a46a0d9c1940e1a5"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-takes-victory-in-brazil-after-stunning-drive-from-p10-and-pass-on.6svQJahOZ1FjwZHX0Zm3Bx",
+      "offset": 8623,
+      "length": 87,
+      "sha256": "a4866b838e9c67b8e06a89511118f02907ab9d59a5b8bf5d028d4b094cf441e0"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-takes-victory-in-brazil-after-stunning-drive-from-p10-and-pass-on.6svQJahOZ1FjwZHX0Zm3Bx",
+      "offset": 8711,
+      "length": 56,
+      "sha256": "ea0b5c8eb6c2c6cb8deee4a264c3c3ebba136a9737c3c8f902eac25931c6fe0b"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "6ca6500b2fd952b1": {
+   "en": "On lap 59, with DRS, he completed the pass on the straight before the same corner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-victory-in-brazil-after-stunning-drive-from-p10-and-pass-on.6svQJahOZ1FjwZHX0Zm3Bx",
+     "offset": 9140,
+     "length": 87,
+     "sha256": "7f949bc8c3b8b68305c69bb40e0de599df463cb7e529c755b870fb12da492a77"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-victory-in-brazil-after-stunning-drive-from-p10-and-pass-on.6svQJahOZ1FjwZHX0Zm3Bx",
+     "offset": 9228,
+     "length": 139,
+     "sha256": "408f7c7874c5ccfdbf2fcdcf487fb0cfbd4b5c0c77fbd4c9fe89a5fa88f95cad"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "58bff544c12698e7": {
+   "en": "Mercedes later asked for a review, presenting forward-facing footage from Verstappen's car that nobody had seen live, because only one camera per car can be received at a time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+     "offset": 903,
+     "length": 265,
+     "sha256": "9c22a339cd33e37898143f0fc0191efc57dad562cece72f16e35775b756c93cb"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+     "offset": 3797,
+     "length": 204,
+     "sha256": "7d9ed8a0393f19a8f967c39626b9a1c343dd0c3f76185b927525afc687d60321"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+     "offset": 4065,
+     "length": 120,
+     "sha256": "4810a2c3d25f5108a26ae502dfd0084549da19f0bcc709b547dfbf7d5adb75ed"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' review decision quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+      "offset": 903,
+      "length": 265,
+      "sha256": "9c22a339cd33e37898143f0fc0191efc57dad562cece72f16e35775b756c93cb"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+      "offset": 3797,
+      "length": 204,
+      "sha256": "7d9ed8a0393f19a8f967c39626b9a1c343dd0c3f76185b927525afc687d60321"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+      "offset": 4065,
+      "length": 120,
+      "sha256": "4810a2c3d25f5108a26ae502dfd0084549da19f0bcc709b547dfbf7d5adb75ed"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "e4e93538ac5099bf": {
+   "en": "The stewards agreed that it was new and relevant but not significant, since it showed nothing that changed the facts, and refused the request.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+     "offset": 3690,
+     "length": 106,
+     "sha256": "bf567667f79f05406ec4dfa2573cdbda6957fa38d3cb082ef1ea5e091d8d9bfb"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+     "offset": 5477,
+     "length": 115,
+     "sha256": "fafe6e9408dd5b9b5f5bcd73337e9aa8e084ba049798328d040fe033ff594ea6"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+     "offset": 7999,
+     "length": 133,
+     "sha256": "16599337933c0eb0d1abfbe5f57582e841a06fee719df2c737dc3c1c2a189bd1"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+     "offset": 8219,
+     "length": 74,
+     "sha256": "8a876913678cdbe5c309d84f59418551454e0bd1ba40101075980a0845ab2ae9"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+     "offset": 8777,
+     "length": 86,
+     "sha256": "c988b04d6bb7c17808374a80918f8b1b83a6c2e920c9fafce39d89af10597a16"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' review decision quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+      "offset": 3690,
+      "length": 106,
+      "sha256": "bf567667f79f05406ec4dfa2573cdbda6957fa38d3cb082ef1ea5e091d8d9bfb"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+      "offset": 5477,
+      "length": 115,
+      "sha256": "fafe6e9408dd5b9b5f5bcd73337e9aa8e084ba049798328d040fe033ff594ea6"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+      "offset": 7999,
+      "length": 133,
+      "sha256": "16599337933c0eb0d1abfbe5f57582e841a06fee719df2c737dc3c1c2a189bd1"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+      "offset": 8219,
+      "length": 74,
+      "sha256": "8a876913678cdbe5c309d84f59418551454e0bd1ba40101075980a0845ab2ae9"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/993376/1/f1-stewards-full-verdict-mercedes-rejected-review-request",
+      "offset": 8777,
+      "length": 86,
+      "sha256": "c988b04d6bb7c17808374a80918f8b1b83a6c2e920c9fafce39d89af10597a16"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "4066bfe5bde61f9b": {
+   "en": "Hamilton thought it had been the hardest weekend he had had.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-victory-in-brazil-after-stunning-drive-from-p10-and-pass-on.6svQJahOZ1FjwZHX0Zm3Bx",
+     "offset": 12054,
+     "length": 145,
+     "sha256": "bc4f70db82cabc21da3129d4b2dd0139536d6c4e4b644fab72d2e489e7486b34"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "cc9c1307c075bce0": {
+   "en": "On Lewis Hamilton's Mercedes, fastest in Friday's qualifying, it did go through at the outer end, where the gap was 0.2mm too wide.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 806,
+     "length": 144,
+     "sha256": "0ac6b4eeee583db9147fa2049f1688ee6798ec2369a7bd6038737287a21c3ddf"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 9390,
+     "length": 121,
+     "sha256": "257d524334ea3bb3a65376f043f360bb2b971963bf3e70d371704fa702395db1"
+    },
+    {
+     "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+     "offset": 1989,
+     "length": 122,
+     "sha256": "870e407b6a85a447502e9ceac47c2681daddc6eb8b5b148be92c1288ee36fd59"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+      "offset": 806,
+      "length": 144,
+      "sha256": "0ac6b4eeee583db9147fa2049f1688ee6798ec2369a7bd6038737287a21c3ddf"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+      "offset": 9390,
+      "length": 121,
+      "sha256": "257d524334ea3bb3a65376f043f360bb2b971963bf3e70d371704fa702395db1"
+     },
+     {
+      "url": "https://www.crash.net/f1/feature/992061/1/why-stewards-threw-hamilton-out-brazil-f1-qualifying",
+      "offset": 1989,
+      "length": 122,
+      "sha256": "870e407b6a85a447502e9ceac47c2681daddc6eb8b5b148be92c1288ee36fd59"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "4f8a077b5409572d": {
+   "en": "Hamilton climbed to fifth in the 24-lap Sprint, then lost 5 places on Sunday's grid for his fifth combustion engine of the season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 951,
+     "length": 139,
+     "sha256": "eb829b569cba1b1ad55b5e0edeef0d8f597f2aeb970d4804863fa95928c69baf"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 1091,
+     "length": 175,
+     "sha256": "cb343b7463aae7b9fa8697966a16af9a3f0fa1fbef5e7f6c95c0c021b50960bc"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 1495,
+     "length": 79,
+     "sha256": "0c642b55427dd3ff86b523be6d704cda7ad584e397163d33e0647c79a28ac321"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "3636e3822cabd473": {
+   "en": "Formula1.com's analyst Mark Hughes pointed to a second weapon: at speed the Mercedes sank on its rear suspension until the diffuser, the channel under the tail that generates downforce, stalled and shed drag.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 544,
+     "length": 115,
+     "sha256": "3d1f3db47906bb3828b9d586f3b91dd31088d18c7b6e7e45580bb797ba78feec"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 4982,
+     "length": 194,
+     "sha256": "186ddaf82eee9fc130c84589d3c8542599dae895d8c7dc59a0a2a5bebdc825b0"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 5243,
+     "length": 175,
+     "sha256": "68a2b313387e16fe3a49c38f4249af8e696d9b632dd7d11c82093b16ba82d296"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tech-tuesday-was-hamiltons-sao-paulo-stampede-all-down-to-that-new-mercedes.3y8kZBqz7lD6a8Xg8RzRnl",
+     "offset": 5419,
+     "length": 141,
+     "sha256": "0dcf1fa8311324ecc8902723f88471d4dc6402d92a4f1f518519da6521020725"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  }
+ }
+}

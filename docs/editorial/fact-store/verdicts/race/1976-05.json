@@ -1,0 +1,104 @@
+{
+ "race_id": "1976-05",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "13530740ef4f2aaf": {
+   "en": "While Brabham was trying one airbox after another at Zolder, Chris Amon took the new Ensign out without one and ran among the front-runners.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1976/27/belgian-grand-prix-a-ferrari-enthusiasts-delight/",
+     "offset": 3055,
+     "length": 196,
+     "sha256": "108a3ca681cbbdc49fe62e649a098ad6a230eb8f9fe14107532515d872e35e00"
+    }
+   ],
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26"
+  },
+  "3214d6379d454f44": {
+   "en": "The airbox is the large intake above the driver's head that feeds air to the engine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1976/27/belgian-grand-prix-a-ferrari-enthusiasts-delight/",
+     "offset": 3055,
+     "length": 196,
+     "sha256": "108a3ca681cbbdc49fe62e649a098ad6a230eb8f9fe14107532515d872e35e00"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1976/27/belgian-grand-prix-a-ferrari-enthusiasts-delight/",
+     "offset": 1981,
+     "length": 260,
+     "sha256": "dd15e4c2e224d59bd1c79744188020ffa2a726d7a9cf7a2284c2a073cb7c8842"
+    }
+   ],
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26"
+  },
+  "344cec93b56735d6": {
+   "en": "Amon qualified eighth, and the car's promise carried into the race: when James Hunt's McLaren retired, the New Zealander inherited fifth place.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1976.html",
+     "offset": 1704,
+     "length": 92,
+     "sha256": "89e15b44b027af5e362a3752c4155fe9ab229691b45643c948204a1668ba87f3"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26"
+  },
+  "6b0fe28780b89d18": {
+   "en": "Then, on lap 52, a wheel came off the Ensign.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1976.html",
+     "offset": 1797,
+     "length": 154,
+     "sha256": "4bd3b3b4d472259ffdc1f3da14ae617ef2b12fbbb3c9ba5e7d4e9f365589194c"
+    }
+   ],
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26"
+  },
+  "30bc47529ab539a6": {
+   "en": "An earth bank flipped the car upside down, but Amon climbed away unhurt.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1976.html",
+     "offset": 1797,
+     "length": 154,
+     "sha256": "4bd3b3b4d472259ffdc1f3da14ae617ef2b12fbbb3c9ba5e7d4e9f365589194c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-2",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1976.html",
+      "offset": 1797,
+      "length": 154,
+      "sha256": "4bd3b3b4d472259ffdc1f3da14ae617ef2b12fbbb3c9ba5e7d4e9f365589194c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1976/27/belgian-grand-prix-a-ferrari-enthusiasts-delight/",
+      "offset": 14166,
+      "length": 570,
+      "sha256": "cd05f00f6030d0c08ed02613417389f7036c96a2797cf1d7147e048e34c8c43a"
+     }
+    ],
+    "checker": "race-sensitive-1",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}

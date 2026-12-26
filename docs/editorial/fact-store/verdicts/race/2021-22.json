@@ -1,0 +1,623 @@
+{
+ "race_id": "2021-22",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "5cb79dcd09693a08": {
+   "en": "The reason lay in the last six laps at Yas Marina.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 816,
+     "length": 160,
+     "sha256": "7235ae8332d051d0eb9cb58181baa1befe16d1ea8a07a593793166a257985167"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "d0db8b9480750456": {
+   "en": "Lewis Hamilton led Max Verstappen by 11 seconds when Nicholas Latifi crashed at Turn 14 on lap 52.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 816,
+     "length": 160,
+     "sha256": "7235ae8332d051d0eb9cb58181baa1befe16d1ea8a07a593793166a257985167"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 977,
+     "length": 123,
+     "sha256": "ec67f70f1815db6191c86020f0a117b76245b0c5f34859af246e5bd1dc821a9d"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "a8f198a088d4ccfc": {
+   "en": "For a while the race seemed likely to finish behind the safety car, which would have suited Hamilton perfectly.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 2313,
+     "length": 73,
+     "sha256": "1d8ac8a258d5306bd98b0a1af35ca03afe30f32d2b9686c82c0bf5c0f913395f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fia-abu-dhabi-report-finds-masi-broke-rules-in-controversial-f1-finale/",
+     "offset": 783,
+     "length": 107,
+     "sha256": "78ef3e85ab36f9f3543c1816c89d7edabec7dd9b9f6539275c23a04c79e960ad"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "d5faa0c933d923fd": {
+   "en": "The safety car came in at the end of that same lap rather than the next, leaving one lap of racing, and Verstappen outbraked Hamilton to take the race and the title.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 3819,
+     "length": 128,
+     "sha256": "98efb409fb1150027f3d1fe2d045414d740a5210e04edf7ea46418d186ced22f"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 6334,
+     "length": 98,
+     "sha256": "10b2d82c3fc39af311702dfc323ed25d43875430bc4f78933035ba5d3b5761ac"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fia-abu-dhabi-report-finds-masi-broke-rules-in-controversial-f1-finale/",
+     "offset": 609,
+     "length": 173,
+     "sha256": "7752a43eabb6b8a69688b1152d0b5d3beb67b899b6225b080a758e667caaa56b"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+     "offset": 1692,
+     "length": 189,
+     "sha256": "a8454c804568ef614cb9f239df2884550bad0b174723e5adb034bac028a6b8db"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+      "offset": 3819,
+      "length": 128,
+      "sha256": "98efb409fb1150027f3d1fe2d045414d740a5210e04edf7ea46418d186ced22f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fia-abu-dhabi-report-finds-masi-broke-rules-in-controversial-f1-finale/",
+      "offset": 609,
+      "length": 173,
+      "sha256": "7752a43eabb6b8a69688b1152d0b5d3beb67b899b6225b080a758e667caaa56b"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+      "offset": 1692,
+      "length": 189,
+      "sha256": "a8454c804568ef614cb9f239df2884550bad0b174723e5adb034bac028a6b8db"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "56448a87e044e26b": {
+   "en": "Mercedes protested, arguing that Article 48.12 had been broken: not all lapped cars had been released, the extra safety car lap had not been run, and had the rule been followed Hamilton would have won.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-safety-car-regulations-that-michael-masi-ignored-to-go-racing-at-the-end-of-abu-dhabi-gp",
+     "offset": 5132,
+     "length": 290,
+     "sha256": "efd58d0214505861cb1b9f86d07bddb1f10819ae3b84633f7733bfa875dd3e5b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-safety-car-regulations-that-michael-masi-ignored-to-go-racing-at-the-end-of-abu-dhabi-gp",
+     "offset": 5423,
+     "length": 132,
+     "sha256": "5576d4b4c441c70a56487ea5014a9973849e6415ed05381881fa88214fd3689c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written at the time of Mercedes' protest",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-safety-car-regulations-that-michael-masi-ignored-to-go-racing-at-the-end-of-abu-dhabi-gp",
+      "offset": 5132,
+      "length": 290,
+      "sha256": "efd58d0214505861cb1b9f86d07bddb1f10819ae3b84633f7733bfa875dd3e5b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-safety-car-regulations-that-michael-masi-ignored-to-go-racing-at-the-end-of-abu-dhabi-gp",
+      "offset": 5423,
+      "length": 132,
+      "sha256": "5576d4b4c441c70a56487ea5014a9973849e6415ed05381881fa88214fd3689c"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "61086dfe3760a4c6": {
+   "en": "Race director Michael Masi told the stewards that the article existed to remove lapped cars that would interfere with the leaders.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-safety-car-regulations-that-michael-masi-ignored-to-go-racing-at-the-end-of-abu-dhabi-gp",
+     "offset": 5611,
+     "length": 180,
+     "sha256": "686e4eecec533b745855673eaefdc67a107f59c01729c8e8fb390d8c3265ec91"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Masi's evidence as recorded in the stewards' decision, reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-safety-car-regulations-that-michael-masi-ignored-to-go-racing-at-the-end-of-abu-dhabi-gp",
+      "offset": 5611,
+      "length": 180,
+      "sha256": "686e4eecec533b745855673eaefdc67a107f59c01729c8e8fb390d8c3265ec91"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "b98a544d93fe0dc4": {
+   "en": "The stewards answered with Article 48.13: once \"safety car in this lap\" has been announced, the car must come in at the end of that lap, and that overrides the extra lap required by 48.12, even if 48.12 may not have been applied fully.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 6581,
+     "length": 307,
+     "sha256": "8e045c9550ad989cba5da9afa86b295cd35eaa98c2478b317636c6f1dda4343a"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+      "offset": 6581,
+      "length": 307,
+      "sha256": "8e045c9550ad989cba5da9afa86b295cd35eaa98c2478b317636c6f1dda4343a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/mercedes-protests-dismissed-verstappen-confirmed-world-champion",
+      "offset": 1658,
+      "length": 547,
+      "sha256": "fd0fd84724437e8074b3d6c3ff2ee070712ddc1df73816982119baaa7b89779c"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "4456a789f88488ad": {
+   "en": "They also refused to turn the clock back to the penultimate lap, which would have shortened the race after the fact.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 6889,
+     "length": 288,
+     "sha256": "4767a61f793093c7860f2bcd1b25aab72fc7c4e043d5f50f5993b5ee73d89a80"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+      "offset": 6889,
+      "length": 288,
+      "sha256": "4767a61f793093c7860f2bcd1b25aab72fc7c4e043d5f50f5993b5ee73d89a80"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "e1e2df6a7b357bc9": {
+   "en": "A second protest, that Verstappen had edged ahead under the safety car, failed because he had dropped back and was not in front when the period ended.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 7690,
+     "length": 66,
+     "sha256": "445d9c69c4736ee450fb67a88192b417be78c0242637930b32796116e790e016"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 7819,
+     "length": 314,
+     "sha256": "5696564b83d5f01acb45c75fb0f9000ca22613df2dc256a6441595098e3ece94"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+      "offset": 7690,
+      "length": 66,
+      "sha256": "445d9c69c4736ee450fb67a88192b417be78c0242637930b32796116e790e016"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+      "offset": 7819,
+      "length": 314,
+      "sha256": "5696564b83d5f01acb45c75fb0f9000ca22613df2dc256a6441595098e3ece94"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "7f25c1078c40d9a4": {
+   "en": "Mercedes later withdrew its appeal.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-release-findings-and-recommendations-after-2021-abu-dhabi-grand-prix.6s9WjlpZowvwyktbmVpQ3I",
+     "offset": 766,
+     "length": 185,
+     "sha256": "b1bff877eaaf8b66e398728e9dc2d89be264c1387061d16a157d7fd3b5f9cf9b"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+     "offset": 7934,
+     "length": 248,
+     "sha256": "8bd05986c0b6f08556a5436f95816f0366940d723daec3a206a051e2b52852c1"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-release-findings-and-recommendations-after-2021-abu-dhabi-grand-prix.6s9WjlpZowvwyktbmVpQ3I",
+      "offset": 766,
+      "length": 185,
+      "sha256": "b1bff877eaaf8b66e398728e9dc2d89be264c1387061d16a157d7fd3b5f9cf9b"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+      "offset": 7934,
+      "length": 248,
+      "sha256": "8bd05986c0b6f08556a5436f95816f0366940d723daec3a206a051e2b52852c1"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "b5a98a64e15a2aee": {
+   "en": "The FIA's report, released on the eve of the 2022 season, said that identifying lapped cars had been a manual job and that human error had left some of them where they were.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-release-findings-and-recommendations-after-2021-abu-dhabi-grand-prix.6s9WjlpZowvwyktbmVpQ3I",
+     "offset": 589,
+     "length": 176,
+     "sha256": "99976ec33f312c1b0eb2df4d1208ba25aa62bd3541cc591a952322e66021accb"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-release-findings-and-recommendations-after-2021-abu-dhabi-grand-prix.6s9WjlpZowvwyktbmVpQ3I",
+     "offset": 1623,
+     "length": 89,
+     "sha256": "8c05f349cc6ddb7e3e7e814027e90d8892e6fd9be897e0df63e633c2333d9f8b"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+     "offset": 1086,
+     "length": 275,
+     "sha256": "d924bc97d1d41df5dd2ea478b95c2d218d32a8a2d16792684e6ab434ad3c0663"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+     "offset": 2198,
+     "length": 159,
+     "sha256": "091688cb51e3e29be9b80c9bd12125aadeaa4672046906d0789aff9a6af93a8a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-release-findings-and-recommendations-after-2021-abu-dhabi-grand-prix.6s9WjlpZowvwyktbmVpQ3I",
+      "offset": 589,
+      "length": 176,
+      "sha256": "99976ec33f312c1b0eb2df4d1208ba25aa62bd3541cc591a952322e66021accb"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-release-findings-and-recommendations-after-2021-abu-dhabi-grand-prix.6s9WjlpZowvwyktbmVpQ3I",
+      "offset": 1623,
+      "length": 89,
+      "sha256": "8c05f349cc6ddb7e3e7e814027e90d8892e6fd9be897e0df63e633c2333d9f8b"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+      "offset": 1086,
+      "length": 275,
+      "sha256": "d924bc97d1d41df5dd2ea478b95c2d218d32a8a2d16792684e6ab434ad3c0663"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+      "offset": 2198,
+      "length": 159,
+      "sha256": "091688cb51e3e29be9b80c9bd12125aadeaa4672046906d0789aff9a6af93a8a"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "020bc83dda9d55f7": {
+   "en": "It found that Masi had acted in good faith under great pressure, and that radio calls from the two team principals, Christian Horner and Toto Wolff, had distracted him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+     "offset": 2565,
+     "length": 307,
+     "sha256": "891d74306774fcba74ff8f7577e9e0203b452a49248bdb4da95febc788b14ade"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+     "offset": 3890,
+     "length": 132,
+     "sha256": "881473aa2f9fea34fbfd5186f38224f36f75b704b8af98ecef11eec2730ac989"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+     "offset": 4023,
+     "length": 341,
+     "sha256": "392d3923da0593866a0737a490a662d383e1788cb3917d56293bdced81fa5696"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA report quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+      "offset": 2565,
+      "length": 307,
+      "sha256": "891d74306774fcba74ff8f7577e9e0203b452a49248bdb4da95febc788b14ade"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+      "offset": 4023,
+      "length": 341,
+      "sha256": "392d3923da0593866a0737a490a662d383e1788cb3917d56293bdced81fa5696"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "005b1c5cbf60c03f": {
+   "en": "The results, the governing body said, were valid, final and could not be changed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+     "offset": 2873,
+     "length": 133,
+     "sha256": "487cf5533919d916cf66850ea9c56fd54bfaab0fa59c6424f354ef917f657b01"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA statement quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+      "offset": 2873,
+      "length": 133,
+      "sha256": "487cf5533919d916cf66850ea9c56fd54bfaab0fa59c6424f354ef917f657b01"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "e6a2019daf3720c7": {
+   "en": "What did change was the machinery: software to list the cars that must unlap themselves, no more calls from team bosses to the race director, and a remote control room to support him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-release-findings-and-recommendations-after-2021-abu-dhabi-grand-prix.6s9WjlpZowvwyktbmVpQ3I",
+     "offset": 1713,
+     "length": 131,
+     "sha256": "c300c2dad61a734d65026978c63ac1ca0f3a32e998ec9914fb2f8aead6405459"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-release-findings-and-recommendations-after-2021-abu-dhabi-grand-prix.6s9WjlpZowvwyktbmVpQ3I",
+     "offset": 4523,
+     "length": 147,
+     "sha256": "cdb98c8ac40b0e4b6d498eeae5ed58d0fa6973fd4dc5a43aff103919229c0183"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12570003/fia-releases-abu-dhabi-report-",
+     "offset": 5108,
+     "length": 162,
+     "sha256": "2f92b4ce89ba232ed60d1893d55a103b8a696652c98c743a4cbe7ffe51a3dfb1"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "b694b44cdeb62349": {
+   "en": "A few months after the championship was settled, the FIA changed one word in its sporting regulations: where \"any\" lapped cars had been required to pass the safety car, it now says \"all\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-release-findings-and-recommendations-after-2021-abu-dhabi-grand-prix.6s9WjlpZowvwyktbmVpQ3I",
+     "offset": 1845,
+     "length": 225,
+     "sha256": "aee60698fde63442898c7e8e6220f207408d32994d05d429f87c2666f0281221"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fia-abu-dhabi-report-finds-masi-broke-rules-in-controversial-f1-finale/",
+     "offset": 2801,
+     "length": 238,
+     "sha256": "e0deb27e5f20f672cf20f3eaab065e0433a6573ba5fc2a6a6064124e24a9755c"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "7394825f8f65f94f": {
+   "en": "That was not enough for a stop without losing the lead, so Mercedes left him on the hard tyres he had run since lap 14, while Red Bull gave Verstappen new softs.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 1589,
+     "length": 52,
+     "sha256": "7890a16c0e2678f30f780ad1ba3033e751c346cfacede093c40a4d5512aac65e"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 1642,
+     "length": 146,
+     "sha256": "1aec5a2395cb7918057b1963c855e800896eb3be6bb898a820080c38c2982ffd"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 1789,
+     "length": 97,
+     "sha256": "13cd7855debca10a658f6847c02e0c23fb3a9694072cc388b68e47162364def9"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/mercedes-protests-abu-dhabi-result-and-verstappens-driving/",
+     "offset": 542,
+     "length": 101,
+     "sha256": "c909e38f57d43f39aeeb870065ad62cbdaa60b479277ea2591631574b25cadce"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "17b6cb55f9826297": {
+   "en": "Race control first said that lapped cars could not overtake, which would have left five of them between the rivals; then came word that those five, and only they, could go through.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/unpicking-the-safety-car-period-that-turned-the-abu-dhabi-grand-prix-on-its.7rTWOXxJ5lpvg38nrCYfM3",
+     "offset": 3421,
+     "length": 206,
+     "sha256": "d0b2923f043b9b2a4d6a890d4cea923df46e8eea4763cfee9b959e687f45cfda"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/mercedes-protests-abu-dhabi-result-and-verstappens-driving/",
+     "offset": 907,
+     "length": 125,
+     "sha256": "1a88e266544635d1b035797bf9b4f3137f899dcc2617f8cfdff5fd9a7eb79c32"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/mercedes-protests-abu-dhabi-result-and-verstappens-driving/",
+     "offset": 1096,
+     "length": 96,
+     "sha256": "231abe1d338ce8a1d7c81dbf47761170ab30c065fc18869a5d727bba504a06d7"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/mercedes-protests-abu-dhabi-result-and-verstappens-driving/",
+     "offset": 1193,
+     "length": 89,
+     "sha256": "c4219efa03db74b730ea823ff9e2e2f0842df1c720043be4b179edb9fed93190"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "e037dc9ec4431cc9": {
+   "en": "Red Bull's defence began with the wording itself: \"any\" does not mean \"all\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/the-second-protest-dismissed.html",
+     "offset": 1869,
+     "length": 480,
+     "sha256": "908f3e2dc2a525e1570df8ad162836ec69508216f0ba4d325ea835f8b976c789"
+    }
+   ],
+   "checker": "race-sensitive-2",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision summarising Red Bull's argument, quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/the-second-protest-dismissed.html",
+      "offset": 1869,
+      "length": 480,
+      "sha256": "908f3e2dc2a525e1570df8ad162836ec69508216f0ba4d325ea835f8b976c789"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}

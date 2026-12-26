@@ -36,13 +36,14 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, tools, a
     const scored = rows.map((r, i) => { let s = 0; const around = [rows[i - 1], rows[i + 1]].filter(x => x?.url === r.url);
       for (const t of names) if (r.set.has(t)) s += idf(t); else if (around.some(x => x.set.has(t))) s += idf(t) / 2;
       for (const t of near) if (!names.includes(t) && (r.set.has(t) || around.some(x => x.set.has(t)))) s += idf(t) / 3;
+      if (item.pages?.has(r.url)) s *= 1.7; // a race's own pages before everything else that shares its names
       const event = !kinds.length || kinds.some(k => k.test(r.s) || around.some(x => k.test(x.s))); if (event) s += 4;
       return { r, s, ok: event && [...names, ...near].some(t => !/^\d+$/.test(t) && idf(t) > 4.5 && (r.set.has(t) || around.some(x => x.set.has(t)))) }; }).filter(x => x.ok && x.s > 10).sort((a, b) => b.s - a.s);
     const push = (url, from, end, text) => { if (out.some(p => p.url === url && from < p.offset + p.length && end > p.offset)) return; out.push({ url, offset: from, length: end - from, quote: text.slice(from, end) }); per.set(publisher(url), (per.get(publisher(url)) ?? 0) + 1); };
     for (const e of item.evidence) { const text = normalizeWhitespace(snapshot(e.url) ?? ''); if (text) push(e.url, e.offset, e.offset + e.length, text); }
     for (const [url, phrase] of hints) { const text = normalizeWhitespace(snapshot(url) ?? ''), at0 = text.indexOf(phrase); if (at0 < 0) throw new Error(`${item.key}: "${phrase}" is not on ${url}`); push(url, Math.max(0, at0 - 160), Math.min(text.length, at0 + phrase.length + 300), text); }
     const best = scored[0]?.s ?? 0;
-    for (const { r, s } of scored) { if (out.length >= 6 || s < best * 0.5) break; if ((per.get(publisher(r.url)) ?? 0) >= 2) continue; push(r.url, Math.max(0, r.from - 110), Math.min(r.text.length, r.from + Math.min(r.s.length, 340) + 120), r.text); }
+    for (const { r, s } of scored) { if (out.length >= (item.pages ? 7 : 6) || s < best * (item.pages ? 0.35 : 0.5)) break; if ((per.get(publisher(r.url)) ?? 0) >= 2) continue; push(r.url, Math.max(0, r.from - 110), Math.min(r.text.length, r.from + Math.min(r.s.length, 340) + 120), r.text); }
     return out;
   }
 

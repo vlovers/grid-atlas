@@ -1,0 +1,648 @@
+{
+ "race_id": "2021-21",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "0828f5ddb41179ef": {
+   "en": "For a few minutes a Grand Prix became a negotiation, with race director Michael Masi telling Red Bull: \"I'm going to give you the opportunity to start the race from grid position two.\"",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 7473,
+     "length": 107,
+     "sha256": "ca0f1832073467af164d7053034906146723a897acb8e888c5783e0f6574463c"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 7581,
+     "length": 152,
+     "sha256": "6f153023ee41a3ada9042e72a6ac28f8114eefa9b7c3ec35278c8cbe7749757c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Masi's own words in a report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+      "offset": 7581,
+      "length": 152,
+      "sha256": "6f153023ee41a3ada9042e72a6ac28f8114eefa9b7c3ec35278c8cbe7749757c"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "95a6b7265b2b3658": {
+   "en": "The first stoppage had already turned the order on its head.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 6427,
+     "length": 155,
+     "sha256": "79286599800066d1b224fab0d0c84a772c4f372224902a064f60af84dacc44f0"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "12357f4232b9e3f5": {
+   "en": "When Mick Schumacher crashed on lap 10, Mercedes brought both cars in behind the safety car while Max Verstappen stayed out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 5917,
+     "length": 124,
+     "sha256": "9123609e51c104993a99fef497ff56ad0c9aa2409537d898307c99b7424fe54c"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 6104,
+     "length": 140,
+     "sha256": "f3a25e6cfbe8f509a8dafb16944389f19ae8b2103df19b96c8f5f29058a7d5f2"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "135b18abb3d0d934": {
+   "en": "Lewis Hamilton asked on the radio why there was a red flag at all when the tyre wall looked fine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+     "offset": 1382,
+     "length": 134,
+     "sha256": "b760480d3595b7fc9cd7aca35f53fbd8ce918d5c63b276f150e63ca24f31ec53"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+     "offset": 1580,
+     "length": 22,
+     "sha256": "7fd7a57abd0a09490b40f7a298ed0368a5cf07bde592bb0bdfec1f678febbb79"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+     "offset": 1603,
+     "length": 146,
+     "sha256": "e746ae67c82268c83abf2383bc0b761b678cb988ca911467174ca740b1cb72b2"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "539c38757670b553": {
+   "en": "At the first restart Verstappen ran off at the opening chicane and cut back ahead of Hamilton, Esteban Ocon slipped between them, and a crash further back stopped the race again.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 911,
+     "length": 254,
+     "sha256": "0031ebd6f443f326651ed1a5543a5921f41bccb139e11c06dfb18c7841036e8e"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 1166,
+     "length": 186,
+     "sha256": "0bee52e5b2bf32d8a224fcf906c660781d53eb9ffd193e80c55baa38cbd6af51"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+     "offset": 2079,
+     "length": 37,
+     "sha256": "0cc04084d24936df2ed29934c2b6f36dfb1714ec109a9ff58062cbbaebc1645e"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+     "offset": 2117,
+     "length": 232,
+     "sha256": "31a419b95ebe2df8b19503100d2767a28af9d228653dc6a932a3f2b020acf4b5"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+      "offset": 911,
+      "length": 254,
+      "sha256": "0031ebd6f443f326651ed1a5543a5921f41bccb139e11c06dfb18c7841036e8e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+      "offset": 1166,
+      "length": 186,
+      "sha256": "0bee52e5b2bf32d8a224fcf906c660781d53eb9ffd193e80c55baa38cbd6af51"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+      "offset": 2079,
+      "length": 37,
+      "sha256": "0cc04084d24936df2ed29934c2b6f36dfb1714ec109a9ff58062cbbaebc1645e"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+      "offset": 2117,
+      "length": 232,
+      "sha256": "31a419b95ebe2df8b19503100d2767a28af9d228653dc6a932a3f2b020acf4b5"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "fc556022bff974fc": {
+   "en": "Masi's offer stood in for the usual instruction to hand back a place gained off the track: Verstappen would line up behind Hamilton, with Ocon in front of both.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+     "offset": 2453,
+     "length": 259,
+     "sha256": "30adda24c944b69c16020cb619ab38a8d7742f81142e2ad7db9fbb40ddfc1cbe"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+     "offset": 2897,
+     "length": 141,
+     "sha256": "1c20e54c47b2842a970845c7ccddb116ed05ecb63ede84dc0221889cc19e08e0"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+      "offset": 2453,
+      "length": 259,
+      "sha256": "30adda24c944b69c16020cb619ab38a8d7742f81142e2ad7db9fbb40ddfc1cbe"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+      "offset": 2897,
+      "length": 141,
+      "sha256": "1c20e54c47b2842a970845c7ccddb116ed05ecb63ede84dc0221889cc19e08e0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hamilton-emerges-from-chaos-to-win-2021-saudi-arabian-gp-lap-by-lap/",
+      "offset": 4429,
+      "length": 480,
+      "sha256": "edbe5781e08cbe627ceb31931fafce143b615ff2a9e72121875341204f18b8d5"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "651852504348988b": {
+   "en": "Red Bull accepted, and it was the very order Mercedes had been lobbying for.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 7804,
+     "length": 124,
+     "sha256": "7f5e56d33fe22979d41be3909307a1e8d36a1f7e3ebc6fa950c7b38516bc4343"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 7929,
+     "length": 143,
+     "sha256": "cd1c6971e1256c7173e4e85e56407bf6762ec566684f1f26a3dcba20dfd2d5c9"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+     "offset": 2897,
+     "length": 141,
+     "sha256": "1c20e54c47b2842a970845c7ccddb116ed05ecb63ede84dc0221889cc19e08e0"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "1378150dff9ea08c": {
+   "en": "On new medium tyres Verstappen then dived down the inside at the first corner and took the lead anyway.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 8073,
+     "length": 149,
+     "sha256": "ad76138ba31f5ff0075bca4174df62a6a169b9b79b05ea35b07d58de86a1e9a0"
+    },
+    {
+     "url": "https://www.fia.com/news/f1-hamilton-wins-incident-packed-saudi-arabian-grand-prix-level-title-fight-verstappen",
+     "offset": 11015,
+     "length": 159,
+     "sha256": "c3e3d0d85f53b8c43c32198eec90bf6ba39813b25a073c801c4180f1647cfcd9"
+    },
+    {
+     "url": "https://www.fia.com/news/f1-hamilton-wins-incident-packed-saudi-arabian-grand-prix-level-title-fight-verstappen",
+     "offset": 11175,
+     "length": 106,
+     "sha256": "b5e655dbb3c0989380a29cb8935b235330ce07d550638dfd8bd57574749defaf"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "844c09e4381fed7c": {
+   "en": "On lap 37 Hamilton attacked on the pit straight, Verstappen braked late, left the track and stayed ahead, and was told to give the place back.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 9281,
+     "length": 239,
+     "sha256": "638149aa03f65ffb341bc75e3352f4206c99ed3dab868f537dda9d8c22f512ee"
+    },
+    {
+     "url": "https://www.fia.com/news/f1-hamilton-wins-incident-packed-saudi-arabian-grand-prix-level-title-fight-verstappen",
+     "offset": 11704,
+     "length": 30,
+     "sha256": "e1bf5c6669fc707548dcdee4b59f02be2c1939a8f81229a7e68c0c841526d792"
+    },
+    {
+     "url": "https://www.fia.com/news/f1-hamilton-wins-incident-packed-saudi-arabian-grand-prix-level-title-fight-verstappen",
+     "offset": 11735,
+     "length": 52,
+     "sha256": "667f14c681a677ef0a90f7de39099ceab83c32c886cc5d9c2349d9f8505ab236"
+    },
+    {
+     "url": "https://www.fia.com/news/f1-hamilton-wins-incident-packed-saudi-arabian-grand-prix-level-title-fight-verstappen",
+     "offset": 11788,
+     "length": 79,
+     "sha256": "1d7813130c3e9b6a809113a523e7cb7e8722887881e2e9ff69c81b5f60a2180e"
+    },
+    {
+     "url": "https://www.fia.com/news/f1-hamilton-wins-incident-packed-saudi-arabian-grand-prix-level-title-fight-verstappen",
+     "offset": 11868,
+     "length": 211,
+     "sha256": "134ba98bec8807639a6fb862e539c2a9a1890242d0e09b94f87036de13c8f72a"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 425,
+     "length": 268,
+     "sha256": "ec6c2d06c4f54471e8b7b5f67c319e52ba05b701764ccffad379efbf481d343a"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+      "offset": 9281,
+      "length": 239,
+      "sha256": "638149aa03f65ffb341bc75e3352f4206c99ed3dab868f537dda9d8c22f512ee"
+     },
+     {
+      "url": "https://www.fia.com/news/f1-hamilton-wins-incident-packed-saudi-arabian-grand-prix-level-title-fight-verstappen",
+      "offset": 11735,
+      "length": 52,
+      "sha256": "667f14c681a677ef0a90f7de39099ceab83c32c886cc5d9c2349d9f8505ab236"
+     },
+     {
+      "url": "https://www.fia.com/news/f1-hamilton-wins-incident-packed-saudi-arabian-grand-prix-level-title-fight-verstappen",
+      "offset": 11788,
+      "length": 79,
+      "sha256": "1d7813130c3e9b6a809113a523e7cb7e8722887881e2e9ff69c81b5f60a2180e"
+     },
+     {
+      "url": "https://www.fia.com/news/f1-hamilton-wins-incident-packed-saudi-arabian-grand-prix-level-title-fight-verstappen",
+      "offset": 11868,
+      "length": 211,
+      "sha256": "134ba98bec8807639a6fb862e539c2a9a1890242d0e09b94f87036de13c8f72a"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "095ca16f97788dcf": {
+   "en": "There was a catch: the car that crossed the DRS detection line behind would get the drag-cutting flap on the next straight, so neither man wanted to be first over it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 1522,
+     "length": 180,
+     "sha256": "b13b62a2092e1ecc290ef649958a22a14beb682640f078f5ffdd8a52afe9a18c"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 2240,
+     "length": 201,
+     "sha256": "b922cc310e4de4ec5b9300e5c9aae019967c38431a23ccbeb5ba40847fcf72af"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "6f5692a15d1ca45f": {
+   "en": "Verstappen slowed; Hamilton, not yet told why, did not go past; then the Red Bull braked and the Mercedes ran into it, damaging its front wing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 829,
+     "length": 156,
+     "sha256": "1c505f0c82482047e997ce9d7bef5a95f3f59623814dfb19e6ee0b65ad89b211"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 1703,
+     "length": 240,
+     "sha256": "6948c460fff808777892d6e87af001d55903a7ab0947c5c2b6382f0f71eb2456"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 1944,
+     "length": 188,
+     "sha256": "8445b898957180ac40ea3bdddc07231ee6de3ce0441c4da97e28bfbf9e6e8e7b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted verbatim in formula1.com reports written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+      "offset": 829,
+      "length": 156,
+      "sha256": "1c505f0c82482047e997ce9d7bef5a95f3f59623814dfb19e6ee0b65ad89b211"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+      "offset": 1703,
+      "length": 240,
+      "sha256": "6948c460fff808777892d6e87af001d55903a7ab0947c5c2b6382f0f71eb2456"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+      "offset": 1944,
+      "length": 188,
+      "sha256": "8445b898957180ac40ea3bdddc07231ee6de3ce0441c4da97e28bfbf9e6e8e7b"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "52ab874cc14ee7c8": {
+   "en": "The stewards accepted that Hamilton could have passed, and understood why neither wished to cross that line first.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 2240,
+     "length": 201,
+     "sha256": "b922cc310e4de4ec5b9300e5c9aae019967c38431a23ccbeb5ba40847fcf72af"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+      "offset": 2240,
+      "length": 201,
+      "sha256": "b922cc310e4de4ec5b9300e5c9aae019967c38431a23ccbeb5ba40847fcf72af"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "584e9104c5991d86": {
+   "en": "What decided it was the pedal: Verstappen braked suddenly and significantly, with 69 bar of pressure and 2.4g of deceleration, which they ruled erratic and the predominant cause of the collision.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 1944,
+     "length": 188,
+     "sha256": "8445b898957180ac40ea3bdddc07231ee6de3ce0441c4da97e28bfbf9e6e8e7b"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 2442,
+     "length": 230,
+     "sha256": "6a05b7cb14d94c4e2693b00be57e3aa68c3d2403b9d2b3eaaa503a4a8775d5fb"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted verbatim",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+      "offset": 1944,
+      "length": 188,
+      "sha256": "8445b898957180ac40ea3bdddc07231ee6de3ce0441c4da97e28bfbf9e6e8e7b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+      "offset": 2442,
+      "length": 230,
+      "sha256": "6a05b7cb14d94c4e2693b00be57e3aa68c3d2403b9d2b3eaaa503a4a8775d5fb"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "d87279aa39aad6f7": {
+   "en": "He received 10 seconds and 2 penalty points after the finish, on top of 5 seconds imposed during the race over the first-corner episode, and still kept second place.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 2423,
+     "length": 97,
+     "sha256": "1e96a77fa8ce6fe63ac2205827d98e0f9840bcfad20a0cb85f3377a1c4569204"
+    },
+    {
+     "url": "https://www.fia.com/news/f1-hamilton-wins-incident-packed-saudi-arabian-grand-prix-level-title-fight-verstappen",
+     "offset": 12161,
+     "length": 156,
+     "sha256": "fad9b90d2eda4b61deb641a974ce2f9f1b0f555666f261ebcdff510ee7f8bad9"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 264,
+     "length": 160,
+     "sha256": "b5629c4ede21434b5dde532c5fee6cd6f3e3650b9da8d734f5ca793b71d65062"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 986,
+     "length": 141,
+     "sha256": "56ae8ec63cb822094e5f98a8664b4d449c7392c4c861a3a8163ec2a7636ae61e"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 2673,
+     "length": 214,
+     "sha256": "c2b24e56dd97abf9e63c091af203bffa44d881ef52fc45447d3d3bc217405352"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/f1-hamilton-wins-incident-packed-saudi-arabian-grand-prix-level-title-fight-verstappen",
+      "offset": 12161,
+      "length": 156,
+      "sha256": "fad9b90d2eda4b61deb641a974ce2f9f1b0f555666f261ebcdff510ee7f8bad9"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+      "offset": 264,
+      "length": 160,
+      "sha256": "b5629c4ede21434b5dde532c5fee6cd6f3e3650b9da8d734f5ca793b71d65062"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+      "offset": 986,
+      "length": 141,
+      "sha256": "56ae8ec63cb822094e5f98a8664b4d449c7392c4c861a3a8163ec2a7636ae61e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+      "offset": 2673,
+      "length": 214,
+      "sha256": "c2b24e56dd97abf9e63c091af203bffa44d881ef52fc45447d3d3bc217405352"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "bd8aea9b98c1cfdb": {
+   "en": "Hamilton had eventually got away to win, and the two went to Abu Dhabi level on 369.5 points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 3716,
+     "length": 166,
+     "sha256": "47c148c7d3bc6246ff9a1c1dc4e24af495278d80318a84b5a1090e971f1552b9"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 10325,
+     "length": 199,
+     "sha256": "261f1bc7b4f25fa3a8f2013f56c54cb9bda9c4c6cd458b477d736e902ded66f8"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "d8573247bc6a1a40": {
+   "en": "Then the barrier needed repairs, out came the red flag, and those who had not stopped could change tyres for nothing, Verstappen at the head of them.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+     "offset": 6427,
+     "length": 155,
+     "sha256": "79286599800066d1b224fab0d0c84a772c4f372224902a064f60af84dacc44f0"
+    },
+    {
+     "url": "https://www.the-race.com/formula-1/saudi-arabian-gp-interrupted-by-two-red-flags/",
+     "offset": 1186,
+     "length": 195,
+     "sha256": "b391ab8859611132d12f85e283f7bd3ee243b282faca46e29fe87385654cccc9"
+    },
+    {
+     "url": "https://www.racefans.net/?p=467498",
+     "offset": 1360,
+     "length": 78,
+     "sha256": "f99c4d73ffebb8075f959a0f9a57a013910e4362cfe96c7e86fe87e27f087ef2"
+    }
+   ],
+   "checker": "race-checker-1",
+   "checked_on": "2026-12-26"
+  },
+  "ca64b382d1db1285": {
+   "en": "Hamilton claimed he had been \"brake tested\"; Verstappen told the stewards he had wondered why his rival did not overtake.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hamilton-emerges-from-chaos-to-win-2021-saudi-arabian-gp-lap-by-lap/",
+     "offset": 8125,
+     "length": 97,
+     "sha256": "cab94017f26cdc5d9e1c4288e382dd6e773e226ce26c39bc09c7e47ef3fd1cae"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+     "offset": 1703,
+     "length": 240,
+     "sha256": "6948c460fff808777892d6e87af001d55903a7ab0947c5c2b6382f0f71eb2456"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-2",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "report written at the time with Hamilton's claim, and the stewards' decision quoting Verstappen",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hamilton-emerges-from-chaos-to-win-2021-saudi-arabian-gp-lap-by-lap/",
+      "offset": 8125,
+      "length": 97,
+      "sha256": "cab94017f26cdc5d9e1c4288e382dd6e773e226ce26c39bc09c7e47ef3fd1cae"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-verstappen-handed-further-10-second-penalty-for-lap-37-collision.7GGfMvAnRIGPtMQphh7zCd",
+      "offset": 1703,
+      "length": 240,
+      "sha256": "6948c460fff808777892d6e87af001d55903a7ab0947c5c2b6382f0f71eb2456"
+     }
+    ],
+    "checker": "race-sensitive-2",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}
