@@ -43,6 +43,10 @@ English sentence. || Українське речення. [a12 c3 f1db R7]
 
 One sentence a line, both languages with the same facts and numbers. References are passage numbers, plus `f1db` for the archive lines. Every chapter needs at least one published source. Before `build`, read the whole article aloud in both languages against the ten points of the style standard and rewrite what fails. `build <file>` prints words that are not in the evidence: check each one.
 
+## Literary editor
+
+Not the writer, and before the claim check. Reads each language on its own as a finished article and repairs what a native motorsport journalist would not write, by the "Native language", "Voice" and "Literary edit" sections of the style standard and the [glossary](../MOTORSPORT_GLOSSARY.md). Changes wording, rhythm, order inside a sentence and headings; may split a sentence that carries too much or merge two thin ones. Never changes a fact, a number, a name, the degree of certainty, the attribution, a reference or a round mark, and adds nothing. A sentence that already sounds right stays as it is.
+
 ## Checker
 
 Never the writer of that article. Input: `checkpack <year>`: each sentence with only the passages it names. For every sentence ask whether the passages say this, all of it, and whether both languages say the same. A cause, a superlative, "first", "only" and "never" need words in a passage or F1DB lines that prove them. Then read the article once as a reader.
