@@ -22,6 +22,6 @@ for (const cat of ['circuits', 'constructors']) test(`${cat}: every shown sensit
 test('reader text uses one Ukrainian spelling per name', () => {
   const { entries } = JSON.parse(readFileSync('docs/editorial/names/uk-name-registry.json', 'utf8'));
   assert.equal(new Set(entries.map(e => e.key)).size, entries.length);
-  const dir = 'apps/web/src/components/editorial/', text = [...readdirSync(`${dir}circuit-dossiers`).map(f => `circuit-dossiers/${f}`), 'constructor-encyclopedia.json'].map(f => readFileSync(dir + f, 'utf8')).join('\n');
+  const dir = 'apps/web/src/components/editorial/', text = [...readdirSync(`${dir}circuit-dossiers`).map(f => `circuit-dossiers/${f}`), 'constructor-encyclopedia.json', 'season-encyclopedia.json'].map(f => readFileSync(dir + f, 'utf8')).join('\n');
   for (const e of entries) for (const alias of e.aliases) if (alias !== 'Берн') assert.doesNotMatch(text, new RegExp(`(?<![\\p{L}'’])${alias}(?![\\p{L}'’])`, 'u'), `${alias} → ${e.uk}`);
 });

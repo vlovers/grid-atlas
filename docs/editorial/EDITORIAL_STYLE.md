@@ -36,9 +36,47 @@ Interest comes from real events, not from dramatic wording.
 
 No invented dialogue, emotions, motives, thoughts or behind-the-scenes detail, no clickbait, exaggeration or unconfirmed legend. A cause or a motive is a claim and needs a source like any other. Interpretations and disputed versions are named as such.
 
-## Two languages
+## Native language
 
-English and Ukrainian each read as if written in that language, with the same facts and the same quality of storytelling. No literal translation. Names follow [uk-name-registry.json](names/uk-name-registry.json).
+Owner standard, 2026-12-26, for every category. English and Ukrainian are two original pieces of motorsport journalism on the same facts, as if each had been written by a native speaker who knows Formula 1 well. Neither is a translation of the other: sentence structure, word order and idiom may differ, while the facts, the meaning, the degree of certainty and the attribution stay the same. Names follow [uk-name-registry.json](names/uk-name-registry.json), terms follow [MOTORSPORT_GLOSSARY.md](MOTORSPORT_GLOSSARY.md).
+
+Use the words a good sports journalist would use. The examples show the ear that is wanted; they are not a replacement list, and no detail may be added that the source does not give.
+
+| Not | Rather |
+|---|---|
+| У Монці дощ відкрив дорогу ще одному чужинцеві | Дощова гонка в Монці дала шанс ще одному аутсайдеру |
+| Глок на сухих шинах | Глок залишився на сліках |
+| Титул дістався розігрувати двом людям | Боротьба за титул звелася до дуелі двох пілотів |
+| Машина жвавіше повертала | Болід став маневренішим у поворотах |
+| Баттон зчепився з Алонсо | Баттон зіткнувся з Алонсо |
+| Він погодився б пропустити щось | Він погодився б пропустити гонки |
+
+Explain a difficult term at first mention where a newcomer needs it, in half a sentence; do not explain what every reader knows.
+
+## Voice
+
+An authoritative historical motorsport publication with a character of its own: enthusiastic but not a fan, professional but not academic, lively without staged drama, informative without overload, confident without being categorical where the matter is disputed.
+
+- Avoid officialese, calques, unnatural metaphors, literary excess and stock AI phrases. Not every story is an epic: the real events are interesting enough.
+- Mix short and medium sentences. One long sentence does not carry five facts.
+- Every paragraph moves the story on or adds something new.
+- A heading says something that makes one curious; it does not label a section.
+- Go easy on metaphors, dashes, rhetorical questions and dramatic endings.
+- Give more than the results table and more than the well-known facts: unusual circumstances, engineering decisions, contradictions, people's fates, strategic mistakes and consequences, and look for the lesser known but confirmed detail.
+
+## Literary edit
+
+Done **before** the claim check, each language read on its own as a separate article:
+
+1. Does it sound natural to a native speaker?
+2. Would a professional motorsport journalist use these words?
+3. Is there any trace of machine translation?
+4. Is it interesting to somebody who knows the main events?
+5. Can a sentence go without losing information?
+6. Does a newcomer understand the technology?
+7. Is it neutral?
+
+If an edit after the check changes the meaning of a statement, that statement is checked again. Finished articles are not rewritten now; once the encyclopedia is filled they get one compact literary reading without new research. Production does not stop for endless polishing.
 
 ## Final read
 

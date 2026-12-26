@@ -66,3 +66,9 @@ node scripts/content-factory.mjs sensitive sample circuits 40 <seed>      # rand
 ```
 
 The result is `AI_VERIFIED`, never a human approval. `tests/editorial-approval-policy.test.mjs` fails while a shown sensitive statement lacks it.
+
+## Seasons
+
+Rules and the answer format: [seasons/PRODUCTION.md](seasons/PRODUCTION.md). The commands are the constructor ones with a year in place of an id: `pack 1976`, `build`, `checkpack`, `accept`, `sensitive pack seasons`, `matrix seasons`. Results come from `docs/editorial/seasons/archive/`, built by `scripts/build-season-facts.py` from an F1DB release. `python3 scripts/ingest-season-content.py` shows a season to readers only when every sentence is checked.
+
+A writer gets the source list before it starts. Look for the famous dispute, accident and rule of the year first: adding a passage after the article is written costs a second round for both the writer and the checker.

@@ -95,7 +95,9 @@ test('UI off makes no editorial request; private and legacy AI drafts do not bec
   expect((await (await request.get(`${origin}/__fixture`)).json()).articleRequests).toBe(state.articleRequests);
   await page.goto(`/en/circuits/${state.private}`);
   await expect(page.getByTestId('circuit-reviewed-article')).toHaveCount(0);
-  await expect(page.getByTestId('circuit-moments')).toBeVisible();
+  // This circuit has a checked dossier: it stands in for the article and replaces the older moment card.
+  await expect(page.getByTestId('circuit-biography')).toBeVisible();
+  await expect(page.getByTestId('circuit-moments')).toHaveCount(0);
   await expect(page.getByTestId('circuit-corner-guide')).toHaveCount(0);
   await expect(page.getByTestId('circuit-record-introduction')).toContainText('No linked race records');
   await expect(page.getByTestId('circuit-reading-journey')).toContainText('Races will appear here');

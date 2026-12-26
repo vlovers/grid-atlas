@@ -2,9 +2,9 @@
  * Second check of sensitive statements (owner policy 2026-12-25): an authoritative primary source or two independent
  * reliable ones, read by a checker who did not write the text. The result is AI_VERIFIED, never a human approval.
  *
- *   sensitive pack <circuits|constructors> [--keys=file]   numbered statements with passages from every stored source
+ *   sensitive pack <circuits|constructors|seasons> [--keys=file]   numbered statements with passages from every stored source
  *     the file is a list of keys, or {key: [[url, phrase], ...]} to name passages by hand
- *   sensitive sample <circuits|constructors> <n> <seed> random shown sentences for the audit, repeatable by the seed
+ *   sensitive sample <circuits|constructors|seasons> <n> <seed> random shown sentences for the audit, repeatable by the seed
  *   sensitive accept <file> <checker>                      answers → verdicts, corrections and section sources
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -21,7 +21,7 @@ const FAMILY = { 'motorsport.com': 'motorsport-network', 'autosport.com': 'motor
 export const publisher = url => { const h = new URL(url).hostname.replace(/^www\./, ''), base = h.split('.').slice(/\.(co|com|org|net|gov)\.[a-z]{2}$/.test(h) ? -3 : -2).join('.'); return FAMILY[base] ?? base; };
 const EVENT = { killed: /kill|died|dead|death|fatal|lost (his|her) life|tué|mort|décè|meurt|tödlich|starb|ucciso|morì|morto/i, hurt: /injur|hurt|broke|broken|fractur|burn|bless|cassé|coma|paraly|ferito|verletz/i, law: /court|sued|lawsuit|judge|convict|arrest|bankrupt|liquidat|receiver|administrat|illegal|fraud|tribunal|faillite/i };
 
-export function sensitiveTools({ at, json, save, urls, snapshot, items, constructors, applyCircuitFix, verdictFile }) {
+export function sensitiveTools({ at, json, save, urls, snapshot, items, tools, applyCircuitFix, verdictFile }) {
   const tokens = t => [...new Set(normalizeWhitespace(t).replace(/['’]s\b/g, '').match(/[A-ZÀ-Ý][\p{L}-]{2,}|\d{2,}/gu) ?? [])].map(w => w.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase());
   let pool;
   const load = () => { if (pool) return pool; const seen = new Set(), df = new Map(); pool = { rows: [], df };
@@ -60,7 +60,7 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, construc
 
   function accept(file, checker, on) {
     if (!checker) throw new Error('checker is required');
-    const packed = json(PACK), current = new Map(['circuits', 'constructors'].flatMap(c => items(c, true)).map(i => [i.key, i])), jobs = [], waiting = [];
+    const packed = json(PACK), current = new Map(['circuits', 'constructors', 'seasons'].flatMap(c => items(c, true)).map(i => [i.key, i])), jobs = [], waiting = [];
     for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue;
       const [, key, op, rest] = l.match(/^([0-9a-f]{16}) (ok|fix|cut|need|owner)\b\s*(.*)$/) ?? []; if (!key) throw new Error(`cannot read: ${l.slice(0, 90)}`);
       const p = packed[key], item = current.get(key); if (!p || !item) throw new Error(`${key}: not in the pack or changed since`);
@@ -76,11 +76,11 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, construc
     const tally = {};
     for (const [owner, mine] of Object.entries(Object.groupBy(jobs, j => `${j.p.cat}/${j.item.owner}`))) {
       const [cat, id] = owner.split('/'), path = verdictFile(cat, id), v = json(path);
-      const moved = cat === 'constructors' ? constructors().rewrite(id, mine.filter(j => j.text !== undefined).map(j => ({ key: j.key, to: j.text }))) : applyCircuitFix(id, mine.filter(j => j.text !== undefined).map(j => ({ item: j.item, to: j.text })));
+      const moved = cat !== 'circuits' ? tools(cat).rewrite(id, mine.filter(j => j.text !== undefined).map(j => ({ key: j.key, to: j.text }))) : applyCircuitFix(id, mine.filter(j => j.text !== undefined).map(j => ({ item: j.item, to: j.text })));
       for (const j of mine) { const next = j.text ? moved.get(j.key) : j.key, old = v.verdicts[j.key] ?? {}; tally[j.text === null ? 'cut' : j.text ? 'fixed' : j.record.basis] = (tally[j.text === null ? 'cut' : j.text ? 'fixed' : j.record.basis] ?? 0) + 1;
         if (j.text !== undefined) delete v.verdicts[j.key]; if (j.text === null) continue;
-        v.verdicts[next] = j.text ? { en: j.text.en, verdict: 'supported', evidence: cat === 'constructors' ? j.record.evidence : j.record.evidence[0], note: 'corrected in the sensitive check', checker, checked_on: on, sensitive: j.record } : old.verdict ? { ...old, sensitive: j.record } : { en: j.item.en, verdict: 'supported', evidence: cat === 'constructors' ? j.record.evidence : j.record.evidence[0], checker, checked_on: on, sensitive: j.record }; }
-      save(path, v); if (cat === 'constructors') constructors().resource(id, on);
+        v.verdicts[next] = j.text ? { en: j.text.en, verdict: 'supported', evidence: cat !== 'circuits' ? j.record.evidence : j.record.evidence[0], note: 'corrected in the sensitive check', checker, checked_on: on, sensitive: j.record } : old.verdict ? { ...old, sensitive: j.record } : { en: j.item.en, verdict: 'supported', evidence: cat !== 'circuits' ? j.record.evidence : j.record.evidence[0], checker, checked_on: on, sensitive: j.record }; }
+      save(path, v); if (cat !== 'circuits') tools(cat).resource(id, on);
     }
     if (waiting.length) writeFileSync(at(`.grid-atlas/sensitive-open-${checker}.json`), JSON.stringify(waiting, null, 1));
     console.log(JSON.stringify({ ...tally, need: waiting.filter(w => w.op === 'need').length, owner: waiting.filter(w => w.op === 'owner').length }));
