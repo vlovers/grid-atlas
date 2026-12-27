@@ -214,7 +214,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2008.html",
+      "offset": 10693,
+      "length": 97,
+      "sha256": "ab1c16dcdbef3aa841c26eb4efbbc92956895d7cf2e97d97bb17f3a7842ec031"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2008-australian-grand-prix/",
+      "offset": 12883,
+      "length": 86,
+      "sha256": "625300c2370b7c2ac79e7123820824aa699e6a7fdcf1495fc756b8bafb325c9a"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "ee5f524539f0fdd9": {
    "en": "That handed Kimi Räikkönen, the reigning champion, a single point, although his Ferrari had stopped with five laps left after two trips off the road.",

@@ -47,7 +47,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-2008.html",
+      "offset": 4434,
+      "length": 116,
+      "sha256": "9b570aaed5688131f4bcd6840efbad0c407171b398ebf27b2db368ee11bc2873"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-2008.html",
+      "offset": 4682,
+      "length": 127,
+      "sha256": "48c4d0f2f97c9e27d211c60e30011b141a5f41731ea6bd92e806d93a620bc5e3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-2008.html",
+      "offset": 4810,
+      "length": 16,
+      "sha256": "5f14e9e41dd72a687c0725f433a854773a2f0cc675fed967b1e1a4303869477d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-2008.html",
+      "offset": 4827,
+      "length": 156,
+      "sha256": "a9acb7a37fafb2b84ce84ef7f1a792f113a8012b278af01552aa44245d3e3256"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "55d30635ef9e05b0": {
    "en": "On the penultimate lap Heikki Kovalainen drew alongside, the two cars rubbed wheels, and the McLaren ran off and fell back to fourth.",

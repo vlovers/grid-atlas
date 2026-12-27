@@ -29,7 +29,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/machine/2008_SuperAguriSA08/",
+      "offset": 2439,
+      "length": 203,
+      "sha256": "879e2009b78cb765ac6305a416a00dd1560b29dcb9b8b0004b2d654dbcc70f61"
+     },
+     {
+      "url": "https://www.aljazeera.com/news/2008/5/6/super-aguri-to-withdraw-from-f1",
+      "offset": 904,
+      "length": 354,
+      "sha256": "5dfae24a7af64b83ff3bd1ea43dcfff9fec1225a00b9a5cbb49583fc1acd1cd5"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "3ab091d6b5d35a86": {
    "en": "At the circuit the team's founder, Aguri Suzuki, still put the contract talks at 99 per cent complete.",
@@ -44,7 +64,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Honda, Super Aguri's backer, on its own history",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/machine/2008_SuperAguriSA08/",
+      "offset": 2643,
+      "length": 258,
+      "sha256": "792425610ec8a645f6465d186ffb7765cd7671a391e5abd91a647bfec19a9562"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "c54328ec3f7fca7a": {
    "en": "His drivers raced the old cars, finishing a lap down in 16th and 17th, and just before the next round, in Spain, came word that the talks had broken down.",
@@ -60,7 +95,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Honda, Super Aguri's backer, on its own history",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/machine/2008_SuperAguriSA08/",
+      "offset": 2643,
+      "length": 258,
+      "sha256": "792425610ec8a645f6465d186ffb7765cd7671a391e5abd91a647bfec19a9562"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -114,27 +114,6 @@
    "checker": "race-checker-52",
    "checked_on": "2026-12-27"
   },
-  "b2cf0e398b61d010": {
-   "en": "The championship leader's troubles had begun on Friday, when Massa hit oil from Alonso's blown engine and crashed heavily at Stowe.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
-     "offset": 3437,
-     "length": 124,
-     "sha256": "861a5d453bcc3578463098e485c2cd50c6ae9f2623e1bc0463cbad9db66b48cc"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
-     "offset": 3562,
-     "length": 86,
-     "sha256": "ad912ff30f262366e46d991a5c79dfd9a9456eec8c4b03ba06076a8ae84a47d4"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
-  },
   "29a4b8bdaa1a7a2f": {
    "en": "Rain began as the start approached, and the field set off on intermediates, the grooved tyres for a track that is damp rather than flooded.",
    "verdict": "supported",
@@ -513,6 +492,48 @@
    ],
    "checker": "race-checker-52",
    "checked_on": "2026-12-27"
+  },
+  "869b4fb78bbe194c": {
+   "en": "According to formulaonehistory.com, the championship leader's troubles had begun on Friday, when Massa hit oil from Alonso's blown engine and crashed heavily at Stowe.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
+     "offset": 3437,
+     "length": 124,
+     "sha256": "861a5d453bcc3578463098e485c2cd50c6ae9f2623e1bc0463cbad9db66b48cc"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
+     "offset": 3562,
+     "length": 86,
+     "sha256": "ad912ff30f262366e46d991a5c79dfd9a9456eec8c4b03ba06076a8ae84a47d4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-42",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
+      "offset": 3437,
+      "length": 124,
+      "sha256": "861a5d453bcc3578463098e485c2cd50c6ae9f2623e1bc0463cbad9db66b48cc"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
+      "offset": 3562,
+      "length": 86,
+      "sha256": "ad912ff30f262366e46d991a5c79dfd9a9456eec8c4b03ba06076a8ae84a47d4"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

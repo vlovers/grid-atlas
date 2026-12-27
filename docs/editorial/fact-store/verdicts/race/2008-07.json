@@ -21,7 +21,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport and grandprix.com reports written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-canadian-grand-prix-report",
+      "offset": 55,
+      "length": 164,
+      "sha256": "d2215ceeecdf0d5ba1562b2fa4509c6d9fcc99e67e81a26b0a9bf47e41af49bb"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2008.html",
+      "offset": 3372,
+      "length": 117,
+      "sha256": "2eec154f63ae490246396cd8d892f355cc2d33dda9bf83b54dfb30bb7c3d84a1"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "8ecbf3502c50833f": {
    "en": "Team-mate Nick Heidfeld was on a single-stop plan, so Kubica needed a gap of 16 seconds.",
@@ -161,7 +182,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-canadian-grand-prix-report",
+      "offset": 1645,
+      "length": 142,
+      "sha256": "8b8242f67d7fd137eb1d6da131e774db220ca5f4333e04b038e5035ad467a0a6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-canadian-grand-prix-report",
+      "offset": 1788,
+      "length": 201,
+      "sha256": "ee3fbfcf87806b4a0ad50ede2a705c2ce6c8b688248249e606caedd1033c5042"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-canadian-grand-prix-report",
+      "offset": 1990,
+      "length": 181,
+      "sha256": "45b868c9d5c5794f81a7ebc19d54713fa80cf632d405a846bf79435e590f9270"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "31dde5fe0bf5be58": {
    "en": "Räikkönen said that misjudging something at speed, as he had in Monaco, was one thing, and running into a stationary car at a red light quite another.",
@@ -182,7 +230,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Raikkonen's own words in the report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2008.html",
+      "offset": 786,
+      "length": 42,
+      "sha256": "bf0b4fa0430edba950902f2ae247cf2c2f23d42c9e6698d7726278ad9fd4634e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2008.html",
+      "offset": 829,
+      "length": 180,
+      "sha256": "e7808d21be31d14a280266c09a7b319e1bbfa40a9e763ebabd9aa94b101f59a4"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "e683a46a229b1e5c": {
    "en": "Hamilton answered that the two cars side by side had been hard to read, apologised, and stressed that it had not happened while racing; the stewards penalised him.",
@@ -221,7 +290,46 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words and the report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2008.html",
+      "offset": 2306,
+      "length": 177,
+      "sha256": "594cb2ce5dbda1ac5ff9baf1e54a9cca300a0d13e551b75b323a8935e161dbb9"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2008.html",
+      "offset": 2484,
+      "length": 68,
+      "sha256": "b749240fe0315a16485ad70df723d9a541f77d3cb5fe5f5710ae7403be291bbb"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2008.html",
+      "offset": 2784,
+      "length": 131,
+      "sha256": "0d1aa7d334f57a72e36f98e4f5c37b4e79682afc9221f915dab088a57e71f6b3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2008.html",
+      "offset": 2916,
+      "length": 115,
+      "sha256": "e3c6a283f014e599cf7916696df3655d8d3aeb7bd92c310f5eb3f8766b35b1b8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2008.html",
+      "offset": 1143,
+      "length": 109,
+      "sha256": "374724f9b2732a282f8dbb8c63566dea6c7b35de8a6111e4e960a96716641361"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "fbd6d198e0a19d01": {
    "en": "Kubica, now top of the championship on 42 points, thanked him drily for picking the other car.",
@@ -237,7 +345,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Kubica's own words in the Motor Sport report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-canadian-grand-prix-report",
+      "offset": 2172,
+      "length": 80,
+      "sha256": "1debde22ae1de824155d98853939bddf9285843db7d900a710be614b9631f16c"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

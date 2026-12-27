@@ -229,7 +229,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com writing at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2008.html",
+      "offset": 122,
+      "length": 219,
+      "sha256": "3ca65ac896e0868e36c05b70367603f58200c08d690ad2e3712411cce4fc33df"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2008.html",
+      "offset": 1114,
+      "length": 46,
+      "sha256": "409ebc43db9d18f4ca0eb0a3869b1c7891ce7b9d93b0d37ce6b71f85bcb19ddb"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

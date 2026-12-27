@@ -682,7 +682,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2008.html",
+      "offset": 3597,
+      "length": 44,
+      "sha256": "f2bdda6fcae1e659ed9a33be47757a51ffa5ffcba34ccbd11c7ef6bf2082c4ba"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2008.html",
+      "offset": 3642,
+      "length": 44,
+      "sha256": "ac15813ca80ebeafea3a5a5f39f68e794a810eb90af7d7c5102ea5d604494538"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "5cc922e4fe441d0e": {
    "en": "He answered that nobody could plan a race like that, and that whoever thought he would decide a championship or let Lewis past knew little about racing: a late stop would only have cost even more time.",
@@ -715,7 +736,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Glock's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2008.html",
+      "offset": 3687,
+      "length": 119,
+      "sha256": "46829015d4eeb0e86b6a179db49ea0604cbbf7f9c21f358f830e663baae6b5ab"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2008.html",
+      "offset": 3807,
+      "length": 47,
+      "sha256": "a12b915a08aefb9703980e3c21b3c88553136ec66c9267bab2601562f4f799ec"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2008.html",
+      "offset": 3855,
+      "length": 19,
+      "sha256": "a628eb808ec138c9a605d608b218281d2957dd7becd49c9590dabf76915fb36f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2008.html",
+      "offset": 3875,
+      "length": 78,
+      "sha256": "c7303a2d682d2c2e00283446bf4b1c03ba4626c05e2c03a690e25eda7e1f19b1"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "2bcc3b341ffd69fa": {
    "en": "Years later he added that on the penultimate lap he had asked to come in, with the last corner already wet, and been told that the pit lane was closed, with people preparing the area where the first three cars would park.",
@@ -742,7 +796,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Glock's own words",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/25154101/how-lewis-hamilton-lost-won-first-world-championship-oral-history-2008-brazilian-gp",
+      "offset": 20057,
+      "length": 123,
+      "sha256": "37b199e503402318c3bc2b48d6e952e84d881adceeecc737f02ba24cd38592bb"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/25154101/how-lewis-hamilton-lost-won-first-world-championship-oral-history-2008-brazilian-gp",
+      "offset": 20181,
+      "length": 163,
+      "sha256": "75c0bf18aaf32bc8b32da54f95160d3d74c636db7a2fe83b87753bdb8064a42f"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/25154101/how-lewis-hamilton-lost-won-first-world-championship-oral-history-2008-brazilian-gp",
+      "offset": 20345,
+      "length": 113,
+      "sha256": "643060719f20693ef03408a30aa1574ae4e0c48f1b92bffc6182de8ac1a7373c"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "4e4bc6204def390e": {
    "en": "On the last lap, he said, he could barely keep the car pointing forwards.",
@@ -763,7 +844,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Glock's own words",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/25154101/how-lewis-hamilton-lost-won-first-world-championship-oral-history-2008-brazilian-gp",
+      "offset": 23400,
+      "length": 59,
+      "sha256": "84b43e7ef00ca281f66e0d0e784752dbf365c9a8285d5f3431d7c66ec4c234ed"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/25154101/how-lewis-hamilton-lost-won-first-world-championship-oral-history-2008-brazilian-gp",
+      "offset": 23521,
+      "length": 99,
+      "sha256": "e4e0c307e1de202689dda3e915b1f4f42936215d15102d5cceb38556f8fded61"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "8660e78a4c415e6a": {
    "en": "Vettel, who had passed him too, said that in the gathering dark he had not known whether the cars in front were rivals or backmarkers.",
@@ -790,7 +892,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2008.html",
+      "offset": 5794,
+      "length": 73,
+      "sha256": "b4e6c5839bf0a7230825c0135983706f0359a4336aad801b337535ba5ccd55bc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2008.html",
+      "offset": 5868,
+      "length": 188,
+      "sha256": "22d14ad0a978f7375597a18c2114ee84b56a1f97883ba3d192371b40b1b2649d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2008.html",
+      "offset": 6057,
+      "length": 145,
+      "sha256": "07681a1ba0c567e578cc56d09adc6a29b644b736e2678d910a90a8fef30172a5"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "09554a20186cf384": {
    "en": "Massa climbed out, bowed to the crowd and held back tears on the podium.",

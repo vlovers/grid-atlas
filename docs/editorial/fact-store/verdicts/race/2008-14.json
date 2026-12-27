@@ -308,7 +308,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-italian-grand-prix-report",
+      "offset": 5407,
+      "length": 275,
+      "sha256": "d3feb9ac5b8ed13bb59526e6b94416d76dc26a0e46c20eb1ec859d128f4fec27"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-italian-grand-prix-report",
+      "offset": 4970,
+      "length": 195,
+      "sha256": "e872bf266a7c2a49400a58cf1c9856383cfc03d54f416079ba9e3d6173179c14"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "c9794220b5514cfe": {
    "en": "He charged to seventh, one place behind Felipe Massa, and left Monza ahead in the championship by a single point, 78 to 77.",
@@ -351,7 +372,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "contract and lap times only",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/reports/f1/2008-italian-grand-prix-report",
+      "offset": 4351,
+      "length": 203,
+      "sha256": "7d6e70044bf1c79926148fb012f8e4fc06a554668406aab9237f022c78201afa"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2008.html",
+      "offset": 9487,
+      "length": 74,
+      "sha256": "811eab9b674db3cbea191beaebfda918af154910036f21259f739a758dfa6b1a"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "26f1ef689b38fd38": {
    "en": "The other loser was Vettel's team-mate Sébastien Bourdais, who had qualified fourth, stalled on the grid, lost a lap and still lapped faster than anyone except Kimi Räikkönen.",
@@ -456,7 +498,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "team sale and result only",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2008.html",
+      "offset": 2447,
+      "length": 119,
+      "sha256": "1f4a6b072960918f04f9c3d00c0b798ebfce590168683281915180deb31c1af7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2008.html",
+      "offset": 2775,
+      "length": 120,
+      "sha256": "7660c1dea3e62bec947cefdf053d8532061731b09744392d54ccec87e746b5fb"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "964abef4f5370f0a": {
    "en": "Red Bull had even given up Ferrari engines for Renault ones a couple of years earlier, and now a Ferrari-powered customer had beaten it.",

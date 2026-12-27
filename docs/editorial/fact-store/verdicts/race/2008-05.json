@@ -244,7 +244,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/news/2008/5/6/super-aguri-to-withdraw-from-f1",
+      "offset": 249,
+      "length": 149,
+      "sha256": "666568f9fe4b47d21c82108440ffa9a98b05670726d7a3ef5b74a75bbbb8946a"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/super-aguri-withdraw-from-f1-1.1221496",
+      "offset": 2109,
+      "length": 356,
+      "sha256": "25909a7fe4c68ee5ddc1e6b3f7e86582b44f277bf22739ee95098d974082a08a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2008-turkish-grand-prix/",
+      "offset": 3242,
+      "length": 90,
+      "sha256": "f19ef26342efcd0c964f216131029bf8a8a1ce9862e3a79d36527e504d9515dd"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "ac6a8a2b4f8dcb51": {
    "en": "Those points mattered in a tight championship: Räikkönen now had 35, with Massa and Hamilton level on 28.",

@@ -240,17 +240,22 @@
    "checked_on": "2026-12-27",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "not_sensitive",
-    "why": "with the single-publisher injury detail removed the sentence reports only a racing collision, no injury or blame",
+    "basis": "two_independent",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2007-australian-grand-prix/",
       "offset": 10755,
       "length": 209,
       "sha256": "700c047b2a0de8e53f98933b1326b75e046cf5cc0709836d1d9d65f513cdb751"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2007.html",
+      "offset": 8427,
+      "length": 477,
+      "sha256": "93f0e8d3dec5e5f005d4ce4a3573a73c6068049be9cf530751bbaf91cc9f0c6a"
      }
     ],
-    "checker": "race-sensitive-41",
+    "checker": "race-sensitive-42",
     "checked_on": "2026-12-27"
    }
   }

@@ -100,7 +100,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2008.html",
+      "offset": 5556,
+      "length": 76,
+      "sha256": "d7c83def2eaada98e3927e27e58dadf2102a184810d2e04f86ce99b052d8f0fa"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2008.html",
+      "offset": 5633,
+      "length": 187,
+      "sha256": "9a317de9f79a4821a84fef368893a2637f31c2d586b14e681a24aec5a41574c7"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "27e0c01bba36eec0": {
    "en": "Lewis Hamilton won the race, thanks partly to a mistake: on the flooded run through Tabac he touched the barrier and punctured a rear tyre.",

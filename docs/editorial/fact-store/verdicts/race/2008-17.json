@@ -61,7 +61,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2008.html",
+      "offset": 328,
+      "length": 161,
+      "sha256": "92f00babcbc38114cf88a3e969050ffa8f65b9dec1ddfb5be177f631b550b033"
+     },
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2008.html",
+      "offset": 490,
+      "length": 198,
+      "sha256": "8192d14c7972d6c31d283a2f10f18981a32474607e8d307301cda607b484bed4"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "74aab62a52c8742d": {
    "en": "Massa admitted that winning had been impossible; the two extra points left him seven behind Hamilton before Brazil.",

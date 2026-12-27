@@ -27,28 +27,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
-  },
-  "b76dc44fdb93b987": {
-   "en": "Marshals had trouble freeing him; he suffered concussion and was taken for checks.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/spanish-gp-2008.html",
-     "offset": 676,
-     "length": 191,
-     "sha256": "5c2148a1ae97340063e13ee2d95f7ed8cc21e352178454be4629e9c15640cc8d"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2008-spanish-grand-prix/",
-     "offset": 9838,
-     "length": 60,
-     "sha256": "d2ecc13c2e30e040b74bf9742df51e34be7ea8c5fae2834cf23444cd397509f1"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-52",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2008.html",
+      "offset": 352,
+      "length": 155,
+      "sha256": "41ba60f9193b92033b10085361db063f0915dbe1d7df4e007a7e9538f05e8a25"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2008.html",
+      "offset": 508,
+      "length": 167,
+      "sha256": "614cb965baf16d451fbe256f59908aa3acbee5e870b02a5cd2814b566cdbdddc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2008.html",
+      "offset": 1087,
+      "length": 164,
+      "sha256": "142f58705cf0c4aebb536876283596c4963d0bdc574f4d9993c4a5af04254873"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   },
   "f28271a0d07ba201": {
    "en": "The accident also trapped Nick Heidfeld, who had just inherited the lead.",
@@ -115,6 +121,48 @@
    ],
    "checker": "race-checker-52",
    "checked_on": "2026-12-27"
+  },
+  "5a1ebdc5addff429": {
+   "en": "Marshals had trouble freeing him; according to formulaonehistory.com, he suffered concussion and was taken for checks.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2008.html",
+     "offset": 676,
+     "length": 191,
+     "sha256": "5c2148a1ae97340063e13ee2d95f7ed8cc21e352178454be4629e9c15640cc8d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-spanish-grand-prix/",
+     "offset": 9838,
+     "length": 60,
+     "sha256": "d2ecc13c2e30e040b74bf9742df51e34be7ea8c5fae2834cf23444cd397509f1"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-42",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2008.html",
+      "offset": 676,
+      "length": 191,
+      "sha256": "5c2148a1ae97340063e13ee2d95f7ed8cc21e352178454be4629e9c15640cc8d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2008-spanish-grand-prix/",
+      "offset": 9838,
+      "length": 60,
+      "sha256": "d2ecc13c2e30e040b74bf9742df51e34be7ea8c5fae2834cf23444cd397509f1"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
