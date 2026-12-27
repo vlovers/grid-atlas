@@ -505,39 +505,6 @@
    "checker": "season-checker-15",
    "checked_on": "2026-12-25"
   },
-  "4e772eadea857c04": {
-   "en": "Only four cars were still running to cross the line, and Ligier had its first win in 15 years; for Panis it remained the only one of his Formula 1 career.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://ligierautomotive.com/en/news/monaco-1996-a-legendary-victory/",
-     "offset": 2890,
-     "length": 82,
-     "sha256": "b3a9668e88cb89f8aaa810fc78e2d5ccc888cb2710d19d79b19cf275d4194047"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1996/18/field-of-dreams/",
-     "offset": 231,
-     "length": 34,
-     "sha256": "20436490cd945fa8e70e1114b64ff16bd76a12dbc3dc9cba0c68f8192fcc968c"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1996/18/field-of-dreams/",
-     "offset": 266,
-     "length": 63,
-     "sha256": "2499c1fdb90223ef20981ed17cbd2cda145b8500540c2cd1967617f348f58091"
-    },
-    {
-     "url": "https://ligierautomotive.com/en/news/monaco-1996-a-legendary-victory/",
-     "offset": 915,
-     "length": 111,
-     "sha256": "86e2085ef56b3ab1d5ad166f82f5579e702f8b46a0e579c9a8623e9464fcbb5a"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "checker": "season-checker-15",
-   "checked_on": "2026-12-25"
-  },
   "3116e6ab99754c93": {
    "en": "Ferrari's new F310, designed under John Barnard, was also the first Ferrari with a V10 engine after seven years of V12s: smaller, lighter and less thirsty, with no loss of power.",
    "verdict": "supported",
@@ -968,6 +935,72 @@
    "f1db": "pinned archive row",
    "checker": "season-checker-15",
    "checked_on": "2026-12-25"
+  },
+  "5658271c8573bfd2": {
+   "en": "Only three cars were still running to take the chequered flag, and Ligier had its first win in 15 years; for Panis it remained the only one of his Formula 1 career.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1996-monaco-grand-prix/",
+     "offset": 11121,
+     "length": 512,
+     "sha256": "c6cf5e6dc7ade1d96fe617b36afe1b172bc5b1d7ccec68e0bd36bbf3bd60d570"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1996/18/field-of-dreams/",
+     "offset": 231,
+     "length": 34,
+     "sha256": "20436490cd945fa8e70e1114b64ff16bd76a12dbc3dc9cba0c68f8192fcc968c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1996/18/field-of-dreams/",
+     "offset": 266,
+     "length": 63,
+     "sha256": "2499c1fdb90223ef20981ed17cbd2cda145b8500540c2cd1967617f348f58091"
+    },
+    {
+     "url": "https://ligierautomotive.com/en/news/monaco-1996-a-legendary-victory/",
+     "offset": 915,
+     "length": 111,
+     "sha256": "86e2085ef56b3ab1d5ad166f82f5579e702f8b46a0e579c9a8623e9464fcbb5a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-confirm-11",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a race result only; formulaonehistory.com names three cars at the flag and F1DB lists Frentzen as withdrawn after 74 of 75 laps",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1996-monaco-grand-prix/",
+      "offset": 11121,
+      "length": 512,
+      "sha256": "c6cf5e6dc7ade1d96fe617b36afe1b172bc5b1d7ccec68e0bd36bbf3bd60d570"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1996/18/field-of-dreams/",
+      "offset": 231,
+      "length": 34,
+      "sha256": "20436490cd945fa8e70e1114b64ff16bd76a12dbc3dc9cba0c68f8192fcc968c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1996/18/field-of-dreams/",
+      "offset": 266,
+      "length": 63,
+      "sha256": "2499c1fdb90223ef20981ed17cbd2cda145b8500540c2cd1967617f348f58091"
+     },
+     {
+      "url": "https://ligierautomotive.com/en/news/monaco-1996-a-legendary-victory/",
+      "offset": 915,
+      "length": 111,
+      "sha256": "86e2085ef56b3ab1d5ad166f82f5579e702f8b46a0e579c9a8623e9464fcbb5a"
+     }
+    ],
+    "checker": "race-confirm-11",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

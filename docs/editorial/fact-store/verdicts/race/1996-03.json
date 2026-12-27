@@ -241,8 +241,8 @@
    "checker": "race-checker-40",
    "checked_on": "2026-12-27"
   },
-  "d1cd356242750be8": {
-   "en": "Then, after refuelling, the Ligier burst into flames, which stretched the interruption further, and again the driver got away.",
+  "7932eb38db22bebc": {
+   "en": "Then, according to formulaonehistory.com, after refuelling, the Ligier burst into flames, which stretched the interruption further, and again the driver got away.",
    "verdict": "supported",
    "evidence": [
     {
@@ -259,12 +259,12 @@
     }
    ],
    "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-30",
+   "checker": "race-confirm-11",
    "checked_on": "2026-12-27",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "not_sensitive",
-    "why": "a fire with no one hurt; the one-publisher cause is dropped, so no blame is stated",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com is the only publisher stored for the fire and the escape, so it is named",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/1996-argentine-grand-prix/",
@@ -279,7 +279,7 @@
       "sha256": "8d5c4375f48ab6c825e222896c22c166df91ab57a38956cb87d2c55461c1ec7a"
      }
     ],
-    "checker": "race-sensitive-30",
+    "checker": "race-confirm-11",
     "checked_on": "2026-12-27"
    }
   }

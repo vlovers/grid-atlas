@@ -300,7 +300,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "grandprix.com alone carries the widow, Beregovoy and the state money; Motor Sport supports the political backing",
+    "why": "grandprix.com, named in the sentence, for the friendship and the state money",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/french-gp-1996.html",
@@ -325,15 +325,9 @@
       "offset": 1811,
       "length": 176,
       "sha256": "e1a2e9124cf295f3ab25855593990c6fb087a2b26d7b454a2d3163ad79e640a0"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/database/circuits/magny-cours",
-      "offset": 640,
-      "length": 401,
-      "sha256": "88e987b4a9e0a1e3e88e63278934aa906fad38a3e4bae314434097a891247220"
      }
     ],
-    "checker": "race-sensitive-30",
+    "checker": "race-confirm-11",
     "checked_on": "2026-12-27"
    }
   }
