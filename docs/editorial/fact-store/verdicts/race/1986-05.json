@@ -47,7 +47,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-31",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+      "offset": 49,
+      "length": 148,
+      "sha256": "dbc51b6ccc27c84007168237bcfd108c89d1c971fcf800f533971ce97aa64b07"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-2026/80/why-gordon-murrays-brabham-bt55-never-fulfilled-its-lowline-promise/",
+      "offset": 298,
+      "length": 346,
+      "sha256": "8f805ac165899ba08f62ce6f13ab3828c850612c49641334934bf857bbdf5af3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+      "offset": 198,
+      "length": 61,
+      "sha256": "c9779e9f8283641dd88c368d5256382535cd98153a3a00975e405831168ffb48"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+      "offset": 260,
+      "length": 75,
+      "sha256": "98021d591433b6c35932159f6e521c8cd614014bc93bdb1e5a03a0b0fe1ecc49"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
   },
   "f616b1218ab7c4be": {
    "en": "As grandprix.com tells it, the marshals were ill-equipped to turn the car over and the wait for a helicopter was long; de Angelis died in hospital in Marseille.",
@@ -68,7 +100,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-31",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+      "offset": 336,
+      "length": 142,
+      "sha256": "5c0dc0fd665a5d7b0c6bb3f8c43441d962afe38009c98518dacaad70da6f8282"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/cruel-tragedy-of-elio-de-angelis-an-f1-gentleman-with-the-talent-to-take-on-senna/",
+      "offset": 3165,
+      "length": 570,
+      "sha256": "775a12de8a43416faccb4ee0a7aa971daa9e84594433953643dcc3dbaedd8125"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+      "offset": 260,
+      "length": 75,
+      "sha256": "98021d591433b6c35932159f6e521c8cd614014bc93bdb1e5a03a0b0fe1ecc49"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
   },
   "afd3535c5d58bb62": {
    "en": "The episode brought in new safety standards for Formula 1 testing.",

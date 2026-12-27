@@ -614,7 +614,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-31",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Patrick Head's own words, with the Goodyear statement he answers",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1-1986-australian-gp/",
+      "offset": 6844,
+      "length": 220,
+      "sha256": "cd781d09bd52f442bb4e765a5abb3ff3d0f10a2aa22329b97f17c531b226af7e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1-1986-australian-gp/",
+      "offset": 7065,
+      "length": 34,
+      "sha256": "e27831f7b4419a915799228a144ba198a1ad50bbfdcd3cdbd99bd68c6fad5a8d"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
   },
   "499a900570be89d1": {
    "en": "Piquet rejoined far behind Prost and set one fastest lap after another, the best of them on the very last, but finished 4.2 seconds short.",

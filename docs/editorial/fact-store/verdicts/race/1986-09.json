@@ -53,7 +53,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-31",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of August 1986, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+      "offset": 12959,
+      "length": 112,
+      "sha256": "107edf7325d0c184944c4ddcb66d301e28973ffb4e1b4e336fb885ea9c914988"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1986.html",
+      "offset": 1676,
+      "length": 106,
+      "sha256": "785eef9e6258b49072175f569055f4c4760991e0ee263273a54c82cadce4702d"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
   },
   "1ae0c48ab35fcb67": {
    "en": "Nigel Mansell, whose own car had failed at the first start, needed two laps to get used to the spare, then closed on Piquet.",

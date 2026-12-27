@@ -81,7 +81,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-31",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of October 1986, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1986/21/formula-one-italian-grand-prix/",
+      "offset": 933,
+      "length": 120,
+      "sha256": "fb0d25cefd83e622aa116a94c436af24d4b95b3b980e70b599d3532dff0485d7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1986/21/formula-one-italian-grand-prix/",
+      "offset": 10936,
+      "length": 199,
+      "sha256": "c6ffb66d1c2cd6e3d9631eff086272ce56952f08ecaf1619c6f56ebd43f59858"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
   },
   "7765cde2cd11b8cf": {
    "en": "By the time the black flag came out, his Porsche engine was failing, and he coasted past it to a halt.",
@@ -122,7 +143,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-31",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of October 1986, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1986/21/formula-one-italian-grand-prix/",
+      "offset": 11136,
+      "length": 333,
+      "sha256": "a27c58b4e461bed13f36f7b916ec1df467c422c5c04313e08448e6af6508e93c"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

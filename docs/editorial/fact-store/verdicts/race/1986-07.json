@@ -95,7 +95,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-31",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1986-detroit-grand-prix/",
+      "offset": 3333,
+      "length": 106,
+      "sha256": "25ef3e898df551efae030ed60675180c71af21c4dcdebebec699f84907269eb2"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1986.html",
+      "offset": 203,
+      "length": 368,
+      "sha256": "8f7f8e32fe99ed65bad520661ec1b250d4f393ff1b01692881735c888d65e624"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1986-detroit-grand-prix/",
+      "offset": 3541,
+      "length": 102,
+      "sha256": "163014cc2cecefb765e49c2cda4f6103148c1e647fc47039d6374a10d788bf9c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1986-detroit-grand-prix/",
+      "offset": 5925,
+      "length": 74,
+      "sha256": "f31531da97707ff175ac813d33ccd7c134200f975539bb453f9646559fc6e1b9"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
   },
   "802a29618e224fa3": {
    "en": "Senna led at first, lost the place to Mansell and took it back when the Williams developed trouble with its brakes.",

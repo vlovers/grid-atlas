@@ -117,7 +117,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-31",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/cruel-tragedy-of-elio-de-angelis-an-f1-gentleman-with-the-talent-to-take-on-senna/",
+      "offset": 4066,
+      "length": 161,
+      "sha256": "a1fac2e811d5630b41043bafe1494ff760aa0749f4bcc358312676d91405370c"
+     },
+     {
+      "url": "https://www.racefans.net/?p=45675",
+      "offset": 935,
+      "length": 347,
+      "sha256": "6e0c37f4a2530ac88f196d8cc847346836cd95b9738e483bd282a12fa41780d6"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
   },
   "d6b74127f3d2c7d4": {
    "en": "The afternoon start left the mechanics a long morning, which they used to renew hard-worked parts such as brakes and transmissions.",
