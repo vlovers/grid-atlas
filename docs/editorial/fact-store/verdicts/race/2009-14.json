@@ -874,7 +874,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "World Motor Sport Council statement quoted in full",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/5574318/fia-statement",
+      "offset": 6574,
+      "length": 241,
+      "sha256": "25339ee77062c9307ad90180de7d8914d8ee12181a34a9a04f03e5444054bb4c"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

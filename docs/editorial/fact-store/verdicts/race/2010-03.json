@@ -125,7 +125,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-2010.html",
+      "offset": 3803,
+      "length": 194,
+      "sha256": "cbebbbca877e8e2530d1e89f823536389e902cf0f2dd72004f9813063807110d"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "5ad213f95b5af5d4": {
    "en": "Massa's seventh place was enough to make him leader of the championship.",

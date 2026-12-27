@@ -38,7 +38,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an overtake, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 6053,
+      "length": 198,
+      "sha256": "bd350ad37b965cb56b7160498af88f6037a5694199f4041147e45771f8e94f1a"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "a950586872431063": {
    "en": "Schumacher squeezed him towards the pit wall; Barrichello got through, and the stewards later gave the German a 10-place grid penalty for Spa.",
@@ -59,7 +74,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2010-hungarian-grand-prix/",
+      "offset": 10309,
+      "length": 147,
+      "sha256": "73fa4f64a23a43d2ca98156ec82fdef7e4e578c2659ff1cf3d5e182e2dcec045"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 6346,
+      "length": 91,
+      "sha256": "77277a43ab08140c00104da3dbded2e32c041a0ba613592aee441b8e470fb598"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "645d220f8c872e3a": {
    "en": "The next day Schumacher apologised on his website: he had meant to make the pass hard, he wrote, but not to endanger Barrichello.",
@@ -86,7 +121,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Schumacher's own words",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-apologises-to-barrichello-1.1247241",
+      "offset": 788,
+      "length": 64,
+      "sha256": "0d53d58a9af8e9e1d92a15033223faf5a0d2bd40e4ec65bb4b16162d1501bc3f"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-apologises-to-barrichello-1.1247241",
+      "offset": 1097,
+      "length": 194,
+      "sha256": "4718b8b7e8e03695a0eb962fab8336c512dfb017a7c1789509f7b9c367bb84b7"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-apologises-to-barrichello-1.1247241",
+      "offset": 1292,
+      "length": 61,
+      "sha256": "a9f3fce6c21cc4308ab754baa6ddca640847227fbf194a729537f332193d7f6c"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "0a19155f1f8954e0": {
    "en": "The race itself turned on a safety car, brought out after 14 laps by debris from Vitantonio Liuzzi's front wing.",
@@ -159,7 +221,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "R and Vettel's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 4078,
+      "length": 106,
+      "sha256": "0417bbe82bbc167708a6cd43e65d53a43c8458716abd2d7002b9478686b1bd6b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 4268,
+      "length": 176,
+      "sha256": "4cffd6c54b0b3287579914806625ea4957c2e6ec9f6ba9962219ce4021bae7a8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 3473,
+      "length": 135,
+      "sha256": "cbe4b76377c048bb8cecabff5269336dbc31e1f228258cf222ac98a4749251e7"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "4403df3ce39225e8": {
    "en": "\"I was sleeping at the restart,\" he admitted afterwards, having relied too much on the radio.",
@@ -262,7 +351,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 983,
+      "length": 45,
+      "sha256": "0ef383c91dd1ca667b076f9a7a4ad9e536cd31511ce1e9b08e5be95bdc2d3f20"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

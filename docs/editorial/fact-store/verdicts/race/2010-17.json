@@ -237,7 +237,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2011/16/nigel-roebuck-6/",
+      "offset": 29779,
+      "length": 184,
+      "sha256": "638a972b2dff6280e0ec45c369151ad387acd88f3a6419c0f0b62e92996452e5"
+     },
+     {
+      "url": "https://www.the-independent.com/sport/motor-racing/dramatic-win-sees-alonso-claim-summit-2115287.html",
+      "offset": 753,
+      "length": 169,
+      "sha256": "8e23fcc79a28f8113174fbb1b1e02599a64eada8f36e332572143b3830d3a89f"
+     },
+     {
+      "url": "https://www.the-independent.com/sport/motor-racing/dramatic-win-sees-alonso-claim-summit-2115287.html",
+      "offset": 2397,
+      "length": 352,
+      "sha256": "838c5c3b268c2617c892058ac11b472f79469bfdf2c4b423fca5461146bad01d"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "051ed9e8e000c656": {
    "en": "Motor Sport's reporter thought him unlucky: at Tilke's other circuits he would have spun harmlessly on a wide asphalt run-off and carried on, but here a wall stood at that spot.",
@@ -374,8 +400,8 @@
    "checker": "race-checker-54",
    "checked_on": "2026-12-27"
   },
-  "0c3cb976a67bacaf": {
-   "en": "The Korean Grand Prix did not last: with the circuit so remote and hotel rooms scarce, the race soon became unpopular and, with funding a problem too, left the calendar after four editions.",
+  "1028d4ce3492ae5f": {
+   "en": "The Korean Grand Prix did not last: with the circuit so remote and hotel rooms scarce, the race soon became unpopular and left the calendar after four editions.",
    "verdict": "supported",
    "evidence": [
     {
@@ -391,9 +417,30 @@
      "sha256": "3c2996f8a5969251eb1815b49d70c512bca6d3aab7aa036553c7fbe9c4026ee2"
     }
    ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "funding rests on one later article and is dropped",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/yeongam/",
+      "offset": 867,
+      "length": 161,
+      "sha256": "75309eea8eac2a4932cd3a44ffd2f2fe3b4f793bb5f14f60c8c1e17d914bdce7"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/circuits/korea/",
+      "offset": 5803,
+      "length": 166,
+      "sha256": "3c2996f8a5969251eb1815b49d70c512bca6d3aab7aa036553c7fbe9c4026ee2"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

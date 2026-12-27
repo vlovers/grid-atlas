@@ -21,7 +21,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Webber's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2010.html",
+      "offset": 324,
+      "length": 36,
+      "sha256": "2b7c08e9c17474b16fb12c42cfbbd80b695bbe3a13394ef1dd3de041076e8a01"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2010.html",
+      "offset": 361,
+      "length": 49,
+      "sha256": "07d0939cb476d50713f97a93c420922bdaa894f5c1585002e17c078949e1c801"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "321f7c6b4dd113ea": {
    "en": "The line was aimed at his own team.",
@@ -42,7 +63,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2010.html",
+      "offset": 99,
+      "length": 224,
+      "sha256": "189a4e2b86d29eed4e4cf4bdd176bf6c128e69b9a189c70354af49f94c456111"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2010.html",
+      "offset": 361,
+      "length": 49,
+      "sha256": "07d0939cb476d50713f97a93c420922bdaa894f5c1585002e17c078949e1c801"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "1b4e2300d4d60b0b": {
    "en": "Before the race he was fourth in the championship on 103 points, 12 behind Vettel, with Lewis Hamilton leading on 127.",
@@ -91,7 +133,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2011/16/nigel-roebuck-6/",
+      "offset": 20557,
+      "length": 266,
+      "sha256": "1e3d35f4b4e10a1e1da5458e679b4946fdfbd5657c5cde82e3efb532d69675ae"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2010.html",
+      "offset": 411,
+      "length": 197,
+      "sha256": "dac50b1ca8fbe63ba7e7a8ddf972094d73f8f44d1c700eebd625495edef45883"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "bd16b85a01b139aa": {
    "en": "The explanation was that Vettel was narrowly ahead on points; Motor Sport's reporter thought it an error of judgement that guaranteed unrest.",
@@ -106,7 +168,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2011/16/nigel-roebuck-6/",
+      "offset": 20824,
+      "length": 183,
+      "sha256": "24d246531e12e6617eb968e1d128b4d02ff8d6d21bcc9a038845c3262c048135"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "388f49ef1f1cd40e": {
    "en": "Team principal Christian Horner took responsibility for the decision and denied favouring Vettel.",
@@ -127,7 +204,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "speedcafe report written at the time",
+    "evidence": [
+     {
+      "url": "https://speedcafe.com/horner-denies-favouring-vettel-again/",
+      "offset": 613,
+      "length": 230,
+      "sha256": "7b5de406b5367c0c7628dd53da895895fcdec8fc0702e9a68ba8568c50aca097"
+     },
+     {
+      "url": "https://speedcafe.com/horner-denies-favouring-vettel-again/",
+      "offset": 1535,
+      "length": 100,
+      "sha256": "85fab650806bcff0bc846735566e153970c4bf9195725c477a462aa782e4d944"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "74bbac771209355f": {
    "en": "Minutes before the start Webber's father Alan muttered to that reporter that he had never seen his son like this.",
@@ -238,7 +336,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Webber's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2010.html",
+      "offset": 2567,
+      "length": 183,
+      "sha256": "0a3ba0cedd0a6fafc6cd6d3fddb0a9ae0c765db1e13e1a1ab37d95a345b470d6"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "6b443d22d5c6acf8": {
    "en": "Fernando Alonso, meanwhile, was penalised with a drive-through for cutting a corner as he passed Robert Kubica, a decision in which former winner Nigel Mansell had assisted the stewards.",
@@ -259,7 +372,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2010.html",
+      "offset": 3067,
+      "length": 117,
+      "sha256": "e601a71f99870b62b306c73d4713b46e0d819883096bcec63c74a0ba159b390c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2010.html",
+      "offset": 3185,
+      "length": 161,
+      "sha256": "be71aa223cc381d5893c2f10e7008622761652340a77b34793d0ea8909120126"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "a00622da1010d3e0": {
    "en": "A safety car appeared just as the Spaniard was about to serve it, and he finished 14th.",

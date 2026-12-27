@@ -88,7 +88,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "first-corner contact, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2010.html",
+      "offset": 2681,
+      "length": 157,
+      "sha256": "dbe1fa461171d08261f6fe329169fa61f690ee1c65592b32871e74937c35e4af"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2010.html",
+      "offset": 2839,
+      "length": 98,
+      "sha256": "7e4d9a6c3c906fcff51a024a09cf1427590f81317aa9852e0c65fd239444f45b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2010.html",
+      "offset": 796,
+      "length": 183,
+      "sha256": "00904e846ac95591b430ddf51714e5ebc8cea0613d9ce9e4d05f1d2399412ee8"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "c69bf4bab8d2439f": {
    "en": "So he stopped after six laps, ran off the road almost at once and then began setting the quickest sector times of anyone by a distance.",
@@ -240,7 +267,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2010.html",
+      "offset": 4969,
+      "length": 172,
+      "sha256": "6fa499abf05f2836f60cb2bb75cfdacd72afcc039da16a39d899a1b8b64002da"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2010.html",
+      "offset": 5142,
+      "length": 57,
+      "sha256": "94f9097850d7829ec39f69845cc612212f640f57cddd4f3ed3f302e3119b6e29"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "f79f15576d721c25": {
    "en": "On the radio during the chase Hamilton had already called the decision to bring him in \"a terrible idea\".",

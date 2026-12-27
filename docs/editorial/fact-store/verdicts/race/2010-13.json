@@ -82,7 +82,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "R and Kubica's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+      "offset": 2497,
+      "length": 164,
+      "sha256": "19f7823057494d546264c5f84a557813887cfd1089ca347686b3631ee3b9b19c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+      "offset": 2840,
+      "length": 112,
+      "sha256": "d098556b6e5fee52efeec355ab7f3674976fd4b5331a8d6631e1c3186694d054"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

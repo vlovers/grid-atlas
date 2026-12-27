@@ -210,7 +210,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "R, Patrick Head's estimate",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2010.html",
+      "offset": 6324,
+      "length": 269,
+      "sha256": "3a97bb26281779bb89e2a0748da0f94fe485889c41adad26cf7ffe96fa6452b0"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2010.html",
+      "offset": 6594,
+      "length": 150,
+      "sha256": "db7bc4605f206d7b8e82ff5db91f5424573f37318bde9fbd8c82b351fc777070"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "f71b58935fcb4e16": {
    "en": "So four men went to the last race: Alonso on 246 points, Webber on 238, Vettel on 231 and Hamilton on 222.",

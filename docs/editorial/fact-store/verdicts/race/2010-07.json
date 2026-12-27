@@ -27,7 +27,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 93,
+      "length": 193,
+      "sha256": "3ffd5862012381744a770e9742d8ab99cf856bfaa79659d00b88bed6aca4e59c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 4431,
+      "length": 237,
+      "sha256": "570b26c2c9a6bb8bc5372d8ba7f04126ad29a84812065f4d0d4bf2220dc126ba"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "efa3a0ff68a25edc": {
    "en": "Webber and Vettel had arrived level at the top of the championship on 78 points each, with Fernando Alonso on 75 and Button on 70.",
@@ -76,7 +97,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 2963,
+      "length": 143,
+      "sha256": "7e060ab058e6896b35af751265c1b9e0871826de5f01e215bdeee486c91e3d90"
+     },
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 3107,
+      "length": 118,
+      "sha256": "d01255362b48a054b07f6a1c559bf213a58567fa536fa1ffcd60a7aeaf0c2c3e"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "33452e05a2f5d478": {
    "en": "Vettel said he had been ahead and focused on his braking point; Webber said it looked as though the other car had turned sharply right into him.",
@@ -103,7 +145,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the drivers' own words at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/red-bull-pair-point-fingers-at-each-other-1.1246470",
+      "offset": 1002,
+      "length": 167,
+      "sha256": "8ed1346b197ae88f709e92700aa905363df7dc8e4b1fd15b4f550b2c352c7981"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/red-bull-pair-point-fingers-at-each-other-1.1246470",
+      "offset": 1889,
+      "length": 43,
+      "sha256": "4177dd1091bdebd9bf00a33c6fde540ffd2bdf2e8389476da436f22b8c72b4da"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/red-bull-pair-point-fingers-at-each-other-1.1246470",
+      "offset": 1933,
+      "length": 73,
+      "sha256": "e7d437f12eeb3b71980cdce9cf4b3c3ec5d1d61aaf2df397f22de75b6cbeb790"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "7d022e64d6234b82": {
    "en": "Team principal Christian Horner's first verdict was that both were at fault.",
@@ -130,7 +199,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's own words in a report at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 3845,
+      "length": 31,
+      "sha256": "318e9f4938eace568d69fd325e1486fde897b968a4394de8ff09abd2216b1ddd"
+     },
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 3608,
+      "length": 78,
+      "sha256": "274c72fbc8739ff87011e1cfa896154b76db154ff8f0dfaadf2669ceb0770eb6"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "aebee35b14c5be22": {
    "en": "A week and a half later he said that the team had been wrong to blame Webber.",
@@ -145,7 +235,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "crash.net report at the time of Horner's concession",
+    "evidence": [
+     {
+      "url": "https://crash.net/f1/news/160488/1/horner-red-bull-was-wrong-to-blame-webber",
+      "offset": 142,
+      "length": 328,
+      "sha256": "136fcf301c83fc2c495f5e6ca99ee1695f30d9735810b85eecbe1b53b871647a"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "d1c4128504e7f7cf": {
    "en": "The gift left Lewis Hamilton leading Jenson Button, and with 10 laps to go Button passed him into Turn 12, the big braking point after the back straight.",
@@ -200,22 +305,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
-  },
-  "5c30f4958cd68ba7": {
-   "en": "Grandprix.com suspected it was really a coded way of telling them to stay where they were.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
-     "offset": 4669,
-     "length": 102,
-     "sha256": "b8df949a1f09988a189d4e8470b24ebeb481191a53c9d74708711fedb010da06"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "radio instruction, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 4431,
+      "length": 237,
+      "sha256": "570b26c2c9a6bb8bc5372d8ba7f04126ad29a84812065f4d0d4bf2220dc126ba"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "e749ef4763db41b8": {
    "en": "Hamilton won, McLaren edged past Red Bull in the teams' table, and Ferrari, celebrating its 800th Grand Prix, could manage only seventh and eighth.",

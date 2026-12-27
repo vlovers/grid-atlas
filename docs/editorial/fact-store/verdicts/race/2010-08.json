@@ -103,7 +103,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "speedcafe report written when the deal was announced",
+    "evidence": [
+     {
+      "url": "https://speedcafe.com/montreal-confirms-f1-return-for-2010/",
+      "offset": 684,
+      "length": 239,
+      "sha256": "54dd4d228e5aef449b1ad717d57e60bd0c30d09186db8338dfebd51f95fb0dfd"
+     },
+     {
+      "url": "https://speedcafe.com/montreal-confirms-f1-return-for-2010/",
+      "offset": 924,
+      "length": 259,
+      "sha256": "2afc9f08c7424015da5cb7f3dfe57f6b9e0134339abcdfdf0efcad86b34b8bd2"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "02c8581343d60dbc": {
    "en": "Hamilton ended Red Bull's run of pole positions, and the rule that ties the top ten to their qualifying tyres turned the front of the grid into two camps.",
@@ -237,7 +258,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words in a report at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2010.html",
+      "offset": 878,
+      "length": 145,
+      "sha256": "d52b544239978bb28b08d1ee6738706302e90ea23a8047043fd6481da6568481"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2010.html",
+      "offset": 1024,
+      "length": 155,
+      "sha256": "144cf0e61881a3371d1cb2e5729b6c3137ff4196bdbdd71fe842e5822ba55fbe"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2010.html",
+      "offset": 1180,
+      "length": 70,
+      "sha256": "e4b051b94005c4906d45e0b17f9285bb613501b77159d514de29d78dd82c66ce"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "adceb280ef87facb": {
    "en": "Webber ran long on his hard tyres and led, then faded, and Hamilton reeled him in and went past, with Alonso following.",

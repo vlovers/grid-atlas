@@ -396,7 +396,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing performance and a seat",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2011/16/nigel-roebuck-6/",
+      "offset": 10947,
+      "length": 303,
+      "sha256": "ba3e8a61378ca46454e1e2df9e6319454ce903a74557ed960a48c02897c4dc8f"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "f074be6d8abcca38": {
    "en": "The Renault was very fast on the straights, where an F-duct, a system that stalls the rear wing to cut drag, served it well, and Yas Marina offered almost nowhere to pass.",
@@ -630,7 +645,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/abu-dhabi-gp-2010.html",
+      "offset": 7834,
+      "length": 132,
+      "sha256": "ce364e38bfc600f0292f6d4322f00371480d8f781fd11eb4d996859bdafc3a83"
+     },
+     {
+      "url": "https://www.grandprix.com/races/abu-dhabi-gp-2010.html",
+      "offset": 7967,
+      "length": 86,
+      "sha256": "4ea7900d0040b4c5dda1bc78368f2386eb789897827e30b09c31bb5c6cbcec74"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2011/16/nigel-roebuck-6/",
+      "offset": 11360,
+      "length": 110,
+      "sha256": "9fc6b5db585499a18fa3a1521e370c61edda835913f63afc228b755630f2921d"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "797c0246c345ac8d": {
    "en": "Once calmer, Alonso accepted that the Russian had only been doing his job; the fault, in the view of Motor Sport's reporter, lay with Ferrari.",
@@ -645,7 +687,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2011/16/nigel-roebuck-6/",
+      "offset": 11471,
+      "length": 156,
+      "sha256": "0f4e14af2920f2ba6db0be44b29a56bf57759b14936d7dd0ab164f81610114fb"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "75b31b1496e4676c": {
    "en": "Stefano Domenicali, the team principal, gave three reasons for the mistake: two cars had been used to mark one rival, the team had worried too much about tyre wear, and it had not allowed for how hard passing was.",
@@ -672,7 +729,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Domenicali's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/abu-dhabi-gp-2010.html",
+      "offset": 4311,
+      "length": 61,
+      "sha256": "d6b112c72571479b09de2df34f9f7e6a29acf5f9470ee40f7c4ac28a4e153f70"
+     },
+     {
+      "url": "https://www.grandprix.com/races/abu-dhabi-gp-2010.html",
+      "offset": 4373,
+      "length": 192,
+      "sha256": "644e89b9fafc322f9da2b98a3074f571321a93b9d0024cf5844678c68b2b3411"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "eb8b67a4c0a31aba": {
    "en": "In Italy the politician Roberto Calderoli was so angry at the strategy that he publicly demanded that company president Luca di Montezemolo resign.",
@@ -687,7 +765,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-54",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2011/16/nigel-roebuck-6/",
+      "offset": 232,
+      "length": 327,
+      "sha256": "2f839db0e90badef179219efa8a5364a37d382e90ec0f241f113e4db39515c82"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
   },
   "203b80bb7f10a6f7": {
    "en": "Webber, at 34, had the sympathy of much of the paddock, which felt he might not get another realistic chance.",
