@@ -1,0 +1,528 @@
+{
+ "race_id": "2020-15",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "9d833ec0d24e9f31": {
+   "en": "On the first lap in Bahrain, Romain Grosjean was travelling at 241 km/h on the exit of Turn 3 when, moving from left to right across the track, his right rear wheel touched the left front of Daniil Kvyat's AlphaTauri.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 9558,
+     "length": 287,
+     "sha256": "009a63d1b7eae8fab27b571d83fb175fdfee93be42dd436a0d216b301f257975"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "2652bb9bd6d626a7": {
+   "en": "According to the FIA's investigation, the Haas left the track on the inside and struck the triple guardrail at 192 km/h, with a peak force equivalent to 67g.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 9846,
+     "length": 216,
+     "sha256": "ae9478439091f2e4076924759cf02a0d28704f2e7d534896970ee5642d10b773"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 10207,
+     "length": 235,
+     "sha256": "e03b206e1418bbac18a86c3bcc04ed5fd60a3c411f513a3fc2ef59b2126a7be3"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "21eaf8aff4d6e518": {
+   "en": "The middle rail failed, the upper and lower ones bent badly, and the survival cell, the rigid shell around the driver, went through the barrier.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 10443,
+     "length": 280,
+     "sha256": "964c911c3cad4b0550af837909f528e6037c096b4921b42b41b1989ce3925b71"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "d189e46e9e2fe895": {
+   "en": "The engine and transmission had separated from it, and fire started behind the driver in the last moments of the impact.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 10724,
+     "length": 124,
+     "sha256": "6a883dafc600d596d9d81fb10257815b034cae9a7a3ec6373766c45b7d7ca0a9"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 11591,
+     "length": 170,
+     "sha256": "172cb1a7046a1119b840511e9e68f4a149894de5b8d6dde6c1caa7322aa4d6bf"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "58b6eead6f78b817": {
+   "en": "The red flag came about 5.5 seconds after the car hit the barrier.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 12280,
+     "length": 103,
+     "sha256": "6cc94470b158293fba104ba712f20aef6b463cf1e568e0b00a1ca0dcb0b4d915"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "155cb46e8a756c99": {
+   "en": "Both championships had been settled before the weekend, and attention had turned to the close fight in the midfield, for third place among the constructors.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 3211,
+     "length": 114,
+     "sha256": "11aa204abb3ec60d4da649a5799cd8b9047129c7937c4888e4480a99d30814d2"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 3326,
+     "length": 218,
+     "sha256": "f00559b59b25c91bb1872c30ce11b4e4d13deef9c127a8a4c1622ef985769353"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 10662,
+     "length": 90,
+     "sha256": "dbe0a5ca014a42d470e8bf1e7ecca7a35581505d27f28154a5d577d61c8bb63e"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "25ada0594b0b70ba": {
+   "en": "The medical car was there within 11 seconds, having taken a short cut that avoided Turn 1.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 12491,
+     "length": 203,
+     "sha256": "7090ea6136373ca228db84089007aeb85bef774d74ab0d74ae7944c9aeeffc10"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "0052164baffb23c6": {
+   "en": "On board were Dr Ian Roberts, who coordinates medical rescue for the FIA, Alan van der Merwe at the wheel and a doctor from Bahrain's side, each with a job agreed in advance.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 12695,
+     "length": 232,
+     "sha256": "368509e488e6936f474b48634e9f458147602612c1d0ca35d19033bb74c102c7"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "209279b1f3875bb8": {
+   "en": "Roberts went straight to the fire, saw Grosjean trying to get out and had a marshal turn a dry-powder extinguisher on the area round the cockpit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 12928,
+     "length": 206,
+     "sha256": "54676d08755d4a3574096ca538de22fe9e1e2bb546064ae09ac70becae193972"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "3a04c1c0290f3c6f": {
+   "en": "Van der Merwe fetched another extinguisher from the medical car, while the local doctor readied the trauma bag.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 13135,
+     "length": 134,
+     "sha256": "5d87ec77e7fef9ec58f16e8648b7c0ba47a4ce4ba8c81143bf66b6132e5e5ca9"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "030c5fe917ab5a5c": {
+   "en": "The way out was narrow, because the cell had come to rest against the upper rail, and Grosjean's left foot was trapped.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 11762,
+     "length": 137,
+     "sha256": "f7893682fdb529f59f2752b0de1cd5c4485f7e28c592b5b9f74512d004a875cc"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 11900,
+     "length": 168,
+     "sha256": "d094c0484a55aa35792c21d1a7ce1fcfe208caf514c421ed5e1e27555f962031"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "365ab385c9f96e72": {
+   "en": "He pulled the foot out of his boot, left the boot where it was, moved the dislodged headrest and the steering wheel aside and climbed out unaided, 27 seconds after the crash.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 12069,
+     "length": 210,
+     "sha256": "142c8ad344e9bec4dbf0505870c773ed5ff535162fae94fb5fdd76233d3649c4"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 13270,
+     "length": 79,
+     "sha256": "63e8843ff74cb382768cd8425462e7b5356637167b2c22e916070286fc86ec7e"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "ada8f4c38f5e6439": {
+   "en": "He had burns to the backs of both hands, was flown to a military hospital by helicopter and left it on 2 December.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 13350,
+     "length": 63,
+     "sha256": "a6b18ca57fe712a8fec0ce3fbf43e2ec638ed3100e7b74d1816222f6dc896e8e"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 13555,
+     "length": 121,
+     "sha256": "7c2de6cb9a1fc198e88dbd239b768731b26a2f13e132b5c282a428aac96952b8"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 13677,
+     "length": 70,
+     "sha256": "cb12816b8b0ae50ef21e5b6234642e390c585b94029a529cf7fadf9f388b3040"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "ba02441dbc89cb12": {
+   "en": "He missed the two remaining races, which were to have been his last with Haas, and his Formula 1 career ended there.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12237161/romain-grosjean-accident-findings-published-by-fia-with-fiery-bahrain-gp-crash-measured-at-67g",
+     "offset": 4270,
+     "length": 289,
+     "sha256": "c4298976d99256988b13f6bc8b21429408febc15d3313f58e951c5d5adaae834"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2021/102/f1-the-strange-season",
+     "offset": 10500,
+     "length": 168,
+     "sha256": "6ef01656262a173aeffe72fcb99734310bdb1edfa5d06ddb8abca7903600306b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "22979d2f6f3d07fd": {
+   "en": "The FIA's safety department interviewed those involved, examined the wreckage and video, and read the car's accident recorder and the accelerometers in the driver's earpieces.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 7755,
+     "length": 403,
+     "sha256": "c60bf93ef7dbdf0bd4fe20014f2f3e6223929812e13481ed61f34fd334129410"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 8159,
+     "length": 239,
+     "sha256": "6f635ae8adaa4d1419abc570afad258542c6163200497dbc009f273ca03c2922"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "f6af88b8a6e910db": {
+   "en": "They found that the helmet, the HANS device which holds the head and neck, the belts, the seat, the headrest, the survival cell and the halo hoop above the cockpit had all performed as specified.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 11082,
+     "length": 301,
+     "sha256": "ed4eccb15d2271022d2e121c6ffee9d41fa393c2aaa953297d6fc9675b106265"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "26a406529167401f": {
+   "en": "The fuel had two main ways out: the fuel tank's inspection hatch on the left side of the chassis had come loose, and the engine's supply connection had been torn from the flexible tank.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 10849,
+     "length": 232,
+     "sha256": "069ffe668d09f3a1838159a6c1b19023d5d3e6021f85bc1bbd00e85078153805"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "d2ab6fc6a6395895": {
+   "en": "The high-voltage battery of the energy recovery system was also badly damaged.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 11384,
+     "length": 206,
+     "sha256": "93a6251211b680cc0b0bb117f42c333758847d17a2cb86f552940cbe46449834"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "d509bd24d6d67029": {
+   "en": "Jean Todt, the FIA president, said that the FIA's commitment to reducing risk had allowed Grosjean to stay conscious and survive a crash of this size.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 13748,
+     "length": 187,
+     "sha256": "7dfbd2406647fd31f1d88b7f6e97262610bc1ae6a662b2eb0d6b1f742a7334e9"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 13936,
+     "length": 210,
+     "sha256": "ca44bd1d7245a6232456e92cbac7b7324df5fb8bc0eca74e99a2bbcb960ca00e"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12237161/romain-grosjean-accident-findings-published-by-fia-with-fiery-bahrain-gp-crash-measured-at-67g",
+     "offset": 3087,
+     "length": 224,
+     "sha256": "11f4cd38c4a538df7f301b3c1a65b36db96ce9656dd79987a06fb36d7079758b"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "a276425ada345950": {
+   "en": "The federation fed the lessons into further safety work, which also drew on the other serious accidents it studied: Grosjean's was one of 19 that year.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 14848,
+     "length": 363,
+     "sha256": "764c3a8f59e672d7efe5c294c4c5dc51e944dcc21fd672dca502d458eb2e55cc"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12237161/romain-grosjean-accident-findings-published-by-fia-with-fiery-bahrain-gp-crash-measured-at-67g",
+     "offset": 3360,
+     "length": 148,
+     "sha256": "87ff6610efd7ab0a15e2bc992f0d95c8a9c2498b967fb87989da4b4ba8bfccb8"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "d102a227678e1a28": {
+   "en": "Among the items on the list were the front of the survival cell, headrests, the installation of fuel tanks, the heat protection of gloves and extinguisher systems for open-cockpit cars, with research into better barriers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 15220,
+     "length": 83,
+     "sha256": "228788cdbaa16d8cb5756d4458142a2edf68b1cef52f83262dc2af799331ca8c"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 15411,
+     "length": 72,
+     "sha256": "2de70b6a95329a09377cabe02d746d3a17074433974d2c82d3b63bcdd79d5b29"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 15599,
+     "length": 86,
+     "sha256": "c62bc4804e2867b362e2084bf90515294d5f243d1ba1b534fd1ba48390f77ae8"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 16265,
+     "length": 72,
+     "sha256": "026abaf56afa465606ed42d8c9d31c8d76ec99297e4135a115a4ffce14f6a697"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 16526,
+     "length": 150,
+     "sha256": "132114a598d48231b6cf2a917937c6d7a7f4a90695a7b7856e9c9c4db8dccebf"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 17234,
+     "length": 103,
+     "sha256": "5e87427c98bccec1ef7c92008eee6bb70a7d26c170cc5eeb3354695bca13b3bf"
+    },
+    {
+     "url": "https://api.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and",
+     "offset": 17338,
+     "length": 88,
+     "sha256": "f414dc27ef52ac56cd347ed5628ffb96b7f7d5a2d3d12c4486f0b0926beaf19b"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "40da4185333c971a": {
+   "en": "Racing resumed once the barrier had been repaired.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 9539,
+     "length": 60,
+     "sha256": "6317a32f7bcde23f760c08b15ac7c01efd053ad10de1f2573e8b2c815130a344"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "93452ef860ca4c3b": {
+   "en": "Contact with Kvyat soon flipped Lance Stroll's Racing Point; its driver was not hurt, and Kvyat was penalised by ten seconds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 9600,
+     "length": 88,
+     "sha256": "5281ed8230ba2e51d2eb67182f4eccb084347d2da8536a31ad0914ffa44b956e"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 9689,
+     "length": 63,
+     "sha256": "1d04bab54dacba49eae9bb8122065d79f3ef1d4027f58f94dc9a7e9bd0a8f329"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "5b5cad6a5188994e": {
+   "en": "Lewis Hamilton won from pole, his 11th victory of the year, just over a second in front of Max Verstappen, in a race that finished behind the safety car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 9018,
+     "length": 105,
+     "sha256": "fa07cba8ad8c42d42b681834c2c31d8b71237d88971b535aa8fa559bcca0d29f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 10238,
+     "length": 152,
+     "sha256": "6d82c818af4e26737c5574a095b7cb78e61c387312b985d154c0422818302111"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "97a8be5f36a4015e": {
+   "en": "Sergio Pérez was heading for the podium when his power unit failed late on, and Alexander Albon inherited third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 10152,
+     "length": 85,
+     "sha256": "f13572ee417ac4cbc8545c9ac7f293b29c90fc4bd8769b696509d9ca85ff72f5"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 10238,
+     "length": 152,
+     "sha256": "6d82c818af4e26737c5574a095b7cb78e61c387312b985d154c0422818302111"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "ea51a31fc82f1b36": {
+   "en": "That loss helped McLaren, with Lando Norris fourth and Carlos Sainz fifth, to jump 17 points ahead of Racing Point.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 10391,
+     "length": 97,
+     "sha256": "335b57717981d4e3557f978c8b182ff47138c203b6284c35649dc8bb8bc1e0f5"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-bahrain-grand-prix/",
+     "offset": 10662,
+     "length": 90,
+     "sha256": "dbe0a5ca014a42d470e8bf1e7ecca7a35581505d27f28154a5d577d61c8bb63e"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  }
+ }
+}
