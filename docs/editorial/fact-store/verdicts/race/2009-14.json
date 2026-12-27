@@ -839,7 +839,27 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-18",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://gulfnews.com/amp/story/sport%2Fmotorsport%2Fdeal-allows-briatores-return-to-formula-one-1.611959",
+      "offset": 2210,
+      "length": 256,
+      "sha256": "be756db116f13df8749bf8b499bd8be4c7ccbc69a2aba835904445bcb9984426"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/6090367/crashgate-case-settled",
+      "offset": 663,
+      "length": 570,
+      "sha256": "ed221cd89479a92e985bb596f57f98fb53e17e1700ad0b4f33452bc067059b9a"
+     }
+    ],
+    "checker": "race-confirm-19",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

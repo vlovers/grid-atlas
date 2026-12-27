@@ -908,7 +908,27 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-18",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/hamilton-says-he-made-huge-mistake-1.737799",
+      "offset": 951,
+      "length": 202,
+      "sha256": "90be161a83c64d8c80f82def82ff55fb47fd2a5ca61ab3765583111d23ae310f"
+     },
+     {
+      "url": "https://honoluluadvertiser.com/article/2009/Apr/11/br/hawaii90411007.html",
+      "offset": 750,
+      "length": 242,
+      "sha256": "d4f3d5c73b4a4885a4b2108b243aadeaa5ad7c3bbd91ba6be91a325f829b00cf"
+     }
+    ],
+    "checker": "race-confirm-19",
+    "checked_on": "2026-12-27"
+   }
   },
   "ceb64ccc583f2aed": {
    "en": "Lewis Hamilton, the reigning champion, started 18th after a gearbox change, and Jarno Trulli started from the pit lane.",
@@ -927,16 +947,22 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "a gearbox change and grid positions only; the single-publisher ruling on the wings is dropped",
+    "why": "gearbox penalty and Trulli's pit-lane start; no blame or harm stated",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2009-australian-grand-prix/",
       "offset": 9542,
       "length": 70,
       "sha256": "44b30a0f4edb3f32bbbe4737b68c1796877b9edd8960f0b95e62a4e21d20b41c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2009.html",
+      "offset": 10661,
+      "length": 320,
+      "sha256": "5866cff816c162824228c038a50feff15c2ca418fbf561279d9111de353ffb42"
      }
     ],
-    "checker": "race-sensitive-43",
+    "checker": "race-confirm-19",
     "checked_on": "2026-12-27"
    }
   }
