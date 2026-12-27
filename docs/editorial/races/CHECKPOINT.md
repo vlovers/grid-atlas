@@ -7,15 +7,15 @@ Work branch now: `content/races-1970s` (1970s and the start of the 1980s). Draft
 <!-- state -->
 | Decade | Races with facts | Ready | In work | Not written |
 |---|---|---|---|---|
-| 1950s | 84 | 81 | 3 | 0 |
+| 1950s | 84 | 84 | 0 | 0 |
 | 1960s | 100 | 100 | 0 | 0 |
-| 1970s | 144 | 141 | 3 | 0 |
-| 1980s | 156 | 0 | 14 | 142 |
-| 1990s | 162 | 14 | 2 | 146 |
+| 1970s | 144 | 144 | 0 | 0 |
+| 1980s | 156 | 6 | 23 | 127 |
+| 1990s | 162 | 16 | 0 | 146 |
 | 2000s | 174 | 0 | 0 | 174 |
 | 2020s | 22 | 22 | 0 | 0 |
 
-**358 of 1,172 ready.** Written but not through every check: 1952 (1); 1954 (1); 1957 (1); 1970 (1); 1977 (1); 1978 (1); 1980 (14); 1994 (2).
+**372 of 1,172 ready.** Written but not through every check: 1980 (8); 1981 (15).
 <!-- /state -->
 
 Branches, each based on the one before: `content/races-pilot-54` (PR #444), `content/races-1950s` (PR #445), `content/races-1960s` (PR #446), `content/races-1970s`. The table above is written by `.grid-atlas/races/save.sh`.

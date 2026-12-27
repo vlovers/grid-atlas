@@ -581,7 +581,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-24",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans and Goodwood's columnist, each named for its own detail",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 3306,
+      "length": 149,
+      "sha256": "4011e824e80ede758c27fe15e172010b0b709f7837f4673eb814fcf38e3b0f2e"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+      "offset": 1917,
+      "length": 196,
+      "sha256": "5c0ae03375b762e008317e4ecbd8fb308661e25c4bc291b8d0d88dec52746447"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

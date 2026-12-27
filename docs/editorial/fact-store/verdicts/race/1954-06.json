@@ -372,7 +372,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-24",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1954.html",
+      "offset": 581,
+      "length": 238,
+      "sha256": "8486c193915d4982efee42547121ec7f4251363b64001f2cb575e924b69635d2"
+     },
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1954/",
+      "offset": 10448,
+      "length": 371,
+      "sha256": "c863ac6e5198154b4963ff2de7f7a6644a9b52136f6df002a3ed3da1fe9dc4c6"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1954-german-grand-prix/",
+      "offset": 4517,
+      "length": 77,
+      "sha256": "570b8ed995eb35a974791cf0713fe0a4f0a7cfc732ba925744a5620688583004"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

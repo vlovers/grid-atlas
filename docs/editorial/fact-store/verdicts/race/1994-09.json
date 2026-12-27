@@ -645,7 +645,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-24",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 11515,
+      "length": 213,
+      "sha256": "cb1e9e0212307f9012c4637bafe70b7112c84463fd97613a0bec7c69edbdaeae"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
   },
   "3360a290decdb647": {
    "en": "It meant something to Berger too, for whom the deaths of his fellow Austrian Roland Ratzenberger and his friend Senna had been a heavy blow.",
@@ -660,7 +675,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-24",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=268995",
+      "offset": 14615,
+      "length": 168,
+      "sha256": "0b31621e70295601b5d3ec9980faf14ce6d215a5ade8e0110c8c704aea1069be"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+      "offset": 0,
+      "length": 425,
+      "sha256": "e046131eca610e23c44f3e5c1e04aaa1f16f3cf3997cddf9955e82395cd1f7b3"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

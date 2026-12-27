@@ -634,7 +634,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-24",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=266310",
+      "offset": 14081,
+      "length": 173,
+      "sha256": "16a99f979986f61059baeac4aba80eb8f666448a3b2d13253808ca494128ef84"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

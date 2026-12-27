@@ -43,7 +43,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-22",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a mechanical fault and a reporter's complaint, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1978/77/german-grand-prix-10/",
+      "offset": 13907,
+      "length": 295,
+      "sha256": "61c1d4788bd67fab327deec312fb02407eea186de8dc9e1d9b70b32b88f56f5a"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
   },
   "f56188e2b917a14b": {
    "en": "The spare lasted 14 laps before the fuel system stopped it.",

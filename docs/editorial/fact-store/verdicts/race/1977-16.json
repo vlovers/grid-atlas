@@ -287,7 +287,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-24",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, November 1977",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+      "offset": 11278,
+      "length": 279,
+      "sha256": "27972e8f611d5ddc83ddfa3fbbad1f12bc85ba5c57e6fd659763892e1e30dcaa"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
