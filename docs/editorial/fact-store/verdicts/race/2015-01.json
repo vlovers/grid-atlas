@@ -142,7 +142,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "Formula One History is named for the injury",
+    "why": "Formula One History",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2015-australian-grand-prix/",
@@ -151,7 +151,7 @@
       "sha256": "87bbeea3acace19ccef5914964ba43cca5289f9e417801f5cc2c6d43cf12e3f1"
      }
     ],
-    "checker": "race-sensitive-49",
+    "checker": "race-confirm-21",
     "checked_on": "2026-12-27"
    }
   },
@@ -190,7 +190,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "authoritative_primary",
-    "why": "Formula1.com report of the time quoting the McLaren statement on the doctors' advice",
+    "why": "Formula1.com report of the time quoting the McLaren team statement",
     "evidence": [
      {
       "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
@@ -200,24 +200,12 @@
      },
      {
       "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
-      "offset": 524,
-      "length": 169,
-      "sha256": "0ecd174ca5ee903a72cee60ef4eed3b67b3c93cfe64716ba4d0593b4dc8b78f6"
-     },
-     {
-      "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
       "offset": 1117,
       "length": 499,
       "sha256": "13517ee7bbc83975dcc3d5743d83e68945f2c47dc9ff1a6cee115e11f9383077"
-     },
-     {
-      "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
-      "offset": 1617,
-      "length": 218,
-      "sha256": "61bb947bfb19ca155bfd56811e494738df57c460eafc711336efe9c2d27f9749"
      }
     ],
-    "checker": "race-sensitive-49",
+    "checker": "race-confirm-21",
     "checked_on": "2026-12-27"
    }
   }
