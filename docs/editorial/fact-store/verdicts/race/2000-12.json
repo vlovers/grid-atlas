@@ -1,0 +1,119 @@
+{
+ "race_id": "2000-12",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "6d8c6bb6aaa00c24": {
+   "en": "David Coulthard spent the middle of the Hungarian Grand Prix catching Michael Schumacher, and twice the road was blocked by a car he was lapping.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 12593,
+     "length": 84,
+     "sha256": "45b6c9b09f83b7672abbe0225baf317a3d066aa786950e8d5ae40357c637af38"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 12678,
+     "length": 76,
+     "sha256": "7a743a25979e05e3692f5f137a243f3790bee1202bb25c2b55bea7d884cbfbd8"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 12775,
+     "length": 84,
+     "sha256": "c0d493258ae3d719d9b19a5bbb3ab1c8c6607dae21ea7977daad702ed83ff7d5"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "5a2f3d22770f7de3": {
+   "en": "First it was Gastón Mazzacane's Minardi, then Marc Gené's, which alone cost him more than a second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 12678,
+     "length": 76,
+     "sha256": "7a743a25979e05e3692f5f137a243f3790bee1202bb25c2b55bea7d884cbfbd8"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 12755,
+     "length": 19,
+     "sha256": "87d0f5d3f8021afac2715e7a97bfe43a2d9505f52fd2b4da247cdd2212683be7"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 12775,
+     "length": 84,
+     "sha256": "c0d493258ae3d719d9b19a5bbb3ab1c8c6607dae21ea7977daad702ed83ff7d5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 12860,
+     "length": 22,
+     "sha256": "a742a3fc9223a3bbb7a178b40be7d2d35de62811cc28ea6f4ffda6f7b71500da"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "e9fd72ee7954df09": {
+   "en": "When the second pit stops came he rejoined just behind the Ferrari, and there he stayed. Gené was penalised for ignoring the blue flags that warn a driver a faster car is about to pass.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 12883,
+     "length": 121,
+     "sha256": "91f4f7aefa46e48ca89d7dad89cb6bd5ac1ae8bf1be6ff0f50f888c5179c2366"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 13005,
+     "length": 47,
+     "sha256": "753b6bfb95b46401fe79551cc7e68314438193dccf203e0da130f625806a017c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 13053,
+     "length": 127,
+     "sha256": "2bbd2e7b0b44bd62e832d8a7ddf91b37d95002d8bc83a028e5bfe9abb47edc96"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 13650,
+     "length": 144,
+     "sha256": "413869d433750d2ee70d0f8c2f4be665dcca18c21e34f5ad86d3673411a7a4c8"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "1631aeeb3405c067": {
+   "en": "Coulthard did not mince words. \"They are in Formula 1 in name only,\" he said of Minardi, complaining that this time its drivers had not been looking in their mirrors.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 13300,
+     "length": 84,
+     "sha256": "f88e9aabd83acf15890243270a3898adcad8f1deb252f9128799ae47e36f1636"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+     "offset": 13385,
+     "length": 86,
+     "sha256": "5511eb66c7cd98dc07fa068b3618c7e0eb6fa0c50d1609ccf6bb2cc310718a63"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

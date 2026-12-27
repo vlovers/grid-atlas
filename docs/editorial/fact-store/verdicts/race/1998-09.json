@@ -2,26 +2,6 @@
  "race_id": "1998-09",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "8bb3cf44d082fd21": {
-   "en": "The track was damp at the start and the rain grew heavier until cars were spinning off all round Silverstone.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/british-gp-1998.html",
-     "offset": 682,
-     "length": 75,
-     "sha256": "0e6039a28ac586efd7e5ec387e06945422086d9ae9674c4cd87f2a1dd2214abb"
-    },
-    {
-     "url": "https://www.grandprix.com/races/british-gp-1998.html",
-     "offset": 1191,
-     "length": 50,
-     "sha256": "09945de9cfb1fcd990ea1ff62737154bd24eb1163139450d3b6df5403c15581f"
-    }
-   ],
-   "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
-  },
   "b148952e08e39724": {
    "en": "David Coulthard, who had passed Schumacher for second on lap five, was one of those who spun out.",
    "verdict": "supported",
@@ -407,6 +387,26 @@
     "checker": "race-sensitive-33",
     "checked_on": "2026-12-27"
    }
+  },
+  "87b0812a80e24c74": {
+   "en": "Silverstone was damp at the start, and the rain grew heavier until cars were spinning off all round the circuit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1998.html",
+     "offset": 682,
+     "length": 75,
+     "sha256": "0e6039a28ac586efd7e5ec387e06945422086d9ae9674c4cd87f2a1dd2214abb"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1998.html",
+     "offset": 1191,
+     "length": 50,
+     "sha256": "09945de9cfb1fcd990ea1ff62737154bd24eb1163139450d3b6df5403c15581f"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
   }
  }
 }

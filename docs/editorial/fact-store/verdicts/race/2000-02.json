@@ -1,0 +1,83 @@
+{
+ "race_id": "2000-02",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "b3e32b991cc586cf": {
+   "en": "\"I thought my team was finally not speaking to me,\" David Coulthard said after Interlagos, before he worked out that his radio had died.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2000.html",
+     "offset": 15135,
+     "length": 117,
+     "sha256": "148dcea10dd3afb4c6a5d498eeb06e23cac992f117636e9fcad62f8ed492d005"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "7e72df960831b248": {
+   "en": "Silence was the smaller problem. He had also lost third gear, and with it first and second, so every slow corner became a struggle.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2000.html",
+     "offset": 14948,
+     "length": 130,
+     "sha256": "59b79e840d9cdfaf00220c1d63b52857d66ba57443974b0a9bbd10f8bf18eabc"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "0364d92a96c308e8": {
+   "en": "He nursed the McLaren to second place behind Michael Schumacher all the same, and then had it taken away: the endplates of the front wing broke the rules.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2000.html",
+     "offset": 442,
+     "length": 66,
+     "sha256": "f6e6309ce1d2be49a5bf942e3cb0c2b6aaa6aa12d5b0b6d27c3c22f04a3aee0d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2000.html",
+     "offset": 509,
+     "length": 127,
+     "sha256": "ba1be53942c2f97cc4a3d8c327bd042200e0897b64b0e86b45eff5bdd7c49060"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2000-brazilian-grand-prix/",
+     "offset": 12125,
+     "length": 88,
+     "sha256": "a30b6cfafe31609c49032c94764c1f4fab36336784f2e8fa7d149b9bfc2090e3"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "ce2a3f2e10231746": {
+   "en": "McLaren blamed the savage bumps of the circuit. The stewards did not accept that.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2000.html",
+     "offset": 509,
+     "length": 127,
+     "sha256": "ba1be53942c2f97cc4a3d8c327bd042200e0897b64b0e86b45eff5bdd7c49060"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2000.html",
+     "offset": 637,
+     "length": 29,
+     "sha256": "5aac682efb0d1d66d5bce4d5b9ace7e107f9b11d7b5395502bde92a460035c1e"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  }
+ }
+}
