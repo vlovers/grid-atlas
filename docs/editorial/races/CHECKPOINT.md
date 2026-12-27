@@ -13,7 +13,8 @@ Work branch now: `content/races-2000s`. Draft PRs are stacked on `content/season
 | 1980s | 156 | 156 | 0 | 0 |
 | 1990s | 162 | 162 | 0 | 0 |
 | 2000s | 174 | 55 | 49 | 70 |
-| 2020s | 22 | 22 | 0 | 0 |
+| 2010s | 198 | 0 | 0 | 198 |
+| 2020s | 148 | 22 | 0 | 126 |
 
 **723 of 1,172 ready.** Written but not through every check: 2003 (12); 2004 (18); 2005 (19).
 <!-- /state -->
