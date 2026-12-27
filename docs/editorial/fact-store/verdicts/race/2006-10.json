@@ -35,7 +35,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a collision with no injury and no blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2006-united-states-grand-prix/",
+      "offset": 10491,
+      "length": 203,
+      "sha256": "660f47b5d419882052e3835ec53b107d7673451058b7aad3cdba064866489a5c"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "0bda1de6fa799b40": {
    "en": "A separate first-lap tangle accounted for Mark Webber, Christian Klien and Franck Montagny.",
@@ -78,21 +93,6 @@
    "verdict": "supported",
    "evidence": [],
    "f1db": "pinned archive row",
-   "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
-  },
-  "a4d4e2cdb8d38517": {
-   "en": "The drivers escaped unhurt, though the crashes had removed a large part of the field.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2006-united-states-grand-prix/",
-     "offset": 10695,
-     "length": 111,
-     "sha256": "243354d06f20e71e54d08ee9e9aedd9c27d79c93b8a7ce31b822ff528fc54639"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
    "checker": "race-checker-50",
    "checked_on": "2026-12-27"
   },
@@ -178,7 +178,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine sporting penalty",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2006-united-states-grand-prix/",
+      "offset": 8427,
+      "length": 152,
+      "sha256": "974b8390835593ec44d0527ff99e3d17f7aba30fd55199fd44af14371a098f15"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2006-united-states-grand-prix/",
+      "offset": 10084,
+      "length": 118,
+      "sha256": "0be37ebbd505400a591f5dfd3770ef1187ffe457e77867f518885d408df216a7"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "fc2109e2355b07e3": {
    "en": "Some had thought that Michelin had merely played safe at Indianapolis, but in France two weeks later Bridgestone was still ahead.",
@@ -219,6 +240,36 @@
    ],
    "checker": "race-checker-50",
    "checked_on": "2026-12-27"
+  },
+  "6cb6b872267a2124": {
+   "en": "According to formulaonehistory.com, the drivers escaped unhurt, though the crashes had removed a large part of the field.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2006-united-states-grand-prix/",
+     "offset": 10695,
+     "length": 111,
+     "sha256": "243354d06f20e71e54d08ee9e9aedd9c27d79c93b8a7ce31b822ff528fc54639"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-40",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only formulaonehistory.com says the drivers were unhurt",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2006-united-states-grand-prix/",
+      "offset": 10695,
+      "length": 111,
+      "sha256": "243354d06f20e71e54d08ee9e9aedd9c27d79c93b8a7ce31b822ff528fc54639"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

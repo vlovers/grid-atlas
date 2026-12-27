@@ -41,7 +41,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2006.html",
+      "offset": 706,
+      "length": 81,
+      "sha256": "d4032dcf839183d6846056ef124cff1ad002846f05bf5f6a82a93ed6398f3a7c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2006.html",
+      "offset": 788,
+      "length": 142,
+      "sha256": "a91258de2c6c38937fb2b60989648a226209e32f5f3104dbb123d0aeb2a82791"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "c9c1b879d8464465": {
    "en": "The two rivals had arrived level on 116 points, with this race and one more to go.",

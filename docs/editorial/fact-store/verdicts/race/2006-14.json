@@ -39,7 +39,46 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a first-corner collision with no injury or named blame",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2006.html",
+      "offset": 6447,
+      "length": 191,
+      "sha256": "b1566e0b2b60af1b68b308882c270be265e8358292411fd3b5eaf320c2376128"
+     },
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2006.html",
+      "offset": 6933,
+      "length": 120,
+      "sha256": "9eb030ba67a907869621bf9d5083735c6e28419f5123cd10d92b753e4f40c7fe"
+     },
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2006.html",
+      "offset": 7054,
+      "length": 73,
+      "sha256": "6719981bdc4d12d44507a060e5e21a3380ac79671450995ea7e14ba0a0017d5d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2006.html",
+      "offset": 7128,
+      "length": 30,
+      "sha256": "b2a4ed5d69528ff523f9fe89fa16d234de3aceea048f665a14da083acf4ebe98"
+     },
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2006.html",
+      "offset": 7159,
+      "length": 41,
+      "sha256": "5e5f839bf4675b1f0fff6a1a62e334a2ff767e33ea0374d5a83c78081d38c1c1"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "e55865724a3cb829": {
    "en": "Räikkönen swerved clear of one car, and then avoided a smoking Red Bull, only for Scott Speed, in the Red Bull-backed Toro Rosso, to smash into his left rear.",

@@ -41,7 +41,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "tyre graining, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 4340,
+      "length": 67,
+      "sha256": "880d2cd593c13b30ebf837b646f8f21ed359cba5b0dd8f6426161518ac2928a6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 4408,
+      "length": 77,
+      "sha256": "4160b83845a565e04d843404badb8edc0cff749481b0a8b2fea6086de6206d12"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "7ce5337a5d334bee": {
    "en": "Bridgestone seemed puzzled, and the reporter for grandprix.com doubted that the tyres were the real issue.",
@@ -56,7 +77,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a reporter's doubt about tyres",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 4486,
+      "length": 169,
+      "sha256": "70788bd691a8a8ef872b8548e294a78ef47ddadc10458d64925e925b6b2755c2"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "44d3df3b4feb3c18": {
    "en": "At stake was Ferrari's way back into the title fight, for Alonso had arrived with 28 points to the German's 11.",
@@ -92,7 +128,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "legitimate race tactics, attributed to the reporter",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 4656,
+      "length": 139,
+      "sha256": "7f0aeceaf753419519c0f8a6281ea7f587417ca7927cd3690ad5500457049297"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 4796,
+      "length": 279,
+      "sha256": "bf2a39ac4f24c88129d92005e0e776084eca5e609dd1addb62f7b37b7fea54c7"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "4d1f538581ca2ea8": {
    "en": "The idea made sense at Imola, where overtaking was close to impossible and the order was settled mainly by fuel loads and stops.",
@@ -242,8 +299,8 @@
    "checker": "race-checker-50",
    "checked_on": "2026-12-27"
   },
-  "feb6ccd6fbedb5ae": {
-   "en": "Albers climbed out and accused the Japanese team's drivers of being far too aggressive; the stewards reprimanded Ide, and the accident later counted towards the withdrawal of his superlicence.",
+  "ae54c7bf4e2eeac6": {
+   "en": "Albers accused the Japanese team's drivers of being far too aggressive; the stewards reprimanded Ide, and, according to formulaonehistory.com, the accident later counted towards the withdrawal of his superlicence.",
    "verdict": "supported",
    "evidence": [
     {
@@ -269,11 +326,56 @@
      "offset": 10430,
      "length": 101,
      "sha256": "7ca7b7599523cf0c948374a821279871e103e58890adac04e8f74ea024696b80"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/13336347/liam-lawson-and-yuki-tsunoda-red-bull-swap-confirmed-from-japanese-grand-prix-as-max-verstappen-gets-new-f1-team-mate",
+     "offset": 7602,
+     "length": 408,
+     "sha256": "25682b1e0524cd747e50ec8d2fbb765d900c9a8ffd00565e94643e75c2ef64ff"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-40",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only formulaonehistory.com links the accident to the licence; Sky confirms the revocation",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 2215,
+      "length": 181,
+      "sha256": "49aeac8eb63733bcf3078b8c8c72fbe26457fa543f4137f6ec9e14df8680a633"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 2397,
+      "length": 76,
+      "sha256": "afba069571368ec18313296755f09141e6e94242f485983c1fcd28019360a3df"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 2716,
+      "length": 80,
+      "sha256": "5c2909d407ac28110aa4e22b1d3e513355f915363c443bbca5ff4761042b85e7"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2006-san-marino-grand-prix/",
+      "offset": 10430,
+      "length": 101,
+      "sha256": "7ca7b7599523cf0c948374a821279871e103e58890adac04e8f74ea024696b80"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13336347/liam-lawson-and-yuki-tsunoda-red-bull-swap-confirmed-from-japanese-grand-prix-as-max-verstappen-gets-new-f1-team-mate",
+      "offset": 7602,
+      "length": 408,
+      "sha256": "25682b1e0524cd747e50ec8d2fbb765d900c9a8ffd00565e94643e75c2ef64ff"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -82,7 +82,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "driver line-up question",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+      "offset": 1179,
+      "length": 242,
+      "sha256": "f08fdd2b7135029094f4a2b05eb65056727b0d95a85c99b9713c8eea6d30dbea"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+      "offset": 962,
+      "length": 117,
+      "sha256": "9f2b002c5ddc38492494f6a5997f1f8b0ee3e347b51340ea32c241c9703e8a48"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "78f693de63d8c0e0": {
    "en": "One option was to put Heikki Kovalainen into the second car as soon as possible, so that he could learn to race before he was needed.",
@@ -97,7 +118,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "driver line-up option",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+      "offset": 1179,
+      "length": 242,
+      "sha256": "f08fdd2b7135029094f4a2b05eb65056727b0d95a85c99b9713c8eea6d30dbea"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

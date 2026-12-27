@@ -259,7 +259,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time: penalty and fine",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2006.html",
+      "offset": 8753,
+      "length": 172,
+      "sha256": "9fc4fed85d7b44f86c95ca3618b2c6e80d9d09d51d9fd08e9b51019a4becc74a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2006.html",
+      "offset": 8926,
+      "length": 168,
+      "sha256": "384d99842136bd697ba85973fea4fef088ddc7c3e488a26330dddc357b7ab5ee"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2006.html",
+      "offset": 10494,
+      "length": 85,
+      "sha256": "66ae47621ea1ce3fea0469835e03867abfbf41665d6498c53c4e85472ec20c50"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "1a3a80bf816a0889": {
    "en": "Alonso won, despite losing around half a minute of advantage to the interruptions, and left with 28 points; his nearest pursuers had 14.",

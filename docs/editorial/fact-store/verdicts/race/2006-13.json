@@ -127,7 +127,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "why": "Motor Sport and formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/i-was-there-when-2006-hungarian-gp/",
+      "offset": 1081,
+      "length": 247,
+      "sha256": "767d3ca906bfced8173ec41bc771cefb1cb31a7b876ea5da173e5fc82a5437ac"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/i-was-there-when-2006-hungarian-gp/",
+      "offset": 1329,
+      "length": 71,
+      "sha256": "98187d8cf9d46da8a33b49cd605f7dd599b3140458ab566eb0126d851623e020"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/i-was-there-when-2006-hungarian-gp/",
+      "offset": 1471,
+      "length": 267,
+      "sha256": "de0fafec2fd1f9ff5d25814b810824b955cf13e6c3f54599172dcf8195729707"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2006-hungarian-grand-prix/",
+      "offset": 10233,
+      "length": 168,
+      "sha256": "1725c5a76bdd6ac7f8d616544aa97710510287d28cad42b0e1ebbf67f5633dc8"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "c7651af9a07c9018": {
    "en": "Alonso started 15th and Schumacher 11th, while Button, whose engine had blown in spectacular style, was put back ten places.",
@@ -168,22 +201,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
-  },
-  "1f54e49b5b82367a": {
-   "en": "Some felt that Ferrari had pushed for the ban because its own system would not work, and Renault's Flavio Briatore complained that the referee was deciding races.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/i-was-there-when-2006-hungarian-gp/",
-     "offset": 778,
-     "length": 302,
-     "sha256": "9cabbdea0c26783ca7bafcc99ddd2e693adea2ebc665b4a76b891fa5ac46fca1"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "why": "Motor Sport and The Race",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/i-was-there-when-2006-hungarian-gp/",
+      "offset": 452,
+      "length": 136,
+      "sha256": "e0dd42ab9fe32f043a8989447ed1aebc63e3291764e649338d6c84825f49415a"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/the-suspension-trick-that-got-fia-to-appeal-against-its-stewards",
+      "offset": 3917,
+      "length": 217,
+      "sha256": "ef66735ef9826d8ba665103c25998cb978b61f47f773f1d1255eb69ffd5737b0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/i-was-there-when-2006-hungarian-gp/",
+      "offset": 668,
+      "length": 532,
+      "sha256": "e94ea4c12dcdfb2f3309ebeddb15ba3aff00d1abdaa984103f471b9254009778"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "5a17f4dc084ec71f": {
    "en": "Michelin clearly had the better rubber for these conditions, and Schumacher ran on Bridgestones.",
@@ -504,7 +549,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "tyres and a reporter's view of a racing choice",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/i-was-there-when-2006-hungarian-gp/",
+      "offset": 4348,
+      "length": 154,
+      "sha256": "b02054fe4e76e52f781f10a00fa00ecdd5f8ec8b4389c0f179012fc06f4ac8f5"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2006.html",
+      "offset": 7247,
+      "length": 219,
+      "sha256": "13fc44a72c7e2cb405ff87a77d4e603f3f3c4c692340aaf1e3b396f1f3f6e163"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2006.html",
+      "offset": 9724,
+      "length": 182,
+      "sha256": "443c0d960b8ac3646bdc4e065527131c89c4475687ef344bae7342fdde891dc5"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "e0d310b65de9797b": {
    "en": "He cut the chicane and kept his place from Pedro de la Rosa, then broke the car against Nick Heidfeld; he still scored a point.",
@@ -531,7 +603,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2006.html",
+      "offset": 7822,
+      "length": 160,
+      "sha256": "fbbba9a81e4fe1f22b2b7e67854fbe72131d60978eca2d3753350cea919351ac"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2006.html",
+      "offset": 8402,
+      "length": 64,
+      "sha256": "53ec395ae00ed68e2240420cae6f707c7b0252c6ee7d58e95d1fc565e8052a3d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2006.html",
+      "offset": 9268,
+      "length": 46,
+      "sha256": "f79feb54f03850e4e9a808e0f8b8d4137a155cd83548eda62d027ed6f5996ae2"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "5c31e47a8531d822": {
    "en": "That point came from the debutant Robert Kubica, who ran the last 51 laps on one set of intermediates, wore them down until his BMW was two kilograms underweight and was disqualified from seventh.",
@@ -570,7 +669,46 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "why": "Motor Sport, grandprix.com and formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/i-was-there-when-2006-hungarian-gp/",
+      "offset": 5748,
+      "length": 167,
+      "sha256": "7c354304e305838ac2192ecfe186e3878b2b6d77fe0c202f8d3c3161506929d6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2006.html",
+      "offset": 8963,
+      "length": 228,
+      "sha256": "7f9c519537bd301e8246dc0d7ce3a4b98277f448279b0ec82a13775f144794e3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2006.html",
+      "offset": 9221,
+      "length": 46,
+      "sha256": "68e82bfdd9cc92438681b2c0f5e4f22deffbce4fcdcd391a15bfa1c44bdb96b7"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2006-hungarian-grand-prix/",
+      "offset": 12899,
+      "length": 162,
+      "sha256": "202cf68b66ba04014d54e17ffa32b824eb4d3f3f99364b94d5f2d1af7527f89c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/2006-f1-world-championship/",
+      "offset": 3116,
+      "length": 387,
+      "sha256": "4b3427a56832f6d6a886881c20d40f89a5911811efc89b8aa4868d0dc15d9c66"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "571e8a4625825015": {
    "en": "The title contenders had gained almost nothing on each other: Alonso left with 100 points and Schumacher with 90.",
@@ -585,6 +723,36 @@
    ],
    "checker": "race-checker-50",
    "checked_on": "2026-12-27"
+  },
+  "cf0fd14b7f8242a6": {
+   "en": "According to Motor Sport, there was a feeling at the time that Ferrari had pushed for the ban not because it objected to the idea but because it could not make its own system work, and Renault's Flavio Briatore complained that the referee was deciding races.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/i-was-there-when-2006-hungarian-gp/",
+     "offset": 778,
+     "length": 302,
+     "sha256": "9cabbdea0c26783ca7bafcc99ddd2e693adea2ebc665b4a76b891fa5ac46fca1"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-40",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only Motor Sport in these passages; claim now carries its source",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/i-was-there-when-2006-hungarian-gp/",
+      "offset": 778,
+      "length": 302,
+      "sha256": "9cabbdea0c26783ca7bafcc99ddd2e693adea2ebc665b4a76b891fa5ac46fca1"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -314,7 +314,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a puncture, both accounts named",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/91-2006-brazilian-gp/",
+      "offset": 3761,
+      "length": 134,
+      "sha256": "6dded100b613274037a5c0c35ffe59b9c877773bdc91534f15a307131f526896"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2006.html",
+      "offset": 3829,
+      "length": 170,
+      "sha256": "8d77f005632d44cd9ee9763c7dc2b8b1a4392d477ce38249579e0858f4fa5474"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2006.html",
+      "offset": 4000,
+      "length": 155,
+      "sha256": "d5b568e5475fad8e2764c6897b2a62888710f19852d0c6312d44477be43d8b4e"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "57345a71ffc3dd11": {
    "en": "Either way he crawled to the pits, fell to last and saw the win he needed gone.",
@@ -438,7 +465,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-50",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an on-track duel",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2006.html",
+      "offset": 5408,
+      "length": 80,
+      "sha256": "5160bc9600620e1d72936ad21978d2aa3b2ce8e0afb25093cb5196e06ba85d71"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2006.html",
+      "offset": 5489,
+      "length": 62,
+      "sha256": "08d8435eea0a9d5164cfc380c66e4b9568b42392093fab524cba74ccec57aa43"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2006.html",
+      "offset": 5552,
+      "length": 55,
+      "sha256": "e0f9b38c8990bfb14199989c3a15206170a7b954c93431d23dc05ea2d407a453"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/91-2006-brazilian-gp/",
+      "offset": 2932,
+      "length": 178,
+      "sha256": "aa9486915f2827e8a86bed20a31ae5555e0f03ea0b7b8fe4cfff31f7df74233d"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
   },
   "04d9bc211852f547": {
    "en": "He finished fourth, having set the fastest lap on the 70th of the 71.",
