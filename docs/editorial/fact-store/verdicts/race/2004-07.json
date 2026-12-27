@@ -56,7 +56,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-confirm-16",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2004-european-grand-prix/",
+      "offset": 3226,
+      "length": 86,
+      "sha256": "c082964265abb92b8def14887eb5075f4aeb2235c25248af08ddffd2a7e2b501"
+     },
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2004/06/01/une-procession-pour-agnelli-RRLXRFOGHZBYHIETUIDYJFSVXI/",
+      "offset": 232,
+      "length": 170,
+      "sha256": "2d927d7e73c4fbd77a4969a0d88dc70d98a2c309c1552ed8e012bd044ef3eae5"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "e9dcd7695887635c": {
    "en": "Schumacher wore a black armband, the Ferrari drivers left the champagne unsprayed on the podium, and the one-two was dedicated to Agnelli's memory.",
@@ -101,7 +121,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-confirm-16",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2004-european-grand-prix/",
+      "offset": 12377,
+      "length": 120,
+      "sha256": "0ebc18373ed06073eafb29968a955f32bfa8fb718dd4232ef9cf5d6da3105a58"
+     },
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2004/06/01/une-procession-pour-agnelli-RRLXRFOGHZBYHIETUIDYJFSVXI/",
+      "offset": 403,
+      "length": 98,
+      "sha256": "c6e23096f5c884766c0db34b03c7b16f5ea811c5a2c464e027097507a7e59f1a"
+     },
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2004/06/01/une-procession-pour-agnelli-RRLXRFOGHZBYHIETUIDYJFSVXI/",
+      "offset": 1552,
+      "length": 114,
+      "sha256": "3a60f4d808eb9b8351afd57b5781a65f97f7abf140861d14d3f64620d5b784f9"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

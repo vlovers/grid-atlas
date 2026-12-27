@@ -23,22 +23,6 @@
    "checker": "race-checker-49",
    "checked_on": "2026-12-27"
   },
-  "279003dba9a4d712": {
-   "en": "The crowd stood silent for a minute in memory of those killed by the London bombs, and then Montoya, third on the grid, went past Jenson Button and Alonso on the opening lap.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2005-british-grand-prix/",
-     "offset": 10921,
-     "length": 171,
-     "sha256": "bc22f9a654800facca6d0487288ec03074175297b32aeb2e09c04f7c7b5fd4fe"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
-  },
   "dd159b8903c9a097": {
    "en": "The start probably mattered more than anything that followed: the two leaders then fought it out on different strategies, with traffic on the road as the referee.",
    "verdict": "supported",
@@ -214,6 +198,36 @@
    ],
    "checker": "race-checker-49",
    "checked_on": "2026-12-27"
+  },
+  "f06aea86d23a5bb0": {
+   "en": "According to formulaonehistory.com, a minute's silence honoured the victims of the London bombings, and then Montoya, third on the grid, went past Jenson Button and Alonso on the opening lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2005-british-grand-prix/",
+     "offset": 10921,
+     "length": 171,
+     "sha256": "bc22f9a654800facca6d0487288ec03074175297b32aeb2e09c04f7c7b5fd4fe"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-39",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2005-british-grand-prix/",
+      "offset": 10921,
+      "length": 171,
+      "sha256": "bc22f9a654800facca6d0487288ec03074175297b32aeb2e09c04f7c7b5fd4fe"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -213,7 +213,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2005.html",
+      "offset": 9279,
+      "length": 147,
+      "sha256": "6a15d6f3dd330dfbb879677caebd675bcd391b01674c5ab02805f8169b5303dc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2005.html",
+      "offset": 9427,
+      "length": 143,
+      "sha256": "79f719d53390a476ecbb9b749b3ea25a08c8587ada494b68307091d65a5cf32f"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

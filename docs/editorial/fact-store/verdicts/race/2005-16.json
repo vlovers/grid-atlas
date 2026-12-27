@@ -175,7 +175,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2005.html",
+      "offset": 1180,
+      "length": 123,
+      "sha256": "69d0a16c08f0aaf9f8d8d3e756785354c38331dcc7a85a010520fa1428cbb99c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2005.html",
+      "offset": 1500,
+      "length": 60,
+      "sha256": "77384f65b0c7bdcab8521bfcdc8dbd721d877212496b057d7cb7d2f04fc6d7ec"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/53727/1/pizzonia-i-thought-he-was-trying-to-let-me-by",
+      "offset": 0,
+      "length": 460,
+      "sha256": "15e1dc0511f39f59b33b75659059d2fbd27dc518ac2cfe0aaa4a5d56ffad6230"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "cacfc13d1176031b": {
    "en": "Montoya's assignment had been to put himself between Räikkönen and Alonso and take points from the Spaniard, which he had been doing until then.",
@@ -234,7 +260,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com and crash.net reports written at the time, with Pizzonia's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2005.html",
+      "offset": 1304,
+      "length": 142,
+      "sha256": "5df3731126c3ba35f05921d41c296d16a83b4336c8535a8e6a1e1a96ad847803"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/53727/1/pizzonia-i-thought-he-was-trying-to-let-me-by",
+      "offset": 182,
+      "length": 173,
+      "sha256": "ebd064e32b6efafdc27cea6b1f0b5bc679eb05df85e5146f6b84bc51992a2c03"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/53727/1/pizzonia-i-thought-he-was-trying-to-let-me-by",
+      "offset": 1510,
+      "length": 66,
+      "sha256": "9ceb9982dd082fceb5fca3d3247e5af5acb21b2d46a0d3caa29438e51c171505"
+     },
+     {
+      "url": "https://crash.net/f1/news/53700/1/sato-pizzonia-penalised-for-accidents",
+      "offset": 1380,
+      "length": 69,
+      "sha256": "f59d5e4679b91b4d0861c0a7787294f0e69d6bf59fc9d50a8a458691dd9424eb"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "cfe37a08188f433f": {
    "en": "A grandprix.com reporter noted that the television pictures never showed the incident properly.",

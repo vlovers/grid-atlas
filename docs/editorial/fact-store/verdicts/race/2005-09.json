@@ -124,7 +124,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://toyotagazooracing.com/archive/ms/public/en/gp2005/09_usa/release/2_report.html",
+      "offset": 467,
+      "length": 82,
+      "sha256": "722caf04cfccee01ff4fb88b44dbdf544bec1a669f6935e183b38e709584895b"
+     },
+     {
+      "url": "https://toyotagazooracing.com/archive/ms/public/en/gp2005/09_usa/release/2_report.html",
+      "offset": 550,
+      "length": 19,
+      "sha256": "522cc5e6b2157737f5a1d3e29fbe80cab8f3fd147578210ce4e7ae6f516958ec"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2005-united-states-grand-prix/",
+      "offset": 3429,
+      "length": 141,
+      "sha256": "ff08ba5bdda53e424aad0fcd78f2effd11a0d352ba29576ec7142e924678452c"
+     },
+     {
+      "url": "https://www.history.com/this-day-in-history/controversy-at-u-s-grand-prix",
+      "offset": 761,
+      "length": 150,
+      "sha256": "92a641ed9ffb0141c4e3468dd7fa76fca0889f1f74b6748799b621c5c449af30"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "71c6d70a52583d1d": {
    "en": "Turn 13 was no ordinary bend. It was the banked final corner, tilted towards the inside, so that cars could take it at great speed while the road pushed back hard through the tyres, above all the left rear.",
@@ -379,7 +411,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Top Gear",
+    "evidence": [
+     {
+      "url": "https://www.topgear.com/car-news/formula-one/formula-one-remember-when-us-gp-went-ahead-just-six-cars",
+      "offset": 2556,
+      "length": 223,
+      "sha256": "75fa0aa3e49f7c4b4f1727d482dac016bc7b4bcde9231165ba4f406471b4eead"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "59efad6eaaa89c43": {
    "en": "Its president, Max Mosley, put the blame elsewhere: it seemed, he said, that Michelin had not brought its usual back-up tyre, and the teams had rejected options that would have let them compete safely.",
@@ -406,7 +453,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Guardian report written at the time quoting Max Mosley",
+    "evidence": [
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 1730,
+      "length": 108,
+      "sha256": "5b03563901e6a2c05f21fcee609356cb548156cd6e4e16e0258300f3b432cd4a"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 1952,
+      "length": 116,
+      "sha256": "daad463b0c27642e3dc2651778ef52ff08b6b404f7e3a8a948f816f7fa00dac8"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 2069,
+      "length": 55,
+      "sha256": "23f8c86d5f7de0820890f3537bebb1a2f97c66c2093917abfabfef4f9d708fd7"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "ad253fc5fba23c80": {
    "en": "Bernie Ecclestone, who ran the commercial side of the sport, said he had tried everything, had believed that once the cars reached the grid he was halfway there, and blamed an unwillingness to compromise.",
@@ -439,7 +513,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Guardian report written at the time with Ecclestone's own words",
+    "evidence": [
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 343,
+      "length": 215,
+      "sha256": "6c87bcd1fd859e388c93dd864e435409e715f679097760d8e34ce62fb4364470"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 993,
+      "length": 30,
+      "sha256": "3a5c680473920bc1af3a2b4b24740becc3574d6a6535703f5ec3b67c1df1b644"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 1024,
+      "length": 67,
+      "sha256": "fda657e3c645714fc6ab6c4d247a4edffc2da38d2aacae764d2cb9aeaf0c1b74"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2005/jun/20/formulaone.formulaone2005",
+      "offset": 1204,
+      "length": 77,
+      "sha256": "7451799d063d2d653a44849201f4e939f4f7da82e28ba8ba32986ac3423adadf"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "212ebe28b4fb0981": {
    "en": "He added that a promoter such as Tony George at Indianapolis would not want to risk a repeat.",
@@ -682,7 +789,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538771/fia-finds-race-teams-39guilty39-cannot-penalize-michelin-2005-06-30",
+      "offset": 1233,
+      "length": 62,
+      "sha256": "3d90675b93b3e6c778b55f3e4527bf65b2ec49acbe319d0c54ba9c2c57466b03"
+     },
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538771/fia-finds-race-teams-39guilty39-cannot-penalize-michelin-2005-06-30",
+      "offset": 1296,
+      "length": 202,
+      "sha256": "3738cddf267e71cceef9b4908319cc044ce0a1a21ef3b7a4a03711d906feb751"
+     },
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538771/fia-finds-race-teams-39guilty39-cannot-penalize-michelin-2005-06-30",
+      "offset": 1499,
+      "length": 243,
+      "sha256": "4a7fc7df8920555ca68f2387405201ab242a87922e08083e834c5fc028e4d836"
+     },
+     {
+      "url": "https://www.european-rubber-journal.com/2005/06/30/michelin-shod-teams-guilty-but-will-appeal-as-fia-delays-any-punishment",
+      "offset": 480,
+      "length": 365,
+      "sha256": "303f1214f9a13b7cc57724387637dda9090217df44095ca9becc9b054fe4639b"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "b2357a2980c77fb1": {
    "en": "The other three failed, among them that of staging a demonstration: the council accepted that the teams had truly meant to race when they went to the grid.",
@@ -709,7 +848,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538771/fia-finds-race-teams-39guilty39-cannot-penalize-michelin-2005-06-30",
+      "offset": 1916,
+      "length": 215,
+      "sha256": "2a47fdd7663fccf86d5f565485ac9362a0741c19c5336fa498a675a41bf12a1c"
+     },
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538771/fia-finds-race-teams-39guilty39-cannot-penalize-michelin-2005-06-30",
+      "offset": 2265,
+      "length": 56,
+      "sha256": "fca3a291e541ca41a2e731e21d71d2e376f6fde235d62981b83cbcc1542f8506"
+     },
+     {
+      "url": "https://www.european-rubber-journal.com/2005/06/30/michelin-shod-teams-guilty-but-will-appeal-as-fia-delays-any-punishment",
+      "offset": 781,
+      "length": 297,
+      "sha256": "175fc02e8910c3faf423377eb8e50139b9a821b18fbf3861c8d383f0eed0e2ff"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "eb0c051a9a932e45": {
    "en": "The teams argued that they had reasonably relied on an approved tyre supplier. The FIA had no contract with Michelin and could not punish it, though Mosley said it should be deeply ashamed.",
@@ -736,7 +901,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "news report written at the time quoting the teams' statement and Mosley",
+    "evidence": [
+     {
+      "url": "https://www.spokesman.com/stories/2005/jun/30/boycotting-teams-lose-ruling/",
+      "offset": 718,
+      "length": 151,
+      "sha256": "608c9c1a959ed99a32bd2d9a5ed3beb3c9dc6b0222f18ab1c3921aa0a8926dfd"
+     },
+     {
+      "url": "https://www.spokesman.com/stories/2005/jun/30/boycotting-teams-lose-ruling/",
+      "offset": 1157,
+      "length": 85,
+      "sha256": "91a54434485ad05471ef4bdbd21fa0042f3dd420ae0480654d2aa4dadda7bd45"
+     },
+     {
+      "url": "https://www.spokesman.com/stories/2005/jun/30/boycotting-teams-lose-ruling/",
+      "offset": 1776,
+      "length": 130,
+      "sha256": "80d5069154a1d93e7521613d3bcf04f6c68b426c3d73215066b61bce52b97821"
+     },
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538771/fia-finds-race-teams-39guilty39-cannot-penalize-michelin-2005-06-30",
+      "offset": 472,
+      "length": 414,
+      "sha256": "f05c8736756a20804a864b507b505146aea8e7baa244bb07ab2f7bfedfe539af"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "7a12ffa7abd98903": {
    "en": "Frédéric Henry-Biabaud of Michelin was unrepentant: \"We prefer to guarantee security before rather than after the event.\"",
@@ -783,7 +981,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.spokesman.com/stories/2005/jun/30/boycotting-teams-lose-ruling/",
+      "offset": 870,
+      "length": 133,
+      "sha256": "3ff2cdf3988a3face2d9b6cfb737387c67f41607e6598d8736843d81af3a071e"
+     },
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538771/fia-finds-race-teams-39guilty39-cannot-penalize-michelin-2005-06-30",
+      "offset": 2322,
+      "length": 518,
+      "sha256": "4343366a1bcbf91678b9d28bfbb5094b2e3d14a50f7e3fb04e39d39dc26b4c66"
+     },
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538771/fia-finds-race-teams-39guilty39-cannot-penalize-michelin-2005-06-30",
+      "offset": 3040,
+      "length": 129,
+      "sha256": "8f45f899e5e2bf72d36244829e130a742b295de66dc16b96711ec1130869887b"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "4531592dffb2950d": {
    "en": "In the end the FIA Senate, citing new evidence, recommended that the guilty verdicts be overturned.",
@@ -804,7 +1028,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.oneshift.com/articles/news/fia-senate-clears-michelin-teams-of-guilt/",
+      "offset": 224,
+      "length": 208,
+      "sha256": "3b1cf3da85f05632acb12cefc42a7bb4431d6b2809719752f0e84e72b7e4f318"
+     },
+     {
+      "url": "https://www.oneshift.com/articles/news/fia-senate-clears-michelin-teams-of-guilt/",
+      "offset": 486,
+      "length": 260,
+      "sha256": "07abf63066018645e1a2b523af2759d857759bd4f22b96fe2b7da1787f92b38b"
+     },
+     {
+      "url": "https://www.planetf1.com/features/f1-controversial-races-2005-united-states-grand-prix",
+      "offset": 13498,
+      "length": 522,
+      "sha256": "7fe329e86b1f7bf273b3e1f17f1b63f04bd2e01531044e6c12c511953a19021c"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

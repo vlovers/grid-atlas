@@ -21,7 +21,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "illness and withdrawal on medical advice; no death, injury, blame, money or ruling",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2005-malaysian-grand-prix/",
+      "offset": 3334,
+      "length": 76,
+      "sha256": "1de172dda68b5aea1f942eb91bb18a37435640dcf5fab91fc0d83db26e7417e8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2005-malaysian-grand-prix/",
+      "offset": 3411,
+      "length": 107,
+      "sha256": "128756e5fd15f72daaa1a0e49e35e4ae1c0d028051f0f4f7bce92851d7202a72"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "2e70d53ff115e5f5": {
    "en": "Some teams could run a third car on Fridays in those days, but racing was another matter, and this call came only once the weekend was under way.",

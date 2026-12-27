@@ -423,7 +423,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+      "offset": 872,
+      "length": 188,
+      "sha256": "2502223eca3f919dbd5b788d4d9495271030925d440cfde54d10cfc55e417f84"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/bar-in-the-dock-over-secret-fuel-tank-1.437559",
+      "offset": 560,
+      "length": 179,
+      "sha256": "8db206400bb2133d5e38891077937b8bad113eec1a7844e9d1dc5fe1c2fe18a2"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "3ebd384d4d858200": {
    "en": "The stewards let the result stand, and the FIA, the governing body, appealed against the decision of its own officials.",
@@ -450,7 +470,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+      "offset": 364,
+      "length": 303,
+      "sha256": "3de3944a217dc2132d656b6dbdb6b44880e9c66c182425bbdd04c54d1cf83c97"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+      "offset": 1250,
+      "length": 141,
+      "sha256": "48612581a990e539bc5342a26cf29d0b05c6c24c2804643a0d76d083d1705d0c"
+     },
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 1552,
+      "length": 142,
+      "sha256": "66d1e29ad68470db6a22b4a7a142469db51acfc1368cecaa0c2fe28dd1023b68"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "b1ae1bd10edb39f3": {
    "en": "It accused BAR of fraudulent conduct, alleging that the car ran underweight for most of the race and was topped up at the final stop to pass the scales.",
@@ -477,7 +523,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Alan Henry's Irish Times report of the appeal hearing, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 260,
+      "length": 248,
+      "sha256": "31e3a2d902077705f3b091c07a39424d0ca42a898e3a96dedd26dd1d92e95b58"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 1262,
+      "length": 127,
+      "sha256": "e42d1b14c31c748b5665d645b5fd197be64259bfbe73fd5eb2f6e2a46312d6a5"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 1390,
+      "length": 249,
+      "sha256": "5f4122e79a4e62e3e83319872bb1837be1a56f97c840f4a29a5d9248fee4cb7f"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "65a71ac07c664a42": {
    "en": "BAR replied that there was no secret tank, only a collector that distributed fuel more efficiently, and its technical director Geoff Willis insisted nothing illegal had been done.",
@@ -504,7 +577,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "contemporaneous report quoting the team and Geoff Willis",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 2726,
+      "length": 77,
+      "sha256": "9418f7b9219274bc493b8289bd40d617c94fbd2159f9c038aae2477fddcb445e"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 2804,
+      "length": 131,
+      "sha256": "c7383e03aaddf94acf4b0d019c1cfe974059ef1e591610a00d18c665dc581718"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/sports-digest-fia-add-fuel-to-bar-fire-1.437896",
+      "offset": 2936,
+      "length": 107,
+      "sha256": "88f856de9f4969a350810bbbc2b5b4873489901346ee4358d432ddeeefba8770"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "2d50fcd173a63c11": {
    "en": "On 5 May the FIA's Court of Appeal ruled that deliberate fraud could not be established, but found \"a highly regrettable negligence and lack of transparency\".",
@@ -531,7 +631,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2005-san-marino-grand-prix/",
+      "offset": 14018,
+      "length": 284,
+      "sha256": "f6eba2e490a65d98d9e4fd64533981d5aebf3d2e736a5c46cc14fb4953692246"
+     },
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 2618,
+      "length": 138,
+      "sha256": "01754c6687135c5d1d5be86f8fdb769588a111710f2dccd418505f3ea9a79e57"
+     },
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 2757,
+      "length": 92,
+      "sha256": "0f02bb29282fb5be16cb5e2450502f4c60e80f80cf573d0e71fae3b5b5fee7b0"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "3ba546ac33b84bac": {
    "en": "Both BARs lost their Imola results, the team was banned from the Spanish and Monaco races and given a further six months, suspended.",
@@ -558,7 +684,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+      "offset": 364,
+      "length": 303,
+      "sha256": "3de3944a217dc2132d656b6dbdb6b44880e9c66c182425bbdd04c54d1cf83c97"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/52057/1/two-race-ban-for-bar",
+      "offset": 668,
+      "length": 103,
+      "sha256": "a98e6a0dcecb6e5e6df31679215a4a72d1bd4348aae68b9813294d1f5a271d67"
+     },
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 2424,
+      "length": 110,
+      "sha256": "6d4ac6c8e79ea572ab6a176848ceb71db59c90a002f93665d3b43c6d997aad31"
+     },
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 670,
+      "length": 438,
+      "sha256": "9bdd8b6f55186319f1350b0d3e2811e93a01e2b63694296835658a51a3b903ff"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "1e6c76d5db7b93bf": {
    "en": "BAR called itself appalled, then later accepted the point at the heart of it: a car must weigh more than 600 kg with no fuel in it at all, even if some of its fuel cannot be used.",
@@ -585,7 +743,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "BAR's own statement and a news report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.abc.net.au/news/2005-05-06/bar-appalled-over-two-race-ban/1565188",
+      "offset": 1103,
+      "length": 146,
+      "sha256": "9feb5c0d29ae7562c38c0e78cd9ef40794d70db74bc860adb842158f903a06a3"
+     },
+     {
+      "url": "https://www.grandprix.com/news/bar-accepts-court-decision.html",
+      "offset": 299,
+      "length": 302,
+      "sha256": "a5706315d40f67ebe6d6b2bb0203c2a32f767423cc0e218461921c5e1139f794"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

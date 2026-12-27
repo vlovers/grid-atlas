@@ -158,7 +158,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2005.html",
+      "offset": 6039,
+      "length": 157,
+      "sha256": "b6178b87964718ab85c6d580de49f22540f804f86049b30bea01c0a5829da774"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2005.html",
+      "offset": 6229,
+      "length": 57,
+      "sha256": "5536b99759bccd6ecdb959f9436e3b398e1b989ec5087ff9053e72d28f48e7c9"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "51fc4af9d1a36f37": {
    "en": "McLaren had by then chosen to play safe and take a one-two, with Montoya getting his first win for the team.",

@@ -116,7 +116,34 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2005.html",
+      "offset": 6568,
+      "length": 242,
+      "sha256": "bedd8256b08707eadb67d3d4ee24317ffdc007c878fe8f9f54a069c8855ba440"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2005-brazilian-grand-prix/",
+      "offset": 11271,
+      "length": 97,
+      "sha256": "7d031f48bbf68e89994af09053908f4d70eecc1d25902fec84f07a067035bbb6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2005.html",
+      "offset": 7868,
+      "length": 570,
+      "sha256": "1c05a37b94aea35859ccff62d1470c6685790967e9d11f95d88a1904bf890d25"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "c42b3a9b4edf2a4c": {
    "en": "Alonso had led away but could not stay in front; Montoya took the lead, and Räikkönen was pinned behind the Renault until lap 23.",

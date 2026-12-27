@@ -233,7 +233,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2005.html",
+      "offset": 8209,
+      "length": 240,
+      "sha256": "58bf91eea32678cde55d9c3006e79bb650eba559389b7626de9f7519d2ab2e66"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2005.html",
+      "offset": 9166,
+      "length": 81,
+      "sha256": "824b81872f85e16f7a3f5bbae5870037961302339e01d40a6b7b00756bc5f6a4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2005-italian-grand-prix/",
+      "offset": 3297,
+      "length": 338,
+      "sha256": "429bf4d24719267b91047fe1c2828cbe8a2740245bee0449d9971d37d601a45b"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

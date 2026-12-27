@@ -35,7 +35,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2005.html",
+      "offset": 6220,
+      "length": 170,
+      "sha256": "2386e6efe813b1fcc9ff17c6fb490c323dbfeec1ec6414ad44a724905211c469"
+     },
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2005.html",
+      "offset": 6391,
+      "length": 141,
+      "sha256": "defe4f623baae4ce4a66641f609194b29f4e9e48849e4d92a31bd95a4163e913"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "ca0ae901ce284615": {
    "en": "Both cars were wrecked, both men took their spares and both had to start from the pit lane.",
@@ -56,7 +77,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2005.html",
+      "offset": 6391,
+      "length": 141,
+      "sha256": "defe4f623baae4ce4a66641f609194b29f4e9e48849e4d92a31bd95a4163e913"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2005-chinese-grand-prix/",
+      "offset": 10716,
+      "length": 157,
+      "sha256": "312cb8cadc439ea28f0b969134fd034f76a3b5ce499aafda46c9b4e85897a003"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "a98915391f6f1fde": {
    "en": "The stewards reprimanded Schumacher.",
@@ -71,7 +112,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2005.html",
+      "offset": 8871,
+      "length": 77,
+      "sha256": "61b94c70faec9cbc23217bfe895b090356591a449ef0b7846e3b0a862f5cacc2"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "b77be6007e8ed6ba": {
    "en": "It did not improve his day: on lap 23 he spun off behind the safety car, on tyres he said were completely worn and cold.",

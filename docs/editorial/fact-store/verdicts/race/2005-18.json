@@ -175,7 +175,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2005.html",
+      "offset": 3060,
+      "length": 144,
+      "sha256": "55eed09e4a622ca0ec52cfe8aa1837270690a6a0ee1bdd873bed00ca5f047eee"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2005.html",
+      "offset": 3205,
+      "length": 78,
+      "sha256": "d2c0af0871ee032bea34305d65185434fb28aa792723d0825ba81f4dc1890234"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2005-japanese-grand-prix/",
+      "offset": 12979,
+      "length": 327,
+      "sha256": "f6a7ae9fefa107ce0edc2a1453d5575b63f39abd94cb4ebc32f8bdc9ade2b11f"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "17565263adf77fa0": {
    "en": "The safety car stayed out for six laps, and when it left Alonso was eighth and Räikkönen only 12th.",
@@ -293,7 +319,46 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2005.html",
+      "offset": 4846,
+      "length": 124,
+      "sha256": "767bec45ac6f9dc77420e51616712f98e2ca2a6c127821fc2375cdf28eb38cb9"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2005.html",
+      "offset": 4971,
+      "length": 120,
+      "sha256": "da25c50124f8b5a776e7b32fffe405cac50cb63368fcb04ea6e7119e6b55f7a6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2005.html",
+      "offset": 5092,
+      "length": 278,
+      "sha256": "4f879905abfbea98b72fd214ba17e9687786e6906ab3187b076358bb6e725816"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2005.html",
+      "offset": 5371,
+      "length": 87,
+      "sha256": "d55ece0f8902c5ceb88864d6f3e53a487b705a10a5df221a56a2244342231edc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2005.html",
+      "offset": 5599,
+      "length": 82,
+      "sha256": "011b1ee02382e2876b3d194297d26496ecd9b123b9f3a736bd52c4d867ff92be"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   },
   "96f2ba01bb715c1e": {
    "en": "Then, on lap 20, came Michael Schumacher and 130R, a left-hander taken flat out and the most daunting corner on the circuit.",

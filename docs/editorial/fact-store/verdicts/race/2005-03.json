@@ -119,7 +119,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-49",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/bahrain-gp-2005.html",
+      "offset": 7679,
+      "length": 115,
+      "sha256": "52995dd9eb5d684776e98a1da55728f58460ae8bb0b14946e4ca8d689c770d7e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/20-years-on-alonsos-first-f1-title-win-with-renault-remembered-by-those-who.2RbebqyRGBRLSxLV06O454",
+      "offset": 8083,
+      "length": 258,
+      "sha256": "abf5097e47d0c9171412acdfb00e92e1088e6cc544c863e2f4713d466502a729"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
