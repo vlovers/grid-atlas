@@ -156,10 +156,16 @@
    "checker": "race-checker-55",
    "checked_on": "2026-12-27"
   },
-  "e51d1a729393715d": {
-   "en": "Hamilton received the same 20 seconds, but for a different offence: according to formulaonehistory.com, weaving while the Ferrari was going by.",
+  "07def0a1316ee050": {
+   "en": "Hamilton received the same 20 seconds, but for a different offence: he had changed direction more than once while defending his position.",
    "verdict": "supported",
    "evidence": [
+    {
+     "url": "https://thenationalnews.com/sport/alonso-and-hamilton-penalised-after-malaysia-gp-collison-1.414631",
+     "offset": 1721,
+     "length": 155,
+     "sha256": "c0c7431bfc0c1c0c74a79bcc71f60824f2e6184d3851a723bbe9f901a18a3246"
+    },
     {
      "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
      "offset": 12122,
@@ -167,24 +173,9 @@
      "sha256": "2cba8db06e6cdd5ac53946e546da7fbac6411147e10736039186a86152d22f5a"
     }
    ],
-   "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-45",
-   "checked_on": "2026-12-27",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "only formulaonehistory in this item words the offence as weaving, so it is named",
-    "evidence": [
-     {
-      "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
-      "offset": 12122,
-      "length": 106,
-      "sha256": "2cba8db06e6cdd5ac53946e546da7fbac6411147e10736039186a86152d22f5a"
-     }
-    ],
-    "checker": "race-sensitive-45",
-    "checked_on": "2026-12-27"
-   }
+   "note": "human_review",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
   }
  }
 }
