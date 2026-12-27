@@ -506,21 +506,6 @@
    "checker": "race-checker-53",
    "checked_on": "2026-12-27"
   },
-  "aca72c9b6958776d": {
-   "en": "At the stewards' hearing after the race, Hamilton said that he had been given no instructions by his team.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.irishtimes.com/sport/hamilton-says-he-made-huge-mistake-1.737799",
-     "offset": 951,
-     "length": 202,
-     "sha256": "90be161a83c64d8c80f82def82ff55fb47fd2a5ca61ab3765583111d23ae310f"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
-  },
   "7328a839d957f6a4": {
    "en": "Then the case was reopened, and the stewards found that Hamilton and McLaren had misled them about how Trulli had come to pass.",
    "verdict": "supported",
@@ -674,6 +659,27 @@
     }
    ],
    "checker": "race-checker-53",
+   "checked_on": "2026-12-27"
+  },
+  "1deabb740ee17f32": {
+   "en": "At the stewards' hearing after the race, Hamilton said that his team had given him no instructions to let Trulli by.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/sport/hamilton-says-he-made-huge-mistake-1.737799",
+     "offset": 951,
+     "length": 202,
+     "sha256": "90be161a83c64d8c80f82def82ff55fb47fd2a5ca61ab3765583111d23ae310f"
+    },
+    {
+     "url": "https://honoluluadvertiser.com/article/2009/Apr/11/br/hawaii90411007.html",
+     "offset": 750,
+     "length": 242,
+     "sha256": "d4f3d5c73b4a4885a4b2108b243aadeaa5ad7c3bbd91ba6be91a325f829b00cf"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-confirm-18",
    "checked_on": "2026-12-27"
   }
  }

@@ -922,7 +922,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "authoritative_primary",
-    "why": "World Motor Sport Council decision recording Piquet Jr's sworn statement",
+    "why": "FIA World Motor Sport Council decision text as published by crash.net",
     "evidence": [
      {
       "url": "https://www.crash.net/f1/news/152586/1/full-detailed-wmsc-singapore-gate-transcript",
@@ -931,7 +931,7 @@
       "sha256": "10087bbe9a6f9c659327e0d23a12cb7294d384b17dee86c54d3cc590634db6c8"
      }
     ],
-    "checker": "race-sensitive-42",
+    "checker": "race-confirm-18",
     "checked_on": "2026-12-27"
    }
   },
@@ -970,7 +970,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "planetf1.com",
+    "why": "planetf1.com; espn.com also reports the case",
     "evidence": [
      {
       "url": "https://www.planetf1.com/news/felipe-massa-2008-f1-title-lawsuit-supreme-court-ecclestone-appeal",
@@ -997,7 +997,7 @@
       "sha256": "638fe035d0320956fa9088821c26cfebd2a86fb0c9afd4ef471879d006788bcf"
      }
     ],
-    "checker": "race-sensitive-42",
+    "checker": "race-confirm-18",
     "checked_on": "2026-12-27"
    }
   }
