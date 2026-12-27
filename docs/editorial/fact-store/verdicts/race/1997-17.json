@@ -586,36 +586,6 @@
     "checked_on": "2026-12-27"
    }
   },
-  "28ceb8df1ac7d7da": {
-   "en": "The journalist Joe Saward dismissed the suggestion that the race had been fixed as a smokescreen.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/features/joe-saward/news-feature-review-of-the-year-1997.html",
-     "offset": 1646,
-     "length": 389,
-     "sha256": "6ad97e2725bf9843be5a75ab51f7b78c07e27af743bc50cbdf76d88126acf5cd"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-41",
-   "checked_on": "2026-12-27",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Joe Saward's own words written at the time",
-    "evidence": [
-     {
-      "url": "https://www.grandprix.com/features/joe-saward/news-feature-review-of-the-year-1997.html",
-      "offset": 1646,
-      "length": 389,
-      "sha256": "6ad97e2725bf9843be5a75ab51f7b78c07e27af743bc50cbdf76d88126acf5cd"
-     }
-    ],
-    "checker": "race-sensitive-31",
-    "checked_on": "2026-12-27"
-   }
-  },
   "34520722bd3137d6": {
    "en": "The stewards called it a racing incident and did nothing; when this was announced in the press room, it was booed.",
    "verdict": "supported",
@@ -1051,17 +1021,22 @@
    "checked_on": "2026-12-27",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "Motor Sport, later account",
+    "basis": "two_independent",
     "evidence": [
      {
       "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/70/58th-1997-european-gp/",
       "offset": 880,
       "length": 100,
       "sha256": "23147813f033446f2061e2708159152d8f94ca2b7e23c32c9af3d3e88e3a3a6e"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 1908,
+      "length": 425,
+      "sha256": "abc8fa94b4156d30da294a3f5442ca5ac33ff106d078fc61863cb562143879d7"
      }
     ],
-    "checker": "race-sensitive-31",
+    "checker": "race-confirm-12",
     "checked_on": "2026-12-27"
    }
   },
@@ -1091,9 +1066,72 @@
       "sha256": "2cde296150d77026d7cb744508c0dbbf6278baf2d88a385305fdd41cd3d4fc81"
      }
     ],
-    "checker": "race-sensitive-31",
+    "checker": "race-confirm-12",
     "checked_on": "2026-12-27"
    }
+  },
+  "e3cb97721d2ae226": {
+   "en": "The charge came from The Times, which printed transcripts of the radio talk and said they showed Williams and McLaren arranging who would cross the line first, second and third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/sport/williams-mclaren-in-race-fix-claim-1.124528",
+     "offset": 268,
+     "length": 230,
+     "sha256": "bfb79d20618be35ef26d0456fd2f95494b601669ed8ad56510da41eb8f66e873"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/williams-mclaren-in-race-fix-claim-1.124528",
+     "offset": 499,
+     "length": 317,
+     "sha256": "d3a67b6582ecb5d8d5cffba17a446a006d4b735d826df00df343fa8adf93c369"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-12",
+   "checked_on": "2026-12-27"
+  },
+  "c12cf70a1fc0503c": {
+   "en": "Dennis denied any collusion: at Jerez, he said, he had again assured Frank Williams that McLaren would stay out of the title fight, moving aside if its cars were in the way.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/sport/mclaren-dismiss-collusion-allegations-1.124936",
+     "offset": 1582,
+     "length": 60,
+     "sha256": "974d5cb4638d9fd4b62aab84250f74de96d90d2cce91632c66b8e122e41e0dab"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/mclaren-dismiss-collusion-allegations-1.124936",
+     "offset": 2015,
+     "length": 255,
+     "sha256": "c8ae568a20c8ff129d39eb41c1d0538859156a4c876c73e2117be8235bab8f2f"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-12",
+   "checked_on": "2026-12-27"
+  },
+  "123f1699e3c98433": {
+   "en": "The World Council agreed with him: \"It is quite clear that the result of the race was not fixed,\" Mosley said.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://grandprix.com/news/a-decent-decision.html",
+     "offset": 50,
+     "length": 227,
+     "sha256": "545c3a6586ee6ef81ab5d5467f1f9d3aa64d636243921025cacd9a92574e0776"
+    },
+    {
+     "url": "https://grandprix.com/news/a-decent-decision.html",
+     "offset": 278,
+     "length": 79,
+     "sha256": "8ced19569efa2f50544a28ed3b20688c03aa549aa5629d10b0f84d29c8d1b01a"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-12",
+   "checked_on": "2026-12-27"
   }
  }
 }
