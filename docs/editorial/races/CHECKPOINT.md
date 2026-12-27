@@ -1,6 +1,6 @@
 # Races: checkpoint for a clean session
 
-Work branch now: `content/races-1970s` (1970s and the start of the 1980s). Draft PRs are stacked on `content/seasons-77` (PR #443). No merge, no deploy, no driver articles (Codex).
+Work branch now: `content/races-1980s`. Draft PRs are stacked on `content/seasons-77` (PR #443). No merge, no deploy, no driver articles (Codex).
 
 ## State
 
@@ -18,7 +18,7 @@ Work branch now: `content/races-1970s` (1970s and the start of the 1980s). Draft
 **372 of 1,172 ready.** Written but not through every check: 1980 (8); 1981 (15); 1982 (16).
 <!-- /state -->
 
-Branches, each based on the one before: `content/races-pilot-54` (PR #444), `content/races-1950s` (PR #445), `content/races-1960s` (PR #446), `content/races-1970s`. The table above is written by `.grid-atlas/races/save.sh`.
+Branches, each based on the one before: `content/races-pilot-54` (PR #444), `content/races-1950s` (PR #445), `content/races-1960s` (PR #446), `content/races-1970s` (PR #447), `content/races-1980s`. The table above is written by `.grid-atlas/races/save.sh`.
 
 ## For the next season of races
 
