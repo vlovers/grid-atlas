@@ -541,48 +541,6 @@
     "checked_on": "2026-12-27"
    }
   },
-  "66fd032fc77cb94c": {
-   "en": "Whose fault it was, he evidently had no doubt; PistonHeads, looking back, notes that Coulthard had lifted off to be lapped but stayed on the racing line.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
-     "offset": 2063,
-     "length": 129,
-     "sha256": "922e497a59a2129b569acc72bdeab5c90affcd287a2aa74c0a4271f959e7ef55"
-    },
-    {
-     "url": "https://www.pistonheads.com/news/general-pistonheads/spa-team-orders-time-for-tea/30717",
-     "offset": 727,
-     "length": 50,
-     "sha256": "b53df2328f23473859bacdba4198096a5c4497064f45a0469109240ac8d0ba92"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-42",
-   "checked_on": "2026-12-27",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "PistonHeads",
-    "evidence": [
-     {
-      "url": "https://www.pistonheads.com/news/general-pistonheads/spa-team-orders-time-for-tea/30717",
-      "offset": 727,
-      "length": 50,
-      "sha256": "b53df2328f23473859bacdba4198096a5c4497064f45a0469109240ac8d0ba92"
-     },
-     {
-      "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
-      "offset": 2063,
-      "length": 129,
-      "sha256": "922e497a59a2129b569acc72bdeab5c90affcd287a2aa74c0a4271f959e7ef55"
-     }
-    ],
-    "checker": "race-sensitive-32",
-    "checked_on": "2026-12-27"
-   }
-  },
   "f933ba31a70770eb": {
    "en": "A review of the season put the blame on the German, who had blown it by running into the Scot.",
    "verdict": "supported",
@@ -912,7 +870,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "Simon Arron, Motor Sport",
+    "why": "Simon Arron of Motor Sport, named in the sentence",
     "evidence": [
      {
       "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
@@ -927,7 +885,187 @@
       "sha256": "c5aad095427a2aaa4e01497494e668efb98c24706c78cdf29c6e03df99f0690b"
      }
     ],
-    "checker": "race-sensitive-32",
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "5e40b7741b555fdf": {
+   "en": "Ferrari stood behind him: its statement said that Coulthard had ignored blue flags for a whole lap and then slowed abruptly while on the racing line.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+     "offset": 2512,
+     "length": 182,
+     "sha256": "7de5c3b5ff58b3618737bc484d88ceb9ce1247e61b662ed09d4c1ad95c070bd2"
+    },
+    {
+     "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+     "offset": 2695,
+     "length": 338,
+     "sha256": "21146295a9ac0209973635fe038f8ed89ab8b2203b5e8933c3397b9091d93f2d"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-13",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ferrari's own statement as reported at the time by grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+      "offset": 2512,
+      "length": 182,
+      "sha256": "7de5c3b5ff58b3618737bc484d88ceb9ce1247e61b662ed09d4c1ad95c070bd2"
+     },
+     {
+      "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+      "offset": 2695,
+      "length": 338,
+      "sha256": "21146295a9ac0209973635fe038f8ed89ab8b2203b5e8933c3397b9091d93f2d"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "b8e986cb22cad66a": {
+   "en": "Eddie Irvine, Schumacher's own team-mate, did not believe Coulthard could have done it on purpose.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+     "offset": 1277,
+     "length": 122,
+     "sha256": "226829bb51df7158b223c665f51c8e5e50d550b593f27a293f8eb8fe30522e7e"
+    },
+    {
+     "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+     "offset": 1400,
+     "length": 70,
+     "sha256": "3d2a67c21f8a858fe6ee39786a569f945cfb9ff49639ee6a4acff0bd10982efa"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-confirm-13",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Eddie Irvine's own words as reported at the time by grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+      "offset": 1400,
+      "length": 70,
+      "sha256": "3d2a67c21f8a858fe6ee39786a569f945cfb9ff49639ee6a4acff0bd10982efa"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "19887463d55e6658": {
+   "en": "Years later PistonHeads, unlike McLaren, wrote that the Scot did lift off, while staying on the racing line.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.pistonheads.com/news/general-pistonheads/spa-team-orders-time-for-tea/30717",
+     "offset": 164,
+     "length": 53,
+     "sha256": "94f44db753c3f100af3d857fb2c1637611cf1bc2701cbf002bab942948f361fe"
+    },
+    {
+     "url": "https://www.pistonheads.com/news/general-pistonheads/spa-team-orders-time-for-tea/30717",
+     "offset": 727,
+     "length": 50,
+     "sha256": "b53df2328f23473859bacdba4198096a5c4497064f45a0469109240ac8d0ba92"
+    },
+    {
+     "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+     "offset": 3891,
+     "length": 178,
+     "sha256": "58cef636d343f1b69ee3f324f3b0b152a98f3bd6a119237f03ff16b6e09bc9bd"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-13",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "PistonHeads",
+    "evidence": [
+     {
+      "url": "https://www.pistonheads.com/news/general-pistonheads/spa-team-orders-time-for-tea/30717",
+      "offset": 164,
+      "length": 53,
+      "sha256": "94f44db753c3f100af3d857fb2c1637611cf1bc2701cbf002bab942948f361fe"
+     },
+     {
+      "url": "https://www.pistonheads.com/news/general-pistonheads/spa-team-orders-time-for-tea/30717",
+      "offset": 727,
+      "length": 50,
+      "sha256": "b53df2328f23473859bacdba4198096a5c4497064f45a0469109240ac8d0ba92"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "a308024537a29d7d": {
+   "en": "McLaren answered that he had neither braked nor lifted off the throttle, only driven so as to be passed, and that the stewards, having seen the data, had called it a racing incident.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+     "offset": 3725,
+     "length": 165,
+     "sha256": "7aca961c302b9747da3eca4d6eb01ac15d3c6e3ec51979ed7a973f4b258972d1"
+    },
+    {
+     "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+     "offset": 3891,
+     "length": 178,
+     "sha256": "58cef636d343f1b69ee3f324f3b0b152a98f3bd6a119237f03ff16b6e09bc9bd"
+    },
+    {
+     "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+     "offset": 4070,
+     "length": 126,
+     "sha256": "12776042393ddf3a4fabff24cf8b23c32977158bed8b779c19283fc465d818d8"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-confirm-14",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "McLaren's own statement as reported at the time by grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+      "offset": 3725,
+      "length": 165,
+      "sha256": "7aca961c302b9747da3eca4d6eb01ac15d3c6e3ec51979ed7a973f4b258972d1"
+     },
+     {
+      "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+      "offset": 3891,
+      "length": 178,
+      "sha256": "58cef636d343f1b69ee3f324f3b0b152a98f3bd6a119237f03ff16b6e09bc9bd"
+     },
+     {
+      "url": "https://www.grandprix.com/news/much-ado-about-nothing.html",
+      "offset": 4070,
+      "length": 126,
+      "sha256": "12776042393ddf3a4fabff24cf8b23c32977158bed8b779c19283fc465d818d8"
+     }
+    ],
+    "checker": "race-confirm-14",
     "checked_on": "2026-12-27"
    }
   }

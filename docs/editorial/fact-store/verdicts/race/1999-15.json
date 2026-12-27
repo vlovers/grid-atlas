@@ -27,7 +27,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 844,
+      "length": 246,
+      "sha256": "eca14458404ca046b16a2b089ad45f7acf9326bb3948080b67f59657d9ef0b9e"
+     },
+     {
+      "url": "https://racingnews365.com/ferrari-suffer-shock-double-disqualification-as-bargeboard-gate-ignites-on-this-day",
+      "offset": 1681,
+      "length": 166,
+      "sha256": "c228ebf7f49711d8ff3ed689951d75622c7eb12f95f7bf3e67179b967571624b"
+     },
+     {
+      "url": "https://www.cbsnews.com/news/ferrari-wins-fia-appeal/",
+      "offset": 551,
+      "length": 411,
+      "sha256": "898ee68edb44117056d5bef152edc92a734705dd9f745a06e7a13a6ce7d67001"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "f5dfd081a2a51dbe": {
    "en": "Six days later he was not champion any more.",
@@ -43,7 +69,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/ferrari-suffer-shock-double-disqualification-as-bargeboard-gate-ignites-on-this-day",
+      "offset": 2106,
+      "length": 119,
+      "sha256": "4e53625441dc9f01398d9c70dcfb29bb73ef5d75a2a32cbc6a2cfc02d29225f4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-malaysian-grand-prix/",
+      "offset": 2060,
+      "length": 367,
+      "sha256": "7065fea84d07f5d601b9db5a7c143bab514f86fc5c888e9f76b49f478dab6fe0"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "5563ce0cf78f31dd": {
    "en": "Malaysia was holding its first Grand Prix, and Michael Schumacher was back after missing six races with the leg broken at Silverstone. Eddie Irvine arrived two points behind Häkkinen, 60 to 62.",
@@ -71,7 +117,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-1999.html",
+      "offset": 104,
+      "length": 165,
+      "sha256": "acd50bf48c460eec6b3516564907f5841cd7f8501e1305c4066aeac5a38b0daa"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-malaysian-grand-prix/",
+      "offset": 3433,
+      "length": 98,
+      "sha256": "bbd37a51e0a5a5a7c159100a7f5928044670566a8bbffd8c78ab957e8f585837"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 315,
+      "length": 110,
+      "sha256": "91dcc676f99cc0d5b327a435fd97f870d2481ef187dcb255e5e5019b096f3dbf"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "e3d6cbbe327482fc": {
    "en": "Motor Sport wrote that Schumacher returned reluctantly: lifting a different Ferrari driver to the championship held little attraction for him.",
@@ -92,7 +164,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 81,
+      "length": 233,
+      "sha256": "b1bbe24747ebed80775d2bfa9d21280a73c717688e9a5f9e80176aff89c6a57a"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "22d461520f95b333": {
    "en": "David Tremayne has said he is fairly sure that Ferrari's president Luca di Montezemolo had learned Schumacher was playing football, and told him that a man fit for that was fit to race.",
@@ -113,7 +200,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "David Tremayne's own account on formula1.com, named and hedged in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
+      "offset": 14930,
+      "length": 141,
+      "sha256": "a5323cf1892439f7dac010921c4d72b2c4cc3c9a07c29ec32fa494c81cdc93a7"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
+      "offset": 15072,
+      "length": 327,
+      "sha256": "d4c31248ee829e60eee0024eb688fab54e5baf9d488666c6be4ea06f36ef483d"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "8a20ee7e3599a1d0": {
    "en": "Schumacher took pole by almost a second and on lap four slowed to let Irvine by. Then he set about holding up the McLarens.",
@@ -135,7 +243,34 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-1999.html",
+      "offset": 384,
+      "length": 92,
+      "sha256": "5abcad6645632831646a3e86ee372bff71e16c09335018ea7f873bf5ff62b15d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-1999.html",
+      "offset": 918,
+      "length": 114,
+      "sha256": "93244cc49e3734780420f9a8d93ec2c0cfda4ee8acb3e5299953f7209d9e124d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-malaysian-grand-prix/",
+      "offset": 7899,
+      "length": 570,
+      "sha256": "cf7d88a00a73fa35253fbc8d1902e7cc85ff2ac3f39ff0e470ab739a91dffd6a"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "68d0f7fb477d217e": {
    "en": "David Coulthard forced his way past on the next lap and was challenging Irvine when fuel pressure ended his race.",
@@ -262,7 +397,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/ferrari-suffer-shock-double-disqualification-as-bargeboard-gate-ignites-on-this-day",
+      "offset": 1157,
+      "length": 216,
+      "sha256": "fe556b84cae75a59da2d773cdf3e0f07fed26fc074b71f042481a0747218a40b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 3598,
+      "length": 321,
+      "sha256": "68bc3f2d1a0282f3a5d2e73836bc156c3b15c9110d3029dd94b9a68ac8f4ad5e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-1999.html",
+      "offset": 2089,
+      "length": 20,
+      "sha256": "c8c077e0ab2e3a650e2993c815a2a909d06f6fd8dbe6b140e410cab4c2931f37"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "a4225db77666e17b": {
    "en": "Ross Brawn argued that neither driver had gained anything from the shortfall. Motor Sport remarked that hardly anyone disputed it, but that settled nothing, since the cars still failed to meet the rule.",
@@ -277,7 +438,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's reporter writing at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 1227,
+      "length": 206,
+      "sha256": "d6d8e974284508eb2ad15c6137b997a52f26656e010a96067616f7c1726b60f0"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "5b06f5dbafab828a": {
    "en": "Patrick Head of Williams recalled Brawn telling him next day that if the car really was illegal, it was a massive error by Ferrari's design office, which had issued the drawings, and there was no way out.",
@@ -304,7 +480,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Patrick Head's own words to Motor Sport at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 1434,
+      "length": 77,
+      "sha256": "3d6dc9e0a14da5573e842bbbb0aac57d8ae63606aba40240e21ee985521be165"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 1512,
+      "length": 99,
+      "sha256": "4d3ab861f3075f0e708fee5e75cf5b20333302ccbbe761701119bb9de41a0bad"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 1612,
+      "length": 137,
+      "sha256": "896ad112b99948ffe5e3f25dcf6440e8ba2ca3729ef244df1d7c8f24ebf8d603"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "73c2a371179689f9": {
    "en": "Outside the office of Ferrari's communications chief Claudio Berro, the crowd of reporters wanting an explanation grew from 20 to 100.",
@@ -351,7 +554,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written the day after the hearing",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/ferrari-irvine-to-know-decision-on-appeal-today-1.242245",
+      "offset": 281,
+      "length": 240,
+      "sha256": "008e0ace05cb9f185356730f64848fb40757990b43ec14128b89f0ab3e83cf01"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/ferrari-irvine-to-know-decision-on-appeal-today-1.242245",
+      "offset": 522,
+      "length": 180,
+      "sha256": "610928068272580b4400936bf35a8ec3a71db9aa73af33679ff7891e77366ca5"
+     },
+     {
+      "url": "https://racingnews365.com/ferrari-suffer-shock-double-disqualification-as-bargeboard-gate-ignites-on-this-day",
+      "offset": 1971,
+      "length": 134,
+      "sha256": "6930a33ce97bcf44ddf2dd967142b45005b40029349714b08a2ae0c95703100e"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "069cca4493255a85": {
    "en": "The next day they gave Ferrari its one-two back. The measuring at Sepang had not been precise enough, the court held, and with proper fixtures the error fell comfortably within a tolerance of 5mm.",
@@ -372,7 +602,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/ferrari-suffer-shock-double-disqualification-as-bargeboard-gate-ignites-on-this-day",
+      "offset": 2106,
+      "length": 119,
+      "sha256": "4e53625441dc9f01398d9c70dcfb29bb73ef5d75a2a32cbc6a2cfc02d29225f4"
+     },
+     {
+      "url": "https://racingnews365.com/ferrari-suffer-shock-double-disqualification-as-bargeboard-gate-ignites-on-this-day",
+      "offset": 2412,
+      "length": 242,
+      "sha256": "5820bf4afb602bedf4d5642551e46b451adf1476276a11d7a8cd482583b19bd4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 2309,
+      "length": 343,
+      "sha256": "fc5e20907bb0111e210c073d18687fcbdf12d597270afc5512a2d9eb79af1ed7"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "272ac3091a65d3b2": {
    "en": "Critics asked where that tolerance had come from. A leading designer told Motor Sport that the rules granted it only to the car's flat floor, which is almost impossible to build perfectly flat, and mentioned none for bargeboards.",
@@ -405,7 +661,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 4057,
+      "length": 59,
+      "sha256": "3cea1f7e0c45b1dd8ec0b8c753b19bd765aca9055f55d5a96459316c9f19fe1f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 4117,
+      "length": 124,
+      "sha256": "6fab856a91494a5d6ae9d9e0ed20698f1d07a478312a110d71e3f311fa43a2d0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 4242,
+      "length": 119,
+      "sha256": "45cef16b8f10da02971287e9db35c0ae5ce7abb06e69d8884e9cec57bed8f25f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 4362,
+      "length": 121,
+      "sha256": "00839dff284639232143f4e1560055278b3bbe94f14d2ff50d6a520dc04b611b"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "7352b8a60181fc51": {
    "en": "McLaren's Ron Dennis suggested that commercial pressure for an exciting finale had played a part, and defended the measuring equipment as worth millions of dollars and long in use.",
@@ -432,7 +721,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ron Dennis's own words, reported by CBS News at the time",
+    "evidence": [
+     {
+      "url": "https://www.cbsnews.com/news/ferrari-wins-fia-appeal/",
+      "offset": 1335,
+      "length": 125,
+      "sha256": "d268805ce5cf47db61c62fec94e99605bd388ca6056075ad6e2d47e17b505bcc"
+     },
+     {
+      "url": "https://www.cbsnews.com/news/ferrari-wins-fia-appeal/",
+      "offset": 1548,
+      "length": 51,
+      "sha256": "1ff567c55b6cd973a49c90d33d773927fbbf877d8ba92f9f203a8213b6ce944d"
+     },
+     {
+      "url": "https://www.cbsnews.com/news/ferrari-wins-fia-appeal/",
+      "offset": 3810,
+      "length": 175,
+      "sha256": "12055e777008d1db4193d5c8513f0fd125aab2b0d560026d6a0cf99a67167275"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "8d88d4801d36e5b6": {
    "en": "Suspicion fed on the fact that Bernie Ecclestone had called the disqualification nonsense.",
@@ -453,7 +769,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.cbsnews.com/news/ferrari-wins-fia-appeal/",
+      "offset": 1662,
+      "length": 134,
+      "sha256": "2fe72073a0588b972fa0534213ae64d5df723c95d5070b5a8cf521026aa28361"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 1994,
+      "length": 256,
+      "sha256": "32fd29da2380a4128beda28a20cc1ac1e4dde4d31cdf1cae8aa069852e10303c"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "bb56f40c32da3fb3": {
    "en": "FIA president Max Mosley answered that Ecclestone had no role in enforcing the rules, and that Ferrari had made valid criticisms of the measuring methods and the clarity of the regulations.",
@@ -474,7 +810,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Max Mosley's own words, reported by CBS News at the time",
+    "evidence": [
+     {
+      "url": "https://www.cbsnews.com/news/ferrari-wins-fia-appeal/",
+      "offset": 1902,
+      "length": 158,
+      "sha256": "a5e87765e5131a156546d5eaea512c9c0529197054c9d2ff5a2d70e120ad0bb7"
+     },
+     {
+      "url": "https://www.cbsnews.com/news/ferrari-wins-fia-appeal/",
+      "offset": 2074,
+      "length": 148,
+      "sha256": "20634d223cad5b22dcb70bd7083634e2fcc5bffe8843836405b15128e03e0699"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "227ecb23019c6f09": {
    "en": "Montezemolo declared that the verdict reaffirmed the values of the sport. Villeneuve, asked for his view, said that you grow up dreaming of racing as a sport, and one day the dream stops.",
@@ -513,7 +870,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Montezemolo's statement and Villeneuve's own words, reported by Motor Sport at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 2784,
+      "length": 203,
+      "sha256": "42d2237a75653953eb270c5bca1dac544409615fbb3214bba11b9a2b7364a5a0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 6444,
+      "length": 131,
+      "sha256": "789b8757ca26ae381ea4c1d6f69e06f1585893eea13c5c100770cd4644a497d2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/farce-1999-title-decider/",
+      "offset": 6576,
+      "length": 34,
+      "sha256": "5afed242a0d88f88af02385a5bb1e6fd6c9688f47bfccdcc48eea1e78c197cea"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "21ee6314e03f8834": {
    "en": "So Irvine went to Japan as the winner of this race, four points ahead at 70 to 66, with Ferrari also four in front of McLaren.",

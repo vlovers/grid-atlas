@@ -27,7 +27,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written the day of the race",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 597,
+      "length": 279,
+      "sha256": "8699317f95a9a96fd71e476a9c86ad9ccd62115af5888a87ae2121e0b7610c67"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 877,
+      "length": 161,
+      "sha256": "ae4f098ee23df86bf5bf904b45348f6edac451b66440d474ac78cafbf6ba237a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-british-grand-prix/",
+      "offset": 9796,
+      "length": 72,
+      "sha256": "1f5870e52d910aa265df1e395615091f933f27c8237d1ac712ccc49fed915ac1"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "66be1231b777d376": {
    "en": "Mika Häkkinen had started from pole with Schumacher beside him. The German got away poorly, lost places to David Coulthard and Eddie Irvine, and was trying to win one back on the run into Stowe corner when he braked and all four wheels locked.",
@@ -49,7 +76,34 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written the day of the race",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 455,
+      "length": 141,
+      "sha256": "28043c5d977255a63bf2d5fa71401f3e860ac5053fa76326e84e17d0347eed7b"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 597,
+      "length": 279,
+      "sha256": "8699317f95a9a96fd71e476a9c86ad9ccd62115af5888a87ae2121e0b7610c67"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-british-grand-prix/",
+      "offset": 2101,
+      "length": 570,
+      "sha256": "7cd20a61187c93f6f35238ec00e2ece570beab3494a6c26306c86a58604c7d8f"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "109ac9dce4aff7dd": {
    "en": "He had come to Silverstone eight points behind Häkkinen, with Irvine six further back, and his title hopes ended there.",
@@ -58,7 +112,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1999-british-grand-prix/",
+      "offset": 2101,
+      "length": 570,
+      "sha256": "7cd20a61187c93f6f35238ec00e2ece570beab3494a6c26306c86a58604c7d8f"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 345,
+      "length": 371,
+      "sha256": "daf6260662848c4e9f4e5608c31a7ed57c34295a98a01bb02428aead03385121"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-1-mclaren-vs-ferrari-hakkinen-vs-schumacher-and-drama.5Hk63uZJSwbfCkdBrXK0UZ",
+      "offset": 17178,
+      "length": 570,
+      "sha256": "af75ce61a0830f09927e6a7f0026506513a330568807d2fc6e1e2241d718d958"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "7654d4988f75dee6": {
    "en": "Schumacher suffered a broken right leg. Preliminary tests pointed to a problem with the rear brakes.",
@@ -79,7 +159,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written the day of the race",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 247,
+      "length": 207,
+      "sha256": "f217f77c1461c69318bf039f1db15ced5ce3d703542c392571d5ad23c3fa7673"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 1558,
+      "length": 179,
+      "sha256": "d51ec43b6241f8ada32ee729636b00858c1881ff6f6b46d6e6b0de99d475b557"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "4b069c1930c67230": {
    "en": "The chassis gave way in the crash, and by doing so soaked up a larger share of the force. Schumacher was flown to Northampton General Hospital for an operation.",
@@ -100,7 +201,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com and Irish Times reports written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1999.html",
+      "offset": 555,
+      "length": 148,
+      "sha256": "7fa374fb0eea2ce638a8f268973e0f3df14b37c16853e93280510616990e5ae4"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 1229,
+      "length": 150,
+      "sha256": "b0d94f1a116d659e481e6b609562acdcb6a08f947006ed282df85fb751eea67c"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "453e8c63a96adf90": {
    "en": "At the restart Eddie Irvine got ahead of David Coulthard, while Mika Häkkinen went unchallenged in front.",
@@ -217,7 +339,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irvine's own words, reported by the Irish Times at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 2900,
+      "length": 197,
+      "sha256": "fd1ef3b035f869e302f248392f622c37b2075f1d58b398c9ee8318329b7c274f"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 3154,
+      "length": 160,
+      "sha256": "f332ae8b086a9205be420b27bbbb55aeb41904ebbb57c026e66e9ae5784b91d4"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 3396,
+      "length": 27,
+      "sha256": "4ed413614fcf597f06e8cdcba0fe2bac46429bad0d6684f287d34b9151e80e8e"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

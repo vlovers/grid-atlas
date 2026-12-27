@@ -45,7 +45,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1999.html",
+      "offset": 104,
+      "length": 130,
+      "sha256": "2f9413ba2c1823bb379d5aa7726450d8552a2035f49d4abdb5449ddd218bc6d1"
+     },
+     {
+      "url": "https://www.cbsnews.com/news/ferrari-wins-fia-appeal/",
+      "offset": 264,
+      "length": 230,
+      "sha256": "2f62e7693056e08289ab819e2563702c69031c64c3dded37935f422f8d7a692b"
+     },
+     {
+      "url": "https://www.cbsnews.com/news/ferrari-wins-fia-appeal/",
+      "offset": 3335,
+      "length": 79,
+      "sha256": "5979fb2bbb768232be5459f739be548ef1787f30d1a039e7b2a89aa6d945cc00"
+     },
+     {
+      "url": "https://www.cbsnews.com/news/ferrari-wins-fia-appeal/",
+      "offset": 3534,
+      "length": 115,
+      "sha256": "2e222dd3877659654aa4d80130ef1810134a17f28f9d4dfa49c9dcaa8a6a1af6"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
   },
   "6efc99153ba5552b": {
    "en": "Eddie Irvine came to Suzuka four points ahead of Häkkinen but qualified only fifth, while his rival started from the front row.",
@@ -175,7 +207,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1999.html",
+      "offset": 1166,
+      "length": 145,
+      "sha256": "7f73c83e863beeb3166545856359fa01bef6bfabd52724be7f6b7218993724c0"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
   },
   "a105d23476b63474": {
    "en": "So Ferrari left Japan with the constructors' title, its first since 1983, and without the drivers' one. Stewart, meanwhile, had raced under that name for the last time, and Damon Hill had driven his final Grand Prix.",
@@ -197,6 +244,72 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-43",
    "checked_on": "2026-12-27"
+  },
+  "6e1f4de558fbb54a": {
+   "en": "Coulthard, furious, did not deny holding him up, but denied doing it on purpose. Schumacher, he said, was questioning his integrity, and there was one set of rules for the German and another for everybody else.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://assets.espn.com/auto/formulaone/news/1999/1031/144078.html",
+     "offset": 548,
+     "length": 216,
+     "sha256": "5c4a6d465bd2991b5a361b6fc1a2d7f4c6e80ff56cf1028361023c2ff9529687"
+    },
+    {
+     "url": "https://assets.espn.com/auto/formulaone/news/1999/1031/144078.html",
+     "offset": 765,
+     "length": 124,
+     "sha256": "74b06ae374e9b2776611987b180bc2b8b41f22a882f2dfe0237ec19ffdaa1372"
+    },
+    {
+     "url": "https://assets.espn.com/auto/formulaone/news/1999/1031/144078.html",
+     "offset": 1656,
+     "length": 78,
+     "sha256": "80dd064860cf62fa3488a44aef793c1b5154ef81d896a012181fd2176c2f8469"
+    },
+    {
+     "url": "https://assets.espn.com/auto/formulaone/news/1999/1031/144078.html",
+     "offset": 1960,
+     "length": 85,
+     "sha256": "ed3b17342b3292219522aabcfb3ec3da9e3fbbba69dc006b6f2253d99434fa51"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-13",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Coulthard's own words as reported on the day by ESPN",
+    "evidence": [
+     {
+      "url": "https://assets.espn.com/auto/formulaone/news/1999/1031/144078.html",
+      "offset": 548,
+      "length": 216,
+      "sha256": "5c4a6d465bd2991b5a361b6fc1a2d7f4c6e80ff56cf1028361023c2ff9529687"
+     },
+     {
+      "url": "https://assets.espn.com/auto/formulaone/news/1999/1031/144078.html",
+      "offset": 765,
+      "length": 124,
+      "sha256": "74b06ae374e9b2776611987b180bc2b8b41f22a882f2dfe0237ec19ffdaa1372"
+     },
+     {
+      "url": "https://assets.espn.com/auto/formulaone/news/1999/1031/144078.html",
+      "offset": 1656,
+      "length": 78,
+      "sha256": "80dd064860cf62fa3488a44aef793c1b5154ef81d896a012181fd2176c2f8469"
+     },
+     {
+      "url": "https://assets.espn.com/auto/formulaone/news/1999/1031/144078.html",
+      "offset": 1960,
+      "length": 85,
+      "sha256": "ed3b17342b3292219522aabcfb3ec3da9e3fbbba69dc006b6f2253d99434fa51"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

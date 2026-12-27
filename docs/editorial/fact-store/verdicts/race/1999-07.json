@@ -2,28 +2,6 @@
  "race_id": "1999-07",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "73839e1dff34bb21": {
-   "en": "Heinz-Harald Frentzen was still limping at Magny-Cours. Two weeks earlier in Canada his Jordan's brakes had failed and he had crashed heavily, and the accident had kept him out of testing.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/french-gp-1999.html",
-     "offset": 107,
-     "length": 126,
-     "sha256": "8e876829c04b3c774f129c7587dfa45388ac4c278c43e137a6b27f4b09743492"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
-     "offset": 3359,
-     "length": 179,
-     "sha256": "138239ff2fac639b213e0d117a8da1f57f4f34e37016593a3d271fb91db81705"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
-  },
   "ff8b3fcc396aff67": {
    "en": "He was not supposed to be the man to beat. He had 13 points to Mika Häkkinen's 34, with Michael Schumacher on 30 and Eddie Irvine on 25.",
    "verdict": "supported",
@@ -36,39 +14,6 @@
     }
    ],
    "f1db": "pinned archive row",
-   "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
-  },
-  "1b0d5e1322a02ded": {
-   "en": "Rain disrupted the whole weekend, and Alesi escaped injury when his Sauber hit a barrier and overturned on Friday. In qualifying those who waited for the track to improve found it only got worse.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/french-gp-1999.html",
-     "offset": 376,
-     "length": 181,
-     "sha256": "95b93bbb20f5cfc0154882721a986e40b1e4a8b87661273bf5ac4cede5729f4a"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
-     "offset": 3771,
-     "length": 104,
-     "sha256": "9c74b3dba8ad0b0758c771c7131e6202cac711df2be963e673d7eb725b519d87"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
-     "offset": 4234,
-     "length": 57,
-     "sha256": "73b8eb53e331511aab0bd909d279a0a8faf84b5d800fc8a2f6cc6b42115e56c7"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
-     "offset": 7077,
-     "length": 124,
-     "sha256": "3e1624ec46e7369929a56de26ab1e1bff51430c929dccd4eba8922448b38a9bc"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-43",
    "checked_on": "2026-12-27"
   },
@@ -129,7 +74,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "grid positions and the 107 per cent rule, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
+      "offset": 7077,
+      "length": 124,
+      "sha256": "3e1624ec46e7369929a56de26ab1e1bff51430c929dccd4eba8922448b38a9bc"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
+      "offset": 7317,
+      "length": 162,
+      "sha256": "8e04f7ea6ba43af1a5ddc666d7134659c487483551e7e0b5f18090693c6889a4"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1999.html",
+      "offset": 743,
+      "length": 84,
+      "sha256": "83699fcea56ca9ee0c88ca5b0e947ce0a19ea8c3dd8a6211bf396961bd8651ce"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "dac5f02fd5402251": {
    "en": "The race began dry. David Coulthard passed Barrichello for the lead, then stopped with an electrical fault.",
@@ -368,21 +340,6 @@
    "checker": "race-checker-43",
    "checked_on": "2026-12-27"
   },
-  "60b927e7677703ca": {
-   "en": "There was one more verdict after the flag. Toranosuke Takagi, 11th on the road, was disqualified because his tyres carried the markings of team-mate Pedro de la Rosa's set.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
-     "offset": 12476,
-     "length": 128,
-     "sha256": "1a3eb1af6cfd864a048820fdc9055cf8db70a7f0101dad218957c162140f67b6"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
-  },
   "8c10ded2cdaaf465": {
    "en": "Behind them something small happened at Ferrari. Irvine was asked to let Schumacher past for fifth, to give his leader an extra point for the championship, and did so without fuss.",
    "verdict": "supported",
@@ -454,7 +411,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1999.html",
+      "offset": 1862,
+      "length": 133,
+      "sha256": "2442e5b1616e59bdf64d53b7d9f4122970c7a78aff5ca39f49573d77313b371c"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 0,
+      "length": 460,
+      "sha256": "ceaae225dd704a6796c71f94829c8cfca06356084f7253c46bd5ed3e1c79f5fa"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "c51781f300b8f891": {
    "en": "Frentzen, meanwhile, had jumped to 23 points, Jordan had gone from 16 to 26, and neither was finished: he would win again at Monza.",
@@ -470,6 +447,137 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-43",
    "checked_on": "2026-12-27"
+  },
+  "7f1e39c12b1d7a81": {
+   "en": "Heinz-Harald Frentzen was still limping at Magny-Cours. Two weeks earlier in Canada he had crashed heavily in his Jordan.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1999.html",
+     "offset": 107,
+     "length": 126,
+     "sha256": "8e876829c04b3c774f129c7587dfa45388ac4c278c43e137a6b27f4b09743492"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
+     "offset": 3359,
+     "length": 179,
+     "sha256": "138239ff2fac639b213e0d117a8da1f57f4f34e37016593a3d271fb91db81705"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-33",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1999.html",
+      "offset": 107,
+      "length": 126,
+      "sha256": "8e876829c04b3c774f129c7587dfa45388ac4c278c43e137a6b27f4b09743492"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
+      "offset": 3359,
+      "length": 179,
+      "sha256": "138239ff2fac639b213e0d117a8da1f57f4f34e37016593a3d271fb91db81705"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "11720e4bd920d9d2": {
+   "en": "Rain disrupted the whole weekend, and on Friday, according to formulaonehistory.com, Alesi escaped injury when his Sauber hit a barrier and overturned. In qualifying those who waited for the track to improve found it only got worse.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
+     "offset": 3771,
+     "length": 104,
+     "sha256": "9c74b3dba8ad0b0758c771c7131e6202cac711df2be963e673d7eb725b519d87"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1999.html",
+     "offset": 376,
+     "length": 181,
+     "sha256": "95b93bbb20f5cfc0154882721a986e40b1e4a8b87661273bf5ac4cede5729f4a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
+     "offset": 4234,
+     "length": 57,
+     "sha256": "73b8eb53e331511aab0bd909d279a0a8faf84b5d800fc8a2f6cc6b42115e56c7"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
+     "offset": 7077,
+     "length": 124,
+     "sha256": "3e1624ec46e7369929a56de26ab1e1bff51430c929dccd4eba8922448b38a9bc"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-33",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
+      "offset": 3771,
+      "length": 104,
+      "sha256": "9c74b3dba8ad0b0758c771c7131e6202cac711df2be963e673d7eb725b519d87"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1999.html",
+      "offset": 376,
+      "length": 181,
+      "sha256": "95b93bbb20f5cfc0154882721a986e40b1e4a8b87661273bf5ac4cede5729f4a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
+      "offset": 7077,
+      "length": 124,
+      "sha256": "3e1624ec46e7369929a56de26ab1e1bff51430c929dccd4eba8922448b38a9bc"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "a71a600d0c943fb3": {
+   "en": "There was one more verdict after the flag. According to formulaonehistory.com, Toranosuke Takagi, 11th on the road, was disqualified because his tyres carried the markings of team-mate Pedro de la Rosa's set.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
+     "offset": 12476,
+     "length": 128,
+     "sha256": "1a3eb1af6cfd864a048820fdc9055cf8db70a7f0101dad218957c162140f67b6"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-33",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1999-french-grand-prix/",
+      "offset": 12476,
+      "length": 128,
+      "sha256": "1a3eb1af6cfd864a048820fdc9055cf8db70a7f0101dad218957c162140f67b6"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -473,7 +473,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-confirm-12",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ron Dennis's own words, reported by the Irish Times in November 1997",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/mclaren-dismiss-collusion-allegations-1.124936",
+      "offset": 1643,
+      "length": 165,
+      "sha256": "50c0e56a46906c04ccb18a2bd54714d1fe3c53309d1237868ba19db024c8f942"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/mclaren-dismiss-collusion-allegations-1.124936",
+      "offset": 0,
+      "length": 460,
+      "sha256": "a6c370b20d43d705078fd97caed1ef4af7ed1a4ad047b019a11e027734a618b1"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

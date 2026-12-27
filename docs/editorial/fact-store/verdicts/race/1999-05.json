@@ -75,10 +75,16 @@
    "checker": "race-checker-43",
    "checked_on": "2026-12-27"
   },
-  "28a1e218cde4948e": {
-   "en": "Ferrari never got back on terms, and Stewart went home with nothing: Rubens Barrichello was disqualified for an illegal undertray mounting.",
+  "341c338c19d796be": {
+   "en": "Ferrari never got back on terms, and Stewart went home with nothing: according to formulaonehistory.com, Rubens Barrichello was disqualified for an illegal undertray mounting.",
    "verdict": "supported",
    "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1999-spanish-grand-prix/",
+     "offset": 12078,
+     "length": 255,
+     "sha256": "b03bd1a72b036327055bad698bc18f20daaeefe857c0dc8af48f00583d38f565"
+    },
     {
      "url": "https://www.grandprix.com/races/spanish-gp-1999.html",
      "offset": 1006,
@@ -92,10 +98,36 @@
      "sha256": "ebff928fc679c038841e1f73e11780a009316dc289ad206d803a5ebd61c73e61"
     }
    ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-33",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1999-spanish-grand-prix/",
+      "offset": 12078,
+      "length": 255,
+      "sha256": "b03bd1a72b036327055bad698bc18f20daaeefe857c0dc8af48f00583d38f565"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1999.html",
+      "offset": 1197,
+      "length": 47,
+      "sha256": "ebff928fc679c038841e1f73e11780a009316dc289ad206d803a5ebd61c73e61"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-spanish-grand-prix/",
+      "offset": 11076,
+      "length": 570,
+      "sha256": "2f2d1cd8d1a94d4cc924f71b3e9e6635ba29f559e13457e5a9d18d7a9d2033f2"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

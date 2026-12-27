@@ -20,7 +20,28 @@
     }
    ],
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "career background, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-ferrari-f1-stand-in-who-almost-won-mika-salos-99-german-gp/",
+      "offset": 1705,
+      "length": 210,
+      "sha256": "2feace8ed4ca9645ccd04ec1579d9b4dd24e5638c2d42916f73d1ba09f40705a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-ferrari-f1-stand-in-who-almost-won-mika-salos-99-german-gp/",
+      "offset": 1916,
+      "length": 111,
+      "sha256": "b600d8c57aeac1ec88b388af1fe8baf1f365a764cd55407bb6146911d0d52fdb"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "1dec251879583da5": {
    "en": "Then Ferrari needed a stand-in for Michael Schumacher. Before Hockenheim he had a proper test at Mugello, with plenty of practice starts and laps.",

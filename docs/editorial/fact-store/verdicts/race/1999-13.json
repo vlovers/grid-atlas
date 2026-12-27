@@ -129,7 +129,40 @@
     }
    ],
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a driver's own spin, no injury or dispute",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1999.html",
+      "offset": 1152,
+      "length": 80,
+      "sha256": "4c7bed3ee6195b5c4e49a9c02a35e6b86739961f9f1b6b3be952380828e6a3ed"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-2-irvine-steps-forward-underdogs-jordan-put-up-a.1IkpYSi4cZI469Pe9ghEfE",
+      "offset": 14858,
+      "length": 268,
+      "sha256": "f10860e84a0efc88b60f6538183aff4acc25db8dbd0daea49b7d0876be430502"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-2-irvine-steps-forward-underdogs-jordan-put-up-a.1IkpYSi4cZI469Pe9ghEfE",
+      "offset": 15161,
+      "length": 116,
+      "sha256": "9076a01aa46cb18732388161e7e414b28c62cde9b47387b88f6c829e834aa866"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-2-irvine-steps-forward-underdogs-jordan-put-up-a.1IkpYSi4cZI469Pe9ghEfE",
+      "offset": 15468,
+      "length": 56,
+      "sha256": "3cc2947294f33ea1c3e4ded5d8e585fa0ac45db522b8e052e2f1ad082311f131"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "f0e952b6ed87f417": {
    "en": "A camera in a helicopter caught him throwing down his gloves and then kneeling in tears among the trees.",

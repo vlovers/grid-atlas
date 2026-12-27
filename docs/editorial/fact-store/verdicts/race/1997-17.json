@@ -1089,7 +1089,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-confirm-12",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time on what The Times printed",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/williams-mclaren-in-race-fix-claim-1.124528",
+      "offset": 499,
+      "length": 317,
+      "sha256": "d3a67b6582ecb5d8d5cffba17a446a006d4b735d826df00df343fa8adf93c369"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/williams-mclaren-in-race-fix-claim-1.124528",
+      "offset": 268,
+      "length": 230,
+      "sha256": "bfb79d20618be35ef26d0456fd2f95494b601669ed8ad56510da41eb8f66e873"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "c12cf70a1fc0503c": {
    "en": "Dennis denied any collusion: at Jerez, he said, he had again assured Frank Williams that McLaren would stay out of the title fight, moving aside if its cars were in the way.",
@@ -1110,7 +1131,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-confirm-12",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ron Dennis's own words and denial, reported by the Irish Times at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/mclaren-dismiss-collusion-allegations-1.124936",
+      "offset": 2015,
+      "length": 255,
+      "sha256": "c8ae568a20c8ff129d39eb41c1d0538859156a4c876c73e2117be8235bab8f2f"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/mclaren-dismiss-collusion-allegations-1.124936",
+      "offset": 1582,
+      "length": 60,
+      "sha256": "974d5cb4638d9fd4b62aab84250f74de96d90d2cce91632c66b8e122e41e0dab"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "123f1699e3c98433": {
    "en": "The World Council agreed with him: \"It is quite clear that the result of the race was not fixed,\" Mosley said.",
@@ -1131,7 +1173,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-confirm-12",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time, quoting Max Mosley on the World Council decision",
+    "evidence": [
+     {
+      "url": "https://grandprix.com/news/a-decent-decision.html",
+      "offset": 278,
+      "length": 79,
+      "sha256": "8ced19569efa2f50544a28ed3b20688c03aa549aa5629d10b0f84d29c8d1b01a"
+     },
+     {
+      "url": "https://grandprix.com/news/a-decent-decision.html",
+      "offset": 50,
+      "length": 227,
+      "sha256": "545c3a6586ee6ef81ab5d5467f1f9d3aa64d636243921025cacd9a92574e0776"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

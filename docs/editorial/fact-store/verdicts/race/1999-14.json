@@ -76,33 +76,6 @@
    "checker": "race-checker-43",
    "checked_on": "2026-12-27"
   },
-  "0293828b7778a5a4": {
-   "en": "Jordan, which had the pole-sitter, had had a worse run-up still: an engine lost air pressure, the replacement turned out to have a broken oil tank, and Damon Hill crashed after a puncture he blamed on a loose drain grating.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1999-european-grand-prix/",
-     "offset": 3810,
-     "length": 181,
-     "sha256": "7bd32e5c582164811b25ce19a081380c85d7f6022ac2be29dff6b961fc884699"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1999-european-grand-prix/",
-     "offset": 5344,
-     "length": 98,
-     "sha256": "93f39d058adac0886d874b008bf1cc56584df1537088d2474d1f67dccc7e0c8f"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1999-european-grand-prix/",
-     "offset": 5443,
-     "length": 99,
-     "sha256": "912980bea9ab00411691bd35ee01d306a040cd0ef449076d5fe89ae2c771ba0a"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
-  },
   "bfbce52e8140ea64": {
    "en": "The race began with a fright. Damon Hill slowed with an electrical problem, Alexander Wurz swerved to avoid him and Pedro Diniz's Sauber was tipped into a roll that tore off its rollover bar.",
    "verdict": "supported",
@@ -136,22 +109,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
-  },
-  "dec32e3ef4e3c6ed": {
-   "en": "Diniz came away with a bruised shoulder and knee.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
-     "offset": 5244,
-     "length": 83,
-     "sha256": "9aa4c3fc47c013e393e815ab950d8b42a37a7cb3e2335634c17516e53f0e1e5c"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Brundle's own words quoted by formula1.com",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
+      "offset": 5009,
+      "length": 234,
+      "sha256": "28c78e769ea6850f0220131ad44249d119e495435246591d4462ac378823f704"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
   },
   "bf7ac678b6b73809": {
    "en": "After the safety car the rain began, and the guessing with it.",
@@ -367,28 +340,6 @@
    "checker": "race-checker-43",
    "checked_on": "2026-12-27"
   },
-  "9d2a05ce665cbe3d": {
-   "en": "He did not give it back. Herbert, who had overcome severe foot injuries from his junior days, won by 22.6 seconds from Jarno Trulli's Prost, and Barrichello was on Trulli's gearbox in third.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
-     "offset": 1707,
-     "length": 389,
-     "sha256": "f3b201679f88458b05a662989a4015be304e125e9ddc7a857ed10e74cfbd6d28"
-    },
-    {
-     "url": "https://www.grandprix.com/races/european-gp-1999.html",
-     "offset": 1789,
-     "length": 127,
-     "sha256": "3471b0015502c8c12e5650ed6b3c2073a0b16773c56b20eb3b137492de1ba346"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
-  },
   "dad4eacaa64fc453": {
    "en": "Barrichello, for his part, had lost time by staying on slicks.",
    "verdict": "supported",
@@ -523,6 +474,144 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-43",
    "checked_on": "2026-12-27"
+  },
+  "80713f551a0773e2": {
+   "en": "According to formula1.com, Diniz came away with a bruised shoulder and knee.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
+     "offset": 5244,
+     "length": 83,
+     "sha256": "9aa4c3fc47c013e393e815ab950d8b42a37a7cb3e2335634c17516e53f0e1e5c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-33",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formula1.com",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
+      "offset": 5244,
+      "length": 83,
+      "sha256": "9aa4c3fc47c013e393e815ab950d8b42a37a7cb3e2335634c17516e53f0e1e5c"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "54929541c9f7addf": {
+   "en": "He did not give it back. Herbert, who according to formula1.com had overcome severe foot injuries from his junior days, won by 22.6 seconds from Jarno Trulli's Prost, and Barrichello was on Trulli's gearbox in third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
+     "offset": 1707,
+     "length": 389,
+     "sha256": "f3b201679f88458b05a662989a4015be304e125e9ddc7a857ed10e74cfbd6d28"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-1999.html",
+     "offset": 1789,
+     "length": 127,
+     "sha256": "3471b0015502c8c12e5650ed6b3c2073a0b16773c56b20eb3b137492de1ba346"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
+     "offset": 3926,
+     "length": 486,
+     "sha256": "0cd0c6ca3f0509b32d3eb028cf183424bfddf39977284eb70ff7600d7c6c2b0a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-33",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formula1.com",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
+      "offset": 1707,
+      "length": 389,
+      "sha256": "f3b201679f88458b05a662989a4015be304e125e9ddc7a857ed10e74cfbd6d28"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1999.html",
+      "offset": 1789,
+      "length": 127,
+      "sha256": "3471b0015502c8c12e5650ed6b3c2073a0b16773c56b20eb3b137492de1ba346"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
+      "offset": 3926,
+      "length": 486,
+      "sha256": "0cd0c6ca3f0509b32d3eb028cf183424bfddf39977284eb70ff7600d7c6c2b0a"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "4e263630a9520c72": {
+   "en": "According to formulaonehistory.com, Jordan, which had the pole-sitter, had had a worse run-up still: an engine lost air pressure, a broken oil tank came to light when the replacement was started, and Damon Hill had a puncture and crashed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1999-european-grand-prix/",
+     "offset": 3810,
+     "length": 181,
+     "sha256": "7bd32e5c582164811b25ce19a081380c85d7f6022ac2be29dff6b961fc884699"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-european-grand-prix/",
+     "offset": 5344,
+     "length": 98,
+     "sha256": "93f39d058adac0886d874b008bf1cc56584df1537088d2474d1f67dccc7e0c8f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-european-grand-prix/",
+     "offset": 5443,
+     "length": 99,
+     "sha256": "912980bea9ab00411691bd35ee01d306a040cd0ef449076d5fe89ae2c771ba0a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-confirm-14",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1999-european-grand-prix/",
+      "offset": 3810,
+      "length": 181,
+      "sha256": "7bd32e5c582164811b25ce19a081380c85d7f6022ac2be29dff6b961fc884699"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-european-grand-prix/",
+      "offset": 5344,
+      "length": 98,
+      "sha256": "93f39d058adac0886d874b008bf1cc56584df1537088d2474d1f67dccc7e0c8f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-european-grand-prix/",
+      "offset": 5443,
+      "length": 99,
+      "sha256": "912980bea9ab00411691bd35ee01d306a040cd0ef449076d5fe89ae2c771ba0a"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
