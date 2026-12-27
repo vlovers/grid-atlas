@@ -63,7 +63,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1990-hungarian-grand-prix/",
+      "offset": 7692,
+      "length": 101,
+      "sha256": "3364cd03f7047933360e98041072a7603a4ff54148e41eeffae50bb0d10e981d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-1990.html",
+      "offset": 745,
+      "length": 424,
+      "sha256": "f8d24b679c8014abc81e74c2ac4f5cee5fcb799ca6bf2e71ae18796c1b60dab2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-hungarian-grand-prix/",
+      "offset": 3597,
+      "length": 85,
+      "sha256": "57255ef7ce61da09b330d75a0ab398417c354f1b57d0bbf3bd1a983564972933"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   },
   "b97aecbbedbb3f72": {
    "en": "In the warm-up Boutsen felt a vibration that would stay a worry throughout the race.",
@@ -179,7 +205,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1990-hungarian-grand-prix/",
+      "offset": 14607,
+      "length": 188,
+      "sha256": "5dd697403a1449f5e8cc7c1e99aed39205fd91edbf992245ce56dbd70179cf4a"
+     },
+     {
+      "url": "https://www.racefans.net/?p=346",
+      "offset": 5643,
+      "length": 219,
+      "sha256": "507ba1e9cdbad71ff2ba4929cc40936c67a6a0a6066b756cf5b79edd24c6e39c"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   },
   "d44d36cae06cd218": {
    "en": "Boutsen held his line and his nerve and at the flag had less than three-tenths of a second in hand.",

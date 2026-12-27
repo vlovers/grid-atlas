@@ -1,0 +1,152 @@
+{
+ "race_id": "1999-12",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "26bdd714aae0ce59": {
+   "en": "A sign from the McLaren pit wall is not usually needed to wake up a man who started from pole. At Spa the team showed Mika Häkkinen one saying \"Push\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+     "offset": 223,
+     "length": 101,
+     "sha256": "92d380078350e1b633184e91f9ad3107026fc39a50e473239b2ac0e6a9f17eeb"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+     "offset": 811,
+     "length": 177,
+     "sha256": "c51c1f1a03da87b53a70274de96efbfa1d36d53ad8d63cab28e95270a2351dc5"
+    }
+   ],
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "0643d7145f4f54f8": {
+   "en": "He had been slow away, and by grandprix.com's account David Coulthard, now alongside, did not lift: the two McLarens touched and Coulthard went ahead for good.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+     "offset": 510,
+     "length": 134,
+     "sha256": "f2b31c04203b609ce4eefc6a83fc21d9e2340a8db16b8ec9acd96401bdeeca3e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+     "offset": 645,
+     "length": 66,
+     "sha256": "db252759a39ad069ec37b9740df7aa13a3b598b235577be1b4eeca703134805d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+     "offset": 811,
+     "length": 177,
+     "sha256": "c51c1f1a03da87b53a70274de96efbfa1d36d53ad8d63cab28e95270a2351dc5"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+      "offset": 510,
+      "length": 134,
+      "sha256": "f2b31c04203b609ce4eefc6a83fc21d9e2340a8db16b8ec9acd96401bdeeca3e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+      "offset": 645,
+      "length": 66,
+      "sha256": "db252759a39ad069ec37b9740df7aa13a3b598b235577be1b4eeca703134805d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-belgian-grand-prix/",
+      "offset": 10094,
+      "length": 343,
+      "sha256": "23b1c688288bde8a319208eb7e00e1c40a7710ab1b01a583f4afdbb2a635db94"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "b177ae08cfa2ccdb": {
+   "en": "Häkkinen was unhappy, though afterwards he hid it as best he could. Second place still put him one point ahead of Eddie Irvine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+     "offset": 712,
+     "length": 98,
+     "sha256": "7d22575690c8474926cb386791a885d36ff691136ee35c74277b28e5e795b150"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+     "offset": 989,
+     "length": 119,
+     "sha256": "6c8571a1d0f996f3896d0a05bfc882211f24c8f3ba52c1b1056173d9db2e2c2f"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "mood and points, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+      "offset": 712,
+      "length": 98,
+      "sha256": "7d22575690c8474926cb386791a885d36ff691136ee35c74277b28e5e795b150"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+      "offset": 989,
+      "length": 119,
+      "sha256": "6c8571a1d0f996f3896d0a05bfc882211f24c8f3ba52c1b1056173d9db2e2c2f"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ae82356a0e7933e4": {
+   "en": "Behind them, according to grandprix.com, Ferrari used Mika Salo to hold up Ralf Schumacher, and without that Irvine would probably have dropped to fifth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+     "offset": 1109,
+     "length": 151,
+     "sha256": "c80e2ea2229c2c544571b074fa0bb7735972a1dc45d9adb68f665b4137879ce5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-33",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1999.html",
+      "offset": 1109,
+      "length": 151,
+      "sha256": "c80e2ea2229c2c544571b074fa0bb7735972a1dc45d9adb68f665b4137879ce5"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

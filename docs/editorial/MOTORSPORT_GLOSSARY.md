@@ -34,6 +34,7 @@ For writers, literary editors and checkers of every category. It gives the usual
 |---|---|---|
 | pit stop, pit lane, garage | піт-стоп, піт-лейн, бокси | яма, гараж |
 | slicks, intermediates, wets | сліки, проміжні шини, дощові шини | сухі шини |
+| dry tyres, 1998–2008 | шини для сухої траси, шини з канавками | сліки: у ці роки шини для сухої траси мали канавки |
 | tyre wear, degradation | знос шин, деградація шин | старіння |
 | compound | суміш (твердіша, м'якша) | компаунд без пояснення |
 | undercut | андеркат: раніший піт-стоп, щоб випередити на свіжих шинах | підрізання |

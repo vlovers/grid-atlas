@@ -1,0 +1,136 @@
+{
+ "race_id": "1998-10",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "66d4dc9db97cccf2": {
+   "en": "Michael Schumacher had bounced through a gravel trap in Austria, torn off his front wings and had to fight his way back up the field.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1998.html",
+     "offset": 1511,
+     "length": 145,
+     "sha256": "8a6d650ace83b03771e448025f05a29d28a2a91464c7af4682d2d7806bea2de1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1998.html",
+     "offset": 2082,
+     "length": 134,
+     "sha256": "bd6bd32b5c8d25fb84293cdc508961b004bff24a9f31d94c3684497c65ebcaa4"
+    }
+   ],
+   "checker": "race-checker-42",
+   "checked_on": "2026-12-27"
+  },
+  "b08e8a5686537a15": {
+   "en": "Late on he reached Eddie Irvine, who was third, and the place changed hands.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1998.html",
+     "offset": 2217,
+     "length": 54,
+     "sha256": "caad7f704136a0959f10d262d8b00975afd812b3ed4f7077973eb6c25768a955"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1998-austrian-grand-prix/",
+     "offset": 10601,
+     "length": 136,
+     "sha256": "1e220227b8aeaab4ab055b9b22f78ce25d4998f14c95f857e2202b8b04d0d1a5"
+    }
+   ],
+   "checker": "race-checker-42",
+   "checked_on": "2026-12-27"
+  },
+  "4178702e0dd977b7": {
+   "en": "One report says flatly that Irvine slowed to let him by.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1998.html",
+     "offset": 2217,
+     "length": 54,
+     "sha256": "caad7f704136a0959f10d262d8b00975afd812b3ed4f7077973eb6c25768a955"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-42",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1998.html",
+      "offset": 2217,
+      "length": 54,
+      "sha256": "caad7f704136a0959f10d262d8b00975afd812b3ed4f7077973eb6c25768a955"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "9db29049a0c6403c": {
+   "en": "A review of the season had no doubt and called it a charade, and noted that afterwards Max Mosley, president of the FIA, was prepared to accept team orders of some sorts.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-sawards-review-of-1998.html",
+     "offset": 7024,
+     "length": 227,
+     "sha256": "bff0c4a896c7f2b81110b9f15ce473838541245f65c0dd8d7dbbc64ee2974872"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-42",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com season review written by Joe Saward at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-sawards-review-of-1998.html",
+      "offset": 7024,
+      "length": 227,
+      "sha256": "bff0c4a896c7f2b81110b9f15ce473838541245f65c0dd8d7dbbc64ee2974872"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "62de1bb7c015a05c": {
+   "en": "According to formulaonehistory.com, Ferrari reported brake trouble as Irvine's pace fell away.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1998-austrian-grand-prix/",
+     "offset": 10601,
+     "length": 136,
+     "sha256": "1e220227b8aeaab4ab055b9b22f78ce25d4998f14c95f857e2202b8b04d0d1a5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-32",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1998-austrian-grand-prix/",
+      "offset": 10601,
+      "length": 136,
+      "sha256": "1e220227b8aeaab4ab055b9b22f78ce25d4998f14c95f857e2202b8b04d0d1a5"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

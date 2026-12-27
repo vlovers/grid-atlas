@@ -41,7 +41,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written in 1990",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+      "offset": 12342,
+      "length": 165,
+      "sha256": "46b62bb09ee163ddf32a7e2095278d21d56b6dfe4afea7d7b848c3b07acca64b"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   },
   "8849c82dd6aa322f": {
    "en": "What followed was a race run on two sets of figures.",
@@ -76,7 +91,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "timing and race positions only",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+      "offset": 14099,
+      "length": 376,
+      "sha256": "53dab6710e2dcac9aa3e14b8764bf475853c2ec7dd98f3f75b9ee6597a8e70ad"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+      "offset": 16812,
+      "length": 137,
+      "sha256": "39b898e2e5083e97bf6fe723df6553a7dbc0b170acc13a2868fa56a584f2f3a0"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   },
   "36d98912c0e25dad": {
    "en": "Ayrton Senna, told how things stood, let his team-mate go by: to stay ahead on time he needed only to hold Berger in view and within sixty seconds.",
@@ -193,7 +229,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "result and undisputed time penalty, F1DB noted",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=346",
+      "offset": 3956,
+      "length": 141,
+      "sha256": "8501a45e4ae4fc591c5da6ec8566c3abe11396d61fb2f61c6e3870c14a13d8a2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-canadian-grand-prix/",
+      "offset": 14818,
+      "length": 89,
+      "sha256": "2f1bb9f6ec7466121922505cc5d6e2d92bc69e4ca51595d8d961e118742e99b7"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   },
   "ff9deb2f7fbbc54f": {
    "en": "Senna won, Piquet was second, and McLaren missed a one-two only because of that early start.",

@@ -1,0 +1,623 @@
+{
+ "race_id": "2000-11",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "6b1f393e4cc876eb": {
+   "en": "\"This was the worst day of the year for me,\" Rubens Barrichello said on Saturday at Hockenheim.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 6200,
+     "length": 53,
+     "sha256": "37e68523db352c96781f356521630b4b4776a44d4a86aafcb54c1713a39d6b19"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "724df7038ea71546": {
+   "en": "His own Ferrari had stopped with an electronic fault, he had moved to the car Michael Schumacher had crashed that morning and the team had repaired, and in changing weather he managed only 18th place on the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 5723,
+     "length": 129,
+     "sha256": "7a04508df342b01bc61108611fa6b3108ba10ff3fef0398aca1e22ea516b63e6"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 6054,
+     "length": 123,
+     "sha256": "170eb6ed9b5817c378a0237fcfb2f1ed8df60c2dd8553d850797f568619a0e14"
+    },
+    {
+     "url": "https://www.crash.net/f1/feature/232413/1/remembering-barrichellos-day-in-the-rain",
+     "offset": 3084,
+     "length": 108,
+     "sha256": "7c47d4d26c0df102d24a7201ca2c8e5786a298b704535b345ebf27bb24684b21"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "8ae5471702842a05": {
+   "en": "Ahead lay 45 laps. In the championship Schumacher led David Coulthard by six points and Mika Häkkinen by eight, while Barrichello had never won a Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+     "offset": 391,
+     "length": 167,
+     "sha256": "1c84646d606d251a97ffd1eaf43f36ee89c05c7da7cf407d5877d0729bc9778f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "e908b904445bb47b": {
+   "en": "The leader of the championship was gone before the first corner. Coulthard, on pole, cut across him at the start, and Schumacher collided with Giancarlo Fisichella, his second such exit in two races.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+     "offset": 713,
+     "length": 161,
+     "sha256": "58c63e24a761ecefff526ee593c9716356b1643d18588be0d50410b5e7eadb26"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+     "offset": 875,
+     "length": 128,
+     "sha256": "54bf172e3a76b3b42eaffe621300c5bbf37ca0d474fb29fb21907b90d34f5f39"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE race report written on the day",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+      "offset": 713,
+      "length": 161,
+      "sha256": "58c63e24a761ecefff526ee593c9716356b1643d18588be0d50410b5e7eadb26"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+      "offset": 875,
+      "length": 128,
+      "sha256": "54bf172e3a76b3b42eaffe621300c5bbf37ca0d474fb29fb21907b90d34f5f39"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "92e67cc87737262e": {
+   "en": "RTE's report called it a taste of Schumacher's own medicine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+     "offset": 713,
+     "length": 161,
+     "sha256": "58c63e24a761ecefff526ee593c9716356b1643d18588be0d50410b5e7eadb26"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE race report written on the day, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+      "offset": 713,
+      "length": 161,
+      "sha256": "58c63e24a761ecefff526ee593c9716356b1643d18588be0d50410b5e7eadb26"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "bed37eced97582d6": {
+   "en": "Barrichello, meanwhile, was tearing through the field. Hockenheim was then a long blast through the forest, joined to a tight stadium section, with engines flat out for as much as 17 seconds at a time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 2006,
+     "length": 134,
+     "sha256": "5415b4db771c70e4b88c79055b184011592c7d0ebe0028d910a42202a7b6ee11"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 2141,
+     "length": 315,
+     "sha256": "10fa52f26dafd2b1c2585228de75f702beaa32107212ece59cc3200cc9074afe"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "24954e31066e56ff": {
+   "en": "He was tenth after one lap and fourth by lap 12, and climbed to third before making the first of his two pit stops.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/feature/232413/1/remembering-barrichellos-day-in-the-rain",
+     "offset": 4843,
+     "length": 124,
+     "sha256": "e5dd0b7ff6adb183e07c80bf21ea74b05275d7acbf2b6fce77bba28f6a31b019"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2000-german-grand-prix/",
+     "offset": 10003,
+     "length": 104,
+     "sha256": "a8eb0120d9cd8b9ae11d96cd616a9829bc7955dec4005d918bae34b5861df0c1"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "b60be5a7feb159f4": {
+   "en": "Even so the McLarens were half a minute clear, and third looked like the most he could hope for.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 12921,
+     "length": 89,
+     "sha256": "e3fc88bb379e44113f26d3c28c0fbb908b1d12c316dc4eded0bdf8919564a187"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 13011,
+     "length": 51,
+     "sha256": "a20266eb01f5959501beb183cc34407366ced705e135438ee71fd135778b1059"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "04f99787760ad5e6": {
+   "en": "Then a man appeared beside the track on the run down to the Clark chicane, holding up a sheet on which Mercedes-Benz was the subject.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 13063,
+     "length": 78,
+     "sha256": "776d5b5f118628b73ed1940c182a2d8f9c1b3032d03df7b4d70084d7477fef7c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 13142,
+     "length": 55,
+     "sha256": "d13a780abf54fde8eb4efb15c19e270d354286126d7e832a2162188b0a2d440e"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "740cc5275e1e7339": {
+   "en": "He was a 47-year-old Frenchman who, organisers said, had lost his job at the company's Le Mans factory on health grounds after 22 years.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+     "offset": 1457,
+     "length": 151,
+     "sha256": "fe05175afc7e56c5b72bbea604e0240f4d41516e32f443b3e6b2fced3c69d103"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+     "offset": 1609,
+     "length": 135,
+     "sha256": "9ff920e51de9c237a3a25848e269eaaf03ac4a7986354f6753aafe3a86f63678"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE report written on the day, attributed to the organisers",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+      "offset": 1457,
+      "length": 151,
+      "sha256": "fe05175afc7e56c5b72bbea604e0240f4d41516e32f443b3e6b2fced3c69d103"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+      "offset": 1609,
+      "length": 135,
+      "sha256": "9ff920e51de9c237a3a25848e269eaaf03ac4a7986354f6753aafe3a86f63678"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "f4795cc9c41e2559": {
+   "en": "It was not his first attempt. He had been dragged off seconds before this start, and at Magny-Cours the FIA's photographers' delegate had grabbed him ten laps from the end.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 13699,
+     "length": 130,
+     "sha256": "cedfa357a0ab367afab8c2753123992ff509abffcd4fee5e44b5fe33f182e151"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 13830,
+     "length": 139,
+     "sha256": "753069d1cdf6135609cdc14caf855acdbe333e8a333dd89ca040dea7b107d8ff"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+     "offset": 1864,
+     "length": 122,
+     "sha256": "1ddf754873816eba1cd91483ce449f83c0058449344ac8c8100a02f72661409b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 13699,
+      "length": 130,
+      "sha256": "cedfa357a0ab367afab8c2753123992ff509abffcd4fee5e44b5fe33f182e151"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 13830,
+      "length": 139,
+      "sha256": "753069d1cdf6135609cdc14caf855acdbe333e8a333dd89ca040dea7b107d8ff"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "25bd74fd6e53ff19": {
+   "en": "Now he had cut through a fence, and he ran across the track to get away from the marshals. The race director chose the safety car over a red flag, a decision taken after both McLarens had gone by.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 13263,
+     "length": 57,
+     "sha256": "5d3fa1b99d5e3d2244601b819177cda5700bd799ec85c3a2e83fb7ffedeb92c6"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 13406,
+     "length": 94,
+     "sha256": "832eb8cc1430bb788ccd44aee9fb31802e88ad01e161e166dfbe3cacd6bec184"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 13501,
+     "length": 197,
+     "sha256": "1bb8d90143f2fb11bab2b6477d90b4d8f023089e936b96d7a604730e7e6ac686"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 14333,
+     "length": 91,
+     "sha256": "d8d70a3869894b6a429d4136cee86ae71677747715f80226ab47ebc23b594786"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 13263,
+      "length": 57,
+      "sha256": "5d3fa1b99d5e3d2244601b819177cda5700bd799ec85c3a2e83fb7ffedeb92c6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 13406,
+      "length": 94,
+      "sha256": "832eb8cc1430bb788ccd44aee9fb31802e88ad01e161e166dfbe3cacd6bec184"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 13501,
+      "length": 197,
+      "sha256": "1bb8d90143f2fb11bab2b6477d90b4d8f023089e936b96d7a604730e7e6ac686"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 14333,
+      "length": 91,
+      "sha256": "d8d70a3869894b6a429d4136cee86ae71677747715f80226ab47ebc23b594786"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c644839edc5182ed": {
+   "en": "Rivals dived into the pits at once. When the McLarens got their turn a lap later, the team could not serve two cars together; Coulthard, who had not heard the radio or seen the intruder, watched Häkkinen turn in ahead of him and drove past.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 14525,
+     "length": 114,
+     "sha256": "0a054e7cb30979f89df6dc3b21677cfd79331aee30cf181176af2a34685d8daf"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 14640,
+     "length": 107,
+     "sha256": "bb7e8fa150e2506e80cc91304aa34796feb06b8fb0ec470b94603211719deedd"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 14816,
+     "length": 41,
+     "sha256": "1c0aa9375a49a9b70f621b3fcbd0c7d9ca4dd923d7ad90571c523b4d17933ad0"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 14858,
+     "length": 126,
+     "sha256": "7a4d1438cd33b802607d0701989c6b8ada8c60e0c278868af45be651e7387e65"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 14985,
+     "length": 136,
+     "sha256": "238745b95053e56861a58f0999ace05e09a50567014909445b505125f838f6f6"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 15122,
+     "length": 37,
+     "sha256": "2a89c99740eb0f82055d2a15f6b34e600cc1efb55f81e7550a664c07aac94a4a"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "f4b23f3866b94041": {
+   "en": "Häkkinen's half-minute was gone, and with only Jarno Trulli between them Barrichello was close enough to attack.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 15271,
+     "length": 176,
+     "sha256": "75ef2b3fa25ccbc6cda67c5ced7a3f507f3455e769bc87fae951d2ba1375e8c2"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 15448,
+     "length": 44,
+     "sha256": "ebb367c29d691023fb2f6b811998a52b735f4a719d4453790810e7f79e736018"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "7e6220059c9b8f14": {
+   "en": "A collision between Pedro Diniz and Jean Alesi then brought out a second safety car, and soon after the restart it rained.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2000-german-grand-prix/",
+     "offset": 10237,
+     "length": 90,
+     "sha256": "65aa380f01136d7cb74d95b8f2dcdf9f53dfd3f1820cc512cd69ddbca2dda390"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 15539,
+     "length": 120,
+     "sha256": "cf3abf268e410f636ed7c0e4a68efb4289ac7f99d77a00df4deb9caa44aa59ba"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 15660,
+     "length": 73,
+     "sha256": "bba45e232dec42d4e8132398356b873dffc9e7a91f65eb429bfc6b512ba48d60"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "4834fd8f1fd2c65a": {
+   "en": "Ten laps remained, and the rain fell on one part of the long circuit but not the other: the stadium was soaked while much of the forest stayed dry.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 15734,
+     "length": 25,
+     "sha256": "ad553f730c199c85770950e7832795555c04d8be1eb2d6e091172f5aa14c12bf"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 15760,
+     "length": 61,
+     "sha256": "54b24c1f63ae03fd7ca90a9301892993129fdebb0a1437de0f2b95f800d7a4ed"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2000-german-grand-prix/",
+     "offset": 10328,
+     "length": 75,
+     "sha256": "13d6ea5e63c801c60fe68fc1cbbf61836ea63d29368099d0f17ecce296ec776d"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "ef714d630aa30c06": {
+   "en": "Häkkinen played safe and fitted wet tyres. Barrichello stayed on his dry-weather tyres, tiptoeing through the wet corners and making up time where the road was dry.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 16021,
+     "length": 46,
+     "sha256": "1741868cb476403102e99ce2aad1e2aada260aaa2a848ceaca43e08f30e9e9a0"
+    },
+    {
+     "url": "https://www.crash.net/f1/feature/232413/1/remembering-barrichellos-day-in-the-rain",
+     "offset": 8004,
+     "length": 136,
+     "sha256": "b092494639aeb694e8a521e433b69cb5947c48880da1ed5df68bcd8fb6e21525"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2000-german-grand-prix/",
+     "offset": 10404,
+     "length": 162,
+     "sha256": "eb81340ac94c5cd5f5a7be1003e89e65aad7354146c38fbf5ae225aae0a067f1"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "06c03a8a04301645": {
+   "en": "It was a gamble that others paid for. Coulthard held on for a while and then gave up, dropping from second to fifth when he stopped; Ricardo Zonta spun.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 16852,
+     "length": 75,
+     "sha256": "ac490fdb0d53e8b2d29cc3b1a5a3b6b4463ba5e4b2616cdf788b95c2b0d75a09"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 16928,
+     "length": 140,
+     "sha256": "ae316df883e4a6f89c1bd50e878f0640c5fed8ce7379448000c04c06ba498559"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "23caa1884f2b4917": {
+   "en": "The lap times on the two kinds of tyre were much alike, and ten seconds separated the Finn and the Brazilian while everyone watched the sky.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 16799,
+     "length": 52,
+     "sha256": "6b81fc0cb4f23db3d274a73f291e486448ad6ff461f4352defcf47b2ac5e925e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 17069,
+     "length": 50,
+     "sha256": "c5a963c791093a62244a45624c5c8d3b4f44302d920d0a1e5fd1c35e84a2b949"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 17120,
+     "length": 30,
+     "sha256": "6a7a3dc6f54a4e3cef72bdb665e770d4f9df0cd2d0f9e7789ee6b9f3a9e75852"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "2bc6cd1c09a9eaa7": {
+   "en": "The heavier rain came only after the flag. Barrichello had won, at his 124th attempt, from 18th on the grid; Häkkinen said afterwards that on slicks he might have won himself.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 17479,
+     "length": 74,
+     "sha256": "78575d58a361aba34e204482111586d773e14acc593ed77fc8d6684ef01abc8b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 17554,
+     "length": 41,
+     "sha256": "fe47f62d844d840dc0723027e20d2e086851315b466157ae37a5969ade637498"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+     "offset": 391,
+     "length": 167,
+     "sha256": "1c84646d606d251a97ffd1eaf43f36ee89c05c7da7cf407d5877d0729bc9778f"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-2000.html",
+     "offset": 17634,
+     "length": 84,
+     "sha256": "a178016fffe18bc89b706b51f6e387cde1eea471669e209b2fe55e7b8cc0dbb0"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "26a76d997128e5b2": {
+   "en": "Saward's verdict was that it was well judged and brilliantly driven, and also lucky: without the protester the winner would have had no hope.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/seasonal-review-the-horse-finally-prances.html",
+     "offset": 7500,
+     "length": 166,
+     "sha256": "393e50ebb6e4e3689257a4790ab0f1c3278e608a48d3f5e0055b29e92020b49a"
+    },
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/seasonal-review-the-horse-finally-prances.html",
+     "offset": 7667,
+     "length": 97,
+     "sha256": "cabff54153af2d560bbf98c67a9c0118135fea510d55e7bf451b45b2c2842f9d"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "66f38e2a5a229eec": {
+   "en": "The luck reshaped the title fight as well. Coulthard and Häkkinen were now just two points behind Schumacher, and Barrichello himself was only ten.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

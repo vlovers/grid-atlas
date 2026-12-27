@@ -62,7 +62,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1990-belgian-grand-prix/",
+      "offset": 14162,
+      "length": 85,
+      "sha256": "52293171971dc8f5228f3c95356413ec94bb0f88ed5cc8452492e22bcc663ddb"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1990.html",
+      "offset": 2041,
+      "length": 424,
+      "sha256": "b2f8545c21dc5cc104199ffea309bc78ef6ee32976ab3829fb0e371b2f110fc0"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-belgian-grand-prix/",
+      "offset": 14106,
+      "length": 55,
+      "sha256": "ed9419a1a45d22e4d7ed19e85f8ef1fc4db01a3e978d728870054be9b575fcb4"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   },
   "280e3fc1f39bc60a": {
    "en": "Only the third ran the full 44 laps, with Ayrton Senna keeping control from pole.",

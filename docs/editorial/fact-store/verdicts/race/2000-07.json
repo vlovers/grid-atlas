@@ -1,0 +1,237 @@
+{
+ "race_id": "2000-07",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "5c76490a9acf71a2": {
+   "en": "The race was stopped, but most of the circuit was never told.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 13970,
+     "length": 215,
+     "sha256": "5912763804bd2d7fb6670b720d5cc1a1ea148803ddac00d902162910e889c12b"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "874456ed469b9d01": {
+   "en": "A fault in the FIA's software meant that the red flag appeared only at the start line and on television screens, so the field raced on up the hill.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 13970,
+     "length": 215,
+     "sha256": "5912763804bd2d7fb6670b720d5cc1a1ea148803ddac00d902162910e889c12b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 14186,
+     "length": 44,
+     "sha256": "979e0456e509276f85194fc9f8e772ff8abd050ac4a7e0aa375189a057af59f3"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 14231,
+     "length": 310,
+     "sha256": "37e70f2113abc0ef5734b9593f47c682c36bdafa05dfc4e0d944d784bc32834b"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "39a50a8fd6752155": {
+   "en": "At the Loews hairpin Jenson Button had no more steering lock to give and tipped Pedro de la Rosa's Arrows into a spin, and the cars behind piled into one another or stopped dead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 14231,
+     "length": 310,
+     "sha256": "37e70f2113abc0ef5734b9593f47c682c36bdafa05dfc4e0d944d784bc32834b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 14542,
+     "length": 163,
+     "sha256": "59fe25f83761120dac6844778698177b26f92bd542ef5dc4d5f1eecc991fc2ac"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 14706,
+     "length": 115,
+     "sha256": "1b6af5c7afe077c14f239ab7051b1e3cf014e49384761cf5a198659bd6fb670b"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+      "offset": 14231,
+      "length": 310,
+      "sha256": "37e70f2113abc0ef5734b9593f47c682c36bdafa05dfc4e0d944d784bc32834b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+      "offset": 14542,
+      "length": 163,
+      "sha256": "59fe25f83761120dac6844778698177b26f92bd542ef5dc4d5f1eecc991fc2ac"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+      "offset": 14706,
+      "length": 115,
+      "sha256": "1b6af5c7afe077c14f239ab7051b1e3cf014e49384761cf5a198659bd6fb670b"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "8389387573bfac86": {
+   "en": "The rules gave stranded drivers ten minutes to get back before the pit lane closed, and whoever missed that would start from the pits. So they ran.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 15369,
+     "length": 146,
+     "sha256": "27348e38fc102c2e158181ee534ccc4838dcea590ea73b674737d4929cd23a18"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 15516,
+     "length": 125,
+     "sha256": "5df527a43a060f073743a7aa12aadbae69a9000114b5f919211c1a82134bc915"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "efad885bf4473c3f": {
+   "en": "Button said he had been standing there wondering where everyone had gone; Marc Gené, with a foot hurt in qualifying, hopped and hobbled.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 15058,
+     "length": 172,
+     "sha256": "113177b50f1d01da8eb1aa2c9229654ca80eed65cb121547b197114a6a1eb3ea"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 15279,
+     "length": 89,
+     "sha256": "87201de8c00c6593b25dff126d23d05ef562bda5ecae44b90d4285c323b2a9f5"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Button's own words and the grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+      "offset": 15058,
+      "length": 172,
+      "sha256": "113177b50f1d01da8eb1aa2c9229654ca80eed65cb121547b197114a6a1eb3ea"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+      "offset": 15279,
+      "length": 89,
+      "sha256": "87201de8c00c6593b25dff126d23d05ef562bda5ecae44b90d4285c323b2a9f5"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "7d2f671ed90f60a4": {
+   "en": "Pedro Diniz won the footrace, and Sauber had his spare ready quickly enough to put him back on the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 15642,
+     "length": 122,
+     "sha256": "884a81cff3a098ad1af47930da821c1781e9734042d66716ae7450d6015dcd9c"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "ecdf8a0c602b8d1a": {
+   "en": "When the racing did begin, Michael Schumacher ran away from everyone. He was about half a minute clear when a cracked exhaust let its heat destroy the Ferrari's rear suspension.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 257,
+     "length": 86,
+     "sha256": "1609a74f89806c79447b9f2199744f3ed9d00416360f183a50cfc56e7dcf19a8"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 344,
+     "length": 93,
+     "sha256": "11783841cb9ee07a2f455e08ce980d2acfd9b45ef870012be7b1b5de4f101222"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 13793,
+     "length": 99,
+     "sha256": "74874fb7702b33136859bcedc88a4d92cec589d7e1923b2dcd26615fdb4f9751"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "8bea1e6bd97ad981": {
+   "en": "David Coulthard won from third on the grid, and pointed out that to finish first you first have to finish.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 101,
+     "length": 155,
+     "sha256": "70585884e8ba0557645e41e9bdaf3fb2f511b3803a2911fbdddbdb5458df8e04"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "181b84813916a62b": {
+   "en": "Without that failure Schumacher would have had five wins from seven. Instead Coulthard passed Häkkinen in the standings and cut the deficit to twelve points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 541,
+     "length": 101,
+     "sha256": "cd38881ad920be9f7631085612f11b9b12cbd8e877e3afa59fd7d673535ee45d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+     "offset": 643,
+     "length": 106,
+     "sha256": "6de1fb5dde298a828d9660bf2e2f349dad8eab82fe278ac137b44d287c00a99b"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

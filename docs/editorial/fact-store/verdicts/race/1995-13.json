@@ -1,0 +1,168 @@
+{
+ "race_id": "1995-13",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "f86bff3955a2c582": {
+   "en": "At Estoril Jean Todt, Ferrari's sporting director, told Jean Alesi by radio to let Gerhard Berger through.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/portuguese-gp-1995.html",
+     "offset": 3373,
+     "length": 102,
+     "sha256": "c480f7266feec0f3ccd40c27992cb3d23387566375d39d06b8b68add39591235"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1995/14/portuguese-grand-prix-3/",
+     "offset": 1860,
+     "length": 147,
+     "sha256": "864e244306d36d61ebfc43181c0e2bcc011b5302c16b4c7784324d5bc365bbbd"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-39",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a team order by radio",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1995.html",
+      "offset": 3373,
+      "length": 102,
+      "sha256": "c480f7266feec0f3ccd40c27992cb3d23387566375d39d06b8b68add39591235"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1995/14/portuguese-grand-prix-3/",
+      "offset": 1860,
+      "length": 147,
+      "sha256": "864e244306d36d61ebfc43181c0e2bcc011b5302c16b4c7784324d5bc365bbbd"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "42a5d49e9ad51016": {
+   "en": "Alesi was on a two-stop plan and Berger on three, and although his heavier car was the slower of the two, Alesi was determined to keep it in front.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1995/14/portuguese-grand-prix-3/",
+     "offset": 1640,
+     "length": 112,
+     "sha256": "a34619594a1deeac8e3a0f28537c305206c7bef6528bba4313abb94a687a047f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1995/14/portuguese-grand-prix-3/",
+     "offset": 1753,
+     "length": 106,
+     "sha256": "febb1f3259a824c07b89b9685d73931d1515a5fc891719cd59ecb5e68f811bea"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1995/14/portuguese-grand-prix-3/",
+     "offset": 1860,
+     "length": 147,
+     "sha256": "864e244306d36d61ebfc43181c0e2bcc011b5302c16b4c7784324d5bc365bbbd"
+    }
+   ],
+   "checker": "race-checker-39",
+   "checked_on": "2026-12-27"
+  },
+  "9aac30aeb619c91c": {
+   "en": "The Frenchman was not at all happy.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/portuguese-gp-1995.html",
+     "offset": 3565,
+     "length": 27,
+     "sha256": "d8b32d91f350ffdbe475e79f9981c4dbeaec138f6087582518ea12e0da386a83"
+    }
+   ],
+   "checker": "race-checker-39",
+   "checked_on": "2026-12-27"
+  },
+  "0dbd55734a5650c0": {
+   "en": "Up front that afternoon, David Coulthard was on the way to his first Grand Prix victory.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1995/14/portuguese-grand-prix-3/",
+     "offset": 3118,
+     "length": 64,
+     "sha256": "87d368068e55c9d1a06c015a236af7b32e6ec6cab223abe7475407f750341fea"
+    }
+   ],
+   "checker": "race-checker-39",
+   "checked_on": "2026-12-27"
+  },
+  "19a39d678c02e115": {
+   "en": "According to Motor Sport, Alesi's refusal, together with an attack on Todt after the race, cost him a $200,000 fine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1995/14/portuguese-grand-prix-3/",
+     "offset": 1860,
+     "length": 147,
+     "sha256": "864e244306d36d61ebfc43181c0e2bcc011b5302c16b4c7784324d5bc365bbbd"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1995/14/portuguese-grand-prix-3/",
+     "offset": 2008,
+     "length": 99,
+     "sha256": "651fabc3197b235466f062da4199242a6832a19eb3212b5bf4b299a970397de5"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-39",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1995/14/portuguese-grand-prix-3/",
+      "offset": 2008,
+      "length": 99,
+      "sha256": "651fabc3197b235466f062da4199242a6832a19eb3212b5bf4b299a970397de5"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "766fea7635c90b3b": {
+   "en": "Alesi took no notice, and according to grandprix.com the team gave him a slower pit stop that put his partner ahead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/portuguese-gp-1995.html",
+     "offset": 3476,
+     "length": 88,
+     "sha256": "4eaf17fab836ebabeea83220d07a13d66718e61d5e54e72bebc0a4b28f42469b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-29",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1995.html",
+      "offset": 3476,
+      "length": 88,
+      "sha256": "4eaf17fab836ebabeea83220d07a13d66718e61d5e54e72bebc0a4b28f42469b"
+     }
+    ],
+    "checker": "race-confirm-10",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

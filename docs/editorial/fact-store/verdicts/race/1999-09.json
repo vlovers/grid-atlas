@@ -1,0 +1,252 @@
+{
+ "race_id": "1999-09",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "c49df98e01b75bb9": {
+   "en": "Mika Häkkinen's qualifying had started with an engine failure on his first run. He switched to the spare McLaren and took pole anyway, with David Coulthard beside him and Eddie Irvine a second slower.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1999-austrian-grand-prix/",
+     "offset": 7128,
+     "length": 116,
+     "sha256": "c53317922f491f0f7c0ded0ad4c8ffc170b108a479cbe271d7a5983c2446b9a6"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-austrian-grand-prix/",
+     "offset": 7245,
+     "length": 113,
+     "sha256": "47077a651a0cb24d18a2aee9c27761b0b7b74e141dc5b5b22cd3314e384a1081"
+    },
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1999.html",
+     "offset": 102,
+     "length": 259,
+     "sha256": "c43f5809ea9b07168cc5f0461bf5674eab7c971796fbbcdc4a8d4bfdca69660a"
+    }
+   ],
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "02d7b6fd5f458d0f": {
+   "en": "Häkkinen later said he had naturally not expected it: the two should simply have defended their places and taken the victory.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-2-irvine-steps-forward-underdogs-jordan-put-up-a.1IkpYSi4cZI469Pe9ghEfE",
+     "offset": 4095,
+     "length": 43,
+     "sha256": "e57652fb0852e9833b43e8cfddd05e616abe073e52aee2df6939d005f693d7f1"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-2-irvine-steps-forward-underdogs-jordan-put-up-a.1IkpYSi4cZI469Pe9ghEfE",
+     "offset": 4139,
+     "length": 109,
+     "sha256": "702e4204c9828d46878a313311df06a2705b4d9db320c30b0a416c5633504df7"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Häkkinen's own words in the formula1.com oral history",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-2-irvine-steps-forward-underdogs-jordan-put-up-a.1IkpYSi4cZI469Pe9ghEfE",
+      "offset": 4095,
+      "length": 43,
+      "sha256": "e57652fb0852e9833b43e8cfddd05e616abe073e52aee2df6939d005f693d7f1"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-2-irvine-steps-forward-underdogs-jordan-put-up-a.1IkpYSi4cZI469Pe9ghEfE",
+      "offset": 4139,
+      "length": 109,
+      "sha256": "702e4204c9828d46878a313311df06a2705b4d9db320c30b0a416c5633504df7"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c7cff00ec0dbfe69": {
+   "en": "Coulthard still looked to have the race sewn up, pulling away while Irvine, passed by Rubens Barrichello in the first-lap confusion, sat behind the Stewart.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1999.html",
+     "offset": 762,
+     "length": 64,
+     "sha256": "03d26ef200af9cb205423e9573d312c881132f5afa970e8ca9cf62e6b5a14782"
+    },
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1999.html",
+     "offset": 900,
+     "length": 223,
+     "sha256": "364799f818364f961018e17962f1490c60b01c73766debafb75e2bdedf7a8072"
+    }
+   ],
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "b2b163364affb4c0": {
+   "en": "Coulthard stopped on lap 39 and struggled with the car afterwards. Ferrari left Irvine out until lap 44, he used the clear road, and he emerged in front.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1999.html",
+     "offset": 900,
+     "length": 223,
+     "sha256": "364799f818364f961018e17962f1490c60b01c73766debafb75e2bdedf7a8072"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-austrian-grand-prix/",
+     "offset": 10359,
+     "length": 110,
+     "sha256": "f1a42d9038351b313515a0cbec9de694910cad93fb8df529961b74d669d48b1b"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "3769c27e5e911adc": {
+   "en": "As the fuel burned off the McLaren came good again, but Coulthard could not get past. Irvine beat him by about three tenths of a second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1999.html",
+     "offset": 1124,
+     "length": 173,
+     "sha256": "1a19aa2dc271d4ee04a7ff7c99c038c3ef343fb14dbf2163f58793d455c88fea"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "c089e19471fc307d": {
+   "en": "Häkkinen climbed back to third, angry: his championship lead over Irvine had shrunk from eight points to two.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1999.html",
+     "offset": 1298,
+     "length": 145,
+     "sha256": "c48f180a45e742d3ca14b2f1e049c65ef0eb977485f5e8172daa805d4c5c1b34"
+    }
+   ],
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "098dd82a1fb56e4a": {
+   "en": "At the second corner of the race the two silver cars touched, and Häkkinen was spun to the back. Coulthard went into the lead; according to grandprix.com, the fault for the contact was afterwards laid at his door.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1999.html",
+     "offset": 610,
+     "length": 101,
+     "sha256": "8ee98f8ca2c5cd6dff401029df5f467505f94fb43b9ffed946706f0745abc4a2"
+    },
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1999.html",
+     "offset": 712,
+     "length": 49,
+     "sha256": "418cb100368fb01394d2dd191420c1b0caf784351202f20d0c672ca7cfa02b28"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-austrian-grand-prix/",
+     "offset": 10121,
+     "length": 108,
+     "sha256": "909467a371dbee62c522bb762d4b7298b1277860ba81c858fe5590a7ba85321b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-33",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1999.html",
+      "offset": 610,
+      "length": 101,
+      "sha256": "8ee98f8ca2c5cd6dff401029df5f467505f94fb43b9ffed946706f0745abc4a2"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1999.html",
+      "offset": 712,
+      "length": 49,
+      "sha256": "418cb100368fb01394d2dd191420c1b0caf784351202f20d0c672ca7cfa02b28"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-austrian-grand-prix/",
+      "offset": 10121,
+      "length": 108,
+      "sha256": "909467a371dbee62c522bb762d4b7298b1277860ba81c858fe5590a7ba85321b"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "974ccddf66e7402e": {
+   "en": "Ferrari, meanwhile, had Mika Salo in the absent Michael Schumacher's car, after no more than an installation lap in it at Fiorano; he qualified seventh and finished ninth after running over debris.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-ferrari-f1-stand-in-who-almost-won-mika-salos-99-german-gp/",
+     "offset": 3946,
+     "length": 105,
+     "sha256": "7b48c6fe9a070ef98f07eb1f92b06841ddb8c537ecebd5dfef3b193418bfeb58"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-ferrari-f1-stand-in-who-almost-won-mika-salos-99-german-gp/",
+     "offset": 3805,
+     "length": 140,
+     "sha256": "f7403c6e488f30665301194e626aad41d154e60010d7d5a036b7b90566daa8f3"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-austrian-grand-prix/",
+     "offset": 3081,
+     "length": 386,
+     "sha256": "013311adab1a5b1969ca008a538badc9adf192166395acb25b30a2f14e1cd8e4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-33",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "installation lap, grid and finishing place, debris; no injury, blame or legal matter",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-ferrari-f1-stand-in-who-almost-won-mika-salos-99-german-gp/",
+      "offset": 3946,
+      "length": 105,
+      "sha256": "7b48c6fe9a070ef98f07eb1f92b06841ddb8c537ecebd5dfef3b193418bfeb58"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-ferrari-f1-stand-in-who-almost-won-mika-salos-99-german-gp/",
+      "offset": 3805,
+      "length": 140,
+      "sha256": "f7403c6e488f30665301194e626aad41d154e60010d7d5a036b7b90566daa8f3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1999.html",
+      "offset": 426,
+      "length": 303,
+      "sha256": "0a9b66de8634444146dacf2d3f33d046de34d6a55d04b21ace2a74331502194f"
+     }
+    ],
+    "checker": "race-confirm-14",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}
