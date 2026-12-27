@@ -1,0 +1,91 @@
+{
+ "race_id": "1991-12",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "e99e089f60982de7": {
+   "en": "The liveliest action at Monza was in the paddock: by grandprix.com's account, Benetton decided to break its contract with Roberto Moreno to sign Michael Schumacher after a single Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1991.html",
+     "offset": 49,
+     "length": 199,
+     "sha256": "428e62ed5bb3a752a05c78896f491717a29387d6988d0d0cbb9f2bc4f14114ed"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1991/16/italian-grand-prix-19/",
+     "offset": 10372,
+     "length": 285,
+     "sha256": "afb4c8281adc60b3b7660800dfabc3a6066bad831859fd79ee4e3b11fa87c657"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-36",
+   "checked_on": "2026-12-27"
+  },
+  "ff0f5b7ca7b9dcdf": {
+   "en": "Jordan, believing the German was signed to them, was caught unawares, and Moreno ended up in its car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1991.html",
+     "offset": 249,
+     "length": 78,
+     "sha256": "b5e7ea325e447c6cb0640443dbefc5f910e825784a5490f4748086eba4e47e35"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1991.html",
+     "offset": 693,
+     "length": 185,
+     "sha256": "009470dcba3fe657a5621843d714299c88cf387755d02b14d4f27a1166a4c271"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-36",
+   "checked_on": "2026-12-27"
+  },
+  "2e3b2e0eea1958dc": {
+   "en": "It was, the site said, a shoddy affair from which neither Benetton nor Schumacher's management came out well.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1991.html",
+     "offset": 328,
+     "length": 101,
+     "sha256": "5a30616cf97bdd0a89b79776200ee25f0fc8aaf666a45a0d2556e34f573c1fec"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-36",
+   "checked_on": "2026-12-27"
+  },
+  "35372b259547b318": {
+   "en": "The newcomer to the team then outqualified and outraced Nelson Piquet, a three-time champion, while Moreno's Jordan locked its brakes and spun out in the opening laps.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1991/16/italian-grand-prix-19/",
+     "offset": 9700,
+     "length": 248,
+     "sha256": "81f234c177ee33eb573d55b5aeadd17daadc6b7d4658eb9f773bc74cd4ce1059"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1991/16/italian-grand-prix-19/",
+     "offset": 10372,
+     "length": 285,
+     "sha256": "afb4c8281adc60b3b7660800dfabc3a6066bad831859fd79ee4e3b11fa87c657"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1991.html",
+     "offset": 1026,
+     "length": 126,
+     "sha256": "c3e77efb55945c1d5d1aa475a15087fa4c610f6f7dd78ccaff3948f762adfef3"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-36",
+   "checked_on": "2026-12-27"
+  }
+ }
+}
