@@ -429,21 +429,27 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "EN lacked the names that UK had",
+    "why": "a pit-stop call and running order, no ruling stated",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2020-hungarian-grand-prix/",
       "offset": 9710,
       "length": 141,
       "sha256": "cba215721bd42c6d5da9ff934dc9a0a5549941d0233edba0c9cf0dbc0c9b669e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/haas-unrepentant-over-hungary-penalties-we-would-do-the-same-thing-again.5CFKuzHlKihL4mzI23241m",
+      "offset": 518,
+      "length": 507,
+      "sha256": "1f3bd5b6a1f325e642c2395b61c1c14eab2853b842c7fcee1bcbad455ab7d943"
      }
     ],
-    "checker": "race-sensitive-54",
+    "checker": "race-confirm-25",
     "checked_on": "2026-12-27"
    }
   },
-  "0090a24d887493d2": {
-   "en": "The gain came with a price: each got a ten-second penalty, which formulaonehistory.com puts down to radio instructions that broke the limits on help to drivers.",
+  "6e6fc286c6f679eb": {
+   "en": "The gain came with a price: a driver must cover the formation lap alone and unaided, so the stewards gave each of them ten seconds for the call over the radio.",
    "verdict": "supported",
    "evidence": [
     {
@@ -451,26 +457,68 @@
      "offset": 10692,
      "length": 167,
      "sha256": "fb53befd6bd831f6abcaae329eb96eb954d213ab3fe0528e053019e759d677da"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-hungarian-grand-prix/",
+     "offset": 12259,
+     "length": 139,
+     "sha256": "62d702d73d301f262df58d2e5bca607d76109bdb75f995da2acf1b59b0fdad4e"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/magnussen-and-grosjean-demoted-one-place-each-after-post-race-time-penalties.68eIgefxYp9xYWOvKkJh9A",
+     "offset": 906,
+     "length": 348,
+     "sha256": "5dd1cf967f32c442445b3465bd88ef0b34f60acd733e9058c1cd56e04382ab54"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/magnussen-and-grosjean-demoted-one-place-each-after-post-race-time-penalties.68eIgefxYp9xYWOvKkJh9A",
+     "offset": 1710,
+     "length": 88,
+     "sha256": "452f47cc669a29ef783abe3cc95620b985f71a25d9bc2f52f37f77560ce09c3e"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/haas-unrepentant-over-hungary-penalties-we-would-do-the-same-thing-again.5CFKuzHlKihL4mzI23241m",
+     "offset": 251,
+     "length": 376,
+     "sha256": "d7d8598f19ec6476731b80e07d66ddbe44c91a19d04fea35496c4db925f83ff5"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/haas-unrepentant-over-hungary-penalties-we-would-do-the-same-thing-again.5CFKuzHlKihL4mzI23241m",
+     "offset": 1182,
+     "length": 276,
+     "sha256": "ae61d52499e331e0023c337ee6da1d9a8a83b992925718940d47b9118847cc8a"
     }
    ],
-   "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-54",
-   "checked_on": "2026-12-27",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "formulaonehistory.com for the reason; F1DB records the penalties",
-    "evidence": [
-     {
-      "url": "https://www.formulaonehistory.com/2020-hungarian-grand-prix/",
-      "offset": 10692,
-      "length": 167,
-      "sha256": "fb53befd6bd831f6abcaae329eb96eb954d213ab3fe0528e053019e759d677da"
-     }
-    ],
-    "checker": "race-sensitive-54",
-    "checked_on": "2026-12-27"
-   }
+   "note": "human_review",
+   "checker": "race-confirm-25",
+   "checked_on": "2026-12-27"
+  },
+  "d77350cd074d9ec8": {
+   "en": "Haas was unrepentant: team principal Guenther Steiner said they would do the same thing again.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/haas-unrepentant-over-hungary-penalties-we-would-do-the-same-thing-again.5CFKuzHlKihL4mzI23241m",
+     "offset": 136,
+     "length": 89,
+     "sha256": "56e1e0758ad1a0d0809a985206a1dd17e540523afafafaede2105b706dad5804"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/haas-unrepentant-over-hungary-penalties-we-would-do-the-same-thing-again.5CFKuzHlKihL4mzI23241m",
+     "offset": 251,
+     "length": 376,
+     "sha256": "d7d8598f19ec6476731b80e07d66ddbe44c91a19d04fea35496c4db925f83ff5"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/haas-unrepentant-over-hungary-penalties-we-would-do-the-same-thing-again.5CFKuzHlKihL4mzI23241m",
+     "offset": 1634,
+     "length": 53,
+     "sha256": "b7a3502659a90127bd5e1d4f438d31946d216d66cb6b3d90ff427dddc371fa39"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-confirm-25",
+   "checked_on": "2026-12-27"
   }
  }
 }

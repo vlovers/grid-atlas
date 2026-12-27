@@ -534,7 +534,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "injury word dropped from a one-publisher item",
+    "why": "debuts and seat changes, no injury stated",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
@@ -549,7 +549,7 @@
       "sha256": "f7e86fa8bd071a79e329d6a75890c4a4d8624e575052ae16bdfa6df7ff15459d"
      }
     ],
-    "checker": "race-sensitive-54",
+    "checker": "race-confirm-25",
     "checked_on": "2026-12-27"
    }
   },
@@ -576,7 +576,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "neutral wording for first-lap contact",
+    "why": "contact and a car in the barrier, no injury or blame stated",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
@@ -591,9 +591,54 @@
       "sha256": "c87306c7126f455e7c3e8b43bc2dc5395da139e9349ec7268ffac2e309365a41"
      }
     ],
-    "checker": "race-sensitive-54",
+    "checker": "race-confirm-25",
     "checked_on": "2026-12-27"
    }
+  },
+  "5cdbf5a82e6a1992": {
+   "en": "The stewards found mitigating circumstances: Mercedes was fined 20,000 euros, and Russell kept his points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/mercedes-handed-eur20-000-fine-for-russell-tyre-mix-up-in-sakhir-grand-prix.3PwKTGxftR3C8ACA5DcDKj",
+     "offset": 0,
+     "length": 73,
+     "sha256": "7b8d340dffca08d238b6b4fa9d31e9b0822c664a2fb6315fcda2728e49a62860"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/mercedes-handed-eur20-000-fine-for-russell-tyre-mix-up-in-sakhir-grand-prix.3PwKTGxftR3C8ACA5DcDKj",
+     "offset": 1547,
+     "length": 191,
+     "sha256": "831968bb594acfa55739c74bcf0faa751ed96aeff04e26ddf6ab2b1321e3dc50"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/mercedes-handed-eur20-000-fine-for-russell-tyre-mix-up-in-sakhir-grand-prix.3PwKTGxftR3C8ACA5DcDKj",
+     "offset": 3007,
+     "length": 152,
+     "sha256": "48b28c9c8e49adf4a0dda833462523a811634466180deb60e4e0c15b40722cb8"
+    },
+    {
+     "url": "https://www.dispatchlive.co.za/sport/2020-12-07-mercedes-fined-20000-after-tyre-mix-up/",
+     "offset": 489,
+     "length": 190,
+     "sha256": "8d187f620e6b816b7a4d2f15e3f9d39ef1879b480f6ecc2f61ca6f0e14f778e6"
+    },
+    {
+     "url": "https://www.dispatchlive.co.za/sport/2020-12-07-mercedes-fined-20000-after-tyre-mix-up/",
+     "offset": 1629,
+     "length": 121,
+     "sha256": "3e01a2e75b4b74008cc1ff85af6eaf2cdfad0de71ad2a6f7e9d0af7f59282d0d"
+    },
+    {
+     "url": "https://www.dispatchlive.co.za/sport/2020-12-07-mercedes-fined-20000-after-tyre-mix-up/",
+     "offset": 1751,
+     "length": 39,
+     "sha256": "7640b260b0dc34500920b0890ce8581dbafa4a1e97ad5df5414cae7227360bce"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-confirm-25",
+   "checked_on": "2026-12-27"
   }
  }
 }
