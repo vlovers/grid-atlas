@@ -588,7 +588,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com 1995 race report",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1995.html",
+      "offset": 2881,
+      "length": 86,
+      "sha256": "67169795a08cf59ef5cbf9ddce6fd17ec810dbc04b250b3ab949fd8d08d954e3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1995.html",
+      "offset": 2968,
+      "length": 108,
+      "sha256": "fda497a5482301d0d243187c3af82784ef07278218f7d385108772a2620cea96"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "35b0ef1d8f7b5d9d": {
    "en": "For Alesi it remained his only win; it lifted Ferrari to the top of the constructors' table, and the talk that soon spread of Schumacher signing for Ferrari meant there might be no seat left there for him.",
@@ -616,7 +637,34 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "result, table and a transfer rumour",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-alesis-one-and-only-grand-prix-win-in-canada.3QowEmSCVJp6uGjIr6Vde2",
+      "offset": 2110,
+      "length": 153,
+      "sha256": "da22dc01f5815d2cfc8f814517d80e73eb48e9809534a72f6dd28730e7d58294"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1995.html",
+      "offset": 3077,
+      "length": 163,
+      "sha256": "f413f5b01960781685a190e2abe64325acfda57af916bd24749a78349d71192e"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1995-canadian-grand-prix/",
+      "offset": 13669,
+      "length": 63,
+      "sha256": "dabc2b43f6cac90822664597a19f75d7eb1b1d5a4b2632536b17e0b22887fa57"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

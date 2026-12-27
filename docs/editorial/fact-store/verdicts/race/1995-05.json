@@ -111,51 +111,6 @@
    "checker": "race-checker-39",
    "checked_on": "2026-12-27"
   },
-  "8b375b90fc4d2cdd": {
-   "en": "Sauber, meanwhile, had dropped Karl Wendlinger, badly hurt at this very harbour chicane a year earlier and not yet back to his old speed, and gave Jean-Christophe Boullion a debut.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=297971",
-     "offset": 3239,
-     "length": 111,
-     "sha256": "cb7c2c3e1ae3077e493b28e3d8741aee7361b15043710cc4e08af7edf7161544"
-    },
-    {
-     "url": "https://www.racefans.net/?p=297971",
-     "offset": 3351,
-     "length": 180,
-     "sha256": "4f570c375c70e74ed633dca87e74a6d0bec24bf3ab077454e0d035647798eec7"
-    },
-    {
-     "url": "https://www.grandprix.com/races/monaco-gp-1995.html",
-     "offset": 3149,
-     "length": 249,
-     "sha256": "865f2cc0a63738c78bd84bcecc68a468ed685195106085609cc62dbd5843cd71"
-    },
-    {
-     "url": "https://www.grandprix.com/races/monaco-gp-1995.html",
-     "offset": 3399,
-     "length": 49,
-     "sha256": "3f4c10311f07ff6508f4c9176746a13caa477f44c4d4cb890bfb892aaacaf58a"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
-     "offset": 3360,
-     "length": 136,
-     "sha256": "62815fcab98127e0fe0a5bc8259106949ba014011550ad851b786810779493c4"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1995/14/monaco-grand-prix-5/",
-     "offset": 1080,
-     "length": 141,
-     "sha256": "b9e504a7b07061680e5f989e1d34a18b1feee68703ea5f23ed3cd1584a7c0e45"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
-  },
   "459f6ddd4a6b7db4": {
    "en": "Hill looked to have done the hard part on Saturday, beating the German's time, going out again to improve on it and taking pole by almost eight tenths of a second.",
    "verdict": "supported",
@@ -207,7 +162,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, July 1995, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1995/14/monaco-grand-prix-5/",
+      "offset": 690,
+      "length": 167,
+      "sha256": "790a803f1ad1c95d43549123458cff1f053f597d0afbe529071965d6007b435a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1995/14/monaco-grand-prix-5/",
+      "offset": 858,
+      "length": 60,
+      "sha256": "78f9d17536c8e053e1d52119ad7b55b34174c9aae7cc854f21c6afe9bd4f3a4f"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "0b5e79172170adb3": {
    "en": "The race barely started before it was stopped.",
@@ -330,7 +306,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an undisputed penalty",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
+      "offset": 15528,
+      "length": 121,
+      "sha256": "ff70781d90e67df1fe6d93709c84aec23df41c8359049c168d8b580498ca868d"
+     },
+     {
+      "url": "https://www.racefans.net/?p=297971",
+      "offset": 10268,
+      "length": 570,
+      "sha256": "a43272a2aec965ef626f513f7d4d2ed4d5b46ab2cc842459212636fec918d71b"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "22362e4344bb467a": {
    "en": "Hill led, but Schumacher stayed with him although his tank was fuller.",
@@ -445,7 +442,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, July 1995, and grandprix.com 1995 race report",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1995.html",
+      "offset": 2724,
+      "length": 327,
+      "sha256": "bb9691eb867c8ed4ac57e67d9d97235635c070ff4d1623fec7c496370e99fd87"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1995/14/monaco-grand-prix-5/",
+      "offset": 2033,
+      "length": 71,
+      "sha256": "51b30d2d361b565fba43c7414ea7abe48d5d8b7f2a7e18af83485a66cb431931"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1995/14/monaco-grand-prix-5/",
+      "offset": 2105,
+      "length": 101,
+      "sha256": "4314cde04c6bcbc69a45e7e1910c0f8aa0da7aec8743d8503171d8155c941381"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "0be7cc5973e45e80": {
    "en": "Hill still owed a second stop and salvaged second place, with what later proved to be a faulty differential.",
@@ -513,8 +537,62 @@
    "checker": "race-checker-39",
    "checked_on": "2026-12-27"
   },
-  "b72691c5de789481": {
-   "en": "For Simtek it was the end: debts were mounting, a shortage of gearboxes had its drivers sharing one car in qualifying, neither could take the restart, and the small team never raced again.",
+  "c8c19b54277071a1": {
+   "en": "Sauber, meanwhile, had dropped Karl Wendlinger, badly hurt, according to RaceFans, at this very harbour chicane a year earlier and not yet back to his old speed, and gave Jean-Christophe Boullion a debut.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=297971",
+     "offset": 3239,
+     "length": 111,
+     "sha256": "cb7c2c3e1ae3077e493b28e3d8741aee7361b15043710cc4e08af7edf7161544"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-1995.html",
+     "offset": 3149,
+     "length": 249,
+     "sha256": "865f2cc0a63738c78bd84bcecc68a468ed685195106085609cc62dbd5843cd71"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
+     "offset": 3360,
+     "length": 136,
+     "sha256": "62815fcab98127e0fe0a5bc8259106949ba014011550ad851b786810779493c4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-29",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans for the injury, grandprix.com for the lost form",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=297971",
+      "offset": 3239,
+      "length": 111,
+      "sha256": "cb7c2c3e1ae3077e493b28e3d8741aee7361b15043710cc4e08af7edf7161544"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1995.html",
+      "offset": 3149,
+      "length": 249,
+      "sha256": "865f2cc0a63738c78bd84bcecc68a468ed685195106085609cc62dbd5843cd71"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
+      "offset": 3360,
+      "length": 136,
+      "sha256": "62815fcab98127e0fe0a5bc8259106949ba014011550ad851b786810779493c4"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0b81a909b60e18f3": {
+   "en": "For Simtek it was the end: debts were mounting, a shortage of gearboxes had its drivers sharing one car, neither could take the restart, and the small team never raced again.",
    "verdict": "supported",
    "evidence": [
     {
@@ -548,9 +626,47 @@
      "sha256": "c9b6cc6fccce2e82f1ac3bed7af2a1d286f46e44de1256571c3f04dddb0cd3ab"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-29",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1995/14/monaco-grand-prix-5/",
+      "offset": 1534,
+      "length": 73,
+      "sha256": "8086127de7a0db21719db04c20233eddc5302addd1cf92fd013cad766d1e54c8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1995/14/monaco-grand-prix-5/",
+      "offset": 1608,
+      "length": 108,
+      "sha256": "d67ca9907daac026c45ea86e54b0f4641b632c98410c50c4b277e3a6009b8b8a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
+      "offset": 13092,
+      "length": 158,
+      "sha256": "188d57cf136e1e55043e623b5e0156d68396b409ce63dc1461e67f3a018542da"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
+      "offset": 3497,
+      "length": 122,
+      "sha256": "e78caadfde9594bb5e60c2de19f77ee772085ab01779d8449645cdd7ef209e21"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
+      "offset": 5403,
+      "length": 143,
+      "sha256": "c9b6cc6fccce2e82f1ac3bed7af2a1d286f46e44de1256571c3f04dddb0cd3ab"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

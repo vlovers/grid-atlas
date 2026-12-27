@@ -156,7 +156,28 @@
     }
    ],
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "retirements",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1995.html",
+      "offset": 1684,
+      "length": 107,
+      "sha256": "6611d8122a8da0bec387daa8b39d9dfad03e1d046c3fb510a5e1f9a3295cd054"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1995/22/australian-grand-prix-4/",
+      "offset": 2771,
+      "length": 125,
+      "sha256": "04c0b6805ac38ff8fa084b80555a2adbe59eacb6666441c3c03c7e88722891aa"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "4f45b78990e92cff": {
    "en": "Not since Jackie Stewart in Spain in 1969 had anybody won by two laps.",
@@ -217,28 +238,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
-  },
-  "999ab9c63eb069c7": {
-   "en": "He suffered a skull fracture, and Professor Sid Watkins and his team opened his airway at the trackside.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hakkinen-remembers-his-near-death-f1-crash-the-pain-was-unbelievable/",
-     "offset": 1905,
-     "length": 75,
-     "sha256": "6f160dc509cb3d72b84dd3e038b2132b8afc72089c6c25acdec1dfba04049140"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hakkinen-remembers-his-near-death-f1-crash-the-pain-was-unbelievable/",
-     "offset": 2228,
-     "length": 180,
-     "sha256": "dea460e93928c71c8c13687f951b91fb31f750df77daa75c7b7033005b56625d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1995.html",
+      "offset": 422,
+      "length": 280,
+      "sha256": "e876217450e2cc0d556e6feb55385510ee76a4bd9a4e760773094cf7b67c273f"
+     },
+     {
+      "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+      "offset": 348,
+      "length": 217,
+      "sha256": "3f17c66660404c4be47c8c7b9580a2ea6d572293875297d0b1c8187b92b852e4"
+     },
+     {
+      "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+      "offset": 643,
+      "length": 152,
+      "sha256": "9c1700ded8f8954bfb95593d3b2800156dad7ad8a5878c686250826a0918dce5"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "9921e2a4c68ce1e3": {
    "en": "On Sunday night, with the usual parties under way, he was still dangerously ill in hospital.",
@@ -259,10 +285,96 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com 1995 race report",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1995.html",
+      "offset": 2598,
+      "length": 263,
+      "sha256": "d6dee4a2dc23f27a6c369be7a0e717c8abb161d48c1e8d7124d83863747682d2"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1995.html",
+      "offset": 2862,
+      "length": 174,
+      "sha256": "1a975d934a107558b056493342bf0eb1078a1cfaa69f05037a5c19f9126abb9d"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
-  "507946f416d8364c": {
-   "en": "He would recover and be back on the grid the following season.",
+  "f23f8538682d6d9e": {
+   "en": "He suffered a skull fracture, and doctors opened his airway at the trackside.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hakkinen-remembers-his-near-death-f1-crash-the-pain-was-unbelievable/",
+     "offset": 1905,
+     "length": 75,
+     "sha256": "6f160dc509cb3d72b84dd3e038b2132b8afc72089c6c25acdec1dfba04049140"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/fierce-rivalries-heroic-comebacks-and-mind-blowing-victories-10-movie-worthy.X0ecGoyiVdhNo0BNFPMKO",
+     "offset": 12752,
+     "length": 386,
+     "sha256": "ce56f630d4d4fd70fc60faaaccc6044a3a1fcaa6e20d2bd1f38ceff3d9acc860"
+    },
+    {
+     "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+     "offset": 4825,
+     "length": 570,
+     "sha256": "fe3a989b0fb371d10737631fa8b4b05208554e85cc4e1d842f2d67db25791adc"
+    },
+    {
+     "url": "https://www.planetf1.com/news/revisiting-mika-hakkinen-1995-australian-gp-crash",
+     "offset": 1335,
+     "length": 446,
+     "sha256": "61139ee3eaf4d710344c5d7448f32b33cfdd05e8cad6010723cfe084e7ea64fb"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-29",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/hakkinen-remembers-his-near-death-f1-crash-the-pain-was-unbelievable/",
+      "offset": 1905,
+      "length": 75,
+      "sha256": "6f160dc509cb3d72b84dd3e038b2132b8afc72089c6c25acdec1dfba04049140"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fierce-rivalries-heroic-comebacks-and-mind-blowing-victories-10-movie-worthy.X0ecGoyiVdhNo0BNFPMKO",
+      "offset": 12752,
+      "length": 386,
+      "sha256": "ce56f630d4d4fd70fc60faaaccc6044a3a1fcaa6e20d2bd1f38ceff3d9acc860"
+     },
+     {
+      "url": "https://www.planetf1.com/news/mika-hakkinen-1995-australian-grand-prix-adelaide-crash-full-story-30-years-on",
+      "offset": 4825,
+      "length": 570,
+      "sha256": "fe3a989b0fb371d10737631fa8b4b05208554e85cc4e1d842f2d67db25791adc"
+     },
+     {
+      "url": "https://www.planetf1.com/news/revisiting-mika-hakkinen-1995-australian-gp-crash",
+      "offset": 1335,
+      "length": 446,
+      "sha256": "61139ee3eaf4d710344c5d7448f32b33cfdd05e8cad6010723cfe084e7ea64fb"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "1058d232dd15dbf3": {
+   "en": "He would be back on the grid the following season.",
    "verdict": "supported",
    "evidence": [
     {
@@ -272,9 +384,24 @@
      "sha256": "273a6d21b3e4ffb76927a4a5e9726e9d108fcccc43d3bd64973ec611163aa9f7"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-29",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only the return to the grid is stated; the recovery wording had one modern publisher",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1995-australian-grand-prix/",
+      "offset": 13163,
+      "length": 168,
+      "sha256": "273a6d21b3e4ffb76927a4a5e9726e9d108fcccc43d3bd64973ec611163aa9f7"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

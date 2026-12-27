@@ -113,7 +113,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com 1995 race report",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1995.html",
+      "offset": 1889,
+      "length": 87,
+      "sha256": "1aa120bbdd432659665e20c7cf5af0ba8ab9b8c8a68ac5ed90a6928b39c47774"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1995.html",
+      "offset": 2063,
+      "length": 124,
+      "sha256": "4cae12ed3524d5da2d2606e900e24e350d917547d07e0ea218ffc2575f9c48b5"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "ef28a01645ffa376": {
    "en": "Hill got by in the end, then almost spun at the last corner and handed the place straight back.",

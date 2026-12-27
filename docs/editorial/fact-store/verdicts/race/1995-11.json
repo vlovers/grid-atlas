@@ -36,33 +36,6 @@
    "checker": "race-checker-39",
    "checked_on": "2026-12-27"
   },
-  "1d6d49484e158dc8": {
-   "en": "He had crashed heavily at Malmedy on Saturday morning, lost the best of a rain-hit qualifying while Benetton repaired the car, then had gearbox trouble and started 16th.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1995-belgian-grand-prix/",
-     "offset": 6611,
-     "length": 136,
-     "sha256": "7951bbfaf255d7b1b569fd4cdf90b4780ffd73fa840ca0b6d0be22ee0cd4df11"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1995-belgian-grand-prix/",
-     "offset": 6808,
-     "length": 138,
-     "sha256": "a826cd75e3b6bd43ae17886301c35f6b7478808027a052fa71643409a15cc074"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1995-belgian-grand-prix/",
-     "offset": 8221,
-     "length": 140,
-     "sha256": "4b635cdafe47f082130f1b8dba6282c5eba50a074099b34bc128e4102a58249d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
-  },
   "e1ce3df5267ef538": {
    "en": "The front row was all red, Gerhard Berger ahead of Alesi, and Spa had gone back to the full sweep of Eau Rouge after the temporary chicane of 1994.",
    "verdict": "supported",
@@ -111,7 +84,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "standings and a transfer",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1995-belgian-grand-prix/",
+      "offset": 3654,
+      "length": 110,
+      "sha256": "25793c1d83821b2ab388af712349a135e98edd885d418078e5eadef5984c432d"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "9700ff32a716a744": {
    "en": "By lap 3 the German had passed eight cars.",
@@ -204,7 +192,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "The Race",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/why-i-loved-spa-and-monza-1995.md",
+      "offset": 6181,
+      "length": 179,
+      "sha256": "01a817537873127ea644561a42546ca6446806ea055acd33cdf6d9b3b7a9a294"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "c01952568d26768f": {
    "en": "Irvine's own race ended in flames in the pits, where a fuel valve had stuck open; nobody was hurt.",
@@ -225,7 +228,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 3660,
+      "length": 160,
+      "sha256": "b2f6e495941bd73beb320e6024c5d008bbc5183f0927b0ef08530b8d5a479c8d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 3821,
+      "length": 24,
+      "sha256": "e8428f5a49424b9a964d0c61d15456873a4b585bd3de07f07022485fb1e4cd06"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1995/14/belgian-grand-prix-9/",
+      "offset": 2193,
+      "length": 264,
+      "sha256": "5bae4370f2ad439360a6c982ba53f9a54193a993a310ebccbad03c98dc523303"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "fbbded020f4a0189": {
    "en": "On lap 21 Hill held a 14-second lead when drizzle turned to rain, and he stopped for wets, grooved tyres that clear water.",
@@ -320,7 +349,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 2007,
+      "length": 118,
+      "sha256": "ee8efa4cd09d662b8ba5d082fb3449f0cc2f746d2de52e662b2fe74ef8e6d1e6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 2126,
+      "length": 152,
+      "sha256": "0e51339a8c7bf1d77f74a0884758fc24844750c8c2a27db4579beca9e3dd0bc2"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 2279,
+      "length": 33,
+      "sha256": "b4ac68614664a8531e21682339afb9fe50e17bf9941c24028bdd91c31c804f34"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "3e7eba89d5a6eaf9": {
    "en": "The same account called the blocking \"disgraceful and unsporting\".",
@@ -335,7 +391,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence before",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 116,
+      "length": 237,
+      "sha256": "c7a44664b6e910a82ccab1c9cdafc25605ce90c6a1e18b601972867ad932ba48"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "90f7edf1a4e97b43": {
    "en": "A writer at The Race, years later, saw mostly heroic defence, though he granted that some moments may have crossed the line.",
@@ -350,7 +421,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "The Race",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/why-i-loved-spa-and-monza-1995.md",
+      "offset": 8178,
+      "length": 365,
+      "sha256": "3d5f48d32777da347ee524bbfa7529ef6bff676f713982133a3085e07e104ec9"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "a18923f2b7cfa337": {
    "en": "The former driver John Watson agreed at the time: Schumacher had weaved and had run Hill wide, he said, but the man was fighting for the lead on dry tyres.",
@@ -377,7 +463,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "John Watson's own words, Motor Sport, October 1995",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1995/18/the-banned-played-on/",
+      "offset": 1565,
+      "length": 188,
+      "sha256": "0a23dbedf2dbea387314cfff07a9aa4384199d46a66362e977c8f3cdebf60f54"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1995/18/the-banned-played-on/",
+      "offset": 2002,
+      "length": 86,
+      "sha256": "11cd58e9d4c17e98373e9e12ba666d8798076111253254c56436170fddbd15af"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1995/18/the-banned-played-on/",
+      "offset": 2089,
+      "length": 74,
+      "sha256": "e174d7300b1e76e8f0eafdff0dc0b64310c6bb1de200bda1328e3e77569cf8f9"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "5c7e86bff81231df": {
    "en": "Hill got by on lap 24 when Schumacher ran over the grass at Les Combes.",
@@ -438,7 +551,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 2466,
+      "length": 113,
+      "sha256": "059aa970a75794c924e0a3f3a4f93ba3e4451f55c06f3e9a857fa131c6c17486"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 2580,
+      "length": 90,
+      "sha256": "dffed9fdcd89b03ccc0de3aad898af4ea98cadb3f91dc3dc859a6bf737aba067"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "5b45e70a2c855e81": {
    "en": "A second shower brought out the safety car and sent both into the pits for wets.",
@@ -485,7 +619,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1995/14/belgian-grand-prix-9/",
+      "offset": 3226,
+      "length": 147,
+      "sha256": "31728dfe522fa9d6efba2c5e23e19d79b607c969ec4dc1ccbe62f37d17eaeb5e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 3179,
+      "length": 110,
+      "sha256": "1b36bb482dbc3d16b81ec49fe8d15b5f5a70fee7ac40ffe2cd24ae7c245a2634"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 3386,
+      "length": 18,
+      "sha256": "a932ae3cd3a9cd5dcdfd0bc24b3dbf3fbeeebf7991805fc30224275d770e89cc"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "4669c349c5548d42": {
    "en": "Schumacher won by 19 seconds, from 16th on the grid.",
@@ -575,7 +735,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com 1995 race report",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 354,
+      "length": 124,
+      "sha256": "deec228c5e54d02ed0b731ea110a76126177faf2a4a5f26b229e01d8a6e8ad51"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 479,
+      "length": 58,
+      "sha256": "c997c6c4792e582ad6fffe3a854e044fc2ebe591427c86bc6f4594924c665ab3"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "fcd38778d854896b": {
    "en": "The stewards sided with him: a one-race ban for the German, suspended for four Grands Prix.",
@@ -590,7 +771,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com 1995 race report on the stewards' ruling",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 538,
+      "length": 102,
+      "sha256": "dad64b700d2c62f44a5a7c79f05073b17268e65bd62f0c35da137dca13a1ecbd"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "2741e2dfde0d296e": {
    "en": "Schumacher protested his innocence and Benetton announced an appeal, only to withdraw it eight days after the race.",
@@ -611,7 +807,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com news written eight days after the race",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/when-is-an-appeal-not-an-appeal.html",
+      "offset": 64,
+      "length": 159,
+      "sha256": "80a354fa203c20d533495bf2890dbedb9ef41bf11a60893f039190c4ea99b38e"
+     },
+     {
+      "url": "https://www.grandprix.com/news/when-is-an-appeal-not-an-appeal.html",
+      "offset": 392,
+      "length": 120,
+      "sha256": "ca95a9edd99639d4e4bf981777ec39dc967a5c5c7b90025607364e38da2454c2"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "be2007ddd07dc019": {
    "en": "It did not stop him leaving Spa 15 points clear.",
@@ -620,6 +837,60 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-39",
    "checked_on": "2026-12-27"
+  },
+  "c5bb6e3c4d95a461": {
+   "en": "According to formulaonehistory.com, he had crashed heavily at Malmedy on Saturday morning, lost the best of a rain-hit qualifying while Benetton repaired the car, then had gearbox trouble and started 16th.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1995-belgian-grand-prix/",
+     "offset": 6611,
+     "length": 136,
+     "sha256": "7951bbfaf255d7b1b569fd4cdf90b4780ffd73fa840ca0b6d0be22ee0cd4df11"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1995-belgian-grand-prix/",
+     "offset": 6808,
+     "length": 138,
+     "sha256": "a826cd75e3b6bd43ae17886301c35f6b7478808027a052fa71643409a15cc074"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1995-belgian-grand-prix/",
+     "offset": 8221,
+     "length": 140,
+     "sha256": "4b635cdafe47f082130f1b8dba6282c5eba50a074099b34bc128e4102a58249d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-29",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com is the only publisher of the crash",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1995-belgian-grand-prix/",
+      "offset": 6611,
+      "length": 136,
+      "sha256": "7951bbfaf255d7b1b569fd4cdf90b4780ffd73fa840ca0b6d0be22ee0cd4df11"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1995-belgian-grand-prix/",
+      "offset": 6808,
+      "length": 138,
+      "sha256": "a826cd75e3b6bd43ae17886301c35f6b7478808027a052fa71643409a15cc074"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1995-belgian-grand-prix/",
+      "offset": 8221,
+      "length": 140,
+      "sha256": "4b635cdafe47f082130f1b8dba6282c5eba50a074099b34bc128e4102a58249d"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

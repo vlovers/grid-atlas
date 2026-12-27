@@ -41,7 +41,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, August 1995, and grandprix.com 1995 race report",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1995/30/british-grand-prix-3/",
+      "offset": 2435,
+      "length": 108,
+      "sha256": "65217621a0d66f665c840d895f704c2b7540d2dfb0460b53ef573c26f3705e92"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1995.html",
+      "offset": 1392,
+      "length": 46,
+      "sha256": "2643d9bb363eedb5a910360d2c26b4fc7cee7c03eeb5d5c660d0b1b37fb04a76"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "7bae7a191068d666": {
    "en": "He had caught the Benetton quickly and went by when Jean-Christophe Boullion's Sauber briefly got in Herbert's way.",
@@ -97,7 +118,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "first win and an uncertain seat",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1995.html",
+      "offset": 1820,
+      "length": 122,
+      "sha256": "a8dd8ea2a1716efd4fb59ab79f2bcbca1f0687cee3319f255bc194f9a07a7d56"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "c765162393ac3403": {
    "en": "He had been there to collect it because the two title rivals had removed each other.",
@@ -190,34 +226,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
-  },
-  "d747d659379213a7": {
-   "en": "Motor Sport called Hill's move ambitious at best; another report also called it risky, but said the German turned into his path.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/august-1995/30/british-grand-prix-3/",
-     "offset": 2685,
-     "length": 103,
-     "sha256": "3cce18891ba010ea5060e1e7440041bf41825d7b689beb9d39fc578a6e26b2c1"
-    },
-    {
-     "url": "https://www.grandprix.com/races/british-gp-1995.html",
-     "offset": 909,
-     "length": 68,
-     "sha256": "7f464aaa254248d8c170d8231efbc31fb7aec1c0db4e675a61ce98ac8a72130c"
-    },
-    {
-     "url": "https://www.grandprix.com/races/british-gp-1995.html",
-     "offset": 978,
-     "length": 32,
-     "sha256": "8751c9d5687553c3e5c09eabd7b85a9020a4acd44f3c36a162a9f0449c00a58c"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, August 1995, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1995/30/british-grand-prix-3/",
+      "offset": 2616,
+      "length": 68,
+      "sha256": "c494b3bed91d62607c00cedee7223b8e67fc03e2f778c50f5d66104ec40cd207"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1995/30/british-grand-prix-3/",
+      "offset": 2685,
+      "length": 103,
+      "sha256": "3cce18891ba010ea5060e1e7440041bf41825d7b689beb9d39fc578a6e26b2c1"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "fc495043d0243f4c": {
    "en": "Behind, the finish was just as messy.",
@@ -264,6 +294,60 @@
    ],
    "checker": "race-checker-39",
    "checked_on": "2026-12-27"
+  },
+  "3d17f23b4dbf2fbb": {
+   "en": "Motor Sport called Hill's move ambitious at best; grandprix.com also called it risky, but said the German turned into his path.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1995/30/british-grand-prix-3/",
+     "offset": 2685,
+     "length": 103,
+     "sha256": "3cce18891ba010ea5060e1e7440041bf41825d7b689beb9d39fc578a6e26b2c1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1995.html",
+     "offset": 909,
+     "length": 68,
+     "sha256": "7f464aaa254248d8c170d8231efbc31fb7aec1c0db4e675a61ce98ac8a72130c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1995.html",
+     "offset": 978,
+     "length": 32,
+     "sha256": "8751c9d5687553c3e5c09eabd7b85a9020a4acd44f3c36a162a9f0449c00a58c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-29",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport and grandprix.com, both named",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1995/30/british-grand-prix-3/",
+      "offset": 2685,
+      "length": 103,
+      "sha256": "3cce18891ba010ea5060e1e7440041bf41825d7b689beb9d39fc578a6e26b2c1"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1995.html",
+      "offset": 909,
+      "length": 68,
+      "sha256": "7f464aaa254248d8c170d8231efbc31fb7aec1c0db4e675a61ce98ac8a72130c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1995.html",
+      "offset": 978,
+      "length": 32,
+      "sha256": "8751c9d5687553c3e5c09eabd7b85a9020a4acd44f3c36a162a9f0449c00a58c"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

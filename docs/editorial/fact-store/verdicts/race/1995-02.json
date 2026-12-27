@@ -267,7 +267,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, May 1995, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1995/22/argentine-grand-prix-2/",
+      "offset": 1742,
+      "length": 99,
+      "sha256": "3e4c1e2f7cb22bff1b00c3897b7fdd0289f204d46c47d770f552094b74d9f4a1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1995/22/argentine-grand-prix-2/",
+      "offset": 1842,
+      "length": 41,
+      "sha256": "abe105c93b0985d346030cd196dc26c069bae7e6f2bc2001881fc4f3a3a1a178"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

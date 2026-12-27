@@ -96,7 +96,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com 1995 race report",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/pacific-gp-1995.html",
+      "offset": 2337,
+      "length": 63,
+      "sha256": "d850300151fd8de5c70669e687f1317745faa566cdc7d639a9ca514d81a47afc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/pacific-gp-1995.html",
+      "offset": 2401,
+      "length": 108,
+      "sha256": "5caf78da63d976baeb19a29a232a571e6d647479fba9dcf458bda1a18e669966"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "780570da507fee7b": {
    "en": "Schumacher had been saving tyres all through qualifying and began with four new sets to the two apiece of the Williams drivers.",
@@ -170,7 +191,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "calendar change",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1995-pacific-grand-prix/",
+      "offset": 3334,
+      "length": 92,
+      "sha256": "7c3ce4d731dde23de4d4c6ac72195aa69feb15aa3b9397d630081912d0098250"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1995-pacific-grand-prix/",
+      "offset": 3427,
+      "length": 105,
+      "sha256": "70a01cb845ca2d23471f9f4ea529ca62882055467a5031ce30b4da44d5f1dd0f"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "2ada1d91feb25b1e": {
    "en": "The warm-up, in the dry, saw drivers running on wet tyres to spare their remaining slicks, and Schumacher went off and damaged his car.",
@@ -217,7 +259,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com 1995 race report",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/pacific-gp-1995.html",
+      "offset": 3184,
+      "length": 99,
+      "sha256": "afc574ecfc63c9e4bdcfc108338145f954e46bed6a0818fd2bf60a6820f39dfa"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1995-pacific-grand-prix/",
+      "offset": 13433,
+      "length": 65,
+      "sha256": "6f37ff3d640124a16a3c7f266102769911de5a9a9c0389ade29aae54eaf72457"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "2b429352bfbd3b92": {
    "en": "Afterwards, grandprix.com reports, Schumacher complained to Hill away from the cameras while saying on screen there was no problem, and Hill pointed out the difference.",
@@ -238,7 +301,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com 1995 race report, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/pacific-gp-1995.html",
+      "offset": 2584,
+      "length": 114,
+      "sha256": "03a33493ef2f937ee77645d2d83bd92797a2e43f4c5247aeeb70d788799fb9fc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/pacific-gp-1995.html",
+      "offset": 2699,
+      "length": 172,
+      "sha256": "cf9c5da1d871d8b78aa1f75a2918278bd4ae4f10a5367a4058be5e92db7c9b7a"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

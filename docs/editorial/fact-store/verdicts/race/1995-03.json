@@ -35,7 +35,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, June 1995, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1995/14/san-marino-grand-prix-2/",
+      "offset": 678,
+      "length": 135,
+      "sha256": "009f0617c6946be76cb58d65b7b2adf043778f4d7cb3ae08c87308b78b3dcdc2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1995-san-marino-grand-prix/",
+      "offset": 3438,
+      "length": 109,
+      "sha256": "a0aee6f9d63e7e91856d1a3baa6853a41465b6232a20cc09b30e4c874d347223"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "f349578551a9db86": {
    "en": "Schumacher had taken pole by eight thousandths of a second from Berger, whose lap had the Ferrari crowd in a frenzy.",
@@ -116,7 +137,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com 1995 race report",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1995.html",
+      "offset": 1870,
+      "length": 176,
+      "sha256": "e8ca79e236ddb1fe053990a4999891c9f1448f8d0341e666c43264aedc112e71"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1995.html",
+      "offset": 2047,
+      "length": 136,
+      "sha256": "8bc68e040bfa5f3bca5f6f1b911bf4b99bd2afc1b803bdae5e0c110c20fd1e5c"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "9b1c9761078f4ae0": {
    "en": "Berger inherited the lead and lost it by stalling at a stop.",
@@ -183,7 +225,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com 1995 race report and Motor Sport, June 1995",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1995.html",
+      "offset": 2630,
+      "length": 122,
+      "sha256": "f6fc45bc67a2021a6014fcf99e3ca255a69043ca941bbc949864da9e75f75887"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1995.html",
+      "offset": 2753,
+      "length": 197,
+      "sha256": "43960de6038f3549aea60a9a143a4aa18dffd731ca42eac7f1a16a438a3bd2e3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1995/14/san-marino-grand-prix-2/",
+      "offset": 2827,
+      "length": 101,
+      "sha256": "086bf9084af26dd63644abdd5b8a77f309eef93ef55f5993d3198fa4c753e36f"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "03dea3a2870b4ed6": {
    "en": "The victory put Hill at the top of the standings for the first time in his career.",

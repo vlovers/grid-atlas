@@ -21,7 +21,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a team order by radio",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1995.html",
+      "offset": 3373,
+      "length": 102,
+      "sha256": "c480f7266feec0f3ccd40c27992cb3d23387566375d39d06b8b68add39591235"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1995/14/portuguese-grand-prix-3/",
+      "offset": 1860,
+      "length": 147,
+      "sha256": "864e244306d36d61ebfc43181c0e2bcc011b5302c16b4c7784324d5bc365bbbd"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   },
   "42a5d49e9ad51016": {
    "en": "Alesi was on a two-stop plan and Berger on three, and although his heavier car was the slower of the two, Alesi was determined to keep it in front.",
@@ -46,21 +67,6 @@
      "sha256": "864e244306d36d61ebfc43181c0e2bcc011b5302c16b4c7784324d5bc365bbbd"
     }
    ],
-   "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
-  },
-  "252084ddaff17f48": {
-   "en": "Alesi took no notice, so the team gave him a slower pit stop that put his partner ahead.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/portuguese-gp-1995.html",
-     "offset": 3476,
-     "length": 88,
-     "sha256": "4eaf17fab836ebabeea83220d07a13d66718e61d5e54e72bebc0a4b28f42469b"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-39",
    "checked_on": "2026-12-27"
   },
@@ -111,7 +117,52 @@
    ],
    "note": "human_review",
    "checker": "race-checker-39",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1995/14/portuguese-grand-prix-3/",
+      "offset": 2008,
+      "length": 99,
+      "sha256": "651fabc3197b235466f062da4199242a6832a19eb3212b5bf4b299a970397de5"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "766fea7635c90b3b": {
+   "en": "Alesi took no notice, and according to grandprix.com the team gave him a slower pit stop that put his partner ahead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/portuguese-gp-1995.html",
+     "offset": 3476,
+     "length": 88,
+     "sha256": "4eaf17fab836ebabeea83220d07a13d66718e61d5e54e72bebc0a4b28f42469b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-29",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com is the only publisher of the deliberately slower stop",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1995.html",
+      "offset": 3476,
+      "length": 88,
+      "sha256": "4eaf17fab836ebabeea83220d07a13d66718e61d5e54e72bebc0a4b28f42469b"
+     }
+    ],
+    "checker": "race-sensitive-29",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
