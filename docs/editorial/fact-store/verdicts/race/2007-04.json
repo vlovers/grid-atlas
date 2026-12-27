@@ -55,7 +55,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "contact between cars, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2007-spanish-grand-prix/",
+      "offset": 9794,
+      "length": 187,
+      "sha256": "3edf7bad06ac7df6959cd3ac2f4dd51973f422e80ff5a7bc9fff41d7f63d77f5"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "1ffcedb43fc221e5": {
    "en": "Lewis Hamilton slipped through into second place, and that evening he led the championship as the youngest driver ever to do so, taking the record from Bruce McLaren.",

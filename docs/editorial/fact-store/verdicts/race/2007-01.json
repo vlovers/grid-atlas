@@ -204,21 +204,6 @@
    "checker": "race-checker-51",
    "checked_on": "2026-12-27"
   },
-  "cbd2f18cf4f32b93": {
-   "en": "Behind them David Coulthard's attempt to pass Alexander Wurz launched the Red Bull over the top of the Williams, and neither man was hurt.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2007-australian-grand-prix/",
-     "offset": 10755,
-     "length": 209,
-     "sha256": "700c047b2a0de8e53f98933b1326b75e046cf5cc0709836d1d9d65f513cdb751"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
-  },
   "f3ccf7b7db5fd610": {
    "en": "The paddock was also wrestling with a new tyre rule, with onlookers straining to see which tyres carried the white spot that told the two kinds apart.",
    "verdict": "supported",
@@ -238,6 +223,36 @@
    ],
    "checker": "race-checker-51",
    "checked_on": "2026-12-27"
+  },
+  "5552f1a7261b812d": {
+   "en": "Behind them David Coulthard's attempt to pass Alexander Wurz launched the Red Bull over the top of the Williams.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-australian-grand-prix/",
+     "offset": 10755,
+     "length": 209,
+     "sha256": "700c047b2a0de8e53f98933b1326b75e046cf5cc0709836d1d9d65f513cdb751"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "with the single-publisher injury detail removed the sentence reports only a racing collision, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2007-australian-grand-prix/",
+      "offset": 10755,
+      "length": 209,
+      "sha256": "700c047b2a0de8e53f98933b1326b75e046cf5cc0709836d1d9d65f513cdb751"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

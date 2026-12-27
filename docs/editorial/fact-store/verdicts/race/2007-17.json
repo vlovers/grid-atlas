@@ -237,7 +237,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a gearbox fault, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2007.html",
+      "offset": 2499,
+      "length": 82,
+      "sha256": "cb52b0f0ba14cec6692c8128ac5b5bb733c0fca3d4a6620f9cd4b167ce6d44f6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2007.html",
+      "offset": 2582,
+      "length": 58,
+      "sha256": "faf971141b47875eac8abf1254875b0306b6c734621f6cced5554c67eb23acad"
+     },
+     {
+      "url": "https://www.espn.com/racing/news/story?series=6&id=3153612",
+      "offset": 24129,
+      "length": 105,
+      "sha256": "6ad766ef0e3673ae1b1ca7d78185fa5f7aa38d9e19e35ce6db6ab6a9a14ca173"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2007-brazilian-grand-prix/",
+      "offset": 10125,
+      "length": 143,
+      "sha256": "f1a5eebe00c80a6fdca819fcbda8caad37670913898d8953271ae6afe7d24c02"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "03e01c504d594539": {
    "en": "By lap 20 he was up to 11th.",
@@ -348,21 +381,6 @@
    "checker": "race-checker-51",
    "checked_on": "2026-12-27"
   },
-  "25d86ac46a8a491a": {
-   "en": "In the Williams pit the debutant Kazuki Nakajima overshot his box and hit two of his own mechanics, neither of them badly hurt.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2007-brazilian-grand-prix/",
-     "offset": 10576,
-     "length": 149,
-     "sha256": "46c7c7c56a1770e448b55959375eab3df29f3aec1bcb9c30561fa4a7062a0fb1"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
-  },
   "5e1f649f3e321808": {
    "en": "The one move Räikkönen still needed was on his own team-mate, and Ferrari made it in the pits.",
    "verdict": "supported",
@@ -382,7 +400,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the order of the Ferraris after the stops",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-brazil-gp-title-deciders-championship.6j9s6gmm57ar9xJlxUTlQn.6j9s6gmm57ar9xJlxUTlQn",
+      "offset": 4384,
+      "length": 218,
+      "sha256": "55568d35140dba73d8cb4bcf0f327963d628108c9ba340784c775136a22fe08d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2007-brazilian-grand-prix/",
+      "offset": 10390,
+      "length": 104,
+      "sha256": "e3c37c567a9ba3cf36f58dbbc7a5324bdae3d7602a4560855a39518eb7f16bf3"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "d5615009980df61b": {
    "en": "Massa came in on lap 50, Räikkönen stayed out until lap 53 and rejoined in the lead.",
@@ -418,7 +457,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2007.html",
+      "offset": 4341,
+      "length": 95,
+      "sha256": "5849ac6b68e086f1b9944bbd1a6d22f7fb41ffdeaa6d7c9ed6140c598ceedf3f"
+     },
+     {
+      "url": "https://www.espn.com/racing/news/story?series=6&id=3153612",
+      "offset": 5853,
+      "length": 172,
+      "sha256": "6eaf0c541eb748b2304966f0d577ae4ec39a59b9ec4ab0af0737bddfab887a51"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "85507de52cf05717": {
    "en": "Räikkönen won, and Massa followed him home 1.5 seconds behind.",
@@ -620,7 +679,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time, attributed to the reporter",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2007.html",
+      "offset": 4437,
+      "length": 99,
+      "sha256": "f09a80291a583d8be7a307b7274a9aa0a9be43df86d03558004a1e2e346d1531"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2007.html",
+      "offset": 4537,
+      "length": 40,
+      "sha256": "5dcb441f28acac779ff740ea4e4e0ea6ae9b9af8464901d64c0084836484f74f"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "2198eff86dc0cbb3": {
    "en": "That evening, while Ferrari celebrated, it emerged that the cars placed fourth, fifth and sixth were being examined for fuel irregularities.",
@@ -635,7 +715,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2007.html",
+      "offset": 728,
+      "length": 166,
+      "sha256": "99c0b32a0b4eac31498294677ab2664f59396a975b41c8e0278424f7a336ce9d"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "dee7d451a34cb85e": {
    "en": "Excluding them would have moved Hamilton up far enough to make him champion.",
@@ -650,7 +745,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2007.html",
+      "offset": 895,
+      "length": 53,
+      "sha256": "43013167dd67b967aeae081fe031481282121308bf3a448598cf07f231059b40"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "73431769a21a5d70": {
    "en": "After hours of deliberation the stewards decided that the fuel temperature reported by the FIA's technical delegate could not be proved with certainty, and with so much at stake they took no action.",
@@ -665,7 +775,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time, giving the stewards' reasoning",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2007.html",
+      "offset": 949,
+      "length": 268,
+      "sha256": "a8c5a065b11c0444678f07d478a189cef122c032c6c15457c9fb9e60384eeb4e"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "99358e04a58baaf8": {
    "en": "McLaren appealed, saying that it was not out to unseat Ferrari's man but wanted to understand how cars it held to be illegal could stay in the results.",
@@ -680,10 +805,67 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report with McLaren's stated position",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2007.html",
+      "offset": 1218,
+      "length": 183,
+      "sha256": "6ceb73052dd703ba3842ab63abc2853c1d674a833aba4e77187b916c02ebe430"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
-  "6744e12587aa647c": {
-   "en": "The appeal failed, and the championship stayed with Räikkönen.",
+  "d10c705f5bca6fff": {
+   "en": "In the Williams pit the debutant Kazuki Nakajima overshot his box and hit his own pit crew, without seriously injuring anyone, according to formulaonehistory.com.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-brazilian-grand-prix/",
+     "offset": 10576,
+     "length": 149,
+     "sha256": "46c7c7c56a1770e448b55959375eab3df29f3aec1bcb9c30561fa4a7062a0fb1"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2022/102/frank-williams-fighting-spirit",
+     "offset": 12253,
+     "length": 363,
+     "sha256": "bfa56b7f1c49e887ac5cd81f8c0b42cb232b0165e20a585390ebb4d5ab84b639"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "two publishers have Nakajima hitting his crew but differ on how many; the injury detail is formulaonehistory.com's, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2007-brazilian-grand-prix/",
+      "offset": 10576,
+      "length": 149,
+      "sha256": "46c7c7c56a1770e448b55959375eab3df29f3aec1bcb9c30561fa4a7062a0fb1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2022/102/frank-williams-fighting-spirit",
+      "offset": 12253,
+      "length": 363,
+      "sha256": "bfa56b7f1c49e887ac5cd81f8c0b42cb232b0165e20a585390ebb4d5ab84b639"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "61fee5cc27a73e89": {
+   "en": "According to formulaonehistory.com, the appeal failed, and the championship stayed with Räikkönen.",
    "verdict": "supported",
    "evidence": [
     {
@@ -693,9 +875,24 @@
      "sha256": "e3d6f2962b9a73da530f333c64f248440f9ac694ff8364efdb0cbcaad7575821"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2007-brazilian-grand-prix/",
+      "offset": 11031,
+      "length": 115,
+      "sha256": "e3d6f2962b9a73da530f333c64f248440f9ac694ff8364efdb0cbcaad7575821"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -27,7 +27,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+      "offset": 5395,
+      "length": 70,
+      "sha256": "4e209f6df531f5600963dba4006a5bcb7604df2d3808a78d2aa5d285e03226bc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+      "offset": 5466,
+      "length": 61,
+      "sha256": "e1d56eef4285a47e636b942f8671fa05cf7fcbfd888210767d73f06397b9e0ad"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+      "offset": 5528,
+      "length": 77,
+      "sha256": "f53d5ed78d258888ac3705935f82d6d8be93d63562c042d21116e7e8bc47c144"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "00c50a428cc93a78": {
    "en": "He drove on through the rain at Fuji and was in contention for a fine result when, as the field crawled behind the safety car, Sebastian Vettel ran into the back of him.",
@@ -76,22 +103,28 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
-  },
-  "d121018bb68150ba": {
-   "en": "The driving of Lewis Hamilton, leading the queue, was cited as a contributory cause: he had been pulling aside, lifting off and accelerating again to keep heat in his brakes.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.the-race.com/formula-1/the-mysterious-loss-of-hamiltons-first-f1-title/",
-     "offset": 4515,
-     "length": 411,
-     "sha256": "46ac6881538e2d59a0a413a96165b97b3856d6026e87697c36bd3b92158fcfc2"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com and Sky Sports reports written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+      "offset": 5245,
+      "length": 71,
+      "sha256": "f5a57d5335dde8a84069c2068ab37acb5badc7eb9577fb28f61038093f247a12"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/2780776/no-penalty-for-hamilton",
+      "offset": 923,
+      "length": 496,
+      "sha256": "e87b0bcf58a6ea1a688883567b5c6f79b11dd059b59499cc487f37b08647eca7"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "013fcb1aeb788d85": {
    "en": "\"I don't think I put a foot wrong,\" Hamilton said on the Thursday in China.",
@@ -106,7 +139,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/the-mysterious-loss-of-hamiltons-first-f1-title/",
+      "offset": 5158,
+      "length": 85,
+      "sha256": "e1d1de627bd54fe6122095a67ef49202c59f4e8ec84078656a1571acebff5573"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "91f6284a242ce7d1": {
    "en": "On the Friday, five days after the race, the stewards in China cleared him, and Vettel's ten-place grid penalty was reduced to a reprimand because the conditions had been so exceptionally bad.",
@@ -133,7 +181,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mail & Guardian report written at the time, quoting the stewards",
+    "evidence": [
+     {
+      "url": "https://mg.co.za/2007-10-05-no-sanction-for-hamilton-over-fuji-crash/",
+      "offset": 59,
+      "length": 175,
+      "sha256": "70e596f5d9746298ad473684cf2b2e686eca66110d4cea4ae6989255981ac891"
+     },
+     {
+      "url": "https://mg.co.za/2007-10-05-no-sanction-for-hamilton-over-fuji-crash/",
+      "offset": 1431,
+      "length": 178,
+      "sha256": "1c36f9ef7172bbbbb5bff233d39ac2aab39bba3417d5d451d5c6741762e90d91"
+     },
+     {
+      "url": "https://mg.co.za/2007-10-05-no-sanction-for-hamilton-over-fuji-crash/",
+      "offset": 1610,
+      "length": 253,
+      "sha256": "947404f337f5b862df8bde3d92befc78bcc53671154bc4e5ca663f75a2f7c042"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "bbf42132abcd5798": {
    "en": "Earlier he had been in a clash of his own: Robert Kubica hit him into a spin and was given a drive-through penalty.",
@@ -154,28 +229,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
-  },
-  "fd07521750d1b0c5": {
-   "en": "\"I cannot sit around and wait for 20 laps just because he is leading the World Championship,\" Kubica said; Hamilton refused to take any blame.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
-     "offset": 3570,
-     "length": 120,
-     "sha256": "99e3c33410d852bb6bebb3f10217e406236f0e1d30115378f52e3731eb4c2909"
-    },
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
-     "offset": 3937,
-     "length": 52,
-     "sha256": "6f245b6609181529eb149ea7fd1c31986b21b867b38d000fb46685be0b596a7f"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+      "offset": 3331,
+      "length": 97,
+      "sha256": "d84195de3f1dcf89e30d52f26c03b060b1b821cbbb93a6c72ccbce8dd632848c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+      "offset": 3429,
+      "length": 140,
+      "sha256": "d880d3a2f91bc1d827b2f08809e9c7a26a02b0b64c8875f70656f833f28e2a08"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "5d222a3eda62f34f": {
    "en": "Formula 1 had not raced at Fuji since 1977, and the first 19 laps were run behind the safety car.",
@@ -228,7 +303,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+      "offset": 707,
+      "length": 243,
+      "sha256": "a92f1d9316bb8ea3f0817269ec69b8dcbce87f8117e893ec7074425cdaa89b3c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+      "offset": 951,
+      "length": 125,
+      "sha256": "4ea15cc87dbe44097446742828b35523ac9721c0392c03f9afca5db8f0d7d82d"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "16612b282e4c255f": {
    "en": "By the end Bernd Mayländer, the safety car driver, had led more laps than the winner: 24 to Hamilton's 21.",
@@ -292,6 +388,78 @@
    "note": "corrected by the checker",
    "checker": "race-checker-51",
    "checked_on": "2026-12-27"
+  },
+  "3b48730a6b4e9b73": {
+   "en": "The Race later wrote that the driving of Lewis Hamilton, leading the queue, had been cited as a contributory cause: he had been pulling aside, lifting off and accelerating again to keep heat in his brakes.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.the-race.com/formula-1/the-mysterious-loss-of-hamiltons-first-f1-title/",
+     "offset": 4515,
+     "length": 411,
+     "sha256": "46ac6881538e2d59a0a413a96165b97b3856d6026e87697c36bd3b92158fcfc2"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "The Race, named in the sentence; the stewards' clearance and Hamilton's denial follow",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/the-mysterious-loss-of-hamiltons-first-f1-title/",
+      "offset": 4515,
+      "length": 411,
+      "sha256": "46ac6881538e2d59a0a413a96165b97b3856d6026e87697c36bd3b92158fcfc2"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "f17d75f231076c0f": {
+   "en": "\"I apologise,\" Kubica said, \"but I cannot sit around and wait for 20 laps just because he is leading the World Championship\"; Hamilton refused to take any blame.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+     "offset": 3570,
+     "length": 120,
+     "sha256": "99e3c33410d852bb6bebb3f10217e406236f0e1d30115378f52e3731eb4c2909"
+    },
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+     "offset": 3937,
+     "length": 52,
+     "sha256": "6f245b6609181529eb149ea7fd1c31986b21b867b38d000fb46685be0b596a7f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "both drivers' own words in the grandprix.com race report; Kubica's apology restored to his quotation",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+      "offset": 3570,
+      "length": 120,
+      "sha256": "99e3c33410d852bb6bebb3f10217e406236f0e1d30115378f52e3731eb4c2909"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2007.html",
+      "offset": 3937,
+      "length": 52,
+      "sha256": "6f245b6609181529eb149ea7fd1c31986b21b867b38d000fb46685be0b596a7f"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

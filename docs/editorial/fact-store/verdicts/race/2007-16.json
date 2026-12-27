@@ -108,7 +108,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/the-mysterious-loss-of-hamiltons-first-f1-title/",
+      "offset": 4515,
+      "length": 411,
+      "sha256": "46ac6881538e2d59a0a413a96165b97b3856d6026e87697c36bd3b92158fcfc2"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/the-mysterious-loss-of-hamiltons-first-f1-title/",
+      "offset": 5387,
+      "length": 135,
+      "sha256": "75f9e35ede64b39f3554bd65a9f14eb78df75389d76f93d6e3f62eac10027f49"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "49da9453b2c05980": {
    "en": "His team had troubles of its own, with the FIA still to decide whether any Ferrari DNA had gone into the design of McLaren's 2008 car.",
@@ -123,7 +144,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/the-mysterious-loss-of-hamiltons-first-f1-title/",
+      "offset": 2083,
+      "length": 261,
+      "sha256": "d462de222a013a05d3674e05816871534c24cf453a6b8b4fa78ca7a98b7beb9d"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+      "offset": 1172,
+      "length": 433,
+      "sha256": "6fe1f8a791ffae1c2f9f2416d14a4140fe4384d8b1431ad88ea2ee8763fc764c"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "f9b01601595bae29": {
    "en": "On Saturday he still took pole, although Räikkönen had been fastest in every practice session.",
@@ -437,7 +478,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report with Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2007.html",
+      "offset": 1711,
+      "length": 182,
+      "sha256": "3167cc7f23e12b3878dea1dc3378f6ae8202cb3c55ce480279c8262dc21533f7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2007.html",
+      "offset": 2102,
+      "length": 99,
+      "sha256": "8d5585b29c436d37c043c87434f448b94438beff96c353069f9417c02c85fb6b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2007.html",
+      "offset": 2202,
+      "length": 61,
+      "sha256": "8ce138d7e07f44f57065d4c906fd7c67a6d43e92e0b42cdbb1e795e3afff3750"
+     },
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2007.html",
+      "offset": 2553,
+      "length": 99,
+      "sha256": "3fb798ad9f786d876d698a18c852430379bba3dde3bb9c7084e77eecdf2e8541"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "05283910cb25404a": {
    "en": "A crane had rescued him from a similar spot at the Nürburgring; in Shanghai there was no such help.",

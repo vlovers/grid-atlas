@@ -127,7 +127,34 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an overtaking attempt, no injury or blame stated",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2007.html",
+      "offset": 3649,
+      "length": 103,
+      "sha256": "9c75d67956cdb5af2c63b55ab7f44e8991b6cb9553eb2b266aa671ae7cb4c4b4"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-sebastian-vettels-first-formula-1-point-on.2qEV25RPKoPwKx40sNlwkZ",
+      "offset": 991,
+      "length": 159,
+      "sha256": "71ff8aef1bf9ea07791bea752d5e3a4aa78b03a4a439f821829873c97e914186"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2007.html",
+      "offset": 7787,
+      "length": 570,
+      "sha256": "6e3f3259907e4796c9cbe613c798610ff13a4ce04e5ae501c00dce6431d4501d"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "b429b0b58b483ae2": {
    "en": "The cars touched, the BMW left the road, hit a concrete wall and rolled back across the track, breaking apart around the driver.",
@@ -154,7 +181,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-sebastian-vettels-first-formula-1-point-on.2qEV25RPKoPwKx40sNlwkZ",
+      "offset": 1151,
+      "length": 123,
+      "sha256": "f65fbc0b0469087606b1eeb13b2b733061dac8a25ee98dc27ff2ab3a7417d967"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2007.html",
+      "offset": 4161,
+      "length": 48,
+      "sha256": "b3cd1ba0234b39b8d0a5fb33b4d70486ad6ef294c7fd375a3aa62298c6fb8a44"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2007.html",
+      "offset": 4210,
+      "length": 171,
+      "sha256": "c8cbbe108997ae06159defc52c2ba3d7eed760b4d608988722a46952b927a6a1"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "b707214025f788f7": {
    "en": "The wreckage flew into the path of those following and badly damaged several cars, David Coulthard's and Vitantonio Liuzzi's worst of all, while Kubica lay motionless in the overturned chassis.",
@@ -181,7 +234,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2007.html",
+      "offset": 4210,
+      "length": 171,
+      "sha256": "c8cbbe108997ae06159defc52c2ba3d7eed760b4d608988722a46952b927a6a1"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2007.html",
+      "offset": 4382,
+      "length": 115,
+      "sha256": "2f62440a5133ffeb3a2c878507fc322e137ab6cb491bcca9deb006d279b38645"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2007.html",
+      "offset": 4622,
+      "length": 42,
+      "sha256": "e664367c1f92eb411132544939844be7193a41241308cb39266edfd02549a04f"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "f2520cf166dca04b": {
    "en": "Andreas Seidl, then running BMW Sauber's trackside operations, later recalled that for quite some time the team did not know whether Kubica was alive.",
@@ -196,7 +276,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Seidl's own words as BMW Sauber's trackside chief",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-sebastian-vettels-first-formula-1-point-on.2qEV25RPKoPwKx40sNlwkZ",
+      "offset": 2112,
+      "length": 311,
+      "sha256": "394fbe22c702d8c7483eb3f8087628eb45f402d3d07991dd19f1256733f309ac"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "558b660f29a71c83": {
    "en": "He was: a light concussion and a sprained ankle, and one missed race.",
@@ -217,7 +312,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-sebastian-vettels-first-formula-1-point-on.2qEV25RPKoPwKx40sNlwkZ",
+      "offset": 1275,
+      "length": 72,
+      "sha256": "7249a98a93856e2f634c0c717a1ce55e3e516e28f6f650068417498ba647c10a"
+     },
+     {
+      "url": "https://www.espn.com/racing/news/story?series=6&id=3153612",
+      "offset": 8326,
+      "length": 119,
+      "sha256": "e28115188e790218ce6aad49707a65c781fe523214b8d6b3bc0128513532c06d"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "a13c0424d6ae8a3a": {
    "en": "Peter Sauber, the team's founder, and team principal Mario Theissen visited him in hospital that evening.",
@@ -238,7 +353,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a hospital visit, no new claim about injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-sebastian-vettels-first-formula-1-point-on.2qEV25RPKoPwKx40sNlwkZ",
+      "offset": 1456,
+      "length": 102,
+      "sha256": "507b97b75f185f58f361a9cb7573d39f2b00386e833c7a2774b2ae202c1d0676"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-sebastian-vettels-first-formula-1-point-on.2qEV25RPKoPwKx40sNlwkZ",
+      "offset": 1348,
+      "length": 107,
+      "sha256": "c7ae92dd5ef4752620b2c4a0b0a0521eceb757eec2ad9376767ef1b9a0ee5145"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "85d0cae971a310b0": {
    "en": "He wanted to race the following weekend at Indianapolis, but did not pass the medical check.",
@@ -265,7 +401,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-sebastian-vettels-first-formula-1-point-on.2qEV25RPKoPwKx40sNlwkZ",
+      "offset": 3155,
+      "length": 103,
+      "sha256": "8cc5b5c7be40fc232c8af41d1c8172ff8181086a17b2c56456f079d82033c5c5"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-sebastian-vettels-first-formula-1-point-on.2qEV25RPKoPwKx40sNlwkZ",
+      "offset": 3982,
+      "length": 63,
+      "sha256": "4fba8a944a8b7681d746fc3ca364be4676e730b92ae7090d01c59f2f7a469fc2"
+     },
+     {
+      "url": "https://www.espn.com/racing/news/story?series=6&id=3153612",
+      "offset": 8326,
+      "length": 119,
+      "sha256": "e28115188e790218ce6aad49707a65c781fe523214b8d6b3bc0128513532c06d"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "8e48508b4a289b43": {
    "en": "Four safety cars scrambled everything behind the leader.",
@@ -300,7 +462,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2007-canadian-grand-prix/",
+      "offset": 12589,
+      "length": 107,
+      "sha256": "2654ae3f7d429bef8b64b8a0804ede1e43a003a5e1a63debaf31981789ba8dec"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2007.html",
+      "offset": 7787,
+      "length": 570,
+      "sha256": "6e3f3259907e4796c9cbe613c798610ff13a4ce04e5ae501c00dce6431d4501d"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "2cfe5a6cc8701522": {
    "en": "Anthony Davidson had to make an unplanned stop after his Super Aguri hit a beaver, and lost time while the mechanics dealt with the bloodied car.",

@@ -27,7 +27,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Indianapolis Motor Speedway on its own history",
+    "evidence": [
+     {
+      "url": "https://www.indianapolismotorspeedway.com/history/formula-one",
+      "offset": 121,
+      "length": 139,
+      "sha256": "8fc249cb928253dac243435a45ca7371709842ba32646e27b9a9659cb3ff066a"
+     },
+     {
+      "url": "https://www.indianapolismotorspeedway.com/history/formula-one",
+      "offset": 2526,
+      "length": 132,
+      "sha256": "07b359e64e5a4ae6f31f2962548c3009e22a72c63be663219cde155b591270a8"
+     },
+     {
+      "url": "https://www.indianapolismotorspeedway.com/history/formula-one",
+      "offset": 2659,
+      "length": 97,
+      "sha256": "e156c89810afe58d152d308213f3504338904479b2100e55d6a8a792ac9cab7e"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "88566c60969b1602": {
    "en": "The course, about 4.2 km long, ran clockwise, against the direction of the famous oval races, using part of the oval and a new section inside it.",
@@ -83,7 +110,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Indianapolis Motor Speedway on its own history",
+    "evidence": [
+     {
+      "url": "https://www.indianapolismotorspeedway.com/history/formula-one",
+      "offset": 1657,
+      "length": 108,
+      "sha256": "71ae9998fd508158f807a5389d83319a6564e796df51669eaca5266c8c6cf8fd"
+     },
+     {
+      "url": "https://www.indianapolismotorspeedway.com/history/formula-one",
+      "offset": 2059,
+      "length": 146,
+      "sha256": "575ad97f58abbbeb1fbb582767f0bcc344743a266a4fc917affebb4af21b5c69"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "69b7365d898056e9": {
    "en": "Lewis Hamilton led from pole, while behind him contact between Ralf Schumacher's Toyota and David Coulthard also caught Rubens Barrichello and ended all three races.",
@@ -98,7 +146,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a first-lap collision that ended three races, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2007-united-states-grand-prix/",
+      "offset": 10013,
+      "length": 185,
+      "sha256": "237d716abd1ad20cc6e9154aaf8309eec861ac3a232b7c6700db72f4cc885664"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "cd4dc835cccbc911": {
    "en": "The real threat came from Fernando Alonso, who drew alongside him on the main straight; Hamilton held on.",

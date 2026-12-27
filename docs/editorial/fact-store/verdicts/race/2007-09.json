@@ -75,7 +75,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-51",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, written in November 2007",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+      "offset": 3629,
+      "length": 660,
+      "sha256": "4614eda2057aa96b9ee4d272995a44e977ec2b27273888e766165b6d887af39d"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
   },
   "3e4f78240760c886": {
    "en": "The fumbled stop was not the whole story: he had pitted as early as lap 16, and on a set-up he later called a mistake he could not match the two men ahead.",
