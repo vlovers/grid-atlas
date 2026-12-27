@@ -1,0 +1,98 @@
+{
+ "race_id": "2005-19",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "62608b8ad127328a": {
+   "en": "Michael Schumacher and Christijan Albers crashed into each other before the Chinese Grand Prix had even begun.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2005-chinese-grand-prix/",
+     "offset": 10716,
+     "length": 157,
+     "sha256": "312cb8cadc439ea28f0b969134fd034f76a3b5ce499aafda46c9b4e85897a003"
+    }
+   ],
+   "checker": "race-checker-49",
+   "checked_on": "2026-12-27"
+  },
+  "0d126fa5e546b9cf": {
+   "en": "On the way round to the grid the Ferrari, moving slowly, cut across the road into the path of the much faster Minardi, which struck it and went over it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2005.html",
+     "offset": 6220,
+     "length": 170,
+     "sha256": "2386e6efe813b1fcc9ff17c6fb490c323dbfeec1ec6414ad44a724905211c469"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2005.html",
+     "offset": 6391,
+     "length": 141,
+     "sha256": "defe4f623baae4ce4a66641f609194b29f4e9e48849e4d92a31bd95a4163e913"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-49",
+   "checked_on": "2026-12-27"
+  },
+  "ca0ae901ce284615": {
+   "en": "Both cars were wrecked, both men took their spares and both had to start from the pit lane.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2005.html",
+     "offset": 6391,
+     "length": 141,
+     "sha256": "defe4f623baae4ce4a66641f609194b29f4e9e48849e4d92a31bd95a4163e913"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2005-chinese-grand-prix/",
+     "offset": 10716,
+     "length": 157,
+     "sha256": "312cb8cadc439ea28f0b969134fd034f76a3b5ce499aafda46c9b4e85897a003"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-49",
+   "checked_on": "2026-12-27"
+  },
+  "a98915391f6f1fde": {
+   "en": "The stewards reprimanded Schumacher.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2005.html",
+     "offset": 8871,
+     "length": 77,
+     "sha256": "61b94c70faec9cbc23217bfe895b090356591a449ef0b7846e3b0a862f5cacc2"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-49",
+   "checked_on": "2026-12-27"
+  },
+  "b77be6007e8ed6ba": {
+   "en": "It did not improve his day: on lap 23 he spun off behind the safety car, on tyres he said were completely worn and cold.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2005.html",
+     "offset": 8363,
+     "length": 127,
+     "sha256": "afa02a2773b1927d94e251024d4c3f2368ad4d2f41f89b6fdeca4359dd743cef"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2005.html",
+     "offset": 8552,
+     "length": 160,
+     "sha256": "ac392b7695a6dd23c1c50b7ff1d12bd26f1525e24c0562da555cec38a600a938"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-49",
+   "checked_on": "2026-12-27"
+  }
+ }
+}
