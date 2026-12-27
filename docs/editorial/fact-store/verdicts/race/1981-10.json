@@ -41,7 +41,22 @@
     }
    ],
    "checker": "race-checker-26",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1981/79/german-grand-prix-6/",
+      "offset": 16359,
+      "length": 278,
+      "sha256": "e8b44d41fad228422c759e34093a68d2f4bae119e7b1d06c61e779714eb93fb9"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
   },
   "957b9b8389f46681": {
    "en": "Motor Sport said it sounded as though he were switching the ignition on and off.",

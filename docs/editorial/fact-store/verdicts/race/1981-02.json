@@ -67,7 +67,22 @@
     }
    ],
    "checker": "race-checker-26",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1981/64/brazilian-grand-prix-7/",
+      "offset": 2120,
+      "length": 500,
+      "sha256": "ced24044d7cc064998b4bef627425ff0772bf43f6f1ea5a2f8769d37c2191ae0"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
   },
   "b18f3abdf719e427": {
    "en": "Surer got the drive back and qualified 18th.",

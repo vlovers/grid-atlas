@@ -27,7 +27,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-26",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/72/canadian-grand-prix-12/",
+      "offset": 375,
+      "length": 153,
+      "sha256": "11fafb9965e1ae418515877d8bc907b20d5cbf862ae09aadac759569685388fb"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/72/canadian-grand-prix-12/",
+      "offset": 529,
+      "length": 99,
+      "sha256": "66edbcf33a8a0d5bc26956d667727a9cbfdd3257a956c264bc77eba6db5fbb48"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/72/canadian-grand-prix-12/",
+      "offset": 15979,
+      "length": 151,
+      "sha256": "5646e7b4ecbefc89f8173534b73c1ce00de5595c1f8805c6359ff56ccd73e75a"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
   },
   "c1dc37e9abf2da6b": {
    "en": "By the time Bernie Ecclestone and the organisers had settled it, and then argued over a warm-up, the race should already have been under way.",
@@ -221,7 +248,46 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-26",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport reporter's race report written at the time, opinion attributed to him",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/72/canadian-grand-prix-12/",
+      "offset": 17801,
+      "length": 142,
+      "sha256": "c451a1fae674e93e965011f5d0b2fe8644cb749d41f47e529f7ed34fe0ada522"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/72/canadian-grand-prix-12/",
+      "offset": 19751,
+      "length": 43,
+      "sha256": "b83e5e49fc4661122596e8c2583a3f4201b2519b4ca99036a3e03536872535cc"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/72/canadian-grand-prix-12/",
+      "offset": 20789,
+      "length": 77,
+      "sha256": "047209dba8401711f6aeed9d9553c240f3486e969eb663328f2a74e86a533d90"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/72/canadian-grand-prix-12/",
+      "offset": 22092,
+      "length": 80,
+      "sha256": "4048e205ca1d9ff3142e69f7b7ee4125b69fa03db58b91c1a442271aaf2dbcd9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1981-canadian-grand-prix/",
+      "offset": 8009,
+      "length": 48,
+      "sha256": "f7794cea23c089304ccee6f7256ef0abdb2045b37e2e733026d6d20656527b23"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
   },
   "8e1883f541ebbd51": {
    "en": "Williams took the constructors' title that day, but its driver's lead over Nelson Piquet, fifth, had shrunk to a single point.",

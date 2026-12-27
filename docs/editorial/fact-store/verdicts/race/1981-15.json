@@ -134,22 +134,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-26",
-   "checked_on": "2026-12-27"
-  },
-  "54394c717de6cb24": {
-   "en": "He had been unwell even earlier: he was sick during the familiarisation sessions in midweek.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://the-race.com/formula-1/a-punishing-but-boring-oddity-in-a-car-park-f1s-vegas-past/",
-     "offset": 1756,
-     "length": 251,
-     "sha256": "c67ad0f564bfe99a51ccabf9859223629c90c694b419762959d74a291711bc11"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-26",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 5238,
+      "length": 121,
+      "sha256": "219b1642a06a02a9e95ed78a3b6441a189284ca3be106372aa7ce0d9fddc42a0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 5360,
+      "length": 145,
+      "sha256": "858ce446db150d53d406d3c776fac8ee70e5545715b41318a9d67c75478cdecf"
+     },
+     {
+      "url": "https://the-race.com/formula-1/a-punishing-but-boring-oddity-in-a-car-park-f1s-vegas-past/",
+      "offset": 1646,
+      "length": 481,
+      "sha256": "2fbff2cb3a2909dbd6a91c50e5897f2ed393e93691f06fe0fa7dda4edf10d419"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
   },
   "fc68613ba3e795f5": {
    "en": "Carlos Reutemann, one point ahead of Piquet in the standings, took pole on Thursday in comparatively cool weather.",
@@ -221,7 +232,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-26",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 2882,
+      "length": 170,
+      "sha256": "d54fd1879de76c27e7e56e5ad35d8699923d11355accd374bf36a74470149935"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 3053,
+      "length": 159,
+      "sha256": "f15082723a5b2d05ec403495a07c83270ec6bfedec64a1842366713647d40517"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 3213,
+      "length": 114,
+      "sha256": "c45e67ea1fbf97f099694ee458368a49ee422860b4857ef600c330bbfddafdd4"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
   },
   "7c9c9264038be3be": {
    "en": "In the final session he reported that the blow had probably bent the suspension mountings and left the car pushing its nose wide.",
@@ -374,7 +412,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-26",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 9488,
+      "length": 286,
+      "sha256": "9b06192e10b2bc1dce8bdff22554184941bc8bf80a3eeeaefb9d2106534ae63a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 9775,
+      "length": 121,
+      "sha256": "31fdaf3babb2038ac43d72af1a803e26d6315de04b47762c395e34a4dfd28cd5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 9897,
+      "length": 166,
+      "sha256": "60bca696e3c8b1e33845ee8b98609363fd688a2e7a65bc74fa1bef4cef382268"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
   },
   "efe0540bccce1180": {
    "en": "Ferrari was still debating whether to bring him in when he stopped on the circuit.",
@@ -401,7 +466,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-26",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 12222,
+      "length": 176,
+      "sha256": "7c0f5fbf89501d0144d65d7c62e12b1f1c5cd5a054451a6bfabdced5dc1ef2a1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1981/38/las-vegas-grand-prix-3/",
+      "offset": 12399,
+      "length": 105,
+      "sha256": "a4aac04036ff57f80bb1d9fdfb2379a204a8b07d7aa219445058b1030a26dc83"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
   },
   "7d10ee002a94d0b7": {
    "en": "The dusty, abrasive surface ate Michelin tyres, and even Prost, running second, had to stop for four new ones.",
@@ -559,6 +645,36 @@
    ],
    "checker": "race-checker-26",
    "checked_on": "2026-12-27"
+  },
+  "036711fe2898766c": {
+   "en": "He had been unwell even earlier: by The Race's account, he was sick during the familiarisation sessions in midweek.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://the-race.com/formula-1/a-punishing-but-boring-oddity-in-a-car-park-f1s-vegas-past/",
+     "offset": 1756,
+     "length": 251,
+     "sha256": "c67ad0f564bfe99a51ccabf9859223629c90c694b419762959d74a291711bc11"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-16",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only The Race reports the sickness",
+    "evidence": [
+     {
+      "url": "https://the-race.com/formula-1/a-punishing-but-boring-oddity-in-a-car-park-f1s-vegas-past/",
+      "offset": 1756,
+      "length": 251,
+      "sha256": "c67ad0f564bfe99a51ccabf9859223629c90c694b419762959d74a291711bc11"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

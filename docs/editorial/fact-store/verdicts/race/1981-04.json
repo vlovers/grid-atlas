@@ -106,7 +106,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-26",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+      "offset": 1647,
+      "length": 162,
+      "sha256": "55141fea580f13db7063797f84b6ff4cdd75092cd8828b0edbb6400cad47fa5c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+      "offset": 1810,
+      "length": 134,
+      "sha256": "cc15879d2a346382d524c1ef54c6aa77f5c0624dc1a5b9f7847d75410397240f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+      "offset": 15343,
+      "length": 520,
+      "sha256": "0892a43d5b8764750116623829472209296721cd02cc4fb82d27474417d91a93"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
   },
   "ffb6e0ccbfbc7c93": {
    "en": "The track was drying, and Villeneuve saw that Riccardo Patrese's Arrows was gaining, apparently because it was kinder to its wet tyres.",

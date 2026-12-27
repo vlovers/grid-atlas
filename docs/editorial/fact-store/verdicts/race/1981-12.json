@@ -73,7 +73,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-26",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+      "offset": 22597,
+      "length": 138,
+      "sha256": "9a4db02bc47c26f29155eb3c0138a7741756a368760fe9740a800381505659c3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+      "offset": 22736,
+      "length": 128,
+      "sha256": "7bcdc2353326ccfdc4283c890fda0136776dfd5fd269d6fae1515d6f8c8ded50"
+     },
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1981.html",
+      "offset": 1916,
+      "length": 45,
+      "sha256": "250fbd7721f5af8b0b4fe61b584b0ee67fffb668dc1c588110fe1ec5157e5030"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
   },
   "19946019154578ad": {
    "en": "Both were out, and the Argentine left Zandvoort level on 45 points with Nelson Piquet.",
