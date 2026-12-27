@@ -114,7 +114,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2004.html",
+      "offset": 9742,
+      "length": 317,
+      "sha256": "19953c732b57a0d5e568251121ef4261e446f2bfb17ebb7d7706ee0b2c9d6761"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "cbb0160d9a02af9f": {
    "en": "As the paddock was packing up, word spread that the brake cooling ducts, the intakes that feed air to the discs, were wrong on the Williams and Toyota cars.",
@@ -149,7 +164,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.carmag.co.za/news-blog/williams-toyota-excluded/",
+      "offset": 140,
+      "length": 181,
+      "sha256": "3823a3856f7fb2436f4d092df9be49f31470c7877a58f1fb9eeeb228bc399724"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-canadian-grand-prix/",
+      "offset": 13496,
+      "length": 211,
+      "sha256": "2da70642add406b7f7eca76d20f37caca37e15972c3a86496758443c05406bc6"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "90a7def2cbd1a0f1": {
    "en": "Williams insisted that the parts had been fitted by mistake, not to gain an advantage.",
@@ -164,7 +199,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Williams's own statement as reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.carmag.co.za/news-blog/williams-toyota-excluded/",
+      "offset": 504,
+      "length": 181,
+      "sha256": "ad3d9d03d030ee86ee20cea092d090fda114ba8b95ad360905ab103051a01d3e"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "e44e4e872c55311c": {
    "en": "Toyota's technical director, Mike Gascoyne, said the team had blamed manufacturing tolerances that had added up, and had argued that even so the ducts were within a generally accepted margin.",
@@ -185,7 +235,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Toyota's own site carrying Gascoyne's statement",
+    "evidence": [
+     {
+      "url": "https://toyotagazooracing.com/archive/ms/en/F1archive/season/gp2004/08_canada/04_can_07.html",
+      "offset": 203,
+      "length": 379,
+      "sha256": "e98c4bd3da57107a48aeac3ab3c18f8f60b8a7d2bea6d6fc69bfe5143de4358a"
+     },
+     {
+      "url": "https://www.carmag.co.za/news-blog/williams-toyota-excluded/",
+      "offset": 2137,
+      "length": 217,
+      "sha256": "69e9f59320d82e1f7e5022e8c7ecedf77bf4717d58042cd278f4990b83bca49c"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "5f67fa01bbb7ffe1": {
    "en": "The argument failed. Rubens Barrichello was moved up to second and Button to third, and Timo Glock, in his first Grand Prix for Jordan, was seventh.",
@@ -219,7 +290,34 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "revised result",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2004-canadian-grand-prix/",
+      "offset": 11895,
+      "length": 138,
+      "sha256": "cc572a9e475887e4d5d275ce64db65d355ff3ad88df7a5e5a6620df35a31023d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-canadian-grand-prix/",
+      "offset": 12034,
+      "length": 109,
+      "sha256": "8e9af862ba7eb5bd2d34d3f503de55cbafaadcfadc58faaff5c59a60c0e96fad"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-canadian-grand-prix/",
+      "offset": 3466,
+      "length": 144,
+      "sha256": "0d4f1a010834b50c05aff2f481c30b045ef74b15c1aa37d4dd6516af0fba334c"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

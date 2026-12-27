@@ -32,7 +32,34 @@
     }
    ],
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sporting verdict on a new car, attributed to grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+      "offset": 6463,
+      "length": 33,
+      "sha256": "36597c9c7311c75804036a2b1cb2c1031f6fa89f328016a0dafd8876343a5475"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+      "offset": 6497,
+      "length": 45,
+      "sha256": "431968901d26c0b2e048d4adb529fafbf4a160da859d9021dd457406f9b24403"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+      "offset": 6543,
+      "length": 106,
+      "sha256": "2e56b4fc2f27603f604e24e997ab08608e7ebbf9f4ab85f38288b70f5cc7b17b"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "6ab20fba1343b988": {
    "en": "The worrying part was neither Kimi Räikkönen's engine failure nor David Coulthard's eighth place but the list of fastest laps, which put the team two seconds behind Ferrari.",

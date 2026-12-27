@@ -133,7 +133,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2004.html",
+      "offset": 4728,
+      "length": 215,
+      "sha256": "5355ed422ec3694edf55167bd0e5888d538abfd7f3f31d95e3f5dcb7687aa24f"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
+      "offset": 1518,
+      "length": 153,
+      "sha256": "4b519e5c0160b8e2534f5ca8f9ea3ee073e0c3142ba41e56b2dc7ce956d7a8c4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-monaco-grand-prix/",
+      "offset": 10963,
+      "length": 115,
+      "sha256": "8fb3f9b98d9eb236e021d00fcd7b461543c7e7e051cc8e3cccc9688afa37f7f9"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "72378cfbff30f1ad": {
    "en": "The safety car wiped out the Renaults' advantage of about ten seconds, but Trulli and Fernando Alonso pulled away again at the restart, while Schumacher sat behind Räikkönen until lap 19.",
@@ -200,7 +226,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2004.html",
+      "offset": 5955,
+      "length": 284,
+      "sha256": "647c5faad1cf75d892cdeee3a155a6d30a1bcd3084fdccaa9d1890b2ff95ea70"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
+      "offset": 2360,
+      "length": 110,
+      "sha256": "85b9359650447de75bdf2f7084fb4d07b34b2583e081a9cc26b6efbd8b3b624a"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/trulli-wins-in-monaco-as-schumacher-crashes-1.980120",
+      "offset": 2294,
+      "length": 65,
+      "sha256": "47f5d87a20239193cbb41f2bf23909cb75584a4f930f72010e3b59d158969fe8"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "533571ebf3be8f54": {
    "en": "Alonso said that Ralf had ignored blue flags, slowed to let him by and then got back on the throttle and pushed him wide; Ralf replied that he had kept to his normal line and that Alonso had hit the rail all by himself.",
@@ -227,7 +279,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Alonso's and Ralf Schumacher's own words as reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/48886/1/alonso-ralf-ran-me-wide",
+      "offset": 715,
+      "length": 140,
+      "sha256": "1a866f493108b75aa7ac55cbd4980fdd2dd8083e0b741be6012103cd25ab2df3"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/48886/1/alonso-ralf-ran-me-wide",
+      "offset": 856,
+      "length": 108,
+      "sha256": "3d534462d37effa72e633cab729104a036fe54f2db4e3083b5c9d238c44da1ab"
+     },
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2004/05/24/les-schumacher-critiques-ZUYNAQB36RDHBFCIPYSAOZ7QKQ/",
+      "offset": 374,
+      "length": 390,
+      "sha256": "e292931964907e456272f1da28c5ee2c3cd609417568a1c2aec5f41d4939bfdc"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "a48906eeb271bb06": {
    "en": "Nearly everyone dived into the pits under the second safety car. Ferrari alone stayed out, putting Schumacher at the head of the queue with a stop still to make.",
@@ -308,7 +387,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 540,
+      "length": 258,
+      "sha256": "b019ec22ffe2c42116b3ba7cbdde1c7d42cff98ba2c51c1624271364cdc1653e"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-monaco-grand-prix/",
+      "offset": 12187,
+      "length": 570,
+      "sha256": "9c5d38d4189f7784d06546b424d1b69f5c66a9807cea1ecf56b44a26063c7cec"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "3aec2137eee8171c": {
    "en": "Montoya said that Schumacher had braked very hard to warm his brakes, that he moved to the right to miss him, and that the space closed.",
@@ -323,7 +422,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Montoya's own words in the Irish Times report of the race",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 1768,
+      "length": 185,
+      "sha256": "98c08bce62fec99f35b0d500ff68923ef0bc757230d242bbf005e6ac1c60aca8"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "f89aead5221522bf": {
    "en": "Schumacher's version was that a backmarker had knocked out the race leader, which was silly.",
@@ -338,7 +452,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Schumacher's own words in the Irish Times report of the race",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 1148,
+      "length": 150,
+      "sha256": "c453a44734014a6093312d41c05927c7d2a60b1d78dd9a71d3bcad706c21e9e5"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "d47cd564c3af1cdd": {
    "en": "Schumacher added that he was sure it had not been deliberate, and he accepted the stewards' decision.",
@@ -353,7 +482,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Schumacher's own words in the Irish Times report of the race",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 1299,
+      "length": 104,
+      "sha256": "333f010c6964ab506aa1d530e9df186ae2edab7b2a2fcc0ba0ce6f2d81d67750"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "aa18e1470fa4511b": {
    "en": "His team, grandprix.com reported, had nonetheless argued in Race Control that Montoya was a dirty driver who had done it on purpose.",
@@ -368,28 +512,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
-  },
-  "cca3030c4c9ef0c7": {
-   "en": "The stewards took no action against either man, and there was talk in the paddock that the mistake under braking had been the German's.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
-     "offset": 799,
-     "length": 68,
-     "sha256": "9c58f6ddc514fbba4abe73d4804728b5e296e61cc654005e99756fe8859772d0"
-    },
-    {
-     "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
-     "offset": 868,
-     "length": 191,
-     "sha256": "653c57f1ff71867412ae30727ed12dfb7bbb62e576e18d88b0872f6b3b647661"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence; the other side is given in the sentences before",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2004.html",
+      "offset": 2753,
+      "length": 156,
+      "sha256": "f3fb7b78584142eedea98b1b947b5a6846a0d7bef9dac9f12ab62cd186e2c9d4"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "22360d859f581f14": {
    "en": "His braking behind a safety car had been questioned before: at Monza in 2000 it caused trouble for those following, and that day he admitted he had done it the wrong way.",
@@ -416,7 +554,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Schumacher's own admission quoted by grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2004.html",
+      "offset": 2142,
+      "length": 159,
+      "sha256": "57f0d37417860a51f64a71dcf75fb676b6df4b5f821e645468222b9d2b1b730e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2004.html",
+      "offset": 1718,
+      "length": 154,
+      "sha256": "cdfba4609d5e5def30ae07631bf3fa0c5c63e2c52c75123fa4807a33f715c2ae"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2004.html",
+      "offset": 1873,
+      "length": 92,
+      "sha256": "82ea2403368de3c8d70e58087b1ea4edf222e3f126dbb0a040167b3f297c53c2"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "ec5579a7933a49a7": {
    "en": "That left Trulli, who had never won a Grand Prix, with Button behind him for the rest of the afternoon.",
@@ -538,6 +703,36 @@
    ],
    "checker": "race-checker-48",
    "checked_on": "2026-12-27"
+  },
+  "8838e036d135cab2": {
+   "en": "The stewards took no action against either man, although, the Irish Times reported, there was later talk in the paddock that the mistake under braking had been the German's.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+     "offset": 868,
+     "length": 191,
+     "sha256": "653c57f1ff71867412ae30727ed12dfb7bbb62e576e18d88b0872f6b3b647661"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-38",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report of the day; the paddock talk is now attributed to it",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-denies-making-a-mistake-in-tunnel-incident-1.1141777",
+      "offset": 868,
+      "length": 191,
+      "sha256": "653c57f1ff71867412ae30727ed12dfb7bbb62e576e18d88b0872f6b3b647661"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

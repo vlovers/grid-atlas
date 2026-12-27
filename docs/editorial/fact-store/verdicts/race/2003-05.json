@@ -280,22 +280,22 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "naming of the car only; the death detail had one publisher and is dropped",
+    "why": "the sentence only says whose initials the car carried",
     "evidence": [
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0305/1518772.html",
+      "offset": 6873,
+      "length": 400,
+      "sha256": "1856bedb5434e7ca220d477c59557326e19a8bb483e7c58a42c0e765c4bf3d1c"
+     },
      {
       "url": "https://www.formulaonehistory.com/2003-spanish-grand-prix/",
       "offset": 3311,
       "length": 115,
       "sha256": "2a22b001d4e6e8828843286285c71bafa050277403a2d0ff993684bd93708f0c"
-     },
-     {
-      "url": "https://www.formulaonehistory.com/2003-spanish-grand-prix/",
-      "offset": 3427,
-      "length": 67,
-      "sha256": "ac9a6cdf8ea994f3238d0f4f766760a3dffe566637f9b019385130a170d4eb74"
      }
     ],
-    "checker": "race-sensitive-37",
+    "checker": "race-sensitive-38",
     "checked_on": "2026-12-27"
    }
   }

@@ -179,7 +179,45 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2004.html",
+      "offset": 4900,
+      "length": 129,
+      "sha256": "a6ba429d47df9df776e4147ec79a35db594320cb466fe4a909a34aff0b02ea7b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-british-grand-prix/",
+      "offset": 11390,
+      "length": 107,
+      "sha256": "2820d8217a8f138d92f215a121e34909f6fab7c68b8050eb59c01c33a402f595"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2004.html",
+      "offset": 4666,
+      "length": 166,
+      "sha256": "f8dc9b952fd8faa3ae7d9905004322cbc389072e66df20bf5d0a1e7c672a99fa"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2004.html",
+      "offset": 4833,
+      "length": 66,
+      "sha256": "1c00e0238cbf8e119b5fd341ea7a6c4eaec8874c90024f36339678c6a086407a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-2004.html",
+      "offset": 5030,
+      "length": 112,
+      "sha256": "c04b7f7d6577b5ee5784a59a2dfebfba89a581bc026269445be1e1d76fe33044"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "ffd3a9e32f2454ea": {
    "en": "The safety car erased the Ferrari's lead, yet it drew away again after the restart, and Schumacher won, his tenth victory in eleven races.",
@@ -220,7 +258,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2004-british-grand-prix/",
+      "offset": 3403,
+      "length": 150,
+      "sha256": "cc921ba82c099ba304b91b93110bcafce0efd3ab70e4b07131bbd4fd4e853d0b"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/minardi.html",
+      "offset": 8150,
+      "length": 422,
+      "sha256": "2c360bbce6d06e6725336b98d1bfb39037d4e913714c0fd07f783ddab19163ef"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-british-grand-prix/",
+      "offset": 4284,
+      "length": 335,
+      "sha256": "f75851c4f4d6eee200117bca652c7dafe57a468cfa0ce3101d91968fc7e1d938"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

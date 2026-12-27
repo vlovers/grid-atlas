@@ -33,7 +33,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "circuit facts and result, no money trouble",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/information/china-shanghai-international-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL",
+      "offset": 358,
+      "length": 101,
+      "sha256": "26a9aea448961ea48f03949be32448d555757e4dceeec553850d7052a745684e"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/china-shanghai-international-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL",
+      "offset": 460,
+      "length": 112,
+      "sha256": "dbc97f63d44bc67c52f9ee7a26612f65245eb96b02a208ab86039efc374e8ac8"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/china-shanghai-international-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL",
+      "offset": 1004,
+      "length": 180,
+      "sha256": "dc1c2a8719aece055e54a0507bde6a3283cf64a50d39e6eee427415e7bea481f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+      "offset": 418,
+      "length": 260,
+      "sha256": "f9e96d0790bc0606f01fc85aea9ba130b08cc563e4c2829c3e3a7cb5bb496529"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "2682e9692fdf62ec": {
    "en": "Rubens Barrichello won from pole under pressure from Kimi Räikkönen and Jenson Button, and the victory made certain that he would end the season second in the championship.",
@@ -229,7 +262,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time; the full page shows the mechanic incident is Baumgartner's",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+      "offset": 7125,
+      "length": 165,
+      "sha256": "48ff7d7ccc1f912c67c66bcf7b19ae56a8f9503d849a2873a15856dde4d8e467"
+     },
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+      "offset": 4883,
+      "length": 127,
+      "sha256": "238960c435d2d4bb215e49e95ded49691df8e39bc6fa3bf4bb1c86e4bd34d552"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-chinese-grand-prix/",
+      "offset": 3417,
+      "length": 106,
+      "sha256": "34ff8aed9535f87a05538bbfc078824e40cbb7fa7632fcdabc38e4134dfc5f92"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

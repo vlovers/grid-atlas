@@ -43,28 +43,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
-  },
-  "99063d6d3326d095": {
-   "en": "The reporter suspected a rude gesture aimed at team principal Flavio Briatore, a way of showing him what might have been, and bet that the engineers would find nothing wrong with the car.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-2004.html",
-     "offset": 7042,
-     "length": 144,
-     "sha256": "ef8492a74c71fa6d461fec32f54872ab14beca7fa0176a6cf8d347842add4c42"
-    },
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-2004.html",
-     "offset": 7187,
-     "length": 114,
-     "sha256": "5b2dd4793d12647bd0d795864ed0b0e4dba3a6071a524dfdf510a8a72986a0e6"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "team decision and points record",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2004.html",
+      "offset": 6751,
+      "length": 100,
+      "sha256": "4a74be9b5426609f0877f61bd79a636f062d2a7af90ae785f7fddf1329c7ddc2"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "37b19cb26cffc7d8": {
    "en": "It gained Trulli nothing that day: he was tenth.",

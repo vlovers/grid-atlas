@@ -277,7 +277,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "grandprix.com, named in the sentence; Ukrainian now says whose work was disrupted",
+    "why": "grandprix.com, named in the sentence",
     "evidence": [
      {
       "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
@@ -286,7 +286,7 @@
       "sha256": "70a9387a59a1399cc9a8113d7d7ceed66bfc832ec262653f866c352c935696a0"
      }
     ],
-    "checker": "race-sensitive-37",
+    "checker": "race-sensitive-38",
     "checked_on": "2026-12-27"
    }
   },
@@ -326,9 +326,15 @@
       "offset": 3656,
       "length": 72,
       "sha256": "f96f92b76aa7a53cd896f3b1bf964c4e687dd9ccdbbee475f6d48ab41dd1bf65"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2003.html",
+      "offset": 432,
+      "length": 406,
+      "sha256": "d89377a6efed2faad049ab6326efabd63820b50e8bfbbcadf7cb1073d2a49f0f"
      }
     ],
-    "checker": "race-sensitive-37",
+    "checker": "race-sensitive-38",
     "checked_on": "2026-12-27"
    }
   }

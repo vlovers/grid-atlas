@@ -225,7 +225,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Dennis's own words and the grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2004.html",
+      "offset": 5908,
+      "length": 160,
+      "sha256": "8ffba0a2c2c1385a3ebd322ab71f4c43734b708b7c283bb13906384be12b6454"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2004.html",
+      "offset": 5728,
+      "length": 69,
+      "sha256": "5a00b165314d753e42e7cdf886e43229a74fd37871629a333afa4e36f39d9d4f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-german-grand-prix/",
+      "offset": 10864,
+      "length": 168,
+      "sha256": "e907c57b14159acffc6f68a2633bdb53d7adf6a7e94b01df2b7c915e9354cf34"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2004.html",
+      "offset": 5798,
+      "length": 75,
+      "sha256": "b2f6b609ab071092afdccc1e0ba74e5519fda47e7657fab21294c9d8e327413c"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -135,7 +135,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2004.html",
+      "offset": 2757,
+      "length": 158,
+      "sha256": "fe2c44b6252bbbca74fd5ba10bb74b36d1bab632661dbe6213525b89ba7a53fc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2004.html",
+      "offset": 1903,
+      "length": 29,
+      "sha256": "008c150118eb38f41c1097ad8478dfbd134a94fce032b5f4e35c661b58c3c670"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-belgian-grand-prix/",
+      "offset": 12075,
+      "length": 79,
+      "sha256": "7d39bf55f42eedf8c053b2d78d541a7966a41c72e1c124d7bb26bfe7c7cab9b9"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "3abd9fb3c992ec1b": {
    "en": "The Renaults had got away cleanly, Trulli ahead of Alonso, while Schumacher was boxed in behind them and Coulthard slipped inside into third.",

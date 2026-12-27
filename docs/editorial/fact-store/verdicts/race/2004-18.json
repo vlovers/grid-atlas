@@ -69,7 +69,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "driver moves and team sale",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2004-brazilian-grand-prix/",
+      "offset": 3541,
+      "length": 147,
+      "sha256": "ba617d8c7d8db5661b9c067dd3388c2975b5f8361dc5efda17f4009446022b92"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-brazilian-grand-prix/",
+      "offset": 3689,
+      "length": 78,
+      "sha256": "3043cb6a889ff15beda487a10cfe9f4aa8af04a192ed552e96046c00c73adaa4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/2004-f1-world-championship/",
+      "offset": 1894,
+      "length": 114,
+      "sha256": "e05d0c6235210bb3e5e5568a0647a1e99b35da27cdab45604e64f28b4d13d55c"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "5297064105d2c250": {
    "en": "Even practice had had its oddity: stray dogs wandered on to the circuit and cut a Saturday session short.",
@@ -130,7 +157,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2004-brazilian-grand-prix/",
+      "offset": 4827,
+      "length": 115,
+      "sha256": "17bbfd2953960467da018804b6ade1d0f8b8984cd2581b58bbfac7812d0d8b9d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2004.html",
+      "offset": 6053,
+      "length": 218,
+      "sha256": "e54e6ce7c018a1e9bbf70d30c45cc633cb16fbe016c81ccba8d52265f6d6c678"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-brazilian-grand-prix/",
+      "offset": 4943,
+      "length": 82,
+      "sha256": "f157b81bf5b855634480091af67b1a24bef95b6b54e79269eae6af2b9e9885d7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2004.html",
+      "offset": 1197,
+      "length": 38,
+      "sha256": "4c795c00c023010be85be62a382b063d75bc1989cdc33e10e1c3a48a3771d68a"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "c462dcd09aa76416": {
    "en": "Rubens Barrichello had pole at home, with Montoya beside him, when a shower just before the start upset every plan.",
@@ -465,7 +524,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-48",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2004.html",
+      "offset": 6444,
+      "length": 191,
+      "sha256": "d59e1ffed3f28b4ad3b9b8d9f32ac6058454e69db2ebb32d07ad5b8fba501e4c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2004.html",
+      "offset": 6636,
+      "length": 215,
+      "sha256": "5eada41f522e4fab1947b54870e5185d653ed2aff8617e181796d26228b1ddba"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
   },
   "5d45732b0e5c9c14": {
    "en": "Coulthard finished 11th and said goodbye to McLaren with the memory of 12 victories, 51 podiums and 412 points.",
