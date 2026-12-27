@@ -18,7 +18,7 @@ Work branch now: `content/races-1990s`. Draft PRs are stacked on `content/season
 **527 of 1,172 ready.** Written but not through every check: 1990 (11); 1991 (16).
 <!-- /state -->
 
-Branches, each based on the one before: `content/races-pilot-54` (PR #444), `content/races-1950s` (PR #445), `content/races-1960s` (PR #446), `content/races-1970s` (PR #447), `content/races-1980s`. The table above is written by `.grid-atlas/races/save.sh`.
+Branches, each based on the one before: `content/races-pilot-54` (PR #444), `content/races-1950s` (PR #445), `content/races-1960s` (PR #446), `content/races-1970s` (PR #447), `content/races-1980s` (PR #448), `content/races-1990s`. The table above is written by `.grid-atlas/races/save.sh`.
 
 ## For the next season of races
 
