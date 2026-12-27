@@ -41,7 +41,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "start incident without injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1985.html",
+      "offset": 1063,
+      "length": 179,
+      "sha256": "02ae645089613070f0a803a705fc9a9e186cf497b288f1d926f026ce8ae8ccf0"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "e9da9b2f30618f6e": {
    "en": "The oil went down on lap 17, when Nelson Piquet tried to pass Riccardo Patrese past the pits and the two cars went spinning down the road in a lurid accident.",
@@ -62,7 +77,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1985/22/monaco-grand-prix-interesting/",
+      "offset": 9504,
+      "length": 259,
+      "sha256": "207b4e92b30be17b3b7b908d064d096d6aaaf5c14ec9886e84d046ea8376b06a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1985.html",
+      "offset": 1631,
+      "length": 90,
+      "sha256": "83cb7da365d80819b531a1c77a9ba573f0f33b7c6b94618a1f52554deda32105"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "74818f6bd55fda4a": {
    "en": "Michele Alboreto, leading since Ayrton Senna's Renault engine had broken, skated up the escape road, reversed out and rejoined behind Alain Prost.",

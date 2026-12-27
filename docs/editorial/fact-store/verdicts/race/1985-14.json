@@ -174,7 +174,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1985/22/european-grand-prix-2/",
+      "offset": 12904,
+      "length": 164,
+      "sha256": "6f3d1ff962355d0bb53caa48b7bc83afe1ec044b98c0acbbccf4ebb0bb4ee863"
+     },
+     {
+      "url": "https://global.honda/en/mansell/race/1985_Rd14_Europe/",
+      "offset": 2139,
+      "length": 123,
+      "sha256": "f676bc7d03b18a40dfd1c11f8cd431e0c79cff922b43937b32348c255f47a98e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1985.html",
+      "offset": 1327,
+      "length": 129,
+      "sha256": "7a0f11ee63d24085719be47c10cb971e6bb41daa4ef8d86d71a582a067129233"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1985.html",
+      "offset": 278,
+      "length": 389,
+      "sha256": "9b39674f3cc797920899107105e9cc0ff34c83497845d2093bb9034916a75c6c"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "682a2c47cca8e9d6": {
    "en": "Piquet was out on the spot and walked back to the pits with rude things to say about Rosberg, who limped in on a punctured left rear tyre and rejoined nearly a lap down.",
@@ -201,7 +234,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1985/22/european-grand-prix-2/",
+      "offset": 13069,
+      "length": 325,
+      "sha256": "efc7e57c8d7f51116d7758b91849c4fc480c4f0a4c0b0ab79792e5e8de5851dc"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1985/22/european-grand-prix-2/",
+      "offset": 13395,
+      "length": 223,
+      "sha256": "8e9834861bf324fb9245a7e871476244dbf94ee53f842bb62778adc9b7697bdd"
+     },
+     {
+      "url": "https://global.honda/en/mansell/race/1985_Rd14_Europe/",
+      "offset": 2329,
+      "length": 130,
+      "sha256": "88d8d5cbfd51c57865920f498c5f5276d914de399b8a74c77a7be509772eea28"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "e79c2d468d86c0ea": {
    "en": "He emerged just ahead of Senna.",
@@ -236,7 +296,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a driving incident told neutrally",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/mansell/race/1985_Rd14_Europe/",
+      "offset": 2522,
+      "length": 133,
+      "sha256": "a1ebc29dd35a8fd55f236fcf5a79b9fd044697e9f0416232f99bd5a92e67ebae"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1985.html",
+      "offset": 1750,
+      "length": 36,
+      "sha256": "9f01c42be1b8aaef375f79b080f21b6da74d4744dc8ee5d3a84ceb529f4e0a27"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "b52837492b83d0ff": {
    "en": "Motor Sport's reporter wrote that the pass was made in a yellow-flag zone, where overtaking was forbidden.",
@@ -251,7 +332,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport reporter writing at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1985/22/european-grand-prix-2/",
+      "offset": 13896,
+      "length": 357,
+      "sha256": "76199215b17d8692e8edb7feb3c8ba6c95db4ff8e11b4c2b5e6b465f1fd982ba"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "13fd8d5ec04bbfb4": {
    "en": "A lapped car was then under no obligation to give way, and Rosberg went on holding the Brazilian back while his team-mate escaped.",
@@ -266,7 +362,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing manoeuvre and the rule then, no blame",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/mansell/race/1985_Rd14_Europe/",
+      "offset": 2656,
+      "length": 150,
+      "sha256": "c8ef24d84d2a4fe98c1eea68682cac7ae959479ae6498662cb6eb91b6fdb361a"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "ea6ff39782751b17": {
    "en": "That left Mansell with the hardest part.",
@@ -427,7 +538,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1985/22/european-grand-prix-2/",
+      "offset": 16239,
+      "length": 285,
+      "sha256": "fa178daa549e5898025c29bd588a6f62f708fa120b33ce1bd310d4211fb12944"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "67faa2340375bba9": {
    "en": "Prost had been careful to the point of caution, in no hurry to be a race winner when the title needed only points.",

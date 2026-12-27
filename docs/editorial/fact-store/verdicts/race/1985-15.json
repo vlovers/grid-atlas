@@ -255,7 +255,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's own words at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1985/21/south-african-grand-prix-3/",
+      "offset": 547,
+      "length": 360,
+      "sha256": "8a639305aea1eae61b4d0ad3324881e3df31faec7e79ca9e7d7bca7cd6b2ff51"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1985/21/south-african-grand-prix-3/",
+      "offset": 908,
+      "length": 190,
+      "sha256": "1a6c3fe31d19583980e4860899a0eb6be23d8d6b858717f17d4d1d8db51c1972"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "d938ac175cff7d54": {
    "en": "Many teams that did come removed logos at their sponsors' request, and the Autosport columnist Nigel Roebuck attacked the hypocrisy of this \"selective morality\".",
@@ -288,28 +309,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
-  },
-  "ca571304ad4e32e9": {
-   "en": "The Beatrice car was withdrawn: officially Alan Jones was unwell, though there were rumours that the team had been told to pull out.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/south-african-gp-1985.html",
-     "offset": 1089,
-     "length": 272,
-     "sha256": "54b1974a4a39c37e25de1daaa136b99192ca48848bf4259d6f0f7bd6848d7844"
-    },
-    {
-     "url": "https://www.racefans.net/?p=5850",
-     "offset": 7853,
-     "length": 141,
-     "sha256": "f36b531eed9e902e933c153cc643ed29459d4180222fab3b57ab21f8911bccd3"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Nigel Roebuck's own words in Autosport at the time, quoted by RaceFans",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=5850",
+      "offset": 8177,
+      "length": 225,
+      "sha256": "778787d27dc10ec381fc9c8b0f2c71edbb38907f47edd8c7cce2b4a53508d25e"
+     },
+     {
+      "url": "https://www.racefans.net/?p=5850",
+      "offset": 8129,
+      "length": 47,
+      "sha256": "23e4fd9ac8799083ba39497a290aea59e32f5244ab271fe9c789eccb133df75a"
+     },
+     {
+      "url": "https://www.racefans.net/?p=5850",
+      "offset": 7995,
+      "length": 81,
+      "sha256": "da508f12c23606d34c1660c326788f7300640f55523b40a9a8d4efd7db84f695"
+     },
+     {
+      "url": "https://www.racefans.net/?p=5850",
+      "offset": 7686,
+      "length": 166,
+      "sha256": "c2c0af2ed95c5c76b05d6592d07e7650de7dfad7a72fa02403e81137de26c983"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "1ae91fdcae21fdf2": {
    "en": "Many European broadcasters refused to show the race, but the BBC did, and Nigel Mansell won it from pole position, his second victory in as many weeks.",
@@ -334,33 +367,6 @@
      "sha256": "d16614758454ee84df250c901878a3fb193ef073fbf4510f80b0b6596163df74"
     }
    ],
-   "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
-  },
-  "e7c9549ce01dfa83": {
-   "en": "Prost, criticised at home for racing when French teams had not, later saw Pope John Paul II, who sympathised with him.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=5850",
-     "offset": 8989,
-     "length": 161,
-     "sha256": "7e5bf17417f46427b3939cf8bf4502bd3419dd3213f07b6eacc4d7705f82e39d"
-    },
-    {
-     "url": "https://www.racefans.net/?p=5850",
-     "offset": 9151,
-     "length": 167,
-     "sha256": "57fcbfa7cace8199fc1f900a85c962a060c90bdc36faf77d0dda65effc8d291d"
-    },
-    {
-     "url": "https://www.racefans.net/?p=5850",
-     "offset": 9319,
-     "length": 88,
-     "sha256": "80f0cc2866e8fef38518d96b0c03a9d674abc63d09efddfc1ae380a5fea78bf9"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-30",
    "checked_on": "2026-12-27"
   },
@@ -389,6 +395,114 @@
    ],
    "checker": "race-checker-30",
    "checked_on": "2026-12-27"
+  },
+  "c952d118aba352ba": {
+   "en": "The Beatrice car was withdrawn: officially Alan Jones was unwell, though, as RaceFans notes, there were rumours that the team had been told to pull out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=5850",
+     "offset": 7853,
+     "length": 141,
+     "sha256": "f36b531eed9e902e933c153cc643ed29459d4180222fab3b57ab21f8911bccd3"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/21/south-african-grand-prix-3/",
+     "offset": 6026,
+     "length": 570,
+     "sha256": "0718d5862ffa777092b22d1ac2b9eeed92f7ffea331068ef4905ba7d22edf984"
+    },
+    {
+     "url": "https://www.grandprix.com/races/south-african-gp-1985.html",
+     "offset": 1089,
+     "length": 272,
+     "sha256": "54b1974a4a39c37e25de1daaa136b99192ca48848bf4259d6f0f7bd6848d7844"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-20",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "the rumour is carried by RaceFans only",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=5850",
+      "offset": 7853,
+      "length": 141,
+      "sha256": "f36b531eed9e902e933c153cc643ed29459d4180222fab3b57ab21f8911bccd3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1985/21/south-african-grand-prix-3/",
+      "offset": 6026,
+      "length": 570,
+      "sha256": "0718d5862ffa777092b22d1ac2b9eeed92f7ffea331068ef4905ba7d22edf984"
+     },
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1985.html",
+      "offset": 1089,
+      "length": 272,
+      "sha256": "54b1974a4a39c37e25de1daaa136b99192ca48848bf4259d6f0f7bd6848d7844"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "b8235a3a523d97b2": {
+   "en": "According to RaceFans, Prost, criticised at home for racing when French teams had not, later saw Pope John Paul II, who sympathised with him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=5850",
+     "offset": 8989,
+     "length": 161,
+     "sha256": "7e5bf17417f46427b3939cf8bf4502bd3419dd3213f07b6eacc4d7705f82e39d"
+    },
+    {
+     "url": "https://www.racefans.net/?p=5850",
+     "offset": 9151,
+     "length": 167,
+     "sha256": "57fcbfa7cace8199fc1f900a85c962a060c90bdc36faf77d0dda65effc8d291d"
+    },
+    {
+     "url": "https://www.racefans.net/?p=5850",
+     "offset": 9319,
+     "length": 88,
+     "sha256": "80f0cc2866e8fef38518d96b0c03a9d674abc63d09efddfc1ae380a5fea78bf9"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-20",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only RaceFans carries the criticism and the audience",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=5850",
+      "offset": 8989,
+      "length": 161,
+      "sha256": "7e5bf17417f46427b3939cf8bf4502bd3419dd3213f07b6eacc4d7705f82e39d"
+     },
+     {
+      "url": "https://www.racefans.net/?p=5850",
+      "offset": 9151,
+      "length": 167,
+      "sha256": "57fcbfa7cace8199fc1f900a85c962a060c90bdc36faf77d0dda65effc8d291d"
+     },
+     {
+      "url": "https://www.racefans.net/?p=5850",
+      "offset": 9319,
+      "length": 88,
+      "sha256": "80f0cc2866e8fef38518d96b0c03a9d674abc63d09efddfc1ae380a5fea78bf9"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

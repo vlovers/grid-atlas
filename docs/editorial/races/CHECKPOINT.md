@@ -10,12 +10,12 @@ Work branch now: `content/races-1980s`. Draft PRs are stacked on `content/season
 | 1950s | 84 | 84 | 0 | 0 |
 | 1960s | 100 | 100 | 0 | 0 |
 | 1970s | 144 | 144 | 0 | 0 |
-| 1980s | 156 | 82 | 26 | 48 |
+| 1980s | 156 | 90 | 34 | 32 |
 | 1990s | 162 | 16 | 0 | 146 |
 | 2000s | 174 | 0 | 0 | 174 |
 | 2020s | 22 | 22 | 0 | 0 |
 
-**448 of 1,172 ready.** Written but not through every check: 1984 (1); 1985 (9); 1986 (16).
+**456 of 1,172 ready.** Written but not through every check: 1985 (2); 1986 (16); 1987 (16).
 <!-- /state -->
 
 Branches, each based on the one before: `content/races-pilot-54` (PR #444), `content/races-1950s` (PR #445), `content/races-1960s` (PR #446), `content/races-1970s` (PR #447), `content/races-1980s`. The table above is written by `.grid-atlas/races/save.sh`.

@@ -199,7 +199,34 @@
     }
    ],
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a car crossing the line out of fuel, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1985.html",
+      "offset": 1674,
+      "length": 50,
+      "sha256": "bd7e5e7f1006d4c81730fba1a7deff05f919f046b204a398e1b91d7249c20a13"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1985/24/the-san-marino-grand-prix-3/",
+      "offset": 24261,
+      "length": 457,
+      "sha256": "cb1a035498930aecc143a6f19e14a73ba1d3b8f9e46beba72625c1e5ed862c59"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1985.html",
+      "offset": 1451,
+      "length": 151,
+      "sha256": "a39c3e45bbf2ed93fc35335e16d5ff102382d37f7f054dd5a4e8fec54ac76541"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "d19e9576c0a9bf36": {
    "en": "Then the scrutineers put the winning car on the scales and found it two kilograms below the minimum weight.",
@@ -229,7 +256,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1985.html",
+      "offset": 1725,
+      "length": 214,
+      "sha256": "bfa6a9ef379fd694bd6d30b9f108d330fcc0d674c29ba1d98f0538e0b73f6442"
+     },
+     {
+      "url": "https://ferraris-online.com/ferrari-f1-5-the-turbo-era-1985-1988/",
+      "offset": 3051,
+      "length": 374,
+      "sha256": "b1939cf777f9593f7114e521b81240e416e127d2360db450bb47339817f129b1"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "565e99c4f03ea071": {
    "en": "It was the Italian's second and last Grand Prix victory, and it put him at the head of the championship with 16 points.",

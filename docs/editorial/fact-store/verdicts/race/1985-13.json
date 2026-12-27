@@ -69,7 +69,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport reports written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1985/26/belgian-grand-prix-2/",
+      "offset": 873,
+      "length": 238,
+      "sha256": "a4a641884a0f884deedbe04d89303fcc32dc3386f6393b2356f2f5623a89a70a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1985/42/spa-1000kms/",
+      "offset": 351,
+      "length": 239,
+      "sha256": "0c354eae6d5546a075a4277f723efb383a296ca52ecfbd41ac26a53322685bf7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1985.html",
+      "offset": 189,
+      "length": 319,
+      "sha256": "2cb82f2b62b29e2e79fb472f195083535cfe0180d1032e758bacf0dd2392bf1f"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "cdf8cdc9963ea916": {
    "en": "The new surface held, but the Ardennes did what they liked: heavy rain in the morning, then sun shortly before a start on a wet track.",
@@ -132,7 +159,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1985/26/belgian-grand-prix-2/",
+      "offset": 1575,
+      "length": 163,
+      "sha256": "36815a6421479d235043acc8e598989f66aa2d413bb89723337c1bcbf9c4f4cf"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "7494fd80b9946da4": {
    "en": "Everybody began on wet tyres, and a dry line appeared after only two laps.",

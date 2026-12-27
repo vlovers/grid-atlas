@@ -61,7 +61,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1985/35/french-grand-prix-5/",
+      "offset": 11041,
+      "length": 178,
+      "sha256": "15b0fa63c5205e9890fb9df382827f1c910c34fa05ecc51d448dec6f8b6b8c95"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1985/35/french-grand-prix-5/",
+      "offset": 11220,
+      "length": 136,
+      "sha256": "cdfe641c00deb099ff5575f8feca378f7f68d99235b3583ea1927bb0c56ec366"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1985/35/french-grand-prix-5/",
+      "offset": 11357,
+      "length": 120,
+      "sha256": "328b1e12a1945b5b5e8b3de4b7541232954b338b3b62bcf5d8256b5a12bf5f4d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1985.html",
+      "offset": 805,
+      "length": 73,
+      "sha256": "33080c6defbf97e300ac0810546585887c55cd9039705fef7d0cde4db107d28b"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "2f51783f01c048cf": {
    "en": "Brabham ran on Pirelli tyres, and its people had been waiting for the day when the Italian firm could match Goodyear.",

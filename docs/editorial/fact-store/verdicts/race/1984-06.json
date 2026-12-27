@@ -443,33 +443,6 @@
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
   },
-  "bb7b71d3dbb58c97": {
-   "en": "The rain was in fact easing by then, yet Motor Sport's account adds that, true or not, the charge may not have mattered, because of the state of Senna's car.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
-     "offset": 5505,
-     "length": 89,
-     "sha256": "7ee55d37325c08e2fd62901243f2ebe7580f6d78865c353d71fb22777c7f8e87"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
-     "offset": 6640,
-     "length": 74,
-     "sha256": "237c64bd912ee06a3921c9a40adc5436c6cf0009a3105eda7bd0174a3af3ea16"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
-     "offset": 6715,
-     "length": 114,
-     "sha256": "759a23bcd704aef9ef1bc6240cd315dcf52927ceda59135cb74f8ae5f0c9ea8f"
-    }
-   ],
-   "note": "corrected by the checker",
-   "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
-  },
   "0718efe98ffaa123": {
    "en": "The Toleman had damaged suspension after a heavy clout on the kerb at the chicane, and might well not have lasted the distance.",
    "verdict": "supported",
@@ -621,16 +594,16 @@
     "basis": "two_independent",
     "evidence": [
      {
-      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
-      "offset": 917,
-      "length": 139,
-      "sha256": "0128e2d99411f26afdc4069e53cc9d4e08be8f425f3089e79e9becb58d8213b9"
-     },
-     {
       "url": "https://www.grandprix.com/races/monaco-gp-1984.html",
       "offset": 1025,
       "length": 137,
       "sha256": "cda80db136498081aadec8a4559e762a78350f578cc883edf959647116329aa2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+      "offset": 917,
+      "length": 139,
+      "sha256": "0128e2d99411f26afdc4069e53cc9d4e08be8f425f3089e79e9becb58d8213b9"
      },
      {
       "url": "https://www.formulaonehistory.com/1984-monaco-grand-prix/",
@@ -639,7 +612,7 @@
       "sha256": "8566a62ec689049b53cc62b6e095a18938afc38bba490264189a98a8e7e81b5c"
      }
     ],
-    "checker": "race-sensitive-19",
+    "checker": "race-sensitive-20",
     "checked_on": "2026-12-27"
    }
   },
@@ -667,6 +640,39 @@
     }
    ],
    "checker": "race-sensitive-19",
+   "checked_on": "2026-12-27"
+  },
+  "390826d538ebffbb": {
+   "en": "The rain was in fact easing by then, so the decision has been argued over ever since; yet Motor Sport's account adds that it may not have mattered, because of the state of Senna's car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+     "offset": 5505,
+     "length": 89,
+     "sha256": "7ee55d37325c08e2fd62901243f2ebe7580f6d78865c353d71fb22777c7f8e87"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+     "offset": 6330,
+     "length": 39,
+     "sha256": "4dda28bc778baea0ad0651373deba93ac944f191b7dcfc18a69cf56d2d948a1d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+     "offset": 6640,
+     "length": 74,
+     "sha256": "237c64bd912ee06a3921c9a40adc5436c6cf0009a3105eda7bd0174a3af3ea16"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+     "offset": 6715,
+     "length": 114,
+     "sha256": "759a23bcd704aef9ef1bc6240cd315dcf52927ceda59135cb74f8ae5f0c9ea8f"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-sensitive-20",
    "checked_on": "2026-12-27"
   }
  }

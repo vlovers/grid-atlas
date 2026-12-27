@@ -212,7 +212,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1985/22/portuguese-grand-prix-2/",
+      "offset": 5444,
+      "length": 222,
+      "sha256": "9bddf4ff1f944d94b3fe5cc8c1922d6d8dbe3f347b0bbca0302102f00d13f6b3"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "704523edb3e18784": {
    "en": "His verdict on that engine: \"It's either got nothing — or 7,000 bhp!\"",
@@ -274,27 +289,6 @@
      "sha256": "15deba14ab425858efed008fe3d99af1bbc4b2906c3dd70475e3d17370e854da"
     }
    ],
-   "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
-  },
-  "f41e7aa0598fdba6": {
-   "en": "Stefan Johansson, new at Ferrari, was rammed early by Riccardo Patrese, spun off the road with the Alfa Romeo, rejoined and still finished eighth, despite stopping for tyres and to free a sticking front brake.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/june-1985/22/portuguese-grand-prix-2/",
-     "offset": 6380,
-     "length": 190,
-     "sha256": "cc9aa6040bc333806c8d03b70b06925e752d574c04015754c6648fc6ba0d90f0"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/june-1985/22/portuguese-grand-prix-2/",
-     "offset": 6571,
-     "length": 190,
-     "sha256": "10e6f38f7350945b44fd250adf758a95ed303476d8d2c707e446a04c5a81f7c5"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-30",
    "checked_on": "2026-12-27"
   },
@@ -550,6 +544,48 @@
    ],
    "checker": "race-checker-30",
    "checked_on": "2026-12-27"
+  },
+  "3c04b11be4b72acf": {
+   "en": "Stefan Johansson, new at Ferrari, was hit early by Riccardo Patrese, spun off the road with the Alfa Romeo, rejoined and still finished eighth, despite stopping for tyres and to free a sticking front brake.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1985/22/portuguese-grand-prix-2/",
+     "offset": 6380,
+     "length": 190,
+     "sha256": "cc9aa6040bc333806c8d03b70b06925e752d574c04015754c6648fc6ba0d90f0"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1985/22/portuguese-grand-prix-2/",
+     "offset": 6571,
+     "length": 190,
+     "sha256": "10e6f38f7350945b44fd250adf758a95ed303476d8d2c707e446a04c5a81f7c5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-20",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1985/22/portuguese-grand-prix-2/",
+      "offset": 6380,
+      "length": 190,
+      "sha256": "cc9aa6040bc333806c8d03b70b06925e752d574c04015754c6648fc6ba0d90f0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1985/22/portuguese-grand-prix-2/",
+      "offset": 6571,
+      "length": 190,
+      "sha256": "10e6f38f7350945b44fd250adf758a95ed303476d8d2c707e446a04c5a81f7c5"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

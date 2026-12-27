@@ -78,7 +78,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report at the time quoting Senna",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+      "offset": 3125,
+      "length": 220,
+      "sha256": "843e9dc9527234f886f12631bd7de81ff8bb2fc957eb4dce6f3579ba891d01d7"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "1f5671d3069c77af": {
    "en": "Stops for tyres mixed things up, and Senna ran into the back of the Williams as it slowed to pit and lost his front wing.",
@@ -119,28 +134,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
-  },
-  "13c72a62304caa64": {
-   "en": "Elio de Angelis's last drive for Lotus ended with a black flag: his engine had failed to fire up before the start, and he was excluded for making up places on the parade lap.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
-     "offset": 10833,
-     "length": 284,
-     "sha256": "ffc21c506c103504333f8179d0904c1d3cf1a7426f3fac9982b8ac9f5ec54a0c"
-    },
-    {
-     "url": "https://www.grandprix.com/races/australian-gp-1985.html",
-     "offset": 1557,
-     "length": 122,
-     "sha256": "a149e3672dc658f8703b8d524fdd2c882003188133c91299031c06aaf667496a"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1985.html",
+      "offset": 2883,
+      "length": 120,
+      "sha256": "5e55560f02546e55b18e070818a3958196f2bb98e7844fcc0111351d8e50b27f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1985-australian-grand-prix/",
+      "offset": 11173,
+      "length": 115,
+      "sha256": "c3746d66301b87dfce47aa467f726c542f8c3192f848a61d60615a87eb2eecfc"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "92c0646f7d8cb91f": {
    "en": "Senna's engine gave out, and Rosberg could afford another stop for tyres.",
@@ -195,7 +209,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+      "offset": 9238,
+      "length": 200,
+      "sha256": "f38f932adec3034c7a50053e8b4950f63370794616e201b558c4beb27e9dd7a2"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "6774d366a65da449": {
    "en": "McLaren kept the constructors' title even though neither of its cars finished.",
@@ -209,6 +238,27 @@
     }
    ],
    "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "a1aa86083fba023b": {
+   "en": "Elio de Angelis's last drive for Lotus ended with a black flag: his engine had not fired before the start, and winning back the lost places on the formation lap got him thrown out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+     "offset": 10833,
+     "length": 284,
+     "sha256": "ffc21c506c103504333f8179d0904c1d3cf1a7426f3fac9982b8ac9f5ec54a0c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1985.html",
+     "offset": 1557,
+     "length": 122,
+     "sha256": "a149e3672dc658f8703b8d524fdd2c882003188133c91299031c06aaf667496a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-sensitive-20",
    "checked_on": "2026-12-27"
   }
  }

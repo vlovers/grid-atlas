@@ -50,7 +50,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1985/63/austrian-grand-prix-10/",
+      "offset": 1648,
+      "length": 235,
+      "sha256": "b1247c9abb298bbcf7c14d78a8afe1a4e44eb11ef7873a39b1f174d50763b8e6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1985/63/austrian-grand-prix-10/",
+      "offset": 1884,
+      "length": 298,
+      "sha256": "3eb1447066c1402b7ca79c31a25e3481818cc1e53bc81a0ee6469905565dec08"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "6df1e8a920ea6101": {
    "en": "It came off all three cars.",
@@ -133,7 +154,28 @@
     }
    ],
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a mechanical retirement, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1985/63/austrian-grand-prix-10/",
+      "offset": 12752,
+      "length": 138,
+      "sha256": "cf22e3136632698938eccae27f154eee72140a7d8ef4a4b5ff50480e6ba4bed0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1985/63/austrian-grand-prix-10/",
+      "offset": 12891,
+      "length": 115,
+      "sha256": "f183565111c015d4d3b644a65fd60be756c8c6bf0f68be0265b7aea7998bce0d"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
   "63313fee570f1fba": {
    "en": "Lauda, who had declared days earlier that this season would be his last, led in front of his home crowd until his engine cut out on lap 40.",
@@ -200,10 +242,25 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a lead-in sentence, states nothing sensitive itself",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1985.html",
+      "offset": 2051,
+      "length": 63,
+      "sha256": "471c7757598cb88dc561a90cba4cea5b46e115a3b503d8a3ac62102ed3df9dca"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   },
-  "6b0a3f1b62fa595a": {
-   "en": "He put his rear wheels on the grass, rolled the Ligier several times, climbed out unhurt and, back in the paddock, was sacked by Guy Ligier.",
+  "770ebbbc1f680bdc": {
+   "en": "He put his rear wheels on the grass, rolled the Ligier several times and climbed out unhurt; according to GrandPrix.com, Guy Ligier then decided to get rid of him.",
    "verdict": "supported",
    "evidence": [
     {
@@ -211,12 +268,6 @@
      "offset": 14341,
      "length": 350,
      "sha256": "a9d3f0dee0524d0b3ac86167930867fff84b669295e64b147ba400673215e64a"
-    },
-    {
-     "url": "https://www.grandprix.com/races/austrian-gp-1985.html",
-     "offset": 1803,
-     "length": 190,
-     "sha256": "3f510b1990da2319bb4b3a49a5bdee497ec23ea1d39c89b13c31c8f23482644e"
     },
     {
      "url": "https://www.grandprix.com/races/austrian-gp-1985.html",
@@ -231,9 +282,36 @@
      "sha256": "471c7757598cb88dc561a90cba4cea5b46e115a3b503d8a3ac62102ed3df9dca"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-20",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "accident from Motor Sport at the time; the dismissal is carried by GrandPrix.com only",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1985/63/austrian-grand-prix-10/",
+      "offset": 14341,
+      "length": 350,
+      "sha256": "a9d3f0dee0524d0b3ac86167930867fff84b669295e64b147ba400673215e64a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1985.html",
+      "offset": 1994,
+      "length": 56,
+      "sha256": "6c4a953074eada913bcdec4b5249dd8b8a3fe36537b73e3a8278d8321c845096"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1985.html",
+      "offset": 2051,
+      "length": 63,
+      "sha256": "471c7757598cb88dc561a90cba4cea5b46e115a3b503d8a3ac62102ed3df9dca"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
