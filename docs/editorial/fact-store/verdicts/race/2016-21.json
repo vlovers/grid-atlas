@@ -335,7 +335,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's Mark Hughes writing at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2017/21/f1-frontline-mark-hughes",
+      "offset": 699,
+      "length": 143,
+      "sha256": "e421d8f0a66a7adbad19b2d228cd142854ab4a1f65c17e4b27226ca43ae459ee"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "0bb80d07abae8e0e": {
    "en": "On the penultimate lap Vettel attacked for second place, and Rosberg defended hard enough to keep it.",
@@ -394,7 +409,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2017/21/f1-frontline-mark-hughes",
+      "offset": 699,
+      "length": 143,
+      "sha256": "e421d8f0a66a7adbad19b2d228cd142854ab4a1f65c17e4b27226ca43ae459ee"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2016-abu-dhabi-grand-prix/",
+      "offset": 16174,
+      "length": 150,
+      "sha256": "e8b741ce3a9b9779c5a7a852d9e5211857549f35ba90c779f3f6b085e9da625d"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "ce857dd9c5ee803b": {
    "en": "The case for him was that there was no other way for him to take a fourth championship, and many argued that a driver should be free to race as he wants.",
@@ -415,7 +450,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2017/21/f1-frontline-mark-hughes",
+      "offset": 483,
+      "length": 215,
+      "sha256": "614d0cf1e9ade803a744d9aa3e1f31c77025c4855ffddecca8c69a44bea7beb0"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2016-abu-dhabi-grand-prix/",
+      "offset": 16325,
+      "length": 105,
+      "sha256": "2e527aab798397da219c4d6768b30ccf19ed8b0da0b528cf630c41d85e56d3b6"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "9ebb27e3f312ec16": {
    "en": "Wolff understood the competitive instinct but did not fully back the refusal to obey.",
@@ -430,7 +485,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-abu-dhabi-grand-prix/",
+      "offset": 16174,
+      "length": 150,
+      "sha256": "e8b741ce3a9b9779c5a7a852d9e5211857549f35ba90c779f3f6b085e9da625d"
+     },
+     {
+      "url": "https://www.eurosport.com/formula-1/rosberg-hamilton-button-and-more-all-the-reaction-from-the-abu-dhabi-grand-prix_sto5964033/story.shtml",
+      "offset": 5328,
+      "length": 407,
+      "sha256": "8ef872479d22693b98426ce4a52aa5f7c3f4a8d808c6eb8cbb4171563d621c36"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "fcdfdc32b3902fec": {
    "en": "\"Anarchy doesn't work in any team or any company,\" he said.",
@@ -451,7 +526,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Wolff's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-wolff-hamilton-abu-dhabi-protect-the-win.2AKiyrwDf2vHvQ28Nk7nuB",
+      "offset": 2165,
+      "length": 48,
+      "sha256": "ffbaaa0c2dad73bc427e0c89b61004b884c2a1bda26d73c1eb521cfdf1506a40"
+     },
+     {
+      "url": "https://www.eurosport.com/formula-1/rosberg-hamilton-button-and-more-all-the-reaction-from-the-abu-dhabi-grand-prix_sto5964033/story.shtml",
+      "offset": 5785,
+      "length": 54,
+      "sha256": "c7a924c579a92625cc6557038d466ea337c3cefc4ddd31c905c4c366b290d02a"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "27361bd7808f84fd": {
    "en": "Rosberg made little of it: he had not expected such tactics, he said, and perhaps that had been naive.",

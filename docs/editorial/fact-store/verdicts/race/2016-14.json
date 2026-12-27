@@ -64,7 +64,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's Mark Hughes writing at the time on what Button himself pointed out",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2017/21/f1-frontline-mark-hughes",
+      "offset": 23001,
+      "length": 162,
+      "sha256": "bd31949b6e0a38e53d86f2f22408625de911352872f9c99de0758ac0d3092dfd"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "91ec54ce868c939c": {
    "en": "The sport itself was about to change hands: shortly after Monza came the announcement that the American company Liberty Media had agreed to buy control of its commercial rights.",
@@ -79,7 +94,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2017/21/f1-frontline-mark-hughes",
+      "offset": 21995,
+      "length": 176,
+      "sha256": "b22fbf65006c5e35088e363bd034a3394092ed2d15609e420bdf3a6fe82df6d4"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/features/2016/12/f1-2016-season-review-rosberg-hamilton.html",
+      "offset": 16037,
+      "length": 487,
+      "sha256": "3fdcdd11870a586f630956f6a7c01b1b8f98c73dff9fda8676af984505543e68"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "a49dda6d76059efb": {
    "en": "On the track Nico Rosberg won, after Lewis Hamilton wasted his pole with a slow start and had to fight his way back to second.",

@@ -212,7 +212,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine undisputed time penalty for a line infringement; no injury, accusation or dispute",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-european-grand-prix/",
+      "offset": 11871,
+      "length": 87,
+      "sha256": "f665a0147b5ebe69c68b3a104c780bff4fc9febba5ec380cdba8be558329d9f5"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "d60c563e8bfd7140": {
    "en": "Pérez's penalty, meanwhile, meant that Daniel Ricciardo took the place beside Rosberg on the front row.",

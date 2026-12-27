@@ -180,7 +180,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "near miss without contact, injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2017/21/f1-frontline-mark-hughes",
+      "offset": 21067,
+      "length": 186,
+      "sha256": "fcfcf48a0cd78c19083e530edc311e7b6f2b26c229cba9cb81db43fbe636808c"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "091d404f9a607f74": {
    "en": "The red flag followed, then more heavy rain and a second stoppage.",
@@ -272,7 +287,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine undisputed time penalty for a pit entry infringement",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-brazilian-grand-prix/",
+      "offset": 11753,
+      "length": 97,
+      "sha256": "a4f28faf41e4dad40eadc7213ffa8946374d309e731768360b90d246880b86bc"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "6c4fbf7f9fea0a9f": {
    "en": "In Motor Sport's view Verstappen's star shone even brighter in that rain, although Hamilton dominated totally.",
@@ -422,7 +452,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/2017/01/06/manor-f1-team-goes-administration",
+      "offset": 2660,
+      "length": 236,
+      "sha256": "091286433068df28faf4644647f5bf9461a9d338af112cb19541d1e734cd676f"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/18417969/manor-f1-operator-goes-administration",
+      "offset": 8938,
+      "length": 200,
+      "sha256": "4709b9004ba4efbfd05cc325c370186b4e3e5109c5d8e069312c7898cdbdc42f"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "a92c284c516b9a37": {
    "en": "The team had held it since Pascal Wehrlein scored its only point in Austria.",
@@ -457,7 +507,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report at the time with Fitzpatrick's statement and the team's announcement of administration",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/18418357/stephen-fitzpatrick-manor-fate-was-sealed-brazil",
+      "offset": 6132,
+      "length": 142,
+      "sha256": "b0ac83421c19edf9ca5d8312a8f835ecfc2eca17d186dd89a92caed4bfd685e1"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/18418357/stephen-fitzpatrick-manor-fate-was-sealed-brazil",
+      "offset": 6275,
+      "length": 219,
+      "sha256": "3bfeff8297dc8dbdede6509a4fdd9876e17adeb752f051a7b924df9ced5c48de"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "1e8c7ea76dc38c31": {
    "en": "When he took the team over in 2015, Fitzpatrick explained, it had been imperative to finish tenth or better in 2016.",

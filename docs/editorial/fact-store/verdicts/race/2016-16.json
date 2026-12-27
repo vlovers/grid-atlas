@@ -36,7 +36,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/10603953/bad-luck-not-a-mercedes-conspiracy-hurts-lewis-hamilton",
+      "offset": 4284,
+      "length": 216,
+      "sha256": "958848a4b5eed4af59ce2d56a042213aeed0b711a4dc7ac4312ed672ed52f18d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
+      "offset": 2010,
+      "length": 111,
+      "sha256": "63e29892525d4b89c309304722bf8a7e550e27b973b65bca4591a446b8be5b40"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "82f19f1e93fa829e": {
    "en": "After the race Hamilton said he could not understand why his was the only one that broke, and Brundle agreed that on the numbers he had a point.",
@@ -57,7 +77,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Brundle's own column written at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/10603953/bad-luck-not-a-mercedes-conspiracy-hurts-lewis-hamilton",
+      "offset": 4106,
+      "length": 141,
+      "sha256": "cf5ed9e87120fca56d04983c51c14770f285304a011ef2724805ade6c8194117"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/10603953/bad-luck-not-a-mercedes-conspiracy-hurts-lewis-hamilton",
+      "offset": 4284,
+      "length": 216,
+      "sha256": "958848a4b5eed4af59ce2d56a042213aeed0b711a4dc7ac4312ed672ed52f18d"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "f8f5c70809515ddd": {
    "en": "Nico Rosberg, in the other half of the Mercedes garage, was being spared troubles of that kind.",
@@ -85,33 +126,6 @@
     }
    ],
    "f1db": "pinned archive row",
-   "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
-  },
-  "8753c24c3efcb5bf": {
-   "en": "The weekend had opened with fire, when Kevin Magnussen's Renault burst into flames in the pits and kept flaring up as fuel leaked, though he got out safely.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
-     "offset": 3356,
-     "length": 88,
-     "sha256": "86999d9f733e7ee6f47e30d9b7a55ffdd2b117119b366206a5638ef27ae1ba9b"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
-     "offset": 3445,
-     "length": 95,
-     "sha256": "ca91dfe463c43daa2f837ab6099474d98efa85fbf7b84a30ad3a662eb8e6fa6f"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
-     "offset": 3541,
-     "length": 161,
-     "sha256": "d03d683827ef81027a893342861e86a44ca64f815c41eaa742f2fb6a6e9428b4"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-60",
    "checked_on": "2026-12-27"
   },
@@ -156,27 +170,6 @@
    "checker": "race-checker-60",
    "checked_on": "2026-12-27"
   },
-  "3e7cdb545826c73f": {
-   "en": "At the first corner Sebastian Vettel ran into Rosberg, spinning the Mercedes to the back and wrecking his own suspension.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
-     "offset": 7492,
-     "length": 66,
-     "sha256": "f91974165ea54d7a853d45837070c043708aa34f2285cb54ad5c8e4f2942d87f"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
-     "offset": 9130,
-     "length": 145,
-     "sha256": "4ff5dc7f3207048ee70d01e27988ed941c6d3eeb49298ffae2c5f22204ddc8af"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
-  },
   "9c16758e42ec4f98": {
    "en": "The stewards heard Vettel plead his case for more than an hour and gave him a 3-place grid penalty for Japan.",
    "verdict": "supported",
@@ -190,7 +183,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Brundle's Sky column written at the time on the stewards' decision",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/10603953/bad-luck-not-a-mercedes-conspiracy-hurts-lewis-hamilton",
+      "offset": 2225,
+      "length": 317,
+      "sha256": "536908921e4e123ebcc25c8ad49fe2f0e798609e830ea8d1ee7be4c0c9467bb2"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "b76ecfead16c49dd": {
    "en": "Brundle had first taken it for a racing incident, but concluded that only Vettel could be blamed and that he had cost Rosberg a victory.",
@@ -205,7 +213,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Brundle's own words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/10603953/bad-luck-not-a-mercedes-conspiracy-hurts-lewis-hamilton",
+      "offset": 2543,
+      "length": 143,
+      "sha256": "6c5ca7bc1dff326dcf3c41cc48071d28f5916e89fd5563c41d486f00e8ecc26f"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "32fef6faefe19c31": {
    "en": "With Rosberg at the back, Hamilton controlled the afternoon in heat that Brundle had felt through the soles of his shoes on the grid, 56 degrees on the surface of the new asphalt.",
@@ -437,7 +460,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Brundle's own column written at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/10603953/bad-luck-not-a-mercedes-conspiracy-hurts-lewis-hamilton",
+      "offset": 160,
+      "length": 179,
+      "sha256": "bda3a20f11adc7ee93a8bd54e943ed48a98a4b46d42184bbcdf4688f90f43484"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/10603953/bad-luck-not-a-mercedes-conspiracy-hurts-lewis-hamilton",
+      "offset": 6166,
+      "length": 153,
+      "sha256": "47d8d02a651561abac1ce5157dee8a70a89e090231d149b25bbc29b2a7357f28"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "08d1f24c00111000": {
    "en": "Niki Lauda of Mercedes called such talk ridiculous and stupid, and said that he had apologised to Hamilton for the engine.",
@@ -464,7 +508,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Lauda's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/17702028/niki-lauda-mercedes-sabotage-claims-ridiculous-stupid",
+      "offset": 6194,
+      "length": 168,
+      "sha256": "380ca5fc149bd63d3fa92db9be765a9df36bca1b8c0a046331e3927891eef70b"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/17702028/niki-lauda-mercedes-sabotage-claims-ridiculous-stupid",
+      "offset": 7272,
+      "length": 39,
+      "sha256": "8a794727fdb853901316118ce672cea5f74873edac20d118229c6da3d0e8f674"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/17702028/niki-lauda-mercedes-sabotage-claims-ridiculous-stupid",
+      "offset": 8026,
+      "length": 79,
+      "sha256": "4bafbe8aaf5866af9e484dc61bdd2b6c330aee48b54c02cf190b256898d4211b"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "ad0a51f4c066081a": {
    "en": "Hamilton himself said that he had complete faith in his team.",
@@ -485,7 +556,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/headlines/2016/10/hamilton--engine-failure--just-odd-.html",
+      "offset": 205,
+      "length": 227,
+      "sha256": "50d0476ad3dfa0479365ff8fe256e8848d4abcdb87387f51821633abc5687447"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/headlines/2016/10/hamilton--engine-failure--just-odd-.html",
+      "offset": 1976,
+      "length": 123,
+      "sha256": "34e20b4174bebd3a25d3826b35201147bcb36328068f3131c7653f1800730801"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "de7168f9f78bec52": {
    "en": "The last races suggested that Mercedes often ran its engines more cautiously after Sepang to avoid another failure.",
@@ -514,6 +606,90 @@
    ],
    "checker": "race-checker-60",
    "checked_on": "2026-12-27"
+  },
+  "5229ec179d6454c6": {
+   "en": "According to Formula One History, the weekend had opened with fire: in first practice Kevin Magnussen's Renault caught alight and kept flaring up as fuel leaked, though he got out safely.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
+     "offset": 3356,
+     "length": 88,
+     "sha256": "86999d9f733e7ee6f47e30d9b7a55ffdd2b117119b366206a5638ef27ae1ba9b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
+     "offset": 3445,
+     "length": 95,
+     "sha256": "ca91dfe463c43daa2f837ab6099474d98efa85fbf7b84a30ad3a662eb8e6fa6f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
+     "offset": 3541,
+     "length": 161,
+     "sha256": "d03d683827ef81027a893342861e86a44ca64f815c41eaa742f2fb6a6e9428b4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History is named for the fire; \"in the pits\" is not in the passages",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
+      "offset": 3356,
+      "length": 88,
+      "sha256": "86999d9f733e7ee6f47e30d9b7a55ffdd2b117119b366206a5638ef27ae1ba9b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
+      "offset": 3445,
+      "length": 95,
+      "sha256": "ca91dfe463c43daa2f837ab6099474d98efa85fbf7b84a30ad3a662eb8e6fa6f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
+      "offset": 3541,
+      "length": 161,
+      "sha256": "d03d683827ef81027a893342861e86a44ca64f815c41eaa742f2fb6a6e9428b4"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ce3dbd5974952394": {
+   "en": "According to Formula One History, at the first corner Sebastian Vettel collided with Rosberg, spinning the Mercedes to the back and damaging his own suspension beyond repair.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
+     "offset": 9130,
+     "length": 145,
+     "sha256": "4ff5dc7f3207048ee70d01e27988ed941c6d3eeb49298ffae2c5f22204ddc8af"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History is named for the collision",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-malaysian-grand-prix/",
+      "offset": 9130,
+      "length": 145,
+      "sha256": "4ff5dc7f3207048ee70d01e27988ed941c6d3eeb49298ffae2c5f22204ddc8af"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -270,7 +270,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-australian-grand-prix/",
+      "offset": 9632,
+      "length": 81,
+      "sha256": "849a9a7f9d4bf511beb1ac2e5bcb24e560c525190d8fcb3edc64c0c51263d0c2"
+     },
+     {
+      "url": "https://haasf1team.com/news/haas-f1-team-earns-points-debut-race",
+      "offset": 1195,
+      "length": 426,
+      "sha256": "562682b2369319fa110fd7a5d56cfbf4610c772a890c4c497539b945b05780d1"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "9218dc89d41614ec": {
    "en": "Gutiérrez went quickly to check on him, and both drivers walked away from the wreckage.",
@@ -285,7 +305,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Haas F1 Team, the team of one of the two drivers, on its own race",
+    "evidence": [
+     {
+      "url": "https://haasf1team.com/news/haas-f1-team-earns-points-debut-race",
+      "offset": 1986,
+      "length": 116,
+      "sha256": "c5cf58f520519b175cc2ea2b7069375b72260429b12ed2e4eee65f6de91e154b"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "8ba5473c480960d9": {
    "en": "Alonso still missed the next round in Bahrain because of what the crash had done to him.",
@@ -300,7 +335,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com season review written in 2016",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/features/2016/12/f1-2016-season-review-rosberg-hamilton.html",
+      "offset": 13584,
+      "length": 158,
+      "sha256": "d5e3652436df5ede0090897b29719eceb4523dd97c4e6dbafb27ce0444cba769"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "bff5ec443bb63f06": {
    "en": "Debris covered the circuit and officials stopped the race, which under the rules let every team change tyres while it waited.",
@@ -507,7 +557,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2017/21/f1-frontline-mark-hughes",
+      "offset": 13548,
+      "length": 157,
+      "sha256": "d4a048db6afd784ac6aa0b4fe596777a356921742a8294f304ace9bd1672cbef"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/features/2016/12/f1-2016-season-review-rosberg-hamilton.html",
+      "offset": 12247,
+      "length": 103,
+      "sha256": "93747cf31a4e2a84afc5919f9f18e1925223662e5e017a454c2052ff887d0a91"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "5c9aa506ec1c7b2b": {
    "en": "Far heavier news followed for the team away from the track: soon after Melbourne the wife of its technical director James Allison died suddenly of meningitis, and he later left to look after his children.",
@@ -528,7 +598,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com season review written in 2016",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/features/2016/12/f1-2016-season-review-rosberg-hamilton.html",
+      "offset": 11697,
+      "length": 159,
+      "sha256": "23d86b4ca9ff6910c2837b0a6b6f45d1c4cdee9e480a8beaf557bc8c291ad6d4"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/features/2016/12/f1-2016-season-review-rosberg-hamilton.html",
+      "offset": 11857,
+      "length": 133,
+      "sha256": "6f1e6b7340a386715a7b12467962f184571eb14fd5574036f6c94ea0c8731176"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

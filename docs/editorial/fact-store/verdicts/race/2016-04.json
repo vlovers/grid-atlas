@@ -21,7 +21,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-russian-grand-prix/",
+      "offset": 2076,
+      "length": 133,
+      "sha256": "45997a2178a96767c7bca4905c683f16aab850c372650a99d1bbc0c8f532122a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/kvyat-apologises-to-vettel-for-first-lap-mess.3agi1TdQzFaNQgyBq9mDdv",
+      "offset": 0,
+      "length": 460,
+      "sha256": "fc0021b724cd18f98e00a3342fc7f70974bb17b720531ac55411b2307410affe"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "2aaf9271f287a39f": {
    "en": "The second blow ended Vettel's race before he had completed a lap.",
@@ -37,7 +57,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-russian-grand-prix/",
+      "offset": 2076,
+      "length": 133,
+      "sha256": "45997a2178a96767c7bca4905c683f16aab850c372650a99d1bbc0c8f532122a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/kvyat-apologises-to-vettel-for-first-lap-mess.3agi1TdQzFaNQgyBq9mDdv",
+      "offset": 550,
+      "length": 361,
+      "sha256": "d9ed9fbf6b183a31431811ab6c2529475e3513affb7f8e36939aa3b8f0804498"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "6a7ce4c960f8cd32": {
    "en": "Kvyat apologised to everyone involved; the second time, he explained, the Ferrari had slowed sharply and he had not had time to react.",
@@ -64,7 +104,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Kvyat's own words reported at the time by Formula1.com",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/kvyat-apologises-to-vettel-for-first-lap-mess.3agi1TdQzFaNQgyBq9mDdv",
+      "offset": 1016,
+      "length": 110,
+      "sha256": "2067e3019cff2d4b52786f399d4517d306931ef94c02e8b28ee3eb9ff250f65d"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/kvyat-apologises-to-vettel-for-first-lap-mess.3agi1TdQzFaNQgyBq9mDdv",
+      "offset": 1281,
+      "length": 68,
+      "sha256": "da95642012586e16d76fa5b272593030cb50986ee41ebe751053928104bcba0c"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "cb80bbf1f8300b1e": {
    "en": "Kvyat carried on, but finished fifteenth, a lap down.",

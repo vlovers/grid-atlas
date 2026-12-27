@@ -16,21 +16,6 @@
    "checker": "race-checker-60",
    "checked_on": "2026-12-27"
   },
-  "5e2d163596afcfab": {
-   "en": "The stewards ruled that a message from his team amounted to illegal assistance over the radio and added 10 seconds to his time.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
-     "offset": 11810,
-     "length": 151,
-     "sha256": "a7925f40050b43ef18a69973d0ef4a12f0a7c15758697a81537a0f8d8454e9f2"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
-  },
   "cfff94419191ca45": {
    "en": "Rosberg's gearbox was about to fail, and Mercedes showed the stewards that it was allowed to tell him to change mode; the advice to avoid seventh gear, however, was judged to break the rules.",
    "verdict": "supported",
@@ -62,7 +47,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mercedes' own statement quoting the stewards' finding",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+      "offset": 502,
+      "length": 193,
+      "sha256": "239de1b3f69a2dc65e668394afd12cac2ef16ff0191bb09a7a8bd34bdb95272a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+      "offset": 696,
+      "length": 134,
+      "sha256": "b6f695ef5cc31d6baa128aae933800356da0843d65ed878891e7022c3a71fec8"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "3825b45f5b93d062": {
    "en": "Mercedes accepted the ruling, but said it would go on discussing what it saw as the over-regulation of the sport.",
@@ -95,7 +101,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mercedes' own statement",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+      "offset": 831,
+      "length": 114,
+      "sha256": "b909d7e0d2a3ed610557d1f9a16b5f12fa508da487072a3a9f73dca1bed8c733"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+      "offset": 1156,
+      "length": 167,
+      "sha256": "66348489aff508d1009be32b741dad28a5ca6cf1ea2230eb5cb3d0044fbe4a41"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "14504b5bed28a02d": {
    "en": "That was enough to move Max Verstappen's Red Bull up to second.",
@@ -211,21 +238,6 @@
    "checker": "race-checker-60",
    "checked_on": "2026-12-27"
   },
-  "9052715d3d83420a": {
-   "en": "The stewards were busy elsewhere too: Sebastian Vettel ran Felipe Massa off the road and was punished with 5 seconds.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
-     "offset": 11962,
-     "length": 87,
-     "sha256": "143141525431baf590c1602ef00d533c4215fe2e29ff26038e2a5d175dee6cbf"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
-  },
   "529b223f2bfb18e6": {
    "en": "In Friday practice Vettel had also tried Ferrari's revised halo, the head-protection frame over the cockpit, and worried about how much it blocked his view.",
    "verdict": "supported",
@@ -245,6 +257,66 @@
    ],
    "checker": "race-checker-60",
    "checked_on": "2026-12-27"
+  },
+  "973e1d466877d838": {
+   "en": "According to Formula One History, the stewards ruled that a message from his team amounted to illegal assistance over the radio and added 10 seconds to his time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 11810,
+     "length": 151,
+     "sha256": "a7925f40050b43ef18a69973d0ef4a12f0a7c15758697a81537a0f8d8454e9f2"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History is named for the ruling; Mercedes' own statement follows",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+      "offset": 11810,
+      "length": 151,
+      "sha256": "a7925f40050b43ef18a69973d0ef4a12f0a7c15758697a81537a0f8d8454e9f2"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "843ea4e3afff04dc": {
+   "en": "The stewards were busy elsewhere too: according to Formula One History, Sebastian Vettel was punished with 5 seconds for running Felipe Massa off the road.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 11962,
+     "length": 87,
+     "sha256": "143141525431baf590c1602ef00d533c4215fe2e29ff26038e2a5d175dee6cbf"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History is named for the penalty",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+      "offset": 11962,
+      "length": 87,
+      "sha256": "143141525431baf590c1602ef00d533c4215fe2e29ff26038e2a5d175dee6cbf"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

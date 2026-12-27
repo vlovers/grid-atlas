@@ -41,7 +41,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/features/2016/12/f1-2016-season-review-rosberg-hamilton.html",
+      "offset": 13584,
+      "length": 158,
+      "sha256": "d5e3652436df5ede0090897b29719eceb4523dd97c4e6dbafb27ce0444cba769"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2016-bahrain-grand-prix/",
+      "offset": 7504,
+      "length": 404,
+      "sha256": "6255a40f495fb5a73f127dd9c7158756c7ab7922cbbd7e337fca3ddb9a1f2b4e"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "6a9aca2f435cb0b5": {
    "en": "In his first Grand Prix he started twelfth, ran to the finish and took tenth place.",

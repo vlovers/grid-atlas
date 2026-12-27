@@ -161,7 +161,22 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "retirement cause in the result data; no injury or blame stated",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-belgian-grand-prix/",
+      "offset": 11942,
+      "length": 43,
+      "sha256": "8b67db1bf7fb502bf9daad75ee9e7df6e1ad73689ee2faef7a7a435cfe302315"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "a4a72d4088b8f54d": {
    "en": "Manor's second seat had passed from Rio Haryanto to Esteban Ocon, who was starting his first Grand Prix.",

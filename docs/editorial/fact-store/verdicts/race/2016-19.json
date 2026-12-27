@@ -35,7 +35,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-mexican-grand-prix/",
+      "offset": 11657,
+      "length": 124,
+      "sha256": "dd9e515d442e9875a71473072be900a7b931e38cca3bfd20ff36722910feea1e"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10639453/sebastian-vettel-relegated-to-fifth-at-mexican-gp-after-penalty",
+      "offset": 635,
+      "length": 570,
+      "sha256": "cd5a2d32d2d58558bb6d357342a09773d9e73d60379d9d5f22ee756d0c641f95"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "f0421c7471669d00": {
    "en": "Vettel then lost 10 seconds for changing line in the braking zone as Daniel Ricciardo attacked him, the first driver to be caught by the new rule written with Verstappen in mind.",
@@ -62,7 +82,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-mexican-grand-prix/",
+      "offset": 11782,
+      "length": 159,
+      "sha256": "daf024e7523312c377c23bb33de1759bc73ca67a871fb3402d906603646cb500"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2017/21/f1-frontline-mark-hughes",
+      "offset": 11264,
+      "length": 90,
+      "sha256": "886a2794c776e24bf2c21a64a1e00b936b94ba43db6825cf9c1f0195216a2907"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2017/21/f1-frontline-mark-hughes",
+      "offset": 11355,
+      "length": 108,
+      "sha256": "b728ef99374fac1ef7d6eb28ad159c3dfac694217fb58a54bb3d7d83ba14a93b"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "802d2bd3bb0ce250": {
    "en": "Verstappen, stripped of the podium, called Vettel \"a very frustrated guy\" and his defence against Ricciardo ridiculous.",
@@ -77,7 +123,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Verstappen's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10639453/sebastian-vettel-relegated-to-fifth-at-mexican-gp-after-penalty",
+      "offset": 1589,
+      "length": 243,
+      "sha256": "ca5de92a0d4b3affcc3aedbd9a75e3540da7882c8484e3b1d4e0960b027548d2"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "43ad282d03ac3c6b": {
    "en": "Vettel, for his part, thought that he had kept within acceptable limits.",
@@ -92,7 +153,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/ricciardo-inherits-third-after-vettel-penalised-for-erratic-driv.4ioHGUD0G2xyL13ai5A4o3",
+      "offset": 1598,
+      "length": 330,
+      "sha256": "943f3e1cbca3da0b35879c2579b43e0811f8db46952e621024d3cfa316f89ca4"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "6203a0131a3e8083": {
    "en": "So third place went to Ricciardo, who had crossed the finish line behind both of them.",

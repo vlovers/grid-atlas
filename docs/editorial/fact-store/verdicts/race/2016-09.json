@@ -50,21 +50,6 @@
    "checker": "race-checker-60",
    "checked_on": "2026-12-27"
   },
-  "0f50664ad27bd860": {
-   "en": "The stewards held Rosberg responsible and added 10 seconds to his time.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
-     "offset": 12074,
-     "length": 96,
-     "sha256": "fef1d83278b134f30ad7f37432705730119185903cdaaef98a915eed9555a789"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
-  },
   "e07f563a61597feb": {
    "en": "Rosberg disagreed: he had held the inside line and left room, he said, and was surprised that Hamilton turned in.",
    "verdict": "supported",
@@ -84,7 +69,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Rosberg's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+      "offset": 1723,
+      "length": 131,
+      "sha256": "cfc04d88f48c7b96aeac8203e77db7432a4818569039b0a651bbd5162543acb3"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+      "offset": 2677,
+      "length": 193,
+      "sha256": "10de90ca89be2a3e7bc84712a5e742d872ad86951be26b7954b19c2ee6636ed1"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "dfc3b2eb75264a74": {
    "en": "Their team boss, Toto Wolff, called the collision brainless.",
@@ -105,7 +111,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+      "offset": 3290,
+      "length": 111,
+      "sha256": "2dc33e3e56aa80787666c037f8ce1b8353d5c17208cb2466dfddc6a09e47b812"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/16730257/hamilton-wins-austria-last-lap-rosberg-clash",
+      "offset": 10303,
+      "length": 321,
+      "sha256": "d6f1bca1811118309229bc8d01a3e916138ef7649063038957f0cca048f82116"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "9c39bc7506a04d96": {
    "en": "The penalty did not move Rosberg a single place.",
@@ -120,7 +146,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-60",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "effect of the penalty on the classification only",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
+      "offset": 10337,
+      "length": 91,
+      "sha256": "722583a5d55769177e5c1230238a9f1602e063070cb156142d2d939006c43ac6"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   },
   "f89ea95d680911e9": {
    "en": "The crash itself had done the damage: Rosberg's lead over Hamilton fell from 24 points to 11.",
@@ -129,6 +170,36 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-60",
    "checked_on": "2026-12-27"
+  },
+  "3495faeb3323b81d": {
+   "en": "According to Formula One History, the stewards held Rosberg responsible and added 10 seconds to his time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
+     "offset": 12074,
+     "length": 96,
+     "sha256": "fef1d83278b134f30ad7f37432705730119185903cdaaef98a915eed9555a789"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History is named for the ruling; Rosberg's opposite view follows",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
+      "offset": 12074,
+      "length": 96,
+      "sha256": "fef1d83278b134f30ad7f37432705730119185903cdaaef98a915eed9555a789"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
