@@ -1,0 +1,80 @@
+{
+ "race_id": "2001-10",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "708052c2c0c602e5": {
+   "en": "Grandprix.com opened its account of Magny-Cours with a shrug: \"THE race started. The race finished.\"",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-2001.html",
+     "offset": 114,
+     "length": 17,
+     "sha256": "7cd9feaffb1c05b61c733d5e752244d504bb6c16f8a29578f1ca6abdc3189d9c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-2001.html",
+     "offset": 132,
+     "length": 18,
+     "sha256": "065ff184f6b353d814fb86f277a8c8dab1093eefe17d52da8523e2dcb37f8a2e"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "1b46f8a54bcf1517": {
+   "en": "The one thing to note, it went on, was Michael Schumacher's 50th Grand Prix victory. In the grandstands the noise and violence of the cars made a fine show; on television it was probably dull.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-2001.html",
+     "offset": 151,
+     "length": 94,
+     "sha256": "975da5f1b14a8e57efb8f781d428aba9c4ad17f707798b52dd2ac1b1747d04df"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-2001.html",
+     "offset": 246,
+     "length": 105,
+     "sha256": "219ba3a9193129d7a510a0d048f9c8569f798483e8951c484e63a45cf40d04ce"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-2001.html",
+     "offset": 352,
+     "length": 175,
+     "sha256": "375baa89f4bc1e52d0ac3c52402c07fd56384cb9c00c4d3de2fb9c07e8c10efe"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-2001.html",
+     "offset": 528,
+     "length": 150,
+     "sha256": "ae55d8088f02a1096f706b9e2db96a7775b2b585294b6e2341f9b9b6e2db46c5"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "6d3117087a5ed505": {
+   "en": "He had started second, beside his brother Ralf, who held pole for the first time, and got ahead through the pit stops, both times coming in a lap later.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2001-french-grand-prix/",
+     "offset": 2157,
+     "length": 112,
+     "sha256": "bce44f3a4613a7834be407064d120ce16cf550f01560d8b9f308ab514b63c297"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-2001.html",
+     "offset": 5572,
+     "length": 91,
+     "sha256": "401b32046545f0a48c4ab6792f1802014923b14cd07f76849f4900776b21b65c"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  }
+ }
+}
