@@ -739,7 +739,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report and season review written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-1998.html",
+      "offset": 2092,
+      "length": 138,
+      "sha256": "dc96db4f5c7a229b6eb56ab90a6c882fd53c40e2fe6e8ed267bdda3a7ca86ff6"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-sawards-review-of-1998.html",
+      "offset": 47994,
+      "length": 476,
+      "sha256": "b0a9abd1ded3f6a840a1ea1612b5e509bdfd2d2a7d5e98c5fa619efb1fbf5c0a"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

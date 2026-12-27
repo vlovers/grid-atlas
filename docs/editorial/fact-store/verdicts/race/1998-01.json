@@ -127,7 +127,28 @@
     }
    ],
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, April 1998, report written at the time, quoting Coulthard at the post-race press conference",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1998/14/modern-times/",
+      "offset": 6239,
+      "length": 95,
+      "sha256": "3cd6b95df4766cd9309cbfbaf4beb009adb52cd7725c4ef72d1f7a9c0485edff"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1998/14/modern-times/",
+      "offset": 6335,
+      "length": 39,
+      "sha256": "cc7f07a1c2ef47fc884a75cce05b86eef5adb5f22a4dc9719704ad249cd8358e"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "9a65f23b11e97552": {
    "en": "Not everybody told it that way: grandprix.com wrote simply that he had been ordered to move over.",
@@ -142,7 +163,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1998.html",
+      "offset": 1565,
+      "length": 81,
+      "sha256": "61d54148b32ec4caa523b8b2186b5b249c31a216fcf8272a80e8a727e2f69692"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "55f2661642fc98f0": {
    "en": "One review of the season went further and read it as an early sign that the Finn was McLaren's number one, and a heavy blow to Coulthard's confidence.",
@@ -169,22 +205,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
-  },
-  "2d5a401ec8abe5f9": {
-   "en": "The race organisers lodged an official complaint about the way the team had settled the order.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1998-australian-grand-prix/",
-     "offset": 10970,
-     "length": 201,
-     "sha256": "76558085be8ef5bb543ca00e3a32f7051a12a4be4a0dc93e110acbb4c23881c1"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, season review by Joe Saward, named in the sentence before",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-sawards-review-of-1998.html",
+      "offset": 1759,
+      "length": 90,
+      "sha256": "89da0cfc130cce1d28080dfac61bf6513c99faaa885ff7c099e9512d22bf8027"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-sawards-review-of-1998.html",
+      "offset": 1850,
+      "length": 92,
+      "sha256": "6bf384a82de854739b8d300ba1b7f17d48c663a38f76dd91cd58be0c3c0a54c2"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "b7b1e1ee8da58a10": {
    "en": "The argument was possible only because nobody else was near: the two McLarens had lapped the whole field.",
@@ -247,6 +289,36 @@
    ],
    "checker": "race-checker-42",
    "checked_on": "2026-12-27"
+  },
+  "d4c61ecbf3df7770": {
+   "en": "According to formulaonehistory.com, the race organisers lodged an official complaint about the way the team had settled the order.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1998-australian-grand-prix/",
+     "offset": 10970,
+     "length": 201,
+     "sha256": "76558085be8ef5bb543ca00e3a32f7051a12a4be4a0dc93e110acbb4c23881c1"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-32",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1998-australian-grand-prix/",
+      "offset": 10970,
+      "length": 201,
+      "sha256": "76558085be8ef5bb543ca00e3a32f7051a12a4be4a0dc93e110acbb4c23881c1"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

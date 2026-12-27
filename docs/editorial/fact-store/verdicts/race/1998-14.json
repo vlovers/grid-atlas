@@ -107,7 +107,28 @@
    ],
    "f1db": "pinned archive row",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a spin and brake trouble with no injury or blame, points level also in F1DB",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1998.html",
+      "offset": 2059,
+      "length": 51,
+      "sha256": "8792b8238ab47f7056dcbd9fd8e99683c7761bf8901ff69386925b49873d7e4f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1998.html",
+      "offset": 2111,
+      "length": 47,
+      "sha256": "1890ab8b1f4dbfcc1744a5cef688fc4a385aae35623223add467ed3321ce5d1f"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

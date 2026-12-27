@@ -130,7 +130,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1998.html",
+      "offset": 2058,
+      "length": 191,
+      "sha256": "4192d6f334531b55570638d5a75fea06a475b36fbda23d4739ffe5f461de8e92"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "78afbd4bcaecb2a3": {
    "en": "It arrived very late, and the stewards issued it badly.",
@@ -145,22 +160,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
-  },
-  "a18504670d2ef630": {
-   "en": "Ferrari's tacticians exploited the muddle: they did not call him in when told, but waited until the final lap.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/british-gp-1998.html",
-     "offset": 2250,
-     "length": 195,
-     "sha256": "af59b9af145147f6115f268eefdc892ec1ded2b0443717504eb39040a70c8358"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1998.html",
+      "offset": 2250,
+      "length": 195,
+      "sha256": "af59b9af145147f6115f268eefdc892ec1ded2b0443717504eb39040a70c8358"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "fed46534b2df6a38": {
    "en": "So Schumacher was already in the pit lane when he won, on his way to serve a penalty that could no longer be carried out.",
@@ -175,7 +190,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1998.html",
+      "offset": 2446,
+      "length": 140,
+      "sha256": "870a0afd05de6ad495cfdcd3a1ca19fe51f17d701aa38b124df3d51768ec9b96"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "3193f320b52a10fe": {
    "en": "The stewards could not take the victory away. They had to withdraw the penalty, and later handed in their licences.",
@@ -196,7 +226,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1998.html",
+      "offset": 2587,
+      "length": 61,
+      "sha256": "2293de659ec81b2460adc3dc72138eb4cd69fb7aef2241340aefb4c47058b6fa"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1998.html",
+      "offset": 2649,
+      "length": 81,
+      "sha256": "47982311521b28b3f13cbe68d7deeaa2504a48e71dd3e52a29102a9d2d701047"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "02b03df6e7dd84b2": {
    "en": "It mattered in the championship: Häkkinen's lead over Schumacher was now two points.",
@@ -231,7 +282,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "The Irish Times, 29 July 1998, quoting the FIA statement",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/mclaren-appeal-rejected-by-fia-1.178099",
+      "offset": 249,
+      "length": 139,
+      "sha256": "8a93263cee733304135299e6ce4743330406ab3d3f0695559e0ab6b781639a0c"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/mclaren-appeal-rejected-by-fia-1.178099",
+      "offset": 389,
+      "length": 184,
+      "sha256": "e0fee8e1146f627d851558b1516f31a2e4cc4f2cf9d527ce886a87b3c480d365"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/mclaren-appeal-rejected-by-fia-1.178099",
+      "offset": 671,
+      "length": 164,
+      "sha256": "740379a57d221d5b9a551c8ad7d2fa9db2158fc295d6e1b088df882f6138253d"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "7016cd38d95898a1": {
    "en": "The Schumacher family had a second result to enjoy.",
@@ -262,7 +340,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an undisputed technical exclusion from qualifying times, grid place also in F1DB",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1998-british-grand-prix/",
+      "offset": 7285,
+      "length": 151,
+      "sha256": "299a45e0c84cf95e7ad5614f3efbd76deb93af7faa3d6dea6582b880fa6a84cc"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "390cf011e82e06df": {
    "en": "He finished sixth, and after eight races without one Jordan had its first point of the season.",
@@ -284,6 +377,36 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-42",
    "checked_on": "2026-12-27"
+  },
+  "3457f9086bbb2fa7": {
+   "en": "According to grandprix.com, Ferrari's tacticians took advantage of the muddle: they ignored the order and brought him in on the final lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1998.html",
+     "offset": 2250,
+     "length": 195,
+     "sha256": "af59b9af145147f6115f268eefdc892ec1ded2b0443717504eb39040a70c8358"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-32",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1998.html",
+      "offset": 2250,
+      "length": 195,
+      "sha256": "af59b9af145147f6115f268eefdc892ec1ded2b0443717504eb39040a70c8358"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

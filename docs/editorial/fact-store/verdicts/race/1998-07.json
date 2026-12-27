@@ -27,7 +27,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1998.html",
+      "offset": 860,
+      "length": 141,
+      "sha256": "7ae4d8dd823166082d530c0c91ca771c5c44c873f6cadd66cc662317d6bb0e93"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1998.html",
+      "offset": 1002,
+      "length": 113,
+      "sha256": "02ed546d045e5d54812a8150b11b2432efdff0485b7d78bee29822bf6249bd94"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1998.html",
+      "offset": 1116,
+      "length": 74,
+      "sha256": "0938eb8c975f1e246d437b5c94e962b13da6c7405d93bd6b768c604f6428e427"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "7561816d6c52ed2e": {
    "en": "Häkkinen's race was over at once on the second attempt, and Coulthard, leading, later slowed with a throttle linkage problem.",
@@ -84,7 +111,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1998.html",
+      "offset": 1995,
+      "length": 129,
+      "sha256": "7b84497d4aeccccb1704d876d54ddf81766a9d503ee3e40da391c7401bd9ace1"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "d355c450f86107b1": {
    "en": "The results list his retirement after 20 laps as a spin.",
@@ -108,7 +150,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1998.html",
+      "offset": 2125,
+      "length": 65,
+      "sha256": "0f5f6616e6219e60843c7e7f866307b3989fccb43dae3dfd4a4de9f9c882467f"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "bcac7bcbeadcb523": {
    "en": "He came out of it third, behind Hill, passed the Jordan, hunted down Giancarlo Fisichella and got ahead for good in the last round of pit stops.",
@@ -231,7 +288,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a team's change of driver, no death, injury, blame or legal matter",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1998.html",
+      "offset": 2721,
+      "length": 72,
+      "sha256": "6d243d3e33182d0fda4fef98956ce420e6c7b24b0fe7a017a94d47d3538fd15c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1998-canadian-grand-prix/",
+      "offset": 10801,
+      "length": 95,
+      "sha256": "33df3876305472ca307d45946aa498502397e4ba85dcfcf9e6087a7d3a36c059"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

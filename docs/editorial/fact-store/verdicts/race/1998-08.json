@@ -29,7 +29,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1998.html",
+      "offset": 410,
+      "length": 117,
+      "sha256": "63ed606f8690028dd57dccf6ac3b28d4ee5ec1a33531a81d94b3ca44a539150b"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "023599f9d0b73b5b": {
    "en": "Jos Verstappen, newly back on the grid with Stewart, stalled just as the lights were about to release the field.",

@@ -55,7 +55,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time, giving Ferrari's grounds of protest",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 565,
+      "length": 288,
+      "sha256": "350029c780ece0c9a0b1809b25a12eb6b161641cb5864921c4463d4d6b36217c"
+     },
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 854,
+      "length": 59,
+      "sha256": "1f60d62602026f093f4059cf36bcb2e429e16c778a78e1d432a02ca5f6a349ed"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "03513436c54c162a": {
    "en": "Sauber and Minardi filed identical protests.",
@@ -118,7 +139,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time, giving the stewards' decision",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 1604,
+      "length": 131,
+      "sha256": "db4543c48b97c9b61647d73c9638e397b71e5f70bb73954233d5d7a88d3ff7ec"
+     },
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 1736,
+      "length": 65,
+      "sha256": "cf0ba02722de2a095119cdcd12e2fda1412b52b0ff85e41f17b24b4db2d53645"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "00c3a98316e2d47a": {
    "en": "They also censured the three protesting teams for suggesting it was unsafe.",
@@ -133,7 +175,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/politics-in-brazil.html",
+      "offset": 1802,
+      "length": 96,
+      "sha256": "8eb04a87a8257e5a968717795f8051a9406920ed4625dc3735c124c32b459b8b"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "ebc5664be7bd589b": {
    "en": "McLaren decided not to appeal.",
@@ -184,8 +241,8 @@
    "checker": "race-checker-42",
    "checked_on": "2026-12-27"
   },
-  "dd95b2b43f2b2950": {
-   "en": "Not everyone thought the matter closed: one account called the precedent set by the stewards the most dangerous thing in Brazil, and said the ruling left the paddock suspecting that the governing body wanted to help Ferrari catch up.",
+  "1029e3c26ecb404d": {
+   "en": "Not everyone thought the matter closed: a season review on grandprix.com called the precedent set by the stewards the most dangerous thing in Brazil, and said the decision did much to make the paddock believe that the governing body was trying to help Ferrari catch up.",
    "verdict": "supported",
    "evidence": [
     {
@@ -195,9 +252,24 @@
      "sha256": "72d76368c7aef048bac73463465e689a0c501dd5a78fdafa12f7bba4fffa273a"
     }
    ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-32",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com season review written by Joe Saward at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-sawards-review-of-1998.html",
+      "offset": 8491,
+      "length": 200,
+      "sha256": "72d76368c7aef048bac73463465e689a0c501dd5a78fdafa12f7bba4fffa273a"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

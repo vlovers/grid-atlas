@@ -55,22 +55,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
-  },
-  "07b309e1797924e9": {
-   "en": "Ferrari spoke of brake trouble as Irvine's pace fell away.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1998-austrian-grand-prix/",
-     "offset": 10601,
-     "length": 136,
-     "sha256": "1e220227b8aeaab4ab055b9b22f78ce25d4998f14c95f857e2202b8b04d0d1a5"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1998.html",
+      "offset": 2217,
+      "length": 54,
+      "sha256": "caad7f704136a0959f10d262d8b00975afd812b3ed4f7077973eb6c25768a955"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "9db29049a0c6403c": {
    "en": "A review of the season had no doubt and called it a charade, and noted that afterwards Max Mosley, president of the FIA, was prepared to accept team orders of some sorts.",
@@ -85,7 +85,52 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com season review written by Joe Saward at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-sawards-review-of-1998.html",
+      "offset": 7024,
+      "length": 227,
+      "sha256": "bff0c4a896c7f2b81110b9f15ce473838541245f65c0dd8d7dbbc64ee2974872"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "62de1bb7c015a05c": {
+   "en": "According to formulaonehistory.com, Ferrari reported brake trouble as Irvine's pace fell away.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1998-austrian-grand-prix/",
+     "offset": 10601,
+     "length": 136,
+     "sha256": "1e220227b8aeaab4ab055b9b22f78ce25d4998f14c95f857e2202b8b04d0d1a5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-32",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1998-austrian-grand-prix/",
+      "offset": 10601,
+      "length": 136,
+      "sha256": "1e220227b8aeaab4ab055b9b22f78ce25d4998f14c95f857e2202b8b04d0d1a5"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

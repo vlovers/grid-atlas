@@ -38,21 +38,6 @@
    "checker": "race-checker-42",
    "checked_on": "2026-12-27"
   },
-  "665b909a2d72d714": {
-   "en": "There was talk in the paddock that such a lap looked \"a little fishy\", but the FIA passed the car as legal.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-1998.html",
-     "offset": 654,
-     "length": 107,
-     "sha256": "93f6ca860c3387b5b043cd86e58ddae33877c54ede729575665fece273bcf592"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
-  },
   "dd460e0782e3f8e7": {
    "en": "Then the advantage was lost before a corner had been turned.",
    "verdict": "supported",
@@ -228,6 +213,36 @@
    ],
    "checker": "race-checker-42",
    "checked_on": "2026-12-27"
+  },
+  "410684357400c8b2": {
+   "en": "According to grandprix.com, there was talk in the paddock that such a lap looked \"a little fishy\", but the FIA passed the car as legal.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1998.html",
+     "offset": 654,
+     "length": 107,
+     "sha256": "93f6ca860c3387b5b043cd86e58ddae33877c54ede729575665fece273bcf592"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-32",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1998.html",
+      "offset": 654,
+      "length": 107,
+      "sha256": "93f6ca860c3387b5b043cd86e58ddae33877c54ede729575665fece273bcf592"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

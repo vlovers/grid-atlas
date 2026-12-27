@@ -53,7 +53,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-the-massive-belgian-grand-prix-pile-up.6KDdfJwzlBgGKM0BqnEew0",
+      "offset": 1801,
+      "length": 232,
+      "sha256": "aaf50c316ca421141e45f9fa51ee8a882267648a9b159a25ba3bf8cecc73b2f0"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
+      "offset": 735,
+      "length": 112,
+      "sha256": "ef8b65728f12eb1b358f1c7f06081d76ffc7f78a0171316d678a95d70a5f08af"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "344c1943f3bf3e5d": {
    "en": "Why he lost control depends on whom one reads.",
@@ -88,7 +108,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula 1's website",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-the-massive-belgian-grand-prix-pile-up.6KDdfJwzlBgGKM0BqnEew0",
+      "offset": 1527,
+      "length": 273,
+      "sha256": "e914b01f3b507bdaa2f71e221e7da37964502715c6b3925019b9600e275371ef"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "607e089e0b5b9ba8": {
    "en": "Simon Arron of Motor Sport, recalling the day, believed the Scot was nudged, most likely by Eddie Irvine, though he allowed it was hard to be sure.",
@@ -109,7 +144,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Simon Arron, Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
+      "offset": 1297,
+      "length": 214,
+      "sha256": "bf2d0bea654d19774e4772157a2948313f8deb2197f6f525b058bf7d44a0b072"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
+      "offset": 57,
+      "length": 48,
+      "sha256": "059b5520d1b7f542504ce2e5406895fa785c3766d4511852149b68289ec48882"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "f3bd1daae2cc2c62": {
    "en": "What followed lasted about 15 seconds.",
@@ -278,22 +334,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
-  },
-  "e176dd9f6899390f": {
-   "en": "Arron suspected that Schumacher had perhaps helped him round with a gentle nudge.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
-     "offset": 2677,
-     "length": 484,
-     "sha256": "20c41cb00c18f13a5dae86cc0512be98ab20643faae782f8c12ef3cc3ec50230"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
+      "offset": 1150,
+      "length": 119,
+      "sha256": "21a2d885da9a8543b7a07a91746e8202cdf21c5a33c8e3e2eb51ae1ddbc27b11"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "f3a8dd4397ed49f6": {
    "en": "Coulthard, back on the grid, then collided with Alexander Wurz and had to pit for repairs.",
@@ -364,7 +420,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
+      "offset": 1682,
+      "length": 110,
+      "sha256": "4e2fa2478c6f9cd44fbc02d237f96972faafcd03da789a5787688cb16a1fab29"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
+      "offset": 1793,
+      "length": 100,
+      "sha256": "8c818fbd1ace46651b28062a01811947ca5a348fdab933751dfc4b7e8d7910f0"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "ac164868bfd5bf47": {
    "en": "On lap 25, nearly 40 seconds clear, Schumacher came up to lap Coulthard.",
@@ -400,7 +477,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
+      "offset": 1972,
+      "length": 90,
+      "sha256": "ee948ac322052ee534ddeccff048b3834f6721fc3ae063f803081a432af83ac8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1998-belgian-grand-prix/",
+      "offset": 10333,
+      "length": 125,
+      "sha256": "460cfd50566a883b896f2eba7032c04f3d2cb9b08077cd22b443fc4f25ec1e1c"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "2a88e31372d70372": {
    "en": "The Ferrari's front right wheel was gone, and Schumacher drove to the pits on the other three, climbed out, marched to the McLaren garage and screamed abuse at Coulthard.",
@@ -421,7 +518,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
+      "offset": 1972,
+      "length": 90,
+      "sha256": "ee948ac322052ee534ddeccff048b3834f6721fc3ae063f803081a432af83ac8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
+      "offset": 2063,
+      "length": 129,
+      "sha256": "922e497a59a2129b569acc72bdeab5c90affcd287a2aa74c0a4271f959e7ef55"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "66fd032fc77cb94c": {
    "en": "Whose fault it was, he evidently had no doubt; PistonHeads, looking back, notes that Coulthard had lifted off to be lapped but stayed on the racing line.",
@@ -442,7 +560,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "PistonHeads",
+    "evidence": [
+     {
+      "url": "https://www.pistonheads.com/news/general-pistonheads/spa-team-orders-time-for-tea/30717",
+      "offset": 727,
+      "length": 50,
+      "sha256": "b53df2328f23473859bacdba4198096a5c4497064f45a0469109240ac8d0ba92"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1998.html",
+      "offset": 2063,
+      "length": 129,
+      "sha256": "922e497a59a2129b569acc72bdeab5c90affcd287a2aa74c0a4271f959e7ef55"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "f933ba31a70770eb": {
    "en": "A review of the season put the blame on the German, who had blown it by running into the Scot.",
@@ -457,7 +596,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com season review written by Joe Saward at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-sawards-review-of-1998.html",
+      "offset": 1179,
+      "length": 225,
+      "sha256": "69e4cbcab07d92c7d203d222f03fe928912dca09d54fa7aed04d433c79e75cb5"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "350d2ad89f6956c0": {
    "en": "A title lead that had seemed within reach was gone, and neither contender would score.",
@@ -587,7 +741,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a driver's radio request to his team boss, no blame or dispute",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-2007/71/profile-jordan-198/",
+      "offset": 405,
+      "length": 346,
+      "sha256": "70dcb8e5c7e28fa5fd8e3b94f350a52c7039e907a6bcbf4302c4ef1d3d4c37bb"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "80673fd8b951ea42": {
    "en": "\"If we race, if we do race, we could end up with nothing,\" he said.",
@@ -622,7 +791,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-42",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "PistonHeads",
+    "evidence": [
+     {
+      "url": "https://www.pistonheads.com/news/general-pistonheads/spa-team-orders-time-for-tea/30717",
+      "offset": 1650,
+      "length": 98,
+      "sha256": "977c6e11aab89358b04fd55e95cb41cfa3666706cd6c3a88a15eb19dd2cf3fee"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1998-belgian-grand-prix/",
+      "offset": 10648,
+      "length": 107,
+      "sha256": "cfd1c8b1baa954d33bf55971b556b8e1caa03c757b4a6d0e0fab3f31714db9b1"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   },
   "dc705c1f20fc91dd": {
    "en": "Hill kept his team-mate behind by less than a second at the line, and a delighted Jean Alesi brought Sauber home third.",
@@ -698,6 +888,48 @@
    ],
    "checker": "race-checker-42",
    "checked_on": "2026-12-27"
+  },
+  "345a8baaa7513744": {
+   "en": "Arron of Motor Sport suspected that Schumacher had perhaps helped him round with a gentle nudge.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
+     "offset": 2677,
+     "length": 484,
+     "sha256": "20c41cb00c18f13a5dae86cc0512be98ab20643faae782f8c12ef3cc3ec50230"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
+     "offset": 0,
+     "length": 355,
+     "sha256": "c5aad095427a2aaa4e01497494e668efb98c24706c78cdf29c6e03df99f0690b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-32",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Simon Arron, Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
+      "offset": 2677,
+      "length": 484,
+      "sha256": "20c41cb00c18f13a5dae86cc0512be98ab20643faae782f8c12ef3cc3ec50230"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/12-car-pile-and-jordan-1-2",
+      "offset": 0,
+      "length": 355,
+      "sha256": "c5aad095427a2aaa4e01497494e668efb98c24706c78cdf29c6e03df99f0690b"
+     }
+    ],
+    "checker": "race-sensitive-32",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
