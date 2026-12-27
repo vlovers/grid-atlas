@@ -35,7 +35,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Tyrepress news written at the time",
+    "evidence": [
+     {
+      "url": "https://tyrepress.com/2003/09/f1-tyre-ruling-causes-controversy",
+      "offset": 1028,
+      "length": 261,
+      "sha256": "f7813f0ddd207ea90477d774a3014eb99dbd059d564c893b37679e3632957096"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "06f8dc1aebfbf42c": {
    "en": "Within days the company had designed and made a narrower front tyre.",
@@ -84,22 +99,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
-  },
-  "2565421df7f9a6cd": {
-   "en": "The FIA took no action in the end, but, grandprix.com wrote, the blow had knocked Michelin off course, just as intended, and badly upset the work its teams had planned on their cars.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
-     "offset": 1582,
-     "length": 351,
-     "sha256": "70a9387a59a1399cc9a8113d7d7ceed66bfc832ec262653f866c352c935696a0"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "both positions as reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+      "offset": 1245,
+      "length": 264,
+      "sha256": "05460a06d880393723e56311819c45ec442bcac7dea9616e75a183e567f0246c"
+     },
+     {
+      "url": "https://www.grandprix.com/news/ferrari-admits-michelin-complaint.html",
+      "offset": 1952,
+      "length": 321,
+      "sha256": "eac38528aaa98c47660280b86c98a084dc4c918b2bf22cf83c29d36ddb5a4d6b"
+     },
+     {
+      "url": "https://tyrepress.com/2003/09/f1-tyre-ruling-causes-controversy",
+      "offset": 1644,
+      "length": 341,
+      "sha256": "73dd9ef3ff619d004c2aa42be7c41847d0c085dfc5bdfe66e8ea594f1afcfacb"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "59bd4abae82b2a49": {
    "en": "When the teams gathered in Italy, Ferrari was suddenly competitive again, partly because of the track and partly, the same report had no doubt, because of the upheaval.",
@@ -140,7 +167,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+      "offset": 2762,
+      "length": 187,
+      "sha256": "f2d2b4e94b15e1ca4b6d9e60e1f818b6f1b84826a6e9c589e9281f599f24b38a"
+     },
+     {
+      "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+      "offset": 2950,
+      "length": 134,
+      "sha256": "dbdf5af630f4e9d6c64577e24374caeded1ad29c854d514ac1d7b22c55e45882"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "74588f5779d502dd": {
    "en": "Bridgestone did not stand still either: \"It makes no sense to be conservative,\" said its technical manager, Hisao Suganuma, promising something new.",
@@ -197,8 +245,53 @@
    "checker": "race-checker-47",
    "checked_on": "2026-12-27"
   },
-  "11a5158b2112e707": {
-   "en": "Montoya had lost his team-mate on Saturday, when Ralf Schumacher, hurt in a testing crash, was declared unfit and test driver Marc Gené took over.",
+  "4c512503ad224ab4": {
+   "en": "Michael Schumacher won by 5.3 seconds, his first victory since Canada in June, and the lead was three points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2003.html",
+     "offset": 77,
+     "length": 335,
+     "sha256": "524820e84b5273c213f204382167d82055a9ec217c6a01e3681c20aef9501e25"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "e5650f826c8132e5": {
+   "en": "The FIA took no action in the end, but, grandprix.com wrote, the blow had knocked Michelin off course, just as intended, and badly upset the work its teams had planned on their cars.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+     "offset": 1582,
+     "length": 351,
+     "sha256": "70a9387a59a1399cc9a8113d7d7ceed66bfc832ec262653f866c352c935696a0"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-37",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence; Ukrainian now says whose work was disrupted",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+      "offset": 1582,
+      "length": 351,
+      "sha256": "70a9387a59a1399cc9a8113d7d7ceed66bfc832ec262653f866c352c935696a0"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "20d897d2c320dd9d": {
+   "en": "Montoya had lost his team-mate on Saturday, when Ralf Schumacher, who had crashed in testing, was declared unfit, according to formulaonehistory.com, and test driver Marc Gené took over.",
    "verdict": "supported",
    "evidence": [
     {
@@ -214,24 +307,30 @@
      "sha256": "f96f92b76aa7a53cd896f3b1bf964c4e687dd9ccdbbee475f6d48ab41dd1bf65"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
-  },
-  "4c512503ad224ab4": {
-   "en": "Michael Schumacher won by 5.3 seconds, his first victory since Canada in June, and the lead was three points.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-2003.html",
-     "offset": 77,
-     "length": 335,
-     "sha256": "524820e84b5273c213f204382167d82055a9ec217c6a01e3681c20aef9501e25"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-37",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2003-italian-grand-prix/",
+      "offset": 3551,
+      "length": 104,
+      "sha256": "458d48aefe294bd3efdbec76444fbfddfae8e13f8f37899b7e33ff14e11abc3a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-italian-grand-prix/",
+      "offset": 3656,
+      "length": 72,
+      "sha256": "f96f92b76aa7a53cd896f3b1bf964c4e687dd9ccdbbee475f6d48ab41dd1bf65"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

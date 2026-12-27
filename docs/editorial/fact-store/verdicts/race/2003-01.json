@@ -173,7 +173,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2003.html",
+      "offset": 1171,
+      "length": 183,
+      "sha256": "6001d13716c76c335e610f0ee4d783eb964df52bbe5e5e25685f6f6ef6394f0c"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "6d86ab24ca106d9c": {
    "en": "Kimi Räikkönen, starting from the pit lane, went off a couple of times and collected a penalty for speeding in the pits.",

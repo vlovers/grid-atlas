@@ -207,7 +207,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2003.html",
+      "offset": 2314,
+      "length": 211,
+      "sha256": "0e549825969ea25e66fc4e04420b88f79f6f8f2a11b073bdd767561aa306a273"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2003-race-report-one-of-those-days.html",
+      "offset": 2215,
+      "length": 441,
+      "sha256": "85e74e74fff2b2852db3f0c72b722c7c678505ebb83ca44efd5e1d617bf295e6"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "e5c1b17ea70230bd": {
    "en": "For Schumacher, the world champion, it was the first race he had failed to finish in nearly two years.",
@@ -260,21 +281,6 @@
      "sha256": "8b0bf76d9ab10c1485a1266caa0c5cb5782ae1728f322a5a92c1cd5dcda5d7b5"
     }
    ],
-   "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
-  },
-  "223a89d3ae16f6f2": {
-   "en": "Jordan, a team short of money that season, saw its chance in the chaos.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
-     "offset": 4894,
-     "length": 235,
-     "sha256": "f46255c655e4745ebf0ddbb17f678a1f430349c44b3900e4e2ec930e48895b50"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-47",
    "checked_on": "2026-12-27"
   },
@@ -536,49 +542,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
-  },
-  "2592e2e6d9dbabc5": {
-   "en": "Fernando Alonso, running third for Renault after serving a penalty for overtaking under a yellow flag, arrived, hit one of the loose wheels and crashed violently into the barriers.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
-     "offset": 4302,
-     "length": 119,
-     "sha256": "60f9e260493c2c3ef3e0a940da6c5c90a6b88c4ee2b8b63e2905a2c35eac7a54"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
-     "offset": 4467,
-     "length": 130,
-     "sha256": "a25ea068be66315eda04e70bf941ebe2bd6ef423fda4da6cc84a1de79c5d243d"
-    },
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-2003.html",
-     "offset": 470,
-     "length": 92,
-     "sha256": "d9d5756da83ed37d38478ebd0de3d01721bbc57018d28febe820619f6feb384a"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
-  },
-  "f2c854d9d01f5584": {
-   "en": "He left the circuit on a stretcher.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
-     "offset": 4422,
-     "length": 44,
-     "sha256": "6911c3c651a44fa8244c79d1ee2f7c92f82a4a229ab92c6eb33f2fa98960967e"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
+      "offset": 4086,
+      "length": 129,
+      "sha256": "ceaf129b95086afa2a86308a98736c6aba22427ebd593e580ae53ce5a34d9509"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2003.html",
+      "offset": 365,
+      "length": 104,
+      "sha256": "1131d3f7177d2af480206fa844dbbb2d748a6a2f51b68cfbcfe1976a1796207c"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "426b4e4e31004cf1": {
    "en": "The red flag came out at once, and neither man was seriously hurt.",
@@ -599,7 +583,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2003.html",
+      "offset": 563,
+      "length": 48,
+      "sha256": "24f79ec64e5096033bba4876d6ae05a3c6562097a58524da0299b80a77af9404"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2003.html",
+      "offset": 612,
+      "length": 68,
+      "sha256": "ef585f47675d51805f2d2f2c1107f3a768b83aa40662638f30ffb718542490c2"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "8d15bd90ab22144e": {
    "en": "With more than three quarters of the distance done, there would be no restart.",
@@ -730,7 +735,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
+      "offset": 6088,
+      "length": 134,
+      "sha256": "659acd5b5af5a2e0fadfce83e6627245c491b382a33eaf5860ef2b54daa4d85c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-brazilian-grand-prix/",
+      "offset": 1992,
+      "length": 156,
+      "sha256": "cacb9ef47765f3bffe3e2744a264b231edd618d158130e53aeec7a90b696a251"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-brazilian-grand-prix/",
+      "offset": 12327,
+      "length": 354,
+      "sha256": "b225c4c1efb4804fe49213db506045af150d0a91e3f8cc26b51f9dbd0efc9574"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "ab297e8132a05d4d": {
    "en": "Räikkönen, who had collected the trophy in Brazil, gave it to him on the start line at Imola, before practice for the next round.",
@@ -800,6 +831,107 @@
    ],
    "checker": "race-checker-47",
    "checked_on": "2026-12-27"
+  },
+  "0908df2ac9030bd1": {
+   "en": "Jordan, by then very short of cash as Motor Sport put it, saw its chance in the chaos.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
+     "offset": 4894,
+     "length": 235,
+     "sha256": "f46255c655e4745ebf0ddbb17f678a1f430349c44b3900e4e2ec930e48895b50"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-37",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
+      "offset": 4894,
+      "length": 235,
+      "sha256": "f46255c655e4745ebf0ddbb17f678a1f430349c44b3900e4e2ec930e48895b50"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c086407215976c3c": {
+   "en": "Fernando Alonso, running third for Renault, arrived, hit one of the loose wheels and crashed violently into the barriers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
+     "offset": 4302,
+     "length": 119,
+     "sha256": "60f9e260493c2c3ef3e0a940da6c5c90a6b88c4ee2b8b63e2905a2c35eac7a54"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2003.html",
+     "offset": 470,
+     "length": 92,
+     "sha256": "d9d5756da83ed37d38478ebd0de3d01721bbc57018d28febe820619f6feb384a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-37",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
+      "offset": 4302,
+      "length": 119,
+      "sha256": "60f9e260493c2c3ef3e0a940da6c5c90a6b88c4ee2b8b63e2905a2c35eac7a54"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2003.html",
+      "offset": 470,
+      "length": 92,
+      "sha256": "d9d5756da83ed37d38478ebd0de3d01721bbc57018d28febe820619f6feb384a"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "231e05263b5c61b7": {
+   "en": "He left the circuit, Motor Sport records, on a stretcher.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
+     "offset": 4422,
+     "length": 44,
+     "sha256": "6911c3c651a44fa8244c79d1ee2f7c92f82a4a229ab92c6eb33f2fa98960967e"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-37",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/rain-fire-and-winds-change-2003-brazilian-gp-may-be-f1s-craziest-race/",
+      "offset": 4422,
+      "length": 44,
+      "sha256": "6911c3c651a44fa8244c79d1ee2f7c92f82a4a229ab92c6eb33f2fa98960967e"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

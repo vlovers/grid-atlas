@@ -75,7 +75,34 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2003.html",
+      "offset": 6263,
+      "length": 70,
+      "sha256": "d01a01a77ea2a544823636cb9c2f18d2d5b61e423cdc3168769d346de6380c88"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2003.html",
+      "offset": 6334,
+      "length": 109,
+      "sha256": "8299a1c6e87a81ea036f4b76f2049e414dcafb294a9aa6cdb97199ea6a0c72a0"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2003.html",
+      "offset": 6444,
+      "length": 90,
+      "sha256": "442b5f5b4ed0c41cc1c5e6a142cdb6d5997f21be71b5fb9ec31aa311fe9e13fd"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "9bbe8e755c9e1a10": {
    "en": "The theory was that fuel left in the nozzle spilled as it was pushed onto Schumacher's car and caught fire.",
@@ -174,7 +201,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2003.html",
+      "offset": 2403,
+      "length": 183,
+      "sha256": "3691ebd77d39da9f3e014dbdf8499fe20609e306a67e2828c0b562f3e6ad4da3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2003.html",
+      "offset": 2587,
+      "length": 167,
+      "sha256": "e528b5766c587bc8edd446b82f6dc4932af92fe6f58b933ddaa13e78258db7ca"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2003.html",
+      "offset": 2755,
+      "length": 38,
+      "sha256": "106905086d3347b0212162f56b73f8e567ef06305ec0f338ebc63b37a0ab1e05"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "ddf1319f173a9808": {
    "en": "He was given a 10-second stop-go and still finished seventh.",
@@ -195,7 +249,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report of the stewards' penalty, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2003.html",
+      "offset": 2986,
+      "length": 131,
+      "sha256": "ad12176fc77f525583d6dcbb0b917a069dd4869f956d919672cff17e520f0fbb"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2003.html",
+      "offset": 9576,
+      "length": 202,
+      "sha256": "1097509e9d37c09aaf8a79c0c961cbce0df82a27ff85531e4a1f2ae3059129f2"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "69ffab59aed2b78a": {
    "en": "The stakes were high: Schumacher had come to Austria just four points behind Kimi Räikkönen, and after the fire and the Ferraris' troubled pit stops Juan Pablo Montoya was in front.",

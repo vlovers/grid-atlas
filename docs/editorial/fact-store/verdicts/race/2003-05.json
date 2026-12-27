@@ -2,27 +2,6 @@
  "race_id": "2003-05",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "91ad79b6f2e43996": {
-   "en": "The F2003-GA that Ferrari brought to Barcelona carried the initials of Gianni Agnelli, who had died earlier that year.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2003-spanish-grand-prix/",
-     "offset": 3311,
-     "length": 115,
-     "sha256": "2a22b001d4e6e8828843286285c71bafa050277403a2d0ff993684bd93708f0c"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2003-spanish-grand-prix/",
-     "offset": 3427,
-     "length": 67,
-     "sha256": "ac9a6cdf8ea994f3238d0f4f766760a3dffe566637f9b019385130a170d4eb74"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
-  },
   "8d631e82b9ec384b": {
    "en": "It was needed: Michael Schumacher arrived third in the standings, 14 points behind Kimi Räikkönen.",
    "verdict": "supported",
@@ -277,6 +256,48 @@
    ],
    "checker": "race-checker-47",
    "checked_on": "2026-12-27"
+  },
+  "af16e666a4c391ca": {
+   "en": "The F2003-GA that Ferrari brought to Barcelona carried the initials of Gianni Agnelli.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2003-spanish-grand-prix/",
+     "offset": 3311,
+     "length": 115,
+     "sha256": "2a22b001d4e6e8828843286285c71bafa050277403a2d0ff993684bd93708f0c"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2003-spanish-grand-prix/",
+     "offset": 3427,
+     "length": 67,
+     "sha256": "ac9a6cdf8ea994f3238d0f4f766760a3dffe566637f9b019385130a170d4eb74"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-37",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "naming of the car only; the death detail had one publisher and is dropped",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2003-spanish-grand-prix/",
+      "offset": 3311,
+      "length": 115,
+      "sha256": "2a22b001d4e6e8828843286285c71bafa050277403a2d0ff993684bd93708f0c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-spanish-grand-prix/",
+      "offset": 3427,
+      "length": 67,
+      "sha256": "ac9a6cdf8ea994f3238d0f4f766760a3dffe566637f9b019385130a170d4eb74"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

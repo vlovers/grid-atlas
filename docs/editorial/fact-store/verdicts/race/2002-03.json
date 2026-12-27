@@ -298,14 +298,8 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "formulaonehistory.com, named in the sentence",
+    "why": "formulaonehistory.com, named in the sentence; no injury claimed",
     "evidence": [
-     {
-      "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
-      "offset": 8819,
-      "length": 93,
-      "sha256": "ed0404c6a4637e6204c69cc5f23c803fb43a826bff409a86a8072d150658e704"
-     },
      {
       "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
       "offset": 8913,
@@ -317,9 +311,15 @@
       "offset": 8974,
       "length": 157,
       "sha256": "c1395c0ed4a7796ac598e55ec10258eb2bcad7db3b7e0735429a089e5267e05f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
+      "offset": 8819,
+      "length": 93,
+      "sha256": "ed0404c6a4637e6204c69cc5f23c803fb43a826bff409a86a8072d150658e704"
      }
     ],
-    "checker": "race-sensitive-36",
+    "checker": "race-sensitive-37",
     "checked_on": "2026-12-27"
    }
   }

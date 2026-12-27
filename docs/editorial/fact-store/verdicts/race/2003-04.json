@@ -35,7 +35,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2003.html",
+      "offset": 233,
+      "length": 104,
+      "sha256": "e47d361656f02bfb0c0cc3b7ae99408ecdbb5006004ce9a183fbb0da1e92b18c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2003.html",
+      "offset": 413,
+      "length": 84,
+      "sha256": "059a5c1faf2a838513ece97ca0d59d12593feace719e7a7736b433176e86b371"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-san-marino-grand-prix/",
+      "offset": 2024,
+      "length": 132,
+      "sha256": "d13920f857ebf53367260db58b45c559b4c19400bda1fb9b8faad1708862f8af"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "473ab98c8f318098": {
    "en": "They had agreed to get on with their job, and both started.",
@@ -86,7 +113,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2003.html",
+      "offset": 698,
+      "length": 196,
+      "sha256": "ee84c9bd65ed2555677cf0f9e8d77027f4fee8ebe9aa47c044c5cf364d83c525"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-san-marino-grand-prix/",
+      "offset": 12074,
+      "length": 112,
+      "sha256": "23008dcb33744064bd9a8cbc94a1c6b3d480b4bdb523e94d93dbee6bdb5370c1"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "1bb712bf2f2959d9": {
    "en": "He stood with dignity on the podium and then left to rejoin his family in Germany.",
@@ -101,7 +149,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2003.html",
+      "offset": 585,
+      "length": 112,
+      "sha256": "9c6b6b480d4099edb0253ddb86dba411ee7904aa7e5902f809bb2d0e13a92c6d"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

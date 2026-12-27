@@ -16,7 +16,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-2003.html",
+      "offset": 7937,
+      "length": 142,
+      "sha256": "957bc4d6a9e7cac615975783b3ed9c48b4516380f29cc5a0ef3f2f99cc3767d0"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "9b855ff43d547201": {
    "en": "The trouble, grandprix.com reported, came from his HANS device, the collar that ties the helmet to the shoulders to protect the neck in a crash and had just become compulsory.",
@@ -37,7 +52,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-2003.html",
+      "offset": 7937,
+      "length": 142,
+      "sha256": "957bc4d6a9e7cac615975783b3ed9c48b4516380f29cc5a0ef3f2f99cc3767d0"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-malaysian-grand-prix/",
+      "offset": 3455,
+      "length": 216,
+      "sha256": "08d15a1bd3ca536e56ba5a849906bc3018ce2a449764fa3d8d19b82fdf3d094f"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "76b6bc0ff636ff97": {
    "en": "The Minardi driver was so unwell that he ended the afternoon in hospital.",
@@ -52,7 +88,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-2003.html",
+      "offset": 8080,
+      "length": 59,
+      "sha256": "13fdb21fab610ca9fc63539bc61c53b387cada32a8f0ffc87bd5fd0c40feb146"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "262d19b8e35b18bb": {
    "en": "Until then he had been one of the surprises, running as high as eighth with what was evidently a light fuel load.",
@@ -148,7 +199,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report of the stewards' decision, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-2003.html",
+      "offset": 1945,
+      "length": 195,
+      "sha256": "6cd9ebb8e30385cb65b73e5f14e14195691246035281fc46f6f50dab9f0d21aa"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-malaysian-grand-prix/",
+      "offset": 10941,
+      "length": 133,
+      "sha256": "13f60a83ad20b95fb5c1a8889a49634beefe27a91cac323bd773b3e751556e06"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-malaysian-grand-prix/",
+      "offset": 11075,
+      "length": 66,
+      "sha256": "277a3c8fe7805c5155afa3d056327b284796f63800ca493e1ab99bf6c41a05e8"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "e8b4839a591de8ba": {
    "en": "Two laps later Coulthard stopped with an electrical failure.",

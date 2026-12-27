@@ -117,7 +117,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "crash in practice with no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2003-japanese-grand-prix/",
+      "offset": 6540,
+      "length": 126,
+      "sha256": "28b9c13a110d950b1340c2c9ee5e1a0fff4a3fe07283a5f0165c827e5370e03e"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-japanese-grand-prix/",
+      "offset": 6667,
+      "length": 96,
+      "sha256": "0b26afc9e37e79be9bcd0e90b69b8168ce226e6fa063f62d6417285c8fc06282"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "c98cddf87d93a113": {
    "en": "The paddock talked of what a first-lap collision might do to the title, but the field behaved.",
@@ -322,7 +343,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2003.html",
+      "offset": 6579,
+      "length": 24,
+      "sha256": "05bc8bb5b13c449579b96f7d3b299f121d5196a740d0c2c70fdb7356db81ca1a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2003.html",
+      "offset": 6604,
+      "length": 26,
+      "sha256": "88c365cf2bfcc560fa7fb513afca3b932f0bf0492182eabcfd2dcbb6ec211efa"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2003.html",
+      "offset": 6665,
+      "length": 90,
+      "sha256": "1c68c191b82e9953002fa7ab23ada488a46d1373e21d55a6c765857f94fa30b7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2003.html",
+      "offset": 6756,
+      "length": 161,
+      "sha256": "204758eb1d2d3fe22b9714560cae1339208d8103ff8891645b6aa7a8d9d4d5c4"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "a5d2dadbea859c79": {
    "en": "He climbed again, but the next scare came on lap 41: Cristiano da Matta braked early, Schumacher locked all his wheels, swerved left and drove straight into the path of Ralf.",
@@ -355,7 +409,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2003.html",
+      "offset": 6964,
+      "length": 152,
+      "sha256": "6c33162bf700f70650b0831772d2a69bff38232cab2eeb3c14be52f97b729c9e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2003.html",
+      "offset": 7564,
+      "length": 44,
+      "sha256": "0824f357b6d5d9fc3c0f84c2e347d333018e0dac097125df9cd7c9c416247051"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2003.html",
+      "offset": 7609,
+      "length": 89,
+      "sha256": "ab8f7c426063384a9e191b60d9613ed6d000c9bde98057fee1cbf98210690627"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2003.html",
+      "offset": 7699,
+      "length": 132,
+      "sha256": "f8e557b5629995ce527d929e42a916e5bbd5d0c3619fe691faf7f53624593ccf"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "8f876451f90816b6": {
    "en": "The blow tore the wing off Ralf's Williams.",

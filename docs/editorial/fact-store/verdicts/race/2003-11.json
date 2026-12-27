@@ -33,7 +33,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report written on the day",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0720/1583138.html",
+      "offset": 902,
+      "length": 53,
+      "sha256": "c6f259ace5a333ffa98234c323019c034d2ada9e848b39f2d696bf61465a1320"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0720/1583138.html",
+      "offset": 1019,
+      "length": 61,
+      "sha256": "16e35153fb52ef42e62fbb95be3772f6b124526e2b7181ccffff7818d19dc18e"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0720/1583138.html",
+      "offset": 1081,
+      "length": 53,
+      "sha256": "3bdf63776bde917e52c60b0b67aeb32efe36eefcce7a248fcf8c5a5f650c8840"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0720/1583138.html",
+      "offset": 1135,
+      "length": 59,
+      "sha256": "8e6b5a936048fe5035880cf6a55ea95ceb3c2fe3343561d500e22c3b11511da2"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "6caa49b3040317a7": {
    "en": "He wore a kilt and seemed to be dressed up as Jackie Stewart, ESPN reported.",
@@ -115,7 +148,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report written on the day; charge only, no finding claimed",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0720/1583138.html",
+      "offset": 1312,
+      "length": 56,
+      "sha256": "f8a4efc2e085ad261be49b3ed905d7b0e6e1d9d7cd8b132be61b51ad843fc79b"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0720/1583138.html",
+      "offset": 1369,
+      "length": 22,
+      "sha256": "1b53a7c69b46eff712124682fb16dd201b4b86b2d2165310bf55ff3283e5d97a"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0720/1583138.html",
+      "offset": 1987,
+      "length": 67,
+      "sha256": "dbef82271ed7ae31a2f8cc30c667c01a816480a07f9cc0f09ba38b3400f13d2d"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "3eb277a3e770ab60": {
    "en": "It mattered in the championship too: Michael Schumacher had arrived leading Räikkönen by eight points and his own brother by eleven.",
@@ -323,7 +383,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the official's own words in the ESPN report of the day",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0720/1583138.html",
+      "offset": 1476,
+      "length": 53,
+      "sha256": "dd7de29e353222e9378c725832b6b84c2e1947e9cd7c62a2a71da957aff95bd6"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0720/1583138.html",
+      "offset": 1530,
+      "length": 63,
+      "sha256": "8cbe4af71e498d72ad7be46b2ca8eecb7701acfd68f20af866af6e8eb624c878"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0720/1583138.html",
+      "offset": 1698,
+      "length": 57,
+      "sha256": "ecec2c51721f5524a882668f6dbd272d671c50268e3ef6b64860793c82d95109"
+     },
+     {
+      "url": "https://www.espn.com/rpm/f1/2003/0720/1583138.html",
+      "offset": 1756,
+      "length": 23,
+      "sha256": "74c03607251470b4719994a29c72508f1b1efb423af3642463149a6fb214857d"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

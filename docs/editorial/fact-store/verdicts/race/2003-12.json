@@ -98,7 +98,34 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report and results written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2003.html",
+      "offset": 12504,
+      "length": 570,
+      "sha256": "61fe7211823c5d81f8302aa0dd3f10476273cb9d11426e5be0ebfa424469e859"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2003.html",
+      "offset": 2320,
+      "length": 206,
+      "sha256": "0d7ec6de0f67063958e25ab8eafc7c71c7690b166fb0723b6133319484277b86"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-german-grand-prix/",
+      "offset": 2079,
+      "length": 183,
+      "sha256": "1ad0a1d9dde1d5b44985f636e78b5409834a70319061f1d77bd98185ba694240"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "40ba368e6b9d7660": {
    "en": "The stewards blamed Ralf and gave him a ten-place grid penalty for Hungary.",
@@ -113,7 +140,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report of the stewards' decision, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2003.html",
+      "offset": 2320,
+      "length": 206,
+      "sha256": "0d7ec6de0f67063958e25ab8eafc7c71c7690b166fb0723b6133319484277b86"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "f21f5ad890f48b31": {
    "en": "Schumacher appealed: the appeal was turned down, but the ten places were replaced by a fine of 50,000 dollars, and the parts Räikkönen and Barrichello had played were sent back to the stewards to consider.",
@@ -152,7 +194,46 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "reports of the appeal court's ruling written at the time",
+    "evidence": [
+     {
+      "url": "https://www.nzherald.co.nz/sport/motorsport-ralf-schumacher-loses-crash-appeal/B2JTVGO23W5WBKSPQ7FV6KCFDY",
+      "offset": 154,
+      "length": 108,
+      "sha256": "c5d2afe0168e5a9b84c5aafc4113aa7b0f548d7458cbe7f1133ce36698f64179"
+     },
+     {
+      "url": "https://www.nzherald.co.nz/sport/motorsport-ralf-schumacher-loses-crash-appeal/B2JTVGO23W5WBKSPQ7FV6KCFDY",
+      "offset": 263,
+      "length": 196,
+      "sha256": "a22b212170e7520b5e1ef26774b30eb39c920beb867de44ca4d2e35f98c55002"
+     },
+     {
+      "url": "https://www.nzherald.co.nz/sport/motorsport-ralf-schumacher-loses-crash-appeal/B2JTVGO23W5WBKSPQ7FV6KCFDY",
+      "offset": 520,
+      "length": 166,
+      "sha256": "6919feccffea9cdaed7fb8b13fa7384549a811959ee60d7f4e385267fe82d69a"
+     },
+     {
+      "url": "https://www.grandprix.com/news/the-schumacher-appeal-what-does-it-all-mean.html",
+      "offset": 132,
+      "length": 248,
+      "sha256": "489d64282afb57ad52b43e3a1cf1e9a3e26f5c59a9c0f502d1bb61fd09df3a11"
+     },
+     {
+      "url": "https://www.grandprix.com/news/the-schumacher-appeal-what-does-it-all-mean.html",
+      "offset": 769,
+      "length": 299,
+      "sha256": "1df3e1f0fef0eaad9c25269a611ff4989549b4362487edde67ab58c4f2377c28"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "c5b12705c9ea8acd": {
    "en": "Then, four laps from the end, Michael, running second, lost a rear tyre and limped to the pits.",

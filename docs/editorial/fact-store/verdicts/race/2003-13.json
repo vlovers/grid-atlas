@@ -321,7 +321,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2003.html",
+      "offset": 7325,
+      "length": 113,
+      "sha256": "53660a4628c7ed465bfc561c3b30ce16c3215f3f0c8854fff47262dcc4909dca"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2003.html",
+      "offset": 7439,
+      "length": 135,
+      "sha256": "60727dc995fc184e0d712dc3c764d4543bdb0ba422a75b0ba093143cab2a053f"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "cc7be6af763442b2": {
    "en": "Michael Schumacher, who had started eighth, was passed by his brother, ran out of fuel as he came in and was lapped by the winner.",
@@ -454,7 +475,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-2003/30/modern-times-5/",
+      "offset": 6203,
+      "length": 441,
+      "sha256": "a30c08f3b1322639226ff4418a36ae557de3fab0aa7213c534d92ebb653763ee"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-hungarian-grand-prix/",
+      "offset": 3420,
+      "length": 134,
+      "sha256": "0b5540cbbd2a51e5c4f39c2ca33e4b48a56b4ab26df70c092214a019c9be48bc"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-hungarian-grand-prix/",
+      "offset": 3555,
+      "length": 125,
+      "sha256": "8727ad84081b88be5d6a7b2366a48acfe00c0053074ddd20a3b76be9b84629e2"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "7b301e4f5510693a": {
    "en": "At 22 years and 26 days Alonso took Bruce McLaren's record, standing since 1959, as the youngest winner of a Grand Prix; it was his first victory and made him the eighth different winner of the season.",
@@ -528,7 +575,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+      "offset": 1245,
+      "length": 264,
+      "sha256": "05460a06d880393723e56311819c45ec442bcac7dea9616e75a183e567f0246c"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "c5b204a9a881345d": {
    "en": "Motor Sport took a dim view: Michelin's tyres had had the same profile since Imola 2001, and Bridgestone's were narrower by choice, to cut frontal area.",
@@ -543,7 +605,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's own opinion, written at the time and named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+      "offset": 1510,
+      "length": 269,
+      "sha256": "05022a580d0055ecc06d803ee34146ff005fb8e7e71c5a81057553ecabc9eaba"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "921e5cf9ba3a5e38": {
    "en": "The governing body sided with a new reading of the rule.",
@@ -558,7 +635,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport and Tyrepress, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+      "offset": 1780,
+      "length": 148,
+      "sha256": "5de039a52fb1e89af9c6cd15a85576b3721ae58f39873ccd96bdb2b0664ca771"
+     },
+     {
+      "url": "https://tyrepress.com/2003/09/f1-tyre-ruling-causes-controversy",
+      "offset": 0,
+      "length": 460,
+      "sha256": "3dc529ea894670ec56f01bd4f0b68a7df0ef733d3c02efa49701d09dbed99ca2"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "0a799069a81d1f2c": {
    "en": "Race director Charlie Whiting warned the tyre company informally straight after the race and wrote to all the teams three days later: widths would now be measured after a race as well as before.",
@@ -585,7 +683,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-47",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/ferrari-admits-michelin-complaint.html",
+      "offset": 1142,
+      "length": 131,
+      "sha256": "2183706b886eb7512a3d7ecbefc5f914ed1171eab3c6468f7ace768a6a4ebcaf"
+     },
+     {
+      "url": "https://www.grandprix.com/news/ferrari-admits-michelin-complaint.html",
+      "offset": 1274,
+      "length": 78,
+      "sha256": "d3ced1b081a2c171d94b68ce2945debcf27c1256b51beba7e9d3c1c082108e5f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-2003/30/modern-times-5/",
+      "offset": 6889,
+      "length": 197,
+      "sha256": "bd32dce9e2768cd71fe815abee9d13a8906f7bc6ba6cade6d78056935f888ea8"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
   },
   "2e962fbcf2063fed": {
    "en": "With three rounds left, Schumacher had 72 points, Montoya 71 and Räikkönen 70, so the argument over a few millimetres had a world title hanging on it.",
