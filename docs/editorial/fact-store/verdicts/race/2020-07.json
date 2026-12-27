@@ -21,7 +21,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/feature/950495/1/10-moments-defined-2020-f1-season-part-1",
+      "offset": 3753,
+      "length": 274,
+      "sha256": "254995225e31e920ddec1409aa82de1eb93728de97ceaf585a0553f3d35866a0"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2020/0207/1113890-anthoine-hubert-fia-report",
+      "offset": 0,
+      "length": 460,
+      "sha256": "2c9803f7c2cd07e61aa60691cade177b81fd70a4549854a0b4b532c898553e5a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+      "offset": 3416,
+      "length": 98,
+      "sha256": "6ba42308d10c33bbd539f7d0763b1a060c346df80a2236cd91554bc578fc0900"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "d333c6eb719eae67": {
    "en": "Lewis Hamilton, meanwhile, had a 37-point lead over Max Verstappen in the championship to look after.",

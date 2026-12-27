@@ -127,42 +127,6 @@
    "checker": "race-checker-64",
    "checked_on": "2026-12-27"
   },
-  "e1081e9be2a53146": {
-   "en": "Haas had beaten everyone to it: both its drivers were told to come in while the formation lap was still under way, and for a while they ran high up the order.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2020-hungarian-grand-prix/",
-     "offset": 9710,
-     "length": 141,
-     "sha256": "cba215721bd42c6d5da9ff934dc9a0a5549941d0233edba0c9cf0dbc0c9b669e"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
-  },
-  "a5a0ed8d144824e9": {
-   "en": "The gain came with a price: the stewards ruled that the radio instructions broke the limits on help to drivers, and each got a ten-second penalty.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2020-hungarian-grand-prix/",
-     "offset": 10692,
-     "length": 167,
-     "sha256": "fb53befd6bd831f6abcaae329eb96eb954d213ab3fe0528e053019e759d677da"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2020-hungarian-grand-prix/",
-     "offset": 12259,
-     "length": 139,
-     "sha256": "62d702d73d301f262df58d2e5bca607d76109bdb75f995da2acf1b59b0fdad4e"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
-  },
   "0cc76c45bbbb24f9": {
    "en": "Even so, Magnussen kept a point.",
    "verdict": "supported",
@@ -249,7 +213,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com reports on the stewards' decision written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-racing-point-deducted-15-points-and-fined-heavily-as-renault.7j9tsLSAm7rXnWHxH1Uy9c",
+      "offset": 909,
+      "length": 187,
+      "sha256": "67e782413ed1ba809e19356c0025557a7befaf3551fa7a4b96c3a4817abae0dc"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-racing-point-deducted-15-points-and-fined-heavily-as-renault.7j9tsLSAm7rXnWHxH1Uy9c",
+      "offset": 1097,
+      "length": 96,
+      "sha256": "12775dfaf09eba12481f689f90f3b1af897d7048fe4842671aa6989addae0747"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-racing-point-deducted-15-points-and-fined-heavily-as-renault.7j9tsLSAm7rXnWHxH1Uy9c",
+      "offset": 1927,
+      "length": 361,
+      "sha256": "e9f9bebce80c7211b8b4c916181af3033a0cc53f96092b4ab2e4da8ce88a5c2f"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "87a74d8c9d638bc8": {
    "en": "The team lost 15 constructors' points and was fined 400,000 euros; its boss, Otmar Szafnauer, insisted that it had done nothing wrong and that the ruling was unfair.",
@@ -282,7 +273,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/we-did-nothing-wrong-insists-szafnauer-as-racing-point-ponder-brake-duct.46GAaG0wRLRqxLzYYgIcyS",
+      "offset": 506,
+      "length": 230,
+      "sha256": "35874005ba825a7b1501c9aef55f385f4eba2c09b2477ad5e0958b4853edac27"
+     },
+     {
+      "url": "https://skysports.com/f1/news/12433/12044254/racing-point-fined-and-lose-15-points-after-renault-protest-upheld",
+      "offset": 594,
+      "length": 129,
+      "sha256": "c9accb28f12982d20550679ee0c443ed5f663b8292596cbfdb3b1513f005f70b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/we-did-nothing-wrong-insists-szafnauer-as-racing-point-ponder-brake-duct.46GAaG0wRLRqxLzYYgIcyS",
+      "offset": 266,
+      "length": 239,
+      "sha256": "f548183b94558adc72853275adcc7b7b119eee36f662843ea6c787703dd6c41c"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "bcc56edbd27f1b0b": {
    "en": "Charles Leclerc, sixth on the grid, fought his tyres all afternoon and came away with nothing for Ferrari.",
@@ -394,6 +411,66 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-64",
    "checked_on": "2026-12-27"
+  },
+  "68a5338dfd95dc3f": {
+   "en": "Haas had beaten everyone to it: both its drivers, Kevin Magnussen and Romain Grosjean, were told to come in while the formation lap was still under way, and for a while they ran high up the order.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-hungarian-grand-prix/",
+     "offset": 9710,
+     "length": 141,
+     "sha256": "cba215721bd42c6d5da9ff934dc9a0a5549941d0233edba0c9cf0dbc0c9b669e"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "EN lacked the names that UK had",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-hungarian-grand-prix/",
+      "offset": 9710,
+      "length": 141,
+      "sha256": "cba215721bd42c6d5da9ff934dc9a0a5549941d0233edba0c9cf0dbc0c9b669e"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0090a24d887493d2": {
+   "en": "The gain came with a price: each got a ten-second penalty, which formulaonehistory.com puts down to radio instructions that broke the limits on help to drivers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-hungarian-grand-prix/",
+     "offset": 10692,
+     "length": 167,
+     "sha256": "fb53befd6bd831f6abcaae329eb96eb954d213ab3fe0528e053019e759d677da"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com for the reason; F1DB records the penalties",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-hungarian-grand-prix/",
+      "offset": 10692,
+      "length": 167,
+      "sha256": "fb53befd6bd831f6abcaae329eb96eb954d213ab3fe0528e053019e759d677da"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

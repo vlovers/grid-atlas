@@ -51,10 +51,16 @@
    "checker": "race-checker-64",
    "checked_on": "2026-12-27"
   },
-  "d14d4b804eea60aa": {
-   "en": "Max Verstappen won from pole and led every lap, while Lewis Hamilton, back after the coronavirus, finished third and said afterwards that he did not feel fully fit.",
+  "b671c2d5dad36a5c": {
+   "en": "Max Verstappen won from pole and led every lap, while Lewis Hamilton, back after the coronavirus, finished third and, according to formulaonehistory.com, said afterwards that he did not feel fully fit.",
    "verdict": "supported",
    "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-abu-dhabi-grand-prix/",
+     "offset": 12409,
+     "length": 144,
+     "sha256": "990b1ab28412e5cc04025f6db16cf6d175f724a56793b3819cbef8ac5e12acb2"
+    },
     {
      "url": "https://www.formulaonehistory.com/2020-abu-dhabi-grand-prix/",
      "offset": 11111,
@@ -66,17 +72,38 @@
      "offset": 11206,
      "length": 173,
      "sha256": "a6a335b5b40f312f41e0b9f6048be8596051581eacf5751603fa6ec656feb9d9"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2020-abu-dhabi-grand-prix/",
-     "offset": 12409,
-     "length": 144,
-     "sha256": "990b1ab28412e5cc04025f6db16cf6d175f724a56793b3819cbef8ac5e12acb2"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-abu-dhabi-grand-prix/",
+      "offset": 12409,
+      "length": 144,
+      "sha256": "990b1ab28412e5cc04025f6db16cf6d175f724a56793b3819cbef8ac5e12acb2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-abu-dhabi-grand-prix/",
+      "offset": 11111,
+      "length": 94,
+      "sha256": "023e38c2932b0a024859ffa20355332f2c6a20e2e607b6cec92efbf0872492c0"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-abu-dhabi-grand-prix/",
+      "offset": 11206,
+      "length": 173,
+      "sha256": "a6a335b5b40f312f41e0b9f6048be8596051581eacf5751603fa6ec656feb9d9"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

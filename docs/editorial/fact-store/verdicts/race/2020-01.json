@@ -108,7 +108,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/horner-calls-for-hamilton-apology-as-albon-says-he-could-have-won-in-austria.46oUbBQe7L7fP84ENpik7Z",
+      "offset": 1230,
+      "length": 208,
+      "sha256": "3d831ff9799d5c5b316ab6a527f9c1fc752e4f0480c3cf9ee70b6ae010dd171c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-austrian-grand-prix/",
+      "offset": 11058,
+      "length": 129,
+      "sha256": "66fb6238dd641a54cefb70d89bd5c1093b301352052165ac3d5de0ec7908756c"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "821a45c16e2cef73": {
    "en": "It was the second time in three races that contact with Hamilton had cost Albon a likely podium or more, after Brazil in 2019.",
@@ -129,7 +150,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/horner-calls-for-hamilton-apology-as-albon-says-he-could-have-won-in-austria.46oUbBQe7L7fP84ENpik7Z",
+      "offset": 262,
+      "length": 252,
+      "sha256": "40ebc73e907b65777013638430e83afa9cd727c8b83f98dd5174c1a4f1897673"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12021678/lewis-hamilton-alex-albon-react-to-dramatic-collision-at-austrian-gp",
+      "offset": 1480,
+      "length": 152,
+      "sha256": "d340128ddb471d876c260ff6ba02be6b8b64952c98d3fd569e909d6c5b1e09e1"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "f063fd49cb8de6eb": {
    "en": "Albon insisted that the pass was already done.",
@@ -150,7 +191,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Albon's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/horner-calls-for-hamilton-apology-as-albon-says-he-could-have-won-in-austria.46oUbBQe7L7fP84ENpik7Z",
+      "offset": 2303,
+      "length": 44,
+      "sha256": "673a10b41b31939bc91422ea81d62e2f4b5bc4523330e3a404474e56ef591000"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12021678/lewis-hamilton-alex-albon-react-to-dramatic-collision-at-austrian-gp",
+      "offset": 2201,
+      "length": 168,
+      "sha256": "89e71825f70c234d8a2cea94325b9b19a8e6e194831b5461f5f88e2694045c26"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "50e63e7a90cebb6e": {
    "en": "\"I gave as much space as I really could,\" he said, adding that it had then been up to Hamilton whether they crashed.",
@@ -171,7 +233,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Albon's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/horner-calls-for-hamilton-apology-as-albon-says-he-could-have-won-in-austria.46oUbBQe7L7fP84ENpik7Z",
+      "offset": 2427,
+      "length": 122,
+      "sha256": "d86e9cb27f0c4a8a6a9385a6d135d5b95a37dee7572f6f165587239febb16835"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/horner-calls-for-hamilton-apology-as-albon-says-he-could-have-won-in-austria.46oUbBQe7L7fP84ENpik7Z",
+      "offset": 2550,
+      "length": 112,
+      "sha256": "f5ccec3d6d8c16fa9f38a1342242ce5fcd0165fed1774ff8a86dd816f2e3bc7c"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "de20ce3a8e5a42dc": {
    "en": "Christian Horner, the Red Bull team principal, called it a misjudgement and said it would be good if Hamilton apologised.",
@@ -192,7 +275,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/horner-calls-for-hamilton-apology-as-albon-says-he-could-have-won-in-austria.46oUbBQe7L7fP84ENpik7Z",
+      "offset": 3712,
+      "length": 101,
+      "sha256": "b782406bdf96dc30562c63f49ce9579fea793eae57805556d92a9b064f934414"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12021678/lewis-hamilton-alex-albon-react-to-dramatic-collision-at-austrian-gp",
+      "offset": 2628,
+      "length": 211,
+      "sha256": "d644c85370492ba60845eb9e314519a7926c7273f37876b3c9ee5b7cec2b07c3"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "f82e820892f13011": {
    "en": "Hamilton called it a racing incident, although he said he would accept whatever penalty the stewards thought he deserved.",
@@ -213,7 +317,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12021678/lewis-hamilton-alex-albon-react-to-dramatic-collision-at-austrian-gp",
+      "offset": 563,
+      "length": 218,
+      "sha256": "2c282559f9be15cf62b610255869a5f939e032476dfef60d3582afa2238cd5d5"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12021678/lewis-hamilton-alex-albon-react-to-dramatic-collision-at-austrian-gp",
+      "offset": 2013,
+      "length": 119,
+      "sha256": "34708999e3be1172d224358031bf88b91f2785f953f14d2d350e61c3b7b29fb9"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "45fe900728c05153": {
    "en": "Martin Brundle, commenting for Sky, thought the penalty fair and the outcome unlucky for both.",
@@ -246,7 +371,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Brundle's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12021678/lewis-hamilton-alex-albon-react-to-dramatic-collision-at-austrian-gp",
+      "offset": 5535,
+      "length": 73,
+      "sha256": "0d707afcb8d0f9add1f0ff5c612e7feb63b221dd27096fc31cbd4442dc42c221"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12021678/lewis-hamilton-alex-albon-react-to-dramatic-collision-at-austrian-gp",
+      "offset": 5697,
+      "length": 36,
+      "sha256": "0515806a69fe840a290efb7b112662d6b6f5af919864324709303fe55e7ca4f5"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12021678/lewis-hamilton-alex-albon-react-to-dramatic-collision-at-austrian-gp",
+      "offset": 5887,
+      "length": 37,
+      "sha256": "f76abb32220b05d1fd0760175b437014fb470f76d552bf81be466fa88c64326e"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "86195bbf8e61498a": {
    "en": "Albon never saw the flag: an electrical fault stopped him, and Horner said the team did not know whether the knock or the gravel was to blame.",
@@ -268,7 +420,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's own words; F1DB for the retirement",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/horner-calls-for-hamilton-apology-as-albon-says-he-could-have-won-in-austria.46oUbBQe7L7fP84ENpik7Z",
+      "offset": 2925,
+      "length": 53,
+      "sha256": "b8b8ba5b03e30b3bbf58c023917a31ed9af97472061c51285a73253b2656456f"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/horner-calls-for-hamilton-apology-as-albon-says-he-could-have-won-in-austria.46oUbBQe7L7fP84ENpik7Z",
+      "offset": 2979,
+      "length": 89,
+      "sha256": "ad351470d4efee4f4774344debb570370384a16709e2ac0a8d1b56cc196ca396"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "5d58cf8edcad63eb": {
    "en": "Valtteri Bottas won, leading every lap, while the five seconds dropped Hamilton from second on the road to fourth.",
@@ -295,7 +468,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/horner-calls-for-hamilton-apology-as-albon-says-he-could-have-won-in-austria.46oUbBQe7L7fP84ENpik7Z",
+      "offset": 1230,
+      "length": 208,
+      "sha256": "3d831ff9799d5c5b316ab6a527f9c1fc752e4f0480c3cf9ee70b6ae010dd171c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-austrian-grand-prix/",
+      "offset": 9879,
+      "length": 113,
+      "sha256": "2b5eb913c8b8fe18613c6f799c5680838a871dcc804bcb55d31c2cbc59207ff3"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "66235c7845b3a8c3": {
    "en": "The biggest winner behind him was Lando Norris, who set the fastest lap on the very last tour to get within five seconds of Hamilton and take his first podium.",

@@ -144,27 +144,6 @@
    "checker": "race-checker-64",
    "checked_on": "2026-12-27"
   },
-  "655e53292ba1bb20": {
-   "en": "The reshuffle gave two others a first Grand Prix: Jack Aitken took Russell's seat at Williams, and Pietro Fittipaldi replaced the injured Romain Grosjean at Haas.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
-     "offset": 3718,
-     "length": 132,
-     "sha256": "b4167eefbc6763174de29f898f8015eac1b1357ed663783fa257bfa406d86671"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
-     "offset": 3851,
-     "length": 113,
-     "sha256": "f7e86fa8bd071a79e329d6a75890c4a4d8624e575052ae16bdfa6df7ff15459d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
-  },
   "4a76847509d3affc": {
    "en": "At the start Russell went past Bottas and took command.",
    "verdict": "supported",
@@ -182,27 +161,6 @@
      "sha256": "cb034dd2d7b976aab43141d35c8d6477defb1940a747e28d24a2eb5391a9cdc9"
     }
    ],
-   "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
-  },
-  "83022d6b76523991": {
-   "en": "Behind the Mercedes, Charles Leclerc hit Pérez at Turn 4 and spun the Racing Point round, while Max Verstappen ran off the road avoiding them and struck the barrier.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
-     "offset": 9725,
-     "length": 87,
-     "sha256": "fc5f1137b841d9e7b30a7ccd4c4908100085b4dc46738273a4ab5b9f3110c998"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
-     "offset": 9813,
-     "length": 86,
-     "sha256": "c87306c7126f455e7c3e8b43bc2dc5395da139e9349ec7268ffac2e309365a41"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
    "checker": "race-checker-64",
    "checked_on": "2026-12-27"
   },
@@ -225,7 +183,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
+      "offset": 9900,
+      "length": 88,
+      "sha256": "5ae484e92969837b31d9177710b8f8d916f8d86c6fe9d87abb95e814d7a199b1"
+     },
+     {
+      "url": "https://www.fia.com/news/f1-perez-takes-shock-first-win-pitstop-error-costs-mercedes",
+      "offset": 8684,
+      "length": 152,
+      "sha256": "55ff5e3e06d27bff4a1e1738e689cf388349e887ecf9e85a2532ec42efd7c0b2"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "9808b0a7ab81a317": {
    "en": "From there he worked steadily through the field, and by the closing phase he was the first of the rest behind the two Mercedes.",
@@ -328,7 +306,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2021/102/f1-the-strange-season",
+      "offset": 12244,
+      "length": 199,
+      "sha256": "c2823c6785b64b6a9ce79ddf17d5e96ec2dc71921e176df72bb78abc8401f751"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "c60c1750c73a9fe6": {
    "en": "Russell had to come back on the next lap to put it right, and Bottas, held up, was sent out again on the tyres he had arrived with.",
@@ -349,7 +342,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "pit stop sequence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
+      "offset": 10493,
+      "length": 96,
+      "sha256": "a0da3299e959989f3cdeced174c7b2f0bef4e3f69495d1b09537aabad3abb698"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2020/1206/1182741-veteran-perez-takes-maiden-win-at-chaotic-sakhir-gp",
+      "offset": 1864,
+      "length": 94,
+      "sha256": "c76f705cd8ee23601f81b321f6b7b4431bcf3d224b6f0d95cb59e3b45decacf3"
+     },
+     {
+      "url": "https://www.fia.com/news/f1-perez-takes-shock-first-win-pitstop-error-costs-mercedes",
+      "offset": 7621,
+      "length": 505,
+      "sha256": "0253da8866aff95b0ae09cb75b6d41a3cd2e14adebbfe355852a6bd421a7506e"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "e6e7d0d7c3da1bc9": {
    "en": "With 19 laps left the safety car pulled off and Russell, fifth, passed Bottas, Stroll and Esteban Ocon within two laps.",
@@ -474,7 +494,106 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formula1.com",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/racing/2020/Sakhir/Circuit.html",
+      "offset": 3904,
+      "length": 114,
+      "sha256": "ca3f5ea6c476343529c698c48c42014b1e18bd02a3584cdf369cf07d1fb7c496"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0b100f0ff5d679b7": {
+   "en": "The reshuffle gave two others a first Grand Prix: Jack Aitken took Russell's seat at Williams, and Pietro Fittipaldi replaced Romain Grosjean at Haas.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
+     "offset": 3718,
+     "length": 132,
+     "sha256": "b4167eefbc6763174de29f898f8015eac1b1357ed663783fa257bfa406d86671"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
+     "offset": 3851,
+     "length": 113,
+     "sha256": "f7e86fa8bd071a79e329d6a75890c4a4d8624e575052ae16bdfa6df7ff15459d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "injury word dropped from a one-publisher item",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
+      "offset": 3718,
+      "length": 132,
+      "sha256": "b4167eefbc6763174de29f898f8015eac1b1357ed663783fa257bfa406d86671"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
+      "offset": 3851,
+      "length": 113,
+      "sha256": "f7e86fa8bd071a79e329d6a75890c4a4d8624e575052ae16bdfa6df7ff15459d"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "229a89ab4ac97cb5": {
+   "en": "Behind the Mercedes, contact between Charles Leclerc and Pérez at Turn 4 spun the Racing Point round, while Max Verstappen ran off the road avoiding them and struck the barrier.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
+     "offset": 9725,
+     "length": 87,
+     "sha256": "fc5f1137b841d9e7b30a7ccd4c4908100085b4dc46738273a4ab5b9f3110c998"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
+     "offset": 9813,
+     "length": 86,
+     "sha256": "c87306c7126f455e7c3e8b43bc2dc5395da139e9349ec7268ffac2e309365a41"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "neutral wording for first-lap contact",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
+      "offset": 9725,
+      "length": 87,
+      "sha256": "fc5f1137b841d9e7b30a7ccd4c4908100085b4dc46738273a4ab5b9f3110c998"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-sakhir-grand-prix/",
+      "offset": 9813,
+      "length": 86,
+      "sha256": "c87306c7126f455e7c3e8b43bc2dc5395da139e9349ec7268ffac2e309365a41"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

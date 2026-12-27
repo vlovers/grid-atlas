@@ -14,9 +14,9 @@ Work branch now: `content/races-2020s`. Draft PRs are stacked on `content/season
 | 1990s | 162 | 162 | 0 | 0 |
 | 2000s | 174 | 174 | 0 | 0 |
 | 2010s | 198 | 198 | 0 | 0 |
-| 2020s | 148 | 29 | 32 | 87 |
+| 2020s | 148 | 37 | 46 | 65 |
 
-**1047 of 1,172 ready.** Written but not through every check: 2020 (10); 2022 (22).
+**1055 of 1,172 ready.** Written but not through every check: 2020 (2); 2022 (22); 2023 (22).
 <!-- /state -->
 
 Branches, each based on the one before: `content/races-pilot-54` (PR #444), `content/races-1950s` (PR #445), `content/races-1960s` (PR #446), `content/races-1970s` (PR #447), `content/races-1980s` (PR #448), `content/races-1990s` (PR #449; also holds 2000 and first drafts of 2001-2002), `content/races-2000s` (PR #450; also holds 2010 and a draft of 2011), `content/races-2010s` (PR #451), `content/races-2020s`. The table above is written by `.grid-atlas/races/save.sh`.

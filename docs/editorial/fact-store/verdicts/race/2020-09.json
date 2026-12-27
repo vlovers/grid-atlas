@@ -27,7 +27,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Grosjean's own words on the radio, reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12071307/twelve-f1-drivers-",
+      "offset": 4128,
+      "length": 175,
+      "sha256": "ad1267b84965cd29dfbf535d6f930f494e76e1b27fdd7502f928ebdc1436f67c"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12071307/twelve-f1-drivers-",
+      "offset": 4386,
+      "length": 33,
+      "sha256": "fadb395cf1b4002b070d95082c56053e0a531220213c0318442ae705a6dfc2cb"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "4025e8ab7d5af8a5": {
    "en": "It was the first Grand Prix at the track, and Lewis Hamilton had arrived with a 47-point lead over team-mate Valtteri Bottas, who was now at the head of the queue behind the safety car.",
@@ -126,7 +147,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/restart-rules-dont-need-reviewing-says-masi-as-12-drivers-warned-for-their.67FB4d9mJrfhBUfYFLchsk",
+      "offset": 390,
+      "length": 570,
+      "sha256": "cf1731a9dc410a68996c203e0205d846fda73f023c3a4233316fccb1b03890fb"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12071307/twelve-f1-drivers-",
+      "offset": 4128,
+      "length": 175,
+      "sha256": "ad1267b84965cd29dfbf535d6f930f494e76e1b27fdd7502f928ebdc1436f67c"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12071307/twelve-f1-drivers-",
+      "offset": 3751,
+      "length": 223,
+      "sha256": "82106fff7d165e6aac94192b5e1408d6c37ff98707fec59ab2ee8f4df6cffa35"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "ee6684fea04be24f": {
    "en": "Sainz believed some in the midfield had thought the race was already on.",
@@ -141,7 +188,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sainz's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/it-was-pretty-scary-drivers-involved-give-their-thoughts-on-the-huge-restart.1h8Ntnu2v17DDjXaHj9jie",
+      "offset": 975,
+      "length": 230,
+      "sha256": "86da336bf257135983bff03d47ab03e2cbab53f4c41d9576c6404b497bc1db7f"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "245c6f5aba7dee9c": {
    "en": "Latifi said the crash was to some extent inevitable, since the leader was always going to wait and those at the back could only react to the cars around them.",
@@ -168,7 +230,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Latifi's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/it-was-pretty-scary-drivers-involved-give-their-thoughts-on-the-huge-restart.1h8Ntnu2v17DDjXaHj9jie",
+      "offset": 2910,
+      "length": 143,
+      "sha256": "fbd886fdbba7b7c451be456cb93cfab1861747bbb6a4ed228472c0eb2fcb531a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/it-was-pretty-scary-drivers-involved-give-their-thoughts-on-the-huge-restart.1h8Ntnu2v17DDjXaHj9jie",
+      "offset": 3054,
+      "length": 198,
+      "sha256": "763913989d414bf19e768f92a00c3006c612585bb94ed617c75e5cca87ebd386"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/it-was-pretty-scary-drivers-involved-give-their-thoughts-on-the-huge-restart.1h8Ntnu2v17DDjXaHj9jie",
+      "offset": 3598,
+      "length": 166,
+      "sha256": "642b9c69d16201b028b2ce29df9c84a44b8e781e1108ce6510a10f6d0d1bd988"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "025287182b6b888a": {
    "en": "Bottas rejected all blame and told those who had crashed to look in the mirror, and Hamilton and Alexander Albon backed him.",
@@ -195,7 +284,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Bottas's own words and formula1.com report of the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/it-was-pretty-scary-drivers-involved-give-their-thoughts-on-the-huge-restart.1h8Ntnu2v17DDjXaHj9jie",
+      "offset": 4260,
+      "length": 243,
+      "sha256": "182e7dd38d00e6815308ad36fce14edaeb4d46134b3f50fa8e27e56ea001b604"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12071307/twelve-f1-drivers-",
+      "offset": 4462,
+      "length": 148,
+      "sha256": "a7161760080c89985daaba00e8273ee8a915b21fca45fff593f8c7471c224027"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12071307/twelve-f1-drivers-",
+      "offset": 4782,
+      "length": 76,
+      "sha256": "4cd44c5193c2b9dbb8fdc0e1c3b32413e7e137dd0c112de7e4bdd28736e2eb17"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "a05fd61cae5f63a2": {
    "en": "The former driver Jolyon Palmer also cleared him, but questioned why the safety car's lights, the old signal that it is coming in, had gone out so late.",
@@ -228,7 +344,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Jolyon Palmer's own analysis column of 2020",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/jolyon-palmers-analysis-the-3-factors-that-caused-the-massive-restart-crash.6P4hrXL8bW61ougXII76K7.6P4hrXL8bW61ougXII76K7",
+      "offset": 2161,
+      "length": 120,
+      "sha256": "dc7ca7ec5334cb6141ec71e97d83fcca94c2c9f6a223593164702aef4c0085ad"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/jolyon-palmers-analysis-the-3-factors-that-caused-the-massive-restart-crash.6P4hrXL8bW61ougXII76K7.6P4hrXL8bW61ougXII76K7",
+      "offset": 2712,
+      "length": 291,
+      "sha256": "8e8bdd97b5500cd6d26c75c3c35294951a32440d961c8b735e2d58812148f4a5"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/jolyon-palmers-analysis-the-3-factors-that-caused-the-massive-restart-crash.6P4hrXL8bW61ougXII76K7.6P4hrXL8bW61ougXII76K7",
+      "offset": 4082,
+      "length": 124,
+      "sha256": "590d4cef7b940e2d1e473b1e91586e05d55073601006568ee5411f52c2652d73"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "02af9796bc46a2a3": {
    "en": "The stewards agreed that Bottas was entitled to dictate the pace, found no one driver wholly or mainly to blame, and gave warnings to 12 of the 20.",
@@ -255,7 +398,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/it-was-pretty-scary-drivers-involved-give-their-thoughts-on-the-huge-restart.1h8Ntnu2v17DDjXaHj9jie",
+      "offset": 4601,
+      "length": 232,
+      "sha256": "871ea7d69e2cae1d50ec644c3e0a3929cb101d4ed3ab45e3f3e4d6d83e421aa1"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/it-was-pretty-scary-drivers-involved-give-their-thoughts-on-the-huge-restart.1h8Ntnu2v17DDjXaHj9jie",
+      "offset": 4834,
+      "length": 165,
+      "sha256": "c157a45eb115b3cdb1ddb2be7e8bfb96bf8b865184ddb787134d0985a51b91eb"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12071307/twelve-f1-drivers-",
+      "offset": 590,
+      "length": 129,
+      "sha256": "c601179c93db4197c878ba788e178143b72c580e8c8ccd1677d4c23f1303173e"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "0549cc6c194a705a": {
    "en": "Bottas and Hamilton also thought that the safety car's lights had gone out too late; race director Michael Masi rejected that and saw no need to review the rules.",
@@ -282,7 +452,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-64",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report of the time with Masi's answer",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/restart-rules-dont-need-reviewing-says-masi-as-12-drivers-warned-for-their.67FB4d9mJrfhBUfYFLchsk",
+      "offset": 2634,
+      "length": 235,
+      "sha256": "155c05219ed0a795646e9ec3d3d66a77faa5ee78fc0cf6f4d781640697b5b265"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/restart-rules-dont-need-reviewing-says-masi-as-12-drivers-warned-for-their.67FB4d9mJrfhBUfYFLchsk",
+      "offset": 500,
+      "length": 183,
+      "sha256": "4dc73f856317a4a376654a6b2eed2d7d67592bddc61316ddf96a686056e98864"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/restart-rules-dont-need-reviewing-says-masi-as-12-drivers-warned-for-their.67FB4d9mJrfhBUfYFLchsk",
+      "offset": 3508,
+      "length": 225,
+      "sha256": "975b266629e58d6e8e8da3c7f92ab96eb9d567ed977210fdefc1b9c6b2cbd1f0"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
   },
   "3229e23bfa109c5f": {
    "en": "Red flags and restarts from the grid followed, and Hamilton won for the 90th time, getting past Bottas at the first of those restarts and never giving the lead back, while Albon took his first podium.",
