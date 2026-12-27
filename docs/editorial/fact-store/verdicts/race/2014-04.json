@@ -1,0 +1,85 @@
+{
+ "race_id": "2014-04",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "dffb5a773782c0e4": {
+   "en": "Kamui Kobayashi passed Jules Bianchi near the end of the Chinese Grand Prix, and the move does not exist in the result.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-chinese-grand-prix/",
+     "offset": 10156,
+     "length": 99,
+     "sha256": "2e4a0978b93c7e64a00b9579e5762354ba70cfe5e762c95dc2c8c5d733bc33a1"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "2255e4a41d5d0721": {
+   "en": "The chequered flag had been waved a lap too soon.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-chinese-grand-prix/",
+     "offset": 10038,
+     "length": 117,
+     "sha256": "d9c17bf8365b9f37ba340b89fb25fcacf85f8130c9f68da5768cb6de1d063761"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "5674cf4cc1939b06": {
+   "en": "When that happens, the rules do not send everyone round again: the result is taken from the order before the mistake, and here it was fixed at the end of lap 54, though 56 had been scheduled.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-chinese-grand-prix/",
+     "offset": 10038,
+     "length": 117,
+     "sha256": "d9c17bf8365b9f37ba340b89fb25fcacf85f8130c9f68da5768cb6de1d063761"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "f82261a70a2a53c8": {
+   "en": "Lewis Hamilton won, his third victory in a row, and nothing changed at the front.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-chinese-grand-prix/",
+     "offset": 1999,
+     "length": 93,
+     "sha256": "336f45b7f9256c0426876c910f30233b77c797eea8888ad32575f91ee41c75f4"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-chinese-grand-prix/",
+     "offset": 10156,
+     "length": 99,
+     "sha256": "2e4a0978b93c7e64a00b9579e5762354ba70cfe5e762c95dc2c8c5d733bc33a1"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "eebe8af605f07417": {
+   "en": "The place Kobayashi had gained went back to Bianchi, and Kobayashi was classified behind him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-chinese-grand-prix/",
+     "offset": 10156,
+     "length": 99,
+     "sha256": "2e4a0978b93c7e64a00b9579e5762354ba70cfe5e762c95dc2c8c5d733bc33a1"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

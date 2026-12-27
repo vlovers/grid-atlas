@@ -1,0 +1,625 @@
+{
+ "race_id": "2014-19",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "81ef29d21944c174": {
+   "en": "For one race in 2014 a victory was worth 50 points instead of 25, and it was the last race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.fia.com/news/formula-one-regulation-changes",
+     "offset": 8878,
+     "length": 178,
+     "sha256": "4e9b79075cc4dec8eca013d0d168a6a8b13baa44823c90f0fa798eb2a4d070bd"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 14081,
+     "length": 40,
+     "sha256": "5dc90de3a5c8010c95152dd96a342229649bc96c25d0c65f61cd8c49b88cf173"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "01c4d7d2ef96af60": {
+   "en": "Lewis Hamilton came to Abu Dhabi with 334 points, his team-mate Nico Rosberg with 317.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "f184f9f49069a88b": {
+   "en": "Had Rosberg won, he would have reached 367.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 14081,
+     "length": 40,
+     "sha256": "5dc90de3a5c8010c95152dd96a342229649bc96c25d0c65f61cd8c49b88cf173"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "b980d73db24d8f85": {
+   "en": "Hamilton in second would then have had 370 and the title; in third, 364, and he would have lost it by three points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 14122,
+     "length": 41,
+     "sha256": "0b93fc40472c17b705b15a77286a436087e2278b565dba0f4610d7e7ac62033c"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 14164,
+     "length": 45,
+     "sha256": "02db1e6bdcc4f8ad936a75d07f8802d6b69f17783fa27ba4a82935a3ce82dd08"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "f63e0a07a054f526": {
+   "en": "Second was therefore enough for him whatever Rosberg did, but no lower place was safe against a Rosberg victory.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 14081,
+     "length": 40,
+     "sha256": "5dc90de3a5c8010c95152dd96a342229649bc96c25d0c65f61cd8c49b88cf173"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 14122,
+     "length": 41,
+     "sha256": "0b93fc40472c17b705b15a77286a436087e2278b565dba0f4610d7e7ac62033c"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 14164,
+     "length": 45,
+     "sha256": "02db1e6bdcc4f8ad936a75d07f8802d6b69f17783fa27ba4a82935a3ce82dd08"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "c070158a5ea82cba": {
+   "en": "Double points had been approved in December 2013 to keep interest in the championship alive until the end.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.fia.com/news/formula-one-regulation-changes",
+     "offset": 8878,
+     "length": 178,
+     "sha256": "4e9b79075cc4dec8eca013d0d168a6a8b13baa44823c90f0fa798eb2a4d070bd"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/9581551/f1s-controversial-double-points-finale-has-been-scrapped-for-2015",
+     "offset": 707,
+     "length": 146,
+     "sha256": "1464010a7b8aaaf7efdeccad2954c337995c44d0993ad487f9fca3b8f4a21eec"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "20eb18fe843ea23d": {
+   "en": "Fans and teams disliked the idea almost universally.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/9581551/f1s-controversial-double-points-finale-has-been-scrapped-for-2015",
+     "offset": 707,
+     "length": 146,
+     "sha256": "1464010a7b8aaaf7efdeccad2954c337995c44d0993ad487f9fca3b8f4a21eec"
+    },
+    {
+     "url": "https://www.euronews.com/2014/11/26/formula-one-double-points-dropped-for-2015",
+     "offset": 767,
+     "length": 99,
+     "sha256": "fdd28f9c4589a38e5c4bd3db19b891954bc42cac10f27ec29c7e10028218cc04"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "860c383862f41db8": {
+   "en": "Bernie Ecclestone, who held the commercial rights and had wanted it for each of the last three races, later admitted it was a bad one, and it was dropped for 2015.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/9581551/f1s-controversial-double-points-finale-has-been-scrapped-for-2015",
+     "offset": 371,
+     "length": 147,
+     "sha256": "ae5dbe1ee25445037b67d18338a6d1add74c2dec8547bae713ce4178cb9db76e"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/9581551/f1s-controversial-double-points-finale-has-been-scrapped-for-2015",
+     "offset": 1206,
+     "length": 169,
+     "sha256": "53576b0b0530c3e8d7bdddf55efbfdee36ec0e03786eb4f1ddde45d7b8b55b93"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "a421edf27fbda3ff": {
+   "en": "The season had supplied enough suspense by itself.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/9581551/f1s-controversial-double-points-finale-has-been-scrapped-for-2015",
+     "offset": 854,
+     "length": 208,
+     "sha256": "67882f38b8b766433caa5f3079e38fec671fb0ac2ad2b812932212968b2a5427"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 10183,
+     "length": 169,
+     "sha256": "b61baa59618feabadfa957d5136a0b6243fc62e66f6319413eb0a66e4b030ecc"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "efea4c5a4ef4b21b": {
+   "en": "With seven races to go Hamilton had been 29 points behind, and he won five in a row to turn that round.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 10183,
+     "length": 169,
+     "sha256": "b61baa59618feabadfa957d5136a0b6243fc62e66f6319413eb0a66e4b030ecc"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "edb71828e40b36a3": {
+   "en": "Rosberg's second place in Austin had already ensured that nothing would be settled before the desert, and his win in Brazil cut the gap to 17 points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+     "offset": 57182,
+     "length": 120,
+     "sha256": "e3db928b85b5d18c9699bb76d9b9ea8a9569b410fa53904413e002586e44ec2e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+     "offset": 57303,
+     "length": 156,
+     "sha256": "7653fb01bd85a75b135bb907d52ebfa4024b9f610bf3f4bea4ed7d6dea311ea5"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "4500184a7897d7e1": {
+   "en": "Mercedes had long since been out of reach as a team, so the only contest left at the front was between its own two drivers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 3234,
+     "length": 60,
+     "sha256": "f341dc81a1cd4bb35eb13999f2ec1e9f5e2d33fdbc6690549fb170d1583efc7f"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 7299,
+     "length": 117,
+     "sha256": "6af5b0d107b44a4304d4111a0304c4a43ce5c0f22a0ca50122e730e3804b88a5"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "3c32fe7a668c4a01": {
+   "en": "The grid itself had a story.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 3355,
+     "length": 105,
+     "sha256": "b0126c2f832dcd76c6e6b2fccddbe93558850d3b5ffb408211d6d01e94636b6d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 3461,
+     "length": 86,
+     "sha256": "84cc92e3ac8f6ac367f192e344316220abae9ad7cacd2d06c927b61fb4f284e7"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "bdab4bd4ada9008d": {
+   "en": "Marussia was still absent, but Caterham, which had missed two races, was back under an administrator, Finbarr O'Connell, an insolvency specialist who confessed he had never been a great Formula 1 enthusiast.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 3355,
+     "length": 105,
+     "sha256": "b0126c2f832dcd76c6e6b2fccddbe93558850d3b5ffb408211d6d01e94636b6d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 3461,
+     "length": 86,
+     "sha256": "84cc92e3ac8f6ac367f192e344316220abae9ad7cacd2d06c927b61fb4f284e7"
+    },
+    {
+     "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+     "offset": 298,
+     "length": 193,
+     "sha256": "ea47ad7c4d6e961d82237b591dcf343afa70ff0d4cf9d447d6f5c0a490f83ace"
+    },
+    {
+     "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+     "offset": 492,
+     "length": 69,
+     "sha256": "f86ce9a5fc3491af2f63f778cfb5396d0ce83e34f8cd0b02e24ad430ee61efb6"
+    },
+    {
+     "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+     "offset": 1407,
+     "length": 129,
+     "sha256": "7abe412455cfff0914590bc05cc0ae19664ecee3de6eebc4609d5b6ca6806506"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "ea8dfb97d2670ab8": {
+   "en": "He had concluded that racing was the best way to show buyers a living team.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+     "offset": 13508,
+     "length": 227,
+     "sha256": "2f31de3b720956cd6426a576511b25a1d99ae0cc6cdb202892fbfd6dd9cd0398"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "652808fefafd75f5": {
+   "en": "Crowdfunding raised about a quarter of a million pounds, with Kamui Kobayashi helping to drum it up, and Will Stevens made his debut in the second car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+     "offset": 14728,
+     "length": 181,
+     "sha256": "b810e960c108591932c668d89fee1dcb7ee39b7264af8573de39be73c142c8d3"
+    },
+    {
+     "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+     "offset": 15854,
+     "length": 344,
+     "sha256": "a8316a38e36718b48467a3b78d06ec44c7cecf70b32e8e5ec4e93b8142a63605"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 3355,
+     "length": 105,
+     "sha256": "b0126c2f832dcd76c6e6b2fccddbe93558850d3b5ffb408211d6d01e94636b6d"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "e9818ff23886c745": {
+   "en": "Red Bull had trouble of its own: both cars were thrown out of qualifying for illegal front wings, and fitting replacements meant starting from the pit lane.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 7570,
+     "length": 119,
+     "sha256": "b520babcb64009132bf6acbddd52bf486ec64740d1a9db1b05f66697962fd932"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 11848,
+     "length": 273,
+     "sha256": "0475eed39697fcf8e1e88e3d4b6d3b7eadb544e95b2bb79bb74894488176ee9b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "26b4904a76c7f733": {
+   "en": "After Friday's second practice the FIA also tried out a virtual safety car, a way of slowing the whole field without sending a car out on to the track.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 4159,
+     "length": 79,
+     "sha256": "363ee247bf1150f39b9d9cfc93c71c1edbab915c93fe01a7e7ea9691fb52ca92"
+    },
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/13277043/jules-bianchi-french-formula-one-driver-dies-injuries-sustained-2014-crash",
+     "offset": 8971,
+     "length": 234,
+     "sha256": "4137bee80ae7328ba035d2ace1b4789ad555a71ce8ac569cb6ef9a0395437f8a"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "8c84c067aa84c178": {
+   "en": "Rosberg had pole, but Hamilton made a superb start and left him standing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 7502,
+     "length": 67,
+     "sha256": "bd8327a1848988e8c1017b01b14c0fd9e9c9a97ce5972b7c8ae29fc833c5e4a5"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 8570,
+     "length": 71,
+     "sha256": "8912c13dc341eb6a1fd54e3d11932df8b2422aefb1ddca4e249fa0525b38ad4f"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "01777d6d0c368bb7": {
+   "en": "For the first stint Rosberg stayed in touch.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 7674,
+     "length": 156,
+     "sha256": "8128ae3b3ba4fe3c5b11a765e02dfdef2d8056dba9aa3b78dd2103a05d3fcc38"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "075ce119cd382b77": {
+   "en": "On lap 25 he began to slow and reported a loss of power.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 7831,
+     "length": 85,
+     "sha256": "2d5a94703a87cb510e04e49ea4a4ada06c43c46c4ffa6272e4979bc2d459b918"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "16bba59d28f7151c": {
+   "en": "His energy recovery system, which stores energy from braking and heat and gives it back as extra horsepower, had failed, and his brakes and throttle were in trouble too.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 7917,
+     "length": 204,
+     "sha256": "d07a3ddf63fe8264865bc3b7df48d76484cdcac8557b81c16a54b9822ee4fcf3"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 11116,
+     "length": 182,
+     "sha256": "f91c7a77abff7a3abc93a8331754ace32ec75ca8fa3064f3ffa7c5336a71f806"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "4f4663bd4a4cd5f3": {
+   "en": "The title fight was effectively over.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 11116,
+     "length": 182,
+     "sha256": "f91c7a77abff7a3abc93a8331754ace32ec75ca8fa3064f3ffa7c5336a71f806"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "9896d5b7ae6fcb58": {
+   "en": "Rosberg drifted down the order, was offered the chance to retire and insisted on reaching the flag, finishing 14th, a lap down.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 13224,
+     "length": 97,
+     "sha256": "162547012a628a5bd647a7927c0dde911883b29c9f11bc8714b90f8cbfc224fd"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 13322,
+     "length": 68,
+     "sha256": "54b4aa3059d34a0b4ff5748c25d965f30d0c7ea66e5684c89804759d252a49f7"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "07f89efdc0b18ff8": {
+   "en": "Hamilton still had a race to win.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 8122,
+     "length": 180,
+     "sha256": "86d6a29d29cb030afcf366b2ca22336921b45b34e073afd66c3027a694f5104a"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 13391,
+     "length": 126,
+     "sha256": "c427439e13e1cd201832ecf4b7e84d93444872f739eb0352343fc8649917eecb"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "32cf816681039f4d": {
+   "en": "He was managing the race and had eased his pace, and he was told he could turn the engine up again if he needed to.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 11671,
+     "length": 103,
+     "sha256": "68d992fdd167392cc5444268f6b700af2f83f27d9cb12c0cba0acdf7d9412d54"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 11775,
+     "length": 142,
+     "sha256": "f2a770892f767551e61d312e3ca4d9461dd229533e0216be799b68b4d48c019a"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "54bb08ba79ca98d7": {
+   "en": "Massa led after Hamilton's second stop and pitted on lap 43, rejoining 10.8 seconds behind him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 11918,
+     "length": 101,
+     "sha256": "a5091685c9691639152d9406f1098fbe65ea015d1083274fa2e921012820fb27"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 12408,
+     "length": 93,
+     "sha256": "970c6f70368176517286790944326a74b45dd64f2cd34f94ac0cec9063ddb48b"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 12502,
+     "length": 95,
+     "sha256": "8778e72394642e766aefa2c5bc8d91aff3552e92672e737f4e14e9f3a6d9024a"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "003050295a30e1e4": {
+   "en": "Felipe Massa, who took the super-soft tyre for a late charge, closed to within three seconds, and Hamilton beat him by 2.5.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 8122,
+     "length": 180,
+     "sha256": "86d6a29d29cb030afcf366b2ca22336921b45b34e073afd66c3027a694f5104a"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 13391,
+     "length": 126,
+     "sha256": "c427439e13e1cd201832ecf4b7e84d93444872f739eb0352343fc8649917eecb"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 13518,
+     "length": 113,
+     "sha256": "5b729258097e93de84572ec068f99736aa8b46677e81f5cccabd5d66056a02ed"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "35cf4dafb9efdfdc": {
+   "en": "It was his eleventh win of the season and his second world title.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 7466,
+     "length": 207,
+     "sha256": "bf44ae6fd801d4d97b984cff4b1fe55682c564c405164ab0ab03b9e819b2c596"
+    },
+    {
+     "url": "https://api.fia.com/news/hamilton-wins-abu-dhabi-take-2014-f1-title",
+     "offset": 8303,
+     "length": 125,
+     "sha256": "327d3eb2b852ac9f428e443fb45690da6f5d661bc68dfb48adac39acd39f255c"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "39eb7cbda1eb5e5c": {
+   "en": "The final score was 384 to 317.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "bbfe27d460c0fa94": {
+   "en": "Counted normally, it would have been 359 to 317: the rule that had caused so much anger changed only lesser places in the table.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/9581551/f1s-controversial-double-points-finale-has-been-scrapped-for-2015",
+     "offset": 1075,
+     "length": 130,
+     "sha256": "b85abce5f1dd1f896aa4bb534a7de2417942ca70367cbebdeccc05ad77e84736"
+    },
+    {
+     "url": "https://www.euronews.com/2014/11/26/formula-one-double-points-dropped-for-2015",
+     "offset": 867,
+     "length": 201,
+     "sha256": "a425fd57e7a4733ab87f6cf2515655787ebd9aa4ec8990a5a98c558fd46925a7"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

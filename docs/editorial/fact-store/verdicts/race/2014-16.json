@@ -1,0 +1,97 @@
+{
+ "race_id": "2014-16",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "1047d344ed0eb9d2": {
+   "en": "A week after Japan, Formula 1 held its first Russian Grand Prix, and Marussia entered only Max Chilton: Jules Bianchi was in hospital, and his team-mate ran alone.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-russian-grand-prix/",
+     "offset": 2026,
+     "length": 140,
+     "sha256": "3803aae5d0b9006b367e4ef8360f774d192631661f66aa30cc97862ffd8ee87d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-russian-grand-prix/",
+     "offset": 2427,
+     "length": 72,
+     "sha256": "82e6fbb3c45005fed41887dfc21ec18cbccf71e1e0160edba6e31f1325f51276"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-russian-grand-prix/",
+     "offset": 3287,
+     "length": 87,
+     "sha256": "8a9e74ef3ee8f1bf53b41ea6cb509b16e99f2051a65615695054e5edd601e809"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "2d6e142189675c9c": {
+   "en": "Chilton's race lasted nine laps before the suspension failed.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "e359dcc3948a495e": {
+   "en": "The new circuit ran among the venues of that year's Winter Olympics in Sochi.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/circuits/sochi/",
+     "offset": 87,
+     "length": 110,
+     "sha256": "65ada5bdd13da0bb56c0fe7654a773e8fb119e290c26b7aee69a842c296ff57e"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "135e39d938a62fb8": {
+   "en": "No world championship race had been held there before.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-russian-grand-prix/",
+     "offset": 2427,
+     "length": 72,
+     "sha256": "82e6fbb3c45005fed41887dfc21ec18cbccf71e1e0160edba6e31f1325f51276"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "7740b87866668f56": {
+   "en": "Lewis Hamilton won there, and Mercedes, with Nico Rosberg second, secured its first constructors' championship, on a day when cars with its engines filled the first five places.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-russian-grand-prix/",
+     "offset": 2026,
+     "length": 140,
+     "sha256": "3803aae5d0b9006b367e4ef8360f774d192631661f66aa30cc97862ffd8ee87d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-russian-grand-prix/",
+     "offset": 2167,
+     "length": 69,
+     "sha256": "00bc8478b0e967d106bd681b38965763b75c192ddcf5577591457980fba8b25f"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/9514310/2014-russian-gp-lewis-hamilton-cruises-to-sochi-win-but-rosberg-recovers-to-second",
+     "offset": 4741,
+     "length": 167,
+     "sha256": "dcaebb4bc90a517bb8cabfbf7e08b299e9ee9291e218e3f03b738bbaee0b8394"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  }
+ }
+}
