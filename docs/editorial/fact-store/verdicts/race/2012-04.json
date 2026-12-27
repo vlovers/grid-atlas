@@ -340,7 +340,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Al Jazeera report written at the time, quoting the interior ministry's confirmation",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/news/2012/4/22/bahrain-grand-prix-held-despite-protests",
+      "offset": 6254,
+      "length": 164,
+      "sha256": "caae406650ea4d24480e41430f0673d9959b96fc2a2e50065754c818812b6bb4"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

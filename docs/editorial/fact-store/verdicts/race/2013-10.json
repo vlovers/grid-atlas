@@ -165,22 +165,6 @@
    "checker": "race-checker-57",
    "checked_on": "2026-12-27"
   },
-  "3f163ab74b224a54": {
-   "en": "Romain Grosjean, third on the grid, stopped four times and was given a 20-second penalty for hitting Jenson Button's McLaren while trying to pass.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2013-hungarian-grand-prix/",
-     "offset": 11392,
-     "length": 155,
-     "sha256": "c65685a9386bc76135756b835249108c0513adc782a27bfa0f5f581dfc64b4cf"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
-  },
   "a1978030ac2bb81a": {
    "en": "It did not change his sixth place.",
    "verdict": "supported",
@@ -242,6 +226,36 @@
    ],
    "checker": "race-checker-57",
    "checked_on": "2026-12-27"
+  },
+  "69c06fcf85c893c6": {
+   "en": "Romain Grosjean, third on the grid, stopped four times and was given a 20-second time penalty.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2013-hungarian-grand-prix/",
+     "offset": 11392,
+     "length": 155,
+     "sha256": "c65685a9386bc76135756b835249108c0513adc782a27bfa0f5f581dfc64b4cf"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "F1DB and the passage give grid, stops and the time penalty; the cause of the penalty has one modern publisher and is dropped",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2013-hungarian-grand-prix/",
+      "offset": 11392,
+      "length": 155,
+      "sha256": "c65685a9386bc76135756b835249108c0513adc782a27bfa0f5f581dfc64b4cf"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

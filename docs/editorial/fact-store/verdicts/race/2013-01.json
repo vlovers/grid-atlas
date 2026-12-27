@@ -182,7 +182,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport review of that season, with Raikkonen's own confirmation that he had not been paid",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/2013-formula-1-season-review",
+      "offset": 3801,
+      "length": 190,
+      "sha256": "0ffad78205e38ecec14de0d32cb6793a1915e11ad33433c5171fe5f01dff2136"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+      "offset": 6626,
+      "length": 324,
+      "sha256": "7cc037c90a49b73fcf49913439d3b7bd3ec25ed70310342ebefd560388f8b6ff"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

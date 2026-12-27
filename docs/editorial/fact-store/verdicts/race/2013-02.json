@@ -35,7 +35,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "meaning of a team order",
+    "evidence": [
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 1030,
+      "length": 109,
+      "sha256": "324b70aa37dc20b82893b92ecabfa55c66df8cfe8a2bc759f4a72eab5bc47bbf"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "32a3e812a516cdd8": {
    "en": "Vettel passed his team-mate all the same and won the Malaysian Grand Prix from pole, with Webber second, 4.3 seconds behind.",
@@ -51,7 +66,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 769,
+      "length": 110,
+      "sha256": "2d532b355a92368810dc93f3db6380561ac146e8880395289de8987e4d53f8d3"
+     },
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2013/3/24/sparks-fly-at-malaysian-grand-prix",
+      "offset": 133,
+      "length": 515,
+      "sha256": "6c87f4ba3fdf78c6718dc87be0f8ef0cf9ff71ddfac9bd29d2754fc6d1af2983"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "cc998ac83a8e4e67": {
    "en": "Pole had come in a rain-affected qualifying, with Felipe Massa second for Ferrari and Webber only fifth on the grid.",
@@ -187,7 +222,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Webber's own words",
+    "evidence": [
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 1769,
+      "length": 84,
+      "sha256": "98a31fad69ce10bae205b720b4b77740c343970807f25ad0818348bc11cbfd5e"
+     },
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 1854,
+      "length": 43,
+      "sha256": "45943ba2dbf844159473b931265955a987f957995060c4a956c0dbed34673e74"
+     },
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 1898,
+      "length": 34,
+      "sha256": "266b59b277300c567a390a9ad0173d39313c3623c878ec80190c3d4fc7ac39f2"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "593c221ccf661305": {
    "en": "He was being given target lap times in line with the state of the tyres.",
@@ -222,7 +284,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "on-track pass for the lead",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2013-malaysian-grand-prix/",
+      "offset": 9486,
+      "length": 120,
+      "sha256": "b5427d5fbdb7c8094cbe4b9765c6ccf176f17bf30a992e7d5cc8ef19a224158b"
+     },
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 769,
+      "length": 110,
+      "sha256": "2d532b355a92368810dc93f3db6380561ac146e8880395289de8987e4d53f8d3"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "11983d54d364335c": {
    "en": "Red Bull was not the only team managing its drivers that afternoon.",
@@ -327,7 +410,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2013-malaysian-grand-prix/",
+      "offset": 9486,
+      "length": 120,
+      "sha256": "b5427d5fbdb7c8094cbe4b9765c6ccf176f17bf30a992e7d5cc8ef19a224158b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2013-malaysian-grand-prix/",
+      "offset": 9701,
+      "length": 119,
+      "sha256": "4fd9d3a2b5be76c19da8cf2a964609b6e130c96dc1a840e9efe65624a6d20dda"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/189254/1/rosberg-remember-this-one",
+      "offset": 462,
+      "length": 430,
+      "sha256": "b02a5e52916eaf0a413d9208f85341a6cc91b95f1346d3c736d820d18b706035"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "58c01034a6eafa6a": {
    "en": "Hamilton's own day had included an odd detour: he briefly pulled into the pit box of McLaren, his former team, before driving on to Mercedes.",
@@ -371,27 +480,6 @@
    "checker": "race-checker-57",
    "checked_on": "2026-12-27"
   },
-  "255db347311a116a": {
-   "en": "Vettel first tried to defend the move in front of the press, then changed his tune and apologised.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://speedcafe.com/10-years-on-multi-21/",
-     "offset": 2183,
-     "length": 80,
-     "sha256": "5c1588c7e10366bdfbe98955f31498ea84a2589f7561c8a5ea383621231c9f6a"
-    },
-    {
-     "url": "https://speedcafe.com/10-years-on-multi-21/",
-     "offset": 2264,
-     "length": 89,
-     "sha256": "29c6ae11313d335aa50b7fca0728ca452209d50ac69e627ce29485a69bc796a8"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
-  },
   "14a00801c1e078f9": {
    "en": "\"I did a big mistake today; I think we should have stayed in the positions that we were,\" he said.",
    "verdict": "supported",
@@ -405,7 +493,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words",
+    "evidence": [
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 2578,
+      "length": 88,
+      "sha256": "ce19f976cacdf14b56f3e31d57e9e4b608e8b53afbc2c17a8b1d09e6366c8bb8"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "b6683d70aaf24f8c": {
    "en": "The pass itself had been deliberate, he explained, because otherwise he would not even have tried, but he had not meant to ignore the strategy or the call.",
@@ -420,7 +523,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words",
+    "evidence": [
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 3174,
+      "length": 282,
+      "sha256": "b57df12e9e593c7e4d505c86fbc757928f7a59a9970e73f13859d6b03c21ea10"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "711a46ae0c326745": {
    "en": "\"All I can say is apologies to Mark,\" he added.",
@@ -435,7 +553,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words",
+    "evidence": [
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 3082,
+      "length": 91,
+      "sha256": "7a934479662363148d403c50c83bc6b1eadeba25b89406c9487c963fcbe00913"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "434d9acbaf699a37": {
    "en": "Christian Horner, Red Bull's team principal, suggested in 2018 that the clash had not come from nowhere: there was a \"hangover\" from an episode two races and several months earlier.",
@@ -456,7 +589,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's own words on the official F1 podcast",
+    "evidence": [
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 4015,
+      "length": 111,
+      "sha256": "86a11aecbc6d3568d1cd1b9a48cca7b22d98541ecd92d7d6730dfdd238cd9aba"
+     },
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 4127,
+      "length": 42,
+      "sha256": "a1324ebacb7330621300d7c49ca68ba6cc213a787ceea9bb7494d940188904d2"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "17726f26fa4ab1cb": {
    "en": "Motor Sport was harsher.",
@@ -471,7 +625,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "introduces the Motor Sport judgement that follows",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+      "offset": 20780,
+      "length": 187,
+      "sha256": "6fce03666d8c1fc8d19dcd7e8922c397369c2cb58ea30674243cebd81b5a59ee"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "846cd0d0ddf22093": {
    "en": "Its season review called it a stolen victory that showed contempt for team-mate and team alike, though the writer found little else to fault in Vettel's year.",
@@ -492,7 +661,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence before",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+      "offset": 20780,
+      "length": 187,
+      "sha256": "6fce03666d8c1fc8d19dcd7e8922c397369c2cb58ea30674243cebd81b5a59ee"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+      "offset": 20968,
+      "length": 35,
+      "sha256": "6e545a416003c620afe6bffca905b251657e2e930c0f51a8eb05b119e05e276d"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "e610d0d1bb6af863": {
    "en": "The same review drew the other consequence: without the pass Webber would have won a Grand Prix in his last Formula 1 season.",
@@ -507,7 +697,64 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport's season review, carried on as the same review",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+      "offset": 24274,
+      "length": 165,
+      "sha256": "eac4dc13a962fe93becf94076b47efa4a51ba0d5a8c9649a106bdcb0127e8447"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c8d482cb757e4ca9": {
+   "en": "According to Speedcafe, Vettel first tried to defend the move in front of the press, then changed his tune and apologised.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://speedcafe.com/10-years-on-multi-21/",
+     "offset": 2183,
+     "length": 80,
+     "sha256": "5c1588c7e10366bdfbe98955f31498ea84a2589f7561c8a5ea383621231c9f6a"
+    },
+    {
+     "url": "https://speedcafe.com/10-years-on-multi-21/",
+     "offset": 2264,
+     "length": 89,
+     "sha256": "29c6ae11313d335aa50b7fca0728ca452209d50ac69e627ce29485a69bc796a8"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Speedcafe only for the initial defence, now named",
+    "evidence": [
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 2183,
+      "length": 80,
+      "sha256": "5c1588c7e10366bdfbe98955f31498ea84a2589f7561c8a5ea383621231c9f6a"
+     },
+     {
+      "url": "https://speedcafe.com/10-years-on-multi-21/",
+      "offset": 2264,
+      "length": 89,
+      "sha256": "29c6ae11313d335aa50b7fca0728ca452209d50ac69e627ce29485a69bc796a8"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

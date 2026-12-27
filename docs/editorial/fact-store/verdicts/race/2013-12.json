@@ -119,20 +119,6 @@
    "checker": "race-checker-57",
    "checked_on": "2026-12-27"
   },
-  "1640b210d63921f1": {
-   "en": "The same judge put Alonso's second place down to the driver far more than to the car.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
-     "offset": 5672,
-     "length": 119,
-     "sha256": "7242faa87bea5906cbbcdde76e2b916143f6893411ca65f138b371ca549a76c6"
-    }
-   ],
-   "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
-  },
   "a974be880b880afe": {
    "en": "Monza, he noted, was another ultra-quick circuit, and Vettel went unopposed there just as he had at Spa.",
    "verdict": "supported",
@@ -195,6 +181,36 @@
    ],
    "checker": "race-checker-57",
    "checked_on": "2026-12-27"
+  },
+  "fd0cbd632f11c88d": {
+   "en": "The same writer cited Martin Whitmarsh's view that Alonso's second place was more down to the driver than to anything else.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+     "offset": 5672,
+     "length": 119,
+     "sha256": "7242faa87bea5906cbbcdde76e2b916143f6893411ca65f138b371ca549a76c6"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the judgement is Martin Whitmarsh's, quoted by the writer, not the writer's own",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+      "offset": 5672,
+      "length": 119,
+      "sha256": "7242faa87bea5906cbbcdde76e2b916143f6893411ca65f138b371ca549a76c6"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

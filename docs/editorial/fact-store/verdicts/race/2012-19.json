@@ -331,7 +331,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Montezemolo's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://tribune.com.pk/story/485492/entertainment",
+      "offset": 786,
+      "length": 60,
+      "sha256": "5c898659521dbf804eb83028dc3290a4f18d8a94953ac1159ce9d96fe7a667ea"
+     },
+     {
+      "url": "https://tribune.com.pk/story/485492/entertainment",
+      "offset": 847,
+      "length": 82,
+      "sha256": "761cf0bb5c8bd23035bdc9966cfe9feb80f3e2a000bfd38c4fcaf0ca54a7fd7c"
+     },
+     {
+      "url": "https://tribune.com.pk/story/485492/entertainment",
+      "offset": 930,
+      "length": 94,
+      "sha256": "47104674811e83db06152feb97566e21663f508e728705178e692b97bf3736ee"
+     },
+     {
+      "url": "https://tribune.com.pk/story/485492/entertainment",
+      "offset": 1025,
+      "length": 90,
+      "sha256": "f2438a02370ec33196e994b39c416c6688b6eff273de153b0633935124c96c79"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -167,7 +167,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12475/8812201/red-bull-fined-30-000-euro-at-german-gp-after-cameraman-injured-in-unsafe-release",
+      "offset": 394,
+      "length": 167,
+      "sha256": "48068a67f6f76efb1b5fb71665db74481e42aac5f10303163e352a4ae9aedaa3"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12475/8812201/red-bull-fined-30-000-euro-at-german-gp-after-cameraman-injured-in-unsafe-release",
+      "offset": 1740,
+      "length": 140,
+      "sha256": "0c4a958337d50e66fb4dd76d3e2a76af305a6de12f62b222c632c013531596b6"
+     },
+     {
+      "url": "https://speedcafe.com/red-bull-fined-over-webber-wheel-incident/",
+      "offset": 897,
+      "length": 208,
+      "sha256": "6c2daf23f5b7f77aa9d068e6962abc8c22aad556b403f7b98db5bfc070662c6a"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "48f257b1c503fc5a": {
    "en": "His collarbone and two ribs were broken, and Red Bull was fined 30,000 euros.",
@@ -188,7 +214,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Speedcafe report of the injuries written at the time and the stewards' decision",
+    "evidence": [
+     {
+      "url": "https://speedcafe.com/red-bull-fined-over-webber-wheel-incident/",
+      "offset": 897,
+      "length": 208,
+      "sha256": "6c2daf23f5b7f77aa9d068e6962abc8c22aad556b403f7b98db5bfc070662c6a"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12475/8812201/red-bull-fined-30-000-euro-at-german-gp-after-cameraman-injured-in-unsafe-release",
+      "offset": 1671,
+      "length": 68,
+      "sha256": "518dd7e731d029bef77a9153381ef2453ed3c4ba0ffba778b981cfe3e5d619fd"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "c9c765792fc18e8d": {
    "en": "Vettel's three stops came on laps 7, 24 and 41; Räikkönen made his last as late as lap 49.",

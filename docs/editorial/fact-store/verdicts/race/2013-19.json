@@ -55,7 +55,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "career move",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/2013-formula-1-season-review",
+      "offset": 2694,
+      "length": 192,
+      "sha256": "a4d7570745ce584511cb8b72acad9de1cbf899e8a2d624800e503b32c0694981"
+     },
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/2013-formula-1-season-review",
+      "offset": 2887,
+      "length": 73,
+      "sha256": "bff56841ba4e483c879177f45ef67536c8386f6e27961746758f9ab714070c67"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "276388b9d1fe25bd": {
    "en": "He started fourth, finished second and set the fastest lap of the race, on lap 51 of 71.",
@@ -173,7 +194,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12527/9040477/2013-brazilian-gp-nine-in-a-row-sebastian-vettel-leads-retiring-webber-in-red-bull-1-2",
+      "offset": 1650,
+      "length": 250,
+      "sha256": "41371fabce547de0983e899be86bfa858f99044c63a18fda435a2b3a99d2fd9e"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2013-brazilian-grand-prix/",
+      "offset": 9762,
+      "length": 72,
+      "sha256": "6e79ed90d0df54dc8975c753f0f3fe1a457325c87ab7f406e8497bd31821a288"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "acf3d2e601f181d8": {
    "en": "\"This is unacceptable,\" he protested over the radio, and he finished seventh.",
@@ -194,7 +235,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Massa's own words in a report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12527/9040477/2013-brazilian-gp-nine-in-a-row-sebastian-vettel-leads-retiring-webber-in-red-bull-1-2",
+      "offset": 1901,
+      "length": 257,
+      "sha256": "564ed60e5ed6ee9600e036d27eedbb65d1c42835255183fd2c0bc91508ad4e2c"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12527/9040477/2013-brazilian-gp-nine-in-a-row-sebastian-vettel-leads-retiring-webber-in-red-bull-1-2",
+      "offset": 2159,
+      "length": 234,
+      "sha256": "fe1a19776268fbba4f81e6fc106d04590d742cde78abbc38ea47e966eeca4200"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "c54afc7980faeeea": {
    "en": "Sergio Pérez, on his way out of McLaren after one season, started nineteenth after a gearbox change and fought through to sixth.",

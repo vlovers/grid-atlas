@@ -2,28 +2,6 @@
  "race_id": "2013-13",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "2a4672bfb66e18fd": {
-   "en": "Kimi Räikkönen started thirteenth in Singapore, in pain from his back, on a street circuit under lights.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2013-singapore-grand-prix/",
-     "offset": 2136,
-     "length": 113,
-     "sha256": "90be0e16135186dc79750d99cc063deb6ef7e872b1ca26b0ab558bc60f854b1f"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2013-singapore-grand-prix/",
-     "offset": 3398,
-     "length": 89,
-     "sha256": "53e5939f561804a301d5fa59b8ef96fa67bfc3d471db1399f88a79b9fd2b2fd2"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
-  },
   "3a80061702ed5418": {
    "en": "He finished third.",
    "verdict": "supported",
@@ -68,6 +46,36 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-57",
    "checked_on": "2026-12-27"
+  },
+  "671a77bff4286d7c": {
+   "en": "According to formulaonehistory.com, Kimi Räikkönen started thirteenth in Singapore, in pain from his back, on a street circuit under lights.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2013-singapore-grand-prix/",
+     "offset": 2136,
+     "length": 113,
+     "sha256": "90be0e16135186dc79750d99cc063deb6ef7e872b1ca26b0ab558bc60f854b1f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com only for the back pain, now named",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2013-singapore-grand-prix/",
+      "offset": 2136,
+      "length": 113,
+      "sha256": "90be0e16135186dc79750d99cc063deb6ef7e872b1ca26b0ab558bc60f854b1f"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

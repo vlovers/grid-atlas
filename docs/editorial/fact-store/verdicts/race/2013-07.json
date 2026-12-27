@@ -21,7 +21,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2013-canadian-grand-prix/",
+      "offset": 2091,
+      "length": 139,
+      "sha256": "dc831d0a79987c1b4b5da63b12da09d5723ef5a3189125dde2f1b1dc24bce3a0"
+     },
+     {
+      "url": "https://www.ctvnews.ca/montreal/article/friends-describe-f1-marshal-killed-at-grand-prix-as-a-major-racing-fan/",
+      "offset": 0,
+      "length": 460,
+      "sha256": "f3c55145f9e33a78707eb974a1dce8b2e0a409fbb189de8a2cceb5d2322f22d0"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "7324b461efc22952": {
    "en": "Mark Robinson, 38, had been a volunteer in Formula 1 for ten years.",
@@ -42,7 +62,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Global News report written in 2013 on the official inquiry into the death",
+    "evidence": [
+     {
+      "url": "https://globalnews.ca/news/950233/grand-prix-race-organizers-blamed-for-volunteers-death",
+      "offset": 2612,
+      "length": 177,
+      "sha256": "56da13a2f4b9ce8cfdc41bfae5db4afd08469b1b794b3264071874919aaa1312"
+     },
+     {
+      "url": "https://globalnews.ca/news/950233/grand-prix-race-organizers-blamed-for-volunteers-death",
+      "offset": 2851,
+      "length": 110,
+      "sha256": "6b6e46aa89ac699e6e1947cd055619018200aa03822f79f229999a420dd67977"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "b61114cabec8615d": {
    "en": "After Esteban Gutiérrez's Sauber hit a wall late in the race, Robinson escorted it as a crane carried it away, holding a rope tied to the back of the car to keep it from moving.",
@@ -76,7 +117,40 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Global News report written in 2013 on the official inquiry into the death",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2013-canadian-grand-prix/",
+      "offset": 9962,
+      "length": 142,
+      "sha256": "ae0b10ca2e98fd3acd3c9439af6780d943e773f40ac7fdba8cbe67bce436ed0b"
+     },
+     {
+      "url": "https://globalnews.ca/news/950233/grand-prix-race-organizers-blamed-for-volunteers-death",
+      "offset": 2612,
+      "length": 177,
+      "sha256": "56da13a2f4b9ce8cfdc41bfae5db4afd08469b1b794b3264071874919aaa1312"
+     },
+     {
+      "url": "https://globalnews.ca/news/950233/grand-prix-race-organizers-blamed-for-volunteers-death",
+      "offset": 2851,
+      "length": 110,
+      "sha256": "6b6e46aa89ac699e6e1947cd055619018200aa03822f79f229999a420dd67977"
+     },
+     {
+      "url": "https://globalnews.ca/news/950233/grand-prix-race-organizers-blamed-for-volunteers-death",
+      "offset": 2962,
+      "length": 149,
+      "sha256": "d91a8ce1a955d8e192586546e5077876a080cb3f167d570ef5952f1f19aa9904"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "74da5f916b542807": {
    "en": "He was running ahead of the heavy vehicle when he was crushed under one of its wheels, and he later died in hospital.",
@@ -103,7 +177,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://globalnews.ca/news/950233/grand-prix-race-organizers-blamed-for-volunteers-death",
+      "offset": 2612,
+      "length": 177,
+      "sha256": "56da13a2f4b9ce8cfdc41bfae5db4afd08469b1b794b3264071874919aaa1312"
+     },
+     {
+      "url": "https://globalnews.ca/news/950233/grand-prix-race-organizers-blamed-for-volunteers-death",
+      "offset": 2962,
+      "length": 149,
+      "sha256": "d91a8ce1a955d8e192586546e5077876a080cb3f167d570ef5952f1f19aa9904"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2013-canadian-grand-prix/",
+      "offset": 9962,
+      "length": 142,
+      "sha256": "ae0b10ca2e98fd3acd3c9439af6780d943e773f40ac7fdba8cbe67bce436ed0b"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "50d3a47d99b22f4e": {
    "en": "The FIA president expressed his profound sadness and offered condolences to the family and friends.",
@@ -124,7 +224,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA's own statement by its president",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/message-condolences",
+      "offset": 7330,
+      "length": 191,
+      "sha256": "8f8a17522c6f6352e633211adfd06ffd51a80db3040cbf6dfd7f28d7321f7da6"
+     },
+     {
+      "url": "https://www.fia.com/news/message-condolences",
+      "offset": 7522,
+      "length": 193,
+      "sha256": "dc4289b564b19b262fe931b1617962beb8364f02c4df22a93a224a3c4074b55b"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "837c186881f33d9b": {
    "en": "Quebec's workplace safety board later named a dangerous method of transport and poor safety management among the causes, and placed the blame on the race organisers.",
@@ -145,7 +266,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "report written at the time quoting the CSST findings",
+    "evidence": [
+     {
+      "url": "https://globalnews.ca/news/950233/grand-prix-race-organizers-blamed-for-volunteers-death",
+      "offset": 3186,
+      "length": 158,
+      "sha256": "b3ab6b6802c554de8f2735b5b913f634917505a295f7dadfac54421132b7a506"
+     },
+     {
+      "url": "https://globalnews.ca/news/950233/grand-prix-race-organizers-blamed-for-volunteers-death",
+      "offset": 4004,
+      "length": 164,
+      "sha256": "9e8cde39f6576291b9c008d161ee9b47f4e55a4e7df0a5a1211de540418ba7ab"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -596,14 +596,8 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "only Sky Sports carries the claim, so it is named; the answer follows",
+    "why": "Sky Sports, named in the sentence",
     "evidence": [
-     {
-      "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
-      "offset": 7720,
-      "length": 133,
-      "sha256": "1736404b6f219351895bf5d61df6c8c48544cd77e211303bcf84d378e221d761"
-     },
      {
       "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
       "offset": 7854,
@@ -611,7 +605,7 @@
       "sha256": "22e86cc0013bbefdfec08c3a8e40f4c59456ccf19064bdc0cda0bf6510c5d7b7"
      }
     ],
-    "checker": "race-sensitive-46",
+    "checker": "race-sensitive-47",
     "checked_on": "2026-12-27"
    }
   },
@@ -632,7 +626,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "the green-flag finding rests on Sky Sports alone, so it is named",
+    "why": "Sky Sports, named in the sentence",
     "evidence": [
      {
       "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
@@ -641,7 +635,7 @@
       "sha256": "88930c4c8adfd13cfdc9d873ee28422fc4e4fb12f8e6902d4982317bb4f4b564"
      }
     ],
-    "checker": "race-sensitive-46",
+    "checker": "race-sensitive-47",
     "checked_on": "2026-12-27"
    }
   }

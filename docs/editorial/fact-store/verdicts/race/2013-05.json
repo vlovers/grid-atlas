@@ -220,7 +220,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/192585/1/mercedes-and-pirelli-get-reprimands-for-secret-tyre-test",
+      "offset": 201,
+      "length": 230,
+      "sha256": "7d24025f86dc2149c9ee7d5e78628fc82cc42430af169abd8ec87e961de042f2"
+     },
+     {
+      "url": "https://www.aljazeera.com/sports/2013/6/21/mercedes-and-pirelli-reprimanded-by-fia",
+      "offset": 0,
+      "length": 460,
+      "sha256": "b5375d5ba89ae281b0377e71ea1bd150669bf68ca34444739608698ec19749c5"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

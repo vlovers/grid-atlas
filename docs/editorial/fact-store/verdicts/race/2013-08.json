@@ -50,7 +50,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+      "offset": 3951,
+      "length": 274,
+      "sha256": "7f4358d5e57f2dfdacba718b30e84666ad849ca435b9943451fb363e7a132aa7"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "0d548a60c8ad1a19": {
    "en": "Race director Charlie Whiting admitted that he had thought about stopping the British Grand Prix.",
@@ -91,7 +106,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Alonso's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2013/7/1/time-to-blow-up-tyre-issue",
+      "offset": 4307,
+      "length": 107,
+      "sha256": "d973154afc72606a63a7eaf5bfe18d359e66a5f1e4246fa2a313f96010d0e10b"
+     },
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2013/7/1/time-to-blow-up-tyre-issue",
+      "offset": 4415,
+      "length": 45,
+      "sha256": "439814f9716049f148c6f47bf5d3d133c0bce27f8e2ff0ecd2161782f4ef3fbe"
+     },
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2013/7/1/time-to-blow-up-tyre-issue",
+      "offset": 4461,
+      "length": 94,
+      "sha256": "4426b02fcd1c1163922ddde508fee84330fafe670398cc590ff754e4428a2f4f"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "74696194d4169e31": {
    "en": "\"It was very dangerous,\" he said.",
@@ -106,7 +148,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Alonso's own words",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2013/7/1/time-to-blow-up-tyre-issue",
+      "offset": 4556,
+      "length": 42,
+      "sha256": "54e20532f4c4c9a0df2bccf27c3ada314b159513d30154fd5faa95c52098af0e"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "d48848fef20732a2": {
    "en": "The winner, Nico Rosberg, had a tyre problem of his own.",
@@ -147,7 +204,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "tyre problem with no harm done",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2013/7/1/time-to-blow-up-tyre-issue",
+      "offset": 4208,
+      "length": 72,
+      "sha256": "3a48dfef03fb1042c5f9cf46476634fb06332a66d7936d008151c66f16a8dfe8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+      "offset": 9606,
+      "length": 253,
+      "sha256": "1426539f904d818d2119ec77678aefa259c9f11707672982d852148501901528"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "69e78f01f64ead99": {
    "en": "\"I was a bit lucky there,\" he said.",
@@ -261,7 +339,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Pirelli's own official analysis, attributed in the sentence before",
+    "evidence": [
+     {
+      "url": "https://press.pirelli.com/pirelli-explanation-on-silverstone-facts-and-next-races/",
+      "offset": 1211,
+      "length": 366,
+      "sha256": "029b9576fcd7f09645b0d070b20f5f76589bd8a27a3df04c12cdc894889c0e68"
+     },
+     {
+      "url": "https://press.pirelli.com/pirelli-explanation-on-silverstone-facts-and-next-races/",
+      "offset": 1578,
+      "length": 120,
+      "sha256": "04bf2512cc75778510e3b8fb5294a1c2e3af388105ed073248fb8b52bf4a71d6"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "daa5892158c288f3": {
    "en": "Teams do that to manage wear; the outer part of each tyre is built to take the heavy loads of fast left-hand bends.",
@@ -282,7 +381,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "technical explanation of tyre use and construction",
+    "evidence": [
+     {
+      "url": "https://tyrepress.com/2013/07/silverstone_tyre_failures_high_kerbs_tyre_pressures_cambers_unco",
+      "offset": 467,
+      "length": 463,
+      "sha256": "0efa339e19c1a6f6d71667e4fb23f0277ce20baf8f4ae497be6b5114e33cc740"
+     },
+     {
+      "url": "https://press.pirelli.com/pirelli-explanation-on-silverstone-facts-and-next-races/",
+      "offset": 1898,
+      "length": 234,
+      "sha256": "e4b8de20b17a0e3a0756fe6441eb5fe5047031cbbfbd3c12dca4684695683294"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "feec50a839917f7b": {
    "en": "Second, pressures were lower than Pirelli advised, and third, the camber was extreme, meaning wheels tilted sharply from the vertical.",
@@ -303,7 +423,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Pirelli's own official analysis",
+    "evidence": [
+     {
+      "url": "https://press.pirelli.com/pirelli-explanation-on-silverstone-facts-and-next-races/",
+      "offset": 2133,
+      "length": 108,
+      "sha256": "2542ee8815b3e3d14ddc0564bc06b585025e6751de75fd5908c9aaee6d5b7163"
+     },
+     {
+      "url": "https://press.pirelli.com/pirelli-explanation-on-silverstone-facts-and-next-races/",
+      "offset": 2339,
+      "length": 36,
+      "sha256": "4bd8c646a9d025ee0f3d6aefcd75c561a704d0d9bc4410b8f32b3ab54c565463"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "1912e49b0f04e54e": {
    "en": "Fourth came particularly aggressive kerbs, such as the one at turn four, where most of the failures happened, which is why left rears suffered.",
@@ -324,7 +465,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Pirelli's own official analysis",
+    "evidence": [
+     {
+      "url": "https://press.pirelli.com/pirelli-explanation-on-silverstone-facts-and-next-races/",
+      "offset": 2376,
+      "length": 147,
+      "sha256": "3cc37265400ef34aade152d4e6f5bbdfe50b1c2ca1d3e9be4ed050a2b352292d"
+     },
+     {
+      "url": "https://press.pirelli.com/pirelli-explanation-on-silverstone-facts-and-next-races/",
+      "offset": 2524,
+      "length": 59,
+      "sha256": "64979073b51f6c181505eb4aeb1c3f2040f1350d83e09a3dd22686250615b32b"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "8c5921476a22c7d6": {
    "en": "The company said the dangers of swapping had been underestimated by everybody, above all by Pirelli, which had not forbidden it.",
@@ -345,7 +507,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Pirelli's own statement",
+    "evidence": [
+     {
+      "url": "https://press.pirelli.com/pirelli-explanation-on-silverstone-facts-and-next-races/",
+      "offset": 3129,
+      "length": 233,
+      "sha256": "e82c527337ef06a8cce8d7f349a4493c9e10bb7295ee6d85afbee347c5d0af0a"
+     },
+     {
+      "url": "https://tyrepress.com/2013/07/silverstone_tyre_failures_high_kerbs_tyre_pressures_cambers_unco",
+      "offset": 2265,
+      "length": 128,
+      "sha256": "8896e41ed9b4bb126d918b3dd72ada1edc5f7e0316561e050bacdd98730d81a8"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "86040cd4b944b396": {
    "en": "It insisted that the delaminations seen earlier in the year, when treads peeled away, were a completely different matter.",
@@ -406,7 +589,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hembery's own words in Pirelli's statement",
+    "evidence": [
+     {
+      "url": "https://press.pirelli.com/pirelli-explanation-on-silverstone-facts-and-next-races/",
+      "offset": 6381,
+      "length": 223,
+      "sha256": "4c6c7ed5533de159e0374ea6d53d6d448c4c28cffeefce0c1d7e72fdae0547e0"
+     },
+     {
+      "url": "https://tyrepress.com/2013/07/silverstone_tyre_failures_high_kerbs_tyre_pressures_cambers_unco",
+      "offset": 931,
+      "length": 294,
+      "sha256": "4e977db77dad763a863eef6a8efb089426a1f3146ba70a8ca66011f7a091e7c4"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "7c6c969cf2291343": {
    "en": "The former designer Gary Anderson, who went out to inspect the kerbs as soon as the race was over, did not blame Pirelli alone: in his view a sharp kerb met a tyre that lacked strength, and the company had made what the teams wanted.",
@@ -433,7 +637,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Gary Anderson's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2013/7/1/time-to-blow-up-tyre-issue",
+      "offset": 2516,
+      "length": 123,
+      "sha256": "7d319a3da3b2931ae4a17c70c948f404fedb18e0aa5aa9b78ce693dee9372f2d"
+     },
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2013/7/1/time-to-blow-up-tyre-issue",
+      "offset": 2805,
+      "length": 105,
+      "sha256": "35f00c720a679ef40b8605a702be528a3ede8312225ac7c2216e0770a186f256"
+     },
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2013/7/1/time-to-blow-up-tyre-issue",
+      "offset": 3286,
+      "length": 185,
+      "sha256": "8bdfdee42e6f0138482037a6217ded0e860c4b88bea8cd061a3d6bb486683876"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "2dfca3f97ce2a37a": {
    "en": "There was one week until the German Grand Prix, and the drivers were jittery.",
@@ -468,7 +699,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-57",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport review of that season written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+      "offset": 4226,
+      "length": 276,
+      "sha256": "6645094ac3a9d71ca5565c4bd433fb8ed87dcadef3a7f897f607f3bd0a96e58d"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
   },
   "d50a9d81b1913700": {
    "en": "For the Nürburgring Pirelli gave the rear tyres a Kevlar belt in place of the steel one and brought back the 2012 belt design, and it was agreed that they could no longer be swapped.",
