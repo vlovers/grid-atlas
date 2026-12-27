@@ -169,7 +169,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1997.html",
+      "offset": 18928,
+      "length": 262,
+      "sha256": "6cd3443c01286d7bcba3ec649f61fbd47605e292b2157b447c837e50664c4086"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1997-austrian-grand-prix/",
+      "offset": 11703,
+      "length": 96,
+      "sha256": "71d5dde0d8b07f02e1904bd93abf92dc5ef28d296900966260d0c2b23ce6cc0d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1997.html",
+      "offset": 0,
+      "length": 373,
+      "sha256": "edd4886fc1c626145ab0824e14c3a256d0617b0500939c7cbf6015e6aee0194b"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "85eaee43be01fcf9": {
    "en": "\"I never saw it,\" the German said of the flag, and asked for them to be waved on both sides of the track; his own onboard camera showed they already had been.",
@@ -196,7 +223,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Schumacher's own words and grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1997.html",
+      "offset": 19191,
+      "length": 17,
+      "sha256": "bed1604963dd3ac84b0ea16f1168e50586e948f65df5923f8ee03e2ff469760d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1997.html",
+      "offset": 19302,
+      "length": 84,
+      "sha256": "ace66dc953708a7d2b842f21f19f4fd1bfb3e6d2d637b854a4fe92efc3f4b730"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1997.html",
+      "offset": 19387,
+      "length": 83,
+      "sha256": "5c6fb10f79f61d6e5a948e3345e181a1a2eeaf2e310a01bb251c5343ac7967ba"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "e00e7bf5130396ff": {
    "en": "The weekend left a second story on film.",

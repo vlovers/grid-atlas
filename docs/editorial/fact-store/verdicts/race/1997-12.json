@@ -95,7 +95,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+      "offset": 14684,
+      "length": 147,
+      "sha256": "b1538fca20b039fd7b876b101f05a5dbc281b5c332fd8950a14e1039af8bee3a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+      "offset": 14950,
+      "length": 201,
+      "sha256": "58a615413aa3b2b74aba68b909a890e234154796696c3f4e7ef23f58d0408c30"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

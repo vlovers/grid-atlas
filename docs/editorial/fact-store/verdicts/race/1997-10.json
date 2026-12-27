@@ -27,7 +27,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1997.html",
+      "offset": 179,
+      "length": 246,
+      "sha256": "fc12398a37561ada1a0aabcd2b643f99f8cfcea7a2a520843c5d645f36571572"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1997-german-grand-prix/",
+      "offset": 3250,
+      "length": 135,
+      "sha256": "ce23842b73a2366845d448f4bc197016757b5de5b66e0e121538103046009bbe"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "2d0afaf4c57d4d83": {
    "en": "His future in Formula 1 looked shaky too.",

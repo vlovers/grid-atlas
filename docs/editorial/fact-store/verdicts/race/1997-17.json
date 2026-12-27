@@ -103,7 +103,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1997.html",
+      "offset": 12082,
+      "length": 207,
+      "sha256": "285696e93f8f493249fd71744b97d65ffca82157ba28a0af0edfee691be65eb1"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "543cf0a074e2c020": {
    "en": "Schumacher got the better start, probably helped by new tyres against Villeneuve's used set, and Frentzen slipped past his team-mate too.",
@@ -254,21 +269,6 @@
    "checker": "race-checker-41",
    "checked_on": "2026-12-27"
   },
-  "4ea6cb6af9bf6f00": {
-   "en": "The German seemed to hesitate for a moment and then steered into the Williams.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/70/58th-1997-european-gp/",
-     "offset": 880,
-     "length": 100,
-     "sha256": "23147813f033446f2061e2708159152d8f94ca2b7e23c32c9af3d3e88e3a3a6e"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
-  },
   "09f40d4bcc7329ac": {
    "en": "His Ferrari bounced off and slid into the gravel, where it stayed.",
    "verdict": "supported",
@@ -288,7 +288,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1997.html",
+      "offset": 1008,
+      "length": 120,
+      "sha256": "63eacc15d7a513cc51a833ae35bbf678a2c22645c3613126f75cfd5eea50ae1c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/70/58th-1997-european-gp/",
+      "offset": 981,
+      "length": 127,
+      "sha256": "a4923d50ad7a132d8ecc9afdcd2fffe509acb732886bdc53402a0276de67152e"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "9beb4c8ba2f174d4": {
    "en": "\"I was surprised that he turned in on me,\" Villeneuve said later.",
@@ -309,7 +329,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Villeneuve's own words",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/f1-champion-excluded-from-season-after-controversial-fia-punishment",
+      "offset": 1795,
+      "length": 42,
+      "sha256": "fa7fdd6c5c1149bbf40a1b2bd6b03387ca5a4a0745374d023a6c96ea51598452"
+     },
+     {
+      "url": "https://racingnews365.com/f1-champion-excluded-from-season-after-controversial-fia-punishment",
+      "offset": 1838,
+      "length": 27,
+      "sha256": "47c87f87ed5daa0e6d41a5e284a27a583c5012d58a34a1d1dc0b2ab69d2f5872"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "fa71776c3a44bf17": {
    "en": "The blow to the side of his car was enough to shake electrical parts loose, but not to stop it.",
@@ -350,7 +391,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/michael-schumachers-moment-of-madness-at-jerez-1997/",
+      "offset": 3724,
+      "length": 112,
+      "sha256": "bba4feba0d3ad0a32c5d61963449e5f9926eb79ae7e097d9b9a9e30ea7e331dc"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/michael-schumachers-moment-of-madness-at-jerez-1997/",
+      "offset": 3910,
+      "length": 198,
+      "sha256": "64ac57355df61d67f23e4db525774c170b155b1ff9ffbcb27af64be751713d3f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/michael-schumachers-moment-of-madness-at-jerez-1997/",
+      "offset": 4109,
+      "length": 120,
+      "sha256": "ca0ddbc89fb547ed21aa104ffa4836ce70db9a9225a74067feb6cd18da436d0b"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "acb4d71f869661b4": {
    "en": "Villeneuve now needed only to get his damaged car home.",
@@ -391,7 +459,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1997.html",
+      "offset": 270,
+      "length": 196,
+      "sha256": "de119a3eeaaa2ff94b772b2cd98ca2e6f23b5a084312d3d136863ebd6136deb0"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1997-european-grand-prix/",
+      "offset": 2209,
+      "length": 152,
+      "sha256": "711e1c1f1006900187e8a4bdc521b01740133fefe8ec1d6d8dd04fac8cbe190d"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "3047eb5b0dd97cf3": {
    "en": "Third place was worth four points, and Villeneuve was champion with 81 to Schumacher's 78.",
@@ -421,7 +509,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Joe Saward's review of the season written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-review-of-the-year-1997.html",
+      "offset": 1646,
+      "length": 389,
+      "sha256": "6ad97e2725bf9843be5a75ab51f7b78c07e27af743bc50cbdf76d88126acf5cd"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "bb386859bcb0b5df": {
    "en": "Motor Sport has since written that Frank Williams and Ron Dennis, the McLaren boss, had arranged it between them.",
@@ -436,7 +539,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2025/61/1997-f1-season-schumachers-clumsy-move-that-handed-villeneuve-the-title/",
+      "offset": 2259,
+      "length": 186,
+      "sha256": "62f26e7fc8f5cbaef604dbede58ce4e777daf1a49feb4b821cb1565d8eb0f69e"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "acae395ec48f7efd": {
    "en": "The Irish Times wrote at the time that Villeneuve had let Häkkinen by ostensibly to spare his damaged car another collision, and cited recorded radio talk in which race engineer Jock Clear told him where Häkkinen was.",
@@ -451,7 +569,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Irish Times, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-gets-out-unscathed-1.125723",
+      "offset": 2247,
+      "length": 318,
+      "sha256": "2b52a4982cf210c32ee92bf2be35c73df46f85327a33ef5633e127f774223800"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "28ceb8df1ac7d7da": {
    "en": "The journalist Joe Saward dismissed the suggestion that the race had been fixed as a smokescreen.",
@@ -466,22 +599,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
-  },
-  "12cc3ed6d06fcdf0": {
-   "en": "By chance the two rivals ended that evening behind the bar of their hotel in Jerez, pouring drinks, and the mateyness of the man who had hit him a few hours before did not go down well with the new champion.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/january-2025/61/1997-f1-season-schumachers-clumsy-move-that-handed-villeneuve-the-title/",
-     "offset": 2446,
-     "length": 249,
-     "sha256": "2cde296150d77026d7cb744508c0dbbf6278baf2d88a385305fdd41cd3d4fc81"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Joe Saward's own words written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-review-of-the-year-1997.html",
+      "offset": 1646,
+      "length": 389,
+      "sha256": "6ad97e2725bf9843be5a75ab51f7b78c07e27af743bc50cbdf76d88126acf5cd"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "34520722bd3137d6": {
    "en": "The stewards called it a racing incident and did nothing; when this was announced in the press room, it was booed.",
@@ -508,7 +641,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1997.html",
+      "offset": 1399,
+      "length": 283,
+      "sha256": "5e7a9a68e160b3a71eb5de47833ef5e087591e7bb2687b9be37e6985b79cee38"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-1997.html",
+      "offset": 1683,
+      "length": 90,
+      "sha256": "131b4f45d84021965284ac378bc6bff30b5fce3c2a232b106724cf1fdfb25806"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "0efbab9b149fe8a5": {
    "en": "The race director filed a report, and Schumacher was called to an extraordinary session of the World Motor Sport Council.",
@@ -523,7 +677,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 2018,
+      "length": 195,
+      "sha256": "1877ee453b4711be1f8494329771f20e7d1d16ebae95d63702a80af06b1187d5"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "36f16fe82c7df2ba": {
    "en": "He told a news conference at Maranello that he had made a mistake, but would not concede that he had deliberately tried to force Villeneuve off the road.",
@@ -550,7 +719,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time, Schumacher's own words",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 229,
+      "length": 171,
+      "sha256": "28024ef8f194b5b053fbb9403ab4698660dd1fe5688d337570d746b54918ec2c"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 401,
+      "length": 124,
+      "sha256": "f88278be46393d4959d76dfcd58d94327a7911d8194350ce06a53b425614a29f"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-takes-the-blame-1.120751",
+      "offset": 862,
+      "length": 129,
+      "sha256": "6e3adcf1765df338a3601671750e5602e79ec8a1f5a1436360b41f360a0da017"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "96951d733ec0df09": {
    "en": "Two weeks after the race the Council ruled, and Mosley gave its finding: the move had been \"instinctive and deliberate but was not premeditated\".",
@@ -577,7 +773,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mosley's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+      "offset": 450,
+      "length": 165,
+      "sha256": "6045a11bbf7961d97d0890b2c41674a1b8145f73d0a17f1ca61c7af08fc8008e"
+     },
+     {
+      "url": "https://racingnews365.com/f1-champion-excluded-from-season-after-controversial-fia-punishment",
+      "offset": 2686,
+      "length": 107,
+      "sha256": "92eb577ff72a0ce700de3daeb7c48848c28dd4ee2608371c08e8d28541817b77"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-gets-out-unscathed-1.125723",
+      "offset": 571,
+      "length": 434,
+      "sha256": "c1e150d8072c73ff7bf82c29c857ebca3efcd44f9e551117b283f1d1911c3bff"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "18e9250cad995529": {
    "en": "Schumacher lost second place in the championship and all 78 points of his season, but kept his five wins, and Ferrari kept its constructors' points; Frentzen moved up to second.",
@@ -611,7 +834,40 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com season review written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-review-of-the-year-1997.html",
+      "offset": 1440,
+      "length": 99,
+      "sha256": "91fac36957fcd20a452f759d31333fd328bf77da74880b1f8de0c9097595700a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/michael-schumachers-moment-of-madness-at-jerez-1997/",
+      "offset": 4230,
+      "length": 143,
+      "sha256": "c8cd3dd695609f93cc9428cf1e6666966d496782bff030730fa1356ad25680d9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1997-european-grand-prix/",
+      "offset": 10985,
+      "length": 80,
+      "sha256": "977b6835541c4bda0950fc1d2f4c596213834d737143d005db5210dde6ee6e56"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1997-european-grand-prix/",
+      "offset": 11066,
+      "length": 106,
+      "sha256": "ea920346a82d183b47827917bf51d4d53baaa7a104ca6ba8c793abfd129cfc50"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "4ea49a0d66353cdd": {
    "en": "He escaped a fine and a suspension, and much of the press called that a whitewash or worse.",
@@ -638,7 +894,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times and grandprix.com written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-gets-out-unscathed-1.125723",
+      "offset": 376,
+      "length": 304,
+      "sha256": "49d740b5acd27e7ca0295acab9b7bd7b0a9b10a5121b08ad0ebad4223359f000"
+     },
+     {
+      "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+      "offset": 3203,
+      "length": 93,
+      "sha256": "261c31f9ec02d60821ed748a3a37b39ff3197563e0d113ca5da36e85d5d0364e"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "8706dc3ae041c414": {
    "en": "Mosley's defence was that had Villeneuve been unable to continue, the same punishment would have removed Schumacher from the standings and left the title with the Canadian.",
@@ -653,7 +930,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mosley's defence reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/a-controversial-decision.html",
+      "offset": 1115,
+      "length": 217,
+      "sha256": "e08484fccbfe29ad60e6236b9afede2854f713b0064a760e0373cadbf6c5e7a4"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "f95c3009edeb55bd": {
    "en": "Jackie Stewart had no patience with the manoeuvre: without a sense of ethics, the three-time champion said, he did not believe there was a sport any more.",
@@ -680,7 +972,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Jackie Stewart's own words printed in 1997",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/archive/article/december-1997/38/f1-1997-same-old-story",
+      "offset": 1270,
+      "length": 122,
+      "sha256": "480f79c75ab89ed11674a3b93d3e766d9f7f44ff677e1670bdd321cb8e8616b8"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/december-1997/38/f1-1997-same-old-story",
+      "offset": 1393,
+      "length": 87,
+      "sha256": "25acd516c3d972f11cb2a9dae1521024b5906b3330e44659352a7e2ed26a5298"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/december-1997/38/f1-1997-same-old-story",
+      "offset": 1481,
+      "length": 65,
+      "sha256": "f6eb2c5cf7f634667026c37a21a9b508fd6e3fe7a256b4057177b2466e316b66"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "1a092388f90f0529": {
    "en": "Williams finished the year with both titles, in the last race for Renault as a works engine supplier.",
@@ -715,6 +1034,66 @@
    ],
    "checker": "race-checker-41",
    "checked_on": "2026-12-27"
+  },
+  "276536659ec9e59d": {
+   "en": "By a later Motor Sport account, the German seemed to hesitate for a moment and then steered into the Williams.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/70/58th-1997-european-gp/",
+     "offset": 880,
+     "length": 100,
+     "sha256": "23147813f033446f2061e2708159152d8f94ca2b7e23c32c9af3d3e88e3a3a6e"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-31",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, later account",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/70/58th-1997-european-gp/",
+      "offset": 880,
+      "length": 100,
+      "sha256": "23147813f033446f2061e2708159152d8f94ca2b7e23c32c9af3d3e88e3a3a6e"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "709a22ef8d223ea3": {
+   "en": "By chance, Motor Sport relates, the two rivals ended that evening behind the bar of their hotel in Jerez, pouring drinks, and the mateyness of the man who had hit him a few hours before did not go down well with the new champion.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-2025/61/1997-f1-season-schumachers-clumsy-move-that-handed-villeneuve-the-title/",
+     "offset": 2446,
+     "length": 249,
+     "sha256": "2cde296150d77026d7cb744508c0dbbf6278baf2d88a385305fdd41cd3d4fc81"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-31",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2025/61/1997-f1-season-schumachers-clumsy-move-that-handed-villeneuve-the-title/",
+      "offset": 2446,
+      "length": 249,
+      "sha256": "2cde296150d77026d7cb744508c0dbbf6278baf2d88a385305fdd41cd3d4fc81"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

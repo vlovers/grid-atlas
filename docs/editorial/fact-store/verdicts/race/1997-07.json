@@ -15,7 +15,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "podium without champagne, no sensitive claim in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 819,
+      "length": 225,
+      "sha256": "753ae421f530f141c54eef82bdd2cf9fa02d4344bd28fd1797eb406023377361"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "96b92b385cb6cb60": {
    "en": "\"Please understand that we're all very sad about what happened today,\" Alesi said afterwards.",
@@ -30,7 +45,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "Alesi's quote, names no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 819,
+      "length": 225,
+      "sha256": "753ae421f530f141c54eef82bdd2cf9fa02d4344bd28fd1797eb406023377361"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "af300a1c8df73c29": {
    "en": "Olivier Panis's Prost had hit the wall at the fourth turn at high speed, and Professor Sid Watkins treated the Frenchman beside the track.",
@@ -51,7 +81,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 689,
+      "length": 129,
+      "sha256": "94a46c481a128a1b91beddfc4ba62f5396e4b953a93a4a552dd3805da2e75e2f"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/panis-injured-fisichella-on-podium-1.82502",
+      "offset": 2406,
+      "length": 93,
+      "sha256": "e431da37f34f6e094547e8e076673c18f4733e14090acc8c4fd10b8ad7170ca8"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "ca7aa7d6b0938149": {
    "en": "Both his legs were broken.",
@@ -66,7 +116,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 1183,
+      "length": 56,
+      "sha256": "bd73adec5dc9218ea50b0db66a03bac3ec3ed5499d01b3ad26bf7a0c58b206d9"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1997.html",
+      "offset": 0,
+      "length": 359,
+      "sha256": "80fb24f8c64c538df1a4556137db2cf4b64177a53d6da80bac8df70aa1e71f80"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "6118719047b6eadc": {
    "en": "The race was stopped with 54 of its 69 laps run, far enough for full points.",
@@ -88,7 +158,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "stoppage distance and points",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1997-canadian-grand-prix/",
+      "offset": 10591,
+      "length": 101,
+      "sha256": "167549e81233672b7c66cbdf47d7facd7b873b3179b0df13ffca6249cfb51c96"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1997-canadian-grand-prix/",
+      "offset": 10771,
+      "length": 163,
+      "sha256": "eb092d74fd476f74f2bc01675e60b57fdae9b673f9fff978a58d05cd4367fdd3"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "17b94095e17c4ad9": {
    "en": "Panis had been third in the championship, and he would miss the next seven Grands Prix.",
@@ -104,7 +195,22 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "championship position and races missed, from F1DB and Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 2844,
+      "length": 121,
+      "sha256": "e50cfe95ea8fd8803e0cb2f34fa463f3e2f5567f41e2da8e43462a4135a13c6b"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   },
   "4dc8666ee9d79b2e": {
    "en": "The afternoon had already been a strange one.",

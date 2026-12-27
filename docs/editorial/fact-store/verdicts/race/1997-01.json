@@ -77,34 +77,6 @@
    "checker": "race-checker-41",
    "checked_on": "2026-12-27"
   },
-  "f450cf5882fca7b0": {
-   "en": "Jacques Villeneuve, who had taken pole by more than a second and a half, never got that far: Eddie Irvine braked very late at the first corner and knocked him out, along with Johnny Herbert.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/australian-gp-1997.html",
-     "offset": 16117,
-     "length": 112,
-     "sha256": "8b7a10454b1d45f2805dab89b0e2a0e5ee21d76e943776c218319a2cfaf7e4f5"
-    },
-    {
-     "url": "https://www.grandprix.com/races/australian-gp-1997.html",
-     "offset": 17076,
-     "length": 129,
-     "sha256": "8655107e781d1443122f3ca540f8371d29e4b50b61897c70fb4d3890d7c85089"
-    },
-    {
-     "url": "https://www.grandprix.com/races/australian-gp-1997.html",
-     "offset": 17378,
-     "length": 53,
-     "sha256": "0bca76ff6e3891c051f07bb497b163818b0c56c8ea23dd94231b3ccf0278d4d0"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
-  },
   "82cb6c6d4730e346": {
    "en": "McLaren went the other way, with a single stop on the soft compound.",
    "verdict": "supported",
@@ -201,6 +173,48 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-41",
    "checked_on": "2026-12-27"
+  },
+  "bbcaba2ed7065af5": {
+   "en": "Jacques Villeneuve, who had taken pole by more than a second and a half, never got that far: by grandprix.com's account, Eddie Irvine braked very late at the first corner and knocked him out, along with Johnny Herbert.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1997.html",
+     "offset": 17076,
+     "length": 129,
+     "sha256": "8655107e781d1443122f3ca540f8371d29e4b50b61897c70fb4d3890d7c85089"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1997.html",
+     "offset": 17378,
+     "length": 53,
+     "sha256": "0bca76ff6e3891c051f07bb497b163818b0c56c8ea23dd94231b3ccf0278d4d0"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-31",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, the only publisher for the blame on Irvine",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1997.html",
+      "offset": 17076,
+      "length": 129,
+      "sha256": "8655107e781d1443122f3ca540f8371d29e4b50b61897c70fb4d3890d7c85089"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1997.html",
+      "offset": 17378,
+      "length": 53,
+      "sha256": "0bca76ff6e3891c051f07bb497b163818b0c56c8ea23dd94231b3ccf0278d4d0"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

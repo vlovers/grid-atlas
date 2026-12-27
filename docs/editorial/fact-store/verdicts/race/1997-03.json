@@ -50,21 +50,6 @@
    "checker": "race-checker-41",
    "checked_on": "2026-12-27"
   },
-  "a491a8bc595cb63a": {
-   "en": "The FIA later fined the organisers $10,000 for it.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/argentine-gp-1997.html",
-     "offset": 14467,
-     "length": 106,
-     "sha256": "901897d307732509425984b1727da0d1238870b278ea0ae6a9c1614b334e79ca"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-41",
-   "checked_on": "2026-12-27"
-  },
   "f8aab735f14511ab": {
    "en": "Ferrari, whose Michael Schumacher was already out, would have liked a real red flag: team boss Jean Todt asked why there had been no new start, as in Brazil two weeks earlier.",
    "verdict": "supported",
@@ -104,6 +89,36 @@
    ],
    "checker": "race-checker-41",
    "checked_on": "2026-12-27"
+  },
+  "908cd497f893f4a7": {
+   "en": "According to grandprix.com, the FIA later fined the organisers $10,000 for it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/argentine-gp-1997.html",
+     "offset": 14467,
+     "length": 106,
+     "sha256": "901897d307732509425984b1727da0d1238870b278ea0ae6a9c1614b334e79ca"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-31",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1997.html",
+      "offset": 14467,
+      "length": 106,
+      "sha256": "901897d307732509425984b1727da0d1238870b278ea0ae6a9c1614b334e79ca"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
