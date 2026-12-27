@@ -960,8 +960,7 @@
    "checked_on": "2026-12-27",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "grandprix.com alone in these passages gives the fine and ban",
+    "basis": "two_independent",
     "evidence": [
      {
       "url": "https://www.grandprix.com/gpe/rr483.html",
@@ -970,13 +969,13 @@
       "sha256": "6ff26474de55dcdc4dca225fd3209462f195beb1e84907a655ccd1f227d6b45a"
      },
      {
-      "url": "https://www.grandprix.com/races/japanese-gp-1989.html",
-      "offset": 1562,
-      "length": 381,
-      "sha256": "cb70c0158aa479e7f1038bd9ebe70f0abbe4970f327fedacc06fe5465508e6c1"
+      "url": "https://www.racefans.net/?p=279830",
+      "offset": 17482,
+      "length": 570,
+      "sha256": "36e4537c3e99cbc74234cd159d65ceff314b98811b99d45200ab79d4583b4028"
      }
     ],
-    "checker": "race-sensitive-24",
+    "checker": "race-confirm-5",
     "checked_on": "2026-12-27"
    }
   },
@@ -1003,7 +1002,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "Motor Sport alone in these passages",
+    "why": "Motor Sport, named in the sentence",
     "evidence": [
      {
       "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
@@ -1018,7 +1017,115 @@
       "sha256": "43e7417278c34017f441b57a8cc87047e6ba0f7f8a0c8cd57d0fd305df9f4afe"
      }
     ],
-    "checker": "race-sensitive-24",
+    "checker": "race-confirm-5",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "542569725e04d15f": {
+   "en": "According to Last Word on Sports, FISA denied it, saying that Balestre had not been present when the stewards met, and one of the three stewards, Burdette Martin, told grandprix.com that nobody from outside had put pressure on them.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://lastwordonsports.com/motorsports/2022/10/08/oh-my-goodness-this-is-fantastic-the-story-of-the-1989-japanese-grand-prix/",
+     "offset": 5159,
+     "length": 83,
+     "sha256": "d6d34af18abe7be8a283da9a6c8304e1e4f4defff6b80173c63dbce4aeec3a0e"
+    },
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-mclaren-versus-jean-marie-balestre.html",
+     "offset": 6888,
+     "length": 467,
+     "sha256": "834f32825b162e0f1a4164c3b658e171f4cc54ea0a26d5df7fb49667e6893d78"
+    },
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-mclaren-versus-jean-marie-balestre.html",
+     "offset": 7356,
+     "length": 101,
+     "sha256": "6bec97d575e9df3da9fb82857d1def4d3e3a0ea62df3042a429a036e50cb2d40"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-5",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "FISA's denial is carried by Last Word on Sports, named; Martin's statement is his own words to grandprix.com in a report of the time, which lists him among the three stewards",
+    "evidence": [
+     {
+      "url": "https://lastwordonsports.com/motorsports/2022/10/08/oh-my-goodness-this-is-fantastic-the-story-of-the-1989-japanese-grand-prix/",
+      "offset": 5159,
+      "length": 83,
+      "sha256": "d6d34af18abe7be8a283da9a6c8304e1e4f4defff6b80173c63dbce4aeec3a0e"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-mclaren-versus-jean-marie-balestre.html",
+      "offset": 7356,
+      "length": 101,
+      "sha256": "6bec97d575e9df3da9fb82857d1def4d3e3a0ea62df3042a429a036e50cb2d40"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-mclaren-versus-jean-marie-balestre.html",
+      "offset": 6888,
+      "length": 467,
+      "sha256": "834f32825b162e0f1a4164c3b658e171f4cc54ea0a26d5df7fb49667e6893d78"
+     }
+    ],
+    "checker": "race-confirm-6",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "d1814288aef12342": {
+   "en": "The argument did not end there: Max Mosley, who took Balestre's place two years later, said that his predecessor had arranged the whole matter through the stewards, and RacingNews365 writes that in 1996 Balestre himself admitted having favoured Prost.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=279830",
+     "offset": 15913,
+     "length": 60,
+     "sha256": "e235581834650de0e453d1881f6d3f823d36a2c7725f89ea4ba34039882e754b"
+    },
+    {
+     "url": "https://www.racefans.net/?p=279830",
+     "offset": 16082,
+     "length": 127,
+     "sha256": "da436d9585aa6d83b8efc733fca4b56d9e404318e021ae5523fbe5e04d09ed74"
+    },
+    {
+     "url": "https://racingnews365.com/mclaren-war-decided-by-governing-body-in-major-f1-controversy",
+     "offset": 6010,
+     "length": 195,
+     "sha256": "4d5e547fa37fe2259eb8c602ce22ab09e16b20f961db29bf48f57eef9c8d116b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-confirm-5",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mosley's own words as quoted by RaceFans, attributed to him; the 1996 admission is attributed in the sentence to RacingNews365",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=279830",
+      "offset": 16082,
+      "length": 127,
+      "sha256": "da436d9585aa6d83b8efc733fca4b56d9e404318e021ae5523fbe5e04d09ed74"
+     },
+     {
+      "url": "https://www.racefans.net/?p=279830",
+      "offset": 15913,
+      "length": 60,
+      "sha256": "e235581834650de0e453d1881f6d3f823d36a2c7725f89ea4ba34039882e754b"
+     },
+     {
+      "url": "https://racingnews365.com/mclaren-war-decided-by-governing-body-in-major-f1-controversy",
+      "offset": 6010,
+      "length": 195,
+      "sha256": "4d5e547fa37fe2259eb8c602ce22ab09e16b20f961db29bf48f57eef9c8d116b"
+     }
+    ],
+    "checker": "race-confirm-6",
     "checked_on": "2026-12-27"
    }
   }

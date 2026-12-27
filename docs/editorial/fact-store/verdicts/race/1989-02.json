@@ -645,7 +645,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "grandprix.com alone gives the time",
+    "why": "grandprix.com, named in the sentence",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
@@ -654,37 +654,7 @@
       "sha256": "5b5b85fbb789ef60a0822cf566618826185a278686b49eacd4d81433f6295422"
      }
     ],
-    "checker": "race-sensitive-24",
-    "checked_on": "2026-12-27"
-   }
-  },
-  "9e5968627dc35891": {
-   "en": "The dispute, according to formulaonehistory.com, was over how an understanding made before the race applied once it had been restarted.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
-     "offset": 16020,
-     "length": 141,
-     "sha256": "2d8eb473414db7fc4192a4037c303eda38d30bb962ed4854a8677956b3782026"
-    }
-   ],
-   "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-24",
-   "checked_on": "2026-12-27",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "formulaonehistory.com alone gives this version",
-    "evidence": [
-     {
-      "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
-      "offset": 16020,
-      "length": 141,
-      "sha256": "2d8eb473414db7fc4192a4037c303eda38d30bb962ed4854a8677956b3782026"
-     }
-    ],
-    "checker": "race-sensitive-24",
+    "checker": "race-confirm-5",
     "checked_on": "2026-12-27"
    }
   },
@@ -711,7 +681,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "formulaonehistory.com alone reports the appeal result; Motor Sport at the time gives the Monaco clarification",
+    "why": "formulaonehistory.com, named; Motor Sport confirms the FISA rule at Monaco",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
@@ -726,7 +696,37 @@
       "sha256": "e6c1ec0db3da80afeb76df45d47deded4722db05c223ad361212224e5be982b5"
      }
     ],
-    "checker": "race-sensitive-24",
+    "checker": "race-confirm-5",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e46dd6af139cac83": {
+   "en": "The dispute, according to formulaonehistory.com, was over how an understanding made before the race applied once it had been restarted.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
+     "offset": 16020,
+     "length": 141,
+     "sha256": "2d8eb473414db7fc4192a4037c303eda38d30bb962ed4854a8677956b3782026"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-confirm-5",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
+      "offset": 16020,
+      "length": 141,
+      "sha256": "2d8eb473414db7fc4192a4037c303eda38d30bb962ed4854a8677956b3782026"
+     }
+    ],
+    "checker": "race-confirm-6",
     "checked_on": "2026-12-27"
    }
   }
