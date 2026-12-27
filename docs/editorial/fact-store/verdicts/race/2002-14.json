@@ -1,0 +1,69 @@
+{
+ "race_id": "2002-14",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "2024cbbb4dc75354": {
+   "en": "Ralf Schumacher had spun his Williams, and as he tried to get going again he pushed the wrong button.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2002.html",
+     "offset": 5015,
+     "length": 217,
+     "sha256": "3dc0334c0f2ef45f60fb855efb2f40b2b505173d6e88442da4f022c40ce1d342"
+    }
+   ],
+   "checker": "race-checker-46",
+   "checked_on": "2026-12-27"
+  },
+  "7c105d5b670e9165": {
+   "en": "That was enough to drop him out of the top six and put Jarno Trulli's Renault in line for a point.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2002.html",
+     "offset": 5015,
+     "length": 217,
+     "sha256": "3dc0334c0f2ef45f60fb855efb2f40b2b505173d6e88442da4f022c40ce1d342"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-46",
+   "checked_on": "2026-12-27"
+  },
+  "330640f6d8f21eda": {
+   "en": "Then the engines started to blow, Kimi Räikkönen's first and Trulli's after it, and Ralf was back among the scorers without having to do much about it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2002.html",
+     "offset": 5233,
+     "length": 106,
+     "sha256": "5650ec24dc78360c96012fa5498f6b4bfcf25e2d5f670db2d0be899149d45258"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2002.html",
+     "offset": 5340,
+     "length": 78,
+     "sha256": "aa6609f923d55cba60f5f986ee1827ca97fcc1fd4407ba619fd2fa348d99ba6f"
+    }
+   ],
+   "checker": "race-checker-46",
+   "checked_on": "2026-12-27"
+  },
+  "3060a20748f1df20": {
+   "en": "His brother, far out in front, saw those failures and turned everything on his Ferrari down for the run home.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/michaels-masterclass-schumachers-domination-2002-belgian-grand-prix/",
+     "offset": 5330,
+     "length": 114,
+     "sha256": "bac2d9a9b2706cab34ab6a66a6c4c6d807a0679a2ee8487c346c65c0f36d7902"
+    }
+   ],
+   "checker": "race-checker-46",
+   "checked_on": "2026-12-27"
+  }
+ }
+}
