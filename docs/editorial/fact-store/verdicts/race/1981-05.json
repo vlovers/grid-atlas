@@ -1,0 +1,368 @@
+{
+ "race_id": "1981-05",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "ae07257a5d26d9dc": {
+   "en": "Carlos Reutemann took pole at Zolder by 0.85 seconds, set the fastest lap and won, then stood on the podium with a downcast face and sprayed no champagne.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+     "offset": 6043,
+     "length": 192,
+     "sha256": "46daf2ea64a8c43f5ae03a4b2a90c61306f7f842ad5500c6423f122f9e44b4bb"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "33d72f691ba0ca6d": {
+   "en": "The pit lane there was notoriously narrow. On Friday an Osella mechanic, Giovanni Amadeo, fell from the pit wall in front of Reutemann's Williams.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+     "offset": 6489,
+     "length": 181,
+     "sha256": "c1af06c1ffcf27678c50cd1fa5fa4ee9479de65607a8593c8358200b52ad9bf1"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
+     "offset": 981,
+     "length": 95,
+     "sha256": "4a484c0ce7a402bb864e01923f0ddb19aaf72d0ba8e22b80f0844741cf46063a"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "229751ae3c10c824": {
+   "en": "On Sunday the drivers, who felt their views were being ignored, staged a protest before the start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 1189,
+     "length": 106,
+     "sha256": "a3fe5b65fc3e3ba942bb53ded4593de6a62185071e26b5050e2064f18f2ad940"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "cebab1a4279f6271": {
+   "en": "In the confusion that followed, Riccardo Patrese stalled on the grid and his mechanic Dave Luckett went over the pit wall to restart the Arrows.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 1296,
+     "length": 126,
+     "sha256": "d614cf3d675b5844d7d7fe58f6086a44d6e99258637a273d14f36b80db7a9011"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 1423,
+     "length": 131,
+     "sha256": "cbbed0c2777792eae7744331cbdc681d7d7910797c99e5fc5667d2aa62acc035"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "no harm stated in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 1423,
+      "length": 131,
+      "sha256": "cbbed0c2777792eae7744331cbdc681d7d7910797c99e5fc5667d2aa62acc035"
+     },
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-the-comedy-amid-one-of-f1s-most-traumatic-weekends",
+      "offset": 9815,
+      "length": 487,
+      "sha256": "de8ac09ab0b8d61a78eab378519c0c4b1ce5e0ea792f678bcdbe71a736d72df2"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0c3bea7fcb8618a4": {
+   "en": "The start was given while he was there, and Patrese's own team-mate Siegfried Stohr, unable to see, ran into the back of the car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 1423,
+     "length": 131,
+     "sha256": "cbbed0c2777792eae7744331cbdc681d7d7910797c99e5fc5667d2aa62acc035"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 1555,
+     "length": 198,
+     "sha256": "9d212d4639ab3073aef25943f962ebbb4a9c37912c29b7f157df4b6baabd7804"
+    },
+    {
+     "url": "https://www.statsf1.com/en/arrows.aspx",
+     "offset": 10027,
+     "length": 161,
+     "sha256": "14d676df2eb944f1e8a037464415f0adb6d93ae5deea739b130656751a083945"
+    },
+    {
+     "url": "https://www.statsf1.com/en/arrows.aspx",
+     "offset": 10189,
+     "length": 225,
+     "sha256": "9d241eda6ad8151d0d6c74ab28d1860e319cb886dab5967275dedeece3abc164"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 1423,
+      "length": 131,
+      "sha256": "cbbed0c2777792eae7744331cbdc681d7d7910797c99e5fc5667d2aa62acc035"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 1555,
+      "length": 198,
+      "sha256": "9d212d4639ab3073aef25943f962ebbb4a9c37912c29b7f157df4b6baabd7804"
+     },
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-the-comedy-amid-one-of-f1s-most-traumatic-weekends",
+      "offset": 10336,
+      "length": 513,
+      "sha256": "a19065b7a996669240e3e0042b6a20840537b099edc1fe0fe5b46b751ec59f91"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "38fbbd245109233b": {
+   "en": "Luckett was injured.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
+     "offset": 1077,
+     "length": 170,
+     "sha256": "c84c759c26af79ee067aa73fe41b9303016385fa96a339426622d1a5b1d0e9f3"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
+      "offset": 1077,
+      "length": 170,
+      "sha256": "c84c759c26af79ee067aa73fe41b9303016385fa96a339426622d1a5b1d0e9f3"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1981-belgian-grand-prix/",
+      "offset": 7288,
+      "length": 312,
+      "sha256": "303edf881dfa8d420ccd285dc07f1ccddd20004461a10259f9c6aed4767734e4"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "2c04e0e674ffcfb5": {
+   "en": "When the field came round again the track was still partly blocked, and the drivers in effect stopped the race themselves.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 1801,
+     "length": 238,
+     "sha256": "077ce65779d3e8d5128e5fdcc5e9cb8628d54d036d4b1ac11386a9145a8311e5"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "race stoppage, no harm or blame",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 1801,
+      "length": 238,
+      "sha256": "077ce65779d3e8d5128e5fdcc5e9cb8628d54d036d4b1ac11386a9145a8311e5"
+     },
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-the-comedy-amid-one-of-f1s-most-traumatic-weekends",
+      "offset": 11416,
+      "length": 427,
+      "sha256": "c2425bf1fb9b15848db05f8dea423a289fc9002303ce9aa495287fb5963e5ee5"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "42a81739b997cd91": {
+   "en": "Reutemann inherited first place and held it until rain ended the race after 54 of the planned 70 laps.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 2544,
+     "length": 101,
+     "sha256": "5a3d30e8b9328b76fbb8b5082c480ce7ae2ef6906e74a4acc76a153338fdd3d1"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1981-belgian-grand-prix/",
+     "offset": 7830,
+     "length": 63,
+     "sha256": "1a2a502943a91c3de81c84724cf57e97138708534c751446a9db5f61fd439428"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "5c52b3bb18bfb834": {
+   "en": "There was no room to swerve and, as Motor Sport tells it, through no fault of the driver the young man was struck; he later died in hospital.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 657,
+     "length": 39,
+     "sha256": "3c7a3eac3e7b2ddd1746c829d698ecb4d51cff2c98c409da638b6fb18099a5ea"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
+     "offset": 981,
+     "length": 95,
+     "sha256": "4a484c0ce7a402bb864e01923f0ddb19aaf72d0ba8e22b80f0844741cf46063a"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+     "offset": 6671,
+     "length": 113,
+     "sha256": "31a6d7a9f32bba710a3649a2829bf60db5c98b7aa71709b56d7d6f9d0eba2170"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-16",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 657,
+      "length": 39,
+      "sha256": "3c7a3eac3e7b2ddd1746c829d698ecb4d51cff2c98c409da638b6fb18099a5ea"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/zolder",
+      "offset": 981,
+      "length": 95,
+      "sha256": "4a484c0ce7a402bb864e01923f0ddb19aaf72d0ba8e22b80f0844741cf46063a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-at-zolder-unravelling-the-history-of-belgiums-other-iconic-circuit",
+      "offset": 6671,
+      "length": 113,
+      "sha256": "31a6d7a9f32bba710a3649a2829bf60db5c98b7aa71709b56d7d6f9d0eba2170"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "461b95c4d0737c1a": {
+   "en": "It was restarted without either Arrows. Alan Jones charged forward, a brush with him putting Nelson Piquet into the catch fencing, and led from lap 12, but eight laps later, by grandprix.com's account, his Williams jumped out of gear and hit the barriers, leaving him with a thigh scalded by water from the smashed radiator.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 2040,
+     "length": 49,
+     "sha256": "f5de7b4854154ae0980f67d8034053692011a01202e1e61015a581fc33e47964"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 2165,
+     "length": 163,
+     "sha256": "5a04d8953ffaeecc094eded14580d7d19d3a8636c85440310ea8573f44979e3f"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 2329,
+     "length": 122,
+     "sha256": "6563154fb43039eab3d73648073249aa88b2159fab04b4d6ab9d84e5813c7b07"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+     "offset": 2452,
+     "length": 91,
+     "sha256": "0e2376bbd91e02461bd0d47090d01007758a16dd08e98cee65f5c2ade199bcf3"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-16",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 2040,
+      "length": 49,
+      "sha256": "f5de7b4854154ae0980f67d8034053692011a01202e1e61015a581fc33e47964"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 2165,
+      "length": 163,
+      "sha256": "5a04d8953ffaeecc094eded14580d7d19d3a8636c85440310ea8573f44979e3f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 2329,
+      "length": 122,
+      "sha256": "6563154fb43039eab3d73648073249aa88b2159fab04b4d6ab9d84e5813c7b07"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1981.html",
+      "offset": 2452,
+      "length": 91,
+      "sha256": "0e2376bbd91e02461bd0d47090d01007758a16dd08e98cee65f5c2ade199bcf3"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

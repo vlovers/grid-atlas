@@ -1,0 +1,89 @@
+{
+ "race_id": "1984-11",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "27e3179e0d2f9501": {
+   "en": "Senna had started ninth on his Friday time, because a continual misfire in the Hart engine stopped him going any quicker on Saturday, and then made a good start to run sixth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1984/53/the-german-grand-prix-magnificent-mclarens/",
+     "offset": 10421,
+     "length": 228,
+     "sha256": "c43bf77780ee277a6ed125eb3bfee3a7b7a1239115eaf7637a9e7b9df9ee5ad5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1984.html",
+     "offset": 895,
+     "length": 164,
+     "sha256": "9135b6a5789107852f946d886034eee98125fb785ea93471675835a67c41b7e7"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-29",
+   "checked_on": "2026-12-27"
+  },
+  "22392ee0971d1790": {
+   "en": "On the fifth lap at Hockenheim the rear bodywork of Ayrton Senna's Toleman blew away, taking the rear wing with it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1984.html",
+     "offset": 1060,
+     "length": 134,
+     "sha256": "5d8f5bebbc048a2b41c8e931b69bf7b705fa1eb13bf879d19822d1852c1d39b7"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1984-german-grand-prix/",
+     "offset": 10383,
+     "length": 122,
+     "sha256": "d9221a4fd0cd70d002a086abda7a4f1173cc115b8ac34cdb0a361deafb79417b"
+    }
+   ],
+   "checker": "race-checker-29",
+   "checked_on": "2026-12-27"
+  },
+  "0fcfbc061b170abf": {
+   "en": "That wing presses the back wheels onto the road, and without it, on one of the longer circuits of the year, the Brazilian had a heavy crash at high speed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1984.html",
+     "offset": 1060,
+     "length": 134,
+     "sha256": "5d8f5bebbc048a2b41c8e931b69bf7b705fa1eb13bf879d19822d1852c1d39b7"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1984/53/the-german-grand-prix-magnificent-mclarens/",
+     "offset": 12267,
+     "length": 164,
+     "sha256": "bc37c16638512d06ad95d8a9ef7d8fb23efaf917cbd3e787db4b7eee05586701"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-29",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "accident without injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1984.html",
+      "offset": 1060,
+      "length": 134,
+      "sha256": "5d8f5bebbc048a2b41c8e931b69bf7b705fa1eb13bf879d19822d1852c1d39b7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1984/53/the-german-grand-prix-magnificent-mclarens/",
+      "offset": 12267,
+      "length": 164,
+      "sha256": "bc37c16638512d06ad95d8a9ef7d8fb23efaf917cbd3e787db4b7eee05586701"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

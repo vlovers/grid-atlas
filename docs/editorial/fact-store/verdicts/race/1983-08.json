@@ -1,0 +1,82 @@
+{
+ "race_id": "1983-08",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "f92c1814f6301b35": {
+   "en": "The circuit in Montreal bore Gilles Villeneuve's name, and this June there was a Villeneuve trying to race on it again.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1983-canadian-grand-prix/",
+     "offset": 1769,
+     "length": 131,
+     "sha256": "ad4433462d54c36d0e1cdd3339812cd3e83c998c9a183726197ea499ebf09da4"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1983-canadian-grand-prix/",
+     "offset": 3375,
+     "length": 82,
+     "sha256": "bae616718b35b337d6b0cf8d2b339e4b2968abf3122a5b717de0abc928261002"
+    }
+   ],
+   "checker": "race-checker-28",
+   "checked_on": "2026-12-27"
+  },
+  "b0a4d32fad472adf": {
+   "en": "Jacques Villeneuve, Gilles's younger brother, joined the small RAM team for his home Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1983.html",
+     "offset": 50,
+     "length": 203,
+     "sha256": "155932a447657307fcb4de882b3947c7ba24ae94a63afb117142c2e1f5dc1b24"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1983-canadian-grand-prix/",
+     "offset": 3375,
+     "length": 82,
+     "sha256": "bae616718b35b337d6b0cf8d2b339e4b2968abf3122a5b717de0abc928261002"
+    }
+   ],
+   "checker": "race-checker-28",
+   "checked_on": "2026-12-27"
+  },
+  "a30e355f8e2d0716": {
+   "en": "The car was there for him: RAM had been absent from the previous weekend and reappeared in Montreal.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1983.html",
+     "offset": 50,
+     "length": 203,
+     "sha256": "155932a447657307fcb4de882b3947c7ba24ae94a63afb117142c2e1f5dc1b24"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1983-canadian-grand-prix/",
+     "offset": 3375,
+     "length": 82,
+     "sha256": "bae616718b35b337d6b0cf8d2b339e4b2968abf3122a5b717de0abc928261002"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-28",
+   "checked_on": "2026-12-27"
+  },
+  "947f6745524a6efc": {
+   "en": "The name was not enough to get him into the race, and he failed to qualify, so the home crowd never saw him on the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1983.html",
+     "offset": 2575,
+     "length": 47,
+     "sha256": "eff6b0143f3c32aa26343682e7caad8ede0190bc6df15f811294bc4aae73afd4"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-28",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

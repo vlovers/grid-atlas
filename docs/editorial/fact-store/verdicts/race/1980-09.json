@@ -21,7 +21,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1980/33/the-german-grand-prix/",
+      "offset": 456,
+      "length": 151,
+      "sha256": "aeaeb12fe07bbbaebf8c4e56014d4d0969670b000f05044e87e74ed169a5836c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1980.html",
+      "offset": 0,
+      "length": 373,
+      "sha256": "d7659568af3c37877762fb10c0444c32ec45022721d5f6938bd1791f02e06d6b"
+     }
+    ],
+    "checker": "race-sensitive-15",
+    "checked_on": "2026-12-27"
+   }
   },
   "89b5aa3561a6e36c": {
    "en": "Before the start Carlos Reutemann had a fight of his own, when a leaking fuel union set fire to the spare Williams he much preferred to his own car.",
@@ -164,7 +184,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, September 1980",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1980/33/the-german-grand-prix/",
+      "offset": 873,
+      "length": 252,
+      "sha256": "2c30746d5982130e150ae753752aad025af9be67262c2e30331dae30705e2cfc"
+     }
+    ],
+    "checker": "race-sensitive-15",
+    "checked_on": "2026-12-27"
+   }
   },
   "e0b6765b61ebbb18": {
    "en": "His regular car had to replace the wrecked test car, so the championship leader had a new one at Hockenheim.",

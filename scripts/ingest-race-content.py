@@ -9,6 +9,7 @@ from datetime import date
 import hashlib
 import importlib.util
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,6 +21,8 @@ DOSSIERS = ROOT/'docs/editorial/races/dossiers'
 VERDICTS = ROOT/'docs/editorial/fact-store/verdicts/race'
 FACTS = json.loads((ROOT/'docs/editorial/races/archive/f1db-v2026.23.0-race-facts.json').read_text())['races']
 DEST = ROOT/'apps/web/src/components/editorial/race-stories'
+# The word list of the second check has one home, the content factory.
+SENSITIVE = re.compile(re.search(r'export const SENSITIVE = /(.+)/i;', (ROOT/'scripts/content-factory-sensitive.mjs').read_text())[1], re.I)
 
 
 def story(path):
@@ -32,9 +35,13 @@ def story(path):
     verdicts = json.loads(checked.read_text())['verdicts']
     keys = [hashlib.sha256(f"{x['en']}\n{x['uk']}".encode()).hexdigest()[:16] for s in dossier['sections'] for x in s['sentences']]
     # Whoever rewrites a sensitive sentence never confirms it: another checker reads it first (owner, 2026-12-26).
-    done = lambda v: v.get('verdict') == 'supported' and ('human_review' not in (v.get('note') or '') or (v.get('sensitive') or {}).get('status') == 'AI_VERIFIED')\
-        and (not v.get('sensitive') or v['sensitive'].get('checker') != v.get('checker'))
-    if not keys or not all(done(verdicts.get(k, {})) for k in keys):
+    def done(v, en):
+        second = v.get('sensitive') or {}
+        if v.get('verdict') != 'supported' or (second and second.get('checker') == v.get('checker')):
+            return False
+        return second.get('status') == 'AI_VERIFIED' or not ('human_review' in (v.get('note') or '') or SENSITIVE.search(en))
+    texts = [x['en'] for s in dossier['sections'] for x in s['sentences']]
+    if not keys or not all(done(verdicts.get(k, {}), en) for k, en in zip(keys, texts)):
         return None
     sections = []
     for i, s in enumerate(dossier['sections']):

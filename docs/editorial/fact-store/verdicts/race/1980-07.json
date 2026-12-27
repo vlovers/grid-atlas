@@ -41,7 +41,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "names a dispute only, no death, injury, money or ruling",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1980/76/spanish-grand-prix-11/",
+      "offset": 1825,
+      "length": 547,
+      "sha256": "d299810c7d93a10480c1aa43f92ff087946638b35ecc8cdbedd7ab7814c3a6b2"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/race/historic/the-grand-prix-that-birthed-modern-formula-1/",
+      "offset": 1369,
+      "length": 570,
+      "sha256": "6c4056115d02aa8a1ae86bf1f2112baafd178d0664057e35ca4ba5e88d59980e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1980/62/french-grand-prix-2/",
+      "offset": 120,
+      "length": 191,
+      "sha256": "31e3fb9263975d3d9e6de761beab8bf38ee476176e16fdd3b5d36de11012bda6"
+     }
+    ],
+    "checker": "race-sensitive-15",
+    "checked_on": "2026-12-27"
+   }
   },
   "306ab5b022d81116": {
    "en": "A month earlier in Spain, Ferrari, Renault and Alfa Romeo had stayed out, and the race the others ran, won by Alan Jones, was declared not to count.",
@@ -62,7 +89,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1980.html",
+      "offset": 48,
+      "length": 286,
+      "sha256": "897626bd7f3e5ad39bb9e8bedc982b9f8d675aa17d01f06b1b9b376d704ca513"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1980-french-grand-prix/",
+      "offset": 7376,
+      "length": 118,
+      "sha256": "909add0c1cca3ad74a537a97fceceff0529c7e40103a024a589e72d9140370ab"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1980/107/reflections-10/",
+      "offset": 13130,
+      "length": 402,
+      "sha256": "03f3096dc30f8eabbd4622570d019eaed489bea5738b3152b24fa2ee646c2815"
+     }
+    ],
+    "checker": "race-sensitive-15",
+    "checked_on": "2026-12-27"
+   }
   },
   "6eb2a88e95744848": {
    "en": "Now the rumour was that Ecclestone would keep his teams away; in the end an agreement was reached, the drivers' fines from Belgium were paid, and everybody turned up.",
@@ -101,7 +154,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport French GP report written at the time, August 1980",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1980/62/french-grand-prix-2/",
+      "offset": 312,
+      "length": 154,
+      "sha256": "e5fde5ed43c65c20bd9c05228e6678a33a16a75d6ff7f40b69d1e52ba1a2a2ad"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1980/62/french-grand-prix-2/",
+      "offset": 467,
+      "length": 459,
+      "sha256": "af684d52f56c2f7952528194c55533a4b29f06d2725d24b6369e5be6983e39f2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1980/62/french-grand-prix-2/",
+      "offset": 1001,
+      "length": 233,
+      "sha256": "9f02e19b33ac8258eb027b1e0d7c7664e77422bf2566293239665758bed2b4f7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1980.html",
+      "offset": 335,
+      "length": 259,
+      "sha256": "5d584777efd1bb2e74f5c1a36532e5d03a05c5f895a62103ecab14ab82dd4dca"
+     }
+    ],
+    "checker": "race-sensitive-15",
+    "checked_on": "2026-12-27"
+   }
   },
   "e1ddfddd6ff846c0": {
    "en": "Even then Friday started late, because the police medical helicopter was called away to deal with threats from local farmers, and another had to be hired.",

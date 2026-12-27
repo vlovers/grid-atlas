@@ -1,0 +1,285 @@
+{
+ "race_id": "1985-16",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "2b3fdf91d07a5112": {
+   "en": "Keke Rosberg went to Adelaide's new street circuit with cast iron brake discs, while Ayrton Senna's Lotus used carbon ones.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+     "offset": 3346,
+     "length": 340,
+     "sha256": "4313da345606c633b781ac55ab9a3eeefd55c37a4ae57c0e31e7a611e5c884ff"
+    }
+   ],
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "25447e3488219c9f": {
+   "en": "Rosberg was confident that in the sweltering heat iron would last the 82 laps far better.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+     "offset": 3346,
+     "length": 340,
+     "sha256": "4313da345606c633b781ac55ab9a3eeefd55c37a4ae57c0e31e7a611e5c884ff"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "b34cdb534b9d593b": {
+   "en": "The price was paid by the driver: iron needed so much pedal pressure that a nerve in the ball of Rosberg's right foot troubled him all race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+     "offset": 3934,
+     "length": 289,
+     "sha256": "f45628e3514adc2ae5eea5726af494ee796ae3c3d1ab3eb89e330f69c996fc6b"
+    }
+   ],
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "cf7ac66ae73882bf": {
+   "en": "He had taken the lead on the first lap, when Senna and Nigel Mansell tangled, and by lap 26 was almost half a minute clear.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+     "offset": 2627,
+     "length": 302,
+     "sha256": "b596a437efa9837e7b8ea885d7d9b67b6b8dfd7a314d379b87ddf02dfd677e6b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+     "offset": 3934,
+     "length": 289,
+     "sha256": "f45628e3514adc2ae5eea5726af494ee796ae3c3d1ab3eb89e330f69c996fc6b"
+    }
+   ],
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "21d5d3429abc90f3": {
+   "en": "Senna had dived inside Mansell, and saw it simply: the Englishman was trying to stay with him round the outside where there was no room.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+     "offset": 3125,
+     "length": 220,
+     "sha256": "843e9dc9527234f886f12631bd7de81ff8bb2fc957eb4dce6f3579ba891d01d7"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report at the time quoting Senna",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+      "offset": 3125,
+      "length": 220,
+      "sha256": "843e9dc9527234f886f12631bd7de81ff8bb2fc957eb4dce6f3579ba891d01d7"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "1f5671d3069c77af": {
+   "en": "Stops for tyres mixed things up, and Senna ran into the back of the Williams as it slowed to pit and lost his front wing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1985.html",
+     "offset": 2189,
+     "length": 202,
+     "sha256": "e3ba690e4c3dcf001a26c70be3b57fc8c7b472ecd71e5e4b744ad231b92ed9d9"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1985-australian-grand-prix/",
+     "offset": 11041,
+     "length": 131,
+     "sha256": "2d2bad059fb48498419504dc5b83fafda4127ef1a778485b80a48bb50f4b7fad"
+    }
+   ],
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "089c74a1adabd72a": {
+   "en": "The order briefly put Niki Lauda in front in his farewell race, until his brakes failed and he hit a wall.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1985.html",
+     "offset": 2883,
+     "length": 120,
+     "sha256": "5e55560f02546e55b18e070818a3958196f2bb98e7844fcc0111351d8e50b27f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1985-australian-grand-prix/",
+     "offset": 11173,
+     "length": 115,
+     "sha256": "c3746d66301b87dfce47aa467f726c542f8c3192f848a61d60615a87eb2eecfc"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1985.html",
+      "offset": 2883,
+      "length": 120,
+      "sha256": "5e55560f02546e55b18e070818a3958196f2bb98e7844fcc0111351d8e50b27f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1985-australian-grand-prix/",
+      "offset": 11173,
+      "length": 115,
+      "sha256": "c3746d66301b87dfce47aa467f726c542f8c3192f848a61d60615a87eb2eecfc"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "92c0646f7d8cb91f": {
+   "en": "Senna's engine gave out, and Rosberg could afford another stop for tyres.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1985-australian-grand-prix/",
+     "offset": 11289,
+     "length": 101,
+     "sha256": "c39365878c25d9fee18c0da877aaf53118d87883c96bcb2a9a05e14bbc7d14b8"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1985.html",
+     "offset": 3246,
+     "length": 60,
+     "sha256": "0089f7d96910f8bada707036787cf295035216b875415ca1cf0c8bfc5b629d83"
+    }
+   ],
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "70708acbcb3dfa17": {
+   "en": "Behind him the Ligier team-mates contrived to collide near the end, and Philippe Streiff broke his left front suspension against Jacques Laffite's wheel, yet nursed the crippled car round the last lap to third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+     "offset": 8832,
+     "length": 405,
+     "sha256": "0c333fd127528bf01197698e832edced87295de7dd66fdbab12da04598cdda82"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+     "offset": 9439,
+     "length": 141,
+     "sha256": "6f16003bc5b3f980d853aa48f552a064c5ab1426e944c07affd36e4d781a2045"
+    }
+   ],
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "4cf721d7b72296b7": {
+   "en": "Streiff later said he had misread his team-mate's signals; Laffite made it clear that the excuse did not impress him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+     "offset": 9238,
+     "length": 200,
+     "sha256": "f38f932adec3034c7a50053e8b4950f63370794616e201b558c4beb27e9dd7a2"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+      "offset": 9238,
+      "length": 200,
+      "sha256": "f38f932adec3034c7a50053e8b4950f63370794616e201b558c4beb27e9dd7a2"
+     }
+    ],
+    "checker": "race-sensitive-20",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "6774d366a65da449": {
+   "en": "McLaren kept the constructors' title even though neither of its cars finished.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1985-australian-grand-prix/",
+     "offset": 11675,
+     "length": 86,
+     "sha256": "8edb1b0102ad71551174dadbbf13a7cdfc54dd5ec901a25d2842f1d9b1111c75"
+    }
+   ],
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "a1aa86083fba023b": {
+   "en": "Elio de Angelis's last drive for Lotus ended with a black flag: his engine had not fired before the start, and winning back the lost places on the formation lap got him thrown out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+     "offset": 10833,
+     "length": 284,
+     "sha256": "ffc21c506c103504333f8179d0904c1d3cf1a7426f3fac9982b8ac9f5ec54a0c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1985.html",
+     "offset": 1557,
+     "length": 122,
+     "sha256": "a149e3672dc658f8703b8d524fdd2c882003188133c91299031c06aaf667496a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-sensitive-20",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+      "offset": 10833,
+      "length": 284,
+      "sha256": "ffc21c506c103504333f8179d0904c1d3cf1a7426f3fac9982b8ac9f5ec54a0c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1985.html",
+      "offset": 1557,
+      "length": 122,
+      "sha256": "a149e3672dc658f8703b8d524fdd2c882003188133c91299031c06aaf667496a"
+     }
+    ],
+    "checker": "race-confirm-4",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

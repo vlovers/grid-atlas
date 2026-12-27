@@ -1,0 +1,114 @@
+{
+ "race_id": "1988-04",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "f328c81b379693f7": {
+   "en": "Philippe Alliot's qualifying in Mexico City ended with his Larrousse Lola somersaulting nose over tail as it left the last bend.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1988.html",
+     "offset": 660,
+     "length": 132,
+     "sha256": "6219f55ba0bca71970cf5f6cae8018edd2fa71a21816443b7236c244be2b0f3c"
+    }
+   ],
+   "checker": "race-checker-33",
+   "checked_on": "2026-12-27"
+  },
+  "9bb98e6f2c0e7522": {
+   "en": "That left the mechanics with a different problem from everybody else's: not finding speed, but finding him a car at all.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1988-mexican-grand-prix/",
+     "offset": 13503,
+     "length": 165,
+     "sha256": "e41039f409729c7b2c4db06a13270245a3e56686105f52dbb90dbdaf38f5eccd"
+    }
+   ],
+   "checker": "race-checker-33",
+   "checked_on": "2026-12-27"
+  },
+  "0ca4b66b1888029f": {
+   "en": "They worked until he had one to start with, from the 13th place on the grid that he had earned before the accident.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1988-mexican-grand-prix/",
+     "offset": 13503,
+     "length": 165,
+     "sha256": "e41039f409729c7b2c4db06a13270245a3e56686105f52dbb90dbdaf38f5eccd"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-33",
+   "checked_on": "2026-12-27"
+  },
+  "0106d06b9a03d2d7": {
+   "en": "The reward was brief.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1988.html",
+     "offset": 2464,
+     "length": 65,
+     "sha256": "e0cfbba7e56174f2b9290cd9cd9168dbbba4908fc0615854b35632527c28c81c"
+    }
+   ],
+   "checker": "race-checker-33",
+   "checked_on": "2026-12-27"
+  },
+  "68b5ea69947643d6": {
+   "en": "Alliot retired almost at once without completing a lap, with rear suspension and handling trouble.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1988.html",
+     "offset": 2464,
+     "length": 65,
+     "sha256": "e0cfbba7e56174f2b9290cd9cd9168dbbba4908fc0615854b35632527c28c81c"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1988-mexican-grand-prix/",
+     "offset": 15430,
+     "length": 154,
+     "sha256": "8acb11ca160aabd8b02e04147832e8c167d7e3410897bfa201debce85dfa768f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-33",
+   "checked_on": "2026-12-27"
+  },
+  "932265e3b72dd0cf": {
+   "en": "According to grandprix.com, the Frenchman crawled from the wreckage unhurt.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1988.html",
+     "offset": 793,
+     "length": 40,
+     "sha256": "7e5f2147ee244fe1234b7dcd75bdfd860929f56ebb69ff6d1141a54be43afaed"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-23",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/mexican-gp-1988.html",
+      "offset": 793,
+      "length": 40,
+      "sha256": "7e5f2147ee244fe1234b7dcd75bdfd860929f56ebb69ff6d1141a54be43afaed"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

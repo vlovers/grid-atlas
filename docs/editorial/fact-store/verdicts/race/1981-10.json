@@ -1,0 +1,90 @@
+{
+ "race_id": "1981-10",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "6abb8546cebcc8c1": {
+   "en": "Alan Jones was on course to win at Hockenheim when his Williams engine began cutting out intermittently as he opened the throttle, either from air in the fuel injection or from a short in the electrics.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1981/79/german-grand-prix-6/",
+     "offset": 15925,
+     "length": 162,
+     "sha256": "0a283a141ea21aaaff41127a204308edea8ecaec290c5acb4b3c5d1433a36245"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1981/79/german-grand-prix-6/",
+     "offset": 16088,
+     "length": 203,
+     "sha256": "425a9742d226f6c090e1de9438b9e756768006aa05421056752c35a071c54e24"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1981.html",
+     "offset": 2031,
+     "length": 216,
+     "sha256": "82028cb68e7d277bceee117f4a42a84e8083200f6bbcdfb380e02083ec35dd7e"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "b4032284913c0998": {
+   "en": "As the power died his head was jerked forward, then about 500 bhp returned with a bang and threw it back, punishing his neck muscles.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1981/79/german-grand-prix-6/",
+     "offset": 16359,
+     "length": 278,
+     "sha256": "e8b44d41fad228422c759e34093a68d2f4bae119e7b1d06c61e779714eb93fb9"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1981/79/german-grand-prix-6/",
+      "offset": 16359,
+      "length": 278,
+      "sha256": "e8b44d41fad228422c759e34093a68d2f4bae119e7b1d06c61e779714eb93fb9"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "957b9b8389f46681": {
+   "en": "Motor Sport said it sounded as though he were switching the ignition on and off.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1981/79/german-grand-prix-6/",
+     "offset": 16292,
+     "length": 66,
+     "sha256": "cf27f6ce48f69ef838c413f2b9e3ae2287c5e462e23eba3c1d5172248e465660"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "13bddb9436a8345c": {
+   "en": "He stopped on lap 42 for a new ignition unit, to no avail, and hiccoughed back out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1981/79/german-grand-prix-6/",
+     "offset": 17327,
+     "length": 282,
+     "sha256": "c210b461582fdb87ce5b8eaf5070c59c5a8a9d97d748817b799ba01701875c54"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

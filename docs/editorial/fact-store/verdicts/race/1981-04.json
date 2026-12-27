@@ -1,0 +1,251 @@
+{
+ "race_id": "1981-04",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "b439d42791688d15": {
+   "en": "Italy wanted two Grands Prix in 1981, and the international rules stood in the way: a country could not simply have a second one.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 111,
+     "length": 165,
+     "sha256": "7442a9e773f10134b6f5544974835074c7b670ef0ceeea4bd179cf72d26edc70"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 277,
+     "length": 277,
+     "sha256": "47177d79e5539db3185a86ff1cc1aa33139273a77a345ebf179257e753fd2ea4"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "edb4e10618fbc3bf": {
+   "en": "So the Automobile Club of San Marino, a tiny independent republic inside Italy, put in its own claim, and since it had no circuit the race went to nearby Imola, while Monza took back the Italian title.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 277,
+     "length": 277,
+     "sha256": "47177d79e5539db3185a86ff1cc1aa33139273a77a345ebf179257e753fd2ea4"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 555,
+     "length": 193,
+     "sha256": "2e6cb3115518a4dc974d4eff9d40a22c21d3b22e41e1a19e3b79e9520dd2331e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+     "offset": 52,
+     "length": 261,
+     "sha256": "5f10eb49017f09bb0afed18914328212445ae9fbe975c9884eeb90bd6fcb6cca"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "97ae2812178bc27f": {
+   "en": "The first edition started on a wet track, and the two turbocharged Ferraris went straight into the lead, Gilles Villeneuve ahead of Didier Pironi.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 14662,
+     "length": 237,
+     "sha256": "bdf7d27aaeed5fe850c2ec83e7b16f854b7e4738332e5c93d41d102918bbf9a5"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 15284,
+     "length": 168,
+     "sha256": "3ab002cf9f26eac0e913af2258d7c82f5659a7814d3cc118f08ea48f17ba131d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 15453,
+     "length": 290,
+     "sha256": "23dd776a0a5a6196d04d31fa24a0da7d7e377f7a42cb6aebf524113ae753faed"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+     "offset": 1450,
+     "length": 61,
+     "sha256": "14660625459479297059d752f98121673fc26920919331ffa86c1ce010cf27c3"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+     "offset": 1512,
+     "length": 134,
+     "sha256": "2a41a4acef6211a131ad0b978c09e9278b592913af8d4297c8fb40020e033470"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "55d35dc9fc189f88": {
+   "en": "At the back Miguel Ángel Guerra was hit and thrown into the barrier, and the Argentine had to be cut from his Osella with serious leg injuries.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+     "offset": 1647,
+     "length": 162,
+     "sha256": "55141fea580f13db7063797f84b6ff4cdd75092cd8828b0edbb6400cad47fa5c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+     "offset": 1810,
+     "length": 134,
+     "sha256": "cc15879d2a346382d524c1ef54c6aa77f5c0624dc1a5b9f7847d75410397240f"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+      "offset": 1647,
+      "length": 162,
+      "sha256": "55141fea580f13db7063797f84b6ff4cdd75092cd8828b0edbb6400cad47fa5c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+      "offset": 1810,
+      "length": 134,
+      "sha256": "cc15879d2a346382d524c1ef54c6aa77f5c0624dc1a5b9f7847d75410397240f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+      "offset": 15343,
+      "length": 520,
+      "sha256": "0892a43d5b8764750116623829472209296721cd02cc4fb82d27474417d91a93"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ffb6e0ccbfbc7c93": {
+   "en": "The track was drying, and Villeneuve saw that Riccardo Patrese's Arrows was gaining, apparently because it was kinder to its wet tyres.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 17958,
+     "length": 231,
+     "sha256": "50b82cd04358836e8a69de28c931749bd234ba73517a4df310b7281373f369c4"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "fec5233f45249405": {
+   "en": "He dived in for slicks, lost time in a slow stop, and a single lap later found it raining again.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 18190,
+     "length": 219,
+     "sha256": "0b93f9c667a7b18567f09a43c4cd0e9b067162d3b26b26d5d1b576444c77417f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 18410,
+     "length": 222,
+     "sha256": "d50db1a7579621f86bcaeb8bf697e697e7b2c68828e2a7b74d116bd04df56e3d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+     "offset": 2483,
+     "length": 51,
+     "sha256": "4e64f79bbca2685c2e69e85dd8f30bd2869a7ff7ed06433539726c0dc01ab660"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+     "offset": 2535,
+     "length": 115,
+     "sha256": "13f409078637e3bbe616668f3494218555f032b7c79a6806cca7d17c8308553c"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "a1fd1075a33190e7": {
+   "en": "Pironi was left to hold the lead, but his rear tyres wore badly and a damaged skirt did not help.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 20681,
+     "length": 192,
+     "sha256": "2c06880baa2921b2d03c1668ecd2bea576a28dea4183b808c4cac40c084d5a55"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+     "offset": 2780,
+     "length": 132,
+     "sha256": "a00acf90c8cfbb4f88107e76e2d00a8dc2a215d1d6ec5342b09e8aaf15d94952"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "7e733db5ca955dfa": {
+   "en": "Patrick Tambay, a lap or more adrift in the Theodore, had been riding in the tow of his compatriot's Ferrari, and when Piquet closed up he sat right behind Pironi for three or four laps.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 20874,
+     "length": 129,
+     "sha256": "57c5db80dabf37931520f167d2b3c87e8d117c14b8642ebe14209a154891ed28"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 21004,
+     "length": 198,
+     "sha256": "4473e057901fd5740dc8a5545abb316c3e3687786a32d7c9bdafb7e581c2ae41"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "a7b1ea2420720b64": {
+   "en": "Piquet, only ninth on the opening lap, had picked his way through with great assurance and passed the Ferrari on lap 47.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 18788,
+     "length": 135,
+     "sha256": "4031b350ded7a954b8be2661f34c7b3626c9a92bc180e6c30bbff22f80e28b87"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+     "offset": 18924,
+     "length": 356,
+     "sha256": "08a3894abef1b2d183455eabdfa7be512f0e89d9040ecbc40c9e99b18cde90db"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1981.html",
+     "offset": 2780,
+     "length": 132,
+     "sha256": "a00acf90c8cfbb4f88107e76e2d00a8dc2a215d1d6ec5342b09e8aaf15d94952"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

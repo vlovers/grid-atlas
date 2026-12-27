@@ -1,0 +1,116 @@
+{
+ "race_id": "1982-15",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "1a59e3fcdcded5ed": {
+   "en": "With Didier Pironi injured, Ferrari asked Mario Andretti to come over from American racing for Monza, and Maranello welcomed him back like a prodigal son.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1982/46/italian-grand-prix-6/",
+     "offset": 1125,
+     "length": 320,
+     "sha256": "1d5fbf349737d313235dee7ff708f908451520e03ccafafb15551fffedb17ee6"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1982/46/italian-grand-prix-6/",
+     "offset": 1446,
+     "length": 121,
+     "sha256": "e25090be752a52236b58f85c9595d24f58aaaa47af3b436fd0e232319e5cc3e3"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1982.html",
+     "offset": 49,
+     "length": 176,
+     "sha256": "e90989066a28c7679bdfd669505e34be06d625b1add987404cf768f2710bd016"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-27",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1982/46/italian-grand-prix-6/",
+      "offset": 1125,
+      "length": 320,
+      "sha256": "1d5fbf349737d313235dee7ff708f908451520e03ccafafb15551fffedb17ee6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1982/46/italian-grand-prix-6/",
+      "offset": 1446,
+      "length": 121,
+      "sha256": "e25090be752a52236b58f85c9595d24f58aaaa47af3b436fd0e232319e5cc3e3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1982.html",
+      "offset": 49,
+      "length": 176,
+      "sha256": "e90989066a28c7679bdfd669505e34be06d625b1add987404cf768f2710bd016"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0a079f14929075fb": {
+   "en": "He answered on Saturday by taking pole, at an average of 236 km/h (about 147 mph), chicanes and all.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1982/46/italian-grand-prix-6/",
+     "offset": 15610,
+     "length": 213,
+     "sha256": "acecf28ea886bab25164654784b63805aa47bff7a844d0612288270a95f14c62"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1982.html",
+     "offset": 871,
+     "length": 112,
+     "sha256": "25141cacb0c64fdeb274003c7868406c83e335891a4879c991cf88e1c5997071"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-27",
+   "checked_on": "2026-12-27"
+  },
+  "82aaa1ff9dc24fb9": {
+   "en": "Tambay was himself not fully fit, with back trouble, yet qualified third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1982.html",
+     "offset": 984,
+     "length": 254,
+     "sha256": "3aff5ff42bcf30517cf5d4ed77a1b860721def1faf517a0f794de39e68d9a91c"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-27",
+   "checked_on": "2026-12-27"
+  },
+  "440bd762285794a5": {
+   "en": "By Sunday, with President Sandro Pertini among the spectators, messages painted on the track overnight were urging Andretti and Patrick Tambay to go out and win \"for Gilles\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1982/46/italian-grand-prix-6/",
+     "offset": 17723,
+     "length": 219,
+     "sha256": "abb93e32677331e6734d644213a3850047be3973d1e7bc4e40be12752a7fcdb5"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1982/46/italian-grand-prix-6/",
+     "offset": 17943,
+     "length": 221,
+     "sha256": "201c8ce7a3ce9e9869fe5a03b8808cf41a0749cf68ee33bba738797ae5b0d4af"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-27",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "race_id": "1986-05",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "74a99a7fb7943682": {
+   "en": "Brabham came to Spa with a single car, for Riccardo Patrese.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+     "offset": 636,
+     "length": 75,
+     "sha256": "d274a32b8e957eb292dd74eab33865610794d228d71f455bfef70e0abd8ed94b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-2026/80/why-gordon-murrays-brabham-bt55-never-fulfilled-its-lowline-promise/",
+     "offset": 10766,
+     "length": 93,
+     "sha256": "4028181a2a624a91e216548420c718116fe650f49efbab27c002ccf64f3e3c0b"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "9c10931dca8d9c26": {
+   "en": "Between Monaco and this race a rear wing had failed in testing at Paul Ricard, and Elio de Angelis's car cartwheeled over the barriers, landed upside down and caught fire.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+     "offset": 49,
+     "length": 148,
+     "sha256": "dbc51b6ccc27c84007168237bcfd108c89d1c971fcf800f533971ce97aa64b07"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+     "offset": 198,
+     "length": 61,
+     "sha256": "c9779e9f8283641dd88c368d5256382535cd98153a3a00975e405831168ffb48"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+     "offset": 260,
+     "length": 75,
+     "sha256": "98021d591433b6c35932159f6e521c8cd614014bc93bdb1e5a03a0b0fe1ecc49"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+      "offset": 49,
+      "length": 148,
+      "sha256": "dbc51b6ccc27c84007168237bcfd108c89d1c971fcf800f533971ce97aa64b07"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-2026/80/why-gordon-murrays-brabham-bt55-never-fulfilled-its-lowline-promise/",
+      "offset": 298,
+      "length": 346,
+      "sha256": "8f805ac165899ba08f62ce6f13ab3828c850612c49641334934bf857bbdf5af3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+      "offset": 198,
+      "length": 61,
+      "sha256": "c9779e9f8283641dd88c368d5256382535cd98153a3a00975e405831168ffb48"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+      "offset": 260,
+      "length": 75,
+      "sha256": "98021d591433b6c35932159f6e521c8cd614014bc93bdb1e5a03a0b0fe1ecc49"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "f616b1218ab7c4be": {
+   "en": "As grandprix.com tells it, the marshals were ill-equipped to turn the car over and the wait for a helicopter was long; de Angelis died in hospital in Marseille.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+     "offset": 260,
+     "length": 75,
+     "sha256": "98021d591433b6c35932159f6e521c8cd614014bc93bdb1e5a03a0b0fe1ecc49"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+     "offset": 336,
+     "length": 142,
+     "sha256": "5c0dc0fd665a5d7b0c6bb3f8c43441d962afe38009c98518dacaad70da6f8282"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+      "offset": 336,
+      "length": 142,
+      "sha256": "5c0dc0fd665a5d7b0c6bb3f8c43441d962afe38009c98518dacaad70da6f8282"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/cruel-tragedy-of-elio-de-angelis-an-f1-gentleman-with-the-talent-to-take-on-senna/",
+      "offset": 3165,
+      "length": 570,
+      "sha256": "775a12de8a43416faccb4ee0a7aa971daa9e84594433953643dcc3dbaedd8125"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+      "offset": 260,
+      "length": 75,
+      "sha256": "98021d591433b6c35932159f6e521c8cd614014bc93bdb1e5a03a0b0fe1ecc49"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "afd3535c5d58bb62": {
+   "en": "The episode brought in new safety standards for Formula 1 testing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1986.html",
+     "offset": 479,
+     "length": 156,
+     "sha256": "0e3c6181905f4840890e47714b4ca449071ff5da8461217864c9370f80eef23f"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "6a6348859cbd64ed": {
+   "en": "Nigel Mansell won at Spa, his first victory of the season, and dedicated it to de Angelis.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-2001/22/goodbye-to-a-goodyear",
+     "offset": 15034,
+     "length": 153,
+     "sha256": "cef5ab114c3d2fdf343e7d951ef663a8f3be19c047feae65f849aaa64c0bfcfa"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

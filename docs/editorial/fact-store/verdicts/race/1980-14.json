@@ -84,7 +84,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "crash and qualifying account, no injury or blame stated, cause hedged as apparent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1980-united-states-grand-prix/",
+      "offset": 4390,
+      "length": 78,
+      "sha256": "9bb5ceb171692645cd8577757b0a68213433cb1012e741601d65e79ec8ea7447"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1980-united-states-grand-prix/",
+      "offset": 4492,
+      "length": 85,
+      "sha256": "c13d8a597ab203ffbb3841d51aaf99b9bb11e70e58cba41de086e78c16613e94"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1980-united-states-grand-prix/",
+      "offset": 9290,
+      "length": 42,
+      "sha256": "75ac47293e3543b6db1096fb2cc1665628f3fc9cfc3c740ad3da84d99677d803"
+     }
+    ],
+    "checker": "race-sensitive-15",
+    "checked_on": "2026-12-27"
+   }
   },
   "037f6f17cd9ab8df": {
    "en": "A brake-disc failure on Mike Thackwell's car helped to persuade Tyrrell to withdraw it, Keke Rosberg hit the wall, and Didier Pironi had to take the spare Ligier after an engine problem.",
