@@ -173,7 +173,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, May 1980",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1980/76/united-states-gp-west/",
+      "offset": 16502,
+      "length": 149,
+      "sha256": "66156d85369d56014c26adff918db8fec72fdf6150614cc33c9f30afbe9445c1"
+     }
+    ],
+    "checker": "race-sensitive-15",
+    "checked_on": "2026-12-27"
+   }
   },
   "682a4174b2155624": {
    "en": "John Watson needed a push-start for his McLaren before the formation lap even got under way, and from 21st on the grid he worked up to fourth.",
@@ -227,9 +242,41 @@
    ],
    "note": "human_review",
    "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/on-this-day-in...-1980",
+      "offset": 4175,
+      "length": 132,
+      "sha256": "a1d2e6237e28f623dace61fec43cf43a40c914d499db7f97f4e10b4f1f8a9933"
+     },
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/extract-f1-retro-1980-part-2",
+      "offset": 2305,
+      "length": 236,
+      "sha256": "9bd24975269841e6cd421406755ee14911470e721b41a486b6b3a54b703e6a81"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1980/76/united-states-gp-west/",
+      "offset": 21260,
+      "length": 362,
+      "sha256": "5e491b48f3d59f1b1901976e522e98e66749dfa0c772238d3cdd29e727dfd8fa"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/on-this-day-in...-1980",
+      "offset": 3882,
+      "length": 292,
+      "sha256": "c0a7783467d19c76f228b334d20227b3b0036180b56350cc0208195970930f2d"
+     }
+    ],
+    "checker": "race-sensitive-15",
+    "checked_on": "2026-12-27"
+   }
   },
-  "a79d745e3124593a": {
+  "10973e5e582e37e6": {
    "en": "Accounts name a stuck throttle or a broken brake pedal, and Ensign later said tests on an identical pedal had cleared it.",
    "verdict": "supported",
    "evidence": [
@@ -252,9 +299,35 @@
      "sha256": "fd9e6449281b0179a3c9d347ec6b3fcd6030c23c56c7ad151b30031a02637dee"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-15",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/on-this-day-in...-1980",
+      "offset": 3882,
+      "length": 292,
+      "sha256": "c0a7783467d19c76f228b334d20227b3b0036180b56350cc0208195970930f2d"
+     },
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/extract-f1-retro-1980-part-2",
+      "offset": 2305,
+      "length": 236,
+      "sha256": "9bd24975269841e6cd421406755ee14911470e721b41a486b6b3a54b703e6a81"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1980/46/formula-one-scene",
+      "offset": 2850,
+      "length": 212,
+      "sha256": "fd9e6449281b0179a3c9d347ec6b3fcd6030c23c56c7ad151b30031a02637dee"
+     }
+    ],
+    "checker": "race-sensitive-15",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -29,21 +29,6 @@
    "checker": "race-checker-25",
    "checked_on": "2026-12-27"
   },
-  "447a3b3b45bc3511": {
-   "en": "A fortnight later in Monaco, Motor Sport noted that the French car was not running away from the Williams as it had here.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/june-1980/33/monaco-grand-prix-13/",
-     "offset": 6411,
-     "length": 314,
-     "sha256": "3af92a06dade67eb26919ad9755ae4dfd6f4c41b326d9d701acd6d8a8880c4b1"
-    }
-   ],
-   "note": "corrected by the checker",
-   "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
-  },
   "c37472ba1851caf1": {
    "en": "Alan Jones had started from pole with Pironi beside him, on a grid settled on Friday because the last qualifying session was wet.",
    "verdict": "supported",
@@ -130,32 +115,6 @@
    "checker": "race-checker-25",
    "checked_on": "2026-12-27"
   },
-  "f642307aa858bc39": {
-   "en": "Alain Prost was back for McLaren after missing two races with a broken wrist, and Tiff Needell made his debut in the Ensign left without the injured Clay Regazzoni.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1980.html",
-     "offset": 243,
-     "length": 158,
-     "sha256": "954b7cb0ebf7d960f286ac0048fea5d436e6d467e62f0aa61172ead18c0b2693"
-    },
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1980.html",
-     "offset": 402,
-     "length": 32,
-     "sha256": "6e5b5fdba777b6e42b9f1ac3beabbcd96fa2f7e402e1bd9fad5422eb5b144419"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1980-belgian-grand-prix/",
-     "offset": 3370,
-     "length": 140,
-     "sha256": "0b559b8b8e5b9058b552e6ec2876f71f4e2a39c3c2757e9223f97a03a0362d1e"
-    }
-   ],
-   "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
-  },
   "235306e3c9341920": {
    "en": "The morning also sowed trouble, as many drivers were talked out of attending the official briefing by their team bosses, and the resulting fines soon became a fight that reached far beyond Zolder.",
    "verdict": "supported",
@@ -175,7 +134,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-25",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, July 1980, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1980/107/reflections-10/",
+      "offset": 1997,
+      "length": 234,
+      "sha256": "45e5b1980372dc4537d04c376770be9f5f03867d5afd346c53100cc5c4d80f5c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1980/107/reflections-10/",
+      "offset": 9818,
+      "length": 161,
+      "sha256": "3a6e7aa1fa1523b2f3fca393fb67b7fb6e408077c5ab35ad3813a459b11b0160"
+     }
+    ],
+    "checker": "race-sensitive-15",
+    "checked_on": "2026-12-27"
+   }
   },
   "756c8b2ea1e08abf": {
    "en": "Pironi was the third new winner in four races, after René Arnoux and Piquet, and Ligier left Belgium two points behind Williams in the constructors' standings.",
@@ -190,6 +170,85 @@
    ],
    "f1db": "pinned archive row",
    "checker": "race-checker-25",
+   "checked_on": "2026-12-27"
+  },
+  "719de96870a74586": {
+   "en": "Alain Prost was back for McLaren after missing two races, and Tiff Needell made his debut in the Ensign left without the injured Clay Regazzoni.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1980.html",
+     "offset": 243,
+     "length": 158,
+     "sha256": "954b7cb0ebf7d960f286ac0048fea5d436e6d467e62f0aa61172ead18c0b2693"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1980.html",
+     "offset": 402,
+     "length": 32,
+     "sha256": "6e5b5fdba777b6e42b9f1ac3beabbcd96fa2f7e402e1bd9fad5422eb5b144419"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1980-belgian-grand-prix/",
+     "offset": 3370,
+     "length": 140,
+     "sha256": "0b559b8b8e5b9058b552e6ec2876f71f4e2a39c3c2757e9223f97a03a0362d1e"
+    },
+    {
+     "url": "https://motorsportmagazine.com/articles/single-seaters/f1/extract-f1-retro-1980-part-2",
+     "offset": 2195,
+     "length": 466,
+     "sha256": "10a22cc62f23f8d4e844226a5d678c979676cc8fb543ae15d6ca958875927244"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-15",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1980.html",
+      "offset": 243,
+      "length": 158,
+      "sha256": "954b7cb0ebf7d960f286ac0048fea5d436e6d467e62f0aa61172ead18c0b2693"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1980.html",
+      "offset": 402,
+      "length": 32,
+      "sha256": "6e5b5fdba777b6e42b9f1ac3beabbcd96fa2f7e402e1bd9fad5422eb5b144419"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1980-belgian-grand-prix/",
+      "offset": 3370,
+      "length": 140,
+      "sha256": "0b559b8b8e5b9058b552e6ec2876f71f4e2a39c3c2757e9223f97a03a0362d1e"
+     },
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/extract-f1-retro-1980-part-2",
+      "offset": 2195,
+      "length": 466,
+      "sha256": "10a22cc62f23f8d4e844226a5d678c979676cc8fb543ae15d6ca958875927244"
+     }
+    ],
+    "checker": "race-sensitive-15",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "a5ce43f29b153451": {
+   "en": "A fortnight later in Monaco, Motor Sport noted that this time the French car could not simply leave the Williams behind, as it had here.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1980/33/monaco-grand-prix-13/",
+     "offset": 6411,
+     "length": 314,
+     "sha256": "3af92a06dade67eb26919ad9755ae4dfd6f4c41b326d9d701acd6d8a8880c4b1"
+    }
+   ],
+   "checker": "race-sensitive-15",
    "checked_on": "2026-12-27"
   }
  }
