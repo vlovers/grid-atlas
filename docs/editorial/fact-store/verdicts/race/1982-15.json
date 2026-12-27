@@ -27,7 +27,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1982/46/italian-grand-prix-6/",
+      "offset": 1125,
+      "length": 320,
+      "sha256": "1d5fbf349737d313235dee7ff708f908451520e03ccafafb15551fffedb17ee6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1982/46/italian-grand-prix-6/",
+      "offset": 1446,
+      "length": 121,
+      "sha256": "e25090be752a52236b58f85c9595d24f58aaaa47af3b436fd0e232319e5cc3e3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1982.html",
+      "offset": 49,
+      "length": 176,
+      "sha256": "e90989066a28c7679bdfd669505e34be06d625b1add987404cf768f2710bd016"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "0a079f14929075fb": {
    "en": "He answered on Saturday by taking pole, at an average of 236 km/h (about 147 mph), chicanes and all.",

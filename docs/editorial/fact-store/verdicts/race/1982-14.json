@@ -69,7 +69,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1982/42/the-swiss-grand-prix-2/",
+      "offset": 7343,
+      "length": 192,
+      "sha256": "5e1cd03247cd73216e23b4d4cf8c6584d408d3684c96790d19669568ff8a52e5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1982/42/the-swiss-grand-prix-2/",
+      "offset": 7536,
+      "length": 135,
+      "sha256": "6df109b92cf2aad417089271244d3e5d64dae10b192d5b2305d07b06066ea1d3"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "6ef5d84bedd98018": {
    "en": "One Renault took itself out of the way: René Arnoux's injection failed, a quick stop for more fuel did not help, and the engine died half a lap later.",
@@ -83,7 +104,22 @@
     }
    ],
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "mechanical retirement",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1982/42/the-swiss-grand-prix-2/",
+      "offset": 8170,
+      "length": 309,
+      "sha256": "bd0544f607f9ea0984bf54777c4b5e43eb2b43198727d5512f5f444210f8cd53"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "6043ad0faa3152b5": {
    "en": "By the closing laps Alain Prost had a broken side skirt bleeding away downforce and tyres near their end.",

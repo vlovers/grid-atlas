@@ -50,7 +50,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
+      "offset": 688,
+      "length": 183,
+      "sha256": "664e6570155aa39d466fea535feb2cb908d78878a75b805426042ec2dbffc554"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 360,
+      "length": 396,
+      "sha256": "d999bf68e903304ba87482ce50a94d8e48c5c65afc370d5e50491486844e00a2"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "189e7c2935bc069b": {
    "en": "Since Imola, where he believed Pironi had taken his win against team orders, Villeneuve had sworn never to speak to him again.",
@@ -65,28 +85,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
-  },
-  "95a446008d5471e8": {
-   "en": "He came upon Mass's slow March and chose to pass on the right just as Mass, making way, moved right too.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
-     "offset": 872,
-     "length": 139,
-     "sha256": "9c3f0ac01b6bffe5b800fce9f050d4b835709fa98e71c80c78da3c90c9ebc961"
-    },
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
-     "offset": 1012,
-     "length": 88,
-     "sha256": "63615de51ac49a1e429f291477ebb2e346d5ea2a1f6cc4443e8439f2adc9b46f"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
+      "offset": 262,
+      "length": 189,
+      "sha256": "3a3a23c2755a33b8e84f5a0a2fae13e16f4af155780b3ab7332eb45eec9f2f07"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 5492,
+      "length": 318,
+      "sha256": "07eaa06999487f0edf3b8ce56c9a4dcfa2b4af5790c1cd9cd9a8a0e65a6d193c"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "4060a6d4f069ffd9": {
    "en": "The Ferrari was launched over the back of the March and destroyed. Villeneuve was taken to hospital in Louvain and died that evening.",
@@ -113,7 +132,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
+      "offset": 1101,
+      "length": 115,
+      "sha256": "327d31f8087429b98c061462081f6f70c07fc1e07c5f15ba1d5fd263cb5bae32"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
+      "offset": 1424,
+      "length": 200,
+      "sha256": "cfb75c4709ccfab65fe2adbdd0f201d0bfd41e5d01599cebb6eef024650d4292"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1982/46/grote-prijs-van-belgie-3/",
+      "offset": 15078,
+      "length": 483,
+      "sha256": "a6481403a1ba0cb15227a5e47f0a0d049df7fbd29bcdbac3e267b4b3ad60ab38"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "f5212e4063e222ce": {
    "en": "Ferrari packed up and went home, and on Sunday the empty space where its transporter had stood deepened the gloom.",
@@ -140,7 +185,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1982/46/grote-prijs-van-belgie-3/",
+      "offset": 15962,
+      "length": 157,
+      "sha256": "61d083fbace6bcfcdc13f38b76546cf90ac7c465fe09037f7b13782fb8fbbdaf"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1982/46/grote-prijs-van-belgie-3/",
+      "offset": 16120,
+      "length": 160,
+      "sha256": "5314be1a7ce8ddd882bd40452755efda7267b8c07b4c9ffefca314855adc64e0"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "314c9072d8203937": {
    "en": "The race was run from a pit and paddock area newly rebuilt after the death of an Osella mechanic in the crowded pit lane the year before.",
@@ -161,7 +227,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1982/46/grote-prijs-van-belgie-3/",
+      "offset": 557,
+      "length": 213,
+      "sha256": "475ac1028c121fc39d535bfb3f58918ec306b968c909dbfca4e8ca19dc14649b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1982/46/grote-prijs-van-belgie-3/",
+      "offset": 771,
+      "length": 137,
+      "sha256": "2740352be00f45459e358ac2dff872eb9f651332344aaacc4591a30f82f779ca"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "211dbd0432e3b2df": {
    "en": "Trouble came early. Nigel Mansell's clutch failed on the parade lap, so he rolled to his grid slot hoping to snatch a gear, only to stall.",
@@ -419,7 +506,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1982-belgian-grand-prix/",
+      "offset": 8421,
+      "length": 84,
+      "sha256": "6f2e6468e6527c1a80b0c34df11330344717e7fb2ec873f460b43809289ac5ea"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1982-belgian-grand-prix/",
+      "offset": 8506,
+      "length": 112,
+      "sha256": "e38b000e619bd31f149305b124fc6f28be561b301e5311d57ec0183b03d2ddb2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1982/46/grote-prijs-van-belgie-3/",
+      "offset": 29375,
+      "length": 476,
+      "sha256": "52ab2101af0ed2b1535bc79901f98006794a69f116925f94df17093a98aec3e8"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "9185d0889c5875b6": {
    "en": "The nine points lifted Watson to 17, one behind Prost.",
@@ -463,6 +576,60 @@
    ],
    "checker": "race-checker-27",
    "checked_on": "2026-12-27"
+  },
+  "bff64873024b78da": {
+   "en": "He came upon Mass's slow March and chose to pass on the right; by grandprix.com's account, Mass, making way, moved right at the same moment.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
+     "offset": 872,
+     "length": 139,
+     "sha256": "9c3f0ac01b6bffe5b800fce9f050d4b835709fa98e71c80c78da3c90c9ebc961"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
+     "offset": 1012,
+     "length": 88,
+     "sha256": "63615de51ac49a1e429f291477ebb2e346d5ea2a1f6cc4443e8439f2adc9b46f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1982/46/grote-prijs-van-belgie-3/",
+     "offset": 14658,
+     "length": 353,
+     "sha256": "ebdee5e619a407d2d32646c6405cbd886746d6fe47857c257aa14b594abde819"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-17",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
+      "offset": 872,
+      "length": 139,
+      "sha256": "9c3f0ac01b6bffe5b800fce9f050d4b835709fa98e71c80c78da3c90c9ebc961"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
+      "offset": 1012,
+      "length": 88,
+      "sha256": "63615de51ac49a1e429f291477ebb2e346d5ea2a1f6cc4443e8439f2adc9b46f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1982/46/grote-prijs-van-belgie-3/",
+      "offset": 14658,
+      "length": 353,
+      "sha256": "ebdee5e619a407d2d32646c6405cbd886746d6fe47857c257aa14b594abde819"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -75,36 +75,6 @@
    "checker": "race-checker-27",
    "checked_on": "2026-12-27"
   },
-  "f5fcba528f76341b": {
-   "en": "In Brazil Nelson Piquet and Keke Rosberg had raced cars with water tanks which, the FIA later ruled, were designed to let them run under the minimum weight.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/san-marino-gp-1982.html",
-     "offset": 52,
-     "length": 249,
-     "sha256": "948d8e0fc1c4b84e16132e95f48423883c6177560f762d8a3fc059a99bf2e662"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
-  },
-  "01067a9532175dc1": {
-   "en": "After the following race, at Long Beach, both were struck from the results.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/san-marino-gp-1982.html",
-     "offset": 52,
-     "length": 249,
-     "sha256": "948d8e0fc1c4b84e16132e95f48423883c6177560f762d8a3fc059a99bf2e662"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
-  },
   "5ce00e4a85cb7413": {
    "en": "Days before Imola an FIA tribunal in Paris settled the principle: however the rule was worded or read, a car could not run under 580 kg.",
    "verdict": "supported",
@@ -118,7 +88,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1982/104/san-marino-grand-prix/",
+      "offset": 1132,
+      "length": 219,
+      "sha256": "a198206c8513a62697e839898001aecdfa32d2fe0f6e2d9dcb8fcb158f48d214"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "1a9ebc6f09764a3e": {
    "en": "The teams of FOCA, the constructors' association built around the users of the Cosworth engine, answered with a boycott.",
@@ -289,7 +274,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 5294,
+      "length": 109,
+      "sha256": "96c294d14f993c894d260a008ef123867cdb11ca7ad4f8df9db53c20addaf4da"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "036bca107479d4e0": {
    "en": "René Arnoux's Renault led from the start with Villeneuve and Pironi on its tail, while Alain Prost's sister car soon dropped out with an engine that was not pulling.",
@@ -434,7 +434,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "fuel and on-track order only, no fault assigned",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
+      "offset": 400,
+      "length": 170,
+      "sha256": "93f093b652b9d94df358a41a686c6915d42bf923992c478052beeadb68a562a0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 6166,
+      "length": 570,
+      "sha256": "126c457ad898a20cf63305c035a2aa20376716838fe77a9f27dc604335c7d973"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "75d10cc2e99ed969": {
    "en": "The Canadian's version was that the signals meant holding position.",
@@ -455,7 +476,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/boycotted-f1-race-thrown-into-chaos-with-team-order-drama",
+      "offset": 1736,
+      "length": 126,
+      "sha256": "7d32ddb01c61355989bd708af703937541f8b80e2b348ebccf469411e8b6e4dc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1982.html",
+      "offset": 1362,
+      "length": 304,
+      "sha256": "1109793ea6d6d39904311d463525d0580538899145f9aec79feb5cb3d0218bc6"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "8b8038b1c8d7281b": {
    "en": "He took the first passes for a show put on for the spectators, though the fuel worried him: whenever Pironi led, the laps were a couple of seconds quicker.",
@@ -490,7 +531,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RacingNews365",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/boycotted-f1-race-thrown-into-chaos-with-team-order-drama",
+      "offset": 1863,
+      "length": 109,
+      "sha256": "0b4d64ae7299c8f09fc7c47301473849e7850901ef2367aa95c7070b8fb6036d"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "9759813227694731": {
    "en": "Near the end Villeneuve was ahead once more, slowing the pace again, and by then he believed his team-mate was respecting the signals.",
@@ -558,40 +614,39 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
-  },
-  "45c875b4e30c4706": {
-   "en": "Villeneuve flung his car to a stop in the paddock and got out livid. A Motor Sport writer who caught his eye heard a single four-letter English word about the team-mate.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
-     "offset": 1142,
-     "length": 123,
-     "sha256": "e4c3a8ebe59696fc30a47e31a9288c8ffd1d2e4dde1f2b8d6897001c7cdeb2e8"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
-     "offset": 1266,
-     "length": 128,
-     "sha256": "92314e417e7ca8b85e54b070429c3d0a12d84f01764eed6b4feb8ff5b4ec62cb"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
-     "offset": 1395,
-     "length": 62,
-     "sha256": "6bbb35e6017399b706522cd19c5ae9f5056e8004e8fe15087e2b13383ee1e591"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
-     "offset": 1458,
-     "length": 122,
-     "sha256": "6f331e8183758919a36a6658f8329b6138ab22b14509abb0ae4eab2131706e9e"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
+      "offset": 924,
+      "length": 160,
+      "sha256": "3a3cee5314eb2828a54c36f4e83a0400e7fbdcb56c4f91a861a7805bcb10ec75"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1982.html",
+      "offset": 1795,
+      "length": 58,
+      "sha256": "cfd7d72a8530b7e5996e411665576fe5a50efeccb7c439983deeedc72913bfd3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1982.html",
+      "offset": 1854,
+      "length": 98,
+      "sha256": "6be772e2bc7edb4cc410843f7fc5ca4cd475b7b73c7b1722a4c7e040bf040094"
+     },
+     {
+      "url": "https://racingnews365.com/boycotted-f1-race-thrown-into-chaos-with-team-order-drama",
+      "offset": 2158,
+      "length": 128,
+      "sha256": "96aace2e253bd3b75a4311876b436b0bb013d29eb07c14d82668db9a8c198825"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "d6782c50c606fa02": {
    "en": "He skipped the lap of honour, made a token appearance on the podium and left for his helicopter.",
@@ -632,7 +687,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport writer's own account of his telephone call with Villeneuve",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
+      "offset": 1814,
+      "length": 96,
+      "sha256": "45f182895aff5baffb69a1874187918e50b594d907ace2899b4df7ff72bbe3db"
+     },
+     {
+      "url": "https://motorsportmagazine.com/special-article/100-greatest-gps-bookazine/52/70th-1982-san-marino-gp",
+      "offset": 1586,
+      "length": 326,
+      "sha256": "4fd91afd4bc17d90b2cc56a557cfc53e411fc4b6a3b978958e0e647bb8c7c93b"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "d7f57528d5e14659": {
    "en": "What made it worse was that some in Ferrari's management took Pironi's side. For Villeneuve the whole affair came down to one word, betrayal.",
@@ -659,7 +735,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
+      "offset": 452,
+      "length": 81,
+      "sha256": "4ea511b8a05eeca63b0f1b5e73bcd369249b27f3e38802798fcc1be5d246dbd0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 319,
+      "length": 150,
+      "sha256": "5dd49ee5ace3f0f508b2385e263d8d24283c6fac384b7470dc57324a87c3efed"
+     },
+     {
+      "url": "https://racingnews365.com/boycotted-f1-race-thrown-into-chaos-with-team-order-drama",
+      "offset": 2231,
+      "length": 363,
+      "sha256": "3adbaa64f56803346b6b8c52eeb558e5706046762f863c0d0a8804a43f69011f"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "2ce3e8db6d540842": {
    "en": "There was one more irony: in a race boycotted over minimum weight, Manfred Winkelhock's ATS was disqualified for being too light.",
@@ -681,7 +783,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1982/104/san-marino-grand-prix/",
+      "offset": 1132,
+      "length": 219,
+      "sha256": "a198206c8513a62697e839898001aecdfa32d2fe0f6e2d9dcb8fcb158f48d214"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1982-san-marino-grand-prix/",
+      "offset": 7255,
+      "length": 145,
+      "sha256": "17f1b6180f199665e7a1d8ed7107313bddc9f7410cc82a608c36d0e4660d827a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/page/june-1982/104",
+      "offset": 20161,
+      "length": 570,
+      "sha256": "4d5a967331724d2cea784886f497469a94b0ab1ab2df22acbf2b32ef3370151f"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "0ad821400a076b76": {
    "en": "The quarrel was never made up. Thirteen days later, at Zolder, Villeneuve was still measuring himself against a lap of Pironi's that was about a tenth of a second quicker than his own.",
@@ -702,7 +830,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 470,
+      "length": 166,
+      "sha256": "8237600105783442204a2413c723f20bfb31edee36fb6b2b1cdc7cbdc016d0d3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 14309,
+      "length": 123,
+      "sha256": "c8883b5ec34bff0e2d48da020ded93f8dc3af7e25ed1b2ca9156fc37812e7396"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1982.html",
+      "offset": 0,
+      "length": 381,
+      "sha256": "1785f950ae39f7d9f7dafd68d2b8fdfb7b8a9494901ea19149d04fc2483f4932"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "48cdde41fbaf8921": {
    "en": "He was killed in qualifying while trying to beat it.",
@@ -723,7 +877,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-how-many-f1-titles-would-didier-pironi-have-won/",
+      "offset": 5155,
+      "length": 246,
+      "sha256": "086a8bf034404a30a83454fdb6685641a2e5a16cc98e4be149d5aab7e058a6c7"
+     },
+     {
+      "url": "https://racingnews365.com/boycotted-f1-race-thrown-into-chaos-with-team-order-drama",
+      "offset": 2231,
+      "length": 363,
+      "sha256": "3adbaa64f56803346b6b8c52eeb558e5706046762f863c0d0a8804a43f69011f"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "ff36727a33a5f93f": {
    "en": "Opinion among press and public, already against Pironi after Imola, hardened further. He kept a low profile and at first said little in public.",
@@ -756,7 +930,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-how-many-f1-titles-would-didier-pironi-have-won/",
+      "offset": 5155,
+      "length": 246,
+      "sha256": "086a8bf034404a30a83454fdb6685641a2e5a16cc98e4be149d5aab7e058a6c7"
+     },
+     {
+      "url": "https://www.racefans.net/?p=60889",
+      "offset": 2339,
+      "length": 136,
+      "sha256": "18b95521c76fad27e952af379449a48c4064e902eb7638265dca6b9e761222ed"
+     },
+     {
+      "url": "https://www.racefans.net/?p=60889",
+      "offset": 2476,
+      "length": 46,
+      "sha256": "b850283fc7ed0e4c2d44d4ff5933f78122449019fcfb40177c1ef233d71147b8"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "966efce44b67f9de": {
    "en": "On the track he kept scoring: he won at Zandvoort and added places on the podium.",
@@ -785,6 +985,144 @@
    ],
    "checker": "race-checker-27",
    "checked_on": "2026-12-27"
+  },
+  "c2b807d1db529f03": {
+   "en": "In Brazil Nelson Piquet and Keke Rosberg had raced cars with water tanks which, by grandprix.com's account of the FIA's later ruling, were designed to let them run under the minimum weight.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1982.html",
+     "offset": 52,
+     "length": 249,
+     "sha256": "948d8e0fc1c4b84e16132e95f48423883c6177560f762d8a3fc059a99bf2e662"
+    },
+    {
+     "url": "https://racingnews365.com/boycotted-f1-race-thrown-into-chaos-with-team-order-drama",
+     "offset": 728,
+     "length": 485,
+     "sha256": "9018aa9fdbd5157b086d4d8113552858a1a9509898b54d7f4639ee49e427b56c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+     "offset": 658,
+     "length": 540,
+     "sha256": "aa2b93a9fc725a50af55a1c13eacba423930eb62eb3aadccc42a397aa241f4cb"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-17",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1982.html",
+      "offset": 52,
+      "length": 249,
+      "sha256": "948d8e0fc1c4b84e16132e95f48423883c6177560f762d8a3fc059a99bf2e662"
+     },
+     {
+      "url": "https://racingnews365.com/boycotted-f1-race-thrown-into-chaos-with-team-order-drama",
+      "offset": 728,
+      "length": 485,
+      "sha256": "9018aa9fdbd5157b086d4d8113552858a1a9509898b54d7f4639ee49e427b56c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
+      "offset": 658,
+      "length": 540,
+      "sha256": "aa2b93a9fc725a50af55a1c13eacba423930eb62eb3aadccc42a397aa241f4cb"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "998e558cd8bcd755": {
+   "en": "After the following race, at Long Beach, both were, as grandprix.com records, struck from the Brazilian results.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1982.html",
+     "offset": 52,
+     "length": 249,
+     "sha256": "948d8e0fc1c4b84e16132e95f48423883c6177560f762d8a3fc059a99bf2e662"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-17",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1982.html",
+      "offset": 52,
+      "length": 249,
+      "sha256": "948d8e0fc1c4b84e16132e95f48423883c6177560f762d8a3fc059a99bf2e662"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "be5b9b7676c1e503": {
+   "en": "After a last burst of throttle Villeneuve flung his car to a stop in the paddock and got out livid. A Motor Sport writer who caught his eye heard a single four-letter English word about the team-mate.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
+     "offset": 1142,
+     "length": 123,
+     "sha256": "e4c3a8ebe59696fc30a47e31a9288c8ffd1d2e4dde1f2b8d6897001c7cdeb2e8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
+     "offset": 1266,
+     "length": 128,
+     "sha256": "92314e417e7ca8b85e54b070429c3d0a12d84f01764eed6b4feb8ff5b4ec62cb"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
+     "offset": 1395,
+     "length": 62,
+     "sha256": "6bbb35e6017399b706522cd19c5ae9f5056e8004e8fe15087e2b13383ee1e591"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-17",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport writer's own eyewitness account",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
+      "offset": 1142,
+      "length": 123,
+      "sha256": "e4c3a8ebe59696fc30a47e31a9288c8ffd1d2e4dde1f2b8d6897001c7cdeb2e8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
+      "offset": 1266,
+      "length": 128,
+      "sha256": "92314e417e7ca8b85e54b070429c3d0a12d84f01764eed6b4feb8ff5b4ec62cb"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
+      "offset": 1395,
+      "length": 62,
+      "sha256": "6bbb35e6017399b706522cd19c5ae9f5056e8004e8fe15087e2b13383ee1e591"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

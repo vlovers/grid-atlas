@@ -142,7 +142,45 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/107/french-grand-prix-17/",
+      "offset": 15657,
+      "length": 252,
+      "sha256": "160a8101cdb2ab2715c6853c4545743fee3ccff8dda47b5453608d88c9c12802"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/107/french-grand-prix-17/",
+      "offset": 15910,
+      "length": 155,
+      "sha256": "b781dd1a3f51869d7762e57248f1c34a4cfefca2c12d1b988f8ca492a1792bd9"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1982.html",
+      "offset": 1337,
+      "length": 88,
+      "sha256": "958e7974198582db4803a9d56ae22a45418efd71a6c9cfc564937eddd7f73ad2"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1982.html",
+      "offset": 1426,
+      "length": 51,
+      "sha256": "c4df3158fa73dce9c00138b9a5a34eafe196b3d7371ba7dc4256f9d24a80ab2b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1982.html",
+      "offset": 1478,
+      "length": 70,
+      "sha256": "fb0a09c077e95880cbdfa251810b1c43a1c86022370e0857b9d749b782cd4fc9"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "26765ed8b01ff21a": {
    "en": "Two Renaults, then two Ferraris, moved up: four turbos in a row with four Frenchmen in them, which Motor Sport traced to the Elf oil company's long campaign to bring French drivers to the top.",
@@ -227,7 +265,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1982-french-grand-prix/",
+      "offset": 7321,
+      "length": 127,
+      "sha256": "b385c9d9e9a800c1ac8c4d55a04b8f9f876171e0e18e95ddb55a637d5ffd7f9a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1982-french-grand-prix/",
+      "offset": 7449,
+      "length": 69,
+      "sha256": "5c7bb72cd47c2f07cbdd35af60b4bf0eb73a52767369dbb71f591485ec75fb1b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1982.html",
+      "offset": 1775,
+      "length": 141,
+      "sha256": "190647a6ec7660b39e1e703a4bf0d8e20468c9d8c6fd8580bb565cb425eb7053"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1982.html",
+      "offset": 1917,
+      "length": 21,
+      "sha256": "c04a69fc6315b759901216eea38b80c631ca7ee99c1211ec31cc0ad85abb0971"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

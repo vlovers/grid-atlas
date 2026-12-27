@@ -139,7 +139,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1982/40/reflections-transvaal",
+      "offset": 2032,
+      "length": 134,
+      "sha256": "4106547e8cb4f4e7f243e7739e8dfad53a92304b76013d9a38edd3c10bfbf948"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1982/40/reflections-transvaal",
+      "offset": 2847,
+      "length": 238,
+      "sha256": "5804821f75e484782751760be28708f444caf77be3aab2b00836be934b617284"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "811789fa26bef916": {
    "en": "Thursday was lost, and the organisers had to refund the spectators who had paid to watch it.",
@@ -214,7 +235,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1982/36/south-african-grand-prix-14",
+      "offset": 1841,
+      "length": 210,
+      "sha256": "bc4abe220a7e31a7ac8e3fadadc63c695246841ccf5af7785cfbf36faf8be60e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1982/36/south-african-grand-prix-14",
+      "offset": 2052,
+      "length": 145,
+      "sha256": "6c97042c1286d5a41d09e53ad7f0e83736e5fb3ba858cb507bd890f2fd21a9a9"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "a9d4d4b77107820f": {
    "en": "Ensign's Morris Nunn went further and scratched Roberto Guerrero's entry, judging him unfit for a first Formula 1 event.",
@@ -391,7 +433,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written at the time on the tribunal's penalties",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1982/40/reflections-transvaal",
+      "offset": 8674,
+      "length": 209,
+      "sha256": "93f30234cabbc084015aecfc98028a5c459312f39bdafaf0e81abb55efcce60b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1982/40/reflections-transvaal",
+      "offset": 8884,
+      "length": 91,
+      "sha256": "ea0f1f9b7c8876b8d61c5362ea8f5dfb68af83902b5ba60c91cb6d02ec6cc691"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

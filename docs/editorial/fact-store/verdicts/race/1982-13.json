@@ -174,27 +174,6 @@
    "checker": "race-checker-27",
    "checked_on": "2026-12-27"
   },
-  "922412e7770b4129": {
-   "en": "It was the first win for de Angelis, the first for Lotus since 1978, and the last that its founder, Colin Chapman, lived to celebrate.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1982-austrian-grand-prix/",
-     "offset": 7386,
-     "length": 75,
-     "sha256": "88defdf361573a71560f0b4efa966f1cce73eeb3801ffd696392b32280ab54f1"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1982-austrian-grand-prix/",
-     "offset": 7548,
-     "length": 186,
-     "sha256": "f5ddd4bfa12a55a7ac620c8f9c775252f1f1fb0552625c500cf182e1fab56e2d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
-  },
   "022ec041a75aac77": {
    "en": "Rosberg's consolation was the championship: the six points left him only six behind the injured Didier Pironi.",
    "verdict": "supported",
@@ -202,7 +181,57 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1982.html",
+      "offset": 34,
+      "length": 439,
+      "sha256": "f35e9db331da44d959fc25fe3bd9427f390f3c1caf5db6be40cbfafc60337be9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1982-austrian-grand-prix/",
+      "offset": 3245,
+      "length": 362,
+      "sha256": "15c5da479bb6b825080fb81c6ea93be47de40a28e119929d941b316dd5a31c43"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ce81571aa1c86959": {
+   "en": "It was the first win for de Angelis and the first for Lotus since 1978.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1982-austrian-grand-prix/",
+     "offset": 7386,
+     "length": 75,
+     "sha256": "88defdf361573a71560f0b4efa966f1cce73eeb3801ffd696392b32280ab54f1"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-17",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "first-win facts only, the one-publisher clause on Chapman's death is dropped",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1982-austrian-grand-prix/",
+      "offset": 7386,
+      "length": 75,
+      "sha256": "88defdf361573a71560f0b4efa966f1cce73eeb3801ffd696392b32280ab54f1"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

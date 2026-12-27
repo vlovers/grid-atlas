@@ -133,7 +133,39 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1982/70/brazilian-grand-prix-10/",
+      "offset": 1044,
+      "length": 141,
+      "sha256": "5ec4f7c0ab057e4ecea6e133ccdad90766adaceb8b32a2832c01f6ddcde8b4e8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1982-brazilian-grand-prix/",
+      "offset": 8249,
+      "length": 134,
+      "sha256": "f10a298a3b3f1291fc085d2211828d56ba3f5fe763935a52d58051cdff6c7fe8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1982-brazilian-grand-prix/",
+      "offset": 8384,
+      "length": 132,
+      "sha256": "53efbe8d8878023d0be96078d896eb98ef231a1cedb02ed7a972c8941e303bf1"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1982-brazilian-grand-prix/",
+      "offset": 8517,
+      "length": 75,
+      "sha256": "0728227c2834586ac874b97c939559c4b1231aa7563858159445afb6306e7532"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

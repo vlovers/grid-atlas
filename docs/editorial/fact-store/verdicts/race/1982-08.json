@@ -53,34 +53,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
-  },
-  "fc41206234202616": {
-   "en": "Pironi went to help at once and worked beside the Formula 1 doctor, Sid Watkins, to free the young Italian, and a brief fire was quickly put out.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/canadian-gp-1982.html",
-     "offset": 1388,
-     "length": 74,
-     "sha256": "9501a3d2730ac4e83783745834cc28e0f3013e863c0ca3bc594a4329708ef3e9"
-    },
-    {
-     "url": "https://www.grandprix.com/races/canadian-gp-1982.html",
-     "offset": 1463,
-     "length": 109,
-     "sha256": "fd7d9c861edb9dfb7a26a11f7dca21e788978057625de75a94ed0a13f89da960"
-    },
-    {
-     "url": "https://www.grandprix.com/races/canadian-gp-1982.html",
-     "offset": 1573,
-     "length": 35,
-     "sha256": "ea5fb89d49f5b6a07f58bd9514572f420c5815cb87ecbbe7b13994dec951f9a4"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1982.html",
+      "offset": 1190,
+      "length": 197,
+      "sha256": "254fe99bf086d00669488245e6e38f340578ce99470ace3a4e066393d62dc303"
+     },
+     {
+      "url": "https://www.racefans.net/?p=60889",
+      "offset": 8116,
+      "length": 51,
+      "sha256": "6c7e9c3e6e4a88a39c5bd21ce1b9258f59df595a8a3337556e06a1a832485eae"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1982-canadian-grand-prix/",
+      "offset": 1983,
+      "length": 368,
+      "sha256": "b215f158fc1d59e50c5566fd429ecc23927d97b0e4e6c984639c89f1f70d78ef"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "4aaa3d41225824b4": {
    "en": "Freeing Paletti took close to half an hour. A helicopter carried him to hospital, where he died.",
@@ -95,7 +94,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1982.html",
+      "offset": 1609,
+      "length": 142,
+      "sha256": "55838243e4280e69357b33904d6dc51c0ce46bef1783b21092611b07a0b938b4"
+     },
+     {
+      "url": "https://www.racefans.net/?p=60889",
+      "offset": 823,
+      "length": 397,
+      "sha256": "71161465ec4ba789056216f59103e23488040b89dffe9949a1df86ccfa911ffd"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "e71c1bf2dbdb64bc": {
    "en": "The race restarted after six o'clock, and Pironi had to take the spare Ferrari, which handled badly.",
@@ -218,6 +237,83 @@
    ],
    "checker": "race-checker-27",
    "checked_on": "2026-12-27"
+  },
+  "70c2886bc542a66a": {
+   "en": "Pironi went to help at once and worked beside the Formula 1 doctor, Sid Watkins, to free the young Italian, and when the car caught fire the blaze was put out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1982.html",
+     "offset": 1388,
+     "length": 74,
+     "sha256": "9501a3d2730ac4e83783745834cc28e0f3013e863c0ca3bc594a4329708ef3e9"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1982.html",
+     "offset": 1463,
+     "length": 109,
+     "sha256": "fd7d9c861edb9dfb7a26a11f7dca21e788978057625de75a94ed0a13f89da960"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1982.html",
+     "offset": 1573,
+     "length": 35,
+     "sha256": "ea5fb89d49f5b6a07f58bd9514572f420c5815cb87ecbbe7b13994dec951f9a4"
+    },
+    {
+     "url": "https://www.racefans.net/?p=60889",
+     "offset": 9443,
+     "length": 343,
+     "sha256": "82d9f02d47b24542cd23d1878feff297940a36375c6aed1930e9f035016d3084"
+    },
+    {
+     "url": "https://www.racefans.net/?p=60889",
+     "offset": 823,
+     "length": 397,
+     "sha256": "71161465ec4ba789056216f59103e23488040b89dffe9949a1df86ccfa911ffd"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-17",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1982.html",
+      "offset": 1388,
+      "length": 74,
+      "sha256": "9501a3d2730ac4e83783745834cc28e0f3013e863c0ca3bc594a4329708ef3e9"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1982.html",
+      "offset": 1463,
+      "length": 109,
+      "sha256": "fd7d9c861edb9dfb7a26a11f7dca21e788978057625de75a94ed0a13f89da960"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1982.html",
+      "offset": 1573,
+      "length": 35,
+      "sha256": "ea5fb89d49f5b6a07f58bd9514572f420c5815cb87ecbbe7b13994dec951f9a4"
+     },
+     {
+      "url": "https://www.racefans.net/?p=60889",
+      "offset": 9443,
+      "length": 343,
+      "sha256": "82d9f02d47b24542cd23d1878feff297940a36375c6aed1930e9f035016d3084"
+     },
+     {
+      "url": "https://www.racefans.net/?p=60889",
+      "offset": 823,
+      "length": 397,
+      "sha256": "71161465ec4ba789056216f59103e23488040b89dffe9949a1df86ccfa911ffd"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

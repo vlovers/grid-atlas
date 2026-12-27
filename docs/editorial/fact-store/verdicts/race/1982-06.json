@@ -312,21 +312,6 @@
    "checker": "race-checker-27",
    "checked_on": "2026-12-27"
   },
-  "cca14987ec314143": {
-   "en": "He stepped out of the battered but intact monocoque with only a minor foot injury.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1982/62/monaco-grand-prix-14",
-     "offset": 23241,
-     "length": 190,
-     "sha256": "f9c72fba2aeab6adf5302af8022a36aaaa9cf702f51d90d61dadd900792fe18a"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
-  },
   "3d854ad35afbb1bb": {
    "en": "Patrese inherited the lead and promptly spun at Loews, the slowest hairpin, where his engine died.",
    "verdict": "supported",
@@ -345,7 +330,28 @@
     }
    ],
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a spin and a stalled engine, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1982-monaco-grand-prix-heres-why-you-should-watch.2WIrjG5qpc0BoK0ERjab6v",
+      "offset": 3647,
+      "length": 146,
+      "sha256": "a463482595657cb31581c7024693d1507b1c11d53c264480e7f573b7debc70d2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1982/62/monaco-grand-prix-14",
+      "offset": 23669,
+      "length": 445,
+      "sha256": "c8fb688541390dbd697b37c91cd3a03633d9b26371fce527c0a8e19b266c6a98"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "e169209d573066b7": {
    "en": "Marshals pushed the Brabham out of its dangerous spot, and Patrese used the slope to roll, engage a gear and fire the engine.",
@@ -380,7 +386,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "talk only, no protest ruling, and no fault assigned",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1982-monaco-grand-prix-heres-why-you-should-watch.2WIrjG5qpc0BoK0ERjab6v",
+      "offset": 5200,
+      "length": 244,
+      "sha256": "bbb8108fd580a340eaefb27e0077add3b91511e1d9b97f909f01ff883ab01ee2"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1982-monaco-grand-prix-heres-why-you-should-watch.2WIrjG5qpc0BoK0ERjab6v",
+      "offset": 5445,
+      "length": 132,
+      "sha256": "8e1e9c20bcaa49c4027931e94ca321d357558fee5ccb3acbc75fb3d4201dc9da"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "3fb0349ccb5f3abf": {
    "en": "Didier Pironi started the last lap in front and stopped in the tunnel without fuel.",
@@ -488,6 +515,36 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-27",
    "checked_on": "2026-12-27"
+  },
+  "57d03c34c1b7fc82": {
+   "en": "He stepped out of the battered but intact monocoque with only a minor foot injury.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1982/62/monaco-grand-prix-14",
+     "offset": 23241,
+     "length": 190,
+     "sha256": "f9c72fba2aeab6adf5302af8022a36aaaa9cf702f51d90d61dadd900792fe18a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-17",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1982/62/monaco-grand-prix-14",
+      "offset": 23241,
+      "length": 190,
+      "sha256": "f9c72fba2aeab6adf5302af8022a36aaaa9cf702f51d90d61dadd900792fe18a"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

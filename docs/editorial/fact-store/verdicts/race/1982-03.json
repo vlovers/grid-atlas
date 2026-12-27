@@ -146,28 +146,6 @@
    "checker": "race-checker-27",
    "checked_on": "2026-12-27"
   },
-  "315c8875fce2caaa": {
-   "en": "Gilles Villeneuve crossed the line third but lost the place over his Ferrari's unusual rear wing.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1982-united-states-west-grand-prix/",
-     "offset": 2144,
-     "length": 148,
-     "sha256": "77c0b26dc30d59e93b2e0bb3991580eacab55ec5d8f7e0f5271d9d666f6aa141"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1982-united-states-west-grand-prix/",
-     "offset": 8720,
-     "length": 155,
-     "sha256": "26a6ade2e32f99e8d14ceb1a4cf087259ecf3c2cfb1fb3512b88813f67f44fe6"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
-  },
   "b75b73e5c3c966ad": {
    "en": "The organisers had also planned an odd distance, 75 and a half laps, because the start lay down by the shore and the finish up in the town.",
    "verdict": "supported",
@@ -235,6 +213,48 @@
    ],
    "checker": "race-checker-27",
    "checked_on": "2026-12-27"
+  },
+  "4ee3fed10eeaf0f9": {
+   "en": "Gilles Villeneuve crossed the line third but, by formulaonehistory.com's account, lost the place over his Ferrari's unusual rear wing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1982-united-states-west-grand-prix/",
+     "offset": 2144,
+     "length": 148,
+     "sha256": "77c0b26dc30d59e93b2e0bb3991580eacab55ec5d8f7e0f5271d9d666f6aa141"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1982-united-states-west-grand-prix/",
+     "offset": 8720,
+     "length": 155,
+     "sha256": "26a6ade2e32f99e8d14ceb1a4cf087259ecf3c2cfb1fb3512b88813f67f44fe6"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-17",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1982-united-states-west-grand-prix/",
+      "offset": 2144,
+      "length": 148,
+      "sha256": "77c0b26dc30d59e93b2e0bb3991580eacab55ec5d8f7e0f5271d9d666f6aa141"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1982-united-states-west-grand-prix/",
+      "offset": 8720,
+      "length": 155,
+      "sha256": "26a6ade2e32f99e8d14ceb1a4cf087259ecf3c2cfb1fb3512b88813f67f44fe6"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

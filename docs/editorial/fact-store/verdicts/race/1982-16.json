@@ -15,7 +15,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, quoted as its reporter's words",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1982/43/las-vegas-grand-prix/",
+      "offset": 8999,
+      "length": 783,
+      "sha256": "e6f6b71efa406812990fe3bdd0b436560126133a5f0b4b0b0eb441d7408efe51"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "68e4cd51863032bf": {
    "en": "Goodbyes filled the car park circuit. René Arnoux was leaving Renault for Ferrari, Eddie Cheever was going the other way to Renault, and Jacques Laffite was off to Williams.",
@@ -164,7 +179,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1982/43/las-vegas-grand-prix/",
+      "offset": 2278,
+      "length": 300,
+      "sha256": "c78913d8e95ab88ab291a7c707c00ad1d01c8010762d4ed39e1c9adde3407c0e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1982/43/las-vegas-grand-prix/",
+      "offset": 2632,
+      "length": 190,
+      "sha256": "e13838ad5d050c6692788a64304e96b34dcf96f4115324cfe73053748507003b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1982/43/las-vegas-grand-prix/",
+      "offset": 2823,
+      "length": 148,
+      "sha256": "8de7c59f66b34bac147eb84d083e332445ffeb134f7a8059f2ce1ca7c5e7b0bd"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "31940059daa0cf94": {
    "en": "Even the back of the grid had its story. A front wheel broke off Jean-Pierre Jarier's Osella on Friday, he gladly withdrew, and Tommy Byrne, the first reserve, got the start he would otherwise have missed.",

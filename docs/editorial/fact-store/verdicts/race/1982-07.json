@@ -14,7 +14,22 @@
     }
    ],
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "race distance estimate",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1982/43/the-grand-prix-of-detroit/",
+      "offset": 21249,
+      "length": 142,
+      "sha256": "1097f2cd58a3e9be6675b27c1a0f84290ff41ede940ce389960240acf6ae0c18"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "b29321d14595c6b9": {
    "en": "It was a new track, run anti-clockwise, and even qualifying had to be squeezed into two sessions on one day.",
@@ -114,7 +129,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1982/43/the-grand-prix-of-detroit/",
+      "offset": 20580,
+      "length": 143,
+      "sha256": "d60e03b6acc92d3893b93df6156e222957825327ffbd77aea4cbc395200732f9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1982/43/the-grand-prix-of-detroit/",
+      "offset": 20839,
+      "length": 44,
+      "sha256": "b4cff8e1d18a113340164b8784ca1751317c682c2d57929951f04425dd887f0d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1982/43/the-grand-prix-of-detroit/",
+      "offset": 20884,
+      "length": 102,
+      "sha256": "d24b2a211169991019bf0db7056a777b77bef0a3720fc9a0fdf432fbf45d9616"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "92d0b3819b3281d9": {
    "en": "John Watson, 17th on the grid, found a remarkable rhythm on the tenth lap of the restart. His McLaren took both Lotuses on one lap and Jochen Mass on the next.",

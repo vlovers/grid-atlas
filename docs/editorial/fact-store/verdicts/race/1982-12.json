@@ -56,7 +56,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+      "offset": 7656,
+      "length": 150,
+      "sha256": "10804d3374fa842ccb93ec85f29f7dd33a5cf8afceaa1a04782110f73750ee1f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+      "offset": 7807,
+      "length": 145,
+      "sha256": "58be3013c047f336c8b9a6c6b68dcee9bc02830c77e956b20d1d8590fac43bd7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1982.html",
+      "offset": 485,
+      "length": 299,
+      "sha256": "7da2f4d1181084618d2be681c9b90710a085f2fc6f45d225ae07f9c9f834db75"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "d2295192d20ab1e1": {
    "en": "The Ferrari was thrown into the air and crashed back onto the track. Rescuers needed half an hour to free him before a helicopter took him to hospital in Heidelberg.",
@@ -83,7 +109,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+      "offset": 7953,
+      "length": 167,
+      "sha256": "e55bd8e9921ea3b3bdaee3747400e9c874776f637556967840b5beece4da353d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/matt-bishop-how-many-f1-titles-would-didier-pironi-have-won/",
+      "offset": 4216,
+      "length": 296,
+      "sha256": "5125ff0a96420158cd67d14f5e17b34cce6b3d11f5f24e50c155639bea3ff93c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1982.html",
+      "offset": 675,
+      "length": 292,
+      "sha256": "664feda4270d49a91e06c2ed5ffe555ffebad81e397ed4239ae3baf5e87f0dd9"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "10f506bb0ff86237": {
    "en": "He survived with severe leg injuries, and he never raced in Formula 1 again.",
@@ -116,7 +168,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+      "offset": 7953,
+      "length": 167,
+      "sha256": "e55bd8e9921ea3b3bdaee3747400e9c874776f637556967840b5beece4da353d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1982.html",
+      "offset": 960,
+      "length": 60,
+      "sha256": "beb63dab8cbe2d6f332ad04e697206682ddbaf894fcf4c8e698b45ae4158605b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1982.html",
+      "offset": 1021,
+      "length": 82,
+      "sha256": "92714eea95d00717b2d064ce08326b6174012159dd20e84dfae5fac355a16b3b"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "5e6f2186af859844": {
    "en": "On Sunday Nelson Piquet set off on a sprint with a light load, meaning to stop for fuel and pre-heated tyres that a gas heater was keeping warm in the Brabham pit.",
@@ -204,7 +282,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+      "offset": 18988,
+      "length": 318,
+      "sha256": "f1ec496d3311db3f24f8fcd61398040b78c807e06443c9fe12de98ee3753e39c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+      "offset": 19307,
+      "length": 156,
+      "sha256": "0d7e140fa45d6c553a8a7dce4b7863b2f2f1ab618275aae5616df77daa2a74f1"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "3d0e058f28e467b3": {
    "en": "The champion climbed out and went for the Chilean with fists and feet, in full view of a television camera. Salazar regarded him with disdain and would not be drawn.",
@@ -231,7 +330,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/german-legends/108/nside-nelson-piquets-furious-1982-hockenheim-clash-with-eliseo-salazar",
+      "offset": 527,
+      "length": 109,
+      "sha256": "4cb4da1148e7aa868a75922da2f7a286171738a6b0de247a707aff171f49b585"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+      "offset": 19796,
+      "length": 209,
+      "sha256": "f8bff7fad5838c9bc930099aa104fbed13e2049cc081b6eb9c91196ecd8e0366"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1982.html",
+      "offset": 2136,
+      "length": 311,
+      "sha256": "a6ccdb1ffad48af85f4dd866df169413caa90dd56933e04d71a641927c176c53"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   },
   "ec9660a7ec2e7188": {
    "en": "The two had history of a friendlier kind. A friend of Piquet's, Gregg Siddle, recalled that in 1979 the Brazilian had picked up a stranger walking along the road outside Thruxton: it was Salazar, newly arrived in England to find a drive, and Piquet had him helped.",
@@ -384,7 +509,27 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-27",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1982.html",
+      "offset": 1104,
+      "length": 120,
+      "sha256": "90408ab815da068a51037b8196b9399bd917a9ab3a0f7d59c3ed2e3997431362"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1982-german-grand-prix/",
+      "offset": 2183,
+      "length": 570,
+      "sha256": "3863d4640cdd517e394aed5098ec0ca697852714f321ca256f97d827f2f1ad06"
+     }
+    ],
+    "checker": "race-sensitive-17",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
