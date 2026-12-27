@@ -35,7 +35,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a stopped start, no injury or blame stated",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1989-australian-grand-prix/",
+      "offset": 16252,
+      "length": 66,
+      "sha256": "08b877fcb136024660609e677fb37912ef9389a9d6b4f228b1387a4191dd1fdd"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "9e78a846af919a24": {
    "en": "Alain Prost, already champion, refused to take part in the restart.",
@@ -90,7 +105,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1989.html",
+      "offset": 1165,
+      "length": 96,
+      "sha256": "330d17ca479fac6c2e46d4c8313323dc907ea5f4c5dd7510d1539b53592b9f10"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1989-australian-grand-prix/",
+      "offset": 16419,
+      "length": 165,
+      "sha256": "4dbfea23b5cabb68e3314c8fbce44b8ad117d738450b3bd14ce7bd112422e533"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "f433c309c3641d1c": {
    "en": "Nelson Piquet had a heavy crash too, into the back of Piercarlo Ghinzani's Osella.",
@@ -105,7 +140,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1989.html",
+      "offset": 1262,
+      "length": 112,
+      "sha256": "7eafe388b08c0ffcec53724ade209a9da9ae08e8c68a4c10e78c6084e1de080a"
+     },
+     {
+      "url": "https://www.racefans.net/?p=345",
+      "offset": 7385,
+      "length": 458,
+      "sha256": "20dbeb808ccebd4067dced1f9d344dade523857e77c7e97ea6cb07158927586c"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "10d3b082759b2252": {
    "en": "Thierry Boutsen, who had needed a new engine after over-revving his Renault before the race, inherited the lead, made no mistake and won.",

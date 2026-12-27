@@ -49,7 +49,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1989.html",
+      "offset": 1045,
+      "length": 97,
+      "sha256": "4b8965d748df8d72cc422be500736869dde7a84bea57d0ec75948c8c4c410303"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1989.html",
+      "offset": 1143,
+      "length": 116,
+      "sha256": "7d16bf7342fddf78ca567ba71bb810cd9de64998b19a72db507ced3cb318b244"
+     },
+     {
+      "url": "https://www.racefans.net/?p=345",
+      "offset": 4769,
+      "length": 300,
+      "sha256": "29877772fb3232dbfe27e26241601e3138c9edcc1e3a8f7e5e9c3abc30dc940b"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "0e5de1446ef0c3e6": {
    "en": "The afternoon stayed just as confused.",
@@ -85,7 +111,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an on-track incident and an undisputed black flag, no injury or accusation",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1989.html",
+      "offset": 1647,
+      "length": 163,
+      "sha256": "00b3f60ec24654e0e08a8118397b36067467c984aef2a60c9141f5567e83f3de"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1989.html",
+      "offset": 1811,
+      "length": 45,
+      "sha256": "b194f331b484fb752ab692a55ade6e47fc307511dc9294ddc2588b1ec8213e19"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "012165b09da7ffbd": {
    "en": "Rain came and went, punishing whoever guessed wrong on tyres, and Ayrton Senna was cruising to victory when his engine failed on lap 66.",

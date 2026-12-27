@@ -96,7 +96,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1989/18/formula-one-french-gp-2/",
+      "offset": 1038,
+      "length": 194,
+      "sha256": "1e2d51857d9579f5cf245ba9fa0bbe32494c52e80fc9343f2ff061ce255bfc99"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1989/18/formula-one-french-gp-2/",
+      "offset": 1233,
+      "length": 191,
+      "sha256": "69522120b9332fa4613e38d6660b0f70c366acaa8f965d6f4c70cf27c2675dbc"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "8c98bcd9d5d3386d": {
    "en": "Gugelmin was unhurt; Nigel Mansell lost his rear wing, took a heavy blow to the head and had to start again from the pit lane.",
@@ -123,7 +144,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time on Mansell's blow",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1989/18/formula-one-french-gp-2/",
+      "offset": 4160,
+      "length": 156,
+      "sha256": "360895f2039338afd2fcb9ef0d243ce3033810be841bef10151e315cd7f0dc1b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1989-french-grand-prix/",
+      "offset": 15713,
+      "length": 43,
+      "sha256": "1f708f42f372ecdfd07789ca00d0f545b925e214c04606be176194eb7d916d60"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1989.html",
+      "offset": 1762,
+      "length": 60,
+      "sha256": "16856fdea6ba35fe5e28d3879d56ae4576ff64e561097c45e4a6873a28fc23d8"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "dc38182bc867f07e": {
    "en": "Ferrari had arrived with its alternators moved to a cooler spot, which transformed the car's reliability, and Mansell climbed from the back to second.",

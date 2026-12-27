@@ -88,28 +88,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
-  },
-  "2560794ad92f9d55": {
-   "en": "Mansell ignored the flags and went on fighting Senna for second place behind Berger.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/portuguese-gp-1989.html",
-     "offset": 1371,
-     "length": 116,
-     "sha256": "8a9a7c63c71a2cf0d6c61e0325bdf8303080512764b9c5f459a191ae12f19472"
-    },
-    {
-     "url": "https://www.grandprix.com/races/portuguese-gp-1989.html",
-     "offset": 1488,
-     "length": 68,
-     "sha256": "b37d61b0b9cf599d9310d52a28cdb5d8509e7b8557a693f20426bd487fae56ad"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1989-portuguese-grand-prix/",
+      "offset": 15674,
+      "length": 98,
+      "sha256": "4ed5c1f6a731f52dba5d6e924e951bb5c5d6bae3a6db03cb48c9b61b4ee9f7d5"
+     },
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1989.html",
+      "offset": 1371,
+      "length": 116,
+      "sha256": "8a9a7c63c71a2cf0d6c61e0325bdf8303080512764b9c5f459a191ae12f19472"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "0e0f13d3e57650fc": {
    "en": "The reversing had happened right beside McLaren's pit wall post, in full view of the mechanics, yet the news never reached Senna.",
@@ -240,7 +239,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1989-portuguese-grand-prix/",
+      "offset": 16272,
+      "length": 175,
+      "sha256": "3052a45a6d904eaa05e217f60e5d92bdb1bd8fad249fd5318decdff3dfafe1a5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1989-f1-world-championship",
+      "offset": 1652,
+      "length": 143,
+      "sha256": "7ef4f323c8ea64d71456cb2958dcd2ce4dff6978abdcc61c5e7637a0fba95434"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "66e6de4a7b03ecbc": {
    "en": "For Senna the arithmetic was now brutal: he had to win all three remaining races, while one more victory would be enough for Prost.",
@@ -255,6 +274,48 @@
    ],
    "checker": "race-checker-34",
    "checked_on": "2026-12-27"
+  },
+  "5710571b13bd670c": {
+   "en": "According to grandprix.com, Mansell ignored the flags and went on fighting Senna for second place behind Berger.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/portuguese-gp-1989.html",
+     "offset": 1371,
+     "length": 116,
+     "sha256": "8a9a7c63c71a2cf0d6c61e0325bdf8303080512764b9c5f459a191ae12f19472"
+    },
+    {
+     "url": "https://www.grandprix.com/races/portuguese-gp-1989.html",
+     "offset": 1488,
+     "length": 68,
+     "sha256": "b37d61b0b9cf599d9310d52a28cdb5d8509e7b8557a693f20426bd487fae56ad"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com alone in these passages",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1989.html",
+      "offset": 1371,
+      "length": 116,
+      "sha256": "8a9a7c63c71a2cf0d6c61e0325bdf8303080512764b9c5f459a191ae12f19472"
+     },
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1989.html",
+      "offset": 1488,
+      "length": 68,
+      "sha256": "b37d61b0b9cf599d9310d52a28cdb5d8509e7b8557a693f20426bd487fae56ad"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

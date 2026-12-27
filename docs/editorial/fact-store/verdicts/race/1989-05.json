@@ -193,7 +193,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1989/25/united-states-grand-prix-5/",
+      "offset": 12769,
+      "length": 124,
+      "sha256": "7ace40473d45ab8a5ba39eaf246893dfaf6a130614829dd619956689771c0006"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "df3829590f7aeaba": {
    "en": "The race was stopped at the two-hour mark with 75 laps run, short of the scheduled distance.",

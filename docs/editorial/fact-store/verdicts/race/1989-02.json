@@ -44,7 +44,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+      "offset": 967,
+      "length": 177,
+      "sha256": "6660a8c1a06eaeced3377e07e55616cb5b9e1e980e47d1009461110f61f565cb"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 302,
+      "length": 383,
+      "sha256": "47b57ae3bac1e677252ea76bfd457a3817fd3c40f89939a7378eb060a5c6434a"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "6d7b1ee7b0018a27": {
    "en": "Motor Sport's reporter put the speed at 170 mph, some 274 km/h.",
@@ -79,22 +99,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
-  },
-  "2de5d498baefea38": {
-   "en": "The fire crews were so quick that the flames were out in just over 20 seconds.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
-     "offset": 1276,
-     "length": 111,
-     "sha256": "5b5b85fbb789ef60a0822cf566618826185a278686b49eacd4d81433f6295422"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+      "offset": 1145,
+      "length": 130,
+      "sha256": "bc0746ed2107d904304cac99b9740b5ec247a65cb19029701f91e380c1f8b7ec"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 566,
+      "length": 314,
+      "sha256": "25147e4ad49bdca389d4ee3791b4ad8eb69b368ea5ae0bb954cf7d13c3a58e1a"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "807b7bbb7e17f9e9": {
    "en": "Berger came out with a cracked shoulder blade, a broken rib and sternum and burns to his hands and chest, and left hospital in Bologna the very next day for Willi Dungl's clinic in Austria.",
@@ -121,7 +146,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 1040,
+      "length": 221,
+      "sha256": "640e299d0e486d2a8904ec6b77a666dfe4f8ee5909e963751548243aa8c2ee22"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+      "offset": 1388,
+      "length": 105,
+      "sha256": "3863104a56611beb258de7555f1e8eafa9eed0e1471ff5af1a529a9451a54bd0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 566,
+      "length": 314,
+      "sha256": "25147e4ad49bdca389d4ee3791b4ad8eb69b368ea5ae0bb954cf7d13c3a58e1a"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "e452c4ca91fca738": {
    "en": "Why the car went straight on, Ferrari could not say that afternoon; there was talk of a detached front wing, of the suspension, even of the gearbox casing.",
@@ -383,7 +434,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 17895,
+      "length": 197,
+      "sha256": "2d2e4817034df37e7777abd78e9a1745fa493053d036a8b317d0c53e028bb4f3"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "18bcdee387229933": {
    "en": "Prost held that the pass at Tosa broke that promise and felt betrayed; Senna saw nothing wrong in it.",
@@ -404,22 +470,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
-  },
-  "d393084505a04a2b": {
-   "en": "The dispute, in another account, was over how an understanding made before the race applied once it had been restarted.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
-     "offset": 16020,
-     "length": 141,
-     "sha256": "2d8eb473414db7fc4192a4037c303eda38d30bb962ed4854a8677956b3782026"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time, grandprix.com agreeing on Prost's view",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 18093,
+      "length": 179,
+      "sha256": "6e8e041a0ae4cdb439e18b232ff4940c0900962027be27ceb1a5217bd2be2ae1"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+      "offset": 1701,
+      "length": 114,
+      "sha256": "e125e39e12ac60db60ff50a9e38ebb69709c9d082006983319a0b939b64bd7a2"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "5fa962ee0ed7b40c": {
    "en": "Grandprix.com dates the collapse of their relationship from that day.",
@@ -506,28 +578,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
-  },
-  "e378b4a59a66af41": {
-   "en": "Both got their places back on appeal, and at Monaco FISA, the sport's governing body, ruled that such tyre changes could be made on the grid.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
-     "offset": 10721,
-     "length": 184,
-     "sha256": "e6c1ec0db3da80afeb76df45d47deded4722db05c223ad361212224e5be982b5"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
-     "offset": 16424,
-     "length": 195,
-     "sha256": "fbc328caac508bf5b538d98cfcaedd671db6c4ea8341756fb5f0b0417514b0ea"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 9128,
+      "length": 175,
+      "sha256": "f7863732d9fc44ba11c3da6641678094fba76069533cec2f7f93b70a9981c613"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 10247,
+      "length": 102,
+      "sha256": "7ef623e23ab4dd30527241fb832146b416b356f6524488d09fcce3358d13619a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 10447,
+      "length": 110,
+      "sha256": "3b6d9b38b78fac9ea392b5b050cec378885297858ac0940e9e1ed0eea960e81c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 10558,
+      "length": 162,
+      "sha256": "de205e56e8833cc9d0398a00fba8727b466e1062ddfe5033c5dc610878f2b286"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "85e1ec22e6b028e0": {
    "en": "McLaren had its one-two, Prost took over the championship lead with 12 points to Senna's nine, and the pair left Imola as rivals in the open.",
@@ -543,6 +627,108 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-34",
    "checked_on": "2026-12-27"
+  },
+  "59b1351bff92ab29": {
+   "en": "According to grandprix.com, the fire crews were so quick that the flames were out in just over 20 seconds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+     "offset": 1276,
+     "length": 111,
+     "sha256": "5b5b85fbb789ef60a0822cf566618826185a278686b49eacd4d81433f6295422"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com alone gives the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+      "offset": 1276,
+      "length": 111,
+      "sha256": "5b5b85fbb789ef60a0822cf566618826185a278686b49eacd4d81433f6295422"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "9e5968627dc35891": {
+   "en": "The dispute, according to formulaonehistory.com, was over how an understanding made before the race applied once it had been restarted.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
+     "offset": 16020,
+     "length": 141,
+     "sha256": "2d8eb473414db7fc4192a4037c303eda38d30bb962ed4854a8677956b3782026"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com alone gives this version",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
+      "offset": 16020,
+      "length": 141,
+      "sha256": "2d8eb473414db7fc4192a4037c303eda38d30bb962ed4854a8677956b3782026"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "93dbfc394d58e246": {
+   "en": "According to formulaonehistory.com, both got their places back on appeal, and at Monaco FISA, the sport's governing body, ruled that such tyre changes could be made on the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
+     "offset": 16424,
+     "length": 195,
+     "sha256": "fbc328caac508bf5b538d98cfcaedd671db6c4ea8341756fb5f0b0417514b0ea"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 10721,
+     "length": 184,
+     "sha256": "e6c1ec0db3da80afeb76df45d47deded4722db05c223ad361212224e5be982b5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com alone reports the appeal result; Motor Sport at the time gives the Monaco clarification",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
+      "offset": 16424,
+      "length": 195,
+      "sha256": "fbc328caac508bf5b538d98cfcaedd671db6c4ea8341756fb5f0b0417514b0ea"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 10721,
+      "length": 184,
+      "sha256": "e6c1ec0db3da80afeb76df45d47deded4722db05c223ad361212224e5be982b5"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

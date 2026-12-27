@@ -72,7 +72,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1989/16/fair-and-square",
+      "offset": 2434,
+      "length": 81,
+      "sha256": "876b24730748dd464e3420aa5e3b2b76bba744212d9d7a96cefe8f001512d62c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1989/16/fair-and-square",
+      "offset": 2516,
+      "length": 71,
+      "sha256": "7dc72fe4d643f55734d54af29b07116099ee03e64121d528d9fa219f9e0dc8eb"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "9c011359264655e0": {
    "en": "Berger arrived at the next race, in Hungary, still seething.",

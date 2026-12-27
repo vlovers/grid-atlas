@@ -239,22 +239,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
-  },
-  "d6ec19e65ab76b64": {
-   "en": "When Mansell came down from the podium, reporters saw blood on the palms of both hands.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://f1i.com/magazine/32700-brazil-1989-il-leone-roars-to-win-on-ferrari-debut.html",
-     "offset": 3737,
-     "length": 147,
-     "sha256": "0af04b1bcb73dfdc64c37d734330b75871ce009a9f9e61391b9b1b34ec0e6695"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1989.html",
+      "offset": 1812,
+      "length": 111,
+      "sha256": "42330d53b2169115854832dd3f3e8e72f47137440cd0b11044560c9ff7d43461"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1989.html",
+      "offset": 1924,
+      "length": 111,
+      "sha256": "e4ecf6d52ee56c61752f3c68d006d875060f4f965df81300c1a814539c1ecc55"
+     },
+     {
+      "url": "https://www.racefans.net/?p=345",
+      "offset": 1792,
+      "length": 414,
+      "sha256": "1043d68c42b39f597b4bfea242003956f5b7fbd77b56df265c7cb6ba2d9d3f1b"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "5ba40093b2e76c4e": {
    "en": "It was the first Grand Prix victory for a semi-automatic transmission, a device that was soon to become the Formula 1 norm.",
@@ -269,6 +280,36 @@
    ],
    "checker": "race-checker-34",
    "checked_on": "2026-12-27"
+  },
+  "25f794a08165c21e": {
+   "en": "According to f1i.com, when Mansell came down from the podium, reporters saw blood on the palms of both hands.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://f1i.com/magazine/32700-brazil-1989-il-leone-roars-to-win-on-ferrari-debut.html",
+     "offset": 3737,
+     "length": 147,
+     "sha256": "0af04b1bcb73dfdc64c37d734330b75871ce009a9f9e61391b9b1b34ec0e6695"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "f1i.com alone carries the bleeding",
+    "evidence": [
+     {
+      "url": "https://f1i.com/magazine/32700-brazil-1989-il-leone-roars-to-win-on-ferrari-debut.html",
+      "offset": 3737,
+      "length": 147,
+      "sha256": "0af04b1bcb73dfdc64c37d734330b75871ce009a9f9e61391b9b1b34ec0e6695"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

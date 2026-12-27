@@ -340,7 +340,40 @@
     }
    ],
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time, with Honda's own race history",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1989/8/a-flash-in-japan/",
+      "offset": 12768,
+      "length": 243,
+      "sha256": "8fa3661d722a44fadf55e09d079c83c60ff7098e8bc586dd1c754f2eff8ffe36"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1989/8/a-flash-in-japan/",
+      "offset": 13012,
+      "length": 157,
+      "sha256": "5a62f3dc30a4ca7eaf15f70f2c4d8a3dcb975d9de19961942c298bfbd70e0fca"
+     },
+     {
+      "url": "https://global.honda/en/F1/mclaren/race/1989_japan/",
+      "offset": 2185,
+      "length": 116,
+      "sha256": "2e4781d2f15ea41ee60632b245fd46023e88663247624379e715d1f07f68fdd5"
+     },
+     {
+      "url": "https://www.grandprix.com/gpe/rr483.html",
+      "offset": 966,
+      "length": 61,
+      "sha256": "61b94be157d4ef266b2efac22021e7679f3ae6ae1d100959c209c6800ad2cbc1"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "9094235623e6d36b": {
    "en": "What happened in that instant has never had a single telling.",
@@ -669,7 +702,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/mclaren/race/1989_japan/",
+      "offset": 2787,
+      "length": 133,
+      "sha256": "c67e9ac24ce4914407825cf64be996f9ca8197c611215226b8153cf6b16d7dd8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1989-f1-world-championship",
+      "offset": 1157,
+      "length": 147,
+      "sha256": "e4090bfa68638b8e7ceb71bea24de6e48e87f7792d555f66e8d71a3a3b7ac1de"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1989.html",
+      "offset": 1576,
+      "length": 46,
+      "sha256": "a3f79a4b251b4b10ded7ae2383bebe8129fad26a895c404752ac3d41666ce5ba"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "df7f50bc4c72a8f6": {
    "en": "To some, the day remained one of Senna's finest all the same: grandprix.com holds that in equal cars he won the battle of the decade's two giants.",
@@ -704,22 +763,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
-  },
-  "b123d23b79b3e16b": {
-   "en": "The FIA Court of Appeal not only left the exclusion standing: it added for Senna a fine of $100,000 and a suspended six-month ban.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/gpe/rr483.html",
-     "offset": 1672,
-     "length": 151,
-     "sha256": "6ff26474de55dcdc4dca225fd3209462f195beb1e84907a655ccd1f227d6b45a"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/F1/mclaren/race/1989_japan/",
+      "offset": 2921,
+      "length": 230,
+      "sha256": "9739ea0dc8c7f1a1fd1f73df8ede818158ffe8fb1b0707505d2c2bec7037507a"
+     },
+     {
+      "url": "https://racingnews365.com/mclaren-war-decided-by-governing-body-in-major-f1-controversy",
+      "offset": 4303,
+      "length": 391,
+      "sha256": "b5abd02eda0d2b35968572313a2cefb10208787b47645227edf8dc07a6c00914"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "d939fab459715585": {
    "en": "On 10 November he accused Balestre, the president of FISA, and the body itself of rigging the championship.",
@@ -734,28 +798,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
-  },
-  "19a55e6a1a0a8fbd": {
-   "en": "\"This is not going to get tucked under the carpet,\" Ron Dennis, McLaren's boss, declared as the team took the matter to the civil courts.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
-     "offset": 2929,
-     "length": 122,
-     "sha256": "791fa3bbab4e6c3cab8f80d7f1ffc2047089ce2d65fef426d3f21bf5360718b7"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
-     "offset": 3052,
-     "length": 81,
-     "sha256": "43e7417278c34017f441b57a8cc87047e6ba0f7f8a0c8cd57d0fd305df9f4afe"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+      "offset": 2083,
+      "length": 120,
+      "sha256": "8b9bc4647d610fe63cd1913208685808ce136f0f753af965f2b013ccf37a0aa1"
+     },
+     {
+      "url": "https://racingnews365.com/mclaren-war-decided-by-governing-body-in-major-f1-controversy",
+      "offset": 5900,
+      "length": 425,
+      "sha256": "515ced58ad8de55b9d32a54c7401c61b82871581d1914693fb12c4c8eec56866"
+     },
+     {
+      "url": "https://www.racefans.net/2010/10/21/20-years-since-senna-took-out-prost-at-suzuka-1990-japanese-gp-flashback/",
+      "offset": 2247,
+      "length": 303,
+      "sha256": "c6bbd303cf6e8dbb44b152ccf3e2604d212a3ab54deebdfb1daccbc5cbeeb754"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "9d2c91b286613878": {
    "en": "The quarrel ran all winter: FISA sent McLaren's entries for 1990 back until it had an apology, and the fine was paid only later.",
@@ -794,7 +863,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+      "offset": 3366,
+      "length": 74,
+      "sha256": "95e7c460a80f2032b5f914172e202dc73f7d00feea917ac2fd22189d1624f53e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+      "offset": 3441,
+      "length": 85,
+      "sha256": "a040ffcb071273098929a4f0c8c4e6e5b6e77c9258f2b3ab940f00c40671804d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+      "offset": 5424,
+      "length": 92,
+      "sha256": "2999aa05d9f63cb2d6bebdd3481d7520fb347013c17d7abe4f4b048ec01c4371"
+     },
+     {
+      "url": "https://racingnews365.com/mclaren-war-decided-by-governing-body-in-major-f1-controversy",
+      "offset": 5472,
+      "length": 424,
+      "sha256": "471b4085faa6fc6bb01992418c6b57f5e18b6051dabc9f38f225248ca7346519"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "24aa66ead2bb3658": {
    "en": "Senna himself hinted that he might not come back.",
@@ -807,21 +908,6 @@
      "sha256": "0aba307898b4d84d3dd39f8bed0d5815f2b4e1334af7d176e40e673107a1a2bb"
     }
    ],
-   "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
-  },
-  "019185a376f2951d": {
-   "en": "The verdict carried another sting: according to RacingNews365, FISA also branded him a dangerous driver.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://racingnews365.com/mclaren-war-decided-by-governing-body-in-major-f1-controversy",
-     "offset": 4575,
-     "length": 90,
-     "sha256": "e3f04fd65911c16ec14f95098a23519803bf00db3e6cca2cbba10aa40b5a8dac"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-34",
    "checked_on": "2026-12-27"
   },
@@ -851,6 +937,90 @@
    "note": "corrected by the checker",
    "checker": "race-checker-34",
    "checked_on": "2026-12-27"
+  },
+  "62eae4df715a4f10": {
+   "en": "According to grandprix.com, the FIA Court of Appeal not only left the exclusion standing: it added for Senna a fine of $100,000 and a suspended six-month ban.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/gpe/rr483.html",
+     "offset": 1672,
+     "length": 151,
+     "sha256": "6ff26474de55dcdc4dca225fd3209462f195beb1e84907a655ccd1f227d6b45a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1989.html",
+     "offset": 1562,
+     "length": 381,
+     "sha256": "cb70c0158aa479e7f1038bd9ebe70f0abbe4970f327fedacc06fe5465508e6c1"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com alone in these passages gives the fine and ban",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/gpe/rr483.html",
+      "offset": 1672,
+      "length": 151,
+      "sha256": "6ff26474de55dcdc4dca225fd3209462f195beb1e84907a655ccd1f227d6b45a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1989.html",
+      "offset": 1562,
+      "length": 381,
+      "sha256": "cb70c0158aa479e7f1038bd9ebe70f0abbe4970f327fedacc06fe5465508e6c1"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "4a9a04d2ef93dc29": {
+   "en": "\"This is not going to get tucked under the carpet,\" Ron Dennis, McLaren's boss, declared, according to Motor Sport, as the team took the matter to the civil courts.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+     "offset": 2929,
+     "length": 122,
+     "sha256": "791fa3bbab4e6c3cab8f80d7f1ffc2047089ce2d65fef426d3f21bf5360718b7"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+     "offset": 3052,
+     "length": 81,
+     "sha256": "43e7417278c34017f441b57a8cc87047e6ba0f7f8a0c8cd57d0fd305df9f4afe"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport alone in these passages",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+      "offset": 2929,
+      "length": 122,
+      "sha256": "791fa3bbab4e6c3cab8f80d7f1ffc2047089ce2d65fef426d3f21bf5360718b7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+      "offset": 3052,
+      "length": 81,
+      "sha256": "43e7417278c34017f441b57a8cc87047e6ba0f7f8a0c8cd57d0fd305df9f4afe"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

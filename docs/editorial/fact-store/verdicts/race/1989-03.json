@@ -27,7 +27,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-34",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1989.html",
+      "offset": 48,
+      "length": 119,
+      "sha256": "60d0211cd3c47ac24a644ef4b1e78db8abbbb19bd09127503daa0ca8156c2d05"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1989-monaco-grand-prix/",
+      "offset": 3506,
+      "length": 98,
+      "sha256": "34e415cc21dcff7d985edada161d8a2b8a8220e971cc7b0fef4e5323c6b25fb0"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "55603b6d71075f56": {
    "en": "The team had tried to tempt Mario Andretti into the empty seat, as it had done successfully after Pironi's crash in 1982, but this time the American did not come.",
