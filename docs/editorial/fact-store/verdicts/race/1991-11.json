@@ -42,7 +42,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1991/8/belgian-grand-prix-3/",
+      "offset": 978,
+      "length": 251,
+      "sha256": "4bf68649acaf401d0f2540962d068c2bbf9eb1241516b3e4b7e813d1cb41f780"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1991.html",
+      "offset": 116,
+      "length": 381,
+      "sha256": "3b8aead56e016a11bcdeafd77a5b39867c06fe0726841683168db0938cefc86e"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "053e5a1523d89002": {
    "en": "The previous December a collision at Hyde Park Corner had led to a quarrel in which he sprayed CS gas into a London cabbie's face, and a court convicted him of causing actual bodily harm.",
@@ -63,7 +83,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com news item written in 1991",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/interview-bertrand-gachot.html",
+      "offset": 190,
+      "length": 198,
+      "sha256": "9782d99eb4b97691465a39a47d45464ea0d6deb648f428898c538317a98f1cba"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/interview-bertrand-gachot.html",
+      "offset": 389,
+      "length": 79,
+      "sha256": "50209e8a404158880c1114a0699ef4d4d4fdccb04d0187f8476d280d88e953fb"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "94969342107590c8": {
    "en": "The sentence was six months for possessing the gas and 18 for the assault.",
@@ -78,7 +119,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com news item written in 1991",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/interview-bertrand-gachot.html",
+      "offset": 499,
+      "length": 78,
+      "sha256": "2575c4eb07fbda7350b0ceef06a9db4349409a2cfcda2ea69255693a908d7f49"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/interview-bertrand-gachot.html",
+      "offset": 9,
+      "length": 300,
+      "sha256": "b5d6b4365719b08d55a70f9711c2478433338228ee607eef86424cbfed754b80"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "41b83374d63f06b7": {
    "en": "Eddie Jordan's first choice for the seat was Stefan Johansson, but the Swede wanted to be paid, and it went to Michael Schumacher, a 22-year-old on loan from Mercedes' sports car team.",
@@ -202,7 +264,40 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, October 1991",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1991/8/belgian-grand-prix-3/",
+      "offset": 1458,
+      "length": 142,
+      "sha256": "9789023e77344b32de06d13464f756ff3cdcebd14ea50d4eea834492765cfb49"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1991/8/belgian-grand-prix-3/",
+      "offset": 2530,
+      "length": 181,
+      "sha256": "369c816b63d5f6a50c7c22c084732ee12edc533a9703e6bfe444e3d45fe6d297"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1991/8/belgian-grand-prix-3/",
+      "offset": 2712,
+      "length": 93,
+      "sha256": "f0b4d3a9dc8f97ee34282db547b81f95c731cee8780c4dcff53dba46742bf41c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1991/8/belgian-grand-prix-3/",
+      "offset": 2806,
+      "length": 227,
+      "sha256": "7e1ef1838a8614bfe34443a4d110996a8f53478d654731a1078e32875f0ae370"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "ee8174a93d2e0731": {
    "en": "Nigel Mansell got ahead of Senna through the tyre stops and seemed well set until the Renault engine began to pop and bang and he pulled off at Eau Rouge.",

@@ -14,7 +14,22 @@
     }
    ],
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "running out of fuel or not, no injury, blame or ruling",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1991/17/formula-one-british-grand-prix-2/",
+      "offset": 12584,
+      "length": 185,
+      "sha256": "1322d438eb541b6cbf076ac34a4e2fca6b1d1d49e691227114c91bbc19394363"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "327c9d2e2ffc939b": {
    "en": "The explanation given later was that the tank was empty.",

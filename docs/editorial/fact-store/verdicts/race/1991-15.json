@@ -105,7 +105,46 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Senna's own words as printed by Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 1188,
+      "length": 110,
+      "sha256": "a9b47650b34803bc222c574c94586c41ce09778f488c36de01d9f63651ee16c9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 10048,
+      "length": 210,
+      "sha256": "c1757e8dffedf2d0b222a3aa233d6618ab35e80fc5666bf221c19ba69bccbcb8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 10424,
+      "length": 80,
+      "sha256": "f2cce04f0c2ac13afc7a1cd17c31a1f1e5957b332a030fd65ea070d2d7355633"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 10642,
+      "length": 28,
+      "sha256": "c4691512502972cc447ffb0aa80dcb33cbd35f71c9b220311a96365ebadd4a4f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 10671,
+      "length": 34,
+      "sha256": "af0b9c94e9b05622292c3172a15fc08a7214c28cd619a74b84e31b68025186fe"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "d0ea07403588c11f": {
    "en": "Motor Sport's David Tremayne read the speech as an admission that Senna had deliberately taken Prost out, and noted that Honda's own telemetry showed the throttle had never been closed during the move.",
@@ -132,7 +171,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "David Tremayne's column written at the time, attributed in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 131,
+      "length": 152,
+      "sha256": "ec7c66160a960e79ad5199fd40d847c79f611104acefc3cf306d3ec764de3337"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 284,
+      "length": 157,
+      "sha256": "3df36806f5832f6c18a24a9f74802ad00c471e38e8fb0a5cf13e9290427721a2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/6/the-other-side-of-senna/",
+      "offset": 11194,
+      "length": 118,
+      "sha256": "0b5174a5906a183bf2a0e49f619c45853aa76f2d10dd91bcbe745317c5747612"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "57b0718cfe0e7e69": {
    "en": "The win on the day went to Senna's team-mate.",

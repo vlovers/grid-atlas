@@ -361,7 +361,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, May 1991",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1991/6/formula-one-brazilian-grand-prix/",
+      "offset": 13867,
+      "length": 248,
+      "sha256": "a4a640bf6d9d6e4d9e7567344cca287412deb6ea2862c4ef825a1af5219be172"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1991-brazilian-grand-prix/",
+      "offset": 13156,
+      "length": 172,
+      "sha256": "777d7f172b67cc0a266b5101ca5b7573370ae08eb305084b43fb3b84921a00cb"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "0cb1b2dd1150a39f": {
    "en": "Senna took the flag less than three seconds ahead of Patrese, with Berger a few seconds further back.",
@@ -375,27 +396,6 @@
     }
    ],
    "f1db": "pinned archive row",
-   "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
-  },
-  "a4837a56882a3d69": {
-   "en": "The effort left him with severe cramps and so drained that others had to lift him out of the car.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-1991.html",
-     "offset": 2084,
-     "length": 98,
-     "sha256": "8092ebaebf4db13d56c24f737fb66911bb514130bfd67f21e062e61fb7581747"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1991-brazilian-grand-prix/",
-     "offset": 15392,
-     "length": 176,
-     "sha256": "019a60ae62536ef7fa57905a95698d83334d18039379a0e1518b8a53c9692914"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-36",
    "checked_on": "2026-12-27"
   },
@@ -532,6 +532,47 @@
    "note": "corrected by the checker",
    "checker": "race-checker-36",
    "checked_on": "2026-12-27"
+  },
+  "4c24a6138c81d49a": {
+   "en": "The effort left him with severe cramps and so drained that he had to be helped out of the car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1991.html",
+     "offset": 2084,
+     "length": 98,
+     "sha256": "8092ebaebf4db13d56c24f737fb66911bb514130bfd67f21e062e61fb7581747"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1991-brazilian-grand-prix/",
+     "offset": 15392,
+     "length": 176,
+     "sha256": "019a60ae62536ef7fa57905a95698d83334d18039379a0e1518b8a53c9692914"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-26",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1991.html",
+      "offset": 2084,
+      "length": 98,
+      "sha256": "8092ebaebf4db13d56c24f737fb66911bb514130bfd67f21e062e61fb7581747"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1991-brazilian-grand-prix/",
+      "offset": 15392,
+      "length": 176,
+      "sha256": "019a60ae62536ef7fa57905a95698d83334d18039379a0e1518b8a53c9692914"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

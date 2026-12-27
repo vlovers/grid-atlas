@@ -101,7 +101,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, April 1991",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1991/6/formula-one-united-states-gp-2/",
+      "offset": 10770,
+      "length": 205,
+      "sha256": "1715890a562992ff5b481f9fa34377a9cb3d4712cb352f080e1786a9e1c8a792"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "5c23e66bb05a309b": {
    "en": "The Williams, stuck in gear, stayed where it was until the finish.",

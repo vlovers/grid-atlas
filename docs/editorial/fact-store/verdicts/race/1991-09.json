@@ -35,7 +35,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1991.html",
+      "offset": 469,
+      "length": 152,
+      "sha256": "6fabb47a921348ec3effb60d14e4d9d96c6f8661de68663f810b84123e71fe83"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1991-german-grand-prix/",
+      "offset": 13109,
+      "length": 199,
+      "sha256": "b2b0b1cf95765a954d770209fec06c0f30597afbe7ca756b0760234895740a68"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1991-german-grand-prix/",
+      "offset": 7710,
+      "length": 343,
+      "sha256": "6f557262c6b2df1287f1ce23ccd930a29097f08d6b56fceba1263d2bb5527233"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "d4f120ad49bc4239": {
    "en": "The place had already bared its teeth: in testing here Senna's McLaren had rolled over and over after a tyre failed, and left him shaken but unhurt.",
@@ -68,7 +94,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1991/8/formula-one-german-grand-prix/",
+      "offset": 1225,
+      "length": 101,
+      "sha256": "534d717be280d1ba7d3a89ce3ecc2f2411ca792e932375ba5e5ac92490df7a13"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1991/8/formula-one-german-grand-prix/",
+      "offset": 1327,
+      "length": 69,
+      "sha256": "91804ac23490b7747c4b20452934ef7ba2b33e7a45a01411e13bc4feda175719"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1991.html",
+      "offset": 246,
+      "length": 193,
+      "sha256": "5d610c84a2dfbedc4970b1254a57c99e53e85f2c1556b1fc3a0d2ff594745de7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1991.html",
+      "offset": 440,
+      "length": 28,
+      "sha256": "340cd203096dcb5a44e4e4724e831f2f09a0aa8434291c302a90c4b1b8a0e5d8"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "6504077c605a9214": {
    "en": "This on a circuit where the lap record averaged nearly 150 mph (240 km/h) despite three chicanes.",
@@ -179,7 +237,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, September 1991",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1991/8/formula-one-german-grand-prix/",
+      "offset": 9520,
+      "length": 123,
+      "sha256": "4241cb68c59909ebdaf010466023a5041b89cb866e6cef9dd1d8545fc3bb8f95"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1991/8/formula-one-german-grand-prix/",
+      "offset": 9644,
+      "length": 210,
+      "sha256": "120945d30454f1ea4b76627435d4217bc4543f12d442f4b9b1a657992e67484f"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "c1ca5e50cb3ae034": {
    "en": "On the last lap Senna's McLaren ran dry, just as it had at Silverstone, and three precious points were gone.",

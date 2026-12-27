@@ -21,43 +21,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
-  },
-  "ff0f5b7ca7b9dcdf": {
-   "en": "Jordan, believing the German was signed to them, was caught unawares, and Moreno ended up in its car.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-1991.html",
-     "offset": 249,
-     "length": 78,
-     "sha256": "b5e7ea325e447c6cb0640443dbefc5f910e825784a5490f4748086eba4e47e35"
-    },
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-1991.html",
-     "offset": 693,
-     "length": 185,
-     "sha256": "009470dcba3fe657a5621843d714299c88cf387755d02b14d4f27a1166a4c271"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
-  },
-  "2e3b2e0eea1958dc": {
-   "en": "It was, the site said, a shoddy affair from which neither Benetton nor Schumacher's management came out well.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-1991.html",
-     "offset": 328,
-     "length": 101,
-     "sha256": "5a30616cf97bdd0a89b79776200ee25f0fc8aaf666a45a0d2556e34f573c1fec"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1991.html",
+      "offset": 49,
+      "length": 199,
+      "sha256": "428e62ed5bb3a752a05c78896f491717a29387d6988d0d0cbb9f2bc4f14114ed"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "35372b259547b318": {
    "en": "The newcomer to the team then outqualified and outraced Nelson Piquet, a three-time champion, while Moreno's Jordan locked its brakes and spun out in the opening laps.",
@@ -86,6 +65,59 @@
    "note": "corrected by the checker",
    "checker": "race-checker-36",
    "checked_on": "2026-12-27"
+  },
+  "6855752b56bcf47e": {
+   "en": "Jordan, believing the German was signed to them, was caught unawares, and Moreno ended up in its car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1991.html",
+     "offset": 249,
+     "length": 78,
+     "sha256": "b5e7ea325e447c6cb0640443dbefc5f910e825784a5490f4748086eba4e47e35"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1991.html",
+     "offset": 693,
+     "length": 185,
+     "sha256": "009470dcba3fe657a5621843d714299c88cf387755d02b14d4f27a1166a4c271"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/schumacher-debut-91-jordan-spa-belgium.D9U3LeioK5CKXIPUxKsUn",
+     "offset": 7329,
+     "length": 563,
+     "sha256": "f0a39d9d7cefe8264c99259f1a8249adc895e0bcf755f910b59fb4a0aaca8618"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-26",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1991.html",
+      "offset": 249,
+      "length": 78,
+      "sha256": "b5e7ea325e447c6cb0640443dbefc5f910e825784a5490f4748086eba4e47e35"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1991.html",
+      "offset": 693,
+      "length": 185,
+      "sha256": "009470dcba3fe657a5621843d714299c88cf387755d02b14d4f27a1166a4c271"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/schumacher-debut-91-jordan-spa-belgium.D9U3LeioK5CKXIPUxKsUn",
+      "offset": 7329,
+      "length": 563,
+      "sha256": "f0a39d9d7cefe8264c99259f1a8249adc895e0bcf755f910b59fb4a0aaca8618"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

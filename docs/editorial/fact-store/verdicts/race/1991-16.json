@@ -15,7 +15,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, December 1991",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/16/australian-grand-prix-2/",
+      "offset": 9103,
+      "length": 258,
+      "sha256": "fd3772ae708368e5707d90ca1f11331c03b1b9efd6a58b2e7d4b81a9baccc15a"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "85a16d79675cee21": {
    "en": "Both had crashed or spun out of the race.",
@@ -40,33 +55,6 @@
      "sha256": "3562b1083b344af9db23d47fec878606e582ee5c1123218183155bf0052ceea7"
     }
    ],
-   "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
-  },
-  "aa96e27efa22f8c5": {
-   "en": "Rain had turned the street circuit, whose camber holds water, into a place where cars aquaplaned and one went into the pit lane, slightly injuring two marshals.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/december-1991/16/australian-grand-prix-2/",
-     "offset": 8129,
-     "length": 162,
-     "sha256": "cf049f947a1ffa5f7fbb6ae3327b00fd42fd8f2ada81b42b1fda414dd374e391"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/december-1991/16/australian-grand-prix-2/",
-     "offset": 10425,
-     "length": 168,
-     "sha256": "a91f5a20b7d615c9438939b697f04e5ee18dcb1eb3f486c42b257d5cbec5e541"
-    },
-    {
-     "url": "https://www.grandprix.com/races/australian-gp-1991.html",
-     "offset": 1854,
-     "length": 143,
-     "sha256": "000370d7685d8d4d973275b8b1aff48827664838c7598405ccebd531c1b7673c"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-36",
    "checked_on": "2026-12-27"
   },
@@ -131,7 +119,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, December 1991",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/16/australian-grand-prix-2/",
+      "offset": 8469,
+      "length": 189,
+      "sha256": "99499be69f181637f332e4e9cb744426170436170e081b868eb55396b974f61c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/16/australian-grand-prix-2/",
+      "offset": 8659,
+      "length": 189,
+      "sha256": "e6d3ba44b916d5b6850746c457456ee2067b76cbe3a5e10dabb300be1037bdfd"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "8b0879fee3d04d95": {
    "en": "Motor Sport's verdict was that stopping had been right and only the timing dreadful: a two-hour wait would have allowed a proper race, had television not had to be satisfied.",
@@ -219,7 +228,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1991.html",
+      "offset": 52,
+      "length": 161,
+      "sha256": "ee03277b8322a20b054bbb75298feb57739fe20130e5db1834c13ed7ee991214"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1991.html",
+      "offset": 277,
+      "length": 77,
+      "sha256": "b34a157208f59f46edc28dff412b40344d9855ab1c6308f691e5ce321303b793"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1991.html",
+      "offset": 355,
+      "length": 121,
+      "sha256": "9076c1a286392fe1e60c91ba48352f31ea7f1647dfbd1d7e95e0369dfe1fcdf3"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/top-10-ferrari-bombshells-in-f1.2lEYoNLqh22UwCygWqeMc6",
+      "offset": 1182,
+      "length": 419,
+      "sha256": "f7134fc3658794e1aac422cdb950145d14a213f8c506276f66add120d6f6dd67"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "830f194bd38f0c3c": {
    "en": "The man with more Grand Prix wins than anyone left Ferrari after a season without one.",
@@ -251,6 +292,60 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-36",
    "checked_on": "2026-12-27"
+  },
+  "4b87a190406234bf": {
+   "en": "Rain had turned the street circuit, whose camber holds water, into a place where cars aquaplaned and one, grandprix.com records, crashed into the pit lane, slightly injuring two marshals.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1991/16/australian-grand-prix-2/",
+     "offset": 8129,
+     "length": 162,
+     "sha256": "cf049f947a1ffa5f7fbb6ae3327b00fd42fd8f2ada81b42b1fda414dd374e391"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1991/16/australian-grand-prix-2/",
+     "offset": 10425,
+     "length": 168,
+     "sha256": "a91f5a20b7d615c9438939b697f04e5ee18dcb1eb3f486c42b257d5cbec5e541"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1991.html",
+     "offset": 1854,
+     "length": 143,
+     "sha256": "000370d7685d8d4d973275b8b1aff48827664838c7598405ccebd531c1b7673c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-26",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/16/australian-grand-prix-2/",
+      "offset": 8129,
+      "length": 162,
+      "sha256": "cf049f947a1ffa5f7fbb6ae3327b00fd42fd8f2ada81b42b1fda414dd374e391"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1991/16/australian-grand-prix-2/",
+      "offset": 10425,
+      "length": 168,
+      "sha256": "a91f5a20b7d615c9438939b697f04e5ee18dcb1eb3f486c42b257d5cbec5e541"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1991.html",
+      "offset": 1854,
+      "length": 143,
+      "sha256": "000370d7685d8d4d973275b8b1aff48827664838c7598405ccebd531c1b7673c"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

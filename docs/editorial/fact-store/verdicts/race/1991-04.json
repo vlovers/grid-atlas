@@ -55,7 +55,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a standing procedural rule, reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1991/18/formula-one-monaco-grand-prix/",
+      "offset": 2660,
+      "length": 169,
+      "sha256": "3cd1930a182eb2d5466bb3762299e506782a5c45b087843b24eb79dae5c28122"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1991/18/formula-one-monaco-grand-prix/",
+      "offset": 3425,
+      "length": 113,
+      "sha256": "3e2321ba2fce89c71a219a4f93d5e682913c9fad97ce70b7d50fbe47e1332986"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "778e668e548ba340": {
    "en": "Martin Brundle missed the signal, and his weekend was over.",
@@ -76,7 +97,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-36",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "procedural exclusion, no dispute",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1991/18/formula-one-monaco-grand-prix/",
+      "offset": 2660,
+      "length": 169,
+      "sha256": "3cd1930a182eb2d5466bb3762299e506782a5c45b087843b24eb79dae5c28122"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1991-monaco-grand-prix/",
+      "offset": 4369,
+      "length": 411,
+      "sha256": "d6ecbc0f8bea7af23edf090898ad789783c4fb944a1f106655261cb4dc0f7cd3"
+     }
+    ],
+    "checker": "race-sensitive-26",
+    "checked_on": "2026-12-27"
+   }
   },
   "8b4a6fff3412d43d": {
    "en": "Those who did race found Ayrton Senna out of reach again.",
