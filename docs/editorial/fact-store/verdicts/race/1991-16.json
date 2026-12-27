@@ -322,8 +322,14 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "grandprix.com, named in the sentence",
+    "why": "grandprix.com, named in the sentence, for the injured marshals; Motor Sport for camber and aquaplaning",
     "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1991.html",
+      "offset": 1854,
+      "length": 143,
+      "sha256": "000370d7685d8d4d973275b8b1aff48827664838c7598405ccebd531c1b7673c"
+     },
      {
       "url": "https://www.motorsportmagazine.com/archive/article/december-1991/16/australian-grand-prix-2/",
       "offset": 8129,
@@ -335,15 +341,9 @@
       "offset": 10425,
       "length": 168,
       "sha256": "a91f5a20b7d615c9438939b697f04e5ee18dcb1eb3f486c42b257d5cbec5e541"
-     },
-     {
-      "url": "https://www.grandprix.com/races/australian-gp-1991.html",
-      "offset": 1854,
-      "length": 143,
-      "sha256": "000370d7685d8d4d973275b8b1aff48827664838c7598405ccebd531c1b7673c"
      }
     ],
-    "checker": "race-sensitive-26",
+    "checker": "race-confirm-8",
     "checked_on": "2026-12-27"
    }
   },
