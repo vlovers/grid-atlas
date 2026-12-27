@@ -94,7 +94,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+      "offset": 23952,
+      "length": 119,
+      "sha256": "60de88174f1ff07a6f7288cd4d06c5043b15cee35f0b1a7a0922a8c4cadab460"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1996-japanese-grand-prix/",
+      "offset": 5575,
+      "length": 89,
+      "sha256": "1074208ff0db316a0005087aa90e94544514c627d0f352fbc12377d56e1647ee"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "6abe713b95b1b4ff": {
    "en": "Some four million viewers in Europe got up at five in the morning to watch.",
@@ -291,7 +311,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time, with Berger's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+      "offset": 13005,
+      "length": 118,
+      "sha256": "3eec5a18cabc7904c25488e174488c6a6d1376cb9baceb150859ee44dc4b15bb"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+      "offset": 13249,
+      "length": 69,
+      "sha256": "1925d2a3d2a9250010e55902be0a56e7f4a7781abfa62409741e04214cfe8764"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+      "offset": 13369,
+      "length": 97,
+      "sha256": "062fa338de9da19ee49c6749ee70526c9e819f1fc75d613b2a0f298bb847c1aa"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+      "offset": 13633,
+      "length": 131,
+      "sha256": "1563e958dd2509fc8acaf5d70a4dbb2935aa4965ee477f3ca99643aa33502f99"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "7bbc0260b67f641b": {
    "en": "Hill, who had only heard an engine and seen him a long way back, never knew they might have touched.",
@@ -444,33 +497,6 @@
    "checker": "race-checker-40",
    "checked_on": "2026-12-27"
   },
-  "dab220109cf0fda3": {
-   "en": "Behind, Berger punted Irvine out of the race on lap 40, a move that did not save Benetton: Schumacher's six points gave Ferrari second place among the constructors.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
-     "offset": 20012,
-     "length": 243,
-     "sha256": "156b016b712cb1bf94e4526fdec69619b9faad4ac52381b48f038524f87f717a"
-    },
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
-     "offset": 20256,
-     "length": 59,
-     "sha256": "210cb0ee729e693267fefac5aad062e26b4e9352bdae2e7b82f29add296b9460"
-    },
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
-     "offset": 20316,
-     "length": 93,
-     "sha256": "cc628d7dfa02272f83df2faf98dd4957702ee2849fd49edb8759b47c384987ac"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
-  },
   "a4359866cc90a44a": {
    "en": "Hill eased off in the final laps and still beat Schumacher by nearly two seconds, his eighth victory of the season.",
    "verdict": "supported",
@@ -557,7 +583,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Frank Williams's own words in a report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+      "offset": 23952,
+      "length": 119,
+      "sha256": "60de88174f1ff07a6f7288cd4d06c5043b15cee35f0b1a7a0922a8c4cadab460"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+      "offset": 24206,
+      "length": 54,
+      "sha256": "58fa5b64dbf6456918385c94b5b0a1f21d33f37e81dc177f93e2ead6046eccff"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "f0207ff2f4404f55": {
    "en": "For British viewers it was also the last race the BBC showed live, and as Hill crossed the line Murray Walker had to stop talking: \"I've got a lump in my throat.\"",
@@ -578,6 +625,60 @@
    ],
    "checker": "race-checker-40",
    "checked_on": "2026-12-27"
+  },
+  "16449d1e4ac5d525": {
+   "en": "Behind, a collision with Berger put Irvine out of the race on lap 40, which did not save Benetton: Schumacher's six points gave Ferrari second place among the constructors.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+     "offset": 20012,
+     "length": 243,
+     "sha256": "156b016b712cb1bf94e4526fdec69619b9faad4ac52381b48f038524f87f717a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+     "offset": 20256,
+     "length": 59,
+     "sha256": "210cb0ee729e693267fefac5aad062e26b4e9352bdae2e7b82f29add296b9460"
+    },
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+     "offset": 20316,
+     "length": 93,
+     "sha256": "cc628d7dfa02272f83df2faf98dd4957702ee2849fd49edb8759b47c384987ac"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-30",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time; the collision is stated without assigning blame",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+      "offset": 20012,
+      "length": 243,
+      "sha256": "156b016b712cb1bf94e4526fdec69619b9faad4ac52381b48f038524f87f717a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+      "offset": 20256,
+      "length": 59,
+      "sha256": "210cb0ee729e693267fefac5aad062e26b4e9352bdae2e7b82f29add296b9460"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1996.html",
+      "offset": 20316,
+      "length": 93,
+      "sha256": "cc628d7dfa02272f83df2faf98dd4957702ee2849fd49edb8759b47c384987ac"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

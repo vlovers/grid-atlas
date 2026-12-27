@@ -22,23 +22,33 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
-  },
-  "e9765db4884a72e9": {
-   "en": "He was unhurt, was cleared to take the spare car and joined the restart, although his second attempt lasted only a lap before another collision.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1996-australian-grand-prix/",
-     "offset": 11157,
-     "length": 62,
-     "sha256": "e28f30dad5d94cb4e740223b7c126b38d9d73519a74051957452c133e19f99c9"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1996-australian-grand-prix/",
+      "offset": 11028,
+      "length": 128,
+      "sha256": "389ac9fd7ca0fcc7d7d52db3a69ed96584e91268191e96172e787bbca8aeed81"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+      "offset": 1118,
+      "length": 380,
+      "sha256": "6cc174a77dfc552654695d33fa46ca8c31b60522ebe5bb7506f755e0307eef97"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa",
+      "offset": 901,
+      "length": 485,
+      "sha256": "12a4a7f3572d46a9d4ae3e8df0fe5d3dcc001f9187e423902b0ea3f804a89431"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "a0ba5fd042732ecf": {
    "en": "Johnny Herbert was less lucky: Sauber's spare had gone to Heinz-Harald Frentzen.",
@@ -229,6 +239,47 @@
    ],
    "checker": "race-checker-40",
    "checked_on": "2026-12-27"
+  },
+  "dd18f6014748155e": {
+   "en": "He was unhurt, was cleared to take the spare car and joined the restart, although he later spun off.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1996-australian-grand-prix/",
+     "offset": 11157,
+     "length": 62,
+     "sha256": "e28f30dad5d94cb4e740223b7c126b38d9d73519a74051957452c133e19f99c9"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+     "offset": 1269,
+     "length": 375,
+     "sha256": "04984531992c64981144334e1287ce66aac254069ea7042d0f25415a940b66b0"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-30",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1996-australian-grand-prix/",
+      "offset": 11157,
+      "length": 62,
+      "sha256": "e28f30dad5d94cb4e740223b7c126b38d9d73519a74051957452c133e19f99c9"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/celebrating-30-years-of-melbourne-magic-with-10-top-f1-moments-from-albert.3l0thY5aUGU47L9bS2TNFk",
+      "offset": 1269,
+      "length": 375,
+      "sha256": "04984531992c64981144334e1287ce66aac254069ea7042d0f25415a940b66b0"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

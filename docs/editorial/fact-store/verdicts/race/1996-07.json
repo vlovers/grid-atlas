@@ -296,7 +296,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1996.html",
+      "offset": 19315,
+      "length": 94,
+      "sha256": "1163d03c41a38b9735c7dd02f390dc0cb4c61ee4504841de047f4132f59d406f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1996.html",
+      "offset": 19410,
+      "length": 107,
+      "sha256": "cce53fa801786a9400b3545bcd8b0d6027b413c68e37ceaf59f3799327fc6525"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1996.html",
+      "offset": 19518,
+      "length": 40,
+      "sha256": "18316513d8537588ceaa874a6f1743cf65a81eff4fd77c65361462d779c6e87d"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "5157786bb867cbe6": {
    "en": "Schumacher lost ground at the start with clutch trouble and then set about the cars ahead.",
@@ -486,7 +513,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time, with Berger's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1996.html",
+      "offset": 17413,
+      "length": 146,
+      "sha256": "a4c5fb778d2777b0c6d1b652ab4d63b376fe68825b48d5727b33c6a7e1a170c5"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1996.html",
+      "offset": 17560,
+      "length": 43,
+      "sha256": "8e92792766356f7e9834c127b0903a5c08b4940eab5833fe097e545081f904e0"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "2c104748f2b2a68b": {
    "en": "Schumacher stopped twice, against one visit for Alesi and Villeneuve, and was a minute ahead when he rejoined the second time.",

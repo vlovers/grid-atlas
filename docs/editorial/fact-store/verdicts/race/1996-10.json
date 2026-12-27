@@ -15,7 +15,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1996.html",
+      "offset": 11457,
+      "length": 78,
+      "sha256": "06182ba82b3fd959804bd646f1a60fd10b4fcc6a456922be8007a8e5e3b7efc0"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "1a02940d02f940a9": {
    "en": "Nobody was being paid, and Cosworth, which had been stung by racing teams before, would not hand over engines.",
@@ -36,7 +51,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time; StatsF1 also records Cosworth's refusal over unpaid bills",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1996.html",
+      "offset": 11536,
+      "length": 125,
+      "sha256": "f70b0fe1bddb465aac9dca993c1a8592ba73dea3a3c8ba3390872327831dbf96"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1996.html",
+      "offset": 11662,
+      "length": 104,
+      "sha256": "8f70825c93dbca36891ff0b26af85a339a648951d34458c3302ed9e8fad319d7"
+     },
+     {
+      "url": "https://www.statsf1.com/en/forti.aspx",
+      "offset": 3558,
+      "length": 452,
+      "sha256": "f85220c46eb922b38c945636d3d30ae3715c82f82e16c760215b6344f3b7f9a3"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "f74cdc8f0fd3cb19": {
    "en": "Forti missed Friday practice.",

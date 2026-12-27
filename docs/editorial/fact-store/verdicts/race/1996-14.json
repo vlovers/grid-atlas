@@ -185,7 +185,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1996-italian-grand-prix/",
+      "offset": 3355,
+      "length": 106,
+      "sha256": "69d249552eeb36ee0d4d6814f589d477032f55124cc18f34f6109c0c3815e6f3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/still-tingling-emotions-25-years-on-damon-hills-wondrous-f1-title-win/",
+      "offset": 5555,
+      "length": 532,
+      "sha256": "efb1f1f0cf104673df4a1a9328beb22c64263fdb8b9abec72cd289c6914c36a4"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/frentzen-set-to-take-on-schumacher-1.83317",
+      "offset": 0,
+      "length": 460,
+      "sha256": "1ec7730eb4b06e755b695bc1f5dc911261bf2c5403a68a7b4f0309787fa89b97"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1996-italian-grand-prix/",
+      "offset": 7409,
+      "length": 89,
+      "sha256": "dab3772227830ff5ad17f13170a297fe5289dea338a1bf0c1662bf69e170ea35"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "b103373481a61c7b": {
    "en": "On lap six he brushed the barrier of tyres, spun and stalled.",

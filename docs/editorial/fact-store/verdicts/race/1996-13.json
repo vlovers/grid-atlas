@@ -21,7 +21,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1996.html",
+      "offset": 111,
+      "length": 352,
+      "sha256": "eddd3d3875acfae5c356fc3ad00f6b1a891888381ba7ac23d74a89cb262ef14e"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1996-belgian-grand-prix/",
+      "offset": 9720,
+      "length": 96,
+      "sha256": "611c40f4e6a2dd9bf172edc580305ccd357dde56af9fec0202175a1026280aee"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "85494195727f4f1d": {
    "en": "Williams called Jacques Villeneuve in.",
@@ -103,7 +123,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an earlier practice accident and a slower car; no injury, blame or ruling is stated",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1996-belgian-grand-prix/",
+      "offset": 1987,
+      "length": 89,
+      "sha256": "06d71bfd1cd42f4af2437bcc74a14e8fe9aaaaeac7ab61da9bca52bc77d3a8dc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1996.html",
+      "offset": 801,
+      "length": 118,
+      "sha256": "a8b7c1651cace26847c155e84ce55f352c843724946a5219fdd70e467a9b1942"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1996-belgian-grand-prix/",
+      "offset": 5215,
+      "length": 313,
+      "sha256": "4134662fefbad179ba90b74b5a568d8dced5b4ccf6aa4d56355fe83150cedb91"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -374,7 +374,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time, with the stewards' penalty",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1996.html",
+      "offset": 21378,
+      "length": 354,
+      "sha256": "2a56b668f32833613e970701aba0b14cfccd56fd2bd85d1c4fbe8d22425b2bba"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "6336daac708b9c35": {
    "en": "Jean Alesi inherited the lead, felt something odd at the back of his Benetton and retired with broken rear suspension.",

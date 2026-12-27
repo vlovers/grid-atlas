@@ -41,7 +41,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1996.html",
+      "offset": 14264,
+      "length": 173,
+      "sha256": "83536ed9fb88678ba3fafd75bde494b4591cb4715ac017fd381774d8379f48bc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1996.html",
+      "offset": 14134,
+      "length": 129,
+      "sha256": "0b57b9bc73841791aa38c8781a43068cedf203ba4a5dd6376e518a7bcc6fe8b1"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "48bd7c3b8a72ea6f": {
    "en": "He was still fastest in the warm-up.",
@@ -82,7 +103,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an undisputed technical ruling on the car; no injury, money or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1996-french-grand-prix/",
+      "offset": 7379,
+      "length": 124,
+      "sha256": "ff5e4bf09352c29961559fc236c4afbf5dadb103eba3d34ae13ae69709bdc872"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1996-french-grand-prix/",
+      "offset": 7504,
+      "length": 38,
+      "sha256": "b49550521fdf8cd1acec3a01b274c8299e06155c52a2c2ea9f1be2e6b53a6325"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1996-french-grand-prix/",
+      "offset": 8687,
+      "length": 119,
+      "sha256": "df18f0ebe8bc2b24cd1bffa150d10814f1022d72187224868b5c3aa732853933"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   },
   "43bb73a4e673a418": {
    "en": "Damon Hill, meanwhile, had what he called \"the warm-up from Hell\": he hit Heinz-Harald Frentzen's Sauber while adjusting something in the cockpit, then bounced through a gravel trap in the spare.",
@@ -211,8 +259,8 @@
    "checker": "race-checker-40",
    "checked_on": "2026-12-27"
   },
-  "b78d954cec900d0c": {
-   "en": "The circuit itself owed its rebirth to politics: the widow of its founder knew François Mitterrand, later President, and Pierre Bérégovoy, later Prime Minister, and state money followed.",
+  "6f07616a1bcbcee8": {
+   "en": "The circuit itself owed its rebirth to politics: according to grandprix.com, the widow of its founder knew François Mitterrand, later President, and Pierre Bérégovoy, later Prime Minister, and state money followed.",
    "verdict": "supported",
    "evidence": [
     {
@@ -238,11 +286,56 @@
      "offset": 1811,
      "length": 176,
      "sha256": "e1a2e9124cf295f3ab25855593990c6fb087a2b26d7b454a2d3163ad79e640a0"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/circuits/magny-cours",
+     "offset": 640,
+     "length": 401,
+     "sha256": "88e987b4a9e0a1e3e88e63278934aa906fad38a3e4bae314434097a891247220"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-40",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-30",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com alone carries the widow, Beregovoy and the state money; Motor Sport supports the political backing",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1996.html",
+      "offset": 1407,
+      "length": 53,
+      "sha256": "86168b543c05c324f571c81f677e3af30190dc95f1d2db7445532f8b2f26dadc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1996.html",
+      "offset": 1461,
+      "length": 163,
+      "sha256": "62f81b79240ea6b51b3a2037c7956392b372219ad6f46ad911bc2abe50f74a6b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1996.html",
+      "offset": 1625,
+      "length": 185,
+      "sha256": "d5ad846224f2da9d705c8010b1a99e755ab60ff34b3afedf3bb1cd30f27b746a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1996.html",
+      "offset": 1811,
+      "length": 176,
+      "sha256": "e1a2e9124cf295f3ab25855593990c6fb087a2b26d7b454a2d3163ad79e640a0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/circuits/magny-cours",
+      "offset": 640,
+      "length": 401,
+      "sha256": "88e987b4a9e0a1e3e88e63278934aa906fad38a3e4bae314434097a891247220"
+     }
+    ],
+    "checker": "race-sensitive-30",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
