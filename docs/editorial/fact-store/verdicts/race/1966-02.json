@@ -373,20 +373,6 @@
     "checked_on": "2026-12-26"
    }
   },
-  "e0722ceb9a652688": {
-   "en": "From then on he insisted on racing with a spanner taped to his steering wheel.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/jackie-stewart-the-flying-scotsman/118/chapter-five-jackie-the-campaigner",
-     "offset": 6201,
-     "length": 108,
-     "sha256": "289a679f250efe5eaa5a63dcda0e91522eb68b6fd959b9c0369d0093506b0974"
-    }
-   ],
-   "checker": "race-checker-10",
-   "checked_on": "2026-12-26"
-  },
   "876173f1928ba1c2": {
    "en": "Of the 15 starters, 8 failed to complete a lap, Clark among them with a broken engine.",
    "verdict": "supported",
@@ -512,7 +498,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-sensitive-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's own report of July 1966",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+      "offset": 937,
+      "length": 230,
+      "sha256": "6d0f345cf09fc7af3171b69f6e2342acf5e58e790278969da8bc878db33c3460"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+      "offset": 1168,
+      "length": 210,
+      "sha256": "2abd97e7998ad91b5a5310efaad4f2445976cbf5bc0d346be45b54bb85497651"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+      "offset": 278,
+      "length": 355,
+      "sha256": "cb3895911ff051018f7f01da956166620a27d329baff8ed1e6cd37d22937967c"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
   },
   "474c5f8e82f1e8a1": {
    "en": "The reporter blamed slowed reactions: drivers were on edge about the weather, and some of the tension, in his view, had been manufactured for them.",
@@ -541,7 +554,36 @@
    ],
    "note": "human_review",
    "checker": "race-sensitive-9",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+      "offset": 8929,
+      "length": 129,
+      "sha256": "ca93e1fe5769a6eefa5dd80012d3b671c83308142471f751800dd3130d318943"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "e4360b59850c2fda": {
+   "en": "From then on he would not race without a spanner taped to the wheel.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/special-article/jackie-stewart-the-flying-scotsman/118/chapter-five-jackie-the-campaigner",
+     "offset": 6201,
+     "length": 108,
+     "sha256": "289a679f250efe5eaa5a63dcda0e91522eb68b6fd959b9c0369d0093506b0974"
+    }
+   ],
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

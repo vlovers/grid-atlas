@@ -153,20 +153,6 @@
    "checker": "race-checker-5",
    "checked_on": "2026-12-26"
   },
-  "9d8684c241c61f47": {
-   "en": "Fangio drew his own lesson from June and vowed never again to start a race without proper rest and sleep.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
-     "offset": 5787,
-     "length": 143,
-     "sha256": "0b5acf4d057bb795d0ff321363b7ef2d521639225816da7b2b3dd29481672b18"
-    }
-   ],
-   "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
-  },
   "35dd8344e33defa9": {
    "en": "By Doug Nye's account in Motor Sport, the plaster cast that had held Juan Manuel Fangio from torso to neck came off on 3 September, and four days later he was at Monza as honorary starter of the Italian Grand Prix.",
    "verdict": "supported",
@@ -290,6 +276,47 @@
     ],
     "checker": "race-sensitive-6",
     "checked_on": "2026-12-26"
+   }
+  },
+  "c566cef9562e17a0": {
+   "en": "Fangio drew his own lesson from June: he would not take another start unless he had rested and slept.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+     "offset": 5787,
+     "length": 143,
+     "sha256": "0b5acf4d057bb795d0ff321363b7ef2d521639225816da7b2b3dd29481672b18"
+    },
+    {
+     "url": "https://juanmanuelfangio.org/seasons/1952/",
+     "offset": 11309,
+     "length": 198,
+     "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2011/134/doug-nye-32/",
+      "offset": 5787,
+      "length": 143,
+      "sha256": "0b5acf4d057bb795d0ff321363b7ef2d521639225816da7b2b3dd29481672b18"
+     },
+     {
+      "url": "https://juanmanuelfangio.org/seasons/1952/",
+      "offset": 11309,
+      "length": 198,
+      "sha256": "01ae52beff18a64fd5918163a4a2d8cedb84ccc2b6d5f89f76c6a0f14f0204de"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
    }
   }
  }

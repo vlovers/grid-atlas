@@ -1,0 +1,213 @@
+{
+ "race_id": "1973-08",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "bbb5bd434fad3e6f": {
+   "en": "Ronnie Peterson's first Grand Prix victory owed much to a moment when he gave a place away.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1973/35/the-grand-prix-of-france-3/",
+     "offset": 19907,
+     "length": 368,
+     "sha256": "65c003c646f499986e9cc7316ab66e15e85df0b21d50a6526762a891a9551014"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1973.html",
+     "offset": 1999,
+     "length": 130,
+     "sha256": "6bac8414d062b8652691e78d4409cef3ea56faba860e430cba25364f6e5d99f1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1973.html",
+     "offset": 2282,
+     "length": 91,
+     "sha256": "53d6bc136d0cddda751eb82fca54b2721891b6f3d4673370e085dbe8d87dba3a"
+    }
+   ],
+   "checker": "race-checker-18",
+   "checked_on": "2026-12-26"
+  },
+  "b72d4d24d901e9e2": {
+   "en": "At Paul Ricard the man out in front was Jody Scheckter, standing in at McLaren while Peter Revson raced in the United States.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1973.html",
+     "offset": 661,
+     "length": 99,
+     "sha256": "d43cca0b12614310365d4b292af077c4a030c07e302b6aa115c919877342686b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1973.html",
+     "offset": 1728,
+     "length": 113,
+     "sha256": "a280a735875d47cb35c0e6acda87ebf66d5cf49959a30c9ba470c520f3c41d16"
+    }
+   ],
+   "checker": "race-checker-18",
+   "checked_on": "2026-12-26"
+  },
+  "1e2cbec5eb9fca7e": {
+   "en": "Peterson chased him in a tight group of five until tyre trouble removed first Denny Hulme and then Jackie Stewart.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1973.html",
+     "offset": 1842,
+     "length": 99,
+     "sha256": "0238372898461272d77f2c3f501116e73911f8c0dbd6561aaabe9ccc92f80d67"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1973.html",
+     "offset": 1942,
+     "length": 56,
+     "sha256": "06a11fe46bcdd49f6a7d3148026682f5e4be65d6d26c4c2ed11d777a3a6e2f62"
+    }
+   ],
+   "checker": "race-checker-18",
+   "checked_on": "2026-12-26"
+  },
+  "692561c4416ad251": {
+   "en": "With Stewart out of the way, according to grandprix.com, Peterson waved his Lotus team-mate Emerson Fittipaldi through to see whether the champion could get at the leader.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1973.html",
+     "offset": 1999,
+     "length": 130,
+     "sha256": "6bac8414d062b8652691e78d4409cef3ea56faba860e430cba25364f6e5d99f1"
+    }
+   ],
+   "checker": "race-checker-18",
+   "checked_on": "2026-12-26"
+  },
+  "06efaaa6c018c5bf": {
+   "en": "On lap 42 the leader was lapping Jean-Pierre Beltoise, Fittipaldi saw his chance, and the two cars collided.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1973.html",
+     "offset": 2130,
+     "length": 94,
+     "sha256": "774e7468922018b2d8f4a069b1d7b5881a8ebba051a0f9898fcb345675d43c09"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1973.html",
+     "offset": 2225,
+     "length": 56,
+     "sha256": "a320963ab3236e7092ff48e3f7aeac70ccb5d353c7082c06c9ef462649263617"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-18",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing collision, no injury or finding",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1973.html",
+      "offset": 2130,
+      "length": 94,
+      "sha256": "774e7468922018b2d8f4a069b1d7b5881a8ebba051a0f9898fcb345675d43c09"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1973.html",
+      "offset": 2225,
+      "length": 56,
+      "sha256": "a320963ab3236e7092ff48e3f7aeac70ccb5d353c7082c06c9ef462649263617"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "caa632b4aa6de65a": {
+   "en": "Both retired, and the man who had stepped aside was in the lead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1973.html",
+     "offset": 2282,
+     "length": 91,
+     "sha256": "53d6bc136d0cddda751eb82fca54b2721891b6f3d4673370e085dbe8d87dba3a"
+    }
+   ],
+   "checker": "race-checker-18",
+   "checked_on": "2026-12-26"
+  },
+  "8a1b2b51e8309cbf": {
+   "en": "Fittipaldi lost more than a race by it: Stewart, fourth that day, went past him to lead the championship by a single point.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-18",
+   "checked_on": "2026-12-26"
+  },
+  "720440fd06749e30": {
+   "en": "After so many near misses, Peterson drove the rest \"as if with velvet gloves and velvet boots\", Motor Sport's reporter wrote, not daring to think about anything before the chequered flag.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1973/35/the-grand-prix-of-france-3/",
+     "offset": 19907,
+     "length": 368,
+     "sha256": "65c003c646f499986e9cc7316ab66e15e85df0b21d50a6526762a891a9551014"
+    }
+   ],
+   "checker": "race-checker-18",
+   "checked_on": "2026-12-26"
+  },
+  "2f3cc495b4ed4c09": {
+   "en": "Colin Chapman leapt into the air.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1973/35/the-grand-prix-of-france-3/",
+     "offset": 19907,
+     "length": 368,
+     "sha256": "65c003c646f499986e9cc7316ab66e15e85df0b21d50a6526762a891a9551014"
+    }
+   ],
+   "checker": "race-checker-18",
+   "checked_on": "2026-12-26"
+  },
+  "a88a7fdc40414c91": {
+   "en": "Peterson himself seemed not to have quite taken it in, while second-placed François Cevert waved so wildly on the parade lap that plenty of onlookers probably took him for the winner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1973/35/the-grand-prix-of-france-3/",
+     "offset": 20878,
+     "length": 76,
+     "sha256": "89e89877535badeecd4c91886ff176ead1b0871eb863a530c99f2ea94bda50ed"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1973/35/the-grand-prix-of-france-3/",
+     "offset": 20955,
+     "length": 103,
+     "sha256": "7f64335cf084833b8bf9c24b83930e7aa396f8c233c739df250551979fbdadfa"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-18",
+   "checked_on": "2026-12-26"
+  },
+  "011e465ea0b7cd7b": {
+   "en": "McLaren's designer Gordon Coppuck was content too: the stand-in had proved how quick his M23 was.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1973/35/the-grand-prix-of-france-3/",
+     "offset": 21096,
+     "length": 158,
+     "sha256": "a54b0e8d821912c0fc0c17b39b4f5cb3fd11ae7e17cdd84190c6a4d333735f07"
+    }
+   ],
+   "checker": "race-checker-18",
+   "checked_on": "2026-12-26"
+  }
+ }
+}

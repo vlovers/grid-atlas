@@ -81,6 +81,10 @@ For writers, literary editors and checkers of every category. It gives the usual
 | winding-up petition | позов про ліквідацію | |
 | cost cap | ліміт витрат, бюджетна стеля | |
 
+## Рід і числа
+
+Назва команди жіночого роду: Ferrari виграла. Машина, названа за маркою, за замовчуванням теж жіночого: його Lotus зупинилася; болід чоловічого. В одній статті рід тієї самої машини не змінюється. Тисячі пишуться з пробілом або разом (102 400, 2225), десяткові дроби з комою (1,8). Метричні одиниці в українському тексті: км/год, мм, кг, л; bhp передається тим самим числом як к. с.
+
 ## English
 
 British spelling and usage: tyre, kerb, aerofoil or wing, race retirement, "drivers' championship", "constructors' championship". "Car", not "vehicle"; "won at Monza", not "won the Monza race". Write "Grand Prix", plural "Grands Prix".

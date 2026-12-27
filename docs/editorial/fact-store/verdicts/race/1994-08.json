@@ -615,10 +615,16 @@
     "checked_on": "2026-12-26"
    }
   },
-  "10d8a1b1c59be447": {
-   "en": "It was not satisfied with its own officials either: according to RaceFans, clerk of the course Pierre Aumonier had his superlicence suspended for the rest of the year.",
+  "bebdcf47b0757294": {
+   "en": "It was not satisfied with its own officials either: according to RaceFans, Pierre Aumonier, the clerk of the course, lost his superlicence until the end of the year.",
    "verdict": "supported",
    "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=266310",
+     "offset": 13902,
+     "length": 178,
+     "sha256": "3b5c1099a6c02f2e013cd8fd0c40241a3204e2f969276e3db4a897cb8bcca9aa"
+    },
     {
      "url": "https://www.racefans.net/?p=266310",
      "offset": 14081,
@@ -626,13 +632,13 @@
      "sha256": "16a99f979986f61059baeac4aba80eb8f666448a3b2d13253808ca494128ef84"
     }
    ],
-   "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-3",
-   "checked_on": "2026-12-26",
+   "note": "human_review",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "not_sensitive",
-    "why": "attributed to RaceFans",
+    "basis": "single_publisher_named",
+    "why": "RaceFans, named in the sentence",
     "evidence": [
      {
       "url": "https://www.racefans.net/?p=266310",
@@ -641,8 +647,8 @@
       "sha256": "16a99f979986f61059baeac4aba80eb8f666448a3b2d13253808ca494128ef84"
      }
     ],
-    "checker": "race-confirm-1",
-    "checked_on": "2026-12-26"
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
    }
   }
  }

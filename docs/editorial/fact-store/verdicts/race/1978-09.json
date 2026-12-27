@@ -1,0 +1,118 @@
+{
+ "race_id": "1978-09",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "d8f9e9e74dc4b322": {
+   "en": "Motor Sport reported from France that the fan cars had been declared illegal, and Brabham came to Paul Ricard with its two machines back as they had been before Sweden, water radiators at the front.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1978/68/french-grand-prix-9/",
+     "offset": 309,
+     "length": 192,
+     "sha256": "6ce7153fe499faa5d7f36893283e3d8764a5a3a0c545b30129d3cb75d80b900d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1978/68/french-grand-prix-9/",
+     "offset": 502,
+     "length": 238,
+     "sha256": "49e176e7eaed9cec54e982916d9987d1f99732f00b6ebd0b4b297fdda15807fa"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's French Grand Prix report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1978/68/french-grand-prix-9/",
+      "offset": 309,
+      "length": 192,
+      "sha256": "6ce7153fe499faa5d7f36893283e3d8764a5a3a0c545b30129d3cb75d80b900d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1978/68/french-grand-prix-9/",
+      "offset": 502,
+      "length": 238,
+      "sha256": "49e176e7eaed9cec54e982916d9987d1f99732f00b6ebd0b4b297fdda15807fa"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "ca13cc493d096416": {
+   "en": "Watson then took pole position all the same, five hundredths of a second ahead of Andretti's Lotus.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1978.html",
+     "offset": 565,
+     "length": 172,
+     "sha256": "59aa8792d8d1abe9ab4cd0cd04adb187d49b5455bbf254a3680374bb70f12a6b"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "4a56c23eb60132b4": {
+   "en": "It gave him, he said later, \"unlimited pleasure\" to do it without a fan, a rebuke to those who had fought the car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 10357,
+     "length": 116,
+     "sha256": "a70a5ccfbcfd99081922a2ddb830781ceea76c192406298501c302611dd02c69"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/may-1998/65/vacuum-clean/",
+     "offset": 10474,
+     "length": 113,
+     "sha256": "cd125b62e4476954713bdac7baee4d8fa78765d0ef322e6afdfac236a39dd4b7"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "9d1879f3c2b806fa": {
+   "en": "The pleasure did not survive the first lap of the race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1978/68/french-grand-prix-9/",
+     "offset": 11533,
+     "length": 46,
+     "sha256": "7c976b38b350fbc05f1258005f7de8928e038751cedda419d8f9f878b6be9efa"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "93ff8ca57952c338": {
+   "en": "Watson was first through the opening corner and out on to the long back straight, but Andretti, tucked in behind, swung out of his tow and was ahead before the straight ran out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1978/68/french-grand-prix-9/",
+     "offset": 11198,
+     "length": 142,
+     "sha256": "dc420eced79a1cdccf4a3a89331473ed962ef6c9a97301509123700ceafc6281"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1978/68/french-grand-prix-9/",
+     "offset": 11341,
+     "length": 191,
+     "sha256": "b640eda9360a515d917b26480456ec94a1cd9e41e11556c1fc83f83fe432a6ce"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  }
+ }
+}

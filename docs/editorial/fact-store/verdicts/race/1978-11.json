@@ -1,0 +1,72 @@
+{
+ "race_id": "1978-11",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "d05b5348e105b6fc": {
+   "en": "Before the race at Hockenheim had even started, smoke was trailing from the back of Reutemann's Ferrari and he was heading for the pits.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1978/77/german-grand-prix-10/",
+     "offset": 13482,
+     "length": 229,
+     "sha256": "8ad8149f07866c8c3c954a8e716d6af536689e8ed754970aa83142894b91be89"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "ff0adc3f6cc603ed": {
+   "en": "He jumped into the spare, which had not turned a wheel in practice, and drove round to the grid knowing that it would not take him far: nothing cooled its fuel pump.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1978/77/german-grand-prix-10/",
+     "offset": 13712,
+     "length": 194,
+     "sha256": "562d6c7d542bd8e5c82f5526cdeb7840cfbdcdf3dd5d20f0f0b9e4a4134d14a9"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "90c1680fa22e1c23": {
+   "en": "What had happened to the first car stayed unclear: Reutemann blamed the distributor, others spoke of a fuel leak or an injection seal, and Motor Sport's reporter grumbled that in a jumpy, secretive Ferrari team hardly anyone seemed able to give a true answer.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1978/77/german-grand-prix-10/",
+     "offset": 13907,
+     "length": 295,
+     "sha256": "61c1d4788bd67fab327deec312fb02407eea186de8dc9e1d9b70b32b88f56f5a"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a mechanical fault and a reporter's complaint, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1978/77/german-grand-prix-10/",
+      "offset": 13907,
+      "length": 295,
+      "sha256": "61c1d4788bd67fab327deec312fb02407eea186de8dc9e1d9b70b32b88f56f5a"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "f56188e2b917a14b": {
+   "en": "The spare lasted 14 laps before the fuel system stopped it.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  }
+ }
+}

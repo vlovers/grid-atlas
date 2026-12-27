@@ -22,20 +22,6 @@
    "checker": "race-checker-8",
    "checked_on": "2026-12-26"
   },
-  "e3fde5acaf6ec1c0": {
-   "en": "He publicly played down the significance of a successful sports car race held earlier that year.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1960-united-states-grand-prix/",
-     "offset": 4646,
-     "length": 161,
-     "sha256": "a4e8318d0ffa764defd4b1c53211b875f13aec61079422e83c1bfa2223da177f"
-    }
-   ],
-   "checker": "race-checker-8",
-   "checked_on": "2026-12-26"
-  },
   "646fda77ce35e382": {
    "en": "That angered Otis Chandler, the publisher of the Los Angeles Times.",
    "verdict": "supported",
@@ -77,6 +63,21 @@
    ],
    "checker": "race-checker-8",
    "checked_on": "2026-12-26"
+  },
+  "a943fa71385617f8": {
+   "en": "In public he made little of a successful sports car race held earlier that year.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1960-united-states-grand-prix/",
+     "offset": 4646,
+     "length": 161,
+     "sha256": "a4e8318d0ffa764defd4b1c53211b875f13aec61079422e83c1bfa2223da177f"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

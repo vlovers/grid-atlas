@@ -167,20 +167,6 @@
    "checker": "race-checker-13",
    "checked_on": "2026-12-26"
   },
-  "f000d21c6af367dd": {
-   "en": "Motor Sport saw a use in it: this was his first race in a 3-litre Grand Prix car, and the hopeless afternoon became excellent practice.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/june-1968/13/spanish-grand-prix-6/",
-     "offset": 15147,
-     "length": 180,
-     "sha256": "a8d7b823a4af17b65b40b1cfbed361f7f5ab3b81dd44e842afd72b0bf9fa97bd"
-    }
-   ],
-   "checker": "race-checker-13",
-   "checked_on": "2026-12-26"
-  },
   "44eae525453fd762": {
    "en": "The race itself went to Graham Hill, an important win for a Lotus team still grieving for Jim Clark.",
    "verdict": "supported",
@@ -215,6 +201,20 @@
     "checker": "race-sensitive-9",
     "checked_on": "2026-12-26"
    }
+  },
+  "94aca83b53efdda2": {
+   "en": "Motor Sport saw a use in it: he had never raced a 3-litre Grand Prix car before, and the hopeless afternoon became excellent practice.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1968/13/spanish-grand-prix-6/",
+     "offset": 15147,
+     "length": 180,
+     "sha256": "a8d7b823a4af17b65b40b1cfbed361f7f5ab3b81dd44e842afd72b0bf9fa97bd"
+    }
+   ],
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

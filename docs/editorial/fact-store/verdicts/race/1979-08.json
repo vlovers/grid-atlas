@@ -1,0 +1,433 @@
+{
+ "race_id": "1979-08",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "a602413dbf3d5920": {
+   "en": "After the French Grand Prix the winning Renault engine was stripped and measured, so that nobody could claim it was really a 2.1-litre unit from the Le Mans cars.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/33/the-british-grand-prix-9/",
+     "offset": 1788,
+     "length": 349,
+     "sha256": "8e548f51a141280063f5398602876802fe6d6744c698c458765ba3bbe3b78608"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "c036e395e2406c03": {
+   "en": "It was a 1.5-litre V6 with twin turbochargers, pumps driven by the exhaust that force extra air into the cylinders.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 15392,
+     "length": 254,
+     "sha256": "e5f58f59054c71a290a8d175ede5168f51712f3eae5ed93fa175b704e4a1f72b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 2761,
+     "length": 188,
+     "sha256": "d561e2477cced02775d42989319c5ef5c67c7cc6fa391247df77950bfc8509d1"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "4cf071b58c31324e": {
+   "en": "The team had attempted two full 80-lap runs at Dijon in preparation, and on race morning it got the grey sky that it and Michelin had been praying for, because air temperature was crucial both to the engine and to tyre wear.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 2761,
+     "length": 188,
+     "sha256": "d561e2477cced02775d42989319c5ef5c67c7cc6fa391247df77950bfc8509d1"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 15392,
+     "length": 254,
+     "sha256": "e5f58f59054c71a290a8d175ede5168f51712f3eae5ed93fa175b704e4a1f72b"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "2b8ed9fb1393a5a9": {
+   "en": "Jacky Ickx, standing in for the injured Depailler at Ligier, spun on the way to the grid and smashed a front wheel, got a lift back and set off again in a test car he had never sat in.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 2052,
+     "length": 122,
+     "sha256": "b52a55c3f05eab7d00ed091d95e0bba7306ec350b7d5bfd13447879e94992e36"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 2321,
+     "length": 261,
+     "sha256": "475fcc180bcc0e60507e9680f271d85d3df12b9cb8016bde8169cdb18a83a415"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 16425,
+     "length": 95,
+     "sha256": "3eec484f315c7abe24587100dc37dfdf894f28eb2ef716ade34eb42eed902295"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 16521,
+     "length": 94,
+     "sha256": "5a1d521ea6d22bf8ce75371c6c4c8ab0bd21dee875fce7e434f7272e16a2e895"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 16616,
+     "length": 440,
+     "sha256": "5056affa8dff3032878182aa7eb94c8a79eb2b7edca3ca962c4a73326535f101"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+      "offset": 2052,
+      "length": 122,
+      "sha256": "b52a55c3f05eab7d00ed091d95e0bba7306ec350b7d5bfd13447879e94992e36"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+      "offset": 2321,
+      "length": 261,
+      "sha256": "475fcc180bcc0e60507e9680f271d85d3df12b9cb8016bde8169cdb18a83a415"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+      "offset": 16425,
+      "length": 95,
+      "sha256": "3eec484f315c7abe24587100dc37dfdf894f28eb2ef716ade34eb42eed902295"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+      "offset": 16521,
+      "length": 94,
+      "sha256": "5a1d521ea6d22bf8ce75371c6c4c8ab0bd21dee875fce7e434f7272e16a2e895"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+      "offset": 16616,
+      "length": 440,
+      "sha256": "5056affa8dff3032878182aa7eb94c8a79eb2b7edca3ca962c4a73326535f101"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "cbfc4b1ff96dd1ab": {
+   "en": "ATS did not even get that far: Goodyear, short of qualifying tyres, had given one of Hans-Joachim Stuck's to Lauda, and the team's owner withdrew the car in protest.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 14856,
+     "length": 208,
+     "sha256": "22357ae5ecad27aeb9e634dc33cf560b4150876f8b88d508e351d4ec84b836f7"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 15065,
+     "length": 132,
+     "sha256": "0af056dc29e38caf6c87372fbf6ebbfcb2456873117ec306b9d9624ae1b8c90f"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "93359758f2e63b39": {
+   "en": "The Dijon track is small and hilly, and its main straight is reached up such a steep climb that Motor Sport rated an engine's torque, its pulling power, above its peak output.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 118,
+     "length": 162,
+     "sha256": "de2efcce9f945cce36a856c3daa8f53ad6cab582924365761d8ae294853075bc"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 476,
+     "length": 406,
+     "sha256": "52d8115f2ac6ddd1f9a4f11cfed54f8d012df42381fd485857fd3de13c697cff"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "5a0b2dde29750aa8": {
+   "en": "Jean-Pierre Jabouille and René Arnoux filled the front row, yet Gilles Villeneuve split them before the first corner and led from third on the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 17710,
+     "length": 172,
+     "sha256": "ef010b0a12070a7594410d1e9a034707015476a1808ca72fda514d4818a33a3b"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "558b7aa2e8ad8c33": {
+   "en": "Villeneuve used every inch of the road and stretched his lead by a second or more a lap, while Jabouille did not seem in the least perturbed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 18222,
+     "length": 186,
+     "sha256": "27dd0ecca54f583a53cc17ba0428a86c2530f0487a7c2eab87c0cf0339b7306c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 18770,
+     "length": 124,
+     "sha256": "021616527de77127173df54c432df5bb6c30cabe1bc32023fd65564d10159187"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "b1f9ae4fa34e414d": {
+   "en": "His progress back was steady: after lap 24 he began to close, and by half distance the two were locked together, held up in turn by the cars they were lapping.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 20915,
+     "length": 154,
+     "sha256": "ef16610babadde847c980cfc88c97e56cb629b97d41139ced7d8a9b9ce68ed9d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 21070,
+     "length": 164,
+     "sha256": "d91322721cc533a6ba3e7bfd4e69b067d4bb087da1566f8a257780c801d884ab"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 21235,
+     "length": 183,
+     "sha256": "1b9f29bf76a0d63ed0919e0e13ef3f0d92612c519c50bd9a7889046f0165ed69"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "a1dbd057dd47f1f5": {
+   "en": "Once past, Jabouille went on to win by 14.59 seconds.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "26563ad9c082efbb": {
+   "en": "This was Renault's first Grand Prix victory and the first for a turbocharged engine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1979.html",
+     "offset": 2619,
+     "length": 113,
+     "sha256": "2741b6dcbfc2537bf1e893e5c7e6bd6fd0e749f898ac2ffc6face4be113f2ce4"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "91e45e71b8f643cc": {
+   "en": "Arnoux had made a poor start and was swallowed by much of the field on the run to the first corner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 17883,
+     "length": 338,
+     "sha256": "5a8c9dc62483d2bede45fea30d9ee4f284d2385bcafca91cce695da887cab1ba"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "509ac99de577aa5d": {
+   "en": "By lap 3 he had passed Alan Jones and Jacques Laffite; Niki Lauda, Jean-Pierre Jarier and Nelson Piquet followed, and on lap 15 he took third from Jody Scheckter.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 18546,
+     "length": 144,
+     "sha256": "7c49433d07ce38a311dcc4577b3cb73859fa6ef2e074f5fb8b2c183710dc888e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 18691,
+     "length": 78,
+     "sha256": "41467e3b681cb1709899e7469605b02cd7c23f099d684b4f952ae753af238956"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 19015,
+     "length": 128,
+     "sha256": "1efc48e6f9c06c4967d3a4a069721931c154cdc6bcb52c5a34feda9091366e62"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+     "offset": 19891,
+     "length": 138,
+     "sha256": "e2fb0363f1de7470bb960487b37bc4c48e4feb5619b38afb234c7edc935846f4"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "aa59bef74b914e12": {
+   "en": "He set the race's fastest lap on lap 71, caught Villeneuve and went past on lap 78 of 80.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1979.html",
+     "offset": 2133,
+     "length": 73,
+     "sha256": "db50267b8ca039a10aa786e1241783b60555451e0533ac1483ecd589a56fddce"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "514fde89d2192ccc": {
+   "en": "On the next lap, the penultimate one, his engine began to splutter and Villeneuve got back ahead; through the last lap the two ducked, dived and banged wheels.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1979.html",
+     "offset": 2207,
+     "length": 201,
+     "sha256": "637ec734ea2b00358852720024e8d5ff472f3a83ca162692ace4bc1380356b5b"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "b4201fd667cdce58": {
+   "en": "When the line came Villeneuve was in front, by less than a quarter of a second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1979.html",
+     "offset": 2409,
+     "length": 157,
+     "sha256": "463ce618611a0ca27e668b3a4c3ddc1231843182b2efd3e84ae7737dc9d485ef"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "cd339b5f779e9f0f": {
+   "en": "French television had shown the fight to what seemed the whole world, and opinion split: some called it terrific, others dangerous and to be discouraged.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/33/the-british-grand-prix-9/",
+     "offset": 1110,
+     "length": 216,
+     "sha256": "7b25679bcf21502492437ecc2cefa5cfa1f789901dc82a42fc05e9533e1ef64e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/33/the-british-grand-prix-9/",
+     "offset": 1327,
+     "length": 169,
+     "sha256": "09f4e4cf5392de3f2a0ed4d5a0862e8803e4bef6abbd879446288e1dec57fe10"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "2a7d087360c48ac5": {
+   "en": "Niki Lauda led a campaign in the drivers' safety committee to have the two reprimanded and even punished, while other drivers answered that they all did it when the heat was on.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1979/33/the-british-grand-prix-9/",
+     "offset": 1497,
+     "length": 290,
+     "sha256": "23f2623a626721863e262bbbd5cea66429bfbdbcfda9ffba054d784cfc0f0240"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's British GP report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/33/the-british-grand-prix-9/",
+      "offset": 1497,
+      "length": 290,
+      "sha256": "23f2623a626721863e262bbbd5cea66429bfbdbcfda9ffba054d784cfc0f0240"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ff057cda225e8086": {
+   "en": "The pair seemed unrepentant: waiting side by side in the field at Hockenheim four weeks later, they grinned at each other and wondered, Motor Sport wrote, what their scolds would say if they had another go.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1979/69/german-grand-prix-11/",
+     "offset": 20255,
+     "length": 372,
+     "sha256": "dd6402cca8c414a481b82044a10240d1822e787fdc77ed427124cc973e336c4a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a remark between two drivers on the grid, no death, injury or ruling",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1979/69/german-grand-prix-11/",
+      "offset": 20255,
+      "length": 372,
+      "sha256": "dd6402cca8c414a481b82044a10240d1822e787fdc77ed427124cc973e336c4a"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

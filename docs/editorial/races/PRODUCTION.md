@@ -24,6 +24,8 @@ The material decides. A story that is told ends. A C race with a real story may 
 
 Reports written at the time are the best evidence and never the text: the story is told in our own words and order, with at most two short attributed quotations. Unit conversions are checked. An interesting historical detail is not cut to save length.
 
+A long story makes clear why the race matters: what was at stake, what decided it, what followed. A legendary race has no upper limit. A short note may rest on one unusual fact. Technology is explained in half a sentence for a newcomer and keeps the detail an expert looks for.
+
 ## Input and output
 
 `content-factory.mjs pack <1976-09>...` prints for each race the F1DB facts, the scout's angle, `SEASON` lines (checked sentences of the season article with their passage numbers: use the fact and its numbers, not the wording), `KNOWN` facts of other articles, and numbered passages. The answer has the format of the seasons:
