@@ -162,33 +162,6 @@
    "checker": "race-checker-45",
    "checked_on": "2026-12-27"
   },
-  "56c180f9a2ec8842": {
-   "en": "On the fifth lap Luciano Burti pulled alongside Eddie Irvine in the fast left-hander before Blanchimont, expecting the Jaguar to give way. It did not, and took off the Prost's front wing.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2001-belgian-grand-prix/",
-     "offset": 10333,
-     "length": 108,
-     "sha256": "5dd4b45dd12adc9f763ffd4b57a759147f0ac2243fab6d8ad9d8912c127db6ca"
-    },
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
-     "offset": 801,
-     "length": 103,
-     "sha256": "d565b60ac859aab1c65d818e31118be9f872b2bd086cbc4b5d37f446e659a870"
-    },
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
-     "offset": 905,
-     "length": 127,
-     "sha256": "a888648c6b1e2a9d2600f50cb1f0c586ecef64eba573f06f042da26a20cb0f42"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
-  },
   "a07ad35ae26c8e6c": {
    "en": "\"I knew Luciano was there,\" Irvine said, but he had not expected him to try the inside of that corner.",
    "verdict": "supported",
@@ -202,7 +175,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irvine's own words in a report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 1047,
+      "length": 117,
+      "sha256": "9e4f9c81dcc4fbe3e31a1b767ec193b39272bf5a537432bb0eaf4e8b87fe65bd"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "7054aa8fa4b80765": {
    "en": "Without the wing the car lost the downforce that presses it to the road and could not be steered. It hit the barrier at about 240 km/h, dived under four rows of tyres and pinned its driver beneath their weight.",
@@ -241,7 +229,45 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 1281,
+      "length": 35,
+      "sha256": "6b46f285f739624b0c612ceb8e563e8befba514eb437fc373431a249d59edd96"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-says-safety-must-be-improved-1.395359",
+      "offset": 735,
+      "length": 139,
+      "sha256": "b9b6eedef84613d00f0dfad078ff93fe087236536eee5ca120ed5cdb4e92c6eb"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 1165,
+      "length": 115,
+      "sha256": "7a236fb406b6fc58069eb1d90da3fa76288ffbd074a9cdf2e3e23edbcb7660ea"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 1317,
+      "length": 56,
+      "sha256": "b64c44b3a94e605a1f64c248623ab65656d3a9bc6de29d56be6b427865fbacff"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 1374,
+      "length": 167,
+      "sha256": "148c6f48a3edf8148e7825e00d243a2404a1e68028ebf51ec1bec2728e33340c"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "5938ee10cb06c7d6": {
    "en": "The marshals were slow to reach him. Irvine got there first and began pulling tyres away from the motionless Brazilian.",
@@ -262,7 +288,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 1579,
+      "length": 51,
+      "sha256": "dbfcc9fa0afaee4413cd50a68e6405041150d1e65ed3e5c14f85234146ec24a8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 1631,
+      "length": 100,
+      "sha256": "aa99a29b83f924b876ad8a4d3b30469276039109b46e53d66d7df6946b11b85d"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "c96985166b791cc1": {
    "en": "Word slowly came that Burti was conscious. He was flown to hospital in Liège with concussion and bruising to the brain.",
@@ -289,7 +336,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 1732,
+      "length": 122,
+      "sha256": "4e3b018861cff8f6381b15f6728685e08598c02d01968ce6eccf5174d1508f96"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 1949,
+      "length": 72,
+      "sha256": "c6f1f20c037bf88aeda190f737c3430088b0e4d4a11794aa20f77e52eb0bfb06"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-says-safety-must-be-improved-1.395359",
+      "offset": 875,
+      "length": 133,
+      "sha256": "626fc9d4919b062009c7d1efeddb239dda142a192442ec1daaea4d0e88923e91"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "352271ab8c7324f8": {
    "en": "The stewards ruled it a racing incident, though not everyone in the paddock agreed.",
@@ -304,7 +377,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report at the time quoting the stewards",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 666,
+      "length": 114,
+      "sha256": "2a9d056f7334448e9320bce78682f87debec033868c6dbec1854990489e1b49d"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "891467e4715c78b1": {
    "en": "The episode showed that the sport's safety systems worked, grandprix.com argued, but that more had to be done to stop cars diving under tyre barriers.",
@@ -319,7 +407,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 2132,
+      "length": 145,
+      "sha256": "39290827ada8c9442be25a737bb28978c08dba3d4cfd93af433848531cb0d73f"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "973b74ca230eba79": {
    "en": "The race was stopped, and a rule changed the previous winter now applied: the laps already run counted for nothing. A new 36-lap race was started, with the order of the first one serving as the grid.",
@@ -541,7 +644,34 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "race record and a career fact borne out by F1DB, no cause or blame stated",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 401,
+      "length": 95,
+      "sha256": "14751881eca0e3ca19d53437057b3b7714b7bb0349c0896164946864a4683f8d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 7049,
+      "length": 35,
+      "sha256": "9d4654d434a687f8a9f44d40b91daa84bc2314428ee74a981aa91eee6b61d7eb"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/beyond-the-grid-luciano-burti-on-his-huge-2001-crash-how-it-led-to-improved.sA08u6csoRAFuSZqy6dN9",
+      "offset": 444,
+      "length": 123,
+      "sha256": "537b9dddf6aaa686c2f8825762e02219519cd9d8d47a9188687015182f67bcff"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "41bae331a9a410ab": {
    "en": "Prost needed a replacement for the last three races and called up the Czech Tomáš Enge.",
@@ -556,6 +686,59 @@
    ],
    "checker": "race-checker-45",
    "checked_on": "2026-12-27"
+  },
+  "93d4219ae5b0250f": {
+   "en": "On the fifth lap Luciano Burti pulled alongside Eddie Irvine in the fast left-hander before Blanchimont, apparently expecting the Jaguar to give way. It did not, and in the contact the Prost lost its front wing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2001-belgian-grand-prix/",
+     "offset": 10333,
+     "length": 108,
+     "sha256": "5dd4b45dd12adc9f763ffd4b57a759147f0ac2243fab6d8ad9d8912c127db6ca"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+     "offset": 801,
+     "length": 103,
+     "sha256": "d565b60ac859aab1c65d818e31118be9f872b2bd086cbc4b5d37f446e659a870"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+     "offset": 905,
+     "length": 127,
+     "sha256": "a888648c6b1e2a9d2600f50cb1f0c586ecef64eba573f06f042da26a20cb0f42"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-35",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2001-belgian-grand-prix/",
+      "offset": 10333,
+      "length": 108,
+      "sha256": "5dd4b45dd12adc9f763ffd4b57a759147f0ac2243fab6d8ad9d8912c127db6ca"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 801,
+      "length": 103,
+      "sha256": "d565b60ac859aab1c65d818e31118be9f872b2bd086cbc4b5d37f446e659a870"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 905,
+      "length": 127,
+      "sha256": "a888648c6b1e2a9d2600f50cb1f0c586ecef64eba573f06f042da26a20cb0f42"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

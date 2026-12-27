@@ -22,7 +22,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2001-italian-grand-prix/",
+      "offset": 2142,
+      "length": 146,
+      "sha256": "c0cce8dbc4028489122b5fd82de206f186a7e4cc96c46d406f6bc7041b01321a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2001.html",
+      "offset": 5898,
+      "length": 120,
+      "sha256": "c21d3e35397c20a2337b0fda55cd9eb61678a551d184ebacd617ac4078e93b9b"
+     },
+     {
+      "url": "https://irishtimes.com/sport/montoya-delivers-on-his-promise-1.327575",
+      "offset": 2214,
+      "length": 435,
+      "sha256": "73b8a3c4301b30161771997e5761f7d27e89febfd1354f73dada2c741f1774a5"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "7cd954ff3ea8b3e5": {
    "en": "Michael Schumacher, according to Motor Sport, proposed a pact: nobody would overtake on the first lap. As the Irish Times quoted it, the promise covered the first two chicanes.",
@@ -49,7 +75,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
+      "offset": 4858,
+      "length": 134,
+      "sha256": "c4e089557d31ff072c4d74b7ce7f6078be5c88d6a619adbd703d27c91f564939"
+     },
+     {
+      "url": "https://irishtimes.com/sport/montoya-delivers-on-his-promise-1.327575",
+      "offset": 3291,
+      "length": 253,
+      "sha256": "05e6f340bb442ee71d4353886c8c6561ad38d9dede1e8be8def56d4df88c1658"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "95eae7a37d8d0435": {
    "en": "The idea was turned down, rightly in the magazine writer's view, since drivers either raced or they did not.",
@@ -70,7 +116,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport writer's view, attributed",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
+      "offset": 4858,
+      "length": 134,
+      "sha256": "c4e089557d31ff072c4d74b7ce7f6078be5c88d6a619adbd703d27c91f564939"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/flashback-to-monza-2001-a-race-no-one-wanted/",
+      "offset": 4993,
+      "length": 69,
+      "sha256": "fc764c0d76200ed7570b289048f782ee14a772aea1cd54cabffa8fb3d2790e84"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "e38fc03528b9e2b7": {
    "en": "Jacques Villeneuve insisted that he just wanted to race and told ITV that Monaco was much more dangerous; three teams would not let their drivers sign either.",
@@ -97,7 +164,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://irishtimes.com/sport/montoya-delivers-on-his-promise-1.327575",
+      "offset": 3545,
+      "length": 88,
+      "sha256": "e247e7af690cecc5e4cc151c817cdd0ef1c9c5c888f2f4e96650247012b2abda"
+     },
+     {
+      "url": "https://irishtimes.com/sport/montoya-delivers-on-his-promise-1.327575",
+      "offset": 3693,
+      "length": 248,
+      "sha256": "66e03ca49f5cc400e7361f59c7e0cd1b38da4fdff9e22a724e419cfb5da86078"
+     },
+     {
+      "url": "https://racingnews365.com/when-schumacher-proposed-a-no-overtaking-policy-at-monza",
+      "offset": 3035,
+      "length": 91,
+      "sha256": "988e31ad678fb3e7491e726bdd5e20355e990f27c6cee5e91bc5a73182ad9597"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "509bcfe3b8c8161d": {
    "en": "The race went ahead as usual, and Juan Pablo Montoya took his first win in muted celebrations.",

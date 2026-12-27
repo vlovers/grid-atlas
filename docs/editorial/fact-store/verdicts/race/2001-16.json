@@ -378,8 +378,8 @@
    "checker": "race-checker-45",
    "checked_on": "2026-12-27"
   },
-  "8e04d3882d397fef": {
-   "en": "Jordan had to wait for its own result: Jarno Trulli was disqualified because of skid-block wear, then reinstated on appeal when the original hearing was found to have broken procedure.",
+  "760691b91b51c2af": {
+   "en": "Jordan had to wait for its own result: according to formulaonehistory.com, Jarno Trulli was disqualified because of skid-block wear, then reinstated on appeal when the original hearing was found to have broken procedure.",
    "verdict": "supported",
    "evidence": [
     {
@@ -389,9 +389,24 @@
      "sha256": "1d7a6d7632f8aafba855a32fdf5a4f13ee1999124fe7bd3b117216c1c062a029"
     }
    ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-35",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com alone gives the skid block and the procedural ground",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2001-united-states-grand-prix/",
+      "offset": 10933,
+      "length": 186,
+      "sha256": "1d7a6d7632f8aafba855a32fdf5a4f13ee1999124fe7bd3b117216c1c062a029"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

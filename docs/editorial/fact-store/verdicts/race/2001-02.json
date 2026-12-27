@@ -57,7 +57,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence, with the opposite view",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-2001.html",
+      "offset": 123,
+      "length": 246,
+      "sha256": "a36c5b8316d01585abf922d9f6adc5b62eda34e4e0dc1c749a413a005475be9c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-2001.html",
+      "offset": 510,
+      "length": 159,
+      "sha256": "e11962a82fbca4c5ad168c34db44f2f71839e92e7f960f4fa0fa59e4506fdae2"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "adedd37134c72a36": {
    "en": "The report itself went no further than a maybe: where there was smoke, there might be some fire. The reporter looked forward to the aids being legalised, if only to put an end to such doubts.",
@@ -78,7 +99,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the preceding sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-2001.html",
+      "offset": 123,
+      "length": 246,
+      "sha256": "a36c5b8316d01585abf922d9f6adc5b62eda34e4e0dc1c749a413a005475be9c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/malaysian-gp-2001.html",
+      "offset": 670,
+      "length": 128,
+      "sha256": "0bd894084917938b1e7513fc149d1fae71aeb7aa768c1e729a85606bb740b858"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

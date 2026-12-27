@@ -146,7 +146,28 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-15",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Coulthard's own words in grandprix.com's report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+      "offset": 13300,
+      "length": 84,
+      "sha256": "f88e9aabd83acf15890243270a3898adcad8f1deb252f9128799ae47e36f1636"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+      "offset": 13385,
+      "length": 86,
+      "sha256": "5511eb66c7cd98dc07fa068b3618c7e0eb6fa0c50d1609ccf6bb2cc310718a63"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

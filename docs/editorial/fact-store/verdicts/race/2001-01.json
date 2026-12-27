@@ -22,7 +22,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/australian-gp-inquest-told-spectators-faced-death-1.406016",
+      "offset": 340,
+      "length": 375,
+      "sha256": "4684ae3f536a0f55bbb2a7f8fddaaed18bf4ab831dad63c418c8bd7e33bd2287"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2002/0208/161956-melbourne",
+      "offset": 172,
+      "length": 450,
+      "sha256": "bc84735dae4abbaeff77638dcc6dee575eb348e9d2631e541d45fbea8c149ac3"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2001-australian-grand-prix/",
+      "offset": 11511,
+      "length": 81,
+      "sha256": "1f86bc75cfd43a9d226842776ace5792a66e9af1b29d99d54db9548aaeee67eb"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "cd1d7e319072c394": {
    "en": "On the fifth lap Jacques Villeneuve's BAR and Ralf Schumacher's Williams collided. A wheel ripped off the BAR went through an opening in the fence and hit the 52-year-old in the chest, rupturing his heart.",
@@ -44,28 +70,33 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
-  },
-  "09b60e91016eb02b": {
-   "en": "It was travelling at about 175 km/h. He was, grandprix.com noted, the second volunteer safety worker killed at a Grand Prix in six months.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.irishtimes.com/news/australian-grand-prix-to-proceed-as-planned-1.408212",
-     "offset": 1437,
-     "length": 107,
-     "sha256": "2a0abecffda052ab3552ecb5edd45274da3ad4592871c28451cdbbdecce4ef00"
-    },
-    {
-     "url": "https://www.grandprix.com/races/australian-gp-2001.html",
-     "offset": 967,
-     "length": 253,
-     "sha256": "d2c8bffddc6fdeb11df73978abb47016265e938aaab6333dd448f8dec1fe5e15"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/australian-gp-inquest-told-spectators-faced-death-1.406016",
+      "offset": 596,
+      "length": 208,
+      "sha256": "079821af27b0c8660bd3142ab2053ee25669ab2c79197d7500263d10482e8bba"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2002/0208/161956-melbourne",
+      "offset": 172,
+      "length": 450,
+      "sha256": "bc84735dae4abbaeff77638dcc6dee575eb348e9d2631e541d45fbea8c149ac3"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2001-australian-grand-prix/",
+      "offset": 10520,
+      "length": 350,
+      "sha256": "4a9c6381bcb855e3304e71cfa708e220d76ca0970dd82cb13060e7efb6f096e5"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "ea3195d13bc241fa": {
    "en": "The inquest heard from Jim Kennan, counsel to the coroner, that the toll could have been higher. Had Beveridge not taken the force of the wheel, it might have hit and killed spectators.",
@@ -80,7 +111,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report of the inquest written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/australian-gp-inquest-told-spectators-faced-death-1.406016",
+      "offset": 805,
+      "length": 162,
+      "sha256": "24d25892023a45288757345c7bf8de5093e7f67f68a5c0934b8d9beb0f132917"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/australian-gp-inquest-told-spectators-faced-death-1.406016",
+      "offset": 340,
+      "length": 375,
+      "sha256": "4684ae3f536a0f55bbb2a7f8fddaaed18bf4ab831dad63c418c8bd7e33bd2287"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "e75ee901388b829c": {
    "en": "He also said there was no evidence that either driver had been at fault.",
@@ -95,7 +147,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report of counsel's statement at the inquest",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/australian-gp-inquest-told-spectators-faced-death-1.406016",
+      "offset": 1311,
+      "length": 69,
+      "sha256": "3693d00906f3f53ec1b578676002c29f1fff78a1d6c6f371912d1838fafa2067"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "bf31f777f6973046": {
    "en": "Coroner Graeme Johnstone found the death avoidable. The organisers had not dealt adequately with the danger of openings in the debris fence, although Australia's motorsport body, CAMS, had pointed it out years earlier.",
@@ -122,7 +189,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "coroner's finding quoted at the time by crash.net and RTE",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/41077/1/beveridges-death-was-avoidable-says-coroner",
+      "offset": 452,
+      "length": 261,
+      "sha256": "0bd5453292e4b5c181855acb51fda37cfdf26e6c8b04625af65d49875d5f731f"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/41077/1/beveridges-death-was-avoidable-says-coroner",
+      "offset": 714,
+      "length": 192,
+      "sha256": "599597525716a2fedf80a79682dd7d5ad284f37fee7e438a871a6f3d471def92"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2002/0208/161956-melbourne",
+      "offset": 393,
+      "length": 477,
+      "sha256": "15bf2a27661f533935489282237f8947d069e771daaca98233a614a71b57f6be"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "e8669733a0457cad": {
    "en": "In his view a practical and obvious remedy should have been in place before the accident.",
@@ -137,7 +231,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "coroner's own words as reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/41077/1/beveridges-death-was-avoidable-says-coroner",
+      "offset": 1083,
+      "length": 136,
+      "sha256": "413a987b24a49a3907fae8b4e49fce4473e5a778400a2166b8fe5f87e3d089b7"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "b61a7d5ab2c77f86": {
    "en": "The verdict did not stop the 2002 race. The FIA's statement added a sharp aside: by far the most dangerous part of a visit to a Grand Prix remained the drive there and back.",
@@ -164,7 +273,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE report at the time quoting the FIA statement",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2002/0208/161956-melbourne",
+      "offset": 751,
+      "length": 176,
+      "sha256": "0f13742820b91cccfde29bce65f8930407da1860727b139235a2b1e83a7dd074"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2002/0208/161956-melbourne",
+      "offset": 1157,
+      "length": 134,
+      "sha256": "7be3ac87a68718a848c3c7fb76685537375c3c50c3504d85536cb16e90e1f341"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "b92d8de947937e63": {
    "en": "It expressed the hope that the coroner and the local traffic police could now return to the problem of road casualties.",
@@ -179,7 +309,64 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA statement quoted by RTE at the time",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2002/0208/161956-melbourne",
+      "offset": 1292,
+      "length": 234,
+      "sha256": "62407eb93ed006f51ea2e2ae3bfaba54e1e5aa728ef05509427a79e82b2bff74"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "85ddbfa69d3f68be": {
+   "en": "The Irish Times put the wheel's speed at about 175 km/h. He was, grandprix.com noted, the second volunteer safety worker killed at a Grand Prix in six months.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/news/australian-grand-prix-to-proceed-as-planned-1.408212",
+     "offset": 1437,
+     "length": 107,
+     "sha256": "2a0abecffda052ab3552ecb5edd45274da3ad4592871c28451cdbbdecce4ef00"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2001.html",
+     "offset": 967,
+     "length": 253,
+     "sha256": "d2c8bffddc6fdeb11df73978abb47016265e938aaab6333dd448f8dec1fe5e15"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-35",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Irish Times alone gives the speed, grandprix.com is named for the count",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/australian-grand-prix-to-proceed-as-planned-1.408212",
+      "offset": 1437,
+      "length": 107,
+      "sha256": "2a0abecffda052ab3552ecb5edd45274da3ad4592871c28451cdbbdecce4ef00"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2001.html",
+      "offset": 967,
+      "length": 253,
+      "sha256": "d2c8bffddc6fdeb11df73978abb47016265e938aaab6333dd448f8dec1fe5e15"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
