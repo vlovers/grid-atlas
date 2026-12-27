@@ -157,66 +157,6 @@
     "checked_on": "2026-12-27"
    }
   },
-  "7c38ee314f788b57": {
-   "en": "Ferrari's president, Luca di Montezemolo, later brushed off the criticism: the rules had been taken to the limit, he said, but openly, while others did the same less transparently.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://tribune.com.pk/story/485492/entertainment",
-     "offset": 325,
-     "length": 152,
-     "sha256": "3b0d8f0eee862a9eb6c243a09a3dae6d5d739433c3d9a4b6d362625b615d215b"
-    },
-    {
-     "url": "https://tribune.com.pk/story/485492/entertainment",
-     "offset": 786,
-     "length": 60,
-     "sha256": "5c898659521dbf804eb83028dc3290a4f18d8a94953ac1159ce9d96fe7a667ea"
-    },
-    {
-     "url": "https://tribune.com.pk/story/485492/entertainment",
-     "offset": 847,
-     "length": 82,
-     "sha256": "761cf0bb5c8bd23035bdc9966cfe9feb80f3e2a000bfd38c4fcaf0ca54a7fd7c"
-    },
-    {
-     "url": "https://tribune.com.pk/story/485492/entertainment",
-     "offset": 930,
-     "length": 94,
-     "sha256": "47104674811e83db06152feb97566e21663f508e728705178e692b97bf3736ee"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-56",
-   "checked_on": "2026-12-27",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Montezemolo's own words reported at the time",
-    "evidence": [
-     {
-      "url": "https://tribune.com.pk/story/485492/entertainment",
-      "offset": 786,
-      "length": 60,
-      "sha256": "5c898659521dbf804eb83028dc3290a4f18d8a94953ac1159ce9d96fe7a667ea"
-     },
-     {
-      "url": "https://tribune.com.pk/story/485492/entertainment",
-      "offset": 847,
-      "length": 82,
-      "sha256": "761cf0bb5c8bd23035bdc9966cfe9feb80f3e2a000bfd38c4fcaf0ca54a7fd7c"
-     },
-     {
-      "url": "https://tribune.com.pk/story/485492/entertainment",
-      "offset": 930,
-      "length": 94,
-      "sha256": "47104674811e83db06152feb97566e21663f508e728705178e692b97bf3736ee"
-     }
-    ],
-    "checker": "race-sensitive-46",
-    "checked_on": "2026-12-27"
-   }
-  },
   "489911c3c48cd0f1": {
    "en": "The grip on the dirty side turned out better than feared, yet those on it still struggled to get away, and Hamilton dropped from second behind Webber.",
    "verdict": "supported",
@@ -358,6 +298,39 @@
     }
    ],
    "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "8aae9b955a40ea6e": {
+   "en": "Some rivals talked of dirty tricks, said Ferrari's president, Luca di Montezemolo, but in his view the team had only taken the rules to the limit, and openly, while others did the same less transparently.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://tribune.com.pk/story/485492/entertainment",
+     "offset": 786,
+     "length": 60,
+     "sha256": "5c898659521dbf804eb83028dc3290a4f18d8a94953ac1159ce9d96fe7a667ea"
+    },
+    {
+     "url": "https://tribune.com.pk/story/485492/entertainment",
+     "offset": 847,
+     "length": 82,
+     "sha256": "761cf0bb5c8bd23035bdc9966cfe9feb80f3e2a000bfd38c4fcaf0ca54a7fd7c"
+    },
+    {
+     "url": "https://tribune.com.pk/story/485492/entertainment",
+     "offset": 930,
+     "length": 94,
+     "sha256": "47104674811e83db06152feb97566e21663f508e728705178e692b97bf3736ee"
+    },
+    {
+     "url": "https://tribune.com.pk/story/485492/entertainment",
+     "offset": 1025,
+     "length": 90,
+     "sha256": "f2438a02370ec33196e994b39c416c6688b6eff273de153b0633935124c96c79"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-57",
    "checked_on": "2026-12-27"
   }
  }
