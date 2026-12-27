@@ -1,0 +1,61 @@
+{
+ "race_id": "2008-11",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "4ddeb6bbbfd771c0": {
+   "en": "After the scramble of the first lap, the reporter for grandprix.com counted a single overtaking move in the Hungarian Grand Prix that did not come from a mistake or a mechanical problem.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2008.html",
+     "offset": 799,
+     "length": 138,
+     "sha256": "e2c73cf9cccee55b13eda1e9418903ce827000712b348087af4d143f129b481d"
+    }
+   ],
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  },
+  "a6ee659a4bae9407": {
+   "en": "That one move was made on lap three by Jenson Button, who got past Rubens Barrichello in the other Honda, far from the fight for the win.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2008.html",
+     "offset": 938,
+     "length": 91,
+     "sha256": "f9d52a8956b1ba1feedf77a3ec0efea7aaae1fa3b927834d3bb74ff5882eab5e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  },
+  "83f844523d9a3156": {
+   "en": "The lead changed only through pit stops and trouble: Felipe Massa lost a commanding drive to an engine failure three laps from home, and Heikki Kovalainen inherited his first victory.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2008.html",
+     "offset": 1030,
+     "length": 142,
+     "sha256": "a3087374dc122ec1ab174d0ae775497d8f2fa5431cba02c9a35c8a8c86f1a821"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-hungarian-grand-prix/",
+     "offset": 9875,
+     "length": 77,
+     "sha256": "9719f0a87be4d0c4b072f2c7f45a38e1fcef7d90e64c8384d70b20991aa800dc"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-hungarian-grand-prix/",
+     "offset": 9953,
+     "length": 113,
+     "sha256": "f92ec1c422203d5dff4663d6b594fc6cde8715b19593a48550c4cc0c7e50192a"
+    }
+   ],
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  }
+ }
+}
