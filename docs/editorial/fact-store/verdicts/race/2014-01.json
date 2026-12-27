@@ -147,7 +147,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-australian-grand-prix/",
+      "offset": 2002,
+      "length": 79,
+      "sha256": "3b60f5c46f264fcca6652deb1f61286cc48208e440860f0da5d0f803b6e78fd3"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-australian-grand-prix/",
+      "offset": 10132,
+      "length": 126,
+      "sha256": "78aa3ed2b2332bce8296d9edb0933fbfc7eeda1ac91bbbc6fc8c1b488240de8a"
+     },
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2014/4/15/ricciardos-appeal-rejected-by-fia",
+      "offset": 1768,
+      "length": 381,
+      "sha256": "e8e9335d20b250f254af1ea026f7e18aa6d80d940ecdf0f371bb413ede16729c"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "24551978fd7f9484": {
    "en": "Rosberg's team-mate Lewis Hamilton had started from pole but was out after two laps, so the championship began with the two Mercedes drivers 25 points apart.",
@@ -176,7 +202,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA report of the stewards' decision",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/ricciardo-excluded-melbourne-result",
+      "offset": 7413,
+      "length": 209,
+      "sha256": "042bca41cfbf1fe7df15e148a5db9d117cde969ce266a52f921a7f281aa6bdba"
+     },
+     {
+      "url": "https://www.fia.com/news/ricciardo-excluded-melbourne-result",
+      "offset": 7672,
+      "length": 223,
+      "sha256": "592713d0167ede71957c37dcbfae32d4e172828f412e50ad57cedc721dee6910"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "f5494ab4886baf80": {
    "en": "Red Bull's answer was that the sensor could not be trusted: its readings in Friday practice had differed from one run to another.",
@@ -197,7 +244,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA report quoting the stewards' statement",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/ricciardo-excluded-melbourne-result",
+      "offset": 7896,
+      "length": 319,
+      "sha256": "9889e7d7d8cc11d9fb44246525484f85a930a66db21e564fd6ed05dcea4f1142"
+     },
+     {
+      "url": "https://www.fia.com/news/ricciardo-excluded-melbourne-result",
+      "offset": 9070,
+      "length": 202,
+      "sha256": "50687a29ed748c4a4eb986b60defacbade7e3114440da6c9d1ed0049d5eccf06"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "779fa9e5bee1fbf8": {
    "en": "The team therefore relied on its own model of the fuel flow, and during the race passed up the chance to turn the flow down until the official sensor showed it within the limit.",
@@ -218,7 +286,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA report quoting the stewards' statement",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/ricciardo-excluded-melbourne-result",
+      "offset": 9273,
+      "length": 160,
+      "sha256": "7fc0f553ee3dddf6aca3be0dd55672bdc78a47bc77fd018d1e38c630d1a74152"
+     },
+     {
+      "url": "https://www.fia.com/news/ricciardo-excluded-melbourne-result",
+      "offset": 9434,
+      "length": 329,
+      "sha256": "fd47dbfc3ad0b72be577f1b6853837e6b7058719e3bb4d188aa7819aea23e824"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "318485469ee7f1ed": {
    "en": "The FIA countered that allowances had been made for such inconsistencies, and that using another method without its permission was itself a breach.",
@@ -233,7 +322,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report of the appeal ruling, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/red-bull-lose-ricciardo-disqualification-appeal.4uxcvgwkuzMhlhHKX6vZxA",
+      "offset": 1552,
+      "length": 244,
+      "sha256": "33f77f8ac05e68d3d0f2773b710a9da040c0e2dd2f1f246a2286dcc046a2dc8c"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "d5f8fa20beed366f": {
    "en": "Red Bull appealed, insisting it could prove that the limit was never broken, and lost in Paris.",
@@ -260,29 +364,80 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/red-bull-lose-ricciardo-disqualification-appeal.4uxcvgwkuzMhlhHKX6vZxA",
+      "offset": 1318,
+      "length": 233,
+      "sha256": "b34b4f8e4a2664cffb80fffd178231d3b4959d6ab15f8d5f43b81e11abaefaf3"
+     },
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2014/4/15/ricciardos-appeal-rejected-by-fia",
+      "offset": 1456,
+      "length": 166,
+      "sha256": "8967a567842b84c3aaaf408f5e0e44b33cc1714d9fe39c5616963961fc8ce595"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
-  "7eddd301ce9a0791": {
-   "en": "The ruling moved Kevin Magnussen to second in his first race for McLaren and Jenson Button to third.",
+  "bd19c188ad5b858b": {
+   "en": "The disqualification moved Kevin Magnussen to second in his first race for McLaren and Jenson Button to third.",
    "verdict": "supported",
    "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2014-australian-grand-prix/",
-     "offset": 3341,
-     "length": 140,
-     "sha256": "4ce49975082fd868591e3320f08189f2bc647286a4aa8e9f817d4765cb2ce059"
-    },
     {
      "url": "https://www.formulaonehistory.com/2014-australian-grand-prix/",
      "offset": 10259,
      "length": 115,
      "sha256": "3620ff6bb3764360575828725431b76ac3ebc322fb583d350870cfd43e645e1b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+     "offset": 5938,
+     "length": 570,
+     "sha256": "bf88bbdbdb3ae06f02c99f170feddbb0040f4510e2069a57d01fc1a9ff56f1c9"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+     "offset": 11455,
+     "length": 430,
+     "sha256": "f97929e971a5af6c6975966dd28deb2a2f92f25d2e377dbd0a4f0752e0179b1a"
     }
    ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-48",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-australian-grand-prix/",
+      "offset": 10259,
+      "length": 115,
+      "sha256": "3620ff6bb3764360575828725431b76ac3ebc322fb583d350870cfd43e645e1b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 5938,
+      "length": 570,
+      "sha256": "bf88bbdbdb3ae06f02c99f170feddbb0040f4510e2069a57d01fc1a9ff56f1c9"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+      "offset": 11455,
+      "length": 430,
+      "sha256": "f97929e971a5af6c6975966dd28deb2a2f92f25d2e377dbd0a4f0752e0179b1a"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

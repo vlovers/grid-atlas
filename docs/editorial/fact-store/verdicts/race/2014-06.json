@@ -125,7 +125,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
+      "offset": 7579,
+      "length": 71,
+      "sha256": "446f9e9ae03c8bb1b05151b7fcd4a19972404dede6ca59758b0ea2672fcd9c46"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
+      "offset": 9038,
+      "length": 177,
+      "sha256": "2097c7b095aa0e84ddc9c9fbe54829bf2882267f299e5e95d2f35f2b1ef1905d"
+     },
+     {
+      "url": "https://tribune.com.pk/story/712716/rosberg-incurs-stewards-ire-by-taking-controversial-pole-position",
+      "offset": 2664,
+      "length": 415,
+      "sha256": "3b088e842c89e4185d66a74bebacb56b33857b1b8b6d7f63be56d7c86fdf3bf4"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "815e00196d1bb09e": {
    "en": "On streets where passing is so hard, pole went a long way towards deciding the race, and Rosberg turned it into victory.",
@@ -218,7 +244,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
+      "offset": 7529,
+      "length": 49,
+      "sha256": "3c948fb3c4162b7ab14aef8a826c33410a1dd32d40eb72dd96a32955a74b24f3"
+     },
+     {
+      "url": "https://tribune.com.pk/story/712716/rosberg-incurs-stewards-ire-by-taking-controversial-pole-position",
+      "offset": 611,
+      "length": 463,
+      "sha256": "2c582cbfdba107d6b34ed7b1256cae6ecf7a2b2ab45693a7b038c62554406e79"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+      "offset": 3747,
+      "length": 464,
+      "sha256": "4d22d3f3d2f01d56e8a838f709907edd3d67029d5cd5293cac04631af9235e13"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "5ac3b3615da3fcf6": {
    "en": "Rosberg's explanation was simple: a front wheel had locked, he had gone off line, and he had turned into the escape road at the last moment to avoid the tyre wall.",
@@ -251,7 +303,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Rosberg's own words at the press conference",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-post-qualifying-press-conference-monaco.4Wf5sBhWOzWlSvHh512viY",
+      "offset": 4023,
+      "length": 116,
+      "sha256": "6fec0bea42080195db326ad1f51e3d1d6af416ad52ac108e8b08812ca4844f06"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-post-qualifying-press-conference-monaco.4Wf5sBhWOzWlSvHh512viY",
+      "offset": 4140,
+      "length": 112,
+      "sha256": "3547bf9957573b70a78ad827a118e540c324d1b04c19e9267e1946d250f53a4a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-post-qualifying-press-conference-monaco.4Wf5sBhWOzWlSvHh512viY",
+      "offset": 4253,
+      "length": 54,
+      "sha256": "71f53c48ed5bc87e10eb7e8ca25c8f587596402262ffa7c616ec1013b6dc53ee"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "8be50ad615d2d217": {
    "en": "He was sorry for Lewis, he said, and had not known exactly where Hamilton was on the track.",
@@ -284,7 +363,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Rosberg's own words at the press conference",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-post-qualifying-press-conference-monaco.4Wf5sBhWOzWlSvHh512viY",
+      "offset": 2650,
+      "length": 55,
+      "sha256": "868c204ff410754787b67060a06f677f1f8e9ebdbba82f57f876c838042aee0b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-post-qualifying-press-conference-monaco.4Wf5sBhWOzWlSvHh512viY",
+      "offset": 2706,
+      "length": 92,
+      "sha256": "9dce2dd695be84fd60f63072c6a6c1bc36851d47de95a076c9b57e24b3820476"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "bd3262566dffb57d": {
    "en": "Hamilton, with a forced smile, called it ironic that his rival should take pole that way, and said he had been a couple of tenths up.",
@@ -299,7 +399,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "report of Hamilton's words written at the time",
+    "evidence": [
+     {
+      "url": "https://tribune.com.pk/story/712716/rosberg-incurs-stewards-ire-by-taking-controversial-pole-position",
+      "offset": 1602,
+      "length": 166,
+      "sha256": "ec001e9ec92385f3209e45b33378e338043611bdf3edc22b9b61764d77bc2bd0"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "1f3cb5bb6d13582e": {
    "en": "The stewards' decision left Rosberg on pole.",
@@ -314,7 +429,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "restates the pole result; the absence of a penalty is confirmed under 7774b25468bc332c",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
+      "offset": 7529,
+      "length": 49,
+      "sha256": "3c948fb3c4162b7ab14aef8a826c33410a1dd32d40eb72dd96a32955a74b24f3"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "4902f880b9ef7709": {
    "en": "It did not end the argument.",
@@ -335,7 +465,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com 2014 season review written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+      "offset": 3857,
+      "length": 234,
+      "sha256": "ca90e9eb25e09eb8a2f0b0d38a52c1f0bbc9cf2e18d98bd42d2ba23f9608d4d3"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+      "offset": 5834,
+      "length": 159,
+      "sha256": "5e72adbc78db3af477b6559c6d16d757bd8e435905f785d597e09ef90a585ba5"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "b226a68709b65afd": {
    "en": "Formula 1's own review of the season called the trip up the escape road controversial, and recorded that Hamilton grumbled about it.",
@@ -356,7 +507,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com 2014 season review, the source the sentence names",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+      "offset": 3857,
+      "length": 234,
+      "sha256": "ca90e9eb25e09eb8a2f0b0d38a52c1f0bbc9cf2e18d98bd42d2ba23f9608d4d3"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+      "offset": 5834,
+      "length": 159,
+      "sha256": "5e72adbc78db3af477b6559c6d16d757bd8e435905f785d597e09ef90a585ba5"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "9d20f19965d0426c": {
    "en": "Motor Sport's reporter left the question open: if it was deliberate, he wrote, it was far more cleverly done than Michael Schumacher's Monaco manoeuvre of 2006.",
@@ -371,7 +543,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 69065,
+      "length": 106,
+      "sha256": "5de1981d626016cc5647d2166675db62c7c80688cb0595c6540955b97bba8038"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "24c3db7d25c49ce9": {
    "en": "The streets had long suited Rosberg, who had also won there in 2013, and before the last part of qualifying the two Mercedes had looked extremely close.",
@@ -605,34 +792,46 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
-  },
-  "833bd2fe69bfcd11": {
-   "en": "Those were the small team's first points in Formula 1, worth two in the table and potentially £25 million in prize money, provided the team survived long enough to collect it.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
-     "offset": 2085,
-     "length": 132,
-     "sha256": "81dffe068b1791f675b29cb59a7cdff569f909116912b504b00984a2b748660a"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
-     "offset": 9979,
-     "length": 155,
-     "sha256": "c87e69b39a2c4860bafc87acfb2c1228a0d1336b63696bddf8290c3a8742c3e6"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
-     "offset": 51120,
-     "length": 322,
-     "sha256": "fc9f594ce09f90c03d1e107fb82a3697cbfad6f34c8da51c7ffb063a41a7a2d0"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sporting result and routine penalties",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
+      "offset": 8952,
+      "length": 85,
+      "sha256": "ab3a380b4355ba72ea06fc1d163402919f5f78a31e5eacdd03acbc13c149a71d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
+      "offset": 9979,
+      "length": 155,
+      "sha256": "c87e69b39a2c4860bafc87acfb2c1228a0d1336b63696bddf8290c3a8742c3e6"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
+      "offset": 11679,
+      "length": 63,
+      "sha256": "f6fa864430d5f792f45b871e8af62857282e23495f29ac1481ef7c7c05f8de71"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
+      "offset": 11743,
+      "length": 87,
+      "sha256": "be552bc1aae874786e764f98e9db2d8db19f3dabe3e11560cf819b36d4cee154"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 51120,
+      "length": 322,
+      "sha256": "fc9f594ce09f90c03d1e107fb82a3697cbfad6f34c8da51c7ffb063a41a7a2d0"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "43e38b01f42231b9": {
    "en": "The team had been in the championship since 2010 without a single one.",
@@ -675,6 +874,48 @@
    ],
    "checker": "race-checker-58",
    "checked_on": "2026-12-27"
+  },
+  "0ea6098cac65135c": {
+   "en": "Those were the small team's first points in Formula 1, worth two in the table and, Motor Sport wrote, potentially £25 million in prize money, provided the team survived long enough to collect it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
+     "offset": 9979,
+     "length": 155,
+     "sha256": "c87e69b39a2c4860bafc87acfb2c1228a0d1336b63696bddf8290c3a8742c3e6"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+     "offset": 51120,
+     "length": 322,
+     "sha256": "fc9f594ce09f90c03d1e107fb82a3697cbfad6f34c8da51c7ffb063a41a7a2d0"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-48",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
+      "offset": 9979,
+      "length": 155,
+      "sha256": "c87e69b39a2c4860bafc87acfb2c1228a0d1336b63696bddf8290c3a8742c3e6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 51120,
+      "length": 322,
+      "sha256": "fc9f594ce09f90c03d1e107fb82a3697cbfad6f34c8da51c7ffb063a41a7a2d0"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

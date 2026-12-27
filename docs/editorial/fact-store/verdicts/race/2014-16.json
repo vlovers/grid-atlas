@@ -27,7 +27,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-russian-grand-prix/",
+      "offset": 3287,
+      "length": 87,
+      "sha256": "8a9e74ef3ee8f1bf53b41ea6cb509b16e99f2051a65615695054e5edd601e809"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/9591159/jules-bianchi-accident-panel-finds-he-was-driving-too-fast-before-suzuka-crash",
+      "offset": 0,
+      "length": 460,
+      "sha256": "271b1a41633cc8b357aa3c32a13b9e715ada1a4ef0bc49a753026ce73452143f"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "2d6e142189675c9c": {
    "en": "Chilton's race lasted nine laps before the suspension failed.",

@@ -21,7 +21,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ecclestone's own words; the field size in an RTE report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 4513,
+      "length": 135,
+      "sha256": "b9a8f88b82f62b09319c060d44d0dc9afeaf90514f04fda7f613325f2148bc30"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 55010,
+      "length": 97,
+      "sha256": "cffed803edbb93fdddb63e843a0050bb7866f88f9c61d8acfa6ad22aaf5545cd"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "877f5b70ac5495fb": {
    "en": "\"There is too much money being distributed badly – probably my fault,\" said Bernie Ecclestone.",
@@ -36,67 +57,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
-  },
-  "4f0f24de1942d333": {
-   "en": "Caterham and Marussia had both gone into administration, the British form of insolvency in which outside managers take over in search of a buyer.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
-     "offset": 166,
-     "length": 100,
-     "sha256": "1d5afbf34a9adb73e4903918e251ee392f3c720a808d0a38d134d1dbc09d181f"
-    },
-    {
-     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
-     "offset": 706,
-     "length": 169,
-     "sha256": "e59f09fc1abdb27a77eb2a3eb9fabc43bad51caa9686806454a24ba432fdfc5c"
-    },
-    {
-     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
-     "offset": 1334,
-     "length": 205,
-     "sha256": "89e87fdd03c4024b81e00260c2604143c6323b87e4d6fa927049d2932fdeedd0"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
-  },
-  "02a5a7fe4da7af6e": {
-   "en": "Both had arrived in 2010 on the promise of a £40 million budget cap, which was soon abandoned, and the costly new hybrid engines had since pushed the small teams close to extinction.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
-     "offset": 3540,
-     "length": 138,
-     "sha256": "ec185b754c6c13c624f0ed7f7213e7fcb6b10cbb81ac6fcf92b0bc451db5aedc"
-    },
-    {
-     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
-     "offset": 3846,
-     "length": 192,
-     "sha256": "ea22393808eff3ee82461acc4d72455de746980ca632a4a3c3776ca05662ec2a"
-    },
-    {
-     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
-     "offset": 4169,
-     "length": 150,
-     "sha256": "ba5e766af817961c83cf250e1fa058f160d2110f4ad40489a5bac75c2891cad2"
-    },
-    {
-     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
-     "offset": 4320,
-     "length": 192,
-     "sha256": "31816ff125a85f22a946f9dc780f701599a80c48bed11d221ae9b7017dcbd434"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ecclestone's own words",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 55010,
+      "length": 97,
+      "sha256": "cffed803edbb93fdddb63e843a0050bb7866f88f9c61d8acfa6ad22aaf5545cd"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "170851fb12f0a4a9": {
    "en": "HRT, which had come in at the same time, was already gone, having gone bust at the end of 2012.",
@@ -117,7 +93,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RTE, named in the sentence before",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 4039,
+      "length": 129,
+      "sha256": "a3805641cc9dc77a9379b14e46dd8f75d7635c25411732f430e66d13bd00c1b1"
+     },
+     {
+      "url": "https://www.statsf1.com/en/hrt.aspx",
+      "offset": 0,
+      "length": 460,
+      "sha256": "5485da8e5d06c272407ab640f666439b582612f4dcfc3f2b3a3d09bfa80c7d90"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "b0d946c14186b4c5": {
    "en": "Marussia's administrator pointed to the two championship points the team had scored that season as proof of progress, but said no new money had been found in time.",
@@ -138,7 +135,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the administrator's own statement",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 1692,
+      "length": 367,
+      "sha256": "aab9ceec2c56bf1b628982ed58f50eecdbde63640cc6168eb1993fc403e1a12f"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 2060,
+      "length": 264,
+      "sha256": "740aed371df124878ab3ff870566b35d8260590dda83b0b25cf80adb5e0d0b12"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "9a2bb98ea60ffe91": {
    "en": "Ecclestone let them skip the American and Brazilian races.",
@@ -165,7 +183,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 1334,
+      "length": 205,
+      "sha256": "89e87fdd03c4024b81e00260c2604143c6323b87e4d6fa927049d2932fdeedd0"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 1540,
+      "length": 151,
+      "sha256": "34e4138ba50ba0c5b9c1faa8224280596a5dc30b1eb7f38e00641f4eda78dc44"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/other-sports/marussia-to-miss-us-grand-prix-and-go-into-administration-1.1978625",
+      "offset": 635,
+      "length": 306,
+      "sha256": "c119d78f244d52182717a81f7e6297c3fa23df989fc1922f31d71b858e1f0145"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "5886c6d1e53c98d0": {
    "en": "For those who remained, Austin was a good place to race, a well-attended event promoted privately and not for political prestige.",
@@ -266,6 +310,125 @@
    ],
    "checker": "race-checker-58",
    "checked_on": "2026-12-27"
+  },
+  "bde722133fd6133f": {
+   "en": "Caterham and Marussia had both gone into administration, the British form of insolvency in which outside managers take over in search of a buyer.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+     "offset": 166,
+     "length": 100,
+     "sha256": "1d5afbf34a9adb73e4903918e251ee392f3c720a808d0a38d134d1dbc09d181f"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+     "offset": 706,
+     "length": 169,
+     "sha256": "e59f09fc1abdb27a77eb2a3eb9fabc43bad51caa9686806454a24ba432fdfc5c"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/other-sports/marussia-to-miss-us-grand-prix-and-go-into-administration-1.1978625",
+     "offset": 525,
+     "length": 536,
+     "sha256": "88a0d114e6345f88a31992cecd2dd634e0a046b92c9f7659383ebef86ceec88d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-48",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 166,
+      "length": 100,
+      "sha256": "1d5afbf34a9adb73e4903918e251ee392f3c720a808d0a38d134d1dbc09d181f"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 706,
+      "length": 169,
+      "sha256": "e59f09fc1abdb27a77eb2a3eb9fabc43bad51caa9686806454a24ba432fdfc5c"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/other-sports/marussia-to-miss-us-grand-prix-and-go-into-administration-1.1978625",
+      "offset": 525,
+      "length": 536,
+      "sha256": "88a0d114e6345f88a31992cecd2dd634e0a046b92c9f7659383ebef86ceec88d"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "72db36f36620ac6d": {
+   "en": "As the Irish broadcaster RTÉ reported at the time, both had arrived in 2010 on the promise of a £40 million budget cap, which was soon abandoned, and the costly new hybrid engines had since pushed the small teams close to extinction.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+     "offset": 3540,
+     "length": 138,
+     "sha256": "ec185b754c6c13c624f0ed7f7213e7fcb6b10cbb81ac6fcf92b0bc451db5aedc"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+     "offset": 3846,
+     "length": 192,
+     "sha256": "ea22393808eff3ee82461acc4d72455de746980ca632a4a3c3776ca05662ec2a"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+     "offset": 4169,
+     "length": 150,
+     "sha256": "ba5e766af817961c83cf250e1fa058f160d2110f4ad40489a5bac75c2891cad2"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+     "offset": 4320,
+     "length": 192,
+     "sha256": "31816ff125a85f22a946f9dc780f701599a80c48bed11d221ae9b7017dcbd434"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-48",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RTE",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 3540,
+      "length": 138,
+      "sha256": "ec185b754c6c13c624f0ed7f7213e7fcb6b10cbb81ac6fcf92b0bc451db5aedc"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 3846,
+      "length": 192,
+      "sha256": "ea22393808eff3ee82461acc4d72455de746980ca632a4a3c3776ca05662ec2a"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 4169,
+      "length": 150,
+      "sha256": "ba5e766af817961c83cf250e1fa058f160d2110f4ad40489a5bac75c2891cad2"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2014/1027/655149-marussia-team-enter-administration",
+      "offset": 4320,
+      "length": 192,
+      "sha256": "31816ff125a85f22a946f9dc780f701599a80c48bed11d221ae9b7017dcbd434"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

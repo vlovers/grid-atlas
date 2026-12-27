@@ -117,7 +117,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "qualifying failure and grid penalty, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-german-grand-prix/",
+      "offset": 7468,
+      "length": 69,
+      "sha256": "a109e77a42f897ed21c9a2172ffdddbe7de461abaad669af4f2ab45895eba6e8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-german-grand-prix/",
+      "offset": 7538,
+      "length": 132,
+      "sha256": "be90218378ff63f1dbdebd213a0fa7ac518bf064b6ca7dcc22294e86e226776f"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "e1c24fb210cc7b57": {
    "en": "He climbed to third and on softer tyres chased Valtteri Bottas to the end, but the Williams was too quick on the straights and Bottas defended cleanly.",
@@ -187,7 +208,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 33542,
+      "length": 108,
+      "sha256": "63ee5fefc4559e132822a79ab42c42c6bb7da6a1eefd54b0f1c5a117693ef61a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 33651,
+      "length": 127,
+      "sha256": "927f609b153e2959fe6c4ea0d7628904b577836aeba5b9f2be021d30bac90654"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "492116f8bb52e048": {
    "en": "The case ended a few weeks later, the magazine reported, with a $100 million payment that implied neither guilt nor innocence.",
@@ -208,7 +250,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence before",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 34912,
+      "length": 188,
+      "sha256": "bbbd3bde63758965f2d2b60a772f28d8442c9fa2f442e78ad6455994b0e67661"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 35101,
+      "length": 51,
+      "sha256": "7377e5c17e097b0f08f858221abc1ca8d41b8a52559afcd793182edb56d0b06f"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

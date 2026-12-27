@@ -21,7 +21,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 42030,
+      "length": 140,
+      "sha256": "5ad0d4166c2ce84c85ae2592f6d826d5fdcb7f69a8bb9f2ccf03aafc27830e97"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+      "offset": 5834,
+      "length": 159,
+      "sha256": "5e72adbc78db3af477b6559c6d16d757bd8e435905f785d597e09ef90a585ba5"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "05549d3ba4779e3b": {
    "en": "It did not get him past Lewis Hamilton.",
@@ -379,7 +399,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 15074,
+      "length": 87,
+      "sha256": "a7428af7e17ae3c8cb72c93c67bfc54281d0337c3b9f419295231110ff8a4e50"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 41167,
+      "length": 148,
+      "sha256": "4c19323ef6afa013ad666dfeb03c601305260fa29ceb96ebbb41275a879449e0"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "5d835ed0ad0e85ce": {
    "en": "The same magazine's verdict on Hamilton was that in Bahrain and later in Barcelona even a faster Rosberg could not break him, though the defending was sometimes only just within the rules.",
@@ -394,7 +435,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 70943,
+      "length": 177,
+      "sha256": "5d31e6ab80a84fcb51a6545952acb763a5c6a9dd2bc6ecaf3f437cb0e31904dc"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "1d636337ab7e67db": {
    "en": "The unauthorised engine mode had consequences too.",
@@ -415,28 +471,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
-  },
-  "42aadb075743e3fe": {
-   "en": "Hamilton was unhappy when he found out, and the next time he was under pressure from Rosberg, at Barcelona, he used a forbidden setting of his own.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
-     "offset": 5834,
-     "length": 159,
-     "sha256": "5e72adbc78db3af477b6559c6d16d757bd8e435905f785d597e09ef90a585ba5"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
-     "offset": 42171,
-     "length": 123,
-     "sha256": "4170abd9ac159c245d8294f47cf5799a54fccca84cf7926ac173fbaf1f0567e1"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence before",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 42030,
+      "length": 140,
+      "sha256": "5ad0d4166c2ce84c85ae2592f6d826d5fdcb7f69a8bb9f2ccf03aafc27830e97"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 42171,
+      "length": 123,
+      "sha256": "4170abd9ac159c245d8294f47cf5799a54fccca84cf7926ac173fbaf1f0567e1"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "114f5ea2e73b1588": {
    "en": "For everyone outside Mercedes it was simply a fine night's racing, with good fights further back as well, many of them ending with a Ferrari being passed.",
@@ -527,6 +583,36 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-58",
    "checked_on": "2026-12-27"
+  },
+  "e96f09826686e320": {
+   "en": "Hamilton was unhappy when he found out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+     "offset": 5834,
+     "length": 159,
+     "sha256": "5e72adbc78db3af477b6559c6d16d757bd8e435905f785d597e09ef90a585ba5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-48",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com 2014 season review written at the time; the Barcelona setting is an accusation from one publisher only, so it is dropped",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+      "offset": 5834,
+      "length": 159,
+      "sha256": "5e72adbc78db3af477b6559c6d16d757bd8e435905f785d597e09ef90a585ba5"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

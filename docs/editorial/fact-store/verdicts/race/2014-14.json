@@ -76,7 +76,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "race strategy, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-singapore-grand-prix/",
+      "offset": 9450,
+      "length": 84,
+      "sha256": "25f75fe8ba2cae5596fb41ecb0e7d7b08853bdbebcc79bc98f9fe5b552d50b70"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-singapore-grand-prix/",
+      "offset": 9535,
+      "length": 123,
+      "sha256": "72e64469c633712738f37f8bc83db2df7aa9e51d4c62d753472643a80aaaee60"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 46929,
+      "length": 168,
+      "sha256": "398e054257f65cfdfcc39d908cd81d6457c85dc4f2e9e4aab4b1fb887cee95e5"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "56ef5efa43a271f0": {
    "en": "He stayed out, built what gap he could, pitted and came back second, behind Sebastian Vettel, with only a few laps left.",
@@ -208,7 +235,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "contract talks, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 49359,
+      "length": 32,
+      "sha256": "c2e4289143240a802945cc42919a54914632ae92ca30285c27ca42d81b732e64"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 49392,
+      "length": 115,
+      "sha256": "8217b008f2a59600ce915dca3cc8b0a714a3be51cf9597f63e6772a91f028f5c"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "b9abaa5d0ddd29d1": {
    "en": "In 2015 he was driving for McLaren.",
@@ -217,7 +265,15 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "career fact",
+    "evidence": [],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

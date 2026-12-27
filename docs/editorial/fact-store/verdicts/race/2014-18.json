@@ -47,7 +47,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine in-race penalty and pit incident",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-brazilian-grand-prix/",
+      "offset": 8853,
+      "length": 120,
+      "sha256": "ed93f4ca0d0067fd6cc0305453d91391120c2bee0640536c4e94692d71a82e7e"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-brazilian-grand-prix/",
+      "offset": 9261,
+      "length": 96,
+      "sha256": "9ac01d7b7fa34e02f585c0b7f61123cebe6f7300388d07aee620dc95abee6228"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "659237e4b0805904": {
    "en": "He still finished third in front of the Interlagos crowd.",
@@ -131,7 +152,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-brazilian-grand-prix/",
+      "offset": 3314,
+      "length": 69,
+      "sha256": "6a1f57d4fbffff60306dbf73eef91f337e1e03ccdd03053549c4e9a1b94a4660"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-brazilian-grand-prix/",
+      "offset": 7311,
+      "length": 98,
+      "sha256": "b60d1906206e53640c74ccc28f008173b010bb66886ad81fee51071c1cff2dff"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+      "offset": 12816,
+      "length": 107,
+      "sha256": "27bd40c65310dfb1489ed8d9133680cfeea8dcb382251aa768f361aeb0aec907"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 54286,
+      "length": 320,
+      "sha256": "cde401ae98482fd964a7625e94699071e98cdf7262561504206097d4a08fac74"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "ae4da834f7f6d30a": {
    "en": "Nico Rosberg, 24 points behind on arrival, won from pole.",

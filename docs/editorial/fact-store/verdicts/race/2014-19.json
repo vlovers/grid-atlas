@@ -289,7 +289,45 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+      "offset": 3355,
+      "length": 105,
+      "sha256": "b0126c2f832dcd76c6e6b2fccddbe93558850d3b5ffb408211d6d01e94636b6d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+      "offset": 3461,
+      "length": 86,
+      "sha256": "84cc92e3ac8f6ac367f192e344316220abae9ad7cacd2d06c927b61fb4f284e7"
+     },
+     {
+      "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+      "offset": 298,
+      "length": 193,
+      "sha256": "ea47ad7c4d6e961d82237b591dcf343afa70ff0d4cf9d447d6f5c0a490f83ace"
+     },
+     {
+      "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+      "offset": 1407,
+      "length": 129,
+      "sha256": "7abe412455cfff0914590bc05cc0ae19664ecee3de6eebc4609d5b6ca6806506"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/9531947/administrator-finbarr-oconnell-takes-charge-of-struggling-caterham",
+      "offset": 0,
+      "length": 460,
+      "sha256": "77dc47ff34139bce5a41f9a7d6a0e548d1146a1a164583cf705361cdef9c45ef"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "ea8dfb97d2670ab8": {
    "en": "He had concluded that racing was the best way to show buyers a living team.",
@@ -304,55 +342,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
-  },
-  "652808fefafd75f5": {
-   "en": "Crowdfunding raised about a quarter of a million pounds, with Kamui Kobayashi helping to drum it up, and Will Stevens made his debut in the second car.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
-     "offset": 14728,
-     "length": 181,
-     "sha256": "b810e960c108591932c668d89fee1dcb7ee39b7264af8573de39be73c142c8d3"
-    },
-    {
-     "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
-     "offset": 15854,
-     "length": 344,
-     "sha256": "a8316a38e36718b48467a3b78d06ec44c7cecf70b32e8e5ec4e93b8142a63605"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
-     "offset": 3355,
-     "length": 105,
-     "sha256": "b0126c2f832dcd76c6e6b2fccddbe93558850d3b5ffb408211d6d01e94636b6d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
-  },
-  "e9818ff23886c745": {
-   "en": "Red Bull had trouble of its own: both cars were thrown out of qualifying for illegal front wings, and fitting replacements meant starting from the pit lane.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
-     "offset": 7570,
-     "length": 119,
-     "sha256": "b520babcb64009132bf6acbddd52bf486ec64740d1a9db1b05f66697962fd932"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
-     "offset": 11848,
-     "length": 273,
-     "sha256": "0475eed39697fcf8e1e88e3d4b6d3b7eadb544e95b2bb79bb74894488176ee9b"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "O'Connell's own words",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+      "offset": 13508,
+      "length": 227,
+      "sha256": "2f31de3b720956cd6426a576511b25a1d99ae0cc6cdb202892fbfd6dd9cd0398"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "26b4904a76c7f733": {
    "en": "After Friday's second practice the FIA also tried out a virtual safety car, a way of slowing the whole field without sending a car out on to the track.",
@@ -620,6 +625,102 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-58",
    "checked_on": "2026-12-27"
+  },
+  "fd0e1cb3aed81632": {
+   "en": "Crowdfunding raised about a quarter of a million pounds, by PlanetF1's account, with Kamui Kobayashi helping to drum it up, and Will Stevens made his debut in the second car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+     "offset": 14728,
+     "length": 181,
+     "sha256": "b810e960c108591932c668d89fee1dcb7ee39b7264af8573de39be73c142c8d3"
+    },
+    {
+     "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+     "offset": 15854,
+     "length": 344,
+     "sha256": "a8316a38e36718b48467a3b78d06ec44c7cecf70b32e8e5ec4e93b8142a63605"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 3355,
+     "length": 105,
+     "sha256": "b0126c2f832dcd76c6e6b2fccddbe93558850d3b5ffb408211d6d01e94636b6d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-48",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "PlanetF1",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+      "offset": 14728,
+      "length": 181,
+      "sha256": "b810e960c108591932c668d89fee1dcb7ee39b7264af8573de39be73c142c8d3"
+     },
+     {
+      "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+      "offset": 15854,
+      "length": 344,
+      "sha256": "a8316a38e36718b48467a3b78d06ec44c7cecf70b32e8e5ec4e93b8142a63605"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+      "offset": 3355,
+      "length": 105,
+      "sha256": "b0126c2f832dcd76c6e6b2fccddbe93558850d3b5ffb408211d6d01e94636b6d"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0c37281c8ca51b99": {
+   "en": "Red Bull had trouble of its own: both cars started from the pit lane after their front wings were replaced.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 7570,
+     "length": 119,
+     "sha256": "b520babcb64009132bf6acbddd52bf486ec64740d1a9db1b05f66697962fd932"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+     "offset": 11848,
+     "length": 273,
+     "sha256": "0475eed39697fcf8e1e88e3d4b6d3b7eadb544e95b2bb79bb74894488176ee9b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-48",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "one publisher for the finding that the wings were illegal, so it is dropped",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+      "offset": 7570,
+      "length": 119,
+      "sha256": "b520babcb64009132bf6acbddd52bf486ec64740d1a9db1b05f66697962fd932"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
+      "offset": 11848,
+      "length": 273,
+      "sha256": "0475eed39697fcf8e1e88e3d4b6d3b7eadb544e95b2bb79bb74894488176ee9b"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

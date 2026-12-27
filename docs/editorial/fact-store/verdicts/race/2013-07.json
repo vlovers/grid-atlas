@@ -320,7 +320,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "The Safety Mag report written at the time, before the 2014 race",
+    "evidence": [
+     {
+      "url": "https://www.thesafetymag.com/ca/news/general/canadian-grand-prix-tightens-safety-after-fatal-2013-accident/547405",
+      "offset": 474,
+      "length": 263,
+      "sha256": "351311c6ead093cbc6229ddde1c4d3a18aeaff36b4532adaf36f7b6228e08465"
+     },
+     {
+      "url": "https://www.thesafetymag.com/ca/news/general/canadian-grand-prix-tightens-safety-after-fatal-2013-accident/547405",
+      "offset": 2398,
+      "length": 51,
+      "sha256": "639a659004b76b0fa26225e8bce54ac0eb30bc0bde796af3475c779ef0b4b206"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

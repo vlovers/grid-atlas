@@ -35,7 +35,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 25482,
+      "length": 238,
+      "sha256": "cc98962d5ab81bd8ced22788669d62509deac0630e7b9933cba82b42d60c5af9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-canadian-grand-prix/",
+      "offset": 10149,
+      "length": 92,
+      "sha256": "a704b0bf70e312af4d7a3db4c9e80f5d1057e914b51d467ffc6797a147ad198b"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "6e2a44b068d98146": {
    "en": "Ahead of them Daniel Ricciardo had already taken the lead, and behind the safety car he won a Grand Prix for the first time.",
@@ -198,7 +218,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "career news, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 29867,
+      "length": 125,
+      "sha256": "e09b1c0fcc64689d94837463d06bd2a89b695b1cf9bb51c35af7c064b6e0f688"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
+      "offset": 29993,
+      "length": 154,
+      "sha256": "a69d1eb342b50e85b75033417b78504c88fe3b4c360e73410ea2c497b4a4fb46"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "374c67152a513998": {
    "en": "Red Bull had a good day on the track too, with Sebastian Vettel third.",

@@ -29,7 +29,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-58",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+      "offset": 4766,
+      "length": 181,
+      "sha256": "6a16e73a0b6a31acb2d5a2f32aa5222847fffb50c692751923501e0ffa5cbb65"
+     },
+     {
+      "url": "https://www.fia.com/news/ricciardo-excluded-melbourne-result",
+      "offset": 7215,
+      "length": 268,
+      "sha256": "db689040ffb2f590ff5991a84dfa99e1716760ebbf6ac42a152c654f7aaee979"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
   },
   "224afff72dc8fc4f": {
    "en": "His first officially recognised one came in Barcelona, where he started third, got the better of Valtteri Bottas and finished third.",
