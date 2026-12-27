@@ -1,0 +1,357 @@
+{
+ "race_id": "2016-10",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "8b7157d9cf8b2207": {
+   "en": "Nico Rosberg crossed the line second at Silverstone and was classified third, and the reason was something he had been told.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 11810,
+     "length": 151,
+     "sha256": "a7925f40050b43ef18a69973d0ef4a12f0a7c15758697a81537a0f8d8454e9f2"
+    }
+   ],
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "cfff94419191ca45": {
+   "en": "Rosberg's gearbox was about to fail, and Mercedes showed the stewards that it was allowed to tell him to change mode; the advice to avoid seventh gear, however, was judged to break the rules.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+     "offset": 502,
+     "length": 193,
+     "sha256": "239de1b3f69a2dc65e668394afd12cac2ef16ff0191bb09a7a8bd34bdb95272a"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+     "offset": 696,
+     "length": 134,
+     "sha256": "b6f695ef5cc31d6baa128aae933800356da0843d65ed878891e7022c3a71fec8"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10498836/mercedes-will-not-appeal-against-nico-rosbergs-british-gp-demotion",
+     "offset": 2432,
+     "length": 177,
+     "sha256": "581ef714c6d1148127b19f6f71ad356cfba0724c0c193eae9e2ed5123a6504bd"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10498836/mercedes-will-not-appeal-against-nico-rosbergs-british-gp-demotion",
+     "offset": 2610,
+     "length": 134,
+     "sha256": "e4600439ef17442b81bef0c68c13eb7d312a6bbc8a027e6431b5867518f8bdba"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mercedes' own statement quoting the stewards' finding",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+      "offset": 502,
+      "length": 193,
+      "sha256": "239de1b3f69a2dc65e668394afd12cac2ef16ff0191bb09a7a8bd34bdb95272a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+      "offset": 696,
+      "length": 134,
+      "sha256": "b6f695ef5cc31d6baa128aae933800356da0843d65ed878891e7022c3a71fec8"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "3825b45f5b93d062": {
+   "en": "Mercedes accepted the ruling, but said it would go on discussing what it saw as the over-regulation of the sport.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+     "offset": 831,
+     "length": 114,
+     "sha256": "b909d7e0d2a3ed610557d1f9a16b5f12fa508da487072a3a9f73dca1bed8c733"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+     "offset": 1156,
+     "length": 167,
+     "sha256": "66348489aff508d1009be32b741dad28a5ca6cf1ea2230eb5cb3d0044fbe4a41"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10498836/mercedes-will-not-appeal-against-nico-rosbergs-british-gp-demotion",
+     "offset": 2745,
+     "length": 108,
+     "sha256": "c831449a1774ac5b088140ba47d7f10b21dd120c889a47afee55394117f903ca"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10498836/mercedes-will-not-appeal-against-nico-rosbergs-british-gp-demotion",
+     "offset": 948,
+     "length": 151,
+     "sha256": "4335474d8fbcd486007810d65fd6ef52f5086026a90638119d6a376b0febc750"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mercedes' own statement",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+      "offset": 831,
+      "length": 114,
+      "sha256": "b909d7e0d2a3ed610557d1f9a16b5f12fa508da487072a3a9f73dca1bed8c733"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+      "offset": 1156,
+      "length": 167,
+      "sha256": "66348489aff508d1009be32b741dad28a5ca6cf1ea2230eb5cb3d0044fbe4a41"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "14504b5bed28a02d": {
+   "en": "That was enough to move Max Verstappen's Red Bull up to second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 2085,
+     "length": 142,
+     "sha256": "8ab00c67d479e2e0819cc2745009826b4ff61cf8b8585c437f146f68b1f7ac0e"
+    }
+   ],
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "0ae518549873ad64": {
+   "en": "The cost in the championship was heavy, because Rosberg had come to Britain 11 points ahead of Lewis Hamilton and left it one point ahead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 2981,
+     "length": 114,
+     "sha256": "b57c80cb6127127b4ec9318622e7c3e43ca5a29f6e6e02711b4544636ffacb8c"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 10481,
+     "length": 110,
+     "sha256": "6d0ba77fc57713fea22b784b439e151d8d5401fc0d64053ea770776adc126e81"
+    }
+   ],
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "3646bb9abe4c7324": {
+   "en": "Hamilton had no such trouble.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 1985,
+     "length": 99,
+     "sha256": "7dc6101d7cf330ccf177ef37997511d1eac089b19bf8c8fe2ba50bcd644d727d"
+    }
+   ],
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "c3cce18a2facd9a5": {
+   "en": "He started from pole on a wet track that later dried and won his home race for the third year running.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 1985,
+     "length": 99,
+     "sha256": "7dc6101d7cf330ccf177ef37997511d1eac089b19bf8c8fe2ba50bcd644d727d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 2085,
+     "length": 142,
+     "sha256": "8ab00c67d479e2e0819cc2745009826b4ff61cf8b8585c437f146f68b1f7ac0e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "d9bbe465c352cae5": {
+   "en": "Rosberg's weekend had been awkward from the first day: a water leak kept him out of the whole second practice session, yet he still qualified on the front row.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 3689,
+     "length": 130,
+     "sha256": "0e748ca9681ca7a0617a40c52c5f9f0c9198c632fc3c1748ff1d052f4bfc5eaa"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "bad93ad59f7e7d99": {
+   "en": "Saturday morning had its own drama when Marcus Ericsson crashed heavily at Stowe, stopping third practice for a long time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 4054,
+     "length": 102,
+     "sha256": "578e47b379bbbe0fe58cad0cc6b670bfafc62111410f5d164bfef484cb62fc8e"
+    }
+   ],
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "87b37da6deb2026c": {
+   "en": "Both Mercedes changed tyres on the same laps, 7 and 17, so the pit stops made no difference between them.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "9a7fd292d9968db2": {
+   "en": "Rosberg was quick enough on Sunday too, setting the fastest lap of the race on lap 44.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "529b223f2bfb18e6": {
+   "en": "In Friday practice Vettel had also tried Ferrari's revised halo, the head-protection frame over the cockpit, and worried about how much it blocked his view.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 3554,
+     "length": 134,
+     "sha256": "e31cd0dc23137f13e51c74bc5b7d8d06a0bc39c73301dc6d178055cea6008176"
+    },
+    {
+     "url": "https://www.topgear.com/car-news/formula-one/f1-proposes-2016-qualifying-shake",
+     "offset": 2797,
+     "length": 212,
+     "sha256": "a6c28a72710ed5c8b85556f70209483094c882cbd0fb05405ec9e27f2e9e4841"
+    }
+   ],
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "843ea4e3afff04dc": {
+   "en": "The stewards were busy elsewhere too: according to Formula One History, Sebastian Vettel was punished with 5 seconds for running Felipe Massa off the road.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 11962,
+     "length": 87,
+     "sha256": "143141525431baf590c1602ef00d533c4215fe2e29ff26038e2a5d175dee6cbf"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+      "offset": 11962,
+      "length": 87,
+      "sha256": "143141525431baf590c1602ef00d533c4215fe2e29ff26038e2a5d175dee6cbf"
+     }
+    ],
+    "checker": "race-confirm-21",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "70f36cb5d030d936": {
+   "en": "The stewards ruled that a message from his team had broken the limits on help over the radio and added 10 seconds to his time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+     "offset": 11810,
+     "length": 151,
+     "sha256": "a7925f40050b43ef18a69973d0ef4a12f0a7c15758697a81537a0f8d8454e9f2"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+     "offset": 282,
+     "length": 219,
+     "sha256": "920a7cf594a7b4c57ecb1723e3afc3cc9d6467c645292523fb10bfba96ea2740"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+     "offset": 696,
+     "length": 134,
+     "sha256": "b6f695ef5cc31d6baa128aae933800356da0843d65ed878891e7022c3a71fec8"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10498836/mercedes-will-not-appeal-against-nico-rosbergs-british-gp-demotion",
+     "offset": 413,
+     "length": 155,
+     "sha256": "c6edc4482ad4bbbcdc9be724ea424e3f0d7a62d9db52405f1a5f0e75c500f9d8"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10498836/mercedes-will-not-appeal-against-nico-rosbergs-british-gp-demotion",
+     "offset": 569,
+     "length": 188,
+     "sha256": "43bde7b55aee69da2356b13289294dc561d0675918db8fa5766352dd1cf39f82"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-61",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+      "offset": 11810,
+      "length": 151,
+      "sha256": "a7925f40050b43ef18a69973d0ef4a12f0a7c15758697a81537a0f8d8454e9f2"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+      "offset": 282,
+      "length": 219,
+      "sha256": "920a7cf594a7b4c57ecb1723e3afc3cc9d6467c645292523fb10bfba96ea2740"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10498836/mercedes-will-not-appeal-against-nico-rosbergs-british-gp-demotion",
+      "offset": 569,
+      "length": 188,
+      "sha256": "43bde7b55aee69da2356b13289294dc561d0675918db8fa5766352dd1cf39f82"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

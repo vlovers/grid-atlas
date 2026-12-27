@@ -1,0 +1,598 @@
+{
+ "race_id": "2012-18",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "94a09c46a486360a": {
+   "en": "Sebastian Vettel came to Abu Dhabi with four straight wins behind him and a 13-point lead over Fernando Alonso.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 2902,
+     "length": 143,
+     "sha256": "deb3b3ec40931be63a9da174a59d51e7a01ce96ef441cba774b1acbe1ce27e7d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 3123,
+     "length": 119,
+     "sha256": "0075d99a16263c673bfaf2743e5d229f6d7ef6848d73528acbd429e19ab971b7"
+    }
+   ],
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "36a4120d5711e082": {
+   "en": "Two races would follow this one. Kimi Räikkönen, third in the table on 173 points, was already far behind the pair.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 10228,
+     "length": 144,
+     "sha256": "9ec5e704893881537c63bd2534f6e3c6a70ad03ca6c42f36c692a27d3a4cbadf"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "a5fb6c59593d47fe": {
+   "en": "By Saturday night Vettel had been put last, and the chance Alonso needed seemed to have arrived.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 148,
+     "length": 111,
+     "sha256": "3074307d12bf82493af7946c1e4e3c6552460c156ada707c3a630a2139c3c573"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 628,
+     "length": 170,
+     "sha256": "ad46e5e466079b1f13dcfeaa6b015f1a84a1d067ec6953b2075fd3936cdd13f4"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "report written that day",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+      "offset": 148,
+      "length": 111,
+      "sha256": "3074307d12bf82493af7946c1e4e3c6552460c156ada707c3a630a2139c3c573"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+      "offset": 628,
+      "length": 170,
+      "sha256": "ad46e5e466079b1f13dcfeaa6b015f1a84a1d067ec6953b2075fd3936cdd13f4"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "9278add3e2008aa6": {
+   "en": "His day had already gone badly before qualifying: a brake caliper problem kept him in the garage for almost all of the final practice session, and he managed a single flying lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 4234,
+     "length": 160,
+     "sha256": "0c562340a87614db764427cd176926111fac5a4398c4e1bab075bb68c6eccb4d"
+    },
+    {
+     "url": "https://www.fia.com/news/vettel-excluded-qualifying-result",
+     "offset": 7860,
+     "length": 177,
+     "sha256": "8bb7b082d48e93b720b08d9de7a9209a35b1f102bdc55377bfbaf36e55952c80"
+    }
+   ],
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "b6b9dc0433fa362c": {
+   "en": "Vettel had qualified third. As the chequered flag came out, his team told him to pull over, and he left his Red Bull at the side of the track.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 260,
+     "length": 195,
+     "sha256": "b5bdd8f22ea8dec97b0c33d9ddf5a1ab4059a56bb4a895f0231c71fbeca2cf38"
+    },
+    {
+     "url": "https://www.fia.com/news/vettel-excluded-qualifying-result",
+     "offset": 7548,
+     "length": 101,
+     "sha256": "6ebee5b081d43221dc674e9326c76053c0664a4d44968472044a7553e3b0bcc9"
+    },
+    {
+     "url": "https://www.fia.com/news/vettel-excluded-qualifying-result",
+     "offset": 8038,
+     "length": 161,
+     "sha256": "0247a6072d4918601c23a13e0438ac37993ff70406d7c28eff511faeb1c4e8d0"
+    }
+   ],
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "d216919937258c7e": {
+   "en": "The rules say a car must give a one-litre fuel sample at any time, and after a session it must return to the pit lane without outside help.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.fia.com/news/vettel-excluded-qualifying-result",
+     "offset": 8349,
+     "length": 209,
+     "sha256": "89f19b125808ef91779ddcff8d3620ae93e10ae2e9679d143f0678cb6c533b2d"
+    },
+    {
+     "url": "https://www.fia.com/news/vettel-excluded-qualifying-result",
+     "offset": 8559,
+     "length": 191,
+     "sha256": "3875c6f2e0ece9da1d440071bf6990e1b8e80056c8af5e17dd937086bd3e6ea1"
+    }
+   ],
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "f425ea635238eb5a": {
+   "en": "The stewards accepted that circumstances beyond the team's control, force majeure in the rulebook's words, explained the stop. The technical delegate, however, found too little fuel for a sample.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 1194,
+     "length": 100,
+     "sha256": "38be7a058c8eea1b1a24d4b955d0a1ffda27dcaf7953dd1b4ec0020f45dff1b5"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 1295,
+     "length": 164,
+     "sha256": "9a802dd3e5901d5d02dc628643f0d8f50d2e09550ab979f6545b4e24ef2108fe"
+    },
+    {
+     "url": "https://www.fia.com/news/vettel-excluded-qualifying-result",
+     "offset": 7650,
+     "length": 209,
+     "sha256": "6dd877cc3ac442a49e337ff94b3d3e93214d2b10c4ad15a8a264ecaeed3d50ff"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' decision quoted at the time and FIA's own account",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+      "offset": 1194,
+      "length": 100,
+      "sha256": "38be7a058c8eea1b1a24d4b955d0a1ffda27dcaf7953dd1b4ec0020f45dff1b5"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+      "offset": 1295,
+      "length": 164,
+      "sha256": "9a802dd3e5901d5d02dc628643f0d8f50d2e09550ab979f6545b4e24ef2108fe"
+     },
+     {
+      "url": "https://www.fia.com/news/vettel-excluded-qualifying-result",
+      "offset": 7650,
+      "length": 209,
+      "sha256": "6dd877cc3ac442a49e337ff94b3d3e93214d2b10c4ad15a8a264ecaeed3d50ff"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "8bb14ee02c3f97dc": {
+   "en": "The ruling came four hours and 40 minutes after qualifying: Vettel was excluded and sent to the back. It echoed Hamilton's case in Barcelona in May.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 456,
+     "length": 171,
+     "sha256": "0c6eae1b29b9fcac4705304850076fc6ded4b4abc6d9ef100db8377fe3b969c7"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 1460,
+     "length": 189,
+     "sha256": "471aaf31ed6aaa355b2db42f50db2398739a0c243f73c62dc54cdde60756ef93"
+    },
+    {
+     "url": "https://www.fia.com/news/vettel-excluded-qualifying-result",
+     "offset": 8859,
+     "length": 83,
+     "sha256": "ff7ac2ef8d37c4bcad0a3470914814b224d10f85fc5e2a26e8d1f690a5b220a6"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' decision quoted at the time and FIA's own account",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+      "offset": 456,
+      "length": 171,
+      "sha256": "0c6eae1b29b9fcac4705304850076fc6ded4b4abc6d9ef100db8377fe3b969c7"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+      "offset": 1460,
+      "length": 189,
+      "sha256": "471aaf31ed6aaa355b2db42f50db2398739a0c243f73c62dc54cdde60756ef93"
+     },
+     {
+      "url": "https://www.fia.com/news/vettel-excluded-qualifying-result",
+      "offset": 8859,
+      "length": 83,
+      "sha256": "ff7ac2ef8d37c4bcad0a3470914814b224d10f85fc5e2a26e8d1f690a5b220a6"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "33a9ee0201c63bba": {
+   "en": "McLaren had pleaded force majeure in May too, and lost, although its team boss Martin Whitmarsh said 1.3 litres had been drawn from the car: the stewards judged the margin over one litre too small to have brought Hamilton back to the pits. Red Bull could at least show a fault with its car, which saved Vettel from nothing but explained why he had stopped.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 2160,
+     "length": 265,
+     "sha256": "5999749dd270d002e3007f25a44eb2ff35b9c9954fd6a3227df2022164e677ae"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 2426,
+     "length": 194,
+     "sha256": "b3bf3fb6b65774b831cea96f63dd45bc09b2ca18771f34eb2cca42ee0574ce7e"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 2621,
+     "length": 123,
+     "sha256": "b2ad4730fbe9be33e80b6a70c6f17cd131b044e5656e1276b4e3d45a33ead659"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 2745,
+     "length": 156,
+     "sha256": "84c05f20aabb3031ecc18111b1cafbefc7fe02a40b9d2b955d7998f5f6983899"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "report written that season with the team boss's figure and the stewards' reasons",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+      "offset": 2160,
+      "length": 265,
+      "sha256": "5999749dd270d002e3007f25a44eb2ff35b9c9954fd6a3227df2022164e677ae"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+      "offset": 2426,
+      "length": 194,
+      "sha256": "b3bf3fb6b65774b831cea96f63dd45bc09b2ca18771f34eb2cca42ee0574ce7e"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+      "offset": 2621,
+      "length": 123,
+      "sha256": "b2ad4730fbe9be33e80b6a70c6f17cd131b044e5656e1276b4e3d45a33ead659"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+      "offset": 2745,
+      "length": 156,
+      "sha256": "84c05f20aabb3031ecc18111b1cafbefc7fe02a40b9d2b955d7998f5f6983899"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "eaa6356658ebf8f1": {
+   "en": "Red Bull then made changes to the car and started him from the pit lane. He soon had company: a tyre-blanket cord caught in Pedro de la Rosa's wheel, and the HRT joined him there.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 7927,
+     "length": 117,
+     "sha256": "a7e88fbb274fe243908a512a5b90e2c243e668fb5607cfb37b91a683b9a29ea7"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 8045,
+     "length": 77,
+     "sha256": "61cbe237533ca411b15b97f415c0dab0455c4cef2a05e73878ffef148c55f736"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 12034,
+     "length": 189,
+     "sha256": "7c86aa7625ef9b59dd1fde445a02c7d7500df7c8d0f9b86469490af273cade1f"
+    }
+   ],
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "2206613cd6d8cfeb": {
+   "en": "Everyone behind him in qualifying moved up a place, and Alonso, who had set only the seventh time, now started sixth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 3492,
+     "length": 126,
+     "sha256": "f461cd95cdf6c86218a048ed012e13de6757906232b1d649b3e6c1d899140d71"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 8532,
+     "length": 57,
+     "sha256": "cd04d00b7c1bddac5277e2cd0da020063a0be1a34d2bb0ec3f78d6a2e7b4305d"
+    }
+   ],
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "d0f4fca28205f98f": {
+   "en": "Hamilton led from pole, with Räikkönen jumping to second. At the back Vettel started to climb, and soon damaged his front wing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 9566,
+     "length": 58,
+     "sha256": "824630e50be5192c7917a02242751df3d3b3a904cb2bc1814b61c7074e779c1c"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 9625,
+     "length": 148,
+     "sha256": "75234a6ef1bc2fd70f21e6e3b16e8cb1536febfa29007c303191755e25ee69d4"
+    }
+   ],
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "ffc1361dc87be8d0": {
+   "en": "He pitted for repairs and, later, for fresh tyres. What had looked like a ruined evening was not over.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 10046,
+     "length": 109,
+     "sha256": "f9b135eb6e3b5299dc9054863c4916addbca016a00f83e424d5d39a76e381ad2"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "643d4cf04b62b744": {
+   "en": "His two visits came on laps 13 and 37, one more than each of the two men who finished ahead of him needed.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "07768d9395327a98": {
+   "en": "On lap 20 Hamilton coasted out with a fuel pressure problem, and the lead passed to Räikkönen.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 9884,
+     "length": 80,
+     "sha256": "90b5107d4c02b3b027d9db318aefd082222cb6830a8e40c2888230cf6acbc3ac"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "ff69df5e19462916": {
+   "en": "\"Just leave me alone, I know what I'm doing!\" Räikkönen barked at his engineer over the radio, and within days the team's factory had 500 black T-shirts with those words, a present from the driver.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/leave-me-alone-i-know-what-im-doing-the-kimi-raikkonen-radio-message-from-a-past-f1-era",
+     "offset": 116,
+     "length": 45,
+     "sha256": "63308867da7b488c55ec341cf8970449e1129f408c3f70198ca7ec3333f7692f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/leave-me-alone-i-know-what-im-doing-the-kimi-raikkonen-radio-message-from-a-past-f1-era",
+     "offset": 162,
+     "length": 241,
+     "sha256": "c6914ff74788d986c68e6b7dc0b95a07d9773c6f21cb798c8b8737595def6665"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/leave-me-alone-i-know-what-im-doing-the-kimi-raikkonen-radio-message-from-a-past-f1-era",
+     "offset": 404,
+     "length": 180,
+     "sha256": "fbceb2c59bb203f09b9e84b0dbacf3de25c6a95515c1ed1bf1dd0303ffa7226d"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "fb95d521e2981def": {
+   "en": "Räikkönen made a single stop, on lap 31.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 9884,
+     "length": 80,
+     "sha256": "90b5107d4c02b3b027d9db318aefd082222cb6830a8e40c2888230cf6acbc3ac"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "5de69bc06beef886": {
+   "en": "Another crash involving several cars brought the safety car out again and closed the field up, which gave Vettel one more chance to fight back.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 9965,
+     "length": 80,
+     "sha256": "fd81313ae7e2f6e029cf4559f31abebc2e4b512c09808d731f0ed097615c405c"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 10046,
+     "length": 109,
+     "sha256": "f9b135eb6e3b5299dc9054863c4916addbca016a00f83e424d5d39a76e381ad2"
+    }
+   ],
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "eb0e0d769a5eae9e": {
+   "en": "At the front Alonso pressed hard in the closing laps. Räikkönen held him off to win for the first time since his comeback to Formula 1.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 2094,
+     "length": 102,
+     "sha256": "24b7ca617e3897ff9faafa57bf8b699aefddcb4b54802e235f5d2e890274b8b8"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 10156,
+     "length": 71,
+     "sha256": "08f5853ec50b6f76cb85e90845a92681e0d58b4d9a1a3d3422700b7f04509196"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "c61c3117a688ef34": {
+   "en": "The Lotus had less than a second in hand at the flag. Vettel, having passed Button, was third, only 4.2 seconds behind the winner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 10046,
+     "length": 109,
+     "sha256": "f9b135eb6e3b5299dc9054863c4916addbca016a00f83e424d5d39a76e381ad2"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "ba977f1323317be2": {
+   "en": "The rival whom the stewards had moved to the very end of the order finished one place behind Alonso, and set the fastest lap on the 54th of 55 laps.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2012/1103/344163-hamilton-on-pole-for-abu-dhabi-race",
+     "offset": 148,
+     "length": 111,
+     "sha256": "3074307d12bf82493af7946c1e4e3c6552460c156ada707c3a630a2139c3c573"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "3becb9709260d2c6": {
+   "en": "From a day that could have cost him the championship lead, he lost just three points of it: ten remained, with two races to go.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 10228,
+     "length": 144,
+     "sha256": "9ec5e704893881537c63bd2534f6e3c6a70ad03ca6c42f36c692a27d3a4cbadf"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27"
+  },
+  "ec2ac440e1991b72": {
+   "en": "The first safety car came out after Nico Rosberg hit Narain Karthikeyan's HRT heavily. Behind it Vettel swerved to avoid Daniel Ricciardo and struck a marker board.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 9774,
+     "length": 109,
+     "sha256": "c41f915dfdf5d2f2914c68d312593e3c42a2c94f401cb96fb856db6da9f78c2b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+     "offset": 9625,
+     "length": 148,
+     "sha256": "75234a6ef1bc2fd70f21e6e3b16e8cb1536febfa29007c303191755e25ee69d4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-46",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "collisions with no injury reported",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+      "offset": 9774,
+      "length": 109,
+      "sha256": "c41f915dfdf5d2f2914c68d312593e3c42a2c94f401cb96fb856db6da9f78c2b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2012-abu-dhabi-grand-prix/",
+      "offset": 9625,
+      "length": 148,
+      "sha256": "75234a6ef1bc2fd70f21e6e3b16e8cb1536febfa29007c303191755e25ee69d4"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "race_id": "2019-08",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "a477ffdf227a801d": {
+   "en": "Daniel Ricciardo crossed the line seventh at Paul Ricard and was classified eleventh.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 10030,
+     "length": 88,
+     "sha256": "df1d42b070d99d019c09c5b1bbdde4e588069cb4d5f77f8c1a359cc4ec6cdeba"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "ef3ef540d4d1870e": {
+   "en": "Lando Norris, whose McLaren was suffering a hydraulic problem, was defending from him on the final lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 9629,
+     "length": 147,
+     "sha256": "92fdb328f6adc1905f38878b361fa6044596af9b95687936f6637730fa566a7f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 9777,
+     "length": 138,
+     "sha256": "46df7ff74f474cc05c704e60ac15e9947ee5277b7b60325aa09792a012c39a5d"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "552cbef1af788539": {
+   "en": "While those two were busy with each other, Nico Hülkenberg and Kimi Räikkönen both got past Norris.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 9777,
+     "length": 138,
+     "sha256": "46df7ff74f474cc05c704e60ac15e9947ee5277b7b60325aa09792a012c39a5d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 10119,
+     "length": 72,
+     "sha256": "6ca3b8bcb67a149b53986abb4fb823abdb6ff6510bccc955e86f7578d3a7a9fb"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "5b396c08101a48a3": {
+   "en": "Far ahead, Lewis Hamilton won after leading every lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 1991,
+     "length": 121,
+     "sha256": "192b8b289cc95607c90190a41165cb26e19f80ce06881f69db9df5a46e682f4e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "e7c1c82bda34dff4": {
+   "en": "Ricciardo lost four places in the official result, and Räikkönen moved up to seventh.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 10030,
+     "length": 88,
+     "sha256": "df1d42b070d99d019c09c5b1bbdde4e588069cb4d5f77f8c1a359cc4ec6cdeba"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 10119,
+     "length": 72,
+     "sha256": "6ca3b8bcb67a149b53986abb4fb823abdb6ff6510bccc955e86f7578d3a7a9fb"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "099b383518e545e9": {
+   "en": "Ricciardo ran off the track during the scrap, and according to the Formula One History site he was given five seconds twice: once for gaining an advantage outside the limits and once for the way he rejoined.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 9916,
+     "length": 113,
+     "sha256": "52b1c019f641fdfb664e44a0ca050725a99fdc9146744d255cbb250dcf0ca429"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 11623,
+     "length": 190,
+     "sha256": "fa38c3315739bbdd935cfd85cf8ae7b001d45d7eee5785fda61062bcd5bfc866"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-53",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+      "offset": 9916,
+      "length": 113,
+      "sha256": "52b1c019f641fdfb664e44a0ca050725a99fdc9146744d255cbb250dcf0ca429"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+      "offset": 11623,
+      "length": 190,
+      "sha256": "fa38c3315739bbdd935cfd85cf8ae7b001d45d7eee5785fda61062bcd5bfc866"
+     }
+    ],
+    "checker": "race-confirm-24",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

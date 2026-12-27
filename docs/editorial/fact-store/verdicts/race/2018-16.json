@@ -1,0 +1,256 @@
+{
+ "race_id": "2018-16",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "a9026757c9d617a7": {
+   "en": "Valtteri Bottas started from pole in Sochi.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-russian-grand-prix/",
+     "offset": 2177,
+     "length": 130,
+     "sha256": "0a0e14c9a83acc09bfe4d41275f68ab0525fa435ea9b711f26078414dd548bdc"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/race_report/2018-russian-grand-prix-report",
+     "offset": 10597,
+     "length": 342,
+     "sha256": "3a5a3efd6ebaeb1ba5fc869087a0231780883e0af39c2cf85ba9eb4038ac878b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2018-russian-grand-prix/",
+     "offset": 10468,
+     "length": 146,
+     "sha256": "b664ef30043309c4a9df4f5813f706acb3cd4b716d3aff7852d76ec72b8962e4"
+    }
+   ],
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27"
+  },
+  "70d10ef22dd79510": {
+   "en": "At the start he moved across so that Lewis Hamilton rather than Sebastian Vettel got his slipstream.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-russian-grand-prix/",
+     "offset": 2177,
+     "length": 130,
+     "sha256": "0a0e14c9a83acc09bfe4d41275f68ab0525fa435ea9b711f26078414dd548bdc"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/race_report/2018-russian-grand-prix-report",
+     "offset": 10597,
+     "length": 342,
+     "sha256": "3a5a3efd6ebaeb1ba5fc869087a0231780883e0af39c2cf85ba9eb4038ac878b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2018-russian-grand-prix/",
+     "offset": 10468,
+     "length": 146,
+     "sha256": "b664ef30043309c4a9df4f5813f706acb3cd4b716d3aff7852d76ec72b8962e4"
+    }
+   ],
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27"
+  },
+  "2edfba3ec131ee9b": {
+   "en": "He led until Mercedes told him to move over, with blisters on Hamilton's tyres and Vettel close behind.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-russian-grand-prix/",
+     "offset": 2177,
+     "length": 130,
+     "sha256": "0a0e14c9a83acc09bfe4d41275f68ab0525fa435ea9b711f26078414dd548bdc"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/race_report/2018-russian-grand-prix-report",
+     "offset": 10597,
+     "length": 342,
+     "sha256": "3a5a3efd6ebaeb1ba5fc869087a0231780883e0af39c2cf85ba9eb4038ac878b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2018-russian-grand-prix/",
+     "offset": 10468,
+     "length": 146,
+     "sha256": "b664ef30043309c4a9df4f5813f706acb3cd4b716d3aff7852d76ec72b8962e4"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "acknowledged team order, no blame or injury",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-russian-grand-prix/",
+      "offset": 2177,
+      "length": 130,
+      "sha256": "0a0e14c9a83acc09bfe4d41275f68ab0525fa435ea9b711f26078414dd548bdc"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-russian-grand-prix/",
+      "offset": 10468,
+      "length": 146,
+      "sha256": "b664ef30043309c4a9df4f5813f706acb3cd4b716d3aff7852d76ec72b8962e4"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "f14517ac82f902f9": {
+   "en": "Bottas obeyed, later asking over the radio how the race was to finish; he was told they would talk afterwards.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/'valtteri-was-a-real-gentleman'-hamilton-reflects-on-mercedes-team-strategy.1YDUvX7D4MQOASsuokGuGo",
+     "offset": 1359,
+     "length": 38,
+     "sha256": "222d8c94d4cf951f4d8896cfdee06af7b40ee898fa3c7a3f1597688bf30258a5"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/'valtteri-was-a-real-gentleman'-hamilton-reflects-on-mercedes-team-strategy.1YDUvX7D4MQOASsuokGuGo",
+     "offset": 1427,
+     "length": 52,
+     "sha256": "e0e85ee8e1237e1a570c7395388516495fe5a3aa3bce748e3d1ffa6c5231b292"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/'valtteri-was-a-real-gentleman'-hamilton-reflects-on-mercedes-team-strategy.1YDUvX7D4MQOASsuokGuGo",
+     "offset": 1119,
+     "length": 166,
+     "sha256": "70c5d29795b7629089a1e083262020c53efc6722bdc630d49794e3046ce78210"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "radio exchange, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/'valtteri-was-a-real-gentleman'-hamilton-reflects-on-mercedes-team-strategy.1YDUvX7D4MQOASsuokGuGo",
+      "offset": 1359,
+      "length": 38,
+      "sha256": "222d8c94d4cf951f4d8896cfdee06af7b40ee898fa3c7a3f1597688bf30258a5"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/'valtteri-was-a-real-gentleman'-hamilton-reflects-on-mercedes-team-strategy.1YDUvX7D4MQOASsuokGuGo",
+      "offset": 1427,
+      "length": 52,
+      "sha256": "e0e85ee8e1237e1a570c7395388516495fe5a3aa3bce748e3d1ffa6c5231b292"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/'valtteri-was-a-real-gentleman'-hamilton-reflects-on-mercedes-team-strategy.1YDUvX7D4MQOASsuokGuGo",
+      "offset": 1119,
+      "length": 166,
+      "sha256": "70c5d29795b7629089a1e083262020c53efc6722bdc630d49794e3046ce78210"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "8c482f56a638ea3e": {
+   "en": "Toto Wolff, the team boss, admitted it was deflating but spoke of a harsh reality: a chance to add ten points to the title lead had to be taken.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/24846297/harsh-realities-toto-wolff-explains-mercedes-team-orders-russia",
+     "offset": 6263,
+     "length": 207,
+     "sha256": "17dfad8f2f91e31233026a8ae35f398d3c15ac7ea6661d8020f02d317912f424"
+    },
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/24846297/harsh-realities-toto-wolff-explains-mercedes-team-orders-russia",
+     "offset": 6979,
+     "length": 55,
+     "sha256": "7d578fe989cda3c0d3cb95016b4a7f4dc14f50a63214bb2d81f7ce424c98832f"
+    },
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/24846297/harsh-realities-toto-wolff-explains-mercedes-team-orders-russia",
+     "offset": 7047,
+     "length": 224,
+     "sha256": "1609f82cb8b6b5a8aab178fac90e7b3927d902889089ab8b05903a677d7721dc"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Wolff's own words",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/24846297/harsh-realities-toto-wolff-explains-mercedes-team-orders-russia",
+      "offset": 6263,
+      "length": 207,
+      "sha256": "17dfad8f2f91e31233026a8ae35f398d3c15ac7ea6661d8020f02d317912f424"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/24846297/harsh-realities-toto-wolff-explains-mercedes-team-orders-russia",
+      "offset": 6979,
+      "length": 55,
+      "sha256": "7d578fe989cda3c0d3cb95016b4a7f4dc14f50a63214bb2d81f7ce424c98832f"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/24846297/harsh-realities-toto-wolff-explains-mercedes-team-orders-russia",
+      "offset": 7047,
+      "length": 224,
+      "sha256": "1609f82cb8b6b5a8aab178fac90e7b3927d902889089ab8b05903a677d7721dc"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "bdf733a5e1ddeb67": {
+   "en": "Hamilton, who won and now led by 50, called his team-mate \"a real gentleman\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/'valtteri-was-a-real-gentleman'-hamilton-reflects-on-mercedes-team-strategy.1YDUvX7D4MQOASsuokGuGo",
+     "offset": 2125,
+     "length": 83,
+     "sha256": "584aad79ce681d5ab00169e3851d837ceaaf07172c4b0db47b0349bc60794fbc"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/'valtteri-was-a-real-gentleman'-hamilton-reflects-on-mercedes-team-strategy.1YDUvX7D4MQOASsuokGuGo",
+     "offset": 1480,
+     "length": 259,
+     "sha256": "dd2eeaa373cf8a185112b3c0d2aab84cf69d141e22b507fae9855a3f43319ede"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words and official report",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/'valtteri-was-a-real-gentleman'-hamilton-reflects-on-mercedes-team-strategy.1YDUvX7D4MQOASsuokGuGo",
+      "offset": 2125,
+      "length": 83,
+      "sha256": "584aad79ce681d5ab00169e3851d837ceaaf07172c4b0db47b0349bc60794fbc"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/'valtteri-was-a-real-gentleman'-hamilton-reflects-on-mercedes-team-strategy.1YDUvX7D4MQOASsuokGuGo",
+      "offset": 1480,
+      "length": 259,
+      "sha256": "dd2eeaa373cf8a185112b3c0d2aab84cf69d141e22b507fae9855a3f43319ede"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "race_id": "2011-02",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "8222eea6100a8a98": {
+   "en": "Fernando Alonso and Lewis Hamilton met on the Sepang track, and the argument did not end at the flag.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
+     "offset": 2115,
+     "length": 100,
+     "sha256": "461bf47f09e603684494df15f3aea8284ab71982ac3ba66095f0c009834a5e0e"
+    }
+   ],
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "27adb8ad330a6dc1": {
+   "en": "After the race Alonso was given a 20-second penalty for the contact he made while trying to get past.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
+     "offset": 12022,
+     "length": 99,
+     "sha256": "f7325695eb541e4dcd4334620d089e4b5b9f0caf0298214d26ceeb9057ffeb5c"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
+      "offset": 12022,
+      "length": 99,
+      "sha256": "f7325695eb541e4dcd4334620d089e4b5b9f0caf0298214d26ceeb9057ffeb5c"
+     },
+     {
+      "url": "https://www.racefans.net/?p=44609",
+      "offset": 740,
+      "length": 400,
+      "sha256": "a67e07a399ff08db64d25b52206ac7f487d2cc652ab7cdddd43838333d71f79b"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "40f0f070e4e85c61": {
+   "en": "The two penalties did not weigh equally: Hamilton dropped from seventh to eighth, while Alonso remained sixth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
+     "offset": 10160,
+     "length": 91,
+     "sha256": "52a0f758a279a0fa37e481f0666aae4c230649fb4e5d987ee5413bef41ffe1fe"
+    },
+    {
+     "url": "https://www.irishexaminer.com/sport/arid-30500704.html",
+     "offset": 748,
+     "length": 202,
+     "sha256": "eb4e9e389bcd14d2ff021e64e94acb2663b557a924f5eb20d4fd4bcab1b894d3"
+    },
+    {
+     "url": "https://www.irishexaminer.com/sport/arid-30500704.html",
+     "offset": 1414,
+     "length": 110,
+     "sha256": "f356768619c77b5ececbde6bc43d19ef12bb384e7abcb07e026ddc06d2af9e6f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
+      "offset": 10160,
+      "length": 91,
+      "sha256": "52a0f758a279a0fa37e481f0666aae4c230649fb4e5d987ee5413bef41ffe1fe"
+     },
+     {
+      "url": "https://www.irishexaminer.com/sport/arid-30500704.html",
+      "offset": 748,
+      "length": 202,
+      "sha256": "eb4e9e389bcd14d2ff021e64e94acb2663b557a924f5eb20d4fd4bcab1b894d3"
+     },
+     {
+      "url": "https://www.irishexaminer.com/sport/arid-30500704.html",
+      "offset": 1414,
+      "length": 110,
+      "sha256": "f356768619c77b5ececbde6bc43d19ef12bb384e7abcb07e026ddc06d2af9e6f"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "4e0d11e08ec1a987": {
+   "en": "Alonso said the contact had perhaps cost him a podium; Hamilton said he had known a penalty was coming.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishexaminer.com/sport/arid-30500704.html",
+     "offset": 1525,
+     "length": 37,
+     "sha256": "2bc3ef1199622f087077c804e071f07e8598af3d067f7506671c006552761ee7"
+    },
+    {
+     "url": "https://thenationalnews.com/sport/alonso-and-hamilton-penalised-after-malaysia-gp-collison-1.414631",
+     "offset": 3281,
+     "length": 49,
+     "sha256": "973e22986883a37e693e17585170db2ff55424d3ef11f038bdb1824980aee0d9"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the drivers' own words quoted in race-day press reports",
+    "evidence": [
+     {
+      "url": "https://www.irishexaminer.com/sport/arid-30500704.html",
+      "offset": 1525,
+      "length": 37,
+      "sha256": "2bc3ef1199622f087077c804e071f07e8598af3d067f7506671c006552761ee7"
+     },
+     {
+      "url": "https://thenationalnews.com/sport/alonso-and-hamilton-penalised-after-malaysia-gp-collison-1.414631",
+      "offset": 3281,
+      "length": 49,
+      "sha256": "973e22986883a37e693e17585170db2ff55424d3ef11f038bdb1824980aee0d9"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "eb77acc64e47a552": {
+   "en": "Sebastian Vettel won, his second victory in two races.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "07def0a1316ee050": {
+   "en": "Hamilton received the same 20 seconds, but for a different offence: he had changed direction more than once while defending his position.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://thenationalnews.com/sport/alonso-and-hamilton-penalised-after-malaysia-gp-collison-1.414631",
+     "offset": 1721,
+     "length": 155,
+     "sha256": "c0c7431bfc0c1c0c74a79bcc71f60824f2e6184d3851a723bbe9f901a18a3246"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
+     "offset": 12122,
+     "length": 106,
+     "sha256": "2cba8db06e6cdd5ac53946e546da7fbac6411147e10736039186a86152d22f5a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://thenationalnews.com/sport/alonso-and-hamilton-penalised-after-malaysia-gp-collison-1.414631",
+      "offset": 1721,
+      "length": 155,
+      "sha256": "c0c7431bfc0c1c0c74a79bcc71f60824f2e6184d3851a723bbe9f901a18a3246"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
+      "offset": 12122,
+      "length": 106,
+      "sha256": "2cba8db06e6cdd5ac53946e546da7fbac6411147e10736039186a86152d22f5a"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

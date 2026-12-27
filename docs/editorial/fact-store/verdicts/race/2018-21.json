@@ -1,0 +1,117 @@
+{
+ "race_id": "2018-21",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "b9050869c2bd16b7": {
+   "en": "Fernando Alonso's last race of a painful four years with McLaren, and one the paddock treated as a goodbye, ended just outside the points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/11424784/lewis-hamilton-v-sebastian-vettel-the-story-of-the-f1-2018-title-race",
+     "offset": 22752,
+     "length": 212,
+     "sha256": "05e8731d534b7e7182d4c01d10b29b519d456839b63d2a69ec8a61670ca7fd67"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2018-abu-dhabi-grand-prix/",
+     "offset": 10126,
+     "length": 73,
+     "sha256": "7c543df4180a1c0e5966e1c10f00aff0a0b63ad62edb108e7a1a31d241dbec7d"
+    }
+   ],
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27"
+  },
+  "3951df16e6d512aa": {
+   "en": "The fifteen seconds were added to the time of a man who had started 15th and was classified 11th, a lap behind.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-abu-dhabi-grand-prix/",
+     "offset": 11455,
+     "length": 100,
+     "sha256": "19d0eb3c2d99c3ec8cc731205b334600f5c3bd715f4c2dde8b103faa126a182d"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, named in the sentence right before",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-abu-dhabi-grand-prix/",
+      "offset": 11455,
+      "length": 100,
+      "sha256": "19d0eb3c2d99c3ec8cc731205b334600f5c3bd715f4c2dde8b103faa126a182d"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e33400d7d9f3e7be": {
+   "en": "It was an evening of several farewells: Daniel Ricciardo was driving his final race for Red Bull, and Carlos Sainz his last for Renault.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-abu-dhabi-grand-prix/",
+     "offset": 9888,
+     "length": 135,
+     "sha256": "e08deec8d8a8f0a72f36627a2741b9d676d5befb44d177158ce8eaa9fa2e7fdd"
+    }
+   ],
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27"
+  },
+  "20464db746d3f5a7": {
+   "en": "Lewis Hamilton, already champion, won from pole, his 11th victory of the year.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-abu-dhabi-grand-prix/",
+     "offset": 9765,
+     "length": 122,
+     "sha256": "6df6403011b6cd9acddc0a766b3943c56dc8deb61a55b1a122e37ce5ed38e116"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27"
+  },
+  "0588f8bc938332b6": {
+   "en": "On the way there, as the site Formula One History records, he ran off the circuit to his own benefit three times, and each offence cost him five seconds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-abu-dhabi-grand-prix/",
+     "offset": 11455,
+     "length": 100,
+     "sha256": "19d0eb3c2d99c3ec8cc731205b334600f5c3bd715f4c2dde8b103faa126a182d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-abu-dhabi-grand-prix/",
+      "offset": 11455,
+      "length": 100,
+      "sha256": "19d0eb3c2d99c3ec8cc731205b334600f5c3bd715f4c2dde8b103faa126a182d"
+     }
+    ],
+    "checker": "race-confirm-23",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

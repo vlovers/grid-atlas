@@ -1,0 +1,510 @@
+{
+ "race_id": "2015-10",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "b885ffff55108c20": {
+   "en": "Formula 1 came to the Hungaroring in mourning. Jules Bianchi had died in July of the injuries he suffered at the previous autumn's Japanese Grand Prix, and tributes to him preceded the race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+     "offset": 13269,
+     "length": 139,
+     "sha256": "da6fae0460018a2f43b37ffd247a69f5ed9cf67352c07b43165163a931575f49"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 2191,
+     "length": 96,
+     "sha256": "69577caaefe68559d24049a021ff49205166133319d6e29acd1d463cce7047c7"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+      "offset": 13269,
+      "length": 139,
+      "sha256": "da6fae0460018a2f43b37ffd247a69f5ed9cf67352c07b43165163a931575f49"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+      "offset": 2191,
+      "length": 96,
+      "sha256": "69577caaefe68559d24049a021ff49205166133319d6e29acd1d463cce7047c7"
+     },
+     {
+      "url": "https://www.euronews.com/2015/07/18/formula-1-driver-jules-bianchi-dies-in-france",
+      "offset": 0,
+      "length": 460,
+      "sha256": "1a3ce1e980f0a7bebe33e5303c9d6687f6f3db7f0ede6315a1ab73b8843d4c35"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0747b71d190c4d27": {
+   "en": "What followed on Sunday was anything but quiet, and by the end of it Sebastian Vettel had won for Ferrari.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 2056,
+     "length": 134,
+     "sha256": "6f68ecab35a516ccdd9ed16b010f09fac3352fba0d35935cf165fa8c6cc28498"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 9456,
+     "length": 58,
+     "sha256": "deac37fb26087afd43d3e449f2371d88aec4b5431f9de514c51057103ae76f96"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "f0f8c8a0c435e2a1": {
+   "en": "Lewis Hamilton had arrived 17 points ahead of Nico Rosberg, and the two of them filled the front row.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 3077,
+     "length": 114,
+     "sha256": "8a77d5a43ab251b1ddec382959a40853b31b3178fb9c3ccb4ab501152ae876fd"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "6a0315e24c1d7acf": {
+   "en": "Until then the weekend had been Hamilton's: quickest in all three practice sessions, then on pole by almost six tenths of a second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 3669,
+     "length": 113,
+     "sha256": "2740d865aba12d438aeb847028d573832a0e9cf8a0619d729fb1343aa8859e27"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 3870,
+     "length": 184,
+     "sha256": "88644d3a52b3a960a9e152b2945578d8fec721744a356ece1c12fa4aea3e3b86"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 4262,
+     "length": 116,
+     "sha256": "3391022cf41fe3d5a76a6b9d34f4777a251885b2fcdb6b665fa31071d37d717f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "a451877c3bc002bc": {
+   "en": "The weekend had already had one fright: in Friday practice Sergio Pérez's Force India hit the barriers and overturned. He was unhurt.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 3454,
+     "length": 138,
+     "sha256": "3ff20a0625303f22b4b55a41eaa9b0f0fe5a6c2a4875c13b20606e8d8a801d64"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 3593,
+     "length": 75,
+     "sha256": "60a0a2804481a46f0bbd11f5478404c2b335ddfcd74c0f39671b370152f686fd"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+      "offset": 3454,
+      "length": 138,
+      "sha256": "3ff20a0625303f22b4b55a41eaa9b0f0fe5a6c2a4875c13b20606e8d8a801d64"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+      "offset": 3593,
+      "length": 75,
+      "sha256": "60a0a2804481a46f0bbd11f5478404c2b335ddfcd74c0f39671b370152f686fd"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+      "offset": 8056,
+      "length": 510,
+      "sha256": "f55d8322e18d05184dff92a474ba5a0113298fad5173152c2554b08ef22fae61"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "9ac67f8b9f86a63c": {
+   "en": "The team sat out the next session while it investigated, and returned on Saturday with a modified suspension that the stewards had cleared.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 3783,
+     "length": 86,
+     "sha256": "646e90bdb4b2d9f1616fbb8d21ec2ea93814828a1350db75a9182cab8c7e0bd9"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 4159,
+     "length": 102,
+     "sha256": "a04a2016078b8ef330cdd8401ceac5c602e75674fac60591c57910571592d541"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "b237ec56742f167a": {
+   "en": "The race turned upside down within seconds. The two Ferraris, Vettel's and Kimi Räikkönen's, stormed by the Mercedes pair, which had fluffed another start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 8824,
+     "length": 68,
+     "sha256": "09f49c25a2e1e878fc427df75019df1c685c6d09a003c5e9526c6db329a1b9bf"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+     "offset": 3342,
+     "length": 226,
+     "sha256": "6f198df9eade69e1519268b9c5b1d4e9ef574d52c4d91cb139e6d2b04944fa5a"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "c4c0625f56f4d045": {
+   "en": "Hamilton, trying to make up the loss, ran off the road and dropped far down the order.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 8893,
+     "length": 127,
+     "sha256": "bf047fd77c24edd99d41093e9c8854d495d648a26bb8021711f45f591de5148b"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "dac4e50d7d688634": {
+   "en": "The two red cars built a commanding lead, and for much of the afternoon a Ferrari one-two looked the likely result.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 8893,
+     "length": 127,
+     "sha256": "bf047fd77c24edd99d41093e9c8854d495d648a26bb8021711f45f591de5148b"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "694b51635c9a5fef": {
+   "en": "Then things began to break. Räikkönen's energy recovery system, which stores the power gathered under braking and from the exhaust and hands it back to the engine, started to fail.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 9021,
+     "length": 129,
+     "sha256": "835ed613f74ba4b7682082ce4ca560970fa2cc602b1e575057f48890a910197f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 9319,
+     "length": 136,
+     "sha256": "83837cb60a19cb230e96c2623a52211747f22f866cb807d87608e13a7f76b560"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "600a6cdbba9d0be8": {
+   "en": "On the Force India of Nico Hülkenberg the front wing gave way and sent him into the barriers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 9021,
+     "length": 129,
+     "sha256": "835ed613f74ba4b7682082ce4ca560970fa2cc602b1e575057f48890a910197f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 1987,
+     "length": 68,
+     "sha256": "c55cd29c29c88ced779d27827aa0558f36bb00be2a1e8c8ef4056e8d393bfa6b"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "b76f30f49ea4e58f": {
+   "en": "The safety car came out and wiped away everything Vettel had built.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 9151,
+     "length": 71,
+     "sha256": "210ac2d234b0a5a5331a6b7fb39e50edc7f698997a60e928334c6feb29eb500b"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "52ca90fc3e363aa3": {
+   "en": "What remained was a short, rough contest. When racing resumed, Hamilton ran into Daniel Ricciardo and was given a drive-through, a trip down the pit lane at the speed limit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 9151,
+     "length": 71,
+     "sha256": "210ac2d234b0a5a5331a6b7fb39e50edc7f698997a60e928334c6feb29eb500b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 9223,
+     "length": 95,
+     "sha256": "684ef38c966f27797b8dcae881cabd25249d394a5d579550f4309e4edd23b240"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "134353040621dc42": {
+   "en": "Rosberg then touched Ricciardo too and was left with a puncture. Räikkönen's ailing car finally gave up.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 9319,
+     "length": 136,
+     "sha256": "83837cb60a19cb230e96c2623a52211747f22f866cb807d87608e13a7f76b560"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "60d0eb43347d70c3": {
+   "en": "Hamilton went through the pit lane six times before the afternoon was over, Rosberg five, and even the winner four.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "f4b600f62ef1e285": {
+   "en": "Vettel kept his head in front to the end. Behind him came the Red Bulls of Daniil Kvyat and Ricciardo, Kvyat in second although ten seconds had been added for exceeding track limits.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 9456,
+     "length": 58,
+     "sha256": "deac37fb26087afd43d3e449f2371d88aec4b5431f9de514c51057103ae76f96"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 11285,
+     "length": 74,
+     "sha256": "bb1c32ec7782e5caed14a7dfee9621fc686289572cba3fa72986825c1f702468"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "14d8baaefffac416": {
+   "en": "Ricciardo was still pushing hard at the very end and set the fastest lap of the race on lap 68 of 69.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 11452,
+     "length": 65,
+     "sha256": "4d07ac81b33dcfa7f4bf0ba438c1eda62884bcf08bdc8e9610addb2e475fbb60"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "f152db2e9f72ad60": {
+   "en": "Max Verstappen was fourth and Fernando Alonso, from 15th on the grid, fifth in a McLaren that usually struggled for power: this twisty circuit reduced the handicap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 9515,
+     "length": 117,
+     "sha256": "d40f14f9aab88a631a71956ba2fce1dbd2bfc34512b73a0e70090ed92c0d4a65"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 4055,
+     "length": 103,
+     "sha256": "8074da59ae0a5e885794dca46e42d2f555f21f2ed61d8e8f0ca7472d2fc68d65"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "959cf06e54ced541": {
+   "en": "Jenson Button took ninth, so both of the struggling McLarens scored, and Alonso had got there despite stopping on the track in qualifying.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 7357,
+     "length": 95,
+     "sha256": "f43b7f76b223189c076d363704640bc7445119bc504d1abd827eea1ae8f3fe4b"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "b1fcdb2135407f1b": {
+   "en": "It was the only race of 2015 won from outside the front row: Vettel had started third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/features/2015/12/f1-2015-winners-and-losers.html",
+     "offset": 13148,
+     "length": 107,
+     "sha256": "20c809efe7d4c64decde9ea02487c2e46b71e843a9da86c46ea3aba7be307349"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "21f77d530ef61b9d": {
+   "en": "Red Bull's double podium turned out to be the high point of its season, and Kvyat's first ever. The RB11 had been modified here and became more predictable.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+     "offset": 8254,
+     "length": 99,
+     "sha256": "ac8977e72956d0964bfff92869261dcfa94991b62ff84c84ebd3e286d216d9fb"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+     "offset": 8901,
+     "length": 232,
+     "sha256": "b2df6a47de6bc23e2f6cd4df15a474f21d99c4efc0eff5476823cc1ad2cb222d"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+     "offset": 9134,
+     "length": 213,
+     "sha256": "4c5e59557c73de0b48a40357fbef1854633fec36f06304aeb7405858abd5432c"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "3a9178171ba18333": {
+   "en": "For Ferrari it was a second win of the year, and Formula1.com would credit James Allison's technical direction and Vettel's fresh energy for the revival.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/features/2015/12/f1-2015-winners-and-losers.html",
+     "offset": 1946,
+     "length": 192,
+     "sha256": "200425b39998a6b64bba2a7ae394a0ce65a92f9a948ccf56cbeb7c1b11158f38"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "0029537c8a205011": {
+   "en": "Hamilton, sixth after all his troubles, still left with a bigger lead than he had brought, 21 points, because Rosberg was only eighth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+     "offset": 9633,
+     "length": 68,
+     "sha256": "176c844bb9b112018ffe7f09e166bcfd1860608aeea0ec85e507c794f2170b89"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+     "offset": 3569,
+     "length": 286,
+     "sha256": "692122f38cbdcbc6b16b8929aa2b408c29da3376adfd8ea16c5e9afb728d0b9d"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "f9c3778c582862ea": {
+   "en": "The talk about safety did not end that weekend. Bianchi's death, and that of Justin Wilson from head injuries suffered in an IndyCar race in August, put closed cockpits on the agenda.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+     "offset": 13409,
+     "length": 208,
+     "sha256": "b9e5560116778d92b3665cb95757c9453774a7816e1c4e3c98be7dbf0a798fc6"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+      "offset": 13409,
+      "length": 208,
+      "sha256": "b9e5560116778d92b3665cb95757c9453774a7816e1c4e3c98be7dbf0a798fc6"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/20111099/what-halo-why-being-introduced-f1-2018",
+      "offset": 7322,
+      "length": 505,
+      "sha256": "7d273d32aea2ae6ae50571576169ddf0dcfa752b37c8a8461f68be3c47bd2605"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

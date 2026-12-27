@@ -1,0 +1,91 @@
+{
+ "race_id": "2015-05",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "0907cf56190078e9": {
+   "en": "During a tyre change one mechanic stands straight in front of the arriving car, ready to lift its nose on a jack.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+     "offset": 4346,
+     "length": 177,
+     "sha256": "336fe8ad253e1f7c2e58ea092b241cf01984c06186b57f9876be98a3b5ea89df"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "aba0dd287b2054c8": {
+   "en": "In Spain that job belonged, at Lotus, to a man who learned what happens when the driver misses his marks.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+     "offset": 4346,
+     "length": 177,
+     "sha256": "336fe8ad253e1f7c2e58ea092b241cf01984c06186b57f9876be98a3b5ea89df"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "a02bc94839e30693": {
+   "en": "Romain Grosjean overshot them and ran into him, in what Formula1.com tactfully called a “delicate” spot. The mechanic was evidently in need of an ice pack.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+     "offset": 4346,
+     "length": 177,
+     "sha256": "336fe8ad253e1f7c2e58ea092b241cf01984c06186b57f9876be98a3b5ea89df"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+     "offset": 4524,
+     "length": 32,
+     "sha256": "6a5242b98e9008bb225c44f7a999a4cd38ca8b8ee15a2c4e2cfe4b44fad383db"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula1.com is named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+      "offset": 4346,
+      "length": 177,
+      "sha256": "336fe8ad253e1f7c2e58ea092b241cf01984c06186b57f9876be98a3b5ea89df"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+      "offset": 4524,
+      "length": 32,
+      "sha256": "6a5242b98e9008bb225c44f7a999a4cd38ca8b8ee15a2c4e2cfe4b44fad383db"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "a91e4c3dd2fafda8": {
+   "en": "Grosjean still finished eighth, in the points. At the front Nico Rosberg won from pole, his first victory of the season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-spanish-grand-prix/",
+     "offset": 2006,
+     "length": 104,
+     "sha256": "94526c880ae71159d1d01777e876f585b60936175d63543008e398d0c9dae7c6"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

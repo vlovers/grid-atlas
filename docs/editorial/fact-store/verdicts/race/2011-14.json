@@ -1,0 +1,128 @@
+{
+ "race_id": "2011-14",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "a9e21a60c601f2bc": {
+   "en": "Sebastian Vettel won under the floodlights from pole, and the arithmetic afterwards was almost comic.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+     "offset": 2007,
+     "length": 98,
+     "sha256": "0c4f614f5feec1490f5ec56987352ea303779bfc22277141eb8fa464d21892d3"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "1dea7b88ad5483f5": {
+   "en": "The win had taken almost two hours and three stops, and Jenson Button had set the fastest lap while chasing him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+     "offset": 10120,
+     "length": 90,
+     "sha256": "91e4c4c46f84418cf3682b190f2c18ef27a2104bc18a7d374c4bb9d1bee87558"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "993e9d959f06e4c8": {
+   "en": "Vettel's lead over Button, who finished 1.7 seconds behind him, was now 124 points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+     "offset": 10312,
+     "length": 90,
+     "sha256": "d7d2960c7a66ced40cb24a484e84265e9956bfa6077e64afb9410c9e8af682f0"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "fcd305e838c9e4a2": {
+   "en": "A safety car, called after Michael Schumacher ran into Sergio Pérez, had closed the field up, but backmarkers between the leader and Button at the restart let Vettel build a margin again.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+     "offset": 9910,
+     "length": 116,
+     "sha256": "91a072dc2faa326cc75690ffd42145eff508cc4567a329b97d255ef3bb4d1413"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+     "offset": 10027,
+     "length": 92,
+     "sha256": "87adeb59809f31949c77f792baf7f583284a7789e2f8d482d0a3ef03c17128aa"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing collision and safety car, no injury or ruling",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+      "offset": 9910,
+      "length": 116,
+      "sha256": "91a072dc2faa326cc75690ffd42145eff508cc4567a329b97d255ef3bb4d1413"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+      "offset": 10027,
+      "length": 92,
+      "sha256": "87adeb59809f31949c77f792baf7f583284a7789e2f8d482d0a3ef03c17128aa"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "d6591821d8704d41": {
+   "en": "Five races remained, and the most anyone could still score in them was 125.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+     "offset": 10312,
+     "length": 90,
+     "sha256": "d7d2960c7a66ced40cb24a484e84265e9956bfa6077e64afb9410c9e8af682f0"
+    }
+   ],
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "94113e2ed65b087e": {
+   "en": "One point now separated him from a second world title.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+     "offset": 2007,
+     "length": 98,
+     "sha256": "0c4f614f5feec1490f5ec56987352ea303779bfc22277141eb8fa464d21892d3"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+     "offset": 10312,
+     "length": 90,
+     "sha256": "d7d2960c7a66ced40cb24a484e84265e9956bfa6077e64afb9410c9e8af682f0"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

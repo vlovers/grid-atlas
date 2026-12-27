@@ -1,0 +1,64 @@
+{
+ "race_id": "2011-13",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "f26d3e971690631c": {
+   "en": "Lewis Hamilton started second at Monza, and for a long stretch of the afternoon his race was about one car in front: Michael Schumacher's Mercedes.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-italian-grand-prix/",
+     "offset": 2132,
+     "length": 102,
+     "sha256": "4146e81b58a9a4363dd5e9f07d6d720e90d38c703dfd5a7d9b2a695a2f56adc0"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "f9e09e31d21dd8dd": {
+   "en": "The Mercedes was so quick in a straight line that the McLaren could not easily get by.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-italian-grand-prix/",
+     "offset": 10027,
+     "length": 91,
+     "sha256": "158e55f5ad0db9bac12402a9a039014454bcdc29fe352f32c5bbe0bc1553b867"
+    }
+   ],
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "4a22c7f02af3df9f": {
+   "en": "Hamilton, who set the fastest lap one from the end, finished fourth, half a second short of Alonso and the podium.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "ef40de57bbe0dcc1": {
+   "en": "Yet a way through existed: his team-mate Jenson Button got past both Hamilton and Schumacher, then overtook Fernando Alonso for second place.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-italian-grand-prix/",
+     "offset": 10027,
+     "length": 91,
+     "sha256": "158e55f5ad0db9bac12402a9a039014454bcdc29fe352f32c5bbe0bc1553b867"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2011-italian-grand-prix/",
+     "offset": 10119,
+     "length": 102,
+     "sha256": "aa5f939ac8f2ba29366c0e51e2617f1faccd2ac85ea3ccba309bc75bffab8b4f"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

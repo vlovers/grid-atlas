@@ -1,0 +1,149 @@
+{
+ "race_id": "2019-21",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "a18bcd9a6c260bbe": {
+   "en": "Charles Leclerc's third place in Abu Dhabi came with a question about what was in his tank.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-abu-dhabi-grand-prix/",
+     "offset": 10592,
+     "length": 106,
+     "sha256": "feb40366de11c1ae8f0e5bb61145cac58ae6989231cf6dfe44276a244ca53c01"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com report at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-decision.4wfSrpLehif5wg2TZqoS0G",
+      "offset": 0,
+      "length": 460,
+      "sha256": "94ce4ded0a96986ab37d48af682ff654f0d5670fa42f831f0fbeebbefd5fecaa"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "69c10d32456f02ce": {
+   "en": "At the front Lewis Hamilton, champion for the sixth time, won from pole, led every lap and set the fastest one, the full set known as a grand slam.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-abu-dhabi-grand-prix/",
+     "offset": 2254,
+     "length": 190,
+     "sha256": "232c14930cb48b6da29af620de8e179290d803e6ad436af2480c5ec374633d30"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2019-abu-dhabi-grand-prix/",
+     "offset": 10414,
+     "length": 118,
+     "sha256": "e24c08b27ceece3337e8bb6b278e456aed4a86b2e08f72b4af9bb42c7d255339"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "f7dbf0b3ca13f43f": {
+   "en": "The team was fined, and the result stood.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-abu-dhabi-grand-prix/",
+     "offset": 10592,
+     "length": 106,
+     "sha256": "feb40366de11c1ae8f0e5bb61145cac58ae6989231cf6dfe44276a244ca53c01"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2019-abu-dhabi-grand-prix/",
+      "offset": 10592,
+      "length": 106,
+      "sha256": "feb40366de11c1ae8f0e5bb61145cac58ae6989231cf6dfe44276a244ca53c01"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-decision.4wfSrpLehif5wg2TZqoS0G",
+      "offset": 1116,
+      "length": 367,
+      "sha256": "2f436e717638d2aa5bfb277894fb5be6fc2aa95f78781c1bbba81cd9fb171c66"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "d48e956084a1f715": {
+   "en": "It mattered: Valtteri Bottas, who had started twentieth after engine changes, finished less than a second behind him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-abu-dhabi-grand-prix/",
+     "offset": 3842,
+     "length": 68,
+     "sha256": "b51bc5ba25e0f2e51b23c81f3ae4771eaa44d2c973095c557dcb869ae8020e0f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "06933ec13760ca24": {
+   "en": "The amount of fuel Ferrari had declared for Leclerc's car differed by 4.88 kg from what the FIA measured; the team boss, Mattia Binotto, had said beforehand that he was relaxed about the inquiry.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/ferrari-decision.4wfSrpLehif5wg2TZqoS0G",
+     "offset": 1089,
+     "length": 136,
+     "sha256": "f3894330e7985fb6bb5cbb705e1916be77d982d4f5ec45c9d3291c2c9521813f"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/ferrari-decision.4wfSrpLehif5wg2TZqoS0G",
+     "offset": 1364,
+     "length": 93,
+     "sha256": "c46d31f136f321456bbc6c35fd39c9611d2fda0daa86c9c52a34fe28d2a270a7"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-53",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time, with the FIA figure and Binotto's words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-decision.4wfSrpLehif5wg2TZqoS0G",
+      "offset": 1089,
+      "length": 136,
+      "sha256": "f3894330e7985fb6bb5cbb705e1916be77d982d4f5ec45c9d3291c2c9521813f"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-decision.4wfSrpLehif5wg2TZqoS0G",
+      "offset": 1364,
+      "length": 93,
+      "sha256": "c46d31f136f321456bbc6c35fd39c9611d2fda0daa86c9c52a34fe28d2a270a7"
+     }
+    ],
+    "checker": "race-confirm-24",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}
