@@ -224,7 +224,40 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-9",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "retirement announcement and contract terms, told neutrally",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+      "offset": 847,
+      "length": 139,
+      "sha256": "0b3f85c757ca87e30e72041b77b398798e7553741a4b0ec9b3d899bcc22040f2"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+      "offset": 987,
+      "length": 23,
+      "sha256": "71dd87133f95161e28ea17d982ce20eebb140898556a9a39a70d4740e571c8fe"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+      "offset": 1071,
+      "length": 101,
+      "sha256": "a1547a9ad1e2031c458ca9022bfd3a822df901d692b0dcc7c9ada706d57b0c47"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+      "offset": 1198,
+      "length": 89,
+      "sha256": "08389257bd62458f6407d051b7fc2324d17628b78b90ce63e3da1a1191322cca"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "074dc83b8e9672db": {
    "en": "A deal had been agreed before the race in Hungary, he said, and three days after it he was told that Ayrton Senna would drive for nothing and that he must take far less money.",
@@ -245,7 +278,28 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-9",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mansell's own statement, quoted and attributed to him",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+      "offset": 2029,
+      "length": 175,
+      "sha256": "586fd77cd9c978cd62e05926dd440dbb9572f7bab1699e63724225cf0df6639e"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+      "offset": 2330,
+      "length": 329,
+      "sha256": "27128f4c1233270b760432c0453f91c95362f6dc701e57d91bac4d9ada179ba0"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "5a75cdd5a93e0e94": {
    "en": "Frank Williams had not yet answered in public; Motor Sport's opinion was that, by refusing the contract he was offered in May and misreading where the money was heading, Mansell had brought his plight on himself.",
@@ -266,7 +320,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-confirm-9",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's opinion written at the time (October 1992), attributed to it",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1992/16/a-weekend-of-surprises/",
+      "offset": 2485,
+      "length": 302,
+      "sha256": "4981d3a534b4cb73ae74ab78453f10f8d4e90d030282f99c3b71814670197f2f"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+      "offset": 7174,
+      "length": 78,
+      "sha256": "bc3649a5ec5fe0010903f7c6b824cf9d90cbb1f68ed4fb5006170125b7a7b985"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "7cf628d093cfb49c": {
    "en": "Mansell himself explained it otherwise: he knew how dearly Patrese wanted to win at home, let him by and \"rode shotgun\" for him.",

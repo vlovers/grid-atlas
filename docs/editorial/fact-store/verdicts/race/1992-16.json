@@ -217,8 +217,8 @@
    "checker": "race-checker-37",
    "checked_on": "2026-12-27"
   },
-  "4b0589911320ea25": {
-   "en": "A later Motor Sport article has Senna misjudging his braking for the last corner and losing the tail of the McLaren; both cars were out.",
+  "a97ea29e51bb02a3": {
+   "en": "Both cars were out.",
    "verdict": "supported",
    "evidence": [
     {
@@ -228,10 +228,24 @@
      "sha256": "d127336419d81f616dd70d465160bbe0364f9fc3ae79337bac53fe100cd52140"
     }
    ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-confirm-9",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-28",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "blame for the collision rests on one later article; only the outcome is kept",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/mansell-vs-senna-greatest-battles-of-the-drivers-born-to-compete",
+      "offset": 7818,
+      "length": 200,
+      "sha256": "d127336419d81f616dd70d465160bbe0364f9fc3ae79337bac53fe100cd52140"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

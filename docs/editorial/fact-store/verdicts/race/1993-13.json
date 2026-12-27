@@ -65,7 +65,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1993.html",
+      "offset": 3172,
+      "length": 131,
+      "sha256": "a828b4e8d4f6cc626d6bb48063f83a8314be6fffb3d1601cae0f55fb447f7d66"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1993-italian-grand-prix/",
+      "offset": 13715,
+      "length": 186,
+      "sha256": "e1acffedf599b9671068976cb0144c8001993550d07f9dcf346b11cdd5e0c472"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "53fa0028daaf10c9": {
    "en": "Qualifying had already brought a fright, when Gerhard Berger, after a misunderstanding with teammate Jean Alesi, hit the barriers at 203 mph (327 km/h) and returned to race.",
@@ -86,7 +106,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1993.html",
+      "offset": 947,
+      "length": 175,
+      "sha256": "5c5dafe55384bf21e18f8f7f46afe0d113ac1d00f314b347e941d77ac75f7b75"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1993-italian-grand-prix/",
+      "offset": 11490,
+      "length": 88,
+      "sha256": "33f97ea0e57c2a4dcab85027ef83bf60a1507dec246f60a09e679c2f6e875c05"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "8fc4c34b1e40cec2": {
    "en": "The race had been rough from the start, with a first-chicane pile-up that put out both Footworks, both Jordans and JJ Lehto, and ended Marco Apicella's only Grand Prix almost as soon as it began.",

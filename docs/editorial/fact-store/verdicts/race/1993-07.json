@@ -165,7 +165,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=349",
+      "offset": 3918,
+      "length": 238,
+      "sha256": "91e4e96b00476af67f6fa251e7ce9f160d9ba508046a4292ed8420725f62cef2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2025/60/1993-f1-season-grid-reaches-a-tech-zenith-as-williams-wipes-the-floor",
+      "offset": 1443,
+      "length": 570,
+      "sha256": "32e46e0efc7bb516d2e892527ee6d23efbe30888a1f3438f6ba68a575c40c8a2"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

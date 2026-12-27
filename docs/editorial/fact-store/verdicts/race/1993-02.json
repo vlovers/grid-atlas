@@ -15,7 +15,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "contemporaneous note of Senna's race-by-race agreement",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1993/4/month-motor-sport/",
+      "offset": 4172,
+      "length": 163,
+      "sha256": "f16ea85fa9f0b7542a1f7b6a3a5ed1ca2774913c400f7cfcd9db5ea4be2c17c0"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "2c2e1fefd9a2a5ba": {
    "en": "His home crowd at Interlagos had little reason to expect much, because in qualifying Alain Prost's Williams had beaten him by more than 1.8 seconds.",
@@ -155,7 +170,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
+      "offset": 1049,
+      "length": 173,
+      "sha256": "1e8769a129a9df16c1f025512d021379b7bd2221f58d3bd2475077dd4153d178"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1993-brazilian-grand-prix/",
+      "offset": 13065,
+      "length": 132,
+      "sha256": "7d966e28cd8781d8aa351413e71b6bb317bcee561259852ddf944c5fb7b509e3"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "26d408280addf154": {
    "en": "He rejoined in fourth, just in time for a huge rainstorm.",
@@ -271,27 +306,6 @@
    "checker": "race-checker-38",
    "checked_on": "2026-12-27"
   },
-  "5679325bb53848ac": {
-   "en": "The restart brought another offence, as Jean Alesi was passing cars before he had reached the line, and soon the track was drying under everybody's wet tyres.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
-     "offset": 1854,
-     "length": 163,
-     "sha256": "0c7d7ad178bb7a5eb511e6946bcf94cb43eb33a04b3713c82a0fc332b1ddfc08"
-    },
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
-     "offset": 2032,
-     "length": 94,
-     "sha256": "c5dcbccd3a304dba415195a21034a21c37fd11014e63a48d9cadc45e9fe08fa6"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
-  },
   "1ccd135fc5c8368c": {
    "en": "Johnny Herbert was first in for slicks, and the early call carried his Lotus far up the order.",
    "verdict": "supported",
@@ -338,27 +352,6 @@
      "sha256": "6b3bc70deeb829af9e08c25e43a14ba3595699d61f1f220961ae5a5b2eb853ed"
     }
    ],
-   "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
-  },
-  "bc82c9a44dca27d7": {
-   "en": "Herbert held third for a long while, but Schumacher, delayed when his Benetton fell off its jack and then penalised, charged back and passed both Mark Blundell and the Lotus.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
-     "offset": 1421,
-     "length": 129,
-     "sha256": "1304b0fc4f22ce59e259a3028a147bc92b6b105678407d2c7d6ee5b6ba59d66f"
-    },
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
-     "offset": 2346,
-     "length": 149,
-     "sha256": "aa3690e948007b4cc91935a973566f346ab7c161e401360cf1fc3ff33c16b1bc"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-38",
    "checked_on": "2026-12-27"
   },
@@ -424,7 +417,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "points and the race-by-race agreement",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1993/4/month-motor-sport/",
+      "offset": 4172,
+      "length": 163,
+      "sha256": "f16ea85fa9f0b7542a1f7b6a3a5ed1ca2774913c400f7cfcd9db5ea4be2c17c0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1993/4/month-motor-sport/",
+      "offset": 5946,
+      "length": 163,
+      "sha256": "ce36bfdd2a225834211f0db54029f57defa420e47a8dc53f90d39c7ccd680312"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "65301a974439ba44": {
    "en": "The result mattered off the track as well: grandprix.com writes that Ford began to wonder whether McLaren, rather than its own works-backed Benetton, ought to have the best engines.",
@@ -459,7 +473,112 @@
    ],
    "note": "human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's news diary written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1993/4/month-motor-sport/",
+      "offset": 4944,
+      "length": 172,
+      "sha256": "8638bd045978048388e08d50d901f886f64f839d0af5a2c2fc46dee9902e6516"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1993/4/month-motor-sport/",
+      "offset": 5117,
+      "length": 159,
+      "sha256": "3394e2e1b29327c9ebcc87e4ce227b52f6edcef510d90cde1bd715370fea4536"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "7dcb8cbf6e8c0f76": {
+   "en": "According to grandprix.com, the restart brought another offence, as Jean Alesi was passing cars before he had reached the line, and soon the track was drying under everybody's wet tyres.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
+     "offset": 1854,
+     "length": 163,
+     "sha256": "0c7d7ad178bb7a5eb511e6946bcf94cb43eb33a04b3713c82a0fc332b1ddfc08"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
+     "offset": 2032,
+     "length": 94,
+     "sha256": "c5dcbccd3a304dba415195a21034a21c37fd11014e63a48d9cadc45e9fe08fa6"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-28",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
+      "offset": 1854,
+      "length": 163,
+      "sha256": "0c7d7ad178bb7a5eb511e6946bcf94cb43eb33a04b3713c82a0fc332b1ddfc08"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
+      "offset": 2032,
+      "length": 94,
+      "sha256": "c5dcbccd3a304dba415195a21034a21c37fd11014e63a48d9cadc45e9fe08fa6"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "d4122dc71465a899": {
+   "en": "Herbert held third for a long while, but Schumacher, who according to grandprix.com was delayed when his Benetton fell off its jack and was then penalised, charged back and passed both Mark Blundell and the Lotus.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
+     "offset": 1421,
+     "length": 129,
+     "sha256": "1304b0fc4f22ce59e259a3028a147bc92b6b105678407d2c7d6ee5b6ba59d66f"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
+     "offset": 2346,
+     "length": 149,
+     "sha256": "aa3690e948007b4cc91935a973566f346ab7c161e401360cf1fc3ff33c16b1bc"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-28",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
+      "offset": 1421,
+      "length": 129,
+      "sha256": "1304b0fc4f22ce59e259a3028a147bc92b6b105678407d2c7d6ee5b6ba59d66f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1993.html",
+      "offset": 2346,
+      "length": 149,
+      "sha256": "aa3690e948007b4cc91935a973566f346ab7c161e401360cf1fc3ff33c16b1bc"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

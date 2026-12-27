@@ -22,27 +22,6 @@
    "checker": "race-checker-38",
    "checked_on": "2026-12-27"
   },
-  "a3ad45f846bd84cd": {
-   "en": "His McLaren suddenly bottomed out near Sainte Dévote, the first corner, and hit hard enough to leave the mechanics a big repair job and the driver an injured left thumb.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
-     "offset": 3604,
-     "length": 122,
-     "sha256": "92427b9d4fc3f802bc2c8aefde070cae96941b536e26a9c9de28b29b2cfdf125"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
-     "offset": 3727,
-     "length": 79,
-     "sha256": "42c22963009895691ede82aa1be2a887c8f953682e216a58ef5d1155b2c5b067"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
-  },
   "f13d4eb411dc3bbd": {
    "en": "He returned with the hand bandaged and qualified third, and reached the front only after Alain Prost and Michael Schumacher had run into trouble.",
    "verdict": "supported",
@@ -76,27 +55,6 @@
     }
    ],
    "f1db": "pinned archive row",
-   "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
-  },
-  "5a5be62c3f355af7": {
-   "en": "Prost, on pole, was penalised for jumping the start, then stalled while serving the penalty and fell a lap behind.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
-     "offset": 12697,
-     "length": 61,
-     "sha256": "749a0a98c66880b54a58cf835e41eaeeeb70a96698ca95926b466a63a198af3d"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
-     "offset": 12759,
-     "length": 82,
-     "sha256": "92c8dd95b5cfbd098dfff720253adc0fcad455b3a1f5f4932d4ca0dd2e465471"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-38",
    "checked_on": "2026-12-27"
   },
@@ -220,6 +178,90 @@
    ],
    "checker": "race-checker-38",
    "checked_on": "2026-12-27"
+  },
+  "40ae17f71c8d14ed": {
+   "en": "According to formulaonehistory.com, his McLaren suddenly bottomed out near Sainte Dévote, the first corner, and hit hard enough to leave the mechanics a big repair job and the driver an injured left thumb.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
+     "offset": 3604,
+     "length": 122,
+     "sha256": "92427b9d4fc3f802bc2c8aefde070cae96941b536e26a9c9de28b29b2cfdf125"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
+     "offset": 3727,
+     "length": 79,
+     "sha256": "42c22963009895691ede82aa1be2a887c8f953682e216a58ef5d1155b2c5b067"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-28",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
+      "offset": 3604,
+      "length": 122,
+      "sha256": "92427b9d4fc3f802bc2c8aefde070cae96941b536e26a9c9de28b29b2cfdf125"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
+      "offset": 3727,
+      "length": 79,
+      "sha256": "42c22963009895691ede82aa1be2a887c8f953682e216a58ef5d1155b2c5b067"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "15c74b62e9545e85": {
+   "en": "According to formulaonehistory.com, Prost was penalised for jumping the start, then stalled while serving the penalty and fell a lap behind.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
+     "offset": 12697,
+     "length": 61,
+     "sha256": "749a0a98c66880b54a58cf835e41eaeeeb70a96698ca95926b466a63a198af3d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
+     "offset": 12759,
+     "length": 82,
+     "sha256": "92c8dd95b5cfbd098dfff720253adc0fcad455b3a1f5f4932d4ca0dd2e465471"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-28",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
+      "offset": 12697,
+      "length": 61,
+      "sha256": "749a0a98c66880b54a58cf835e41eaeeeb70a96698ca95926b466a63a198af3d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1993-monaco-grand-prix/",
+      "offset": 12759,
+      "length": 82,
+      "sha256": "92c8dd95b5cfbd098dfff720253adc0fcad455b3a1f5f4932d4ca0dd2e465471"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

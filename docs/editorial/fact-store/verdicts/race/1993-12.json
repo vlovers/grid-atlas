@@ -132,7 +132,52 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
+      "offset": 2830,
+      "length": 37,
+      "sha256": "b734b5371cd56909f15b578820dd24fa42eaddd2629398d373634cb7e5abdad2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
+      "offset": 15468,
+      "length": 189,
+      "sha256": "9a028fd9fffa3372b5f319e8d9c6031873673752e65eb8db4a8c679eb301c0e7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
+      "offset": 15658,
+      "length": 234,
+      "sha256": "27b30459a57a9d8c0ac25b9075b3ae23589d165af610c858872e83f2fbce79a6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1993.html",
+      "offset": 1639,
+      "length": 78,
+      "sha256": "3bdfce4b70c2bace041c3cd8cb2ac8dbb08cba834f09ee868ab580300d8587af"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1993.html",
+      "offset": 1718,
+      "length": 96,
+      "sha256": "c7378c2cd1e2c9897637695fbdf1c2dd20eb4813dc56c5b3bf0b0e4a684b1407"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1993.html",
+      "offset": 1815,
+      "length": 67,
+      "sha256": "4af5c29e09b7d3ca932a987ed98b9187f92b49344ff53da84ae8214807695940"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "1e82ec7cf1031097": {
    "en": "Damon Hill won by less than four seconds, his second victory in a row.",
@@ -224,7 +269,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
+      "offset": 9549,
+      "length": 275,
+      "sha256": "36ee5484127274dd3f3893e6676acabaef161b2881fc8c93faa3cf9a7601d4fb"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1993.html",
+      "offset": 0,
+      "length": 341,
+      "sha256": "0907cbfb35732ad1db744bc8deca2894587c5ce1777e100686ddfb2cdb5c6709"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1993-belgian-grand-prix/",
+      "offset": 13275,
+      "length": 144,
+      "sha256": "fa6113e56ea5475ef374c8b51056ae0574886ac80a3db91f7dd55c1eb2862000"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

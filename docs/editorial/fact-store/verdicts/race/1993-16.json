@@ -37,27 +37,6 @@
    "checker": "race-checker-38",
    "checked_on": "2026-12-27"
   },
-  "9010d1d8f788919b": {
-   "en": "McLaren chose an older version of the Ford engine because its power came in more gently between Adelaide's walls, and Gerhard Berger lost his Saturday times for exceeding the limit of 12 laps.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1993-australian-grand-prix/",
-     "offset": 3938,
-     "length": 109,
-     "sha256": "55c86f3fdca4ff1d4f05bac138d73d08400f347a0e05d2a8287c8866a1866c59"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1993-australian-grand-prix/",
-     "offset": 8103,
-     "length": 125,
-     "sha256": "3713801992f80823807c03a100f0abd4cc9dac7dad5f3f074489260f3d1486b5"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
-  },
   "b1289c8837de6fb3": {
    "en": "Derek Warwick, himself about to make his last start, had missed Friday through illness, and on race morning the drivers paid Prost their respects.",
    "verdict": "supported",
@@ -179,6 +158,48 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-38",
    "checked_on": "2026-12-27"
+  },
+  "ed4682e075d17022": {
+   "en": "McLaren chose an older version of the Ford engine because its power came in more gently between Adelaide's walls, and according to formulaonehistory.com Gerhard Berger lost his Saturday times for exceeding the limit of 12 laps.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1993-australian-grand-prix/",
+     "offset": 3938,
+     "length": 109,
+     "sha256": "55c86f3fdca4ff1d4f05bac138d73d08400f347a0e05d2a8287c8866a1866c59"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1993-australian-grand-prix/",
+     "offset": 8103,
+     "length": 125,
+     "sha256": "3713801992f80823807c03a100f0abd4cc9dac7dad5f3f074489260f3d1486b5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-28",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1993-australian-grand-prix/",
+      "offset": 3938,
+      "length": 109,
+      "sha256": "55c86f3fdca4ff1d4f05bac138d73d08400f347a0e05d2a8287c8866a1866c59"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1993-australian-grand-prix/",
+      "offset": 8103,
+      "length": 125,
+      "sha256": "3713801992f80823807c03a100f0abd4cc9dac7dad5f3f074489260f3d1486b5"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

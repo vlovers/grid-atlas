@@ -142,7 +142,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "visit to the Jordan office, report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1993/32/oranges-and-lemons",
+      "offset": 5215,
+      "length": 81,
+      "sha256": "90479ef0af77a204a4425c3ed0f568ba8d3710e6712886e15184b6f6e450197d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1993/32/oranges-and-lemons",
+      "offset": 5659,
+      "length": 151,
+      "sha256": "c48bea3abdfba86068102b22b6930e63050829e8b9b84269bdaf35bd0da6811a"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "207fd07f9a7fc951": {
    "en": "The journalist Adam Cooper recorded the argument for posterity.",
@@ -190,7 +211,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time, with Irvine's own words",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1993/32/oranges-and-lemons",
+      "offset": 6444,
+      "length": 182,
+      "sha256": "49c03bd340aef35dc5b87e6e042fc9b013439118a1b99c6beb2d746cbdc55c8e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1993/32/oranges-and-lemons",
+      "offset": 6627,
+      "length": 64,
+      "sha256": "972eca2ac4504871cf152d6c020be77a0c4e53b7595c35b7076450b84bc2100e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1993/32/oranges-and-lemons",
+      "offset": 6692,
+      "length": 100,
+      "sha256": "61efe649ce78b88e49884a42bc4774f5c58e9a2ca2f3b3a280f035970c3eecf2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1993/32/oranges-and-lemons",
+      "offset": 6793,
+      "length": 19,
+      "sha256": "c45a17dd90d22c5ec2a6b5253079100e19988f0d0f0ffffd68ea4f90cc965f89"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "712f5ee72165309a": {
    "en": "Hill, who had rubbed wheels with the Jordan, had no complaints about him either.",
@@ -231,7 +285,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1993/32/oranges-and-lemons",
+      "offset": 7499,
+      "length": 124,
+      "sha256": "ac775986a6f448a5bda3cc56c011da81c8bbf6d0fbc74f4ca5bfee334fa20127"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1993/32/oranges-and-lemons",
+      "offset": 7624,
+      "length": 201,
+      "sha256": "ce4760485a4205be3e6049d1075dc2f28507f5cc6401f7762a227a5a840fab6c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1993/32/oranges-and-lemons",
+      "offset": 7883,
+      "length": 193,
+      "sha256": "747efb2469ad8d34674f57786dac4003d5077a14442358cb2de7c65ec6805263"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -35,7 +35,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-38",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Michael Andretti's own words on mclaren.com",
+    "evidence": [
+     {
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/michael-andretti/michael-andretti-and-mclaren-25-years/",
+      "offset": 6796,
+      "length": 181,
+      "sha256": "04de4c87ca86370d90db11a3ef9b0bd269dfea26da92434052a4c04393ef0a68"
+     }
+    ],
+    "checker": "race-sensitive-28",
+    "checked_on": "2026-12-27"
+   }
   },
   "a93bbbd8af66055f": {
    "en": "By his account, it spent the whole session rising and dropping and changing gear, or failing to, at its own discretion, and left him 16th on the grid.",
