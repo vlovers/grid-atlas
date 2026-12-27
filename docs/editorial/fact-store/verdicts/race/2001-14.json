@@ -687,15 +687,15 @@
    "checker": "race-checker-45",
    "checked_on": "2026-12-27"
   },
-  "93d4219ae5b0250f": {
-   "en": "On the fifth lap Luciano Burti pulled alongside Eddie Irvine in the fast left-hander before Blanchimont, apparently expecting the Jaguar to give way. It did not, and in the contact the Prost lost its front wing.",
+  "12b9df2f35819a62": {
+   "en": "On the fifth lap Luciano Burti pulled alongside Eddie Irvine in the fast left-hander before Blanchimont, and in the contact that followed the Prost, grandprix.com reported, lost its front wing.",
    "verdict": "supported",
    "evidence": [
     {
-     "url": "https://www.formulaonehistory.com/2001-belgian-grand-prix/",
-     "offset": 10333,
-     "length": 108,
-     "sha256": "5dd4b45dd12adc9f763ffd4b57a759147f0ac2243fab6d8ad9d8912c127db6ca"
+     "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+     "offset": 905,
+     "length": 127,
+     "sha256": "a888648c6b1e2a9d2600f50cb1f0c586ecef64eba573f06f042da26a20cb0f42"
     },
     {
      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
@@ -704,24 +704,25 @@
      "sha256": "d565b60ac859aab1c65d818e31118be9f872b2bd086cbc4b5d37f446e659a870"
     },
     {
-     "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
-     "offset": 905,
-     "length": 127,
-     "sha256": "a888648c6b1e2a9d2600f50cb1f0c586ecef64eba573f06f042da26a20cb0f42"
+     "url": "https://www.formulaonehistory.com/2001-belgian-grand-prix/",
+     "offset": 10333,
+     "length": 108,
+     "sha256": "5dd4b45dd12adc9f763ffd4b57a759147f0ac2243fab6d8ad9d8912c127db6ca"
     }
    ],
    "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-35",
+   "checker": "race-sensitive-36",
    "checked_on": "2026-12-27",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "two_independent",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
     "evidence": [
      {
-      "url": "https://www.formulaonehistory.com/2001-belgian-grand-prix/",
-      "offset": 10333,
-      "length": 108,
-      "sha256": "5dd4b45dd12adc9f763ffd4b57a759147f0ac2243fab6d8ad9d8912c127db6ca"
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 905,
+      "length": 127,
+      "sha256": "a888648c6b1e2a9d2600f50cb1f0c586ecef64eba573f06f042da26a20cb0f42"
      },
      {
       "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
@@ -730,13 +731,13 @@
       "sha256": "d565b60ac859aab1c65d818e31118be9f872b2bd086cbc4b5d37f446e659a870"
      },
      {
-      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
-      "offset": 905,
-      "length": 127,
-      "sha256": "a888648c6b1e2a9d2600f50cb1f0c586ecef64eba573f06f042da26a20cb0f42"
+      "url": "https://www.formulaonehistory.com/2001-belgian-grand-prix/",
+      "offset": 10333,
+      "length": 108,
+      "sha256": "5dd4b45dd12adc9f763ffd4b57a759147f0ac2243fab6d8ad9d8912c127db6ca"
      }
     ],
-    "checker": "race-sensitive-35",
+    "checker": "race-sensitive-36",
     "checked_on": "2026-12-27"
    }
   }

@@ -61,7 +61,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2002.html",
+      "offset": 8971,
+      "length": 39,
+      "sha256": "bda03095cde67bc86caffcaf7baad146b8e12d832c7afdc9d1d5884130b04315"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2002.html",
+      "offset": 9011,
+      "length": 116,
+      "sha256": "3052227a15c088d7f3f089c1db8f242444d46a8912eca8e7b73f0c723fb457bb"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2002.html",
+      "offset": 9128,
+      "length": 63,
+      "sha256": "b2e2c80f4eea7f815b2b10781d2819c9025ad23b5754bc7fb7aa243629ce946b"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "443ea825cdf7c9fb": {
    "en": "Wheel changers went tumbling, and the man with the fuel hose found himself riding the sidepod.",
@@ -128,7 +155,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2002.html",
+      "offset": 9798,
+      "length": 62,
+      "sha256": "840b47846db404d00091490730ff8ea4ef8b8742aa1ce99bff55b2b3887803dc"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

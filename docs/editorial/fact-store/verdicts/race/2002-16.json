@@ -104,7 +104,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2002-the-year-michael-schumacher-described-as-perfect/",
+      "offset": 6443,
+      "length": 140,
+      "sha256": "2c1bbec622f4c5d0faf09e4bfe9ea518e1599b1372dadaab50ad0fb90a755261"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/ferrari-fined-over-austria-farce-1.1062074",
+      "offset": 439,
+      "length": 411,
+      "sha256": "b2404f0597d993d51d0c9a3b8aad6661a8d38dfb34371ea02b848c4474af112d"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "7e38621f404ee638": {
    "en": "By a later account in Motor Sport, he first refused and then gave way under threat of punishment, and he slowed just before the line so that everyone would see what was being done.",
@@ -125,7 +145,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2002-the-year-michael-schumacher-described-as-perfect/",
+      "offset": 6584,
+      "length": 87,
+      "sha256": "58486b638921252e3516ac31422dfa0a2d40beec0d532fd5de0025de7480cd15"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2002-the-year-michael-schumacher-described-as-perfect/",
+      "offset": 6672,
+      "length": 100,
+      "sha256": "5a11d8711489e1676ebcaa5fbf007b8fd288e57c9f5942cdf8447bf847af554d"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "01f507119ea597e4": {
    "en": "The result was an uproar among fans and an awkward scene on the podium.",
@@ -166,7 +207,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ross Brawn's own words in an interview given at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2002-the-year-michael-schumacher-described-as-perfect/",
+      "offset": 6773,
+      "length": 231,
+      "sha256": "0bf7bb226610a867c9db3d434b86ac7b49753d5085a28bcc5b027c4b8dfca328"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2002-the-year-michael-schumacher-described-as-perfect/",
+      "offset": 7005,
+      "length": 123,
+      "sha256": "f3887d60f8580813ebd1758c268d2860535ed9119100980efd1d9b79ed0846b9"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "09737b0b3ac0f388": {
    "en": "Until the flag, Indianapolis had looked like Schumacher's to take.",
@@ -219,27 +281,6 @@
      "sha256": "76cfbbaa2b2e020c2c61be8893c24a0c364f9788f5b33fb4700b919e9cba94c9"
     }
    ],
-   "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
-  },
-  "d710d5f4700b0c48": {
-   "en": "Barrichello's Friday had gone badly: a loss of tyre pressure sent him heavily into the barriers at the entry to the banking, and since the spare car could not be used in practice, he sat out the rest of the day.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2002-united-states-grand-prix/",
-     "offset": 3806,
-     "length": 144,
-     "sha256": "0955f86a9e9d8668cb7558d2041910bb3ee8f7ec659ea39526b1cd428ca5e48a"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2002-united-states-grand-prix/",
-     "offset": 4302,
-     "length": 87,
-     "sha256": "7fe87f1c0673699956c3216e26fb3dce7e60dbe8d71f24088cb5ea5a4eb84fc5"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-46",
    "checked_on": "2026-12-27"
   },
@@ -385,7 +426,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2002-united-states-grand-prix/",
+      "offset": 10125,
+      "length": 140,
+      "sha256": "e876cbbbd3d1aafc6fdf9236c2973d65459b40f230d61dde6c6ccf48a2493942"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2002-the-year-michael-schumacher-described-as-perfect/",
+      "offset": 9684,
+      "length": 206,
+      "sha256": "3e81a49aa7960a17e2f3712d01c18f656a48377237e00d36814049b0874f9d0a"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "da9aa799811500ed": {
    "en": "One account of the race says he slowed to bring the two Ferraris together, but that Barrichello crossed the line fractionally first.",
@@ -400,7 +461,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an account of how the cars finished, no death, injury, blame, money or ruling",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2002-united-states-grand-prix/",
+      "offset": 10125,
+      "length": 140,
+      "sha256": "e876cbbbd3d1aafc6fdf9236c2973d65459b40f230d61dde6c6ccf48a2493942"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "1ab4d53debe95b50": {
    "en": "Motor Sport's later retrospective reads it as deliberate repayment: Ferrari was so far ahead of everyone that Schumacher could afford to let his teammate by, braking so that the Brazilian won by next to nothing.",
@@ -415,7 +491,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2002-the-year-michael-schumacher-described-as-perfect/",
+      "offset": 9684,
+      "length": 206,
+      "sha256": "3e81a49aa7960a17e2f3712d01c18f656a48377237e00d36814049b0874f9d0a"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "308afe3aecece072": {
    "en": "His fifth title, clinched in July, had put him level with Juan Manuel Fangio, and no one before him had wrapped up a championship so early in a season.",
@@ -464,7 +555,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Schumacher's own words",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2002-the-year-michael-schumacher-described-as-perfect/",
+      "offset": 10039,
+      "length": 127,
+      "sha256": "e6cbaf13740a45cc101827fc7b1ce35dbab0e4d1fcae2a37ab3a24222af718b3"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "e1ec91147fabda84": {
    "en": "The figures from Austria and America make an odd pair: in May Schumacher had been handed the race by less than two tenths of a second, and in September Barrichello got one by 11 thousandths.",
@@ -486,7 +592,57 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "finishing margins only, supported by F1DB",
+    "evidence": [],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "d2f16c231632a03c": {
+   "en": "Barrichello's Friday had gone badly: according to formulaonehistory.com, a loss of tyre pressure sent him heavily into the barriers at the entry to the banking, and since the spare car could not be used in practice, he sat out the rest of the day.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2002-united-states-grand-prix/",
+     "offset": 3806,
+     "length": 144,
+     "sha256": "0955f86a9e9d8668cb7558d2041910bb3ee8f7ec659ea39526b1cd428ca5e48a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2002-united-states-grand-prix/",
+     "offset": 4302,
+     "length": 87,
+     "sha256": "7fe87f1c0673699956c3216e26fb3dce7e60dbe8d71f24088cb5ea5a4eb84fc5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-36",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2002-united-states-grand-prix/",
+      "offset": 3806,
+      "length": 144,
+      "sha256": "0955f86a9e9d8668cb7558d2041910bb3ee8f7ec659ea39526b1cd428ca5e48a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2002-united-states-grand-prix/",
+      "offset": 4302,
+      "length": 87,
+      "sha256": "7fe87f1c0673699956c3216e26fb3dce7e60dbe8d71f24088cb5ea5a4eb84fc5"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

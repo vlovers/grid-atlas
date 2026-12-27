@@ -21,7 +21,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Barrichello's own words",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/austria-02-how-ferrari-team-orders-controversy-embarrassed-f1",
+      "offset": 2776,
+      "length": 27,
+      "sha256": "4c494446532e23d62fe396d236d45bb6208eaaf4babf9fc3cdc9f457e2b2a0d6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/austria-02-how-ferrari-team-orders-controversy-embarrassed-f1",
+      "offset": 2860,
+      "length": 72,
+      "sha256": "fd7decb61683f0a47c9e1476ae27d49c83cb78cea5b1d221f6ef71fec1591689"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "f0e6534b1f95076e": {
    "en": "He had taken pole, he had led almost all the way, and his own team was telling him to let Michael Schumacher win.",
@@ -48,7 +69,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/ferrari-handed-1-million-fine-for-austrian-gp-rules-breach-on-this-day",
+      "offset": 1031,
+      "length": 102,
+      "sha256": "4a661dedde6c8e4f9aa1a6a504209f0f4dcc04c42a8f7329375381d29f9253f6"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/moments-in-time-the-austrian-grand-prix.1bMN4ItxdyDaQEObiJ3tGE.1bMN4ItxdyDaQEObiJ3tGE",
+      "offset": 8585,
+      "length": 235,
+      "sha256": "e84a4569adf749e5b76eda62855bc1cdeef9051c73973ba662b939ef747d3692"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/ferrari-fined-over-austria-farce-1.1062074",
+      "offset": 439,
+      "length": 411,
+      "sha256": "b2404f0597d993d51d0c9a3b8aad6661a8d38dfb34371ea02b848c4474af112d"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "52bcc7462128876b": {
    "en": "Ferrari's arithmetic was simple.",
@@ -216,7 +263,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time, with Heidfeld's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 4522,
+      "length": 73,
+      "sha256": "8d28548e8faaa790b1bf20421149caf6da6dd07b5827ee6ac8ebe4703b6605cc"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 4596,
+      "length": 85,
+      "sha256": "fb224fb6be976a9160d9c466128380c8cb956d6da26060ab3e8acf6be12f8615"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 4682,
+      "length": 150,
+      "sha256": "fea78aeb28f792b4b145fd9a26face5e0415397de803c6b8808f87f670a9505a"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "0751529b6a4d2f90": {
    "en": "The blow broke into the monocoque, the shell that protects the driver, around Sato's lower legs, and getting him out was difficult.",
@@ -231,7 +305,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 5121,
+      "length": 170,
+      "sha256": "9bdecc8d47b8ac03a474e4114dd0c1f3682a0855e99cacaff9f27173804002e3"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "3cadb0acffa0b234": {
    "en": "He was flown to hospital in Graz for tests, bruised and shaken but in one piece.",
@@ -252,7 +341,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 5292,
+      "length": 50,
+      "sha256": "3bf70e72107daffeeca22e5bf1ab6d6e92be2b87f06f121c5d4acdae9ed23ee9"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 5343,
+      "length": 148,
+      "sha256": "fee2aacbd659bf60b882418bf3d1269022ccc71af7d0b74b67d3b340be900f7d"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "311f21ae3c95e052": {
    "en": "All the while the two red cars stayed in front, stopping twice each while the Williams pair stopped only once.",
@@ -334,7 +444,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time, quoting Todt",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 1364,
+      "length": 171,
+      "sha256": "bf0358afa0e8ee10cc069d9600ecdf6d86e0a328b1391d93aa48ea37eb853773"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "6321f0b2a20b7f19": {
    "en": "Barrichello would not have it.",
@@ -389,7 +514,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Barrichello's own words, attributed to him in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/austria-02-how-ferrari-team-orders-controversy-embarrassed-f1",
+      "offset": 3152,
+      "length": 151,
+      "sha256": "67de1cdb8ee3f0a1912c643e252f17f6e5eaf86be30a1c4152b6df1a1d764d69"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "3c058b93e299d0be": {
    "en": "So he obeyed, but in a way nobody could miss.",
@@ -431,7 +571,27 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/austria-02-how-ferrari-team-orders-controversy-embarrassed-f1",
+      "offset": 3476,
+      "length": 110,
+      "sha256": "80fa37e33ef6ee5d90c44ee6f2d1b1ef46ff81a40604ca69c6007c4cd0723583"
+     },
+     {
+      "url": "https://racingnews365.com/ferrari-handed-1-million-fine-for-austrian-gp-rules-breach-on-this-day",
+      "offset": 1228,
+      "length": 245,
+      "sha256": "ac29d1060404d3e2efaaa4542a478ae7f33206c9bdb7e2e6082828dd6a838263"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "406c5f23a4bf87b1": {
    "en": "Ross Brawn said it would have been easier to disguise the swap, for instance by juggling the pit stops, but doing it secretly would have taken the credit away from Barrichello.",
@@ -458,7 +618,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ross Brawn's own words in a report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 6958,
+      "length": 93,
+      "sha256": "5f559c01db951b7849868c167595e297e94bfa6cbce83c15373f3eac553e4688"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 7052,
+      "length": 77,
+      "sha256": "6a693f37d118de4a0a0308c869e0a20c3542385b5b39147c2b7c7c3459048364"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 7130,
+      "length": 81,
+      "sha256": "836d7db0fbf105164487f3a66a2d06d08d859860d038ebe6803fc52f2ca3fadb"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "dce9c1e3dade11a2": {
    "en": "The crowd was not interested in such distinctions.",
@@ -545,7 +732,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 1203,
+      "length": 86,
+      "sha256": "1ab96ab72863665c9a5f6adf8642e2f27aeb6888f1b36615b7e42f07e61475f0"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 1290,
+      "length": 73,
+      "sha256": "49c0e58c7037b6da40339568b043dfcff3adfc932c3b1fd0c4d45558b0b71b00"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "fb06f398d7fc65bd": {
    "en": "Todt's lap 63, grandprix.com noted, suggested he had had longer than a few metres to decide.",
@@ -586,7 +794,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/austria-02-how-ferrari-team-orders-controversy-embarrassed-f1",
+      "offset": 4475,
+      "length": 177,
+      "sha256": "2028b3bb4b7f39ae39611ca0b94611f60c40ec215f14817ccb8971dd7842d152"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/austria-02-how-ferrari-team-orders-controversy-embarrassed-f1",
+      "offset": 4653,
+      "length": 86,
+      "sha256": "d4a2f10702e64fd98d353b7f97525ecb38378200f822c096a65400e7f1ae1dca"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-2002.html",
+      "offset": 1782,
+      "length": 48,
+      "sha256": "6c68981ac6e3afbb860069cba562de8470c180b3364af8593cc2cc888ae6fa43"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "996493adb3ff3320": {
    "en": "Grandprix.com argued that a ban would only push teams into subterfuge.",
@@ -639,7 +873,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/ferrari-handed-1-million-fine-for-austrian-gp-rules-breach-on-this-day",
+      "offset": 651,
+      "length": 217,
+      "sha256": "74062eada55ee773b5a12cf66accc8fb2fc1dee220642e04f0a97cbaf986ff44"
+     },
+     {
+      "url": "https://racingnews365.com/ferrari-handed-1-million-fine-for-austrian-gp-rules-breach-on-this-day",
+      "offset": 2008,
+      "length": 176,
+      "sha256": "3ef30de4b9809ec1c13c9e161d480a47da1680d19ddf4854601c432040c736e2"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/ferrari-fined-over-austria-farce-1.1062074",
+      "offset": 1696,
+      "length": 158,
+      "sha256": "df2611c9467cb37dbff319b8674a4b165c5ab04fc2161ded0efe60077742a32f"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "bb02a3b655c8bb39": {
    "en": "The money was for breaking the podium protocol.",
@@ -660,7 +920,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/ferrari-handed-1-million-fine-for-austrian-gp-rules-breach-on-this-day",
+      "offset": 869,
+      "length": 161,
+      "sha256": "2741d533def7286d6044251b933910659841f2186918d0b78bbb719d8971586a"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/ferrari-fined-over-austria-farce-1.1062074",
+      "offset": 1590,
+      "length": 105,
+      "sha256": "b5769b6a1203577a581166103490b6f7fb34ae96db45b20d2c252a628f339264"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "24e749b413dba5cf": {
    "en": "On the order itself the council said it \"deplored\" the way it had been given and carried out, but that it could not punish drivers who were bound by contract to obey, and it upheld a team's traditional right to decide the order in which its cars finished.",
@@ -687,7 +967,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report of the next day quoting the FIA release",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/ferrari-fined-over-austria-farce-1.1062074",
+      "offset": 1855,
+      "length": 147,
+      "sha256": "550938aa9a50e07e19747d98fa97f06d16f827145860bc3dc82a705f05bc61be"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/ferrari-fined-over-austria-farce-1.1062074",
+      "offset": 2003,
+      "length": 150,
+      "sha256": "a33f11bd7229bc90ea0cd7644ae212173e125b974ff7e46d8d828a412cfbcf83"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/ferrari-fined-over-austria-farce-1.1062074",
+      "offset": 2154,
+      "length": 218,
+      "sha256": "fc28e92b066b2b1fae00fdb18145e4a142cb7ed4936337cdec6b8cb0c43379f4"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "8ea166ad9f134aa4": {
    "en": "The sport did not leave it there.",
@@ -716,7 +1023,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/ferrari-handed-1-million-fine-for-austrian-gp-rules-breach-on-this-day",
+      "offset": 2185,
+      "length": 178,
+      "sha256": "34247ee959e75eed5856d4e7e8e80e62500c6ed3cf1523994192142590e2759c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/austria-02-how-ferrari-team-orders-controversy-embarrassed-f1",
+      "offset": 5831,
+      "length": 456,
+      "sha256": "69dbb295766644b41f3eb377b079527ca2ff9ac7a75e41e3d3a21f7b30284426"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "9d489cb00634b9fa": {
    "en": "The ban lasted until 2011, lifted because teams could always find a way round it.",
@@ -737,7 +1064,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "history of a sporting rule, no death, injury, blame, money or disputed ruling",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/ferrari-handed-1-million-fine-for-austrian-gp-rules-breach-on-this-day",
+      "offset": 2364,
+      "length": 55,
+      "sha256": "835cd047ccbd6de87c348f97e3144054b4b7220b8aa1ea67957b42389b02d525"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/austria-02-how-ferrari-team-orders-controversy-embarrassed-f1",
+      "offset": 7386,
+      "length": 220,
+      "sha256": "37550769edbf0b173c0607f8a3689662e1b38f25f596bd5f0a7c528ea8f60333"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

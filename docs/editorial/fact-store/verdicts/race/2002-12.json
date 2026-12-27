@@ -168,7 +168,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2002.html",
+      "offset": 689,
+      "length": 165,
+      "sha256": "9c856034d16bf8a96b7269e69088c6d2b401723f5ac3b872b813eab5ab1d0406"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
+      "offset": 0,
+      "length": 425,
+      "sha256": "e046131eca610e23c44f3e5c1e04aaa1f16f3cf3997cddf9955e82395cd1f7b3"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "0da4f5cadfb0c265": {
    "en": "Michael Schumacher, already champion, had a score to settle here.",

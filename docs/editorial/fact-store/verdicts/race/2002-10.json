@@ -205,27 +205,6 @@
    "checker": "race-checker-46",
    "checked_on": "2026-12-27"
   },
-  "ea8d16aac608565b": {
-   "en": "Arrows had its own troubles at Silverstone: money problems kept it from using its engines, and it sat out Friday.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2002-british-grand-prix/",
-     "offset": 3273,
-     "length": 170,
-     "sha256": "fa9ece779b6d9778647b5e83e8f7b68d5abb2dcf9776f2d662c5a6931728987a"
-    },
-    {
-     "url": "https://www.irishtimes.com/sport/arrows-at-point-of-collapse-1.1087594",
-     "offset": 1295,
-     "length": 238,
-     "sha256": "e17a6b9195bb21f743213e1e239e8f11cb707b8efd83ae275acb1d0cdc923e04"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
-  },
   "f9fa902d65b284e0": {
    "en": "Rubens Barrichello had it worst to begin with: he stalled on the formation lap and started from the back.",
    "verdict": "supported",
@@ -265,6 +244,48 @@
    ],
    "checker": "race-checker-46",
    "checked_on": "2026-12-27"
+  },
+  "c27e519abd057970": {
+   "en": "Arrows had its own troubles at Silverstone: according to formulaonehistory.com, money problems kept it from using its engines, and it sat out Friday.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2002-british-grand-prix/",
+     "offset": 3273,
+     "length": 170,
+     "sha256": "fa9ece779b6d9778647b5e83e8f7b68d5abb2dcf9776f2d662c5a6931728987a"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/arrows-at-point-of-collapse-1.1087594",
+     "offset": 0,
+     "length": 460,
+     "sha256": "478f407d385eac4ecd684c83a865c2406834029382e57271285b270bcba86f54"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-36",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2002-british-grand-prix/",
+      "offset": 3273,
+      "length": 170,
+      "sha256": "fa9ece779b6d9778647b5e83e8f7b68d5abb2dcf9776f2d662c5a6931728987a"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/arrows-at-point-of-collapse-1.1087594",
+      "offset": 0,
+      "length": 460,
+      "sha256": "478f407d385eac4ecd684c83a865c2406834029382e57271285b270bcba86f54"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

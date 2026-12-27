@@ -119,7 +119,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time on the rumour; points supported by F1DB",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/ferrari-fined-over-austria-farce-1.1062074",
+      "offset": 2676,
+      "length": 288,
+      "sha256": "89ca2d4ab5dd594e6de8fb05eac6a55ea837429737025c6a8f242f9f870c8f05"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "52aa639402ec9ca6": {
    "en": "On the track Montoya had started best, from pole, only for Barrichello to take the lead from him at the start of the second lap.",

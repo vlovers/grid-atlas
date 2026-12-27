@@ -22,33 +22,6 @@
    "checker": "race-checker-46",
    "checked_on": "2026-12-27"
   },
-  "e2da108bedfbef75": {
-   "en": "The weekend had already produced a fright in the Sunday warm-up, when Enrique Bernoldi's Arrows crashed and caught fire and Nick Heidfeld hit the opening door of the medical car that came to help.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
-     "offset": 8819,
-     "length": 93,
-     "sha256": "ed0404c6a4637e6204c69cc5f23c803fb43a826bff409a86a8072d150658e704"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
-     "offset": 8913,
-     "length": 60,
-     "sha256": "a9a3a59685f3cc18ed0e462b86fc197751c57abac4cbe675fb96f8cfe67322e2"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
-     "offset": 8974,
-     "length": 157,
-     "sha256": "c1395c0ed4a7796ac598e55ec10258eb2bcad7db3b7e0735429a089e5267e05f"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
-  },
   "38c214065c8b6b15": {
    "en": "Nobody was hurt.",
    "verdict": "supported",
@@ -62,7 +35,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence right before",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
+      "offset": 8974,
+      "length": 157,
+      "sha256": "c1395c0ed4a7796ac598e55ec10258eb2bcad7db3b7e0735429a089e5267e05f"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "251f3879d9293eb3": {
    "en": "The tyres were supposed to be what stood against the new car.",
@@ -280,6 +268,60 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-46",
    "checked_on": "2026-12-27"
+  },
+  "f6e33009ca4ead8d": {
+   "en": "The weekend had already produced a fright in the Sunday warm-up: Enrique Bernoldi's Arrows crashed and caught fire and, according to formulaonehistory.com, Nick Heidfeld hit the opening door of the medical car that came to help.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
+     "offset": 8819,
+     "length": 93,
+     "sha256": "ed0404c6a4637e6204c69cc5f23c803fb43a826bff409a86a8072d150658e704"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
+     "offset": 8913,
+     "length": 60,
+     "sha256": "a9a3a59685f3cc18ed0e462b86fc197751c57abac4cbe675fb96f8cfe67322e2"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
+     "offset": 8974,
+     "length": 157,
+     "sha256": "c1395c0ed4a7796ac598e55ec10258eb2bcad7db3b7e0735429a089e5267e05f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-36",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
+      "offset": 8819,
+      "length": 93,
+      "sha256": "ed0404c6a4637e6204c69cc5f23c803fb43a826bff409a86a8072d150658e704"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
+      "offset": 8913,
+      "length": 60,
+      "sha256": "a9a3a59685f3cc18ed0e462b86fc197751c57abac4cbe675fb96f8cfe67322e2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2002-brazilian-grand-prix/",
+      "offset": 8974,
+      "length": 157,
+      "sha256": "c1395c0ed4a7796ac598e55ec10258eb2bcad7db3b7e0735429a089e5267e05f"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

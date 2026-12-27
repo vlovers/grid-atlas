@@ -117,7 +117,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2002.html",
+      "offset": 1544,
+      "length": 205,
+      "sha256": "b1fd22c3f35c945ca41ba6b2ef6424a135ef5423892eaac9942550aaa2044f29"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2002.html",
+      "offset": 1750,
+      "length": 75,
+      "sha256": "34962f17a12b541ce457933797a1391bfaa8287215f82b9236fbf72e36e6064b"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "566ef14b9b462eb5": {
    "en": "His teammate had the opposite day: Giancarlo Fisichella's engine failed before the start, and the spare car he took over had been set up for Sato and carried a weaker engine.",
@@ -165,27 +186,6 @@
    "checker": "race-checker-46",
    "checked_on": "2026-12-27"
   },
-  "39d1ec4faf1632af": {
-   "en": "In qualifying his Toyota had smashed through the barriers at 130R, and although he climbed out, he was bruised and concussed.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2002-japanese-grand-prix/",
-     "offset": 7091,
-     "length": 99,
-     "sha256": "207d208c9ffe364199e1b79e66fc1baab008c6d7be8aa4284f2e2389d7caea56"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2002-japanese-grand-prix/",
-     "offset": 7191,
-     "length": 105,
-     "sha256": "ca8565626912c2ca2cffc76845052d2b7578192d5951e623237867879663136e"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
-  },
   "5df6180eee5c6943": {
    "en": "He wanted to race.",
    "verdict": "supported",
@@ -199,7 +199,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a driver's wish to race, no sensitive claim",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2002.html",
+      "offset": 3038,
+      "length": 60,
+      "sha256": "ae1fba7720940107e4dffeb47145e8f65dfc74bd5d86550cda794fffbec6e594"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "adaf9ccb6999e21a": {
    "en": "Professor Sid Watkins, Formula 1's medical chief, advised against it with knees in that state, and McNish had to accept.",
@@ -220,7 +235,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-46",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2002.html",
+      "offset": 2778,
+      "length": 259,
+      "sha256": "7b41c943e42b427d6106ebf8e9dcf8aa739a30221bfb7bc8ebf39425d9505f41"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2002.html",
+      "offset": 3038,
+      "length": 60,
+      "sha256": "ae1fba7720940107e4dffeb47145e8f65dfc74bd5d86550cda794fffbec6e594"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   },
   "2a3bc4cfca0465a3": {
    "en": "At the front Michael Schumacher beat Rubens Barrichello by half a second and became the first driver to get through a whole season without once missing the podium.",
@@ -236,6 +272,60 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-46",
    "checked_on": "2026-12-27"
+  },
+  "0e6bcc220c83fe32": {
+   "en": "In qualifying his Toyota had smashed through the barriers at 130R, and although he climbed out, he was, according to formulaonehistory.com, bruised and concussed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2002-japanese-grand-prix/",
+     "offset": 7091,
+     "length": 99,
+     "sha256": "207d208c9ffe364199e1b79e66fc1baab008c6d7be8aa4284f2e2389d7caea56"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2002-japanese-grand-prix/",
+     "offset": 7191,
+     "length": 105,
+     "sha256": "ca8565626912c2ca2cffc76845052d2b7578192d5951e623237867879663136e"
+    },
+    {
+     "url": "https://www.racefans.net/?p=37763",
+     "offset": 2644,
+     "length": 293,
+     "sha256": "8eb8018e58b4269d1361cf7a9b9bf4d35548c910d4ab65408782ced14fa2a346"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-36",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2002-japanese-grand-prix/",
+      "offset": 7091,
+      "length": 99,
+      "sha256": "207d208c9ffe364199e1b79e66fc1baab008c6d7be8aa4284f2e2389d7caea56"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2002-japanese-grand-prix/",
+      "offset": 7191,
+      "length": 105,
+      "sha256": "ca8565626912c2ca2cffc76845052d2b7578192d5951e623237867879663136e"
+     },
+     {
+      "url": "https://www.racefans.net/?p=37763",
+      "offset": 2644,
+      "length": 293,
+      "sha256": "8eb8018e58b4269d1361cf7a9b9bf4d35548c910d4ab65408782ced14fa2a346"
+     }
+    ],
+    "checker": "race-sensitive-36",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
