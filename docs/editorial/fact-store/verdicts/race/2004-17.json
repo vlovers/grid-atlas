@@ -199,7 +199,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "the return after injury is dropped: one publisher in the passages",
+    "why": "pole, win and margin, nothing sensitive",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2004-japanese-grand-prix/",
@@ -208,19 +208,13 @@
       "sha256": "986b27f7edd824734ac37a217faca6ced196afd5cdb5822eb4daadf285fa4258"
      },
      {
-      "url": "https://www.motorsportmagazine.com/database/championships/2004-f1-world-championship/",
-      "offset": 2116,
-      "length": 57,
-      "sha256": "61ccc7dc6bd83b224b02cac3653a6b50119c64e55359669205c8b91d29368547"
-     },
-     {
       "url": "https://www.grandprix.com/races/japanese-gp-2004.html",
       "offset": 2494,
       "length": 130,
       "sha256": "49fbdeb03fdefa0e68a2abb5c419b082fc8aeef5626b4c934bc149a85bee65eb"
      }
     ],
-    "checker": "race-sensitive-38",
+    "checker": "race-confirm-16",
     "checked_on": "2026-12-27"
    }
   },
@@ -253,7 +247,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "the driver's own words; the burns are from formulaonehistory.com, now named",
+    "why": "formulaonehistory.com for the minor burns; Webber's own words for the retirement, F1DB for 20 laps",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/japanese-gp-2004.html",
@@ -274,7 +268,7 @@
       "sha256": "5805d93bb647ee6b12900274340711ec32c66cbc263684ef25bb691447088a21"
      }
     ],
-    "checker": "race-sensitive-38",
+    "checker": "race-confirm-16",
     "checked_on": "2026-12-27"
    }
   }

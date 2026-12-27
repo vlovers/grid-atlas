@@ -289,7 +289,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "formulaonehistory.com, now named in the sentence",
+    "why": "formulaonehistory.com; the lap order is F1DB (Alonso out after 8 laps, Ralf Schumacher after 9)",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2004-united-states-grand-prix/",
@@ -298,7 +298,7 @@
       "sha256": "e08352f2ac8f554a9ccea3d868b11c41915703c4dd65230fbba010d96c3b9414"
      }
     ],
-    "checker": "race-sensitive-38",
+    "checker": "race-confirm-16",
     "checked_on": "2026-12-27"
    }
   },
@@ -325,7 +325,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "authoritative_primary",
-    "why": "Theissen's statement as reported at the time; \"it\" could be read as Alonso's crash",
+    "why": "BMW motorsport director Theissen's own statement, reported at the time",
     "evidence": [
      {
       "url": "https://www.autobild.de/artikel/grosser-preis-der-usa-2004-45791.html",
@@ -340,7 +340,7 @@
       "sha256": "220a08bbff0b32337ba4b316e572cbddd0d5aa521a0fd171c198bd724d03cc3f"
      }
     ],
-    "checker": "race-sensitive-38",
+    "checker": "race-confirm-16",
     "checked_on": "2026-12-27"
    }
   },
@@ -367,7 +367,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "the fracture has one publisher here, formula1.com, now named",
+    "why": "formula1.com for the spinal fracture; back bruising and six missed races confirmed by Auto Bild and Motor Sport",
     "evidence": [
      {
       "url": "https://www.autobild.de/artikel/grosser-preis-der-usa-2004-45791.html",
@@ -380,9 +380,15 @@
       "offset": 6208,
       "length": 73,
       "sha256": "0747bfd8e903052a6c1eff3d28ae3d4a90d49bf71607dc8bffbb4c34751930fd"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/2004-f1-world-championship/",
+      "offset": 1784,
+      "length": 344,
+      "sha256": "4bdacb197182578d97e9f855eb20e8e969c66981e296a359b1a08f6bb18585bb"
      }
     ],
-    "checker": "race-sensitive-38",
+    "checker": "race-confirm-16",
     "checked_on": "2026-12-27"
    }
   }
