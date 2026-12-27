@@ -49,21 +49,6 @@
    "checker": "race-checker-35",
    "checked_on": "2026-12-27"
   },
-  "e9c10277ceaa9ac0": {
-   "en": "Pirro himself took a hard knock to the head from the whiplash as he hit the wall.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/german-gp-1990.html",
-     "offset": 2200,
-     "length": 82,
-     "sha256": "b36ada1228e37b6ca1f3a9755d2b7c9bbc93afb1e870a9f8f81c870e42d4ff87"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
-  },
   "3b26f8566d5119cd": {
    "en": "Marshals undid Alliot's belts while he looked for a way out of the melee, then push-started him, and he was later black-flagged for it.",
    "verdict": "supported",
@@ -83,7 +68,58 @@
    ],
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "push-start and black flag",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1990.html",
+      "offset": 2283,
+      "length": 89,
+      "sha256": "1eba11cdab767192a92d94d4c4f57ba6723e53c8226add10dd60056bea00c511"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1990.html",
+      "offset": 2373,
+      "length": 126,
+      "sha256": "98dfe939802125462422159b86249d1faf1e87fd41b6e6d6fb402fc743eb8b98"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ea8046372d68ec6f": {
+   "en": "Pirro himself, grandprix.com says, took a hard knock to the head from the whiplash as he hit the wall.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1990.html",
+     "offset": 2200,
+     "length": 82,
+     "sha256": "b36ada1228e37b6ca1f3a9755d2b7c9bbc93afb1e870a9f8f81c870e42d4ff87"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-25",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1990.html",
+      "offset": 2200,
+      "length": 82,
+      "sha256": "b36ada1228e37b6ca1f3a9755d2b7c9bbc93afb1e870a9f8f81c870e42d4ff87"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

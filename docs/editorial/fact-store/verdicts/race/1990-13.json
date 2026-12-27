@@ -42,33 +42,6 @@
    "checker": "race-checker-35",
    "checked_on": "2026-12-27"
   },
-  "a905d65c8ee6c0de": {
-   "en": "There were troubles before the start too: a starter-related fire in the Williams garage injured a mechanic, and Satoru Nakajima, who had flu, crashed in the warm-up and withdrew.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1990-portuguese-grand-prix/",
-     "offset": 7772,
-     "length": 111,
-     "sha256": "795116c1b749739ae419519d759f8eef41af544ec76a0f41b9e624b93765fd4f"
-    },
-    {
-     "url": "https://www.grandprix.com/races/portuguese-gp-1990.html",
-     "offset": 991,
-     "length": 154,
-     "sha256": "789173a7c05bdfcfb1e45f3737bc1773647e71a6e525489669b8d399e8fbaa23"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1990-portuguese-grand-prix/",
-     "offset": 12898,
-     "length": 106,
-     "sha256": "06a2d5f18488ac6bc6931cdeade9eb6f008fc4e238f4217cdc7d2cb49af04bc6"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
-  },
   "ead7ebdd08643c19": {
    "en": "Then Mansell got away badly, all but spun and slewed over in front of Prost, who had to lift off.",
    "verdict": "supported",
@@ -210,7 +183,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=346",
+      "offset": 6377,
+      "length": 266,
+      "sha256": "cf7c57845388551bb43d5e90d62127b9ed406a2a3b3e479f45d68e7faad8ec26"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-portuguese-grand-prix/",
+      "offset": 1991,
+      "length": 127,
+      "sha256": "19007c4ebee87cd21895d639ecebe5879ff2e6fba4082f25f3360325dbae57d2"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   },
   "a983324f3df5dccc": {
    "en": "Senna finished second and Prost third, leaving Senna 18 points ahead with three races left.",
@@ -232,6 +226,59 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-35",
    "checked_on": "2026-12-27"
+  },
+  "bfac45708007af12": {
+   "en": "There were troubles before the start too: a starter-related fire broke out in the Williams garage, and Satoru Nakajima, who had flu, crashed in the warm-up and withdrew.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/portuguese-gp-1990.html",
+     "offset": 991,
+     "length": 154,
+     "sha256": "789173a7c05bdfcfb1e45f3737bc1773647e71a6e525489669b8d399e8fbaa23"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1990-portuguese-grand-prix/",
+     "offset": 12898,
+     "length": 106,
+     "sha256": "06a2d5f18488ac6bc6931cdeade9eb6f008fc4e238f4217cdc7d2cb49af04bc6"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1990-portuguese-grand-prix/",
+     "offset": 7772,
+     "length": 111,
+     "sha256": "795116c1b749739ae419519d759f8eef41af544ec76a0f41b9e624b93765fd4f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-25",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1990.html",
+      "offset": 991,
+      "length": 154,
+      "sha256": "789173a7c05bdfcfb1e45f3737bc1773647e71a6e525489669b8d399e8fbaa23"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-portuguese-grand-prix/",
+      "offset": 12898,
+      "length": 106,
+      "sha256": "06a2d5f18488ac6bc6931cdeade9eb6f008fc4e238f4217cdc7d2cb49af04bc6"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-portuguese-grand-prix/",
+      "offset": 7772,
+      "length": 111,
+      "sha256": "795116c1b749739ae419519d759f8eef41af544ec76a0f41b9e624b93765fd4f"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

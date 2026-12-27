@@ -103,7 +103,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "practice accidents without injury and an exclusion",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1990-mexican-grand-prix/",
+      "offset": 7723,
+      "length": 113,
+      "sha256": "2739c4e3824591575cd55f2e862cb6ec58e7083bd9a92f9d1d5f4ae9112d4939"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-mexican-grand-prix/",
+      "offset": 7837,
+      "length": 104,
+      "sha256": "158e6154c0547e6a06d04759f6734de9efc5ac532f66e45c64a9aceaacf78053"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-mexican-grand-prix/",
+      "offset": 9567,
+      "length": 99,
+      "sha256": "4f780599ead6724e8bd3731b79c1f139d66875dc95b1c1f3200e668fd160a6fb"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   },
   "6a97cda26f70bf4a": {
    "en": "In the race Prost worked through the field while Ayrton Senna, who led after Gerhard Berger's early tyre stop, watched his tyres deteriorate.",

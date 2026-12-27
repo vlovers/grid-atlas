@@ -74,7 +74,45 @@
    ],
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1990.html",
+      "offset": 787,
+      "length": 151,
+      "sha256": "1e5bf27d592158c2e75eb50a1f8cf71558c67c569000cbde97ec5d8134fcb430"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-monaco-grand-prix/",
+      "offset": 14569,
+      "length": 112,
+      "sha256": "9d9cab90c27ad630e40a6da895fdcfe385e5c0a2d9c55967c0dcc559ae9da390"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1990.html",
+      "offset": 939,
+      "length": 106,
+      "sha256": "7bc8edb50585dff19dbba4e7a4b3ac3f524dd10854951ba2387d642484634d7a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-monaco-grand-prix/",
+      "offset": 14450,
+      "length": 118,
+      "sha256": "ea92e0a8796c64530f8e93610f7ebb570e05e937c0eab1fb118f53c4611eff0f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-monaco-grand-prix/",
+      "offset": 14682,
+      "length": 77,
+      "sha256": "4a1c387d6fa5de9944d10cc141fe00662789892208b9cc0b5940789b0638a4dc"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   },
   "0a15c4c70914c524": {
    "en": "Ayrton Senna won from pole, although his McLaren began to slow near the end, and Jean Alesi, who had clipped a barrier in the warm-up and had his Tyrrell repaired, was second.",

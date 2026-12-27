@@ -27,7 +27,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1990.html",
+      "offset": 250,
+      "length": 297,
+      "sha256": "d184d6ccbd263ce6289f165d153e94f6c7af6763a251e4c7d17be33106fe5e49"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2025/61/the-real-life-lotus-horror-crash-that-plays-its-part-in-f1-movie",
+      "offset": 1492,
+      "length": 78,
+      "sha256": "8f4b3a63976d6c41a25ea430f01a76e2cdfc90c2fb36280177d92257a43402a0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2025/61/the-real-life-lotus-horror-crash-that-plays-its-part-in-f1-movie",
+      "offset": 1571,
+      "length": 99,
+      "sha256": "430ea6cb60b110120dada4dd494dd6b6ce1c128d62e86a239601e779ea9b6a6e"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   },
   "bd5b26451ff55334": {
    "en": "He was badly injured, and Professor Sid Watkins was with him within a couple of minutes.",
@@ -48,7 +74,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-1990.html",
+      "offset": 428,
+      "length": 115,
+      "sha256": "0108862cd29f39c35b557c6d4a5be07c1b9c2971607f3059e082519bd45bd797"
+     },
+     {
+      "url": "https://www.racefans.net/?p=346",
+      "offset": 7712,
+      "length": 528,
+      "sha256": "e95855e4218b4e82d3800bb7131ac830402f4d194e7745f80f406fb4b307c367"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-martin-donnellys-accident-at-jerez.html",
+      "offset": 1390,
+      "length": 195,
+      "sha256": "7b0509dd7589e5f35d0d9ca36123055a461886ecfbfb1f1dbc641f6b4bc86aae"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   },
   "58fa3b350596eb3b": {
    "en": "The paddock had come to Jerez talking about other things, among them Prost's criticism of Ferrari, and after the crash none of it seemed to matter.",
@@ -187,27 +239,6 @@
    "checker": "race-checker-35",
    "checked_on": "2026-12-27"
   },
-  "e278de2a5841046f": {
-   "en": "Alain Prost led Nigel Mansell to a Ferrari one-two, with Alessandro Nannini third in what would be his last Formula 1 race before a helicopter accident.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1990-spanish-grand-prix/",
-     "offset": 15001,
-     "length": 142,
-     "sha256": "6088772b45a4c0cd33e66ce23788d02241148bfabd446a0e5b722cd2770559cd"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1990-spanish-grand-prix/",
-     "offset": 15144,
-     "length": 91,
-     "sha256": "17624d99a133042416febf6169285753d8342d9c03ab7c3689b2eb81ca867386"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
-  },
   "fefc59b10c1102f7": {
    "en": "Prost had cut Senna's lead to nine points.",
    "verdict": "supported",
@@ -236,7 +267,69 @@
    ],
    "note": "human_review",
    "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2025/61/the-real-life-lotus-horror-crash-that-plays-its-part-in-f1-movie",
+      "offset": 2656,
+      "length": 172,
+      "sha256": "a6e220a62947acf748452f7065ac6fd6b19a9a1f53bebb8babffc293166d8d73"
+     },
+     {
+      "url": "https://www.irishtimes.com/life-and-style/people/then-now-martin-donnelly-racing-driver-1.590348",
+      "offset": 2382,
+      "length": 345,
+      "sha256": "352fdd17efee6261f237b6cb79c9c09c0401c7e96bc1d12c73387ad70e9eb69f"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "01b51e21984642ac": {
+   "en": "Alain Prost led Nigel Mansell to a Ferrari one-two, with Alessandro Nannini third in what formulaonehistory.com records as his last Formula 1 race before a helicopter accident.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1990-spanish-grand-prix/",
+     "offset": 15001,
+     "length": 142,
+     "sha256": "6088772b45a4c0cd33e66ce23788d02241148bfabd446a0e5b722cd2770559cd"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1990-spanish-grand-prix/",
+     "offset": 15144,
+     "length": 91,
+     "sha256": "17624d99a133042416febf6169285753d8342d9c03ab7c3689b2eb81ca867386"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-25",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1990-spanish-grand-prix/",
+      "offset": 15001,
+      "length": 142,
+      "sha256": "6088772b45a4c0cd33e66ce23788d02241148bfabd446a0e5b722cd2770559cd"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-spanish-grand-prix/",
+      "offset": 15144,
+      "length": 91,
+      "sha256": "17624d99a133042416febf6169285753d8342d9c03ab7c3689b2eb81ca867386"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

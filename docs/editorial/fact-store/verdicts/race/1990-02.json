@@ -2,21 +2,6 @@
  "race_id": "1990-02",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "9751e23b194780d4": {
-   "en": "Over the winter FISA president Jean-Marie Balestre, at odds with Ayrton Senna, had even hinted that the Brazilian Grand Prix, in Senna's home city of São Paulo, was under threat.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
-     "offset": 7084,
-     "length": 207,
-     "sha256": "0ea6f871b763b6c9563f240d9127f3d3c224cea93eb3fe569ff59b75374c7cd9"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-35",
-   "checked_on": "2026-12-27"
-  },
   "47d8ff1515aeaaaf": {
    "en": "The race went ahead at a shortened and rebuilt Interlagos, which even the experienced drivers had to learn from scratch, bumps included.",
    "verdict": "supported",
@@ -260,6 +245,48 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-35",
    "checked_on": "2026-12-27"
+  },
+  "8880da83e8ab45b8": {
+   "en": "Over the winter, Motor Sport writes, FISA president Jean-Marie Balestre, at odds with Ayrton Senna, had even hinted that the Brazilian Grand Prix, in Senna's home city of São Paulo, was under threat.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+     "offset": 7084,
+     "length": 207,
+     "sha256": "0ea6f871b763b6c9563f240d9127f3d3c224cea93eb3fe569ff59b75374c7cd9"
+    },
+    {
+     "url": "https://racingnews365.com/mclaren-war-decided-by-governing-body-in-major-f1-controversy",
+     "offset": 4585,
+     "length": 440,
+     "sha256": "d889ea15ab85496df125cb66be9b9b089a6663b4c86331680917e17e505f31a4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-25",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-ayrton-senna-was-nearly-banned-from-f1",
+      "offset": 7084,
+      "length": 207,
+      "sha256": "0ea6f871b763b6c9563f240d9127f3d3c224cea93eb3fe569ff59b75374c7cd9"
+     },
+     {
+      "url": "https://racingnews365.com/mclaren-war-decided-by-governing-body-in-major-f1-controversy",
+      "offset": 4585,
+      "length": 440,
+      "sha256": "d889ea15ab85496df125cb66be9b9b089a6663b4c86331680917e17e505f31a4"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
