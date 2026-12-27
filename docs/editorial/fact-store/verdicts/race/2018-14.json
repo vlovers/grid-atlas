@@ -741,8 +741,8 @@
    "checked_on": "2026-12-27",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Motor Sport race report and Vettel's words; the report says Raikkonen backed off early, not braked",
+    "basis": "not_sensitive",
+    "why": "racing manoeuvre, no injury or blame finding",
     "evidence": [
      {
       "url": "https://www.motorsportmagazine.com/reports/f1/2018-italian-grand-prix-report",
@@ -752,18 +752,12 @@
      },
      {
       "url": "https://www.motorsportmagazine.com/reports/f1/2018-italian-grand-prix-report",
-      "offset": 13014,
-      "length": 96,
-      "sha256": "71643f8f86d0344913f5a4109e8f80d57f2da7857b225299af734f9761995e33"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/reports/f1/2018-italian-grand-prix-report",
       "offset": 13607,
       "length": 167,
       "sha256": "c66916d96ed8c4bcb700e40ef69dd44d6cd956d6a4b23262b80ed5c272f464a7"
      }
     ],
-    "checker": "race-sensitive-52",
+    "checker": "race-confirm-23",
     "checked_on": "2026-12-27"
    }
   },
@@ -790,7 +784,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "Formula One History is the only publisher for the penalty, now named; Vettel's words from Motor Sport",
+    "why": "Formula One History for the penalty; Vettel's words in Motor Sport",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2018-italian-grand-prix/",
@@ -805,7 +799,7 @@
       "sha256": "ecb95b71769a65912fbc8732bb83475146ff44c0950eb04c23c2e4bdbd12c719"
      }
     ],
-    "checker": "race-sensitive-52",
+    "checker": "race-confirm-23",
     "checked_on": "2026-12-27"
    }
   }
