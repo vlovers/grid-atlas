@@ -155,22 +155,22 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "collision and retirement with no blame assigned, one publisher carried the fault",
+    "why": "racing collision and car damage, no injury or blame stated",
     "evidence": [
-     {
-      "url": "https://www.formulaonehistory.com/2017-hungarian-grand-prix/",
-      "offset": 9144,
-      "length": 68,
-      "sha256": "d372af57259fe2cd116f743ddae64cb27208492997f1967bc5a40c90407ed98d"
-     },
      {
       "url": "https://www.formulaonehistory.com/2017-hungarian-grand-prix/",
       "offset": 9213,
       "length": 102,
       "sha256": "5b8fa90620d70d34a713137080cfcfd36b05fd72e7037375a12ef1a20cb55b65"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2017-hungarian-grand-prix/",
+      "offset": 9144,
+      "length": 68,
+      "sha256": "d372af57259fe2cd116f743ddae64cb27208492997f1967bc5a40c90407ed98d"
      }
     ],
-    "checker": "race-sensitive-51",
+    "checker": "race-confirm-22",
     "checked_on": "2026-12-27"
    }
   },
@@ -197,7 +197,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "Formula One History, named in the sentence",
+    "why": "Formula One History",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2017-hungarian-grand-prix/",
@@ -212,7 +212,7 @@
       "sha256": "b73c7bd13647a99d7aad49bb02eeb890c7b8468aca252f469de631a97ee7f79b"
      }
     ],
-    "checker": "race-sensitive-51",
+    "checker": "race-confirm-22",
     "checked_on": "2026-12-27"
    }
   }
