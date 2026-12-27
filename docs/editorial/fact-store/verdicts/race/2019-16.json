@@ -136,7 +136,8 @@
    "checked_on": "2026-12-27",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "two_independent",
+    "basis": "not_sensitive",
+    "why": "racing move and team order, nothing sensitive",
     "evidence": [
      {
       "url": "https://www.crash.net/f1/news/930507/1/ferrari-explains-prerace-agreement-team-orders-russia",
@@ -151,7 +152,7 @@
       "sha256": "51f62b9b37dae5a1193b6349ef499a88e184fe36408ee60c22f12b26cfc709b1"
      }
     ],
-    "checker": "race-sensitive-53",
+    "checker": "race-confirm-24",
     "checked_on": "2026-12-27"
    }
   }
