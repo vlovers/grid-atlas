@@ -61,7 +61,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1988.html",
+      "offset": 1525,
+      "length": 117,
+      "sha256": "dbdcd0e445c9f0f804353e0fa0ed23ba1331e1a3c3f528bf293a2521338a1ab8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1988-belgian-grand-prix/",
+      "offset": 14878,
+      "length": 157,
+      "sha256": "aaad6160dd8882483ef17cb134349e0d38616979240b23bbf446bc198a0b259c"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   },
   "786c2c436122f0ed": {
    "en": "Ivan Capelli moved up to third in a March that had started 14th, Nelson Piquet became fourth, and both Arrows of Derek Warwick and Eddie Cheever slid into the points.",
@@ -195,7 +215,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1988-belgian-grand-prix/",
+      "offset": 3705,
+      "length": 104,
+      "sha256": "9f5807995c454225ebf3e1b58be70e739d2b213d5ea1b8ed5bc88c8db2eb015d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1988.html",
+      "offset": 0,
+      "length": 299,
+      "sha256": "40f79a3bc6e8a9cec7a0c753d3dcb9889bee50fb265d2ad94c1387eb3658a592"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   },
   "a9df4315b8619e58": {
    "en": "At Williams, Nigel Mansell was away with chicken pox, so Martin Brundle returned to Formula 1 for one race.",
@@ -216,7 +256,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1988.html",
+      "offset": 180,
+      "length": 138,
+      "sha256": "ca201ae84fb0e4e6c5d6d1581a125fa4daec0a232b66a0307f6b9917d0b6e005"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1988-belgian-grand-prix/",
+      "offset": 3483,
+      "length": 122,
+      "sha256": "c0b5237b0ba145f259e94308453ea3921ff78bdc42e2e5e3a2628dab0284182b"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   },
   "16d6349e27b53ee1": {
    "en": "Rain on Saturday meant that nobody could improve, so the grid rested on Friday's times and Brundle started 12th.",

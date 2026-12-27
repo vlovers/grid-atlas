@@ -35,7 +35,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "illness and qualifying, no blame or injury",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1988-hungarian-grand-prix/",
+      "offset": 3450,
+      "length": 104,
+      "sha256": "97eb10544a23885c9063f8b52787ebda32d2451435f52c5ce06684080a2f6dd8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-1988.html",
+      "offset": 0,
+      "length": 410,
+      "sha256": "67fd949afd014d93716a794e47608d77536fc413b689a672e66bfc032b699bc5"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   },
   "12541a11de8c8899": {
    "en": "He was fastest in the wet on Friday morning, and on Saturday he missed pole in his Williams-Judd by about a tenth of a second.",
@@ -234,7 +255,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "retirement reason and lap count, also in F1DB",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-1988.html",
+      "offset": 2055,
+      "length": 54,
+      "sha256": "08b51fcea7e90ea50c42d3411f8c078eef7221f95706dc4759eabce57ebc7763"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

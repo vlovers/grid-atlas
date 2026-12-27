@@ -16,21 +16,6 @@
    "checker": "race-checker-33",
    "checked_on": "2026-12-27"
   },
-  "69eb39f3939d7873": {
-   "en": "The Frenchman crawled from the wreckage unhurt.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/mexican-gp-1988.html",
-     "offset": 793,
-     "length": 40,
-     "sha256": "7e5f2147ee244fe1234b7dcd75bdfd860929f56ebb69ff6d1141a54be43afaed"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
-  },
   "9bb98e6f2c0e7522": {
    "en": "That left the mechanics with a different problem from everybody else's: not finding speed, but finding him a car at all.",
    "verdict": "supported",
@@ -94,6 +79,36 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-33",
    "checked_on": "2026-12-27"
+  },
+  "932265e3b72dd0cf": {
+   "en": "According to grandprix.com, the Frenchman crawled from the wreckage unhurt.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1988.html",
+     "offset": 793,
+     "length": 40,
+     "sha256": "7e5f2147ee244fe1234b7dcd75bdfd860929f56ebb69ff6d1141a54be43afaed"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-23",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, the only passage on Alliot being unhurt",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/mexican-gp-1988.html",
+      "offset": 793,
+      "length": 40,
+      "sha256": "7e5f2147ee244fe1234b7dcd75bdfd860929f56ebb69ff6d1141a54be43afaed"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

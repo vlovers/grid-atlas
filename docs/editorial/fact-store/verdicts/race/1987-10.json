@@ -227,8 +227,14 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "the deer and the cracked rib are carried by grandprix.com alone; spare cars from the Motor Sport report",
+    "why": "grandprix.com for the rib",
     "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1987/59/formula-one-austrian-gp/",
+      "offset": 10843,
+      "length": 436,
+      "sha256": "ce40c17bca8d684d7107f048e3d5ada46eb141eea6d579b3bec9ccee180a6506"
+     },
      {
       "url": "https://www.grandprix.com/races/austrian-gp-1987.html",
       "offset": 794,
@@ -240,15 +246,9 @@
       "offset": 913,
       "length": 103,
       "sha256": "4bb387e2dcefd1cca96a435778c1e5a508e502393dedbb126fbc4a0e6c693d55"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/september-1987/59/formula-one-austrian-gp/",
-      "offset": 10843,
-      "length": 436,
-      "sha256": "ce40c17bca8d684d7107f048e3d5ada46eb141eea6d579b3bec9ccee180a6506"
      }
     ],
-    "checker": "race-sensitive-22",
+    "checker": "race-sensitive-23",
     "checked_on": "2026-12-27"
    }
   }

@@ -86,7 +86,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, August 1988",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1988/18/formula-one-french-gp/",
+      "offset": 9542,
+      "length": 151,
+      "sha256": "5ceb74e93383700b2b7acc51a7a216e8a23f1079944b61f656b756785a4353e5"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

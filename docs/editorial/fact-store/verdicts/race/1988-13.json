@@ -113,7 +113,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/portuguese-gp-1988.html",
+      "offset": 1156,
+      "length": 80,
+      "sha256": "9020e33c0e26d3b101e3a7e3bff0c5bd7654e0b7bd722732e18c1a4f3c17f680"
+     },
+     {
+      "url": "https://sitemap.racefans.net/f1-information/history/1988-mclarens-zenith/",
+      "offset": 3461,
+      "length": 141,
+      "sha256": "45caf199f19c63746391af4cfac2546fd4a86197457bc24d5db1a95a47279ca9"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   },
   "a465823097964b49": {
    "en": "Prost kept his foot down, edged Senna outwards in turn and took the lead into the first corner.",

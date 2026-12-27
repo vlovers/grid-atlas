@@ -35,7 +35,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1988-italian-grand-prix/",
+      "offset": 1995,
+      "length": 117,
+      "sha256": "21c63f2b101389daa11b166ae918ee5de044244d051368f0b2242932d1294bdb"
+     },
+     {
+      "url": "https://sitemap.racefans.net/f1-information/history/1988-mclarens-zenith/",
+      "offset": 3153,
+      "length": 169,
+      "sha256": "50ccc7ce4f3b6c929f99c4eaf5baf5d6311a3a6e9bc9899e7ec688cb32a21cc0"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   },
   "cf8ee875724f131b": {
    "en": "The Italian newspapers told their readers that only a miracle could give his team victory against the might of Honda.",
@@ -111,7 +131,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, October 1988",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1988/16/it-had-to-happen/",
+      "offset": 3031,
+      "length": 209,
+      "sha256": "334f8af6c709160c6cb8f96c0b89934a10e253214213680a0fb3ee6192eae709"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1988/16/it-had-to-happen/",
+      "offset": 3255,
+      "length": 276,
+      "sha256": "9d6d8386b8252eaa56680625b23b372e6569d575bcb14bdd2f433a22e7b26285"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   },
   "6b240357c1ded37d": {
    "en": "So Frank Williams called up Jean-Louis Schlesser, a Frenchman with plenty of racing behind him and not one Formula 1 Grand Prix.",
@@ -187,21 +228,6 @@
    "checker": "race-checker-33",
    "checked_on": "2026-12-27"
   },
-  "0c9439cf7a510968": {
-   "en": "At the end of that lap Prost broke the rules in front of everyone, accelerating past the pole-sitter as the McLarens came up to the grid.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-1988/16/it-had-to-happen/",
-     "offset": 5004,
-     "length": 394,
-     "sha256": "c4d332421212287995b0c7886dbe6ef25db9ef69f54f87d3049578e9a144ae2c"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
-  },
   "47e3d65c3b2b572d": {
    "en": "Berger had joked that he meant to try leading lap one purely for fun, since leading the last one was out of the question.",
    "verdict": "supported",
@@ -260,7 +286,34 @@
     }
    ],
    "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "engine failure, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1988/16/it-had-to-happen/",
+      "offset": 7446,
+      "length": 146,
+      "sha256": "b3a45e40465647173d1dd6da8a2b624b6eb28d7a64b44f63e082664b91f74e43"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1988/16/it-had-to-happen/",
+      "offset": 7593,
+      "length": 224,
+      "sha256": "16781410aafd4d3ac1eb921e9e1b8fdb94ed11aa9d43a3d6856c4a50c2fd95b2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1988/16/it-had-to-happen/",
+      "offset": 7952,
+      "length": 85,
+      "sha256": "99df3cc11de202087a40f564a8f517c7e07729b0c4fb087dc22f752edd96eb8f"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   },
   "034a74f44c47cd3a": {
    "en": "McLaren suspected the mixture and boost pressure, and radioed Senna to take things more gently and run a richer mixture for safety.",
@@ -521,6 +574,36 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-33",
    "checked_on": "2026-12-27"
+  },
+  "59271480298254ce": {
+   "en": "At the end of that lap, as the McLarens came up to the grid, Prost accelerated past the pole-sitter, which Motor Sport's report called a flagrant breach of the rules.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1988/16/it-had-to-happen/",
+     "offset": 5004,
+     "length": 394,
+     "sha256": "c4d332421212287995b0c7886dbe6ef25db9ef69f54f87d3049578e9a144ae2c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-23",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time; no official finding, so the judgement is attributed",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1988/16/it-had-to-happen/",
+      "offset": 5004,
+      "length": 394,
+      "sha256": "c4d332421212287995b0c7886dbe6ef25db9ef69f54f87d3049578e9a144ae2c"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -96,27 +96,6 @@
    "checker": "race-checker-33",
    "checked_on": "2026-12-27"
   },
-  "9cf69d45d5244b4c": {
-   "en": "March had troubles of its own: Ivan Capelli broke a bone in his foot on Saturday, and his place on the grid went to Nicola Larini's Osella.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1988-detroit-grand-prix/",
-     "offset": 3567,
-     "length": 104,
-     "sha256": "d2fc7b662a40a92b78a4f4e5d52595f3524f30c117681235041e0e8ba44156ac"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1988-detroit-grand-prix/",
-     "offset": 3672,
-     "length": 61,
-     "sha256": "bc2ab781d8bae430912c42d453f17a32cb95567ba78bf4725127e2e1e196b014"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
-  },
   "994b9f0d79f88e46": {
    "en": "Ayrton Senna handled all this from pole and won, with only Alain Prost, 38.7 seconds behind, on the same lap.",
    "verdict": "supported",
@@ -230,6 +209,48 @@
    ],
    "checker": "race-checker-33",
    "checked_on": "2026-12-27"
+  },
+  "3345f7d44d4e3f72": {
+   "en": "March had troubles of its own: according to formulaonehistory.com, Ivan Capelli broke a bone in his foot on Saturday, and his place on the grid went to Nicola Larini's Osella.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1988-detroit-grand-prix/",
+     "offset": 3567,
+     "length": 104,
+     "sha256": "d2fc7b662a40a92b78a4f4e5d52595f3524f30c117681235041e0e8ba44156ac"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1988-detroit-grand-prix/",
+     "offset": 3672,
+     "length": 61,
+     "sha256": "bc2ab781d8bae430912c42d453f17a32cb95567ba78bf4725127e2e1e196b014"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-23",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, the only publisher here on the foot fracture",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1988-detroit-grand-prix/",
+      "offset": 3567,
+      "length": 104,
+      "sha256": "d2fc7b662a40a92b78a4f4e5d52595f3524f30c117681235041e0e8ba44156ac"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1988-detroit-grand-prix/",
+      "offset": 3672,
+      "length": 61,
+      "sha256": "bc2ab781d8bae430912c42d453f17a32cb95567ba78bf4725127e2e1e196b014"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

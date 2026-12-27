@@ -310,7 +310,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "Motor Sport's flashback is the only publisher of the doctor's words",
+    "why": "Motor Sport",
     "evidence": [
      {
       "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
@@ -325,7 +325,7 @@
       "sha256": "8ce43865e8143300ad64760a281ee65fde871aa41c1da0b8a3a0afa4c7b75c6d"
      }
     ],
-    "checker": "race-sensitive-22",
+    "checker": "race-sensitive-23",
     "checked_on": "2026-12-27"
    }
   },
@@ -357,15 +357,8 @@
    "checked_on": "2026-12-27",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "depth perception is carried by Motor Sport alone; the concussion also by grandprix.com",
+    "basis": "two_independent",
     "evidence": [
-     {
-      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-abrasive-joker-nelson-piquets-f1-career",
-      "offset": 3133,
-      "length": 131,
-      "sha256": "431aee32af8d69b0085fa503ad3b9e8e3edec311430abed4b64cd71a4a20ed7b"
-     },
      {
       "url": "https://www.motorsportmagazine.com/archive/article/june-1987/15/japanese-domination",
       "offset": 1716,
@@ -377,9 +370,15 @@
       "offset": 5203,
       "length": 120,
       "sha256": "005a5c272e187e3d9d5ee8c74370ccfd0496e6a9192eb3102d7cd54ca6aecfcc"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-abrasive-joker-nelson-piquets-f1-career",
+      "offset": 3133,
+      "length": 131,
+      "sha256": "431aee32af8d69b0085fa503ad3b9e8e3edec311430abed4b64cd71a4a20ed7b"
      }
     ],
-    "checker": "race-sensitive-22",
+    "checker": "race-sensitive-23",
     "checked_on": "2026-12-27"
    }
   }

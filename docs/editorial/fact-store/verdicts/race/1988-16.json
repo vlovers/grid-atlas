@@ -22,10 +22,16 @@
    "checker": "race-checker-33",
    "checked_on": "2026-12-27"
   },
-  "4a244bfba36f2ff8": {
-   "en": "Senna had arrived with a wrist hurt on holiday and still took pole, and otherwise the mood was relaxed.",
+  "c0a95cfa96320b7d": {
+   "en": "According to formulaonehistory.com, Senna had arrived with a wrist hurt on holiday; he still took pole, and otherwise the mood was relaxed.",
    "verdict": "supported",
    "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1988-australian-grand-prix/",
+     "offset": 3758,
+     "length": 84,
+     "sha256": "159990f5fd1b2c5f794b4c169f8db7e0efd4088d03c848e9ded03a0d9cfe8c4e"
+    },
     {
      "url": "https://www.grandprix.com/races/australian-gp-1988.html",
      "offset": 104,
@@ -37,20 +43,41 @@
      "offset": 544,
      "length": 123,
      "sha256": "7726ad700ec7da563e6d3703587f092a84c2545bf1d481a42ce0add319269cb7"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1988-australian-grand-prix/",
-     "offset": 3758,
-     "length": 84,
-     "sha256": "159990f5fd1b2c5f794b4c169f8db7e0efd4088d03c848e9ded03a0d9cfe8c4e"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-23",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, the only publisher on the wrist injury",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1988-australian-grand-prix/",
+      "offset": 3758,
+      "length": 84,
+      "sha256": "159990f5fd1b2c5f794b4c169f8db7e0efd4088d03c848e9ded03a0d9cfe8c4e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+      "offset": 104,
+      "length": 439,
+      "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+      "offset": 544,
+      "length": 123,
+      "sha256": "7726ad700ec7da563e6d3703587f092a84c2545bf1d481a42ce0add319269cb7"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   },
-  "a25d817945752365": {
-   "en": "Instead Ron Dennis came to Adelaide demanding an apology from Jean-Marie Balestre, president of FISA, which then ran the sport.",
+  "545a3d1fbe656178": {
+   "en": "Instead, according to grandprix.com, Ron Dennis came to Adelaide demanding an apology from Jean-Marie Balestre, president of FISA, which then ran the sport.",
    "verdict": "supported",
    "evidence": [
     {
@@ -60,12 +87,27 @@
      "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-23",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, the only publisher on the demand",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+      "offset": 104,
+      "length": 439,
+      "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   },
-  "9fbb3b6c7bfbb654": {
-   "en": "The cause was a suggestion that the team had not given Senna and Alain Prost identical machinery.",
+  "e88ef3d98df4e12d": {
+   "en": "According to grandprix.com, the cause was a suggestion that the team had not given Senna and Alain Prost identical machinery.",
    "verdict": "supported",
    "evidence": [
     {
@@ -75,9 +117,24 @@
      "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-23",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, the only publisher on the cause",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+      "offset": 104,
+      "length": 439,
+      "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

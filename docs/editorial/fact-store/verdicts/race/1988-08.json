@@ -184,7 +184,22 @@
     }
    ],
    "checker": "race-checker-33",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "engine stopping, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
+      "offset": 13602,
+      "length": 148,
+      "sha256": "722fbc952690c85e668063cc30c65a06e17efc72fd40f77b83b90e7ad4a05c58"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
   },
   "04b0fddcb41a6910": {
    "en": "Before he could coast across, all three had shot past on the inside.",
