@@ -655,19 +655,19 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "PlanetF1",
+    "why": "PlanetF1 is named for the sum raised",
     "evidence": [
-     {
-      "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
-      "offset": 14728,
-      "length": 181,
-      "sha256": "b810e960c108591932c668d89fee1dcb7ee39b7264af8573de39be73c142c8d3"
-     },
      {
       "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
       "offset": 15854,
       "length": 344,
       "sha256": "a8316a38e36718b48467a3b78d06ec44c7cecf70b32e8e5ec4e93b8142a63605"
+     },
+     {
+      "url": "https://www.planetf1.com/features/inside-story-caterham-f1-collapse-exclusive",
+      "offset": 14728,
+      "length": 181,
+      "sha256": "b810e960c108591932c668d89fee1dcb7ee39b7264af8573de39be73c142c8d3"
      },
      {
       "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
@@ -676,7 +676,7 @@
       "sha256": "b0126c2f832dcd76c6e6b2fccddbe93558850d3b5ffb408211d6d01e94636b6d"
      }
     ],
-    "checker": "race-sensitive-48",
+    "checker": "race-sensitive-49",
     "checked_on": "2026-12-27"
    }
   },
@@ -703,7 +703,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "one publisher for the finding that the wings were illegal, so it is dropped",
+    "why": "pit-lane start after a wing change; no blame or finding stated",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2014-abu-dhabi-grand-prix/",
@@ -718,7 +718,7 @@
       "sha256": "0475eed39697fcf8e1e88e3d4b6d3b7eadb544e95b2bb79bb74894488176ee9b"
      }
     ],
-    "checker": "race-sensitive-48",
+    "checker": "race-sensitive-49",
     "checked_on": "2026-12-27"
    }
   }

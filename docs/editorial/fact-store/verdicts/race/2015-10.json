@@ -21,7 +21,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+      "offset": 13269,
+      "length": 139,
+      "sha256": "da6fae0460018a2f43b37ffd247a69f5ed9cf67352c07b43165163a931575f49"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+      "offset": 2191,
+      "length": 96,
+      "sha256": "69577caaefe68559d24049a021ff49205166133319d6e29acd1d463cce7047c7"
+     },
+     {
+      "url": "https://www.euronews.com/2015/07/18/formula-1-driver-jules-bianchi-dies-in-france",
+      "offset": 0,
+      "length": 460,
+      "sha256": "1a3ce1e980f0a7bebe33e5303c9d6687f6f3db7f0ede6315a1ab73b8843d4c35"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   },
   "0747b71d190c4d27": {
    "en": "What followed on Sunday was anything but quiet, and by the end of it Sebastian Vettel had won for Ferrari.",
@@ -104,7 +130,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+      "offset": 3454,
+      "length": 138,
+      "sha256": "3ff20a0625303f22b4b55a41eaa9b0f0fe5a6c2a4875c13b20606e8d8a801d64"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2015-hungarian-grand-prix/",
+      "offset": 3593,
+      "length": 75,
+      "sha256": "60a0a2804481a46f0bbd11f5478404c2b335ddfcd74c0f39671b370152f686fd"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+      "offset": 8056,
+      "length": 510,
+      "sha256": "f55d8322e18d05184dff92a474ba5a0113298fad5173152c2554b08ef22fae61"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   },
   "9ac67f8b9f86a63c": {
    "en": "The team sat out the next session while it investigated, and returned on Saturday with a modified suspension that the stewards had cleared.",
@@ -432,7 +484,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+      "offset": 13409,
+      "length": 208,
+      "sha256": "b9e5560116778d92b3665cb95757c9453774a7816e1c4e3c98be7dbf0a798fc6"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/20111099/what-halo-why-being-introduced-f1-2018",
+      "offset": 7322,
+      "length": 505,
+      "sha256": "7d273d32aea2ae6ae50571576169ddf0dcfa752b37c8a8461f68be3c47bd2605"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

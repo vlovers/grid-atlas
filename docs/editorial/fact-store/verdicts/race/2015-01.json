@@ -32,48 +32,6 @@
    "checker": "race-checker-59",
    "checked_on": "2026-12-27"
   },
-  "3b55f7175bcc9cf6": {
-   "en": "Only fifteen cars had taken the start. Valtteri Bottas was injured, while Daniil Kvyat and Kevin Magnussen were stopped by mechanical failures before the lights.",
-   "verdict": "supported",
-   "evidence": [],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
-  },
-  "abc87613a016eb07": {
-   "en": "Magnussen was there only because doctors had told Fernando Alonso to sit the race out: a second concussion so soon after his testing crash could have been dangerous.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
-     "offset": 292,
-     "length": 231,
-     "sha256": "5d51d66c3e5f2394a3481e8ae97f424232d0afbe6368495a8f3630543418b2f5"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
-     "offset": 524,
-     "length": 169,
-     "sha256": "0ecd174ca5ee903a72cee60ef4eed3b67b3c93cfe64716ba4d0593b4dc8b78f6"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
-     "offset": 1117,
-     "length": 499,
-     "sha256": "13517ee7bbc83975dcc3d5743d83e68945f2c47dc9ff1a6cee115e11f9383077"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
-     "offset": 1617,
-     "length": 218,
-     "sha256": "61bb947bfb19ca155bfd56811e494738df57c460eafc711336efe9c2d27f9749"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
-  },
   "13ee34baa946c61f": {
    "en": "Manor's two cars never left the garage because of software trouble; the stewards accepted that the team had used all reasonable endeavours, but Bernie Ecclestone said it would have to pay its own freight.",
    "verdict": "supported",
@@ -111,7 +69,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky Sports and GrandPrix247 reports of the time quoting the FIA stewards and Ecclestone",
+    "evidence": [
+     {
+      "url": "https://www.grandprix247.com/formula-1-news/immobile-manor-marussia-escape-sanction-in-melbourne",
+      "offset": 784,
+      "length": 96,
+      "sha256": "e9433830452de8794457b1e66ac22323e67a27511a06ea64581496ce63f0a509"
+     },
+     {
+      "url": "https://skysports.com/f1/news/9763567/bernie-ecclestone-manor-must-pay-freight-costs-to-and-from-melbourne",
+      "offset": 345,
+      "length": 171,
+      "sha256": "a0ce8e216cfda9fc25de674a94cd3fd3d183f293145855a73f167bb38d754feb"
+     },
+     {
+      "url": "https://skysports.com/f1/news/9763567/bernie-ecclestone-manor-must-pay-freight-costs-to-and-from-melbourne",
+      "offset": 517,
+      "length": 184,
+      "sha256": "61dead313eef6d022ce5649d1a88867e9e393f0ea836cfea06ed91195135f6a1"
+     },
+     {
+      "url": "https://skysports.com/f1/news/9763567/bernie-ecclestone-manor-must-pay-freight-costs-to-and-from-melbourne",
+      "offset": 702,
+      "length": 174,
+      "sha256": "81f3121f5d12b73ae12c59e99849351806128a5835ad94624645be4d0ff5c195"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   },
   "f3dfbf4145c248f2": {
    "en": "Lewis Hamilton won from pole, while further back a mere finish was nearly enough for a score.",
@@ -133,6 +124,102 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-59",
    "checked_on": "2026-12-27"
+  },
+  "f0b7b85a6df27db0": {
+   "en": "Only fifteen cars had taken the start. According to Formula One History, Valtteri Bottas had hurt his back in qualifying and was not cleared to race, while Daniil Kvyat and Kevin Magnussen were stopped by mechanical failures before the lights.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-australian-grand-prix/",
+     "offset": 11461,
+     "length": 463,
+     "sha256": "87bbeea3acace19ccef5914964ba43cca5289f9e417801f5cc2c6d43cf12e3f1"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-49",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History is named for the injury",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2015-australian-grand-prix/",
+      "offset": 11461,
+      "length": 463,
+      "sha256": "87bbeea3acace19ccef5914964ba43cca5289f9e417801f5cc2c6d43cf12e3f1"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "a7634e0e7737ea33": {
+   "en": "Magnussen was there only because doctors had advised Fernando Alonso to sit the race out: a second concussion so soon after his testing crash could have been dangerous.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
+     "offset": 292,
+     "length": 231,
+     "sha256": "5d51d66c3e5f2394a3481e8ae97f424232d0afbe6368495a8f3630543418b2f5"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
+     "offset": 524,
+     "length": 169,
+     "sha256": "0ecd174ca5ee903a72cee60ef4eed3b67b3c93cfe64716ba4d0593b4dc8b78f6"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
+     "offset": 1117,
+     "length": 499,
+     "sha256": "13517ee7bbc83975dcc3d5743d83e68945f2c47dc9ff1a6cee115e11f9383077"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
+     "offset": 1617,
+     "length": 218,
+     "sha256": "61bb947bfb19ca155bfd56811e494738df57c460eafc711336efe9c2d27f9749"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-49",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com report of the time quoting the McLaren statement on the doctors' advice",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
+      "offset": 292,
+      "length": 231,
+      "sha256": "5d51d66c3e5f2394a3481e8ae97f424232d0afbe6368495a8f3630543418b2f5"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
+      "offset": 524,
+      "length": 169,
+      "sha256": "0ecd174ca5ee903a72cee60ef4eed3b67b3c93cfe64716ba4d0593b4dc8b78f6"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
+      "offset": 1117,
+      "length": 499,
+      "sha256": "13517ee7bbc83975dcc3d5743d83e68945f2c47dc9ff1a6cee115e11f9383077"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/headlines/2015/3/alonso-to-miss-australian-race-on-medical-advice.html",
+      "offset": 1617,
+      "length": 218,
+      "sha256": "61bb947bfb19ca155bfd56811e494738df57c460eafc711336efe9c2d27f9749"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

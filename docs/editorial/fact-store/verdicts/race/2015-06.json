@@ -82,7 +82,39 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2015-monaco-grand-prix/",
+      "offset": 9705,
+      "length": 135,
+      "sha256": "e176aa1e3cae02bbc64c4c11d5866439ed61d156215b84490f013e85f5c09970"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+      "offset": 2351,
+      "length": 210,
+      "sha256": "a30e0c4a486afc930e6ff3948db6cae71c936f3481411c77b461b03b9a143b96"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/24181/9863393/lewis-hamilton-admits-both-he-and-mercedes-made-the-call-to-pit",
+      "offset": 425,
+      "length": 455,
+      "sha256": "e9e65852e7249fcc60939c0b3a5b33557e07bc1ad8945c0a85c6d3f502993c27"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12040/9863421/mercedes-got-maths-wrong-after-lewis-hamilton-robbed-in-monaco",
+      "offset": 599,
+      "length": 568,
+      "sha256": "5aa5221840f27fef3eea22fbd1863d2888e708a3b559a18e294614dd7e1fa54b"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   },
   "37a7421f282b67c7": {
    "en": "On streets this narrow there was no way past the Ferrari, and Daniel Ricciardo was close behind him.",
@@ -139,7 +171,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula1.com is named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+      "offset": 2137,
+      "length": 213,
+      "sha256": "6ad7f4bef32d77c5aba957c230bc856bc83998a1dfa7c35dc1f12d78d70d7c4c"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+      "offset": 9139,
+      "length": 350,
+      "sha256": "5fd9e8ee35bccb3a925bb699b30d184d30e40bc420abe8a962f02d2cae0e70be"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   },
   "a1aeabe2c9ba442e": {
    "en": "Toto Wolff, the Mercedes team boss, put it more simply: \"We got the maths wrong.\"",
@@ -166,7 +219,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Wolff's own words to Sky Sports on the day",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/9863421/mercedes-got-maths-wrong-after-lewis-hamilton-robbed-in-monaco",
+      "offset": 1772,
+      "length": 46,
+      "sha256": "4d87a2d0232f408ea95cee59f804e40ad3d1a2363196ac2090e2a0f6e859aecf"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12040/9863421/mercedes-got-maths-wrong-after-lewis-hamilton-robbed-in-monaco",
+      "offset": 525,
+      "length": 183,
+      "sha256": "bfc5ea186845906ec1771c7ac4ef3ef6b538df1cee76867125604d192ef841c2"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   },
   "64e732ae8e3b85a5": {
    "en": "Hamilton called it a collective decision, but Wolff would not let him carry any of the blame: the team had called him in, he said, and the mistake was the team's.",
@@ -199,22 +273,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
-  },
-  "6d0349589bebc8ed": {
-   "en": "The same review gave Hamilton credit: his dignified handling of the fiasco was all that stopped a public relations disaster for Mercedes from being complete.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
-     "offset": 2876,
-     "length": 166,
-     "sha256": "1dbdb8cc7beea0b4e0dfe7ed777a8747f2506164e064a320160166dd0856626b"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's and Wolff's own words reported by Sky Sports at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/9863421/mercedes-got-maths-wrong-after-lewis-hamilton-robbed-in-monaco",
+      "offset": 3317,
+      "length": 256,
+      "sha256": "526680880db20b1c04f5bb714883a6d86926760e5d53e5d2ac913a9d1cfa6990"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12040/9863421/mercedes-got-maths-wrong-after-lewis-hamilton-robbed-in-monaco",
+      "offset": 3747,
+      "length": 180,
+      "sha256": "a85660a027b65db1013e9864c147be4750c2139f877e857661e2301ff08e0319"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/24181/9863393/lewis-hamilton-admits-both-he-and-mercedes-made-the-call-to-pit",
+      "offset": 1557,
+      "length": 146,
+      "sha256": "71f063a572ec6d9cf97157ba766dd65506a94ec9ff43876e8ec9d0046c6d8cd1"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/24181/9863393/lewis-hamilton-admits-both-he-and-mercedes-made-the-call-to-pit",
+      "offset": 1983,
+      "length": 145,
+      "sha256": "68dff10d28d72aabcf84a68fb73b434757ebd8b47776bfc6cdcd8fa476f34860"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   },
   "1ad913f39c9b3969": {
    "en": "Behind the three, Ricciardo had been let through by his Red Bull team-mate Daniil Kvyat to attack Hamilton, failed, and gave fourth place back.",
@@ -229,6 +321,36 @@
    ],
    "checker": "race-checker-59",
    "checked_on": "2026-12-27"
+  },
+  "89af885bb57ffbc8": {
+   "en": "Formula1.com's season review also gave Hamilton credit: his dignified handling of the fiasco was all that stopped a public relations disaster for Mercedes from being complete.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+     "offset": 2876,
+     "length": 166,
+     "sha256": "1dbdb8cc7beea0b4e0dfe7ed777a8747f2506164e064a320160166dd0856626b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-49",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula1.com is named for its judgement",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+      "offset": 2876,
+      "length": 166,
+      "sha256": "1dbdb8cc7beea0b4e0dfe7ed777a8747f2506164e064a320160166dd0856626b"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

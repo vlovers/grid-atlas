@@ -898,22 +898,22 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "Motor Sport",
+    "why": "Motor Sport is named in the sentence for the money estimate",
     "evidence": [
-     {
-      "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
-      "offset": 9979,
-      "length": 155,
-      "sha256": "c87e69b39a2c4860bafc87acfb2c1228a0d1336b63696bddf8290c3a8742c3e6"
-     },
      {
       "url": "https://www.motorsportmagazine.com/archive/article/january-2015/27/2014-grand-prix-review/",
       "offset": 51120,
       "length": 322,
       "sha256": "fc9f594ce09f90c03d1e107fb82a3697cbfad6f34c8da51c7ffb063a41a7a2d0"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2014-monaco-grand-prix/",
+      "offset": 9979,
+      "length": 155,
+      "sha256": "c87e69b39a2c4860bafc87acfb2c1228a0d1336b63696bddf8290c3a8742c3e6"
      }
     ],
-    "checker": "race-sensitive-48",
+    "checker": "race-sensitive-49",
     "checked_on": "2026-12-27"
    }
   }

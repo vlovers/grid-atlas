@@ -314,7 +314,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Sky Sports is named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12536/10084780/ten-conclusions-from-f1-2015",
+      "offset": 4822,
+      "length": 350,
+      "sha256": "e46d1290eeb2ef8b95727ec2d1517613789ff130e02c92be19e4c1f6761fbbf0"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12536/10084780/ten-conclusions-from-f1-2015",
+      "offset": 0,
+      "length": 347,
+      "sha256": "c86dd4ddd6429583efd87489b28d53bc316273020aeabf062142d211dd49d684"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   },
   "bae2ed9813fa5e10": {
    "en": "Afterwards an exchange between the two team-mates over a podium cap caused its own storm.",
@@ -365,8 +386,58 @@
    "checker": "race-checker-59",
    "checked_on": "2026-12-27"
   },
-  "ac7ed9dfeeb58d9d": {
-   "en": "The car parks had turned to mud, spectators queued endlessly for shuttle buses, and promoter Bobby Epstein, who said millions had been lost on food and drink sales, called the race “financially devastating”.",
+  "096cb50534cba1fa": {
+   "en": "By the end of the year there were rumours that the Austin race might not survive.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.planetf1.com/features/2015-us-grand-prix-almost-killed-cota",
+     "offset": 10249,
+     "length": 82,
+     "sha256": "a5aeeba437a16be70f4fa12d8609ca2f8db6b303071d3228ced67ab55100c43c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "PlanetF1 is named in the sentence right before",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/features/2015-us-grand-prix-almost-killed-cota",
+      "offset": 10249,
+      "length": 82,
+      "sha256": "a5aeeba437a16be70f4fa12d8609ca2f8db6b303071d3228ced67ab55100c43c"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c3e9e2d8836f0cd9": {
+   "en": "Rosberg, for his part, won all three of the races that no longer mattered to the title.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12536/10084780/ten-conclusions-from-f1-2015",
+     "offset": 4822,
+     "length": 350,
+     "sha256": "e46d1290eeb2ef8b95727ec2d1517613789ff130e02c92be19e4c1f6761fbbf0"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12536/10084780/ten-conclusions-from-f1-2015",
+     "offset": 5173,
+     "length": 178,
+     "sha256": "52ae844313272e8e431d5e5422bf18d1d5f61ee895c061a4f4c6a5795dedd121"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "78bf99a2e742db15": {
+   "en": "PlanetF1 recounts that the car parks had turned to mud and spectators queued endlessly for shuttle buses, and quotes promoter Bobby Epstein, who said millions had been lost on food and drink sales and called the race “financially devastating”.",
    "verdict": "supported",
    "evidence": [
     {
@@ -400,44 +471,48 @@
      "sha256": "9e24fee149258de45bc1dda22d498476eb7eae21a8c4b8b30d59b1f682c955ba"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
-  },
-  "096cb50534cba1fa": {
-   "en": "By the end of the year there were rumours that the Austin race might not survive.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.planetf1.com/features/2015-us-grand-prix-almost-killed-cota",
-     "offset": 10249,
-     "length": 82,
-     "sha256": "a5aeeba437a16be70f4fa12d8609ca2f8db6b303071d3228ced67ab55100c43c"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
-  },
-  "c3e9e2d8836f0cd9": {
-   "en": "Rosberg, for his part, won all three of the races that no longer mattered to the title.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.skysports.com/f1/news/12536/10084780/ten-conclusions-from-f1-2015",
-     "offset": 4822,
-     "length": 350,
-     "sha256": "e46d1290eeb2ef8b95727ec2d1517613789ff130e02c92be19e4c1f6761fbbf0"
-    },
-    {
-     "url": "https://www.skysports.com/f1/news/12536/10084780/ten-conclusions-from-f1-2015",
-     "offset": 5173,
-     "length": 178,
-     "sha256": "52ae844313272e8e431d5e5422bf18d1d5f61ee895c061a4f4c6a5795dedd121"
-    }
-   ],
-   "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-49",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "PlanetF1 is named for the losses and the promoter's words",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/features/2015-us-grand-prix-almost-killed-cota",
+      "offset": 8790,
+      "length": 41,
+      "sha256": "83780537191faeddc3a3ec1c4f566c5a1dd6866c25d6590047525c83827b100c"
+     },
+     {
+      "url": "https://www.planetf1.com/features/2015-us-grand-prix-almost-killed-cota",
+      "offset": 8832,
+      "length": 191,
+      "sha256": "fd30f0a30984966b2d9775b08b4d79e9fa67a770986ffde01b5ce77702003354"
+     },
+     {
+      "url": "https://www.planetf1.com/features/2015-us-grand-prix-almost-killed-cota",
+      "offset": 9336,
+      "length": 69,
+      "sha256": "4480e7451221b941fe285757b263ee69f1372a6c83f463b204dcdb35b193dd4e"
+     },
+     {
+      "url": "https://www.planetf1.com/features/2015-us-grand-prix-almost-killed-cota",
+      "offset": 10332,
+      "length": 152,
+      "sha256": "d2634e0967f1d6bf0e258c1084c536bddde5538b2ee87df460643cfe4ab67633"
+     },
+     {
+      "url": "https://www.planetf1.com/features/2015-us-grand-prix-almost-killed-cota",
+      "offset": 10485,
+      "length": 34,
+      "sha256": "9e24fee149258de45bc1dda22d498476eb7eae21a8c4b8b30d59b1f682c955ba"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

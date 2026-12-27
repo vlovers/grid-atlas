@@ -22,21 +22,6 @@
    "checker": "race-checker-59",
    "checked_on": "2026-12-27"
   },
-  "dfab1ca1732a87ae": {
-   "en": "Then, on the final lap, Räikkönen lunged at Bottas and struck him. The Williams was out, and Pérez was back in third.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
-     "offset": 9499,
-     "length": 130,
-     "sha256": "5114e1001229aa1687ba34a66131ef68cc11487cc09865e237d86397bd8a30ca"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
-  },
   "6e61779baec907be": {
    "en": "The stewards then added 30 seconds to Räikkönen's time, dropping him from fifth to eighth.",
    "verdict": "supported",
@@ -57,7 +42,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the official classification change, supported by F1DB; no dispute stated",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+      "offset": 11365,
+      "length": 138,
+      "sha256": "3e0160230a8d60d7a8f4b960178a1ef6b4be1ad84a36b4a7c49dd161f99725bc"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+      "offset": 9670,
+      "length": 91,
+      "sha256": "b5d5c3dfeec64e36aefbe97e2be3393b13891eb07a4e22d919d1d900c235971f"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   },
   "724d10b123f9a26d": {
    "en": "Those lost points made Mercedes champion with four races to go. Its lead over Ferrari became 172 points, the most that Ferrari could still score; had Räikkönen stayed fifth, it would have been 166.",
@@ -73,7 +79,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "championship arithmetic from the results",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+      "offset": 9670,
+      "length": 91,
+      "sha256": "b5d5c3dfeec64e36aefbe97e2be3393b13891eb07a4e22d919d1d900c235971f"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   },
   "65504a8b2568f754": {
    "en": "The trouble had begun on Friday with diesel spilt on the circuit, followed by rain, so the teams had hardly practised.",
@@ -101,21 +122,6 @@
    "checker": "race-checker-59",
    "checked_on": "2026-12-27"
   },
-  "145d25ee7841911c": {
-   "en": "On Saturday Carlos Sainz crashed heavily at Turn 13, and his Toro Rosso was buried under the barriers.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
-     "offset": 4014,
-     "length": 136,
-     "sha256": "dc3d894979a9bcdb533d3caa38d94b8c2b0e97938d94ae898d652331f121f0f6"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
-  },
   "9a8981afe2c47895": {
    "en": "The session was stopped there and then, so the whole field went into qualifying badly short of running.",
    "verdict": "supported",
@@ -127,28 +133,6 @@
      "sha256": "6da31776b6d4a2064bf2f5bfff050d1973a305edda49a12e2c560527499c1390"
     }
    ],
-   "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
-  },
-  "bd05e6d21934035d": {
-   "en": "He was taken to hospital for checks, was found to be unhurt and was allowed to race; he started last.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
-     "offset": 4151,
-     "length": 55,
-     "sha256": "f1f8ef51da52aae93a007891dd10383a379b9e119c3282415c0fb54e32ceb10b"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
-     "offset": 7100,
-     "length": 174,
-     "sha256": "541c64de34076c8e9a9a7fa25293b775f499a9435db9e566b880a091548e6976"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
    "checker": "race-checker-59",
    "checked_on": "2026-12-27"
   },
@@ -199,6 +183,108 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-59",
    "checked_on": "2026-12-27"
+  },
+  "0aba2c934bccd4cb": {
+   "en": "Then, on the final lap, Räikkönen tried to pass Bottas and the two collided. The Williams was out, and Pérez was back in third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+     "offset": 9499,
+     "length": 130,
+     "sha256": "5114e1001229aa1687ba34a66131ef68cc11487cc09865e237d86397bd8a30ca"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-49",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "collision stated without assigning blame; the stewards' penalty follows in the next sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+      "offset": 9499,
+      "length": 130,
+      "sha256": "5114e1001229aa1687ba34a66131ef68cc11487cc09865e237d86397bd8a30ca"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "8b23aaba52d55be7": {
+   "en": "According to Formula One History, Carlos Sainz crashed heavily at Turn 13 on Saturday, and his Toro Rosso was buried under the barriers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+     "offset": 4014,
+     "length": 136,
+     "sha256": "dc3d894979a9bcdb533d3caa38d94b8c2b0e97938d94ae898d652331f121f0f6"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-49",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History is named for the accident",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+      "offset": 4014,
+      "length": 136,
+      "sha256": "dc3d894979a9bcdb533d3caa38d94b8c2b0e97938d94ae898d652331f121f0f6"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "bd88c4ec0611ee48": {
+   "en": "By the same Formula One History account, he was taken to hospital for checks, was found to be unhurt and was allowed to race; he started last.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+     "offset": 4151,
+     "length": 55,
+     "sha256": "f1f8ef51da52aae93a007891dd10383a379b9e119c3282415c0fb54e32ceb10b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+     "offset": 7100,
+     "length": 174,
+     "sha256": "541c64de34076c8e9a9a7fa25293b775f499a9435db9e566b880a091548e6976"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-49",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History is named for the medical outcome",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+      "offset": 4151,
+      "length": 55,
+      "sha256": "f1f8ef51da52aae93a007891dd10383a379b9e119c3282415c0fb54e32ceb10b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+      "offset": 7100,
+      "length": 174,
+      "sha256": "541c64de34076c8e9a9a7fa25293b775f499a9435db9e566b880a091548e6976"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

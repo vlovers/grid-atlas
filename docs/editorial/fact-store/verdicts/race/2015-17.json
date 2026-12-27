@@ -193,7 +193,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-59",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com season review written at the time, with the stewards' outcomes and Räikkönen's words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+      "offset": 2747,
+      "length": 120,
+      "sha256": "bfeaf121b47e00548c56ca77509ffc6ec7379bb4f053a67bd5a371aff5ae07d2"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+      "offset": 2868,
+      "length": 140,
+      "sha256": "0a59d1340cd8c56a88a1ccb94c543cdba01f8201e353521333fbb1ace1fb9091"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/f1-2015-from-a-to-z.4cPl31OcSVzEe1w0Sid47I",
+      "offset": 3009,
+      "length": 66,
+      "sha256": "77bf5d524201aed16e2bb04765e16bffe87767953c47b8edd191382ae3b54771"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
   },
   "31732993bdd37196": {
    "en": "Valtteri Bottas took third for Williams and celebrated in a sombrero. Hamilton, already champion, was second and later tried his hand at professional wrestling.",
