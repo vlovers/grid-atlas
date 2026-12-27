@@ -77,21 +77,6 @@
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
   },
-  "a8bc41b3b5265a7e": {
-   "en": "The day had begun badly for the old circuit: an overhead walkway at the pits gave way, injuring a number of people who fell with it or were hit by its girders.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/dutch-gp-1984.html",
-     "offset": 609,
-     "length": 182,
-     "sha256": "7abef5fe8c637c301e44e433e3ff9d13ec4c6836be0ada251d913925449fe844"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
-  },
   "c9ced563d04a5357": {
    "en": "Later that morning came the news that Ayrton Senna had signed for Lotus, although Toleman pointed out that he was under contract to them.",
    "verdict": "supported",
@@ -165,6 +150,36 @@
    ],
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
+  },
+  "78f8441750b50764": {
+   "en": "The day had begun badly for the old circuit: according to GrandPrix.com, an overhead walkway at the pits gave way, injuring a number of people who fell with it or were hit by its girders.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/dutch-gp-1984.html",
+     "offset": 609,
+     "length": 182,
+     "sha256": "7abef5fe8c637c301e44e433e3ff9d13ec4c6836be0ada251d913925449fe844"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-19",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "GrandPrix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1984.html",
+      "offset": 609,
+      "length": 182,
+      "sha256": "7abef5fe8c637c301e44e433e3ff9d13ec4c6836be0ada251d913925449fe844"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

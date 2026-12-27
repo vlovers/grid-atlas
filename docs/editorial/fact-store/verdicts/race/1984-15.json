@@ -20,7 +20,28 @@
     }
    ],
    "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "finish and engine failure",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1984/21/the-european-grand-prix/",
+      "offset": 18993,
+      "length": 192,
+      "sha256": "a2d307925a28f85300c9fbd145ee5c83017d7cb9e8eae5b60c5b2930ea552109"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1984/21/the-european-grand-prix/",
+      "offset": 19186,
+      "length": 190,
+      "sha256": "e52b62d484c7774f42be01ac66f1a4beef39051b8795a652c0063802cb12591e"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   },
   "a5c8c36ab6be9f9e": {
    "en": "Michele Alboreto's Ferrari swept past into second place, and coming round the last corner it too ran out of fuel.",
@@ -134,22 +155,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
-  },
-  "48ca37b5fb8ba46b": {
-   "en": "Rosberg's race ended there with damaged rear suspension, and Senna's with a bent rear end and only half a rear wing.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/november-1984/21/the-european-grand-prix/",
-     "offset": 12705,
-     "length": 337,
-     "sha256": "8aacbe0ab465102806a1fa445d75238c49c9332833b9603c9f86055ac46123fe"
-    }
-   ],
-   "note": "corrected by the checker",
-   "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of 1984",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1984/21/the-european-grand-prix/",
+      "offset": 12189,
+      "length": 165,
+      "sha256": "73154e4efbc5e4454c193aec006e78e9e3652d549ff1e515b2b94786308fd61e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1984/21/the-european-grand-prix/",
+      "offset": 12355,
+      "length": 129,
+      "sha256": "e6dc44c3cd0daed478b2312d75b893cc6fa75776504b49863397abccd453507c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1984/21/the-european-grand-prix/",
+      "offset": 12485,
+      "length": 219,
+      "sha256": "b2cb159c77efb630b616e43d9451c581f18c06b86829f04e130c45a319033854"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   },
   "4cf3b896114c626d": {
    "en": "Prost ran away in front, so smooth that Motor Sport's reporter wondered whether Porsche had built a black box to guide the McLaren.",
@@ -218,6 +251,20 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker",
    "checker": "race-checker-29",
+   "checked_on": "2026-12-27"
+  },
+  "98a7323569f214fe": {
+   "en": "Rosberg's race ended there with damaged rear suspension, and Senna's too, his Toleman's tail bent and half its rear wing gone.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1984/21/the-european-grand-prix/",
+     "offset": 12705,
+     "length": 337,
+     "sha256": "8aacbe0ab465102806a1fa445d75238c49c9332833b9603c9f86055ac46123fe"
+    }
+   ],
+   "checker": "race-sensitive-19",
    "checked_on": "2026-12-27"
   }
  }

@@ -67,7 +67,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of 1984",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1984/59/the-british-grand-prix-15/",
+      "offset": 16397,
+      "length": 157,
+      "sha256": "6e84886d130404b03719959cb2e7fe0b3b94aa95305911a0982484abcdd85138"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1984/59/the-british-grand-prix-15/",
+      "offset": 16555,
+      "length": 150,
+      "sha256": "214cd7244441094a00360bbe63120a44b033ade715f4d3f315b930d10b77f65f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1984/59/the-british-grand-prix-15/",
+      "offset": 17140,
+      "length": 296,
+      "sha256": "ad1caa7f456650ba4905b51a07fd5394e412c7662397f5474b409cdd46df1bfe"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   },
   "437d6ab21eb8d6b8": {
    "en": "So the order reverted to lap 11, Nelson Piquet was back on pole and allowed fresh tyres, and the final result came from adding the times of both parts, 71 laps instead of 75.",
@@ -183,7 +210,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1984.html",
+      "offset": 647,
+      "length": 111,
+      "sha256": "68259bd0096e7d48d63ffeeec97b273679b20f2781a8b431eba5b8be305cac89"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1984.html",
+      "offset": 759,
+      "length": 71,
+      "sha256": "608bd4510dfeccca6a8097dc5d808f477a998425815f848267b08fb0830dc20b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1984-british-grand-prix/",
+      "offset": 3753,
+      "length": 349,
+      "sha256": "40184a8e59f83987cb4c11a21ebd405b043c0b5378ea62266476e4e0c91dadcd"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

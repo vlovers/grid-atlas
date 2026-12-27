@@ -62,7 +62,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "accident without injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1984.html",
+      "offset": 1060,
+      "length": 134,
+      "sha256": "5d8f5bebbc048a2b41c8e931b69bf7b705fa1eb13bf879d19822d1852c1d39b7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1984/53/the-german-grand-prix-magnificent-mclarens/",
+      "offset": 12267,
+      "length": 164,
+      "sha256": "bc37c16638512d06ad95d8a9ef7d8fb23efaf917cbd3e787db4b7eee05586701"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

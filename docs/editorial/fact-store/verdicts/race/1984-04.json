@@ -17,33 +17,6 @@
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
   },
-  "83f8504d20d84ac5": {
-   "en": "His Toleman team was in a money dispute with its tyre supplier, Pirelli, and when a misfire then spoiled the second session, his chances were gone.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/san-marino-gp-1984.html",
-     "offset": 866,
-     "length": 160,
-     "sha256": "c0b2c232a5dd74ddcbd1ff0a2a1400dff1cf86a91e27bb92307775a59779f441"
-    },
-    {
-     "url": "https://www.grandprix.com/races/san-marino-gp-1984.html",
-     "offset": 1027,
-     "length": 65,
-     "sha256": "9a208b5009ea2f5f4b75ab8d383f5bb168482b98fce0f8aaa84e1bf274ff10f3"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/database/championships/f1/1984-f1-world-championship",
-     "offset": 1230,
-     "length": 207,
-     "sha256": "221f7e0d8aafc531cf632f5335d7cb159f909afd6bc25dac46beda976b27572f"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
-  },
   "02bd07753952e95f": {
    "en": "For the Italian crowd the race was a long, grey disappointment, with neither Ferrari able to approach Prost's McLaren.",
    "verdict": "supported",
@@ -88,7 +61,28 @@
     }
    ],
    "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "collision and retirements, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1984/80/san-marino-grand-prix-4/",
+      "offset": 1048,
+      "length": 166,
+      "sha256": "ba18f722a3175bff63c33492af2fd2c1c3ef000ee9fe433b5a5595e859ab1d6b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1984/22/san-marino-grand-prix-6/",
+      "offset": 16985,
+      "length": 253,
+      "sha256": "f2416ddec99e4e51c9a786099bc7e69729c9f15a7e7378974098ca074a2c6a0c"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   },
   "4dac7215b33c5d79": {
    "en": "Worse, Niki Lauda, who had once left Ferrari for Bernie Ecclestone's Brabham and now drove for McLaren, passed Michele Alboreto and René Arnoux on consecutive laps, and Motor Sport's reporter wrote that the grandstands fell totally silent.",
@@ -148,7 +142,22 @@
     }
    ],
    "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "mechanical failure",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1984/22/san-marino-grand-prix-6/",
+      "offset": 19827,
+      "length": 332,
+      "sha256": "170a8fb80f043ad7c41d6d764844467a0fb897aabdf8ee56e1463c295f8421ba"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   },
   "d7a57524514a7dc8": {
    "en": "Prost's own brakes caused him a spin, which left flat spots on the tyres and sent him in for new ones, but his cushion was big enough for that.",
@@ -210,6 +219,59 @@
    ],
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
+  },
+  "9a0189c848d70c5a": {
+   "en": "His Toleman team was in a dispute with its tyre supplier, Pirelli, and when a misfire then spoiled the second session, his chances were gone.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1984.html",
+     "offset": 866,
+     "length": 160,
+     "sha256": "c0b2c232a5dd74ddcbd1ff0a2a1400dff1cf86a91e27bb92307775a59779f441"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1984.html",
+     "offset": 1027,
+     "length": 65,
+     "sha256": "9a208b5009ea2f5f4b75ab8d383f5bb168482b98fce0f8aaa84e1bf274ff10f3"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/f1/1984-f1-world-championship",
+     "offset": 1230,
+     "length": 207,
+     "sha256": "221f7e0d8aafc531cf632f5335d7cb159f909afd6bc25dac46beda976b27572f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-19",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1984.html",
+      "offset": 866,
+      "length": 160,
+      "sha256": "c0b2c232a5dd74ddcbd1ff0a2a1400dff1cf86a91e27bb92307775a59779f441"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1984.html",
+      "offset": 1027,
+      "length": 65,
+      "sha256": "9a208b5009ea2f5f4b75ab8d383f5bb168482b98fce0f8aaa84e1bf274ff10f3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1984-f1-world-championship",
+      "offset": 1230,
+      "length": 207,
+      "sha256": "221f7e0d8aafc531cf632f5335d7cb159f909afd6bc25dac46beda976b27572f"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

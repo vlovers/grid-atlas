@@ -15,7 +15,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "scrutineering penalty, not disputed",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1984.html",
+      "offset": 884,
+      "length": 104,
+      "sha256": "f7f7d62ce8434878267b3145902c08093d6c3091ce30c77935be9bcfb6f43561"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1984/26/french-grand-prix-12/",
+      "offset": 7042,
+      "length": 377,
+      "sha256": "158cd6161e84916be54c11fc7e28a6308762213f094536744f4dace141470088"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   },
   "55b229b5d3c779fb": {
    "en": "Rain on Saturday left him no chance to set another, so he had not qualified.",

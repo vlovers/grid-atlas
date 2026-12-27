@@ -488,7 +488,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of 1984",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1984/22/dallas-grand-prix/",
+      "offset": 17462,
+      "length": 209,
+      "sha256": "fd083bc87e3fca125785d784334568ffdf84a0ce40701264a20d912aa6544790"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1984/22/dallas-grand-prix/",
+      "offset": 17672,
+      "length": 181,
+      "sha256": "76b47dca63aac4661c0a9c1635459bea7829459e30c6e7d054f7f8a7ad288fc9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1984/22/dallas-grand-prix/",
+      "offset": 17854,
+      "length": 202,
+      "sha256": "62256f19a8f32e89eb91da06744f9c0ffaf6567898283d6b56745512db9e3204"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   },
   "0f3b20f211b2ae6b": {
    "en": "He was still classified sixth.",
@@ -502,39 +529,6 @@
     }
    ],
    "f1db": "pinned archive row",
-   "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
-  },
-  "ab84110488671c15": {
-   "en": "Martin Brundle never reached the grid: on Friday he hit the wall and broke both ankles, and Professor Sid Watkins had to act quickly to stop American surgeons amputating one of his feet.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
-     "offset": 9541,
-     "length": 238,
-     "sha256": "609c1f7750a551c72931238c15f86ebb71c1e3d168100345e212375a73cf7dec"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
-     "offset": 9780,
-     "length": 84,
-     "sha256": "ec874387d9a92927756888c74df4bd91a69d93963eb0bb2ea3bb4145af767f7d"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
-     "offset": 9865,
-     "length": 358,
-     "sha256": "b60ce16dd2b26243a29ca76b0a3b084e19884bc7e9cd1c2db252c9668ee02ef4"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article/9-reasons-why-the-84-dallas-grand-prix-was-one-of-the-wildest-ra.3NyLie6SKnHuw99aNrsRtF.3NyLie6SKnHuw99aNrsRtF",
-     "offset": 6272,
-     "length": 137,
-     "sha256": "49e03c46beedf5f192770f3ef2bd0b976160490e59f16752495af05698ab0d29"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
   },
@@ -572,6 +566,72 @@
    "note": "corrected by the checker",
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
+  },
+  "124744ffee84622e": {
+   "en": "Martin Brundle never reached the grid: Formula1.com recounts that on Friday he hit the wall and broke both ankles, and that Professor Sid Watkins had to act quickly to stop American surgeons amputating one of his feet.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+     "offset": 9541,
+     "length": 238,
+     "sha256": "609c1f7750a551c72931238c15f86ebb71c1e3d168100345e212375a73cf7dec"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+     "offset": 9780,
+     "length": 84,
+     "sha256": "ec874387d9a92927756888c74df4bd91a69d93963eb0bb2ea3bb4145af767f7d"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+     "offset": 9865,
+     "length": 358,
+     "sha256": "b60ce16dd2b26243a29ca76b0a3b084e19884bc7e9cd1c2db252c9668ee02ef4"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/9-reasons-why-the-84-dallas-grand-prix-was-one-of-the-wildest-ra.3NyLie6SKnHuw99aNrsRtF.3NyLie6SKnHuw99aNrsRtF",
+     "offset": 6272,
+     "length": 137,
+     "sha256": "49e03c46beedf5f192770f3ef2bd0b976160490e59f16752495af05698ab0d29"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-19",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula1.com",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+      "offset": 9541,
+      "length": 238,
+      "sha256": "609c1f7750a551c72931238c15f86ebb71c1e3d168100345e212375a73cf7dec"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+      "offset": 9780,
+      "length": 84,
+      "sha256": "ec874387d9a92927756888c74df4bd91a69d93963eb0bb2ea3bb4145af767f7d"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+      "offset": 9865,
+      "length": 358,
+      "sha256": "b60ce16dd2b26243a29ca76b0a3b084e19884bc7e9cd1c2db252c9668ee02ef4"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/9-reasons-why-the-84-dallas-grand-prix-was-one-of-the-wildest-ra.3NyLie6SKnHuw99aNrsRtF.3NyLie6SKnHuw99aNrsRtF",
+      "offset": 6272,
+      "length": 137,
+      "sha256": "49e03c46beedf5f192770f3ef2bd0b976160490e59f16752495af05698ab0d29"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

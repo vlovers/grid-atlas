@@ -42,21 +42,6 @@
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
   },
-  "00aa24f7118c71b6": {
-   "en": "When he climbed out he needed treatment for a badly burned foot.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1984-canadian-grand-prix/",
-     "offset": 10931,
-     "length": 164,
-     "sha256": "adfe404b8e23f15cdd051a879804ea9efed573f9120f1d04dbf710f8e39489ff"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
-  },
   "27528efa8833c6bd": {
    "en": "Montreal had rescued him once before: two years earlier Piquet arrived having failed to qualify in Detroit and gave the BMW-engined Brabham its first Grand Prix win.",
    "verdict": "supported",
@@ -76,6 +61,36 @@
    ],
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
+  },
+  "48dd757ee7552408": {
+   "en": "According to Formula One History, when he climbed out he needed treatment for a badly burned foot.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1984-canadian-grand-prix/",
+     "offset": 10931,
+     "length": 164,
+     "sha256": "adfe404b8e23f15cdd051a879804ea9efed573f9120f1d04dbf710f8e39489ff"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-19",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1984-canadian-grand-prix/",
+      "offset": 10931,
+      "length": 164,
+      "sha256": "adfe404b8e23f15cdd051a879804ea9efed573f9120f1d04dbf710f8e39489ff"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -503,7 +503,27 @@
    ],
    "note": "human_review",
    "checker": "race-sensitive-18",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+      "offset": 7953,
+      "length": 167,
+      "sha256": "e55bd8e9921ea3b3bdaee3747400e9c874776f637556967840b5beece4da353d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1982.html",
+      "offset": 1021,
+      "length": 82,
+      "sha256": "92714eea95d00717b2d064ce08326b6174012159dd20e84dfae5fac355a16b3b"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

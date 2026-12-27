@@ -116,27 +116,6 @@
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
   },
-  "f6ba11df34701d4a": {
-   "en": "Both Renaults were out at the first corner in a tangle with René Arnoux's Ferrari, and Patrick Tambay left with a broken leg.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
-     "offset": 917,
-     "length": 139,
-     "sha256": "0128e2d99411f26afdc4069e53cc9d4e08be8f425f3089e79e9becb58d8213b9"
-    },
-    {
-     "url": "https://www.grandprix.com/races/monaco-gp-1984.html",
-     "offset": 1025,
-     "length": 137,
-     "sha256": "cda80db136498081aadec8a4559e762a78350f578cc883edf959647116329aa2"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
-  },
   "55491c86db7eacd7": {
    "en": "Behind them the water claimed more: Riccardo Patrese and Michele Alboreto spun, and Corrado Fabi, standing in at Brabham for his brother, stalled just before the tunnel.",
    "verdict": "supported",
@@ -368,33 +347,6 @@
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
   },
-  "3cac0cf1ab49e5a4": {
-   "en": "Toleman's designer Pat Symonds later said that Senna was the first driver he had met who did not need his whole brain to drive the car and still had plenty left to think about what was going on.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
-     "offset": 5022,
-     "length": 77,
-     "sha256": "dc64d79aceaa12ff59bd6b8a579fe12e19fd867e18c99229b6ede8c6bd964a5e"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
-     "offset": 5100,
-     "length": 103,
-     "sha256": "69e8358bc49fd4d15f80db7d98d5f7d8f6598ada04945f6e39074ab1d4cd35b9"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
-     "offset": 5273,
-     "length": 163,
-     "sha256": "acbb38bb48a0abbe6d989c45b9c2d33988ab71bb67ce61bfc850d97e953953b6"
-    }
-   ],
-   "note": "corrected by the checker",
-   "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
-  },
   "6d252f6b49dec6f3": {
    "en": "The decision lay with the clerk of the course, Jacky Ickx, himself a Grand Prix winner.",
    "verdict": "supported",
@@ -488,33 +440,6 @@
     }
    ],
    "note": "corrected by the checker",
-   "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
-  },
-  "97451720fb32f615": {
-   "en": "The call has been argued over ever since: Motor Sport notes that some alleged Ickx, who raced for Porsche in endurance events, stopped it early to help the Porsche-built engine in Prost's car.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
-     "offset": 6330,
-     "length": 39,
-     "sha256": "4dda28bc778baea0ad0651373deba93ac944f191b7dcfc18a69cf56d2d948a1d"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
-     "offset": 6370,
-     "length": 141,
-     "sha256": "b4673d5d61526510f67ffbb3800aed67f0bf4d529816eb0d0981012cde004647"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
-     "offset": 6512,
-     "length": 127,
-     "sha256": "3339b4e0f9dada3c805db291a9a470069b957adc8c066ac1b9f148b20818d6ed"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-29",
    "checked_on": "2026-12-27"
   },
@@ -643,6 +568,105 @@
    ],
    "note": "human_review",
    "checker": "race-checker-29",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1984-monaco-grand-prix/",
+      "offset": 10846,
+      "length": 163,
+      "sha256": "61601cc6d4bd8399d3a63a83983fd06861ee008eab8c1cb3af3ca530af440edb"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1984-f1-world-championship",
+      "offset": 2227,
+      "length": 85,
+      "sha256": "a736b10e5f47b827797885cec360e70bc358c612d40c5d68cc528d1eac1b7d8d"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "53fddb200793c6b3": {
+   "en": "Both Renaults were out at the first corner in a tangle with René Arnoux's Ferrari, and Patrick Tambay left with a leg injury.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+     "offset": 917,
+     "length": 139,
+     "sha256": "0128e2d99411f26afdc4069e53cc9d4e08be8f425f3089e79e9becb58d8213b9"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-1984.html",
+     "offset": 1025,
+     "length": 137,
+     "sha256": "cda80db136498081aadec8a4559e762a78350f578cc883edf959647116329aa2"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1984-monaco-grand-prix/",
+     "offset": 10072,
+     "length": 324,
+     "sha256": "8566a62ec689049b53cc62b6e095a18938afc38bba490264189a98a8e7e81b5c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-19",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+      "offset": 917,
+      "length": 139,
+      "sha256": "0128e2d99411f26afdc4069e53cc9d4e08be8f425f3089e79e9becb58d8213b9"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1984.html",
+      "offset": 1025,
+      "length": 137,
+      "sha256": "cda80db136498081aadec8a4559e762a78350f578cc883edf959647116329aa2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1984-monaco-grand-prix/",
+      "offset": 10072,
+      "length": 324,
+      "sha256": "8566a62ec689049b53cc62b6e095a18938afc38bba490264189a98a8e7e81b5c"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "9978e89a2bd6830c": {
+   "en": "Toleman's designer Pat Symonds later said that Senna was the first driver he had met who did not need his whole brain to drive the car and had attention to spare for everything happening around him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+     "offset": 5022,
+     "length": 77,
+     "sha256": "dc64d79aceaa12ff59bd6b8a579fe12e19fd867e18c99229b6ede8c6bd964a5e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+     "offset": 5100,
+     "length": 103,
+     "sha256": "69e8358bc49fd4d15f80db7d98d5f7d8f6598ada04945f6e39074ab1d4cd35b9"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1984-monaco-grand-prix-the-arrival-of-senna/",
+     "offset": 5273,
+     "length": 163,
+     "sha256": "acbb38bb48a0abbe6d989c45b9c2d33988ab71bb67ce61bfc850d97e953953b6"
+    }
+   ],
+   "checker": "race-sensitive-19",
    "checked_on": "2026-12-27"
   }
  }

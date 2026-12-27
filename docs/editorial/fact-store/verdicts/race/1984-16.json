@@ -182,7 +182,34 @@
    ],
    "note": "corrected by the checker",
    "checker": "race-checker-29",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "engine failure and qualifying",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1984/76/another-mclaren-double",
+      "offset": 11524,
+      "length": 267,
+      "sha256": "6bd05afd1973e247eaac84685f8c8d8348e0d4dda5828fdabe94197fd382b42b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1984/76/another-mclaren-double",
+      "offset": 11792,
+      "length": 304,
+      "sha256": "e4b1afd8e45970f65c828026ab180e63620951e7a1473f9c4dc1ad36369fbf5f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1984/76/another-mclaren-double",
+      "offset": 12097,
+      "length": 118,
+      "sha256": "5d579cc83324e68e7f4c046529b2fc44f14c1d073118ac5f880bec7dd5cdd3de"
+     }
+    ],
+    "checker": "race-sensitive-19",
+    "checked_on": "2026-12-27"
+   }
   },
   "764f2dbcad0866e3": {
    "en": "Lauda lost time to a faulty ignition switch, and the new engine in his McLaren was, in the reporter's words, \"very much 'off song'\".",
