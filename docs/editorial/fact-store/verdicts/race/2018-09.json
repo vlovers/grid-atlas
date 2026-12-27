@@ -142,7 +142,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-austrian-grand-prix/",
+      "offset": 6933,
+      "length": 102,
+      "sha256": "6ecb4479210748a4968be6b0801df5c6117b8f791513f5b5db37394868a01dca"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-austrian-grand-prix/",
+      "offset": 9586,
+      "length": 144,
+      "sha256": "e979b241ff9b0aaf7e3cef67b84e0a1c28b1e12a336b047e0426869a3e3c3a2a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-austrian-grand-prix/",
+      "offset": 10102,
+      "length": 90,
+      "sha256": "9efdcf22e90940f6658d6021a5c69d7c6dca1f4f3b01a78c93ccf18a28619f5e"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11424784/lewis-hamilton-v-sebastian-vettel-the-story-of-the-f1-2018-title-race",
+      "offset": 9278,
+      "length": 570,
+      "sha256": "2663cda427d1df76463f89246f2473c018e68aad9f1568455c89f15f5c0fdbf4"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "c48d6e3d2d478d25": {
    "en": "It was also a landmark for Haas: in its 50th start Romain Grosjean finished fourth, the team's best result up to then, with Kevin Magnussen right behind.",

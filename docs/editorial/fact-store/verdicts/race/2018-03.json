@@ -137,7 +137,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/25044850/how-lewis-hamilton-won-sebastian-vettel-lost-2018-world-championship",
+      "offset": 8265,
+      "length": 190,
+      "sha256": "b6f37c84c924f2684a7c58889695b80002f2a69a293df0e208938ff95eefb426"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-chinese-grand-prix/",
+      "offset": 10048,
+      "length": 114,
+      "sha256": "69d38f2d36796ef3605da518a428a067099f3460a4bb028a0e0f230cdfb889b1"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-chinese-grand-prix/",
+      "offset": 10163,
+      "length": 105,
+      "sha256": "99ec9f836c3c2fd0da4febe298ee4c037a0b99bdff44d968b6bfaea03c7e17ca"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "e1d2c0f97299b143": {
    "en": "The Ferrari carried on with a damaged floor, the part that does much to hold the car to the road, and slipped to eighth.",

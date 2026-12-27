@@ -22,21 +22,6 @@
    "checker": "race-checker-62",
    "checked_on": "2026-12-27"
   },
-  "00d3b6b6c0c40449": {
-   "en": "On the way there he ran off the circuit to his own benefit three times, and each offence cost him five seconds.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2018-abu-dhabi-grand-prix/",
-     "offset": 11455,
-     "length": 100,
-     "sha256": "19d0eb3c2d99c3ec8cc731205b334600f5c3bd715f4c2dde8b103faa126a182d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
-  },
   "3951df16e6d512aa": {
    "en": "The fifteen seconds were added to the time of a man who had started 15th and was classified 11th, a lap behind.",
    "verdict": "supported",
@@ -51,7 +36,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, named in the sentence right before",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-abu-dhabi-grand-prix/",
+      "offset": 11455,
+      "length": 100,
+      "sha256": "19d0eb3c2d99c3ec8cc731205b334600f5c3bd715f4c2dde8b103faa126a182d"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "e33400d7d9f3e7be": {
    "en": "It was an evening of several farewells: Daniel Ricciardo was driving his final race for Red Bull, and Carlos Sainz his last for Renault.",
@@ -82,6 +82,36 @@
    "note": "corrected by the checker",
    "checker": "race-checker-62",
    "checked_on": "2026-12-27"
+  },
+  "0588f8bc938332b6": {
+   "en": "On the way there, as the site Formula One History records, he ran off the circuit to his own benefit three times, and each offence cost him five seconds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-abu-dhabi-grand-prix/",
+     "offset": 11455,
+     "length": 100,
+     "sha256": "19d0eb3c2d99c3ec8cc731205b334600f5c3bd715f4c2dde8b103faa126a182d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, the only publisher, now named",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-abu-dhabi-grand-prix/",
+      "offset": 11455,
+      "length": 100,
+      "sha256": "19d0eb3c2d99c3ec8cc731205b334600f5c3bd715f4c2dde8b103faa126a182d"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

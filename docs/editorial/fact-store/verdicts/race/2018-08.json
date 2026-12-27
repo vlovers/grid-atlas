@@ -2,21 +2,6 @@
  "race_id": "2018-08",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "a98c35e418bbb03e": {
-   "en": "Racing drivers are usually punished for haste, but at Paul Ricard Sergey Sirotkin of Williams was given five seconds for the opposite offence: driving unnecessarily slowly behind the safety car.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2018-french-grand-prix/",
-     "offset": 11319,
-     "length": 108,
-     "sha256": "894212f66c68974034a9c6ccd6e7a03ee26522847c8fe5b97fd28c7f008ae488"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
-  },
   "9b178224bf61e615": {
    "en": "The queue behind that car is meant to circulate at reduced speed, yet a driver may not dawdle in it as he pleases.",
    "verdict": "supported",
@@ -71,6 +56,36 @@
    ],
    "checker": "race-checker-62",
    "checked_on": "2026-12-27"
+  },
+  "703ce18a2b2e295b": {
+   "en": "Racing drivers are usually punished for haste, but at Paul Ricard, as the site Formula One History records, Sergey Sirotkin of Williams was given five seconds for the opposite offence: driving unnecessarily slowly behind the safety car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-french-grand-prix/",
+     "offset": 11319,
+     "length": 108,
+     "sha256": "894212f66c68974034a9c6ccd6e7a03ee26522847c8fe5b97fd28c7f008ae488"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, the only publisher, now named",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-french-grand-prix/",
+      "offset": 11319,
+      "length": 108,
+      "sha256": "894212f66c68974034a9c6ccd6e7a03ee26522847c8fe5b97fd28c7f008ae488"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -21,7 +21,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
+      "offset": 507,
+      "length": 333,
+      "sha256": "026a6791882fca1ca4c66ed1e0d9eb418b43ff51c7f7174c0d9ad431a53faef6"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
+      "offset": 841,
+      "length": 172,
+      "sha256": "3476fca95ace93458b097316c7e3d25c5988ad53bf5afc28eeff636d6aa43472"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "a9010e3d4d62a2a3": {
    "en": "His victory, one of the least likely of his career, was suddenly in question over a few metres of grass beside the pit entry.",
@@ -42,7 +63,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
+      "offset": 326,
+      "length": 180,
+      "sha256": "af080c2ad73448d7363215543ba8c3693baf50464a182518559c1950dec32ef8"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
+      "offset": 507,
+      "length": 333,
+      "sha256": "026a6791882fca1ca4c66ed1e0d9eb418b43ff51c7f7174c0d9ad431a53faef6"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "3068bbe79786c181": {
    "en": "More than a trophy hung on the answer.",
@@ -267,7 +309,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words and the official site's report at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-hamilton-reprimanded-for-pit-incident-keeps-win.4t4hNE9LWMA8SoQIskwWEK",
+      "offset": 497,
+      "length": 143,
+      "sha256": "f94b2aea7c0793c4ae2c77f544e5767d8385b8dee942e956eccbe288aed441b2"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-hamilton-reprimanded-for-pit-incident-keeps-win.4t4hNE9LWMA8SoQIskwWEK",
+      "offset": 1323,
+      "length": 103,
+      "sha256": "e30103e923ddae10e8c7544cf4f777ccce7ffa158375ee0044a4bc0b3fe3fd67"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-hamilton-reprimanded-for-pit-incident-keeps-win.4t4hNE9LWMA8SoQIskwWEK",
+      "offset": 1427,
+      "length": 25,
+      "sha256": "93374bf1be9c26b6d276b79a6b0a378bb3a026fa227479bc27b150c515c699ea"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-hamilton-reprimanded-for-pit-incident-keeps-win.4t4hNE9LWMA8SoQIskwWEK",
+      "offset": 1480,
+      "length": 16,
+      "sha256": "161b0b1320d90c2d4cea323e5ad0e4dc9a703d1acc261094de5865b529dcd27c"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "eaf11b6da794b0ff": {
    "en": "\"It was so confusing,\" he said afterwards.",
@@ -427,34 +502,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
-  },
-  "1eaf3e9b75caa47f": {
-   "en": "They chose a reprimand for three reasons: driver and team had openly admitted the mistake and the indecision behind it; it happened under the safety car; and nobody had been in danger, the change of direction being made safely.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/breaking-hamilton-reprimanded-for-pit-incident-keeps-win.4t4hNE9LWMA8SoQIskwWEK",
-     "offset": 852,
-     "length": 382,
-     "sha256": "6bf7415e762ad5596a213a0fda6b48d0233787075133f1bf26c76462913c49d1"
-    },
-    {
-     "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
-     "offset": 3010,
-     "length": 104,
-     "sha256": "28f719387dd6c6bad58651372d5a25d396f42d9762c62767521ea1992226ebd2"
-    },
-    {
-     "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
-     "offset": 3115,
-     "length": 386,
-     "sha256": "7012be9de46ad8d266b0107c07be16ba25442f0feab9e36013a9e0f293b0c55e"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' wording as quoted by Sky at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
+      "offset": 2859,
+      "length": 150,
+      "sha256": "5835a30a42a3030222069a353b592702f26fba4dd551652f2194548329de4c81"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "ba72947f949c4db6": {
    "en": "There was, Whiting said, no real precedent: Räikkönen had once received five seconds in Baku, but in rather different circumstances.",
@@ -475,7 +538,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Whiting's own words as quoted by Sky",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
+      "offset": 2352,
+      "length": 142,
+      "sha256": "d42d68e9634a8a88c2ffc066943159ab2611c4ae880c93473a55185d8c6ac1ee"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
+      "offset": 2495,
+      "length": 139,
+      "sha256": "894b7b33e3b6a144120324b5f5dc45bbe4431c59329715d7c828daf380dda7f8"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "7550812b1a7b93a2": {
    "en": "Ferrari lodged no protest.",
@@ -490,7 +574,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky report at the time with Whiting's confirmation",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
+      "offset": 2158,
+      "length": 193,
+      "sha256": "10c9ac94ac3a4c36e00b9a5078ebf74525687b5eba23a4d25255c35b3addda4a"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "fbf94cd35b6195f4": {
    "en": "The result stood, with all that came with it: the first Mercedes one-two in a world championship German Grand Prix, a fourth German victory for Hamilton, level with Michael Schumacher, and a 17-point lead in place of an eight-point deficit.",
@@ -534,6 +633,48 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-62",
    "checked_on": "2026-12-27"
+  },
+  "28e2825f3cd9bd3b": {
+   "en": "They chose a reprimand for three reasons: driver and team had openly admitted the mistake and the indecision behind it; it happened under the safety car; and no other competitor had been in danger, the change of direction being made safely.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-hamilton-reprimanded-for-pit-incident-keeps-win.4t4hNE9LWMA8SoQIskwWEK",
+     "offset": 852,
+     "length": 382,
+     "sha256": "6bf7415e762ad5596a213a0fda6b48d0233787075133f1bf26c76462913c49d1"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
+     "offset": 3115,
+     "length": 386,
+     "sha256": "7012be9de46ad8d266b0107c07be16ba25442f0feab9e36013a9e0f293b0c55e"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' wording; they spoke of no danger to other competitors, not to nobody",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-hamilton-reprimanded-for-pit-incident-keeps-win.4t4hNE9LWMA8SoQIskwWEK",
+      "offset": 852,
+      "length": 382,
+      "sha256": "6bf7415e762ad5596a213a0fda6b48d0233787075133f1bf26c76462913c49d1"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11445773/german-gp-fia-explain-lewis-hamilton-investigation-timing",
+      "offset": 3115,
+      "length": 386,
+      "sha256": "7012be9de46ad8d266b0107c07be16ba25442f0feab9e36013a9e0f293b0c55e"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

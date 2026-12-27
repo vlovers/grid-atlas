@@ -27,7 +27,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 1585,
+      "length": 246,
+      "sha256": "371be29e78f4fe0a4ce781a6a44c8579c0392d9455f541e9e93cc71669336e1c"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/23356962/red-bull-boss-christian-horner-drivers-equally-blame-collision",
+      "offset": 7344,
+      "length": 199,
+      "sha256": "61a65287d95dba75580dd91fc90dae8b751c591be3cd1000eaa2f6556eb936ef"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "d2fdc8dc3e8a05a9": {
    "en": "They had spent the Baku race fighting each other, twice banging wheels, at a time when the championship stood with Sebastian Vettel nine points ahead of Lewis Hamilton and Ricciardo himself newly a winner.",
@@ -48,7 +68,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing contact and standings, no blame or injury",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 599,
+      "length": 246,
+      "sha256": "499b2cb87921b9d5f95cc75736a6147aab509d4b923ba577713166b25f5fd4f8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-azerbaijan-grand-prix/",
+      "offset": 3135,
+      "length": 157,
+      "sha256": "b0405cc17bc8047607d6a60ab3c1b1f2b3e97cede0348b670dff625877a50658"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "65d1cf38ef3eb2fb": {
    "en": "On the run to Turn 1, with fourth place at stake, Ricciardo made a late move for the inside just as Verstappen came across to close it, and the Australian hit the back of his team-mate's car.",
@@ -81,7 +122,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/23356962/red-bull-boss-christian-horner-drivers-equally-blame-collision",
+      "offset": 6405,
+      "length": 142,
+      "sha256": "8c0605751e99c60a47d18fb437c3f257353af6dd4251b1a39efe21843e9ac388"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/23356962/red-bull-boss-christian-horner-drivers-equally-blame-collision",
+      "offset": 6548,
+      "length": 179,
+      "sha256": "64be53056e4307ddb486d8b0b7c94f796c1238285ba69212928213238429b053"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 599,
+      "length": 246,
+      "sha256": "499b2cb87921b9d5f95cc75736a6147aab509d4b923ba577713166b25f5fd4f8"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "a893f8164494bf5a": {
    "en": "Both were out.",
@@ -128,7 +195,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' decision as quoted by Sky at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 1052,
+      "length": 194,
+      "sha256": "6fd207b215c8a46afabe4ca9a24df47d500dc59aa9170f5b2c4fef060ed255dc"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 1247,
+      "length": 161,
+      "sha256": "443b33d9e73d4971cec05d6a45e3470d1eb4521d7d9e31d23ce952067d7003f7"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 3280,
+      "length": 73,
+      "sha256": "88130e9fe8daad1cdc29cea528085324e534bd5392457ac4bae260a11e8a82d3"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 3354,
+      "length": 93,
+      "sha256": "9bc9e0ec8015047cde89281177715aaef6320cc891bf8ba8ee7a0475d991f69e"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "93f76141ed4a8b5b": {
    "en": "Each got a reprimand, and neither a grid penalty.",
@@ -143,28 +243,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
-  },
-  "7e277966394e77f5": {
-   "en": "It was the first of the season for both, and a third would have cost ten places on a grid.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
-     "offset": 2381,
-     "length": 57,
-     "sha256": "94ee2046901d2efac01142bfabc63223d26dcc3282b9f29386012a4003924e35"
-    },
-    {
-     "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
-     "offset": 2439,
-     "length": 126,
-     "sha256": "31500337c6019350a8836b1270b931399763d933d512fe793a37f7900708e590"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky report written at the time on the stewards' reprimands",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 846,
+      "length": 205,
+      "sha256": "28c92e687a57317687947e83cf0bb2f57d4c7dc049c628f319806a73b87d09d1"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "94c0663e2a7a176a": {
    "en": "Christian Horner would not weigh one against the other: \"Both were equally responsible.\"",
@@ -185,7 +279,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's own words as quoted by ESPN at the time",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/23356962/red-bull-boss-christian-horner-drivers-equally-blame-collision",
+      "offset": 7249,
+      "length": 63,
+      "sha256": "c3a38c095d8fe0d54184f17e22287d7c1cf26fc0881b18dcdc3a53f9a3d6e9be"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/23356962/red-bull-boss-christian-horner-drivers-equally-blame-collision",
+      "offset": 7313,
+      "length": 30,
+      "sha256": "ee8b92ca778edbce82f073409d907b0b8fe7383eb90ef4fdced015c83107d9ff"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "1d09e3962c87ac44": {
    "en": "Ricciardo said there was only one thing the two of them could say: sorry to the team.",
@@ -206,7 +321,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ricciardo's own words, Reuters report at the time",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/sorry-red-bull-drivers-reprimanded-after-baku-crash/39b2cgo2u",
+      "offset": 1053,
+      "length": 86,
+      "sha256": "85c8e5a6fda54c7f661187ac079afbbfc285c4709503150ce3b204bd45436b2e"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "975dfe16f8caabd2": {
    "en": "Verstappen promised that it would not happen again, though he did not want the team to stop them racing.",
@@ -227,7 +357,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Verstappen's own words, Reuters report at the time",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/sorry-red-bull-drivers-reprimanded-after-baku-crash/39b2cgo2u",
+      "offset": 1420,
+      "length": 108,
+      "sha256": "0c4f47cb2de4560d44f37968a98b837a51465d7f28662325c3c91aad4a2a416b"
+     },
+     {
+      "url": "https://www.sbs.com.au/news/article/sorry-red-bull-drivers-reprimanded-after-baku-crash/39b2cgo2u",
+      "offset": 1529,
+      "length": 138,
+      "sha256": "35064e3ffdc8eac7dfdb99edaa54221c82ae607ac25215d5d4cadfc756955130"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "7ad71607dd9fc642": {
    "en": "Horner said the team had discussed it at length, that very morning too, hoping to avoid what had happened to Force India the year before.",
@@ -248,7 +399,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's own words as quoted by ESPN",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/23356962/red-bull-boss-christian-horner-drivers-equally-blame-collision",
+      "offset": 8178,
+      "length": 214,
+      "sha256": "5be3b93a2515a4a62a70f199c5e1f94371f540f2559d2fa96f50596f5811bac8"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "f74efbe6aca29320": {
    "en": "The two had already made contact earlier in the race and been told to calm down, Horner added, but the team had not wanted to stop them racing wheel to wheel.",
@@ -269,7 +435,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's own words as quoted by Sky",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 4166,
+      "length": 101,
+      "sha256": "460097e1ee556cb218b53bdcdb17ad1108e13704e62e023947e52cb928dad169"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 4268,
+      "length": 131,
+      "sha256": "a8425626339978c611aac2be95a7f9f732f68f19cf5abdad3ac7ae325729f307"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "ea50861c25afba19": {
    "en": "The safety car called out for the wreckage handed Valtteri Bottas a cheap pit stop and the lead.",
@@ -344,6 +531,48 @@
    ],
    "checker": "race-checker-62",
    "checked_on": "2026-12-27"
+  },
+  "f07603b8d54614b9": {
+   "en": "It was the first of the season for both, and a third would have cost ten places on a grid if at least two of the three were for driving offences.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+     "offset": 2381,
+     "length": 57,
+     "sha256": "94ee2046901d2efac01142bfabc63223d26dcc3282b9f29386012a4003924e35"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+     "offset": 2439,
+     "length": 126,
+     "sha256": "31500337c6019350a8836b1270b931399763d933d512fe793a37f7900708e590"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky report at the time; the ten-place rule needs two of three reprimands to be for driving",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 2381,
+      "length": 57,
+      "sha256": "94ee2046901d2efac01142bfabc63223d26dcc3282b9f29386012a4003924e35"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11352821/max-verstappen-daniel-ricciardo-reprimanded-for-all-red-bull-azerbaijan-gp-crash",
+      "offset": 2439,
+      "length": 126,
+      "sha256": "31500337c6019350a8836b1270b931399763d933d512fe793a37f7900708e590"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

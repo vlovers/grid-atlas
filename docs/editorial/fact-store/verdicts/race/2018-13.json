@@ -33,7 +33,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/leclerc-thankful-for-halo-after-f1-smash/otghotia3",
+      "offset": 2222,
+      "length": 192,
+      "sha256": "3e7c4a69c101df7c82f69aa682a3627b0432a677a4e9e766b481ec4a336f7001"
+     },
+     {
+      "url": "https://www.sbs.com.au/news/article/leclerc-thankful-for-halo-after-f1-smash/otghotia3",
+      "offset": 2415,
+      "length": 142,
+      "sha256": "ba37328c8c8a4adaeee9b0fa8fb6881aca1025ada52b8b2e26cca1707c6662c0"
+     },
+     {
+      "url": "https://www.euronews.com/2018/08/26/spectacular-alonso-crash-proves-worth-of-halo",
+      "offset": 454,
+      "length": 213,
+      "sha256": "67f3791230a0900f1a6d97ec7190cafe34e1975e6ef0a543889f3a579ef812ca"
+     },
+     {
+      "url": "https://www.euronews.com/2018/08/26/spectacular-alonso-crash-proves-worth-of-halo",
+      "offset": 230,
+      "length": 195,
+      "sha256": "4e4b6a98bfad250d36cae132747107e96d23c37ff1dd2a9ab4e925e738996a7d"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "943f075f16573904": {
    "en": "The halo, the guard above the cockpit that had become compulsory that season, later showed black marks left by the McLaren.",
@@ -54,7 +86,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "reports written on race day",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/leclerc-thankful-for-halo-after-f1-smash/otghotia3",
+      "offset": 1158,
+      "length": 208,
+      "sha256": "f9ebd971a39fa3c9a579a9364a61c6b1630177c4d628eb2688da0be503959401"
+     },
+     {
+      "url": "https://www.euronews.com/2018/08/26/spectacular-alonso-crash-proves-worth-of-halo",
+      "offset": 668,
+      "length": 206,
+      "sha256": "bea7fbb68f736a31a35835496c56808dffd733d364fa23e8acf92767051d43af"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "4281b002d241722f": {
    "en": "All three drivers were unhurt.",
@@ -69,7 +122,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "report written on race day",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/leclerc-thankful-for-halo-after-f1-smash/otghotia3",
+      "offset": 2558,
+      "length": 61,
+      "sha256": "0054df9e21b0e35e150a48b82fc5d14cc3bf966e84fff28b7bdc4c462b55c492"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "b2c7ce99e791652f": {
    "en": "Leclerc, a rookie who had never liked the device, said he had been very happy to have it above his head.",
@@ -90,7 +158,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Leclerc's own words in race-day reports",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/leclerc-thankful-for-halo-after-f1-smash/otghotia3",
+      "offset": 1525,
+      "length": 108,
+      "sha256": "6bdf0210eb90cef8de6229059526ce8b80582ce849fe9dc6c675c1953b495e91"
+     },
+     {
+      "url": "https://www.euronews.com/2018/08/26/spectacular-alonso-crash-proves-worth-of-halo",
+      "offset": 668,
+      "length": 206,
+      "sha256": "bea7fbb68f736a31a35835496c56808dffd733d364fa23e8acf92767051d43af"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "f3c7f03f409d7b71": {
    "en": "Sebastian Vettel won the race, having passed Lewis Hamilton on the opening lap, and Hülkenberg, who accepted the blame, was moved ten places down the grid for the next one.",
@@ -117,7 +206,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "SBS report at the time of Hulkenberg's own admission and penalty",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-belgian-grand-prix/",
+      "offset": 2195,
+      "length": 222,
+      "sha256": "23a9966b8f3249f31c1b05cce230201a1c0eb829744eea90c155dbedaff975b7"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-belgian-grand-prix/",
+      "offset": 2098,
+      "length": 96,
+      "sha256": "dc9fba593ddfdebb3c549f7132fd1d1567ef1c9958efea6585d29097d4ce51b9"
+     },
+     {
+      "url": "https://www.sbs.com.au/news/article/leclerc-thankful-for-halo-after-f1-smash/otghotia3",
+      "offset": 2858,
+      "length": 108,
+      "sha256": "dcead1d23d24b668d4d6c89cebfe8ce59ada7408fb1af0c149147fd470826568"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

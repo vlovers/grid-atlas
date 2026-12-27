@@ -180,7 +180,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-brazilian-grand-prix/",
+      "offset": 9550,
+      "length": 122,
+      "sha256": "5d79c630097df9d73da56a1ed30b7ad8d94e34c636ef8c1a8d60e94c5126754c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-brazilian-grand-prix/",
+      "offset": 9673,
+      "length": 54,
+      "sha256": "a61466b107b01a81cad3b12d3b7f2dbe29f2d9e4ca8ea432f348ec1ca7e9e773"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/25247988/max-verstappen-gets-public-service-punishment-pushing-esteban-ocon",
+      "offset": 8762,
+      "length": 136,
+      "sha256": "c55397617f7b8532a2608df4aff8bb5ed54ca46ae5d1825b4dd7ae781dc4f47d"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "a4b4d16e967f1d56": {
    "en": "Hamilton swept back into the lead.",
@@ -215,7 +241,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 1289,
+      "length": 86,
+      "sha256": "4d00c6e5b32884b1360c1cbaeef039fe2192ac7b23ce421bf5b5531086b9a929"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-brazilian-grand-prix/",
+      "offset": 9847,
+      "length": 114,
+      "sha256": "133484c030a6df28ddd1f7998f2629bb3c29dbc36a935083d6b9ad9be3a6805d"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "6075dec15c63a7a7": {
    "en": "It could give Verstappen nothing back.",
@@ -287,7 +333,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky report at the time of Verstappen's words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 3338,
+      "length": 108,
+      "sha256": "a637084ca39be44190fc31092b0b1de78f44905af72cc347e3c18c7cd29d9911"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "8f950158f1bc8123": {
    "en": "Ocon's answer was that a faster driver is allowed to unlap himself, that he had passed at Turn 2 seven times that day, tightly but fairly, and that he had not been given enough room.",
@@ -314,7 +375,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ocon's own posts as quoted by Sky",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 5176,
+      "length": 164,
+      "sha256": "b8138090cfde948629d5df740713e0cbe68099e6b00175f053c51640f8aaf8ff"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 5341,
+      "length": 103,
+      "sha256": "e6952b2f5600c4d018833bdc4f3108dae3e360a97e7d15760d17edd3b2e6181b"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 5445,
+      "length": 133,
+      "sha256": "45f85b28454b08490472af76cdf78994e03b8b1e79604e5965b10d5738cbd668"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "d923b53af7a02b18": {
    "en": "Force India stood by him.",
@@ -329,7 +417,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 3447,
+      "length": 105,
+      "sha256": "cd64330bf542f37e1047443f936c5c6b4e45cf757dd9dd9d284d95fd30eb0e38"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "621b4fb04067ecec": {
    "en": "Then the two met at the weighbridge, and Verstappen shoved Ocon in the chest several times before FIA officials stepped in.",
@@ -356,7 +459,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' wording and reports at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 1376,
+      "length": 133,
+      "sha256": "fee4c3a59259f5d7cd54e79e1935a0de9ff56b8411752c8f3546e2144be93de5"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/25247988/max-verstappen-gets-public-service-punishment-pushing-esteban-ocon",
+      "offset": 6707,
+      "length": 211,
+      "sha256": "b8bf29e14bbb977e3607e699491fc27e3b1ff7f5aee8d8afc18e1f23865071a1"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 6425,
+      "length": 218,
+      "sha256": "18d48e3a9b7796b023ad6364338a4ecb194402bae79140eda9cffab5af0e2b1e"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "e30aee2dd6217d23": {
    "en": "\"That is not professional,\" said Ocon.",
@@ -377,7 +507,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ocon's own words to Sky",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 3692,
+      "length": 17,
+      "sha256": "98c63e6b53fe585e38fe76873934fc6527a23d12669463478af30371f6711f93"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 3710,
+      "length": 27,
+      "sha256": "49089b401ef7711511efc22545cfe18174e5ed90a4fac60074a8de69ad3b089a"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "baba2f692103c593": {
    "en": "Christian Horner, Red Bull's principal, thought his driver had been fairly restrained, considering that the clash had cost him a victory.",
@@ -398,7 +549,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's own words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 3772,
+      "length": 85,
+      "sha256": "f4e0177c79820286c97e07a6e0e62943885f8881f571d09c730231964ac992c6"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 3858,
+      "length": 96,
+      "sha256": "81d3de1c0ad3ffa954b3679af6aa267579bc0b1a8ed99ffe6e7b8535cdc5a3fc"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "f803df987969082d": {
    "en": "The stewards heard both men and accepted Verstappen's account that he had not meant to strike anyone but had been provoked into losing his temper.",
@@ -425,7 +597,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' decision as quoted by Sky",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 6239,
+      "length": 185,
+      "sha256": "683789b7152671a175b4c79cf3498481400c262dd98aedbfbb6b36da8a3fd076"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 6749,
+      "length": 258,
+      "sha256": "c241db3464bd1525e6bc6c2017506c89e715c205d12bf60aaea7e4bac10476f3"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "d4b7342d59506e90": {
    "en": "They had also gone through the FIA's security-camera footage of the garage where the drivers are weighed, and heard the team representatives.",
@@ -440,7 +633,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' decision as quoted by Sky",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 6239,
+      "length": 185,
+      "sha256": "683789b7152671a175b4c79cf3498481400c262dd98aedbfbb6b36da8a3fd076"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "402b45cb5b9984dd": {
    "en": "They sympathised with his passion and still found that a sportsman at this level has to set an example.",
@@ -455,7 +663,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' decision as quoted by Sky",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 7008,
+      "length": 240,
+      "sha256": "658d2f4aa30f2add54a9fd8a9d4eb7071a833cf539fd9865451445498bfad30b"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "27a08e9e0788e98f": {
    "en": "Instead of a sporting penalty they ordered two days of public service for the FIA within six months.",
@@ -476,7 +699,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' decision and ESPN report at the time",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/25247988/max-verstappen-gets-public-service-punishment-pushing-esteban-ocon",
+      "offset": 7128,
+      "length": 182,
+      "sha256": "9bd29091984324c8360d40daf5fa0f405261cdc1734658c819068ff8b9010e46"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 7249,
+      "length": 187,
+      "sha256": "b32d326a00d105a4fce3642630f2c690fe7040d3593c64d22a7952398436c025"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "bcbd4e0f52ff5f93": {
    "en": "Later that evening the pair were seen shaking hands in the paddock, although Ocon still maintained his version of the collision.",
@@ -503,7 +747,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky report written that evening",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 4341,
+      "length": 140,
+      "sha256": "3b3313f5f0c497b028a25c8436d85141d4e112175c7e50296c71235a1af1aced"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 4482,
+      "length": 73,
+      "sha256": "341d2b3f1fc850c92b4934c045e77c7fea08f8ab5c39d57981544a066011f366"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11542890/brazilian-gp-max-verstappen-and-esteban-ocon-clash-on-and-off-track",
+      "offset": 5176,
+      "length": 164,
+      "sha256": "b8138090cfde948629d5df740713e0cbe68099e6b00175f053c51640f8aaf8ff"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "d74dd58c413bc650": {
    "en": "Hamilton won, and with that Mercedes took its fifth constructors' title in a row.",

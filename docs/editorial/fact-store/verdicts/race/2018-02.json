@@ -16,21 +16,6 @@
    "checker": "race-checker-62",
    "checked_on": "2026-12-27"
   },
-  "baa0dfefa0e45c84": {
-   "en": "Ferrari released him before the left rear wheel had been changed, and a mechanic suffered a broken leg.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2018-bahrain-grand-prix/",
-     "offset": 9527,
-     "length": 105,
-     "sha256": "2836d359cedf0cc253af2cfd3dfe397a63baa05a6fc03f59da3274445cbc6c6b"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
-  },
   "345fbc461b3b745d": {
    "en": "Räikkönen pulled up in the pit lane and retired, and the team was fined for the unsafe release.",
    "verdict": "supported",
@@ -44,7 +29,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, named in the sentence right before",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-bahrain-grand-prix/",
+      "offset": 9633,
+      "length": 88,
+      "sha256": "2084ea591f90702c42c7b5273c1c0485dc613e3a1a30597c32c6485d1abbcc02"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "b4721c96f7b93556": {
    "en": "That left Sebastian Vettel to save Ferrari's evening alone, with a seven-point margin over Lewis Hamilton from Australia and a chance to show that the red car had speed of its own, not merely a lucky strategy.",
@@ -210,6 +210,36 @@
    ],
    "checker": "race-checker-62",
    "checked_on": "2026-12-27"
+  },
+  "2a0c9bb80db85eae": {
+   "en": "Ferrari released him before the left rear wheel had been changed, and, as the site Formula One History records, a mechanic suffered a broken leg.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-bahrain-grand-prix/",
+     "offset": 9527,
+     "length": 105,
+     "sha256": "2836d359cedf0cc253af2cfd3dfe397a63baa05a6fc03f59da3274445cbc6c6b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, the only publisher in the pack, now named",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-bahrain-grand-prix/",
+      "offset": 9527,
+      "length": 105,
+      "sha256": "2836d359cedf0cc253af2cfd3dfe397a63baa05a6fc03f59da3274445cbc6c6b"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

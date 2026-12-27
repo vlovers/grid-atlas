@@ -145,27 +145,6 @@
    "checker": "race-checker-62",
    "checked_on": "2026-12-27"
   },
-  "1f11245bdc485c25": {
-   "en": "The front of the grid had already been rearranged: Vettel, second fastest, was moved back three places for not slowing enough under a red flag, which is how Räikkönen came to sit beside the Mercedes.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
-     "offset": 9058,
-     "length": 130,
-     "sha256": "44f2367cabbb936fe010adedaa4dc39744a30e0f7c7dd3d4906bbee36e245961"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
-     "offset": 7538,
-     "length": 164,
-     "sha256": "79b33ca1c0b2d5f2666175d9350b241665991b458f671a0037f33f51523128f7"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
-  },
   "3759fc368e90fdfa": {
    "en": "With that penalty, an early end to the title fight looked little more than a formality.",
    "verdict": "supported",
@@ -219,7 +198,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
+      "offset": 9667,
+      "length": 149,
+      "sha256": "2b5de44da31b54507e53c2f1a91f16009386a9bed8308f62b37757b44ebadd18"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/11527314/united-states-gp-report",
+      "offset": 2446,
+      "length": 96,
+      "sha256": "5224b116380ada91814c1d871a6f0cba4df809bb6cc6851b509376ba1c42b7e2"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/11527314/united-states-gp-report",
+      "offset": 2903,
+      "length": 68,
+      "sha256": "e89cb012ec72f610776da0782b2c343b128eb5591cc5da52d91a292b453d4be3"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "a860893ddf8e19b0": {
    "en": "Ricciardo stopped after eight laps with a battery failure, and the virtual safety car gave Mercedes what looked like a gift: a stop at reduced cost.",
@@ -545,8 +550,100 @@
    "checker": "race-checker-62",
    "checked_on": "2026-12-27"
   },
-  "fc9eebf3cceb1b93": {
-   "en": "The stewards' work was not over either: Esteban Ocon and Kevin Magnussen were both thrown out under the fuel rules, the Frenchman for exceeding the permitted flow on the first lap, the Dane for burning more than 105 kg in the race.",
+  "008e69f76189c0d9": {
+   "en": "The two disqualifications lifted Sergio Pérez, Brendon Hartley and Marcus Ericsson into the points, Hartley having started last.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
+     "offset": 10910,
+     "length": 187,
+     "sha256": "e08d1194e6724d6ab9d93f728100d73993a894dcfa311e92e07743afaf11a58d"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
+      "offset": 10910,
+      "length": 187,
+      "sha256": "e08d1194e6724d6ab9d93f728100d73993a894dcfa311e92e07743afaf11a58d"
+     },
+     {
+      "url": "https://api.fia.com/news/raikkonen-wins-austin-ahead-verstappen-hamilton-title-fight-goes-mexico",
+      "offset": 12679,
+      "length": 435,
+      "sha256": "00cc94c7881555084cc496f51b28623664d91f83b852ccf29f12de5e7a798fe2"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "96269cd39e03be16": {
+   "en": "For Räikkönen the victory turned out to be singular: it was the only one of his second spell at Ferrari, which ended with that season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/from-schumacher-to-hamilton-and-martini-which-f1-drivers-have-spent-the-most.6BAVW8LYGYpGpXdimq2PQm",
+     "offset": 6524,
+     "length": 250,
+     "sha256": "1b69838aaa5dbd71f955501209246619ed96edc65ea95fa0d8f5b16465e1324f"
+    }
+   ],
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27"
+  },
+  "96747e8512d3e3b9": {
+   "en": "The front of the grid had already been rearranged: as the site Formula One History records, Vettel, second fastest, was moved back three places for not slowing enough under a red flag, which is how Räikkönen came to sit beside the Mercedes.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
+     "offset": 9058,
+     "length": 130,
+     "sha256": "44f2367cabbb936fe010adedaa4dc39744a30e0f7c7dd3d4906bbee36e245961"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
+     "offset": 7538,
+     "length": 164,
+     "sha256": "79b33ca1c0b2d5f2666175d9350b241665991b458f671a0037f33f51523128f7"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, the only publisher, now named",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
+      "offset": 9058,
+      "length": 130,
+      "sha256": "44f2367cabbb936fe010adedaa4dc39744a30e0f7c7dd3d4906bbee36e245961"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
+      "offset": 7538,
+      "length": 164,
+      "sha256": "79b33ca1c0b2d5f2666175d9350b241665991b458f671a0037f33f51523128f7"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ee541c9b1464caeb": {
+   "en": "The stewards' work was not over either: according to the site Formula One History, Esteban Ocon and Kevin Magnussen were both thrown out under the fuel rules, the Frenchman for exceeding the permitted flow on the first lap, the Dane for burning more than 105 kg in the race.",
    "verdict": "supported",
    "evidence": [
     {
@@ -562,39 +659,30 @@
      "sha256": "753c0e761d24c1a8cfaf979e26c0705bef1eecd8d4a16ee99bfea4ea305a68f2"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
-  },
-  "008e69f76189c0d9": {
-   "en": "The two disqualifications lifted Sergio Pérez, Brendon Hartley and Marcus Ericsson into the points, Hartley having started last.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
-     "offset": 10910,
-     "length": 187,
-     "sha256": "e08d1194e6724d6ab9d93f728100d73993a894dcfa311e92e07743afaf11a58d"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
-  },
-  "96269cd39e03be16": {
-   "en": "For Räikkönen the victory turned out to be singular: it was the only one of his second spell at Ferrari, which ended with that season.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/from-schumacher-to-hamilton-and-martini-which-f1-drivers-have-spent-the-most.6BAVW8LYGYpGpXdimq2PQm",
-     "offset": 6524,
-     "length": 250,
-     "sha256": "1b69838aaa5dbd71f955501209246619ed96edc65ea95fa0d8f5b16465e1324f"
-    }
-   ],
-   "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, the only publisher, now named",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
+      "offset": 12247,
+      "length": 102,
+      "sha256": "e25b026177644edeba6f9bf4a27bd2113aa981a8e3afbe1272d6951061b75bb8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-united-states-grand-prix/",
+      "offset": 12350,
+      "length": 119,
+      "sha256": "753c0e761d24c1a8cfaf979e26c0705bef1eecd8d4a16ee99bfea4ea305a68f2"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

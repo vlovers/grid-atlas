@@ -211,7 +211,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine component grid penalty, no blame or dispute",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-monaco-grand-prix/",
+      "offset": 8943,
+      "length": 128,
+      "sha256": "c732345a1734b719420223f91dc7efe579bbabfddf8ae4defb210f33a38342d9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-monaco-grand-prix/",
+      "offset": 9301,
+      "length": 376,
+      "sha256": "a2e0517dc34d7b984a8b4a893d5f99e7d0d9b26910f320802e80aa25a05a7e52"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "4710504aea4e5792": {
    "en": "Vettel's second place trimmed Hamilton's lead to 14 points.",

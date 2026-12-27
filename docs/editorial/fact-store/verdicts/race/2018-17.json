@@ -91,21 +91,6 @@
    "checker": "race-checker-62",
    "checked_on": "2026-12-27"
   },
-  "8084a0e6b9dee672": {
-   "en": "Max Verstappen already had a five-second penalty for running wide at the final chicane and hitting Kimi Räikkönen as he came back.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2018-japanese-grand-prix/",
-     "offset": 9314,
-     "length": 128,
-     "sha256": "b949f5ba9cc283f691d33f33c8e634f950f85a96747731ae099c9a37f6b35933"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
-  },
   "4e7d6e58e369f1f5": {
    "en": "Then on lap eight, just after a safety car, Vettel attacked him at Spoon, a long double left-hander.",
    "verdict": "supported",
@@ -145,7 +130,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-japanese-grand-prix/",
+      "offset": 9649,
+      "length": 120,
+      "sha256": "377f8aa0ed20cd8ed7320eca8995db661ec83221295419a2f3ddb39edf7923fc"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-japanese-grand-prix/",
+      "offset": 10054,
+      "length": 118,
+      "sha256": "60bc880fe5e456c27b5a5bfa59c013fa45a69fb3b22070fe7bcaf8c5a4a56b9a"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/907420/1/vettel-drove-side-my-car-verstappen",
+      "offset": 219,
+      "length": 437,
+      "sha256": "cf401b937959928bd486f64eeb3643537e0938186df3d3d12d653ca1b072229d"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "f46a7d8c06b69e90": {
    "en": "Vettel said that he had been side by side with the Red Bull and had been left too little room; Verstappen answered that he had given him space and that the Ferrari had understeered into his car.",
@@ -178,7 +189,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "both drivers' own words",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/907408/1/vettel-verstappen-blame-japan-collision",
+      "offset": 3205,
+      "length": 173,
+      "sha256": "76cddf60cd5cd5bd3344cc3480eab60d33e78785118453973c579c7c40309911"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/907408/1/vettel-verstappen-blame-japan-collision",
+      "offset": 144,
+      "length": 180,
+      "sha256": "71bb64f883aa65cecd16702d0f8dfb5e3a09fd635aaff03f4dba14bda2beaee4"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/907420/1/vettel-drove-side-my-car-verstappen",
+      "offset": 1119,
+      "length": 82,
+      "sha256": "6ede6c10d2c8a78f16616eeb18980674ab7df6b5e1a1c4c6e88145175ab0b6a6"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/907408/1/vettel-verstappen-blame-japan-collision",
+      "offset": 3576,
+      "length": 55,
+      "sha256": "5bf66d072f855dbc2ba54ffa49818a3958c835833db73475cb5461b2bb7ecd67"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "2cc52c3f37f2a5cc": {
    "en": "The stewards took it for a racing incident and punished nobody.",
@@ -199,7 +243,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "report at the time on the stewards' decision",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/907420/1/vettel-drove-side-my-car-verstappen",
+      "offset": 1202,
+      "length": 156,
+      "sha256": "77ae92995db0a90e2fc1ca9c5589eda71e32d63e8a76862c85cc0facd8d2e473"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "202a8aa0cdbafeda": {
    "en": "Sky's review called the move impulsive and irresponsible for a four-time champion.",
@@ -220,7 +279,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-62",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Sky Sports season review, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11424784/lewis-hamilton-v-sebastian-vettel-the-story-of-the-f1-2018-title-race",
+      "offset": 18095,
+      "length": 267,
+      "sha256": "bb840e258f5026c91a84c1a9447c4d446df7101cf9ec610258a6244644d7a2c8"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11424784/lewis-hamilton-v-sebastian-vettel-the-story-of-the-f1-2018-title-race",
+      "offset": 18363,
+      "length": 68,
+      "sha256": "b47153ccc8ea9eecd44a8c7f30133f41ff4aa6f1bf99f4acd846dbf0305b2932"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   },
   "9ef0f3e229d56df3": {
    "en": "The other Red Bull showed what could be salvaged from a poor grid slot: Daniel Ricciardo started 15th and finished fourth.",
@@ -281,6 +361,36 @@
    ],
    "checker": "race-checker-62",
    "checked_on": "2026-12-27"
+  },
+  "da3777dfb6b91aad": {
+   "en": "According to the site Formula One History, Max Verstappen already had a five-second penalty for running wide at the final chicane and hitting Kimi Räikkönen as he came back.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-japanese-grand-prix/",
+     "offset": 9314,
+     "length": 128,
+     "sha256": "b949f5ba9cc283f691d33f33c8e634f950f85a96747731ae099c9a37f6b35933"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, the only publisher, now named",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-japanese-grand-prix/",
+      "offset": 9314,
+      "length": 128,
+      "sha256": "b949f5ba9cc283f691d33f33c8e634f950f85a96747731ae099c9a37f6b35933"
+     }
+    ],
+    "checker": "race-sensitive-52",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
