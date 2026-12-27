@@ -216,7 +216,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/28002362/ferrari-defends-legality-engine-verstappen-cheating-jibe",
+      "offset": 7259,
+      "length": 223,
+      "sha256": "1547731c30285c91755afebabf249562f0f762805a41b0a5bb861a2e4467c376"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/mph-ferrari-slower-after-illegal-engine-suspicions-whats-really-going",
+      "offset": 418,
+      "length": 358,
+      "sha256": "fb594e0a8cfda7c49b2b883a37fa92dd8211d56da5b6c47e001a595a0469cc99"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/28002362/ferrari-defends-legality-engine-verstappen-cheating-jibe",
+      "offset": 6652,
+      "length": 121,
+      "sha256": "72e88f9cd636cc01126821d07c65cbf1795bc8a2cb0dd292f3e19f9383ee2b4b"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/28002362/ferrari-defends-legality-engine-verstappen-cheating-jibe",
+      "offset": 7025,
+      "length": 233,
+      "sha256": "5bfa031507db61a1afe3a0b2e1ffe2991e4e37c349e99efc2d19d676b9aa768c"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "bf2bf3a2da9d5304": {
    "en": "Ferrari denied that it had been forced to change how it ran its engine.",
@@ -231,7 +263,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report at the time of Ferrari's denial",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/28002362/ferrari-defends-legality-engine-verstappen-cheating-jibe",
+      "offset": 6325,
+      "length": 177,
+      "sha256": "0378577cf611eeaeff5b003a0e566eadf49b9e84aaf5cb3c4052d87776c650c6"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

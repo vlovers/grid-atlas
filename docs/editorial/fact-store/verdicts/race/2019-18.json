@@ -23,7 +23,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-stripped-of-mexican-gp-pole-for-ignoring-yellow-flag-leclerc.1DiWB8Fo9O0tZcbG8RJYvA",
+      "offset": 0,
+      "length": 460,
+      "sha256": "31f2fc43a8467ad5924076614842bd390b9a4d6a7d575eeaa53a4d78b51dead2"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11846224/mexican-gp-qualifying-max-verstappen-wins-then-loses-pole",
+      "offset": 518,
+      "length": 447,
+      "sha256": "fe2620d87c3da45c9edccbf18444dc581d05f7949822fc748aebadaf058f0720"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "1bc28295380b28ce": {
    "en": "Asked whether he had backed off, he answered: \"It didn't really look like it, did it?\"",
@@ -38,7 +58,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky Sports report at the time, Verstappen's words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11846224/mexican-gp-qualifying-max-verstappen-wins-then-loses-pole",
+      "offset": 2825,
+      "length": 88,
+      "sha256": "99869c9434f41e62ae3a2c1145f0da42d6f0c59618970a1fb26380f2e352b4c5"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "fb690931e905ed54": {
    "en": "He told the stewards that he had seen the crashed Mercedes but had not been aware of the waved yellow flag; they replied that the pictures from his own car showed it clearly.",
@@ -59,7 +94,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-stripped-of-mexican-gp-pole-for-ignoring-yellow-flag-leclerc.1DiWB8Fo9O0tZcbG8RJYvA",
+      "offset": 838,
+      "length": 190,
+      "sha256": "84441208122cf6a2194e569d876806398c33bfd4ca8a36a7e72b553fb836d13e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-stripped-of-mexican-gp-pole-for-ignoring-yellow-flag-leclerc.1DiWB8Fo9O0tZcbG8RJYvA",
+      "offset": 1091,
+      "length": 136,
+      "sha256": "e594a017e5c2ab6f49b88bc8be5491ff39de16cd0877a85cfdf2eaa603dfb318"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "959e131ce2db625e": {
    "en": "The stewards moved him back three places.",
@@ -68,28 +124,21 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grid penalty recorded in the pinned F1DB",
+    "evidence": [],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "47c513d9a7a0b6f6": {
    "en": "Charles Leclerc inherited pole.",
    "verdict": "supported",
    "evidence": [],
    "f1db": "pinned archive row",
-   "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
-  },
-  "501d511567743f05": {
-   "en": "Verstappen lost some respect among the other drivers over it too, Goodwood's writer noted.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.goodwood.com/grr/f1/10-flash-points-from-an-awesome-2019-f1-season/",
-     "offset": 7296,
-     "length": 55,
-     "sha256": "758079f801e7e4e18b3172e6461d7ee553acae522286a43265681e047098f0d0"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-63",
    "checked_on": "2026-12-27"
   },

@@ -428,21 +428,6 @@
    "checker": "race-checker-63",
    "checked_on": "2026-12-27"
   },
-  "4d4adcf7a562dacf": {
-   "en": "Mercedes' score improved only after the flag, when both Alfa Romeos were given 30 seconds for using driver aids at the start.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2019-german-grand-prix/",
-     "offset": 13090,
-     "length": 170,
-     "sha256": "4cf19b07285d1c8cb6d1925ae1dd66de23048ac9f169a4e8a89e15bcc1636076"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
-  },
   "128cb7d91757385d": {
    "en": "Hamilton moved up to ninth, for two points, and Robert Kubica to tenth, which proved to be Williams' only point of the year.",
    "verdict": "supported",
@@ -483,7 +468,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "driving error and contract question, no injury or finding",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/10-flash-points-from-an-awesome-2019-f1-season/",
+      "offset": 5645,
+      "length": 157,
+      "sha256": "6f49aa2853baa741a68cbc2220853c3b7dff73fdb5ac00a7333ce3e3218ba6a5"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/10-flash-points-from-an-awesome-2019-f1-season/",
+      "offset": 5803,
+      "length": 89,
+      "sha256": "a61fd296ab337bfa995d1b4d7cec6d8148f146f7d119465c23eb599c9bd51417"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "4e03c13167315c7e": {
    "en": "He did keep it, although the new contract again ran for only one year.",
@@ -498,7 +504,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "contract renewal only",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/10-flash-points-from-an-awesome-2019-f1-season/",
+      "offset": 5893,
+      "length": 87,
+      "sha256": "b979bfd09b2fbba8a01d91465f2a58e364f4f72132ce83dd1d9c8243969c89d6"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "cc3900b8e3d62efc": {
    "en": "A writer on Formula 1's own site would later put the chaos of that day first among the season's races.",
@@ -520,6 +541,48 @@
    "note": "corrected by the checker",
    "checker": "race-checker-63",
    "checked_on": "2026-12-27"
+  },
+  "35d45632683414b3": {
+   "en": "Mercedes' score improved only after the flag: both Alfa Romeos were penalised, by 30 seconds each for driver aids at the start according to the Formula One History site.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-german-grand-prix/",
+     "offset": 13090,
+     "length": 170,
+     "sha256": "4cf19b07285d1c8cb6d1925ae1dd66de23048ac9f169a4e8a89e15bcc1636076"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/our-writers-review-2019.1e3WeBjAe7Sc4EdaPydDHw",
+     "offset": 14970,
+     "length": 414,
+     "sha256": "e79109dff8fd77694f2a1cd669bf6913d3cb1171e3be0dcdad8c0bd16b40ebc9"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-53",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2019-german-grand-prix/",
+      "offset": 13090,
+      "length": 170,
+      "sha256": "4cf19b07285d1c8cb6d1925ae1dd66de23048ac9f169a4e8a89e15bcc1636076"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/our-writers-review-2019.1e3WeBjAe7Sc4EdaPydDHw",
+      "offset": 14970,
+      "length": 414,
+      "sha256": "e79109dff8fd77694f2a1cd669bf6913d3cb1171e3be0dcdad8c0bd16b40ebc9"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -191,7 +191,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/our-writers-review-2019.1e3WeBjAe7Sc4EdaPydDHw",
+      "offset": 8574,
+      "length": 90,
+      "sha256": "a566482911bb06a8371b7b831ffa9fe5174bddc5786dd5ee6d27af8444ce50fa"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+      "offset": 7879,
+      "length": 490,
+      "sha256": "a1acd0575d7bd7c656e76daa132d38cf8a3a194d706be4f88eb8737e125e30f8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2019-australian-grand-prix/",
+      "offset": 3447,
+      "length": 99,
+      "sha256": "a9c8d58398e45171d4bcb097b5130e1dd9e70cac54fd8b41c93b97fc433564dc"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

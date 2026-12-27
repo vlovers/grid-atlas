@@ -225,7 +225,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/sports/2019/5/21/niki-lauda-austrian-formula-one-legend-dies-at-70",
+      "offset": 0,
+      "length": 460,
+      "sha256": "c532c74693825dad8060d2c55fdb93ebc6f3b9d0955b7e309b2cdd43f9f6127b"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2019/0521/1050704-niki-lauda-f1-legend-who-made-remarkable-comeback",
+      "offset": 2235,
+      "length": 403,
+      "sha256": "084d47c97896fc93535b4cf99075fbe1a4e0035f7104fcc0bc74c40cf1da0c64"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2019-monaco-grand-prix/",
+      "offset": 2080,
+      "length": 183,
+      "sha256": "afb6482df82cb010123fa10a082f5b57d7f784dd9c865d09656b6192637556d2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2019-monaco-grand-prix/",
+      "offset": 3204,
+      "length": 173,
+      "sha256": "8825d6b34f3dcb33e097e8024b167b39cb17579e6ec27ca1036771ab1a0a375d"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "b772cbf823854bd1": {
    "en": "Verstappen crossed the line second, but the penalty put him fourth.",

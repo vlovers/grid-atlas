@@ -218,7 +218,33 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-23",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-explain-pit-stop-error-that-led-to-mechanic-injury.3DC0fk181aWyuiOi4eSKEg",
+      "offset": 408,
+      "length": 173,
+      "sha256": "4072b4209f093ccc5181d87ce869bc473bf0f24aa9e2e080ab82d85b1ab44d66"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-explain-pit-stop-error-that-led-to-mechanic-injury.3DC0fk181aWyuiOi4eSKEg",
+      "offset": 716,
+      "length": 76,
+      "sha256": "83cef2add662e7d04d808e74115e5c74a0250ee07d210ffed781788e2e3cab82"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/11323071/bahrain-gp-ferrari-mechanic-injured-after-botched-kimi-raikkonen-pit-stop",
+      "offset": 433,
+      "length": 169,
+      "sha256": "3ee102b7d7b51aecbbcf23ea73c0eeff5b064d9ab53beb4a1ae1f4a589b6cadd"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "e27cada27563103c": {
    "en": "Räikkönen pulled up in the pit lane and retired, and the team was fined 50,000 euros for the unsafe release.",
@@ -245,7 +271,33 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-23",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-explain-pit-stop-error-that-led-to-mechanic-injury.3DC0fk181aWyuiOi4eSKEg",
+      "offset": 793,
+      "length": 250,
+      "sha256": "fb3e9c4b3b09095b0551bba75cbec6c84a745bee67b725bd9c1c0543c306a74a"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/11323071/bahrain-gp-ferrari-mechanic-injured-after-botched-kimi-raikkonen-pit-stop",
+      "offset": 1996,
+      "length": 89,
+      "sha256": "f86742ca875de330c36c7bccb5b523bd1578d1638435f4d5822a53da13a88882"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2018-bahrain-grand-prix/",
+      "offset": 9633,
+      "length": 88,
+      "sha256": "2084ea591f90702c42c7b5273c1c0485dc613e3a1a30597c32c6485d1abbcc02"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "8c1b5589f1b4a41c": {
    "en": "The team later explained that its electronic device had misread the wheel change and shown the green light.",
@@ -266,7 +318,28 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-23",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com reporting at the time, with the team's own explanation",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-explain-pit-stop-error-that-led-to-mechanic-injury.3DC0fk181aWyuiOi4eSKEg",
+      "offset": 582,
+      "length": 133,
+      "sha256": "2a1cd08105d798620da6abeaacd9c10302f18c215d67f949edaabb22f1989366"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-explain-pit-stop-error-that-led-to-mechanic-injury.3DC0fk181aWyuiOi4eSKEg",
+      "offset": 1489,
+      "length": 78,
+      "sha256": "706866b9b4fa1e2f96059d3320cd6edcbb2970fe9380a9cefd0b5ef72800d7e3"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "92802f2dff514e6e": {
    "en": "Cigarini had surgery in Bahrain and went home to Italy on the Thursday after the race.",
@@ -293,7 +366,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-confirm-23",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-explain-pit-stop-error-that-led-to-mechanic-injury.3DC0fk181aWyuiOi4eSKEg",
+      "offset": 1952,
+      "length": 76,
+      "sha256": "b562f3b5286f3daff297ca9149f640f8d17f601d5fcbc6285b859240e86594ed"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/11323071/bahrain-gp-ferrari-mechanic-injured-after-botched-kimi-raikkonen-pit-stop",
+      "offset": 1755,
+      "length": 132,
+      "sha256": "31ed7ac99f15cbcddd1feea207eada9e78a399b4b2c0ea49bc82ab38003ee2a1"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

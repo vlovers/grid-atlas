@@ -21,7 +21,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 765,
+      "length": 173,
+      "sha256": "8366d58b54fe5b01431b31ffeac44248666bb150b97b02e686f199aa2c30f8dd"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-keeps-austrian-grand-prix-victory-after-stewards-investigation.63E1CoX0wclcdgYxfBsnPn",
+      "offset": 2076,
+      "length": 350,
+      "sha256": "85669dc9acc82e0c84f411933c9d08fc3f02eeab0cdb3ab7915b01bc2eff6cab"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/10-flash-points-from-an-awesome-2019-f1-season/",
+      "offset": 4496,
+      "length": 244,
+      "sha256": "b5f1232643eb4716af58b78a79a8d565885cc490c341fb3a748944d45238087c"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "564cd9b4e8561085": {
    "en": "Max Verstappen had passed Charles Leclerc for the lead on lap 69 of 71, and their wheels had met.",
@@ -43,7 +69,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted by Formula1.com at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-keeps-austrian-grand-prix-victory-after-stewards-investigation.63E1CoX0wclcdgYxfBsnPn",
+      "offset": 1183,
+      "length": 147,
+      "sha256": "113a385b4b90d00b4f75b1b2369394afe22f7ed9d413d2df01321acf43aebea9"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-keeps-austrian-grand-prix-victory-after-stewards-investigation.63E1CoX0wclcdgYxfBsnPn",
+      "offset": 447,
+      "length": 200,
+      "sha256": "d979b68799db45fbb48d871be1e8ac06b349b4be68da9404e645773159d0f9d5"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "0b5dc4418a08a645": {
    "en": "Until that day Mercedes had won all eight races of 2019.",
@@ -266,7 +313,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky Sports report at the time with Verstappen's words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 6702,
+      "length": 79,
+      "sha256": "d6f1c1246499c0045d4c6b0e363ed7f10a6d5d8f84f0330e1635d9489a5bdc2a"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 3868,
+      "length": 171,
+      "sha256": "bc4f292d93f386e0fe4e27a799724909045066ff991a7764ec3e7f905c940cb2"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "ae504677d102d358": {
    "en": "Leclerc said he was angry and did not consider the move fair, or the way to overtake.",
@@ -293,7 +361,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Leclerc's own words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 4066,
+      "length": 116,
+      "sha256": "d906a3ce5feda4d86ef3c36717a05729b6d0479e0623f9b914d08e5875d4cad6"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 4183,
+      "length": 78,
+      "sha256": "e4e8e72e47a90ead156bd65f5efd2b8a2d47958e511c53332599f4501e084869"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 7906,
+      "length": 48,
+      "sha256": "693c96cf69c8d7675b69bf0da4d39ad17e1e164d0aeb84e71877edd78aadd722"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "613bdfba5a95a005": {
    "en": "The difference between the two laps, in his account, was contact: the first time his better traction out of the corner had let him hold the place, the second time he was off the road.",
@@ -314,7 +409,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Leclerc's own words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 6853,
+      "length": 81,
+      "sha256": "7f86ea024ab7b272b98b18943a1fa8be96671d16387410da8e692c4b0cfbe81e"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 7334,
+      "length": 176,
+      "sha256": "97cc01bbd4c2b31545900609e129a8c011dbf86348c6a14ed95a291530a18fcc"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "3d5d355b56ec3a1a": {
    "en": "Verstappen called it hard racing, without which there was no point being in Formula 1.",
@@ -335,7 +451,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Verstappen's own words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 4455,
+      "length": 54,
+      "sha256": "7a3f9ebeb4eed9ee85ad2465d1e601e69ef44ddb3008d5e8c1c04dda71251c69"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 4531,
+      "length": 89,
+      "sha256": "6bc982a140586177b2886d1874da97d96bea5d55a0fdfcb022cd5a0b68c256f9"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "fb8b7b068e54becc": {
    "en": "The stewards ruled that he had been alongside on entry and in full control, that there was plainly not room for two cars, and that neither driver was wholly or mainly to blame.",
@@ -362,7 +499,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-keeps-austrian-grand-prix-victory-after-stewards-investigation.63E1CoX0wclcdgYxfBsnPn",
+      "offset": 1331,
+      "length": 166,
+      "sha256": "5ba7d6e4c0418eaec533a48926623bcb2cfdc99fc79e1495a9226108ccef48fe"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-keeps-austrian-grand-prix-victory-after-stewards-investigation.63E1CoX0wclcdgYxfBsnPn",
+      "offset": 1498,
+      "length": 152,
+      "sha256": "a35224748e531c6da13cfa71beaebd60c6284f7ec8d60d7e5b4c2d462c9ae85b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-keeps-austrian-grand-prix-victory-after-stewards-investigation.63E1CoX0wclcdgYxfBsnPn",
+      "offset": 1746,
+      "length": 132,
+      "sha256": "6df1d3c24dcbab58dfa009c845571f440bf825d8367e3b74ac0b8f69de636d84"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "9b25d1da156f851f": {
    "en": "It was, they said, a racing incident.",
@@ -377,7 +541,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-keeps-austrian-grand-prix-victory-after-stewards-investigation.63E1CoX0wclcdgYxfBsnPn",
+      "offset": 1879,
+      "length": 43,
+      "sha256": "a46e3f656089659167aa119807e745e66ee4bd4e71572b2c9bd16cce837eafeb"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "8e7a2a7fc3cfcd03": {
    "en": "Before the verdict the 1996 champion Damon Hill had already argued on Sky that Verstappen was well ahead on the inside and that Leclerc had to give way.",
@@ -410,7 +589,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky Sports report at the time with Hill's words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 4621,
+      "length": 108,
+      "sha256": "97338dbc77f69c7276ca24836eb4e29e29ae2f6d2dd94b62e408622c20a9f22d"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 4730,
+      "length": 52,
+      "sha256": "4f83b2d1faf976e985128c655ee2da9d486ce9c8da35359a9c38cfd27258e740"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 4783,
+      "length": 122,
+      "sha256": "6b1fc2020691a0bd401c86df611042d91dc80c61a117d08c547b746b613d32c0"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 4906,
+      "length": 64,
+      "sha256": "4a5705bf72b52d3db38f1e3f58dc75cc10395cb59376fd19872e6c32923fcbb2"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "72fad3fa095c2095": {
    "en": "Ferrari's team principal Mattia Binotto insisted the decision was wrong: Leclerc had left room and been forced off, under rules he said were the same as those applied in earlier races.",
@@ -443,7 +655,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Binotto's own words",
+    "evidence": [
+     {
+      "url": "https://www.espn.co.uk/f1/story/_/id/27090773/ferrari-opts-appealing-wrong-decision",
+      "offset": 7131,
+      "length": 81,
+      "sha256": "ead190a26fe0e1c6db680d8f7d0b4f9da24a9042f1d8a528d19566c5a7049e14"
+     },
+     {
+      "url": "https://www.espn.co.uk/f1/story/_/id/27090773/ferrari-opts-appealing-wrong-decision",
+      "offset": 7213,
+      "length": 208,
+      "sha256": "a7be8080d0ba388159b4f00968369b10af9705daf2674186e9d6181d4c326aa8"
+     },
+     {
+      "url": "https://www.espn.co.uk/f1/story/_/id/27090773/ferrari-opts-appealing-wrong-decision",
+      "offset": 7422,
+      "length": 75,
+      "sha256": "9235d31405f4af09d6f27ff2557015aa3c82d8684b472c09c86a4526c5807a51"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "25d6731c7fb22337": {
    "en": "Yet Ferrari did not appeal; Binotto argued that the sport was better off moving on.",
@@ -464,7 +703,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report at the time with Binotto's words",
+    "evidence": [
+     {
+      "url": "https://www.espn.co.uk/f1/story/_/id/27090773/ferrari-opts-appealing-wrong-decision",
+      "offset": 6238,
+      "length": 215,
+      "sha256": "326e9f30c1646dc3c445b89dc7e72c4801f0943adbf281ab5c82a5820720265f"
+     },
+     {
+      "url": "https://www.espn.co.uk/f1/story/_/id/27090773/ferrari-opts-appealing-wrong-decision",
+      "offset": 7564,
+      "length": 235,
+      "sha256": "d05f0c620a449b8de5417f50bd05b311bbc86bc3bba207c5c58aa5fc0a941318"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "2dfbb173f8e4718f": {
    "en": "Ferrari had asked for a review of Vettel's Canadian penalty earlier that month and been refused; Binotto said the two cases could not be compared.",
@@ -485,7 +745,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report at the time",
+    "evidence": [
+     {
+      "url": "https://www.espn.co.uk/f1/story/_/id/27090773/ferrari-opts-appealing-wrong-decision",
+      "offset": 7938,
+      "length": 181,
+      "sha256": "a291b4ee03833493b975a81755efbe8e6b8afd293685a0cf973219b5c88d8b83"
+     },
+     {
+      "url": "https://www.espn.co.uk/f1/story/_/id/27090773/ferrari-opts-appealing-wrong-decision",
+      "offset": 8431,
+      "length": 163,
+      "sha256": "83eb375216e2b0af00cbacd078d961846bc382ee2434f19371352d5610d939cc"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "36688428ce77dae0": {
    "en": "Red Bull's Christian Horner said the verdict was right for Formula 1.",
@@ -500,7 +781,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky Sports report with Horner's words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11752054/max-verstappen-keeps-austrian-gp-win-after-charles-leclerc-clash",
+      "offset": 2190,
+      "length": 72,
+      "sha256": "bf46ce238f23233b988347b2346af0d53a3903cb3ebe6b9bbc9e73a4ccde4808"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "7bcffd16605129e7": {
    "en": "Goodwood's writer allowed that the move could have been cleaner, but reported a collective sigh of relief when the win was confirmed.",
@@ -521,7 +817,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Goodwood",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/10-flash-points-from-an-awesome-2019-f1-season/",
+      "offset": 4741,
+      "length": 91,
+      "sha256": "3240df4e1659ea269a32dd8c8c096856ab712f88345ae12c516e091329244490"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/10-flash-points-from-an-awesome-2019-f1-season/",
+      "offset": 4833,
+      "length": 122,
+      "sha256": "194790e7ae97ac38ec0e66114744995f2e3854cdd2d42a2a889ed6d94febb864"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "a11cf7ce519d3d80": {
    "en": "So Verstappen won, less than three seconds ahead, having started the afternoon by going backwards.",

@@ -22,27 +22,6 @@
    "checker": "race-checker-63",
    "checked_on": "2026-12-27"
   },
-  "aa16049d7508a77c": {
-   "en": "It worked so well that Vettel took the lead, and then he did not hand it back, arguing that slowing down would let Hamilton close.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.crash.net/f1/news/930507/1/ferrari-explains-prerace-agreement-team-orders-russia",
-     "offset": 350,
-     "length": 156,
-     "sha256": "6149e90d88bd0af4b3b161763bf8c63369379d24b6cc8dbea52042debb7bcd53"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2019-russian-grand-prix/",
-     "offset": 10167,
-     "length": 123,
-     "sha256": "e39f9df2f64a51f4ee2beb321b69d4a0c8ce9fc90b852afae8b80011b997914d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
-  },
   "0ae27a9bd842d4b4": {
    "en": "Leclerc got ahead through an earlier pit stop; team principal Mattia Binotto denied that this had been arranged for him.",
    "verdict": "supported",
@@ -56,7 +35,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "crash.net report at the time with Binotto's denial",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/930507/1/ferrari-explains-prerace-agreement-team-orders-russia",
+      "offset": 2474,
+      "length": 153,
+      "sha256": "4ecacc8fa34f76fdc91ac426de487694c7bc0d01b56b9581254baad4cc22f288"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "0e1dc05eaddd8167": {
    "en": "Then Vettel's hybrid system failed, the virtual safety car gave Mercedes a cheap stop, and Hamilton won.",
@@ -97,7 +91,69 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "drivers' own words at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11822860/ferrari-win-streak-ends-after-team-order-controversy-at-russian-gp",
+      "offset": 768,
+      "length": 216,
+      "sha256": "8cf70b47d150bd14db672c9f300e5735e700634f7459ddc449797f51d8736be9"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/27811746/ferrari-held-talks-leclerc-vettel-russia-controversy",
+      "offset": 7978,
+      "length": 189,
+      "sha256": "3df58bd61a15839e7d247a5e17b06aa5101db17963c4fdd5b29ebf6fb5a0da20"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "df35120fb5b74a7e": {
+   "en": "It worked so well that Vettel took the lead, and then, pulling away in front, he refused to hand it back.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/news/930507/1/ferrari-explains-prerace-agreement-team-orders-russia",
+     "offset": 350,
+     "length": 156,
+     "sha256": "6149e90d88bd0af4b3b161763bf8c63369379d24b6cc8dbea52042debb7bcd53"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/11822860/ferrari-win-streak-ends-after-team-order-controversy-at-russian-gp",
+     "offset": 1701,
+     "length": 473,
+     "sha256": "51f62b9b37dae5a1193b6349ef499a88e184fe36408ee60c22f12b26cfc709b1"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-53",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/930507/1/ferrari-explains-prerace-agreement-team-orders-russia",
+      "offset": 350,
+      "length": 156,
+      "sha256": "6149e90d88bd0af4b3b161763bf8c63369379d24b6cc8dbea52042debb7bcd53"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11822860/ferrari-win-streak-ends-after-team-order-controversy-at-russian-gp",
+      "offset": 1701,
+      "length": 473,
+      "sha256": "51f62b9b37dae5a1193b6349ef499a88e184fe36408ee60c22f12b26cfc709b1"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

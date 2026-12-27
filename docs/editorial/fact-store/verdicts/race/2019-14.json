@@ -27,7 +27,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "race result",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 95,
+      "length": 106,
+      "sha256": "2dd23014ff1140fccbc4e869d8b099124b2486edf15c295ce0f0e5acd000f3b0"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/what-makes-the-italian-grand-prix-special-and-why-you-should-see-it.iAdwIYmBJXcxJQlnKgGfw",
+      "offset": 5049,
+      "length": 431,
+      "sha256": "4738d63daaefb43b4d6fb47a27867121845a24665a375803d765c419c3037313"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "e7cae637b15a5aff": {
    "en": "He arrived a week after his first win, was feted like a rock star at Ferrari's 90th anniversary celebrations in Milan, and then had to live up to it.",
@@ -216,7 +237,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport qualifying report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+      "offset": 9342,
+      "length": 159,
+      "sha256": "83219aca5649d0b32877eb85edc0b3e20f8c761b07ad626e47cc3c5af5e9dfde"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+      "offset": 8897,
+      "length": 84,
+      "sha256": "041e69db10bf4d27d1148f13e486525a6d9ae7d0aadb26860debfcd518b37ae3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+      "offset": 8765,
+      "length": 131,
+      "sha256": "f48949da7d7b385bd92086602dfbbc64f3d30f682cd914917d7ee4ad0a92115e"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "b492e7af7e0f45bb": {
    "en": "The Ferrari was much faster in a straight line than the Mercedes, so even with his rear wing flap open Hamilton struggled to get close enough into the first corner.",
@@ -317,7 +365,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 953,
+      "length": 275,
+      "sha256": "4b4f8f845020abeee5f4b0f9ad135644406107c72211d82f3c882805095d7681"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 23134,
+      "length": 100,
+      "sha256": "32fa23d6aa0825b8d0207b9e3643ae753c9b2f0385966f5867dc71dc00769b6c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 23235,
+      "length": 140,
+      "sha256": "652a38141abd4645ba4d24c4d3414b84ad1d6e588dab04fbd09626c26235680f"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "e2d2006f632d7ab9": {
    "en": "Race control showed Leclerc the black and white flag, the equivalent of a yellow card for unsporting behaviour.",
@@ -338,7 +413,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+      "offset": 6930,
+      "length": 203,
+      "sha256": "b5e5ceb09cf23edf5eff1372d6693c0c129bd54b723d61ec956ac7ce050d1b4c"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 860,
+      "length": 199,
+      "sha256": "b7cb48fde1ad68b9e329655b5f4cc281d5c4b43d4ec3bb49416b0e5d23e0e1c3"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "3c050d6c60bd6e70": {
    "en": "\"He didn't leave me a car's width there,\" Hamilton protested on the radio.",
@@ -353,7 +448,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's radio words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 1060,
+      "length": 99,
+      "sha256": "a6289e691b4baff716226cd0b32a6396db17e2df2ef33c889dd23bf713df4e89"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "b46b213184193d86": {
    "en": "Race director Michael Masi explained that there had been no contact, so a warning rather than a time penalty made sense, though the stewards could have overruled him.",
@@ -386,7 +496,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report at the time with Masi's words",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+      "offset": 8250,
+      "length": 143,
+      "sha256": "75396951dda8d2bd7fc5ce26e3bda518dd715a16795c43b06284c638a46a49de"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+      "offset": 9090,
+      "length": 154,
+      "sha256": "efec9cd7e7a4b2ea2b376f633e1caf379382992f0c45fb6190f5815a6bd5c972"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+      "offset": 9281,
+      "length": 238,
+      "sha256": "91428d26f4cf42fe15df5a365156b1cf4ad82a7f3265e7bca9e80bfa886e223b"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "c88b6452ab738dea": {
    "en": "Hamilton asked only for consistency: a rule had been laid down, he said, and then not applied in the same way.",
@@ -407,7 +544,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 1160,
+      "length": 137,
+      "sha256": "c5075228620d3d0ef27f031708558b1656aefe3397d3478c225df1f69ab91ccb"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 1298,
+      "length": 194,
+      "sha256": "9b2033d5cd9945e73e67042072db3a740a79074f1e6342d7c0c8b54e6124f0a7"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "fe77c3aefca73c55": {
    "en": "Leclerc believed he had left enough space, and said that since his defeat in Austria it was clear drivers could go further in defending.",
@@ -428,7 +586,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Leclerc's own words",
+    "evidence": [
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 2167,
+      "length": 187,
+      "sha256": "4ec71143509428b44df45ad24ae340855c7c11591a6df01073a922b5bf2cc7e2"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 2447,
+      "length": 124,
+      "sha256": "a1513f81046efeee2bb500c829dd9ef381f662271c71d99bb25b164ee4777a0e"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "859c0b66ccbcca12": {
    "en": "It had been on the limit, he added, but he was happy to race like that.",
@@ -443,7 +622,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Leclerc's own words",
+    "evidence": [
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 2691,
+      "length": 69,
+      "sha256": "0c02d25e4fc2c49f190354327b5208767df4f3971443b52e62ec455ae0189306"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "c3542ca969edb332": {
    "en": "Leclerc later braked too late for the first chicane and crossed the run-off, but kept his place.",

@@ -213,7 +213,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "crash.net report at the time and Leclerc's words",
+    "evidence": [
+     {
+      "url": "https://crash.net/f1/news/934339/1/leclerc-vettel-cleared-stewards-over-interlagos-crash",
+      "offset": 409,
+      "length": 127,
+      "sha256": "e9330a6215b398285af1bcbde3bad3ad84657c96c5c8db040897a120c7b47948"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 1043,
+      "length": 237,
+      "sha256": "1961b58872397727ca888bb865aa5c6d085dcad720faf5f970dace72bd2c6f80"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "cfa179659a268378": {
    "en": "Vettel came straight back round the outside on the following straight, and the two touched.",
@@ -234,7 +255,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 1043,
+      "length": 237,
+      "sha256": "1961b58872397727ca888bb865aa5c6d085dcad720faf5f970dace72bd2c6f80"
+     },
+     {
+      "url": "https://crash.net/f1/news/934339/1/leclerc-vettel-cleared-stewards-over-interlagos-crash",
+      "offset": 537,
+      "length": 136,
+      "sha256": "505c072f1c6f6768715de9a64996a027aee0ea6ab4abaa769daddecba6b139dd"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "80dbed299e6c5253": {
    "en": "The contact looked slight, but it broke Leclerc's front right wheel and punctured Vettel's right rear tyre, and both were out.",
@@ -261,7 +302,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-11-18-ferrari-drivers-should-feel-sorry-about-mistakes-says-team-boss/",
+      "offset": 1997,
+      "length": 165,
+      "sha256": "4948d0025b021b71fa7a6fc0dc2195fbf6eb9a365f55ba890a2113f9ee133f39"
+     },
+     {
+      "url": "https://crash.net/f1/news/934339/1/leclerc-vettel-cleared-stewards-over-interlagos-crash",
+      "offset": 674,
+      "length": 91,
+      "sha256": "5297bbab4b88b743bdc573d28d95f22533462a78b6a968b34e04e2efe75d822b"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "44202d0bfc0e4d01": {
    "en": "Leclerc said he had left room and was then squeezed towards the inside.",
@@ -276,7 +337,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Leclerc's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 1396,
+      "length": 226,
+      "sha256": "667f695d76db402230027ad94b1f4c6ad89286f1eb099dc61d6b652b900ee491"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "68e5e71f27e7843c": {
    "en": "Vettel said briefly that he had had little space on his right and the better run, and that the team came first.",
@@ -303,7 +379,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 2650,
+      "length": 160,
+      "sha256": "6261ae60584d23ce221b3be7952e8ce74d6f122f768bb3e7ec33e99220ca22de"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 2811,
+      "length": 65,
+      "sha256": "b4127ceacbf1d63ee93284104dafe4233e5df053bcd352dd9892fc492ed3285f"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 2877,
+      "length": 19,
+      "sha256": "a77effd2369cdf555b1b36c89e655b64466befeb78731c903351014cbf64448d"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "9667dd949c1abbd6": {
    "en": "Binotto said the drivers should feel sorry for the team and that each probably bore some share of the blame, but put off judging.",
@@ -330,7 +433,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Binotto's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 3075,
+      "length": 52,
+      "sha256": "58e5a18a8102abed4ff0abda8399ff670b90159dc91a61d75534272b8694ced8"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 3575,
+      "length": 142,
+      "sha256": "2033952991576d9420b1a05a8c9bad1e69b3ece5c8cd1bcea7eb5acae7d0a2dd"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 3718,
+      "length": 96,
+      "sha256": "6f3323147809837542c4e74a2753c70c66403ae8bd9120b4a67b2e0b80bc3396"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "114b889fda792eeb": {
    "en": "The stewards took no action, finding neither man mainly at fault.",
@@ -345,7 +475,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://crash.net/f1/news/934339/1/leclerc-vettel-cleared-stewards-over-interlagos-crash",
+      "offset": 1068,
+      "length": 161,
+      "sha256": "6f7c448b6af5538a0bb8bda63526886124e332f898dfe3555d7ed3e6138f7298"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 409,
+      "length": 451,
+      "sha256": "10136885842dd4d3f3ee297d1c51f6e485fb38c65ab3e8294d3e860df514bbf7"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "90f806d01cc6f1e9": {
    "en": "Leclerc said that both of them felt extremely sorry for the team.",
@@ -366,7 +516,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Leclerc's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 1682,
+      "length": 224,
+      "sha256": "055287dc30358f589e209abb5fdc0b92684ae121beb37b799eb70f9d8c1675da"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-11-18-ferrari-drivers-should-feel-sorry-about-mistakes-says-team-boss/",
+      "offset": 2849,
+      "length": 56,
+      "sha256": "9292d3ca89f0048cbe6effbd60e6176e9d18aa7633cfe53d78539ec9de75fa52"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "3c4df97bc812b829": {
    "en": "Damon Hill said in Binotto's place he would give the pair a talking to, and thought Vettel should take more of the blame.",
@@ -387,7 +558,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "timeslive report at the time with Hill's words",
+    "evidence": [
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-11-18-ferrari-drivers-should-feel-sorry-about-mistakes-says-team-boss/",
+      "offset": 2211,
+      "length": 140,
+      "sha256": "03dbb7fafbc2b1719952426d3714e368edfada54cf3058bcf87b660469018dac"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-11-18-ferrari-drivers-should-feel-sorry-about-mistakes-says-team-boss/",
+      "offset": 2472,
+      "length": 118,
+      "sha256": "261d5eebc872f02e75c6e1eda77ce67405d1bbca44cae86222b578cc8bab193f"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "1c9a354484fdcfa3": {
    "en": "It was the first race of the season in which Ferrari failed to score.",
@@ -414,27 +606,6 @@
      "sha256": "a4e505ed91928a0e1a74408e1ab350466725394c53e9d0ab0d5098ae5ea59fb7"
     }
    ],
-   "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
-  },
-  "0cfbe7b0d80bd11c": {
-   "en": "Hamilton passed Gasly, attacked Albon and hit him, spinning the second Red Bull out of the podium places.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2019-brazilian-grand-prix/",
-     "offset": 10536,
-     "length": 108,
-     "sha256": "1f66a03b4e57e282691b088329357eefbb164de9713d6aa51195fe52ec50d5b9"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2019-brazilian-grand-prix/",
-     "offset": 10645,
-     "length": 63,
-     "sha256": "539debd4bc60aeb08944334e7fd8d7f5086173cf100da76fff309582dec8ca95"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-63",
    "checked_on": "2026-12-27"
   },
@@ -518,7 +689,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Will Buxton's own words written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/our-writers-review-2019.1e3WeBjAe7Sc4EdaPydDHw",
+      "offset": 1367,
+      "length": 144,
+      "sha256": "91bd0c9500fb2297de305cc8caeccea18f55c34a48db9def97d547baa6c18bbd"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/our-writers-review-2019.1e3WeBjAe7Sc4EdaPydDHw",
+      "offset": 1512,
+      "length": 228,
+      "sha256": "7a89626db31a7b10b8d4aa7fd7a249a62174db3f27d7085efd443d29c91e7bd2"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "1a47c838ddfc48f6": {
    "en": "Hamilton finished third on the road, but five seconds for the collision with Albon dropped him to seventh.",
@@ -539,7 +731,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2019-brazilian-grand-prix/",
+      "offset": 12609,
+      "length": 124,
+      "sha256": "d5a3710e379e28b0f27b6cd09b78781c71be9e9c155000e45c03ba2dbcb52bc2"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-and-vettel-apologise-for-race-ending-clash-as-ferrari-boss-reserves.1ou11jq8a0O5Nd2s6qDSsh",
+      "offset": 841,
+      "length": 559,
+      "sha256": "21b3ec6407ce252fe76874bbc6b49d92de5aa6b9dea05a244692dd29423cd76b"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "dac71e1a3479dcfc": {
    "en": "The place went to Carlos Sainz, who had started twentieth and last: his first podium, and McLaren's first since Australia in 2014.",
@@ -604,6 +816,48 @@
    ],
    "checker": "race-checker-63",
    "checked_on": "2026-12-27"
+  },
+  "5f14183f7e43c11b": {
+   "en": "Hamilton passed Gasly and attacked Albon; the two touched, and the second Red Bull spun out of the podium places.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-brazilian-grand-prix/",
+     "offset": 10536,
+     "length": 108,
+     "sha256": "1f66a03b4e57e282691b088329357eefbb164de9713d6aa51195fe52ec50d5b9"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2019-brazilian-grand-prix/",
+     "offset": 10645,
+     "length": 63,
+     "sha256": "539debd4bc60aeb08944334e7fd8d7f5086173cf100da76fff309582dec8ca95"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-53",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "on-track contact only, no blame assigned",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2019-brazilian-grand-prix/",
+      "offset": 10536,
+      "length": 108,
+      "sha256": "1f66a03b4e57e282691b088329357eefbb164de9713d6aa51195fe52ec50d5b9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2019-brazilian-grand-prix/",
+      "offset": 10645,
+      "length": 63,
+      "sha256": "539debd4bc60aeb08944334e7fd8d7f5086173cf100da76fff309582dec8ca95"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

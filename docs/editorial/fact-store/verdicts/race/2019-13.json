@@ -33,7 +33,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/fia-concludes-investigation-formula-2-accident-spa-francorchamps",
+      "offset": 7371,
+      "length": 287,
+      "sha256": "df626cd00d8ab693e14a45304abd4164d0abdbdaa857099921fe4ef53d60cb32"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2020/0207/1113890-anthoine-hubert-fia-report",
+      "offset": 1312,
+      "length": 184,
+      "sha256": "c44faecd9b21a3408b52ee807662d8f4dec8148a40e637b9db0b2cd65f18fd72"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2019-belgian-grand-prix/",
+      "offset": 2059,
+      "length": 159,
+      "sha256": "9d8803dbe60bb6def7ed49778e3e35d28d07333047d6306c6526438c24e5ab29"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2019-belgian-grand-prix/",
+      "offset": 2219,
+      "length": 127,
+      "sha256": "a7b4163cf8acf8f9d84ef51414a5fb6f4f679f266f2193c7568ffd5fa6bfb6e3"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "8197e356638aa734": {
    "en": "The American Juan Manuel Correa was seriously injured in the same accident.",
@@ -48,7 +80,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/fia-concludes-investigation-formula-2-accident-spa-francorchamps",
+      "offset": 7371,
+      "length": 287,
+      "sha256": "df626cd00d8ab693e14a45304abd4164d0abdbdaa857099921fe4ef53d60cb32"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2020/0207/1113890-anthoine-hubert-fia-report",
+      "offset": 284,
+      "length": 355,
+      "sha256": "1b133798eb7e7c2a6ae7aac68420208523b03261f4ee5982418609359f66b65e"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "7d58e9d065ccc2d1": {
    "en": "Leclerc dedicated the victory to Hubert.",
@@ -69,7 +121,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "dedication of a victory, the death itself is established in the opening sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2019-belgian-grand-prix/",
+      "offset": 2347,
+      "length": 44,
+      "sha256": "4d948a9a956e3ae5e578e89db544b575ac17c9430397c473f78d145a601ff4ab"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2019-belgian-grand-prix/",
+      "offset": 2219,
+      "length": 127,
+      "sha256": "a7b4163cf8acf8f9d84ef51414a5fb6f4f679f266f2193c7568ffd5fa6bfb6e3"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "4c3b0cc9fd6e60fc": {
    "en": "He started from pole, and Ferrari, still without a win that year, had the speed on Spa's long straights.",
@@ -259,7 +332,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "mood in the paddock, adds no new claim",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2019-belgian-grand-prix/",
+      "offset": 11799,
+      "length": 160,
+      "sha256": "fe140b0e6fd5f99076caf01016f4b757818640a467cbd1f4d659596fc3653a3b"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   },
   "0b3329e42fb24711": {
    "en": "It was Ferrari's first win of the year, at the thirteenth attempt.",

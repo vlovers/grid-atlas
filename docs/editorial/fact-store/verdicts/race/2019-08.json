@@ -57,27 +57,6 @@
    "checker": "race-checker-63",
    "checked_on": "2026-12-27"
   },
-  "3415e48ff417dffa": {
-   "en": "Ricciardo ran off the track during the scrap, and the stewards gave him five seconds twice: once for gaining an advantage outside the limits and once for the way he rejoined.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
-     "offset": 9916,
-     "length": 113,
-     "sha256": "52b1c019f641fdfb664e44a0ca050725a99fdc9146744d255cbb250dcf0ca429"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
-     "offset": 11623,
-     "length": 190,
-     "sha256": "fa38c3315739bbdd935cfd85cf8ae7b001d45d7eee5785fda61062bcd5bfc866"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-63",
-   "checked_on": "2026-12-27"
-  },
   "5b396c08101a48a3": {
    "en": "Far ahead, Lewis Hamilton won after leading every lap.",
    "verdict": "supported",
@@ -112,6 +91,48 @@
    ],
    "checker": "race-checker-63",
    "checked_on": "2026-12-27"
+  },
+  "099b383518e545e9": {
+   "en": "Ricciardo ran off the track during the scrap, and according to the Formula One History site he was given five seconds twice: once for gaining an advantage outside the limits and once for the way he rejoined.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 9916,
+     "length": 113,
+     "sha256": "52b1c019f641fdfb664e44a0ca050725a99fdc9146744d255cbb250dcf0ca429"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+     "offset": 11623,
+     "length": 190,
+     "sha256": "fa38c3315739bbdd935cfd85cf8ae7b001d45d7eee5785fda61062bcd5bfc866"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-53",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+      "offset": 9916,
+      "length": 113,
+      "sha256": "52b1c019f641fdfb664e44a0ca050725a99fdc9146744d255cbb250dcf0ca429"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2019-french-grand-prix/",
+      "offset": 11623,
+      "length": 190,
+      "sha256": "fa38c3315739bbdd935cfd85cf8ae7b001d45d7eee5785fda61062bcd5bfc866"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
