@@ -56,7 +56,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "report written that weekend quoting the crown prince",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/features/2012/4/21/deadly-protests-mar-bahrain-grand-prix",
+      "offset": 1196,
+      "length": 102,
+      "sha256": "d0bd7776c63db6aa11f8caa5e48cef4d7cfa6132eee979f9eef3b2e6af2eea02"
+     },
+     {
+      "url": "https://www.aljazeera.com/features/2012/4/21/deadly-protests-mar-bahrain-grand-prix",
+      "offset": 1460,
+      "length": 56,
+      "sha256": "8ec6e7cfb1d23496cc5b4b00ca2358895613d08b88d761edc8c976ca87c88424"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "69834c8aa03021c7": {
    "en": "The opposition kept demonstrating through the weekend, and its main bloc, al-Wefaq, reported that clashes with the riot police had been followed by the discovery of a protester's body, that of Salah Abbas Habib, 37.",
@@ -83,7 +104,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Al Jazeera's report written that weekend, with al-Wefaq's statement attributed to it",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/news/2012/4/22/bahrain-grand-prix-held-despite-protests",
+      "offset": 4028,
+      "length": 179,
+      "sha256": "69771f3cd0c31542fbd6479dee25f73bff92f6c3014af4d41572fb61adde69f5"
+     },
+     {
+      "url": "https://www.aljazeera.com/news/2012/4/22/bahrain-grand-prix-held-despite-protests",
+      "offset": 5430,
+      "length": 178,
+      "sha256": "263afaa8e5958f4e07c098db6e079f4edd346d0aa318a9c7a49586d2f262eade"
+     },
+     {
+      "url": "https://www.aljazeera.com/news/2012/4/22/bahrain-grand-prix-held-despite-protests",
+      "offset": 5609,
+      "length": 130,
+      "sha256": "7b68d38a3b446942393aa2c3e26115fc3a089cc6958309c1a5fd7bab6b0a1ed8"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "8c194bb2b7b903fb": {
    "en": "During the weekend Force India sat out the second practice session because of security concerns, then used Saturday to recover the lost work.",

@@ -181,7 +181,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine sporting penalty recorded as imposed, no injury",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-malaysian-grand-prix/",
+      "offset": 10131,
+      "length": 128,
+      "sha256": "86407ce0854ad0a60afcd3d3dfffa82a94adc8b532ceedbc26d6104892c5dbc9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2012-malaysian-grand-prix/",
+      "offset": 11941,
+      "length": 117,
+      "sha256": "45d9c2570068ed0380d98e50c0d3cad2eb93ec91cfb132229c95de9eb8146bc9"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

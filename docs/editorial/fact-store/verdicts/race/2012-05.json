@@ -91,7 +91,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-spanish-grand-prix/",
+      "offset": 7763,
+      "length": 111,
+      "sha256": "d3ebd82a8eb416ff144088f921450c221619f2434360940f290b750e083dcd3c"
+     },
+     {
+      "url": "https://www.fia.com/news/vettel-excluded-qualifying-result",
+      "offset": 8943,
+      "length": 159,
+      "sha256": "49a351432ff2ee62b795ff3695f6b9e5d8c39d738c5c88ba44d9cec3fb552b04"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "a620ed937987cf4d": {
    "en": "He was excluded and sent to the back of the grid, and Maldonado moved up to pole with Fernando Alonso beside him.",
@@ -112,7 +132,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "undisputed sporting exclusion and the resulting grid",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-spanish-grand-prix/",
+      "offset": 7875,
+      "length": 86,
+      "sha256": "4452335a35e3d4a91aa66333972deb731154eebc95571d7bd2d9a58b82e47e47"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/13/68-2012-spanish-gp-maldonado-shocks-f1-with-williams-victory",
+      "offset": 257,
+      "length": 327,
+      "sha256": "56349aa4b8167865182b157f2f309fb0578971db57495f422680137f16ce5073"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "71716a449a58fa38": {
    "en": "Alonso, at home, was in a Ferrari that had just received the first half of a major upgrade.",
@@ -434,10 +475,31 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "the fire is in both publishers; the cause is attributed to Motor Sport by name",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-spanish-grand-prix/",
+      "offset": 10448,
+      "length": 147,
+      "sha256": "c83fbfb3a9702b6e09e2309285990fbe7b990f3f02a82384c4c76b64e6964fc9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/13/68-2012-spanish-gp-maldonado-shocks-f1-with-williams-victory",
+      "offset": 1288,
+      "length": 107,
+      "sha256": "9039861a6147976e6d8e15d1b05866ce31cc039d5083c30ff802ae9a0f908f8b"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
-  "37b406f4107552d2": {
-   "en": "Members of other teams helped to fight it, and several people needed treatment.",
+  "73ec4240d56da131": {
+   "en": "According to formulaonehistory.com, members of other teams helped to fight it, and several people needed treatment.",
    "verdict": "supported",
    "evidence": [
     {
@@ -447,9 +509,24 @@
      "sha256": "c83fbfb3a9702b6e09e2309285990fbe7b990f3f02a82384c4c76b64e6964fc9"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-46",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only formulaonehistory.com reports the treatment, so it is named",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-spanish-grand-prix/",
+      "offset": 10448,
+      "length": 147,
+      "sha256": "c83fbfb3a9702b6e09e2309285990fbe7b990f3f02a82384c4c76b64e6964fc9"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

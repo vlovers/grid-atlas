@@ -230,7 +230,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fernando-alonsos-greatest-drive-2012-european-grand-prix/",
+      "offset": 3303,
+      "length": 160,
+      "sha256": "0a23d672b0937c209e47091b1b368985aa8a5244ecb5727ae04e70eff3d89354"
+     },
+     {
+      "url": "https://www.bbc.co.uk/sport/formula1/18569752",
+      "offset": 1778,
+      "length": 498,
+      "sha256": "33ec2df35882377c484ce2063921f6121ad150b53181bd6dd975f7501a0980ff"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fernando-alonsos-greatest-drive-2012-european-grand-prix/",
+      "offset": 3478,
+      "length": 21,
+      "sha256": "50bc7cb60d5d62c5f6f83fd49ab55afdae8f04717e8f31e8bd14aa87fb7ca542"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/fernando-alonsos-greatest-drive-2012-european-grand-prix/",
+      "offset": 3500,
+      "length": 26,
+      "sha256": "1f3dc1dbbb980e7db398c048773fce761a83ba27769605713e99dfb428ad3203"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "22fac3b0decf0a22": {
    "en": "McLaren botched Hamilton's stop, and Alonso came out third. At the restart he ambushed Grosjean around the outside of the first corner.",
@@ -343,7 +375,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-european-grand-prix/",
+      "offset": 9864,
+      "length": 56,
+      "sha256": "3e5fe982dc311b0be35aa93b8f50e38cc35a3dd7cd648cf75ffcbe5b7cb74d6c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2012-european-grand-prix/",
+      "offset": 9921,
+      "length": 154,
+      "sha256": "bba32ecf33186854f79adea3d0ae5c23d8bd2eff32b2c53f6af25d2a2c82dec2"
+     },
+     {
+      "url": "https://www.bbc.co.uk/sport/formula1/18569752",
+      "offset": 1503,
+      "length": 180,
+      "sha256": "8fbba60c3c5eea3c70f21ea1f5d73b483eef4e2c152b8b691532df7f905f1510"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "dcfddd79a3770bea": {
    "en": "The stewards blamed Maldonado for an unsafe return to the circuit that caused the collision, and added 20 seconds to his time.",
@@ -358,7 +416,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "undisputed sporting penalty, with the ground quoted from the ruling",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-european-grand-prix/",
+      "offset": 11942,
+      "length": 155,
+      "sha256": "8f5f6376da43d2df854e2c86c81f1e3682b0be26f4c7503192ae2597512d3022"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "022bf39ad333fe97": {
    "en": "That crash sent Michael Schumacher up to third, the only podium of his comeback. Mark Webber, 19th on the grid, was fourth.",
@@ -374,7 +447,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-european-grand-prix/",
+      "offset": 2077,
+      "length": 145,
+      "sha256": "4fe304387dab5bb7ac03195410e5d3f993f59952de734d9b6a2bbf075c263831"
+     },
+     {
+      "url": "https://www.bbc.co.uk/sport/formula1/18569752",
+      "offset": 942,
+      "length": 350,
+      "sha256": "941497d24525adf62bafd09b5c079125e017e1f4f21511d0997c9a641b0f6dd1"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "dcbb033782a63157": {
    "en": "Alonso won by 6.4 seconds, became the first driver to win twice in 2012 and led the championship by 20 points from Webber. It was a lead he would hold until well into the autumn.",

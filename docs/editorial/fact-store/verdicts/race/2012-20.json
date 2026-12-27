@@ -305,7 +305,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "account of a racing collision, no injury",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
+      "offset": 5886,
+      "length": 253,
+      "sha256": "18d2fec511b2502dbc56c1b8088f725fe51a8475872be520fecfe120ba209fe1"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "427c2c7f0a9eebce": {
    "en": "Hamilton's farewell was over, Hülkenberg was penalised, and Button inherited the lead as the rain returned.",
@@ -332,7 +347,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine penalty and change of leader",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-brazilian-grand-prix/",
+      "offset": 10273,
+      "length": 194,
+      "sha256": "9f89143937fc5917924f06d7022e3cbe74f947a627fd07a4e0c4a003fedb23e3"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2012-brazilian-grand-prix/",
+      "offset": 10468,
+      "length": 43,
+      "sha256": "3196f8a0cf8124225a96f002f07fc0628adea5c9f7f14479c8dad19934320bce"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "bdde3d7136e4ff89": {
    "en": "Vettel was still not safe, because his damage was getting worse and the on-off rain had not finished with anyone.",
@@ -412,7 +448,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "retirement under safety car, no injury stated",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
+      "offset": 7370,
+      "length": 190,
+      "sha256": "2e4c4646e9aee770a1cd32f88e36f7c9b5f338443a789711f45fc039fb933c87"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "6bfeb8ea6177f07a": {
    "en": "Button won, the 15th and last Grand Prix victory of his career. Alonso was second, with a long, distant stare that is still remembered; Vettel was sixth, and champion for the third year running, by 281 points to 278.",
@@ -462,8 +513,68 @@
    "checker": "race-checker-56",
    "checked_on": "2026-12-27"
   },
-  "105ffbcb64f20021": {
-   "en": "Then it seemed there might be one more twist. Footage spread online that appeared to show Vettel passing Vergne's Toro Rosso under a yellow flag on lap four, which the rules forbid.",
+  "ada4121119fdbcff": {
+   "en": "Ferrari wrote to the FIA, the sport's governing body, asking for clarification.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
+     "offset": 8006,
+     "length": 226,
+     "sha256": "88930c4c8adfd13cfdc9d873ee28422fc4e4fb12f8e6902d4982317bb4f4b564"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Sky Sports, named in the sentence right before",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
+      "offset": 8006,
+      "length": 226,
+      "sha256": "88930c4c8adfd13cfdc9d873ee28422fc4e4fb12f8e6902d4982317bb4f4b564"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "11d9a427f1476bcb": {
+   "en": "The FIA answered that the overtake broke no rule, so Race Control had not reported it to the stewards. The title stood.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
+     "offset": 8233,
+     "length": 216,
+     "sha256": "55c3d754fc80e2181119ae2d0a1428072e3d546a2577ce77229f888232b21132"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-56",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA's reply quoted word for word",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
+      "offset": 8233,
+      "length": 216,
+      "sha256": "55c3d754fc80e2181119ae2d0a1428072e3d546a2577ce77229f888232b21132"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "33392516cd69331f": {
+   "en": "Then it seemed there might be one more twist. As Sky Sports later recounted, footage spread online that appeared to show Vettel passing Vergne's Toro Rosso under a yellow flag on lap four, which the rules forbid.",
    "verdict": "supported",
    "evidence": [
     {
@@ -479,12 +590,33 @@
      "sha256": "22e86cc0013bbefdfec08c3a8e40f4c59456ccf19064bdc0cda0bf6510c5d7b7"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-46",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only Sky Sports carries the claim, so it is named; the answer follows",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
+      "offset": 7720,
+      "length": 133,
+      "sha256": "1736404b6f219351895bf5d61df6c8c48544cd77e211303bcf84d378e221d761"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
+      "offset": 7854,
+      "length": 151,
+      "sha256": "22e86cc0013bbefdfec08c3a8e40f4c59456ccf19064bdc0cda0bf6510c5d7b7"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
-  "ada4121119fdbcff": {
-   "en": "Ferrari wrote to the FIA, the sport's governing body, asking for clarification.",
+  "ea85eecc8475314f": {
+   "en": "According to Sky Sports, official footage settled it: Vettel had already gone past a marshal waving a green flag before he made the move.",
    "verdict": "supported",
    "evidence": [
     {
@@ -494,39 +626,24 @@
      "sha256": "88930c4c8adfd13cfdc9d873ee28422fc4e4fb12f8e6902d4982317bb4f4b564"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
-  },
-  "df146455e3897b59": {
-   "en": "Official footage settled it: Vettel had already gone past a marshal waving a green flag before he made the move.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
-     "offset": 8006,
-     "length": 226,
-     "sha256": "88930c4c8adfd13cfdc9d873ee28422fc4e4fb12f8e6902d4982317bb4f4b564"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
-  },
-  "11d9a427f1476bcb": {
-   "en": "The FIA answered that the overtake broke no rule, so Race Control had not reported it to the stewards. The title stood.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
-     "offset": 8233,
-     "length": 216,
-     "sha256": "55c3d754fc80e2181119ae2d0a1428072e3d546a2577ce77229f888232b21132"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-46",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "the green-flag finding rests on Sky Sports alone, so it is named",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10644462/brazilian-gp-2012-revisited-was-this-formula-1s-most-dramatic-race",
+      "offset": 8006,
+      "length": 226,
+      "sha256": "88930c4c8adfd13cfdc9d873ee28422fc4e4fb12f8e6902d4982317bb4f4b564"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

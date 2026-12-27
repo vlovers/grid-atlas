@@ -71,7 +71,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "retirements and safety cars, no injury or ruling",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-singapore-grand-prix/",
+      "offset": 9755,
+      "length": 103,
+      "sha256": "9b381ff06f111610bdf9ffffb59ec517dca9ae2db328ba9f727eb8f441523162"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2012-singapore-grand-prix/",
+      "offset": 9859,
+      "length": 118,
+      "sha256": "9b79cc73e3e7a6a2baa6554fbd59e2365e5354dc662519ca97ab5ab778afacd9"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "6d36cdd8af73bab5": {
    "en": "Maldonado's afternoon from the front row ended in the garage with a hydraulic fault.",
@@ -170,7 +191,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine sporting penalty, not disputed",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-singapore-grand-prix/",
+      "offset": 12000,
+      "length": 145,
+      "sha256": "807641ea7c1706b3c1dbf73202c098179dddee034a0449707e4e527743c456bf"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "6127cfccb425ef66": {
    "en": "Charles Pic received the same penalty for overtaking under red flags in Saturday practice.",
@@ -185,7 +221,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine sporting penalty, not disputed",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-singapore-grand-prix/",
+      "offset": 12146,
+      "length": 166,
+      "sha256": "a54b4e3eaedb1b621df6a938f16fc14ed4e431784e2c61806cfd055d7e268763"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

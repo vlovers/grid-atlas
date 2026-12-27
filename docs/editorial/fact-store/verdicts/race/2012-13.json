@@ -161,7 +161,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12526/8044861/grosjean-handed-one-race-ban",
+      "offset": 1130,
+      "length": 174,
+      "sha256": "ed1101f6910b520d886f76e282503219558f312385aa47aa69ae478f363c8644"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12526/8044861/grosjean-handed-one-race-ban",
+      "offset": 3776,
+      "length": 175,
+      "sha256": "8c415cb3d46b09d9d512f850546720cce5dd2ff5cf5fa19fd61b6373c7e4d8da"
+     },
+     {
+      "url": "https://speedcafe.com/romain-grosjean-suspended-from-monza-after-spa-pile-up/",
+      "offset": 0,
+      "length": 460,
+      "sha256": "ff29da11f3fa9608fb9575fdcf29e75f5a41ed4462843beb278875dff9a94476"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

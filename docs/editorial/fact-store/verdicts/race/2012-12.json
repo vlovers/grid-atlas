@@ -25,27 +25,6 @@
    "checker": "race-checker-56",
    "checked_on": "2026-12-27"
   },
-  "0c410e0879ab3b75": {
-   "en": "Romain Grosjean's Lotus passed dangerously close to the Ferrari's cockpit, and although the drivers escaped serious injury, four leading cars were out before the lap had properly begun.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2012-belgian-grand-prix/",
-     "offset": 9535,
-     "length": 100,
-     "sha256": "a7eec431b1b7ac95ef58c85b1b4fba0999cc0cdb561ef7c07f65befca8a19bcc"
-    },
-    {
-     "url": "https://www.fia.com/news/belgian-gp-grosjean-banned-maldonado-penalty",
-     "offset": 7431,
-     "length": 277,
-     "sha256": "c6a2a6bfb72dfb30824963340f4ba0cc59a88b944e931aff278a7ba38037b188"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
-  },
   "0fdf27246dfd091a": {
    "en": "The weekend had been strange from the start. Rain and mist spoiled both Friday sessions, leaving teams a single dry hour on Saturday to set up their cars.",
    "verdict": "supported",
@@ -158,7 +137,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/belgian-gp-grosjean-banned-maldonado-penalty",
+      "offset": 7709,
+      "length": 165,
+      "sha256": "ee56cec360b068b7e2ea7f30365bdd12da62038cc3c6942b2770d552033dc519"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12526/8044861/grosjean-handed-one-race-ban",
+      "offset": 2695,
+      "length": 279,
+      "sha256": "ae0912e5a61a5f0bbce49118461278a3f7380ab2279b9a54c45ed6936c190e33"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "415be2ce31e82b65": {
    "en": "Hamilton lost control and hit the back of the Lotus. Locked together, the two cars ploughed into the front runners as those slowed for the La Source hairpin.",
@@ -179,7 +178,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12526/8044861/grosjean-handed-one-race-ban",
+      "offset": 2695,
+      "length": 279,
+      "sha256": "ae0912e5a61a5f0bbce49118461278a3f7380ab2279b9a54c45ed6936c190e33"
+     },
+     {
+      "url": "https://www.fia.com/news/belgian-gp-grosjean-banned-maldonado-penalty",
+      "offset": 7875,
+      "length": 82,
+      "sha256": "878199afcfbac7bb4c6736f9fa2552bbfcc583ea47edce79f5609ecc9922df6b"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "a9066baf68059c46": {
    "en": "Alonso, fifth on the grid, took a heavy hit, and Sergio Pérez, fourth, was out with him. Kobayashi's Sauber was damaged too.",
@@ -383,7 +402,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/belgian-gp-grosjean-banned-maldonado-penalty",
+      "offset": 8291,
+      "length": 59,
+      "sha256": "c6854fba2c224e1a8accb74929a39b873030311a23ed460f4b71cc21c5238f97"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12526/8044861/grosjean-handed-one-race-ban",
+      "offset": 1130,
+      "length": 174,
+      "sha256": "ed1101f6910b520d886f76e282503219558f312385aa47aa69ae478f363c8644"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12526/8044861/grosjean-handed-one-race-ban",
+      "offset": 1305,
+      "length": 45,
+      "sha256": "2792104a2bedc81e13716f8ee3c994cc76c72d38c76db752855e681552dc6ba0"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "6834be03c7e0568b": {
    "en": "Their statement called it \"an extremely serious breach of the regulations\" that could have injured others.",
@@ -398,7 +443,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' statement quoted word for word at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12526/8044861/grosjean-handed-one-race-ban",
+      "offset": 2273,
+      "length": 158,
+      "sha256": "3fd1e79e7522cd32d49aa7d4ce0d169b541763f6d6f4fba540c8b36832fb8340"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "5ace65b8205642b5": {
    "en": "Grosjean said he had honestly believed he was ahead and that there was room for both, denied deliberately squeezing Hamilton, and apologised to the drivers involved and their fans.",
@@ -437,7 +497,46 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Grosjean's own words",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/belgian-gp-grosjean-banned-maldonado-penalty",
+      "offset": 8707,
+      "length": 142,
+      "sha256": "94788b982cd842ee4b6738f73a653fc2609ed2f3f939dd193cde9e958d0d8273"
+     },
+     {
+      "url": "https://www.fia.com/news/belgian-gp-grosjean-banned-maldonado-penalty",
+      "offset": 8975,
+      "length": 71,
+      "sha256": "0bee1de5c80677b9b98bd015acdafd8e20115c765c5a2f6443f685aabd78eb17"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12526/8044861/grosjean-handed-one-race-ban",
+      "offset": 1544,
+      "length": 84,
+      "sha256": "18c1a6eb152612cc4eebb2deb4cb3298171110ef7d1ffe8e8799b51859827aaf"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12526/8044861/grosjean-handed-one-race-ban",
+      "offset": 1629,
+      "length": 63,
+      "sha256": "cb8e525b1a52c7353e5ebdbaa626457d6969c8c2aa7a0a301fc64aa9a11c0894"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12526/8044861/grosjean-handed-one-race-ban",
+      "offset": 1818,
+      "length": 71,
+      "sha256": "0bee1de5c80677b9b98bd015acdafd8e20115c765c5a2f6443f685aabd78eb17"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "d8f58bdffc07a1ac": {
    "en": "Lotus team principal Eric Boullier called the punishment severe, but said it would be a good thing if it helped his driver to improve.",
@@ -452,7 +551,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "agency report of the day quoting Boullier",
+    "evidence": [
+     {
+      "url": "https://hurriyetdailynews.com/grosjean-will-learn-says-lotus-chief-29277",
+      "offset": 576,
+      "length": 220,
+      "sha256": "ad6079bcac159df94962fc4dae88c14967856dabeba4bbe18da66dd1648f357a"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "c151178fc5dbab45": {
    "en": "Motor Sport later counted this start, with another crash at Suzuka, among the things that helped to deny Alonso the title, which he lost by three points.",
@@ -473,6 +587,59 @@
    ],
    "checker": "race-checker-56",
    "checked_on": "2026-12-27"
+  },
+  "b18652a8d48dd374": {
+   "en": "Romain Grosjean's Lotus passed dangerously close to the Ferrari's cockpit, and four leading cars were out before the lap had properly begun.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2012-belgian-grand-prix/",
+     "offset": 9535,
+     "length": 100,
+     "sha256": "a7eec431b1b7ac95ef58c85b1b4fba0999cc0cdb561ef7c07f65befca8a19bcc"
+    },
+    {
+     "url": "https://www.euronews.com/2018/08/26/spectacular-alonso-crash-proves-worth-of-halo",
+     "offset": 1104,
+     "length": 426,
+     "sha256": "656bbd80f89d6ce4a4d18c8695038da3464c54707c718410d756ac7d3d3b70c9"
+    },
+    {
+     "url": "https://www.fia.com/news/belgian-gp-grosjean-banned-maldonado-penalty",
+     "offset": 7431,
+     "length": 277,
+     "sha256": "c6a2a6bfb72dfb30824963340f4ba0cc59a88b944e931aff278a7ba38037b188"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-46",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-belgian-grand-prix/",
+      "offset": 9535,
+      "length": 100,
+      "sha256": "a7eec431b1b7ac95ef58c85b1b4fba0999cc0cdb561ef7c07f65befca8a19bcc"
+     },
+     {
+      "url": "https://www.euronews.com/2018/08/26/spectacular-alonso-crash-proves-worth-of-halo",
+      "offset": 1104,
+      "length": 426,
+      "sha256": "656bbd80f89d6ce4a4d18c8695038da3464c54707c718410d756ac7d3d3b70c9"
+     },
+     {
+      "url": "https://www.fia.com/news/belgian-gp-grosjean-banned-maldonado-penalty",
+      "offset": 7431,
+      "length": 277,
+      "sha256": "c6a2a6bfb72dfb30824963340f4ba0cc59a88b944e931aff278a7ba38037b188"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

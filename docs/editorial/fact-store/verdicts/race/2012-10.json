@@ -30,7 +30,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "penalty and classification, also in F1DB; both sides follow in the next sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-german-grand-prix/",
+      "offset": 2086,
+      "length": 128,
+      "sha256": "7f6239de81004425dba4806b3784ba18005908a4c3051afa74bc4388b5178ef1"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "4b1b294abc916fad": {
    "en": "Button insisted that he had been passed from off the track. Vettel said he had run wide only to avoid a collision, not wanting to squeeze Button, and his team boss, Christian Horner, suggested while the inquiry was still on that Button had forced him wide.",
@@ -63,7 +78,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the participants' own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/7926871/vettel-relegated-to-fifth-place",
+      "offset": 1736,
+      "length": 133,
+      "sha256": "e5d33f77993b3ff7ed11fd004bc5cc34fef37bc4a599cf43eb9e2f100743af2e"
+     },
+     {
+      "url": "https://the42.ie/vettel-drops-back-to-fifth-for-illegal-move-during-german-gp-529646-Jul2012",
+      "offset": 1831,
+      "length": 76,
+      "sha256": "63c742843da0afa8db20438e7712ea9b23efcb553db11749fc5876fc84d070e9"
+     },
+     {
+      "url": "https://the42.ie/vettel-drops-back-to-fifth-for-illegal-move-during-german-gp-529646-Jul2012",
+      "offset": 2157,
+      "length": 57,
+      "sha256": "464c9f28535a1b37c6cb3dea1fb77f51d808f52d512e84536b0652c078be496a"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/7926871/vettel-relegated-to-fifth-place",
+      "offset": 3113,
+      "length": 216,
+      "sha256": "3eea3e35abc1ed187c9417904d561fbb14f7c7415f4c888decb56d45b0f58bbc"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "dac57f011dab83e5": {
    "en": "The man in front needed no help from the stewards. Fernando Alonso, who had taken a brilliant pole in the wet, won and became the first driver to reach three victories that season.",

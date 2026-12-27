@@ -30,7 +30,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine pit-lane speeding penalty, not disputed",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2012-hungarian-grand-prix/",
+      "offset": 9536,
+      "length": 115,
+      "sha256": "40378a6744ffe78781d6dde2cdc871456ee9577b6dce035246f91d3ae905d6ef"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2012-hungarian-grand-prix/",
+      "offset": 10726,
+      "length": 570,
+      "sha256": "34e0344e4c6ec7b14fef32655d9ab2c0003a50d5696c9085befb8bf508513975"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "8c54249f768e5ec9": {
    "en": "Up front, track position was everything on the tight Hungaroring, and Lewis Hamilton had it from pole.",

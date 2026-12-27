@@ -86,7 +86,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written that day",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/2012/11/18/2012-united-states-grand-prix-report/",
+      "offset": 1359,
+      "length": 116,
+      "sha256": "afeeff1c713c7dc188ee495cb99bf0bce48fa770952420a0683ddf302f096296"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "1a89fc4f7f21c28f": {
    "en": "The automatic five-place penalty dropped Massa from sixth on the grid to 11th and moved Alonso up to seventh, on the clean side.",
@@ -113,7 +128,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written that day",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/2012/11/18/2012-united-states-grand-prix-report/",
+      "offset": 1219,
+      "length": 139,
+      "sha256": "1eca120c636874723fda418f9acc3a452da251e059c40492b062810508ebf4bb"
+     },
+     {
+      "url": "https://www.racefans.net/2012/11/18/2012-united-states-grand-prix-report/",
+      "offset": 1359,
+      "length": 116,
+      "sha256": "afeeff1c713c7dc188ee495cb99bf0bce48fa770952420a0683ddf302f096296"
+     },
+     {
+      "url": "https://www.racefans.net/2012/11/18/2012-united-states-grand-prix-report/",
+      "offset": 1476,
+      "length": 147,
+      "sha256": "7c45c8c795eb34c54b29a819c18ed338d17a3a1cd46ceb17b9af991c5efa7d46"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "7c38ee314f788b57": {
    "en": "Ferrari's president, Luca di Montezemolo, later brushed off the criticism: the rules had been taken to the limit, he said, but openly, while others did the same less transparently.",
@@ -146,7 +188,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-56",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Montezemolo's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://tribune.com.pk/story/485492/entertainment",
+      "offset": 786,
+      "length": 60,
+      "sha256": "5c898659521dbf804eb83028dc3290a4f18d8a94953ac1159ce9d96fe7a667ea"
+     },
+     {
+      "url": "https://tribune.com.pk/story/485492/entertainment",
+      "offset": 847,
+      "length": 82,
+      "sha256": "761cf0bb5c8bd23035bdc9966cfe9feb80f3e2a000bfd38c4fcaf0ca54a7fd7c"
+     },
+     {
+      "url": "https://tribune.com.pk/story/485492/entertainment",
+      "offset": 930,
+      "length": 94,
+      "sha256": "47104674811e83db06152feb97566e21663f508e728705178e692b97bf3736ee"
+     }
+    ],
+    "checker": "race-sensitive-46",
+    "checked_on": "2026-12-27"
+   }
   },
   "489911c3c48cd0f1": {
    "en": "The grip on the dirty side turned out better than feared, yet those on it still struggled to get away, and Hamilton dropped from second behind Webber.",
