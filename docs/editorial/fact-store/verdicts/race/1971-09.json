@@ -368,20 +368,6 @@
    "checker": "race-checker-16",
    "checked_on": "2026-12-26"
   },
-  "292c259393bc0876": {
-   "en": "John Surtees was out even sooner, and as he walked back to the pits to sympathetic applause he saw the leading bunch go by with his own second car in it.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-1971/21/the-42nd-italian-grand-prix-the-dice-of-the-debutants/",
-     "offset": 13284,
-     "length": 273,
-     "sha256": "93d49be9867b423d513fa0809c66a5ad47c7af18eb123d7db6f50f28b32efd4c"
-    }
-   ],
-   "checker": "race-checker-16",
-   "checked_on": "2026-12-26"
-  },
   "e8c02a8c30987225": {
    "en": "Mike Hailwood, a former motorcycle world champion back in Formula 1 after six years, then worked his way past everyone and led on lap 25 in a Surtees, a car built by another former motorcycle champion.",
    "verdict": "supported",
@@ -458,21 +444,6 @@
    "checker": "race-checker-16",
    "checked_on": "2026-12-26"
   },
-  "d08e715c427bce7a": {
-   "en": "A later account in Motor Sport counted 25 changes of lead among eight drivers, and found that on only eight of the 55 laps was the order the same as a lap earlier.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-2002/22/nigel-roebuck-16/",
-     "offset": 8487,
-     "length": 198,
-     "sha256": "af54091467b13a30de10b13abee5f4f2637e37b2c4428b39da01c383a55d4f5c"
-    }
-   ],
-   "note": "corrected by the checker",
-   "checker": "race-checker-16",
-   "checked_on": "2026-12-26"
-  },
   "0c119b6e9121a0eb": {
    "en": "A year later chicanes had been added, breaking up the pack and cutting lap speed by 20 mph (32 km/h).",
    "verdict": "supported",
@@ -492,6 +463,34 @@
    ],
    "checker": "race-checker-16",
    "checked_on": "2026-12-26"
+  },
+  "5917388eea91e9c8": {
+   "en": "John Surtees was out even sooner, and on his walk back to the pits, with the crowd clapping in sympathy, he saw the leading bunch go by with his own second car in it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1971/21/the-42nd-italian-grand-prix-the-dice-of-the-debutants/",
+     "offset": 13284,
+     "length": 273,
+     "sha256": "93d49be9867b423d513fa0809c66a5ad47c7af18eb123d7db6f50f28b32efd4c"
+    }
+   ],
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
+  },
+  "88fc6885d5ca8fe1": {
+   "en": "A later account in Motor Sport counted 25 changes of lead among eight drivers, and only eight laps out of 55 that ended in the same order as the lap before.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-2002/22/nigel-roebuck-16/",
+     "offset": 8487,
+     "length": 198,
+     "sha256": "af54091467b13a30de10b13abee5f4f2637e37b2c4428b39da01c383a55d4f5c"
+    }
+   ],
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

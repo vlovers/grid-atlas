@@ -90,47 +90,6 @@
    "checker": "race-checker-9",
    "checked_on": "2026-12-26"
   },
-  "1d1d949829e087e1": {
-   "en": "After an inspection and concerns over protection around the banking, the organisers gave up the combined layout; police had judged it unsafe for spectators.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1963-italian-grand-prix/",
-     "offset": 4130,
-     "length": 118,
-     "sha256": "1fe46dff72aed0dc134befbc9f51d7769d12bac4d1c8072b3f83fe5aa1ab48a3"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/august-2013/58/jim-clark-2/",
-     "offset": 19060,
-     "length": 118,
-     "sha256": "872d22cab72b4b6e943f1499d7e4ac7562f3b18d1dbc62db5963033f678e68d3"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-9",
-   "checked_on": "2026-12-26",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.formulaonehistory.com/1963-italian-grand-prix/",
-      "offset": 4130,
-      "length": 118,
-      "sha256": "1fe46dff72aed0dc134befbc9f51d7769d12bac4d1c8072b3f83fe5aa1ab48a3"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/august-2013/58/jim-clark-2/",
-      "offset": 19060,
-      "length": 118,
-      "sha256": "872d22cab72b4b6e943f1499d7e4ac7562f3b18d1dbc62db5963033f678e68d3"
-     }
-    ],
-    "checker": "race-sensitive-7",
-    "checked_on": "2026-12-26"
-   }
-  },
   "20857f42beee61ee": {
    "en": "The retreat had a price for the smaller entrants, because the shorter track could take only 20 starters instead of 30.",
    "verdict": "supported",
@@ -259,6 +218,27 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-9",
    "checked_on": "2026-12-26"
+  },
+  "aecb7d7490895f5f": {
+   "en": "Once the circuit had been inspected and the barriers around the banking questioned, the organisers gave up the combined layout; police had judged the banked section unsafe for spectators.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1963-italian-grand-prix/",
+     "offset": 4130,
+     "length": 118,
+     "sha256": "1fe46dff72aed0dc134befbc9f51d7769d12bac4d1c8072b3f83fe5aa1ab48a3"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-2013/58/jim-clark-2/",
+     "offset": 19060,
+     "length": 118,
+     "sha256": "872d22cab72b4b6e943f1499d7e4ac7562f3b18d1dbc62db5963033f678e68d3"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

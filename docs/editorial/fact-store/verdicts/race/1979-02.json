@@ -68,7 +68,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's Brazilian GP report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1979/66/brazilian-grand-prix-5/",
+      "offset": 1260,
+      "length": 252,
+      "sha256": "3acb56f1117e739769da9bbcd5ae09e6d88404ca951ba77117ccf58d6a599ae0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1979/66/brazilian-grand-prix-5/",
+      "offset": 2142,
+      "length": 211,
+      "sha256": "b5a961fb3baa6a94e2e9604695088754bc6a0395b9da94c002f119905c4876ba"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1979/66/brazilian-grand-prix-5/",
+      "offset": 2354,
+      "length": 230,
+      "sha256": "43bcadf60e834a7adb2af9b3a1440cd553487d8e0561de1ad3d6da84ea9a056c"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "18c8bb6f803ac45b": {
    "en": "The fine set off a row over who ran motor racing, the federation or FOCA, the constructors' association, whose people were running this event because it had no sponsor.",

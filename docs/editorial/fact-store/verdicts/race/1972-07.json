@@ -58,32 +58,6 @@
    "checker": "race-checker-17",
    "checked_on": "2026-12-26"
   },
-  "5da10aab77dfa796": {
-   "en": "The event answered to several names at once, among them the John Player Grand Prix and the Grand Prix of Europe marking the 75th anniversary of the RAC, and Ladbrokes had arranged to take bets at the circuit.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/august-1972/23/the-rac-british-grand-prix/",
-     "offset": 16259,
-     "length": 272,
-     "sha256": "6e28f68cff9e9ab085903a2876d997df73e8b1c058004025180ac7a9f08eb5e8"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1972/31/british-grand-prix-news/",
-     "offset": 57,
-     "length": 207,
-     "sha256": "eda6c2daa598e9beef0624e088873b74152ce7332908948a348d4abe178cee95"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1972/31/british-grand-prix-news/",
-     "offset": 1410,
-     "length": 94,
-     "sha256": "bde438636314eb74010890e6e807bfd948c04cf04cdc8ab1bd6dfd6005eaadd0"
-    }
-   ],
-   "checker": "race-checker-17",
-   "checked_on": "2026-12-26"
-  },
   "8f8679274f30d38d": {
    "en": "The ceremony was lavish.",
    "verdict": "supported",
@@ -177,6 +151,32 @@
    ],
    "checker": "race-checker-17",
    "checked_on": "2026-12-26"
+  },
+  "240ed5e764924484": {
+   "en": "The event answered to several names at once: it was John Player's Grand Prix, it carried the title of Grand Prix of Europe for the 75th anniversary of the RAC, and Ladbrokes had arranged to take bets at the circuit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1972/23/the-rac-british-grand-prix/",
+     "offset": 16259,
+     "length": 272,
+     "sha256": "6e28f68cff9e9ab085903a2876d997df73e8b1c058004025180ac7a9f08eb5e8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1972/31/british-grand-prix-news/",
+     "offset": 57,
+     "length": 207,
+     "sha256": "eda6c2daa598e9beef0624e088873b74152ce7332908948a348d4abe178cee95"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1972/31/british-grand-prix-news/",
+     "offset": 1410,
+     "length": 94,
+     "sha256": "bde438636314eb74010890e6e807bfd948c04cf04cdc8ab1bd6dfd6005eaadd0"
+    }
+   ],
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

@@ -73,20 +73,6 @@
    "checker": "race-checker-8",
    "checked_on": "2026-12-26"
   },
-  "8d4877265775b13f": {
-   "en": "According to Grandprix.com, others brought out their damaged and broken cars at the end in an effort to get them.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/monaco-gp-1960.html",
-     "offset": 1724,
-     "length": 106,
-     "sha256": "d29eeba0fba7c787db6212e2da8946a2f06df995b92183568f7467a5c5288ef6"
-    }
-   ],
-   "checker": "race-checker-8",
-   "checked_on": "2026-12-26"
-  },
   "d7210a23b9f3ccfb": {
    "en": "Jo Bonnier had been one of the afternoon's leading men.",
    "verdict": "supported",
@@ -269,6 +255,20 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-8",
    "checked_on": "2026-12-26"
+  },
+  "504a5474d92e068c": {
+   "en": "According to Grandprix.com, other drivers took battered and broken cars back on to the track near the end, trying to collect them.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-1960.html",
+     "offset": 1724,
+     "length": 106,
+     "sha256": "d29eeba0fba7c787db6212e2da8946a2f06df995b92183568f7467a5c5288ef6"
+    }
+   ],
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

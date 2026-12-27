@@ -42,7 +42,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time (March 1979)",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1979/66/brazilian-grand-prix-5/",
+      "offset": 1513,
+      "length": 212,
+      "sha256": "04db40082ffc1c3245b7c402d9be04b159d020495e51ea5cf426daff2ec7f066"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1979/66/brazilian-grand-prix-5/",
+      "offset": 2142,
+      "length": 211,
+      "sha256": "b5a961fb3baa6a94e2e9604695088754bc6a0395b9da94c002f119905c4876ba"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "bf438547261aca7c": {
    "en": "The leading four got through the opening bends cleanly, but behind them Watson's McLaren and Jody Scheckter's Ferrari got tangled.",
@@ -84,27 +105,6 @@
    "checker": "race-checker-23",
    "checked_on": "2026-12-26"
   },
-  "7b440ab724bb151e": {
-   "en": "The race was stopped: Scheckter had sprained a wrist and Nelson Piquet had hurt his feet, so neither took the restart.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/argentine-gp-1979.html",
-     "offset": 3239,
-     "length": 21,
-     "sha256": "a6643caaf3c8977a2c351370ad19f634f214ae67986b1411bab2a0b64db28996"
-    },
-    {
-     "url": "https://www.grandprix.com/races/argentine-gp-1979.html",
-     "offset": 3261,
-     "length": 151,
-     "sha256": "e68227d495010cf6cf09e485cee4fdba4259d1b20269513c6c84053cf7b7fd70"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
-  },
   "a2fd660e3accf2b5": {
    "en": "The inquiry found that Watson had run round the outside of the Ferrari and hit it while cutting back into line, though nobody from McLaren had been invited to the hearing.",
    "verdict": "supported",
@@ -124,7 +124,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report of the inquiry, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1979/66/brazilian-grand-prix-5/",
+      "offset": 2142,
+      "length": 211,
+      "sha256": "b5a961fb3baa6a94e2e9604695088754bc6a0395b9da94c002f119905c4876ba"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1979/66/brazilian-grand-prix-5/",
+      "offset": 1513,
+      "length": 212,
+      "sha256": "04db40082ffc1c3245b7c402d9be04b159d020495e51ea5cf426daff2ec7f066"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "0d0e3f1c3323dc43": {
    "en": "Lotus had dominated 1978 with ground effect, where the shaped underside sucks the car onto the road, and rivals arrived with new designs to copy or beat it.",
@@ -217,6 +238,60 @@
    ],
    "checker": "race-checker-23",
    "checked_on": "2026-12-26"
+  },
+  "05e55979b770a70f": {
+   "en": "The race was stopped, and neither Nelson Piquet, who had broken a bone in his foot, nor Jody Scheckter, who according to Grandprix.com had sprained a wrist, took the restart.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-1979/29/the-argentine-grand-prix-7/",
+     "offset": 16799,
+     "length": 324,
+     "sha256": "9fc2a5e1d28fc4169fff9f2078c0e053c331021078f55cf57cedc825a3bb7787"
+    },
+    {
+     "url": "https://www.grandprix.com/races/argentine-gp-1979.html",
+     "offset": 3239,
+     "length": 21,
+     "sha256": "a6643caaf3c8977a2c351370ad19f634f214ae67986b1411bab2a0b64db28996"
+    },
+    {
+     "url": "https://www.grandprix.com/races/argentine-gp-1979.html",
+     "offset": 3261,
+     "length": 151,
+     "sha256": "e68227d495010cf6cf09e485cee4fdba4259d1b20269513c6c84053cf7b7fd70"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report of the time for Piquet's broken bone and Scheckter's wrecked car; Grandprix.com, named, alone for the wrist",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-1979/29/the-argentine-grand-prix-7/",
+      "offset": 16799,
+      "length": 324,
+      "sha256": "9fc2a5e1d28fc4169fff9f2078c0e053c331021078f55cf57cedc825a3bb7787"
+     },
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1979.html",
+      "offset": 3239,
+      "length": 21,
+      "sha256": "a6643caaf3c8977a2c351370ad19f634f214ae67986b1411bab2a0b64db28996"
+     },
+     {
+      "url": "https://www.grandprix.com/races/argentine-gp-1979.html",
+      "offset": 3261,
+      "length": 151,
+      "sha256": "e68227d495010cf6cf09e485cee4fdba4259d1b20269513c6c84053cf7b7fd70"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

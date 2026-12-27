@@ -124,7 +124,34 @@
     }
    ],
    "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1979/90/the-united-states-grand-prix-west-3/",
+      "offset": 16637,
+      "length": 186,
+      "sha256": "209ebbdde7c49ad73947e5811b2cd0fdf28b5aa8eb2b25d20747d61413c535c5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1979/90/the-united-states-grand-prix-west-3/",
+      "offset": 16824,
+      "length": 348,
+      "sha256": "78939f673e2281c5e5ed7dc0df8bd3718df89b3452d2020bf6e7690d27c8e1f3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1979/90/the-united-states-grand-prix-west-3/",
+      "offset": 17943,
+      "length": 163,
+      "sha256": "6119de4ed0aeb8945f02975ab5a009ba8c6ec5d49befa06267eeb2b2503469ed"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "802c894bae9e06e8": {
    "en": "Renault did not start at all: Jabouille had crashed heavily the day before, and when a drive shaft joint broke on René Arnoux's car in the warm-up, the team withdrew rather than risk another failure.",
@@ -140,7 +167,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1979/90/the-united-states-grand-prix-west-3/",
+      "offset": 15608,
+      "length": 303,
+      "sha256": "979ea652f42ed1313c3a76b9af062b34a834a658f6254477ed59d140a8f82ad3"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "37d43d00702dddf8": {
    "en": "Nor was the start given opposite the pits: the race was flagged away on the far straight, half a lap away, to keep a bunched field out of a sharp right-hander, so it ran to 80 and a half laps.",

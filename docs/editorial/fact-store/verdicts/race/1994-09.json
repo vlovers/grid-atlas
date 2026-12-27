@@ -518,77 +518,6 @@
    "checker": "race-checker-1",
    "checked_on": "2026-12-26"
   },
-  "7f541dc4382f2afa": {
-   "en": "It meant something to Berger too, who had been hit hard by the loss of his countryman Roland Ratzenberger and his friend Senna.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=268995",
-     "offset": 14615,
-     "length": 168,
-     "sha256": "0b31621e70295601b5d3ec9980faf14ce6d215a5ade8e0110c8c704aea1069be"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-1",
-   "checked_on": "2026-12-26",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.racefans.net/?p=268995",
-      "offset": 14615,
-      "length": 168,
-      "sha256": "0b31621e70295601b5d3ec9980faf14ce6d215a5ade8e0110c8c704aea1069be"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/june-1994/16/black-sunday/",
-      "offset": 0,
-      "length": 425,
-      "sha256": "e046131eca610e23c44f3e5c1e04aaa1f16f3cf3997cddf9955e82395cd1f7b3"
-     }
-    ],
-    "checker": "race-sensitive-3",
-    "checked_on": "2026-12-26"
-   }
-  },
-  "0b8bbd8ec79e8a65": {
-   "en": "Normally a safety car might have been sent out, but RaceFans noted that questions remained over whether its use had contributed to the crash that killed Senna, and it had not been used in a race since.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=268995",
-     "offset": 11515,
-     "length": 213,
-     "sha256": "cb1e9e0212307f9012c4637bafe70b7112c84463fd97613a0bec7c69edbdaeae"
-    },
-    {
-     "url": "https://www.racefans.net/?p=268995",
-     "offset": 11389,
-     "length": 125,
-     "sha256": "f699710bcaf4362a4fe3cd3aff8dbd228b7e35d71d8f6d7f35585d968c08cdcf"
-    }
-   ],
-   "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-3",
-   "checked_on": "2026-12-26",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "not_sensitive",
-    "why": "attributed to RaceFans",
-    "evidence": [
-     {
-      "url": "https://www.racefans.net/?p=268995",
-      "offset": 11515,
-      "length": 213,
-      "sha256": "cb1e9e0212307f9012c4637bafe70b7112c84463fd97613a0bec7c69edbdaeae"
-     }
-    ],
-    "checker": "race-confirm-1",
-    "checked_on": "2026-12-26"
-   }
-  },
   "7d94e2ffbb4c8ca3": {
    "en": "Then it was the turn of Jos Verstappen in the other Benetton: as RaceFans described it, fuel sprayed from the hose, met the heat of the car and turned car, driver and crew into a fireball.",
    "verdict": "supported",
@@ -696,6 +625,42 @@
     "checker": "race-sensitive-4",
     "checked_on": "2026-12-26"
    }
+  },
+  "7dc6e45bdd4b4768": {
+   "en": "Normally a safety car might have been sent out, but RaceFans noted that nobody could yet say whether it had played a part in the crash that killed Senna, and it had not been used in a race since.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 11389,
+     "length": 125,
+     "sha256": "f699710bcaf4362a4fe3cd3aff8dbd228b7e35d71d8f6d7f35585d968c08cdcf"
+    },
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 11515,
+     "length": 213,
+     "sha256": "cb1e9e0212307f9012c4637bafe70b7112c84463fd97613a0bec7c69edbdaeae"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
+  },
+  "3360a290decdb647": {
+   "en": "It meant something to Berger too, for whom the deaths of his fellow Austrian Roland Ratzenberger and his friend Senna had been a heavy blow.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=268995",
+     "offset": 14615,
+     "length": 168,
+     "sha256": "0b31621e70295601b5d3ec9980faf14ce6d215a5ade8e0110c8c704aea1069be"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

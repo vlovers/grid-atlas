@@ -162,36 +162,6 @@
    "checker": "race-checker-21",
    "checked_on": "2026-12-26"
   },
-  "e6480fc9ca018686": {
-   "en": "On the way, Motor Sport wrote, he left on the ground a marshal who was holding him back from crossing the track, and losing his temper and walking too close to the edge of the circuit cost him more than 2,000 dollars in fines.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
-     "offset": 11278,
-     "length": 279,
-     "sha256": "27972e8f611d5ddc83ddfa3fbbad1f12bc85ba5c57e6fd659763892e1e30dcaa"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-21",
-   "checked_on": "2026-12-26",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Motor Sport, November 1977, contemporary report, named in the sentence",
-    "evidence": [
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
-      "offset": 11278,
-      "length": 279,
-      "sha256": "27972e8f611d5ddc83ddfa3fbbad1f12bc85ba5c57e6fd659763892e1e30dcaa"
-     }
-    ],
-    "checker": "race-sensitive-13",
-    "checked_on": "2026-12-26"
-   }
-  },
   "de7857ea11976677": {
    "en": "With fewer than 20 laps left Andretti had lapped the entire field; he lowered his rev limit to 9,500 and even let Scheckter's Wolf unlap itself.",
    "verdict": "supported",
@@ -303,6 +273,21 @@
     "checker": "race-sensitive-13",
     "checked_on": "2026-12-26"
    }
+  },
+  "2ab125e46468402f": {
+   "en": "On the way, Motor Sport wrote, he left on the ground a marshal who was holding him back from crossing the track, and his temper, together with a walk too near the edge of the circuit, cost him more than 2,000 dollars in fines.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-1977/23/canadian-grand-prix-16/",
+     "offset": 11278,
+     "length": 279,
+     "sha256": "27972e8f611d5ddc83ddfa3fbbad1f12bc85ba5c57e6fd659763892e1e30dcaa"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

@@ -2,48 +2,6 @@
  "race_id": "1957-05",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "d285c26d4818afb9": {
-   "en": "The journalist Doug Nye writes that Brooks reported for the British Grand Prix with a hole in his hip the size of his fist, a stone under his usual racing weight, bandaged and padded.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
-     "offset": 4880,
-     "length": 175,
-     "sha256": "fba3e45b4e2c62f1f11ffe1353ff85291aecd7013315613a33ee525dce320ca0"
-    },
-    {
-     "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
-     "offset": 5176,
-     "length": 210,
-     "sha256": "cdc2e57b63caa6209bfc62a4703df342958aef8e1715beeb6b4eb213c4f87103"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-6",
-   "checked_on": "2026-12-26",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "Doug Nye, named in the sentence",
-    "evidence": [
-     {
-      "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
-      "offset": 4880,
-      "length": 175,
-      "sha256": "fba3e45b4e2c62f1f11ffe1353ff85291aecd7013315613a33ee525dce320ca0"
-     },
-     {
-      "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
-      "offset": 5176,
-      "length": 210,
-      "sha256": "cdc2e57b63caa6209bfc62a4703df342958aef8e1715beeb6b4eb213c4f87103"
-     }
-    ],
-    "checker": "race-sensitive-5",
-    "checked_on": "2026-12-26"
-   }
-  },
   "5cf186040c06d464": {
    "en": "Motor Sport judged that he really should not have been driving so soon.",
    "verdict": "supported",
@@ -445,6 +403,27 @@
     "checker": "race-sensitive-6",
     "checked_on": "2026-12-26"
    }
+  },
+  "9dafd4971937112c": {
+   "en": "The journalist Doug Nye writes that Brooks reported for the British Grand Prix with a fist-sized hole in his hip, a stone under his usual racing weight, bandaged and padded.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
+     "offset": 4880,
+     "length": 175,
+     "sha256": "fba3e45b4e2c62f1f11ffe1353ff85291aecd7013315613a33ee525dce320ca0"
+    },
+    {
+     "url": "https://www.goodwood.com/grr/f1/doug-nye-was-this-the-proudest-day-in-british-motorsport/",
+     "offset": 5176,
+     "length": 210,
+     "sha256": "cdc2e57b63caa6209bfc62a4703df342958aef8e1715beeb6b4eb213c4f87103"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

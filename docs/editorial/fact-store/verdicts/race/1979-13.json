@@ -161,7 +161,34 @@
     }
    ],
    "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "engine failure only, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1979/39/italian-grand-prix-5/",
+      "offset": 21584,
+      "length": 175,
+      "sha256": "9210fb174a0f16b48fb2f809dcdf717ec9395f7020cb32d92e15ebddbd7a179d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1979/39/italian-grand-prix-5/",
+      "offset": 21136,
+      "length": 251,
+      "sha256": "edd88e7f1ba07730bb14abd18005e52b1a46f158826c238eb78456b7a56ff13d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1979/39/italian-grand-prix-5/",
+      "offset": 21388,
+      "length": 195,
+      "sha256": "0ef30e45552f4176c619d701161028fcf0ff13c1cd60a701ee6aea7ea73bc7ec"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "237dc134d5d9f0d2": {
    "en": "Nelson Piquet was already out: trying to pass Regazzoni round the outside early on, he got onto the loose edge and hit the guard rail so hard that the whole rear end tore off, yet stepped out unhurt.",
@@ -322,7 +349,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1979/39/italian-grand-prix-5/",
+      "offset": 1795,
+      "length": 147,
+      "sha256": "89f051c92b71f0aae7b78c91ebe90c42aeb1f0aeab708659293e23768ef9f015"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1979/39/italian-grand-prix-5/",
+      "offset": 1943,
+      "length": 99,
+      "sha256": "2c29d65bd336f08400f9787d11dc0deda164c7f29b34a21e6909529a9dd118c0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1979/39/italian-grand-prix-5/",
+      "offset": 2043,
+      "length": 201,
+      "sha256": "d1838d3eb94836ff72c5d424803b1fcaa81207eea25639d085ce3bffff1fd8db"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1979/39/italian-grand-prix-5/",
+      "offset": 4239,
+      "length": 144,
+      "sha256": "cb056549c62e455aa0ddd27b6e4078b877bc28a8d969d2cf31bb41e5ba46c013"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "841016368f06ddb8": {
    "en": "By the closing laps Scheckter had virtually used up his brakes, and Clay Regazzoni, third in a Williams, began to answer his pit signals.",

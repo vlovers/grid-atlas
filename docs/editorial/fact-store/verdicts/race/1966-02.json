@@ -373,20 +373,6 @@
     "checked_on": "2026-12-26"
    }
   },
-  "e0722ceb9a652688": {
-   "en": "From then on he insisted on racing with a spanner taped to his steering wheel.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/special-article/jackie-stewart-the-flying-scotsman/118/chapter-five-jackie-the-campaigner",
-     "offset": 6201,
-     "length": 108,
-     "sha256": "289a679f250efe5eaa5a63dcda0e91522eb68b6fd959b9c0369d0093506b0974"
-    }
-   ],
-   "checker": "race-checker-10",
-   "checked_on": "2026-12-26"
-  },
   "876173f1928ba1c2": {
    "en": "Of the 15 starters, 8 failed to complete a lap, Clark among them with a broken engine.",
    "verdict": "supported",
@@ -584,6 +570,20 @@
     "checker": "race-sensitive-10",
     "checked_on": "2026-12-26"
    }
+  },
+  "e4360b59850c2fda": {
+   "en": "From then on he would not race without a spanner taped to the wheel.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/special-article/jackie-stewart-the-flying-scotsman/118/chapter-five-jackie-the-campaigner",
+     "offset": 6201,
+     "length": 108,
+     "sha256": "289a679f250efe5eaa5a63dcda0e91522eb68b6fd959b9c0369d0093506b0974"
+    }
+   ],
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

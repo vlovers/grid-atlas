@@ -94,7 +94,46 @@
    ],
    "note": "human_review",
    "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+      "offset": 2052,
+      "length": 122,
+      "sha256": "b52a55c3f05eab7d00ed091d95e0bba7306ec350b7d5bfd13447879e94992e36"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+      "offset": 2321,
+      "length": 261,
+      "sha256": "475fcc180bcc0e60507e9680f271d85d3df12b9cb8016bde8169cdb18a83a415"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+      "offset": 16425,
+      "length": 95,
+      "sha256": "3eec484f315c7abe24587100dc37dfdf894f28eb2ef716ade34eb42eed902295"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+      "offset": 16521,
+      "length": 94,
+      "sha256": "5a1d521ea6d22bf8ce75371c6c4c8ab0bd21dee875fce7e434f7272e16a2e895"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/68/the-grand-prix-of-france/",
+      "offset": 16616,
+      "length": 440,
+      "sha256": "5056affa8dff3032878182aa7eb94c8a79eb2b7edca3ca962c4a73326535f101"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "cbfc4b1ff96dd1ab": {
    "en": "ATS did not even get that far: Goodyear, short of qualifying tyres, had given one of Hans-Joachim Stuck's to Lauda, and the team's owner withdrew the car in protest.",
@@ -343,9 +382,24 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's British GP report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1979/33/the-british-grand-prix-9/",
+      "offset": 1497,
+      "length": 290,
+      "sha256": "23f2623a626721863e262bbbd5cea66429bfbdbcfda9ffba054d784cfc0f0240"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   },
-  "0de12166a94a07ca": {
+  "ff057cda225e8086": {
    "en": "The pair seemed unrepentant: waiting side by side in the field at Hockenheim four weeks later, they grinned at each other and wondered, Motor Sport wrote, what their scolds would say if they had another go.",
    "verdict": "supported",
    "evidence": [
@@ -356,10 +410,24 @@
      "sha256": "dd6402cca8c414a481b82044a10240d1822e787fdc77ed427124cc973e336c4a"
     }
    ],
-   "f1db": "pinned archive row",
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
+   "note": "corrected in the sensitive check",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's German GP report written at the time; Ukrainian called the pair culprits, English does not",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1979/69/german-grand-prix-11/",
+      "offset": 20255,
+      "length": 372,
+      "sha256": "dd6402cca8c414a481b82044a10240d1822e787fdc77ed427124cc973e336c4a"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

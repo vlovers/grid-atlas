@@ -449,20 +449,6 @@
    "checker": "race-checker-21",
    "checked_on": "2026-12-26"
   },
-  "febdef07293d8108": {
-   "en": "For ten laps he played it cool with Scheckter uncomfortably close, then simply drove away again, watching the water temperature rise and the oil pressure sag.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/april-1977/56/south-african-grand-prix-12/",
-     "offset": 16249,
-     "length": 234,
-     "sha256": "1e2509342eef8a3e028c7a93de43b636677e3a633fd4a070d4106485c2117f41"
-    }
-   ],
-   "checker": "race-checker-21",
-   "checked_on": "2026-12-26"
-  },
   "cdef12e339282b8d": {
    "en": "The overheating engine used oil at an alarming rate, less oil meant still more heat, and in the end the warning light was glowing.",
    "verdict": "supported",
@@ -580,6 +566,20 @@
     "checker": "race-sensitive-14",
     "checked_on": "2026-12-26"
    }
+  },
+  "77b29ea5b8f37776": {
+   "en": "He kept calm for ten laps while Scheckter sat on his tail, then simply drove away again, watching the water temperature rise and the oil pressure sag.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/april-1977/56/south-african-grand-prix-12/",
+     "offset": 16249,
+     "length": 234,
+     "sha256": "1e2509342eef8a3e028c7a93de43b636677e3a633fd4a070d4106485c2117f41"
+    }
+   ],
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

@@ -244,26 +244,6 @@
    "checker": "race-checker-17",
    "checked_on": "2026-12-26"
   },
-  "cde1dafd4fb1e97d": {
-   "en": "After that came a tidy procession, and the reporter, who missed the old slipstreaming packs, felt that the Italian Grand Prix was dying in front of his eyes.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-1972/25/the-43rd-italian-grand-prix/",
-     "offset": 14799,
-     "length": 425,
-     "sha256": "375942324e2a0cc70a18c5b1d94b2b7d9ca7025b40d98865abe03b2215ed8c68"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-1972/25/the-43rd-italian-grand-prix/",
-     "offset": 15388,
-     "length": 253,
-     "sha256": "9e83c19f82edcbba8e7801a315d761ddd02c18c0207530210eead0a91ed15e2f"
-    }
-   ],
-   "checker": "race-checker-17",
-   "checked_on": "2026-12-26"
-  },
   "a2fa62ed01e1eb9d": {
    "en": "Jacky Ickx disliked setting the pace and did not mind letting Clay Regazzoni through, but Regazzoni met Carlos Pace's spun March at the second chicane, and both cars were out.",
    "verdict": "supported",
@@ -402,6 +382,27 @@
    ],
    "checker": "race-checker-17",
    "checked_on": "2026-12-26"
+  },
+  "a13b638eec225f3c": {
+   "en": "After that came a tidy procession, and the reporter, who missed the old slipstreaming packs, had the feeling of watching the Italian Grand Prix die.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1972/25/the-43rd-italian-grand-prix/",
+     "offset": 14799,
+     "length": 425,
+     "sha256": "375942324e2a0cc70a18c5b1d94b2b7d9ca7025b40d98865abe03b2215ed8c68"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1972/25/the-43rd-italian-grand-prix/",
+     "offset": 15388,
+     "length": 253,
+     "sha256": "9e83c19f82edcbba8e7801a315d761ddd02c18c0207530210eead0a91ed15e2f"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }

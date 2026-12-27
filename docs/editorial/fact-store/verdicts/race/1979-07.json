@@ -44,7 +44,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-23",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1979/63/monaco-grand-prix-8/",
+      "offset": 1656,
+      "length": 299,
+      "sha256": "271e4c8a721cbd175201ac13549f3375b7e168abd0c1ae481ed61024aa8637eb"
+     }
+    ],
+    "checker": "race-checker-24",
+    "checked_on": "2026-12-27"
+   }
   },
   "5b0a93b5f7078083": {
    "en": "At the front Jody Scheckter drove the first lap as if it were his last, sliding out of corners on opposite lock.",

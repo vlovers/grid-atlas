@@ -116,20 +116,6 @@
    "checker": "race-checker-5",
    "checked_on": "2026-12-26"
   },
-  "b99ffc0aaa493ea0": {
-   "en": "Luigi Fagioli swerved to a halt and Louis Rosier managed to stop short of the wreck, only for Robert Manzon to punt Rosier's car into Fagioli's.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/monaco-gp-1950.html",
-     "offset": 1078,
-     "length": 173,
-     "sha256": "c370ef9a1027c72f2f1780ef9f06bd6853e8ba402dc046f1f51105d063a1b265"
-    }
-   ],
-   "checker": "race-checker-5",
-   "checked_on": "2026-12-26"
-  },
   "9d0064cb79759b75": {
    "en": "Nine cars were out on the spot, and González lasted only until the next lap.",
    "verdict": "supported",
@@ -217,6 +203,21 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-5",
    "checked_on": "2026-12-26"
+  },
+  "810ca01807185046": {
+   "en": "Luigi Fagioli stopped by throwing his car sideways and Louis Rosier pulled up short of the wreck, only for Robert Manzon to punt Rosier's car into Fagioli's.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-1950.html",
+     "offset": 1078,
+     "length": 173,
+     "sha256": "c370ef9a1027c72f2f1780ef9f06bd6853e8ba402dc046f1f51105d063a1b265"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27"
   }
  }
 }
