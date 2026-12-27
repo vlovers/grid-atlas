@@ -308,7 +308,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, May 1983",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1983/35/the-united-states-grand-prixwest/",
+      "offset": 8409,
+      "length": 193,
+      "sha256": "cf25da69283f289cc3f8374abd862dc72b671c465259461ecb1fcec35bc7613e"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "38caf693135ff2ba": {
    "en": "\"It's all turned sour,\" the Motor Sport reporter scribbled on his lap chart.",

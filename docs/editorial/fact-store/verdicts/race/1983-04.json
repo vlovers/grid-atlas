@@ -15,7 +15,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "attributed remark of a reporter, no death, injury, money or ruling",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1983/33/san-marino-grand-prix-8/",
+      "offset": 20505,
+      "length": 297,
+      "sha256": "34196950c895e882caf7b0b5c7f0d794f046159f79a0460b7a8f382a837d9224"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "ecb86900c57846ca": {
    "en": "He drove a Brabham with a German BMW engine, and the crowd wanted red cars in front, whoever was in them.",

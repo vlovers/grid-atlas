@@ -15,7 +15,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, October 1983",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1983/51/the-italian-grand-prix-deception/",
+      "offset": 9803,
+      "length": 303,
+      "sha256": "1ccef1717f5277f3f901d4504703083ad2912e4b8f9f5e8cbdf7a1f6ce2597b9"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "45230c043b232fff": {
    "en": "Tambay, Arnoux and de Cesaris got words of encouragement, and the pole-sitter Riccardo Patrese, an Italian in a Brabham-BMW, got nothing either way.",
@@ -71,22 +86,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
-  },
-  "652379529e322709": {
-   "en": "Renault hired bodyguards to protect him.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/january-1998/11/nigel-roebuck/",
-     "offset": 3798,
-     "length": 50,
-     "sha256": "0822eecaf5b88725a3e84233b7a2a36cdf1fba6639addc6ac65f38b7bb10b49a"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, later article named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1998/11/nigel-roebuck/",
+      "offset": 3577,
+      "length": 138,
+      "sha256": "9958cc5c15e267be0f44187542e90b7fa5e8a237382f5876fcbac83a5ad2f8a8"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1998/11/nigel-roebuck/",
+      "offset": 3716,
+      "length": 81,
+      "sha256": "113b55e752c72fdb8f26fe614ee5b6effe187557355392ec8097650cb77a7933"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "6f19c3f9a6dcfc3d": {
    "en": "The crowds had already gone quiet: both qualifying days ended without a Ferrari on pole at Monza, and the stands, usually a sea of red flags, emptied in an eerie silence.",
@@ -193,6 +214,36 @@
    ],
    "checker": "race-checker-28",
    "checked_on": "2026-12-27"
+  },
+  "c6dcfaa5cc934f63": {
+   "en": "According to Motor Sport, Renault hired bodyguards to protect him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/january-1998/11/nigel-roebuck/",
+     "offset": 3798,
+     "length": 50,
+     "sha256": "0822eecaf5b88725a3e84233b7a2a36cdf1fba6639addc6ac65f38b7bb10b49a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-18",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, later article",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1998/11/nigel-roebuck/",
+      "offset": 3798,
+      "length": 50,
+      "sha256": "0822eecaf5b88725a3e84233b7a2a36cdf1fba6639addc6ac65f38b7bb10b49a"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

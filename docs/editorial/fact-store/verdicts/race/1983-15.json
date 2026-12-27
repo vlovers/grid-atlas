@@ -221,7 +221,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, November 1983",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1983/66/south-african-grand-prix-9/",
+      "offset": 7674,
+      "length": 226,
+      "sha256": "6c815a320ddf2cccd1704b01150b6df20088008ce6d98145944e4daf9257773e"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "6479633979095e39": {
    "en": "Nothing was broken, but he hobbled through the rest of the weekend.",
@@ -248,7 +263,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, November 1983",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1983/66/south-african-grand-prix-9/",
+      "offset": 8018,
+      "length": 194,
+      "sha256": "8b49ed6eeea51a4041ef8e1cbd3b63c9716bf2278edd55768e46f0b190fce564"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "487bee66c578a240": {
    "en": "His team-mate Patrick Tambay, told that Michele Alboreto would have his seat in 1984, answered with pole.",
@@ -587,7 +617,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "parting of driver and team, no death, injury, blame, money or ruling",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/south-african-gp-1983.html",
+      "offset": 2119,
+      "length": 70,
+      "sha256": "58b8c7ffe9e173cd243b5fb14a0c91953d9a22812226a705dcb8501ff5ad2215"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "2439a5fe8722cf1a": {
    "en": "The race itself went to Patrese, with de Cesaris's Alfa Romeo second.",

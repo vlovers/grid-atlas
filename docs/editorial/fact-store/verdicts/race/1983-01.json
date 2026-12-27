@@ -218,7 +218,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, April 1983",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1983/30/brazilian-grand-prix-15/",
+      "offset": 21244,
+      "length": 118,
+      "sha256": "0d55bfdb9fca60ba4a9c9377932cd84a5a5ac4f1265dc16c865d7e67717a15a7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1983/30/brazilian-grand-prix-15/",
+      "offset": 21363,
+      "length": 140,
+      "sha256": "5584ef8939b1659cb38cc1fb61cf1ba0b60f94fe21c8afffc0dafa61c1b49773"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1983/30/brazilian-grand-prix-15/",
+      "offset": 21504,
+      "length": 158,
+      "sha256": "e42814967cb9a183a5998304436ffddf744614e1f8e3f6d47822db7b2f8b32f7"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "230938361a48aba5": {
    "en": "By lap 44 he was fourth, and he reached the flag second before being disqualified for that push.",
@@ -245,7 +272,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, April 1983, with later confirmation of the disqualification",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-1983/30/brazilian-grand-prix-15/",
+      "offset": 22287,
+      "length": 102,
+      "sha256": "3c2ade9cdf5f7cecef66bd51592747f5660ca6090b1abbcfaf7cbf3137605e34"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1983.html",
+      "offset": 4173,
+      "length": 118,
+      "sha256": "c68aebe6a7a9831e7d57451615fdd925e76afec39d7377e53552b3ddce89f41d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/championships/f1/1983-f1-world-championship",
+      "offset": 2428,
+      "length": 124,
+      "sha256": "221f901f08512f30fd840029c7aac6f0d9055a67d7f4a15b6592115a82d3684f"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "92a56805645a09df": {
    "en": "Piquet had his own stop on lap 40: the new Brabham had no built-in air jacks, unlike last year's car, so the mechanics used manual ones and still sent him out after just over 16 seconds.",

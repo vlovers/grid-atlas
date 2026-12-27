@@ -94,7 +94,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race reporter writing in 1981",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1981/42/san-marino-grand-prix-5/",
+      "offset": 3207,
+      "length": 82,
+      "sha256": "8d1f4426c58431414017ce3ef0b8400fc643364266c6c20f80f0cbdbf4d2df2e"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "3d4a7a058db5c9ec": {
    "en": "On Friday afternoon, after practice, Frank Williams, whose garage was next door, lodged an official protest, and the normally calm Murray declared himself \"absolutely disgusted\".",
@@ -115,7 +130,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1981/40/argentine-grand-prix-6/",
+      "offset": 3532,
+      "length": 332,
+      "sha256": "c08f89c25657d936ff0baab8fec516d8a44d80af55c3d5209ab5413f545541aa"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1981/40/argentine-grand-prix-6/",
+      "offset": 3865,
+      "length": 358,
+      "sha256": "9763cebe99e720e8762583ec715bb358724933b0ea7fa692cdd92a410a1aeb73"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "8ca4f13de9df27b1": {
    "en": "He did not deny having found a loophole; what stung was that two weeks earlier, in Rio, he had been told that Williams admired his reading of the rules and would not complain.",
@@ -130,7 +166,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, quoting Murray",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1981/40/argentine-grand-prix-6/",
+      "offset": 3865,
+      "length": 358,
+      "sha256": "9763cebe99e720e8762583ec715bb358724933b0ea7fa692cdd92a410a1aeb73"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "f37216bee8a3963d": {
    "en": "The stewards turned down that protest, and after the race one from Renault too.",
@@ -151,7 +202,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-28",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-1981/40/argentine-grand-prix-6/",
+      "offset": 4224,
+      "length": 267,
+      "sha256": "4c92452e30f70d5beca5e0d7c6a0c5acef7b1d2a4092aecf9ea8ca182a9730a5"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
   },
   "88a2471e20dc3c57": {
    "en": "By then Piquet had won from pole by more than 26 seconds, having passed Alan Jones around the outside on the opening lap.",

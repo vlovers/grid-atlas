@@ -1015,28 +1015,16 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "grandprix.com",
+    "why": "grandprix.com, named in the sentence",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/san-marino-gp-1982.html",
       "offset": 52,
       "length": 249,
       "sha256": "948d8e0fc1c4b84e16132e95f48423883c6177560f762d8a3fc059a99bf2e662"
-     },
-     {
-      "url": "https://racingnews365.com/boycotted-f1-race-thrown-into-chaos-with-team-order-drama",
-      "offset": 728,
-      "length": 485,
-      "sha256": "9018aa9fdbd5157b086d4d8113552858a1a9509898b54d7f4639ee49e427b56c"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/may-2007/52/its-war-absolutely-war/",
-      "offset": 658,
-      "length": 540,
-      "sha256": "aa2b93a9fc725a50af55a1c13eacba423930eb62eb3aadccc42a397aa241f4cb"
      }
     ],
-    "checker": "race-sensitive-17",
+    "checker": "race-sensitive-18",
     "checked_on": "2026-12-27"
    }
   },
@@ -1057,7 +1045,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "grandprix.com",
+    "why": "grandprix.com, named in the sentence",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/san-marino-gp-1982.html",
@@ -1066,7 +1054,7 @@
       "sha256": "948d8e0fc1c4b84e16132e95f48423883c6177560f762d8a3fc059a99bf2e662"
      }
     ],
-    "checker": "race-sensitive-17",
+    "checker": "race-sensitive-18",
     "checked_on": "2026-12-27"
    }
   },
@@ -1098,8 +1086,8 @@
    "checked_on": "2026-12-27",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Motor Sport writer's own eyewitness account",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
     "evidence": [
      {
       "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/18/65-1982-san-marino-gp-tragic-ferrari-feud-as-pironi-pips-villeneuve/",
@@ -1120,7 +1108,7 @@
       "sha256": "6bbb35e6017399b706522cd19c5ae9f5056e8004e8fe15087e2b13383ee1e591"
      }
     ],
-    "checker": "race-sensitive-17",
+    "checker": "race-sensitive-18",
     "checked_on": "2026-12-27"
    }
   }
