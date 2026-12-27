@@ -242,27 +242,6 @@
    "checker": "race-checker-55",
    "checked_on": "2026-12-27"
   },
-  "077d9958f0dd4095": {
-   "en": "Massa, racing at home, took fifth. Bruno Senna's afternoon was spoiled by contact with Schumacher, for which he was given a drive-through.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2011-brazilian-grand-prix/",
-     "offset": 9965,
-     "length": 122,
-     "sha256": "5697d5f3705fc01c9ee8e3f9fd19d2655fe82e737658067ab73144ff2a8a32b1"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2011-brazilian-grand-prix/",
-     "offset": 10088,
-     "length": 53,
-     "sha256": "db0ee89bffcd8bc4b3d7bc3f2200261c9561b54c3be6fe429a05935b21722c99"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
-  },
   "fb917679df4d86ed": {
    "en": "Further back Adrian Sutil took sixth for Force India in what Motor Sport's review rated perhaps the drive of the race.",
    "verdict": "supported",
@@ -328,6 +307,48 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-55",
    "checked_on": "2026-12-27"
+  },
+  "4677ed8c8025aff1": {
+   "en": "Massa, racing at home, took fifth. Bruno Senna's afternoon was spoiled by contact with Schumacher.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2011-brazilian-grand-prix/",
+     "offset": 9965,
+     "length": 122,
+     "sha256": "5697d5f3705fc01c9ee8e3f9fd19d2655fe82e737658067ab73144ff2a8a32b1"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2011-brazilian-grand-prix/",
+     "offset": 10088,
+     "length": 53,
+     "sha256": "db0ee89bffcd8bc4b3d7bc3f2200261c9561b54c3be6fe429a05935b21722c99"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-45",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the drive-through rests on one modern site, so it is dropped; what remains is a racing contact",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2011-brazilian-grand-prix/",
+      "offset": 9965,
+      "length": 122,
+      "sha256": "5697d5f3705fc01c9ee8e3f9fd19d2655fe82e737658067ab73144ff2a8a32b1"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2011-brazilian-grand-prix/",
+      "offset": 10088,
+      "length": 53,
+      "sha256": "db0ee89bffcd8bc4b3d7bc3f2200261c9561b54c3be6fe429a05935b21722c99"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

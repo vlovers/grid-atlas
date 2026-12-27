@@ -49,7 +49,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/2011-canadian-grand-prix-report/",
+      "offset": 1117,
+      "length": 113,
+      "sha256": "a34ffbee4cbe3c07cc575180150fe90a2d71b796000a35c9359de17aca2e1921"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/canada-2011-torrential-rain-a-safety-car-record-and-buttons-charge-the.1ZWPateMlCFLZ8U6KQBNXj",
+      "offset": 12553,
+      "length": 326,
+      "sha256": "fd53e52a3a1b90ca713e1f88db97b28f5558d124e00174ef8c286ee1c52de49a"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12773/7385883/f1-review-2011",
+      "offset": 5927,
+      "length": 120,
+      "sha256": "0f6e2c937f74b491f7a88dad67776cdc0ef3c381c12a17e149143f2a0abbb15b"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "a63e3c48ee8ffeb0": {
    "en": "Sebastian Vettel had arrived in Canada with 143 points, a huge lead over Lewis Hamilton on 85, Mark Webber on 79 and Button on 76.",
@@ -150,7 +176,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/2011-canadian-grand-prix-report/",
+      "offset": 2932,
+      "length": 181,
+      "sha256": "bd785d121536b0bc185b98ae5a1e21ce2c056544cfb99b3e09e3ed64e307e68a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2011.html",
+      "offset": 1162,
+      "length": 181,
+      "sha256": "43a379c4f93b06d159a3cef50d4d4e03b7e2d2296f70b30ed9eccbcd3f5c761b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2011.html",
+      "offset": 1344,
+      "length": 59,
+      "sha256": "8a50ad074f3828c8654e647879b83de3e2e2f45c7fbc4610380f8973dbfd22ae"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "c207d9f1862707ed": {
    "en": "Schumacher then nudged Hamilton wide at the hairpin, and Button slipped past his team-mate into sixth, so the Englishmen were now racing each other.",
@@ -177,7 +229,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "change of position in a race, no injury, blame finding or ruling",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2011.html",
+      "offset": 1417,
+      "length": 55,
+      "sha256": "b4f3b72e4d39e15e421e0de9dfb34a9c900d0e9bb796a2119bcb30aabfec0144"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2011.html",
+      "offset": 1473,
+      "length": 78,
+      "sha256": "caa91a8ec28bcdb149e2ce88347eb4f6c73743165d94cbe19b8e9e3dee040f1a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/canada-2011-torrential-rain-a-safety-car-record-and-buttons-charge-the.1ZWPateMlCFLZ8U6KQBNXj",
+      "offset": 4950,
+      "length": 570,
+      "sha256": "c2f14b401b56e6c999dc2510ea59a7a629429f1e2c29c71dde2a2cc4d2414623"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "9814df6a2321a895": {
    "en": "Soon the McLarens met each other. Hamilton tried to pass Button on the pit straight, they touched, and Hamilton was out; the official line was that Button had not known he was there.",
@@ -210,7 +289,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2011.html",
+      "offset": 1552,
+      "length": 151,
+      "sha256": "27ef238805337bdcca1222355b4939e8d711c7e2b5efd9b15737ac8525e431af"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2011.html",
+      "offset": 1773,
+      "length": 62,
+      "sha256": "681cc6104c8cde65b1114e04057b839aa3380d7bf3a55564e87c096ce0be27ae"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2011.html",
+      "offset": 1836,
+      "length": 102,
+      "sha256": "85a412f3c0c4b7e54dd7b263168fa314baaa7580760b9bbfd153cc850ab7e889"
+     },
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/2011-canadian-grand-prix-report/",
+      "offset": 3087,
+      "length": 460,
+      "sha256": "a19c86ead61d5ffd489a14d84bd5fb6537067b75a4fe55d22243a4d22d65ec68"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "1574eda0775fb854": {
    "en": "Button apologised afterwards for not having seen his team-mate in the spray; Hamilton accepted that Button had not known he was there, though he believed he had been halfway alongside.",
@@ -231,7 +342,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/canada-2011-torrential-rain-a-safety-car-record-and-buttons-charge-the.1ZWPateMlCFLZ8U6KQBNXj",
+      "offset": 6253,
+      "length": 101,
+      "sha256": "9ac6209ee2c4f121c93e0e0b0bcf5cf8a73d9e78c247cb23abf07b4c7fc9d2d9"
+     },
+     {
+      "url": "https://www.aljazeera.com/sports/2011/6/12/button-blasts-to-grand-prix-victory",
+      "offset": 1144,
+      "length": 130,
+      "sha256": "8bd8230ce37956309ed178da6fa003557669a9e3398fcaaf3ffd53ff8ddeb7d2"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "9f73475c8999fb44": {
    "en": "The safety car came out again, and Button gambled on intermediates. The rain grew heavier.",
@@ -366,7 +497,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "pit timing and a racing collision, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/canada-2011-torrential-rain-a-safety-car-record-and-buttons-charge-the.1ZWPateMlCFLZ8U6KQBNXj",
+      "offset": 12553,
+      "length": 326,
+      "sha256": "fd53e52a3a1b90ca713e1f88db97b28f5558d124e00174ef8c286ee1c52de49a"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "0cd5a3de28cda3cb": {
    "en": "The stewards saw a racing incident. Alonso was stranded and out; Button had a puncture and another lap of the pit lane ahead.",
@@ -381,7 +527,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing incident, nobody penalised or hurt",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/canada-2011-torrential-rain-a-safety-car-record-and-buttons-charge-the.1ZWPateMlCFLZ8U6KQBNXj",
+      "offset": 12553,
+      "length": 326,
+      "sha256": "fd53e52a3a1b90ca713e1f88db97b28f5558d124e00174ef8c286ee1c52de49a"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "b0490fd86f085478": {
    "en": "Back on intermediates, Button found grip where others slid. At times he was about two seconds a lap faster than the leaders, and on lap 51 he was in again, for super-soft slicks on a drying track.",
@@ -489,7 +650,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/canada-2011-torrential-rain-a-safety-car-record-and-buttons-charge-the.1ZWPateMlCFLZ8U6KQBNXj",
+      "offset": 14791,
+      "length": 289,
+      "sha256": "2c718afed129ea1c7862d23406fe74deb841a763bd86cd3b40e65ef273a9de0c"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/canada-2011-torrential-rain-a-safety-car-record-and-buttons-charge-the.1ZWPateMlCFLZ8U6KQBNXj",
+      "offset": 15081,
+      "length": 202,
+      "sha256": "bb3db406f9fb9e94971be39dd1e3b0ae453144ccaafbbcb38d85bac231f6b723"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2011.html",
+      "offset": 3889,
+      "length": 350,
+      "sha256": "76e5c2e0dc1e8f186b4c486d0f0447aa74286bffee22ba6d0f5dc3fd7d10a108"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "f38ed4df14153fca": {
    "en": "Vettel pulled three seconds clear and settled there, unsure what the tyres or another interruption might bring. “I was probably a bit too cautious there,” he admitted afterwards.",
@@ -662,7 +849,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "race statistics of the winner",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/2011-canadian-grand-prix-report/",
+      "offset": 9592,
+      "length": 188,
+      "sha256": "cea43136029859259448117174f5377beb29df1f589564ee5ad43184f1333d4f"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "fb4d851f398c2e66": {
    "en": "Vettel had led every lap until the last part of the last one. He called it probably his only real mistake of the afternoon.",
@@ -735,7 +937,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written at the time, its view of Fittipaldi attributed to the reporter",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/2011-canadian-grand-prix-report/",
+      "offset": 9816,
+      "length": 229,
+      "sha256": "9ff560e35f1f8369a366bdef4f93082f8fc2b3bdaa6a2521c2ceb8fd657b599d"
+     },
+     {
+      "url": "https://motorsportmagazine.com/articles/single-seaters/f1/2011-canadian-grand-prix-report/",
+      "offset": 10046,
+      "length": 196,
+      "sha256": "805d3c8ea982cc67ba377422ecd4f4243a077fc821ca80095b937539ebb49e10"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2011.html",
+      "offset": 13091,
+      "length": 170,
+      "sha256": "c358e1adb6c9f144dd1aee1b6d222ec3aac35f2d799c5e3144967b8d1394fc0f"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "8055659a869fc168": {
    "en": "“In lots of ways I was lucky today,” he said, “but still it was a very sweet win – maybe my best ever.”",

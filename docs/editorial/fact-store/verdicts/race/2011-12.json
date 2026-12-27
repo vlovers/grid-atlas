@@ -109,7 +109,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2011-race-report-dramatic-spa-1-2-for-red-bull.html",
+      "offset": 843,
+      "length": 194,
+      "sha256": "504cf001e03969d8dc2e461252476c2adb05fef0716740c494fe7c10b1f09732"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2011-race-report-dramatic-spa-1-2-for-red-bull.html",
+      "offset": 1038,
+      "length": 89,
+      "sha256": "3ae7a985d1f457cf6593a24f322fb8faab5b43d16066bfe31845821139757b21"
+     },
+     {
+      "url": "https://www.racefans.net/?p=49930",
+      "offset": 2443,
+      "length": 341,
+      "sha256": "5d26c31186d012bcf4a8ba478654e30841d3bdd5e9123ff219c8da5f4263c373"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "6aa27f685d57572c": {
    "en": "Pirelli answered that nothing was wrong with the structure of the tyre and blamed the set-up. The grandprix.com report added that Red Bull had leaned its wheels over by more than the four degrees Pirelli recommends.",
@@ -136,7 +162,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2011-race-report-dramatic-spa-1-2-for-red-bull.html",
+      "offset": 1321,
+      "length": 117,
+      "sha256": "948e7774b9e8a653315feedc42e902223cd4e609c7c36832d7126a12deec1a01"
+     },
+     {
+      "url": "https://www.racefans.net/?p=49930",
+      "offset": 4136,
+      "length": 115,
+      "sha256": "b41f3ef2372afd73132a3b01fb657614c40ba9d9b8b27e10227830ae9c54d4de"
+     },
+     {
+      "url": "https://press.pirelli.com/vettel-continues-his-leadership-with-pirelli-in-belgium/",
+      "offset": 1550,
+      "length": 191,
+      "sha256": "2d6c8ed9856d628cc868c13b85a7315505797d7142956dc2354e5914e7448c8e"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "41d344a7e5dbbbb5": {
    "en": "Changing the angle without the FIA's permission would have meant starting from the pit lane, so Red Bull raced with it, and Vettel came in for new tyres as early as lap 5; Newey called it one of the scariest races he had been involved in.",
@@ -158,7 +210,27 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2011-race-report-dramatic-spa-1-2-for-red-bull.html",
+      "offset": 518,
+      "length": 142,
+      "sha256": "cf0e3a94d13842f6f8bb2aa5349a26970d2a63185874cfc03378033ea3daab90"
+     },
+     {
+      "url": "https://www.racefans.net/?p=49930",
+      "offset": 2987,
+      "length": 153,
+      "sha256": "14a8d0e54b98de1cb3524e81495944062a666b304b5fdae4ba98c6c83f46ff64"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "a3b3476cf75b7dea": {
    "en": "Then Lewis Hamilton crashed out after contact with Kamui Kobayashi on the way to Les Combes. Vettel used the safety car to stop again, and that put him in a strong position for the rest of the afternoon.",
@@ -180,7 +252,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2011-belgian-grand-prix/",
+      "offset": 10316,
+      "length": 69,
+      "sha256": "57cd4dda9bfe38f2de2bdbda1f78b10991fbf596ff2dfa0f2c343a906989fe24"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2011-belgian-grand-prix/",
+      "offset": 10386,
+      "length": 118,
+      "sha256": "151ce5357c4e9ec9be7b404cc5b4e06e534c18312e4f8102a2949e4b2ebcbce3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2011-race-report-dramatic-spa-1-2-for-red-bull.html",
+      "offset": 232,
+      "length": 405,
+      "sha256": "005c6468585926ff6586bfc62ca2a1eef10fa2b1225c39e3271bc9b4e394d9bf"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "168b0b1f6434ca48": {
    "en": "Vettel won, with Mark Webber second to complete a Red Bull one-two.",

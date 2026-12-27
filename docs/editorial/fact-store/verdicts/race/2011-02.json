@@ -30,23 +30,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
-  },
-  "9471d27690916b30": {
-   "en": "Hamilton received the same 20 seconds, but for a different offence: weaving while the Ferrari was going by.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
-     "offset": 12122,
-     "length": 106,
-     "sha256": "2cba8db06e6cdd5ac53946e546da7fbac6411147e10736039186a86152d22f5a"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
+      "offset": 12022,
+      "length": 99,
+      "sha256": "f7325695eb541e4dcd4334620d089e4b5b9f0caf0298214d26ceeb9057ffeb5c"
+     },
+     {
+      "url": "https://www.racefans.net/?p=44609",
+      "offset": 740,
+      "length": 400,
+      "sha256": "a67e07a399ff08db64d25b52206ac7f487d2cc652ab7cdddd43838333d71f79b"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "40f0f070e4e85c61": {
    "en": "The two penalties did not weigh equally: Hamilton dropped from seventh to eighth, while Alonso remained sixth.",
@@ -74,7 +78,33 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
+      "offset": 10160,
+      "length": 91,
+      "sha256": "52a0f758a279a0fa37e481f0666aae4c230649fb4e5d987ee5413bef41ffe1fe"
+     },
+     {
+      "url": "https://www.irishexaminer.com/sport/arid-30500704.html",
+      "offset": 748,
+      "length": 202,
+      "sha256": "eb4e9e389bcd14d2ff021e64e94acb2663b557a924f5eb20d4fd4bcab1b894d3"
+     },
+     {
+      "url": "https://www.irishexaminer.com/sport/arid-30500704.html",
+      "offset": 1414,
+      "length": 110,
+      "sha256": "f356768619c77b5ececbde6bc43d19ef12bb384e7abcb07e026ddc06d2af9e6f"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "4e0d11e08ec1a987": {
    "en": "Alonso said the contact had perhaps cost him a podium; Hamilton said he had known a penalty was coming.",
@@ -95,7 +125,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the drivers' own words quoted in race-day press reports",
+    "evidence": [
+     {
+      "url": "https://www.irishexaminer.com/sport/arid-30500704.html",
+      "offset": 1525,
+      "length": 37,
+      "sha256": "2bc3ef1199622f087077c804e071f07e8598af3d067f7506671c006552761ee7"
+     },
+     {
+      "url": "https://thenationalnews.com/sport/alonso-and-hamilton-penalised-after-malaysia-gp-collison-1.414631",
+      "offset": 3281,
+      "length": 49,
+      "sha256": "973e22986883a37e693e17585170db2ff55424d3ef11f038bdb1824980aee0d9"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "eb77acc64e47a552": {
    "en": "Sebastian Vettel won, his second victory in two races.",
@@ -105,16 +156,10 @@
    "checker": "race-checker-55",
    "checked_on": "2026-12-27"
   },
-  "b707998a4c609d37": {
-   "en": "So the attacker and the defender were each found at fault.",
+  "e51d1a729393715d": {
+   "en": "Hamilton received the same 20 seconds, but for a different offence: according to formulaonehistory.com, weaving while the Ferrari was going by.",
    "verdict": "supported",
    "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
-     "offset": 12022,
-     "length": 99,
-     "sha256": "f7325695eb541e4dcd4334620d089e4b5b9f0caf0298214d26ceeb9057ffeb5c"
-    },
     {
      "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
      "offset": 12122,
@@ -122,9 +167,24 @@
      "sha256": "2cba8db06e6cdd5ac53946e546da7fbac6411147e10736039186a86152d22f5a"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-45",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "only formulaonehistory in this item words the offence as weaving, so it is named",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2011-malaysian-grand-prix/",
+      "offset": 12122,
+      "length": 106,
+      "sha256": "2cba8db06e6cdd5ac53946e546da7fbac6411147e10736039186a86152d22f5a"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

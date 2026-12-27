@@ -66,7 +66,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing collision and safety car, no injury or ruling",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+      "offset": 9910,
+      "length": 116,
+      "sha256": "91a072dc2faa326cc75690ffd42145eff508cc4567a329b97d255ef3bb4d1413"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2011-singapore-grand-prix/",
+      "offset": 10027,
+      "length": 92,
+      "sha256": "87adeb59809f31949c77f792baf7f583284a7789e2f8d482d0a3ef03c17128aa"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "d6591821d8704d41": {
    "en": "Five races remained, and the most anyone could still score in them was 125.",

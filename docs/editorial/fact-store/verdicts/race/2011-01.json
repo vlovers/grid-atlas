@@ -48,7 +48,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+      "offset": 681,
+      "length": 212,
+      "sha256": "419ce824a33addf9f79ce75932ef5694e252235e6e07f540d3878d3ec591872c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2011-australian-grand-prix/",
+      "offset": 10333,
+      "length": 96,
+      "sha256": "ae188427c6e20b9730403c8f7e4c4e445cbea9283db65d1cce5392fafdb147fe"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "7bce0326deff73b6": {
    "en": "The opening race, held first because Bahrain had been called off amid protests, was also the debut of DRS, a flap in the rear wing that a driver opens to cut drag and pass. Its effect was modest, and one reporter counted only three overtakes that used it.",
@@ -160,7 +180,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+      "offset": 5314,
+      "length": 300,
+      "sha256": "b8ad92736e68dabeae4e981b3e76f4c97f9a5018516006f64b018ccb1a93b922"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2011-australian-grand-prix/",
+      "offset": 9878,
+      "length": 115,
+      "sha256": "9838b0ba34734f3694560901972def018abba1d82c019bcb0ec84244850df0cc"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "6fb2a31561417438": {
    "en": "In third came Vitaly Petrov, the first Russian ever to stand on a Formula 1 podium, in the Renault team that had lost Robert Kubica, who was badly hurt in a rally crash.",
@@ -187,7 +227,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-55",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+      "offset": 4419,
+      "length": 258,
+      "sha256": "928a15a5614565c6170609009c0677292c2e867aa654df15ce86141e735d41e1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/boullier-recalls-horror-of-kubicas-2011-crash-we-thought-he-might-die",
+      "offset": 483,
+      "length": 242,
+      "sha256": "50afd6f9232bcd90d64778f1ed24edc908c06ea2d95dc2163792a837f5f9e844"
+     },
+     {
+      "url": "https://www.topgear.com/car-news/motorsport/robert-kubica’s-rally-crash-kubica-i’ll-be-back-f1-year-2011",
+      "offset": 0,
+      "length": 460,
+      "sha256": "cfb8a4aba99634ddc94fdf875af0736368e68a849fe2b4712255a20c299942fa"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
   },
   "da13eda4ca5e1014": {
    "en": "Webber, at home, was fifth, as he had been in Australia with Minardi and with Williams before.",
