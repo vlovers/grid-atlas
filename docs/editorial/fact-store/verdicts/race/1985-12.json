@@ -1,0 +1,77 @@
+{
+ "race_id": "1985-12",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "79c8c8303978bff8": {
+   "en": "Two cars stayed behind at Monza with stalled engines when the field left for the first chicane.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1985/22/italian-grand-prix-3/",
+     "offset": 13253,
+     "length": 107,
+     "sha256": "3e00f140fa55a82999656fa27327f7fdfd4c43fd23962643061b32442fb4ed35"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1985/22/italian-grand-prix-3/",
+     "offset": 13654,
+     "length": 87,
+     "sha256": "58bc32b611486d48be5358cf117b9e8c07024ce778af83769f47278f1797d571"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "72383a3df8d74c59": {
+   "en": "The marshals push-started Kenny Acheson's RAM, but Piercarlo Ghinzani's Toleman would not fire however far they pushed it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1985/22/italian-grand-prix-3/",
+     "offset": 13742,
+     "length": 169,
+     "sha256": "b55832562c662ab46d72303388dc83b9802d0132c832ae93d4d0f85903848338"
+    }
+   ],
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "7c2d2dcc389c98c9": {
+   "en": "The fault was in the electronic engine management, the computer that decides when to inject fuel and fire the plugs.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1985/22/italian-grand-prix-3/",
+     "offset": 13912,
+     "length": 184,
+     "sha256": "58c74964d036b7898e966f21bb48af6ee8eb7a0f9db2f7100aea6302ab3e6dc2"
+    }
+   ],
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "7ae975bb9930d128": {
+   "en": "Confused by the signals it was receiving, it gave all the wrong answers, and the most the engine would offer was an occasional \"blurp\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1985/22/italian-grand-prix-3/",
+     "offset": 13912,
+     "length": 184,
+     "sha256": "58c74964d036b7898e966f21bb48af6ee8eb7a0f9db2f7100aea6302ab3e6dc2"
+    }
+   ],
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  },
+  "dc5b163d01319a41": {
+   "en": "Ghinzani, due to start 21st, never left the grid.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-30",
+   "checked_on": "2026-12-27"
+  }
+ }
+}
