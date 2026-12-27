@@ -17,6 +17,7 @@ test('the bundles are what the ingest writes from checked dossiers', () => {
 test('every published story is readable, belongs to its race and has a tier', () => {
   for (const b of bundles) for (const s of b.stories) {
     assert.ok(readRaceStory(b, s.race), s.race);
+    assert.doesNotMatch(JSON.stringify(s.sections.map(x => x.title)), /#|\|/, `${s.race}: markup left in a title`);
     assert.ok(facts[s.race] && 'ABC'.includes(tiers[s.race]), s.race);
     assert.equal(raceKey(Number(s.race.slice(0, 4)), facts[s.race].round), s.race);
   }

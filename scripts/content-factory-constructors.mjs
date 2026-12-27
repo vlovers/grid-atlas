@@ -152,7 +152,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
       const all = sections.flatMap(s => s.sentences), count = k => all.reduce((n, x) => n + x[k].split(/\s+/).length, 0); done.push(`${id} ${sections.length}s ${all.length} sentences en ${count('en')} uk ${count('uk')}`); };
     for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue;
       if (l[0] === '@') { flush(); id = l.slice(1).trim(); if (!facts[id]) throw new Error(`unknown ${id}`); sections = []; notes = { limitations: '', questions: [] }; }
-      else if (l[0] === '#') { const [en, uk] = l.slice(1).split('|').map(x => x.trim()); if (!uk) throw new Error(`${id}: title ${l}`); sections.push({ title: { en, uk }, sentences: [] }); }
+      else if (l[0] === '#') { const [en, uk] = l.replace(/^#+/, '').split('|').map(x => x.trim()); if (!uk) throw new Error(`${id}: title ${l}`); sections.push({ title: { en, uk }, sentences: [] }); }
       else if (l[0] === '?') notes.questions.push(l.slice(1).trim()); else if (l[0] === '!') notes.limitations = `${notes.limitations} ${l.slice(1).trim()}`.trim();
       else { const s = line(l); if (kind === 'race' && (s.en.match(/[.!?]["”]? (?=[A-Z“"])/g) ?? []).length > 1) console.log(`${id}: several sentences in one line: ${s.en.slice(0, 60)}`); sections.at(-1).sentences.push(s); const w = warn(id, s, locate(id, s)); if (w) console.log(`${id}: ${w} — ${s.en.slice(0, 70)}`); } }
     flush(); console.log(done.join('\n'));
@@ -169,7 +169,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
     const jobs = new Map(); let id, spot;
     for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue;
       if (l[0] === '@') { id = l.slice(1).trim(); jobs.set(id, []); spot = null; } else if (l[0] === '>') { const [a, b] = l.slice(1).trim().split('.').map(Number); spot = { section: a, after: b ?? null, title: null, sentences: [] }; jobs.get(id).push(spot); }
-      else if (l[0] === '#') { const [en, uk] = l.slice(1).split('|').map(x => x.trim()); spot.title = { en, uk }; } else if (l[0] === '?' || l[0] === '!') continue; else spot.sentences.push(line(l)); }
+      else if (l[0] === '#') { const [en, uk] = l.replace(/^#+/, '').split('|').map(x => x.trim()); spot.title = { en, uk }; } else if (l[0] === '?' || l[0] === '!') continue; else spot.sentences.push(line(l)); }
     for (const [cid, spots] of jobs) { const d = dossier(cid), r = refs(cid); let n = 0;
       for (const p of spots) for (const s of p.sentences) { const w = warn(cid, s, locate(cid, s)); if (w) console.log(`${cid}: ${w} — ${s.en.slice(0, 70)}`); r[keyOf(s)] = s.ref; n++; }
       // From the end, so earlier positions keep their numbers.
