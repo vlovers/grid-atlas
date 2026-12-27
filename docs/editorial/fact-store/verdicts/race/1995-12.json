@@ -366,8 +366,8 @@
    "checker": "race-checker-39",
    "checked_on": "2026-12-27"
   },
-  "95ac9bfbc5319aa0": {
-   "en": "Benetton protested; observers disagreed on why the crash had happened, but all gave Inoue a large part in it.",
+  "0a56c4b1e107cbf4": {
+   "en": "Benetton protested; according to grandprix.com, observers disagreed on why the crash had happened, but all gave Inoue a large part in it.",
    "verdict": "supported",
    "evidence": [
     {
@@ -384,12 +384,12 @@
     }
    ],
    "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-29",
+   "checker": "race-confirm-10",
    "checked_on": "2026-12-27",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "grandprix.com 1995 report; the suggestion that Hill acted deliberately has one publisher only and is cut",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
     "evidence": [
      {
       "url": "https://www.grandprix.com/news/the-monza-crash.html",
@@ -404,7 +404,7 @@
       "sha256": "36c8fac538498dbaa7a529ce14a2b5cb6be8b06101a7240bc9663d22d195414e"
      }
     ],
-    "checker": "race-sensitive-29",
+    "checker": "race-confirm-10",
     "checked_on": "2026-12-27"
    }
   }

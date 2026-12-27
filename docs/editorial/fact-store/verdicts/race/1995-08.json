@@ -324,7 +324,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "Motor Sport and grandprix.com, both named",
+    "why": "Motor Sport and grandprix.com, each named for its own judgement",
     "evidence": [
      {
       "url": "https://www.motorsportmagazine.com/archive/article/august-1995/30/british-grand-prix-3/",
@@ -345,9 +345,42 @@
       "sha256": "8751c9d5687553c3e5c09eabd7b85a9020a4acd44f3c36a162a9f0449c00a58c"
      }
     ],
-    "checker": "race-sensitive-29",
+    "checker": "race-confirm-10",
     "checked_on": "2026-12-27"
    }
+  },
+  "7ba97e8a01d072d9": {
+   "en": "Schumacher himself spoke of a crazy and wholly unnecessary manoeuvre; to Hill it was simply a racing accident: he thought he had seen an opportunity, but Michael proved a harder man to pass than that.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/do-you-remember-when-schumacher-and-hill-collided-at-silverston.6UxNdRS1ixjkGyEWHOgdVR",
+     "offset": 542,
+     "length": 48,
+     "sha256": "065c90e21f0112a4f9b2121a50da16f42d92414d5e05b639a9c46f30fc2f16bf"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/do-you-remember-when-schumacher-and-hill-collided-at-silverston.6UxNdRS1ixjkGyEWHOgdVR",
+     "offset": 3115,
+     "length": 85,
+     "sha256": "88df91c3d00d8ad3aab884d879c52de29a540e26069a3481bb17f8accdbc9148"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/do-you-remember-when-schumacher-and-hill-collided-at-silverston.6UxNdRS1ixjkGyEWHOgdVR",
+     "offset": 4287,
+     "length": 112,
+     "sha256": "4cb0c102f7e1a127421d70b7b6c33528447e90b85248679fd0ec14de5c31282e"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/do-you-remember-when-schumacher-and-hill-collided-at-silverston.6UxNdRS1ixjkGyEWHOgdVR",
+     "offset": 4400,
+     "length": 150,
+     "sha256": "2d6ab65a308f778c77246f31a4b422dfca3c3841e314447073f9432729bfb8b3"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-10",
+   "checked_on": "2026-12-27"
   }
  }
 }

@@ -537,60 +537,6 @@
    "checker": "race-checker-39",
    "checked_on": "2026-12-27"
   },
-  "c8c19b54277071a1": {
-   "en": "Sauber, meanwhile, had dropped Karl Wendlinger, badly hurt, according to RaceFans, at this very harbour chicane a year earlier and not yet back to his old speed, and gave Jean-Christophe Boullion a debut.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/?p=297971",
-     "offset": 3239,
-     "length": 111,
-     "sha256": "cb7c2c3e1ae3077e493b28e3d8741aee7361b15043710cc4e08af7edf7161544"
-    },
-    {
-     "url": "https://www.grandprix.com/races/monaco-gp-1995.html",
-     "offset": 3149,
-     "length": 249,
-     "sha256": "865f2cc0a63738c78bd84bcecc68a468ed685195106085609cc62dbd5843cd71"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
-     "offset": 3360,
-     "length": 136,
-     "sha256": "62815fcab98127e0fe0a5bc8259106949ba014011550ad851b786810779493c4"
-    }
-   ],
-   "note": "corrected in the sensitive check",
-   "checker": "race-sensitive-29",
-   "checked_on": "2026-12-27",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "RaceFans for the injury, grandprix.com for the lost form",
-    "evidence": [
-     {
-      "url": "https://www.racefans.net/?p=297971",
-      "offset": 3239,
-      "length": 111,
-      "sha256": "cb7c2c3e1ae3077e493b28e3d8741aee7361b15043710cc4e08af7edf7161544"
-     },
-     {
-      "url": "https://www.grandprix.com/races/monaco-gp-1995.html",
-      "offset": 3149,
-      "length": 249,
-      "sha256": "865f2cc0a63738c78bd84bcecc68a468ed685195106085609cc62dbd5843cd71"
-     },
-     {
-      "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
-      "offset": 3360,
-      "length": 136,
-      "sha256": "62815fcab98127e0fe0a5bc8259106949ba014011550ad851b786810779493c4"
-     }
-    ],
-    "checker": "race-sensitive-29",
-    "checked_on": "2026-12-27"
-   }
-  },
   "0b81a909b60e18f3": {
    "en": "For Simtek it was the end: debts were mounting, a shortage of gearboxes had its drivers sharing one car, neither could take the restart, and the small team never raced again.",
    "verdict": "supported",
@@ -647,12 +593,6 @@
      },
      {
       "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
-      "offset": 13092,
-      "length": 158,
-      "sha256": "188d57cf136e1e55043e623b5e0156d68396b409ce63dc1461e67f3a018542da"
-     },
-     {
-      "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
       "offset": 3497,
       "length": 122,
       "sha256": "e78caadfde9594bb5e60c2de19f77ee772085ab01779d8449645cdd7ef209e21"
@@ -664,7 +604,72 @@
       "sha256": "c9b6cc6fccce2e82f1ac3bed7af2a1d286f46e44de1256571c3f04dddb0cd3ab"
      }
     ],
-    "checker": "race-sensitive-29",
+    "checker": "race-confirm-10",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "14cfd9edf78649d7": {
+   "en": "Sauber, meanwhile, had dropped Karl Wendlinger, badly hurt, according to RaceFans, at this very harbour chicane a year earlier and not yet back to his old speed, and gave Jean-Christophe Boullion a debut.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=297971",
+     "offset": 3239,
+     "length": 111,
+     "sha256": "cb7c2c3e1ae3077e493b28e3d8741aee7361b15043710cc4e08af7edf7161544"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1996/26/how-to-win-frentzen-influence-people/",
+     "offset": 10742,
+     "length": 458,
+     "sha256": "a7e2785ea6eadb3c50a968fa0de3646cadd44e5aa94f67dd440fb085163ae705"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-1995.html",
+     "offset": 3149,
+     "length": 249,
+     "sha256": "865f2cc0a63738c78bd84bcecc68a468ed685195106085609cc62dbd5843cd71"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
+     "offset": 3360,
+     "length": 136,
+     "sha256": "62815fcab98127e0fe0a5bc8259106949ba014011550ad851b786810779493c4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-confirm-10",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=297971",
+      "offset": 3239,
+      "length": 111,
+      "sha256": "cb7c2c3e1ae3077e493b28e3d8741aee7361b15043710cc4e08af7edf7161544"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1996/26/how-to-win-frentzen-influence-people/",
+      "offset": 10742,
+      "length": 458,
+      "sha256": "a7e2785ea6eadb3c50a968fa0de3646cadd44e5aa94f67dd440fb085163ae705"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1995.html",
+      "offset": 3149,
+      "length": 249,
+      "sha256": "865f2cc0a63738c78bd84bcecc68a468ed685195106085609cc62dbd5843cd71"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1995-monaco-grand-prix/",
+      "offset": 3360,
+      "length": 136,
+      "sha256": "62815fcab98127e0fe0a5bc8259106949ba014011550ad851b786810779493c4"
+     }
+    ],
+    "checker": "race-confirm-10",
     "checked_on": "2026-12-27"
    }
   }
