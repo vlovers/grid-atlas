@@ -47,7 +47,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 2878,
+      "length": 168,
+      "sha256": "c39ea1130013d378715c69aac8b9f3be66dacc780bece56b0f877f7750ec1ec0"
+     },
+     {
+      "url": "https://www.racefans.net/?p=966",
+      "offset": 670,
+      "length": 431,
+      "sha256": "6b9b49709385ba919593557029823172eab64d452f2d761131e192d3886dcfec"
+     },
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 2584,
+      "length": 241,
+      "sha256": "32e4a14b7c1915a96b010af15ef5f42045e369cc5ef605a3cbe51c0be59ed4f0"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+      "offset": 4318,
+      "length": 329,
+      "sha256": "5bfe50f82de115d208cb639a9842f9a42507b3a0ca4e8e625814f0a2c4fc1044"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   },
   "0b24c5256f1ca418": {
    "en": "No bones were broken, but he was not cleared to race, and Nelson Piquet had his third world title without needing another point.",
@@ -74,7 +106,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 3148,
+      "length": 137,
+      "sha256": "648a4edd6e0b8aa315899db97dffc9b8e7fb5fbd2ba32edda4ac955d61226686"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+      "offset": 4728,
+      "length": 92,
+      "sha256": "f79b136e9ab763f822e5e32a56dc939fd0c6a0b009286dffa0a37bba88ec39df"
+     },
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 3047,
+      "length": 100,
+      "sha256": "ece238d66578cb49b52c7d023d7a0837f6d5d88c281bd76f3ab6bcc9701fdace"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   },
   "6e747e40efd05715": {
    "en": "His withdrawal opened the last place on the grid to Roberto Moreno, newly signed by AGS.",

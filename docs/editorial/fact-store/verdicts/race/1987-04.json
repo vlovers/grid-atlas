@@ -47,7 +47,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1987.html",
+      "offset": 671,
+      "length": 121,
+      "sha256": "0bf3c379a0f5b6c65cbcdc99d83b195a945941f696837672793eba87ecc13440"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+      "offset": 4327,
+      "length": 97,
+      "sha256": "7bf741e3e7c9a1a6e1577d04f8fa4c6a7df1aff5472ce3527d24b150aff31585"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+      "offset": 4149,
+      "length": 177,
+      "sha256": "0b9dec79120265353df92ffae6852015f545b815c52cf32f15a6f158f64ae87e"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   },
   "e59571fac9c2697b": {
    "en": "Alboreto escaped and carried on in the spare, while Danner was thrown out of the meeting for dangerous driving.",
@@ -74,55 +100,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
-  },
-  "7d777fc9a5addfd0": {
-   "en": "The decision caused an argument, and Alboreto himself was among those who did not blame the German.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
-     "offset": 4425,
-     "length": 104,
-     "sha256": "a46626b92eed12b44b94150661c96149bee72b47433f984181600eec4e0b5de5"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
-  },
-  "3d49b609e66834bc": {
-   "en": "Adrian Campos then crashed on Saturday morning; he walked back to the pits but was kept in hospital for observation, and without him and Danner 24 cars were left to start.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
-     "offset": 5645,
-     "length": 72,
-     "sha256": "7a1534e5d6dda5efdd39845e84b90f3234d170c8f3646cd913627265a8fae1ed"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
-     "offset": 5718,
-     "length": 121,
-     "sha256": "f6021a951af8a8f1387742b45ae374c14f6a8f5f57ed75e3b1c0d27f9e050682"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
-     "offset": 3531,
-     "length": 151,
-     "sha256": "b22c3c86f769c7efac359b0de78208964689b7ffcd85cd13d673685343bd09bc"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
-     "offset": 3683,
-     "length": 34,
-     "sha256": "479d0394b5e973a620a84a2061cd5002f00a8dd67e215b813401d7d9a1deee24"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-1987.html",
+      "offset": 3059,
+      "length": 53,
+      "sha256": "3c58a9fb8a2f8f0785b94f54f3332667edbabf7d9d475af76eb6a3911a4ae1bb"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+      "offset": 3531,
+      "length": 151,
+      "sha256": "b22c3c86f769c7efac359b0de78208964689b7ffcd85cd13d673685343bd09bc"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+      "offset": 4327,
+      "length": 97,
+      "sha256": "7bf741e3e7c9a1a6e1577d04f8fa4c6a7df1aff5472ce3527d24b150aff31585"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   },
   "7fbd10c514d3d55b": {
    "en": "Mansell had taken pole comfortably, yet on Sunday morning Senna led the warm-up, over eight tenths of a second clear.",
@@ -281,6 +285,90 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-32",
    "checked_on": "2026-12-27"
+  },
+  "b245a85c57a64458": {
+   "en": "As formulaonehistory.com records, the decision caused an argument, and Alboreto himself was among those who did not blame the German.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+     "offset": 4425,
+     "length": 104,
+     "sha256": "a46626b92eed12b44b94150661c96149bee72b47433f984181600eec4e0b5de5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-22",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com is the only publisher of the dispute",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+      "offset": 4425,
+      "length": 104,
+      "sha256": "a46626b92eed12b44b94150661c96149bee72b47433f984181600eec4e0b5de5"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e294d6b1bbbe8819": {
+   "en": "Adrian Campos, according to formulaonehistory.com, then crashed on Saturday morning; he walked back to the pits but was kept in hospital for observation, and without him and Danner 24 cars were left to start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+     "offset": 5645,
+     "length": 72,
+     "sha256": "7a1534e5d6dda5efdd39845e84b90f3234d170c8f3646cd913627265a8fae1ed"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+     "offset": 5718,
+     "length": 121,
+     "sha256": "f6021a951af8a8f1387742b45ae374c14f6a8f5f57ed75e3b1c0d27f9e050682"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+     "offset": 3683,
+     "length": 34,
+     "sha256": "479d0394b5e973a620a84a2061cd5002f00a8dd67e215b813401d7d9a1deee24"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-22",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com is the only publisher of the Campos accident",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+      "offset": 5645,
+      "length": 72,
+      "sha256": "7a1534e5d6dda5efdd39845e84b90f3234d170c8f3646cd913627265a8fae1ed"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+      "offset": 5718,
+      "length": 121,
+      "sha256": "f6021a951af8a8f1387742b45ae374c14f6a8f5f57ed75e3b1c0d27f9e050682"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-monaco-grand-prix/",
+      "offset": 3683,
+      "length": 34,
+      "sha256": "479d0394b5e973a620a84a2061cd5002f00a8dd67e215b813401d7d9a1deee24"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -2,21 +2,6 @@
  "race_id": "1987-14",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "d7edbb9fc42ef829": {
-   "en": "Derek Warwick's heavy crash at the last corner, after something broke at the back of his Arrows, brought out the red flag in Mexico City.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/mexican-gp-1987.html",
-     "offset": 1911,
-     "length": 150,
-     "sha256": "2b5e802bdba781b574b6a2595d06284ed1e4ea271b4bfe3ddf136b5da3deee16"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
-  },
   "9af1e4f2e0fae474": {
    "en": "The field was re-formed in its previous order, and the two parts were added together to give the result.",
    "verdict": "supported",
@@ -97,6 +82,36 @@
    "note": "corrected by the checker",
    "checker": "race-checker-32",
    "checked_on": "2026-12-27"
+  },
+  "58b92e9bf132a168": {
+   "en": "As grandprix.com records, Derek Warwick's heavy crash at the last corner, after something broke at the back of his Arrows, brought out the red flag in Mexico City.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1987.html",
+     "offset": 1911,
+     "length": 150,
+     "sha256": "2b5e802bdba781b574b6a2595d06284ed1e4ea271b4bfe3ddf136b5da3deee16"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-22",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com is the only publisher of the accident",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/mexican-gp-1987.html",
+      "offset": 1911,
+      "length": 150,
+      "sha256": "2b5e802bdba781b574b6a2595d06284ed1e4ea271b4bfe3ddf136b5da3deee16"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

@@ -156,7 +156,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1987.html",
+      "offset": 644,
+      "length": 188,
+      "sha256": "7bf66bdca2bde8a2665d9c471fd632ef3a0485ea2ffed6f53b4bf787db93c851"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-british-grand-prix/",
+      "offset": 4183,
+      "length": 175,
+      "sha256": "724af013903eea9ed6996d06110462edf7cb6f0ed7dd191cd1bd505ed7bf59f5"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-british-grand-prix/",
+      "offset": 3473,
+      "length": 159,
+      "sha256": "6028ae044df548b17342cd99d13fc152fd1e82e9188288351eeaef6ae9561d03"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   },
   "9d85fedb67ccef04": {
    "en": "Piquet took pole, with Mansell less than a tenth of a second behind.",

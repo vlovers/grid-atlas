@@ -88,7 +88,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "grandprix.com",
+    "why": "grandprix.com, named in the sentence",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/canadian-gp-1986.html",
@@ -97,7 +97,7 @@
       "sha256": "41bf09fa3f84483385d245d7217d3e34b78323891616066b4c9c22338b205f32"
      }
     ],
-    "checker": "race-sensitive-21",
+    "checker": "race-sensitive-22",
     "checked_on": "2026-12-27"
    }
   },
@@ -118,16 +118,22 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "grandprix.com",
+    "why": "grandprix.com, named in the sentence",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/canadian-gp-1986.html",
       "offset": 929,
       "length": 156,
       "sha256": "ecd9561a7ae0a94c936ee0e06f8d7984a1545b4132044680dccf044847fe6e09"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1986.html",
+      "offset": 203,
+      "length": 368,
+      "sha256": "8f7f8e32fe99ed65bad520661ec1b250d4f393ff1b01692881735c888d65e624"
      }
     ],
-    "checker": "race-sensitive-21",
+    "checker": "race-sensitive-22",
     "checked_on": "2026-12-27"
    }
   }

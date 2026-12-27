@@ -76,7 +76,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
+      "offset": 1103,
+      "length": 96,
+      "sha256": "dea62c7c6c06f12db1b99dfc08e2efa893185526baf08afe193f00540ea93a58"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-belgian-grand-prix/",
+      "offset": 10595,
+      "length": 92,
+      "sha256": "8077ccbe432b95b945740c9963317f6b996e8e888e2db8d589d03c5694e05460"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   },
   "2bcaa0f8f123b9ec": {
    "en": "The stoppage was a gift to Gerhard Berger and Thierry Boutsen, who had already collided at the Bus Stop chicane.",

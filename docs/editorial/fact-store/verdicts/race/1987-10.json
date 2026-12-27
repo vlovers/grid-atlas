@@ -83,39 +83,6 @@
    "checker": "race-checker-32",
    "checked_on": "2026-12-27"
   },
-  "456abdbb8a4fdcf4": {
-   "en": "Spare cars ran short: Philippe Streiff was left with nothing to drive, while Stefan Johansson, his rib cracked in practice after hitting a deer, took a brand new McLaren.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/september-1987/59/formula-one-austrian-gp/",
-     "offset": 10596,
-     "length": 246,
-     "sha256": "22ecd803f43a535bd0b221da9de530eb04238e8215574e9594fb825b903aa516"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/september-1987/59/formula-one-austrian-gp/",
-     "offset": 10843,
-     "length": 436,
-     "sha256": "ce40c17bca8d684d7107f048e3d5ada46eb141eea6d579b3bec9ccee180a6506"
-    },
-    {
-     "url": "https://www.grandprix.com/races/austrian-gp-1987.html",
-     "offset": 794,
-     "length": 118,
-     "sha256": "6f830deb37e8cfa1978e576af3fc318067295e669e79e0dbd33e3fed5fb4920d"
-    },
-    {
-     "url": "https://www.grandprix.com/races/austrian-gp-1987.html",
-     "offset": 913,
-     "length": 103,
-     "sha256": "4bb387e2dcefd1cca96a435778c1e5a508e502393dedbb126fbc4a0e6c693d55"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
-  },
   "281e6b1edff359b8": {
    "en": "Michele Alboreto had a problem of his own: his steering wheel sat crooked on its splines, so he ducked into the pits to get it straightened.",
    "verdict": "supported",
@@ -230,6 +197,60 @@
    ],
    "checker": "race-checker-32",
    "checked_on": "2026-12-27"
+  },
+  "094ba40ffc76ee30": {
+   "en": "Spare cars ran short: Philippe Streiff was left with nothing to drive, while Stefan Johansson, who according to grandprix.com had cracked a rib in practice after hitting a deer, took a brand new McLaren.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1987.html",
+     "offset": 794,
+     "length": 118,
+     "sha256": "6f830deb37e8cfa1978e576af3fc318067295e669e79e0dbd33e3fed5fb4920d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1987.html",
+     "offset": 913,
+     "length": 103,
+     "sha256": "4bb387e2dcefd1cca96a435778c1e5a508e502393dedbb126fbc4a0e6c693d55"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1987/59/formula-one-austrian-gp/",
+     "offset": 10843,
+     "length": 436,
+     "sha256": "ce40c17bca8d684d7107f048e3d5ada46eb141eea6d579b3bec9ccee180a6506"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-22",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "the deer and the cracked rib are carried by grandprix.com alone; spare cars from the Motor Sport report",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1987.html",
+      "offset": 794,
+      "length": 118,
+      "sha256": "6f830deb37e8cfa1978e576af3fc318067295e669e79e0dbd33e3fed5fb4920d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/austrian-gp-1987.html",
+      "offset": 913,
+      "length": 103,
+      "sha256": "4bb387e2dcefd1cca96a435778c1e5a508e502393dedbb126fbc4a0e6c693d55"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1987/59/formula-one-austrian-gp/",
+      "offset": 10843,
+      "length": 436,
+      "sha256": "ce40c17bca8d684d7107f048e3d5ada46eb141eea6d579b3bec9ccee180a6506"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

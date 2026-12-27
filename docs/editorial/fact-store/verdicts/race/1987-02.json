@@ -15,28 +15,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
-  },
-  "1afae7af9c8657d8": {
-   "en": "Either the foot hurt too much for a shoe, the doctor reasoned, and then Piquet was not fit to drive, or he had simply forgotten to put it on.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
-     "offset": 938,
-     "length": 129,
-     "sha256": "e2afca71c4a2198e5894cee031d29ee72e317009dddc73a011a8d525fa72eaf5"
-    },
-    {
-     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
-     "offset": 1068,
-     "length": 34,
-     "sha256": "8ce43865e8143300ad64760a281ee65fde871aa41c1da0b8a3a0afa4c7b75c6d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+      "offset": 799,
+      "length": 138,
+      "sha256": "bbb14a9c87d5196a5313db00fba38c101f51b7ad476df3ede0279f4e4c2bf067"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1987.html",
+      "offset": 460,
+      "length": 386,
+      "sha256": "897d29fe49cc47407d89bb27b45237a6eb55e565abd53f347271abdf03eb3090"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   },
   "48bd399ec3150b1b": {
    "en": "On Friday his Williams had snapped into a spin in Tamburello, the fast sweep after the pits, and hit the wall so hard that the car was wrecked and the carbon-fibre tub holed.",
@@ -81,34 +80,46 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
-  },
-  "9c7e27ee7693b405": {
-   "en": "The cockpit held, but Piquet was concussed, and he later admitted that he lost much of his depth perception.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/june-1987/15/japanese-domination",
-     "offset": 1716,
-     "length": 241,
-     "sha256": "8d95890ec2494d5d9780a9db5c788fbed1e4ae9c5eab67f55710b5ca8b7701de"
-    },
-    {
-     "url": "https://www.grandprix.com/features/joe-saward/news-feature-formula-1-drivers-coping-with-injury.html",
-     "offset": 5203,
-     "length": 120,
-     "sha256": "005a5c272e187e3d9d5ee8c74370ccfd0496e6a9192eb3102d7cd54ca6aecfcc"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-abrasive-joker-nelson-piquets-f1-career",
-     "offset": 3133,
-     "length": 131,
-     "sha256": "431aee32af8d69b0085fa503ad3b9e8e3edec311430abed4b64cd71a4a20ed7b"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-32",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, June 1987",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1987/15/japanese-domination",
+      "offset": 1354,
+      "length": 126,
+      "sha256": "adbb776d7d7e48b1fe1f562baf79f68437e3f7cdb03e3cbcdec4f487576ed2ba"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1987/15/japanese-domination",
+      "offset": 1481,
+      "length": 234,
+      "sha256": "53d3b1d2d72155291db9b1083f2ac20241f89ab4fcb48e55078a5fd4abfc30b2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1987/15/japanese-domination",
+      "offset": 1716,
+      "length": 241,
+      "sha256": "8d95890ec2494d5d9780a9db5c788fbed1e4ae9c5eab67f55710b5ca8b7701de"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1987/15/japanese-domination",
+      "offset": 2042,
+      "length": 129,
+      "sha256": "e9da8c1ca8ae13778c63937e187ec6137feabb6420dc49acb3447054001f88dc"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-san-marino-grand-prix/",
+      "offset": 4054,
+      "length": 328,
+      "sha256": "0c70472b865c4d79c6f705709f2446e541730117bfaa0df6ff9913edd2961a24"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   },
   "ebc924751e68ffbb": {
    "en": "Nobody could say what had broken, so Goodyear took no chances and withdrew every rear tyre.",
@@ -275,6 +286,102 @@
    ],
    "checker": "race-checker-32",
    "checked_on": "2026-12-27"
+  },
+  "a81d46866bb9edc4": {
+   "en": "Either the foot hurt too much for a shoe, the doctor reasoned in Motor Sport's account, and then Piquet was not fit to drive, or he had simply forgotten to put it on.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+     "offset": 938,
+     "length": 129,
+     "sha256": "e2afca71c4a2198e5894cee031d29ee72e317009dddc73a011a8d525fa72eaf5"
+    },
+    {
+     "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+     "offset": 1068,
+     "length": 34,
+     "sha256": "8ce43865e8143300ad64760a281ee65fde871aa41c1da0b8a3a0afa4c7b75c6d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-22",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport's flashback is the only publisher of the doctor's words",
+    "evidence": [
+     {
+      "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+      "offset": 938,
+      "length": 129,
+      "sha256": "e2afca71c4a2198e5894cee031d29ee72e317009dddc73a011a8d525fa72eaf5"
+     },
+     {
+      "url": "https://motorsportmagazine.com/archive/article/may-2024/49/flashback-nelson-piquet-escapes-tamburello-f1-crash",
+      "offset": 1068,
+      "length": 34,
+      "sha256": "8ce43865e8143300ad64760a281ee65fde871aa41c1da0b8a3a0afa4c7b75c6d"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "61b743a4e4fd8358": {
+   "en": "The cockpit held, but Piquet was concussed, and, as Motor Sport records, he later admitted that he lost much of his depth perception.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-abrasive-joker-nelson-piquets-f1-career",
+     "offset": 3133,
+     "length": 131,
+     "sha256": "431aee32af8d69b0085fa503ad3b9e8e3edec311430abed4b64cd71a4a20ed7b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1987/15/japanese-domination",
+     "offset": 1716,
+     "length": 241,
+     "sha256": "8d95890ec2494d5d9780a9db5c788fbed1e4ae9c5eab67f55710b5ca8b7701de"
+    },
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-formula-1-drivers-coping-with-injury.html",
+     "offset": 5203,
+     "length": 120,
+     "sha256": "005a5c272e187e3d9d5ee8c74370ccfd0496e6a9192eb3102d7cd54ca6aecfcc"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-22",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "depth perception is carried by Motor Sport alone; the concussion also by grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/the-abrasive-joker-nelson-piquets-f1-career",
+      "offset": 3133,
+      "length": 131,
+      "sha256": "431aee32af8d69b0085fa503ad3b9e8e3edec311430abed4b64cd71a4a20ed7b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1987/15/japanese-domination",
+      "offset": 1716,
+      "length": 241,
+      "sha256": "8d95890ec2494d5d9780a9db5c788fbed1e4ae9c5eab67f55710b5ca8b7701de"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/news-feature-formula-1-drivers-coping-with-injury.html",
+      "offset": 5203,
+      "length": 120,
+      "sha256": "005a5c272e187e3d9d5ee8c74370ccfd0496e6a9192eb3102d7cd54ca6aecfcc"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
