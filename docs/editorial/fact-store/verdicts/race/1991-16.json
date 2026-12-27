@@ -372,7 +372,33 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-8",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/how-vettels-ferrari-failure-followed-the-prost-blueprint.md",
+      "offset": 10271,
+      "length": 123,
+      "sha256": "542f91132ce9f27f61d038c98b3421f377550d8ba6a036ff7bae03b6ce832964"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/how-vettels-ferrari-failure-followed-the-prost-blueprint.md",
+      "offset": 10395,
+      "length": 269,
+      "sha256": "8c76c62ee7daed11efe5f6ea837136c41f98934441fe432561c8dc04e99a4e7e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/top-10-ferrari-bombshells-in-f1.2lEYoNLqh22UwCygWqeMc6",
+      "offset": 854,
+      "length": 557,
+      "sha256": "4c7ec18fad3fe71463fe8a0215a680962b780e3ef75f1719f8e687d87304649b"
+     }
+    ],
+    "checker": "race-confirm-9",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

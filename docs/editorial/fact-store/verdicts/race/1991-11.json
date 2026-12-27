@@ -597,7 +597,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-confirm-8",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Gachot's own words and the grandprix.com interview report written at the time, with the Court of Appeal ruling",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/interview-bertrand-gachot.html",
+      "offset": 578,
+      "length": 168,
+      "sha256": "3f00c5530633c0a9a5ded3b7b8fa984e12f3da3fba2635c6b30ed341856cf247"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/interview-bertrand-gachot.html",
+      "offset": 3642,
+      "length": 138,
+      "sha256": "1bd9ba4b4173106d720ca5b32d897131b74dd173a62557b8c7508b5b6078cc20"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/interview-bertrand-gachot.html",
+      "offset": 48,
+      "length": 70,
+      "sha256": "d8428892814ae2896d6aa22d24ac35fd60f7c156d08774fc3ca7b020a9b0de5d"
+     },
+     {
+      "url": "https://www.grandprix.com/features/joe-saward/interview-bertrand-gachot.html",
+      "offset": 3517,
+      "length": 124,
+      "sha256": "b66be9dd6530d8d4d2d076d9c2312216178c327ff1af80bc5036733185986c6f"
+     }
+    ],
+    "checker": "race-confirm-9",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

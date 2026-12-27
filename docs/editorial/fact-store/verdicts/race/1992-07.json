@@ -159,7 +159,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-37",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a push-start and black flag, no injury, money or disputed ruling",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1992.html",
+      "offset": 1708,
+      "length": 106,
+      "sha256": "d2c468fd2ae390cfa1fe68b908a2a25b7060dfb95f32bccba995556fe4eacecc"
+     }
+    ],
+    "checker": "race-sensitive-27",
+    "checked_on": "2026-12-27"
+   }
   },
   "9dafd5fdd572fdbe": {
    "en": "Katayama carried on nevertheless and climbed to fifth, until his engine failed late on.",

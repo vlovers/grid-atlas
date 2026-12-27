@@ -83,7 +83,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-37",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1992.html",
+      "offset": 480,
+      "length": 176,
+      "sha256": "307afbb52d4fef0eee40bc1881e25a11e9f5a26ef4bda1c8ded86a823d3d33e6"
+     },
+     {
+      "url": "https://www.racefans.net/2014/04/29/1994-san-marino-grand-prix-friday/",
+      "offset": 3580,
+      "length": 353,
+      "sha256": "d0204dbab71d122d66d0f6019cbe5e7f6f3410f13db7c99a9bd1b1c9268c3876"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1992.html",
+      "offset": 784,
+      "length": 309,
+      "sha256": "e0bbdcd5bff925b63bd51f0d740ebfac950c63acca88f243a1b8ef6542c56b07"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1992-belgian-grand-prix/",
+      "offset": 3682,
+      "length": 100,
+      "sha256": "1d985e8284a0da32cd9092153814f6b1556daae92b7ecff581e91c340e07bc76"
+     }
+    ],
+    "checker": "race-sensitive-27",
+    "checked_on": "2026-12-27"
+   }
   },
   "51a0f11d9b4fc72d": {
    "en": "Nigel Mansell, already champion, started from pole and was after a ninth win of the season, which would have been a record.",

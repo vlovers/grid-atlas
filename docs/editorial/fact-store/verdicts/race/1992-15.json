@@ -55,7 +55,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-37",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1992.html",
+      "offset": 951,
+      "length": 116,
+      "sha256": "ac1cee39691efff698f4dca73714eb9239c686d1eef6d707b69443d0cb355eff"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1992-japanese-grand-prix/",
+      "offset": 3622,
+      "length": 157,
+      "sha256": "fade1e668ebf83856053260e719080ff64aa86fdfe7a5a5086ace4dd1b139bf8"
+     }
+    ],
+    "checker": "race-sensitive-27",
+    "checked_on": "2026-12-27"
+   }
   },
   "4b397b6acec5cd2f": {
    "en": "The weekend itself gave him little chance to move up the order in qualifying: rain ruined Saturday, and the Friday times set the grid.",

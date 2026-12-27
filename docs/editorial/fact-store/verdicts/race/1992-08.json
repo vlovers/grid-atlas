@@ -2,21 +2,6 @@
  "race_id": "1992-08",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "b9f2e928344b610d": {
-   "en": "Martin Brundle had stood on a podium before 1992, but the result did not survive: Tyrrell's 1984 record was struck out by disqualification.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1992-french-grand-prix/",
-     "offset": 14700,
-     "length": 159,
-     "sha256": "8aaaa520f80eeca372554267af2946cb2ff6f1fd6a33e0674e20570af794d30d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-37",
-   "checked_on": "2026-12-27"
-  },
   "0ef9069932bc6c65": {
    "en": "At Magny-Cours he finally got one that counted, third for Benetton after starting seventh.",
    "verdict": "supported",
@@ -79,6 +64,42 @@
    ],
    "checker": "race-checker-37",
    "checked_on": "2026-12-27"
+  },
+  "e69d59bb176d54f4": {
+   "en": "Martin Brundle had stood on a podium before 1992, but according to formulaonehistory.com that result did not survive Tyrrell's disqualification in 1984.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1992-french-grand-prix/",
+     "offset": 14700,
+     "length": 159,
+     "sha256": "8aaaa520f80eeca372554267af2946cb2ff6f1fd6a33e0674e20570af794d30d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-27",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com carries the detail of the 1984 result and is named",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1992-french-grand-prix/",
+      "offset": 14700,
+      "length": 159,
+      "sha256": "8aaaa520f80eeca372554267af2946cb2ff6f1fd6a33e0674e20570af794d30d"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+      "offset": 9293,
+      "length": 367,
+      "sha256": "adc4c0c11b43de5548f719e6fa6debc73e978f6a6f0bffd07090b9b1223db681"
+     }
+    ],
+    "checker": "race-confirm-9",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

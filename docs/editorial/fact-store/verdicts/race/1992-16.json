@@ -89,35 +89,6 @@
    "checker": "race-checker-37",
    "checked_on": "2026-12-27"
   },
-  "4c5a48bee6154ab9": {
-   "en": "Senna's view was that Mansell had used his brakes to get rid of him.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/australian-gp-1992.html",
-     "offset": 1132,
-     "length": 52,
-     "sha256": "2f39c002438a9322eb2aa71834a1e19058bb4216f70fd6d67ccd904116fc9e06"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-37",
-   "checked_on": "2026-12-27"
-  },
-  "e7db29435412c68d": {
-   "en": "Either way, both were out.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/australian-gp-1992.html",
-     "offset": 1185,
-     "length": 37,
-     "sha256": "623010cf1e6e6d5ede8bfd5fbea2af24bf6f28ef01c6cca7d7eb2669994fe767"
-    }
-   ],
-   "checker": "race-checker-37",
-   "checked_on": "2026-12-27"
-  },
   "18bb3f49ed6d15c2": {
    "en": "The midfield had already had a shake-up: three cars tangled at the start, and Maurício Gugelmin, caught up in it, found a few laps later that damage to a brake line had left him with no brakes in a fast corner.",
    "verdict": "supported",
@@ -244,6 +215,22 @@
     }
    ],
    "checker": "race-checker-37",
+   "checked_on": "2026-12-27"
+  },
+  "4b0589911320ea25": {
+   "en": "A later Motor Sport article has Senna misjudging his braking for the last corner and losing the tail of the McLaren; both cars were out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/mansell-vs-senna-greatest-battles-of-the-drivers-born-to-compete",
+     "offset": 7818,
+     "length": 200,
+     "sha256": "d127336419d81f616dd70d465160bbe0364f9fc3ae79337bac53fe100cd52140"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-confirm-9",
    "checked_on": "2026-12-27"
   }
  }

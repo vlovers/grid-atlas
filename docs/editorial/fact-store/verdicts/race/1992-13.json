@@ -22,21 +22,6 @@
    "checker": "race-checker-37",
    "checked_on": "2026-12-27"
   },
-  "801f3778bc9decba": {
-   "en": "According to grandprix.com, the new champion complained that Williams had treated him badly.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/italian-gp-1992.html",
-     "offset": 1313,
-     "length": 165,
-     "sha256": "84cd0ca53e05bdd290b907d8b54e1369b5b09a10889acb518ef3a85d28c3a733"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-37",
-   "checked_on": "2026-12-27"
-  },
   "b6dbacb1995dacb1": {
    "en": "The background was a negotiation for 1993: Williams had a contract with Alain Prost already, and Mansell had no wish to share a garage with his old French rival.",
    "verdict": "supported",
@@ -167,8 +152,8 @@
    "checker": "race-checker-37",
    "checked_on": "2026-12-27"
   },
-  "c1bf20a056f2007e": {
-   "en": "There was one more exit at Monza, an unwanted one: FISA had ruled that Andrea Moda had brought the sport into disrepute, and its transporter was turned away.",
+  "0dc44a82455a512a": {
+   "en": "There was one more exit at Monza, an unwanted one: Andrea Moda had been excluded from the championship, and its transporter was turned away.",
    "verdict": "supported",
    "evidence": [
     {
@@ -176,10 +161,131 @@
      "offset": 49,
      "length": 211,
      "sha256": "623681e82d47307ed99c08dd9084e17a248a47a5427d9146597dbb49f6213a52"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1992-italian-grand-prix/",
+     "offset": 3460,
+     "length": 380,
+     "sha256": "936b37dc0356612b98f59b8824a096302a9ca20917a52441bf63f180fbf180bf"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-27",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1992.html",
+      "offset": 49,
+      "length": 211,
+      "sha256": "623681e82d47307ed99c08dd9084e17a248a47a5427d9146597dbb49f6213a52"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1992-italian-grand-prix/",
+      "offset": 3460,
+      "length": 380,
+      "sha256": "936b37dc0356612b98f59b8824a096302a9ca20917a52441bf63f180fbf180bf"
+     }
+    ],
+    "checker": "race-confirm-9",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "85a0c97b674e3ec7": {
+   "en": "He was about to read his statement when a man from the Williams marketing department rushed in and whispered that the team now accepted his terms; the champion paused, and read it all the same.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+     "offset": 847,
+     "length": 139,
+     "sha256": "0b3f85c757ca87e30e72041b77b398798e7553741a4b0ec9b3d899bcc22040f2"
+    },
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+     "offset": 987,
+     "length": 23,
+     "sha256": "71dd87133f95161e28ea17d982ce20eebb140898556a9a39a70d4740e571c8fe"
+    },
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+     "offset": 1071,
+     "length": 101,
+     "sha256": "a1547a9ad1e2031c458ca9022bfd3a822df901d692b0dcc7c9ada706d57b0c47"
+    },
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+     "offset": 1198,
+     "length": 89,
+     "sha256": "08389257bd62458f6407d051b7fc2324d17628b78b90ce63e3da1a1191322cca"
     }
    ],
    "note": "human_review",
-   "checker": "race-checker-37",
+   "checker": "race-confirm-9",
+   "checked_on": "2026-12-27"
+  },
+  "074dc83b8e9672db": {
+   "en": "A deal had been agreed before the race in Hungary, he said, and three days after it he was told that Ayrton Senna would drive for nothing and that he must take far less money.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+     "offset": 2029,
+     "length": 175,
+     "sha256": "586fd77cd9c978cd62e05926dd440dbb9572f7bab1699e63724225cf0df6639e"
+    },
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+     "offset": 2330,
+     "length": 329,
+     "sha256": "27128f4c1233270b760432c0453f91c95362f6dc701e57d91bac4d9ada179ba0"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-confirm-9",
+   "checked_on": "2026-12-27"
+  },
+  "5a75cdd5a93e0e94": {
+   "en": "Frank Williams had not yet answered in public; Motor Sport's opinion was that, by refusing the contract he was offered in May and misreading where the money was heading, Mansell had brought his plight on himself.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/features/joe-saward/news-feature-mansell-quits-f1.html",
+     "offset": 7174,
+     "length": 78,
+     "sha256": "bc3649a5ec5fe0010903f7c6b824cf9d90cbb1f68ed4fb5006170125b7a7b985"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1992/16/a-weekend-of-surprises/",
+     "offset": 2485,
+     "length": 302,
+     "sha256": "4981d3a534b4cb73ae74ab78453f10f8d4e90d030282f99c3b71814670197f2f"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-9",
+   "checked_on": "2026-12-27"
+  },
+  "7cf628d093cfb49c": {
+   "en": "Mansell himself explained it otherwise: he knew how dearly Patrese wanted to win at home, let him by and \"rode shotgun\" for him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1992/16/a-weekend-of-surprises/",
+     "offset": 1294,
+     "length": 109,
+     "sha256": "01cc4c7444bc5835c293b38995f5a2c5a899e32887bc13d2b2bc9804e1f5c50d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1992/16/a-weekend-of-surprises/",
+     "offset": 1648,
+     "length": 109,
+     "sha256": "68771631b3f870dc01fa078feedd736959dd906be6748ef7f90dbb6461703071"
+    }
+   ],
+   "checker": "race-confirm-9",
    "checked_on": "2026-12-27"
   }
  }
