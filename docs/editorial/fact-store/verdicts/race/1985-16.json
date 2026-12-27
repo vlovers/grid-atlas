@@ -259,7 +259,27 @@
    ],
    "note": "human_review",
    "checker": "race-sensitive-20",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1985/24/australian-grand-prix-5/",
+      "offset": 10833,
+      "length": 284,
+      "sha256": "ffc21c506c103504333f8179d0904c1d3cf1a7426f3fac9982b8ac9f5ec54a0c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1985.html",
+      "offset": 1557,
+      "length": 122,
+      "sha256": "a149e3672dc658f8703b8d524fdd2c882003188133c91299031c06aaf667496a"
+     }
+    ],
+    "checker": "race-confirm-4",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

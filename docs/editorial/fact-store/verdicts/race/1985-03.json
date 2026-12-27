@@ -241,7 +241,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-30",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1985.html",
+      "offset": 1725,
+      "length": 214,
+      "sha256": "bfa6a9ef379fd694bd6d30b9f108d330fcc0d674c29ba1d98f0538e0b73f6442"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/remembering-alain-prosts-first-world-championship-in-1985/",
+      "offset": 3559,
+      "length": 475,
+      "sha256": "224d4887dd8417efca4ad0a06435e9aaee21625470dc895e72132157761a1e63"
+     }
+    ],
+    "checker": "race-confirm-4",
+    "checked_on": "2026-12-27"
+   }
   },
   "28132d7100749a3e": {
    "en": "Prost was disqualified, and de Angelis inherited the race, with Boutsen moved up to second and Patrick Tambay to third.",
