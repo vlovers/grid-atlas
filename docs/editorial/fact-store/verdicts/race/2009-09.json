@@ -68,7 +68,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2009.html",
+      "offset": 2592,
+      "length": 143,
+      "sha256": "53f6178ad584eb045579b03a67d22d1e660d865b57798d8307ae8409666b3319"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2009.html",
+      "offset": 2736,
+      "length": 32,
+      "sha256": "d232206a8f83adac9aee1e91a9a66416027915d7f622c416de408721767e0ce4"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "6a4a13ba63291cba": {
    "en": "It did not matter: the Red Bull was so much faster that within a few laps he was back ahead of the Brawns, and he won.",

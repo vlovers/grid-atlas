@@ -105,7 +105,40 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 1747,
+      "length": 197,
+      "sha256": "3266c5260ce87211e7495ccba0bdbcc7c6eab9d7d87a8e64e22714966667547c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 1410,
+      "length": 237,
+      "sha256": "c531041d78f1aa15c5604d09e0e8550c8e2fc348e1dcec0c0ea6dc1d717b5e2e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 1648,
+      "length": 98,
+      "sha256": "dea1b233360bacbfc8e14c2ca040717ee551357fb87951f90fd1265adf25878a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2009-brazilian-grand-prix/",
+      "offset": 8038,
+      "length": 570,
+      "sha256": "f5d623f7cb36132c6feaae1b95f460040c3b8a917ca41f1bee25efc7882075be"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "9522a32a7f8c6691": {
    "en": "Trulli said Sutil had pushed him wider and wider until he was on the grass; Sutil said he had been hit from behind and could not even see the Toyota, whose move he called stupid.",
@@ -138,7 +171,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "both drivers' own words in the race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 2328,
+      "length": 88,
+      "sha256": "0d2440612cc8cf35d06436a2ddcca5b6bc0c8787f25c31b7949dedb136849df9"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 2417,
+      "length": 61,
+      "sha256": "7a5c43705dab1a9845d22923dcb7d8f696f2fa0ee6c96c2b50b542cf9ca306f5"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 2576,
+      "length": 108,
+      "sha256": "102597a3e972b405b3b6f9918aba85ebb21e98cbd2265851452e309c196b4789"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 2737,
+      "length": 85,
+      "sha256": "2e4ec83ffbdb6a98b3b664108e33fc4a802d62408bf8a31de7ab5ee51f1f1bb5"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "6debb4b941416d39": {
    "en": "Television showed Trulli, helmet still on, berating the German, which cost him a $10,000 fine.",
@@ -159,7 +225,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 1965,
+      "length": 175,
+      "sha256": "ce47dbc036628713e67ff115ce6f95c61321e46e52c680e0b142c2017f4bf6a6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 4883,
+      "length": 135,
+      "sha256": "333d0d4e5d97741e4adad37ca96cd20cda7506dbb7ea970eb132071787d4e98e"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "1c75850994f1e3cf": {
    "en": "In the pits McLaren released Heikki Kovalainen with the fuel hose still attached, and petrol sprayed over Kimi Räikkönen's Ferrari behind him and flashed into flame.",
@@ -186,7 +273,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 3886,
+      "length": 232,
+      "sha256": "913d5661b73ccba13b4571c6f113d0e21ec53d3e44930188541f34ebc875c112"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2009-brazilian-grand-prix/",
+      "offset": 9460,
+      "length": 138,
+      "sha256": "b173bb017d0e9a87ced79269946eb9e2cfd3bcfd29defdd5ee29898a4b8f6a14"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 4134,
+      "length": 49,
+      "sha256": "58d688612c77fd5d00a20282ddf0a703000ad8237ed3184ce8303662fb90b663"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "ea68443572ddc506": {
    "en": "Räikkönen drove through it and finished sixth, saying afterwards that his eyes were still burning.",
@@ -214,7 +327,34 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Raikkonen's own words in the race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 4184,
+      "length": 98,
+      "sha256": "fc48a8aa13eb976a342e4ce6587ef462911842c1245826c4ef49d0675b2dd6f4"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 12978,
+      "length": 215,
+      "sha256": "95c5840e31d5d0e4cecb993107987d11d55f867375479c450020d37ddb447477"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 13194,
+      "length": 55,
+      "sha256": "fc44218e7878e86832aa8231a0bcb1aca4ef43dd1aee2f25d713dd7dbe6a2d37"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "2cf13b06e69f1342": {
    "en": "Kovalainen was later given 25 seconds, and a $50,000 fine came with it.",
@@ -230,7 +370,28 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report and classification written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 4611,
+      "length": 226,
+      "sha256": "1913b4b6908a34c50990dc490fe184493bd828dbd0761cc102f12fdaf44bb8c8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 15931,
+      "length": 570,
+      "sha256": "9c6ae0d760aa6afa0479a90569c201bf6fa0fc1e200b9bb31be96c2dfbb557ba"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "dbba9673fcf57f28": {
    "en": "When the safety car left, Button stopped hedging: he bustled past Romain Grosjean and Kazuki Nakajima and was seventh by lap seven.",
@@ -261,33 +422,6 @@
      "sha256": "f8eb25608334557f6e3c660f73bc59b83282723109fbe1c13e56127e112f871f"
     }
    ],
-   "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
-  },
-  "4e08bad1dbebc90c": {
-   "en": "There he met Kamui Kobayashi, a debutant in the Toyota of the injured Timo Glock and not in the least impressed by the championship leader behind him.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
-     "offset": 5472,
-     "length": 136,
-     "sha256": "32ddfe8c6d5f92925119005503021bb7c06244fad5706ce6a756c03fa085a0d8"
-    },
-    {
-     "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
-     "offset": 5609,
-     "length": 150,
-     "sha256": "72923b5560c46148c5e7074a2ae7d872902cc3c5f456aed0c409d21a8ef5466b"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2009-brazilian-grand-prix/",
-     "offset": 3324,
-     "length": 89,
-     "sha256": "c00a87facfb2db0e5bbffc708983fa86e630cebf524c89be5819a633020ba01b"
-    }
-   ],
-   "note": "human_review",
    "checker": "race-checker-53",
    "checked_on": "2026-12-27"
   },
@@ -594,7 +728,86 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2009-brazilian-grand-prix/",
+      "offset": 3414,
+      "length": 108,
+      "sha256": "773473a2efa4302a9dd6e8e67ecbccd35ef6547bfd8d6d79487ac479ffbabb0f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 7529,
+      "length": 74,
+      "sha256": "891a3bb7734c1a8373c9825e028230f6310e4bcba0d7649a433dc6c065097e33"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 8578,
+      "length": 178,
+      "sha256": "ffdf8fc639a9fcaa88590bebd2ee7f264d4cfcbe3f768d3b70b1d30e79c3443f"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "bc40aa8950d43967": {
+   "en": "There he met Kamui Kobayashi, a debutant standing in for Timo Glock at Toyota and not in the least impressed by the championship leader behind him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+     "offset": 5472,
+     "length": 136,
+     "sha256": "32ddfe8c6d5f92925119005503021bb7c06244fad5706ce6a756c03fa085a0d8"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+     "offset": 5609,
+     "length": 150,
+     "sha256": "72923b5560c46148c5e7074a2ae7d872902cc3c5f456aed0c409d21a8ef5466b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2009-brazilian-grand-prix/",
+     "offset": 3324,
+     "length": 89,
+     "sha256": "c00a87facfb2db0e5bbffc708983fa86e630cebf524c89be5819a633020ba01b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-43",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 5472,
+      "length": 136,
+      "sha256": "32ddfe8c6d5f92925119005503021bb7c06244fad5706ce6a756c03fa085a0d8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2009.html",
+      "offset": 5609,
+      "length": 150,
+      "sha256": "72923b5560c46148c5e7074a2ae7d872902cc3c5f456aed0c409d21a8ef5466b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2009-brazilian-grand-prix/",
+      "offset": 3324,
+      "length": 89,
+      "sha256": "c00a87facfb2db0e5bbffc708983fa86e630cebf524c89be5819a633020ba01b"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

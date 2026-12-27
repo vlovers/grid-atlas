@@ -53,7 +53,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.voanews.com/a/a-13-2009-06-23-voa15-68803102/362113.html",
+      "offset": 1154,
+      "length": 182,
+      "sha256": "964e02b6652a494c3c8a5299f64eb97c3ee0ee7469f07260a2584e91b44c1a47"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2009/14/40m-budget-cap-splits-f1",
+      "offset": 1166,
+      "length": 188,
+      "sha256": "e648446a9817f737edfd27865cb5164d44cd6f6c3fc548a822dbe0d42737983f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-2009/14/40m-budget-cap-splits-f1",
+      "offset": 805,
+      "length": 170,
+      "sha256": "1c5ebc7d856d3863933e05260ebf3740f716c8958a3f05cf17cdc703ddabad3a"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "bf33989a52898067": {
    "en": "Their association, FOTA, was not bluffing: it had already opened negotiations with circuits and possible promoters.",
@@ -94,7 +120,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written at the time, August 2009 issue",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/page/august-2009/14",
+      "offset": 696,
+      "length": 83,
+      "sha256": "12c7b7e9b529ef46a2446f275ce4b8ba1de7d7fbc1e3423fdb0a10f252c8c9bc"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "d61a9d50bf713f45": {
    "en": "Mosley had also been recruiting new teams, and even that seemed to be backfiring, since several left on the waiting list now leaned towards the rebels or sat on the fence.",
@@ -290,7 +331,45 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/page/august-2009/14",
+      "offset": 261,
+      "length": 140,
+      "sha256": "af65e3644eec4c8320b5ff35e58da902aba725084e043a2e3957f3722e9e0fc9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/page/august-2009/14",
+      "offset": 402,
+      "length": 136,
+      "sha256": "e7de2b05d9072e1912d8dde615b5c494e3585db2acf74fa50ba79b15a13d428e"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/mosley-to-step-down-from-fia-as-part-of-deal-1.791464",
+      "offset": 977,
+      "length": 273,
+      "sha256": "3099b872c7bf73f5157d8e226160e2335f962041febc01dccb0de98129c2e099"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/page/august-2009/14",
+      "offset": 62,
+      "length": 198,
+      "sha256": "25b7064e36cab0c75b1b970cb4b5cd761ad9e7a0f3f5f43687daf54f409b0b13"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/mosley-to-step-down-from-fia-as-part-of-deal-1.791464",
+      "offset": 1329,
+      "length": 40,
+      "sha256": "9067596bdcc09e01b96ba7f9e5d9f15747c061cf1c6b50b7209d0e13d965dd48"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

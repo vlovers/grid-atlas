@@ -296,7 +296,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-2009/10/teams-double-diffuser-race/",
+      "offset": 271,
+      "length": 198,
+      "sha256": "4ed28c5a2c5231cdacba9295896d6120ca74be8c9e4c76ba97b9fe7089f76869"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/brawn-gp-f1s-fairytale-champions/",
+      "offset": 3490,
+      "length": 230,
+      "sha256": "95273fbaeeb154d77281e2aee4c1bc95c8763716fc08446b5a354f4ce03816e4"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "7f46a8a94a06a8eb": {
    "en": "Barrichello offered evidence of his own: \"People think that our car is only good because of the diffuser. Well that big hit from behind broke the diffuser completely!\"",
@@ -383,7 +403,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2009.html",
+      "offset": 4439,
+      "length": 44,
+      "sha256": "93120470db636c0a2d61cc0559cba227949c387c41dca852aced28b304388cee"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2009-australian-grand-prix/",
+      "offset": 10367,
+      "length": 106,
+      "sha256": "941239adef543d9e431fb96905bced1a5c18001bab25281e49c5d642d0bb712d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2009.html",
+      "offset": 4321,
+      "length": 117,
+      "sha256": "031c9274c687f27daa325a29e9cf1a3ea0e7dd2df85becd4bdd845391010d6e1"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2009.html",
+      "offset": 4923,
+      "length": 124,
+      "sha256": "e3cbcd2fbc517e26ca618a2836f5ec7309e3fd618dc3b54b261d00b5ae843907"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "3a41b547294319a5": {
    "en": "Kubica said he was already ahead and that Vettel had no realistic chance of defending; Vettel agreed the Pole was in front but said he had nowhere to go and could not stop or turn.",
@@ -410,7 +462,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "both drivers' own words in grandprix.com's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2009.html",
+      "offset": 5048,
+      "length": 56,
+      "sha256": "57cb99b3898a4e8647fc256d92422873b3061fd7c3d40b7dd4793a1812413847"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2009.html",
+      "offset": 5149,
+      "length": 133,
+      "sha256": "8519b25c194eb9144ea47308faed6e79118a19375234972dd613c9741bc09628"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2009.html",
+      "offset": 5425,
+      "length": 147,
+      "sha256": "fb1c4d914694178a8d21eee9928302fd7a3fa00fd97d2688dfd54d9e59f9c653"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "41d7504426456d79": {
    "en": "The German added that he should perhaps have let him go and taken third.",
@@ -425,7 +504,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words in the race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2009.html",
+      "offset": 5634,
+      "length": 84,
+      "sha256": "dd5b2059b3ab4bdfc4cff25f43d39d5165242f44d7b6f34ad3a228a5a8621d60"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "e0e7b8538cde3b09": {
    "en": "The stewards gave him a 10-place grid penalty for Malaysia, and a $50,000 fine for driving on followed.",
@@ -440,29 +534,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
-  },
-  "3f5b05713c3dd9da": {
-   "en": "Lewis Hamilton, the reigning champion, started 18th after a gearbox change, and Jarno Trulli started from the pit lane after both Toyotas were thrown out of qualifying for illegal rear wings.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2009-australian-grand-prix/",
-     "offset": 9423,
-     "length": 118,
-     "sha256": "aa5a8d2b08e1104193575c6c9111cee964e6c64d3861e1d1b47789aa1868348c"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2009-australian-grand-prix/",
-     "offset": 9542,
-     "length": 70,
-     "sha256": "44b30a0f4edb3f32bbbe4737b68c1796877b9edd8960f0b95e62a4e21d20b41c"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time on the stewards' penalties",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2009.html",
+      "offset": 4715,
+      "length": 159,
+      "sha256": "f278af71080225597d460abafc65ca715c151d92e9b8133e421c9f0a15fa27f4"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "64274289c9f76d89": {
    "en": "Both climbed all afternoon, and behind the final safety car Trulli, running third, went off and Hamilton got ahead, only for Trulli to be in front of him again.",
@@ -504,7 +591,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time on the stewards' penalty",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2009.html",
+      "offset": 6250,
+      "length": 203,
+      "sha256": "115eb7fda379a8f1ed3d6527566812046281d8dd1a9e74e02a0188fa60d9f2cb"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "7328a839d957f6a4": {
    "en": "Then the case was reopened, and the stewards found that Hamilton and McLaren had misled them about how Trulli had come to pass.",
@@ -525,7 +627,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2009-australian-grand-prix/",
+      "offset": 10730,
+      "length": 243,
+      "sha256": "c485f0aede8aa214db628d4e927eb9cac0ef448135a80f66a98321fc3008fa48"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/hamilton-says-he-made-huge-mistake-1.737799",
+      "offset": 570,
+      "length": 500,
+      "sha256": "c4ff9a33157fb4fb76b5c62ae9b7097411170e6159d4ad9e079232939dc7828a"
+     },
+     {
+      "url": "https://honoluluadvertiser.com/article/2009/Apr/11/br/hawaii90411007.html",
+      "offset": 2034,
+      "length": 415,
+      "sha256": "a5d0fb4fd5dc472d3b45d1adc4023b220f33128bc0d8149aff567f493afbb404"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "1afc5a5999325696": {
    "en": "According to Motor Sport, radio traffic later proved that McLaren had set out to deceive them, and Sky Sports likewise records a finding of deliberate deception against Hamilton and sporting director David Ryan.",
@@ -546,7 +674,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2010/52/nine-months-in-f1/",
+      "offset": 2013,
+      "length": 119,
+      "sha256": "2773a501530c0c7157c49f0f5b6257a98f2d843c5bb074b19ead5f7760fdaca9"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12430/5793399/f1-review-of-2009",
+      "offset": 6300,
+      "length": 343,
+      "sha256": "453df442c63a3577d77aeb7b921cd8b0775190246c282256b6871f8124b7a8d0"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "92bf5966a9c877d5": {
    "en": "Hamilton was disqualified and Trulli got third back.",
@@ -567,7 +715,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2009-australian-grand-prix/",
+      "offset": 12571,
+      "length": 192,
+      "sha256": "d65b0750fc7b4cf4efda8b6064fdbb5c68bd1fc8779f3b6db291dc7bbc89ac6b"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12430/5793399/f1-review-of-2009",
+      "offset": 6190,
+      "length": 570,
+      "sha256": "b596acbf1d0bf5e79c9e5d87c231980b5491d9aa2cf9849b550f7c74a04f48d9"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "d9cd46c03140eabb": {
    "en": "\"I'm not a liar,\" Hamilton said in Malaysia: he had made a huge mistake, he explained, but it was the team manager who had told him to withhold the information.",
@@ -600,7 +768,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report from Sepang at the time quoting Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/hamilton-says-he-made-huge-mistake-1.737799",
+      "offset": 271,
+      "length": 239,
+      "sha256": "13cca7d55758e3100e8f0ce55d27b78cab2652a32fba0366914bacf06fd7ff60"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/hamilton-says-he-made-huge-mistake-1.737799",
+      "offset": 1619,
+      "length": 183,
+      "sha256": "290bd30a35d8db14f18158d649c10480e995211ad3319e4bd4455358f6b06bcf"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "936eb3a993d19e96": {
    "en": "McLaren suspended Ryan and later admitted five charges before the World Motor Sport Council, which on 29 April gave the team a three-race ban but suspended it, citing the open and honest way team principal Martin Whitmarsh had addressed it and the change of culture he described; it would apply only if new facts emerged or the team offended again within 12 months.",
@@ -645,7 +834,46 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the World Motor Sport Council decision as published, with the Irish Times report of the suspension",
+    "evidence": [
+     {
+      "url": "https://grandprix.com/news/mclaren-decision.html",
+      "offset": 105,
+      "length": 265,
+      "sha256": "2e6bcf956b8a1145e8af24c2354a6ea4351b4728d4e71d3c7b48f4868c27da14"
+     },
+     {
+      "url": "https://grandprix.com/news/mclaren-decision.html",
+      "offset": 419,
+      "length": 278,
+      "sha256": "7732e4009a8a5ac1af56a2e910eaa5083673acd1ff187f7ac8b7237c7f26a1f6"
+     },
+     {
+      "url": "https://grandprix.com/news/mclaren-decision.html",
+      "offset": 698,
+      "length": 99,
+      "sha256": "6c22f11969899a19769ee036410cb71164d5527fcaa49b81c8c621685e8ebc5a"
+     },
+     {
+      "url": "https://grandprix.com/news/mclaren-decision.html",
+      "offset": 798,
+      "length": 189,
+      "sha256": "e4c0152059b0474cb610f97c28de74d457f4bfd6aa58a9622f52e213c264c012"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/hamilton-says-he-made-huge-mistake-1.737799",
+      "offset": 511,
+      "length": 168,
+      "sha256": "84443181e67b6411a77c7590aef6adb2ecfdb416fb583f3b8701583cccf6a088"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "201b75ed0f331b35": {
    "en": "Behind the row, Brawn had taken all 18 points a team could score from its very first race.",
@@ -681,6 +909,36 @@
    "note": "human_review",
    "checker": "race-confirm-18",
    "checked_on": "2026-12-27"
+  },
+  "ceb64ccc583f2aed": {
+   "en": "Lewis Hamilton, the reigning champion, started 18th after a gearbox change, and Jarno Trulli started from the pit lane.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2009-australian-grand-prix/",
+     "offset": 9542,
+     "length": 70,
+     "sha256": "44b30a0f4edb3f32bbbe4737b68c1796877b9edd8960f0b95e62a4e21d20b41c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-43",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a gearbox change and grid positions only; the single-publisher ruling on the wings is dropped",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2009-australian-grand-prix/",
+      "offset": 9542,
+      "length": 70,
+      "sha256": "44b30a0f4edb3f32bbbe4737b68c1796877b9edd8960f0b95e62a4e21d20b41c"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

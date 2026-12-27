@@ -94,7 +94,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2009.html",
+      "offset": 2105,
+      "length": 104,
+      "sha256": "e8638fb5eeffe7b323c2ffb7a3a9551cef254bcba66111ec6597283e66b0095e"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12430/5793399/f1-review-of-2009",
+      "offset": 4841,
+      "length": 284,
+      "sha256": "9ff5abf914dc24d66d41218162de24a0c1380a18646b85954d79865c7b3684df"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2009.html",
+      "offset": 2210,
+      "length": 159,
+      "sha256": "4209f9d7a7986a21a41f74a97e4a5fe064f37af32ee7c684e601873e2367c7d0"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "5c530e5b6c34cde6": {
    "en": "When the safety car pulled in, on the fifth lap, Räikkönen stayed close through Eau Rouge, pressed the button that releases his car's stored braking energy, and was past on the climb.",
@@ -176,7 +202,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-backmarker-brilliance-to-stand-in-stars-10-times-f1-drivers-put.K0ACeH79CgDnRTwIhis0K",
+      "offset": 6321,
+      "length": 319,
+      "sha256": "d9c933e2fc3ee3f169069880cc737acf6153d5f25f2e61534b4ccb2b306758cc"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2009-european-grand-prix/",
+      "offset": 3262,
+      "length": 378,
+      "sha256": "55dff0366ee4e52b97bc574131ce390282ae96392e57d1a0fb4d2ce0c246244c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2010/52/nine-months-in-f1/",
+      "offset": 9078,
+      "length": 302,
+      "sha256": "c4e09fa311e925b7ef54e1160181a884e81ef8c558e22a66aea5efddc471d882"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "3209f416f8b4b4c3": {
    "en": "Räikkönen's success was Ferrari's only win of 2009.",

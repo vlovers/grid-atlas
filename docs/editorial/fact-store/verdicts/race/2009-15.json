@@ -16,27 +16,6 @@
    "checker": "race-checker-53",
    "checked_on": "2026-12-27"
   },
-  "1cd829226cf4bc36": {
-   "en": "Kamui Kobayashi had stood in for the unwell Timo Glock on Friday, then Glock returned on Saturday and was injured in qualifying.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2009-japanese-grand-prix/",
-     "offset": 3342,
-     "length": 67,
-     "sha256": "2a64e040700bb3a52d4afd52d19a31cfc674b22c774e6e156392699b30bc6d39"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2009-japanese-grand-prix/",
-     "offset": 3410,
-     "length": 81,
-     "sha256": "03a85d03024999caa4db648928f859d05df323f00b9f1f7331a00776007697da"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
-  },
   "7760c0e2f48eff1e": {
    "en": "Friday's opening practice had been run in rain, an awkward first taste of Suzuka for anyone who did not already know the track.",
    "verdict": "supported",
@@ -79,6 +58,48 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-53",
    "checked_on": "2026-12-27"
+  },
+  "1fd93f06b4ab0516": {
+   "en": "According to Formula One History, Kamui Kobayashi stood in for the unwell Timo Glock on Friday, then Glock returned on Saturday and was injured in qualifying.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2009-japanese-grand-prix/",
+     "offset": 3342,
+     "length": 67,
+     "sha256": "2a64e040700bb3a52d4afd52d19a31cfc674b22c774e6e156392699b30bc6d39"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2009-japanese-grand-prix/",
+     "offset": 3410,
+     "length": 81,
+     "sha256": "03a85d03024999caa4db648928f859d05df323f00b9f1f7331a00776007697da"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-43",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2009-japanese-grand-prix/",
+      "offset": 3342,
+      "length": 67,
+      "sha256": "2a64e040700bb3a52d4afd52d19a31cfc674b22c774e6e156392699b30bc6d39"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2009-japanese-grand-prix/",
+      "offset": 3410,
+      "length": 81,
+      "sha256": "03a85d03024999caa4db648928f859d05df323f00b9f1f7331a00776007697da"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

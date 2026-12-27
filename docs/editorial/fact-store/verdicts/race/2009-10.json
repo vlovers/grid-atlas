@@ -21,7 +21,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2009-hungarian-grand-prix/",
+      "offset": 3372,
+      "length": 150,
+      "sha256": "916697df37d296844c3153c0d5fb5251985d307decf678eddac48820542577cf"
+     },
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 58,
+      "length": 160,
+      "sha256": "7a34e201df04e2c192f0bb492ca6792d905da7bf57a0da60be751dfc76a225d6"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "25fa2bb6568d0a2a": {
    "en": "In qualifying a fist-sized spring weighing about 800 grams, shed by Rubens Barrichello's Brawn, struck him on the head, and his Ferrari ran straight on into the tyre wall.",
@@ -42,7 +62,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mail and Guardian agency report written the day of the accident",
+    "evidence": [
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 219,
+      "length": 192,
+      "sha256": "2b257793d9500f7a1adb97564ebdc92f2170c5690f8c818b044db2b159b7bffa"
+     },
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 1122,
+      "length": 124,
+      "sha256": "0321094f559bedb02ae68a25eda1d45cd10f1836ff6b094396320d39fee1e229"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "b19f1636e96c3240": {
    "en": "With concussion, a damaged skull and a gash on his forehead, he underwent emergency surgery at a military hospital in Budapest and was taken into intensive care.",
@@ -69,7 +110,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mail and Guardian agency report of the day, with Ferrari's statement",
+    "evidence": [
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 58,
+      "length": 160,
+      "sha256": "7a34e201df04e2c192f0bb492ca6792d905da7bf57a0da60be751dfc76a225d6"
+     },
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 219,
+      "length": 192,
+      "sha256": "2b257793d9500f7a1adb97564ebdc92f2170c5690f8c818b044db2b159b7bffa"
+     },
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 412,
+      "length": 143,
+      "sha256": "14c03ac4f6505fb3438139e87515746fa214623c1e9bff46cf9de9fc5e23d614"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "2006144f19e6b443": {
    "en": "Sebastian Vettel summed up his handicap at the start: his Red Bull had a button on the wheel like the others, \"but nothing happens if you press it\".",
@@ -136,7 +204,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-53",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+      "offset": 1459,
+      "length": 109,
+      "sha256": "26cef2368762b1a88445155032009389caf53e3d5ee1d103daaac00e581333b7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+      "offset": 1569,
+      "length": 112,
+      "sha256": "e4e4849e798f54aeda3ca82f90ab87fc4cc21e9c7ab964f5fb7483fa9df6240b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+      "offset": 1682,
+      "length": 120,
+      "sha256": "355226fac132c417a9bda9349068fbca4fdfa59a95bfc082034824f16bbb3215"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
   },
   "0147eb4e7d0d71c3": {
    "en": "Lewis Hamilton's McLaren had the system, and on lap four he passed Mark Webber round the outside, a move he said owed little to it.",
