@@ -1,0 +1,417 @@
+{
+ "race_id": "2006-15",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "fce9bb3e0048ca09": {
+   "en": "Renault left Monza's Saturday furious: the FIA had moved Fernando Alonso from fifth on the grid to tenth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 222,
+     "length": 136,
+     "sha256": "7ebacb210b8c23b92e0d9b42fd587babab6f1e33e013a3e918b5be8035202565"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 359,
+     "length": 61,
+     "sha256": "1843fae178db7a85474ca1cb44519b39f88e3d31305833f0c30db23bb1cbf6a1"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "why": "grandprix.com and Irish Times",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+      "offset": 222,
+      "length": 136,
+      "sha256": "7ebacb210b8c23b92e0d9b42fd587babab6f1e33e013a3e918b5be8035202565"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+      "offset": 359,
+      "length": 61,
+      "sha256": "1843fae178db7a85474ca1cb44519b39f88e3d31305833f0c30db23bb1cbf6a1"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/fia-reviews-procedures-after-renault-criticism-1.1189665",
+      "offset": 0,
+      "length": 460,
+      "sha256": "a62f1cbb881f83080b99565ce1a222308179beec185ff99c270226ccac8429e6"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "92b6e6578432dffb": {
+   "en": "Felipe Massa had complained that Alonso slowed into the last corner in qualifying and cost him three tenths, and the stewards decided that he had been impeded, though not on purpose.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/news/56894/1/f1-no-longer-sport-to-me-fumes-alonso",
+     "offset": 2027,
+     "length": 166,
+     "sha256": "7f8cf17ea485fd3c62d5d89e15865eb1d560ecaf784d0a245a44b1ee52f6c990"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/fia-reviews-procedures-after-renault-criticism-1.1189665",
+     "offset": 728,
+     "length": 126,
+     "sha256": "f6fc6c22af118e15c6da9c48f444e02058d5f20cfaa1797d918fc5cbfd21ae54"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "why": "crash.net, Irish Times and RTE",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/56894/1/f1-no-longer-sport-to-me-fumes-alonso",
+      "offset": 2027,
+      "length": 166,
+      "sha256": "7f8cf17ea485fd3c62d5d89e15865eb1d560ecaf784d0a245a44b1ee52f6c990"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/fia-reviews-procedures-after-renault-criticism-1.1189665",
+      "offset": 728,
+      "length": 126,
+      "sha256": "f6fc6c22af118e15c6da9c48f444e02058d5f20cfaa1797d918fc5cbfd21ae54"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0909/208927-italiangp1",
+      "offset": 131,
+      "length": 386,
+      "sha256": "da09e3e8a7326f2ca1628fd188e806068eae8722efd016b9cf0b18351a3e2895"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "780d72035533de89": {
+   "en": "Renault showed reporters footage in which, it said, the Ferrari was never less than 100 metres behind.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/news/56894/1/f1-no-longer-sport-to-me-fumes-alonso",
+     "offset": 814,
+     "length": 194,
+     "sha256": "9a1f5ed02f7962e424cde4d4a05aef3e652dee101a73275832fde10a208f1ef3"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "why": "crash.net and Irish Times",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/56894/1/f1-no-longer-sport-to-me-fumes-alonso",
+      "offset": 814,
+      "length": 194,
+      "sha256": "9a1f5ed02f7962e424cde4d4a05aef3e652dee101a73275832fde10a208f1ef3"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/fia-reviews-procedures-after-renault-criticism-1.1189665",
+      "offset": 618,
+      "length": 356,
+      "sha256": "690b5724ec85e8da2ca0118cf6c348b88b2819dbfce4007ebf9ca30437162345"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "5f26075b7506f011": {
+   "en": "\"I don't consider any more Formula One like a sport,\" Alonso said.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/news/56894/1/f1-no-longer-sport-to-me-fumes-alonso",
+     "offset": 1680,
+     "length": 56,
+     "sha256": "1cf23e242b995672363edbb58a3d2307052ad4ceaa4f62081ce8a99ec3d60fd8"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Alonso's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/56894/1/f1-no-longer-sport-to-me-fumes-alonso",
+      "offset": 1680,
+      "length": 56,
+      "sha256": "1cf23e242b995672363edbb58a3d2307052ad4ceaa4f62081ce8a99ec3d60fd8"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "a5edd9fd55776bdb": {
+   "en": "The team called it unfair, and most of the paddock seemed to agree.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 421,
+     "length": 77,
+     "sha256": "03d78124799e96d3365801da19ae9098379d62a4f3edeac019e82bec1526a64c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+      "offset": 421,
+      "length": 77,
+      "sha256": "03d78124799e96d3365801da19ae9098379d62a4f3edeac019e82bec1526a64c"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "cd23373223caca77": {
+   "en": "The stakes were plain: Alonso arrived with 108 points and Michael Schumacher with 96.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2006-italian-grand-prix/",
+     "offset": 3023,
+     "length": 120,
+     "sha256": "21bb5eff12e1ecd2bc07755abf06c8dcdf2d63e639df3b6b61ccb98063ae372d"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "907f746ee83191a1": {
+   "en": "It was, the reporter for grandprix.com wrote, an extraordinary weekend, though not on account of the racing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 94,
+     "length": 65,
+     "sha256": "b3b7ebed37089c4edf6fd159abc81cc4bce43359051217a02ddd573d82927602"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 160,
+     "length": 61,
+     "sha256": "990b50702a351e09d69c62e98cfa15ed0a442fff7b3cbb9318e6c6c50b31ef59"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "88084bf119c1fac3": {
+   "en": "Alonso fought back through the field and got ahead of Robert Kubica as they stood in the pits together, only for his engine to fail.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 3132,
+     "length": 184,
+     "sha256": "e05c7b93888aecec7f4a20f78e63424c08c2a2e3e1ca60d763dd0f27250b8b54"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 3317,
+     "length": 50,
+     "sha256": "ed679776223762178eff68aca0bb49f941c8390ed7481e8cce0a6cd6b559da03"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 3368,
+     "length": 169,
+     "sha256": "6bb5d8a3517277189727a3019b1d516e79756d13692fc3203ca8b216d755920b"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "897d45c8004ff6c1": {
+   "en": "Massa was caught out on that oil and ruined a front tyre by locking it; the extra stop dropped him to ninth and out of the points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 3883,
+     "length": 59,
+     "sha256": "372e643ee111dcbc5db19a230a42bd6c1b60ce05747240f45a74b006468f889b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 3943,
+     "length": 200,
+     "sha256": "ba2f3e44869d04e70b2d25118dcc5b4dce80a8279af3f678d4779e2aa97686ea"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 4144,
+     "length": 63,
+     "sha256": "17aff59facddbda62cabf559161a5cb93939a4f6a7016e04ca7e61d39ed14f1b"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "c3a02fe60f004375": {
+   "en": "Schumacher won, and afterwards let it be known that 2006 would be his last season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2006-italian-grand-prix/",
+     "offset": 2005,
+     "length": 105,
+     "sha256": "93812f7d147ce9fef8398bc11795d1725dc9da3cb86e7e6450450c852e0831fa"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2006-italian-grand-prix/",
+     "offset": 11165,
+     "length": 149,
+     "sha256": "afb8bd602414f580cfe5c89a7e001c3f4c54ef0fbc74cb9e141b08bea0541c90"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "88db657289a17416": {
+   "en": "The announcement came at an emotional press conference, and the Ferrari fans who had loved the race may have gone home downcast.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/database/championships/2006-f1-world-championship/",
+     "offset": 1198,
+     "length": 163,
+     "sha256": "9b811168e40c803e356d5b4fdc336fefb8384dd5db5b3996cec2c44cf934ae13"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 4995,
+     "length": 104,
+     "sha256": "d10156be255de2acbcaef800a9f6d0e5d54d241983d7b0c61e61d19042220c58"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "0c0157707ea35b31": {
+   "en": "Alonso's lead over Schumacher had shrunk to two points, and Ferrari had passed Renault among the constructors.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 499,
+     "length": 236,
+     "sha256": "e777cc3f0b92e3436a290bda3a2620aaf12d80f9981ce4cbabc912fc23ca909e"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2006-italian-grand-prix/",
+     "offset": 11315,
+     "length": 117,
+     "sha256": "7b1255d2c9de366ebc3885b492f0633652fc39567afa2174aaad71d4fcb65333"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2006-italian-grand-prix/",
+     "offset": 11433,
+     "length": 64,
+     "sha256": "b6ad0fac870108ca0ab6bd5a37851f7ad1a0a6ff1716e792d49c2d16b6fb4c14"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "5a264db29ba1e99f": {
+   "en": "Behind the winner, Kimi Räikkönen started from pole and finished second, and Kubica, in only his third race, reached the podium.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 3368,
+     "length": 169,
+     "sha256": "6bb5d8a3517277189727a3019b1d516e79756d13692fc3203ca8b216d755920b"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "b44d86863a95ea04": {
+   "en": "BMW Sauber could have had even more: Nick Heidfeld was quick enough to hope for a high place until a drive-through for speeding in the pit lane, and still finished eighth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 3538,
+     "length": 156,
+     "sha256": "2438676d30670b81268d5442abb26e2d313f32e46d80cad8edc9c5cf1fe06016"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 3695,
+     "length": 74,
+     "sha256": "c5895219eac26490806a7e939ddd103b4f356a6984beec2c5e91842243c3eea7"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "4f0d762762a0b35f": {
+   "en": "Its people made some strong remarks, then spent the hours after the race taking them back and claiming to have been joking.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+     "offset": 736,
+     "length": 201,
+     "sha256": "e1e662680704eab7830bc80d9cf8810c7086f832d20b224a778226f80bd64fcc"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-40",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2006.html",
+      "offset": 736,
+      "length": 201,
+      "sha256": "e1e662680704eab7830bc80d9cf8810c7086f832d20b224a778226f80bd64fcc"
+     }
+    ],
+    "checker": "race-confirm-17",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

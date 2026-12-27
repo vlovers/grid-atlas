@@ -1,0 +1,408 @@
+{
+ "race_id": "2007-11",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "d0af78ed381a75a2": {
+   "en": "McLaren's drivers took first and fourth places in Hungary, and the team's share of the constructors' points was nil.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-hungarian-grand-prix/",
+     "offset": 11030,
+     "length": 149,
+     "sha256": "93b3912fdc35fea36e72231eb787ec2a5f239c6a00bb0f4c25fef9eae7fbf254"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-hungarian-grand-prix/",
+     "offset": 11292,
+     "length": 64,
+     "sha256": "0da6fc9f6b0cd99966221da18497957f79bcaa5af2a6da2910e060ca9b7ea7d4"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "finishing places and team points only, no blame stated",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2007-hungarian-grand-prix/",
+      "offset": 11030,
+      "length": 149,
+      "sha256": "93b3912fdc35fea36e72231eb787ec2a5f239c6a00bb0f4c25fef9eae7fbf254"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "1f15e894f68b95ff": {
+   "en": "The trouble began in qualifying, when Fernando Alonso waited in the pit box and Lewis Hamilton, queuing behind, lost his last flying lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.espn.com/racing/news/story?series=6&id=3153612",
+     "offset": 22671,
+     "length": 129,
+     "sha256": "af2cd4b86592dd349d5474aaa480384c4666f8cedc13577c9e21a6fcce67b1b4"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-hungarian-grand-prix/",
+     "offset": 2127,
+     "length": 114,
+     "sha256": "583f5d8a719b5accdaf6f64aeab329bbd7bdcc4304af2db4808ad12bed237ec8"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/racing/news/story?series=6&id=3153612",
+      "offset": 22671,
+      "length": 129,
+      "sha256": "af2cd4b86592dd349d5474aaa480384c4666f8cedc13577c9e21a6fcce67b1b4"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+      "offset": 755,
+      "length": 354,
+      "sha256": "59d74a0795e59f2fe97bcf1751a1ef7559f90734795fb8e625daa0c267b58899"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "83f8581882f81df8": {
+   "en": "ESPN's account is that Hamilton first disobeyed a team order by not letting Alonso go out ahead, and Alonso replied by dawdling.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.espn.com/racing/news/story?series=6&id=3153612",
+     "offset": 22506,
+     "length": 164,
+     "sha256": "299d8a7aa93e4e5ded773548d8136c6ef61b587981bc48528e220e2d48b36f87"
+    },
+    {
+     "url": "https://www.espn.com/racing/news/story?series=6&id=3153612",
+     "offset": 22671,
+     "length": 129,
+     "sha256": "af2cd4b86592dd349d5474aaa480384c4666f8cedc13577c9e21a6fcce67b1b4"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "ESPN, named in the sentence; other accounts follow",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/racing/news/story?series=6&id=3153612",
+      "offset": 22506,
+      "length": 164,
+      "sha256": "299d8a7aa93e4e5ded773548d8136c6ef61b587981bc48528e220e2d48b36f87"
+     },
+     {
+      "url": "https://www.espn.com/racing/news/story?series=6&id=3153612",
+      "offset": 22671,
+      "length": 129,
+      "sha256": "af2cd4b86592dd349d5474aaa480384c4666f8cedc13577c9e21a6fcce67b1b4"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "3826ded295e4c12c": {
+   "en": "The reporter for grandprix.com called it deliberate blocking; Motor Sport later wrote that each driver, in different ways, appeared to impede the other on purpose.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+     "offset": 990,
+     "length": 192,
+     "sha256": "ae8e02317b7b67613f0d1a0a6e731e6e5d5586a4bfbdcc8e7c4642890beceadd"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+     "offset": 9551,
+     "length": 229,
+     "sha256": "286d555ba897a8ae0fc46de8448eed6a7015e33fc7defcaa750ac4cdb584cc90"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+      "offset": 990,
+      "length": 192,
+      "sha256": "ae8e02317b7b67613f0d1a0a6e731e6e5d5586a4bfbdcc8e7c4642890beceadd"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+      "offset": 9551,
+      "length": 229,
+      "sha256": "286d555ba897a8ae0fc46de8448eed6a7015e33fc7defcaa750ac4cdb584cc90"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "1de00b7848798927": {
+   "en": "McLaren told the stewards that Alonso had been counted down so as to go out into a clear track; Alonso said he had been asking whether the right tyres were on his car, and neither explanation was accepted.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=4657",
+     "offset": 5244,
+     "length": 291,
+     "sha256": "222e6aa41cc31fd8a52cc21d4c4afdebf4579900a2fc6a0e6e1be36eda2cea87"
+    },
+    {
+     "url": "https://www.racefans.net/?p=4657",
+     "offset": 5801,
+     "length": 105,
+     "sha256": "fe6baad0b3b1c8835ea33928094097fb43e850d2d6d7bf16b4a361d936295847"
+    },
+    {
+     "url": "https://www.racefans.net/?p=4657",
+     "offset": 6876,
+     "length": 162,
+     "sha256": "b89a55a05b2299cb3560ebd5cb4dfd6a67266ae0017e8e2d39e5a5e9b37278f9"
+    },
+    {
+     "url": "https://www.racefans.net/?p=4657",
+     "offset": 7181,
+     "length": 185,
+     "sha256": "1bcb1faf22f37e9aefea068b4e6d9ec4464f61e28be4800f17d928e73d24428f"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' decision, quoted by RaceFans",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=4657",
+      "offset": 5244,
+      "length": 291,
+      "sha256": "222e6aa41cc31fd8a52cc21d4c4afdebf4579900a2fc6a0e6e1be36eda2cea87"
+     },
+     {
+      "url": "https://www.racefans.net/?p=4657",
+      "offset": 5801,
+      "length": 105,
+      "sha256": "fe6baad0b3b1c8835ea33928094097fb43e850d2d6d7bf16b4a361d936295847"
+     },
+     {
+      "url": "https://www.racefans.net/?p=4657",
+      "offset": 6876,
+      "length": 162,
+      "sha256": "b89a55a05b2299cb3560ebd5cb4dfd6a67266ae0017e8e2d39e5a5e9b37278f9"
+     },
+     {
+      "url": "https://www.racefans.net/?p=4657",
+      "offset": 7181,
+      "length": 185,
+      "sha256": "1bcb1faf22f37e9aefea068b4e6d9ec4464f61e28be4800f17d928e73d24428f"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ae890e27de7ee168": {
+   "en": "After nine hours the stewards moved Alonso from pole to sixth and barred McLaren from scoring as a team, a penalty grandprix.com found wildly excessive.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+     "offset": 1294,
+     "length": 277,
+     "sha256": "bf9d7cc5c78a55e3ca53b03018575af25024019b54a3924398c8753f5f306be3"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+      "offset": 1294,
+      "length": 277,
+      "sha256": "bf9d7cc5c78a55e3ca53b03018575af25024019b54a3924398c8753f5f306be3"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "a315b8c192e06c7b": {
+   "en": "Ferrari had its own muddle: its mechanics sent Massa out in qualifying without putting fuel in, and he started 14th.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.espn.com/racing/news/story?series=6&id=3153612",
+     "offset": 5698,
+     "length": 154,
+     "sha256": "5e3dfd92aa8fac6c701cb5d15e0a2f44750be637cf3508cefef5f4f31066d0b4"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "01f3c33899901c9e": {
+   "en": "Hamilton, who had also argued with team boss Ron Dennis, said they talked it through: \"I apologised, said it wouldn't happen again.\"",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+     "offset": 5355,
+     "length": 71,
+     "sha256": "565ab241e519c9183be6cb12ac561fa6f7d2468e61df8395c81c5cde7988b127"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+     "offset": 6739,
+     "length": 32,
+     "sha256": "55bd0dd0dd8f60c092dfb108dda2e05855ad46efb027e338a222f04fb40ecea5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+     "offset": 6895,
+     "length": 44,
+     "sha256": "3a9c37b8d3e859e59be5f8afc49ad7ee9dc26f3282403a9ad31d445806b0e338"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time, with Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+      "offset": 5355,
+      "length": 71,
+      "sha256": "565ab241e519c9183be6cb12ac561fa6f7d2468e61df8395c81c5cde7988b127"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+      "offset": 6739,
+      "length": 32,
+      "sha256": "55bd0dd0dd8f60c092dfb108dda2e05855ad46efb027e338a222f04fb40ecea5"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+      "offset": 6895,
+      "length": 44,
+      "sha256": "3a9c37b8d3e859e59be5f8afc49ad7ee9dc26f3282403a9ad31d445806b0e338"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "2420f4829927a319": {
+   "en": "Then Hamilton led from the inherited pole with Kimi Räikkönen's Ferrari pressing him to the end, and won by less than a second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-hungarian-grand-prix/",
+     "offset": 1979,
+     "length": 147,
+     "sha256": "e5bf9202edb16075a4f5251273d9a9fe5bfd5f3d6f7c74ce2264323007de1cce"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-hungarian-grand-prix/",
+     "offset": 10833,
+     "length": 98,
+     "sha256": "f1e2e8d803c623f3a56be340673610a0d180eea6afd6bc2c9bcf9e9b237f46f4"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "195004fe589b7c8d": {
+   "en": "Räikkönen found that following so closely robbed his front end of downforce, the air pressure that holds a car to the road, and could only wait for a mistake that never came.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+     "offset": 4587,
+     "length": 99,
+     "sha256": "42726fb98b4aa8b13f14dd6bef895fe5baca856f24277eb0e922deb722ac4edc"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+     "offset": 4687,
+     "length": 126,
+     "sha256": "71397fc290c55db1b95eb6490233e81fb86dac1705055f3b752235b1cd540bf8"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+     "offset": 5008,
+     "length": 135,
+     "sha256": "f10866f27ec879ec9da71a828598c9a79eb73b62e0ca8875378b3dbfd74d8fdd"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "555c5da10ed8df93": {
+   "en": "Hamilton later recalled that before the race he went round the whole team, and only one person did not wish him luck.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+     "offset": 5648,
+     "length": 167,
+     "sha256": "8ceba88666fce6dbf2ad8cb072f57c86a9ba1a976514b4f137f05e4d32cde543"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "426faa7752020fa4": {
+   "en": "His lead over Alonso grew from 2 points to 7.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2007.html",
+     "offset": 6357,
+     "length": 93,
+     "sha256": "7a92e2cd5f2834fee1d8bd9657774fc369c37a3daade79b5bdbf31d5a50bafdb"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

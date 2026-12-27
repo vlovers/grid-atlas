@@ -138,7 +138,27 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2001.html",
+      "offset": 7196,
+      "length": 75,
+      "sha256": "c83fcaf826f81e247d07acdee486e86c4216e7b046031c8084afce2dc5bd4c9d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2001-japanese-grand-prix/",
+      "offset": 10340,
+      "length": 112,
+      "sha256": "755b8d3cde9c326850344445ef1054ad84d2c38539339c14fbaa0007295bae48"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "804da1b739bd4324": {
    "en": "Second place in the standings interested Ferrari too. Rubens Barrichello was still chasing it, and the team put him on a light-fuel, three-stop plan to get up behind Michael Schumacher.",

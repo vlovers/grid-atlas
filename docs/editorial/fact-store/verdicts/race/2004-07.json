@@ -1,0 +1,153 @@
+{
+ "race_id": "2004-07",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "d6f91683657e649d": {
+   "en": "The race was meant to put the disappointment of Monaco behind Schumacher, and it did.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2004-european-grand-prix/",
+     "offset": 1989,
+     "length": 104,
+     "sha256": "111c064832413089a4076b0973e86037704a60155106523656376d67035f2ebd"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "48d47ea4abb7b30d": {
+   "en": "The afternoon itself was about as good as a team could ask for: Michael Schumacher won from pole, Rubens Barrichello was second, and it was Schumacher's sixth victory in seven races.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2004.html",
+     "offset": 299,
+     "length": 258,
+     "sha256": "4f25ba7f7cc8078ded3a2190d629220f3edbddfd0dfc58abef51f80f8f08b3ee"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2004-european-grand-prix/",
+     "offset": 12166,
+     "length": 69,
+     "sha256": "6fa03fd5b296bf3bb9e650514b97f7e58f9c2294ba8cec3aa7a423183edbb2d8"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "372d7380c0c48f1e": {
+   "en": "Ferrari came to the Nürburgring in mourning: Umberto Agnelli, the chairman of the Italian car maker Fiat, had died a few days earlier.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2004-european-grand-prix/",
+     "offset": 3226,
+     "length": 86,
+     "sha256": "c082964265abb92b8def14887eb5075f4aeb2235c25248af08ddffd2a7e2b501"
+    },
+    {
+     "url": "https://www.lalibre.be/sports/moteurs/2004/06/01/une-procession-pour-agnelli-RRLXRFOGHZBYHIETUIDYJFSVXI/",
+     "offset": 232,
+     "length": 170,
+     "sha256": "2d927d7e73c4fbd77a4969a0d88dc70d98a2c309c1552ed8e012bd044ef3eae5"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-16",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2004-european-grand-prix/",
+      "offset": 3226,
+      "length": 86,
+      "sha256": "c082964265abb92b8def14887eb5075f4aeb2235c25248af08ddffd2a7e2b501"
+     },
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2004/06/01/une-procession-pour-agnelli-RRLXRFOGHZBYHIETUIDYJFSVXI/",
+      "offset": 232,
+      "length": 170,
+      "sha256": "2d927d7e73c4fbd77a4969a0d88dc70d98a2c309c1552ed8e012bd044ef3eae5"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e9dcd7695887635c": {
+   "en": "Schumacher wore a black armband, the Ferrari drivers left the champagne unsprayed on the podium, and the one-two was dedicated to Agnelli's memory.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/news/48999/1/post-race-press-conference-european-gp-pt1",
+     "offset": 248,
+     "length": 87,
+     "sha256": "13c828cce89fa8a0040dadc48cdd3819a38c1975d6ff7938820719e7bedd10ab"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/48999/1/post-race-press-conference-european-gp-pt1",
+     "offset": 464,
+     "length": 185,
+     "sha256": "471d7842a92ff99127316af23297e436f7a7e4e78d6c9354402a2dc92c9357fa"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2004-european-grand-prix/",
+     "offset": 12377,
+     "length": 120,
+     "sha256": "0ebc18373ed06073eafb29968a955f32bfa8fb718dd4232ef9cf5d6da3105a58"
+    },
+    {
+     "url": "https://www.lalibre.be/sports/moteurs/2004/06/01/une-procession-pour-agnelli-RRLXRFOGHZBYHIETUIDYJFSVXI/",
+     "offset": 403,
+     "length": 98,
+     "sha256": "c6e23096f5c884766c0db34b03c7b16f5ea811c5a2c464e027097507a7e59f1a"
+    },
+    {
+     "url": "https://www.lalibre.be/sports/moteurs/2004/06/01/une-procession-pour-agnelli-RRLXRFOGHZBYHIETUIDYJFSVXI/",
+     "offset": 1164,
+     "length": 296,
+     "sha256": "c27b07c28e8ef21211c8151bddbe22a495aaecffdc71e5a59e68174dc2bd89c3"
+    },
+    {
+     "url": "https://www.lalibre.be/sports/moteurs/2004/06/01/une-procession-pour-agnelli-RRLXRFOGHZBYHIETUIDYJFSVXI/",
+     "offset": 1552,
+     "length": 114,
+     "sha256": "3a60f4d808eb9b8351afd57b5781a65f97f7abf140861d14d3f64620d5b784f9"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-16",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2004-european-grand-prix/",
+      "offset": 12377,
+      "length": 120,
+      "sha256": "0ebc18373ed06073eafb29968a955f32bfa8fb718dd4232ef9cf5d6da3105a58"
+     },
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2004/06/01/une-procession-pour-agnelli-RRLXRFOGHZBYHIETUIDYJFSVXI/",
+      "offset": 403,
+      "length": 98,
+      "sha256": "c6e23096f5c884766c0db34b03c7b16f5ea811c5a2c464e027097507a7e59f1a"
+     },
+     {
+      "url": "https://www.lalibre.be/sports/moteurs/2004/06/01/une-procession-pour-agnelli-RRLXRFOGHZBYHIETUIDYJFSVXI/",
+      "offset": 1552,
+      "length": 114,
+      "sha256": "3a60f4d808eb9b8351afd57b5781a65f97f7abf140861d14d3f64620d5b784f9"
+     }
+    ],
+    "checker": "race-sensitive-39",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

@@ -1,0 +1,460 @@
+{
+ "race_id": "2003-09",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "9594899aa3216556": {
+   "en": "Michael Schumacher's Ferrari was stuck in the gravel on lap 43 with its engine still running.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 4114,
+     "length": 43,
+     "sha256": "250abaf050af0d7c09a86813c4a23e10f297f5a37524273983bbf422266fdd68"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 4358,
+     "length": 365,
+     "sha256": "f35eec1e7fc23c9eefbe3c728426c02d6c60edaa05ba3c68f884b524f8086ec3"
+    }
+   ],
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "a66c91a9dd8d5c18": {
+   "en": "Three marshals pushed it back onto the track, on the grounds that it stood in a dangerous place, and they had a helper: the man who had driven up in a tractor to drag the car away for good.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 4358,
+     "length": 365,
+     "sha256": "f35eec1e7fc23c9eefbe3c728426c02d6c60edaa05ba3c68f884b524f8086ec3"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2003-european-grand-prix/",
+     "offset": 11905,
+     "length": 131,
+     "sha256": "d4f6224981b0908493d159c37f9165f24a431882f573fc62d8af2b8ad1c54f9e"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 4358,
+      "length": 365,
+      "sha256": "f35eec1e7fc23c9eefbe3c728426c02d6c60edaa05ba3c68f884b524f8086ec3"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-european-grand-prix/",
+      "offset": 11905,
+      "length": 131,
+      "sha256": "d4f6224981b0908493d159c37f9165f24a431882f573fc62d8af2b8ad1c54f9e"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "6c54a805fa02ac05": {
+   "en": "The champion rejoined sixth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 4724,
+     "length": 98,
+     "sha256": "33bcc0b45c01be0638170e47e59a434d81b34557f814369fb5c355b14bf958ed"
+    }
+   ],
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "e6c8994d62c1ddc4": {
+   "en": "He had arrived three points ahead of Kimi Räikkönen, and his trouble was a fight with Juan Pablo Montoya for second place.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 3648,
+     "length": 138,
+     "sha256": "e228acd2236c130ddfe147b01d2bcc634d23bb4c1714d165e083fbaf863a434f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "c799276519c85463": {
+   "en": "The Williams was clearly faster and, blocked on the inside, went around the outside; the cars touched and the Ferrari spun.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 3787,
+     "length": 64,
+     "sha256": "ae1861f06060a400784d3d0b1734655333ec1045e9b536a41c794dfc0f9cfd0e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 3852,
+     "length": 127,
+     "sha256": "b8a8afae2e3a00e1b02de0d2eaf899ca874a2e980fd9e4263564ec554b44dd17"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 4114,
+     "length": 43,
+     "sha256": "250abaf050af0d7c09a86813c4a23e10f297f5a37524273983bbf422266fdd68"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 3787,
+      "length": 64,
+      "sha256": "ae1861f06060a400784d3d0b1734655333ec1045e9b536a41c794dfc0f9cfd0e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 3852,
+      "length": 127,
+      "sha256": "b8a8afae2e3a00e1b02de0d2eaf899ca874a2e980fd9e4263564ec554b44dd17"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 4114,
+      "length": 43,
+      "sha256": "250abaf050af0d7c09a86813c4a23e10f297f5a37524273983bbf422266fdd68"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "d1bd7b41485c9152": {
+   "en": "\"I wasn't going to give him all the track,\" Schumacher said; he had left enough, in his view, to get round the corner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 4028,
+     "length": 42,
+     "sha256": "5ca9b4b318c7388276ecb51d697d51f27b44c1603a13f202e2123ad7832d1094"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 4071,
+     "length": 42,
+     "sha256": "73ad073fd55bfd64b46cabfb34d01b2abcc11ab1659844f9f01fb29df76b7b71"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the driver's own words in the report of the day",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 4028,
+      "length": 42,
+      "sha256": "5ca9b4b318c7388276ecb51d697d51f27b44c1603a13f202e2123ad7832d1094"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 4071,
+      "length": 42,
+      "sha256": "73ad073fd55bfd64b46cabfb34d01b2abcc11ab1659844f9f01fb29df76b7b71"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "8158651373169b1e": {
+   "en": "Montoya called it a straightforward racing incident, though he could have wished for a little more room, and the stewards took no action.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 4158,
+     "length": 67,
+     "sha256": "71995a48db94620d0950830e8d6a12a8596585cb24141bcd6dab391ab84b403e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 4302,
+     "length": 55,
+     "sha256": "b97f1538ebce9de65c4c2c4b6a7547d592d42f7ddc54e7b93ceb91751db70af1"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2003-european-grand-prix/",
+     "offset": 12037,
+     "length": 100,
+     "sha256": "fb08bcf014c7dd09b2fa13c1d957c23d397b79cc53d1de7cbc285e60185bc9fa"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the driver's own words in the report of the day",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 4158,
+      "length": 67,
+      "sha256": "71995a48db94620d0950830e8d6a12a8596585cb24141bcd6dab391ab84b403e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 4302,
+      "length": 55,
+      "sha256": "b97f1538ebce9de65c4c2c4b6a7547d592d42f7ddc54e7b93ceb91751db70af1"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-european-grand-prix/",
+      "offset": 12037,
+      "length": 100,
+      "sha256": "fb08bcf014c7dd09b2fa13c1d957c23d397b79cc53d1de7cbc285e60185bc9fa"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "1194c59e8aa77604": {
+   "en": "The day ought to have been Räikkönen's: he led from his first pole and was nearly five seconds clear when his Mercedes engine blew.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 2281,
+     "length": 55,
+     "sha256": "9bcb8be813505e4956b0f38972db27d6b14fd8ecc450f912aa6c3bfb64963ccf"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 2425,
+     "length": 233,
+     "sha256": "bbe7bd583a01e84b7a60212919f23263fb16f7f88d04a6d21dac3ddd6fa048ce"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2003-european-grand-prix/",
+     "offset": 10034,
+     "length": 94,
+     "sha256": "c27a4734dbfeece64e233d4390e9326f77bc2c8f1afee4dad3b631ccb5f4ee22"
+    }
+   ],
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "01fae08f9ddb0ab9": {
+   "en": "\"I was going to win the race easily,\" he said.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 2228,
+     "length": 36,
+     "sha256": "7caaeac94c41e2d29a41ffc0f904336f393b0ae30540cae547fc77ca4be97197"
+    }
+   ],
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "8065e41afebc48a3": {
+   "en": "Ralf Schumacher inherited the lead and won, with Montoya second, which made the defeat of Mercedes by BMW all the sweeter in the Williams garage.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 2659,
+     "length": 196,
+     "sha256": "1c2b951dba855ea62d266635ce8799c7b80d9a9432d7ef6cf666bfa0b13d0a29"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 2856,
+     "length": 103,
+     "sha256": "2c3a68f6a6c461dc9c2864546cd5ce262cafb2cd3fd6c7d708ef865607ba9468"
+    }
+   ],
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "b1fe183b70fdd3ca": {
+   "en": "Behind them David Coulthard spent the closing laps hounding Fernando Alonso until, on lap 57, the Renault braked earlier than he expected; swerving to miss it, the Scot flew into the gravel, and the stewards again saw nothing to punish.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 5655,
+     "length": 133,
+     "sha256": "a15eb818830befd78a34a83e866c30a9751de032d2f568c56d619bf778fa0965"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 5919,
+     "length": 129,
+     "sha256": "c55a0ad405267d15028a85812775187c01f911915f89161c8a9e80c9a6cf10a3"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 6049,
+     "length": 74,
+     "sha256": "d3561424156fbbcb9e178c634211562de8b72e9d4fb413530a3b7a61f5c6d5db"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 6124,
+     "length": 141,
+     "sha256": "717d20562d4496493c270adc0e15f55902a3ee5a2a67b334159499fab226ad7a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 6432,
+     "length": 24,
+     "sha256": "b202df4626fdfafb24be024cf073973bd37940e38888805d1f8c2401045c54f0"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-2003.html",
+     "offset": 6457,
+     "length": 184,
+     "sha256": "8689cd0c851a1ed04984bb28e0d2d7f4f5c957a03c932ba61c2764b25c6f2222"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report quoting the driver and the stewards' decision",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 5655,
+      "length": 133,
+      "sha256": "a15eb818830befd78a34a83e866c30a9751de032d2f568c56d619bf778fa0965"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 5919,
+      "length": 129,
+      "sha256": "c55a0ad405267d15028a85812775187c01f911915f89161c8a9e80c9a6cf10a3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 6124,
+      "length": 141,
+      "sha256": "717d20562d4496493c270adc0e15f55902a3ee5a2a67b334159499fab226ad7a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 6432,
+      "length": 24,
+      "sha256": "b202df4626fdfafb24be024cf073973bd37940e38888805d1f8c2401045c54f0"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2003.html",
+      "offset": 6457,
+      "length": 184,
+      "sha256": "8689cd0c851a1ed04984bb28e0d2d7f4f5c957a03c932ba61c2764b25c6f2222"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "d225465b9d563244": {
+   "en": "Renault put the early braking down to tyre trouble; Coulthard said he would be disappointed to think it deliberate.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/ns/ns11426.html",
+     "offset": 134,
+     "length": 268,
+     "sha256": "5673d5161727e8de533ce56f0234c6107e852e4a0c4712b2690704c8902f5137"
+    },
+    {
+     "url": "https://www.grandprix.com/ns/ns11426.html",
+     "offset": 403,
+     "length": 211,
+     "sha256": "9ceea6e080be00b5a9dcf975fc421f0cde7ebc00b88b9cf2ec606f7044f0636c"
+    },
+    {
+     "url": "https://www.grandprix.com/ns/ns11426.html",
+     "offset": 929,
+     "length": 107,
+     "sha256": "ba548cf351a8cf9391540cd579673fe630634fdbfa5f2c06bdf721d1dfd10a99"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report of the time with the team's answer and the driver's words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/ns/ns11426.html",
+      "offset": 134,
+      "length": 268,
+      "sha256": "5673d5161727e8de533ce56f0234c6107e852e4a0c4712b2690704c8902f5137"
+     },
+     {
+      "url": "https://www.grandprix.com/ns/ns11426.html",
+      "offset": 403,
+      "length": 211,
+      "sha256": "9ceea6e080be00b5a9dcf975fc421f0cde7ebc00b88b9cf2ec606f7044f0636c"
+     },
+     {
+      "url": "https://www.grandprix.com/ns/ns11426.html",
+      "offset": 929,
+      "length": 107,
+      "sha256": "ba548cf351a8cf9391540cd579673fe630634fdbfa5f2c06bdf721d1dfd10a99"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "8175a6fbcccd3895": {
+   "en": "Michael's fifth place was enough to stretch his championship lead to seven points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2003-european-grand-prix/",
+     "offset": 12401,
+     "length": 106,
+     "sha256": "c3aef9146619fcd5e0a91e6db96f099cb7686f0f35522ae77bb277d7ee840ebc"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

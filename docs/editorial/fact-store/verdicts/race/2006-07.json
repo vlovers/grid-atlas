@@ -1,0 +1,429 @@
+{
+ "race_id": "2006-07",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "6f07fde431b57c81": {
+   "en": "Michael Schumacher took Rascasse at racing speed 78 times on Sunday without a single mistake, a reporter at grandprix.com noted drily.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 715,
+     "length": 97,
+     "sha256": "5d28fb523092fbb66c7d5c491a3831fdf078d6229c60c85416523dbd1f5ae5c6"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+      "offset": 715,
+      "length": 97,
+      "sha256": "5d28fb523092fbb66c7d5c491a3831fdf078d6229c60c85416523dbd1f5ae5c6"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "850162240d2bcbee": {
+   "en": "The day before, in the dying seconds of qualifying, something had gone badly wrong there: his Ferrari stopped across the exit, the yellow flags came out and Fernando Alonso, on a faster lap, had to slow and lost it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/do-you-remember-schumacher-s-rascasse-antics-spark-outcry.3VoAv3jLGUb6nCCHqIibKu",
+     "offset": 872,
+     "length": 73,
+     "sha256": "6663b073e467ad46658c1659fdb6e5c6285f8d9d548b8ec4c9986879c8136797"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/do-you-remember-schumacher-s-rascasse-antics-spark-outcry.3VoAv3jLGUb6nCCHqIibKu",
+     "offset": 1189,
+     "length": 49,
+     "sha256": "aea532379b9c879341d904b896db6473d531bbced6120b30c1fe5affe9015962"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/do-you-remember-schumacher-s-rascasse-antics-spark-outcry.3VoAv3jLGUb6nCCHqIibKu",
+     "offset": 1239,
+     "length": 227,
+     "sha256": "9e2be8cf6e0f3bd1bbf7e7c250fd8f9f2c959f22c758d6f3a8fb9443cf376f59"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/do-you-remember-schumacher-s-rascasse-antics-spark-outcry.3VoAv3jLGUb6nCCHqIibKu",
+     "offset": 1467,
+     "length": 107,
+     "sha256": "e417f86ced02f41c3aac8ab2776b411957afe722a359fccf3e9cab11659a3fcc"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+     "offset": 364,
+     "length": 181,
+     "sha256": "22f375bc03249e0f646af8540fbc249fdab0848f0e193c6e4f1fcd83480a3052"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+     "offset": 546,
+     "length": 176,
+     "sha256": "0b300bdbf3e998299123dfe1e92ff583990418a4b8494dce04e9b94a852770cc"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "why": "formula1.com and RTE report of the day",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-schumacher-s-rascasse-antics-spark-outcry.3VoAv3jLGUb6nCCHqIibKu",
+      "offset": 1239,
+      "length": 227,
+      "sha256": "9e2be8cf6e0f3bd1bbf7e7c250fd8f9f2c959f22c758d6f3a8fb9443cf376f59"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 364,
+      "length": 181,
+      "sha256": "22f375bc03249e0f646af8540fbc249fdab0848f0e193c6e4f1fcd83480a3052"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 546,
+      "length": 176,
+      "sha256": "0b300bdbf3e998299123dfe1e92ff583990418a4b8494dce04e9b94a852770cc"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "2176d85b782912c8": {
+   "en": "More than a grid place hung on it: the Spaniard led the championship by 54 points to 39.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2006-monaco-grand-prix/",
+     "offset": 2978,
+     "length": 118,
+     "sha256": "1774534b28386613e515b130013f1895d85758669d768a09ebc48a2ad8a6588e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "3afaeaaf0782ff77": {
+   "en": "Schumacher said he had run out of road and that only the man in the car knew what was going on.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+     "offset": 1382,
+     "length": 169,
+     "sha256": "50469e65586b6627c46cfdbb158aefa290d0083bbeb7c85889fd8409234dc87f"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+     "offset": 1552,
+     "length": 99,
+     "sha256": "a99defa327b365733e526d38b54389a24102c2fab6fed11bc1eafd9f6e7975b4"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Schumacher's own words in RTE's report of the day",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 1382,
+      "length": 169,
+      "sha256": "50469e65586b6627c46cfdbb158aefa290d0083bbeb7c85889fd8409234dc87f"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 1552,
+      "length": 99,
+      "sha256": "a99defa327b365733e526d38b54389a24102c2fab6fed11bc1eafd9f6e7975b4"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "af7b27b53b537084": {
+   "en": "Renault's Flavio Briatore had no doubt: the German was \"taking everyone for a ride\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+     "offset": 1874,
+     "length": 171,
+     "sha256": "2d389c7f5788ed87a9e3478d00905bd050546188f73ce13cd5b65cd2c243f0d6"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Briatore's own words in RTE's report of the day",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 1874,
+      "length": 171,
+      "sha256": "2d389c7f5788ed87a9e3478d00905bd050546188f73ce13cd5b65cd2c243f0d6"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "2b47ff093d4aedb0": {
+   "en": "After nearly eight hours the stewards ruled that he had \"deliberately stopped his car on the circuit\" and struck out all his qualifying times.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+     "offset": 546,
+     "length": 176,
+     "sha256": "0b300bdbf3e998299123dfe1e92ff583990418a4b8494dce04e9b94a852770cc"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+     "offset": 723,
+     "length": 159,
+     "sha256": "826ed45515e8ba9f837fe5e11b03b36a8ac6b29393db6892f6f3dbf7aadad32f"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE report of the day quoting the stewards",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 546,
+      "length": 176,
+      "sha256": "0b300bdbf3e998299123dfe1e92ff583990418a4b8494dce04e9b94a852770cc"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2006/0528/205128-monaco/",
+      "offset": 723,
+      "length": 159,
+      "sha256": "826ed45515e8ba9f837fe5e11b03b36a8ac6b29393db6892f6f3dbf7aadad32f"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "2f1ad23baba4b3dc": {
+   "en": "Jean Todt of Ferrari voiced his \"great displeasure\", arguing that the officials had no evidence and had simply assumed guilt.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 1127,
+     "length": 230,
+     "sha256": "514c16c56616f13b638cc1747683bb8183f018f968b25c7e41cbdb292c783e00"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+      "offset": 1127,
+      "length": 230,
+      "sha256": "514c16c56616f13b638cc1747683bb8183f018f968b25c7e41cbdb292c783e00"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c0837ec8026e8de6": {
+   "en": "By Sunday the FIA president, Max Mosley, was saying generously that angry people sometimes say silly things.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 1650,
+     "length": 152,
+     "sha256": "8eb73b1e4f1768341c20cec16f65057527a63a46b98a94dea5e9fc302171b522"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+      "offset": 1650,
+      "length": 152,
+      "sha256": "8eb73b1e4f1768341c20cec16f65057527a63a46b98a94dea5e9fc302171b522"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "bebf66e34533f432": {
+   "en": "Sent to the back, Schumacher chose to start from the pit lane, ran one stop and climbed to fifth, setting the fastest lap on the way.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2006-monaco-grand-prix/",
+     "offset": 11162,
+     "length": 53,
+     "sha256": "d8cedb4e3ac4e8b8b81441dddcf886aec3e09f1c6053a1371c38829bcde54335"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 813,
+     "length": 60,
+     "sha256": "6f72d4b04c5f9c81c460334db838a2ab1612494e410c33462cabb35a9af65147"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 874,
+     "length": 35,
+     "sha256": "a0c60b163c2b63451f82123b9bacfbf071282651a17768cfe0bc593e43e841e5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 5712,
+     "length": 208,
+     "sha256": "2480c9f00be1a99006741cba5ad7fab6e5acaf932aab1986fd2caa7f4f3e782b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 5921,
+     "length": 88,
+     "sha256": "068d3ee3d26c8c43ae232e2ccae595f350232233e0ed21b53cd45552da741b45"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "9217dc7196d31e2e": {
+   "en": "Alonso won his first Monaco Grand Prix, while Kimi Räikkönen, who had pressed him, and Mark Webber never saw the flag.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2006-monaco-grand-prix/",
+     "offset": 1981,
+     "length": 133,
+     "sha256": "6f0c897a7b0c1eefbd6aee291fb3fea906f27e30e408d4c860e517b81bccf6be"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 4377,
+     "length": 72,
+     "sha256": "9ba5b2eba4676284d4d5d5af46a54fc8a7ffd5a311c32b1089a74175ce5e6c8e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 4450,
+     "length": 87,
+     "sha256": "2168af334c76cce12889ca1958243eb0057234b0e08c2e4f3d6ffcc75cb75527"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 4587,
+     "length": 53,
+     "sha256": "4c2fc939c18df54ddf7c54940a9d196f18aa782ca89f54f5e981a40ce87a8ab2"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "b052500b6e82a97a": {
+   "en": "Exhaust gases burned through the wiring of Mark Webber's Williams and left its rear in flames, the same trouble jammed Nico Rosberg's throttle, and Kimi Räikkönen's McLaren failed behind the safety car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 4641,
+     "length": 116,
+     "sha256": "824fe0396b2f0a6dcf2f6a260949afa9527380e29b80f6233bbc232ee2d92596"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 4794,
+     "length": 150,
+     "sha256": "60ef5bbe962e3e4b3e98908b660dbcc6aaec2e705455d01087e0690eeb6788a1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 4945,
+     "length": 100,
+     "sha256": "78d37fc0b3b6a4c84d52e52206d36918f399c9e4dc79c1922f77b28996cea31a"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "27559d04c213b576": {
+   "en": "That handed David Coulthard third place and Red Bull its first podium.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2006.html",
+     "offset": 5338,
+     "length": 136,
+     "sha256": "c42b916bac2bc95702061567c5967414624cb1a1e5720e6ce575ed95aaefaebd"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2006-monaco-grand-prix/",
+     "offset": 2115,
+     "length": 129,
+     "sha256": "94ca577f0e8d5cbcf7828bf0a6356919f667ec0e45d766bab3e7be0cbc763cd9"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2006-monaco-grand-prix/",
+     "offset": 11902,
+     "length": 86,
+     "sha256": "8aba112f94eb46e1776b351a72612a3225c1fd9a810b2e43d22bb82b4e24dbb3"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "104e4f17f60919fa": {
+   "en": "Alonso's lead over Schumacher grew from 15 points to 21.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

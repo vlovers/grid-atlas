@@ -1,0 +1,295 @@
+{
+ "race_id": "2004-16",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "aed73101acac03d9": {
+   "en": "Shanghai's new circuit, laid on marshland in 18 months for about 450 million dollars and shaped like the Chinese character \"shang\", saw the first Chinese Grand Prix end with three cars fighting for it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/information/china-shanghai-international-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL",
+     "offset": 358,
+     "length": 101,
+     "sha256": "26a9aea448961ea48f03949be32448d555757e4dceeec553850d7052a745684e"
+    },
+    {
+     "url": "https://www.formula1.com/en/information/china-shanghai-international-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL",
+     "offset": 460,
+     "length": 112,
+     "sha256": "dbc97f63d44bc67c52f9ee7a26612f65245eb96b02a208ab86039efc374e8ac8"
+    },
+    {
+     "url": "https://www.formula1.com/en/information/china-shanghai-international-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL",
+     "offset": 1004,
+     "length": 180,
+     "sha256": "dc1c2a8719aece055e54a0507bde6a3283cf64a50d39e6eee427415e7bea481f"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 418,
+     "length": 260,
+     "sha256": "f9e96d0790bc0606f01fc85aea9ba130b08cc563e4c2829c3e3a7cb5bb496529"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "circuit facts and result, no money trouble",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/information/china-shanghai-international-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL",
+      "offset": 358,
+      "length": 101,
+      "sha256": "26a9aea448961ea48f03949be32448d555757e4dceeec553850d7052a745684e"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/china-shanghai-international-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL",
+      "offset": 460,
+      "length": 112,
+      "sha256": "dbc97f63d44bc67c52f9ee7a26612f65245eb96b02a208ab86039efc374e8ac8"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/china-shanghai-international-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL",
+      "offset": 1004,
+      "length": 180,
+      "sha256": "dc1c2a8719aece055e54a0507bde6a3283cf64a50d39e6eee427415e7bea481f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+      "offset": 418,
+      "length": 260,
+      "sha256": "f9e96d0790bc0606f01fc85aea9ba130b08cc563e4c2829c3e3a7cb5bb496529"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "2682e9692fdf62ec": {
+   "en": "Rubens Barrichello won from pole under pressure from Kimi Räikkönen and Jenson Button, and the victory made certain that he would end the season second in the championship.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 418,
+     "length": 260,
+     "sha256": "f9e96d0790bc0606f01fc85aea9ba130b08cc563e4c2829c3e3a7cb5bb496529"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "33bfb6aff4567a9c": {
+   "en": "The first two stopped together on lap 12, and Barrichello then held Räikkönen behind him until the Finn's second stop on lap 27.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 2472,
+     "length": 91,
+     "sha256": "c811747e6c86f46a0466681fab6d8c05fe1b78a2fd0965f21023fdb64d45e9ca"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 2564,
+     "length": 113,
+     "sha256": "c0d89542b52691b8d2a1c160850102e7b810d8df75d1a17ba34f03fdfddd6b4b"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "057441812309fc65": {
+   "en": "At the second stops McLaren filled Räikkönen with little fuel, hoping a light car would let him jump the Ferrari.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 2678,
+     "length": 180,
+     "sha256": "1bce09a96699ac69134aed0ae6c81d835f939c4134625a7283878724c673e8b5"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "0fbecbc637db4cdc": {
+   "en": "It had not realised that Button was stopping only twice. The Finn rejoined behind the BAR and was stuck there, and when he pitted again nine laps later his chance of beating Barrichello had gone.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 2678,
+     "length": 180,
+     "sha256": "1bce09a96699ac69134aed0ae6c81d835f939c4134625a7283878724c673e8b5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 2859,
+     "length": 106,
+     "sha256": "8d6659d766a4a77f04a7cb6a34570a038516c734c82b4c94c430f62e5109086a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 2966,
+     "length": 104,
+     "sha256": "3cb0de5f7732ad2a7e116582788b11b9629884cbb835af59b2b03fdd0b66c4e0"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "b27ac125cd6e010d": {
+   "en": "\"In effect we handed second place to Jenson,\" admitted team principal Ron Dennis.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 3138,
+     "length": 52,
+     "sha256": "edbda58a509275eea5846a23122bbeaf03ae3e3d974c46bf2077ee70a5630193"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 3191,
+     "length": 45,
+     "sha256": "b145087406be46703de6c7b5846b70a75f733dca5af60ed5e0b4879d3c86e945"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "f1f27a6e03e05947": {
+   "en": "Michael Schumacher, champion already, started from the pit lane, ran into Christian Klien's Jaguar, spun on his own and had a puncture.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 1213,
+     "length": 110,
+     "sha256": "e0dabe0bf3e096b9cd5e2c8b1eeded566662068c85a33c6e18eff035f863222e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 1385,
+     "length": 135,
+     "sha256": "cfb0e642b36a8bdb6ddedf40ae407ebf4bf850e9231c30e17b731c09d26e8aa8"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 1846,
+     "length": 218,
+     "sha256": "e284b24733d0553102668fbe3d966e99619cf932a7aa2ce729c1119cdb0adf06"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "552261b3aa5fdc92": {
+   "en": "He finished 12th, a rare result for him outside the points, and took home only the fastest lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 679,
+     "length": 133,
+     "sha256": "e79636da05f9f042cb494de3740cfa3b0359715b3759149ef305e115280cb628"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 2142,
+     "length": 92,
+     "sha256": "d69f614f828dce6511bb6dca0d10516256cc54b512178d9f429b2bcbdc3692a1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 2235,
+     "length": 144,
+     "sha256": "b85d5750347edf0b5872543aca66e2db1653595e30b062c46fbc0e607ea7cf91"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "ae918f4271be273a": {
+   "en": "Further back BAR, with Takuma Sato climbing from the rear of the grid to sixth, widened its margin over Renault in the fight for second among the constructors from three points to nine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 4544,
+     "length": 338,
+     "sha256": "61c95f416619d3d3cded3729314bd680b8f0895a5ab4eb34a9ad1d5ae95fefe8"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "f04985d2f63217cd": {
+   "en": "Jacques Villeneuve, back after almost a year away to replace Trulli at Renault, was 11th, and at Minardi Baumgartner skidded in the pit lane and hit one of his own mechanics, who got off with bruises.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2004-chinese-grand-prix/",
+     "offset": 3417,
+     "length": 106,
+     "sha256": "34ff8aed9535f87a05538bbfc078824e40cbb7fa7632fcdabc38e4134dfc5f92"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2004-chinese-grand-prix/",
+     "offset": 3938,
+     "length": 173,
+     "sha256": "ab8889954cb33dd9139e5ea77425f90b4e006f021c8d9c4474b694825bd30cc3"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 4883,
+     "length": 127,
+     "sha256": "238960c435d2d4bb215e49e95ded49691df8e39bc6fa3bf4bb1c86e4bd34d552"
+    },
+    {
+     "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+     "offset": 7125,
+     "length": 165,
+     "sha256": "48ff7d7ccc1f912c67c66bcf7b19ae56a8f9503d849a2873a15856dde4d8e467"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time; the full page shows the mechanic incident is Baumgartner's",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+      "offset": 7125,
+      "length": 165,
+      "sha256": "48ff7d7ccc1f912c67c66bcf7b19ae56a8f9503d849a2873a15856dde4d8e467"
+     },
+     {
+      "url": "https://www.grandprix.com/races/chinese-gp-2004.html",
+      "offset": 4883,
+      "length": 127,
+      "sha256": "238960c435d2d4bb215e49e95ded49691df8e39bc6fa3bf4bb1c86e4bd34d552"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-chinese-grand-prix/",
+      "offset": 3417,
+      "length": 106,
+      "sha256": "34ff8aed9535f87a05538bbfc078824e40cbb7fa7632fcdabc38e4134dfc5f92"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

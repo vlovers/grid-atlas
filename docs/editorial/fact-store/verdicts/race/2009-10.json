@@ -1,0 +1,369 @@
+{
+ "race_id": "2009-10",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "73a191bb11944f3c": {
+   "en": "Only 19 cars started, because Felipe Massa was in hospital.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2009-hungarian-grand-prix/",
+     "offset": 3372,
+     "length": 150,
+     "sha256": "916697df37d296844c3153c0d5fb5251985d307decf678eddac48820542577cf"
+    },
+    {
+     "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+     "offset": 58,
+     "length": 160,
+     "sha256": "7a34e201df04e2c192f0bb492ca6792d905da7bf57a0da60be751dfc76a225d6"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-53",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2009-hungarian-grand-prix/",
+      "offset": 3372,
+      "length": 150,
+      "sha256": "916697df37d296844c3153c0d5fb5251985d307decf678eddac48820542577cf"
+     },
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 58,
+      "length": 160,
+      "sha256": "7a34e201df04e2c192f0bb492ca6792d905da7bf57a0da60be751dfc76a225d6"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "25fa2bb6568d0a2a": {
+   "en": "In qualifying a fist-sized spring weighing about 800 grams, shed by Rubens Barrichello's Brawn, struck him on the head, and his Ferrari ran straight on into the tyre wall.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+     "offset": 219,
+     "length": 192,
+     "sha256": "2b257793d9500f7a1adb97564ebdc92f2170c5690f8c818b044db2b159b7bffa"
+    },
+    {
+     "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+     "offset": 1122,
+     "length": 124,
+     "sha256": "0321094f559bedb02ae68a25eda1d45cd10f1836ff6b094396320d39fee1e229"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-53",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mail and Guardian agency report written the day of the accident",
+    "evidence": [
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 219,
+      "length": 192,
+      "sha256": "2b257793d9500f7a1adb97564ebdc92f2170c5690f8c818b044db2b159b7bffa"
+     },
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 1122,
+      "length": 124,
+      "sha256": "0321094f559bedb02ae68a25eda1d45cd10f1836ff6b094396320d39fee1e229"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "b19f1636e96c3240": {
+   "en": "With concussion, a damaged skull and a gash on his forehead, he underwent emergency surgery at a military hospital in Budapest and was taken into intensive care.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+     "offset": 58,
+     "length": 160,
+     "sha256": "7a34e201df04e2c192f0bb492ca6792d905da7bf57a0da60be751dfc76a225d6"
+    },
+    {
+     "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+     "offset": 219,
+     "length": 192,
+     "sha256": "2b257793d9500f7a1adb97564ebdc92f2170c5690f8c818b044db2b159b7bffa"
+    },
+    {
+     "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+     "offset": 412,
+     "length": 143,
+     "sha256": "14c03ac4f6505fb3438139e87515746fa214623c1e9bff46cf9de9fc5e23d614"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-53",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mail and Guardian agency report of the day, with Ferrari's statement",
+    "evidence": [
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 58,
+      "length": 160,
+      "sha256": "7a34e201df04e2c192f0bb492ca6792d905da7bf57a0da60be751dfc76a225d6"
+     },
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 219,
+      "length": 192,
+      "sha256": "2b257793d9500f7a1adb97564ebdc92f2170c5690f8c818b044db2b159b7bffa"
+     },
+     {
+      "url": "https://mg.co.za/2009-07-26-massa-in-intensive-care-after-operation/",
+      "offset": 412,
+      "length": 143,
+      "sha256": "14c03ac4f6505fb3438139e87515746fa214623c1e9bff46cf9de9fc5e23d614"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "2006144f19e6b443": {
+   "en": "Sebastian Vettel summed up his handicap at the start: his Red Bull had a button on the wheel like the others, \"but nothing happens if you press it\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 2039,
+     "length": 143,
+     "sha256": "42836e21d417af648802a71fc20656377f81ec1b83115fb0e682ffebf6adc4e0"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 2183,
+     "length": 113,
+     "sha256": "1ed786b0828a6fa64e8d20c30532c34314a8c1349d1c16a691d17a763e9458df"
+    }
+   ],
+   "checker": "race-checker-53",
+   "checked_on": "2026-12-27"
+  },
+  "f590ed8a2ca860fe": {
+   "en": "Rivals with KERS stored energy under braking and got it back as a burst of power at a touch.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 959,
+     "length": 62,
+     "sha256": "f6323fddd9b2b63010baf36478bdf713828d7e2c80f8640e64433f8e63b742d1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 2183,
+     "length": 113,
+     "sha256": "1ed786b0828a6fa64e8d20c30532c34314a8c1349d1c16a691d17a763e9458df"
+    }
+   ],
+   "checker": "race-checker-53",
+   "checked_on": "2026-12-27"
+  },
+  "c735655ac677f01a": {
+   "en": "Vettel was then hit by Kimi Räikkönen at the first corner, damaging his suspension; the stewards called the Ferrari driver's moves ordinary racing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 1459,
+     "length": 109,
+     "sha256": "26cef2368762b1a88445155032009389caf53e3d5ee1d103daaac00e581333b7"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 1569,
+     "length": 112,
+     "sha256": "e4e4849e798f54aeda3ca82f90ab87fc4cc21e9c7ab964f5fb7483fa9df6240b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 1682,
+     "length": 120,
+     "sha256": "355226fac132c417a9bda9349068fbca4fdfa59a95bfc082034824f16bbb3215"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-53",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+      "offset": 1459,
+      "length": 109,
+      "sha256": "26cef2368762b1a88445155032009389caf53e3d5ee1d103daaac00e581333b7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+      "offset": 1569,
+      "length": 112,
+      "sha256": "e4e4849e798f54aeda3ca82f90ab87fc4cc21e9c7ab964f5fb7483fa9df6240b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+      "offset": 1682,
+      "length": 120,
+      "sha256": "355226fac132c417a9bda9349068fbca4fdfa59a95bfc082034824f16bbb3215"
+     }
+    ],
+    "checker": "race-sensitive-43",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0147eb4e7d0d71c3": {
+   "en": "Lewis Hamilton's McLaren had the system, and on lap four he passed Mark Webber round the outside, a move he said owed little to it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 959,
+     "length": 62,
+     "sha256": "f6323fddd9b2b63010baf36478bdf713828d7e2c80f8640e64433f8e63b742d1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 2809,
+     "length": 131,
+     "sha256": "5a3024905af82e76c302b2c18bd7f5729e0deecfd60eeeff063d4a0b52457008"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 2941,
+     "length": 77,
+     "sha256": "171f99d2641d242a44d79b6030ca61055a8a7c01a771198be1badf3ca61a86c1"
+    }
+   ],
+   "checker": "race-checker-53",
+   "checked_on": "2026-12-27"
+  },
+  "26ec4af00cee11f9": {
+   "en": "Fernando Alonso led from pole on a light load, but at his early stop the right front wheel was not properly secured, came off on his out-lap and left his Renault to retire.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 629,
+     "length": 162,
+     "sha256": "291e074b6340c9d82a24adea26fec28101d5820fcf81632fefca86d884549be5"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2009-hungarian-grand-prix/",
+     "offset": 9643,
+     "length": 103,
+     "sha256": "dadf203ba3b22bd3e159d96289a4f0237edbe95f66d7bb9a436e429021998433"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2009-hungarian-grand-prix/",
+     "offset": 9747,
+     "length": 112,
+     "sha256": "c54440a97a5d0f109e88260c7937ec3da7ed420d36b0ffd9aefab40f1c1dc392"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-53",
+   "checked_on": "2026-12-27"
+  },
+  "f508f288df8ed9a8": {
+   "en": "Hamilton then won comfortably from Räikkönen, his first victory since China the year before, and the first for a car with KERS.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2009-hungarian-grand-prix/",
+     "offset": 9860,
+     "length": 99,
+     "sha256": "7908bd48183a35e59c637a30e0e120c75629b9b17b68db38fddde3e88468e239"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2009-hungarian-grand-prix/",
+     "offset": 10200,
+     "length": 118,
+     "sha256": "ed3b2ffe9301dce494df6108cb53d816afb6c1e07b1cc8f9b5993ead76c6eea9"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 10661,
+     "length": 139,
+     "sha256": "fdd5e7f748f715f93cde974740dfb9c54d02d15197c529df3f35087ad3660221"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2009-hungarian-grand-prix/",
+     "offset": 1983,
+     "length": 128,
+     "sha256": "4764c64f478e45c7d86182e24ce020e1aa8c101878468d84c2ddf469ef592e5b"
+    }
+   ],
+   "checker": "race-checker-53",
+   "checked_on": "2026-12-27"
+  },
+  "3f4021176e7ce0f3": {
+   "en": "That capped a long climb for McLaren, whose car had not been competitive with the Brawns and Red Bulls earlier in the year.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 111,
+     "length": 182,
+     "sha256": "1bc260767bf9a019ff42f97f231f207a138a72f3b8626340bd9046c59ed31740"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 368,
+     "length": 63,
+     "sha256": "e925f5541e22477499036eb27fd087b95bce492f4d6f630ae2533d69f8326998"
+    }
+   ],
+   "checker": "race-checker-53",
+   "checked_on": "2026-12-27"
+  },
+  "4b199e076d7cc15f": {
+   "en": "At the other end of the field Jaime Alguersuari, then the youngest driver ever to start a Grand Prix, finished his first race despite never having driven a lap in a Formula 1 car before that weekend.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2009-hungarian-grand-prix/",
+     "offset": 3254,
+     "length": 117,
+     "sha256": "e9da9e54c5be49a6735288d5b2123bab9cc840ca6983be4c59d585f82ab39a6c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 10424,
+     "length": 92,
+     "sha256": "40dc10e60273bee2283c1e9690ba9cd85f103e8047bee9f13eff43d589f3913d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2009.html",
+     "offset": 9729,
+     "length": 101,
+     "sha256": "1a746aef70ed5e899abfb68366e5f2cf7004cd0f4980c2c7ea9089b58d0f6f42"
+    }
+   ],
+   "checker": "race-checker-53",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

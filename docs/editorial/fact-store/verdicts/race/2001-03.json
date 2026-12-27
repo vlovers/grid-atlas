@@ -96,7 +96,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+      "offset": 11097,
+      "length": 130,
+      "sha256": "65d22bcba0f1595af78a7e728b068c9032674e0e9a8c67cd499f2a9803907169"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+      "offset": 11228,
+      "length": 274,
+      "sha256": "c4bce197323bd20aecb39c36fb1714d5854f6be554c4b3fb5c747f09d6fce50b"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "54734c81ddf6e23e": {
    "en": "The safety car came out for a lap, and Montoya, who knew such restarts well from American Champ Car racing, used that experience and BMW's power to force his way past Schumacher into the Senna S.",
@@ -252,7 +273,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-45",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+      "offset": 15771,
+      "length": 278,
+      "sha256": "40faef288aebad44b8d4e7be43314cf1f7efe4890731297294e0e50158a8cf82"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/features/2015/11/do-you-remember_-montoyas-muscular-pass-on-schumacher.html",
+      "offset": 1946,
+      "length": 451,
+      "sha256": "52045986f424ea6ec15deab1f5c03795f82c00238358433cd44915e81a4fcfb8"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
   },
   "5a6b4617d12badfa": {
    "en": "The Colombian took it remarkably well. It had been about to become one of the best days of his life, he said, and better things would come.",

@@ -1,0 +1,379 @@
+{
+ "race_id": "2010-07",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "5022cfc1622d7c56": {
+   "en": "Red Bull's two drivers collided while running first and second, and within a few laps McLaren's pit wall was watching its own pair do almost the same.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 93,
+     "length": 193,
+     "sha256": "3ffd5862012381744a770e9742d8ab99cf856bfaa79659d00b88bed6aca4e59c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 4330,
+     "length": 100,
+     "sha256": "e4ad6c1f8196eb4d86752c45b2183973bb04b4fd946656bdbe73614ff2b72305"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 4431,
+     "length": 237,
+     "sha256": "570b26c2c9a6bb8bc5372d8ba7f04126ad29a84812065f4d0d4bf2220dc126ba"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 93,
+      "length": 193,
+      "sha256": "3ffd5862012381744a770e9742d8ab99cf856bfaa79659d00b88bed6aca4e59c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 4431,
+      "length": 237,
+      "sha256": "570b26c2c9a6bb8bc5372d8ba7f04126ad29a84812065f4d0d4bf2220dc126ba"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "efa3a0ff68a25edc": {
+   "en": "Webber and Vettel had arrived level at the top of the championship on 78 points each, with Fernando Alonso on 75 and Button on 70.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "34602edafd46e23b": {
+   "en": "The first blow came on lap 40, when Sebastian Vettel drew alongside Mark Webber on the left.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 2097,
+     "length": 36,
+     "sha256": "8b270235db3707138a36197e1596b07fc932fd872ac77b662f33782a80b98d7e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 2963,
+     "length": 143,
+     "sha256": "7e060ab058e6896b35af751265c1b9e0871826de5f01e215bdeee486c91e3d90"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "3aa8fc6f81e7cabd": {
+   "en": "Webber held a straight line, and Vettel, keen to get off the dirty side of the road before braking, moved across.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 2963,
+     "length": 143,
+     "sha256": "7e060ab058e6896b35af751265c1b9e0871826de5f01e215bdeee486c91e3d90"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 3107,
+     "length": 118,
+     "sha256": "d01255362b48a054b07f6a1c559bf213a58567fa536fa1ffcd60a7aeaf0c2c3e"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 2963,
+      "length": 143,
+      "sha256": "7e060ab058e6896b35af751265c1b9e0871826de5f01e215bdeee486c91e3d90"
+     },
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 3107,
+      "length": 118,
+      "sha256": "d01255362b48a054b07f6a1c559bf213a58567fa536fa1ffcd60a7aeaf0c2c3e"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "33452e05a2f5d478": {
+   "en": "Vettel said he had been ahead and focused on his braking point; Webber said it looked as though the other car had turned sharply right into him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/news/red-bull-pair-point-fingers-at-each-other-1.1246470",
+     "offset": 1002,
+     "length": 167,
+     "sha256": "8ed1346b197ae88f709e92700aa905363df7dc8e4b1fd15b4f550b2c352c7981"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/red-bull-pair-point-fingers-at-each-other-1.1246470",
+     "offset": 1889,
+     "length": 43,
+     "sha256": "4177dd1091bdebd9bf00a33c6fde540ffd2bdf2e8389476da436f22b8c72b4da"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/red-bull-pair-point-fingers-at-each-other-1.1246470",
+     "offset": 1933,
+     "length": 73,
+     "sha256": "e7d437f12eeb3b71980cdce9cf4b3c3ec5d1d61aaf2df397f22de75b6cbeb790"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the drivers' own words at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/red-bull-pair-point-fingers-at-each-other-1.1246470",
+      "offset": 1002,
+      "length": 167,
+      "sha256": "8ed1346b197ae88f709e92700aa905363df7dc8e4b1fd15b4f550b2c352c7981"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/red-bull-pair-point-fingers-at-each-other-1.1246470",
+      "offset": 1889,
+      "length": 43,
+      "sha256": "4177dd1091bdebd9bf00a33c6fde540ffd2bdf2e8389476da436f22b8c72b4da"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/red-bull-pair-point-fingers-at-each-other-1.1246470",
+      "offset": 1933,
+      "length": 73,
+      "sha256": "e7d437f12eeb3b71980cdce9cf4b3c3ec5d1d61aaf2df397f22de75b6cbeb790"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "7d022e64d6234b82": {
+   "en": "Team principal Christian Horner's first verdict was that both were at fault.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 3544,
+     "length": 63,
+     "sha256": "4af676240afcf622e1e1d21cdc3ff944150cd66902db91526324ce87ab43542f"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 3608,
+     "length": 78,
+     "sha256": "274c72fbc8739ff87011e1cfa896154b76db154ff8f0dfaadf2669ceb0770eb6"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 3845,
+     "length": 31,
+     "sha256": "318e9f4938eace568d69fd325e1486fde897b968a4394de8ff09abd2216b1ddd"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's own words in a report at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 3845,
+      "length": 31,
+      "sha256": "318e9f4938eace568d69fd325e1486fde897b968a4394de8ff09abd2216b1ddd"
+     },
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 3608,
+      "length": 78,
+      "sha256": "274c72fbc8739ff87011e1cfa896154b76db154ff8f0dfaadf2669ceb0770eb6"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "aebee35b14c5be22": {
+   "en": "A week and a half later he said that the team had been wrong to blame Webber.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://crash.net/f1/news/160488/1/horner-red-bull-was-wrong-to-blame-webber",
+     "offset": 142,
+     "length": 328,
+     "sha256": "136fcf301c83fc2c495f5e6ca99ee1695f30d9735810b85eecbe1b53b871647a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "crash.net report at the time of Horner's concession",
+    "evidence": [
+     {
+      "url": "https://crash.net/f1/news/160488/1/horner-red-bull-was-wrong-to-blame-webber",
+      "offset": 142,
+      "length": 328,
+      "sha256": "136fcf301c83fc2c495f5e6ca99ee1695f30d9735810b85eecbe1b53b871647a"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "d1c4128504e7f7cf": {
+   "en": "The gift left Lewis Hamilton leading Jenson Button, and with 10 laps to go Button passed him into Turn 12, the big braking point after the back straight.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 4078,
+     "length": 88,
+     "sha256": "d0b365e2fd83c53057953a299303f6376d413e41761e5df41f11298e3aa0347a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 4167,
+     "length": 84,
+     "sha256": "3abf048b4c4f85430acfc80392e9307e1d526962cd082d0cca1265e37b1fd92a"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "3f396ebf8a6c2f7f": {
+   "en": "They ran side by side through the last corners, Button crossed the line in front, and Hamilton, with a better exit, cut back inside him into the first corner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 4252,
+     "length": 77,
+     "sha256": "2378fd0b00b918ec1e3720f5cfe64bbaf2f9b13a2f31cd720de6983f9f279654"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 4330,
+     "length": 100,
+     "sha256": "e4ad6c1f8196eb4d86752c45b2183973bb04b4fd946656bdbe73614ff2b72305"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "6420e22c9785e230": {
+   "en": "Both soon heard the same message: save fuel and look after the tyres.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 4431,
+     "length": 237,
+     "sha256": "570b26c2c9a6bb8bc5372d8ba7f04126ad29a84812065f4d0d4bf2220dc126ba"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "radio instruction, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+      "offset": 4431,
+      "length": 237,
+      "sha256": "570b26c2c9a6bb8bc5372d8ba7f04126ad29a84812065f4d0d4bf2220dc126ba"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e749ef4763db41b8": {
+   "en": "Hamilton won, McLaren edged past Red Bull in the teams' table, and Ferrari, celebrating its 800th Grand Prix, could manage only seventh and eighth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 433,
+     "length": 107,
+     "sha256": "ac826fcac7725a42f4110381ae09e6afd10173409f4072381347ffc7a94288ed"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 5268,
+     "length": 94,
+     "sha256": "43eea3180e5f45be7305b2fe31f42701dc0a2e338592b08ecfc769e336e9125e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 5363,
+     "length": 192,
+     "sha256": "7d063450fb8cfc2e1816f28d0eaae7c7a3fc7b64d88c53e0c2d6a90c6484d419"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "6373cf59791bebf9": {
+   "en": "Webber recovered to third with a new nose and, with Vettel scoring nothing, left Turkey still on top of the drivers' standings.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 3928,
+     "length": 149,
+     "sha256": "93a53b813a22df0f916aa389fd659e1260db4786376cb5dd8b13a8c34596c8ff"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 4836,
+     "length": 139,
+     "sha256": "d998727590dd02992b2fc70739c87699e6da8cf73fac52b3d7eb9a04713e81d5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/turkish-gp-2010.html",
+     "offset": 4976,
+     "length": 98,
+     "sha256": "b7f9b1692bf93527bb23103461d3f826d7621b0d9a44550f26585e611b7f6c5c"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

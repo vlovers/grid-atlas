@@ -1,0 +1,97 @@
+{
+ "race_id": "2007-04",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "a40d1b4edc8c869b": {
+   "en": "Fire flared from Felipe Massa's Ferrari as he accelerated out of his pit stop in Spain, and the man in the cockpit did not even notice.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2007.html",
+     "offset": 3621,
+     "length": 136,
+     "sha256": "072e3a431aab3eb80a6d9912ae3e5b27ab10e324a7bc60a653cbce6d067cd764"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-spanish-grand-prix/",
+     "offset": 10085,
+     "length": 85,
+     "sha256": "9f84f27d7ab9f491216ce1a119a53ec6cc7343e01304b79645fc040cda839368"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "49b7eda2a2dd0049": {
+   "en": "It made striking television and nothing more: the flash was brief, and Massa carried on towards victory.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2007.html",
+     "offset": 3621,
+     "length": 136,
+     "sha256": "072e3a431aab3eb80a6d9912ae3e5b27ab10e324a7bc60a653cbce6d067cd764"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-spanish-grand-prix/",
+     "offset": 10085,
+     "length": 85,
+     "sha256": "9f84f27d7ab9f491216ce1a119a53ec6cc7343e01304b79645fc040cda839368"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "232754a13933c844": {
+   "en": "Massa's harder moment had come at the first corner, where Fernando Alonso attacked round the outside: the cars touched, and the McLaren went across the gravel.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-spanish-grand-prix/",
+     "offset": 9794,
+     "length": 187,
+     "sha256": "3edf7bad06ac7df6959cd3ac2f4dd51973f422e80ff5a7bc9fff41d7f63d77f5"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "contact between cars, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2007-spanish-grand-prix/",
+      "offset": 9794,
+      "length": 187,
+      "sha256": "3edf7bad06ac7df6959cd3ac2f4dd51973f422e80ff5a7bc9fff41d7f63d77f5"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "1ffcedb43fc221e5": {
+   "en": "Lewis Hamilton slipped through into second place, and that evening he led the championship as the youngest driver ever to do so, taking the record from Bruce McLaren.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-spanish-grand-prix/",
+     "offset": 9982,
+     "length": 102,
+     "sha256": "194b031067a299261ca8140e7058551bd668033b164477a35af39cf897fc0c20"
+    },
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2007.html",
+     "offset": 4226,
+     "length": 199,
+     "sha256": "261d118c935de7c15f0442ab334393d1b1dfb9f495ac004875f268528fdfbe8a"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

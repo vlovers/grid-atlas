@@ -1,0 +1,279 @@
+{
+ "race_id": "2007-09",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "4b4219b165dfb9c0": {
+   "en": "Lewis Hamilton was in his pit box, in first gear, watching the lollipop, the sign on a stick that holds a driver until the work is done, when he thought he saw it move.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 1477,
+     "length": 150,
+     "sha256": "9a990a58ae5334e95782773d6dd602d9e5225f041b6a678ff92b84b187e4050b"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "6bfa03bf576c7062": {
+   "en": "He let the clutch out too early, then braked when he realised that the refuelling hose was still attached.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 1477,
+     "length": 150,
+     "sha256": "9a990a58ae5334e95782773d6dd602d9e5225f041b6a678ff92b84b187e4050b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 1628,
+     "length": 102,
+     "sha256": "f51b754c6ae7975ad59a6b9a213daf9f707a2c066cf83706687113539ebba1fb"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "ded9b5c5b466ac80": {
+   "en": "The fumble cost him time at Silverstone, in front of a home crowd that had seen him take pole.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 102,
+     "length": 176,
+     "sha256": "a0df7c73f5ddb20c71635fd01dfd5a1bd1cbc3e71b26dea1ba247119a668dff1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 1396,
+     "length": 66,
+     "sha256": "d38e0c7f96b4069d2f1cd2211a339b9ebf5069058003271068fe495a62672e2a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-british-grand-prix/",
+     "offset": 2087,
+     "length": 131,
+     "sha256": "4fdbaadb91bfa4c4ef3c82d9d3d1ad8f28321386525e025883cea422351d1053"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "81b7c519642d5086": {
+   "en": "McLaren had come to Silverstone under a cloud: news of a suspected leak of Ferrari material to a McLaren employee had broken on the Monday, four days before practice.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+     "offset": 3629,
+     "length": 660,
+     "sha256": "4614eda2057aa96b9ee4d272995a44e977ec2b27273888e766165b6d887af39d"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, written in November 2007",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+      "offset": 3629,
+      "length": 660,
+      "sha256": "4614eda2057aa96b9ee4d272995a44e977ec2b27273888e766165b6d887af39d"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "3e4f78240760c886": {
+   "en": "The fumbled stop was not the whole story: he had pitted as early as lap 16, and on a set-up he later called a mistake he could not match the two men ahead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 1022,
+     "length": 111,
+     "sha256": "44506b6f04b6801ca10a4acebeac3658c81abcbfffca2026f3cd47beaad8f68d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 1396,
+     "length": 66,
+     "sha256": "d38e0c7f96b4069d2f1cd2211a339b9ebf5069058003271068fe495a62672e2a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 2919,
+     "length": 124,
+     "sha256": "34db4a605d1278f154c007cf253cc0f5773ccb48878cfa5476a3ca66fc827745"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 3044,
+     "length": 87,
+     "sha256": "9d411936986f2d64d0d53ea8be3cb25ed712f91c92e842a74e8a6ebdb94e0318"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "9dbcbd80c946fb3b": {
+   "en": "Kimi Räikkönen won by staying out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-british-grand-prix/",
+     "offset": 1994,
+     "length": 92,
+     "sha256": "12d04fe9d26a3a5de546008ff032fa576ebb50cd518f3bdc53d98fc07cfbab0a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-british-grand-prix/",
+     "offset": 10123,
+     "length": 111,
+     "sha256": "61c35c4effbaae4600c6e1a2a21643de0871e663671eb68923e1262d4fc51eba"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "60c96d2cd68c98d3": {
+   "en": "From the start he had sat on Hamilton's tail, looking after his tyres and saving a little fuel.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 609,
+     "length": 118,
+     "sha256": "bad516a2e3d8fde96de961632361ec9d47fbb9c8e0b4ad8b4a5b6f0c8bccfb29"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 728,
+     "length": 87,
+     "sha256": "d3cffc2636fc72ad18963e641ed018721d91e09a07c0e496abe0dc00cd665e85"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 1872,
+     "length": 125,
+     "sha256": "484c78831e49f66defcc3eac410cff825866aa4c6f1e4faf1461a30972c98b68"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "4b3a30f1ad7efa8f": {
+   "en": "Fernando Alonso took over the lead, but at his first stop he had taken on only a light load of fuel, hoping to build a gap and stay ahead at the second stops, so he was due in again early.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 1134,
+     "length": 79,
+     "sha256": "f4f4d166111ae66fc8e30bdfe4b65f057348738afeaf372dca3b8a1763c112d6"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 1214,
+     "length": 164,
+     "sha256": "111c14f5e754c24d0f0bf809c69b435e609810e9fa7a0a22d6dcc3e452532808"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 1731,
+     "length": 140,
+     "sha256": "2cdc19f0cfad17de4a343779f9a7f4528a440645bebf917fef1112ab69c2e08c"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "6174c1d2cd583b16": {
+   "en": "The Ferrari ran six laps longer, used the clear road and came out in front.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 1731,
+     "length": 140,
+     "sha256": "2cdc19f0cfad17de4a343779f9a7f4528a440645bebf917fef1112ab69c2e08c"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-british-grand-prix/",
+     "offset": 10123,
+     "length": 111,
+     "sha256": "61c35c4effbaae4600c6e1a2a21643de0871e663671eb68923e1262d4fc51eba"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "61bed006ace3074d": {
+   "en": "Massa had stalled on the grid and started from the pit lane, yet came back to fifth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 468,
+     "length": 94,
+     "sha256": "bbbbd6763a88e13cf11fb3617ac87716c6c10d11519c24bb1d579e873663a3c9"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 563,
+     "length": 45,
+     "sha256": "fbb613f049f830ff7efb9433a15498433bcf0e103dfe1651e2832e5397f37cc0"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-2007.html",
+     "offset": 2105,
+     "length": 169,
+     "sha256": "2e3c4aff027f79a4c955d408760edfe83811be682ed81e71fa51e338ac8a8d6c"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "1a2406606752ec1d": {
+   "en": "It was Ferrari's second win in a row, with Hamilton still 12 points ahead of Alonso in the standings.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-british-grand-prix/",
+     "offset": 10632,
+     "length": 143,
+     "sha256": "fcc8b38b0f44305903d33085ceec459c4d6d326bf3528cdd9f405a2996f09a21"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "450a6dd44f7fc91c": {
+   "en": "Hamilton, third, had at least made it to the podium for the ninth time in his nine races.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-british-grand-prix/",
+     "offset": 10401,
+     "length": 120,
+     "sha256": "684eb50ee7fde548ea992544fe38b0a9e57f19e5396276af3d1e661fb10f64ac"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  }
+ }
+}
