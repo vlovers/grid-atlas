@@ -146,38 +146,6 @@
    "checker": "race-checker-43",
    "checked_on": "2026-12-27"
   },
-  "a6e066c1aa254151": {
-   "en": "Mika Häkkinen dived in for wet tyres, the grooved rubber that clears water away, only for the shower to stop, and had to come back for dry ones. In the confusion Eddie Irvine sat in the Ferrari pit with three wheels on his car.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
-     "offset": 2979,
-     "length": 160,
-     "sha256": "586dcb99a4a233e3ee41d1d499cc22e6f92e256f34667c260d88b2a0e903f7cf"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
-     "offset": 3140,
-     "length": 73,
-     "sha256": "c714a85d51460a7ac6ee5c1e2713ae22d989a094306f5d3c4ac270262748052b"
-    },
-    {
-     "url": "https://www.grandprix.com/races/european-gp-1999.html",
-     "offset": 998,
-     "length": 96,
-     "sha256": "f7ee99a4bdcb44647d7979283d02aa89eee8e1e6ce5e71c40d3e49b91a27940b"
-    },
-    {
-     "url": "https://www.grandprix.com/races/european-gp-1999.html",
-     "offset": 1254,
-     "length": 173,
-     "sha256": "043bd174d7d073c747c78c0d53efc968d2e10555056128bbaefd10577382f670"
-    }
-   ],
-   "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
-  },
   "918ac0187b7eae71": {
    "en": "Herbert stayed out. He finally took wets on lap 35, pulling away from his pit exactly when the sky gave way.",
    "verdict": "supported",
@@ -193,26 +161,6 @@
      "offset": 3875,
      "length": 160,
      "sha256": "e193a7261ff9c13a6cb19d5250b28c72887abdd0a1bfb8508020c8881660dc41"
-    }
-   ],
-   "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
-  },
-  "831c383f86c464e1": {
-   "en": "By then the man to beat had gone. Heinz-Harald Frentzen had started from pole, after a perfectly timed switch to slicks in qualifying, and was leading his home race.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
-     "offset": 1930,
-     "length": 194,
-     "sha256": "836d188afd078eebd4a3e49385a72583c1a8326905c148ac0df3e0ff3a5150b8"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
-     "offset": 3418,
-     "length": 131,
-     "sha256": "1f645e1fbfb17550f86eac5d91031d8eb40a93cabdfc22b3577c6d7e65382b15"
     }
    ],
    "checker": "race-checker-43",
@@ -335,20 +283,6 @@
      "offset": 1600,
      "length": 188,
      "sha256": "3c5bb3c8aae2611566ab5fc55bb8af06bd3ff3cedd8ce0b452d940c53d829a55"
-    }
-   ],
-   "checker": "race-checker-43",
-   "checked_on": "2026-12-27"
-  },
-  "dad4eacaa64fc453": {
-   "en": "Barrichello, for his part, had lost time by staying on slicks.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
-     "offset": 1469,
-     "length": 237,
-     "sha256": "0c51efbcc56e04df3cb192473da400f84a92bec62e93a6d03e8ea392a5e4d094"
     }
    ],
    "checker": "race-checker-43",
@@ -588,7 +522,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "formulaonehistory.com",
+    "why": "formulaonehistory.com, named in the sentence",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/1999-european-grand-prix/",
@@ -609,9 +543,75 @@
       "sha256": "912980bea9ab00411691bd35ee01d306a040cd0ef449076d5fe89ae2c771ba0a"
      }
     ],
-    "checker": "race-confirm-14",
+    "checker": "race-sensitive-34",
     "checked_on": "2026-12-27"
    }
+  },
+  "e3768da0f58ad433": {
+   "en": "Mika Häkkinen dived in for wet tyres, only for the shower to stop, and had to come back for dry ones. In the confusion Eddie Irvine sat in the Ferrari pit with three wheels on his car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
+     "offset": 2979,
+     "length": 160,
+     "sha256": "586dcb99a4a233e3ee41d1d499cc22e6f92e256f34667c260d88b2a0e903f7cf"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
+     "offset": 3140,
+     "length": 73,
+     "sha256": "c714a85d51460a7ac6ee5c1e2713ae22d989a094306f5d3c4ac270262748052b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-1999.html",
+     "offset": 998,
+     "length": 96,
+     "sha256": "f7ee99a4bdcb44647d7979283d02aa89eee8e1e6ce5e71c40d3e49b91a27940b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/european-gp-1999.html",
+     "offset": 1254,
+     "length": 173,
+     "sha256": "043bd174d7d073c747c78c0d53efc968d2e10555056128bbaefd10577382f670"
+    }
+   ],
+   "checker": "race-sensitive-34",
+   "checked_on": "2026-12-27"
+  },
+  "2f4083941f3d8684": {
+   "en": "By then the man to beat had gone. Heinz-Harald Frentzen had started from pole, after a perfectly timed switch to dry tyres in qualifying, and was leading his home race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
+     "offset": 1930,
+     "length": 194,
+     "sha256": "836d188afd078eebd4a3e49385a72583c1a8326905c148ac0df3e0ff3a5150b8"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB",
+     "offset": 3418,
+     "length": 131,
+     "sha256": "1f645e1fbfb17550f86eac5d91031d8eb40a93cabdfc22b3577c6d7e65382b15"
+    }
+   ],
+   "checker": "race-sensitive-34",
+   "checked_on": "2026-12-27"
+  },
+  "f80d39a26fbe3e0e": {
+   "en": "Barrichello, for his part, had lost time by staying on dry tyres.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
+     "offset": 1469,
+     "length": 237,
+     "sha256": "0c51efbcc56e04df3cb192473da400f84a92bec62e93a6d03e8ea392a5e4d094"
+    }
+   ],
+   "checker": "race-sensitive-34",
+   "checked_on": "2026-12-27"
   }
  }
 }

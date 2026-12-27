@@ -125,39 +125,6 @@
    "checker": "race-checker-44",
    "checked_on": "2026-12-27"
   },
-  "d162279c65e8046e": {
-   "en": "He took pole by nine thousandths of a second. When the lights went out he swerved across the track to block the McLaren, but Häkkinen had got away faster, slipped past and led.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.racefans.net/2020/10/08/strategic-superiority-clinches-schumachers-first-ferrari-title/",
-     "offset": 2569,
-     "length": 143,
-     "sha256": "955ae8e8203efabaf7974655c329782cfdfdcbcb3dbf36664badd944bf108065"
-    },
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-2000.html",
-     "offset": 13825,
-     "length": 146,
-     "sha256": "bb3d85e900edc2c90d9cccecbba3c047b5461164d155c242a3dddebaa7fe0ab3"
-    },
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-2000.html",
-     "offset": 13972,
-     "length": 114,
-     "sha256": "48ec5110f49c56b95d00ea96dbaeb5363aa4bdb763cd213b5f14594c43d3949a"
-    },
-    {
-     "url": "https://www.grandprix.com/races/japanese-gp-2000.html",
-     "offset": 14496,
-     "length": 106,
-     "sha256": "62b25b91d19ddd263383b2ed52508b0f60f80bc967ff170e27da59ed7f26e46c"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
-  },
   "e611d56322cb5ca1": {
    "en": "Before the start the McLaren had smoked alarmingly, though the cause turned out to be nothing worse than an overfilled hydraulic system leaking slightly.",
    "verdict": "supported",
@@ -521,6 +488,72 @@
    ],
    "checker": "race-checker-44",
    "checked_on": "2026-12-27"
+  },
+  "027b53143608b4c3": {
+   "en": "Schumacher took pole by nine thousandths of a second. When the lights went out he swerved across the track to block the McLaren, but Häkkinen had got away faster, slipped past and led.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-2000.html",
+     "offset": 13825,
+     "length": 146,
+     "sha256": "bb3d85e900edc2c90d9cccecbba3c047b5461164d155c242a3dddebaa7fe0ab3"
+    },
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-2000.html",
+     "offset": 13972,
+     "length": 114,
+     "sha256": "48ec5110f49c56b95d00ea96dbaeb5363aa4bdb763cd213b5f14594c43d3949a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-2000.html",
+     "offset": 14496,
+     "length": 106,
+     "sha256": "62b25b91d19ddd263383b2ed52508b0f60f80bc967ff170e27da59ed7f26e46c"
+    },
+    {
+     "url": "https://www.racefans.net/2020/10/08/strategic-superiority-clinches-schumachers-first-ferrari-title/",
+     "offset": 2569,
+     "length": 143,
+     "sha256": "955ae8e8203efabaf7974655c329782cfdfdcbcb3dbf36664badd944bf108065"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-34",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2000.html",
+      "offset": 13825,
+      "length": 146,
+      "sha256": "bb3d85e900edc2c90d9cccecbba3c047b5461164d155c242a3dddebaa7fe0ab3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2000.html",
+      "offset": 13972,
+      "length": 114,
+      "sha256": "48ec5110f49c56b95d00ea96dbaeb5363aa4bdb763cd213b5f14594c43d3949a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-2000.html",
+      "offset": 14496,
+      "length": 106,
+      "sha256": "62b25b91d19ddd263383b2ed52508b0f60f80bc967ff170e27da59ed7f26e46c"
+     },
+     {
+      "url": "https://www.racefans.net/2020/10/08/strategic-superiority-clinches-schumachers-first-ferrari-title/",
+      "offset": 2569,
+      "length": 143,
+      "sha256": "955ae8e8203efabaf7974655c329782cfdfdcbcb3dbf36664badd944bf108065"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

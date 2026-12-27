@@ -116,7 +116,46 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN race report written on the day",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/auto/formulaone/news/2000/0924/774244.html",
+      "offset": 3550,
+      "length": 62,
+      "sha256": "d72ffbd171bb2365298bdd192a527f491413e46f15cfb28204ae4fd2f5314aee"
+     },
+     {
+      "url": "https://www.espn.com/auto/formulaone/news/2000/0924/774244.html",
+      "offset": 3613,
+      "length": 62,
+      "sha256": "67eef32f979f4d58eedf20e2a84a35d7a9f2b661632fea30f1f3b1e837546a70"
+     },
+     {
+      "url": "https://www.espn.com/auto/formulaone/news/2000/0924/774244.html",
+      "offset": 3676,
+      "length": 61,
+      "sha256": "9ad4f1bc3a60d8f679ce445d6a1f605d1f9fcd017be0e227127c1a044b531ca2"
+     },
+     {
+      "url": "https://www.espn.com/auto/formulaone/news/2000/0924/774244.html",
+      "offset": 3842,
+      "length": 64,
+      "sha256": "21cdf7f2f961d7cb3f278edeead1d56305bacb14e47f53cd9337086e0d781af1"
+     },
+     {
+      "url": "https://www.espn.com/auto/formulaone/news/2000/0924/774244.html",
+      "offset": 3907,
+      "length": 61,
+      "sha256": "ac4a27a475fc6254620dd63a997d3a6d11dcc32a012d0f467666c1d9a8aecdff"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "a77bed22bd12d675": {
    "en": "Schumacher complained that Coulthard, who in his words was \"not really in the championship\", had pushed him wide and touched him.",
@@ -149,7 +188,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Schumacher's own words in the ESPN report of the day",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/auto/formulaone/news/2000/0924/774244.html",
+      "offset": 4153,
+      "length": 58,
+      "sha256": "a6b341493ea9709a8a793d1fa3f48f27a7743b321c62c682f97f27b95d36c234"
+     },
+     {
+      "url": "https://www.espn.com/auto/formulaone/news/2000/0924/774244.html",
+      "offset": 4212,
+      "length": 39,
+      "sha256": "5bb534bd180c79a607ebdfcdc4dd821d421a1a18da4bac3f1a927e624a84ecf3"
+     },
+     {
+      "url": "https://www.espn.com/auto/formulaone/news/2000/0924/774244.html",
+      "offset": 4252,
+      "length": 89,
+      "sha256": "f38a79daa8487c4e2e113d7e69133199db16caf64c651f4a219d4bc60b54d779"
+     },
+     {
+      "url": "https://www.espn.com/auto/formulaone/news/2000/0924/774244.html",
+      "offset": 4379,
+      "length": 39,
+      "sha256": "f2a7d0c78ac89d24defdb431dae907d88746b8d1086bb4f09b6f901886892950"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "851bdde0c2cfda05": {
    "en": "Coulthard called that really unfair: when the Ferrari was on his outside, he said, he could have accelerated it off the circuit, and had not.",
@@ -176,7 +248,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Coulthard's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/coulthard-hits-back-at-schumacher.html",
+      "offset": 614,
+      "length": 39,
+      "sha256": "5b6c5033db464ce5b6967944e03eadd55835f9939594608bc545865725191e98"
+     },
+     {
+      "url": "https://www.grandprix.com/news/coulthard-hits-back-at-schumacher.html",
+      "offset": 1370,
+      "length": 166,
+      "sha256": "cea3c68881d97bbcb0146668e7a2546fcba1e45bd1d3a41118369727e1985b39"
+     },
+     {
+      "url": "https://www.grandprix.com/news/coulthard-hits-back-at-schumacher.html",
+      "offset": 1537,
+      "length": 65,
+      "sha256": "19df5c87156e59afcf131c7a80f5a9f33f1b5f824fb9cb0c472449cf353e6434"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "4355ef6e4463c537": {
    "en": "Schumacher was the last to change tyres, on lap 16, and still rejoined 16.3 seconds ahead of Häkkinen.",

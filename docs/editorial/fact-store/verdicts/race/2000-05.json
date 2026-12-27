@@ -59,7 +59,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2000.html",
+      "offset": 11954,
+      "length": 130,
+      "sha256": "d363c74ee5eb8650da4c031b2047db86105adc1a972083fd337497fb979d2868"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2000.html",
+      "offset": 12085,
+      "length": 61,
+      "sha256": "d515e6865dda1acda2a9bc12031cd9863a15688d2e14b56030cd80f861d5dc28"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2000.html",
+      "offset": 12147,
+      "length": 61,
+      "sha256": "e8094f0b477e516af230f6a53811e8ea51f1a53401d4f2edff9d7983e4a61586"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2000.html",
+      "offset": 12209,
+      "length": 34,
+      "sha256": "e0ea198ac368e24bdd1459ac8eb1bfa556fc2f83617afd7402cbf405def05e03"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "e441946d3f506f69": {
    "en": "There was no time to stand around, because Rubens Barrichello came in next. Andrea Vacari took over the hose, and the crew was ready 30 seconds before the second Ferrari arrived.",

@@ -77,7 +77,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE race report written on the day",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+      "offset": 713,
+      "length": 161,
+      "sha256": "58c63e24a761ecefff526ee593c9716356b1643d18588be0d50410b5e7eadb26"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+      "offset": 875,
+      "length": 128,
+      "sha256": "54bf172e3a76b3b42eaffe621300c5bbf37ca0d474fb29fb21907b90d34f5f39"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "92e67cc87737262e": {
    "en": "RTE's report called it a taste of Schumacher's own medicine.",
@@ -92,7 +113,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE race report written on the day, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+      "offset": 713,
+      "length": 161,
+      "sha256": "58c63e24a761ecefff526ee593c9716356b1643d18588be0d50410b5e7eadb26"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "bed37eced97582d6": {
    "en": "Barrichello, meanwhile, was tearing through the field. Hockenheim was then a long blast through the forest, joined to a tight stadium section, with engines flat out for as much as 17 seconds at a time.",
@@ -194,7 +230,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "RTE report written on the day, attributed to the organisers",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+      "offset": 1457,
+      "length": 151,
+      "sha256": "fe05175afc7e56c5b72bbea604e0240f4d41516e32f443b3e6b2fced3c69d103"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0730/150571-formula1/",
+      "offset": 1609,
+      "length": 135,
+      "sha256": "9ff920e51de9c237a3a25848e269eaaf03ac4a7986354f6753aafe3a86f63678"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "f4795cc9c41e2559": {
    "en": "It was not his first attempt. He had been dragged off seconds before this start, and at Magny-Cours the FIA's photographers' delegate had grabbed him ten laps from the end.",
@@ -221,7 +278,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 13699,
+      "length": 130,
+      "sha256": "cedfa357a0ab367afab8c2753123992ff509abffcd4fee5e44b5fe33f182e151"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 13830,
+      "length": 139,
+      "sha256": "753069d1cdf6135609cdc14caf855acdbe333e8a333dd89ca040dea7b107d8ff"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "25bd74fd6e53ff19": {
    "en": "Now he had cut through a fence, and he ran across the track to get away from the marshals. The race director chose the safety car over a red flag, a decision taken after both McLarens had gone by.",
@@ -254,7 +332,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 13263,
+      "length": 57,
+      "sha256": "5d3fa1b99d5e3d2244601b819177cda5700bd799ec85c3a2e83fb7ffedeb92c6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 13406,
+      "length": 94,
+      "sha256": "832eb8cc1430bb788ccd44aee9fb31802e88ad01e161e166dfbe3cacd6bec184"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 13501,
+      "length": 197,
+      "sha256": "1bb8d90143f2fb11bab2b6477d90b4d8f023089e936b96d7a604730e7e6ac686"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 14333,
+      "length": 91,
+      "sha256": "d8d70a3869894b6a429d4136cee86ae71677747715f80226ab47ebc23b594786"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "c644839edc5182ed": {
    "en": "Rivals dived into the pits at once. When the McLarens got their turn a lap later, the team could not serve two cars together; Coulthard, who had not heard the radio or seen the intruder, watched Häkkinen turn in ahead of him and drove past.",

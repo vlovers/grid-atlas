@@ -36,7 +36,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence, with the fuel and tyre explanation beside the suspicion",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+      "offset": 18743,
+      "length": 148,
+      "sha256": "21129d35636075536dbf5245100bc90262f15a8b7dc47b240e4aabbf556bc378"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+      "offset": 18892,
+      "length": 148,
+      "sha256": "380c5860ec291377d24a534120ac0f046610a0317b52419a3aaaee7caa216d7a"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "04ea20b90d37b242": {
    "en": "By then the race was Ferrari's to lose. Mika Häkkinen and David Coulthard had started from the front row and pulled away, until the pneumatic valve system, which shuts an engine's valves with compressed gas instead of springs, failed in both McLarens.",
@@ -170,7 +191,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time; the next sentence says the stop was for fuel",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+      "offset": 19977,
+      "length": 105,
+      "sha256": "989895598242c9cbe3713cd70ea4365ee4c778b051f1647a606eea8e4a6c495b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+      "offset": 20083,
+      "length": 141,
+      "sha256": "77f3181cdc9abc6af5812fdac9ef4c361605851df8bca9fc4b0a78643fa60d76"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "37346165517f30ff": {
    "en": "It had not: he simply needed fuel to reach the flag. The extra stop proved unnecessary anyway, because Heinz-Harald Frentzen, the man it was meant to beat, was already out.",

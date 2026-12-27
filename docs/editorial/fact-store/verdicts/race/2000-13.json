@@ -264,7 +264,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2000.html",
+      "offset": 13178,
+      "length": 76,
+      "sha256": "15f3699c3a11a2f59ca560085809d85cfecdb6ee0b9637e2295fad0b568647de"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2000.html",
+      "offset": 13255,
+      "length": 100,
+      "sha256": "40f6fcba51115a873e627bcfd31ad8fae568bf4254fa75297b8a9c90391a9eec"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2000.html",
+      "offset": 13508,
+      "length": 133,
+      "sha256": "0948743c594abc3f96823980c8d4e1bf4ab3b9256b3841ab8364b8aafb047f57"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2000.html",
+      "offset": 13642,
+      "length": 97,
+      "sha256": "0096a272acedbea9c5bcb0afe20553618b145fded80cda922794ddba228f1ec1"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "326cf45a9130af94": {
    "en": "Motor Sport puts the speed as the door slammed shut at 190 mph, about 305 km/h, and has a chunk of the McLaren's front wing coming off; grandprix.com wrote of 200 mph, about 320 km/h, and wheels that very nearly touched.",
@@ -285,7 +318,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport and grandprix.com, each named for its own figure",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/100-greatest-gps-bookazine/81/53rd-2000-belgian-gp",
+      "offset": 775,
+      "length": 196,
+      "sha256": "6a376544874ed361722e72879ddb33a76723fce4c38eea63b5db9861c88338b6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2000.html",
+      "offset": 13740,
+      "length": 53,
+      "sha256": "27c4db6de86a3291f7df2c62a2b68b80b4ed305f67bb2b59107f6fe19aecf9f5"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "513fbed52059be72": {
    "en": "Häkkinen dropped back for a few corners and set it up again.",
@@ -436,7 +490,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2000.html",
+      "offset": 14504,
+      "length": 59,
+      "sha256": "525e30b7b2e3ec0580aadfc077678f0477b2eab0231c0e5ac41e814d246c91ff"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2000.html",
+      "offset": 14564,
+      "length": 20,
+      "sha256": "82fc16ee9054ab7e103da8a485f9269bbb8d22647c4a9b14ab489c4dd7b4d088"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "6d91794ac1fc5a3f": {
    "en": "The grandprix.com reporter disagreed. One could argue, he wrote, that the man behind should back off, but Häkkinen was already committed and had a split second to react, and a wheel-to-wheel touch can send either car flying.",
@@ -469,7 +544,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the grandprix.com reporter's own opinion, attributed",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2000.html",
+      "offset": 14118,
+      "length": 127,
+      "sha256": "f27f8242c37c38964c941be721bf319b8e529b1443045ca721ac252e434368d8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2000.html",
+      "offset": 14246,
+      "length": 63,
+      "sha256": "e57cf632be04114ad8b347d6ca0b294db8dcdd4594dff5a8e2a3f6c484a857ae"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2000.html",
+      "offset": 14310,
+      "length": 36,
+      "sha256": "adce9561450bae725f664f6288bc2d9d394ac2886e0247192cb7b7df6c1481bf"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2000.html",
+      "offset": 14900,
+      "length": 101,
+      "sha256": "86b3294283c8adcfe892f8b1630d07bf871a6075578ba36b04c35c877d9aca45"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "22f26baf470d998d": {
    "en": "The win stretched Häkkinen's lead to six points and McLaren's over Ferrari to eight. He had thrown away the race with a spin and then taken it back.",

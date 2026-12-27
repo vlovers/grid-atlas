@@ -92,7 +92,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+      "offset": 12883,
+      "length": 121,
+      "sha256": "91f4f7aefa46e48ca89d7dad89cb6bd5ac1ae8bf1be6ff0f50f888c5179c2366"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+      "offset": 13005,
+      "length": 47,
+      "sha256": "753b6bfb95b46401fe79551cc7e68314438193dccf203e0da130f625806a017c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+      "offset": 13053,
+      "length": 127,
+      "sha256": "2bbd2e7b0b44bd62e832d8a7ddf91b37d95002d8bc83a028e5bfe9abb47edc96"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+      "offset": 13650,
+      "length": 144,
+      "sha256": "413869d433750d2ee70d0f8c2f4be665dcca18c21e34f5ad86d3673411a7a4c8"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "1631aeeb3405c067": {
    "en": "Coulthard did not mince words. \"They are in Formula 1 in name only,\" he said of Minardi, complaining that this time its drivers had not been looking in their mirrors.",
@@ -113,7 +146,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Coulthard's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+      "offset": 13300,
+      "length": 84,
+      "sha256": "f88e9aabd83acf15890243270a3898adcad8f1deb252f9128799ae47e36f1636"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2000.html",
+      "offset": 13385,
+      "length": 86,
+      "sha256": "5511eb66c7cd98dc07fa068b3618c7e0eb6fa0c50d1609ccf6bb2cc310718a63"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

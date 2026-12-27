@@ -150,7 +150,34 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2000.html",
+      "offset": 216,
+      "length": 117,
+      "sha256": "58e5ce360d760c95281e20e71b569d0165f7eca11fb2b23b01b21c1cbb98c813"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2000.html",
+      "offset": 334,
+      "length": 86,
+      "sha256": "4a521bc6ca29136a5f5bd9d9ccaeb29e6227bdd6c580b4521d33a7842af260f6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-2000.html",
+      "offset": 13510,
+      "length": 41,
+      "sha256": "7e3b6e51924098b1b11e00cb296e71d41763c963f9be1e6b74a5e10f7765a521"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "9333028cf186cd26": {
    "en": "His day got worse when rain began: he ran off the road trying to miss a spinning Verstappen.",

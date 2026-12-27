@@ -66,7 +66,34 @@
     }
    ],
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+      "offset": 14231,
+      "length": 310,
+      "sha256": "37e70f2113abc0ef5734b9593f47c682c36bdafa05dfc4e0d944d784bc32834b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+      "offset": 14542,
+      "length": 163,
+      "sha256": "59fe25f83761120dac6844778698177b26f92bd542ef5dc4d5f1eecc991fc2ac"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+      "offset": 14706,
+      "length": 115,
+      "sha256": "1b6af5c7afe077c14f239ab7051b1e3cf014e49384761cf5a198659bd6fb670b"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "8389387573bfac86": {
    "en": "The rules gave stranded drivers ten minutes to get back before the pit lane closed, and whoever missed that would start from the pits. So they ran.",
@@ -107,7 +134,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-44",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Button's own words and the grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+      "offset": 15058,
+      "length": 172,
+      "sha256": "113177b50f1d01da8eb1aa2c9229654ca80eed65cb121547b197114a6a1eb3ea"
+     },
+     {
+      "url": "https://www.grandprix.com/races/monaco-gp-2000.html",
+      "offset": 15279,
+      "length": 89,
+      "sha256": "87201de8c00c6593b25dff126d23d05ef562bda5ecae44b90d4285c323b2a9f5"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
   },
   "7d2f671ed90f60a4": {
    "en": "Pedro Diniz won the footrace, and Sauber had his spare ready quickly enough to put him back on the grid.",
