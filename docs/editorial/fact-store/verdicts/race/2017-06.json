@@ -58,7 +58,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/19484719/sebastian-vettel-switch-kimi-raikkonen-planned",
+      "offset": 6768,
+      "length": 133,
+      "sha256": "f65c15051cb22196f56fab8fe12a34dbdf87e53898188106acdb260aecd55c72"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/19484719/sebastian-vettel-switch-kimi-raikkonen-planned",
+      "offset": 6915,
+      "length": 63,
+      "sha256": "34119c9dcaf295a448a8c5beca8aecde9d1e88c5e21e18df26ba9f41030be446"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "c722e02a81447ea8": {
    "en": "Räikkönen said he had been called in, had not asked to stop and did not know why he returned in traffic.",
@@ -73,7 +94,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Raikkonen's own account in a report of the time",
+    "evidence": [
+     {
+      "url": "https://skysports.com/f1/news/12040/10896598/sebastian-vettel-denies-ferrari-team-orders-used-in-monaco-gp-win",
+      "offset": 2100,
+      "length": 134,
+      "sha256": "c86e2b0c2545b31d8c0d8420b37e90d6a9f2e04aeb3cbe449ca73c9edf7fc1c3"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "1e3021c8579a8021": {
    "en": "Vettel won, Ferrari's first victory at Monaco since 2001.",

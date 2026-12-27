@@ -118,8 +118,22 @@
    "checker": "race-checker-61",
    "checked_on": "2026-12-27"
   },
-  "10b042630e32ccb8": {
-   "en": "At Turn 2 of the opening lap Verstappen locked his wheels, hit Ricciardo and broke the Australian's radiator, and Red Bull was down to one car.",
+  "7ff6d34ff150c827": {
+   "en": "And Fernando Alonso, sixth, set the fastest lap, and with Stoffel Vandoorne tenth, McLaren scored with both cars for the first time that season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2017-hungarian-grand-prix/",
+     "offset": 10017,
+     "length": 147,
+     "sha256": "fb78c4822dab6ca73bc34b667fa25bed54bb07a4fb45bce4ecc2f269aed64f75"
+    }
+   ],
+   "checker": "race-checker-61",
+   "checked_on": "2026-12-27"
+  },
+  "4bc692c792747243": {
+   "en": "At Turn 2 of the opening lap Verstappen and Ricciardo collided, the Australian's radiator was damaged, and Red Bull was down to one car.",
    "verdict": "supported",
    "evidence": [
     {
@@ -135,12 +149,33 @@
      "sha256": "5b8fa90620d70d34a713137080cfcfd36b05fd72e7037375a12ef1a20cb55b65"
     }
    ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "collision and retirement with no blame assigned, one publisher carried the fault",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2017-hungarian-grand-prix/",
+      "offset": 9144,
+      "length": 68,
+      "sha256": "d372af57259fe2cd116f743ddae64cb27208492997f1967bc5a40c90407ed98d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2017-hungarian-grand-prix/",
+      "offset": 9213,
+      "length": 102,
+      "sha256": "5b8fa90620d70d34a713137080cfcfd36b05fd72e7037375a12ef1a20cb55b65"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
-  "bc487ccf75fc3df4": {
-   "en": "Williams had its own surprise: with Felipe Massa unwell, Paul di Resta stepped in from qualifying without having practised, for his first Grand Prix since 2013.",
+  "2b581c7588477c70": {
+   "en": "Williams had its own surprise: with Felipe Massa unwell, according to Formula One History, Paul di Resta stepped in from qualifying without having practised, for his first Grand Prix since 2013.",
    "verdict": "supported",
    "evidence": [
     {
@@ -156,23 +191,30 @@
      "sha256": "b73c7bd13647a99d7aad49bb02eeb890c7b8468aca252f469de631a97ee7f79b"
     }
    ],
-   "note": "human_review",
-   "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
-  },
-  "7ff6d34ff150c827": {
-   "en": "And Fernando Alonso, sixth, set the fastest lap, and with Stoffel Vandoorne tenth, McLaren scored with both cars for the first time that season.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2017-hungarian-grand-prix/",
-     "offset": 10017,
-     "length": 147,
-     "sha256": "fb78c4822dab6ca73bc34b667fa25bed54bb07a4fb45bce4ecc2f269aed64f75"
-    }
-   ],
-   "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2017-hungarian-grand-prix/",
+      "offset": 3221,
+      "length": 118,
+      "sha256": "c395ace51b0c87e36efb946cdd6b6a2df475b19099e7d8c5b9f75b08237d1a8a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2017-hungarian-grand-prix/",
+      "offset": 7365,
+      "length": 114,
+      "sha256": "b73c7bd13647a99d7aad49bb02eeb890c7b8468aca252f469de631a97ee7f79b"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

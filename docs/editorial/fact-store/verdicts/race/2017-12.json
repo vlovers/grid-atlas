@@ -205,7 +205,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report of the time",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/20475659/esteban-ocon-sergio-perez-put-my-life-risk",
+      "offset": 6267,
+      "length": 78,
+      "sha256": "f1b9b86c91605ad29813a3ad78d37b9ef31624ac05db802ef1b8b82974d147a6"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/20475659/esteban-ocon-sergio-perez-put-my-life-risk",
+      "offset": 6346,
+      "length": 156,
+      "sha256": "4a03c55489c628c4d010af36fcfb32b883b7f91db82c11cc791908729046f0ca"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "6b2ad3dbaf0de7eb": {
    "en": "It was the second of those collisions that called for the safety car, because of the debris on the road.",
@@ -226,7 +247,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2017-belgian-grand-prix/",
+      "offset": 9450,
+      "length": 98,
+      "sha256": "bd86476c3401ddf9fabeba4448ef2526935437dc372e58a87627ac9baa43213d"
+     },
+     {
+      "url": "https://skysports.com/f1/news/12040/11006948/sergio-perez-responds-to-esteban-ocons-kill-claim",
+      "offset": 567,
+      "length": 301,
+      "sha256": "8ae40228e2796f28b127ea8fd2ef02bada5a3befde448be7689ae19545afd616"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "595e1ee9b0af1867": {
    "en": "Ocon said afterwards that Pérez had risked both their lives.",
@@ -241,7 +282,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ocon's own claim reported at the time",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/20475659/esteban-ocon-sergio-perez-put-my-life-risk",
+      "offset": 6140,
+      "length": 126,
+      "sha256": "f1cb7e17f7d9f04a8061338fef1c0f57a7e646daed170e90d6ed46f831f80043"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "340e09d56821f47e": {
    "en": "Pérez admitted that the first collision was his fault but not the second, which he put down to Ocon being too optimistic.",
@@ -256,7 +312,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Perez's own video reply reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/motor-racing-ocon-offers-olive-branch-to-perez-after-kill-comments/w0timimjg",
+      "offset": 1470,
+      "length": 185,
+      "sha256": "45e7f5849a75f14b71d5b42387b41cf5f637002403e17e13042117921a718987"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "bf6722aa65edbfc0": {
    "en": "The next day Ocon said that he had spoken in the heat of the moment, and the team's co-owner, Vijay Mallya, promised a policy of team orders.",
@@ -283,7 +354,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Reuters report of the time quoting Ocon and Mallya",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/motor-racing-ocon-offers-olive-branch-to-perez-after-kill-comments/w0timimjg",
+      "offset": 569,
+      "length": 187,
+      "sha256": "80bc4dddd0c1ba673c7e48341ec32985f328ec196e56b5922d1fedc0e1215b4a"
+     },
+     {
+      "url": "https://www.sbs.com.au/news/article/motor-racing-ocon-offers-olive-branch-to-perez-after-kill-comments/w0timimjg",
+      "offset": 2038,
+      "length": 141,
+      "sha256": "09a83ac7ce6324dc1e62eb852e039e2adea4be9817bf1f4e370fbaa37e3eb4ab"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "5dbaf31885a5959b": {
    "en": "Further back, the Belgian Stoffel Vandoorne started his home race last after power unit and gearbox changes had earned him 65 places of penalties, more than the grid could hold.",

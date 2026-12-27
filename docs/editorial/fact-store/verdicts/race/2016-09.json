@@ -190,7 +190,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
+      "offset": 12074,
+      "length": 96,
+      "sha256": "fef1d83278b134f30ad7f37432705730119185903cdaaef98a915eed9555a789"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+      "offset": 734,
+      "length": 270,
+      "sha256": "d8916b6b35a320d0146e3df7928b1a893400e80fd51bde6c6f11f215149ed33d"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "12eb4188f00633ee": {
    "en": "Hamilton's answer was that he had gone as wide as he could, leaving space for three cars on the inside.",
@@ -211,7 +231,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.tntsports.co.uk/formula-1/hamilton-rosberg-wolff-on-austria-clash_sto5673377/story.shtml",
+      "offset": 7226,
+      "length": 144,
+      "sha256": "c1f3b009b43be57fb1bfb43ddd9f94a8b89723b0fbab89ecf5522de885a890b6"
+     },
+     {
+      "url": "https://www.tntsports.co.uk/formula-1/hamilton-rosberg-wolff-on-austria-clash_sto5673377/story.shtml",
+      "offset": 6670,
+      "length": 108,
+      "sha256": "3797541699e0e91caa4bed63bb91d4ab311737981d65fa98cb482edad2292c59"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

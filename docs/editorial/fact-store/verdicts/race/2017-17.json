@@ -62,7 +62,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2017-united-states-grand-prix/",
+      "offset": 10167,
+      "length": 67,
+      "sha256": "330f4f0011148b9afb80a17d91997fda7a7e799119a01289a6f4f5c9426af990"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21171536/accusations-inconsistent-stewarding-unfounded",
+      "offset": 6511,
+      "length": 140,
+      "sha256": "0b56fb682e11d3dece5d4d4e4e2db1eea5e17436dba1da03bfaf2e07249a635e"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11094479/red-bull-slam-verstappen-penalty",
+      "offset": 3013,
+      "length": 513,
+      "sha256": "b3e2bf7740af59849be10a6ea8537b085eeb760ba75dda85de63567ef879add1"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "762b88600686ec7f": {
    "en": "The stewards added five seconds, which dropped him to fourth, and the Finn went to the podium instead.",
@@ -83,7 +109,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2017-united-states-grand-prix/",
+      "offset": 10235,
+      "length": 158,
+      "sha256": "c4ebf218d6031a91a163844ded4b77c5ef8b161d8865815b26557d72772d92ba"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11094479/red-bull-slam-verstappen-penalty",
+      "offset": 3013,
+      "length": 513,
+      "sha256": "b3e2bf7740af59849be10a6ea8537b085eeb760ba75dda85de63567ef879add1"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "1b6601022b681ac4": {
    "en": "Verstappen's first reaction was to say that \"one idiot steward up there\" was making the decisions against him, apparently meaning Garry Connelly.",
@@ -98,7 +144,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Verstappen's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21171536/accusations-inconsistent-stewarding-unfounded",
+      "offset": 8755,
+      "length": 211,
+      "sha256": "fea117ae320348fbac092fad94f625c79e4201b2ad1fffc92acd9da615e9ce47"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "0f0d1e734757c8aa": {
    "en": "Connelly had also been on the panel when Verstappen lost a podium in Mexico the year before.",
@@ -113,7 +174,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21171536/accusations-inconsistent-stewarding-unfounded",
+      "offset": 8967,
+      "length": 198,
+      "sha256": "a80430107510c4a7c5b977ad19bb4daf4b9b6d91655c9b1cb18a8040783692a7"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11094479/red-bull-slam-verstappen-penalty",
+      "offset": 5246,
+      "length": 391,
+      "sha256": "e5e42e8b5027374ab8db41d38c03a35b9cf1f6e0dcb26e0a38d322964016c3ab"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "f930e7ef50fbaa0e": {
    "en": "Red Bull's team boss, Christian Horner, called the penalty unbelievably harsh: cars had been going off the track all day, he said, and nobody had acted.",
@@ -134,7 +215,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's own words to Sky at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11094479/red-bull-slam-verstappen-penalty",
+      "offset": 3407,
+      "length": 80,
+      "sha256": "f24a4857710ea1ce59cf52944aa79cd7389c429d7d5dada573e76821d091a6e0"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11094479/red-bull-slam-verstappen-penalty",
+      "offset": 3488,
+      "length": 187,
+      "sha256": "d1013dd1420a8f6c5503a11d96aec4242ce5deb1590cd2d37f25eb0c3971d554"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "745a3ad0ec3756ae": {
    "en": "One argument against the penalty was that several other drivers had exceeded track limits while racing for position and escaped punishment.",
@@ -149,7 +251,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "reports of the time on the argument made against the penalty",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21171536/accusations-inconsistent-stewarding-unfounded",
+      "offset": 6863,
+      "length": 145,
+      "sha256": "1437d04dff8fa1d1f2aca266b1e56e6a9bdbb1d547d2f954a18e0dfacc8c865e"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11094479/red-bull-slam-verstappen-penalty",
+      "offset": 3700,
+      "length": 315,
+      "sha256": "586475e3b67cf05b6c06e9dadd0b4f80b96b0f9c0df7cb68741378cc8ff8cc53"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "d8204b0e5e98a0ba": {
    "en": "Race director Charlie Whiting replied that leaving the track is not in itself an offence: what matters is whether the driver gains a lasting advantage, and only Verstappen clearly had.",
@@ -182,7 +305,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Whiting's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21171536/accusations-inconsistent-stewarding-unfounded",
+      "offset": 7213,
+      "length": 147,
+      "sha256": "14729a2ee5a35152df92a5f473a367296c7a4c2acd5c11ead76b475ffa4d3739"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21171536/accusations-inconsistent-stewarding-unfounded",
+      "offset": 7375,
+      "length": 264,
+      "sha256": "45cbb7b4c7e63e1b5953976697f2a8f563714da15e04f152eb0ac4aed629a09a"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21171536/accusations-inconsistent-stewarding-unfounded",
+      "offset": 8464,
+      "length": 152,
+      "sha256": "a5229adbba8253c587beb7fcf6ee4f5b1e458172afed0a4ac7644fb1c0cc3650"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21171536/accusations-inconsistent-stewarding-unfounded",
+      "offset": 8617,
+      "length": 99,
+      "sha256": "407d51c90fbb5ccbf67dd26262d6b10709bd0b0117ec6db8987263c69896caef"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "66a3ce8b69e8031e": {
    "en": "The verdict was technically simple, he said, though not emotionally, since it had to be reached quickly; as for bias, Connelly's presence on both occasions was coincidence.",
@@ -209,7 +365,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Whiting's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21171536/accusations-inconsistent-stewarding-unfounded",
+      "offset": 7806,
+      "length": 138,
+      "sha256": "9179465f8ec450dccdc0fe655bf46dffc63dbbf5ba3afc21c1ec89f5c3fd1b0a"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21171536/accusations-inconsistent-stewarding-unfounded",
+      "offset": 8967,
+      "length": 198,
+      "sha256": "a80430107510c4a7c5b977ad19bb4daf4b9b6d91655c9b1cb18a8040783692a7"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/21171536/accusations-inconsistent-stewarding-unfounded",
+      "offset": 9166,
+      "length": 92,
+      "sha256": "2e4d6f61dec87bf615d24639bf836790d36ee03f821ac39a5087890a4c1a8142"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "0a8f4b69050ec3e6": {
    "en": "Up front Vettel got the better start, but Hamilton stayed with him, passed him early and won by 10.1 seconds.",

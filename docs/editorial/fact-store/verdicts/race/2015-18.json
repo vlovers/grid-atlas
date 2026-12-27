@@ -167,7 +167,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official Formula 1 report of the time quoting the Williams statement and notice of appeal",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/williams-drop-appeal-over-massas-brazil-exclusion.4AsAtdcP1ewXwgp45e46C7",
+      "offset": 154,
+      "length": 165,
+      "sha256": "665048a3fb754bea3f2a6a30e4aeaaddf0c5febcf2a279f15d0f27a725f764ff"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/williams-drop-appeal-over-massas-brazil-exclusion.4AsAtdcP1ewXwgp45e46C7",
+      "offset": 829,
+      "length": 245,
+      "sha256": "34a4d11aa119139ce30a911a99506b454bb05d9f1d46f77efc6f5a62f57ee851"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/massa-excluded-from-brazil-results-over-tyre-breach.5I5EosG8FLQkrorG4ebNE4",
+      "offset": 410,
+      "length": 73,
+      "sha256": "40ce785c0eff2e1446690829331506a6a1a734965d9410b413f47bd9d2b87b3b"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

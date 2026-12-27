@@ -158,7 +158,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official Formula 1 race report of the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/stewards-declare-ferrari-red-bull-clash-a-racing-incident.1dyq8sJyn4GWcK6eUgkake",
+      "offset": 502,
+      "length": 136,
+      "sha256": "9f689b045461bf1830512f526f432d08dc55dda11a2daed237f9fe447fdd6893"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "936a6e6ee913bf68": {
    "en": "Räikkönen and Verstappen stopped there; Vettel briefly led in a badly damaged car, then spun out before the lap was over.",
@@ -173,7 +188,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official Formula 1 race report of the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/stewards-declare-ferrari-red-bull-clash-a-racing-incident.1dyq8sJyn4GWcK6eUgkake",
+      "offset": 639,
+      "length": 184,
+      "sha256": "74f0ebfe7c280c48e79853a1dd1c543056220e1b193df559566d7fa13def6b97"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "5929d1ae3df4d083": {
    "en": "Alonso, who had leapt up to second, was struck by the stricken Red Bull, launched into the air and soon out as well.",
@@ -195,7 +225,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky report of the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11040272/max-verstappen-sebastian-vettel-to-blame-for-singapore-gp-crash",
+      "offset": 4877,
+      "length": 151,
+      "sha256": "c22ba3428b0720de9dd5f9ef01b461674e4d530a1ad17f35f0acbe50007f4d51"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11040272/max-verstappen-sebastian-vettel-to-blame-for-singapore-gp-crash",
+      "offset": 5029,
+      "length": 171,
+      "sha256": "cc12995ca1b80198db3bad0fe93cf9d6d0f2de41cf02146a3a4d8ed00561d8f6"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "d0bb8c8765b6c995": {
    "en": "The Spaniard said he had been sure of a podium and wondered whether he might even have fought for victory.",
@@ -236,7 +287,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Verstappen's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/stewards-declare-ferrari-red-bull-clash-a-racing-incident.1dyq8sJyn4GWcK6eUgkake",
+      "offset": 1266,
+      "length": 119,
+      "sha256": "24c9afdb2d9bcc61e2375f0e4f72509de7012cd88e25cdf3a7f76fae94a0b5ce"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/stewards-declare-ferrari-red-bull-clash-a-racing-incident.1dyq8sJyn4GWcK6eUgkake",
+      "offset": 1386,
+      "length": 108,
+      "sha256": "6dce58368a0e181369ad847732739618659dc2ce6b88fef16e803631232f3099"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "ccd40e755bc4f59c": {
    "en": "He said he had tried to back out, but with rear tyres wider than the fronts he could no longer pull clear, and he rejected the idea of a racing incident.",
@@ -257,7 +329,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Verstappen's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/stewards-declare-ferrari-red-bull-clash-a-racing-incident.1dyq8sJyn4GWcK6eUgkake",
+      "offset": 1495,
+      "length": 139,
+      "sha256": "22779880cff95811eaad74a3bb9e35abbe4ca56485414636fff3f3645485a339"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/stewards-declare-ferrari-red-bull-clash-a-racing-incident.1dyq8sJyn4GWcK6eUgkake",
+      "offset": 1635,
+      "length": 40,
+      "sha256": "95caa4e88552e06aa66555e16fcc6a79b20cc924cff858b4ba3993c8fb6320ea"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "c1a54f1e03df3516": {
    "en": "Vettel was more careful: he had not seen much, only Max, and then Räikkönen hitting his side.",
@@ -278,7 +371,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/stewards-declare-ferrari-red-bull-clash-a-racing-incident.1dyq8sJyn4GWcK6eUgkake",
+      "offset": 1827,
+      "length": 77,
+      "sha256": "6bd3f27a9e63d68ab2e235a92514cd60f402bda3126b9598cedee57551633480"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/stewards-declare-ferrari-red-bull-clash-a-racing-incident.1dyq8sJyn4GWcK6eUgkake",
+      "offset": 1905,
+      "length": 101,
+      "sha256": "3164c026c19bf8b8fd60adec2eadcd5d258001d93e730f65c7c62276f47b23c9"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "a32a890d8ab3dd03": {
    "en": "It was Verstappen's seventh retirement of the season, and he admitted some comfort in the fact that all three had been made to share the pain.",
@@ -339,7 +453,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ferrari's own tweets quoted at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11040272/max-verstappen-sebastian-vettel-to-blame-for-singapore-gp-crash",
+      "offset": 1862,
+      "length": 58,
+      "sha256": "93abf7ba9d334fc6145805a7644519288eff1e002e64d3d3b536fa9ca9503006"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11040272/max-verstappen-sebastian-vettel-to-blame-for-singapore-gp-crash",
+      "offset": 2549,
+      "length": 52,
+      "sha256": "6b3af0549dd6e07397a7462e5a18dd3c223c708dd49238a116c7c608ce827717"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11040272/max-verstappen-sebastian-vettel-to-blame-for-singapore-gp-crash",
+      "offset": 4036,
+      "length": 231,
+      "sha256": "f2b35f02979bd219aabb5229b24b8108739be47289f942ad81a12ac4e71c3f88"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "7641681e6a48e694": {
    "en": "Red Bull's team principal Christian Horner could not believe it: Vettel had come across sharply, Verstappen had held a straight line with nowhere to go, and Vettel probably had not seen Räikkönen on the far side.",
@@ -372,7 +513,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's own words to Sky at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11040272/max-verstappen-sebastian-vettel-to-blame-for-singapore-gp-crash",
+      "offset": 4268,
+      "length": 110,
+      "sha256": "bbd010a4cba693e28842e0b94aed21605f4bd231d6b4149ea606e49eb5b7c744"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11040272/max-verstappen-sebastian-vettel-to-blame-for-singapore-gp-crash",
+      "offset": 4379,
+      "length": 106,
+      "sha256": "29a65c507c3e213741ee7399a5e5d85d836c265761614353295144ae0407e77a"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11040272/max-verstappen-sebastian-vettel-to-blame-for-singapore-gp-crash",
+      "offset": 4486,
+      "length": 93,
+      "sha256": "5928bd1e06116378fc05b33c98aa7eb3b2a89d06fbfe454b69fb62fe72ee0a2f"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11040272/max-verstappen-sebastian-vettel-to-blame-for-singapore-gp-crash",
+      "offset": 4580,
+      "length": 66,
+      "sha256": "8fa38fa500282793d005e3f6ee56c181f097f96426dafea52d88f1d55200bafd"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "b14dc23b93f76f4f": {
    "en": "The stewards summoned all three and ruled that none of the three bore all, or even most, of the blame.",
@@ -387,7 +561,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official Formula 1 report of the stewards' finding",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/stewards-declare-ferrari-red-bull-clash-a-racing-incident.1dyq8sJyn4GWcK6eUgkake",
+      "offset": 824,
+      "length": 168,
+      "sha256": "f37b916bec781eb19f3d947b4e5775754f6961248ca7aab115840ff0d58e0102"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "c879a49bb1c8960b": {
    "en": "Hamilton inherited the lead and had Ricciardo for his closest pursuer through further safety cars after crashes by Daniil Kvyat and Marcus Ericsson.",

@@ -59,7 +59,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA official race report",
+    "evidence": [
+     {
+      "url": "https://api.fia.com/news/f1-hamilton-claims-fourth-f1-title-verstappen-wins-dramatic-mexican-gp",
+      "offset": 8329,
+      "length": 234,
+      "sha256": "2c51865ade52148a9e5ef6ca4b0656ca89dcce41c27e52a3bf5a430d21d280e6"
+     },
+     {
+      "url": "https://api.fia.com/news/f1-hamilton-claims-fourth-f1-title-verstappen-wins-dramatic-mexican-gp",
+      "offset": 8564,
+      "length": 101,
+      "sha256": "a34d7eb84e17cba777dfd640db1d5946c099bac63190018292b4ddf06a00ecde"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "bb3af05f214f4209": {
    "en": "A turn later that wing caught the Mercedes' right rear wheel, puncturing the tyre, and both contenders limped to the pits and rejoined at the back.",
@@ -86,7 +107,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA official race report",
+    "evidence": [
+     {
+      "url": "https://api.fia.com/news/f1-hamilton-claims-fourth-f1-title-verstappen-wins-dramatic-mexican-gp",
+      "offset": 8768,
+      "length": 94,
+      "sha256": "4db833578af87c2949ed287f2395a61ad2820a17abf00d8660ae6d1014900302"
+     },
+     {
+      "url": "https://api.fia.com/news/f1-hamilton-claims-fourth-f1-title-verstappen-wins-dramatic-mexican-gp",
+      "offset": 8863,
+      "length": 92,
+      "sha256": "155c5ececc09b63b8999642b15b2b02ad45d8eb42f097a6ba06ec7a403c82e43"
+     },
+     {
+      "url": "https://api.fia.com/news/f1-hamilton-claims-fourth-f1-title-verstappen-wins-dramatic-mexican-gp",
+      "offset": 8956,
+      "length": 74,
+      "sha256": "cff4f6f5ec7ec6a33f51d0aa1bcf6844ede74db09d8a0ff8051c3d9429a22d63"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "a3047c3aeb0fd628": {
    "en": "Hamilton asked over the radio whether it had been deliberate, and the stewards saw nothing to investigate.",
@@ -107,7 +155,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky report of the time with the radio message and the stewards' decision",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11104865/mexican-gp-max-verstappen-takes-win-as-lewis-hamilton-claims-title",
+      "offset": 3136,
+      "length": 62,
+      "sha256": "8765c97faa3f1a398cec9516f821198c179661fa03a175ca70caca64a95d12b3"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11104865/mexican-gp-max-verstappen-takes-win-as-lewis-hamilton-claims-title",
+      "offset": 3199,
+      "length": 66,
+      "sha256": "be4ef86dc5dc5c795f9f1ada0edbd49af1b36f55b41f913d1cafff0930caa20d"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "ccf519cd4c1e9706": {
    "en": "Niki Lauda, the Mercedes chairman, said he did not understand such an aggressive manoeuvre by Vettel.",
@@ -122,7 +191,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Lauda's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/11104852/mexican-gp-sebastian-vettel-and-lewis-hamilton-collide-on-first-lap",
+      "offset": 1195,
+      "length": 120,
+      "sha256": "b47e184060288d56bf76e8c3adcc19bbb5dffdcb3bfd6aeffe7612729a2dbc49"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "f85fed345859a837": {
    "en": "Vettel climbed to fourth, but the three ahead were too far away.",

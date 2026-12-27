@@ -139,8 +139,8 @@
    "checker": "race-checker-61",
    "checked_on": "2026-12-27"
   },
-  "39c227ce56ccc880": {
-   "en": "Antonio Giovinazzi had an unexpected debut in a Sauber, standing in for Pascal Wehrlein, who was not fit after a winter accident at the Race of Champions, and brought the car home twelfth.",
+  "99d1d51b2cc7db18": {
+   "en": "Antonio Giovinazzi had an unexpected debut in a Sauber, standing in for Pascal Wehrlein, who, according to Formula One History, was not fit after a winter accident at the Race of Champions, and brought the car home twelfth.",
    "verdict": "supported",
    "evidence": [
     {
@@ -156,10 +156,30 @@
      "sha256": "99280d3d91fb7a210d342d81faa465d0f20fcff91f0c2e0bdeaab0882c5062dd"
     }
    ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2017-australian-grand-prix/",
+      "offset": 3350,
+      "length": 154,
+      "sha256": "2935ff6d49d74d1ad18b833a4c4f41dbad55458c15dbe6d5e26b3491e8723aa8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2017-australian-grand-prix/",
+      "offset": 10061,
+      "length": 103,
+      "sha256": "99280d3d91fb7a210d342d81faa465d0f20fcff91f0c2e0bdeaab0882c5062dd"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

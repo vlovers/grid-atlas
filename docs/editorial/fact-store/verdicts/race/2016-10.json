@@ -325,7 +325,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-british-grand-prix/",
+      "offset": 11810,
+      "length": 151,
+      "sha256": "a7925f40050b43ef18a69973d0ef4a12f0a7c15758697a81537a0f8d8454e9f2"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/mercedes-will-not-appeal-rosberg-penalty.1KLJDGFnLLUZBaQvUZXJo7",
+      "offset": 282,
+      "length": 219,
+      "sha256": "920a7cf594a7b4c57ecb1723e3afc3cc9d6467c645292523fb10bfba96ea2740"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10498836/mercedes-will-not-appeal-against-nico-rosbergs-british-gp-demotion",
+      "offset": 569,
+      "length": 188,
+      "sha256": "43bde7b55aee69da2356b13289294dc561d0675918db8fa5766352dd1cf39f82"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

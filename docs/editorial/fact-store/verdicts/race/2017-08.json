@@ -150,7 +150,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://ca.sports.yahoo.com/news/azerbaijan-grand-prix-2017-f1-072833874.html",
+      "offset": 1442,
+      "length": 171,
+      "sha256": "15c0dfb070b77fddb3ca7bb47ebfd6bc39aa3e18af6afb610c96e31a25afb967"
+     },
+     {
+      "url": "https://www.sbs.com.au/news/article/vettel-escapes-further-sanction-for-baku-road-rage/mo27y7zo0",
+      "offset": 2789,
+      "length": 153,
+      "sha256": "6c95bf9b2354785a92db3cc90b698d4cc941bda6c4a7436363f6e75d765a32ed"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/50/47-2017-azerbaijan-gp-ricciardo-comes-through-chaos-to-reign-supreme/",
+      "offset": 405,
+      "length": 478,
+      "sha256": "86385e00907362de4223e6b47414266b029dcdd163dc2394341056c63a283426"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "d6123d17b496c46a": {
    "en": "Vettel raised his hands, drew alongside and the two cars banged wheels.",
@@ -171,7 +197,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/vettel-escapes-further-sanction-for-baku-road-rage/mo27y7zo0",
+      "offset": 2943,
+      "length": 137,
+      "sha256": "8fd2a76bf1d1a7ce048da9e3314725a18cfa13dece49303d925de29949b9cfd0"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10926919/azerbaijan-gp-lewis-hamilton-criticises-dangerous-sebastian-vettel-after-2017-title-rivals-collide",
+      "offset": 1309,
+      "length": 215,
+      "sha256": "3c3bde6c2b109e9eb73436a34cc50a407c028a0bd103bb2ef55430ca19993218"
+     },
+     {
+      "url": "https://ca.sports.yahoo.com/news/azerbaijan-grand-prix-2017-f1-072833874.html",
+      "offset": 1332,
+      "length": 401,
+      "sha256": "15730625c2f9eb0c2a2994763c58ea3631fa9c398b766fc05982bac7161789bf"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "300378395c9a88e2": {
    "en": "\"Vettel literally came alongside and hit me,\" Hamilton told his team at once.",
@@ -192,7 +244,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's radio message reported at the time",
+    "evidence": [
+     {
+      "url": "https://ca.sports.yahoo.com/news/azerbaijan-grand-prix-2017-f1-072833874.html",
+      "offset": 2115,
+      "length": 62,
+      "sha256": "a8f9a8e0267ba67e84393fdff7de7f8fee36c3ba1922b9e782938f22a3d54ea8"
+     },
+     {
+      "url": "https://ca.sports.yahoo.com/news/azerbaijan-grand-prix-2017-f1-072833874.html",
+      "offset": 2048,
+      "length": 66,
+      "sha256": "22f52e34909671c7d1a2f46d4a9d7b6d75c52343af6c7e24961182fddefc890e"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "6452c5221dc92b64": {
    "en": "The German was just as sure he was the wronged party: Hamilton had brake-checked him, slowing suddenly in front, so what did anyone expect?",
@@ -213,7 +286,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10926919/azerbaijan-gp-lewis-hamilton-criticises-dangerous-sebastian-vettel-after-2017-title-rivals-collide",
+      "offset": 3109,
+      "length": 132,
+      "sha256": "9ff258306b6f2577c36a452844ad331b1fd3f5a9533f4d1a19b954b200630288"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10926919/azerbaijan-gp-lewis-hamilton-criticises-dangerous-sebastian-vettel-after-2017-title-rivals-collide",
+      "offset": 3514,
+      "length": 95,
+      "sha256": "38019eb183affa2026ec95a0281b8685fdbcc8ecfc431f60cbb5b9fc07cbada5"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "7ea5ad91fa636567": {
    "en": "He allowed that it had surely not been deliberate, but called it the wrong move, one that put the cars further back in even greater difficulty.",
@@ -234,7 +328,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10926919/azerbaijan-gp-lewis-hamilton-criticises-dangerous-sebastian-vettel-after-2017-title-rivals-collide",
+      "offset": 3610,
+      "length": 75,
+      "sha256": "181a79b3ac34df74135655c3e56ca0ea3e6d1eba23f02b262a50e312376192cb"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10926919/azerbaijan-gp-lewis-hamilton-criticises-dangerous-sebastian-vettel-after-2017-title-rivals-collide",
+      "offset": 3686,
+      "length": 102,
+      "sha256": "a841891d3a26d39af99929f4b4cd7bf2ff0eb071537721d286d63f5d2db1f744"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "f15751071db7544c": {
    "en": "The raised hand, he explained, was his only way of telling Hamilton that this was not right, and he had made no rude gesture.",
@@ -255,7 +370,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.tntsports.co.uk/formula-1/fia-data-rules-out-hamilton-brake-test_sto6230877/story.shtml",
+      "offset": 5314,
+      "length": 136,
+      "sha256": "30ff172afd407e06eff2d38f5b6839daeacda19caf9713044b7232e4acbe72b8"
+     },
+     {
+      "url": "https://www.tntsports.co.uk/formula-1/fia-data-rules-out-hamilton-brake-test_sto6230877/story.shtml",
+      "offset": 5451,
+      "length": 144,
+      "sha256": "08143d816391ce94ad81f7f316c7aa2d94df2360a92a36fae9d3f9543af5b1e1"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "39f26090686dc923": {
    "en": "The data from the Mercedes did not bear him out: the stewards found no evidence that Hamilton had brake-tested him or lifted off unexpectedly.",
@@ -276,7 +412,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "report of the time on the stewards' published finding from the telemetry",
+    "evidence": [
+     {
+      "url": "https://www.tntsports.co.uk/formula-1/fia-data-rules-out-hamilton-brake-test_sto6230877/story.shtml",
+      "offset": 3574,
+      "length": 211,
+      "sha256": "cdf3461eac9bcdb4b58ded88f8064fb768288c3b4ccc6eb39af35d05f0f44fa1"
+     },
+     {
+      "url": "https://www.tntsports.co.uk/formula-1/fia-data-rules-out-hamilton-brake-test_sto6230877/story.shtml",
+      "offset": 3821,
+      "length": 236,
+      "sha256": "65dd1e0b3258ddea0d6f1766c14a84a36511c301710aafd37ae441d685cdb194"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "c3018b81ab48e3bc": {
    "en": "As for the second contact, their video showed Vettel pulling alongside and then steering into car number 44, a manoeuvre they judged potentially dangerous.",
@@ -303,7 +460,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the stewards' statement quoted at the time",
+    "evidence": [
+     {
+      "url": "https://www.tntsports.co.uk/formula-1/fia-data-rules-out-hamilton-brake-test_sto6230877/story.shtml",
+      "offset": 4983,
+      "length": 109,
+      "sha256": "6812e8457d9f46704fd870a60e0ed6b1d3f405e4b4a2c9f8b78fc2656edc0762"
+     },
+     {
+      "url": "https://www.tntsports.co.uk/formula-1/fia-data-rules-out-hamilton-brake-test_sto6230877/story.shtml",
+      "offset": 5093,
+      "length": 149,
+      "sha256": "b1527efe3e934a894c3224505cff58638079dbae31d13dccf5425033ca28632a"
+     },
+     {
+      "url": "https://www.tntsports.co.uk/formula-1/fia-data-rules-out-hamilton-brake-test_sto6230877/story.shtml",
+      "offset": 5243,
+      "length": 70,
+      "sha256": "fa0a722379d1209dc3a9efb963db18c4fd5df0f6aa3c9223562801714a4f7e98"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "40e51e011958dda0": {
    "en": "The sentence was a ten-second stop-and-go, in which the driver sits motionless in his pit box, and three penalty points.",
@@ -324,7 +508,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official Formula 1 report of the FIA statement and the penalty points",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/baku-incident-closed-after-vettel-apology-fia.5XI64usbAIg2WyG6KaAIOm",
+      "offset": 2438,
+      "length": 227,
+      "sha256": "dd2db1f9352f25a57dbbe4f20864e03d66afff3b35cea4a1271a076200ce66fd"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/baku-incident-closed-after-vettel-apology-fia.5XI64usbAIg2WyG6KaAIOm",
+      "offset": 2666,
+      "length": 113,
+      "sha256": "a8f6118a78a5f467e996e6a8c4350eaed6389c52345af8d1651761177e256217"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "aeed5451f8a8f163": {
    "en": "Before any penalty had been announced, the two Force Indias hit each other, debris covered the road and the race was stopped for 23 minutes.",
@@ -473,7 +678,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's radio message reported at the time",
+    "evidence": [
+     {
+      "url": "https://ca.sports.yahoo.com/news/azerbaijan-grand-prix-2017-f1-072833874.html",
+      "offset": 4198,
+      "length": 67,
+      "sha256": "ac4e06df0c5c8484b9f9ace1821aa9c0b125466fe22397a34ea78e5f2d755ca4"
+     },
+     {
+      "url": "https://ca.sports.yahoo.com/news/azerbaijan-grand-prix-2017-f1-072833874.html",
+      "offset": 4266,
+      "length": 34,
+      "sha256": "cdeb18e7bd83f6442e98d38b962746e99a38d1768064cda16fce07d0f84870be"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "a0c38003df62da24": {
    "en": "Ricciardo stayed clear and won, and Bottas, back from a lap down, pipped the 18-year-old Stroll to second place on the run to the line by a tenth of a second.",
@@ -552,7 +778,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "both drivers' own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10926919/azerbaijan-gp-lewis-hamilton-criticises-dangerous-sebastian-vettel-after-2017-title-rivals-collide",
+      "offset": 3109,
+      "length": 132,
+      "sha256": "9ff258306b6f2577c36a452844ad331b1fd3f5a9533f4d1a19b954b200630288"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10926919/azerbaijan-gp-lewis-hamilton-criticises-dangerous-sebastian-vettel-after-2017-title-rivals-collide",
+      "offset": 3242,
+      "length": 135,
+      "sha256": "0ea17ca361405080d9a607d54a5f6fbd9ac7a93a553a63cb248e7ce80081a06b"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10926919/azerbaijan-gp-lewis-hamilton-criticises-dangerous-sebastian-vettel-after-2017-title-rivals-collide",
+      "offset": 3422,
+      "length": 91,
+      "sha256": "9998f79948f7ff47de7676c21d21049d5298ad6dad6d64cbefe49b36be25810a"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10926919/azerbaijan-gp-lewis-hamilton-criticises-dangerous-sebastian-vettel-after-2017-title-rivals-collide",
+      "offset": 926,
+      "length": 65,
+      "sha256": "fb8fc3c1597a57573b3ecf85a3b90d07390aad3466038aeec4fea985df69f076"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "18347bdd75f4e75b": {
    "en": "The FIA, the sport's governing body, then reopened the matter, with a heavy fine, disqualification from the race or even a ban possible.",
@@ -567,7 +826,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Reuters report of the time on the FIA review and the possible sanctions",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/vettel-escapes-further-sanction-for-baku-road-rage/mo27y7zo0",
+      "offset": 756,
+      "length": 187,
+      "sha256": "1545cc079aedd4040dfaf5c53790aa864b6984a94d25758b0cfa7b30463ab10e"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "5da949b0cff6720a": {
    "en": "On his 30th birthday he went to the Paris headquarters with team principal Maurizio Arrivabene, reviewed video and data, and accepted full responsibility.",
@@ -594,7 +868,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/vettel-escapes-further-sanction-for-baku-road-rage/mo27y7zo0",
+      "offset": 963,
+      "length": 127,
+      "sha256": "6fa8b3bf6c1179e9adbb673bfd7a4ffc1d079724011568696e469de0e382e0bd"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/baku-incident-closed-after-vettel-apology-fia.5XI64usbAIg2WyG6KaAIOm",
+      "offset": 2060,
+      "length": 61,
+      "sha256": "2d326fcb049d6649f1ad8de1d1d79c871edf1e1e97b9cf1689096c4c42991065"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/baku-incident-closed-after-vettel-apology-fia.5XI64usbAIg2WyG6KaAIOm",
+      "offset": 3102,
+      "length": 152,
+      "sha256": "07f41e8eac1e9fb20478d5df41ccb42d4ae5cace9746bd6fc1031f40a5470d42"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "02ec32949242c563": {
    "en": "He apologised to Hamilton and to the public, admitting that he had not set a good example.",
@@ -615,7 +915,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own statement",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/baku-incident-closed-after-vettel-apology-fia.5XI64usbAIg2WyG6KaAIOm",
+      "offset": 1186,
+      "length": 155,
+      "sha256": "bd88675e00825e4dcbfaa74f64b47e48ee2e090ea9a487377dd876d51df2d63a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/baku-incident-closed-after-vettel-apology-fia.5XI64usbAIg2WyG6KaAIOm",
+      "offset": 1342,
+      "length": 48,
+      "sha256": "48f05aaf11cddf2639b117d0cf79d49bfc2e798496b3fef9f912a09caf22830e"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "637c68e7f102277a": {
    "en": "FIA President Jean Todt closed the case, but warned that a repeat would go straight to the International Tribunal.",
@@ -636,7 +957,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the FIA statement on the decision",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/baku-incident-closed-after-vettel-apology-fia.5XI64usbAIg2WyG6KaAIOm",
+      "offset": 4032,
+      "length": 114,
+      "sha256": "0bfd447bc0b83196145a510543d7fbf901ced08335355b4370add2f8a971f916"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/baku-incident-closed-after-vettel-apology-fia.5XI64usbAIg2WyG6KaAIOm",
+      "offset": 4147,
+      "length": 282,
+      "sha256": "bed785fab012bafca0c98a14738dd576431e97b4e534d67d3e46cecd47674aaf"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "516b78b9931a62cb": {
    "en": "Vettel also pledged time over the next year to teaching young drivers, and was barred from fronting road safety campaigns until the end of the year.",
@@ -657,7 +999,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the FIA statement on the commitments",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/baku-incident-closed-after-vettel-apology-fia.5XI64usbAIg2WyG6KaAIOm",
+      "offset": 3348,
+      "length": 316,
+      "sha256": "64eaac9910866688bca6118c85f16663aabe67e1975af13ed401188f5b385f02"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/baku-incident-closed-after-vettel-apology-fia.5XI64usbAIg2WyG6KaAIOm",
+      "offset": 3665,
+      "length": 150,
+      "sha256": "e35e64159d5a16b84513ec201db1933e5825bc43f8892ddcdaf4a0ddceeb8cac"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   },
   "eb52742b54183190": {
    "en": "He now had nine penalty points on his licence, three short of an automatic race ban.",
@@ -672,7 +1035,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-61",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Reuters report of the time on the licence points",
+    "evidence": [
+     {
+      "url": "https://www.sbs.com.au/news/article/vettel-escapes-further-sanction-for-baku-road-rage/mo27y7zo0",
+      "offset": 2368,
+      "length": 231,
+      "sha256": "2938ed0999f96d1cdd4e97d355d2db3274fe4841fa0668ecb36a9fe1e7a0953a"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }
