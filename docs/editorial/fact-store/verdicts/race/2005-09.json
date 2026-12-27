@@ -1075,7 +1075,28 @@
    ],
    "note": "human_review",
    "checker": "race-sensitive-40",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "report at the time quoting the FIA's own statement",
+    "evidence": [
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538805/fia-reverses-stance-on-michelin-teams-2005-07-18",
+      "offset": 329,
+      "length": 201,
+      "sha256": "1a0dcba008e37faced485ca7b77379196ecc0c97f5104bb973b7099db12870ae"
+     },
+     {
+      "url": "https://www.moderntiredealer.com/industry-news/retail/article/11538805/fia-reverses-stance-on-michelin-teams-2005-07-18",
+      "offset": 644,
+      "length": 264,
+      "sha256": "83f5fc36a15d30e39598f30cd658f498b3924c1fc4186d3e9bb27a14d7ca17d8"
+     }
+    ],
+    "checker": "race-confirm-17",
+    "checked_on": "2026-12-27"
+   }
   }
  }
 }

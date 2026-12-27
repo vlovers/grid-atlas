@@ -340,19 +340,13 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "only formulaonehistory.com links the accident to the licence; Sky confirms the revocation",
+    "why": "grandprix.com report at the time for Albers's words and the reprimand; formulaonehistory.com named for the superlicence",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
       "offset": 2215,
       "length": 181,
       "sha256": "49aeac8eb63733bcf3078b8c8c72fbe26457fa543f4137f6ec9e14df8680a633"
-     },
-     {
-      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
-      "offset": 2397,
-      "length": 76,
-      "sha256": "afba069571368ec18313296755f09141e6e94242f485983c1fcd28019360a3df"
      },
      {
       "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
@@ -365,15 +359,9 @@
       "offset": 10430,
       "length": 101,
       "sha256": "7ca7b7599523cf0c948374a821279871e103e58890adac04e8f74ea024696b80"
-     },
-     {
-      "url": "https://www.skysports.com/f1/news/12433/13336347/liam-lawson-and-yuki-tsunoda-red-bull-swap-confirmed-from-japanese-grand-prix-as-max-verstappen-gets-new-f1-team-mate",
-      "offset": 7602,
-      "length": 408,
-      "sha256": "25682b1e0524cd747e50ec8d2fbb765d900c9a8ffd00565e94643e75c2ef64ff"
      }
     ],
-    "checker": "race-sensitive-40",
+    "checker": "race-confirm-17",
     "checked_on": "2026-12-27"
    }
   }
