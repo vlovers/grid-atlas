@@ -24,7 +24,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   const [t, messages] = await Promise.all([getTranslations({ locale, namespace: 'UI' }), getMessages({ locale })]);
-  const preload = ['manrope-700-latin', 'inter-400-latin', ...(locale === 'uk' ? ['manrope-700-cyrillic', 'inter-400-cyrillic'] : [])];
+  const preload = ['manrope-700-latin', 'inter-400-latin', ...(locale === 'uk' ? ['manrope-700-cyrillic', 'inter-400-cyrillic', 'inter-600-cyrillic'] : [])];
   // The theme script may set data-theme before React takes over, so the attribute on <html> is allowed to differ.
   return <html lang={locale} suppressHydrationWarning><head><ThemeScript />
     {preload.map(font => <link key={font} rel="preload" href={`/fonts/${font}.woff2`} as="font" type="font/woff2" crossOrigin="anonymous" />)}

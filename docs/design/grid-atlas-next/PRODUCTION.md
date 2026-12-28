@@ -46,3 +46,7 @@
 ## Старі компоненти без ужитку
 
 Їх не видалено: потрібен окремий дозвіл. Головні групи: `components/atlas/{career-signature,comparison-launcher,connection-preview,season-browser}`, `components/driver/{driver-season-chart,showcase.module.css}`, `components/editorial/{archive-highlights,archive-plate,circuit-cover,circuit-layout-gallery,circuit-newcomer-guide,circuit-reading-journey,race-cover,race-story,record-graphic}`, `components/stories/{archive-journey,archive-rhythm,race-classification,race-constructor-field,story-card,story-rail,story-reader}`, старі `*.module.css` біля маршрутів. Частину з них читають тести.
+
+## Знімки
+
+Реальний застосунок на базі F1DB v2026.23.0, без фотографій: [production/](production/). Назва файлу: сторінка, ширина, тема, мова.

@@ -6,7 +6,6 @@
 .search button, .place button { border: 0; background: var(--accent); color: #fff; font: 600 16px var(--font-sans); padding: 0 22px; min-height: 48px; cursor: pointer; }
 .search > a { display: inline-block; line-height: 44px; }
 .filters { display: grid; gap: 4px; margin: 22px 0 0; }
-.filters nav { margin-left: -14px; }
 .place { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 10px; }
 .place label { margin: 0; }
 .place select { width: 260px; max-width: 100%; min-height: 48px; padding: 0 12px; border: 0; border-radius: 0; background: var(--surface); color: var(--ink); font: 400 16px var(--font-sans); }
