@@ -39,66 +39,89 @@ def race(i):
 def season_line(row):
     year = row["year"]
     top = get(f"seasons/{year}/standings/drivers")[:1]
-    return {"year": year, "races": len(get(f"seasons/{year}/races?limit=100")),
-            "champion": name(top[0]["entity_id"]) if top and top[0]["championship_won"] else None}
+    won = top and top[0]["championship_won"]
+    return {"year": year, "races": len(get(f"seasons/{year}/races?limit=100")), "champion": name(top[0]["entity_id"]) if won else None, "champion_id": top[0]["entity_id"] if won else None}
 
+
+def race_story(year, number):
+    return story(next(s for s in load(f"race-stories/{year}.json")["stories"] if s["race"] == f"{year}-{number:02d}")["sections"], "body")
+
+
+def grand_prix(year, number):
+    """One race with its classification, circuit facts and story."""
+    row = next(r for r in get(f"seasons/{year}/races?limit=100") if r["round"] == number)
+    tech = next(r for r in get(f"circuits/{row['circuit_id']}/technical-history") if r["race_id"] == row["id"])
+    return {**row, "year": year, "results": race(row["id"]), "outline": outline(tech["external_layout_id"]), "story": race_story(year, number),
+            "tech": {k: tech[k] for k in ("external_layout_id", "course_length_km", "turns", "laps", "distance_km")}}
+
+
+pick = lambda path, key, value: next(a for a in load(path)["articles"] if a[key] == value)
+SEASON, FERRARI, SPA = 2012, get("constructors?q=ferrari&limit=1")[0]["id"], "69"
+SENNA = get("drivers?q=ayrton-senna&limit=1")[0]["id"]
 
 with ThreadPoolExecutor(8) as pool:
     seasons = sorted(pool.map(season_line, get("seasons")), key=lambda s: s["year"])
-    calendar = get("seasons/1976/races?limit=100")
+    calendar = get(f"seasons/{SEASON}/races?limit=100")
     results = list(pool.map(lambda r: race(r["id"]), calendar))
-fuji = next(r for r in calendar if r["round"] == 16)
-tech = next(r for r in get(f"circuits/{fuji['circuit_id']}/technical-history") if r["race_id"] == fuji["id"])
-clark, lotus, spa = "452", "101", "69"
+    circuits = get("circuits?limit=100")
+    histories = [h for part in pool.map(lambda c: get(f"circuits/{c['id']}/history"), circuits) for h in part]
+    layouts = {t["race_id"]: t for part in pool.map(lambda i: get(f"circuits/{i}/technical-history"), {r["circuit_id"] for r in calendar}) for t in part}
+
+# Ferrari: titles of its drivers are counted from the season rosters
+ferrari_seasons = sorted(get(f"constructors/{FERRARI}/seasons"), key=lambda s: s["year"])
+titles = [c["year"] for c in get(f"constructors/{FERRARI}/championships") if c["championship_won"]]
+rosters = {s["year"]: get(f"constructors/{FERRARI}/seasons/{s['year']}/drivers") for s in ferrari_seasons}
+champions = [s["year"] for s in seasons if s["champion_id"] in [d["id"] if "id" in d else d["driver_id"] for d in rosters.get(s["year"], [])]]
+people_of = {}
+for year, roster in sorted(rosters.items()):
+    for d in roster:
+        w = people_of.setdefault(str(d.get("driver_id") or d.get("id")), {"wins": 0, "years": []})
+        w["wins"] += d.get("wins") or 0
+        w["years"].append(year)
+drivers_of = sorted(({"name": name(k), "titles": [s["year"] for s in seasons if s["champion_id"] == k and s["year"] in v["years"]], **v} for k, v in people_of.items() if v["wins"]), key=lambda w: -w["wins"])
+flags = lambda key: sum(1 for h in histories for x in h[key] if x["constructor_id"] == FERRARI)
+standing = {c["year"]: c for c in get(f"constructors/{FERRARI}/championships")}
+
 career = []
-for s in sorted(get(f"drivers/{clark}/seasons"), key=lambda s: s["year"]):
-    career.append({**s, "place": None, "results": get(f"drivers/{clark}/seasons/{s['year']}/results")})
-places = {c["year"]: c for c in get(f"drivers/{clark}/championships")}
-for c in career:
-    c["place"], c["title"] = places[c["year"]]["position_text"], places[c["year"]]["championship_won"]
-    c["team"] = teams[c["results"][0]["constructor_id"]]
-    c["results"] = [{k: r[k] for k in ("race_id", "round", "race_name", "position_number", "position_text", "reason_retired", "laps")} for r in c["results"]]
+places = {c["year"]: c for c in get(f"drivers/{SENNA}/championships")}
+for s in sorted(get(f"drivers/{SENNA}/seasons"), key=lambda s: s["year"]):
+    rows = get(f"drivers/{SENNA}/seasons/{s['year']}/results")
+    career.append({**s, "place": places.get(s["year"], {}).get("position_text"), "title": places.get(s["year"], {}).get("championship_won", False), "team": teams[rows[0]["constructor_id"]],
+                   "results": [{k: r[k] for k in ("race_id", "round", "race_name", "position_number", "position_text", "reason_retired", "laps")} for r in rows]})
 mentions = []
-for year in range(1960, 1969):
+for year in range(1984, 1995):
     for s in load(f"race-stories/{year}.json")["stories"]:
         for part in s["sections"]:
-            if any(x["page"] == people[clark]["full"] for x in part["links"]["uk"]):
+            if any(x["page"] == people[SENNA]["full"] for x in part["links"]["uk"]):
                 mentions.append({"year": year, "round": int(s["race"][5:]), "title": part["title"]["uk"]})
                 break
-lotus_seasons = sorted(get(f"constructors/{lotus}/seasons"), key=lambda s: s["year"])
-titles = [c["year"] for c in get(f"constructors/{lotus}/championships") if c["championship_won"]]
-winners = {}
-for s in lotus_seasons:
-    if s["wins"]:
-        for d in get(f"constructors/{lotus}/seasons/{s['year']}/drivers"):
-            if d.get("wins"):
-                w = winners.setdefault(str(d.get("driver_id") or d.get("id")), {"wins": 0, "years": []})
-                w["wins"] += d["wins"]
-                w["years"].append(s["year"])
+
 corners = load("circuit-corners/spa-francorchamps.json")["layouts"]
-history = sorted(get(f"circuits/{spa}/technical-history"), key=lambda r: r["season_year"])
-won = get(f"circuits/{spa}/history")
+spa_tech = sorted(get(f"circuits/{SPA}/technical-history"), key=lambda r: r["season_year"])
+spa_results = {}
+for h in histories:
+    if any(h["race_id"] == t["race_id"] for t in spa_tech):
+        spa_results[h["season_year"]] = h["race_id"]
+with ThreadPoolExecutor(8) as pool:
+    spa_winners = dict(pool.map(lambda kv: (kv[0], [r["driver"] for r in race(kv[1]) if r["pos"] == 1]), spa_results.items()))
 dossier = load("circuit-dossiers/spa-francorchamps.json")
-one = next(r for r in get("drivers?sort=name&place=Belgium&limit=100") if r["races"] == 1)
-minor = {"row": one, "identity": get(f"drivers/{one['id']}/identity")[0]["fields"], "results": get(f"drivers/{one['id']}/seasons/{one['first_season']}/results")}
-pick = lambda path, key, value: next(a for a in load(path)["articles"] if a[key] == value)
+standings = lambda kind: [{"name": name(s["entity_id"]) if kind == "drivers" else teams[s["entity_id"]], "id": s["entity_id"], "points": float(s["championship_points"])} for s in get(f"seasons/{SEASON}/standings/{kind}")]
+decades = [{"decade": d, "races": sum(s["races"] for s in seasons if s["year"] // 10 * 10 == d), "champions": len({s["champion_id"] for s in seasons if s["year"] // 10 * 10 == d and s["champion_id"]})} for d in range(1950, 2030, 10)]
 json.dump({
     "totals": {k: json.load(urlopen(f"{API}/{k}?limit=1"))["total"] for k in ("drivers", "constructors", "circuits")} | {"seasons": len(seasons), "races": sum(s["races"] for s in seasons)},
-    "seasons": seasons,
-    "season": {"calendar": calendar, "results": results, "standings": [{"driver": name(s["entity_id"]), "id": s["entity_id"], "points": float(s["championship_points"]), "won": s["championship_won"]}
-                                                                         for s in get("seasons/1976/standings/drivers")],
-               "teams": [{"name": teams[s["entity_id"]], "points": float(s["championship_points"])} for s in get("seasons/1976/standings/constructors")],
-               "story": story(pick("season-encyclopedia.json", "season", 1976)["sections"], "body")},
-    "race": {**fuji, "tech": {k: tech[k] for k in ("external_layout_id", "course_length_km", "turns", "laps", "distance_km")}, "outline": outline(tech["external_layout_id"]),
-             "story": story(next(s for s in load("race-stories/1976.json")["stories"] if s["race"] == "1976-16")["sections"], "body")},
-    "driver": {"name": name(clark), "identity": get(f"drivers/{clark}/identity")[0]["fields"], "career": career, "mentions": mentions},
-    "constructor": {"name": teams[lotus], "seasons": lotus_seasons, "titles": titles, "winners": sorted(({"name": name(k), **v} for k, v in winners.items()), key=lambda w: -w["wins"]),
-                    "story": story(pick("constructor-encyclopedia.json", "constructor_id", "lotus")["sections"], "body")},
+    "home": {"feature": grand_prix(1991, 1), "day": {k: v for k, v in grand_prix(1971, 9).items()}, "decades": decades,
+             "fangio": race_story(1957, 6)[0], "ferrari": story(pick("constructor-encyclopedia.json", "constructor_id", "ferrari")["sections"], "body")[0], "season": story(pick("season-encyclopedia.json", "season", SEASON)["sections"], "body")[0]},
+    "season": {"year": SEASON, "calendar": [{**c, "layout": layouts[c["id"]]["external_layout_id"], "km": layouts[c["id"]]["course_length_km"], "outline": outline(layouts[c["id"]]["external_layout_id"])} for c in calendar],
+               "results": results, "drivers": standings("drivers"), "teams": standings("constructors"), "story": story(pick("season-encyclopedia.json", "season", SEASON)["sections"], "body")},
+    "race": grand_prix(SEASON, 20),
+    "constructor": {"seasons": ferrari_seasons, "titles": titles, "champions": champions, "drivers": drivers_of, "poles": flags("pole_sitters"), "fastest": flags("fastest_lap_drivers"),
+                    "recent": [{**s, "place": standing[s["year"]]["position_text"], "best": sorted(((d.get("wins") or 0, name(d.get("driver_id") or d.get("id"))) for d in rosters[s["year"]]), reverse=True)} for s in ferrari_seasons[-5:][::-1]],
+                    "identity": get(f"constructors/{FERRARI}/identity")[0]["fields"], "story": story(pick("constructor-encyclopedia.json", "constructor_id", "ferrari")["sections"], "body")},
     "circuit": {"layouts": [{"id": c["id"], "km": c["km"], "first": c["first"], "last": c["last"], "outline": outline(c["id"]),
-                             "corners": [{"name": k["name"]["uk"] if k["name"] else None, "numbers": k["numbers"], "points": k["points"], "labels": k["labels"],
-                                          "text": k["parts"][0]["uk"] if k["parts"] else ""} for k in c["corners"]]} for c in corners],
-                "lengths": [{"year": h["season_year"], "km": float(h["course_length_km"]), "laps": h["laps"], "layout": h["external_layout_id"]} for h in history],
-                "winners": [{"year": w["season_year"], "names": [name(x["driver_id"]) for x in w.get("winners") or []]} for w in won], "story": story(dossier["sections"], "text"),
-                "changes": {t["layout_id"]: t["change"]["uk"] for t in dossier["layout_timeline"]}},
-    "minor": minor,
+                             "corners": [{"name": k["name"]["uk"] if k["name"] else None, "numbers": k["numbers"], "points": k["points"], "text": k["parts"][0]["uk"] if k["parts"] else ""} for k in c["corners"]]} for c in corners],
+                "races": [{"year": t["season_year"], "km": float(t["course_length_km"]), "laps": t["laps"], "distance": t["distance_km"], "layout": t["external_layout_id"], "winners": spa_winners.get(t["season_year"], [])} for t in spa_tech],
+                "last": {"date": spa_tech[-1] and next(r for r in get(f"seasons/{spa_tech[-1]['season_year']}/races?limit=100") if r["id"] == spa_tech[-1]["race_id"])["race_date"], "results": race(spa_tech[-1]["race_id"])[:6]},
+                "story": [{**p, "year": s["year"], "kind": s["kind"]} for p, s in zip(story(dossier["sections"], "text"), dossier["sections"])]},
+    "driver": {"name": name(SENNA), "identity": get(f"drivers/{SENNA}/identity")[0]["fields"], "career": career, "mentions": mentions,
+               "poles": sum(1 for h in histories for x in h["pole_sitters"] if x["driver_id"] == SENNA), "fastest": sum(1 for h in histories for x in h["fastest_lap_drivers"] if x["driver_id"] == SENNA)},
 }, sys.stdout, ensure_ascii=False, indent=1)
