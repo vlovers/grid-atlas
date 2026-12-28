@@ -6,6 +6,7 @@ import { releasePilot, journeyYears, selectedYear } from '@/components/stories/r
 import { resolveReleaseDriver, releaseResults } from '@/components/stories/release-data';
 import { getOptionalPublishedArticle, getData, type RaceProfile } from '@/lib/api';
 import { CIRCUIT_ARTWORK } from '@/components/circuit-layout-registry';
+import { CircuitOutlineCredit } from '@/components/circuit-outline-credit';
 import type { CircuitTechnicalEvent } from '@/components/circuit-experience';
 import { teamEras, timeMachinePath } from '@/components/driver/showcase-model';
 import { MotorsportArt } from '@/components/stories/motorsport-art';
@@ -91,7 +92,7 @@ export default async function DriverStory({ params, searchParams }: Props) {
       {firstWinArt && <figure className={styles.firstWinCircuit} data-testid="senna-first-win-layout">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={firstWinArt.path} width={440} height={440} loading="lazy" alt={uk ? 'Історичний контур траси цього Гран-прі' : 'Historical layout outline for this Grand Prix'} />
-        <figcaption>{uk ? 'Історичний контур, не інженерна карта.' : 'Historical outline, not an engineering map.'} <a href={firstWinArt.source_url} target="_blank" rel="noopener noreferrer">Jules Roy · CC BY 4.0 ↗</a> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">{uk ? 'Ліцензія' : 'License'} ↗</a></figcaption>
+        <figcaption>{uk ? 'Історичний контур, не інженерна карта.' : 'Historical outline, not an engineering map.'} <CircuitOutlineCredit source={firstWinArt.source_url} locale={uk ? 'uk' : 'en'} /></figcaption>
       </figure>}
       <div className={styles.firstWinEvidence}><p className={styles.eyebrow}>{uk ? 'ПЕРЕВІРЮВАНИЙ ЗАПИС' : 'TRACEABLE RECORD'}</p><strong className={styles.firstWinPosition}>P1</strong>{firstWinRows.map((row, index) => <div key={index}><h3><a href={`/${locale}/races/${row.race_id}`}>{row.race_name} ↗</a></h3><p>{driver.name} · {row.constructor_name}</p><p><a href={`/${locale}/drivers/${driver.id}?season=1985#driver-archive`}>{uk ? 'Відкрити результати сезону' : 'Inspect season results'} →</a></p></div>)}<small>{uk ? 'Позначка P1 походить із запису результату, а не з редакційного тексту.' : 'P1 is read from the result entry, not from editorial prose.'}</small></div>
     </section>}

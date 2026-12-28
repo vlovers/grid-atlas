@@ -1,4 +1,5 @@
 import { CircuitNumberedDiagram } from './circuit-numbered-diagram';
+import { CircuitOutlineCredit } from '@/components/circuit-outline-credit';
 import legacyGuides from './archive-summaries/circuit-corner-guides.json';
 import { CIRCUIT_ARTWORK } from '@/components/circuit-layout-registry';
 import { cornerGuideFor, cornerSources, numberedCorners } from './circuit-corner-model';
@@ -28,7 +29,7 @@ export function CircuitCornerGuide({ circuitId, locale, availableLayouts = [] }:
       {guide.diagram ? <CircuitNumberedDiagram guide={guide} locale={locale} /> : artwork && <figure className={styles.outline}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={artwork.path} width={500} height={500} loading="lazy" alt={`${guide.layout_id} · ${uk ? 'контур конфігурації' : 'layout outline'}`} />
-        <figcaption><a href={artwork.source_url}>{artwork.author}</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+        <figcaption><CircuitOutlineCredit source={artwork.source_url} locale={locale} /></figcaption>
       </figure>}
       <div><nav className={styles.turns} aria-label={provisionalNumbering ? (uk ? 'Попередні позиції дослідження за маршрутом' : 'Historical study positions in route order') : (uk ? 'Повороти за порядком кола' : 'Corners in lap order')}>{numberedCorners(guide).map(corner => <a key={corner.number} href={`#${corner.section_id}`} aria-label={`${provisionalNumbering ? (uk ? 'Попередня позиція' : 'Provisional position') : (uk ? 'Поворот' : 'Turn')} ${corner.number} · ${corner.name ?? (uk ? 'Без підтвердженої назви' : 'No verified individual name')}`}>{corner.number}</a>)}</nav>
         <p>{provisionalNumbering ? (uk ? 'Це лише порядок дослідницьких записів, а не підтверджені номери апексів. Не використовуйте їх як історичну схему FIA.' : 'These are research-entry positions, not authenticated apex numbers. Do not use them as a period FIA turn map.') : (uk ? 'Оберіть номер, щоб дізнатися про назву. Кілька поворотів можуть утворювати одну іменовану секцію.' : 'Choose a number to explore its name. A named section can contain several numbered turns.')}</p>

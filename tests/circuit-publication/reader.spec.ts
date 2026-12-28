@@ -56,7 +56,8 @@ test('actual production route stops selecting and rendering withdrawn media with
   const result = await request.post(`${origin}/__fixture/withdraw-media-${info.project.name}`, { headers: { Authorization: `Bearer ${process.env.CIRCUIT_BROWSER_CONTROL_TOKEN}` } });
   expect(result.ok()).toBeTruthy();
   await page.reload();
-  await expect(page.getByTestId('circuit-dossier').locator('img')).toHaveCount(0);
+  // What is left may only be a rights-confirmed outline; nothing of the withdrawn publication survives.
+  await expect(page.getByTestId('circuit-dossier').locator('img:not([src^="/circuit-layouts/"])')).toHaveCount(0);
   expect(await page.content()).not.toContain('SYNTHETIC MEDIA TEST');
   await expect(page.getByTestId('circuit-record-cover')).toBeVisible();
 });

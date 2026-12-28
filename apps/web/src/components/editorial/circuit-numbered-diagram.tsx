@@ -1,4 +1,5 @@
 import { CIRCUIT_ARTWORK } from '@/components/circuit-layout-registry';
+import { CircuitOutlineCredit } from '@/components/circuit-outline-credit';
 import type { CornerGuide } from './circuit-corner-model';
 import styles from './circuit-corner-guide.module.css';
 
@@ -16,6 +17,6 @@ export function CircuitNumberedDiagram({ guide, locale }: { guide: CornerGuide; 
         return section && <a key={point.number} href={`#${section.id}`} style={{ left: `${point.label[0]/5}%`, top: `${point.label[1]/5}%` }} aria-label={`${point.number} · ${section.name ?? (locale === 'uk' ? 'Без окремої назви' : 'No individual name')}`}>{point.number}</a>;
       })}
     </div></div>
-    <figcaption><a href={artwork.source_url}>{artwork.author}</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · {locale === 'uk' ? 'Додано приблизні маркери за схемою FIA; ілюстрація, не масштабна карта.' : 'Approximate FIA-sourced annotations added; illustration, not a scale map.'}</figcaption>
+    <figcaption><CircuitOutlineCredit source={artwork.source_url} locale={locale} annotated /> · {locale === 'uk' ? 'Додано приблизні маркери за схемою FIA; ілюстрація, не масштабна карта.' : 'Approximate FIA-sourced annotations added; illustration, not a scale map.'}</figcaption>
   </figure>;
 }

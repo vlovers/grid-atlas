@@ -1,0 +1,502 @@
+{
+ "circuit_id": "suzuka",
+ "dataset_release": "v2026.17.0",
+ "layouts": [
+  {
+   "id": "suzuka-2",
+   "km": 5.807,
+   "first": 2003,
+   "last": 2026,
+   "numbering": {
+    "year": 2025,
+    "source": "https://www.fia.com/system/files/decision-document/2025_japanese_grand_prix_-_event_notes_-_circuit_map_pit_lane_quarantine_and_red_zone.pdf"
+   },
+   "corners": [
+    {
+     "key": "turn-1",
+     "name": null,
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      1
+     ],
+     "points": [
+      [
+       484,
+       347
+      ]
+     ],
+     "parts": [],
+     "sources": [],
+     "labels": [
+      [
+       512,
+       354
+      ]
+     ]
+    },
+    {
+     "key": "turn-2",
+     "name": null,
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      2
+     ],
+     "points": [
+      [
+       470,
+       379
+      ]
+     ],
+     "parts": [],
+     "sources": [],
+     "labels": [
+      [
+       491,
+       404
+      ]
+     ]
+    },
+    {
+     "key": "s-curves",
+     "name": {
+      "en": "S Curves",
+      "uk": "S-подібні повороти"
+     },
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "points": [
+      [
+       429,
+       333
+      ],
+      [
+       403,
+       327
+      ],
+      [
+       385,
+       290
+      ],
+      [
+       351,
+       282
+      ]
+     ],
+     "parts": [
+      {
+       "en": "A first-lap crash between Daniel Ricciardo and Alex Albon brought out the red flag, and the field waited about 30 minutes while the wrecked cars were cleared and the barriers at Turn 3 repaired.",
+       "uk": "На першому колі зіткнулися Даніель Ріккардо й Александер Албон, гонку зупинили червоним прапором, і всі близько 30 хвилин чекали, поки приберуть боліди та полагодять бар'єри в 3-му повороті.",
+       "race": {
+        "key": "2024-04",
+        "page": "1105",
+        "year": 2024
+       },
+       "links": {
+        "en": [
+         {
+          "text": "Daniel Ricciardo",
+          "driver": "daniel-ricciardo"
+         }
+        ],
+        "uk": [
+         {
+          "text": "Даніель Ріккардо",
+          "driver": "daniel-ricciardo"
+         },
+         {
+          "text": "Александер Албон",
+          "driver": "alexander-albon"
+         }
+        ]
+       }
+      }
+     ],
+     "sources": [
+      "https://www.formulaonehistory.com/2024-japanese-grand-prix/"
+     ],
+     "labels": [
+      [
+       458,
+       355
+      ],
+      [
+       404,
+       354
+      ],
+      [
+       421,
+       295
+      ],
+      [
+       363,
+       306
+      ]
+     ]
+    },
+    {
+     "key": "dunlop-curve",
+     "name": {
+      "en": "Dunlop Curve",
+      "uk": "Данлоп"
+     },
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      7
+     ],
+     "points": [
+      [
+       336,
+       218
+      ]
+     ],
+     "parts": [
+      {
+       "en": "After the sweeps that climb to the top of the hill comes the off-camber left-hander known as the Dunlop Curve.",
+       "uk": "Після низки віражів, що ведуть на вершину пагорба, починається лівий поворот зі зворотним нахилом, відомий як Dunlop.",
+       "links": {
+        "en": [],
+        "uk": []
+       }
+      }
+     ],
+     "sources": [
+      "https://www.formula1.com/en/latest/article/tremayne-from-senna-vs-prost-to-130r-why-suzuka-is-so-special-for-f1-fans.3nEHghWwsKcnf7pcbhqgQt"
+     ],
+     "labels": [
+      [
+       406,
+       217
+      ]
+     ]
+    },
+    {
+     "key": "degner-1",
+     "name": {
+      "en": "Degner 1",
+      "uk": "Дегнер 1"
+     },
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      8
+     ],
+     "points": [
+      [
+       249,
+       261
+      ]
+     ],
+     "parts": [
+      {
+       "en": "The first Degner is named for motorcycle racer Ernst Degner.",
+       "uk": "Перший Degner названо на честь мотогонщика Ернста Дегнера.",
+       "links": {
+        "en": [],
+        "uk": []
+       }
+      }
+     ],
+     "sources": [
+      "https://www.formula1.com/en/latest/article/tremayne-from-senna-vs-prost-to-130r-why-suzuka-is-so-special-for-f1-fans.3nEHghWwsKcnf7pcbhqgQt"
+     ],
+     "labels": [
+      [
+       232,
+       282
+      ]
+     ]
+    },
+    {
+     "key": "degner-2",
+     "name": {
+      "en": "Degner 2",
+      "uk": "Дегнер 2"
+     },
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      9
+     ],
+     "points": [
+      [
+       211,
+       264
+      ]
+     ],
+     "parts": [],
+     "sources": [],
+     "labels": [
+      [
+       172,
+       285
+      ]
+     ]
+    },
+    {
+     "key": "turn-10",
+     "name": null,
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      10
+     ],
+     "points": [
+      [
+       195,
+       184
+      ]
+     ],
+     "parts": [],
+     "sources": [],
+     "labels": [
+      [
+       167,
+       175
+      ]
+     ]
+    },
+    {
+     "key": "hairpin",
+     "name": {
+      "en": "Hairpin",
+      "uk": "Шпилька"
+     },
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      11
+     ],
+     "points": [
+      [
+       203,
+       153
+      ]
+     ],
+     "parts": [],
+     "sources": [],
+     "labels": [
+      [
+       185,
+       124
+      ]
+     ]
+    },
+    {
+     "key": "turn-12",
+     "name": null,
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      12
+     ],
+     "points": [
+      [
+       118,
+       201
+      ]
+     ],
+     "parts": [
+      {
+       "en": "From the hairpin a long, long right-hander leads down to Spoon Curve.",
+       "uk": "Від шпильки довгий-довгий правий поворот спускається до Spoon.",
+       "links": {
+        "en": [],
+        "uk": []
+       }
+      }
+     ],
+     "sources": [
+      "https://www.formula1.com/en/latest/article/tremayne-from-senna-vs-prost-to-130r-why-suzuka-is-so-special-for-f1-fans.3nEHghWwsKcnf7pcbhqgQt"
+     ],
+     "labels": [
+      [
+       89,
+       194
+      ]
+     ]
+    },
+    {
+     "key": "spoon-curve",
+     "name": {
+      "en": "Spoon Curve",
+      "uk": "Спун"
+     },
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      13,
+      14
+     ],
+     "points": [
+      [
+       50,
+       123
+      ],
+      [
+       16,
+       132
+      ]
+     ],
+     "parts": [
+      {
+       "en": "After Spoon Curve comes the climb back to maximum speed towards 130R.",
+       "uk": "Після Spoon траса знову йде вгору, і боліди набирають максимальну швидкість перед 130R.",
+       "links": {
+        "en": [],
+        "uk": []
+       }
+      },
+      {
+       "en": "Juan Pablo Montoya passed Barrichello on the first lap at Spoon, the long double corner at the far end of Suzuka, and drew away.",
+       "uk": "Хуан Пабло Монтойя вже на першому колі обігнав Барікелло у повороті Spoon, довгій подвійній дузі на дальньому краю траси, і почав відриватися.",
+       "race": {
+        "key": "2003-16",
+        "page": "713",
+        "year": 2003
+       },
+       "links": {
+        "en": [
+         {
+          "text": "Juan Pablo Montoya",
+          "driver": "juan-pablo-montoya"
+         }
+        ],
+        "uk": [
+         {
+          "text": "Хуан Пабло Монтойя",
+          "driver": "juan-pablo-montoya"
+         }
+        ]
+       }
+      }
+     ],
+     "sources": [
+      "https://www.formula1.com/en/latest/article/tremayne-from-senna-vs-prost-to-130r-why-suzuka-is-so-special-for-f1-fans.3nEHghWwsKcnf7pcbhqgQt",
+      "https://www.grandprix.com/races/japanese-gp-2003.html"
+     ],
+     "labels": [
+      [
+       35,
+       100
+      ],
+      [
+       -12,
+       127
+      ]
+     ]
+    },
+    {
+     "key": "130r",
+     "name": {
+      "en": "130R",
+      "uk": "130R"
+     },
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      15
+     ],
+     "points": [
+      [
+       219,
+       245
+      ]
+     ],
+     "parts": [
+      {
+       "en": "The 130R was once a dreaded corner.",
+       "uk": "Колись 130R був поворотом, якого боялися.",
+       "links": {
+        "en": [],
+        "uk": []
+       }
+      }
+     ],
+     "sources": [
+      "https://www.formula1.com/en/latest/article/tremayne-from-senna-vs-prost-to-130r-why-suzuka-is-so-special-for-f1-fans.3nEHghWwsKcnf7pcbhqgQt"
+     ],
+     "labels": [
+      [
+       193,
+       235
+      ]
+     ]
+    },
+    {
+     "key": "casio-triangle",
+     "name": {
+      "en": "Casio Triangle",
+      "uk": "Трикутник Casio"
+     },
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      16,
+      17
+     ],
+     "points": [
+      [
+       298,
+       189
+      ],
+      [
+       309,
+       196
+      ]
+     ],
+     "parts": [],
+     "sources": [],
+     "labels": [
+      [
+       293,
+       152
+      ],
+      [
+       355,
+       199
+      ]
+     ]
+    },
+    {
+     "key": "turn-18",
+     "name": null,
+     "place": null,
+     "aliases": [],
+     "numbers": [
+      18
+     ],
+     "points": [
+      [
+       333,
+       183
+      ]
+     ],
+     "parts": [],
+     "sources": [],
+     "labels": [
+      [
+       361,
+       145
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "research_limitations": "A corner without a sourced name stays unnamed, and turn numbers appear only for the layout of a dated numbered map.",
+ "edition": {
+  "content_sha256": "6b5f86b71767b2ccad70561451eae84f3d12d2c0e40b8e501c89924c335d8c1b",
+  "actor": "automated",
+  "decision": "automated_verified",
+  "verified_on": "2026-12-28"
+ }
+}

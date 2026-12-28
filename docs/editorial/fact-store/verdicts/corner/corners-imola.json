@@ -1,0 +1,26 @@
+{
+ "corner_id": "corners-imola",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "09e8559c781bf322": {
+   "en": "At the start in 2025 Max Verstappen braked very late, went round the outside of Oscar Piastri through the first chicane and came out in the lead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/verstappen-takes-commanding-win-at-imola-2025-emilia-romagna-gp-results",
+     "offset": 1061,
+     "length": 136,
+     "sha256": "d5ffe8be59172dea3ddb8d4f93d2139e5017b06105aa8add77fe460165fb817e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/verstappen-takes-commanding-win-at-imola-2025-emilia-romagna-gp-results",
+     "offset": 1198,
+     "length": 185,
+     "sha256": "02368c121a22ca4010fa0fac9dd8336f7b540e0c185038273b65dcc0014a0379"
+    }
+   ],
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  }
+ }
+}

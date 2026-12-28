@@ -1,3 +1,4 @@
+import { expectConfirmedOutlinesOnly, expectCornerSection } from '../browser/circuit-outline';
 import { test, expect } from '@playwright/test';
 import { readFileSync, mkdirSync } from 'node:fs';
 import { chooseCircuitOption } from '../browser/circuit-select-option';
@@ -45,8 +46,8 @@ for (const locale of ['en', 'uk'] as const) {
       for (const moment of candidate.moments) if (moment.text[locale] !== story.description[locale]) await expect(page.locator('body')).not.toContainText(moment.text[locale]);
       await expect(page.locator('[data-turn-number], [data-candidate-position]')).toHaveCount(0);
       await expect(page.getByTestId('circuit-reading-journey')).toBeVisible();
-      await expect(page.getByTestId('circuit-corner-status')).toBeVisible();
-      await expect(page.getByTestId('circuit-dossier').locator('img')).toHaveCount(0);
+      await expectCornerSection(page, record.circuit_id);
+      await expectConfirmedOutlinesOnly(page, record.layout_id);
       await expect(page.getByTestId('circuit-corner-guide')).toHaveCount(0);
       await expect(page.getByTestId('circuit-reviewed-article')).toHaveCount(0);
       expect(await page.content()).not.toMatch(/research-circuit410-|source_asserted_not_cleared|data-candidate-position|bend-review-|pending_independent_claim_review/);
@@ -72,7 +73,7 @@ for (const locale of ['en', 'uk'] as const) {
         await expect(selected).toHaveAttribute('data-race-id', outer.race_id);
         await expect(selected).toHaveAttribute('data-layout-id', 'bahrain-3');
         await expect(selected).toContainText(outer.course_length_km);
-        await expect(page.getByTestId('circuit-track-visual').locator('img')).toHaveCount(0);
+        await expectConfirmedOutlinesOnly(page, 'bahrain-3');
       }
       if (record.circuit_id === 'indianapolis') {
         const road = technical.find((row: { season_year: number }) => row.season_year === 2000);
@@ -81,7 +82,7 @@ for (const locale of ['en', 'uk'] as const) {
         await expect(selected).toHaveAttribute('data-race-id', road.race_id);
         await expect(selected).toHaveAttribute('data-layout-id', road.external_layout_id);
         await expect(selected).toContainText(road.course_length_km);
-        await expect(page.getByTestId('circuit-track-visual').locator('img')).toHaveCount(0);
+        await expectConfirmedOutlinesOnly(page, road.external_layout_id);
       }
       checked.push(record.circuit_id);
     }
@@ -107,7 +108,7 @@ for (const locale of ['en', 'uk'] as const) {
     await page.goto(`/${locale}/circuits/${circuit.id}?race=2147483647`);
     await expect(page.getByTestId('circuit-unknown-race')).toBeVisible();
     await expect(page.getByTestId('circuit-selected-event')).toHaveCount(0);
-    await expect(page.getByTestId('circuit-dossier').locator('img')).toHaveCount(0);
+    await expectConfirmedOutlinesOnly(page, null);
     const picker = page.getByTestId('circuit-year-select');
     await chooseCircuitOption(picker, '1973');
     await expect(page.getByTestId('circuit-selected-event')).toContainText('1973');

@@ -1,0 +1,35 @@
+{
+ "corner_id": "corners-paul-ricard",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "c8bd24052396b39a": {
+   "en": "F1 drivers love the 290 km/h right-hander at Signes.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2019/france",
+     "offset": 1487,
+     "length": 223,
+     "sha256": "5dbaa848c78b0b765aa96a1a167a8ce7f5add40c6786d8347be77a2b8d46dee7"
+    }
+   ],
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "1baef2a2d6aae445": {
+   "en": "Beausset, which follows Signes, is a 5g joyride.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2019/france",
+     "offset": 1487,
+     "length": 223,
+     "sha256": "5dbaa848c78b0b765aa96a1a167a8ce7f5add40c6786d8347be77a2b8d46dee7"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  }
+ }
+}

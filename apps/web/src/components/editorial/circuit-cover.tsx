@@ -1,3 +1,4 @@
+import { CircuitOutlineCredit } from '@/components/circuit-outline-credit';
 import type { CircuitArtwork } from '@/components/circuit-layout-registry';
 import styles from './archive.module.css';
 
@@ -10,8 +11,7 @@ export function CircuitCover({ circuitArtwork, title, locale }: { circuitArtwork
       ? `Контур історичної конфігурації ${circuitArtwork.layout_id} траси ${title}`
       : `Historical ${circuitArtwork.layout_id} layout outline of ${title}`} />
     <figcaption><span>{locale === 'uk' ? 'Ілюстрація однієї конфігурації; вона не описує всі роки історії траси.' : 'An illustration of one layout; it does not represent every year of the circuit’s history.'}</span>
-      <a href={circuitArtwork.source_url} target="_blank" rel="noopener noreferrer">{circuitArtwork.author} · {circuitArtwork.layout_id} ↗</a>
-      <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">{circuitArtwork.license} ↗</a>
+      <CircuitOutlineCredit source={circuitArtwork.source_url} locale={locale} />
     </figcaption>
   </figure>;
 }

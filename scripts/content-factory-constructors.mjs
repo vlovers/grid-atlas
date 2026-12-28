@@ -24,11 +24,11 @@ const list = xs => xs.join(', ');
 const LETTER = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQSTUVWXYZ', cited = r => r !== 'f1db' && !/^R\d+$/.test(r), roundsOf = ref => [...new Set(ref.filter(r => /^R\d+$/.test(r)).map(r => +r.slice(1)))];
 
 export function constructorTools({ at, json, save, snapshot, names, articles, kind = 'constructor', sourcesFile = `.grid-atlas/${kind}-sources.json`, context }) {
-  const BASE = `docs/editorial/${kind}s/`, DOSSIERS = `${BASE}dossiers/`, VERDICTS = `docs/editorial/fact-store/verdicts/${kind}/`, REFS = `.grid-atlas/${kind}-refs/`, LETTERS = `.grid-atlas/${kind}-letters/`, ID = `${kind}_id`;
+  const BASE = kind === 'corner' ? 'docs/editorial/circuit-corners/' : `docs/editorial/${kind}s/`, DOSSIERS = `${BASE}dossiers/`, VERDICTS = `docs/editorial/fact-store/verdicts/${kind}/`, REFS = `.grid-atlas/${kind}-refs/`, LETTERS = `.grid-atlas/${kind}-letters/`, ID = `${kind}_id`;
   // races before 2026 rest on the release the site is pinned to
-  const facts = Object.assign({}, ...(kind === 'race' ? ['v2026.17.0', 'v2026.23.0'] : ['v2026.23.0']).map(v => json(`${BASE}archive/f1db-${v}-${kind}-facts.json`)[`${kind}s`]));
+  const facts = Object.assign({}, ...(kind === 'race' ? ['v2026.17.0', 'v2026.23.0'] : kind === 'corner' ? ['v2026.17.0'] : ['v2026.23.0']).map(v => json(`${BASE}archive/f1db-${v}-${kind}-facts.json`)[`${kind}s`]));
   // The season of 2026 is complete only in the later release; everything else rests on the release the site serves.
-  const release = id => kind !== 'constructor' && +id.slice(0, 4) >= 2026 ? 'v2026.23.0' : 'v2026.17.0';
+  const release = id => kind !== 'constructor' && kind !== 'corner' && +id.slice(0, 4) >= 2026 ? 'v2026.23.0' : 'v2026.17.0';
   const extra = existsSync(at(sourcesFile)) ? json(sourcesFile) : {}, reused = kind === 'season' && existsSync(at('.grid-atlas/season-reuse.json')) ? json('.grid-atlas/season-reuse.json') : {};
   const keyOf = s => sha256(`${s.en}\n${s.uk}`).slice(0, 16);
   const dossier = id => existsSync(at(`${DOSSIERS}${id}.json`)) ? json(`${DOSSIERS}${id}.json`) : null;
@@ -75,9 +75,24 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
       return rows.length ? [{ url, letter: LETTER[at0], rows }] : []; });
   }
 
+  /** Corners: long pages about a whole race or lap; only what stands around the scouted quotes and checked race sentences is shown. */
+  function cornerEvidence(id) {
+    const file = `${LETTERS}${id}.json`, known = existsSync(at(file)) ? json(file) : [], { marks } = context(id);
+    const urls = [...new Set([...known, ...(extra[id] ?? []), ...marks.map(m => m.url)])].filter(u => known.includes(u) || (!/wikipedia\.org|github\.com/.test(u) && snapshot(u)));
+    if (urls.length > LETTER.length) throw new Error(`${id}: ${urls.length} sources, ${LETTER.length} letters`);
+    if (urls.length > known.length) save(file, urls);
+    return urls.flatMap((url, i) => { const raw = snapshot(url); if (!raw) return [];
+      const text = normalizeWhitespace(raw), mine = marks.filter(m => m.url === url).map(m => m.quote ? { offset: text.indexOf(normalizeWhitespace(m.quote)), length: normalizeWhitespace(m.quote).length } : m).filter(m => m.offset >= 0), rows = []; let offset = 0;
+      for (const line of raw.split('\n').map(normalizeWhitespace)) for (const s of line.split(SPLIT)) { if (s.length <= 15) continue; const from = text.indexOf(s, offset); if (from >= 0) offset = from;
+        rows.push({ n: `${LETTER[i]}${rows.length + 1}`, text: s, off: true, hit: from >= 0 && mine.some(m => m.offset < from + s.length && m.offset + m.length > from) }); }
+      rows.forEach((r, k) => { if (r.hit) [k - 1, k, k + 1].forEach(j => { if (rows[j]) rows[j].off = false; }); });
+      return rows.length ? [{ url, letter: LETTER[i], rows }] : []; });
+  }
+
   /** Numbered sentences of every readable source: a1.. for the first, b1.. for the second. */
   function evidence(id, cap = Infinity) {
     if (kind === 'race') return raceEvidence(id);
+    if (kind === 'corner') return cornerEvidence(id);
     // Letters are kept per constructor and only ever appended to, so a reference never changes its meaning.
     const file = `${LETTERS}${id}.json`, known = existsSync(at(file)) ? json(file) : [];
     const reuse = (reused[id] ?? []).filter(u => !(extra[id] ?? []).includes(u)), urls = [...new Set([...known, ...articles.get(id).sections.flatMap(s => s.sources.map(x => x.url)), ...(extra[id] ?? []), ...reuse, ...(dossier(id)?.sections.flatMap(s => s.sources.map(x => x.url)) ?? [])])].filter(u => known.includes(u) || (!/wikipedia\.org|github\.com/.test(u) && snapshot(u)));
@@ -112,6 +127,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
 
   function pack(id, cap) {
     if (kind === 'race') { const pages = evidence(id), c = context(id); return [`@${id} tier ${c.tier}`, factLines(id), c.angle && `ANGLE ${c.angle}`, ukNames(id), ...already(id, pages), ...pages.flatMap(s => { const rows = s.rows.filter(r => !r.off); return rows.length ? [`SOURCE ${s.letter} ${s.url}`, ...rows.map(r => `${r.n} ${r.text}`)] : []; })].filter(Boolean).join('\n'); }
+    if (kind === 'corner') return [`@${id}`, factLines(id), ...context(id).known, ...evidence(id).flatMap(x => { const rows = x.rows.filter(r => !r.off); return rows.length ? [`SOURCE ${x.letter} ${x.url}`, ...rows.map(r => `${r.n} ${r.text}`)] : []; })].join('\n');
     const a = articles.get(id), d = dossier(id), used = names.filter(n => (facts[id].drivers ?? Object.values(facts[id].years).flatMap(y => y.drivers ?? [])).some(x => n.en.includes(x.split(' ').at(-1))));
     return [`@${id}`, factLines(id), used.length && `UK names: ${list(used.map(n => n.uk))}`,
       ...(d ? d.sections.flatMap(s => [`NOW # ${s.title.en} | ${s.title.uk}`, ...s.sentences.map(x => `NOW ${x.en} || ${x.uk}`)]) : a.sections.flatMap(s => [`NOW EN: ${s.body.en}`, `NOW UK: ${s.body.uk}`])), `LIMITS: ${a.research_limitations}`,
@@ -183,7 +199,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
   function checkpack(id) {
     const r = refs(id), items = open(id).map(s => ({ ...s, ref: r[keyOf(s)] })), used = new Map(); if (!items.length) return '';
     const out = items.map((s, i) => { const found = locate(id, s); found.passages.forEach(p => used.set(p.ref, p.text)); const w = warn(id, s, found); return `[${i + 1}] ${s.en} || ${s.uk} [${s.ref.join(' ')}]${w ? `\n    ! ${w}` : ''}`; });
-    return [`@${id}`, factLines(id), ...(kind === 'race' ? dossier(id).sections.map((s, i) => `TITLE ${i + 1} | ${s.title.en} | ${s.title.uk}`) : []), ...out, ...[...used].sort((x, y) => x[0][0].localeCompare(y[0][0]) || x[0].slice(1) - y[0].slice(1)).map(([n, t]) => `${n} ${t}`)].join('\n');
+    return [`@${id}`, factLines(id), ...(kind === 'race' || kind === 'corner' ? dossier(id).sections.map((s, i) => `TITLE ${i + 1} | ${s.title.en} | ${s.title.uk}`) : []), ...out, ...[...used].sort((x, y) => x[0][0].localeCompare(y[0][0]) || x[0].slice(1) - y[0].slice(1)).map(([n, t]) => `${n} ${t}`)].join('\n');
   }
 
   function accept(file, checker, today) {
@@ -192,13 +208,13 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
     for (const [cid, lines] of jobs) {
       const d = dossier(cid), items = open(cid), known = verdicts(cid), r = refs(cid), state = new Map(), human = new Set(), retitled = []; let fixed = 0, dropped = 0;
       const numbers = t => t.split(/[ ,]+/).filter(Boolean).flatMap(x => { const [a, b = a] = x.split('-').map(Number); return Array.from({ length: b - a + 1 }, (_, i) => a + i); });
-      for (const l of lines) { const [, op, rest] = l.match(/^(ok|h|fix|drop|title|\?)\s*(.*)$/) ?? []; if (!op) throw new Error(`${cid}: cannot read ${l}`);
-        if (op === 'ok') numbers(rest).forEach(n => state.set(n, { op })); else if (op === 'h') numbers(rest).forEach(n => human.add(n)); else if (op === 'title') { const [n, en, uk] = rest.split('|').map(x => x.trim()); if (!uk || !d.sections[n - 1]) throw new Error(`${cid}: ${l}`); retitled.push([d.sections[n - 1], { en, uk }]); } else if (op === 'drop') numbers(rest).forEach(n => state.set(n, { op }));
+      for (const l of lines) { const [, op, rest] = l.match(/^(ok|h|fix|drop|later|title|\?)\s*(.*)$/) ?? []; if (!op) throw new Error(`${cid}: cannot read ${l}`);
+        if (op === 'ok') numbers(rest).forEach(n => state.set(n, { op })); else if (op === 'h') numbers(rest).forEach(n => human.add(n)); else if (op === 'title') { const [n, en, uk] = rest.split('|').map(x => x.trim()); if (!uk || !d.sections[n - 1]) throw new Error(`${cid}: ${l}`); retitled.push([d.sections[n - 1], { en, uk }]); } else if (op === 'drop' || op === 'later') numbers(rest).forEach(n => state.set(n, { op })); // `later`: left open for another checker
         else if (op === '?') d.open_questions.push(rest); else { const [, n, text] = rest.match(/^(\d+)\s*\|\s*(.*)$/) ?? []; if (!n) throw new Error(`${cid}: ${l}`); state.set(+n, { op, s: line(text) }); } }
       const missing = items.map((_, i) => i + 1).filter(n => !state.has(n)); if (missing.length) throw new Error(`${cid}: no decision for ${missing}`);
       for (const [s, title] of retitled) s.title = title;
       const record = (s, ref, n, note) => { const found = locate(cid, { ...s, ref }); known[keyOf(s)] = { en: s.en, verdict: 'supported', evidence: found.evidence, ...(found.f1db ? { f1db: 'pinned archive row' } : {}), ...(human.has(n) || note ? { note: [note, human.has(n) && 'human_review'].filter(Boolean).join('; ') } : {}), checker, checked_on: today }; };
-      items.forEach((s, i) => { const n = i + 1, x = state.get(n), k = keyOf(s), sec = d.sections.find(q => q.sentences.some(y => keyOf(y) === k)), at0 = sec.sentences.findIndex(y => keyOf(y) === k);
+      items.forEach((s, i) => { const n = i + 1, x = state.get(n); if (x.op === 'later') return; const k = keyOf(s), sec = d.sections.find(q => q.sentences.some(y => keyOf(y) === k)), at0 = sec.sentences.findIndex(y => keyOf(y) === k);
         if (x.op === 'ok') record(s, r[k], n); else if (x.op === 'drop') { sec.sentences.splice(at0, 1); dropped++; }
         else { const w = warn(cid, x.s, locate(cid, x.s)); if (w) console.log(`${cid} fix ${n}: ${w} — ${x.s.en.slice(0, 80)}`); if (!x.s.ref.some(q => /^R/.test(q))) x.s.ref.push(...r[k].filter(q => /^R\d+$/.test(q))); sec.sentences[at0] = { en: x.s.en, uk: x.s.uk }; r[keyOf(x.s)] = x.s.ref; record(x.s, x.s.ref, n, 'corrected by the checker'); fixed++; } });
       d.sections = d.sections.filter(s => s.sentences.length);

@@ -15,6 +15,7 @@ import { EditorialHero, SectionHeading, SourceAttribution } from '@/components/e
 import { editorialCopy } from '@/components/editorial/copy';
 import { RaceCover } from '@/components/editorial/race-cover';
 import { CIRCUIT_ARTWORK } from '@/components/circuit-layout-registry';
+import { CircuitOutlineCredit } from '@/components/circuit-outline-credit';
 import type { CircuitTechnicalEvent } from '@/components/circuit-experience';
 import styles from './home.module.css';
 
@@ -131,7 +132,7 @@ export default async function Home() {
           <img src={circuitArtworks[index].path} width={500} height={500} loading="lazy" alt={locale === 'uk'
             ? `Контур конфігурації ${circuitArtworks[index].layout_id} траси ${circuit.name}`
             : `Layout ${circuitArtworks[index].layout_id} outline of ${circuit.name}`} />
-          <figcaption>{locale === 'uk' ? 'Історична конфігурація' : 'Historical layout'}: {circuitArtworks[index].layout_id} · <a href={circuitArtworks[index].source_url} target="_blank" rel="noopener noreferrer">{circuitArtworks[index].author} ↗</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">{circuitArtworks[index].license} ↗</a></figcaption>
+          <figcaption>{locale === 'uk' ? 'Історична конфігурація' : 'Historical layout'}: {circuitArtworks[index].layout_id} · <CircuitOutlineCredit source={circuitArtworks[index].source_url} locale={locale === 'uk' ? 'uk' : 'en'} /></figcaption>
         </figure>}
         <span className={styles.readLink} aria-hidden="true">{s.circuitLink} ↗</span>
       </article>)}</StoryRail>

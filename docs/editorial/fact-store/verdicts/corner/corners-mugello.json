@@ -1,0 +1,49 @@
+{
+ "corner_id": "corners-mugello",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "2a803a0ebbc8769c": {
+   "en": "Formula 1's circuit guide singles out the run through Casanova, Savelli and into Arrabbiata 1 and 2 as a particular highlight of the lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2020/tuscany",
+     "offset": 1595,
+     "length": 315,
+     "sha256": "aaf24962842d2889d035b632afe923f3e0d2f91b3a3d899d411a04621a8bf459"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "cfc6b5f199854ddd": {
+   "en": "Correntaio is a sweeping right-hander.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2020/tuscany",
+     "offset": 2242,
+     "length": 231,
+     "sha256": "e9461fa29d90184d70964e5e2c76aa1620a6a586f20184972a727ce3c9ae69db"
+    }
+   ],
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "04c1e40b0fba10d5": {
+   "en": "Biondetti 1 and 2 form a right-left chicane that follows Correntaio.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2020/tuscany",
+     "offset": 2242,
+     "length": 231,
+     "sha256": "e9461fa29d90184d70964e5e2c76aa1620a6a586f20184972a727ce3c9ae69db"
+    }
+   ],
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  }
+ }
+}
