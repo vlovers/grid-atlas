@@ -1,0 +1,99 @@
+name: Historical data integrity
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/historical-data.yml'
+      - 'packages/database/**'
+      - 'packages/data-importer/**'
+      - 'scripts/import-f1db.sh'
+      - 'scripts/audit_historical_coverage.py'
+      - 'scripts/build_technical_research_queue.py'
+      - 'data/technical-*/**'
+      - 'docs/data-sources/historical-expansion-v1/**'
+      - 'tests/test_historical_coverage.py'
+      - 'tests/test_technical*.py'
+      - 'tests/test_race_sessions.py'
+      - 'tests/integration/*-storage.py'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/historical-data.yml'
+      - 'packages/database/**'
+      - 'packages/data-importer/**'
+      - 'scripts/import-f1db.sh'
+      - 'scripts/audit_historical_coverage.py'
+      - 'scripts/build_technical_research_queue.py'
+      - 'data/technical-*/**'
+      - 'tests/test_technical*.py'
+      - 'tests/test_historical_coverage.py'
+      - 'tests/test_race_sessions.py'
+      - 'tests/integration/*-storage.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  historical-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: grid_atlas
+          POSTGRES_PASSWORD: integration_only
+          POSTGRES_DB: grid_atlas
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U grid_atlas -d grid_atlas"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      DATABASE_URL: postgresql://grid_atlas:integration_only@127.0.0.1:5432/grid_atlas
+      GRID_ATLAS_TEST_DISPOSABLE_DATABASE: '1'
+      ARCHIVE: /tmp/grid-atlas-data/f1db-json-splitted.zip
+      CHECKSUMS: /tmp/grid-atlas-data/checksums_sha256.txt
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install PostgreSQL client and fetch official pinned source
+        run: |
+          sudo apt-get update && sudo apt-get install -y postgresql-client
+          mkdir -p /tmp/grid-atlas-data
+          curl --fail --location --retry 3 https://github.com/f1db/f1db/releases/download/v2026.17.0/checksums_sha256.txt -o "$CHECKSUMS"
+          curl --fail --location --retry 3 https://github.com/f1db/f1db/releases/download/v2026.17.0/f1db-json-splitted.zip -o "$ARCHIVE"
+      - name: Source, provenance and research unit tests
+        run: |
+          python3 -m unittest discover -s tests -p test_historical_coverage.py -v
+          python3 -m unittest discover -s tests -p 'test_technical*.py' -v
+          python3 -m unittest discover -s tests -p test_race_sessions.py -v
+      - name: Import real pinned archive twice
+        run: |
+          bash scripts/import-f1db.sh "$ARCHIVE" "$CHECKSUMS"
+          bash scripts/import-f1db.sh "$ARCHIVE" "$CHECKSUMS"
+      - name: Technical PostgreSQL contracts including actual concurrent editing
+        env:
+          GRID_ATLAS_TECHNICAL_TEST_DATABASE_URL: postgresql://grid_atlas:integration_only@127.0.0.1:5432/grid_atlas
+          GRID_ATLAS_TECHNICAL_TEST_ARCHIVE: /tmp/grid-atlas-data/f1db-json-splitted.zip
+          GRID_ATLAS_TECHNICAL_TEST_CHECKSUMS: /tmp/grid-atlas-data/checksums_sha256.txt
+        run: python3 -m unittest discover -s tests -p test_technical_catalog_postgres.py -v
+      - name: Exhaustive session and assertion storage contracts
+        run: |
+          python3 tests/integration/race-session-storage.py --archive "$ARCHIVE" --checksums "$CHECKSUMS"
+          python3 tests/integration/technical-assertion-storage.py
+      - name: Reproduce full coverage and 100 research cards
+        run: |
+          python3 scripts/audit_historical_coverage.py --archive "$ARCHIVE" --checksums "$CHECKSUMS" --output /tmp/grid-atlas-data/coverage.json --entity-matrix /tmp/grid-atlas-data/entity-matrix.jsonl --expanded-fields docs/data-sources/historical-expansion-v1/expanded-fields.json --retained-fields docs/data-sources/historical-expansion-v1/retained-fields.json
+          cmp docs/data-sources/historical-expansion-v1/coverage.json /tmp/grid-atlas-data/coverage.json
+          python3 scripts/build_technical_research_queue.py --archive "$ARCHIVE" --checksums "$CHECKSUMS" --output /tmp/grid-atlas-data/priority100.json
+          cmp data/technical-research/priority100.json /tmp/grid-atlas-data/priority100.json
+          gzip -n /tmp/grid-atlas-data/entity-matrix.jsonl
+      - name: Upload measured source coverage
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: historical-data-coverage
+          path: |
+            /tmp/grid-atlas-data/coverage.json
+            /tmp/grid-atlas-data/entity-matrix.jsonl.gz
+            /tmp/grid-atlas-data/priority100.json
+          retention-days: 14
+          if-no-files-found: error
