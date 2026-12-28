@@ -1,4 +1,4 @@
-.cover { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 14px 60px; align-items: end; padding-top: 6px; }
+.cover { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 14px 60px; align-items: flex-end; padding-top: 6px; }
 .cover h1 { font: 700 clamp(44px, 7.4vw, 110px)/.98 var(--font-display); letter-spacing: -.05em; margin: 0; text-wrap: balance; overflow-wrap: break-word; }
 .cover p { margin: 0; }
 .cover > div:last-child > p { font-size: 19px; line-height: 1.55; max-width: 36em; }
@@ -27,7 +27,7 @@
 .top h3 { font: 700 20px/1.25 var(--font-display); letter-spacing: -.02em; margin: 6px 0 0; }
 .top p { margin: 0; font-size: 16px; line-height: 1.45; color: var(--muted); }
 .top a:hover { color: var(--accent-ink); }
-.picker { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 16px; margin-bottom: 22px; }
+.picker { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 16px; margin-bottom: 22px; }
 .picker label { width: 100%; font-size: 16px; color: var(--muted); }
 .picker button[type=submit] { min-height: 48px; border: 0; background: var(--accent); color: #fff; font: 600 16px var(--font-sans); padding: 0 20px; cursor: pointer; }
 .roster { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 20px 32px; list-style: none; margin: 24px 0 0; padding: 0; }
@@ -47,4 +47,4 @@
   .top b { font-size: 36px; }
   .top h3 { font-size: 18px; } .top p { font-size: 15px; }
 }
-.picker > :not(label):not(button) { width: 180px; }
+.picker :is(select, [role=combobox]) { width: 180px; }

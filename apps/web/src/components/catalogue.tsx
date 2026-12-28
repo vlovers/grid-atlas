@@ -1,63 +1,55 @@
 import { Suspense } from 'react';
-import { SectionHeading, SourceAttribution } from '@/components/editorial/primitives';
+import { getLocale, getTranslations } from 'next-intl/server';
+import { archiveCopy } from '@/components/editorial/archive-copy';
 import { ArchiveFeatures } from '@/components/editorial/archive-features';
 import { CircuitCatalogueFeatures } from '@/components/editorial/circuit-catalogue-features';
-import { archiveCopy } from '@/components/editorial/archive-copy';
+import { kit } from '@/components/kit';
+import { Outline, OutlineCredit } from '@/components/kit/outline';
 import { atlasCopy } from '@/components/atlas/copy';
 import styles from './atlas/catalogue.module.css';
-import { getLocale, getTranslations } from 'next-intl/server';
+import { circuitName, countryList, countryName, decimal, number, personName, plural } from '@/content/names';
 import { getPathname } from '@/i18n/navigation';
 import { getData, type CatalogueEntity } from '@/lib/api';
-import { catalogueParams, pageHref, PAGE_SIZE, MAX_OFFSET, type CatalogueParams } from '@/lib/catalogue';
+import { catalogueParams, pageHref, PAGE_SIZE, MAX_OFFSET, type CatalogueFilters, type CatalogueParams } from '@/lib/catalogue';
 
-type Props = {
-  path: '/drivers' | '/constructors' | '/circuits';
-  title: string;
-  description: string;
-  searchParams: Promise<CatalogueParams>;
-};
+type Props = { path: '/drivers' | '/constructors' | '/circuits'; title: string; description: string; searchParams: Promise<CatalogueParams> };
+const DECADES = [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
 
+/** One catalogue for the three kinds. Search and filters are plain GET addresses, so every view can be shared and works without scripts. */
 export default async function Catalogue({ path, title, description, searchParams }: Props) {
-  const t = await getTranslations('UI');
-  const locale = await getLocale();
-  const driverIndex = path === '/drivers';
-  const copy = atlasCopy[locale as 'uk' | 'en'];
-  const a = archiveCopy[locale as 'uk' | 'en'];
-  const kind = path.slice(1) as 'drivers' | 'constructors' | 'circuits';
-  const cataloguePath = getPathname({ locale, href: path });
-  const { page, offset, q } = catalogueParams(await searchParams);
-  const query = new URLSearchParams({ limit: String(PAGE_SIZE), offset: String(offset), q });
+  const t = await getTranslations('UI'), locale = await getLocale() as 'uk' | 'en', uk = locale === 'uk', copy = atlasCopy[locale], a = archiveCopy[locale];
+  const kind = path.slice(1) as 'drivers' | 'constructors' | 'circuits', people = kind !== 'circuits', home = getPathname({ locale, href: path });
+  const { page, offset, q, filters } = catalogueParams(await searchParams), { decade, achievement, place, sort } = filters, order = !people && (sort === 'wins' || sort === 'titles') ? undefined : sort;
+  const query = new URLSearchParams({ limit: String(PAGE_SIZE), offset: String(offset), q, ...(decade ? { from: decade, to: String(Number(decade) + 9) } : {}), ...(people && achievement ? { achievement } : {}), ...(place ? { place } : {}), ...(order ? { sort: order } : {}) });
   const records = await getData<CatalogueEntity>(`/api${path}?${query}`);
   query.set('limit', '1');
   query.set('offset', String(offset + PAGE_SIZE));
-  const next = records.length === PAGE_SIZE && offset + PAGE_SIZE <= MAX_OFFSET
-    && (await getData<CatalogueEntity>(`/api${path}?${query}`)).length > 0;
-  return <section className={`page ${styles.catalogue}`} data-testid={`${kind === 'drivers' ? 'driver' : kind}-catalogue`}>
-    <header className={styles.heading} data-testid="editorial-hero"><div><p className="eyebrow">{a.index} / GRID ATLAS</p><h1>{title}</h1></div><p className="lead">{description}</p></header>
-    <SourceAttribution locale={locale as 'uk' | 'en'} />
-    {page === 1 && !q && records.length > 0 && <Suspense fallback={<p role="status">{a.loading}</p>}>{kind === 'circuits' ? <CircuitCatalogueFeatures fallback={records} locale={locale as 'uk' | 'en'} /> : <ArchiveFeatures kind={kind} fallback={records} locale={locale as 'uk' | 'en'} />}</Suspense>}
-    <SectionHeading id="complete-index" kicker={a.index} title={a.archive} />
-    <form className={`catalogue-search ${styles.search}`} action={cataloguePath} role="search">
-      <label htmlFor="catalogue-query">{t('searchLabel')}</label>
-      <div className="actions"><input id="catalogue-query" name="q" type="search" defaultValue={q} maxLength={100} placeholder={t('searchPlaceholder')} />
-        <button className="primary" type="submit">{t('search')}</button>
-        {q && <a className="secondary" href={cataloguePath}>{t('resetSearch')}</a>}
-      </div>
-      {driverIndex && <p className={styles.searchTip}>{copy.searchTip}</p>}
-    </form>
-    <p role="status" className={styles.status}>{t('catalogueStatus', { page, count: records.length })}{q ? ` · ${t('queryStatus', { query: q })}` : ''}</p>
-    {driverIndex && records.length > 0 && <div className={styles.indexMeta}><p><strong>{records.length}</strong> {copy.shown}</p><p>{copy.range}: {offset + 1}—{offset + records.length} / {next ? copy.more : copy.final}</p></div>}
-    {records.length ? <div className={`driver-grid ${styles.index}`}>{records.map((record, index) =>
-      <a className="driver" href={getPathname({ locale, href: `${path}/${record.id}` })} key={record.id}><span className={styles.ordinal} aria-hidden="true">{String(offset + index + 1).padStart(3, '0')}</span><div><h2>{record.name}</h2><p className={styles.period}>{record.first_season == null ? (locale === 'uk' ? 'Немає результатів гонок' : 'No race results') : `${record.first_season}${record.last_season !== record.first_season ? `–${record.last_season}` : ''}`}</p>
-        {record.races !== undefined && <dl className={styles.cardStats}><div><dt>{kind === 'circuits' ? (locale === 'uk' ? 'Гран-прі в календарях' : 'Calendar Grands Prix') : (locale === 'uk' ? 'Гонки з результатами' : 'Races with results')}</dt><dd>{record.races}</dd></div>
-          {record.wins !== undefined && <div><dt>{locale === 'uk' ? 'Перемоги' : 'Wins'}</dt><dd>{record.wins}</dd></div>}
-          {record.titles != null && record.titles > 0 && <div><dt>{locale === 'uk' ? 'Титули' : 'Titles'}</dt><dd>{record.titles}</dd></div>}</dl>}
-        <span className={styles.profileAction}>{a.open} ↗</span></div><span className={styles.arrow} aria-hidden="true">↗</span></a>
-    )}</div> : <div className={driverIndex ? styles.empty : undefined}><span aria-hidden="true">∅</span><p>{q ? t('noMatches') : t('noRecords')}</p></div>}
-    <details className={styles.countNote}><summary>{locale === 'uk' ? 'Про статистику' : 'About these figures'}</summary><p>{kind === 'circuits' ? (locale === 'uk' ? 'Пораховано етапи в календарях F1DB. Незавершений сезон може містити майбутні гонки без результатів.' : 'Counts use F1DB calendar events. An incomplete season may include future races without results.') : (locale === 'uk' ? 'Гонки — різні Гран-прі з результатом, зокрема сходи та випадки без старту; це не кількість офіційних стартів. Спільні автомобілі не подвоюють перемоги. Титули наведено лише за підсумковими заліками F1DB; відсутній залік не означає відсутність титулів.' : 'Races count distinct Grands Prix with a result, including retirements and non-starts; these are not official starts. Shared drives do not double wins. Titles use final F1DB standings only; missing standings do not establish an absence of titles.')}</p></details>
-    <nav className="actions" aria-label={t('cataloguePages')}>
-      {page > 1 && <a className="secondary" href={getPathname({ locale, href: pageHref(path, page - 1, q) })}>← {t('previous')}</a>}
-      {next && <a className="secondary" href={getPathname({ locale, href: pageHref(path, page + 1, q) })}>{t('next')} →</a>}
+  const next = records.length === PAGE_SIZE && offset + PAGE_SIZE <= MAX_OFFSET && (await getData<CatalogueEntity>(`/api${path}?${query}`)).length > 0;
+  const to = (change: CatalogueFilters) => getPathname({ locale, href: pageHref(path, 1, q, { ...filters, ...change }) }), filtered = Object.keys(filters).length > 0;
+  const chip = (label: string, change: CatalogueFilters, on: boolean) => <a key={label} href={to(change)} aria-current={on ? 'true' : undefined}>{label}</a>;
+  const name = (r: CatalogueEntity) => kind === 'drivers' ? personName(r, locale) : kind === 'circuits' ? circuitName(r, locale) : r.common_name ?? r.name;
+  const facts = (r: CatalogueEntity) => [r.titles ? plural(r.titles, locale, ['титул', 'титули', 'титулів'], ['title', 'titles']) : null, r.wins ? plural(r.wins, locale, ['перемога', 'перемоги', 'перемог'], ['win', 'wins']) : null, r.races !== undefined && plural(r.races, locale, ['гонка', 'гонки', 'гонок'], ['race', 'races']), r.last_layout && `${decimal(r.last_layout.length_km, locale)} ${uk ? 'км' : 'km'}`].filter(Boolean).join(', ');
+  const period = (r: CatalogueEntity) => r.first_season ? r.first_season === r.last_season ? r.first_season : `${r.first_season}–${r.last_season}` : uk ? 'немає результатів гонок' : 'no race results';
+  const orders: [string, string | undefined][] = [[uk ? 'За назвою' : 'By name', undefined], ...(people ? [[uk ? 'За титулами' : 'By titles', 'titles'], [uk ? 'За перемогами' : 'By wins', 'wins']] as [string, string][] : []), [uk ? 'За кількістю гонок' : 'By races', 'races'], [uk ? 'Від найдавніших' : 'Earliest first', 'first'], [uk ? 'Від найновіших' : 'Latest first', 'last']];
+  return <div className={kit.page} data-testid={`${kind === 'drivers' ? 'driver' : kind}-catalogue`}>
+    <header className={styles.top} data-testid="editorial-hero"><h1 className={kit.h1}>{title}</h1><p className={kit.lead}>{description}</p></header>
+    <form className={styles.search} action={home} role="search"><label htmlFor="catalogue-query">{t('searchLabel')}</label><div><input id="catalogue-query" name="q" type="search" defaultValue={q} maxLength={100} placeholder={t('searchPlaceholder')} /><button type="submit">{t('search')}</button></div>{q && <a className={kit.link} href={home}>{t('resetSearch')}</a>}</form>
+    <div className={styles.filters}>
+      <nav className={kit.chips} aria-label={uk ? 'Десятиліття' : 'Decade'}>{chip(uk ? 'Усі роки' : 'All years', { decade: undefined }, !decade)}{DECADES.map(d => chip(uk ? `${d}-ті` : `${d}s`, { decade: String(d) }, decade === String(d)))}</nav>
+      {people && <nav className={kit.chips} aria-label={uk ? 'Досягнення' : 'Achievement'}>{chip(uk ? 'Усі' : 'Everyone', { achievement: undefined }, !achievement)}{chip(uk ? 'З перемогами' : 'Race winners', { achievement: 'winner' }, achievement === 'winner')}{chip(uk ? 'Чемпіони' : 'Champions', { achievement: 'champion' }, achievement === 'champion')}</nav>}
+      <nav className={kit.chips} aria-label={uk ? 'Порядок' : 'Order'}>{orders.map(([label, value]) => chip(label, { sort: value }, order === value))}</nav>
+      <form method="get" action={home} className={styles.place}><label htmlFor="catalogue-place">{uk ? 'Країна' : 'Country'}</label><select id="catalogue-place" name="place" defaultValue={place ?? ''}><option value="">{uk ? 'Усі країни' : 'All countries'}</option>{countryList.map(c => [c, countryName(c, locale)!]).sort((x, y) => x[1].localeCompare(y[1], locale)).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select>
+        {Object.entries({ q, decade, achievement, sort }).map(([key, value]) => value && <input key={key} type="hidden" name={key} value={value} />)}<button type="submit">{uk ? 'Застосувати' : 'Apply'}</button></form>
+    </div>
+    <p role="status" className={styles.status}>{t('catalogueStatus', { page, count: records.length })}{q && `. ${t('queryStatus', { query: q })}`}{records.length > 0 && <>. {copy.range}: {number(offset + 1, locale)}–{number(offset + records.length, locale)}. {next ? copy.more : copy.final}</>}{filtered && <> <a className={kit.link} href={getPathname({ locale, href: pageHref(path, 1, q) })}>{uk ? 'Скинути фільтри' : 'Clear filters'}</a></>}</p>
+    {records.length ? <div className={`driver-grid ${styles.index}`} data-kind={kind}>{records.map(r => <a href={getPathname({ locale, href: `${path}/${r.id}` })} key={r.id}>{kind === 'circuits' && <Outline layout={r.last_layout?.id} width={16} />}<h2>{name(r)}</h2><p>{[countryName(kind === 'drivers' ? r.nationality : r.country, locale), period(r)].filter(Boolean).join(', ')}</p>{(r.races ?? 0) > 0 && <p>{facts(r)}</p>}</a>)}</div>
+      : <p className={styles.empty}>{q || filtered ? t('noMatches') : t('noRecords')}</p>}
+    {kind === 'circuits' && records.length > 0 && <p className={kit.caption}><OutlineCredit layouts={records.map(r => r.last_layout?.id)} locale={locale} /></p>}
+    <nav className={styles.pages} aria-label={t('cataloguePages')}>
+      {page > 1 && <a className={kit.go} href={getPathname({ locale, href: pageHref(path, page - 1, q, filters) })}>← {t('previous')}</a>}
+      {next && <a className={kit.go} href={getPathname({ locale, href: pageHref(path, page + 1, q, filters) })}>{t('next')} →</a>}
     </nav>
-  </section>;
+    {page === 1 && !q && !filtered && records.length > 0 && <Suspense fallback={<p role="status">{a.loading}</p>}>{kind === 'circuits' ? <CircuitCatalogueFeatures fallback={records} locale={locale} /> : <ArchiveFeatures kind={kind} fallback={records} locale={locale} />}</Suspense>}
+    <details className={kit.note}><summary>{uk ? 'Про статистику' : 'About these figures'}</summary><p>{kind === 'circuits' ? (uk ? 'Пораховано етапи в календарях F1DB. Незавершений сезон може містити майбутні гонки без результатів.' : 'Counts use F1DB calendar events. An incomplete season may include future races without results.') : (uk ? 'Гонки — різні Гран-прі з результатом, зокрема сходи та випадки без старту; це не кількість офіційних стартів. Спільні автомобілі не подвоюють перемоги. Титули наведено лише за підсумковими заліками F1DB; відсутній залік не означає відсутність титулів.' : 'Races count distinct Grands Prix with a result, including retirements and non-starts; these are not official starts. Shared drives do not double wins. Titles use final F1DB standings only; missing standings do not establish an absence of titles.')}</p></details>
+  </div>;
 }

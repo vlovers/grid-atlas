@@ -10,9 +10,10 @@ import { Go, Note, Photo, Section, Stats, kit, photosOf } from '@/components/kit
 import { Outline, OutlineCredit, outlinePath } from '@/components/kit/outline';
 import { SectionNav } from '@/components/kit/section-nav';
 import { TabReader } from '@/components/kit/tabs';
+import { SeasonCalendar, shortPrix, winnersOf } from '@/components/season/calendar';
 import { TitleFight, type FightDriver } from '@/components/season/title-fight';
 import styles from '@/components/season/season.module.css';
-import { circuitIdOfLayout, circuitName, decimal, grandPrix, longDate, personName, plural, unit } from '@/content/names';
+import { decimal, personName, plural, unit } from '@/content/names';
 import { getData, type Race } from '@/lib/api';
 import { seasonIsProvisional } from '@/lib/season-status';
 
@@ -40,8 +41,7 @@ export default async function SeasonPage({ params }: Props) {
   const locale = await getLocale() as 'uk' | 'en', uk = locale === 'uk', races = [...calendar].sort((a, b) => a.round - b.round), provisional = seasonIsProvisional(y, [...drivers, ...teams]);
   const history = seasonHistory(y), { earlier, later } = seasonNeighbours(y), rows = Map.groupBy(entries, e => e.driver_id);
   const name = (row: ChampionshipRow) => personName({ name: row.entity_name ?? '—', common_name: row.entity_common_name }, locale), teamName = (row: ChampionshipRow) => row.entity_common_name ?? row.entity_name ?? '—';
-  const prix = (race: Race) => grandPrix({ ...race, season_year: y }, locale).replace(/^Гран-прі (?=\S)/, uk ? 'ГП ' : '').replace(/ Grand Prix$/, ' GP'), place = (race: Race) => circuitName({ external_id: circuitIdOfLayout(race.external_layout_id), common_name: race.circuit_common_name, name: race.circuit_name ?? '' }, locale);
-  const won = (race: Race) => race.winners.map(w => personName({ name: w.driver, common_name: w.driver_common_name }, locale)).join(' / ');
+  const prix = (race: Race) => shortPrix(race, y, locale), won = (race: Race) => winnersOf(race, locale);
   const first = drivers.find(d => d.championship_won) ?? drivers[0], cup = teams.find(d => d.championship_won), run = races.filter(r => r.winners.length), winners = new Set(run.flatMap(r => r.winners.map(w => w.driver_id)));
   // The running total holds the points of the races themselves, exactly as awarded that day.
   const fight: FightDriver[] = drivers.filter(d => d.entity_id && rows.has(d.entity_id)).slice(0, 12).map(d => { let sum = 0; const own = rows.get(d.entity_id!)!, full = name(d);
@@ -75,8 +75,7 @@ export default async function SeasonPage({ params }: Props) {
       {differs && <p className={kit.caption} role="note">{uk ? 'Сума очок за гонки відрізняється від підсумкового заліку: за правилами того сезону враховували не всі результати або окремо давали очки за спринти. Місця в чемпіонаті визначає залік нижче.' : 'These race points differ from the final standings: the rules of that season dropped some results or gave separate points for sprints. The standings below decide the championship.'}</p>}
     </Section>}
     <Section id="season-calendar" testId="season-calendar" title={uk ? `${plural(races.length, locale, ['гонка', 'гонки', 'гонок'], ['race', 'races'])} сезону` : `The ${plural(races.length, locale, ['', '', ''], ['race', 'races'])} of the season`}>
-      {races.length ? <ol className={styles.calendar}>{races.map(r => <li key={r.id}><Link href={`/races/${r.id}`} tabIndex={-1} aria-hidden="true"><Outline layout={r.external_layout_id} width={16} /></Link><h3><Link href={`/races/${r.id}`}>{r.round}. {prix(r)}</Link></h3>
-        <p>{won(r)}</p><p>{r.circuit_id && <Link href={`/circuits/${r.circuit_id}`}>{place(r)}</Link>}{r.race_date && <><br />{longDate(r.race_date, locale)?.replace(` ${year}`, '')}</>}</p></li>)}</ol> : <p>{t('noRaces')}</p>}
+      {races.length ? <SeasonCalendar races={races} year={y} locale={locale} /> : <p>{t('noRaces')}</p>}
     </Section>
     {history && <Section id="season-history" testId="season-history" title={uk ? `Яким був ${year} рік` : `What ${year} was about`}>
       <TabReader id="season-story" label={uk ? 'Розділи історії' : 'Story chapters'} items={history.sections.map((s, i) => { const photo = photos[i]; return { key: s.id, mark: i + 1, name: s.title[locale], panel: <article id={s.id} data-testid="season-history-section" className={styles.panel} data-one={!photo || undefined}><div><h3>{s.title[locale]}</h3>{linked(s.body[locale], s.links[locale], address)}

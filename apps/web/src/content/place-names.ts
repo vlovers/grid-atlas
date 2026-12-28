@@ -23,6 +23,7 @@ const countries: Record<string, string> = {
   Malaysia: 'Малайзія', Mexico: 'Мексика', Monaco: 'Монако', Morocco: 'Марокко', Netherlands: 'Нідерланди', 'New Zealand': 'Нова Зеландія', Poland: 'Польща', Portugal: 'Португалія', Qatar: 'Катар', Russia: 'Росія', 'Saudi Arabia': 'Саудівська Аравія', Singapore: 'Сінгапур',
   'South Africa': 'Південна Африка', 'South Korea': 'Південна Корея', Spain: 'Іспанія', Sweden: 'Швеція', Switzerland: 'Швейцарія', Thailand: 'Таїланд', Turkey: 'Туреччина', 'United Arab Emirates': 'ОАЕ', 'United Kingdom': 'Велика Британія', 'United States of America': 'США', Uruguay: 'Уругвай', Venezuela: 'Венесуела', Zimbabwe: 'Зімбабве',
 };
+export const countryList = Object.keys(countries);
 export const countryName = (name: string | null | undefined, locale: Locale) => !name ? null : locale === 'uk' ? countries[name] ?? name : name === 'United States of America' ? 'United States' : name;
 
 const reasons: Record<string, string> = {

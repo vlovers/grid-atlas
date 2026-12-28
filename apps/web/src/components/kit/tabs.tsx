@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import styles from './kit.module.css';
 
-export type Tab = { key: string; mark: ReactNode; name: string; panel: ReactNode };
+export type Tab = { key: string; mark: ReactNode; name: ReactNode; panel: ReactNode };
 /** All panels are rendered on the server, so every text stays in the page for readers without scripts and for search. */
 export function TabReader({ items, label, initial = 0, onPick, id, variant = 'list' }: { items: readonly Tab[]; label: string; initial?: number; onPick?: (index: number) => void; id: string; variant?: 'list' | 'wide' }) {
   const [current, setCurrent] = useState(initial), [ready, setReady] = useState(false), row = useRef<HTMLDivElement>(null);

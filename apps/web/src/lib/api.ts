@@ -71,3 +71,9 @@ export async function getPublishedCircuitArticle(circuitId: string, locale: 'uk'
 /** Optional reader data is bounded; a missing/invalid article never exposes research drafts. */
 export const getOptionalPublishedCircuitArticle = (id: string, locale: 'uk' | 'en') =>
   optionalEnrichment(() => getPublishedCircuitArticle(id, locale, 2000));
+
+/** How many records a catalogue holds, for texts that state the size of the archive. */
+export async function getCount(path: string): Promise<number> {
+  const payload = await requestApi(path) as { total?: unknown };
+  return typeof payload.total === 'number' ? payload.total : 0;
+}

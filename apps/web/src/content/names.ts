@@ -1,6 +1,6 @@
 import persons from './person-names.json';
 import races from './grand-prix-races.json';
-export { circuitName, circuitIdOfLayout, countryName, retirementReason } from './place-names';
+export { circuitName, circuitIdOfLayout, countryList, countryName, retirementReason } from './place-names';
 export type Locale = 'uk' | 'en';
 
 /** The name a reader knows. The full legal name stays on the profile and in structured data. */
