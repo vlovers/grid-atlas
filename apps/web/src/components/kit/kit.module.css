@@ -101,3 +101,6 @@
 .rows tbody th { font: inherit; color: var(--ink); padding: 9px 0; line-height: 1.35; text-align: left; }
 @media (max-width: 700px) { .rows tbody th { padding: 8px 0; } }
 .rows a { display: inline-block; padding-block: 2px; }
+/* a caption stands on the page, not on a grey strip */
+.photo, .photo figure, .photo figcaption, .cover figure:is(figure, .cover), .cover figure:is(figure, .cover) figcaption { background: none; border: 0; }
+.photo figcaption, .cover figcaption { padding-inline: 0; }

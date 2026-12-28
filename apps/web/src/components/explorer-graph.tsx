@@ -232,7 +232,7 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
               viewBox={
                 compact
                   ? `260 210 600 ${480 + visible.length * 136}`
-                  : visible.length < 5
+                  : graph.edges.length < 5
                     ? `0 170 ${NETWORK_WIDTH} 380` // a few names need no empty field around them
                     : `0 0 ${NETWORK_WIDTH} ${NETWORK_HEIGHT}`
               }

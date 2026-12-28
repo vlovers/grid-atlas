@@ -144,7 +144,7 @@ export default async function AtlasPage({ params, searchParams }: Props) {
         {career && <dl className={tools.facts} data-testid="atlas-focus-facts">
           <div><dt>{words.available}</dt><dd>{career.years.length}</dd></div><div><dt>{words.seasonConnections}</dt><dd>{seasonConnections ?? "–"}</dd></div><div><dt>{words.careerConnections}</dt><dd>{partners.length}</dd></div>
         </dl>}
-        {photo && <Photo asset={photo} label={career!.name} locale={locale} />}
+        {photo && <div className={styles.portrait}><Photo asset={photo} label={career!.name} locale={locale} /></div>}
       </header>
       {career ? <details className={tools.change} open={q.q !== undefined}><summary>{words.changeSubject}</summary>{picker}{found}</details> : <>{picker}{found}</>}
       {(!validYear || !validKind || (q.selected !== undefined && !selected)) && <p className={tools.notice} role="alert">{t.invalid}</p>}

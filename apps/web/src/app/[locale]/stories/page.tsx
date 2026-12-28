@@ -4,7 +4,7 @@ import { Go, Note, Photo, Section, kit } from '@/components/kit';
 import { Outline, OutlineCredit } from '@/components/kit/outline';
 import { TabReader } from '@/components/kit/tabs';
 import tools from '@/components/kit/tools.module.css';
-import { storyArt } from '@/components/stories/story-art';
+import { seasonCalendar, storyArt } from '@/components/stories/story-art';
 import { editorialStoryPreviews } from '@/components/stories/editorial-previews';
 import { isAiReviewedStory } from '@/components/stories/editorial-publication';
 import { releasePilots, journeyYears } from '@/components/stories/release-model';
@@ -13,7 +13,7 @@ import styles from '@/components/stories/story.module.css';
 import { knownName } from '@/content/known-name';
 import { grandPrix, plural, sentences, yearRanges } from '@/content/names';
 import { Link } from '@/i18n/navigation';
-import { getData, type Race, type Season } from '@/lib/api';
+import { getData, type Season } from '@/lib/api';
 import { routeMetadata, withSocial, pageStructuredData, serializeJsonLd, siteOrigin } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
@@ -31,7 +31,7 @@ export default async function Stories({ params, searchParams }: Props) {
   const decades = [...new Set(seasons.map(s => Math.floor(s.year / 10) * 10))].sort((a, b) => a - b), decade = decades.includes(Number(asked)) ? Number(asked) : decades.includes(1980) ? 1980 : decades[0];
   // A headline is shown only for a race that the archive holds.
   const told = (await Promise.all(seasons.filter(s => Math.floor(s.year / 10) * 10 === decade).map(async ({ year }) => {
-    const [heads, races] = await Promise.all([seasonHeadlines(year), getData<Race>(`/api/seasons/${year}/races?limit=100`)]);
+    const [heads, races] = await Promise.all([seasonHeadlines(year), seasonCalendar(year)]);
     return { year, rows: heads.flatMap(h => { const race = races.find(r => r.round === h.round); return race?.external_layout_id ? [{ id: race.id, name: grandPrix({ ...race, season_year: year }, locale), title: h.title[locale] }] : []; }) };
   }))).filter(s => s.rows.length).sort((a, b) => a.year - b.year);
   const origin = siteOrigin(), title = uk ? 'Історії' : 'Stories', [first, ...rest] = editorialStoryPreviews;

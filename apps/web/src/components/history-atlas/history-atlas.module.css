@@ -110,3 +110,4 @@
   .year label { width: 108px; }
 }
 @media (forced-colors: active) { .lane i, .connectionList i { background: CanvasText; } .identity { border: 1px solid CanvasText; } .canvas :global(.react-flow__node[aria-pressed=true]) .identity { border: 3px solid Highlight; } }
+.portrait { flex: 0 1 240px !important; order: -1; }
