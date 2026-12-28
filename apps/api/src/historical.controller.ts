@@ -1,5 +1,6 @@
 import { BadRequestException, NotFoundException, Controller, Get, Inject, Param, Query } from '@nestjs/common';
 import { Pool } from 'pg';
+import { catalogueQuery, type CatalogueKind, type CatalogueQuery } from './catalogue';
 import { DB } from './tokens';
 import { rankedIdentities, type SearchIdentity } from './search';
 
@@ -33,6 +34,16 @@ export class HistoricalController {
       FROM historical_${kind} entity JOIN external_identities e ON e.id=entity.external_identity_id
       LEFT JOIN historical_identity_details details ON details.external_identity_id=e.id`);
     return rankedIdentities(rows, q).map(row => row.id);
+  }
+
+  private async catalogue(kind: CatalogueKind, query: CatalogueQuery) {
+    const limit = integer(query.limit, 50, 1, 100, 'limit');
+    const offset = integer(query.offset, 0, 0, 100000, 'offset');
+    const q = searchTerm(query.q);
+    // refuse a wrong filter before the names are read for the search
+    catalogueQuery(kind, query, limit, offset, null);
+    const { rows } = await this.db.query(catalogueQuery(kind, query, limit, offset, await this.searchIds(kind, q)));
+    return { data: rows[0].data, total: rows[0].total, limit, offset };
   }
 
   @Get('health')
@@ -165,27 +176,7 @@ export class HistoricalController {
   }
 
   @Get('drivers')
-  async drivers(@Query('limit') limit?: string, @Query('offset') offset?: string, @Query('q') query?: string) {
-    const l = integer(limit, 50, 1, 100, 'limit');
-    const o = integer(offset, 0, 0, 100000, 'offset');
-    const q = searchTerm(query);
-    const ids = await this.searchIds('drivers', q);
-    const { rows } = await this.db.query(`WITH page AS (
-        SELECT d.id AS entity_id, d.id::text AS id, d.display_name AS name, e.external_id
-        FROM historical_drivers d JOIN external_identities e ON e.id=d.external_identity_id
-        WHERE $3::bigint[] IS NULL OR d.id=ANY($3::bigint[])
-        ORDER BY array_position($3::bigint[], d.id), d.display_name COLLATE "C", d.id LIMIT $1 OFFSET $2
-      ) SELECT page.id, page.name, page.external_id, totals.*, (SELECT CASE WHEN COUNT(*) FILTER (WHERE (st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0')))=0 THEN NULL ELSE COUNT(DISTINCT st.season_year)
-          FILTER (WHERE st.championship_won AND (st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0')))::int END
-          FROM historical_championship_standings st JOIN source_releases sr ON sr.id=st.release_id WHERE st.driver_id=page.entity_id) AS titles
-      FROM page CROSS JOIN LATERAL (SELECT COUNT(DISTINCT rr.race_id)::int AS races,
-          COUNT(DISTINCT rr.race_id) FILTER (WHERE rr.position_number=1)::int AS wins,
-          MIN(r.season_year) AS first_season, MAX(r.season_year) AS last_season
-          FROM historical_race_results rr JOIN historical_races r ON r.id=rr.race_id
-          WHERE rr.driver_id=page.entity_id) totals
-      ORDER BY array_position($3::bigint[], page.entity_id), page.name COLLATE "C", page.entity_id`, [l, o, ids]);
-    return { data: rows, limit: l, offset: o };
-  }
+  drivers(@Query() query: CatalogueQuery) { return this.catalogue('drivers', query); }
 
   @Get('drivers/:id')
   async driverProfile(@Param('id') id: string) {
@@ -313,27 +304,7 @@ export class HistoricalController {
   }
 
   @Get('constructors')
-  async constructors(@Query('limit') limit?: string, @Query('offset') offset?: string, @Query('q') query?: string) {
-    const l = integer(limit, 50, 1, 100, 'limit');
-    const o = integer(offset, 0, 0, 100000, 'offset');
-    const q = searchTerm(query);
-    const ids = await this.searchIds('constructors', q);
-    const { rows } = await this.db.query(`WITH page AS (
-        SELECT c.id AS entity_id, c.id::text AS id, c.display_name AS name, e.external_id
-        FROM historical_constructors c JOIN external_identities e ON e.id=c.external_identity_id
-        WHERE $3::bigint[] IS NULL OR c.id=ANY($3::bigint[])
-        ORDER BY array_position($3::bigint[], c.id), c.display_name COLLATE "C", c.id LIMIT $1 OFFSET $2
-      ) SELECT page.id, page.name, page.external_id, totals.*, (SELECT CASE WHEN COUNT(*) FILTER (WHERE (st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0')))=0 THEN NULL ELSE COUNT(DISTINCT st.season_year)
-          FILTER (WHERE st.championship_won AND (st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0')))::int END
-          FROM historical_championship_standings st JOIN source_releases sr ON sr.id=st.release_id WHERE st.constructor_id=page.entity_id) AS titles
-      FROM page CROSS JOIN LATERAL (SELECT COUNT(DISTINCT rr.race_id)::int AS races,
-          COUNT(DISTINCT rr.race_id) FILTER (WHERE rr.position_number=1)::int AS wins,
-          MIN(r.season_year) AS first_season, MAX(r.season_year) AS last_season
-          FROM historical_race_results rr JOIN historical_races r ON r.id=rr.race_id
-          WHERE rr.constructor_id=page.entity_id) totals
-      ORDER BY array_position($3::bigint[], page.entity_id), page.name COLLATE "C", page.entity_id`, [l, o, ids]);
-    return { data: rows, limit: l, offset: o };
-  }
+  constructors(@Query() query: CatalogueQuery) { return this.catalogue('constructors', query); }
 
   @Get('constructors/:id')
   async constructorProfile(@Param('id') id: string) {
@@ -407,22 +378,7 @@ export class HistoricalController {
   }
 
   @Get('circuits')
-  async circuits(@Query('limit') limit?: string, @Query('offset') offset?: string, @Query('q') query?: string) {
-    const l = integer(limit, 50, 1, 100, 'limit');
-    const o = integer(offset, 0, 0, 100000, 'offset');
-    const q = searchTerm(query);
-    const ids = await this.searchIds('circuits', q);
-    const { rows } = await this.db.query(`WITH page AS (
-        SELECT c.id AS entity_id, c.id::text AS id, c.display_name AS name, e.external_id
-        FROM historical_circuits c JOIN external_identities e ON e.id=c.external_identity_id
-        WHERE $3::bigint[] IS NULL OR c.id=ANY($3::bigint[])
-        ORDER BY array_position($3::bigint[], c.id), c.display_name COLLATE "C", c.id LIMIT $1 OFFSET $2
-      ) SELECT page.id, page.name, page.external_id, totals.*
-      FROM page CROSS JOIN LATERAL (SELECT COUNT(*)::int AS races, MIN(r.season_year) AS first_season,
-          MAX(r.season_year) AS last_season FROM historical_races r WHERE r.circuit_id = page.entity_id) totals
-      ORDER BY array_position($3::bigint[], page.entity_id), page.name COLLATE "C", page.entity_id`, [l, o, ids]);
-    return { data: rows, limit: l, offset: o };
-  }
+  circuits(@Query() query: CatalogueQuery) { return this.catalogue('circuits', query); }
 
   @Get('circuits/:id')
   async circuitProfile(@Param('id') id: string) {
@@ -546,10 +502,12 @@ export class HistoricalController {
     const { rows } = await this.db.query(`SELECT rr.position_display_order, rr.position_number, rr.position_text,
       d.id::text AS driver_id, d.display_name AS driver,
       c.id::text AS constructor_id, c.display_name AS constructor, rr.points::text AS points,
-      rr.laps, rr.reason_retired, rr.shared_car
+      rr.laps, rr.reason_retired, rr.shared_car, rr.pole_position, rr.fastest_lap,
+      person.fields->>'common_name' AS driver_common_name
       FROM historical_race_results rr
       JOIN historical_drivers d ON d.id = rr.driver_id
       JOIN historical_constructors c ON c.id = rr.constructor_id
+      LEFT JOIN historical_identity_details person ON person.external_identity_id = d.external_identity_id
       WHERE rr.race_id = $1 ORDER BY rr.position_display_order LIMIT $2 OFFSET $3`, [race, l, o]);
     return { data: rows, limit: l, offset: o };
   }

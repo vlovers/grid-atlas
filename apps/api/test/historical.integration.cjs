@@ -132,6 +132,36 @@ test('catalogue summaries count distinct races and shared wins without inventing
   assert.equal(circuit.first_season, 1950);
 });
 
+test('catalogue filters and orders use recorded facts, report the full count and refuse unknown values', async () => {
+  const read = async path => (await (await fetch(`${base}/api/${path}`)).json());
+  for (const path of ['drivers', 'constructors', 'circuits']) {
+    const page = await read(`${path}?limit=1`);
+    assert.equal(page.total, 2);
+    assert.equal(page.data.length, 1);
+    assert.equal((await read(`${path}?q=no-match`)).total, 0);
+    assert.equal((await read(`${path}?limit=1&offset=50`)).total, 2);
+    assert.deepEqual((await read(`${path}?from=1951`)).data, []);
+    assert.ok((await read(`${path}?from=1950&to=1950`)).total >= 1);
+    assert.equal((await read(`${path}?place=Atlantis`)).total, 0);
+    const byRaces = (await read(`${path}?sort=races`)).data.map(row => row.races);
+    assert.deepEqual(byRaces, [...byRaces].sort((a, b) => b - a));
+    assert.ok(Object.hasOwn(page.data[0], 'common_name'));
+    for (const query of ['from=1949', 'from=x', 'from=1960&to=1950', 'sort=points', 'sort=name%3Bdrop', 'achievement=pole', 'place=', 'from=1950&from=1951'])
+      assert.equal((await fetch(`${base}/api/${path}?${query}`)).status, 400, `${path}?${query}`);
+  }
+  assert.ok((await read('drivers?achievement=winner')).data.every(row => row.wins > 0));
+  assert.equal((await read('drivers?achievement=champion')).total, 0); // No final classification, no champion.
+  for (const query of ['achievement=winner', 'sort=wins']) assert.equal((await fetch(`${base}/api/circuits?${query}`)).status, 400);
+});
+
+test('race results carry pole and fastest-lap flags, and an unrecorded flag stays null', async () => {
+  for (const row of await get('races/1/results')) {
+    assert.equal(row.pole_position, null);
+    assert.equal(row.fastest_lap, null);
+    assert.ok(Object.hasOwn(row, 'driver_common_name'));
+  }
+});
+
 test('catalogue titles require final source classifications and ignore a provisional title flag', async () => {
   const hash = 'c'.repeat(64);
   try {
