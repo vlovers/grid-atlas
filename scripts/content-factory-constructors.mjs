@@ -25,7 +25,8 @@ const LETTER = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQSTUVWXYZ', cited = r 
 
 export function constructorTools({ at, json, save, snapshot, names, articles, kind = 'constructor', sourcesFile = `.grid-atlas/${kind}-sources.json`, context }) {
   const BASE = `docs/editorial/${kind}s/`, DOSSIERS = `${BASE}dossiers/`, VERDICTS = `docs/editorial/fact-store/verdicts/${kind}/`, REFS = `.grid-atlas/${kind}-refs/`, LETTERS = `.grid-atlas/${kind}-letters/`, ID = `${kind}_id`;
-  const facts = json(`${BASE}archive/f1db-v2026.23.0-${kind}-facts.json`)[`${kind}s`];
+  // races before 2026 rest on the release the site is pinned to
+  const facts = Object.assign({}, ...(kind === 'race' ? ['v2026.17.0', 'v2026.23.0'] : ['v2026.23.0']).map(v => json(`${BASE}archive/f1db-${v}-${kind}-facts.json`)[`${kind}s`]));
   // The season of 2026 is complete only in the later release; everything else rests on the release the site serves.
   const release = id => kind !== 'constructor' && +id.slice(0, 4) >= 2026 ? 'v2026.23.0' : 'v2026.17.0';
   const extra = existsSync(at(sourcesFile)) ? json(sourcesFile) : {}, reused = kind === 'season' && existsSync(at('.grid-atlas/season-reuse.json')) ? json('.grid-atlas/season-reuse.json') : {};
