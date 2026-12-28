@@ -90,7 +90,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-modern-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/5-reasons-were-excited-f1-is-going-back-to-istanbul-park-including-the.2pD5aqM9MhnT5iHsLXEkHS",
+      "offset": 2086,
+      "length": 365,
+      "sha256": "5de0460340b12138bfce0786ab612d89619983a8814ad6d0191f728113cfce63"
+     },
+     {
+      "url": "https://www.formula1.com/en/racing/2020/turkey",
+      "offset": 2443,
+      "length": 151,
+      "sha256": "a1ab4ae8d2b3cddcd6e0ea2e6044f4d1c00c2fc61eb6a1a5ba8450ac9f725597"
+     },
+     {
+      "url": "https://crash.net/f1/news/160488/1/horner-red-bull-was-wrong-to-blame-webber",
+      "offset": 361,
+      "length": 570,
+      "sha256": "98101cc28dd70d5dfe342e5f790f6a1b2d39848a8603616e25781d62732a2230"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

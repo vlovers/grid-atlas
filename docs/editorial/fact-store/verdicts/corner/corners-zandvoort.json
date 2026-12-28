@@ -112,7 +112,34 @@
    ],
    "note": "human_review",
    "checker": "corners-check-modern-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit on its own history",
+    "evidence": [
+     {
+      "url": "https://www.circuitzandvoort.nl/en/corners/",
+      "offset": 1512,
+      "length": 39,
+      "sha256": "a00fa8e6022fc1bae88d17368a22216cac49bccdfcd15761aba4807c69289435"
+     },
+     {
+      "url": "https://www.circuitzandvoort.nl/en/corners/",
+      "offset": 1552,
+      "length": 98,
+      "sha256": "6ae8a8117c1f3279483e3a9b51caa633e3fb19359c44892f39b239b3f8ea5f66"
+     },
+     {
+      "url": "https://www.circuitzandvoort.nl/en/corners/",
+      "offset": 2305,
+      "length": 37,
+      "sha256": "aade009c58f0e51fae2238ce4eb79fb35b560c4d0785a75c3964e1cdf3af521a"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "3af344c81c81e381": {
    "en": "The banking opens up different racing lines through this corner.",
@@ -148,7 +175,22 @@
    ],
    "note": "human_review",
    "checker": "corners-check-modern-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit on its own history",
+    "evidence": [
+     {
+      "url": "https://www.circuitzandvoort.nl/en/corners/",
+      "offset": 5375,
+      "length": 160,
+      "sha256": "b1a38f92ea550898c32317ee76ee497d01ddfa335a8694dd2855e7c5e96ededa"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "e737c5f545954f6f": {
    "en": "Built in 1999, it offers several lines after the technical ninth corner.",
@@ -361,6 +403,77 @@
     "checked_on": "2026-12-28"
    },
    "taken_from": "race:2023-13"
+  },
+  "5717a363d1ab697f": {
+   "en": "Scheivlak is a fast corner that starts on top of a dune and then slopes to the right.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.circuitzandvoort.nl/en/corners/",
+     "offset": 6539,
+     "length": 111,
+     "sha256": "faefa35878101073ae2ba9dc096737d8eefdf10760b752ae5c06b628c8934530"
+    },
+    {
+     "url": "https://www.circuitzandvoort.nl/en/corners/",
+     "offset": 6903,
+     "length": 78,
+     "sha256": "4af0477163d884b399b5858c6d9809a93dbb74d29fa79c3bbdca882544469250"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "corners-sensitive-7",
+   "checked_on": "2026-12-28"
+  },
+  "351b98f12062b0b7": {
+   "en": "According to the circuit, the Mastersbocht still poses a serious challenge for drivers, partly because of its speed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.circuitzandvoort.nl/en/corners/",
+     "offset": 9158,
+     "length": 135,
+     "sha256": "8996f7a6f929aa2a97d7f46712056e9aabc13f4c749fd7162d5d807d6b364007"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "corners-sensitive-7",
+   "checked_on": "2026-12-28"
+  },
+  "cb21bd6b22e51bb5": {
+   "en": "Turn 9 is a technical corner built in after the fast Scheivlak and Mastersbocht: drivers have to brake hard for it, and the circuit says it allows different ways of overtaking.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.circuitzandvoort.nl/en/corners/",
+     "offset": 9926,
+     "length": 113,
+     "sha256": "e9603ede2ab901e6f7c6d99b2f5c2a59d0b792ac063f01c979b90e799d2dbf50"
+    },
+    {
+     "url": "https://www.circuitzandvoort.nl/en/corners/",
+     "offset": 10092,
+     "length": 223,
+     "sha256": "2847dfee32bbb4c713847dbbbca7647230cc8970a130704adaf5a1ef019c1586"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "corners-sensitive-7",
+   "checked_on": "2026-12-28"
+  },
+  "a37ed548782d7388": {
+   "en": "The speed carried out of Turn 13 is important for the ultimate top speed through the Arie Luyendykbocht and the chance of a slipstream.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.circuitzandvoort.nl/en/corners/",
+     "offset": 13568,
+     "length": 155,
+     "sha256": "134fff9fb22c131ae1c187ea51b2c15844b60c196939f2e52f98a0be4781590e"
+    }
+   ],
+   "checker": "corners-sensitive-7",
+   "checked_on": "2026-12-28"
   }
  }
 }

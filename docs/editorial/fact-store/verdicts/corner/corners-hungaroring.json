@@ -119,7 +119,22 @@
    ],
    "note": "human_review",
    "checker": "corners-select-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report at the time of the official naming, giving its reason",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-amongst-f1-stars-honoured-as-hungaroring-announces-corner-names-to-celebrate-40th-anniversary.7Mrnph7CvCryI89FwHjYD9",
+      "offset": 2826,
+      "length": 168,
+      "sha256": "b80f1ec04597df6a16d44823d3a9acc09e9ce0e7bb83058581fb6eae85802a3f"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "b6e304a2bc209eb1": {
    "en": "Its 2026 name honours Ayrton Senna, who took pole at the inaugural 1986 Hungarian Grand Prix.",

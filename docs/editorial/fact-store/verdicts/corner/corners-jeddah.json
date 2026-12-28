@@ -27,7 +27,34 @@
    ],
    "note": "human_review",
    "checker": "corners-select-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com race report",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/piastri-clinches-victory-in-saudi-arabia-from-verstappen-and-leclerc-as.1XBezBwUfLfjOayPSKNs41",
+      "offset": 550,
+      "length": 210,
+      "sha256": "e386603e72fc5805e758221ae1497d7f9c05e520002c78d40f27ad3d8946a7fa"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/piastri-clinches-victory-in-saudi-arabia-from-verstappen-and-leclerc-as.1XBezBwUfLfjOayPSKNs41",
+      "offset": 761,
+      "length": 170,
+      "sha256": "e57dab56891eb234a2c5012a54478a8378dde5bc11e9aa7420984c677a9d8750"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/piastri-clinches-victory-in-saudi-arabia-from-verstappen-and-leclerc-as.1XBezBwUfLfjOayPSKNs41",
+      "offset": 4621,
+      "length": 218,
+      "sha256": "66671c5154badafebcdd2ef7477f804fe01fcaa546f6e232f16a1fe7f22eb3bf"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "81b9f488f27be4e2": {
    "en": "In 2025 Piastri made a nail-bitingly close overtake on Hamilton through Turn 22.",

@@ -21,7 +21,28 @@
    ],
    "note": "human_review",
    "checker": "corners-select-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com race report",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/sainz-holds-off-norris-and-fast-charging-mercedes-pair-to-take-sensational.16sNsRUz2MAFyXxSE3RdwX",
+      "offset": 1728,
+      "length": 228,
+      "sha256": "aed1d42716ce151f3d6663d93c9c1c23f6b201c0216e3e202305eaf4193f0d98"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/sainz-holds-off-norris-and-fast-charging-mercedes-pair-to-take-sensational.16sNsRUz2MAFyXxSE3RdwX",
+      "offset": 13767,
+      "length": 187,
+      "sha256": "1c45a95021b4980bdadff22a73dc9cf7e15da002bdb8ac64922863732c310557"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "51e4d484af62bb43": {
    "en": "In the 2023 race Hamilton and Leclerc both passed Verstappen down the inside at Turn 7.",

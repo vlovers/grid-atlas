@@ -305,6 +305,34 @@
    "checker": "race-checker-52",
    "checked_on": "2026-12-27",
    "taken_from": "race:2008-06"
+  },
+  "d61c008ddf8b18c3": {
+   "en": "Tabac takes its name from a tobacco shop nestled into the corner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX",
+     "offset": 6008,
+     "length": 116,
+     "sha256": "8b7a8c667806e6e91fde19b704b0310d8af673762ec7a7db6cf06f1eaa463481"
+    }
+   ],
+   "checker": "corners-sensitive-7",
+   "checked_on": "2026-12-28"
+  },
+  "bcc60821f625437a": {
+   "en": "La Rascasse is a tribute to a bar just over the barriers, itself named after a Mediterranean fish.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX",
+     "offset": 6952,
+     "length": 173,
+     "sha256": "9b99af0c6f09fed5764f3e15939c17c2ffa8eceace7dfebccbd3e18dbc7457bd"
+    }
+   ],
+   "checker": "corners-sensitive-7",
+   "checked_on": "2026-12-28"
   }
  }
 }

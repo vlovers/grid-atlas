@@ -29,7 +29,33 @@
    ],
    "note": "human_review",
    "checker": "corners-check-modern-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/what-is-the-wall-of-champions-and-which-drivers-have-crashed-there.QcBubomZFL79vkmooy8n3",
+      "offset": 1239,
+      "length": 296,
+      "sha256": "439197d0a1a069cb508b85cdb5b8100e6703fbc3a843678b7cf662ec8c32b6b5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-in-montreal-how-circuit-gilles-villeneuve-was-built-in-the-middle-of-a-river",
+      "offset": 1440,
+      "length": 490,
+      "sha256": "b098ef96625546a4428e1055b594bd6ca439b43a83c4f1c9a3337621d6a85589"
+     },
+     {
+      "url": "https://www.formula1.com/en/information/canada-circuit-de-gilles-villeneuve-montreal.3ootdKogPeMEGqcNpleNrN",
+      "offset": 1228,
+      "length": 529,
+      "sha256": "032462b65d26a3ded633a43c506ea666195300e131ee815c3f15f5c5aeefa3d9"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

@@ -54,6 +54,7 @@ ROMAN = dict(XI=11, XII=12, XIII=13, XIV=14, XV=15, XVI=16, XVII=17, XVIII=18, X
 
 def plain(text):
     """For comparing figures only: `5.148 km` and `5,148 км` are one length, and Ukrainian writes centuries in Roman numerals."""
+    text = text.replace('’', "'")
     text = re.sub(r'\b(\d{1,2})[.,](\d{3})(?=\s*(?:km|км)\b)', r'\1\2', text)
     return re.sub(r'\b([XVI]+)(?= (?:століт|ст\.))', lambda m: str(ROMAN.get(m[1], m[1])), text)
 
