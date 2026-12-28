@@ -23,6 +23,11 @@ _next = [0.0]
 STATS = {"requests": 0, "cached": 0, "bytes": 0, "waits": 0, "waited_s": 0}
 
 
+def retry_pause(header, attempt):
+    """The server's own pause is kept in full; asking again earlier only prolongs the block."""
+    return int(header) if header and header.isdigit() else min(120, 3 * 2 ** attempt)
+
+
 def fetch(url, pace=1.0, limit=60_000_000, tries=8):
     """GET with one global pace and a size bound. When the server says wait, every thread waits."""
     for attempt in range(tries):
@@ -42,7 +47,7 @@ def fetch(url, pace=1.0, limit=60_000_000, tries=8):
         except HTTPError as error:
             if error.code not in (429, 500, 502, 503, 504) or attempt == tries - 1:
                 raise
-            pause = min(120, int(error.headers.get("Retry-After") or 0) or 3 * 2 ** attempt)
+            pause = retry_pause(error.headers.get("Retry-After"), attempt)
             STATS["waits"] += 1
             STATS["waited_s"] += pause
             with _lock:

@@ -3,7 +3,8 @@
  * node scripts/media_factory/images.mjs hash <folder> <out.json>
  * node scripts/media_factory/images.mjs sheet <items.json> <out.jpg> [columns] [cell]
  *   items: [{ file, title, lines?: string[] }]
- * node scripts/media_factory/images.mjs web <jobs.json> <folder>      jobs: [{ id, file }]
+ * node scripts/media_factory/images.mjs web <jobs.json> <folder>      jobs: [{ id, file, max? }]
+ * node scripts/media_factory/images.mjs png <file.tiff> <out.png>
  */
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
@@ -61,14 +62,16 @@ if (process.argv[1] === import.meta.filename) {
     await mkdir(out, { recursive: true });
     const jobs = JSON.parse(await readFile(input, 'utf8')), index = {};
     for (let i = 0; i < jobs.length; i += 4)
-      await Promise.all(jobs.slice(i, i + 4).map(async ({ id, file }) => {
+      await Promise.all(jobs.slice(i, i + 4).map(async ({ id, file, max = 1600 }) => {
         // metadata of the camera and its owner is not carried over; credit lives in the registry
-        const { data, info } = await sharp(file, { limitInputPixels: 400e6 }).rotate().resize(1600, 1600, { fit: 'inside', withoutEnlargement: true })
+        const { data, info } = await sharp(file, { limitInputPixels: 400e6 }).rotate().resize(max, max, { fit: 'inside', withoutEnlargement: true })
           .toColourspace('srgb').webp({ quality: 80, effort: 5 }).toBuffer({ resolveWithObject: true });
         await writeFile(path.join(out, `${id}.webp`), data);
         index[id] = { sha256: createHash('sha256').update(data).digest('hex'), width: info.width, height: info.height, bytes: data.length };
       }));
     await writeFile(path.join(out, 'index.json'), JSON.stringify(index, null, 1));
     console.log(jobs.length, 'web copies');
-  } else throw new Error('usage: images.mjs hash|sheet|web …');
+  } else if (command === 'png') {
+    await sharp(input).png({ compressionLevel: 6 }).toFile(out);
+  } else throw new Error('usage: images.mjs hash|sheet|web|png …');
 }

@@ -74,6 +74,36 @@ class Links(unittest.TestCase):
         self.assertEqual(check({**self.pick(), "tobacco": None}), ["say whether tobacco branding is visible"])
         self.assertIn("race 5 belongs to 1965", check({**self.pick(), "year": 1966}))
 
+    def test_tobacco_names_and_covers_are_checked(self):
+        check = self.facts().problems
+        self.assertEqual(check({**self.pick(), "brands": "Marlboro"}), ["tobacco names without the tobacco mark"])
+        self.assertEqual(check({**self.pick(), "cover": {"fit": "square"}}), ["cover must be wide or tall"])
+        self.assertEqual(check({**self.pick(), "tobacco": True, "brands": "Marlboro", "cover": {"fit": "wide", "top": True}}), [])
+
+    def test_the_file_page_can_raise_the_evidence_level(self):
+        labw = "{{Landesarchiv-bw-image|id=W 134 Nr. 1|permlink=5-1}} {{LABW|Landesarchiv}}"
+        self.assertEqual(finalize.refine("C3", "x", labw)[0], "A1")
+        self.assertEqual(finalize.refine("C3", "x", "{{LABW|Landesarchiv}}")[0], "C3")
+        self.assertEqual(finalize.refine("C3", "x", "{{LicenseReview|site=https://a.b/c|user=Someone|date=2019-03-17}}")[0], "A3")
+        self.assertEqual(finalize.refine("C3", "x", "{{LicenseReview}}")[0], "C3")
+        self.assertEqual(finalize.refine("C3", "x", "{{FinnaReview}}")[0], "C3")
+        self.assertEqual(finalize.refine("C2", "x", labw)[0], "C2")
+
+    def test_wishes_of_the_author_are_kept(self):
+        self.assertEqual(len(finalize.author_requests("Das Bild bitte nicht ohne Abstimmung mit dem Autor verändern!")), 1)
+        self.assertEqual(len(finalize.author_requests("Dieses Bild bitte nicht ohne Rücksprache mit dem Autor verändern.")), 1)
+        self.assertEqual(len(finalize.author_requests("{{Retouched picture|dust}}")), 1)
+        self.assertEqual(finalize.author_requests("{{cc-by-sa-4.0}}"), [])
+
+    def test_the_pause_of_the_server_is_kept_in_full(self):
+        self.assertEqual(common.retry_pause("600", 0), 600)
+        self.assertEqual(common.retry_pause(None, 1), 6)
+        self.assertEqual(common.retry_pause("Mon, 28 Dec 2026 14:18:14 GMT", 9), 120)
+
+    def test_a_bare_site_address_is_no_source(self):
+        self.assertEqual(finalize.source_page(["http://de.wikipedia.org", "http://a.org/x"]), "https://a.org/x")
+        self.assertIsNone(finalize.source_page(["https://de.wikipedia.org/"]))
+
     def test_record_hash_matches_the_identity_snapshot_rule(self):
         import json
         archive = Path("/tmp/grid-atlas-f1db/f1db-json-splitted.zip")
