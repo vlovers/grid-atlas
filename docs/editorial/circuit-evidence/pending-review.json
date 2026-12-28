@@ -1,0 +1,66 @@
+{
+ "note": "Corrected sentences that wait for an independent checker. The writer never records a verdict for its own text. Nothing here is shown on the site.",
+ "how_to_finish": [
+  "A checker who did not write the sentence compares EN and UK with the listed sources.",
+  "If supported, append the sentence to the named section in both languages and record the verdict: node scripts/content-factory.mjs verdicts <circuit> <file> <checker>.",
+  "Run node scripts/circuit-evidence-report.mjs and node scripts/circuit-release-gate.mjs, then remove the entry here."
+ ],
+ "items": [
+  {
+   "section": "las-vegas:formula1_history:1",
+   "circuit_id": "las-vegas",
+   "status": "independent_review_pending",
+   "written_at": "2026-12-29",
+   "writer": "claude-code",
+   "replaces": {
+    "en": "The pinned F1DB release records no winner for the 2026 race.",
+    "uk": "Зафіксований реліз F1DB не містить переможця гонки 2026 року."
+   },
+   "reason": "False since F1DB v2026.23.0.",
+   "text": {
+    "en": "In 2026 Verstappen won there for the third time, ahead of Lando Norris and Oscar Piastri.",
+    "uk": "У 2026 році Ферстаппен переміг тут утретє, випередивши Ландо Норріса й Оскара Піастрі."
+   },
+   "sources": [
+    {
+     "url": "https://github.com/f1db/f1db/blob/v2026.23.0/src/data/seasons/2026/races/21-las-vegas/race-results.yml",
+     "publisher": "F1DB v2026.23.0",
+     "locator": "race 1170: 1 max-verstappen, 2 lando-norris, 3 oscar-piastri"
+    },
+    {
+     "url": "https://www.formula1.com/en/results/2026/races/1300/aa/race-result",
+     "publisher": "Formula1.com",
+     "locator": "Las Vegas Grand Prix 2026, race result table: 1 Verstappen, 2 Norris, 3 Piastri; page read by the writer 2026-12-29"
+    }
+   ]
+  },
+  {
+   "section": "lusail:legacy_present_day:1",
+   "circuit_id": "lusail",
+   "status": "independent_review_pending",
+   "written_at": "2026-12-29",
+   "writer": "claude-code",
+   "replaces": {
+    "en": "F1DB records winners for the 2021, 2023, 2024 and 2025 races, the last three of them Max Verstappen, and no winner for 2026; the circuit remains an active Formula 1 venue.",
+    "uk": "F1DB наводить переможців гонок 2021, 2023, 2024 і 2025 років, три останні з них — Макс Ферстаппен, а переможця 2026 року не містить; траса залишається діючою трасою Формули 1."
+   },
+   "reason": "False since F1DB v2026.23.0.",
+   "text": {
+    "en": "Max Verstappen won the 2023, 2024 and 2025 races, and Kimi Antonelli won in 2026 for Mercedes, with team-mate George Russell second.",
+    "uk": "Гонки 2023, 2024 і 2025 років виграв Макс Ферстаппен, а у 2026-му переміг Кімі Антонеллі з Mercedes; другим став його напарник Джордж Расселл."
+   },
+   "sources": [
+    {
+     "url": "https://github.com/f1db/f1db/blob/v2026.23.0/src/data/seasons/2026/races/22-qatar/race-results.yml",
+     "publisher": "F1DB v2026.23.0",
+     "locator": "race 1171: 1 kimi-antonelli, 2 george-russell, both mercedes"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT",
+     "publisher": "Formula1.com",
+     "locator": "first paragraph: Antonelli beat team-mate Russell and Piastri; page read by the writer 2026-12-29"
+    }
+   ]
+  }
+ ]
+}

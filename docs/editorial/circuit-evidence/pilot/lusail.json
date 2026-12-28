@@ -20,9 +20,9 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 49,
+  "claims": 48,
   "claims_by_type": {
-   "statistic": 9,
+   "statistic": 8,
    "dated_event": 27,
    "measurement": 2,
    "quotation": 0,
@@ -31,7 +31,7 @@
   },
   "claims_unaligned_uk": 0,
   "name_agreement": {
-   "agree": 23,
+   "agree": 22,
    "differ": 2,
    "uk_unrecognised": 0,
    "no_names": 24
@@ -45,7 +45,7 @@
    "dataset_conflict": 0,
    "dataset_supported": 3,
    "passages_cover_numbers": 29,
-   "passages_partial": 15,
+   "passages_partial": 14,
    "no_passage_in_live_sources": 2,
    "cited_sources_unavailable": 0,
    "no_cited_sources": 0
@@ -86,7 +86,7 @@
    "generic": 0,
    "en_uk_issues": 3
   },
-  "evidence_lead_rate": 0.653,
+  "evidence_lead_rate": 0.667,
   "content_complete": false
  },
  "tasks": [
@@ -1450,40 +1450,6 @@
    ]
   },
   {
-   "claim_id": "lusail:legacy_present_day:1#s4",
-   "circuit_id": "lusail",
-   "block_id": "lusail:legacy_present_day:1",
-   "claim_type": "statistic",
-   "importance": "critical",
-   "en": "F1DB records winners for the 2021, 2023, 2024 and 2025 races, the last three of them Max Verstappen, and no winner for 2026; the circuit remains an active Formula 1 venue.",
-   "uk": "F1DB наводить переможців гонок 2021, 2023, 2024 і 2025 років, три останні з них — Макс Ферстаппен, а переможця 2026 року не містить; траса залишається діючою трасою Формули 1.",
-   "status": "passages_partial",
-   "dataset": [],
-   "passages": [
-    {
-     "source_id": "src-4f886b37043e",
-     "passage_sha256": "1b403e3d25a87b02fbdba17541919faba553ce0bffa575866e1e21863864dc2c",
-     "offset": 3944,
-     "length": 365,
-     "numbers_covered": false,
-     "names_matched": [
-      "Max",
-      "Verstappen"
-     ],
-     "score": 17
-    },
-    {
-     "source_id": "src-4f886b37043e",
-     "passage_sha256": "63cfec353ca77ee48816ef16f662d56dfd0357c67280b0170af545b0e722b7f2",
-     "offset": 413,
-     "length": 203,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 13
-    }
-   ]
-  },
-  {
    "claim_id": "lusail:defining_moment:2021#s1",
    "circuit_id": "lusail",
    "block_id": "lusail:defining_moment:2021",
@@ -1928,11 +1894,11 @@
    "block_id": "lusail:legacy_present_day:1",
    "circuit_id": "lusail",
    "kind": "dossier_legacy_present_day",
-   "en_words": 121,
-   "uk_words": 110,
-   "sentences": 4,
-   "specificity": 0.223,
-   "lexical_diversity": 0.678,
+   "en_words": 90,
+   "uk_words": 82,
+   "sentences": 3,
+   "specificity": 0.189,
+   "lexical_diversity": 0.689,
    "flags": [],
    "en_uk": [
     "number_only_in_en:52.000/8.000",

@@ -298,6 +298,23 @@ def run_gate(en: dict, uk: dict, assertions: list, verification: dict, facts: di
             if cid not in human_cover:
                 block(f"claims.{cid}: sensitive claim (death/accident/family/health/legal) has only AI/automated review")
 
+    # Owner decision 2026-12-29: automation never replaces editorial approval or picture rights.
+    if not any(r.get("actor") == "human" and r.get("kind") == "person" and r.get("decision") == "approved"
+               and r.get("claim_ids") == "all" and r.get("revision_sha256") == digest for r in reviews):
+        block("approval: no named person approved this exact EN and UK revision")
+    media = verification.get("media")
+    if not isinstance(media, list):
+        block("media: list of pictures missing (an empty list states that there are none)")
+    for index, item in enumerate(media if isinstance(media, list) else []):
+        rights = item.get("rights_review") or {}
+        try:
+            check_actor(rights, f"media[{index}].rights_review")
+        except GateInputError as exc:
+            block(str(exc))
+        if rights.get("actor") != "human" or rights.get("kind") != "person" or rights.get("decision") != "confirmed" \
+                or not HEX64.match(str(item.get("sha256", ""))) or rights.get("sha256") != item.get("sha256"):
+            block(f"media[{index}]: rights not confirmed by a named person for this exact file")
+
     if not en_claims:
         block("dossier: no claims")
     blockers = list(dict.fromkeys(blockers))

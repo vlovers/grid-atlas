@@ -38,3 +38,12 @@ python3 scripts/audit_driver_biography_batch2.py \
 ```
 
 Resource checkpoint:56 existing source URLs fetched once plus3 Clark additions, using existing Content Factory cache. Raw articles stay ignored; `source-access.json` records outcomes. Exact token usage is unavailable. A meaningful first10 production throughput estimate is pending completion of those10; do not infer throughput from these preparation/review steps.
+
+## Added on 29 December 2026: four drivers of F1DB v2026.23.0
+
+The owner asked for them to join the queue. They are the last four rows of `DRIVERS_917.csv`, which now holds 921 drivers; the file name and the earlier 917 rows are unchanged. No text was written.
+
+- `rafael-camara` (tier A): four race starts for Haas in 2026, from São Paulo to Abu Dhabi.
+- `freddie-slater` (Audi), `gabriele-mini` (Alpine), `nikola-tsolov` (Racing Bulls), tier B: first practice sessions only, no race start. Do not describe them as race participants.
+
+They exist only in v2026.23.0, so audits against the v2026.17.0 archive do not know them. SHA-256 of the newer archive: `05ed5fda08177dfd69eae523955acbf46c032f5cdf01315388463bcc7f9c681e`.

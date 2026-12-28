@@ -48,7 +48,11 @@ the pinned `f1db.archive_sha256` and recorded results, gaps, declared EN/UK name
 8. Sensitive claims (death, accident, family, health, legal; EN and UK patterns, plus topic `death`) need a
    `human`/`person` review bound to the digest; AI or automated review alone blocks.
 9. Revocation: a matching revoke/withdraw record blocks that digest.
-10. Any malformed input fails closed (exit 1).
+10. Editorial approval (owner decision 2026-12-29): a review with `actor: human`, `kind: person`, `decision: approved`,
+    `claim_ids: all`, bound to this digest. Automated verification never replaces it.
+11. Picture rights: `media` lists every picture (empty when there are none). Each needs a `rights_review` by a named
+    person, `decision: confirmed`, for the same file hash.
+12. Any malformed input fails closed (exit 1).
 
 ## Actor labelling
 
@@ -84,8 +88,8 @@ human-validated path. This PR does not touch `docs/editorial/drivers/**` or `doc
 
 ## Owner decisions required before any rollout
 
-1. Whether drivers may follow the circuit policy at all (automated verification instead of human approval), and
-   whether sensitive classes (death, accident, family, health, legal) must always keep a named human reviewer.
+1. Decided 2026-12-29: drivers do not follow the circuit policy. The mechanism may be merged, but editorial approval by
+   a person and legal limits stay mandatory, and an unapproved biography is never published automatically.
 2. Who/what runs the independent verifier, and whether CI re-fetches sources rather than trusting the record.
 3. Where the verification record and revocation log live, and where the pinned F1DB hash is set.
 4. A forward migration for an automated review lane (never edit 0012), and how the export/publish scripts consume the

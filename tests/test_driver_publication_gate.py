@@ -149,6 +149,30 @@ class GateTests(Base):
         report = self.run_gate()
         self.assertFalse(any("sensitive" in b for b in report["blockers"]), report["blockers"])
 
+    def test_unapproved_biography_never_passes(self):
+        approved = self.ver["reviews"][0]
+        for change in ({"actor": "automated", "kind": "ai"}, {"decision": "commented"}, {"claim_ids": ["fixture-driver-early"]},
+                       {"revision_sha256": "0" * 64}):
+            with self.subTest(change=change):
+                self.ver["reviews"] = [{**approved, **change}]
+                self.blocked("approval: no named person")
+        self.ver["reviews"] = []
+        self.blocked("approval: no named person")
+
+    def test_picture_needs_rights_confirmed_by_a_person_for_the_same_file(self):
+        del self.ver["media"]
+        self.blocked("media: list of pictures missing")
+        good = {"sha256": "a" * 64, "rights_review": {"actor": "human", "kind": "person", "by": "Fixture Editor",
+                                                          "decision": "confirmed", "sha256": "a" * 64}}
+        self.ver["media"] = [good]
+        self.assertEqual(self.run_gate()["blockers"], [])
+        for change in ({"sha256": "b" * 64}, {"rights_review": None},
+                       {"rights_review": {**good["rights_review"], "actor": "automated", "kind": "ai"}},
+                       {"rights_review": {**good["rights_review"], "by": "Claude"}}):
+            with self.subTest(change=change):
+                self.ver["media"] = [{**good, **change}]
+                self.blocked("media[0]")
+
     def test_ai_labelled_human_rejected(self):
         self.ver["reviews"] = [{"actor": "human", "kind": "ai", "by": "Claude", "claim_ids": "all",
                                 "revision_sha256": self.rebind()}]
