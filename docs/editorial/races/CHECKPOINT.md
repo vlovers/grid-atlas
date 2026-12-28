@@ -1,6 +1,6 @@
 # Races: checkpoint for a clean session
 
-Work branch now: `content/races-2010s`. Draft PRs are stacked on `content/seasons-77` (PR #443). No merge, no deploy, no driver articles (Codex).
+All 1,172 stories are ready; the work moved on to the corner reference in `content/circuit-corners` (see `docs/editorial/circuit-corners/PLAN.md`). Draft PRs are stacked on `content/seasons-77` (PR #443). No merge, no deploy, no driver articles (Codex).
 
 ## State
 
@@ -14,16 +14,16 @@ Work branch now: `content/races-2010s`. Draft PRs are stacked on `content/season
 | 1990s | 162 | 162 | 0 | 0 |
 | 2000s | 174 | 174 | 0 | 0 |
 | 2010s | 198 | 198 | 0 | 0 |
-| 2020s | 148 | 22 | 0 | 126 |
+| 2020s | 154 | 154 | 0 | 0 |
 
-**1040 of 1,172 ready.** Written but not through every check: none.
+**1172 of 1,172 ready.** Written but not through every check: none.
 <!-- /state -->
 
-Branches, each based on the one before: `content/races-pilot-54` (PR #444), `content/races-1950s` (PR #445), `content/races-1960s` (PR #446), `content/races-1970s` (PR #447), `content/races-1980s` (PR #448), `content/races-1990s` (PR #449; also holds 2000 and first drafts of 2001-2002), `content/races-2000s` (PR #450; also holds 2010 and a draft of 2011), `content/races-2010s`. The table above is written by `.grid-atlas/races/save.sh`.
+Branches, each based on the one before: `content/races-pilot-54` (PR #444), `content/races-1950s` (PR #445), `content/races-1960s` (PR #446), `content/races-1970s` (PR #447), `content/races-1980s` (PR #448), `content/races-1990s` (PR #449; also holds 2000 and first drafts of 2001-2002), `content/races-2000s` (PR #450; also holds 2010 and a draft of 2011), `content/races-2010s` (PR #451), `content/races-2020s` (PR #452). The table above is written by `.grid-atlas/races/save.sh`.
 
 ## For the next season of races
 
-1. Facts: `python3 -I scripts/build-race-facts.py .grid-atlas/f1db/v2026.23.0-splitted.zip v2026.23.0 <year>...`; give every race a tier in `tiers.json`.
+1. Facts are complete: 1950-2025 from F1DB v2026.17.0 (the release the site is pinned to), 2026 from v2026.23.0, one file each in `archive/`. Until 2026-12-28 the first file wrongly bore the name v2026.23.0; its content never changed. To rebuild: `python3 -I scripts/build-race-facts.py <f1db-json-splitted.zip> <release> <year>...`; compare the archive's sha256 with the one on the release page; give every race a tier in `tiers.json`.
 2. Scout by `.grid-atlas/races/SCOUT.md`, then `python3 .grid-atlas/races/merge.py`; packs: `content-factory.mjs pack <race> > .grid-atlas/races/x-<race>.txt`.
 3. Writer, literary editor, checker: `WRITER.md`, `EDITOR.md`, `CHECKER.md` in the same directory, one tier for each agent, two or three agents at a time.
 4. Second check: `python3 .grid-atlas/races/sens.py <name> <race>...`, then `.grid-atlas/sens/STEPS.md`. Nobody edits a checker's answer.

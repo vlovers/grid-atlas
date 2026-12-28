@@ -1,0 +1,145 @@
+{
+ "race_id": "2026-22",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "4c87e735d3aaf6ea": {
+   "en": "Kimi Antonelli won in Lusail by 31.5 seconds, his tenth victory of the season, yet during the race he was asking whether he ought to win it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.silverstone.co.uk/news/f1-2026-qatar-grand-prix-results-antonelli-leads-mercedes-one-two-after-russell-suffers-damage",
+     "offset": 212,
+     "length": 188,
+     "sha256": "9f9ecc9bb6039349911aa13d48a6049355c9458538c26bb4a7373b5d9d6d4b0f"
+    },
+    {
+     "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes",
+     "offset": 1374,
+     "length": 230,
+     "sha256": "177807c775136976311ed17159bdadf6a647a023a190ad7d80a8166b98b57a9f"
+    }
+   ],
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28"
+  },
+  "f39e5dbf0e402924": {
+   "en": "On the opening lap Arvid Lindblad touched his team-mate Liam Lawson, ran wide and hit a polystyrene board beside the track.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.silverstone.co.uk/news/f1-2026-qatar-grand-prix-results-antonelli-leads-mercedes-one-two-after-russell-suffers-damage",
+     "offset": 5600,
+     "length": 244,
+     "sha256": "30ee7e2941eaa588841bda12fb326074e0ce5058efd24cc1b7b0386e8d867be4"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "racing contact with no injury or ruling",
+    "evidence": [
+     {
+      "url": "https://www.silverstone.co.uk/news/f1-2026-qatar-grand-prix-results-antonelli-leads-mercedes-one-two-after-russell-suffers-damage",
+      "offset": 5600,
+      "length": 244,
+      "sha256": "30ee7e2941eaa588841bda12fb326074e0ce5058efd24cc1b7b0386e8d867be4"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "505e878c769abef2": {
+   "en": "Debris from it damaged George Russell's car. One report says it lodged behind the front wing and cost him speed; another says it harmed the floor on lap 2.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.silverstone.co.uk/news/f1-2026-qatar-grand-prix-results-antonelli-leads-mercedes-one-two-after-russell-suffers-damage",
+     "offset": 5600,
+     "length": 244,
+     "sha256": "30ee7e2941eaa588841bda12fb326074e0ce5058efd24cc1b7b0386e8d867be4"
+    },
+    {
+     "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes",
+     "offset": 670,
+     "length": 240,
+     "sha256": "326731f73c01f5b16660d4f0fa2a79f35939aab4bbe6dbe9c72bb5511b8c3e94"
+    },
+    {
+     "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-reviewed-antonellis-coronation-and-verstappens-comeback/",
+     "offset": 5898,
+     "length": 102,
+     "sha256": "9316b04ea531d80a9bf8f1c6f672c49d09ac5606c2e8296d1268eee1b0848e17"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "car damage only; both accounts given",
+    "evidence": [
+     {
+      "url": "https://www.silverstone.co.uk/news/f1-2026-qatar-grand-prix-results-antonelli-leads-mercedes-one-two-after-russell-suffers-damage",
+      "offset": 5600,
+      "length": 244,
+      "sha256": "30ee7e2941eaa588841bda12fb326074e0ce5058efd24cc1b7b0386e8d867be4"
+     },
+     {
+      "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes",
+      "offset": 670,
+      "length": 240,
+      "sha256": "326731f73c01f5b16660d4f0fa2a79f35939aab4bbe6dbe9c72bb5511b8c3e94"
+     },
+     {
+      "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-reviewed-antonellis-coronation-and-verstappens-comeback/",
+      "offset": 5898,
+      "length": 102,
+      "sha256": "9316b04ea531d80a9bf8f1c6f672c49d09ac5606c2e8296d1268eee1b0848e17"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "9b7084825a6d6f3a": {
+   "en": "At his second stop the team struggled to clear the debris and he lost 10 seconds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes",
+     "offset": 670,
+     "length": 240,
+     "sha256": "326731f73c01f5b16660d4f0fa2a79f35939aab4bbe6dbe9c72bb5511b8c3e94"
+    }
+   ],
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28"
+  },
+  "70c1863b1d126b02": {
+   "en": "Antonelli, told early on not to attack Russell for the lead, now wondered aloud on the radio whether to give the place to his team-mate, and heard that the gap was too great.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.silverstone.co.uk/news/f1-2026-qatar-grand-prix-results-antonelli-leads-mercedes-one-two-after-russell-suffers-damage",
+     "offset": 2307,
+     "length": 118,
+     "sha256": "dff216e356262a842307db41397ee578ca5c0a54ecb293489deea36d821db244"
+    },
+    {
+     "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes",
+     "offset": 1374,
+     "length": 230,
+     "sha256": "177807c775136976311ed17159bdadf6a647a023a190ad7d80a8166b98b57a9f"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28"
+  }
+ }
+}

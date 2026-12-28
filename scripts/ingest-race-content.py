@@ -19,7 +19,9 @@ spec.loader.exec_module(seasons)
 shared = seasons.shared
 DOSSIERS = ROOT/'docs/editorial/races/dossiers'
 VERDICTS = ROOT/'docs/editorial/fact-store/verdicts/race'
-FACTS = json.loads((ROOT/'docs/editorial/races/archive/f1db-v2026.23.0-race-facts.json').read_text())['races']
+# 1950-2025 from the release the site is pinned to, 2026 from the one that closes the season
+FACTS = {k: v for release in ('v2026.17.0', 'v2026.23.0')
+         for k, v in json.loads((ROOT/f'docs/editorial/races/archive/f1db-{release}-race-facts.json').read_text())['races'].items()}
 DEST = ROOT/'apps/web/src/components/editorial/race-stories'
 # The word list of the second check has one home, the content factory.
 SENSITIVE = re.compile(re.search(r'export const SENSITIVE = /(.+)/i;', (ROOT/'scripts/content-factory-sensitive.mjs').read_text())[1], re.I)

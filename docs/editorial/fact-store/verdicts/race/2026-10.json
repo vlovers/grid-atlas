@@ -1,0 +1,181 @@
+{
+ "race_id": "2026-10",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "63f380b381f3e86f": {
+   "en": "Isack Hadjar had a 30-place penalty hanging over him and started twenty-first at Spa.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28"
+  },
+  "e95168990e0502e0": {
+   "en": "His Red Bull was in the pits on lap 1, again on lap 2 and once more on lap 20.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28"
+  },
+  "a6757a01c9653f3f": {
+   "en": "He still came through the field to finish sixth, one of the best results of his career by then.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2026-belgian-grand-prix/",
+     "offset": 21151,
+     "length": 243,
+     "sha256": "d8dc95c2ac325b2e2b365f94d879a94310e507fc71e89c4775fae7eb9e24ea12"
+    }
+   ],
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28"
+  },
+  "1ed722e86e37934b": {
+   "en": "At the front Kimi Antonelli won after holding off Charles Leclerc, his first victory since Monaco.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2026-belgian-grand-prix/",
+     "offset": 17994,
+     "length": 248,
+     "sha256": "01e11ff4c738e28449698b54fb0e3d37d280db45b80dc62733cb9eba35c8c2cb"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2026-belgian-grand-prix/",
+     "offset": 18702,
+     "length": 287,
+     "sha256": "8c4977e43b341b980688a712751677f16fe60bb19314b4e8c24b1bc7aa23e85c"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28"
+  },
+  "a841cf104bfd0078": {
+   "en": "His team-mate George Russell was out on the opening lap after contact with Lewis Hamilton, to whom the stewards gave five seconds for causing it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2026-belgian-grand-prix/",
+     "offset": 19582,
+     "length": 108,
+     "sha256": "4c86d15d1f5d12de61e0fe4792db55750bab59cb0160ceab216e02d804f51f2d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2026-belgian-grand-prix/",
+     "offset": 19691,
+     "length": 197,
+     "sha256": "0dbf0522b093347fa1eff33fe05097b50f57475c6f57df5566ee6d5450e5eff3"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2026-belgian-grand-prix/",
+     "offset": 19954,
+     "length": 277,
+     "sha256": "8ea837752205a929c8977d6edad7a7e8db7b527201a463c3ca4955ae01949819"
+    },
+    {
+     "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+     "offset": 132,
+     "length": 141,
+     "sha256": "17e99f1c649ff0f88b09af3d728244346602927569ab2ab2afd344e77301f10d"
+    },
+    {
+     "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+     "offset": 1284,
+     "length": 117,
+     "sha256": "66f126d2a1340af9a97c46fa9ff915f085d18e1fe61febd3b5457d0faa6ab4a9"
+    },
+    {
+     "url": "https://www.timeslive.co.za/motoring/2026-07-20-russell-numb-to-the-disappointment-after-belgian-grand-prix-blow/",
+     "offset": 1402,
+     "length": 132,
+     "sha256": "ef0d2ad40e41af8ce07d0d0bca2a414b9ff0f9fd1af28014e81bdf5a1536440c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-confirm-27",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+      "offset": 132,
+      "length": 141,
+      "sha256": "17e99f1c649ff0f88b09af3d728244346602927569ab2ab2afd344e77301f10d"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/2026-07-20-russell-numb-to-the-disappointment-after-belgian-grand-prix-blow/",
+      "offset": 1402,
+      "length": 132,
+      "sha256": "ef0d2ad40e41af8ce07d0d0bca2a414b9ff0f9fd1af28014e81bdf5a1536440c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2026-belgian-grand-prix/",
+      "offset": 19582,
+      "length": 108,
+      "sha256": "4c86d15d1f5d12de61e0fe4792db55750bab59cb0160ceab216e02d804f51f2d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2026-belgian-grand-prix/",
+      "offset": 19691,
+      "length": 197,
+      "sha256": "0dbf0522b093347fa1eff33fe05097b50f57475c6f57df5566ee6d5450e5eff3"
+     }
+    ],
+    "checker": "race-sensitive-61",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "ab8adccd8098aa22": {
+   "en": "Russell himself called it a racing incident.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+     "offset": 274,
+     "length": 139,
+     "sha256": "d251fc9f260fb8c3a5e3a7406ea63a48405b66fc521b5c4df6a4fe6eafb0ffc8"
+    },
+    {
+     "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+     "offset": 1216,
+     "length": 67,
+     "sha256": "bf1e3822f28b9fd60ed73a12f9336ab68a84137a23aa3dee6d35cb60f1e1281a"
+    },
+    {
+     "url": "https://www.timeslive.co.za/motoring/2026-07-20-russell-numb-to-the-disappointment-after-belgian-grand-prix-blow/",
+     "offset": 2420,
+     "length": 46,
+     "sha256": "8ae67211a521be9133e670a35453f112f55e41132f77864b036bf90c8b2c6078"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-confirm-27",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+      "offset": 1216,
+      "length": 67,
+      "sha256": "bf1e3822f28b9fd60ed73a12f9336ab68a84137a23aa3dee6d35cb60f1e1281a"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/2026-07-20-russell-numb-to-the-disappointment-after-belgian-grand-prix-blow/",
+      "offset": 2420,
+      "length": 46,
+      "sha256": "8ae67211a521be9133e670a35453f112f55e41132f77864b036bf90c8b2c6078"
+     }
+    ],
+    "checker": "race-sensitive-61",
+    "checked_on": "2026-12-28"
+   }
+  }
+ }
+}

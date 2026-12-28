@@ -1,0 +1,78 @@
+{
+ "race_id": "2022-08",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "1c52e334a4635719": {
+   "en": "Charles Leclerc led from pole in Baku until his engine gave up after 21 laps, and Max Verstappen won.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-azerbaijan-grand-prix/",
+     "offset": 1977,
+     "length": 165,
+     "sha256": "d80cef069a56d3943c344afe3055c1dac57b8e2b2637307d10dbf8a70d809f80"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2022-azerbaijan-grand-prix/",
+     "offset": 2143,
+     "length": 81,
+     "sha256": "2317c2cd3eaf899a8ab3344ad7588ee4e7731b26398721b157c1a6739b9d9578"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "c09efee1a28791e8": {
+   "en": "Accounts of the cause differ: Formula1.com wrote of spark plug failures behind blow-ups in Baku and Austria, while Motor Sport traced the Baku failure to the MGU-H, an electric unit linked to the turbocharger, and said the cure was no quick one.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/tremayne-new-rules-old-rivalries-and-plenty-of-action-how-the-first-season.43FiQW3g7F6PO0HIAdC3wU",
+     "offset": 4425,
+     "length": 304,
+     "sha256": "c109f19169b08140674a155dc1c090bdb6fb1ad5422ad357265e79fc0db1fd59"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2023/32/why-red-bull-and-verstappen-were-so-dominant-in-2022",
+     "offset": 10222,
+     "length": 77,
+     "sha256": "78f91722d3b7e0c06ed058007d41a5ad532d17fbb760e0f20654f49df3389435"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "374a50fc6c2dba99": {
+   "en": "Either way the price was paid in power: Ferrari had to turn its engines down, and, Formula1.com noted, did so again later at the high-altitude races in Mexico City and Brazil.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/tremayne-new-rules-old-rivalries-and-plenty-of-action-how-the-first-season.43FiQW3g7F6PO0HIAdC3wU",
+     "offset": 4730,
+     "length": 158,
+     "sha256": "4e2bd1a70a8b7f7e9074f76315b155f86116f3a5ddfd8731532fabf3e2cf1896"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "72443a56c58322eb": {
+   "en": "With Carlos Sainz already stopped by a hydraulic failure, the Scuderia left Azerbaijan without a single point.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-azerbaijan-grand-prix/",
+     "offset": 2143,
+     "length": 81,
+     "sha256": "2317c2cd3eaf899a8ab3344ad7588ee4e7731b26398721b157c1a6739b9d9578"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

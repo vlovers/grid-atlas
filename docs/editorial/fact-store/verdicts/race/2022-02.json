@@ -1,0 +1,423 @@
+{
+ "race_id": "2022-02",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "200b10ec6f3ca09e": {
+   "en": "During first practice in Jeddah, Max Verstappen asked over the radio whether the burning he could smell was coming from his own car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.aljazeera.com/sports/2022/3/26/saudi-arabian-grand-prix-going-ahead-despite-rebel-attack",
+     "offset": 2506,
+     "length": 163,
+     "sha256": "e621b2b4c68066a31e0fd9dfcc6ffc17599ff08abaf91efff36b7761e0f5d238"
+    },
+    {
+     "url": "https://www.aljazeera.com/sports/2022/3/26/saudi-arabian-grand-prix-going-ahead-despite-rebel-attack",
+     "offset": 2670,
+     "length": 70,
+     "sha256": "9eecf3604b2815f8372b3c7388729bbeea58f74ef0b2be735650cdc19f018baa"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "radio question, nothing sensitive in the sentence itself",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/sports/2022/3/26/saudi-arabian-grand-prix-going-ahead-despite-rebel-attack",
+      "offset": 2670,
+      "length": 70,
+      "sha256": "9eecf3604b2815f8372b3c7388729bbeea58f74ef0b2be735650cdc19f018baa"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12040/12575340/saudi-arabian-gp-f1-drivers-back-event-to-continue-despite-concerns-after-attack-at-jeddah-oil-depot",
+      "offset": 10917,
+      "length": 413,
+      "sha256": "c6a4772ec50edaf179f24208dc3551edab59decaee07de5dbf87a0c8ec252995"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "38ef2b3475e8cccf": {
+   "en": "It was not: Yemen's Houthi rebels had struck an Aramco oil facility less than 10 miles (16 km) from the circuit, and black smoke was visible from the track.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+     "offset": 235,
+     "length": 184,
+     "sha256": "77f7abe4eaa547099ad33a88330f5f7bac686d8201d55322bb6415e48e282bfa"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+     "offset": 420,
+     "length": 157,
+     "sha256": "f177c8016a37ca7c7ba6e5a00634117b89588c430d2d291ebb64abcd95dae75e"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+      "offset": 235,
+      "length": 184,
+      "sha256": "77f7abe4eaa547099ad33a88330f5f7bac686d8201d55322bb6415e48e282bfa"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+      "offset": 420,
+      "length": 157,
+      "sha256": "f177c8016a37ca7c7ba6e5a00634117b89588c430d2d291ebb64abcd95dae75e"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12040/12575340/saudi-arabian-gp-f1-drivers-back-event-to-continue-despite-concerns-after-attack-at-jeddah-oil-depot",
+      "offset": 9109,
+      "length": 421,
+      "sha256": "007de27ba24c1edc20db4c34fa864cb65fb4cb9166d3567b9aceda00fa3314a8"
+     },
+     {
+      "url": "https://www.aljazeera.com/sports/2022/3/26/saudi-arabian-grand-prix-going-ahead-despite-rebel-attack",
+      "offset": 493,
+      "length": 384,
+      "sha256": "cf5667250171ae2f602baeb76689e8697465a494c83587515e70f7b06dc1eb99"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "c828a3f5ecb9aa9d": {
+   "en": "The season was only one race old, with Charles Leclerc on 26 points and Verstappen, the champion, still on none.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-saudi-arabian-grand-prix/",
+     "offset": 2375,
+     "length": 116,
+     "sha256": "e67ab9ca09a873dd9d8e1b81a5b3b6c02304429e3e0ce966a889c72a18b1104e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "c0ff9cf68ed70a27": {
+   "en": "Formula 1 and the FIA said the Saudi authorities and security agencies had given full assurances that the event was secure.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/12575340/saudi-arabian-gp-f1-drivers-back-event-to-continue-despite-concerns-after-attack-at-jeddah-oil-depot",
+     "offset": 2234,
+     "length": 263,
+     "sha256": "8341536780b00107e003a1528d0559795fed5c58f8fc3dbc33acc0117cb5f9e8"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "joint F1 and FIA statement quoted at the time by Sky Sports",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/12575340/saudi-arabian-gp-f1-drivers-back-event-to-continue-despite-concerns-after-attack-at-jeddah-oil-depot",
+      "offset": 2234,
+      "length": 263,
+      "sha256": "8341536780b00107e003a1528d0559795fed5c58f8fc3dbc33acc0117cb5f9e8"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "873091a74b91d3cb": {
+   "en": "The drivers were not ready to leave it there and stayed in talks until 2.30 in the morning.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+     "offset": 2075,
+     "length": 175,
+     "sha256": "fd0cc592646e560b4496e8483d26016748f36cf6b60c4908bf43f77d16f264fe"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12040/12575340/saudi-arabian-gp-f1-drivers-back-event-to-continue-despite-concerns-after-attack-at-jeddah-oil-depot",
+     "offset": 896,
+     "length": 190,
+     "sha256": "14c31ad8fd6997be19587ddeeaab3cc8556523b472c8a5821da26078cffd5717"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "length of the drivers' talks",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/12575340/saudi-arabian-gp-f1-drivers-back-event-to-continue-despite-concerns-after-attack-at-jeddah-oil-depot",
+      "offset": 896,
+      "length": 190,
+      "sha256": "14c31ad8fd6997be19587ddeeaab3cc8556523b472c8a5821da26078cffd5717"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+      "offset": 2075,
+      "length": 175,
+      "sha256": "fd0cc592646e560b4496e8483d26016748f36cf6b60c4908bf43f77d16f264fe"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "0565c008f987b874": {
+   "en": "Their association said later that after seeing the smoke from the incident it had been difficult \"to remain a fully focused race driver and erase natural human concerns\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/12575340/saudi-arabian-gp-f1-drivers-back-event-to-continue-despite-concerns-after-attack-at-jeddah-oil-depot",
+     "offset": 2720,
+     "length": 151,
+     "sha256": "2b0ad3e8c1efe98285dad2d4b8b4259c685a37e764b83cd873b33c11db3e444e"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12040/12575340/saudi-arabian-gp-f1-drivers-back-event-to-continue-despite-concerns-after-attack-at-jeddah-oil-depot",
+     "offset": 2872,
+     "length": 242,
+     "sha256": "27466460794e73795ff9d9767ecb0456269347932a28932b961dc47c4cdf8591"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the drivers' association's own statement quoted at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/12575340/saudi-arabian-gp-f1-drivers-back-event-to-continue-despite-concerns-after-attack-at-jeddah-oil-depot",
+      "offset": 2872,
+      "length": 242,
+      "sha256": "27466460794e73795ff9d9767ecb0456269347932a28932b961dc47c4cdf8591"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "7d832cacd1583e0d": {
+   "en": "Sky Sports named Lewis Hamilton, Carlos Sainz and Pierre Gasly as the leading doubters.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/12575340/saudi-arabian-gp-f1-drivers-back-event-to-continue-despite-concerns-after-attack-at-jeddah-oil-depot",
+     "offset": 1504,
+     "length": 166,
+     "sha256": "7c89f569253c24066036e957bff7e7d0e1b98ca8f21be0f76c22caeae1972bd7"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Sky Sports",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/12575340/saudi-arabian-gp-f1-drivers-back-event-to-continue-despite-concerns-after-attack-at-jeddah-oil-depot",
+      "offset": 1504,
+      "length": 166,
+      "sha256": "7c89f569253c24066036e957bff7e7d0e1b98ca8f21be0f76c22caeae1972bd7"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "ada592a27d5d871b": {
+   "en": "According to Motor Sport, security was not the only issue: the drivers also worried about what racing there said, two weeks after they had stood together against the war in Ukraine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+     "offset": 2429,
+     "length": 130,
+     "sha256": "a7fc1aa89f0ba2fa9838b5d8bf581424fdcb52d1bcd11e0a256c944f3a0b620c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+     "offset": 2560,
+     "length": 246,
+     "sha256": "5fe96918eff41461dbd8489750c05f14f3fca7336a7428a72ba5629fd515a27a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+      "offset": 2429,
+      "length": 130,
+      "sha256": "a7fc1aa89f0ba2fa9838b5d8bf581424fdcb52d1bcd11e0a256c944f3a0b620c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+      "offset": 2560,
+      "length": 246,
+      "sha256": "5fe96918eff41461dbd8489750c05f14f3fca7336a7428a72ba5629fd515a27a"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "c7aea9404ee72bc7": {
+   "en": "The Saudi-led coalition, for its part, stated that the attacks had no effect on life in Jeddah.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.aljazeera.com/sports/2022/3/26/saudi-arabian-grand-prix-going-ahead-despite-rebel-attack",
+     "offset": 3448,
+     "length": 49,
+     "sha256": "0d533720914432b5abd2ab7b3dc63409185df363e821ec61c0991a9c1a219a9d"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the coalition's own statement quoted by Al Jazeera at the time",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/sports/2022/3/26/saudi-arabian-grand-prix-going-ahead-despite-rebel-attack",
+      "offset": 3448,
+      "length": 49,
+      "sha256": "0d533720914432b5abd2ab7b3dc63409185df363e821ec61c0991a9c1a219a9d"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "e35d26f2132d6b5a": {
+   "en": "In the end the drivers agreed to race, and asked for talks about where the championship goes in future.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+     "offset": 4110,
+     "length": 170,
+     "sha256": "6022c8e0e31ddd634f5728b8e2915eec17de8b7cd7e8c2a72fabf9a0a3f0acf1"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+     "offset": 4281,
+     "length": 118,
+     "sha256": "33cb3e1a0f055671338fa12396755ca7640e8acd9bff4f142a43c6b8b977e108"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "decision to race and request for talks",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+      "offset": 4110,
+      "length": 170,
+      "sha256": "6022c8e0e31ddd634f5728b8e2915eec17de8b7cd7e8c2a72fabf9a0a3f0acf1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-drivers-explain-why-they-decided-to-race-in-jeddah/?v=79cba1185463",
+      "offset": 4281,
+      "length": 118,
+      "sha256": "33cb3e1a0f055671338fa12396755ca7640e8acd9bff4f142a43c6b8b977e108"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "04f1b93d0708c732": {
+   "en": "Sergio Pérez led from the first pole of his career, yet he pitted just before the safety car came out and lost the advantage.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-saudi-arabian-grand-prix/",
+     "offset": 2115,
+     "length": 138,
+     "sha256": "1644cd1066e5855cf2fcbcfbd89cb19ea916b8be3e5c643f27e80f312b613aff"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2022-saudi-arabian-grand-prix/",
+     "offset": 3572,
+     "length": 177,
+     "sha256": "df97376710715175c3d7e6997b3f0bcbfe079c52f68dd39f1e42e6fff9aaa24b"
+    }
+   ],
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "e83ea1eadb625f6c": {
+   "en": "Leclerc and Verstappen settled it, each trying not to reach the DRS detection line first, because whoever follows there may open a rear-wing flap and gain speed on the straight.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-saudi-arabian-grand-prix/",
+     "offset": 2115,
+     "length": 138,
+     "sha256": "1644cd1066e5855cf2fcbcfbd89cb19ea916b8be3e5c643f27e80f312b613aff"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2022-saudi-arabian-grand-prix/",
+     "offset": 2254,
+     "length": 120,
+     "sha256": "98e048872d9fd466ad7433955384bc390bdfab83c884e71ea8128fe301ea43e0"
+    }
+   ],
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "18e2e9f90862b036": {
+   "en": "Verstappen won by little more than half a second and had his first points of the year.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-saudi-arabian-grand-prix/",
+     "offset": 2375,
+     "length": 116,
+     "sha256": "e67ab9ca09a873dd9d8e1b81a5b3b6c02304429e3e0ce966a889c72a18b1104e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

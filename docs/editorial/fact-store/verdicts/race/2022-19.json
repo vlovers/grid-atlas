@@ -1,0 +1,200 @@
+{
+ "race_id": "2022-19",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "018d8e9b85dd0db0": {
+   "en": "Dietrich Mateschitz, co-founder of Red Bull, died the day before the race in Austin.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-united-states-grand-prix/",
+     "offset": 2390,
+     "length": 132,
+     "sha256": "6f2b032237ff9e44856c3f5585625a40237f2ee065dbfada88895a5184b6a4a3"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com obituary published the day he died",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/obituary-remembering-dietrich-mateschitz-red-bull-and-alphatauris-quiet.7CNRiGEhYVanRPbQAx79y",
+      "offset": 0,
+      "length": 460,
+      "sha256": "501c41409d8a784661ab1ccc44db8067ad3129f4f382dcbb9e314f537be74749"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2022-united-states-grand-prix/",
+      "offset": 2390,
+      "length": 132,
+      "sha256": "6f2b032237ff9e44856c3f5585625a40237f2ee065dbfada88895a5184b6a4a3"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "25eb5847528bf3cd": {
+   "en": "On Sunday Max Verstappen won, and Red Bull secured their first constructors' championship since 2013.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-united-states-grand-prix/",
+     "offset": 1999,
+     "length": 179,
+     "sha256": "3425c6d05109004cad7f6165e94b496be042d9462a215bc0e698ac87a171aaf3"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2022-united-states-grand-prix/",
+     "offset": 2390,
+     "length": 132,
+     "sha256": "6f2b032237ff9e44856c3f5585625a40237f2ee065dbfada88895a5184b6a4a3"
+    }
+   ],
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "2a1a2ba349ea08d0": {
+   "en": "With three races still to run, the team had 656 points, 187 more than Ferrari, so both championships were now decided.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-united-states-grand-prix/",
+     "offset": 1999,
+     "length": 179,
+     "sha256": "3425c6d05109004cad7f6165e94b496be042d9462a215bc0e698ac87a171aaf3"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "1ce25b2f2a80a7b3": {
+   "en": "It was not a smooth win: a slow final stop, on lap 35, put Verstappen behind Charles Leclerc and Lewis Hamilton, and he had to pass both to get the lead back.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-united-states-grand-prix/",
+     "offset": 2286,
+     "length": 103,
+     "sha256": "f4b884833883220d9b8f9e51cb8d3e711efdf1911555bf6595b783018d6a8968"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "7d1cdc381d3ae7be": {
+   "en": "Hamilton, still looking for his first victory of the year, finished about five seconds behind.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-united-states-grand-prix/",
+     "offset": 2523,
+     "length": 58,
+     "sha256": "ed9f8df3952c6f595c6ef25cea3056f9aa088042ef48598f5b07c07ecce929ad"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "32193822874892b0": {
+   "en": "Mercedes had also brought a new floor and shed weight in Austin, and in Motor Sport's view that, on top of what the car already had, made it a contender here and at the next races.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2023/32/why-red-bull-and-verstappen-were-so-dominant-in-2022",
+     "offset": 14738,
+     "length": 304,
+     "sha256": "8a976ad37454a13404de587a594b2075ebea09ac6e611a019a60602ebc09c850"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "87254b1552d853d6": {
+   "en": "Carlos Sainz had taken pole but was out after one lap with collision damage, while Leclerc, starting 12th after a penalty, climbed to third.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "99f08a884f2eb65e": {
+   "en": "Sergio Pérez, who also carried a penalty, made his way from ninth to fourth, and George Russell's consolation for fifth was the fastest lap on the last tour.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "168a1e6b4135f9d8": {
+   "en": "Austin was also the first race run with new measures drawn up after Suzuka: teams now had to be told that a recovery vehicle was on track and had to pass the warning to their drivers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.fia.com/news/fia-implement-procedural-measures-based-findings-review-incidents-2022-japanese-grand-prix",
+     "offset": 13766,
+     "length": 124,
+     "sha256": "abfeff1dacda5ec98fd31e528b160027cec3a204be5482e288670e3f8e813f70"
+    },
+    {
+     "url": "https://www.fia.com/news/fia-implement-procedural-measures-based-findings-review-incidents-2022-japanese-grand-prix",
+     "offset": 13891,
+     "length": 252,
+     "sha256": "a6ff80505bb789941e248f40e5b5cc2f7b0cd24a4c3341c4384747658bb34674"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA's own announcement",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/fia-implement-procedural-measures-based-findings-review-incidents-2022-japanese-grand-prix",
+      "offset": 13766,
+      "length": 124,
+      "sha256": "abfeff1dacda5ec98fd31e528b160027cec3a204be5482e288670e3f8e813f70"
+     },
+     {
+      "url": "https://www.fia.com/news/fia-implement-procedural-measures-based-findings-review-incidents-2022-japanese-grand-prix",
+      "offset": 13891,
+      "length": 252,
+      "sha256": "a6ff80505bb789941e248f40e5b5cc2f7b0cd24a4c3341c4384747658bb34674"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "0f78257bc5368366": {
+   "en": "The victory was Verstappen's 33rd, and for Red Bull it was the 90th, a mark only four constructors had reached before.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-united-states-grand-prix/",
+     "offset": 1999,
+     "length": 179,
+     "sha256": "3425c6d05109004cad7f6165e94b496be042d9462a215bc0e698ac87a171aaf3"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2022-united-states-grand-prix/",
+     "offset": 2179,
+     "length": 106,
+     "sha256": "d8c422e1b655ad9d0e1e9704bfd3b4a512e22500ac06e1d441c271aec175a5f7"
+    }
+   ],
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "race_id": "2023-13",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "8cb22ccc89462b4e": {
+   "en": "Max Verstappen came into the Zandvoort pits six times and still won his home race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 2234,
+     "length": 101,
+     "sha256": "fdd0909c633c9b0d2d77effee05dc877679418fdac4cb119fafb1aca232d954a"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/in-numbers-the-remarkable-records-verstappen-and-red-bull-broke-during-the.5rU6XbfSRwp1wH9Uzp4RxI",
+     "offset": 1221,
+     "length": 204,
+     "sha256": "2f9dc127ae3d3e30f7922d167143fdc59116e7bf006f03a503ce90a2f728ab5c"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "57f3730f85e44223": {
+   "en": "No winner had stopped more often in one Grand Prix: the six stops equalled Jenson Button's tally from Canada in 2011.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/in-numbers-the-remarkable-records-verstappen-and-red-bull-broke-during-the.5rU6XbfSRwp1wH9Uzp4RxI",
+     "offset": 1221,
+     "length": 204,
+     "sha256": "2f9dc127ae3d3e30f7922d167143fdc59116e7bf006f03a503ce90a2f728ab5c"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "acb838174fe64de0": {
+   "en": "The stakes were historical rather than a matter of points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 2336,
+     "length": 123,
+     "sha256": "24bf2c1d40191afbd9e408231eecd638eb249f11ef40d57161045df7bbe6813f"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "705b146d2a1ac021": {
+   "en": "Verstappen led his team-mate Sergio Pérez by 125 points and had won the previous eight races, so one more would equal the record run of nine that Sebastian Vettel set with Red Bull ten years earlier.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 2336,
+     "length": 123,
+     "sha256": "24bf2c1d40191afbd9e408231eecd638eb249f11ef40d57161045df7bbe6813f"
+    },
+    {
+     "url": "https://racingnews365.com/ricciardo-out-of-dutch-gp-lawson-set-for-f1-debut",
+     "offset": 393,
+     "length": 47,
+     "sha256": "55fbb42585150ab0bb4978b0305189d4016eedbc09b60f2dba3f3d722540dbd8"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "abae3d3f6cdf2287": {
+   "en": "Around him the weekend had already changed one team's line-up.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://racingnews365.com/ricciardo-out-of-dutch-gp-lawson-set-for-f1-debut",
+     "offset": 483,
+     "length": 136,
+     "sha256": "8b1c1e77f717ff882f239458945aa12d6eca758dacf82cd09271ceaefcf00635"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "8284e44b2deb98f3": {
+   "en": "In Friday practice Daniel Ricciardo, dodging Oscar Piastri's stranded McLaren at Turn 3, went nose first into the barrier and broke a bone in his left hand, so AlphaTauri's reserve, Liam Lawson, made his debut in his place.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://racingnews365.com/ricciardo-out-of-dutch-gp-lawson-set-for-f1-debut",
+     "offset": 620,
+     "length": 176,
+     "sha256": "68bff9ec426dce01214ab1f353661ac8f803799f866a9de33b6a1b3fb3a91b8f"
+    },
+    {
+     "url": "https://racingnews365.com/ricciardo-out-of-dutch-gp-lawson-set-for-f1-debut",
+     "offset": 1416,
+     "length": 235,
+     "sha256": "7116a18032e96f54c97f25045921c74df976edbacb295d81298d9f6d7a7c3a3c"
+    },
+    {
+     "url": "https://racingnews365.com/ricciardo-out-of-dutch-gp-lawson-set-for-f1-debut",
+     "offset": 1652,
+     "length": 232,
+     "sha256": "fca5404d14c0edbf4ee2b920e94ea6b1abf584ea2e3ef764558bb3e03d3e42e8"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 3363,
+     "length": 64,
+     "sha256": "5f657b172673d8d32b4434abdf2fe95263a9761e9685bbe9a734154bd154094c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "AlphaTauri's own statement and report at the time",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/ricciardo-out-of-dutch-gp-lawson-set-for-f1-debut",
+      "offset": 620,
+      "length": 176,
+      "sha256": "68bff9ec426dce01214ab1f353661ac8f803799f866a9de33b6a1b3fb3a91b8f"
+     },
+     {
+      "url": "https://racingnews365.com/ricciardo-out-of-dutch-gp-lawson-set-for-f1-debut",
+      "offset": 1416,
+      "length": 235,
+      "sha256": "7116a18032e96f54c97f25045921c74df976edbacb295d81298d9f6d7a7c3a3c"
+     },
+     {
+      "url": "https://racingnews365.com/ricciardo-out-of-dutch-gp-lawson-set-for-f1-debut",
+      "offset": 1652,
+      "length": 232,
+      "sha256": "fca5404d14c0edbf4ee2b920e94ea6b1abf584ea2e3ef764558bb3e03d3e42e8"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "99b15252ee05a747": {
+   "en": "Rain at the start split the field between those who changed tyres at once and those who waited.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 2129,
+     "length": 104,
+     "sha256": "b5a5d8508bf4bb7f7062ed28be23544a39ec8176b09957f63ba6520c13a1c2cc"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "587bc4f16ccd52ae": {
+   "en": "Pérez and Pierre Gasly were in the pits after the first lap, Verstappen after the second, and on lap 11 the leader was back again.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "916d7d6d683b0646": {
+   "en": "By the third lap Pérez led by 12 seconds, while Verstappen had to work his way back past Gasly and Zhou Guanyu.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article.verstappen-overcomes-wet-weather-chaos-to-make-it-a-hat-trick-of-dutch-gp.4VJ0ULOqjodSSN1zC6kWui.html",
+     "offset": 6203,
+     "length": 237,
+     "sha256": "5da0a61b7f1340ea42e2858248356d30a3ebc0516186ecdcadbc69a550b77a29"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article.verstappen-overcomes-wet-weather-chaos-to-make-it-a-hat-trick-of-dutch-gp.4VJ0ULOqjodSSN1zC6kWui.html",
+     "offset": 6441,
+     "length": 206,
+     "sha256": "f7fb358b4d0bf946c52065e8cca5fb82a6d2e57e2567db3e1c7aff541bdad77a"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "3228d4e26103a63f": {
+   "en": "As the road dried Verstappen was four seconds quicker than his team-mate on one lap, and by going back to slicks a lap before him he took the lead without having to overtake him on the track.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://the-race.com/formula-1/verstappen-equals-vettels-win-record-in-chaotic-dutch-gp",
+     "offset": 3002,
+     "length": 143,
+     "sha256": "91c7dad2ee16de42157ab8fa0e51fec3e9867ad2ff73d49647a6217785d86c38"
+    },
+    {
+     "url": "https://the-race.com/formula-1/verstappen-equals-vettels-win-record-in-chaotic-dutch-gp",
+     "offset": 3146,
+     "length": 157,
+     "sha256": "1f83cb302ed7cdc1b6d6f573beebf8b58f70da9811af13bfdbd6ba9d6971d1ea"
+    },
+    {
+     "url": "https://www.espn.com/f1/report/_/id/600026761",
+     "offset": 2190,
+     "length": 180,
+     "sha256": "2f6678d57273082df934124d90f13c17f6365242e0d9cbdffcce1593804eeb04"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "279c08886a9fe724": {
+   "en": "In the second half a heavy shower broke up the closing stages, and Verstappen stopped on laps 61, 63 and 64.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 2129,
+     "length": 104,
+     "sha256": "b5a5d8508bf4bb7f7062ed28be23544a39ec8176b09957f63ba6520c13a1c2cc"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "5e47bfa0a30581bd": {
+   "en": "Pérez ran wide at Turn 1 and lost second place to Alonso; then Zhou aquaplaned into the barrier at the same corner, and on lap 65 the race was stopped.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.espn.com/f1/report/_/id/600026761",
+     "offset": 2661,
+     "length": 190,
+     "sha256": "21bc8c893aeee66dadbeac20396721412a8aee3523e0e2ca59ffeece44c960e9"
+    },
+    {
+     "url": "https://www.espn.com/f1/report/_/id/600026761",
+     "offset": 2852,
+     "length": 124,
+     "sha256": "56ab73d253f8f64ff22ddc2eb5b84bb61b8629ec31480ececeabe248520c91a0"
+    },
+    {
+     "url": "https://the-race.com/formula-1/verstappen-equals-vettels-win-record-in-chaotic-dutch-gp",
+     "offset": 470,
+     "length": 131,
+     "sha256": "d18f2c91001b2403afbb1b37c50959361ad15ea4d2bcdd40efe7a6885bc000c0"
+    },
+    {
+     "url": "https://the-race.com/formula-1/verstappen-equals-vettels-win-record-in-chaotic-dutch-gp",
+     "offset": 602,
+     "length": 61,
+     "sha256": "5d370da10767b6480f071c2a0c4c2e298b7ab55bf1c0f6b392aea90d10c30fa1"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article.verstappen-overcomes-wet-weather-chaos-to-make-it-a-hat-trick-of-dutch-gp.4VJ0ULOqjodSSN1zC6kWui.html",
+     "offset": 13310,
+     "length": 340,
+     "sha256": "3329f24965a187370eb204f063e83f73c235b9954e669e4265aa659fe9d285fb"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "d3ed4c5a7a0a2328": {
+   "en": "About 40 minutes later the field went out again on compulsory intermediates, and in the last laps Verstappen kept Alonso behind him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article.verstappen-overcomes-wet-weather-chaos-to-make-it-a-hat-trick-of-dutch-gp.4VJ0ULOqjodSSN1zC6kWui.html",
+     "offset": 14331,
+     "length": 241,
+     "sha256": "adf5a32d10016af8ebd7ebabd294c1320e8c5845d9b12ec910fe44c31a78fa2a"
+    },
+    {
+     "url": "https://the-race.com/formula-1/verstappen-equals-vettels-win-record-in-chaotic-dutch-gp",
+     "offset": 979,
+     "length": 134,
+     "sha256": "4cf9d0e23a10116ced519fb908d3204886b94391d044cd7e0baff8cb65f0d321"
+    },
+    {
+     "url": "https://the-race.com/formula-1/verstappen-equals-vettels-win-record-in-chaotic-dutch-gp",
+     "offset": 1114,
+     "length": 142,
+     "sha256": "2c6ddee42c81f30d72ce7981a23878bf052660ed277d7b396a597bca3f39a562"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "f6ee04b5205cce4d": {
+   "en": "The changes of conditions and of tyres helped produce a reported 188 overtakes.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 3530,
+     "length": 88,
+     "sha256": "9da6675908661ed0d2afffd365e7be7bf70a3dda6cc5c96d2cf11675339d24a4"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "57cbabf94f57f11c": {
+   "en": "Verstappen came through both storms to win by 3.7 seconds from Fernando Alonso, who had started fifth and set Aston Martin's first ever fastest lap, his own first since 2017.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 2234,
+     "length": 101,
+     "sha256": "fdd0909c633c9b0d2d77effee05dc877679418fdac4cb119fafb1aca232d954a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 4076,
+     "length": 228,
+     "sha256": "6e1936f29903b4928b54d97d740ac859c3d477073b7162d3b695fd1dfb0f1e71"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "aa844571f19f545f": {
+   "en": "Pérez crossed the line in third, but a five-second penalty for speeding in the pit lane dropped him to fourth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 7524,
+     "length": 108,
+     "sha256": "d4e274d5513d03c19254fb59119cf21be7d94ea6ac5567343ddd003179912ad7"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "6eac48b9808f0d2b": {
+   "en": "That handed third to Pierre Gasly, who had started twelfth, for Alpine: his first Grand Prix podium since 2021.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 3798,
+     "length": 120,
+     "sha256": "ff8a82125f236e33fd5b4bf5abb6c2bc2e387f80bf350fd37dcf856c4d1b8afc"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 7524,
+     "length": 108,
+     "sha256": "d4e274d5513d03c19254fb59119cf21be7d94ea6ac5567343ddd003179912ad7"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "90c023487e2805ac": {
+   "en": "George Russell went the other way, from third on the grid to seventeenth after seven stops.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "cbe812ab456f243d": {
+   "en": "Verstappen had his record-equalling ninth, and left with a 138-point lead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-dutch-grand-prix/",
+     "offset": 2336,
+     "length": 123,
+     "sha256": "24bf2c1d40191afbd9e408231eecd638eb249f11ef40d57161045df7bbe6813f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  }
+ }
+}

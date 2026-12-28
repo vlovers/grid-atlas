@@ -1,0 +1,228 @@
+{
+ "race_id": "2020-07",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "7fcf4b76ca4c8d75": {
+   "en": "Pierre Gasly came back to Spa a year after his close friend, the Formula 2 driver Anthoine Hubert, died in a crash there, and the weekend carried tributes to Hubert.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/feature/950495/1/10-moments-defined-2020-f1-season-part-1",
+     "offset": 3753,
+     "length": 274,
+     "sha256": "254995225e31e920ddec1409aa82de1eb93728de97ceaf585a0553f3d35866a0"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 3416,
+     "length": 98,
+     "sha256": "6ba42308d10c33bbd539f7d0763b1a060c346df80a2236cd91554bc578fc0900"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/feature/950495/1/10-moments-defined-2020-f1-season-part-1",
+      "offset": 3753,
+      "length": 274,
+      "sha256": "254995225e31e920ddec1409aa82de1eb93728de97ceaf585a0553f3d35866a0"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2020/0207/1113890-anthoine-hubert-fia-report",
+      "offset": 0,
+      "length": 460,
+      "sha256": "2c9803f7c2cd07e61aa60691cade177b81fd70a4549854a0b4b532c898553e5a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+      "offset": 3416,
+      "length": 98,
+      "sha256": "6ba42308d10c33bbd539f7d0763b1a060c346df80a2236cd91554bc578fc0900"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "d333c6eb719eae67": {
+   "en": "Lewis Hamilton, meanwhile, had a 37-point lead over Max Verstappen in the championship to look after.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 3159,
+     "length": 72,
+     "sha256": "00238c14423e267a8cf2460a70ae761a3f79da0fec44030d1225c0bbd880591a"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "401ab3ad682263a6": {
+   "en": "When the other front-runners pitted on lap 11, Gasly and Sergio Pérez stayed out and moved up the order for a while.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 9647,
+     "length": 81,
+     "sha256": "d644595f64f6b6bda76a4167be8675e47eea8d5a7cbf3c066174f84303e6b802"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "01270c6f0dbb31e9": {
+   "en": "The catch was that they later had to stop at full racing speed, with no safety car to hide the lost time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 9729,
+     "length": 110,
+     "sha256": "fcf262df3bdcb85223d2609a680d5aab0fbba46329aa447e097682842f4c1458"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "5fc837f8433943ce": {
+   "en": "Gasly's answer was a set of medium tyres and a charge through the field, past both Racing Points, to eighth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 9840,
+     "length": 148,
+     "sha256": "be9d880c1198c678f6b3b5874c1b588496644a73b0d1fcfdbfe02e1158b65e4f"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "9eb8a6de6afa3bce": {
+   "en": "Sergio Pérez, who had gambled the same way, gained less from it and finished tenth, just behind team-mate Lance Stroll.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 9647,
+     "length": 81,
+     "sha256": "d644595f64f6b6bda76a4167be8675e47eea8d5a7cbf3c066174f84303e6b802"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "5b7c882e7aa81d58": {
+   "en": "At the front the afternoon was far calmer.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 9989,
+     "length": 62,
+     "sha256": "35c1c50db62f44f3aa37d251e0badec3f930fb3ce296fc8aacbcd7b0387f79df"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "c7f0f4a0660fd3df": {
+   "en": "Hamilton nursed his last set of tyres to the end and won from pole, with Valtteri Bottas and Verstappen unable to make anything of strategy or tyre worries.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 3159,
+     "length": 72,
+     "sha256": "00238c14423e267a8cf2460a70ae761a3f79da0fec44030d1225c0bbd880591a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 9989,
+     "length": 62,
+     "sha256": "35c1c50db62f44f3aa37d251e0badec3f930fb3ce296fc8aacbcd7b0387f79df"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 10052,
+     "length": 124,
+     "sha256": "d9c440ea9a07991029bcdcc13d2a773a93b9201752acb459c5ba001a12e6a6b9"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "ddd251e0868eacb3": {
+   "en": "His lead grew to 47 points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 10530,
+     "length": 69,
+     "sha256": "c7acf37ab1388e3f62d84b31833deec25a162de5c57d3ce26d2a08a067c6446b"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "1f8632f8af4e9879": {
+   "en": "The team that had won here a year earlier, Ferrari, could only watch Kimi Räikkönen's Alfa Romeo finish ahead of both its cars, with Sebastian Vettel 13th and Charles Leclerc 14th.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 3232,
+     "length": 183,
+     "sha256": "89e75c5798bce63d07d09e5b8369a2f6f9b5390a3e178f7740472a942e3f6a7a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 10407,
+     "length": 122,
+     "sha256": "f5d4471da85e5a3cd0d595c5241305a022288c8c573464dbb0f7fe6273f737a7"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "f3e9a1347665aa59": {
+   "en": "Renault, by contrast, enjoyed one of its best days of the season: Daniel Ricciardo was fourth and Esteban Ocon took fifth from Albon, while Ricciardo set the fastest lap right at the end.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 2155,
+     "length": 142,
+     "sha256": "4afc98781babd9ff07a6aa1ca6a7ca6b4a78b4a8ba0efbfc33b46d4be77adef9"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 10262,
+     "length": 82,
+     "sha256": "e47837e807e0f6d15994b7746dafae20017e27a85dae72dc6018a5ca1986f2da"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-belgian-grand-prix/",
+     "offset": 10600,
+     "length": 151,
+     "sha256": "c27be7fff13cfbc7ddfa7d9038846b2a1e4086500674eae0ed64e8df3f18848f"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

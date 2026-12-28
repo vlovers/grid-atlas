@@ -1,0 +1,212 @@
+{
+ "race_id": "2020-10",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "548e111e7208bc2c": {
+   "en": "Practice starts at the pit-lane exit cost Lewis Hamilton the Russian Grand Prix before it had begun.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+     "offset": 507,
+     "length": 176,
+     "sha256": "1c347e7c108fddfbd6002bd4b37cf9880661838288e9f98a549314e3cb06e407"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+      "offset": 507,
+      "length": 176,
+      "sha256": "1c347e7c108fddfbd6002bd4b37cf9880661838288e9f98a549314e3cb06e407"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "6e43475d61fbd754": {
+   "en": "Valtteri Bottas won, and Hamilton, third, had to wait for his chance to equal Michael Schumacher's 91 victories.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-russian-grand-prix/",
+     "offset": 3136,
+     "length": 119,
+     "sha256": "a4c742acc5bc398dfa473603a318c58d4980ac4cdd1f6133ac41eb9c39bc06c0"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-russian-grand-prix/",
+     "offset": 9025,
+     "length": 103,
+     "sha256": "2fccdbbca3a02962ba6c6e3a9c3e34d0b0c0d283f9edba9debdb9cfb1cb86e60"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "25ef60a9b86e1127": {
+   "en": "The stewards gave him two five-second penalties and, at first, two penalty points on his licence, which they later replaced with a fine for Mercedes after weighing the team's instructions.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+     "offset": 507,
+     "length": 176,
+     "sha256": "1c347e7c108fddfbd6002bd4b37cf9880661838288e9f98a549314e3cb06e407"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+     "offset": 684,
+     "length": 215,
+     "sha256": "3b7395e970f8e085a70bd5497da3c54e1d700f584ec0526526e7108b8b88ac0c"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-russian-grand-prix/",
+     "offset": 10603,
+     "length": 167,
+     "sha256": "69b74f45b96d3d96acc3d995064a5ff12993f6512b39e53931733100dc03d69d"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+      "offset": 684,
+      "length": 215,
+      "sha256": "3b7395e970f8e085a70bd5497da3c54e1d700f584ec0526526e7108b8b88ac0c"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+      "offset": 507,
+      "length": 176,
+      "sha256": "1c347e7c108fddfbd6002bd4b37cf9880661838288e9f98a549314e3cb06e407"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-russian-grand-prix/",
+      "offset": 10603,
+      "length": 167,
+      "sha256": "69b74f45b96d3d96acc3d995064a5ff12993f6512b39e53931733100dc03d69d"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "143e3acbbeadc7eb": {
+   "en": "Hamilton suggested that the FIA were trying to stop him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+     "offset": 0,
+     "length": 97,
+     "sha256": "1ec8c2ebc27f5e8d9e9a6d973086ba13929052cd2fa434ee718b68a0a0db114e"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+     "offset": 237,
+     "length": 269,
+     "sha256": "f841040238b14ce2d54d2172daf9a43c316308ad077b7cd77097a27eda1f09cc"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+      "offset": 237,
+      "length": 269,
+      "sha256": "f841040238b14ce2d54d2172daf9a43c316308ad077b7cd77097a27eda1f09cc"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+      "offset": 0,
+      "length": 97,
+      "sha256": "1ec8c2ebc27f5e8d9e9a6d973086ba13929052cd2fa434ee718b68a0a0db114e"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "aea5dcdb751fcb54": {
+   "en": "The race director, Michael Masi, replied that any of the 20 drivers would have been treated the same: two rules had been broken, one on where to practise and one requiring constant speed on the pit exit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+     "offset": 1367,
+     "length": 274,
+     "sha256": "4cc464133b4b23f50612c7968058fe9c73bdb3c165a438b748ee198050ae5fff"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+     "offset": 2958,
+     "length": 49,
+     "sha256": "0754bcb8f72e2af04caab0f91c1c6aac5570daeed85cf93288e6fa7fb2b1fe76"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+     "offset": 3008,
+     "length": 77,
+     "sha256": "2434a04467ee5ee5694b4a9e5ba9104bd575e0fc06d96b3337b9f5e31e875c1b"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+     "offset": 3086,
+     "length": 300,
+     "sha256": "f003f41a5f23b758c3062c177945459e0d7a29571b69b70a0a66d1d171e1524d"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Masi's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+      "offset": 1367,
+      "length": 274,
+      "sha256": "4cc464133b4b23f50612c7968058fe9c73bdb3c165a438b748ee198050ae5fff"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+      "offset": 3008,
+      "length": 77,
+      "sha256": "2434a04467ee5ee5694b4a9e5ba9104bd575e0fc06d96b3337b9f5e31e875c1b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-refute-hamiltons-they-are-trying-to-stop-me-allegation-after-russia.BaJWvx8v3TvNXvxe5SyBQ",
+      "offset": 3086,
+      "length": 300,
+      "sha256": "f003f41a5f23b758c3062c177945459e0d7a29571b69b70a0a66d1d171e1524d"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

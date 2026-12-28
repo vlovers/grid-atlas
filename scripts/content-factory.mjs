@@ -241,7 +241,8 @@ const seasons = () => { const drafts = seasonDrafts(); return constructorTools({
 const RACE_TIERS = 'docs/editorial/races/tiers.json', RACE_GUIDE = { A: 400, B: 200, C: 80 };
 const races = () => { const tiers = json(RACE_TIERS), base = seasons(), pages = existsSync(at('.grid-atlas/season-sources.json')) ? json('.grid-atlas/season-sources.json') : {}, angles = existsSync(at('.grid-atlas/races/angles.json')) ? json('.grid-atlas/races/angles.json') : {}, cache = new Map();
   const stored = readFileSync(at('docs/editorial/fact-store/facts.jsonl'), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)).filter(f => !f.owner.startsWith('driver:') && !['unsupported', 'contradicted'].includes(f.state));
-  const list = json('docs/editorial/races/archive/f1db-v2026.23.0-race-facts.json').races;
+  // 1950-2025 from the release the site is pinned to, 2026 from the one that closes the season
+  const list = Object.assign({}, ...['v2026.17.0', 'v2026.23.0'].map(v => json(`docs/editorial/races/archive/f1db-${v}-race-facts.json`).races));
   const context = id => { if (cache.has(id)) return cache.get(id); const year = id.slice(0, 4), round = +id.slice(5), v = base.verdicts(year), f = list[id], named = new RegExp(`\\b(${[f.name.slice(5), ...f.terms.slice(3)].join('|')})\\b`);
     const season = (base.dossier(year)?.sections ?? []).flatMap(s => s.sentences).filter(x => x.rounds?.includes(round) && v[base.keyOf(x)]?.verdict === 'supported').map(x => ({ en: x.en, uk: x.uk, f1db: v[base.keyOf(x)].f1db, proofs: [...v[base.keyOf(x)].evidence ?? [], ...v[base.keyOf(x)].sensitive?.evidence ?? []] }));
     const elsewhere = stored.filter(x => x.en.includes(year) && named.test(x.en)).slice(0, 6);

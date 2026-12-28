@@ -1,0 +1,691 @@
+{
+ "race_id": "2024-07",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "e99df8add439ca32": {
+   "en": "Formula 1 came back to Imola thirty years after the 1994 weekend, an anniversary marked by tributes to Ayrton Senna and Roland Ratzenberger.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+     "offset": 6803,
+     "length": 278,
+     "sha256": "79050590cbdccc839bf3ac9b758106ade4547e278e0903cf6d77c9c2ede009ae"
+    },
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+     "offset": 8513,
+     "length": 219,
+     "sha256": "536c09d05d1fc166f14c97d99efdb1800fe2b2b6a45f20ac6217af4fc96f5a2f"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/insight-joining-vettels-run-for-the-ages-as-f1-remembers-senna-and.4PIrDBOp7QC4rURK6ejHE8",
+     "offset": 1307,
+     "length": 325,
+     "sha256": "c414b9b19c10a5831246e08db0b6f8052b098530c52ef45c6c545d797ea8ec2d"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+      "offset": 6803,
+      "length": 278,
+      "sha256": "79050590cbdccc839bf3ac9b758106ade4547e278e0903cf6d77c9c2ede009ae"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/insight-joining-vettels-run-for-the-ages-as-f1-remembers-senna-and.4PIrDBOp7QC4rURK6ejHE8",
+      "offset": 1307,
+      "length": 325,
+      "sha256": "c414b9b19c10a5831246e08db0b6f8052b098530c52ef45c6c545d797ea8ec2d"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/insight-joining-vettels-run-for-the-ages-as-f1-remembers-senna-and.4PIrDBOp7QC4rURK6ejHE8",
+      "offset": 0,
+      "length": 460,
+      "sha256": "3f4594afe29457ac7d72bcfe7ac7bcc5c8057f547c2acf65c55d3ac11e348486"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "8b3e019ebf190123": {
+   "en": "Sebastian Vettel, working with Senna's family, led the paddock on a run round the track on Thursday, and before the race he drove a McLaren MP4/8, with a Brazilian and an Austrian flag held up on the last lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+     "offset": 6803,
+     "length": 278,
+     "sha256": "79050590cbdccc839bf3ac9b758106ade4547e278e0903cf6d77c9c2ede009ae"
+    },
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+     "offset": 7082,
+     "length": 97,
+     "sha256": "cbb8ee39eda17c3c051ad1758a1f3a541b65257b1372fff7d581895f6bcdf006"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "describes the tribute run and flags only",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+      "offset": 6803,
+      "length": 278,
+      "sha256": "79050590cbdccc839bf3ac9b758106ade4547e278e0903cf6d77c9c2ede009ae"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+      "offset": 7082,
+      "length": 97,
+      "sha256": "cbb8ee39eda17c3c051ad1758a1f3a541b65257b1372fff7d581895f6bcdf006"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "6b1035f8a220e46d": {
+   "en": "Verstappen arrived leading the championship by 33 points from his team-mate Sergio Pérez and by 38 from Leclerc, with Norris a further 15 behind the Ferrari driver.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "8868ead1dfbbd1aa": {
+   "en": "On Saturday Verstappen took his eighth pole position in a row, equalling a record that had long belonged to Senna.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 4277,
+     "length": 242,
+     "sha256": "c4f6d40c4f4440d5a854084cacbbe17c8e26f0998babb66c2a79c6ee69d7832f"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "52bf295da53e4973": {
+   "en": "It did not come easily.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 4520,
+     "length": 336,
+     "sha256": "d2d5dcb6c6ded8a5519d8a2e3b7887d1d48c841f02d1dfc21823e1f43d0f33e1"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "69210e9d7887c79b": {
+   "en": "Verstappen had struggled for grip on Friday, when Charles Leclerc topped both sessions, and the McLarens set the pace on Saturday morning.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 3914,
+     "length": 128,
+     "sha256": "357da3f7bca7aae8b64bca0a2ab800277f9ee414fe7490721701bbb3191c17d8"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 4043,
+     "length": 129,
+     "sha256": "848f2e27e55131ddf16afc8c06d67a54fb2dee692367230458c21f541f058913"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 4520,
+     "length": 336,
+     "sha256": "d2d5dcb6c6ded8a5519d8a2e3b7887d1d48c841f02d1dfc21823e1f43d0f33e1"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "27a630952e635f08": {
+   "en": "Then, in qualifying, he beat Oscar Piastri and Lando Norris by less than a tenth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 3914,
+     "length": 128,
+     "sha256": "357da3f7bca7aae8b64bca0a2ab800277f9ee414fe7490721701bbb3191c17d8"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 4043,
+     "length": 129,
+     "sha256": "848f2e27e55131ddf16afc8c06d67a54fb2dee692367230458c21f541f058913"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 4520,
+     "length": 336,
+     "sha256": "d2d5dcb6c6ded8a5519d8a2e3b7887d1d48c841f02d1dfc21823e1f43d0f33e1"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "3defd010c32eed19": {
+   "en": "Piastri then lost three places for impeding Kevin Magnussen, which put Norris beside the champion on the front row.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 15837,
+     "length": 114,
+     "sha256": "832e5f2bc9082c629f662016cf997e58583e1ae7d682b82a9bbbc1fcd2e75919"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 15952,
+     "length": 86,
+     "sha256": "dd4b77b9e76afcdd0c903ed2f82a951be711897c98fa6460d63535605bbf08c1"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "7d309f00e22d9c10": {
+   "en": "Imola was also where several teams brought their first big developments of the European season, Ferrari among them with new sidepods and a new floor to suit them.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 3310,
+     "length": 136,
+     "sha256": "329f311f7cc170725e98697417625a81209d35bb35ed3c3cc9ff72df208f756e"
+    },
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 2345,
+     "length": 98,
+     "sha256": "1a5f6a3b8c3da4c125377ecd70ac6b21bcfb94e9cf5efcfeb5c70be8dad2f2ca"
+    },
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 2444,
+     "length": 90,
+     "sha256": "761192566dd04fd233e271cd833dc217033478e6e78615a4da3c22832da0b098"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "f1abe7cc42f63dee": {
+   "en": "Norris came with more than momentum: he had finished third on each of his last two visits, in slower McLarens.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 6316,
+     "length": 191,
+     "sha256": "7e3ca6389d49c7b421dcb4eb52dc4975b6c084fd746dfb6643e72e941941449a"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "7d57f8d91fecb80d": {
+   "en": "The weekend carried a doubt that was new for this era: Red Bull, which had won all but one Grand Prix in 2023, had already been beaten twice in six rounds, by Carlos Sainz and by Norris.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 5846,
+     "length": 74,
+     "sha256": "e8804fc9bd46679f15ab26b9c1b2df9b2e8107b449e2037966e08180f57e60d0"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 5921,
+     "length": 149,
+     "sha256": "807b4e90a72cc8bfb3b6971a49e59a36fa1ccbd3f72d9b80b67f6c187ccd7741"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 6071,
+     "length": 244,
+     "sha256": "d34aa8805f4db49047f01ee85f3aebf70a7165e6a5edc2dd06291fe3a64a8c78"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "f2fcd3209f120ce5": {
+   "en": "For most of the afternoon the champion answered it calmly.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 5098,
+     "length": 94,
+     "sha256": "ea75c570b493928ae2af11c01c6d943964698cec4b2ddf5e1a4ab9ae78febaad"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 5193,
+     "length": 173,
+     "sha256": "ffaec2adf907f263afdb5b38f20ad89babdc49d51ca27ac273d4a2add6dfe81e"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "1ea702e9149a3713": {
+   "en": "The top six held their order through a clean first lap, and with overtaking proving hard, the next real chance to change it lay in the pits.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 16557,
+     "length": 121,
+     "sha256": "99dd6dc6c96b82a36f9cf65e27f7865b3d0425d45f4f0ef086ff49cf53c4756e"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 17221,
+     "length": 81,
+     "sha256": "415ccd2213f5cff64786040eb1d5eea7b4e1b1b82aa07741d2c1a6ec09d2acb2"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "d12e5afda26e36a7": {
+   "en": "Verstappen pulled away from the start, led by five seconds on lap 16 and survived the round of pit stops with the race still in his hands.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 16435,
+     "length": 121,
+     "sha256": "da82bf47bd8ee8eaafc81f2b031bfaa0aabd985682d7d79626be29e7ba96245d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 18212,
+     "length": 75,
+     "sha256": "ba4eb3a439dc5a7015f413e0f48116c3b2afd2161836f6d9bf1677a81b1ee272"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 19523,
+     "length": 91,
+     "sha256": "ae3a4b81e718f87bfeeb8308e5ee3aa1030f0d3d73005d48640a2bfbb62e5b64"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "c0b8fb0c7cba0fc2": {
+   "en": "He reported trouble with his front left tyre on lap 21, Norris stopped first, and the Red Bull came in two laps later and stayed ahead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 18669,
+     "length": 116,
+     "sha256": "eeb7e60671d532ae20131f5a20444c725abc2a5348e1f4eb5b15e7dcbe4b1da3"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 18786,
+     "length": 103,
+     "sha256": "1f0579e5fe5509bb0975d94b271eeeea8290775e1deb3ed50db7c28397eb76ae"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "6780f25e5370c4d7": {
+   "en": "Ferrari, by staying out longer, appeared to be trying to jump the McLaren, but Norris got past Pérez quickly enough to spoil the idea.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 18890,
+     "length": 118,
+     "sha256": "6f46050917536e83e70a859fd67b40fbf264b6dd70e7d55ebab43b1ce8b5db9e"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "2bd385a32bdd9310": {
+   "en": "Norris was not happy with what he had under him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 19870,
+     "length": 96,
+     "sha256": "3189260e6f15dc4cc55d2ce620bb66867d8f2d30673a886cb99dad92febb0224"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "06fec929f4d0c6e4": {
+   "en": "On lap 35 he asked his engineer why he was so much slower than the cars behind, and was told they were using their tyres harder.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 19967,
+     "length": 96,
+     "sha256": "043bb51ed4d82a41ddef9424b134cb106bb907ec09635d6004471627528ca4f5"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 20064,
+     "length": 65,
+     "sha256": "55fbb467d782ff87e747e126dd8850c23d6ba3e64515f313bb0a852267f600d6"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "ff098236b955c01d": {
+   "en": "Charles Leclerc closed to within a second in the Ferrari, to the delight of the home crowd.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 5600,
+     "length": 153,
+     "sha256": "3a80018ccf34cd2328fbbe990fef92eef1a38bed1d652db5d96efc0eefc7fb9a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 20850,
+     "length": 129,
+     "sha256": "c5057e11346809af618bbe86102047cc0d1ea850c1d574ee066dc6917f52b536"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "562398b52086f2d5": {
+   "en": "His team told Leclerc that he now had the fastest car on the track.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 20980,
+     "length": 57,
+     "sha256": "34a62134074a60d5df8d736c8463eec1e0e80b6003a5c7de8b9d7c7a3d44eed8"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "86ffdc45f62f5daf": {
+   "en": "McLaren urged Norris to speed up, and he did.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 20850,
+     "length": 129,
+     "sha256": "c5057e11346809af618bbe86102047cc0d1ea850c1d574ee066dc6917f52b536"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 21877,
+     "length": 92,
+     "sha256": "00aabdf15fd6233c9dbcbb7c92ee646913458ee44812067c13f1f905eb6bffc1"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "ab0e6b42f68efef7": {
+   "en": "Leclerc was shaken off, and the Red Bull ahead began to come back towards Norris as its tyres appeared to lose their edge.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 21877,
+     "length": 92,
+     "sha256": "00aabdf15fd6233c9dbcbb7c92ee646913458ee44812067c13f1f905eb6bffc1"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 21970,
+     "length": 95,
+     "sha256": "4485f6c3b3879a546a7fe7791dee142f0f2406e4880e459433db4533e932911e"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "e699a1eb6fe38d5e": {
+   "en": "A lead of six seconds was four by lap 52, two with seven laps left and a second and a half soon after.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 21151,
+     "length": 86,
+     "sha256": "d8d89edbc6e13f68b30c7d1e196986eb34e4dd5028cdfeb58a3c04025c391042"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 21970,
+     "length": 95,
+     "sha256": "4485f6c3b3879a546a7fe7791dee142f0f2406e4880e459433db4533e932911e"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 22268,
+     "length": 65,
+     "sha256": "05b4daae5411d6458593714bfe468de242624298da9f5b170eb8b37326feb76c"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 22631,
+     "length": 79,
+     "sha256": "8b0f420231919c2ff8a9012e1188eb3d572d75b18fb2615576e70bfd7dbf9664"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "eff78d0a74015ec8": {
+   "en": "Verstappen's mood was not improved by Yuki Tsunoda, who in his view was slow to move aside when being lapped.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 22334,
+     "length": 142,
+     "sha256": "01dae3bbc69f2d488d48b749d7e6103bc84ca4eadb591d9f36cc2e463a04bd9d"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "2b255cbfa1ff813a": {
+   "en": "Then Norris's own tyres gave out on him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 5443,
+     "length": 156,
+     "sha256": "c716cdbf4acb401e427b7a7830a1a4d7604cc454975d5f404b03a728e39b22b0"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "f24b498298a762a4": {
+   "en": "The rear stepped out in a snap of oversteer, the worn rubber suffered further, and he nearly ran into the gravel while still pushing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 5443,
+     "length": 156,
+     "sha256": "c716cdbf4acb401e427b7a7830a1a4d7604cc454975d5f404b03a728e39b22b0"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 22910,
+     "length": 106,
+     "sha256": "4b6b7febb58dca822d0678e5d5b5f1960304d02a6774bd715cae1141c12ec1ab"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "7ded65879586aa25": {
+   "en": "Verstappen won by less than three quarters of a second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 23017,
+     "length": 86,
+     "sha256": "ebc47a2777289e84533a4623cdee143bb82908d14b65c583be61764323452631"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "a5f2b8a64cb0a777": {
+   "en": "\"Had to work hard for that,\" he said over the radio.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 23104,
+     "length": 146,
+     "sha256": "f5b4ba8f11ce14a7e92d7ae93c2de61d40e4d00bd0f4206dfff6643298a976ab"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "ce99537067516411": {
+   "en": "The win took him to 161 points, 48 clear of Leclerc, and it looked like business as usual in the table.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "81b5a6ea362430eb": {
+   "en": "On the road it did not: two weeks after Norris's first victory, the McLaren had chased the Red Bull to the flag.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 4277,
+     "length": 242,
+     "sha256": "c4f6d40c4f4440d5a854084cacbbe17c8e26f0998babb66c2a79c6ee69d7832f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 4937,
+     "length": 160,
+     "sha256": "3f7cec6f439f87ccca3167830c50935a8668acd16dd3155fdd380d56dc7c0bbf"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 5367,
+     "length": 75,
+     "sha256": "8a3d096e33ebbc9b7e1f74b1244d61eb6edbe8f88ae8a2724b9d2cae392c8b14"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "d4b8c46a6ecc5212": {
+   "en": "According to ESPN, Senna had meant to carry the Austrian one for Ratzenberger in 1994 had he finished the race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+     "offset": 8513,
+     "length": 219,
+     "sha256": "536c09d05d1fc166f14c97d99efdb1800fe2b2b6a45f20ac6217af4fc96f5a2f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-57",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "ESPN, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+      "offset": 8513,
+      "length": 219,
+      "sha256": "536c09d05d1fc166f14c97d99efdb1800fe2b2b6a45f20ac6217af4fc96f5a2f"
+     }
+    ],
+    "checker": "race-confirm-26",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "bda85dcc62419574": {
+   "en": "It was also the first Grand Prix here since floods had cancelled the 2023 race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 2360,
+     "length": 144,
+     "sha256": "ee118fd2704cbd339fd8ca2c3943fe0d42727746ad2855da68491890238c8fea"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-57",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a cancelled race, no casualties or blame in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+      "offset": 2360,
+      "length": 144,
+      "sha256": "ee118fd2704cbd339fd8ca2c3943fe0d42727746ad2855da68491890238c8fea"
+     }
+    ],
+    "checker": "race-confirm-26",
+    "checked_on": "2026-12-28"
+   }
+  }
+ }
+}
