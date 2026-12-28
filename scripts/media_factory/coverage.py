@@ -22,7 +22,9 @@ def main():
         assets += json.loads((folder / "candidates.json").read_text())["assets"]
         entries += json.loads((folder / "evidence.json").read_text())["entries"]
     have = {k: collections.Counter(str(i) for e in entries for i in e["links"].get(k, [])) for k in ("drivers", "constructors", "circuits", "races", "seasons")}
-    portraits = collections.Counter(d for e in entries if "portrait" in e["roles"] for d in e["links"]["drivers"])
+    # in a group picture only the person inside the portrait frame has a portrait
+    framed = lambda e: [d for f in e.get("folded", []) if "portrait" in f.get("roles", []) for d in f["drivers"]]
+    portraits = collections.Counter(d for e in entries if "portrait" in e["roles"] for d in framed(e) or e["links"]["drivers"])
     heroes = {k: collections.Counter(str(i) for e in entries if e.get("cover") for i in e["links"].get(k, [])) for k in have}
 
     drivers, teams = {d["id"]: d for d in f1db(args.archive, "drivers")}, {c["id"]: c for c in f1db(args.archive, "constructors")}

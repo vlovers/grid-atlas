@@ -12,7 +12,7 @@ import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 
-from common import STATS, WORK, api, fold, licence, plain
+from common import STATS, WORK, api, fits, fold, licence, plain
 
 AGENCY = re.compile(r"getty|motorsport ?images|\blat (images|photographic)|sutton images|\bxpb\b|shutterstock|alamy|corbis|\bafp\b|reuters|"
                     r"associated press|formula1\.com|pinterest|google images|schlegelmilch|ercole colombo|ferrari archive|ferrari\.com|wall?pa?per ?access|wallaper", re.I)
@@ -90,8 +90,34 @@ def listing(category, flat=False):
     return files, [t[9:] for t in pages if t.startswith("Category:")]
 
 
+# a name alone also finds politicians and footballers: the page of the file must speak of racing as well
+RACING = re.compile(r"\b(rac(e|es|er|ing|ecar)|grand prix|gran premio|gp|f1|f2|formula|formel|formule|indy\w*|indianapolis|renn\w*|cors[ae]|carrera|pilot[aei]?|piloti|coureurs?|autorenn\w*|autoraces?|"
+                    r"scuderia|ferrari|maserati|cooper|lotus|brabham|brm|porsche|gordini|mclaren|nascar|le mans|circuit|autodromo|nurburgring|zandvoort|monza|silverstone|motorsport|automobil\w*|speedway|targa|mille miglia)\b")
+
+
+def search(row):
+    """Full-text search of file pages: names, categories and descriptions in every language. One request gives up to 40 files."""
+    files = {}
+    for words in row["search"]:
+        extra = {}
+        for _ in range(3):
+            data = api(action="query", generator="search", gsrsearch=words, gsrnamespace=6, gsrlimit=40, **WANTED, **extra)
+            for page in data.get("query", {}).get("pages", []):
+                kept = files.setdefault(page["title"], page)
+                if kept is not page:
+                    kept["categories"] = kept.get("categories", []) + page.get("categories", [])
+                    kept["imageinfo"] = kept.get("imageinfo") or page.get("imageinfo")
+            # the next page of results is not wanted, only the missing metadata of this one
+            extra = {k: v for k, v in data.get("continue", {}).items() if k != "gsroffset"}
+            if set(extra) <= {"continue"}:
+                break
+    return list(files.values())
+
+
 def walk(row):
     """The categories of a subject and, up to a limit, the subcategories closest to the wanted years."""
+    if row.get("search"):
+        return search(row)
     if row.get("flat"):
         files = {}
         for name in row["categories"]:
@@ -139,13 +165,15 @@ def judge(page, row):
     if info["mime"] not in ("image/jpeg", "image/png", "image/tiff"):
         return None, "file type"
     width, height = info["width"], info["height"]
-    if max(width, height) < 1000 or min(width, height) < 640:
+    if not fits("portrait" if row.get("rare") else "gallery", width, height):
         return None, "resolution"
     if not .4 <= width / height <= 2.6:
         return None, "shape"
     must = row.get("must")
     if must and not re.search(must, fold(f"{title} {description} {text}")):
         return None, "subject not named"
+    if row.get("search") and not RACING.search(fold(f"{title} {description} {text}")):
+        return None, "nothing about racing: a namesake"
     taken = plain(meta.get("DateTimeOriginal", {}).get("value"))
     found = re.search(r"\b(19[0-9]\d|20[0-2]\d)\b", taken) or re.search(r"\b(19[0-9]\d|20[0-2]\d)\b", title)
     year = int(found[0]) if found else None

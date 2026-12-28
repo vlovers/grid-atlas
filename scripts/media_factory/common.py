@@ -59,18 +59,18 @@ def fetch(url, pace=1.0, limit=60_000_000, tries=8):
             time.sleep(3 * 2 ** attempt)
 
 
-def api(**params):
-    """One Commons API call, cached on disk so that a repeated run costs nothing."""
+def api(host=None, **params):
+    """One API call to Commons or to another wiki, cached on disk so that a repeated run costs nothing."""
     query = urlencode(sorted({"format": "json", "formatversion": 2, "maxlag": 5, **params}.items()))
-    path = WORK / "cache" / (hashlib.sha256(query.encode()).hexdigest()[:24] + ".json")
+    path = WORK / "cache" / (hashlib.sha256(((host or "") + query).encode()).hexdigest()[:24] + ".json")
     if path.exists():
         STATS["cached"] += 1
         return json.loads(path.read_text())
     for attempt in range(6):
-        data = json.loads(fetch(API + "?" + query))
-        if data.get("error", {}).get("code") != "maxlag":
+        data = json.loads(fetch((f"https://{host}/w/api.php" if host else API) + "?" + query))
+        if data.get("error", {}).get("code") not in ("maxlag", "cirrussearch-too-busy-error"):
             break
-        time.sleep(5 * (attempt + 1))
+        time.sleep(15 * (attempt + 1))
     if "error" in data:
         raise RuntimeError(data["error"])
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -87,6 +87,16 @@ def plain(value):
     """HTML metadata to one line of text."""
     value = re.sub(r"<(style|script)[^>]*>.*?</\1>", " ", value or "", flags=re.S)
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", value))).strip()
+
+
+# the least original size in pixels, longer and shorter side, for every purpose. A large cover needs a large file. A picture of a rare
+# subject may be small, but it is never enlarged: it can only be a portrait, an editorial picture or a thumbnail at its own size.
+SIZES = {"hero": (1500, 800), "editorial": (1000, 640), "gallery": (1000, 640), "portrait": (450, 300), "thumbnail": (300, 220)}
+
+
+def fits(role, width, height):
+    long, short = SIZES[role]
+    return max(width, height) >= long and min(width, height) >= short
 
 
 def fold(value):

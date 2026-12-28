@@ -48,9 +48,12 @@
     for (const input of [seen, note, ...checks]) input.onchange = () => { const was = verdict(x); store(was === 'approve' && missing(x, now()).length ? '' : was); };
     const crop = x.cover && el('div', { className: `crop ${x.cover}`, role: 'img', ariaLabel: 'Кадр обкладинки' });
     if (crop) { crop.style.backgroundImage = `url("${x.small}")`; crop.style.backgroundPosition = x.focus; }
+    // a portrait card of the site is 3:4
+    const face = x.roles[0] === 'portrait' && el('div', { className: 'crop face', role: 'img', ariaLabel: 'Кадр картки пілота' });
+    if (face) { face.style.backgroundImage = `url("${x.small}")`; face.style.backgroundPosition = x.focus; }
     article.append(el('a', { href: x.file, target: '_blank' }, el('img', { loading: 'lazy', src: x.small, alt: x.altUk, width: x.w, height: x.h })), el('h3', {}, name(x.entity), ' ', el('small', {}, x.year || 'рік невідомий')),
       el('p', { className: 'marks' }, ...x.roles.map((r, i) => el('span', { className: i ? 'role' : 'role main' }, name(r))), el('span', { className: `q${x.quality}` }, name(`q${x.quality}`)), x.top && el('span', { className: 'top' }, '★ рекомендована обкладинка'),
-        ...x.checks.map(c => el('span', { className: 'held' }, `${name(c)}${c === 'tobacco' && x.brands ? `: ${x.brands}` : ''}`))), crop || '', caption(x),
+        ...x.checks.map(c => el('span', { className: 'held' }, `${name(c)}${c === 'tobacco' && x.brands ? `: ${x.brands}` : ''}`))), el('p', { className: 'kind' }, name(x.picture)), crop || '', face || '', caption(x),
       el('details', {}, el('summary', {}, `Докази прав: ${x.tier}, ${x.licence}`), proof(x)),
       el('details', {}, el('summary', {}, "Зв'язки, alt, файл"), el('p', {}, x.links), el('p', {}, `Alt: ${x.altUk} / ${x.altEn}`), el('p', {}, `Оригінал ${x.size}, ${x.mp} Мп. ${x.template ? 'Підпис складено автоматично з F1DB.' : 'Підпис написано вручну.'}`)),
       el('div', { className: 'v' }, el('label', {}, seen, ' Докази прав переглянуто'), ...x.checks.map((c, i) => el('label', { className: 'held' }, checks[i], ` ${L.questions[c]}`)), note, approve,
@@ -59,7 +62,7 @@
     return article;
   }
 
-  const filters = ['type', 'entity', 'decade', 'role', 'quality', 'level', 'licence', 'check', 'source', 'part', 'decision'];
+  const filters = ['queue', 'picture', 'type', 'entity', 'decade', 'role', 'quality', 'level', 'licence', 'check', 'source', 'part', 'decision'];
   const matches = x => filters.every(f => {
     const v = $(`f-${f}`).value;
     if (!v) return true;
@@ -70,7 +73,7 @@
     if (f === 'source') return x.source_name === v;
     return String(x[f]) === v;
   }) && (!$('q').value.trim() || x.text.includes($('q').value.trim().toLowerCase()));
-  const groupKey = { entity: x => x.entity, licence: x => x.licence, decade: x => x.decade, role: x => x.roles[0], level: x => x.level, check: x => x.checks[0] || 'none', source: x => x.source_name, quality: x => `q${x.quality}`, part: x => x.part };
+  const groupKey = { queue: x => `n${x.queue}`, picture: x => x.picture, entity: x => x.entity, licence: x => x.licence, decade: x => x.decade, role: x => x.roles[0], level: x => x.level, check: x => x.checks[0] || 'none', source: x => x.source_name, quality: x => `q${x.quality}`, part: x => x.part };
 
   let shown = [], page = 0;
   const pages = () => Math.max(1, Math.ceil(shown.length / PAGE));

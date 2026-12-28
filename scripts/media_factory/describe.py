@@ -12,7 +12,7 @@ import json
 import re
 from pathlib import Path
 
-from common import ROOT, f1db, fold
+from common import ROOT, f1db, fits, fold
 
 GP = dict(x.split("=") for x in """70th-anniversary=Гран-прі 70-річчя Формули-1|abu-dhabi=Гран-прі Абу-Дабі|argentina=Гран-прі Аргентини|australia=Гран-прі Австралії|austria=Гран-прі Австрії|azerbaijan=Гран-прі Азербайджану|bahrain=Гран-прі Бахрейну|barcelona-catalunya=Гран-прі Барселони-Каталунії|belgium=Гран-прі Бельгії|brazil=Гран-прі Бразилії|caesars-palace=Гран-прі «Сізарс-Пелес»|canada=Гран-прі Канади|china=Гран-прі Китаю|dallas=Гран-прі Далласа|detroit=Гран-прі Детройта|eifel=Гран-прі Айфеля|emilia-romagna=Гран-прі Емілії-Романьї|europe=Гран-прі Європи|france=Гран-прі Франції|germany=Гран-прі Німеччини|great-britain=Гран-прі Великої Британії|hungary=Гран-прі Угорщини|india=Гран-прі Індії|indianapolis=«500 миль Індіанаполіса»|italy=Гран-прі Італії|japan=Гран-прі Японії|korea=Гран-прі Кореї|las-vegas=Гран-прі Лас-Вегаса|luxembourg=Гран-прі Люксембургу|malaysia=Гран-прі Малайзії|mexico=Гран-прі Мексики|miami=Гран-прі Маямі|monaco=Гран-прі Монако|morocco=Гран-прі Марокко|netherlands=Гран-прі Нідерландів|pacific=Гран-прі Тихого океану|pescara=Гран-прі Пескари|portugal=Гран-прі Португалії|qatar=Гран-прі Катару|russia=Гран-прі Росії|sakhir=Гран-прі Сахіра|san-marino=Гран-прі Сан-Марино|sao-paulo=Гран-прі Сан-Паулу|saudi-arabia=Гран-прі Саудівської Аравії|singapore=Гран-прі Сингапуру|south-africa=Гран-прі Південної Африки|spain=Гран-прі Іспанії|styria=Гран-прі Штирії|sweden=Гран-прі Швеції|switzerland=Гран-прі Швейцарії|turkey=Гран-прі Туреччини|tuscany=Гран-прі Тоскани|united-states-west=Гран-прі США-Захід|united-states=Гран-прі США|mexico-city=Гран-прі Мехіко""".split("|"))
 MONTHS_UK = "січня лютого березня квітня травня червня липня серпня вересня жовтня листопада грудня".split()
@@ -36,6 +36,36 @@ TOBACCO = [tuple(x.split(":")) for x in """mclaren:1974:1996:Marlboro|mclaren:19
 
 def count_uk(n, one, few, many):
     return f"{n} {one if n % 10 == 1 and n % 100 != 11 else few if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else many}"
+
+
+ORDINAL_PLACE = "першому другому третьому четвертому п'ятому шостому сьомому восьмому дев'ятому десятому".split()
+# what a picture shows and when it was made; a later run, an exhibit or a replica is never presented as a picture of its time
+PICTURE = {"period_race": ("знімок із гоночного вікенду", "taken at the race meeting"), "period": ("знімок того часу", "period picture"), "career": ("пілот у роки кар'єри", "driver during the career"),
+           "before_career": ("пілот до дебюту в чемпіонаті світу", "driver before the championship debut"), "after_career": ("пілот після завершення кар'єри", "driver after the career"),
+           "modern_run": ("сучасний знімок історичного боліда", "modern picture of a historic car"), "exhibit": ("експонат або болід поза трасою, сучасний знімок", "exhibit or parked historic car, modern picture"),
+           "replica": ("репліка, не оригінал", "replica, not the original"), "circuit": ("траса", "circuit"), "undated": ("рік знімка невідомий", "year of the picture unknown")}
+
+
+def picture_type(view, year, race, drivers, model, teams, archive, replica=False):
+    if replica:
+        return "replica"
+    if view in "ta":
+        return "circuit"
+    if race and view != "m":
+        return "period_race"
+    if not year:
+        return "undated"
+    if view in "phgb" and drivers:
+        spans = [(min(y), max(y)) for y in (archive.started.get(d) or archive.active.get(d) for d in drivers) if y]
+        if not spans:
+            return "period"
+        if any(a <= year <= b for a, b in spans):
+            return "career"
+        return "after_career" if all(year > b for _, b in spans) else "before_career" if all(year < a for a, _ in spans) else "career"
+    years = archive.model_years.get(model) or {y for t in teams for y in archive.active.get("team:" + t, ())}
+    if years and year > max(years) + 1:
+        return "exhibit" if view == "m" else "modern_run"
+    return "period"
 
 
 def span(years):
@@ -144,16 +174,18 @@ class Writer:
         if not years:
             return "Заявлявся на етапи чемпіонату світу." if uk and d["gender"] != "FEMALE" else "Заявлялася на етапи чемпіонату світу." if uk else "Entered world championship events."
         starts, wins, titles, best = d["totalRaceStarts"], d["totalRaceWins"], d["totalChampionshipWins"], d["bestRaceResult"]
-        parts = [count_uk(starts, "старт", "старти", "стартів") if uk else f"{starts} start{'s' * (starts != 1)}"]
-        if titles:
-            parts.append(count_uk(titles, "титул", "титули", "титулів") + " чемпіона світу" if uk else f"{titles} world title{'s' * (titles != 1)}")
+        if not starts:
+            return f"Участь у чемпіонаті світу без старту в гонці, {span(years)}." if uk else f"Entered the world championship in {span(years)} without a race start."
+        parts = []
         if wins:
             parts.append(count_uk(wins, "перемога", "перемоги", "перемог") if uk else f"{wins} win{'s' * (wins != 1)}")
-        elif best:
-            parts.append((f"найкращий результат: {ORDINAL_UK[best - 1] if best <= 10 else str(best) + '-те'} місце") if uk else f"best result: {self.ordinal(best)}")
-        if not starts:
-            return f"Чемпіонат світу, {span(years)}: участь без старту в гонці." if uk else f"World championship, {span(years)}: entered without a race start."
-        return f"Чемпіонат світу, {span(years)}: {', '.join(parts)}." if uk else f"World championship, {span(years)}: {', '.join(parts)}."
+        if titles:
+            parts.append(("титул чемпіона" if titles == 1 else count_uk(titles, "титул", "титули", "титулів") + " чемпіона") if uk else f"{titles} title{'s' * (titles != 1)}")
+        if not wins and best:
+            parts.append(f"найкращий результат: {ORDINAL_UK[best - 1] if best <= 10 else str(best) + '-те'} місце" if uk else f"best result: {self.ordinal(best)}")
+        count = count_uk(starts, "старт", "старти", "стартів")
+        head = f"На рахунку {count} {'в' if count.endswith('и') else 'у'} чемпіонаті світу ({span(years)})" if uk else f"{starts} world championship start{'s' * (starts != 1)} ({span(years)})"
+        return ", ".join([head, *parts]) + "."
 
     @staticmethod
     def ordinal(n):
@@ -165,28 +197,47 @@ class Writer:
         r = self.a.result(x["race"], x["drivers"][0])
         if r and r["positionNumber"]:
             n = r["positionNumber"]
-            return f"Результат у гонці: {ORDINAL_UK[n - 1] if n <= 10 else str(n) + '-те'} місце." if locale == "uk" else f"Race result: {self.ordinal(n)}."
+            she = self.a.drivers[x["drivers"][0]]["gender"] == "FEMALE"
+            if n == 1:
+                return ("Перемогла в цій гонці." if she else "Переміг у цій гонці.") if locale == "uk" else "Won the race."
+            return f"Гонку {'закінчила' if she else 'закінчив'} на {ORDINAL_PLACE[n - 1] if n <= 10 else str(n) + '-му'} місці." if locale == "uk" else f"Finished the race {self.ordinal(n)}."
         if r and r["positionText"] == "DNF":
-            return "Результат у гонці: схід." if locale == "uk" else "Race result: retired."
+            return "До фінішу гонки болід не доїхав." if locale == "uk" else "Retired from the race."
         return ""
 
     def model(self, x, locale):
         years = self.a.model_years.get(x["model"]) if x["model"] else None
         if not years:
             return ""
-        return f"Модель у чемпіонаті світу: {span(years)}." if locale == "uk" else f"World championship seasons of the model: {span(years)}."
+        return f"Модель виступала в чемпіонаті світу {f'{min(years)} року' if len(years) == 1 else f'в {span(years)} роках'}." if locale == "uk" else f"The model raced in the world championship in {span(years)}."
 
     def winner(self, x, locale):
         first = [r for r in self.a.results.get(x["race"], []) if r["positionNumber"] == 1]
         if not first:
             return ""
-        who = ", ".join(dict.fromkeys(self.name(r["driverId"], locale) for r in first))
+        names = list(dict.fromkeys(self.name(r["driverId"], locale) for r in first))
+        who = (" і " if locale == "uk" else " and ").join(names)
         team = self.a.teams[first[0]["constructorId"]]["name"]
-        return f"Перемога в гонці: {who}, {team}." if locale == "uk" else f"Race won by {who}, {team}."
+        return f"Гонку {'виграв' if len(names) == 1 else 'виграли'} {who} на {team}." if locale == "uk" else f"The race was won by {who} for {team}."
+
+    def when_made(self, x, locale):
+        """One plain sentence when the picture is not a picture of its time."""
+        uk, kind = locale == "uk", x.get("type")
+        if kind == "after_career":
+            return "Знято вже після останньої участі в чемпіонаті світу." if uk else "Taken after the last world championship entry."
+        if kind == "before_career":
+            return "Знято до дебюту в чемпіонаті світу." if uk else "Taken before the world championship debut."
+        if kind == "modern_run":
+            return "Сучасний знімок історичного боліда, не кадр із гонки того часу." if uk else "A modern picture of a historic car, not a picture from its racing days."
+        if kind == "exhibit":
+            return "Сучасний знімок: історичний болід на виставці або стоянці." if uk else "A modern picture: a historic car on display or parked."
+        if kind == "replica":
+            return "На знімку репліка, а не оригінальний болід." if uk else "The car is a replica, not the original."
+        return ""
 
     def held(self, circuit, locale):
         rows = [r["year"] for r in self.a.races.values() if r["circuitId"] == circuit]
-        return f"Гран-прі чемпіонату світу на цій трасі: {len(rows)}, {span(rows)}." if locale == "uk" else f"World championship Grands Prix here: {len(rows)}, {span(rows)}."
+        return f"Гонок чемпіонату світу на цій трасі: {len(rows)} ({span(rows)})." if locale == "uk" else f"World championship races here: {len(rows)} ({span(rows)})."
 
     def texts(self, x, locale):
         """(alt, caption)"""
@@ -205,7 +256,7 @@ class Writer:
         elif view == "m" and who and car:
             # a car on show is not being driven: the driver is named as the one it belongs to
             alt, first = (f"{car} на стоянці або виставці" if uk else f"{car} racing car on display"), car
-            fact = " ".join(t for t in ((f"З машиною пов'язані: {who}." if uk else f"Associated with the car: {who}."), self.model(x, locale)) if t)
+            fact = " ".join(t for t in ((f"{'Пілоти, яких' if len(people) > 1 else 'Пілот, якого'} називає джерело: {who}." if uk else f"Driver{'s' * (len(people) > 1)} named by the source: {who}."), self.model(x, locale)) if t)
         elif view in "ckmw":
             state = {"c": ("на трасі", "on track"), "k": ("у боксах", "in the pits"), "m": ("на стоянці або виставці", "on display"), "w": ("з пошкодженнями", "with damage")}[view][0 if uk else 1]
             alt = f"{(car if x['model'] else (f'гоночна машина {car}' if uk else f'{car} racing car')) if car else ('гоночна машина' if uk else 'racing car')} {state}" + ((f", пілот {who}" if uk else f", driven by {who}") if who else "")
@@ -224,7 +275,7 @@ class Writer:
         else:
             raise ValueError(view)
         alt = grey + alt if grey else alt[0].upper() + alt[1:]
-        extra = x["extra"][0 if uk else 1]
+        extra = " ".join(t for t in (x["extra"][0 if uk else 1], self.when_made(x, locale)) if t)
         start = f"{first}. {place[0].upper() + place[1:]}" if first and x["race"] else f"{first}, {place}" if first else place[0].upper() + place[1:]
         return alt, " ".join(t for t in (start + ".", extra, fact) if t)
 
@@ -320,6 +371,10 @@ def pick(line, record, archive, writer, people):
             x["date"] = exact[0] if near else None
         except ValueError:
             pass
+    if x["date"] and x["date"].endswith("-01-01") and not x["race"]:
+        # the first of January is how sources write a year
+        x["date"] = None
+    x["type"] = picture_type(view, x["year"], x["race"], x["drivers"], x["model"], x["teams"], archive, keys.get("replica") == "1")
     source = " | ".join([record["title"], record["description"], *record["categories"]])
     x["event"] = next(((uk, en) for p, uk, en in EVENTS if p.search(source)), None) if not x["race"] else None
     clean = lambda key: keys.get(key, "").replace("_", " ")
@@ -337,11 +392,13 @@ def pick(line, record, archive, writer, people):
     elif subject["type"] == "driver" and subject["id"] not in x["drivers"] or subject["type"] == "constructor" and subject["id"] not in x["teams"] or subject["type"] == "race" and subject["id"] != x["race"]:
         subject = {"type": "driver", "id": x["drivers"][0]} if x["drivers"] else {"type": "constructor", "id": x["teams"][0]} if x["teams"] else {"type": "race", "id": x["race"]}
     fit = "tall" if "v" in flags else "wide" if flags & {"w", "*"} else None
-    if fit and record["width"] < 1500:
+    if fit and not fits("hero", record["width"], record["height"]):
         fit = None
     roles = (["hero"] if "*" in flags and fit else []) + [r for r in ROLES[view]] + (["hero"] if fit and "*" not in flags else [])
     if view == "c" and record.get("ratio", 1.5) < 2:
         roles.append("thumbnail")
+    # a small rare picture is used at its own size; it is never enlarged
+    roles = [r for r in dict.fromkeys(roles) if fits(r, record["width"], record["height"])] or ["thumbnail"]
     guess = tobacco_by_season(x["teams"], x["year"]) or (tobacco_by_season([t for d in x["drivers"] for r in [archive.result(x["race"], d)] if r for t in [r["constructorId"]]], x["year"]) if x["race"] else None)
     seen = "x" in flags
     brands = f"{guess or 'назву на знімку уточнити'}" if seen else f"можливо {guess}: кольори команди цього сезону" if guess else None
@@ -351,5 +408,5 @@ def pick(line, record, archive, writer, people):
             "links": {"drivers": x["drivers"], "constructors": x["teams"], "circuits": [x["circuit"]] if x["circuit"] else [], "races": [x["race"]] if x["race"] else [], "seasons": [x["year"]] if x["race"] else []},
             "alt": {"uk": alt_uk, "en": alt_en}, "caption": {"uk": cap_uk, "en": cap_en}, "focus": record.get("focus") or [.5, .5], "roles": list(dict.fromkeys(roles)),
             "identity": "unconfirmed" if "?" in flags else "confirmed", "tobacco": bool(brands), **({"brands": brands} if brands else {}), **({"cover": {"fit": fit, "top": "*" in flags and record["width"] >= 2000}} if fit else {}),
-            "quality": {"rating": 3 if flags & {"+", "*"} else 1 if "-" in flags else 2, "megapixels": round(area, 1)}, "text": "template",
+            "quality": {"rating": 3 if flags & {"+", "*"} else 1 if "-" in flags else 2, "megapixels": round(area, 1)}, "text": "template", "picture": x["type"],
             "seen": f"Вигляд знімка визначено під час перегляду. Кого й що показано, взято з категорій та опису джерела; факти в підписі з F1DB. Тип: {view}."}

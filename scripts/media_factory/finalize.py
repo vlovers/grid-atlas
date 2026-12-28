@@ -255,7 +255,7 @@ def main():
             "rights_note": f"Evidence level {tier}: {reason}. Collected automatically; a human has not confirmed the rights yet.",
             "alt": pick["alt"], "caption": pick["caption"], "layout": None})
         requests = author_requests(text)
-        evidence.append({"id": pick["id"], "roles": pick["roles"], "checks": separate_checks(tier, pick["tobacco"], pick["identity"], requests), "links": pick["links"], "focus": pick["focus"], "identity_check": pick["seen"], "evidence_level": tier, "tobacco_branding": pick["tobacco"], "tobacco_names": pick.get("brands") or None, "cover": pick.get("cover"), **({"quality": pick["quality"], "text": pick["text"]} if "quality" in pick else {}), "licence_templates": templates,
+        evidence.append({"id": pick["id"], "roles": pick["roles"], "checks": separate_checks(tier, pick["tobacco"], pick["identity"], requests), "links": pick["links"], "focus": pick["focus"], "identity_check": pick["seen"], "evidence_level": tier, "tobacco_branding": pick["tobacco"], "tobacco_names": pick.get("brands") or None, "cover": pick.get("cover"), **({k: pick[k] for k in ("quality", "text", "picture") if k in pick}), "licence_templates": templates,
                          "source_links": links[:4], "original_bytes": files[pick["sha1"]][2], "commons_description": r["description"][:300], "web": web[pick["id"]]})
     from pathlib import Path
     out = Path(args.out)

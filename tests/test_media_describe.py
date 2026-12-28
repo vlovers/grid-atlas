@@ -45,8 +45,8 @@ class Records(unittest.TestCase):
     def test_a_car_in_a_race(self):
         pick = self.make("c", "Andretti.jpg", ["1977 Monaco Grand Prix", "Lotus 78 of Mario Andretti in 1977"], taken="1977-05-22", year=1977)
         self.assertEqual(pick["links"], {"drivers": ["mario-andretti"], "constructors": ["lotus"], "circuits": ["monaco"], "races": ["286"], "seasons": [1977]})
-        self.assertEqual(pick["caption"]["uk"], "Маріо Андретті на Lotus 78. Гран-прі Монако, 22 травня 1977 року. Результат у гонці: п'яте місце.")
-        self.assertEqual(pick["caption"]["en"], "Mario Andretti in the Lotus 78. Monaco Grand Prix, 22 May 1977. Race result: 5th.")
+        self.assertEqual(pick["caption"]["uk"], "Маріо Андретті на Lotus 78. Гран-прі Монако, 22 травня 1977 року. Гонку закінчив на п'ятому місці.")
+        self.assertEqual(pick["caption"]["en"], "Mario Andretti in the Lotus 78. Monaco Grand Prix, 22 May 1977. Finished the race 5th.")
         self.assertTrue(pick["tobacco"])
         self.assertIn("можливо", pick["brands"])
 
@@ -65,6 +65,25 @@ class Records(unittest.TestCase):
         pick = self.make("m", "1977 Lotus 78.jpg", ["Lotus 78", "Goodwood Festival of Speed 2014"], ("constructor", "lotus"), taken="2014-06-28", year=2014)
         self.assertEqual(pick["year"], 2014)
         self.assertIn("Фестиваль швидкості в Гудвуді", pick["caption"]["uk"])
+        self.assertEqual(pick["picture"], "exhibit")
+        self.assertIn("Сучасний знімок", pick["caption"]["uk"])
+
+    def test_a_later_run_or_a_later_portrait_is_never_shown_as_a_period_picture(self):
+        run = self.make("c d=-", "Lotus 78.jpg", ["Lotus 78", "Goodwood Festival of Speed 2014"], ("constructor", "lotus"), taken="2014-06-28", year=2014)
+        self.assertEqual(run["picture"], "modern_run")
+        self.assertIn("не кадр із гонки того часу", run["caption"]["uk"])
+        late = self.make("p", "Andretti 2007.jpg", ["Mario Andretti"], taken="2007-06-28", year=2007)
+        self.assertEqual(late["picture"], "after_career")
+        self.assertIn("Знято вже після останньої участі", late["caption"]["uk"])
+        self.assertEqual(self.make("p", "Andretti 1977.jpg", ["Mario Andretti"], taken="1977-01-01", year=1977)["picture"], "career")
+        self.assertEqual(self.make("c d=- replica=1", "Lotus 78.jpg", ["Lotus 78"], ("constructor", "lotus"), year=2014)["picture"], "replica")
+
+    def test_the_first_of_january_is_a_year_not_a_day(self):
+        self.assertNotIn("січня", self.make("p", "Andretti.jpg", ["Mario Andretti"], taken="1977-01-01", year=1977)["caption"]["uk"])
+
+    def test_a_small_rare_picture_is_a_portrait_and_nothing_larger(self):
+        self.assertEqual(self.make("p", "Clark.jpg", ["Jim Clark"], ("driver", "jim-clark"), width=469, height=569)["roles"], ["portrait", "thumbnail"])
+        self.assertEqual(self.make("c*", "Andretti.jpg", ["Lotus 78 of Mario Andretti"], width=640, height=480)["roles"], ["thumbnail"])
 
     def test_small_pictures_never_become_covers(self):
         self.assertNotIn("cover", self.make("c*", "Andretti.jpg", ["Lotus 78 of Mario Andretti"], width=1200, height=800))

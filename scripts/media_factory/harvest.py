@@ -58,7 +58,7 @@ def main():
 
     with ThreadPoolExecutor(4) as workers:
         for row in json.load(open(args.plan)):
-            key = json.dumps(row.get("files") or [row["subject"], row["categories"]], sort_keys=True)
+            key = json.dumps(row.get("files") or [row["subject"], row.get("search") or row["categories"]], sort_keys=True)
             if key in done or time.time() > until:
                 continue
             pages, good = named(list(row["files"])) if "files" in row else walk(row), []
@@ -67,13 +67,15 @@ def main():
                 if page["title"][5:] in known:
                     reasons["already found"] += 1
                     continue
-                record, reason = judge(page, row)
+                # a file found in an article about a person must name that person itself
+                record, reason = judge(page, {**row, "must": row["musts"].get(page["title"])} if "musts" in row else row)
                 if not record:
                     reasons[reason] += 1
                     continue
-                subject = {"type": "driver", "id": row["files"][page["title"]]} if page["title"] in row.get("files", {}) else row.get("subject")
+                named_for = row.get("files", {}).get(page["title"])
+                subject = named_for if isinstance(named_for, dict) else {"type": "driver", "id": named_for} if named_for else row.get("subject")
                 if subject:
-                    good.append({"group": row["group"], "subject": subject, "label": subject["id"] if subject["type"] != "race" else row["categories"][0].replace(" Grand Prix", ""), **record})
+                    good.append({"group": row["group"], "subject": subject, "label": subject["id"] if subject["type"] != "race" or "files" in row else row["name"] if "name" in row else row["categories"][0].replace(" Grand Prix", ""), **record})
             good.sort(key=lambda r: -r["score"])
             series, chosen = collections.Counter(), []
             for record in good:
