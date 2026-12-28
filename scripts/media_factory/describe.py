@@ -297,6 +297,10 @@ def pick(line, record, archive, writer, people):
     if gone and x["year"] and x["year"] > min(gone) and view in "phgbk" and not x["race"]:
         # the source states the day of the upload, not of the picture
         x["year"] = None
+    last = [max(archive.started[d] or archive.active[d] or {9999}) for d in x["drivers"]]
+    if view in "chskw" and not x["race"] and "y" not in keys and last and x["year"] and x["year"] > max(last) + 1 and not any(p.search(" ".join([record["title"], record["description"], *record["categories"]])) for p, _, _ in EVENTS):
+        # racing pictures of retired drivers with a recent day are scans; the year stays open until somebody states it
+        x["year"] = None
     x["date"] = None
     exact = re.search(r"\b((?:19|20)\d\d)-(\d\d)-(\d\d)\b", record["taken"]) or re.search(r"\b((?:19|20)\d\d)-(\d\d)-(\d\d)\b", record["title"])
     if exact and int(exact[1]) == x["year"] and "00" not in exact.groups()[1:]:
