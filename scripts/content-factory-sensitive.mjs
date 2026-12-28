@@ -61,7 +61,7 @@ export function sensitiveTools({ at, json, save, urls, snapshot, items, tools, a
 
   function accept(file, checker, on) {
     if (!checker) throw new Error('checker is required');
-    const packed = json(PACK), current = new Map(['circuits', 'constructors', 'seasons', 'races'].flatMap(c => items(c, true)).map(i => [i.key, i])), jobs = [], waiting = [];
+    const packed = json(PACK), current = new Map(['circuits', 'constructors', 'seasons', 'races', 'corners'].flatMap(c => items(c, true)).map(i => [i.key, i])), jobs = [], waiting = [];
     for (const raw of readFileSync(file, 'utf8').split('\n')) { const l = raw.trim(); if (!l) continue;
       const [, key, op, rest] = l.match(/^([0-9a-f]{16}) (ok|fix|cut|need|owner)\b\s*(.*)$/) ?? []; if (!key) throw new Error(`cannot read: ${l.slice(0, 90)}`);
       const p = packed[key], item = current.get(key); if (!p || !item) throw new Error(`${key}: not in the pack or changed since`);

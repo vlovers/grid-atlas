@@ -103,7 +103,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time (October 1992); contact and puncture only",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1992/8/luck-and-judgement",
+      "offset": 5529,
+      "length": 185,
+      "sha256": "63adf53a49b3b714e6750b34bc8d9c156e30ff8db581d8f07232910ddd8fb4d0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1992/8/luck-and-judgement",
+      "offset": 5715,
+      "length": 182,
+      "sha256": "91633605c1fd98eed8ac5edf4dacbb8d7f4c77c6eab6a00e9c957b88fe5c7de7"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "b66cf74f27eaa53f": {
    "en": "At the start of the 2004 race Mark Webber ran into the back of Rubens Barrichello's Ferrari at the first corner as it swooped across in front of him.",
@@ -124,7 +145,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "GrandPrix.com race report written at the time; 2 places it at the first corner",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2004.html",
+      "offset": 1933,
+      "length": 108,
+      "sha256": "0c1817248e02431ffadfc4a4f8fffdc33f13f96d97dd96da6792afdbc5de26c7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2004.html",
+      "offset": 2757,
+      "length": 158,
+      "sha256": "fe2c44b6252bbbca74fd5ba10bb74b36d1bab632661dbe6213525b89ba7a53fc"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "0a34d0640a0304c2": {
    "en": "Today's La Source is a U-shaped hairpin and the slowest corner on the circuit.",
@@ -185,42 +227,6 @@
     }
    ],
    "note": "corrected by the checker",
-   "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
-  },
-  "20f6f5eaaa3f9b47": {
-   "en": "Kimi Räikkönen deliberately ran wide onto the La Source run-off on the first lap in 2008 and gained the advantage over his teammate Felipe Massa.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
-     "offset": 4120,
-     "length": 210,
-     "sha256": "feb932b986100f0a4b253bfa21ab846b6f2e4175e02856511a88858a55011ec3"
-    }
-   ],
-   "note": "human_review",
-   "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
-  },
-  "4c025059034cf765": {
-   "en": "Late in the 2008 race Lewis Hamilton dived inside Räikkönen into La Source, and the Ferrari nudged the McLaren from behind at the apex.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
-     "offset": 6695,
-     "length": 128,
-     "sha256": "cf23310bfb662f8f29f6867a7d264d1a3e9849e6ce31526ac77b3aced55f2c68"
-    },
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
-     "offset": 6824,
-     "length": 128,
-     "sha256": "3850c640d84423d0baf943e58fd8b87e5c7f95766ecaa9fa561c34293c3f6e10"
-    }
-   ],
-   "note": "human_review",
    "checker": "corners-check-spa-1",
    "checked_on": "2026-12-28"
   },
@@ -376,39 +382,6 @@
      "sha256": "e0bbdcd5bff925b63bd51f0d740ebfac950c63acca88f243a1b8ef6542c56b07"
     }
    ],
-   "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
-  },
-  "0324dfbb6f2c630e": {
-   "en": "Alex Zanardi crashed heavily at Eau Rouge in Friday practice in 1993 and spent the night in hospital; one account says he lost control over a bump, another blames a mechanical problem on his Lotus.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
-     "offset": 9549,
-     "length": 275,
-     "sha256": "36ee5484127274dd3f3893e6676acabaef161b2881fc8c93faa3cf9a7601d4fb"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
-     "offset": 9825,
-     "length": 83,
-     "sha256": "dcc8887e85aae8d5a36338d0b2d98e966fc41d863c16a422376337442561385c"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
-     "offset": 9909,
-     "length": 135,
-     "sha256": "d23d8deb0f2c1eb178ca991401247a500abc067e57f8ad0bbbe0df0062f5f3d4"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article/the-best-corner-in-f1-racing-a-pictorial-history-of-eau-rouge.5v7FD8OVttEuJxr1Mw0OPc",
-     "offset": 7435,
-     "length": 142,
-     "sha256": "5021602ec93e92b42a6114c3221e3f14b3a29c4148be8e2c352e0921e36b111a"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
    "checker": "corners-check-spa-1",
    "checked_on": "2026-12-28"
   },
@@ -699,33 +672,6 @@
    "checker": "corners-check-spa-1",
    "checked_on": "2026-12-28"
   },
-  "fc122d91659e7ce4": {
-   "en": "On the second lap in 1987 Philippe Streiff lost his Tyrrell at Raidillon and hit the barriers so hard that the engine was torn off; neither he nor teammate Jonathan Palmer, who then struck the wreck, was hurt.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
-     "offset": 830,
-     "length": 163,
-     "sha256": "232c4d605671fedb2c19f89e72d04e27ad20e9e29666135df26f6f79d9ab8118"
-    },
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
-     "offset": 994,
-     "length": 108,
-     "sha256": "777e87121939441749a2de6c46ec54386bbbb45e79170e7f1e2a4dc2c6ae630c"
-    },
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
-     "offset": 1103,
-     "length": 96,
-     "sha256": "dea62c7c6c06f12db1b99dfc08e2efa893185526baf08afe193f00540ea93a58"
-    }
-   ],
-   "note": "human_review",
-   "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
-  },
   "0f93978e91de88fd": {
    "en": "GrandPrix.com's report of the wet 1995 race accused Michael Schumacher of squeezing Damon Hill even at Raidillon, one of the fastest corners of the lap.",
    "verdict": "supported",
@@ -751,7 +697,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "GrandPrix.com race report written at the time; the accusation is attributed to it",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 1834,
+      "length": 172,
+      "sha256": "7c4e75ade46d530ec44e4f0a04039320e71f7c9a5af095c65083f22a8124762b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 2007,
+      "length": 118,
+      "sha256": "ee8efa4cd09d662b8ba5d082fb3449f0cc2f746d2de52e662b2fe74ef8e6d1e6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1995.html",
+      "offset": 2126,
+      "length": 152,
+      "sha256": "0e51339a8c7bf1d77f74a0884758fc24844750c8c2a27db4579beca9e3dd0bc2"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "4634651b5528e478": {
    "en": "The barrier inside the Raidillon right-hander was moved back for 1999, the concrete grandstand was demolished for 2000, and the gravel of the revised run-off gave way to asphalt.",
@@ -788,27 +761,6 @@
    "checker": "corners-check-spa-1",
    "checked_on": "2026-12-28"
   },
-  "8e7f62b5351fa4e7": {
-   "en": "Kevin Magnussen lost the rear of his Renault over the crest in 2016 and crashed heavily, escaping with minor injuries.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/headlines/2016/8/belgian-race-red-flagged-after-huge-magnussen-crash.html",
-     "offset": 128,
-     "length": 159,
-     "sha256": "52c8a955b03101305a522f3e1f3985087253cea67e49407ddede5837dd796fc5"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/headlines/2016/8/belgian-race-red-flagged-after-huge-magnussen-crash.html",
-     "offset": 288,
-     "length": 179,
-     "sha256": "c804f2f309ab08bec5482ae19f404bed0dcf6db6df54e55f5c91c27d4cdc5f7e"
-    }
-   ],
-   "note": "human_review",
-   "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
-  },
   "166a23eb8f1ca855": {
    "en": "After Anthoine Hubert lost his life in an accident in a Formula 2 race at Spa in 2019, another wave of safety work followed, including more run-off at the top of Raidillon.",
    "verdict": "supported",
@@ -828,7 +780,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-2026/64/eau-rouge-deadly-fascination-of-the-greatest-corner-in-motor-sport/",
+      "offset": 15187,
+      "length": 200,
+      "sha256": "8470477f3d3a1dbff6e7f6018e51545d97578c393ed411d3f1960abd650b7508"
+     },
+     {
+      "url": "https://www.crash.net/f1/feature/950495/1/10-moments-defined-2020-f1-season-part-1",
+      "offset": 3643,
+      "length": 504,
+      "sha256": "6cd34e2ab49092eb79cddfbe2be924c6315ae37d50024e05af19622568c0f1c4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-2026/64/eau-rouge-deadly-fascination-of-the-greatest-corner-in-motor-sport/",
+      "offset": 15388,
+      "length": 131,
+      "sha256": "e4d5ada77fea98ae423fffe7073599ed1f811bcbb4fdda7b5bf4de2f2160d6bc"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "4925cf23f5b63126": {
    "en": "Lando Norris crashed heavily at Raidillon as the rain intensified in qualifying in 2021.",
@@ -957,7 +935,33 @@
    ],
    "note": "human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-2002/18/legends/",
+      "offset": 4404,
+      "length": 131,
+      "sha256": "67027edfd097b43b1eac5fce65768247496f26fc67a4eba5aa235b09c64c4646"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-2002/18/legends/",
+      "offset": 4536,
+      "length": 77,
+      "sha256": "037da82b5bc5f697ab401169712cc7309686e7f5b447ea21ff06d5d15192d86d"
+     },
+     {
+      "url": "https://www.espn.in/f1/story/_/id/17382009/spa-francorchamps-now-then",
+      "offset": 4827,
+      "length": 344,
+      "sha256": "4977d0d965cfed85459da71c0aa122cdfe11c9c3e61e6b4e324b603a45ac3f29"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "7e68e0d062eaa0e7": {
    "en": "On the first lap in 1988 Senna drew alongside Prost on the long climb and went ahead as they braked for Les Combes.",
@@ -1277,27 +1281,6 @@
    "checker": "corners-check-spa-1",
    "checked_on": "2026-12-28"
   },
-  "726f1ae03a7156e8": {
-   "en": "In the wet of 1998, just after Speakers Corner, Coulthard slowed to let Schumacher lap him, and the unsighted Ferrari driver ran into the back of the McLaren.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.mercedesamgf1.com/news/f1-explained-how-the-spa-francorchamps-corners-got-their-names",
-     "offset": 3503,
-     "length": 152,
-     "sha256": "1a41b3ce4773038b3036cbc526472459d31ea0e30ba376c6b5f4d87c992c6cf2"
-    },
-    {
-     "url": "https://www.mercedesamgf1.com/news/f1-explained-how-the-spa-francorchamps-corners-got-their-names",
-     "offset": 3656,
-     "length": 143,
-     "sha256": "3315c5c648e5ae5fe8704bc0d498363a72e4eedf46635cac83a2ef8a3155e9d5"
-    }
-   ],
-   "note": "human_review",
-   "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
-  },
   "af8a33c63b1dc219": {
    "en": "The curve now honours Jacky Ickx, the Belgian who raced in Formula 1 from 1966 to 1979, won eight Grands Prix and was a multiple winner at Le Mans.",
    "verdict": "supported",
@@ -1553,7 +1536,39 @@
    ],
    "note": "human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/schumachers-rage-and-first-lap-madness-5-dramatic-belgian-grand-prix-moments.2dntC1RyhJPv83AYosGK3U",
+      "offset": 1169,
+      "length": 193,
+      "sha256": "0f1cb025ff3f174a15a326a3d9c018076697795d15ad373a8e48c032502f4373"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/schumachers-rage-and-first-lap-madness-5-dramatic-belgian-grand-prix-moments.2dntC1RyhJPv83AYosGK3U",
+      "offset": 1363,
+      "length": 131,
+      "sha256": "a43bd7daf1540e4e2938c7cb15427ab48f3228f3cef37ea60c30ffe66b9f1248"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
+      "offset": 1307,
+      "length": 145,
+      "sha256": "277a699941b6e1318b027d41f4bf547554a8985b5d179e455f0780cd65a8c572"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/mansell-vs-senna-greatest-battles-of-the-drivers-born-to-compete",
+      "offset": 2509,
+      "length": 352,
+      "sha256": "cb21f14d3fb52f0203869c737b9f721269605bcef1d504e985a0397e35b97dfb"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "166637983107c5f3": {
    "en": "Fagnes is now a medium-speed right-left where the entry, the exit and the speed carried through the change of direction all count.",
@@ -1722,27 +1737,6 @@
    "checker": "corners-check-spa-1",
    "checked_on": "2026-12-28"
   },
-  "82bfb199d542ce51": {
-   "en": "The curve was formerly part of the Stavelot corner and was renamed for Frère, who died in 2008.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://365daysofmotoring.com/born-on-this-day-paul-frere-racing-driver-and-journalist-from-belgium/",
-     "offset": 2336,
-     "length": 68,
-     "sha256": "e6978f2f21a9dde54a5e8ea2c886f38824ac0c0ef382559ab4c40dc29fefaa8a"
-    },
-    {
-     "url": "https://365daysofmotoring.com/born-on-this-day-paul-frere-racing-driver-and-journalist-from-belgium/",
-     "offset": 2405,
-     "length": 124,
-     "sha256": "20dca1e079b1d8ff3bfdc68e5c423db9a89cbd63b5bdd87db51b87e4fb98280b"
-    }
-   ],
-   "note": "human_review",
-   "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
-  },
   "bc0e8f9b47c5f30c": {
    "en": "Before it was named for Paul Frère, this curve formed part of the new Stavelot corner of the purpose-built section.",
    "verdict": "supported",
@@ -1892,7 +1886,27 @@
    ],
    "note": "human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1992.html",
+      "offset": 480,
+      "length": 176,
+      "sha256": "307afbb52d4fef0eee40bc1881e25a11e9f5a26ef4bda1c8ded86a823d3d33e6"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/video-when-ayrton-senna-saved-the-life-of-erik-comas-at-spa/",
+      "offset": 1416,
+      "length": 415,
+      "sha256": "158b2fd84707faeb5f5487325cd35e4d8042fcdfd91047490b14750f2ef72164"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "e4f2868ce60b3e5f": {
    "en": "Mansell, having let Senna lead for a lap and a half, took first place at Blanchimont in 1992.",
@@ -1951,7 +1965,52 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "GrandPrix.com race report written at the time, quoting the stewards' ruling",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 666,
+      "length": 114,
+      "sha256": "2a9d056f7334448e9320bce78682f87debec033868c6dbec1854990489e1b49d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 801,
+      "length": 103,
+      "sha256": "d565b60ac859aab1c65d818e31118be9f872b2bd086cbc4b5d37f446e659a870"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 905,
+      "length": 127,
+      "sha256": "a888648c6b1e2a9d2600f50cb1f0c586ecef64eba573f06f042da26a20cb0f42"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 1281,
+      "length": 35,
+      "sha256": "6b46f285f739624b0c612ceb8e563e8befba514eb437fc373431a249d59edd96"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 1949,
+      "length": 72,
+      "sha256": "c6f1f20c037bf88aeda190f737c3430088b0e4d4a11794aa20f77e52eb0bfb06"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2001.html",
+      "offset": 2278,
+      "length": 230,
+      "sha256": "5f0fdd79434e1c77462d327789c3cf0d9777733b1cf4dde6eddc6cdc074f4e24"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "94ad7b724d59ae9e": {
    "en": "Blanchimont today is an extremely fast left-hander with asphalt run-off outside, though a very big accident is still possible there.",
@@ -2195,7 +2254,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/schumachers-rage-and-first-lap-madness-5-dramatic-belgian-grand-prix-moments.2dntC1RyhJPv83AYosGK3U",
+      "offset": 3749,
+      "length": 205,
+      "sha256": "f55ec40475d8a14355c719a73ce47ac05f5cb9cd99013a315fad0c37ec4edd30"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/schumachers-rage-and-first-lap-madness-5-dramatic-belgian-grand-prix-moments.2dntC1RyhJPv83AYosGK3U",
+      "offset": 3955,
+      "length": 178,
+      "sha256": "6500d36fae81f698bc138e3136d4e31e24a1f0fc458aa7dcb530c3de158235c4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+      "offset": 9098,
+      "length": 361,
+      "sha256": "a986041e8c1d1d151462462f08daf765450c315d581442a840e5e47a617eb7b7"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "38441c95b3bd5a67": {
    "en": "For cutting the chicane in 2008 Hamilton was given a disputed 25-second penalty, which dropped him from first to third and handed the win to Felipe Massa.",
@@ -2210,7 +2295,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/schumachers-rage-and-first-lap-madness-5-dramatic-belgian-grand-prix-moments.2dntC1RyhJPv83AYosGK3U",
+      "offset": 4468,
+      "length": 266,
+      "sha256": "4c62be42dc96f114bbf7a024faace54fa4f3b1fb1d8e79c960d2ef8eae34d8f1"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/47034566/felipe-massa-court-case-2008-f1-title-go-trial-judge",
+      "offset": 4914,
+      "length": 570,
+      "sha256": "bdef869c0b1d581ed0484e8620363ea890b0461cce50ef715e0618158871835e"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "9101cdf42828a4b8": {
    "en": "Vettel misjudged an attempt to outbrake Jenson Button into the Bus Stop in 2010, hit the McLaren and put it out of the race, and was given a drive-through penalty for causing the collision.",
@@ -2237,7 +2342,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "GrandPrix.com race report written at the time, including the penalty",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+      "offset": 1117,
+      "length": 166,
+      "sha256": "0abeb160c059f0879bf2c3ab1281a72f2d1caa4ebe4e9fba8238ca4323cd9863"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+      "offset": 1284,
+      "length": 83,
+      "sha256": "a82505c909628ed8ff8b6177e85f06b3582270c85f35ed857bd592b32bc4e791"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+      "offset": 1368,
+      "length": 131,
+      "sha256": "17672441315433dbb07488668c2d33828147ae9aa778b2d7140af96bf365f51b"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "3a66b97fe621afb1": {
    "en": "Burnenville is named after the small village around the corner.",
@@ -2325,28 +2457,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
-  },
-  "3008a5f8908483f2": {
-   "en": "Chris Bristow was killed in the 1960 race; accounts differ on whether he left the road at Burnenville or at Malmedy.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1960/13/the-grand-prix-of-belgium/",
-     "offset": 19544,
-     "length": 506,
-     "sha256": "34c296cf0a21502d72b4947db918e6a23fac3e7dddfc127c2f776572cd9e4517"
-    },
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1960.html",
-     "offset": 1148,
-     "length": 144,
-     "sha256": "c0fc83797a9b03315ebe393a8c47e356a45b69e0944306105b04d736047e5607"
-    }
-   ],
-   "note": "human_review",
-   "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of July 1960; 6 confirms the practice session",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1960/13/the-grand-prix-of-belgium/",
+      "offset": 8901,
+      "length": 235,
+      "sha256": "a6b382c30a2e9238c92e4cac7f15b8a4cc8393abfe9f948c2d93529c94e862f0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1960/13/the-grand-prix-of-belgium/",
+      "offset": 9656,
+      "length": 188,
+      "sha256": "7d594c9cb19bacefcabae2654b29e51dfeb9a2770b7272a30245bc64332322ae"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1960/13/the-grand-prix-of-belgium/",
+      "offset": 9845,
+      "length": 95,
+      "sha256": "4cebfb8f33dbdff959b4d9c98a1bfd5ae50a9dd3382781e813d162af093a0753"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1960-belgian-grand-prix/",
+      "offset": 2095,
+      "length": 570,
+      "sha256": "5c4f912bc4da33b69c4af823e7069fdea857f23bc7ef424edb06c0c3c5634e4d"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "25c4ea741dde78f7": {
    "en": "At Burnenville in 1966 the back half of the field hit a stream of rainwater across the road and several cars went off; nobody there was hurt.",
@@ -2373,7 +2517,34 @@
    ],
    "note": "human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+      "offset": 5586,
+      "length": 493,
+      "sha256": "4badf8e395f51230ab80ad93bf2fc5ef5b58a5c9101da9cd19cf0c7c0ca7762b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+      "offset": 7628,
+      "length": 253,
+      "sha256": "2a3658f83d3e8779585237a9ae3d0926137bbc1fe5252c67a0ab1ebf3b9db563"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1966.html",
+      "offset": 1144,
+      "length": 150,
+      "sha256": "0f765daca6f3e964acca2d222d712ebb439c0a42e129c6f09c385220c59e0199"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "8d24ff9efb8759f6": {
    "en": "Leading comfortably on lap two in 1968, Chris Amon came upon Jo Bonnier crawling through Burnenville with a wheel hanging off, had to back off and gave John Surtees a tow.",
@@ -2454,7 +2625,27 @@
    ],
    "note": "human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1960/13/the-grand-prix-of-belgium/",
+      "offset": 21188,
+      "length": 314,
+      "sha256": "9e9575945eb7fe2f7c47eb38fb2182fe945a61d8483b9b1cc67ea204f45a4257"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1960.html",
+      "offset": 1332,
+      "length": 107,
+      "sha256": "b402e04eadc4cd3494119e211a8b7964c6b84cc69db3178638a96e32f4873f95"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "f4e483f8a6921128": {
    "en": "For the 1970 race a chicane was cut into Malmedy: drivers braked hard, went left of a grass island and turned sharply right to join the Masta straight.",
@@ -2582,39 +2773,6 @@
      "sha256": "1418ed5374ab38c01387d39ce15636e35b868f632b0c1fe2275285b54f09a88b"
     }
    ],
-   "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
-  },
-  "5d80744f9f9a2a3f": {
-   "en": "Moments after Jochen Rindt's spins in 1966, Jackie Stewart went off at the Masta kink and was trapped in his bent cockpit, soaked in fuel; Bob Bondurant and Graham Hill spun there too.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
-     "offset": 6733,
-     "length": 171,
-     "sha256": "614a356ca36f552c404068f613e81c19d2512699f441a3bd03722fbeaaa61ec7"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
-     "offset": 6905,
-     "length": 79,
-     "sha256": "a8b81b0cd450e214134e061ed86211d7b72a59faba63b02c933ed1bc4a4bf9a0"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
-     "offset": 6985,
-     "length": 502,
-     "sha256": "40d37e852120975e1c2bb3adf6d268a8dba4dc4115cd18bdb6c2ae084aba970a"
-    },
-    {
-     "url": "https://www.grandprix.com/races/belgian-gp-1966.html",
-     "offset": 1295,
-     "length": 178,
-     "sha256": "6312a65ac78817a721d605d92e36c7fa2e6e7fe106a65bd2cae08e440bf9a19d"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
    "checker": "corners-check-spa-1",
    "checked_on": "2026-12-28"
   },
@@ -2757,7 +2915,22 @@
    ],
    "note": "human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of July 1963",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1963/11/the-xxii-belgian-grand-prix-lotus-all-the-way/",
+      "offset": 12532,
+      "length": 466,
+      "sha256": "761e5228ca4d1ce01135af5d7e0e4a204c9aca07e4a3659aed12739fb61a4594"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   },
   "a6a0ba26a79f3cd7": {
    "en": "Chris Amon remembered that on his pole lap in practice in 1968 he passed Brian Redman's braking Cooper on the inside at the entry to Stavelot with his own foot hard down.",
@@ -2845,7 +3018,457 @@
    ],
    "note": "human_review",
    "checker": "corners-check-spa-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of July 1960; 4 confirms practice",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1960/13/the-grand-prix-of-belgium/",
+      "offset": 9941,
+      "length": 348,
+      "sha256": "d13fc5b55c5e34490720268eaa876080483d77851fb88bed707d895c0a170332"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1960/13/the-grand-prix-of-belgium/",
+      "offset": 7867,
+      "length": 570,
+      "sha256": "39400415878acad36524c0789a34fdfc531eb6086fa6c56047cea8ef4f6b0d67"
+     },
+     {
+      "url": "https://memeburn.com/motorburn/2016/08/1960-f1-belgian-grand-prix/",
+      "offset": 1958,
+      "length": 388,
+      "sha256": "52d5d6ca4719230ad25a834e8a80002f5607c4e3647be009a770af090025bfd3"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "b26d0f64f1955257": {
+   "en": "According to GrandPrix.com, Kimi Räikkönen deliberately ran wide onto the La Source run-off on the first lap in 2008 to get past his teammate Felipe Massa.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 4120,
+     "length": 210,
+     "sha256": "feb932b986100f0a4b253bfa21ab846b6f2e4175e02856511a88858a55011ec3"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-1",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "GrandPrix.com race report written at the time; deliberate act has no official finding, so it is attributed",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 4120,
+      "length": 210,
+      "sha256": "feb932b986100f0a4b253bfa21ab846b6f2e4175e02856511a88858a55011ec3"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "e5515000affcf40a": {
+   "en": "Late in the 2008 race Lewis Hamilton dived inside Räikkönen into La Source, and the Ferrari nudged the McLaren from behind at the apex.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6695,
+     "length": 128,
+     "sha256": "cf23310bfb662f8f29f6867a7d264d1a3e9849e6ce31526ac77b3aced55f2c68"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6824,
+     "length": 128,
+     "sha256": "3850c640d84423d0baf943e58fd8b87e5c7f95766ecaa9fa561c34293c3f6e10"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-1",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "GrandPrix.com race report written at the time; Ukrainian phrasing only",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 6695,
+      "length": 128,
+      "sha256": "cf23310bfb662f8f29f6867a7d264d1a3e9849e6ce31526ac77b3aced55f2c68"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 6824,
+      "length": 128,
+      "sha256": "3850c640d84423d0baf943e58fd8b87e5c7f95766ecaa9fa561c34293c3f6e10"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "7fe883d3975b43ff": {
+   "en": "Alex Zanardi crashed heavily at Eau Rouge in Friday practice in 1993 and spent the night in hospital; Motor Sport's report of that year says he lost control over a bump, while Formula 1's official website blames a mechanical problem on his Lotus.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
+     "offset": 9549,
+     "length": 275,
+     "sha256": "36ee5484127274dd3f3893e6676acabaef161b2881fc8c93faa3cf9a7601d4fb"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
+     "offset": 9825,
+     "length": 83,
+     "sha256": "dcc8887e85aae8d5a36338d0b2d98e966fc41d863c16a422376337442561385c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
+     "offset": 9909,
+     "length": 135,
+     "sha256": "d23d8deb0f2c1eb178ca991401247a500abc067e57f8ad0bbbe0df0062f5f3d4"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/the-best-corner-in-f1-racing-a-pictorial-history-of-eau-rouge.5v7FD8OVttEuJxr1Mw0OPc",
+     "offset": 7435,
+     "length": 142,
+     "sha256": "5021602ec93e92b42a6114c3221e3f14b3a29c4148be8e2c352e0921e36b111a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-1",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
+      "offset": 9549,
+      "length": 275,
+      "sha256": "36ee5484127274dd3f3893e6676acabaef161b2881fc8c93faa3cf9a7601d4fb"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
+      "offset": 9825,
+      "length": 83,
+      "sha256": "dcc8887e85aae8d5a36338d0b2d98e966fc41d863c16a422376337442561385c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
+      "offset": 9909,
+      "length": 135,
+      "sha256": "d23d8deb0f2c1eb178ca991401247a500abc067e57f8ad0bbbe0df0062f5f3d4"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-best-corner-in-f1-racing-a-pictorial-history-of-eau-rouge.5v7FD8OVttEuJxr1Mw0OPc",
+      "offset": 7435,
+      "length": 142,
+      "sha256": "5021602ec93e92b42a6114c3221e3f14b3a29c4148be8e2c352e0921e36b111a"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "fc57cbb12430d816": {
+   "en": "On the second lap in 1987 Philippe Streiff lost his Tyrrell and hit the barriers so hard that the engine was torn off, in a crash GrandPrix.com places at Raidillon and FormulaOneHistory.com at Eau Rouge; neither he nor teammate Jonathan Palmer, who then struck the wreck, was hurt.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
+     "offset": 830,
+     "length": 163,
+     "sha256": "232c4d605671fedb2c19f89e72d04e27ad20e9e29666135df26f6f79d9ab8118"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
+     "offset": 994,
+     "length": 108,
+     "sha256": "777e87121939441749a2de6c46ec54386bbbb45e79170e7f1e2a4dc2c6ae630c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
+     "offset": 1103,
+     "length": 96,
+     "sha256": "dea62c7c6c06f12db1b99dfc08e2efa893185526baf08afe193f00540ea93a58"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-belgian-grand-prix/",
+     "offset": 10352,
+     "length": 362,
+     "sha256": "917c7905f1e8e4cf02f1040b89610177429186ddbd41001ed071af371589e52b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-1",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
+      "offset": 830,
+      "length": 163,
+      "sha256": "232c4d605671fedb2c19f89e72d04e27ad20e9e29666135df26f6f79d9ab8118"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
+      "offset": 994,
+      "length": 108,
+      "sha256": "777e87121939441749a2de6c46ec54386bbbb45e79170e7f1e2a4dc2c6ae630c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
+      "offset": 1103,
+      "length": 96,
+      "sha256": "dea62c7c6c06f12db1b99dfc08e2efa893185526baf08afe193f00540ea93a58"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-belgian-grand-prix/",
+      "offset": 10352,
+      "length": 362,
+      "sha256": "917c7905f1e8e4cf02f1040b89610177429186ddbd41001ed071af371589e52b"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "3d75a200a86c3c99": {
+   "en": "Kevin Magnussen lost the rear of his Renault over the crest in 2016 and crashed heavily, escaping with minor injuries.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/headlines/2016/8/belgian-race-red-flagged-after-huge-magnussen-crash.html",
+     "offset": 128,
+     "length": 159,
+     "sha256": "52c8a955b03101305a522f3e1f3985087253cea67e49407ddede5837dd796fc5"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/headlines/2016/8/belgian-race-red-flagged-after-huge-magnussen-crash.html",
+     "offset": 288,
+     "length": 179,
+     "sha256": "c804f2f309ab08bec5482ae19f404bed0dcf6db6df54e55f5c91c27d4cdc5f7e"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-1",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com report written at the time; Ukrainian was ungrammatical and could read as a broken rear axle",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/headlines/2016/8/belgian-race-red-flagged-after-huge-magnussen-crash.html",
+      "offset": 128,
+      "length": 159,
+      "sha256": "52c8a955b03101305a522f3e1f3985087253cea67e49407ddede5837dd796fc5"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/headlines/2016/8/belgian-race-red-flagged-after-huge-magnussen-crash.html",
+      "offset": 288,
+      "length": 179,
+      "sha256": "c804f2f309ab08bec5482ae19f404bed0dcf6db6df54e55f5c91c27d4cdc5f7e"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "dc684998bd9d7276": {
+   "en": "In the wet of 1998, just after Speakers Corner, Coulthard slowed to let Schumacher lap him, and the unsighted Ferrari driver ran into the back of the McLaren.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.mercedesamgf1.com/news/f1-explained-how-the-spa-francorchamps-corners-got-their-names",
+     "offset": 3503,
+     "length": 152,
+     "sha256": "1a41b3ce4773038b3036cbc526472459d31ea0e30ba376c6b5f4d87c992c6cf2"
+    },
+    {
+     "url": "https://www.mercedesamgf1.com/news/f1-explained-how-the-spa-francorchamps-corners-got-their-names",
+     "offset": 3656,
+     "length": 143,
+     "sha256": "3315c5c648e5ae5fe8704bc0d498363a72e4eedf46635cac83a2ef8a3155e9d5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-1",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mercedes team history on the collision with its driver's car; Ukrainian phrasing only",
+    "evidence": [
+     {
+      "url": "https://www.mercedesamgf1.com/news/f1-explained-how-the-spa-francorchamps-corners-got-their-names",
+      "offset": 3503,
+      "length": 152,
+      "sha256": "1a41b3ce4773038b3036cbc526472459d31ea0e30ba376c6b5f4d87c992c6cf2"
+     },
+     {
+      "url": "https://www.mercedesamgf1.com/news/f1-explained-how-the-spa-francorchamps-corners-got-their-names",
+      "offset": 3656,
+      "length": 143,
+      "sha256": "3315c5c648e5ae5fe8704bc0d498363a72e4eedf46635cac83a2ef8a3155e9d5"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "1b50eae1b2d71caf": {
+   "en": "The curve was formerly part of the Stavelot corner and was later renamed for Frère.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://365daysofmotoring.com/born-on-this-day-paul-frere-racing-driver-and-journalist-from-belgium/",
+     "offset": 2405,
+     "length": 124,
+     "sha256": "20dca1e079b1d8ff3bfdc68e5c423db9a89cbd63b5bdd87db51b87e4fb98280b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-1",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "Frère's year of death rests on one source and is dropped",
+    "evidence": [
+     {
+      "url": "https://365daysofmotoring.com/born-on-this-day-paul-frere-racing-driver-and-journalist-from-belgium/",
+      "offset": 2405,
+      "length": 124,
+      "sha256": "20dca1e079b1d8ff3bfdc68e5c423db9a89cbd63b5bdd87db51b87e4fb98280b"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "36e37cef5d9340c6": {
+   "en": "Chris Bristow was killed in the 1960 race; Motor Sport's report of that year places the accident at Burnenville, while GrandPrix.com puts it at Malmedy.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1960/13/the-grand-prix-of-belgium/",
+     "offset": 19544,
+     "length": 506,
+     "sha256": "34c296cf0a21502d72b4947db918e6a23fac3e7dddfc127c2f776572cd9e4517"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1960.html",
+     "offset": 1148,
+     "length": 144,
+     "sha256": "c0fc83797a9b03315ebe393a8c47e356a45b69e0944306105b04d736047e5607"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-1",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1960/13/the-grand-prix-of-belgium/",
+      "offset": 19544,
+      "length": 506,
+      "sha256": "34c296cf0a21502d72b4947db918e6a23fac3e7dddfc127c2f776572cd9e4517"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1960.html",
+      "offset": 1148,
+      "length": 144,
+      "sha256": "c0fc83797a9b03315ebe393a8c47e356a45b69e0944306105b04d736047e5607"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "618b11060ff34484": {
+   "en": "Moments after Jochen Rindt's spins in 1966, Jackie Stewart went off at the Masta kink and was trapped in his bent cockpit, soaked in fuel; Bob Bondurant and Graham Hill spun there too.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+     "offset": 6733,
+     "length": 171,
+     "sha256": "614a356ca36f552c404068f613e81c19d2512699f441a3bd03722fbeaaa61ec7"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+     "offset": 6905,
+     "length": 79,
+     "sha256": "a8b81b0cd450e214134e061ed86211d7b72a59faba63b02c933ed1bc4a4bf9a0"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+     "offset": 6985,
+     "length": 502,
+     "sha256": "40d37e852120975e1c2bb3adf6d268a8dba4dc4115cd18bdb6c2ae084aba970a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1966.html",
+     "offset": 1295,
+     "length": 178,
+     "sha256": "6312a65ac78817a721d605d92e36c7fa2e6e7fe106a65bd2cae08e440bf9a19d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-1",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time; Ukrainian put the fuel on the cockpit and used a calque",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+      "offset": 6733,
+      "length": 171,
+      "sha256": "614a356ca36f552c404068f613e81c19d2512699f441a3bd03722fbeaaa61ec7"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+      "offset": 6905,
+      "length": 79,
+      "sha256": "a8b81b0cd450e214134e061ed86211d7b72a59faba63b02c933ed1bc4a4bf9a0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
+      "offset": 6985,
+      "length": 502,
+      "sha256": "40d37e852120975e1c2bb3adf6d268a8dba4dc4115cd18bdb6c2ae084aba970a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1966.html",
+      "offset": 1295,
+      "length": 178,
+      "sha256": "6312a65ac78817a721d605d92e36c7fa2e6e7fe106a65bd2cae08e440bf9a19d"
+     }
+    ],
+    "checker": "corners-sensitive-1",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }
