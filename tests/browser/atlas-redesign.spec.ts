@@ -1,3 +1,4 @@
+import { mainNavigation } from './main-navigation';
 import { test, expect } from '@playwright/test';
 import { editorialCopy } from '../../apps/web/src/components/editorial/copy';
 import { atlasCopy } from '../../apps/web/src/components/atlas/copy';
@@ -11,19 +12,20 @@ for (const locale of ['uk', 'en'] as const) {
     await page.goto(`/${locale}`);
     const home = page.getByTestId('atlas-home');
     await expect(home.getByRole('heading', { level: 1 })).toHaveText(editorialCopy[locale].homeTitle);
-    await expect(home.getByTestId('career-signature')).toHaveCount(0);
-    await expect(home.getByTestId('home-season-cover')).toBeVisible();
-    await expect(home.getByTestId('career-signature')).toHaveCount(0);
-    const decades = home.getByRole('navigation', { name: copy.decade });
-    await expect(decades.getByRole('button')).toHaveCount(1);
-    await decades.getByRole('button').press('Enter');
-    await expect(decades.getByRole('button')).toHaveAttribute('aria-pressed', 'true');
-    const years = home.getByRole('navigation', { name: copy.seasonLabel });
-    await expect(years.getByRole('link')).toHaveCount(2);
-    await expect(years.getByRole('link').first()).toHaveAttribute('href', `/${locale}/seasons/1950`);
+    const scale = home.getByTestId('home-season-scale'), years = scale.getByRole('slider');
+    await expect(years).toHaveAttribute('max', '1'); // the fixture holds two seasons and the scale adds none
+    await years.focus();
+    await page.keyboard.press('Home');
+    await expect(scale.locator('a[href*="/seasons/"]')).toHaveAttribute('href', `/${locale}/seasons/1950`);
+    await page.keyboard.press('ArrowRight');
+    await expect(scale.locator('a[href*="/seasons/"]')).toHaveAttribute('href', `/${locale}/seasons/1951`);
     await expect(home.locator('a[href*="/seasons/1952"]')).toHaveCount(0);
-    await home.getByLabel(copy.search, { exact: true }).fill('driver-a');
-    await home.getByRole('button', { name: copy.searchAction }).press('Enter');
+    await home.getByRole('searchbox').fill('driver-a');
+    await home.getByRole('searchbox').press('Enter');
+    await expect(page).toHaveURL(new RegExp(`/${locale}/search\\?q=driver-a$`));
+    await page.getByTestId('global-search').getByRole('link', { name: 'driver-a', exact: true }).click();
+    await expect(page).toHaveURL(new RegExp(`/${locale}/drivers/1$`));
+    await page.goto(`/${locale}/drivers?q=driver-a`);
     await expect(page).toHaveURL(new RegExp(`/${locale}/drivers\\?q=driver-a$`));
     await expect(page.getByTestId('driver-catalogue').locator('.driver-grid > a')).toHaveCount(1);
   });
@@ -31,12 +33,13 @@ for (const locale of ['uk', 'en'] as const) {
   test(`${locale}: driver index exposes page counts without inventing a total and supports empty/reset states`, async ({ page }) => {
     await page.goto(`/${locale}/drivers?q=Synthetic&page=2`);
     const catalogue = page.getByTestId('driver-catalogue');
-    await expect(catalogue).toContainText(`5 ${copy.shown}`);
-    await expect(catalogue).toContainText('101—105');
+    await expect(catalogue).toContainText(ui.catalogueStatus.replace('{page}', '2').replace('{count}', '5'));
+    await expect(catalogue).toContainText('101–105');
     await expect(catalogue).toContainText(copy.final);
-    await expect(page.getByRole('navigation', { name: ui.mainNavigation }).getByRole('link', { name: ui.driversTitle, exact: true })).toHaveAttribute('aria-current', 'page');
-    await page.getByLabel(ui.searchLabel).fill('No-such-driver');
-    await page.getByRole('button', { name: ui.search, exact: true }).click();
+    await expect((await mainNavigation(page, ui.mainNavigation)).getByRole('link', { name: ui.driversTitle, exact: true })).toHaveAttribute('aria-current', 'page');
+    await page.keyboard.press('Escape');
+    await catalogue.getByLabel(ui.searchLabel).fill('No-such-driver');
+    await catalogue.getByRole('button', { name: ui.search, exact: true }).click();
     await expect(page).toHaveURL(new RegExp(`/${locale}/drivers\\?q=No-such-driver$`));
     await expect(catalogue.getByText(ui.noMatches, { exact: true })).toBeVisible();
     await page.getByRole('link', { name: ui.resetSearch }).click();
@@ -47,9 +50,8 @@ for (const locale of ['uk', 'en'] as const) {
   test(`${locale}: career map opens actual seasonal evidence with keyboard and the dossier works without media`, async ({ page }) => {
     await page.goto(`/${locale}/drivers/1`);
     const profile = page.getByTestId('driver-showcase');
-    await expect(profile.getByTestId('career-signature')).toContainText(copy.signatureNote);
-    const disclosure = profile.locator('#driver-timeline');
-    const summary = disclosure.locator('summary');
+    const disclosure = profile.locator('#driver-timeline > details');
+    const summary = disclosure.locator(':scope > summary');
     await expect(summary).toBeVisible();
     await summary.focus();
     await expect(summary).toBeFocused();

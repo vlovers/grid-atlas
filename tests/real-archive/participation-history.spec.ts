@@ -1,7 +1,8 @@
+import { displayName } from './display-name';
 import {test,expect} from '@playwright/test';
 import {participationCopy} from '../../apps/web/src/components/participation/copy';
 const api='http://127.0.0.1:3350/api';
-type Row={year:number;related_id:string;related_name:string;races:number};
+type Row={year:number;related_id:string;related_name:string;related_common_name?:string|null;races:number};
 for(const locale of ['uk','en'] as const){
  test(`${locale}: McLaren 1988 calendar and changes agree with complete career API`,async({page,request,isMobile},info)=>{
   const matches=(await(await request.get(`${api}/constructors?q=mclaren&limit=5`)).json()).data;
@@ -11,8 +12,8 @@ for(const locale of ['uk','en'] as const){
   const timeline=page.getByTestId('constructor-lineup-timeline');await expect(timeline).toBeVisible();
   const current=rows.filter(r=>r.year===1988),previous=rows.filter(r=>r.year===1987);
   const changes=timeline.getByTestId('participation-changes');await expect(changes).toHaveAttribute('data-comparison','available');
-  for(const row of current.filter(r=>!previous.some(p=>p.related_id===r.related_id)))await expect(changes).toContainText(row.related_name);
-  for(const row of previous.filter(r=>!current.some(p=>p.related_id===r.related_id)))await expect(changes).toContainText(row.related_name);
+  for(const row of current.filter(r=>!previous.some(p=>p.related_id===r.related_id)))await expect(changes).toContainText(displayName('drivers',{name:row.related_name,common_name:row.related_common_name},locale));
+  for(const row of previous.filter(r=>!current.some(p=>p.related_id===r.related_id)))await expect(changes).toContainText(displayName('drivers',{name:row.related_name,common_name:row.related_common_name},locale));
   const headers=(await timeline.locator('thead th a').allTextContents()).map(Number);
   const visible=rows.filter(r=>headers.includes(r.year));
   await expect(timeline.locator('tbody td a')).toHaveCount(visible.length);
@@ -35,6 +36,7 @@ for(const locale of ['uk','en'] as const){
   const seasons=(await(await request.get(`${api}/drivers/${identity.id}/seasons`)).json()).data.map((r:{year:number})=>r.year).sort((a:number,b:number)=>a-b);
   const year=seasons.find((y:number,i:number)=>i>0&&!seasons.includes(y-1));expect(year).toBeTruthy();
   await page.goto(`/${locale}/drivers/${identity.id}?season=${year}`);
+  await page.locator('#driver-timeline > details > summary').press('Enter');
   const changes=page.getByTestId('driver-era-rail').getByTestId('participation-changes');
   await expect(changes).toHaveAttribute('data-comparison','gap');await expect(changes).toContainText(participationCopy[locale].gap);
   await expect(changes.locator('dl')).toHaveCount(0);

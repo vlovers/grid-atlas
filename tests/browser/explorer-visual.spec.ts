@@ -15,13 +15,12 @@ for (const locale of ['uk', 'en'] as const) {
     await expect(page.getByRole('button', { name: 'driver-b' })).toBeVisible();
   });
 
-  test(`${locale}: reduced motion removes orbit animation without hiding connections`, async ({ page }) => {
+  test(`${locale}: reduced motion hides no part of the map, and nothing moves in it`, async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto(`/${locale}/explorer/drivers/1?year=1950`);
-    // SVG class is CSS-module generated; target the orbit by its static radius.
-    const ring = page.locator('svg circle[r="114"]');
-    await expect(ring).toBeVisible();
-    expect(await ring.evaluate(el => getComputedStyle(el).animationName)).toBe('none');
+    const focus = page.locator('svg circle[r="100"]');
+    await expect(focus).toBeVisible();
+    expect(await focus.evaluate(el => getComputedStyle(el).animationName)).toBe('none');
     await expect(page.locator('svg a[href="#explorer-inspector"]')).toHaveCount(1);
   });
 }

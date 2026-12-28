@@ -1,3 +1,4 @@
+import { publishedMedia } from '../components/media/library.ts';
 import { releasePilot } from '../components/stories/release-model.ts';
 type Row = { external_id?: unknown; source_slug?: unknown; id?: unknown; year?: unknown; entity_type?: unknown; subject_id?: unknown; object_id?: unknown };
 type Read = (path: string) => Promise<Row[]>;
@@ -6,7 +7,7 @@ const limit = 100;
 /** Enumerate existing public records, including every API page. Fail closed on
  * incomplete/invalid responses instead of publishing a misleading partial map. */
 export async function sitemapPaths(read: Read): Promise<string[]> {
-  const paths = new Set(['/', '/drivers', '/constructors', '/circuits', '/seasons', '/lineage', '/sources', '/stories', '/time-machine']);
+  const paths = new Set(['/', '/drivers', '/constructors', '/circuits', '/seasons', '/races', '/sources', '/stories', '/time-machine']);
   const addId = (kind: string, id: unknown) => {
     if (typeof id !== 'string' || !/^[1-9][0-9]*$/.test(id) || Number(id) > 2147483647) throw new Error('Invalid sitemap record ID');
     paths.add(`/${kind}/${id}`);
@@ -47,7 +48,10 @@ export async function sitemapPaths(read: Read): Promise<string[]> {
   }));
   // Entrants have no catalogue API. Include those already discoverable through
   // published, verified lineage, without reading proposed or rejected claims.
-  for (const edge of await read('/api/lineage/network')) {
+  const edges = await read('/api/lineage/network');
+  if (edges.length) paths.add('/lineage'); // without a confirmed claim the page is only a notice
+  if (publishedMedia().length) paths.add('/media');
+  for (const edge of edges) {
     if (edge.entity_type === 'entrant') {
       addId('entrants', edge.subject_id);
       addId('entrants', edge.object_id);

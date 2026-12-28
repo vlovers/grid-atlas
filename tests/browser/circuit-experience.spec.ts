@@ -75,11 +75,9 @@ for (const locale of ['uk', 'en'] as const) {
 for (const locale of ['uk', 'en'] as const) {
   test(`${locale}: circuit photo archive stays honest beside historical layouts`, async ({ page }) => {
     await page.goto(`/${locale}/circuits/1`);
-    const collection = page.getByTestId('media-collection');
-    await expect(collection.locator('img')).toHaveCount(0);
-    await page.locator('a[href="#circuit-photos"]').click();
-    await collection.locator('summary').press('Enter');
-    await expect(collection.getByTestId('editorial-empty-media')).toBeVisible();
+    // Without an approved photograph there is neither an empty gallery nor a link that promises one.
+    await expect(page.locator('a[href="#circuit-photos"], #circuit-photos')).toHaveCount(0);
+    await expect(page.locator('main img')).toHaveCount(0);
     await expect(page.getByTestId('circuit-experience')).toBeVisible();
   });
 }

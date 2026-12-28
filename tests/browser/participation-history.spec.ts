@@ -8,6 +8,7 @@ for(const locale of ['uk','en'] as const){
   for(const kind of ['driver','constructor'] as const){
    const plural=kind==='driver'?'drivers':'constructors';
    await page.goto(`/${locale}/${plural}/1?season=1950`);
+   if(await page.locator('#driver-timeline').count())await page.locator('#driver-timeline > details > summary').press('Enter');
    const timeline=page.getByTestId(kind==='driver'?'driver-era-rail':'constructor-lineup-timeline');
    await expect(timeline.getByRole('heading',{level:3})).toBeVisible();
    await expect(timeline.getByTestId('participation-changes')).toHaveAttribute('data-comparison','first');
@@ -25,6 +26,7 @@ for(const locale of ['uk','en'] as const){
  });
  test(`${locale}: calendar periods and all seasons remain native disclosures`,async({page})=>{
   await page.goto(`/${locale}/drivers/1?season=1950`);
+  if(await page.locator('#driver-timeline').count())await page.locator('#driver-timeline > details > summary').press('Enter');
   const timeline=page.getByTestId('driver-era-rail');
   const all=timeline.locator('details').filter({has:page.locator('summary').filter({hasText:t.all})});
   await all.locator('summary').press('Enter');
@@ -38,6 +40,7 @@ for(const locale of ['uk','en'] as const){
   await page.setViewportSize({width:390,height:844});await page.emulateMedia({reducedMotion:'reduce',forcedColors:'active'});
   for(const [path,testId] of [['drivers/3','driver-era-rail'],['constructors/2','constructor-lineup-timeline']] as const){
    await page.goto(`/${locale}/${path}`);
+   if(await page.locator('#driver-timeline').count())await page.locator('#driver-timeline > details > summary').press('Enter');
    const timeline=page.getByTestId(testId);await expect(timeline).toContainText(t.empty);
    await expect(timeline.locator('table')).toHaveCount(0);await expect(timeline.locator('a[href*="/races/"]')).toHaveCount(0);
    await expect(page.getByTestId('media-collection')).toContainText(mediaCollectionCopy[locale].empty);

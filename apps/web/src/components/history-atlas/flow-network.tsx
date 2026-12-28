@@ -3,7 +3,6 @@ import { useEffect, useMemo, useState } from "react";
 import {
   ReactFlow,
   ReactFlowProvider,
-  Background,
   Controls,
   ControlButton,
   Handle,
@@ -44,6 +43,8 @@ function IdentityNode({ data }: NodeProps<Identity>) {
   );
 }
 const nodeTypes = { identity: IdentityNode };
+/** Room at the bottom for the zoom buttons, so they never cover a name. */
+const PADDING = { x: 0.06, top: 0.06, bottom: "66px" } as const;
 type Props = {
   graph: ExplorerGraph;
   locale: "en" | "uk";
@@ -125,9 +126,6 @@ function Canvas({ graph, locale, selected, onSelect }: Props) {
     sourceHandle: `${compact ? (e.side === "left" ? "top" : "bottom") : e.side}-source`,
     targetHandle: `${compact ? (e.side === "left" ? "bottom" : "top") : e.side === "left" ? "right" : "left"}-target`,
     type: "default",
-    animated:
-      !reduce &&
-      graph.nodes.find((n) => n.key === e.to)?.entity_id === selected,
     label: `${e.races} ${locale === 'en' ? (e.races === 1 ? 'race' : 'races') : new Intl.PluralRules('uk').select(e.races) === 'one' ? 'гонка' : new Intl.PluralRules('uk').select(e.races) === 'few' ? 'гонки' : 'гонок'}`,
     ariaLabel: `${graph.nodes.find((n) => n.key === e.from)!.name} — ${graph.nodes.find((n) => n.key === e.to)!.name}. ${recordCountLabel(e.races, locale, "races")}`,
     domAttributes: { "aria-roledescription": t.connectionNode },
@@ -135,10 +133,11 @@ function Canvas({ graph, locale, selected, onSelect }: Props) {
       stroke:
         graph.nodes.find((n) => n.key === e.to)?.entity_id === selected
           ? "var(--accent-ink)"
-          : "var(--muted)",
-      strokeWidth: 1.6,
+          : "var(--mark)",
+      // the thickness is the number of races, as in the list
+      strokeWidth: 1.5 + (e.races / Math.max(1, ...graph.edges.map((x) => x.races))) * 5,
     },
-    labelStyle: { fill: "var(--ink)", fontSize: 14 },
+    labelStyle: { fill: "var(--ink)", fontSize: 15 },
     labelBgStyle: { fill: "var(--surface)", fillOpacity: 1 },
     labelBgPadding: [7, 5] as [number, number],
     focusable: false,
@@ -146,7 +145,7 @@ function Canvas({ graph, locale, selected, onSelect }: Props) {
   }));
   useEffect(() => {
     void flow.fitView({
-      padding: 0.13,
+      padding: PADDING,
       duration: reduce ? 0 : 250,
       maxZoom: 1,
     });
@@ -157,7 +156,7 @@ function Canvas({ graph, locale, selected, onSelect }: Props) {
   }
   return (
     <>
-      <div className={styles.mapToolbar}>
+      {graph.edges.length > size && <div className={styles.mapToolbar}>
         <span>
           {t.window} {page + 1} /{" "}
           {Math.max(1, Math.ceil(graph.edges.length / size))}
@@ -177,9 +176,8 @@ function Canvas({ graph, locale, selected, onSelect }: Props) {
           >
             →
           </button>
-          <a href="#atlas-connections">{t.list} ↓</a>
         </div>
-      </div>
+      </div>}
       <div
         className={styles.canvas}
         data-testid="atlas-canvas"
@@ -191,9 +189,8 @@ function Canvas({ graph, locale, selected, onSelect }: Props) {
           nodes={nodes}
           edges={edges}
           nodeTypes={nodeTypes}
-          colorMode="dark"
           fitView
-          fitViewOptions={{ padding: 0.13, maxZoom: 1 }}
+          fitViewOptions={{ padding: PADDING, maxZoom: 1 }}
           minZoom={0.2}
           maxZoom={2}
           nodesDraggable={false}
@@ -219,11 +216,11 @@ function Canvas({ graph, locale, selected, onSelect }: Props) {
             "controls.fitView.ariaLabel": t.fit,
           }}
         >
-          <Background color="var(--line)" gap={28} size={1} />
           <Controls
             showInteractive={false}
+            orientation="horizontal"
             fitViewOptions={{
-              padding: 0.13,
+              padding: PADDING,
               duration: reduce ? 0 : 250,
               maxZoom: 1,
             }}
@@ -233,7 +230,7 @@ function Canvas({ graph, locale, selected, onSelect }: Props) {
               aria-label={t.reset}
               onClick={() =>
                 flow.fitView({
-                  padding: 0.13,
+                  padding: PADDING,
                   duration: reduce ? 0 : 250,
                   maxZoom: 1,
                 })
@@ -244,7 +241,7 @@ function Canvas({ graph, locale, selected, onSelect }: Props) {
           </Controls>
         </ReactFlow>
       </div>
-      <p id="atlas-map-help" className={styles.help}>
+      <p id="atlas-map-help" className={styles.srOnly}>
         {t.help}
       </p>
     </>

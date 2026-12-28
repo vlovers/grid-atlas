@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ED = ROOT / "apps/web/src/components/editorial"
-SOURCE = (ED / "circuit-extra-stories.tsx").read_text(encoding="utf-8")
+SOURCE = (ED / "circuit-narrative.tsx").read_text(encoding="utf-8")
 PAGE = (ED / "circuit-production-page.tsx").read_text(encoding="utf-8")
 
 class CircuitReadingJourneysTests(unittest.TestCase):
@@ -30,7 +30,7 @@ class CircuitReadingJourneysTests(unittest.TestCase):
         self.assertIn("CircuitMoments", PAGE)
         self.assertIn("circuit-narrative", PAGE)
         self.assertIn("getOptionalPublishedCircuitArticle(id, lang)", PAGE)
-        self.assertIn("publishedArticle && <CircuitReviewedArticle", PAGE)
+        self.assertIn("{publishedArticle ? <CircuitReviewedArticle article={publishedArticle}", PAGE)
         self.assertIn("href={`/races/${race.race_id}`}", PAGE)
         self.assertIn("href={`/drivers/${winner.driver_id}`}", PAGE)
         helper = (ED / "circuit-public-moments.ts").read_text(encoding="utf-8")
@@ -67,8 +67,11 @@ class CircuitReadingJourneysTests(unittest.TestCase):
                 self.assertTrue(corner["source"].startswith("https://"))
         # Preserve all bilingual research without restoring the old AI-only
         # fallback whose own disclosure says independent approval is pending.
-        self.assertNotIn("CircuitCornerGuide", PAGE)
-        self.assertNotIn("legacyNamedCircuitIds", PAGE)
+        # One template serves every circuit now, so the gate itself is asserted: no guide for the
+        # reviewed cohort and none next to the checked corner reference.
+        self.assertIn("const cornerGuide = !cornerBundle && !cohort && (legacyNamedCircuitIds.includes(", PAGE)
+        self.assertEqual(PAGE.count("<CircuitCornerGuide"), 1)
+        self.assertIn("{cornerGuide && <section id=\"circuit-corner-names\"", PAGE)
 
     def test_archive_only_stories_are_not_mislabeled_corner_history(self):
         renderer = (ED / "circuit-corner-guide.tsx").read_text(encoding="utf-8")
@@ -97,7 +100,10 @@ class CircuitReadingJourneysTests(unittest.TestCase):
     def test_year_extraction_does_not_invent_race_ids(self):
         years = [int(match.group(0)) for match in re.finditer(r"\b(?:19|20)\d{2}\b", "1973–1975")]
         self.assertEqual(years, [1973, 1975])
-        self.assertIn("return year ? Number(year[0]) : null", SOURCE)
+        # A range such as this one is not a race identifier: only a single full year is.
+        helper = (ED / "circuit-public-moments.ts").read_text(encoding="utf-8")
+        self.assertIn("return /^\\d{4}$/.test(label) ? Number(label) : null", helper)
+        self.assertIn("parseSingleCircuitYear(", SOURCE)
 
 if __name__ == "__main__":
     unittest.main()

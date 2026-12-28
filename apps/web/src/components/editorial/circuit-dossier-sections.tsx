@@ -6,6 +6,8 @@ type Locale = 'en' | 'uk';
 const ORDER = ['origins', 'formula1_history', 'defining_moment', 'legacy_present_day', 'historical_fact'];
 export const hasPublishedCircuitDossier = (circuitId: string) => isCircuitEditionApproved(circuitId) &&
   Boolean(circuitDossiers[circuitId]?.sections.length || circuitDossiers[circuitId]?.layout_timeline.length);
+/** The dossier only when its automated edition is approved and has text; the same boundary for every caller. */
+export const circuitDossier = (circuitId: string) => hasPublishedCircuitDossier(circuitId) ? circuitDossiers[circuitId] : undefined;
 const kindLabel: Record<string, { en: string; uk: string }> = {
   origins: { en: 'Origins', uk: 'Витоки' }, formula1_history: { en: 'In Formula 1', uk: 'У Формулі 1' },
   defining_moment: { en: 'Defining moment', uk: 'Визначальна подія' }, legacy_present_day: { en: 'Today', uk: 'Сьогодні' },

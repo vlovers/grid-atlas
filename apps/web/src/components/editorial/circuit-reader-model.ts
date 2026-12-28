@@ -1,9 +1,9 @@
 import type { CircuitLayout, CircuitTechnicalEvent } from '../circuit-experience';
 
 export type CircuitRaceRecord = {
-  race_id: string; season_year: number; round: number; race_date: string | null; race_name: string;
+  race_id: string; season_year: number; round: number; race_date: string | null; race_name: string; /** the name of that year's programme, when the page shows a shorter one */ official_name?: string;
   recorded_drivers: number; recorded_constructors: number; winner_entries: number;
-  winners: { driver_id: string; driver_name: string; constructor_id: string; constructor_name: string }[];
+  winners: { driver_id: string; driver_name: string; constructor_id: string; constructor_name: string; driver_common_name?: string | null; constructor_common_name?: string | null }[];
   result_entries?: number; pole_flags_recorded?: number; fastest_lap_flags_recorded?: number;
   pole_sitters?: CircuitRaceRecord['winners']; fastest_lap_drivers?: CircuitRaceRecord['winners'];
   classification_sources?: { source_locator: string; content_hash: string; release_tag: string; release_sha256: string }[];

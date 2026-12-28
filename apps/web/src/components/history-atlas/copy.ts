@@ -1,6 +1,6 @@
 const en = {
   title: "History Atlas",
-  kicker: "FOLLOW THE RECORDS / FIND THE CONNECTIONS",
+  kicker: "Follow the records, find the connections",
   intro:
     "Follow a driver through their teams, or meet the drivers behind a constructor. Choose a season and open the races that connect them.",
   search: "Find your starting point",
@@ -87,7 +87,7 @@ const en = {
 };
 const uk: Record<keyof typeof en, string> = {
   title: "Атлас історії",
-  kicker: "ПРОСТЕЖТЕ ЗАПИСИ / ВІДКРИЙТЕ ЗВ’ЯЗКИ",
+  kicker: "Простежте записи, відкрийте зв’язки",
   intro:
     "Дослідіть команди пілота або познайомтеся з пілотами конструктора. Оберіть сезон і відкрийте гонки, що їх пов’язують.",
   search: "Знайдіть початок подорожі",

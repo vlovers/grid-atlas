@@ -2,20 +2,18 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
-const graph = readFileSync('apps/web/src/components/editorial/record-graphic.module.css', 'utf8');
-const graphComponent = readFileSync('apps/web/src/components/editorial/record-graphic.tsx', 'utf8');
+const chart = readFileSync('apps/web/src/components/driver/career.tsx', 'utf8');
+const tokens = readFileSync('apps/web/src/app/styles.css', 'utf8') + readFileSync('apps/web/src/app/tokens.css', 'utf8');
 const mediaCss = readFileSync('apps/web/src/components/media/media.module.css', 'utf8');
 const gallery = readFileSync('apps/web/src/components/media/collection.module.css', 'utf8');
 const publication = JSON.parse(readFileSync('apps/web/src/components/media/publication.json', 'utf8'));
 
 test('data graphic keeps source-driven chart and accessible label with progressive motion', () => {
-  assert.match(graphComponent, /sorted\.map\(row =>/);
-  assert.match(graphComponent, /aria-label=\{label\}/);
-  assert.match(graphComponent, /<desc>/);
-  assert.match(graph, /@keyframes record-bar-reveal/);
-  assert.match(graph, /transform-origin: center bottom/);
-  assert.match(graph, /prefers-reduced-motion: reduce/);
-  assert.match(graph, /animation: none/);
+  assert.match(chart, /list\.map\(\(x, k\) =>/, 'one mark for each recorded start');
+  assert.match(chart, /<input type="range"/, 'the chart is read with the keyboard');
+  assert.match(chart, /aria-valuetext=/);
+  assert.match(chart, /aria-live="polite"/);
+  assert.match(tokens, /prefers-reduced-motion: ?reduce/);
 });
 
 test('empty imagery stays compact and no unapproved asset is published', () => {

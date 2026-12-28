@@ -59,15 +59,16 @@ test('batch keeps existing public summaries while expanded research still requir
   assert.match(biography, /allowExpandedEdition && isCircuitEditionApproved\(circuitId\)/);
   assert.equal((page.match(/allowExpandedEdition=\{false\}/g) ?? []).length, 2, 'both legacy summary renderers must deny static edition approval in the batch');
   assert.match(page, /temporarily unavailable/);
-  assert.match(page, /pinned F1DB release/);
+  // The page names the F1DB releases its records come from instead of one fixed sentence.
+  assert.match(page, /data-testid="circuit-source-release"[\s\S]*imported F1DB releases: \$\{recordReleases/);
 });
 
 test('circuit page keeps a source-backed archive journey without resurrecting unreviewed content', () => {
   const page = source('apps/web/src/components/editorial/circuit-production-page.tsx');
-  const journey = source('apps/web/src/components/editorial/circuit-reading-journey.tsx');
+  const winners = source('apps/web/src/components/circuit/winners.tsx');
   assert.match(page, /circuitReadingModel\(history, layouts, technicalEvents/);
-  assert.match(page, /<CircuitReadingJourney model=\{reading\}/);
-  assert.match(journey, /id="circuit-race-journey"/);
-  assert.match(journey, /href=\{`\/races\/\$\{race\.race_id\}`\}/);
-  assert.doesNotMatch(journey, /circuit-candidates|circuit-next20-stories|circuit-visual-intake/);
+  assert.match(page, /<RepeatWinners model=\{reading\}/);
+  assert.match(page, /data-testid="circuit-history-table"/);
+  assert.match(page, /\/races\/\$\{/);
+  assert.doesNotMatch(page + winners, /circuit-candidates|circuit-next20-stories|circuit-visual-intake/);
 });

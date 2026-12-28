@@ -53,13 +53,13 @@ export function EvidencePreviewPanel({
             <ol>
               {data.races.map((race) => (
                 <li key={race.race_id}>
-                  <span>{String(race.round).padStart(2, "0")}</span>
+                  <span>{race.round}</span>
                   <a href={`/${locale}/races/${race.race_id}`}>
-                    {race.official_name} ↗
+                    {race.official_name}
                   </a>
-                  <small>
+                  {race.result_entries > 1 && <small>
                     {recordCountLabel(race.result_entries, locale, "entries")}
-                  </small>
+                  </small>}
                 </li>
               ))}
             </ol>

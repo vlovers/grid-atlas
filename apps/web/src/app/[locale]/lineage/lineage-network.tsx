@@ -144,12 +144,12 @@ const relationStyles: Record<string, { dash: string; label: string }> = {
          return <g key={key} onClick={() => setSelected(key)} role="button" tabIndex={0} onKeyDown={event => { if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); setSelected(key); } }} aria-label={`${edge.subject_name} → ${edge.object_name}, ${relationLabels[edge.relation_type] ?? edge.relation_type}`} style={{ cursor: 'pointer' }}>
            <line x1={startX} y1={startY} x2={endX} y2={endY} stroke="currentColor" strokeDasharray={relationStyles[edge.relation_type]?.dash || undefined} strokeWidth={selected === key ? 3 : 1.5} opacity={muted ? 0.12 : selected && selected !== key ? 0.25 : 0.65} markerEnd="url(#lineage-arrowhead)" />
            <circle cx={(startX+endX)/2} cy={(startY+endY)/2} r="16" fill="var(--background, #141b22)" stroke="currentColor" />
-           <text x={(startX+endX)/2} y={(startY+endY)/2+4} fontSize="11" textAnchor="middle" fill="currentColor">{edge.effective_year ?? '?'}</text>
+           <text x={(startX+endX)/2} y={(startY+endY)/2+4} fontSize="13" textAnchor="middle" fill="currentColor">{edge.effective_year ?? '?'}</text>
          </g>;
        })}
        {graph.nodes.map(node => <g key={node.key} opacity={focusedTeam === 'all' || focusedKeys.has(node.key) ? 1 : 0.22}>
-         <rect x={node.x} y={node.y} width={NODE_W} height={NODE_H} rx="10" fill="var(--background, #141b22)" stroke="currentColor" opacity=".95" />
-         <text x={node.x+10} y={node.y+19} fontSize="11" fill="currentColor" opacity=".7">{node.kind === 'constructor' ? t('constructor') : t('entrant')}</text>
+         <rect x={node.x} y={node.y} width={NODE_W} height={NODE_H} fill="var(--background, #141b22)" stroke="currentColor" opacity=".95" />
+         <text x={node.x+10} y={node.y+19} fontSize="13" fill="currentColor" opacity=".7">{node.kind === 'constructor' ? t('constructor') : t('entrant')}</text>
          <text x={node.x+10} y={node.y+39} fontSize="14" fontWeight="600" fill="currentColor">{node.name.length > 23 ? node.name.slice(0,22) + '…' : node.name}</text>
        </g>)}
      </svg>

@@ -26,7 +26,9 @@ for (const locale of ['en', 'uk'] as const) {
           expect(response?.status()).toBe(200);
           if (cycle === 1) {
             const html = await response!.text();
-            expect(html).toContain('<option value="2" selected="">');
+            // The reader opens on the latest recorded race, so the year and its layout always belong together.
+            expect(html).toContain('<option value="1" selected="">');
+            expect(html).toContain('<option value="1950" selected="">');
             const serverIds = [...html.matchAll(/<linearGradient id="([^"]+)"/g)].map(match => match[1]);
             expect(serverIds).toHaveLength(0);
             expect(html).not.toContain('data-testid="archive-plate"');
@@ -37,6 +39,8 @@ for (const locale of ['en', 'uk'] as const) {
           await expect(page.locator('main h1')).toHaveText('100%_ Test Circuit');
           const select = page.getByTestId('circuit-layout-select');
           // Verify hydration completed through a state change, not only static SSR visibility.
+          await expectCircuitValue(select, '1');
+          await chooseCircuitOption(select, '2');
           await expectCircuitValue(select, '2');
           await chooseCircuitOption(select, '1');
           await expect(page.getByTestId('circuit-layout-facts')).toContainText('5.123');
@@ -45,10 +49,14 @@ for (const locale of ['en', 'uk'] as const) {
           await expect(page.locator('main h1')).toHaveText('Synthetic shared-car race');
           await page.locator(`main a[href="/${locale}/circuits/1"]`).first().click();
           await expect(page).toHaveURL(`/${locale}/circuits/1`);
+          await expectCircuitValue(select, '1');
+          await chooseCircuitOption(select, '2');
           await expectCircuitValue(select, '2');
           await chooseCircuitOption(select, '1');
           await expect(page.getByTestId('circuit-layout-facts')).toContainText('5.123');
           expect((await page.reload())?.status()).toBe(200);
+          await expectCircuitValue(select, '1');
+          await chooseCircuitOption(select, '2');
           await expectCircuitValue(select, '2');
           await chooseCircuitOption(select, '1');
           await expect(page.getByTestId('circuit-layout-facts')).toContainText('5.123');

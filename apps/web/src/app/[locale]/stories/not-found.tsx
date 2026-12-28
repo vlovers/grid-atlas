@@ -1,5 +1,7 @@
 import { getLocale } from 'next-intl/server';
+import { Go, kit } from '@/components/kit';
+import tools from '@/components/kit/tools.module.css';
 export default async function MissingStory() {
-  const locale = (await getLocale()) === 'en' ? 'en' : 'uk';
-  return <section className="page"><h1>{locale === 'uk' ? 'Історію не знайдено' : 'Story not found'}</h1><a href={`/${locale}/stories`}>{locale === 'uk' ? 'До історій пілотів' : 'Back to driver stories'}</a></section>;
+  const uk = await getLocale() !== 'en';
+  return <section className={kit.page}><header className={tools.top}><div><h1 className={kit.h1}>{uk ? 'Історію не знайдено' : 'Story not found'}</h1><p style={{ marginTop: 18 }}><Go href="/stories">{uk ? 'Усі історії' : 'All stories'}</Go></p></div></header></section>;
 }

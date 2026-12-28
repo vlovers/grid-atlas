@@ -20,7 +20,7 @@ for (const locale of ['uk', 'en'] as const) {
     await expect(inspector.getByRole('heading')).toContainText('alpha');
     await expect(inspector.getByRole('heading', { level: 2 })).toBeVisible();
     await expect(inspector.locator('p').filter({ hasText: /1950/ }).first()).toBeVisible();
-    await expect(inspector.getByText('1', { exact: true })).toHaveCount(3);
+    await expect(inspector.getByRole('definition')).toHaveText(['1', '1', '1']);
     await expect(page.getByRole('button', { name: 'alpha' })).toHaveAttribute('aria-pressed', 'true');
     const profile = inspector.getByRole('link', {
       name: locale === 'uk' ? /Відкрити профіль конструктора/ : /Open constructor profile/,

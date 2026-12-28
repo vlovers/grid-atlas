@@ -3,31 +3,29 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
 const home = readFileSync('apps/web/src/app/[locale]/page.tsx', 'utf8');
-const css = readFileSync('apps/web/src/app/[locale]/home.module.css', 'utf8');
+const scale = readFileSync('apps/web/src/components/home/scale-data.ts', 'utf8');
+const map = readFileSync('apps/web/src/components/home/circuit-map.tsx', 'utf8');
+const css = readFileSync('apps/web/src/components/home/home.module.css', 'utf8');
+const outline = readFileSync('apps/web/src/components/kit/outline.tsx', 'utf8');
 const manifest = JSON.parse(readFileSync('apps/web/src/components/circuit-layout-manifest.json', 'utf8'));
 
 test('home circuit illustrations require the exact archived layout identities', () => {
-  assert.match(home, /getData<\{ external_layout_id: string; effective: boolean \}>/);
-  assert.match(home, /\/api\/circuits\/\$\{circuit\.id\}\/layouts/);
-  assert.match(home, /selectCircuitCoverArtwork\(layouts\)/);
-  assert.match(home, /circuitArtworks\[index\] &&/);
-  assert.doesNotMatch(home, /circuitArtworks\[index\] \?\?/);
+  // A line is drawn only for a layout id the archive reports, and only when the rights registry holds that file.
+  assert.match(outline, /layout && CIRCUIT_ARTWORK\.has\(layout\) \? .* : null/);
+  assert.match(home, /outlinePath\(c\.last_layout\?\.id\) \? c\.last_layout!\.id : null/);
+  assert.match(scale, /Boolean\(id && outlinePath\(id\)\)/);
+  assert.match(home, /<Outline layout=\{x\.race\.external_layout_id\}/);
+  assert.match(map, /current\.layout && paths\[current\.layout\] &&/);
+  assert.doesNotMatch(home + map, /circuit-outline-paths\.json/);
 });
 
-test('home imagery preserves author license and bilingual exact layout labels', () => {
+test('home imagery preserves author license and readable circuit names', () => {
   // Author, licence and changes come from the one shared attribution (tests/circuit-outline-rights.test.mjs).
-  assert.match(home, /<CircuitOutlineCredit source=\{circuitArtworks\[index\]\.source_url\}/);
-  assert.match(home, /<article className=\{styles\.circuit\}/);
-  assert.ok(home.includes('<h3><a href={path(`/circuits/${circuit.id}`)}>{circuit.name}</a></h3>'));
-  assert.ok(home.includes('<span className={styles.readLink} aria-hidden="true">{s.circuitLink} ↗</span>'));
-  assert.equal((home.match(/href=\{path\(`\/circuits\/\$\{circuit\.id\}`\)\}/g) ?? []).length, 1);
-  assert.match(css, /\.circuit a:focus-visible/);
-  assert.match(home, /circuitArtworks\[index\]\.layout_id/);
-  assert.match(home, /Контур конфігурації/);
-  assert.match(home, /Historical layout/);
-  assert.match(css, /\.circuitPreview img/);
-  assert.match(css, /object-fit: contain/);
-  assert.match(css, /background: #11161c/);
-  assert.match(css, /@media \(forced-colors: active\)/);
+  assert.match(outline, /<CircuitOutlineCredit source=\{first\.source_url\}/);
+  assert.match(home, /<OutlineCredit layouts=/);
+  assert.match(map, /href=\{`\/circuits\/\$\{current\.id\}`\}>\{current\.name\}/);
+  assert.match(map, /<label>[\s\S]*<select/, 'every circuit can be chosen without pointing at the map');
+  assert.match(map, /Natural Earth/);
+  assert.match(css, /fill: var\(--ink\)/, 'the map follows the theme');
   assert.ok(manifest.length >= 150, 'Expected pinned historical circuit outlines');
 });

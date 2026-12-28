@@ -277,19 +277,16 @@ test('long reads do not repeat entire phrases from one chapter in another', () =
 });
 
 test('long-form narrative appears before the reference-heavy panels on all editorial pages', () => {
-  const storyStart = detail.indexOf('aria-labelledby="research-chapters"');
-  const resultsPanel = detail.indexOf('aria-labelledby="story-races"');
+  const storyStart = detail.indexOf('<section id="research-chapters"');
+  const resultsPanel = detail.indexOf('<Section id="story-races"');
   assert.ok(storyStart > 0 && storyStart < resultsPanel, 'Full narrative must precede race-reference sections');
   assert.ok(!detail.includes('slug in editorialStoryContext'), 'Do not restate the story in an extra summary panel');
   assert.ok(!detail.includes('aria-labelledby="story-milestones"'), 'Do not replay the story in a second four-act timeline');
   assert.ok(detail.indexOf('href="#research-chapters"') < storyStart);
-  assert.ok(detail.includes('href="#story-races"'));
-  assert.equal(detail.split('aria-labelledby="research-chapters"').length - 1, 1);
+  assert.ok(detail.includes("{ id: 'story-races', label:"), 'the results are one step away in the section navigation');
+  assert.equal(detail.split('<section id="research-chapters"').length - 1, 1);
   assert.ok(detail.includes('index: isAiReviewedStory(slug)'), 'unapproved draft must stay noindexed');
-  const styles = read(directory + 'release.module.css');
-  assert.ok(styles.includes('.editorialReadingPaths'));
-  assert.ok(styles.includes('.editorialReadingPrimary'));
-  assert.ok(styles.includes('@media(max-width:560px)'));
+  assert.ok(read(directory + 'story.module.css').includes('@media (max-width: 700px)'));
 });
 
 test('reader questions render as twenty complete bilingual question-and-answer pairs', () => {
@@ -317,7 +314,7 @@ test('article chapters do not inject generic reflections after every scene', () 
 });
 
 test('story pages prioritise racing narratives over generic life lessons and editor-only queues', () => {
-  assert.ok(detail.includes('aria-labelledby="research-chapters"'));
+  assert.ok(detail.includes('<section id="research-chapters"'));
   assert.ok(detail.includes('aria-labelledby="reader-questions"'));
   assert.ok(detail.includes('id="preview-status"'), 'Draft provenance remains accessible in a disclosure');
   assert.ok(detail.includes('index: isAiReviewedStory(slug)'), 'unapproved drafts must remain noindexed');
@@ -327,7 +324,7 @@ test('story pages prioritise racing narratives over generic life lessons and edi
   ]) {
     assert.ok(!detail.includes(hidden), hidden + ' must not interrupt the reader');
   }
-  assert.ok(detail.indexOf('aria-labelledby="research-chapters"') < detail.indexOf('aria-labelledby="reader-questions"'));
+  assert.ok(detail.indexOf('<section id="research-chapters"') < detail.indexOf('aria-labelledby="reader-questions"'));
 });
 
 test('bilingual editorial reader keeps the runtime export used by the route', () => {
@@ -424,19 +421,17 @@ test('ten released EN/UK editions match actual complete chapter, title and lead 
   }
 });
 
-test('all ten stories have original art direction and accessible illustrated reading', () => {
-  const art = read(directory + 'editorial-visuals.ts');
-  const hub = read('apps/web/src/app/[locale]/stories/page.tsx');
-  const css = read(directory + 'release.module.css');
-  for (const slug of slugs) {
-    assert.ok(art.includes("'" + slug + "': {"), slug + ' needs its own visual direction');
-  }
+test('all ten stories are illustrated by approved photographs or the licensed circuit outline, never by invented scenes', () => {
+  const art = read(directory + 'editorial-visuals.ts'), story = read(directory + 'story-art.ts'), css = read(directory + 'story.module.css');
+  for (const slug of slugs) assert.ok(art.includes("'" + slug + "': {"), slug + ' needs its own caption');
   assert.ok(detail.includes('visual?.motif[locale]'), 'feature hero needs a bilingual visual caption');
-  assert.ok(detail.includes('className={styles.editorialSceneFigure}'), 'long-form needs original chapter artwork');
-  assert.ok(detail.includes('not a historical photograph or circuit map'), 'art cannot masquerade as real racing history');
-  assert.ok(hub.includes('styles.editorialFeatureCard'), 'all ten catalogue cards use the feature art system');
-  assert.ok(hub.includes('styles.editorialFeatureArt'));
-  assert.ok(css.includes('@media(prefers-reduced-motion:reduce)'), 'motion preferences must be respected');
-  assert.ok(css.includes('@media(max-width:760px)'), 'mobile layout must exist');
+  for (const page of [hub, detail]) {
+    assert.ok(page.includes('storyArt('), 'both pages take pictures from the one source');
+    assert.ok(page.includes('<OutlineCredit layouts='), 'the author of the outlines is named');
+    assert.ok(!page.includes('MotorsportArt'));
+  }
+  assert.ok(story.includes('mediaFor('), 'photographs pass the media registry');
+  assert.ok(story.includes('external_layout_id'), 'the outline is that of the recorded race');
+  assert.ok(css.includes('@media (max-width: 700px)'), 'mobile layout must exist');
   assert.ok(!art.includes('https://'), 'art direction must not embed externally sourced unlicensed imagery');
 });

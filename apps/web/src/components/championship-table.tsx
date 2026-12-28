@@ -6,6 +6,7 @@ export type ChampionshipRow = {
   year?: number;
   entity_id?: string;
   entity_name?: string;
+  entity_common_name?: string | null;
   position_display_order: number;
   position_number: number | null;
   position_text: string;

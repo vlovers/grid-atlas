@@ -1,7 +1,7 @@
 const en = {
   edition: 'THE RACING ARCHIVE', volume: 'Volume 01 / People, machines, places',
-  cover: 'THE COVER STORY', homeTitle: 'History, at full speed.',
-  homeLead: 'Meet the drivers, discover the cars and revisit the races that shaped Formula 1.',
+  cover: 'THE COVER STORY', homeTitle: 'All of Formula 1 history, race by race',
+  homeLead: 'Grid Atlas is an independent encyclopedia in Ukrainian and English: results, stories and sources in one place.',
   coverLead: 'A career told through the races. Follow the archive from a first appearance to the moments that endure.',
   openDossier: 'Open the dossier', explore: 'Explore the archive', contents: 'In this edition',
   people: '01 / THE PEOPLE', peopleTitle: 'Names that stay with us.',
@@ -30,8 +30,8 @@ const en = {
 type Copy = { [K in keyof typeof en]: string };
 const uk: Copy = {
   edition: 'ГОНОЧНИЙ АРХІВ', volume: 'Том 01 / Люди, машини, місця',
-  cover: 'НА ОБКЛАДИНЦІ', homeTitle: 'Історія на повній швидкості.',
-  homeLead: 'Познайомтеся з пілотами, дослідіть боліди й поверніться до гонок, що творили історію Формули-1.',
+  cover: 'НА ОБКЛАДИНЦІ', homeTitle: 'Уся історія Формули-1, гонка за гонкою',
+  homeLead: 'Grid Atlas – незалежна енциклопедія українською та англійською: результати, історії та джерела в одному місці.',
   coverLead: 'Кар’єра крізь гонки. Від першої зафіксованої участі до моментів, що залишаються в пам’яті — за свідченнями архіву.',
   openDossier: 'Відкрити досьє', explore: 'Дослідити архів', contents: 'У цьому випуску',
   people: '01 / ЛЮДИ', peopleTitle: 'Імена, що залишаються з нами.',

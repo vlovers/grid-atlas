@@ -1,0 +1,52 @@
+.cover { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 56px; align-items: center; }
+.cover[data-plain] { grid-template-columns: minmax(0, 1fr); }
+.outline { width: 100%; height: clamp(260px, 44vh, 420px); }
+.cover figure { margin: 0; min-width: 0; }
+.story { display: grid; grid-template-columns: minmax(0, 40em) minmax(0, 1fr); gap: 0 clamp(36px, 6vw, 96px); padding-top: 52px; outline: none; scroll-margin-top: 20px; }
+.story > h2 { grid-column: 1 / -1; font: 700 clamp(28px, 2.9vw, 42px)/1.12 var(--font-display); letter-spacing: -.035em; word-spacing: .05em; max-width: 24em; margin: 0 0 24px; text-wrap: balance; }
+.story article { padding-bottom: 30px; }
+.story article h3 { font: 700 clamp(22px, 2vw, 27px)/1.2 var(--font-display); letter-spacing: -.025em; margin: 0 0 8px; }
+.story article p { margin: 0 0 12px; font-size: 18.5px; line-height: 1.66; }
+.story article p a { text-decoration: underline; text-decoration-color: var(--accent-ink); text-underline-offset: .2em; }
+.story article p.cite { font-size: 14px; line-height: 1.45; color: var(--muted); }
+.story article p.cite a { text-decoration-color: var(--line); }
+.inline { margin: 4px 0 30px; }
+.aside > div { position: sticky; top: 24px; display: grid; gap: 28px; }
+.aside h3 { font: 700 21px/1.25 var(--font-display); letter-spacing: -.02em; margin: 0 0 6px; }
+.aside ul { list-style: none; margin: 0; padding: 0; }
+.aside li a { display: block; padding: 6px 0; font-size: 17px; line-height: 1.35; font-weight: 500; }
+.aside li a:hover { color: var(--accent-ink); }
+.whatIf { background: var(--surface); padding: 22px 26px 24px; }
+.whatIf p { margin: 4px 0 0; font-size: 16px; line-height: 1.5; color: var(--muted); }
+.whatIf label { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0 12px; margin-top: 14px; font-weight: 600; }
+.whatIf output { font: 700 24px/1 var(--font-display); letter-spacing: -.03em; }
+.whatIf input { grid-column: 1 / -1; width: 100%; height: 44px; margin: 0; padding: 0; border: 0; background: none; accent-color: var(--accent); }
+.whatIf [role=status] { margin-top: 10px; }
+.whatIf strong { font: 700 25px/1.2 var(--font-display); letter-spacing: -.03em; }
+.bar { width: 34%; }
+.bar i { display: flex; align-items: center; gap: 10px; font-style: normal; font-size: 15px; white-space: nowrap; }
+.bar i::before { content: ''; height: 4px; flex: none; width: calc(var(--d) * 62%); background: var(--ink); }
+[data-win] .bar i::before { background: var(--accent-ink); }
+[data-out] .bar i::before { background: var(--mark); }
+.bar span { color: var(--muted); }
+.teams { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px 32px; list-style: none; margin: 0; padding: 0; }
+.teams h3 { font: 700 20px/1.25 var(--font-display); letter-spacing: -.02em; margin: 0 0 4px; }
+.teams ul { list-style: none; margin: 0; padding: 0; }
+.teams li li { display: grid; grid-template-columns: 34px 1fr; font-size: 16px; line-height: 1.4; padding: 3px 0; }
+.teams a:hover { color: var(--accent-ink); }
+.near { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px 40px; list-style: none; margin: 0; padding: 0; }
+.near a { display: block; font: 700 clamp(20px, 1.7vw, 25px)/1.22 var(--font-display); letter-spacing: -.025em; }
+.near span { display: block; font: 400 16px/1.5 var(--font-sans); letter-spacing: 0; color: var(--muted); }
+.near a:hover { color: var(--accent-ink); }
+@media (max-width: 1100px) { .story { display: block; } .aside > div { position: static; margin: 0 0 26px; } .aside { display: contents; } }
+@media (max-width: 700px) {
+  .nearby { display: none; }
+  .cover { display: flex; flex-direction: column-reverse; align-items: stretch; gap: 8px; }
+  .outline { height: 190px; }
+  .story { padding-top: 36px; }
+  .story > h2 { margin-bottom: 16px; }
+  .story article { padding-bottom: 22px; }
+  .story article p { font-size: 18px; }
+  .whatIf { margin-inline: calc(-1 * var(--gutter)); padding: 18px var(--gutter) 20px; }
+  .bar { width: 38%; } .bar span { display: none; }
+}

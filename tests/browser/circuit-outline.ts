@@ -15,8 +15,12 @@ export async function expectConfirmedOutlinesOnly(page: Page, selectedLayout: st
     expect(Object.hasOwn(rights.files, id), `unconfirmed image ${src}`).toBe(true);
     expect(credit, src).toMatch(/Jules Roy.*F1DB.*CC BY 4\.0.*Grid Atlas/);
   }
-  const visual = page.getByTestId('circuit-track-visual').locator('img');
-  if (selectedLayout) await expect(visual).toHaveAttribute('src', `/circuit-layouts/${selectedLayout}.svg`);
+  // V2.1 draws the same confirmed files inline, so that the line follows the theme; the page then carries their one shared credit.
+  const drawn = await page.locator('main [data-outline]').evaluateAll(nodes => nodes.map(node => node.getAttribute('data-outline') ?? ''));
+  for (const id of drawn) expect(Object.hasOwn(rights.files, id), `unconfirmed outline ${id}`).toBe(true);
+  if (drawn.length) await expect(page.locator('main').getByText(/Jules Roy/).first()).toBeAttached();
+  const visual = page.getByTestId('circuit-track-visual').locator('[data-outline]');
+  if (selectedLayout) await expect(visual).toHaveAttribute('data-outline', selectedLayout);
   else await expect(visual).toHaveCount(0);
 }
 

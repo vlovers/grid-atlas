@@ -8,7 +8,7 @@ for (const locale of ['en', 'uk'] as const) {
     const item = (await response.json()).data.find((row: { external_id: string }) => row.external_id === 'interlagos');
     expect(item).toBeTruthy();
     await page.goto(`/${locale}/circuits/${item.id}`);
-    await expect(page.getByTestId('circuit-record-cover')).toBeVisible();
+    await expect(page.getByTestId('editorial-hero')).toBeVisible();
     await expect(page.getByTestId('circuit-biography')).toContainText('1973');
     const layouts = (await (await request.get(`http://127.0.0.1:3350/api/circuits/${item.id}/layouts`)).json()).data;
     const selected = page.getByTestId('circuit-selected-event');

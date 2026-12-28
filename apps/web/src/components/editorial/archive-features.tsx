@@ -1,9 +1,10 @@
 import { getData, type CatalogueEntity } from '@/lib/api';
 import { Link } from '@/i18n/navigation';
 import { featuredIdentities } from '@/components/atlas/discovery-model';
-import { SectionHeading } from './primitives';
+import { kit } from '@/components/kit';
+import { personName } from '@/content/names';
 import { archiveCopy } from './archive-copy';
-import styles from './archive.module.css';
+import styles from '@/components/atlas/catalogue.module.css';
 
 const selections = { drivers: ['juan-manuel-fangio', 'ayrton-senna', 'lewis-hamilton'], constructors: ['ferrari', 'mclaren', 'williams'], circuits: ['monaco', 'silverstone', 'suzuka'] };
 type Profile = { first_season: number | null; last_season: number | null; races?: number; starts?: number; wins?: number };
@@ -21,17 +22,15 @@ export async function ArchiveFeatures({ kind, fallback, locale }: { kind: keyof 
   // These cards are already server-rendered. Avoid speculative RSC requests for every
   // featured profile on archive pages; WebKit can reject them during rapid navigation.
   return <section className={styles.features} aria-labelledby="archive-featured" data-testid="archive-features">
-    <SectionHeading kicker={t.index} title={t.selected} note={t.selectedNote} id="archive-featured" />
-    <div className={styles.featureGrid}>{previews.map(({ entity, result }, index) => {
+    <header className={kit.head}><h2 id="archive-featured">{t.selected}</h2></header>
+    <div className={styles.featureGrid}>{previews.map(({ entity, result }) => {
       const profile = result[0].status === 'fulfilled' ? result[0].value[0] as Profile | undefined : undefined;
       return <article className={styles.feature} key={entity.id}>
-        <p className={styles.label}>{String(index + 1).padStart(2, '0')} / {entity.external_id}</p>
-        <h3><Link href={`/${kind}/${entity.id}`} prefetch={false}>{entity.name}</Link></h3>
-        {profile ? <><p className={styles.featureYears}>{profile.first_season ?? '—'}{profile.last_season !== profile.first_season && `—${profile.last_season ?? '—'}`}</p>
+        <h3><Link href={`/${kind}/${entity.id}`} prefetch={false}>{personName(entity, locale)}</Link></h3>
+        {profile ? <><p className={styles.featureYears}>{profile.first_season ?? '—'}{profile.last_season !== profile.first_season && `–${profile.last_season ?? '—'}`}</p>
           <dl><div><dt>{t.races}</dt><dd>{entity.races ?? profile.races ?? '—'}</dd></div>
             {entity.wins !== undefined && <div><dt>{t.wins}</dt><dd>{entity.wins}</dd></div>}</dl></> : null}
         {result.some(row => row.status === 'rejected') && <p role="status" className={styles.note}>{t.unavailable}</p>}
-        <Link href={`/${kind}/${entity.id}`} prefetch={false}>{t.open} ↗</Link>
       </article>;
     })}</div>
   </section>;

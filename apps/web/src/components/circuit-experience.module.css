@@ -1,20 +1,20 @@
 .shell { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 1.25rem 2rem; min-width: 0; max-width: 100%; overflow-wrap: anywhere; padding-block: 2rem; border-block: 1px solid var(--line); color: var(--ink); }
 .shell > * { grid-column: 1 / -1; min-width: 0; margin: 0; }
-.kicker { font: .75rem/1.6 var(--font-mono); letter-spacing: .12em; color: var(--accent-ink); }
-.shell h2 { font: 500 clamp(2.3rem, 4vw, 4rem)/1.08 var(--font-display); letter-spacing: -.025em; margin: 0; }
-.shell h3 { font: 500 clamp(1.6rem, 2.5vw, 2.4rem)/1.15 var(--font-display); margin: 0 0 .75rem; }
+.kicker { font: .9375rem/1.6 var(--font-mono); letter-spacing: normal; color: var(--accent-ink); }
+.shell h2 { font: 700 clamp(2.3rem, 4vw, 4rem)/1.08 var(--font-display); letter-spacing: -.025em; margin: 0; }
+.shell h3 { font: 700 clamp(1.6rem, 2.5vw, 2.4rem)/1.15 var(--font-display); margin: 0 0 .75rem; }
 .lead { max-width: 75ch; color: var(--muted); font-size: 1rem; line-height: 1.8; }
 .shell > .trackVisual { grid-column: 1; }
 .shell > .layout { grid-column: 2; align-self: start; }
 .layout { display: grid; gap: 1.5rem; container-type: inline-size; }
-.selector label { display: block; margin-bottom: .75rem; font-size: .9rem; }
+.selector label { display: block; margin-bottom: .75rem; font-size: .9375rem; }
 .selector select { width: 100%; min-width: 0; max-width: 100%; min-height: 48px; background: var(--surface); color: var(--ink); padding: .8rem; border: 1px solid var(--muted); border-radius: 0; font-size: 1rem; }
 .measurements { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
 .measurements > div { border-top: 1px solid var(--line); padding-top: 1rem; min-width: 0; }
-.measurements span, .eventStats small { display: block; font-size: .85rem; color: var(--muted); line-height: 1.5; }
+.measurements span, .eventStats small { display: block; font-size: .9375rem; color: var(--muted); line-height: 1.5; }
 .measurements strong { display: block; margin-top: .5rem; font: 400 clamp(1.5rem, 2.5vw, 2.3rem)/1.2 var(--font-mono); }
-.effective { grid-column: 1 / -1; font-size: .85rem; color: var(--muted); }
-.timelineHeading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font: .85rem/1.5 var(--font-mono); color: var(--muted); }
+.effective { grid-column: 1 / -1; font-size: .9375rem; color: var(--muted); }
+.timelineHeading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font: .9375rem/1.5 var(--font-mono); color: var(--muted); }
 .timelineHeading span { text-align: center; font-family: var(--font-sans); }
 .timelineBar { height: 1px; background: var(--line); margin: 2rem .5rem; position: relative; }
 .timelineBar > span { position: absolute; top: -5px; width: 3px; height: 11px; background: var(--accent-ink); }
@@ -22,39 +22,39 @@
 .events { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
 .event { border-top: 1px solid var(--line); background: var(--surface); padding: 1.25rem; min-width: 0; }
 .eventHead { display: flex; gap: .75rem; justify-content: space-between; align-items: baseline; flex-wrap: wrap; }
-.eventHead span { font: .8rem/1.5 var(--font-mono); color: var(--accent-ink); }
+.eventHead span { font: .9375rem/1.5 var(--font-mono); color: var(--accent-ink); }
 .eventHead a { font-size: 1.05rem; line-height: 1.6; text-decoration: underline; text-underline-offset: .3rem; }
 .eventStats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1.25rem; }
 .eventStats strong { display: block; margin-top: .35rem; font: 1.1rem/1.5 var(--font-mono); overflow-wrap: anywhere; }
 .meter { display: block; height: 3px; background: var(--line); margin-top: .7rem; }
 .meter > span { display: block; height: 100%; background: var(--accent-ink); }
 .provenance { border-top: 1px solid var(--line); padding-top: .5rem; }
-.provenance summary { cursor: pointer; color: var(--muted); min-height: 44px; padding-block: .7rem; font-size: .85rem; }
-.provenance code { display: block; white-space: normal; overflow-wrap: anywhere; font-size: .8rem; margin-top: .5rem; }
+.provenance summary { cursor: pointer; color: var(--muted); min-height: 44px; padding-block: .7rem; font-size: .9375rem; }
+.provenance code { display: block; white-space: normal; overflow-wrap: anywhere; font-size: .9375rem; margin-top: .5rem; }
 .more { background: var(--surface); color: var(--ink); border: 1px solid var(--muted); padding: .85rem 1.25rem; border-radius: 0; cursor: pointer; min-height: 44px; }
 .trackVisual { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 22rem; background: var(--surface); border: 1px solid var(--line); padding: 1.5rem; }
 .trackGlow { display: none; }
 .trackOutline { width: min(100%, 27rem); height: auto; max-height: 24rem; object-fit: contain; }
-.trackCredit { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1rem; text-align: center; max-width: 60ch; color: var(--muted); font-size: .8rem; line-height: 1.7; }
+.trackCredit { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1rem; text-align: center; max-width: 60ch; color: var(--muted); font-size: .9375rem; line-height: 1.7; }
 .trackCredit a { text-decoration: underline; text-underline-offset: 3px; }
 .trackFallback { font-size: 1rem; color: var(--muted); text-align: center; max-width: 30ch; }
 .yearExplorer { border-block: 1px solid var(--line); padding-block: 1.25rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 .yearExplorerHeading { display: flex; flex-direction: column; gap: .35rem; }
 .yearExplorerHeading strong { font-size: 1.05rem; }
-.yearExplorerHeading p { margin: .4rem 0 0; color: var(--muted); font-size: .9rem; max-width: 48ch; line-height: 1.7; }
-.yearExplorerHeading > span { color: var(--accent-ink); font-size: .9rem; min-height: 1.25rem; }
+.yearExplorerHeading p { margin: .4rem 0 0; color: var(--muted); font-size: .9375rem; max-width: 48ch; line-height: 1.7; }
+.yearExplorerHeading > span { color: var(--accent-ink); font-size: .9375rem; min-height: 1.25rem; }
 .yearExplorerControls { display: flex; align-items: flex-end; gap: .5rem; flex-wrap: wrap; }
 .yearExplorerControls button { min-width: 44px; min-height: 48px; border: 1px solid var(--muted); border-radius: 0; background: var(--surface); color: var(--ink); font-size: 1.5rem; cursor: pointer; }
 .yearExplorerControls button:disabled { opacity: .4; cursor: not-allowed; }
-.yearExplorerControls .clearYear { font-size: .85rem; padding: .6rem; }
-.yearPickerLabel { display: flex; flex-direction: column; gap: .3rem; font-size: .85rem; color: var(--muted); }
+.yearExplorerControls .clearYear { font-size: .9375rem; padding: .6rem; }
+.yearPickerLabel { display: flex; flex-direction: column; gap: .3rem; font-size: .9375rem; color: var(--muted); }
 .yearPickerLabel select { background: var(--surface); color: var(--ink); border: 1px solid var(--muted); border-radius: 0; min-height: 48px; padding: .5rem 1rem; font: 1rem var(--font-mono); }
 .compare, .eraRail { padding-block: 1.5rem; border-block: 1px solid var(--line); }
 .compare > p, .eraRailIntro p { color: var(--muted); max-width: 75ch; font-size: .95rem; line-height: 1.8; }
 .compareScroll { overflow: auto; max-width: 100%; margin-top: 1.3rem; position: relative; }
 .compareTable { border-collapse: collapse; min-width: 42rem; width: 100%; font-variant-numeric: tabular-nums; }
-.compareTable th, .compareTable td { padding: 1rem .85rem; border-bottom: 1px solid var(--line); text-align: left; font-size: .9rem; white-space: normal; }
-.compareTable thead th { font-size: .75rem; color: var(--muted); }
+.compareTable th, .compareTable td { padding: 1rem .85rem; border-bottom: 1px solid var(--line); text-align: left; font-size: .9375rem; white-space: normal; }
+.compareTable thead th { font-size: .9375rem; color: var(--muted); }
 .compareTable tbody th { font-weight: 500; text-transform: none; }
 .compareTable button { cursor: pointer; background: transparent; border: 1px solid transparent; color: var(--ink); min-height: 44px; padding: .5rem .7rem; border-radius: 0; font: inherit; text-align: left; }
 .compareTable button:hover, .selectedLayout button { border-color: var(--accent-ink); }
@@ -62,10 +62,10 @@
 .eraRailYears { display: flex; gap: .5rem; overflow-x: auto; padding: .5rem .25rem 1rem; scrollbar-width: thin; }
 .eraRailYears button { flex: 0 0 auto; min-width: 5.25rem; min-height: 44px; padding: .8rem .65rem; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 0; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: .3rem; }
 .eraRailYears button strong { font: 1rem var(--font-mono); }
-.eraRailYears button span { font-size: .8rem; color: var(--muted); }
+.eraRailYears button span { font-size: .9375rem; color: var(--muted); }
 .eraRailYears button:hover, .eraRailYears .activeYear { border-color: var(--accent-ink); }
 .yearLayouts { padding: 1rem; border: 1px solid var(--line); }
-.yearLayouts p { color: var(--muted); font-size: .9rem; }
+.yearLayouts p { color: var(--muted); font-size: .9375rem; }
 .yearLayouts > div { display: flex; flex-wrap: wrap; gap: .75rem; }
 .yearLayouts label { display: inline-flex; gap: .6rem; align-items: center; padding: .65rem .9rem; background: var(--surface); border: 1px solid var(--muted); cursor: pointer; }
 .yearLayouts input { accent-color: var(--accent-ink); width: 1.1rem; min-height: 1.1rem; height: 1.1rem; }
@@ -76,12 +76,12 @@
 
 .compare > summary, .eventDisclosure > summary { cursor: pointer; min-height: 44px; padding-block: .75rem; }
 .compare > summary h3, .eventDisclosure > summary h3 { display: inline; font-size: clamp(1.4rem,2.3vw,2rem); }
-.compare > summary small, .eventDisclosure > summary small { color: var(--muted); font: .85rem var(--font-mono); }
+.compare > summary small, .eventDisclosure > summary small { color: var(--muted); font: .9375rem var(--font-mono); }
 .eventDisclosure { border-block: 1px solid var(--line); padding-block: .75rem; }
 .eventDisclosure > p { color: var(--muted); max-width: 75ch; line-height: 1.8; margin-block: 1rem; }
 .eventScroll { overflow: auto; max-height: 28rem; border-top: 1px solid var(--line); }
 .eventTable { width: 100%; min-width: 54rem; }
-.eventTable :is(th,td) { padding: .85rem .75rem; font-size: .85rem; vertical-align: top; }
+.eventTable :is(th,td) { padding: .85rem .75rem; font-size: .9375rem; vertical-align: top; }
 .eventTable thead th { position: sticky; top: 0; background: var(--surface); z-index: 1; }
 .eventTable td:not(:nth-child(2)) { font-variant-numeric: tabular-nums; }
 .eventTable td:nth-child(2) { min-width: 17rem; }
@@ -93,7 +93,7 @@
 .eventContext { border-left: 3px solid var(--gold); padding: 1.25rem; background: var(--surface); margin-block: 1.5rem; min-width: 0; }
 .eventContext h3 { margin-top: 0; }
 .eventContext p { color: var(--muted); max-width: 70ch; line-height: 1.7; }
-.trackFallback strong { color: var(--ink); display: block; font: 500 clamp(1.4rem, 2.5vw, 2rem)/1.25 var(--font-display); }
+.trackFallback strong { color: var(--ink); display: block; font: 700 clamp(1.4rem, 2.5vw, 2rem)/1.25 var(--font-display); }
 .trackFallback p { color: var(--muted); font: .95rem/1.8 var(--font-sans); max-width: 55ch; }
 
 .shell > .trackNote { min-height: 0; align-self: start; padding: 1.25rem; }
@@ -102,3 +102,15 @@
 .readerShell .eventTable thead th { white-space: nowrap; overflow-wrap: normal; word-break: normal; }
 .readerShell .eventTable :is(th,td):first-child { min-width: 4.5rem; }
 .readerShell .eventTable .provenance { max-width: 22rem; }
+
+/* V2.1 proportions */
+.shell { padding-block: 0; border: 0; }
+.kicker { display: none; }
+.shell h2 { font-size: clamp(28px, 2.9vw, 42px); letter-spacing: -.035em; }
+.shell h3 { font-size: clamp(21px, 1.8vw, 26px); letter-spacing: -.025em; }
+.lead { font-size: 17px; line-height: 1.5; }
+.trackVisual { border: 0; min-height: 18rem; }
+.trackCredit { font-size: 14px; line-height: 1.45; }
+.yearExplorer, .compare, .eraRail { border: 0; padding-block: 0; }
+.measurements > div { border: 0; padding-top: 0; }
+.measurements strong { font: 700 clamp(26px, 2.4vw, 34px)/1.1 var(--font-display); letter-spacing: -.04em; margin-top: 2px; }

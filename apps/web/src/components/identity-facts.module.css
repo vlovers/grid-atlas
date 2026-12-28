@@ -1,13 +1,13 @@
 .identity { margin-block: 2.5rem; padding-block: 2rem; border-block: 1px solid var(--line); }
-.identity header p { font-size: .75rem; letter-spacing: .12em; }
+.identity header p { font-size: .9375rem; letter-spacing: normal; }
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.5rem; margin-block: 1.5rem; }
 .facts div { min-width: 0; }
-.facts dt { font-size: .8rem; opacity: .8; margin-bottom: .5rem; }
+.facts dt { font-size: .9375rem; opacity: .8; margin-bottom: .5rem; }
 .facts dd { margin: 0; font-size: 1.1rem; overflow-wrap: anywhere; }
 .identity p, .identity code { overflow-wrap: anywhere; }
 .identity summary { cursor: pointer; padding-block: .75rem; }
 .identity details { margin-block: .75rem 1rem; }
-.identity code { display: block; font-size: .8rem; }
+.identity code { display: block; font-size: .9375rem; }
 
 .identity > details > summary { display: list-item; padding-block: 1rem; cursor: pointer; min-height: 44px; }
 .identity > details > summary h2 { display: inline; vertical-align: middle; }

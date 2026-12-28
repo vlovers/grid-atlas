@@ -103,7 +103,7 @@ export class ProfilesController {
         'round', r.round, 'name', r.official_name, 'date', r.race_date::text,
         'circuit_id', r.circuit_id::text)`;
       const { rows: participation } = await client.query(`SELECT r.season_year AS year,
-        related.id::text AS related_id, related.display_name AS related_name,
+        related.id::text AS related_id, related.display_name AS related_name, (SELECT i.fields->>'common_name' FROM historical_identity_details i WHERE i.external_identity_id=related.external_identity_id) AS related_common_name,
         x.external_id AS related_external_id, s.slug AS related_source_slug,
         COUNT(*)::int AS result_entries, COUNT(DISTINCT rr.race_id)::int AS races,
         COUNT(DISTINCT rr.race_id) FILTER (WHERE rr.position_number = 1)::int AS winning_races,

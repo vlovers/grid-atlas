@@ -18,7 +18,7 @@ async function inspect(page: Page, html: string) {
       robots: [...doc.querySelectorAll('meta[name="robots"]')].map(node => node.getAttribute('content')).join(' '),
       // Next streams completed sections outside the initial <main> shell.
       // Require the actual archive heading, never the loading fallback.\n      // Catalogue and profile pages can stream outside the initial main shell;\n      // the redesigned home uses a scoped CSS-module masthead.
-      h1: doc.querySelector('.page:not([role="status"]) h1, section.hero h1, section[class*="masthead"] h1')?.textContent,
+      h1: doc.querySelector('main h1, [data-testid] h1, .page:not([role="status"]) h1')?.textContent,
       hrefs: [...doc.querySelectorAll('a[href]')].map(node => node.getAttribute('href')),
       // Only the breadcrumb trail: an article may have its own chapter navigation.
       crumbs: [...doc.querySelectorAll('nav[aria-label="Breadcrumbs"] ol li, nav[aria-label="Навігаційний шлях"] ol li')].map(node => node.textContent),
@@ -104,7 +104,7 @@ test('sitemap and robots are root endpoints with complete, unique localized publ
     return [...doc.querySelectorAll('loc')].map(node => node.textContent!);
   }, xml);
   expect(new Set(urls).size).toBe(urls.length);
-  expect(urls.length).toBe(250); // (9 roots including Time Machine + 107 drivers + 2 teams + 2 circuits + 2 seasons + 1 race + 2 entrants) × 2 locales
+  expect(urls.length).toBe(252); // (10 roots including Time Machine and the Grands Prix index + 107 drivers + 2 teams + 2 circuits + 2 seasons + 1 race + 2 entrants) × 2 locales
   for (const locale of ['uk', 'en']) {
     for (const route of ['', '/stories', '/time-machine', '/drivers/107', '/constructors/2', '/circuits/2', '/seasons/1951', '/races/1', '/entrants/2']) {
       expect(urls).toContain(`${origin}/${locale}${route}`);

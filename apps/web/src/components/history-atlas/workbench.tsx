@@ -13,6 +13,7 @@ import {
   type AtlasSelection,
 } from "./model";
 import { glossary } from "@/content/glossary";
+import tools from "@/components/kit/tools.module.css";
 import styles from "./history-atlas.module.css";
 function LoadingMap() {
   const t = historyAtlasCopy[useLocale() === "en" ? "en" : "uk"];
@@ -100,204 +101,67 @@ export function AtlasWorkbench({
         ?.focus({ preventScroll: true });
   }
   const classic = `/${locale}/explorer/${focus.type === "driver" ? "drivers" : "constructors"}/${focus.entity_id}?year=${graph.year}${selected ? `&selected=${selected}` : ""}`;
+  const most = Math.max(1, ...graph.edges.map((e) => e.races));
+  const rows = Math.ceil(Math.min(8, graph.edges.length) / 2);
   return (
-    <section className={styles.workbench} data-testid="history-atlas">
+    <section className={styles.workbench} data-testid="history-atlas" aria-label={t.map}>
       <header className={styles.mapHeading}>
-        <div>
-          <p className={styles.kicker}>{t.map}</p>
-          <h2>{focus.name} <span>· {graph.year}</span></h2>
-          <p data-testid="atlas-record-count">{totalConnections !== undefined ? `${totalConnections} ${glossary[locale].seasonConnections.toLocaleLowerCase(locale)} · ` : ''}{graph.edges.length} {locale === 'uk' ? 'показано' : 'shown'}</p>
-        </div>
-        <a href="#atlas-connections">{t.list} ↓</a>
+        <h2>{focus.name} · {graph.year}</h2>
+        <p data-testid="atlas-record-count">{totalConnections !== undefined ? `${glossary[locale].seasonConnections}: ${totalConnections}` : t.map}{graph.edges.length > 0 && graph.edges.length !== totalConnections ? `, ${locale === "uk" ? "показано" : "shown"}: ${graph.edges.length}` : ""}</p>
       </header>
-      {initialSelected && !known(initialSelected) && (
-        <p role="status">{t.invalidSelected}</p>
-      )}
+      {initialSelected && !known(initialSelected) && <p role="status">{t.invalidSelected}</p>}
       <div className={styles.workspace}>
-        <div className={styles.mapPanel}>
-          {graph.edges.length ? (
-            <FlowNetwork
-              graph={graph}
-              locale={locale}
-              selected={selected}
-              onSelect={choose}
-            />
-          ) : (
-            <div className={styles.empty} role="status">
-              <span>{graph.year}</span>
-              <h3>{t.empty}</h3>
-              <p>{t.emptyNote}</p>
-            </div>
+        <div className={styles.mapPanel} style={{ "--map": `${Math.max(290, rows * 140 + 90)}px` } as React.CSSProperties}>
+          {graph.edges.length ? <FlowNetwork graph={graph} locale={locale} selected={selected} onSelect={choose} /> : (
+            <div className={styles.empty} role="status"><span>{graph.year}</span><h3>{t.empty}</h3><p>{t.emptyNote}</p></div>
           )}
-          <p className={styles.help}>{glossary[locale].bounds}</p>
-          {graph.truncated && (
-            <p className={styles.notice} role="status">
-              {t.truncated}
-            </p>
-          )}
+          {graph.truncated && <p className={tools.notice} role="status">{t.truncated}</p>}
+          {graph.edges.length > 0 && <section id="atlas-connections" aria-labelledby="atlas-list-heading" className={styles.connectionSection}>
+            <h3 id="atlas-list-heading">{t.list}</h3>
+            <ol className={styles.connectionList} data-few={graph.edges.length < 5 || undefined}>
+              {graph.edges.map((edge) => {
+                const node = graph.nodes.find((n) => n.key === edge.to)!;
+                return <li key={edge.key}>
+                  <button aria-pressed={selected === node.entity_id} onClick={() => choose(node.entity_id, false)} style={{ "--w": edge.races / most } as React.CSSProperties}><strong>{node.name}</strong><small>{recordCountLabel(edge.races, locale, "races")}</small><i aria-hidden="true" /></button>
+                  <a href={pivotHref(locale, { ...selection, selected: node.entity_id }, node, trail)} aria-label={`${t.pivot}: ${node.name}`} title={t.pivot}>↗</a>
+                </li>;
+              })}
+            </ol>
+          </section>}
         </div>
-        <aside
-          id="atlas-inspector"
-          tabIndex={-1}
-          className={styles.inspector}
-          aria-label={t.selected}
-        >
-          {neighbor && edge ? (
-            <>
-              <p className={styles.kicker}>
-                {t.selected} / {graph.year}
-              </p>
-              <h3 aria-live="polite">{neighbor.name}</h3>
-              <p className={styles.pair}>
-                {focus.name} <span aria-hidden="true">↔</span> {neighbor.name}
-              </p>
-              <dl className={styles.counts}>
-                {(
-                  [
-                    [t.races, edge.races],
-                    [t.entries, edge.result_entries],
-                    [t.wins, edge.winning_races],
-                  ] as const
-                ).map(([label, count]) => (
-                  <div key={label}>
-                    <dt>{label}</dt>
-                    <dd>{new Intl.NumberFormat(locale).format(count)}</dd>
-                  </div>
-                ))}
-              </dl>
-              <a
-                className={styles.pivot}
-                href={pivotHref(locale, selection, neighbor, trail)}
-              >
-                {t.pivot} <span aria-hidden="true">↗</span>
-              </a>
-              {profileHref(locale, neighbor.type, neighbor.entity_id) && (
-                <a
-                  href={profileHref(locale, neighbor.type, neighbor.entity_id)!}
-                >
-                  {t.profile} / {neighbor.name} ↗
-                </a>
-              )}
-              <EvidencePreviewPanel
-                driver={
-                  focus.type === "driver" ? focus.entity_id : neighbor.entity_id
-                }
-                constructor={
-                  focus.type === "constructor"
-                    ? focus.entity_id
-                    : neighbor.entity_id
-                }
-                year={graph.year}
-                locale={locale}
-              />
-              <a
-                href={`/${locale}/explorer/evidence/${focus.type === "driver" ? focus.entity_id : neighbor.entity_id}/${focus.type === "constructor" ? focus.entity_id : neighbor.entity_id}?year=${graph.year}&from=${focus.type}&selected=${neighbor.entity_id}`}
-              >
-                {t.evidence} ↗
-              </a>
-            </>
-          ) : (
-            <>
-              <h3>{t.empty}</h3>
-              <p>{t.emptyNote}</p>
-            </>
-          )}
+        <aside id="atlas-inspector" tabIndex={-1} className={styles.inspector} aria-label={t.selected}>
+          {neighbor && edge ? <>
+            <p className={styles.pair}>{t.selected}, {graph.year}</p>
+            <h3 aria-live="polite">{neighbor.name}</h3>
+            <dl className={styles.counts}>
+              {([[t.races, edge.races], [t.entries, edge.result_entries], [t.wins, edge.winning_races]] as const).map(([label, count]) => <div key={label}><dt>{label}</dt><dd>{new Intl.NumberFormat(locale).format(count)}</dd></div>)}
+            </dl>
+            <a className={styles.pivot} href={pivotHref(locale, selection, neighbor, trail)}>{t.pivot}</a>
+            {profileHref(locale, neighbor.type, neighbor.entity_id) && <a className={styles.line} href={profileHref(locale, neighbor.type, neighbor.entity_id)!}>{t.profile}: {neighbor.name}</a>}
+            <EvidencePreviewPanel driver={focus.type === "driver" ? focus.entity_id : neighbor.entity_id} constructor={focus.type === "constructor" ? focus.entity_id : neighbor.entity_id} year={graph.year} locale={locale} />
+            <a className={styles.line} href={`/${locale}/explorer/evidence/${focus.type === "driver" ? focus.entity_id : neighbor.entity_id}/${focus.type === "constructor" ? focus.entity_id : neighbor.entity_id}?year=${graph.year}&from=${focus.type}&selected=${neighbor.entity_id}`}>{t.evidence}</a>
+          </> : <><h3>{t.empty}</h3><p>{t.emptyNote}</p></>}
           <div className={styles.share}>
-            <a href={permalink}>{t.share} ↗</a>
-            <button
-              onClick={async () => {
-                try {
-                  await navigator.clipboard.writeText(
-                    new URL(permalink, location.origin).href,
-                  );
-                  setCopyMessage(t.copied);
-                } catch {
-                  setCopyMessage(t.copyFailed);
-                }
-              }}
-            >
-              {t.copy}
-            </button>
+            <a href={permalink}>{t.share}</a>
+            <button onClick={async () => {
+              try { await navigator.clipboard.writeText(new URL(permalink, location.origin).href); setCopyMessage(t.copied); } catch { setCopyMessage(t.copyFailed); }
+            }}>{t.copy}</button>
             <span role="status">{copyMessage}</span>
           </div>
         </aside>
       </div>
-      {graph.edges.length > 0 && (
-        <section
-          id="atlas-connections"
-          aria-labelledby="atlas-list-heading"
-          className={styles.connectionSection}
-        >
-          <div>
-            <h3 id="atlas-list-heading">{t.list}</h3>
-            <p>{t.listNote}</p>
-          </div>
-          <ol className={styles.connectionList}>
-            {graph.edges.map((edge) => {
-              const node = graph.nodes.find((n) => n.key === edge.to)!;
-              return (
-                <li key={edge.key}>
-                  <button
-                    aria-pressed={selected === node.entity_id}
-                    onClick={() => choose(node.entity_id, false)}
-                  >
-                    <span>{t[node.type]}</span>
-                    <strong>{node.name}</strong>
-                    <small>
-                      {recordCountLabel(edge.result_entries, locale, "entries")}
-                    </small>
-                  </button>
-                  <a
-                    href={pivotHref(
-                      locale,
-                      { ...selection, selected: node.entity_id },
-                      node,
-                      trail,
-                    )}
-                    aria-label={`${t.pivot}: ${node.name}`}
-                  >
-                    ↗
-                  </a>
-                </li>
-              );
-            })}
-          </ol>
-        </section>
-      )}
-      <nav
-        className={styles.continue}
-        aria-label={
-          locale === "uk" ? "Продовжити дослідження" : "Continue exploring"
-        }
-      >
-        <a href={classic}>{t.classic} ↗</a>
-        <a
-          href={`/${locale}/explorer/connections/${focus.type === "driver" ? "drivers" : "constructors"}/${focus.entity_id}?year=${graph.year}&offset=0`}
-        >
-          {t.all} ↗
-        </a>
-        {profile && (
-          <a href={profile}>
-            {t.profile} / {focus.name} ↗
-          </a>
-        )}
+      <nav className={tools.links} aria-label={locale === "uk" ? "Продовжити дослідження" : "Continue exploring"}>
+        <a href={classic}>{t.classic}</a>
+        <a href={`/${locale}/explorer/connections/${focus.type === "driver" ? "drivers" : "constructors"}/${focus.entity_id}?year=${graph.year}&offset=0`}>{t.all}</a>
+        {profile && <a href={profile}>{t.profile}: {focus.name}</a>}
       </nav>
-      <details className={styles.sources} open={graph.edges.length === 0}>
+      <details className={tools.quiet} open={graph.edges.length === 0}>
         <summary>{t.limits}</summary>
         <p>{t.limitations}</p>
         <p>{t.emptyNote}</p>
-        <p>
-          {t.source}:{" "}
-          <a href={graph.source.homepage_url} rel="noopener noreferrer">
-            {graph.source.attribution}
-          </a>
-          . {t.sourceNote}
-        </p>
-        <p>
-          {t.credit}{" "}
-          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> ·{" "}
-          <a href={`/${locale}/sources`}>{t.limits} ↗</a>
-        </p>
+        {graph.edges.length > 8 && <p>{glossary[locale].bounds}</p>}
+        <p>{t.source}: <a href={graph.source.homepage_url} rel="noopener noreferrer">{graph.source.attribution}</a>. {t.sourceNote}</p>
+        <p>{t.credit} <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href={`/${locale}/sources`}>{locale === "uk" ? "Джерела даних" : "Data sources"}</a></p>
         <p>{e.slice}</p>
       </details>
     </section>
