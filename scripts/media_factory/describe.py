@@ -19,6 +19,7 @@ MONTHS_UK = "січня лютого березня квітня травня ч
 MONTHS_EN = "January February March April May June July August September October November December".split()
 ORDINAL_UK = "перше друге третє четверте п'яте шосте сьоме восьме дев'яте десяте".split()
 EVENTS = [(re.compile(p, re.I), uk, en) for p, uk, en in (
+    (r"paris motor show|mondial de l.automobile", "Паризький автосалон", "Paris Motor Show"),
     (r"goodwood festival of speed", "Фестиваль швидкості в Гудвуді", "Goodwood Festival of Speed"), (r"goodwood revival", "Goodwood Revival", "Goodwood Revival"),
     (r"silverstone classic|silverstone festival", "історичний фестиваль у Сільверстоуні", "Silverstone historic festival"), (r"donington grand prix collection", "музей Donington Grand Prix Collection", "Donington Grand Prix Collection"),
     (r"museo (enzo )?ferrari|galleria ferrari|ferrari museum", "музей Ferrari", "Ferrari museum"), (r"honda collection hall", "музей Honda Collection Hall", "Honda Collection Hall"),
