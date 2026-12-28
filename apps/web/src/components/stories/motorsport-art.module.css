@@ -1,7 +1,7 @@
 .art {
-  --art-color:#ef604f;
-  --art-light:#ffd0ae;
-  --art-dark:#6f272e;
+  --art-color:var(--accent-ink);
+  --art-light:var(--accent-ink);
+  --art-dark:var(--burgundy);
   position:absolute;
   inset:0;
   overflow:hidden;
@@ -9,19 +9,19 @@
   isolation:isolate;
 }
 .mint {
-  --art-color:#74c5be;
-  --art-light:#d6ffe9;
-  --art-dark:#214b5f;
+  --art-color:var(--muted);
+  --art-light:var(--ink);
+  --art-dark:var(--background);
 }
 .violet {
-  --art-color:#9882cb;
-  --art-light:#ede0ff;
-  --art-dark:#3d325a;
+  --art-color:var(--muted);
+  --art-light:var(--ink);
+  --art-dark:var(--background);
 }
 .gold {
-  --art-color:#e4b25f;
-  --art-light:#fff1bd;
-  --art-dark:#75522e;
+  --art-color:var(--accent-ink);
+  --art-light:var(--accent-ink);
+  --art-dark:var(--accent-ink);
 }
 .art svg {
   width:100%;
@@ -35,7 +35,7 @@
   position:absolute;
   inset:0;
   z-index:2;
-  background-image:repeating-linear-gradient(0deg,#ffffff04 0,#ffffff04 1px,transparent 1px,transparent 3px),radial-gradient(#f3f0e818 .6px,transparent .6px);
+  background-image:repeating-linear-gradient(0deg,color-mix(in srgb, var(--ink) 2%, transparent) 0,color-mix(in srgb, var(--ink) 2%, transparent) 1px,transparent 1px,transparent 3px),radial-gradient(color-mix(in srgb, var(--ink) 9%, transparent) .6px,transparent .6px);
   background-size:auto,5px 5px;
   mix-blend-mode:soft-light;
   opacity:.65;

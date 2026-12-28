@@ -154,6 +154,26 @@ test('catalogue filters and orders use recorded facts, report the full count and
   for (const query of ['achievement=winner', 'sort=wins']) assert.equal((await fetch(`${base}/api/circuits?${query}`)).status, 400);
 });
 
+test('calendar, season summary and career entries add facts without inventing missing ones', async () => {
+  const [race] = await get('seasons/1950/races');
+  assert.ok(race.external_id);
+  assert.ok(race.winners.length >= 1 && race.winners.every(row => row.driver_id && row.constructor_id));
+  for (const key of ['external_layout_id', 'course_length_km', 'laps', 'circuit_common_name']) assert.ok(Object.hasOwn(race, key), key);
+  const summary = await get('seasons/summary'), season = summary.find(row => row.year === 1950);
+  assert.equal(season.races, (await get('seasons/1950/races')).length);
+  assert.equal(season.champion_id, null); // No final classification, no champion and no champion's wins.
+  assert.equal(season.champion_wins, null);
+  assert.deepEqual(summary.map(row => row.year), (await get('seasons')).map(row => row.year).sort((a, b) => a - b));
+  const all = await get('seasons/1950/results');
+  assert.ok(all.length >= 2 && all.every(row => row.round && row.driver_id && row.position_text));
+  const entries = await get('drivers/1/entries');
+  assert.ok(entries.length >= 1);
+  assert.ok(entries.every(row => row.pole_position === null && row.race_id && row.position_text));
+  assert.equal((await fetch(`${base}/api/drivers/x/entries`)).status, 400);
+  assert.deepEqual(await get('drivers/999999/entries'), []);
+  assert.ok((await get('circuits')).every(row => Object.hasOwn(row, 'seasons') && Object.hasOwn(row, 'latitude') && Object.hasOwn(row, 'last_layout')));
+});
+
 test('race results carry pole and fastest-lap flags, and an unrecorded flag stays null', async () => {
   for (const row of await get('races/1/results')) {
     assert.equal(row.pole_position, null);

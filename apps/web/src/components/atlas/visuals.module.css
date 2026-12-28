@@ -2,7 +2,7 @@
   margin:0;
   position:relative;
   padding:32px;
-  background:linear-gradient(140deg,#182632cc,#0b0f14);
+  background:linear-gradient(140deg,color-mix(in srgb, var(--surface) 80%, transparent),var(--background));
   border:1px solid var(--line);
   overflow:hidden;
   min-width:0;
@@ -11,7 +11,7 @@
   content:'';
   position:absolute;
   inset:0;
-  background-image:linear-gradient(#99a6b207 1px,transparent 1px),linear-gradient(90deg,#99a6b207 1px,transparent 1px);
+  background-image:linear-gradient(color-mix(in srgb, var(--ink) 3%, transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb, var(--ink) 3%, transparent) 1px,transparent 1px);
   background-size:32px 32px;
   pointer-events:none;
 }
@@ -22,9 +22,9 @@
   position:relative;
 }
 .signature figcaption>span {
-  font-size:.75rem;
-  letter-spacing:.14em;
-  text-transform:uppercase;
+  font-size:.9375rem;
+  letter-spacing: normal;
+  text-transform:none;
   color:var(--accent);
 }
 .signature figcaption strong {
@@ -33,7 +33,7 @@
   line-height:1.2;
 }
 .signature figcaption small {
-  font-size:.8rem;
+  font-size:.9375rem;
   color:var(--muted);
 }
 .signature svg {
@@ -48,11 +48,11 @@
   font:16px Arial,sans-serif;
 }
 .grid {
-  stroke:#99a6b225;
+  stroke:color-mix(in srgb, var(--muted) 15%, transparent);
   stroke-width:1;
 }
 .entries {
-  stroke:#557581;
+  stroke:var(--muted);
   stroke-width:12;
 }
 .wins {
@@ -67,7 +67,7 @@
   flex-wrap:wrap;
   gap:12px 24px;
   margin:20px 0 0;
-  font-size:.75rem;
+  font-size:.9375rem;
   color:var(--muted);
   position:relative;
 }
@@ -76,7 +76,7 @@
   display:inline-block;
   width:8px;
   height:8px;
-  background:#557581;
+  background:var(--ink);
   margin-right:8px;
 }
 .legend span+span:before {
@@ -114,7 +114,7 @@
   background:var(--surface);
 }
 .decades button span {
-  font-size:.75rem;
+  font-size:.9375rem;
 }
 .yearDisplay {
   display:grid;
@@ -158,7 +158,7 @@
   color:var(--accent);
 }
 .seasonLinks a span {
-  font-size:.85rem;
+  font-size:.9375rem;
   color:var(--accent);
 }
 .noScriptYear {

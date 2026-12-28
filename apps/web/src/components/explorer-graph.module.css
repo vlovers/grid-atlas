@@ -13,8 +13,8 @@
   border-bottom: 1px solid var(--line);
 }
 .header p {
-  font-size: 0.75rem;
-  letter-spacing: 0.16em;
+  font-size: .9375rem;
+  letter-spacing: normal;
   color: var(--accent-ink);
   margin: 0 0 0.5rem;
 }
@@ -23,7 +23,7 @@
 }
 .header > span {
   color: var(--muted);
-  font-size: 0.875rem;
+  font-size: .9375rem;
 }
 .workspace {
   display: grid;
@@ -68,12 +68,12 @@
 }
 .toolbar output {
   font-variant-numeric: tabular-nums;
-  font-size: 0.9rem;
+  font-size: .9375rem;
   min-width: 4ch;
 }
 .toolbar a {
   margin-left: auto;
-  font-size: 0.85rem;
+  font-size: .9375rem;
 }
 .mapViewport {
   overflow: auto;
@@ -81,10 +81,10 @@
   cursor: grab;
   outline-offset: -4px;
   background-image:
-    linear-gradient(#7d9aaa0c 1px, transparent 1px),
-    linear-gradient(90deg, #7d9aaa0c 1px, transparent 1px);
+    linear-gradient(color-mix(in srgb, var(--ink) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--ink) 5%, transparent) 1px, transparent 1px);
   background-size: 32px 32px;
-  scrollbar-color: #526676 var(--background);
+  scrollbar-color: var(--muted) var(--background);
 }
 .mapViewport:active {
   cursor: grabbing;
@@ -96,10 +96,10 @@
   min-height: 440px;
 }
 .core {
-  filter: drop-shadow(0 0 25px #ef604f33);
+  filter: drop-shadow(0 0 25px color-mix(in srgb, var(--accent-ink) 20%, transparent));
 }
 .coreLabel {
-  font-size: 12px;
+  font-size: 15px;
   fill: var(--accent-ink);
   letter-spacing: 2px;
 }
@@ -112,7 +112,7 @@
   font-size: 18px;
   fill: var(--muted);
   font-family: var(--font-display);
-  font-style: italic;
+  font-style: normal;
 }
 .nodeLink {
   cursor: pointer;
@@ -127,17 +127,17 @@
     stroke 0.2s;
 }
 .nodeLink circle {
-  fill: #8fb3ad;
+  fill: var(--muted);
 }
 .nodeLink:hover rect,
 .nodeLink:focus-visible rect {
   stroke: var(--ink);
   stroke-width: 3;
-  fill: #293d49;
+  fill: var(--background);
 }
 .nodeLink[aria-current] rect {
   stroke: var(--accent-ink);
-  fill: #392a2a;
+  fill: var(--background);
   stroke-width: 2;
 }
 .nodeLink[aria-current] circle {
@@ -150,12 +150,12 @@
 }
 .nodeCount {
   fill: var(--muted);
-  font-size: 13px;
+  font-size: 15px;
 }
 .connectionLine,
 .selectedLine {
   fill: none;
-  stroke: #718e9e;
+  stroke: var(--muted);
   stroke-width: 1.5;
   opacity: 0.5;
 }
@@ -180,7 +180,7 @@
   gap: 1rem;
   padding: 1rem;
   border-top: 1px solid var(--line);
-  font-size: 0.8rem;
+  font-size: .9375rem;
   color: var(--muted);
 }
 .canvasFooter > span {
@@ -207,22 +207,22 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0 1rem 1rem;
-  font-size: 0.8rem;
+  font-size: .9375rem;
 }
 .windowNav span {
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
 .caption {
-  font-size: 0.85rem;
+  font-size: .9375rem;
   line-height: 1.65;
-  color: #acbbc5;
+  color: var(--muted);
   margin: 1rem;
 }
 .inspector {
   padding: 1.6rem;
   border-left: 1px solid var(--line);
-  background: linear-gradient(145deg, #1c2a34, var(--surface) 70%);
+  background: linear-gradient(145deg, var(--surface), var(--surface) 70%);
   overflow-wrap: anywhere;
   min-width: 0;
   scroll-margin-top: 1rem;
@@ -234,20 +234,20 @@
   margin: 1.4rem 0;
 }
 .inspector p {
-  font-size: 0.9rem;
+  font-size: .9375rem;
   line-height: 1.65;
 }
 .inspector .caption {
   margin: 1rem 0;
-  font-size: 0.8rem;
+  font-size: .9375rem;
 }
 .edgeNavigation {
   display: flex;
   flex-wrap: wrap;
   gap: 0.6rem 1rem;
-  font-size: 0.8rem;
+  font-size: .9375rem;
   padding-bottom: 1rem;
-  border-bottom: 1px solid #3b4c58;
+  border-bottom: 1px solid var(--line);
 }
 .edgeNavigation > span:first-child {
   width: 100%;
@@ -255,7 +255,7 @@
   color: var(--accent-ink);
 }
 .edgeNavigation [aria-disabled] {
-  color: #91a2ae;
+  color: var(--muted);
 }
 .facts {
   display: grid;
@@ -267,8 +267,8 @@
   min-width: 0;
 }
 .facts dt {
-  color: #bac7ce;
-  font-size: 0.75rem;
+  color: var(--muted);
+  font-size: .9375rem;
   line-height: 1.4;
 }
 .facts dd {
@@ -278,15 +278,15 @@
   font-variant-numeric: tabular-nums;
 }
 .permalink a {
-  font-size: 0.8rem;
+  font-size: .9375rem;
 }
 .resultContext {
-  border-block: 1px solid #344853;
+  border-block: 1px solid var(--line);
   padding: 1rem 0;
   margin: 1.5rem 0;
 }
 .resultContext p {
-  font-size: 0.8rem;
+  font-size: .9375rem;
   color: var(--muted);
 }
 .resultContextTitle strong {
@@ -298,9 +298,9 @@
   margin: 2rem 0;
 }
 .racePreview > strong {
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  font-size: .9375rem;
+  text-transform: none;
+  letter-spacing: normal;
   color: var(--accent-ink);
 }
 .racePreview ol {
@@ -313,23 +313,23 @@
   grid-template-columns: 2ch 1fr;
   gap: 0.5rem 0.8rem;
   padding: 0.8rem 0;
-  border-bottom: 1px solid #344853;
+  border-bottom: 1px solid var(--line);
 }
 .racePreview li > span {
   color: var(--accent-ink);
   font-variant-numeric: tabular-nums;
-  font-size: 0.8rem;
+  font-size: .9375rem;
 }
 .racePreview a {
-  font-size: 0.9rem;
+  font-size: .9375rem;
 }
 .racePreview small {
   grid-column: 2;
   color: var(--muted);
 }
 .racePreview p {
-  font-size: 0.8rem;
-  color: #acbbc5;
+  font-size: .9375rem;
+  color: var(--muted);
 }
 .connectionList {
   padding: 2rem 1.8rem;
@@ -346,7 +346,7 @@
   letter-spacing: -0.035em;
 }
 .connectionList header > a {
-  font-size: 0.85rem;
+  font-size: .9375rem;
 }
 .list {
   list-style: none;
@@ -362,7 +362,7 @@
   align-items: baseline;
   gap: 0.5rem;
   padding: 1.1rem 0;
-  border-top: 1px solid #344853;
+  border-top: 1px solid var(--line);
   min-width: 0;
 }
 .list button {
@@ -382,11 +382,11 @@
   color: var(--accent-ink);
 }
 .list span {
-  font-size: 0.8rem;
-  color: #acbbc5;
+  font-size: .9375rem;
+  color: var(--muted);
 }
 .list a {
-  font-size: 0.8rem;
+  font-size: .9375rem;
 }
 .pageHeading {
   display: grid;
@@ -409,8 +409,8 @@
 }
 .pageHeading .kicker {
   color: var(--accent-ink);
-  letter-spacing: 0.15em;
-  font-size: 0.75rem;
+  letter-spacing: normal;
+  font-size: .9375rem;
 }
 .yearForm {
   display: flex;
@@ -418,14 +418,14 @@
   align-items: flex-end;
   gap: 0.75rem;
   padding: 1.25rem;
-  border: 1px solid #425663;
-  background: #17242d;
+  border: 1px solid var(--line);
+  background: var(--surface);
 }
 .yearForm label {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  font-size: 0.85rem;
+  font-size: .9375rem;
 }
 .yearForm input {
   width: 9ch;
@@ -441,14 +441,14 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem 1.5rem;
-  font-size: 0.9rem;
+  font-size: .9375rem;
   padding: 1rem 0;
 }
 .empty {
   padding: clamp(2rem, 7vw, 6rem);
-  border: 1px solid #425663;
+  border: 1px solid var(--line);
   background:
-    radial-gradient(ellipse at 80% 0, #293948, transparent 70%), var(--surface);
+    radial-gradient(ellipse at 80% 0, var(--graphite), transparent 70%), var(--surface);
   margin: 2rem 0;
 }
 .empty h2 {
@@ -488,7 +488,7 @@
   }
   .inspector {
     border-left: 0;
-    border-top: 1px solid #425663;
+    border-top: 1px solid var(--line);
   }
   .facts {
     max-width: 32rem;
@@ -520,7 +520,7 @@
     flex-direction: column;
   }
   .header > span {
-    font-size: 0.8rem;
+    font-size: .9375rem;
   }
   .connectionList,
   .inspector {
@@ -543,7 +543,7 @@
     flex-wrap: wrap;
   }
   .windowNav button {
-    font-size: 0.75rem;
+    font-size: .9375rem;
     flex: 1;
   }
   .map {
@@ -648,12 +648,12 @@ mobile gets readable vertical nodes. */
   }
 }
 .contextDisclosure {
-  border-block: 1px solid #425663;
+  border-block: 1px solid var(--line);
   margin: 1.5rem 0;
   padding: 0.75rem 0;
 }
 .contextDisclosure summary {
-  font-size: 0.85rem;
+  font-size: .9375rem;
   cursor: pointer;
   min-height: 44px;
   align-content: center;

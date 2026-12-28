@@ -1,6 +1,6 @@
 .section { padding-block: clamp(2rem, 5vw, 4rem); border-top: 1px solid var(--line); }
 .intro, .note { max-width: 68ch; line-height: 1.6; }
-.note { color: var(--muted); font-size: .8rem; margin-top: 1.5rem; }
+.note { color: var(--muted); font-size: .9375rem; margin-top: 1.5rem; }
 .section button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); cursor: pointer; }
 .section button:hover { border-color: var(--gold); }
 .section button:focus-visible, .section summary:focus-visible, .section a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
@@ -17,19 +17,19 @@
 .map line { stroke: var(--gold); stroke-width: 1.5; }
 .map circle { fill: var(--gold); }
 .map g[data-current] circle { fill: var(--accent); r: 8px; }
-.map > button { position: absolute; transform: translate(-50%, -50%); width: clamp(26px, 8%, 44px); min-width: 0; min-height: 0; aspect-ratio: 1; padding: 0; border-radius: 50%; border-color: var(--gold); display: grid; place-items: center; font: .78rem/1 var(--font-mono); }
-.figure figcaption { color: var(--muted); font-size: .72rem; line-height: 1.7; margin-top: .75rem; }
+.map > button { position: absolute; transform: translate(-50%, -50%); width: clamp(26px, 8%, 44px); min-width: 0; min-height: 0; aspect-ratio: 1; padding: 0; border-radius: 50%; border-color: var(--gold); display: grid; place-items: center; font: .9375rem/1 var(--font-mono); }
+.figure figcaption { color: var(--muted); font-size: .9375rem; line-height: 1.7; margin-top: .75rem; }
 .side { min-width: 0; overflow-wrap: anywhere; }
 .panel { border: 1px solid var(--line); padding: clamp(1.1rem, 3vw, 1.8rem); scroll-margin: 1rem; }
 .panel h3, .all h4 { margin: .3rem 0 .6rem; }
 .panel h3 small, .all h4 small { color: var(--muted); font-size: .6em; }
 .number { color: var(--accent-ink); font-family: var(--font-display); margin: 0; }
-.alias { color: var(--muted); font-size: .85rem; margin: 0 0 .6rem; }
+.alias { color: var(--muted); font-size: .9375rem; margin: 0 0 .6rem; }
 .prose { line-height: 1.7; }
 .events { padding-left: 1.1rem; margin-block: 1rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; line-height: 1.65; }
 .events li::marker { color: var(--gold); }
 .race { display: inline-block; padding-block: .3rem; color: var(--accent-ink); }
-.sources { font-size: .82rem; }
+.sources { font-size: .9375rem; }
 .sources summary, .all summary { cursor: pointer; min-height: 44px; align-content: center; }
 .sources a { display: inline-flex; align-items: center; min-height: 32px; overflow-wrap: anywhere; }
 .steps { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; margin-top: .75rem; }

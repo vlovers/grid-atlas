@@ -10,7 +10,7 @@
   margin: 34px 0 28px;
   padding: 22px;
   border: 1px solid var(--line);
-  background: linear-gradient(135deg, #151d25, #10151a);
+  background: linear-gradient(135deg, var(--surface), var(--surface));
 }
 .entityForm label,
 .yearForm label {
@@ -19,7 +19,7 @@
   flex-direction: column;
   gap: 7px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 15px;
 }
 .entityForm select,
 .entityForm input,
@@ -55,12 +55,12 @@
   padding: 10px 14px;
 }
 .searchResults li a:hover {
-  background: #1c252d;
+  background: var(--surface);
   color: var(--accent-ink);
 }
 .searchResults li span:first-child {
-  color: #9eabb5;
-  font-size: 12px;
+  color: var(--muted);
+  font-size: 15px;
   overflow-wrap: anywhere;
 }
 .searchResults li strong {
@@ -93,18 +93,18 @@
   align-items: center;
   margin: 42px 0 0;
   padding: clamp(24px, 5vw, 60px);
-  border: 1px solid #3b454e;
+  border: 1px solid var(--line);
   background:
-    radial-gradient(ellipse at 85% 12%, #4d2925 0, transparent 45%),
-    linear-gradient(125deg, #1b252e, #10151a 70%);
+    radial-gradient(ellipse at 85% 12%, var(--burgundy) 0, transparent 45%),
+    linear-gradient(125deg, var(--surface), var(--surface) 70%);
   overflow: hidden;
 }
 .comparisonHero > div:first-child > span,
 .entity > span {
-  color: #aebbc4;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  color: var(--muted);
+  font-size: 15px;
+  text-transform: none;
+  letter-spacing: normal;
 }
 .comparisonHero h2 {
   font-size: clamp(28px, 4.7vw, 56px);
@@ -118,7 +118,7 @@
   align-items: center;
   justify-content: center;
   gap: 12px;
-  color: #fff;
+  color: var(--ink);
   font-size: clamp(22px, 3vw, 37px);
 }
 .heroYears i {
@@ -142,15 +142,15 @@
   grid-column: 1/-1;
   margin: 0;
   padding-top: 20px;
-  border-top: 1px solid #303a43;
-  color: #d2d8dd;
-  font-size: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 15px;
 }
 .disclaimer {
   max-width: 900px;
   margin: 18px 0 44px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 15px;
 }
 .groups {
   display: grid;
@@ -161,7 +161,7 @@
   align-items: flex-start;
   justify-content: space-between;
   gap: 20px;
-  border-bottom: 1px solid #38434c;
+  border-bottom: 1px solid var(--line);
   padding: 0 0 14px;
   margin-bottom: 16px;
 }
@@ -171,17 +171,17 @@
 }
 .group > header p {
   margin: 4px 0 0;
-  color: #aebbc4;
-  font-size: 14px;
+  color: var(--muted);
+  font-size: 15px;
 }
 .group > header > span {
   display: grid;
   place-items: center;
   min-width: 42px;
   height: 42px;
-  border: 1px solid #56616b;
+  border: 1px solid var(--line);
   border-radius: 50%;
-  color: #fff;
+  color: var(--ink);
   font-variant-numeric: tabular-nums;
 }
 .cards {
@@ -192,12 +192,12 @@
 .association {
   min-width: 0;
   border: 1px solid var(--line);
-  background: #141b22;
+  background: var(--surface);
   padding: 18px;
   transition: border-color 0.15s ease;
 }
 .association:hover {
-  border-color: #ec624e;
+  border-color: var(--accent-ink);
 }
 .relationship {
   display: grid;
@@ -205,7 +205,7 @@
   align-items: center;
   gap: 9px;
   padding-bottom: 16px;
-  border-bottom: 1px solid #303a43;
+  border-bottom: 1px solid var(--line);
 }
 .entity {
   display: flex;
@@ -246,13 +246,13 @@ a.entity:hover strong {
 }
 .seasonCard {
   min-width: 0;
-  background: #10161b;
-  border: 1px solid #2c363f;
+  background: var(--surface);
+  border: 1px solid var(--line);
   padding: 12px;
 }
 .seasonCard > strong {
   display: block;
-  color: #ff806c;
+  color: var(--accent-ink);
   font-size: 18px;
   margin-bottom: 8px;
 }
@@ -264,10 +264,10 @@ a.entity:hover strong {
   justify-content: space-between;
   gap: 8px;
   padding: 3px 0;
-  font-size: 12px;
+  font-size: 15px;
 }
 .seasonCard dt {
-  color: #aebbc4;
+  color: var(--muted);
   overflow-wrap: anywhere;
 }
 .seasonCard dd {
@@ -278,8 +278,8 @@ a.entity:hover strong {
 .seasonCard p {
   margin: 0;
   min-height: 58px;
-  color: #aebbc4;
-  font-size: 13px;
+  color: var(--muted);
+  font-size: 15px;
 }
 .seasonCard a,
 .archiveLinks a {
@@ -288,37 +288,37 @@ a.entity:hover strong {
   min-height: 44px;
   margin: 2px 9px 0 0;
   color: var(--accent-ink);
-  font-size: 12px;
+  font-size: 15px;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 .delta {
   margin: 12px 0 0;
-  color: #d0d7dc;
-  font-size: 12px;
+  color: var(--muted);
+  font-size: 15px;
   font-variant-numeric: tabular-nums;
 }
 .groupEmpty {
-  color: #9eabb5;
+  color: var(--muted);
   padding: 8px 0;
 }
 .empty {
   padding: 28px;
   border: 1px solid var(--line);
-  background: #141b22;
-  color: #c2ccd3;
+  background: var(--surface);
+  color: var(--muted);
 }
 .error {
   margin: 30px 0;
   padding: 16px;
-  border-left: 3px solid #f0705a;
-  background: #2a1d1b;
-  color: #fff;
+  border-left: 3px solid var(--accent-ink);
+  background: var(--surface);
+  color: var(--ink);
 }
 .provenance {
   margin: 42px 0 10px;
-  color: #aebbc4;
-  font-size: 13px;
+  color: var(--muted);
+  font-size: 15px;
 }
 .archiveLinks {
   display: flex;
@@ -326,7 +326,7 @@ a.entity:hover strong {
   gap: 12px;
 }
 .archiveLinks a {
-  font-size: 14px;
+  font-size: 15px;
 }
 @media (max-width: 650px) {
   .entityForm,
@@ -397,7 +397,7 @@ a.entity:hover strong {
 }
 .pageHeader h1 {
   font-size: 1rem;
-  letter-spacing: 0.05em;
+  letter-spacing: normal;
   font-weight: 500;
   color: var(--muted);
   margin: 1.5rem 0 1rem;
@@ -420,7 +420,7 @@ a.entity:hover strong {
 }
 .entityForm label,
 .yearForm label {
-  font-size: 0.9rem;
+  font-size: .9375rem;
 }
 .yearForm {
   border: 0;
@@ -434,7 +434,7 @@ a.entity:hover strong {
   font-size: clamp(1.7rem, 3vw, 2.5rem);
   font-weight: 650;
   border: 0;
-  border-bottom: 1px solid #82959f;
+  border-bottom: 1px solid var(--line);
   min-height: 60px;
   letter-spacing: -0.025em;
 }
@@ -468,12 +468,12 @@ a.entity:hover strong {
   margin: 1rem 0;
 }
 .stageHeader > a {
-  font-size: 0.9rem;
+  font-size: .9375rem;
 }
 .smallLabel {
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+  font-size: .9375rem;
+  text-transform: none;
+  letter-spacing: normal;
   color: var(--muted);
   line-height: 1.65;
 }
@@ -498,7 +498,7 @@ a.entity:hover strong {
   background: repeating-linear-gradient(
     110deg,
     transparent 0 60px,
-    #a8e2d408 61px 62px
+    color-mix(in srgb, var(--ink) 3%, transparent) 61px 62px
   );
   opacity: 0.5;
 }
@@ -512,8 +512,8 @@ a.entity:hover strong {
   position: relative;
 }
 .era > header > p {
-  font-size: 0.7rem;
-  letter-spacing: 0.15em;
+  font-size: .9375rem;
+  letter-spacing: normal;
   color: var(--chart-earlier);
   margin: 0 0 1rem;
 }
@@ -546,14 +546,14 @@ a.entity:hover strong {
   gap: 1.4rem;
   margin: 1.75rem 0;
   padding-bottom: 1.5rem;
-  border-bottom: 1px solid #9ab7bf44;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 27%, transparent);
 }
 .eraOverview > span {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: .9375rem;
   line-height: 1.5;
   max-width: 18ch;
 }
@@ -570,7 +570,7 @@ a.entity:hover strong {
   align-items: center;
   justify-content: center;
   gap: 1.1rem;
-  background: linear-gradient(90deg, #17262b, #1b2330, #211f2d);
+  background: linear-gradient(90deg, var(--surface), var(--surface), var(--surface));
   position: relative;
 }
 .sharedCenter:before {
@@ -583,7 +583,7 @@ a.entity:hover strong {
 }
 .sharedCenter > * {
   position: relative;
-  background: #17212b;
+  background: var(--surface);
   padding: 0.4rem;
 }
 .sharedCenter > span:first-child {
@@ -596,11 +596,11 @@ a.entity:hover strong {
   font-size: 1.75rem;
 }
 .sharedCenter strong {
-  font-size: 0.6rem;
-  letter-spacing: 0.1em;
+  font-size: .875rem;
+  letter-spacing: normal;
 }
 .sharedCenter > span:last-child {
-  font-size: 0.75rem;
+  font-size: .9375rem;
   line-height: 1.8;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
@@ -624,9 +624,9 @@ a.entity:hover strong {
   margin: 0 0 1.5rem;
 }
 .eraCounts dt {
-  font-size: 0.8rem;
+  font-size: .9375rem;
   line-height: 1.4;
-  color: #c0d0d5;
+  color: var(--muted);
   max-width: 14ch;
 }
 .eraCounts dd {
@@ -640,15 +640,15 @@ a.entity:hover strong {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
-  font-size: 0.85rem;
+  font-size: .9375rem;
   margin-top: 1rem;
 }
 .eraGraph {
   display: block;
   margin-top: 1.5rem;
   padding-top: 1.25rem;
-  border-top: 1px solid #9ab7bf44;
-  font-size: 0.85rem;
+  border-top: 1px solid color-mix(in srgb, var(--line) 27%, transparent);
+  font-size: .9375rem;
 }
 .unknown {
   min-height: 170px;
@@ -662,10 +662,10 @@ a.entity:hover strong {
   color: var(--muted);
 }
 .unknown strong {
-  font-size: 0.9rem;
+  font-size: .9375rem;
 }
 .unknown p {
-  font-size: 0.85rem;
+  font-size: .9375rem;
   line-height: 1.6;
   color: var(--muted);
   max-width: 35ch;
@@ -673,7 +673,7 @@ a.entity:hover strong {
 }
 .selector {
   background: var(--surface);
-  border: 1px solid #40535f;
+  border: 1px solid var(--line);
   padding: clamp(1.2rem, 3vw, 2.5rem);
   margin-top: 1rem;
 }
@@ -689,7 +689,7 @@ a.entity:hover strong {
   margin: 0;
 }
 .selector > header > p {
-  font-size: 0.85rem;
+  font-size: .9375rem;
   color: var(--muted);
   max-width: 50ch;
   line-height: 1.6;
@@ -702,13 +702,13 @@ a.entity:hover strong {
 }
 .filters button,
 .windowNav button {
-  background: #192733;
-  border: 1px solid #536c7a;
+  background: var(--surface);
+  border: 1px solid var(--line);
   color: var(--ink);
   min-height: 44px;
   padding: 0.5rem 0.85rem;
   font: inherit;
-  font-size: 0.8rem;
+  font-size: .9375rem;
   cursor: pointer;
 }
 .filters button[aria-pressed="true"] {
@@ -729,8 +729,8 @@ a.entity:hover strong {
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 0.75rem;
-  background: #0f1921;
-  border: 1px solid #425866;
+  background: var(--surface);
+  border: 1px solid var(--line);
   color: var(--ink);
   padding: 1.1rem;
   text-align: left;
@@ -744,10 +744,10 @@ a.entity:hover strong {
 }
 .differenceList > button > span {
   grid-column: 1/-1;
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
-  font-size: 0.65rem;
-  color: #bfd1d8;
+  text-transform: none;
+  letter-spacing: normal;
+  font-size: .875rem;
+  color: var(--muted);
 }
 .differenceList strong {
   font-size: 1rem;
@@ -760,15 +760,15 @@ a.entity:hover strong {
 }
 .differenceList > button:hover {
   transform: translateY(-3px);
-  background: #21333f;
+  background: var(--surface);
 }
 .differenceList > button[aria-pressed="true"] {
-  background: #293e48;
+  background: var(--graphite);
   border: 2px solid var(--ink);
   padding: calc(1.1rem - 1px);
 }
 .differenceList .added {
-  border-top: 3px solid #cab2e5;
+  border-top: 3px solid var(--line);
 }
 .differenceList .removed {
   border-top: 3px solid var(--chart-earlier);
@@ -782,7 +782,7 @@ a.entity:hover strong {
   gap: 1rem;
   align-items: center;
   margin: 1.5rem 0;
-  font-size: 0.8rem;
+  font-size: .9375rem;
 }
 .windowNav button:disabled {
   opacity: 0.4;
@@ -792,7 +792,7 @@ a.entity:hover strong {
   white-space: nowrap;
 }
 .selectionFooter {
-  border-top: 1px solid #40535f;
+  border-top: 1px solid var(--line);
   padding-top: 1rem;
   display: flex;
   flex-wrap: wrap;
@@ -801,15 +801,15 @@ a.entity:hover strong {
 }
 .selectionFooter > p {
   width: 100%;
-  font-size: 0.9rem;
+  font-size: .9375rem;
   line-height: 1.65;
-  color: #c5d0d6;
+  color: var(--muted);
 }
 .selectionFooter a {
-  font-size: 0.85rem;
+  font-size: .9375rem;
 }
 .archiveDisclosure {
-  border-block: 1px solid #40535f;
+  border-block: 1px solid var(--line);
   padding: 1.5rem 0;
 }
 .archiveDisclosure > summary {
@@ -826,7 +826,7 @@ a.entity:hover strong {
   outline-offset: 4px;
 }
 .page .disclaimer {
-  font-size: 0.9rem;
+  font-size: .9375rem;
   line-height: 1.7;
 }
 .stage noscript {
@@ -867,7 +867,7 @@ a.entity:hover strong {
     font-size: 1.3rem;
   }
   .sharedCenter strong {
-    font-size: 0.5rem;
+    font-size: .875rem;
     letter-spacing: 0;
   }
   .eraCounts {
@@ -920,7 +920,7 @@ a.entity:hover strong {
     display: none;
   }
   .sharedCenter strong {
-    font-size: 0.7rem;
+    font-size: .9375rem;
   }
   .era {
     padding: 1.5rem;
@@ -936,7 +936,7 @@ a.entity:hover strong {
     display: block;
   }
   .eraCounts dt {
-    font-size: 0.8rem;
+    font-size: .9375rem;
   }
   .eraCounts dd {
     font-size: 2rem;
@@ -960,7 +960,7 @@ a.entity:hover strong {
   }
   .windowNav button {
     flex: 1;
-    font-size: 0.75rem;
+    font-size: .9375rem;
   }
   .windowNav > span {
     order: -1;
@@ -1062,6 +1062,6 @@ a.entity:hover strong {
 /* A selected career stays compact; recorded years and alternatives expand on demand. */
 .page [data-testid="comparison-career"] { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .25rem 1.5rem; margin-block: 1rem; padding-block: 1rem; }
 .page [data-testid="comparison-career"] h2 { font-size: clamp(1.6rem,2.8vw,2.6rem); margin: 0; }
-.page [data-testid="comparison-career"] > p { margin: 0; align-self: center; font-size: .85rem; }
+.page [data-testid="comparison-career"] > p { margin: 0; align-self: center; font-size: .9375rem; }
 .page [data-testid="comparison-career"] > :is(details,[role=status]) { grid-column: 1/-1; }
 @media(max-width:700px) { .page [data-testid="comparison-career"] { grid-template-columns: minmax(0,1fr); } }

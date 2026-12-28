@@ -86,6 +86,24 @@ export class HistoricalController {
     return { data: rows };
   }
 
+  /** One line a season for the time scale: who won the title, with how many wins, and how many different winners there were. */
+  @Get('seasons/summary')
+  async seasonSummary() {
+    const { rows } = await this.db.query(`WITH won AS (SELECT DISTINCT r.season_year, rr.driver_id, rr.race_id FROM historical_race_results rr
+        JOIN historical_races r ON r.id=rr.race_id WHERE rr.position_number=1),
+      title AS (SELECT st.season_year, st.driver_id FROM historical_championship_standings st JOIN source_releases sr ON sr.id=st.release_id
+        WHERE st.entity_kind='driver' AND st.championship_won AND (st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0')))
+      SELECT s.year, (SELECT COUNT(*)::int FROM historical_races r WHERE r.season_year=s.year) AS races,
+        (SELECT COUNT(DISTINCT driver_id)::int FROM won WHERE won.season_year=s.year) AS winners,
+        (SELECT COALESCE(json_agg(DISTINCT r.circuit_id::text) FILTER (WHERE r.circuit_id IS NOT NULL), '[]'::json) FROM historical_races r WHERE r.season_year=s.year) AS circuit_ids,
+        d.id::text AS champion_id, d.display_name AS champion, e.external_id AS champion_external_id, who.fields->>'common_name' AS champion_common_name,
+        CASE WHEN d.id IS NULL THEN NULL ELSE (SELECT COUNT(*)::int FROM won WHERE won.season_year=s.year AND won.driver_id=d.id) END AS champion_wins
+      FROM historical_seasons s LEFT JOIN title ON title.season_year=s.year LEFT JOIN historical_drivers d ON d.id=title.driver_id
+      LEFT JOIN external_identities e ON e.id=d.external_identity_id LEFT JOIN historical_identity_details who ON who.external_identity_id=e.id
+      ORDER BY s.year`);
+    return { data: rows };
+  }
+
   @Get('seasons/:year')
   async season(@Param('year') year: string) {
     const y = integer(year, 1950, 1950, 2200, 'year');
@@ -100,10 +118,32 @@ export class HistoricalController {
     const l = integer(limit, 50, 1, 100, 'limit');
     const o = integer(offset, 0, 0, 100000, 'offset');
     const { rows } = await this.db.query(`SELECT r.id::text AS id, r.round, r.race_date::text, r.official_name,
-      c.id::text AS circuit_id, c.display_name AS circuit_name FROM historical_races r
+      c.id::text AS circuit_id, c.display_name AS circuit_name, re.external_id, place.fields->>'common_name' AS circuit_common_name,
+      place.fields->>'country' AS country, layout.external_layout_id, f.course_length_km::text AS course_length_km, f.laps,
+      COALESCE((SELECT json_agg(json_build_object('driver_id', d.id::text, 'driver', d.display_name, 'driver_common_name', who.fields->>'common_name',
+          'constructor_id', k.id::text, 'constructor', k.display_name, 'constructor_common_name', team.fields->>'common_name') ORDER BY rr.position_display_order)
+        FROM historical_race_results rr JOIN historical_drivers d ON d.id=rr.driver_id JOIN historical_constructors k ON k.id=rr.constructor_id
+        LEFT JOIN historical_identity_details who ON who.external_identity_id=d.external_identity_id
+        LEFT JOIN historical_identity_details team ON team.external_identity_id=k.external_identity_id
+        WHERE rr.race_id=r.id AND rr.position_number=1), '[]'::json) AS winners
+      FROM historical_races r JOIN external_identities re ON re.id=r.external_identity_id
       LEFT JOIN historical_circuits c ON c.id = r.circuit_id
+      LEFT JOIN historical_identity_details place ON place.external_identity_id=c.external_identity_id
+      LEFT JOIN historical_race_circuit_facts f ON f.race_id=r.id LEFT JOIN historical_circuit_layouts layout ON layout.id=f.layout_id
       WHERE r.season_year = $1 ORDER BY r.round LIMIT $2 OFFSET $3`, [y, l, o]);
     return { data: rows, limit: l, offset: o };
+  }
+
+  /** Every classified or retired entry of a season with the points awarded in that race; sprint points are not race results. */
+  @Get('seasons/:year/results')
+  async seasonResults(@Param('year') year: string) {
+    const y = integer(year, 1950, 1950, 2200, 'year');
+    const { rows } = await this.db.query(`SELECT r.round, d.id::text AS driver_id, d.display_name AS driver, who.fields->>'common_name' AS driver_common_name,
+      COALESCE(team.fields->>'common_name', k.display_name) AS constructor, rr.position_number, rr.position_text, rr.points::text AS points
+      FROM historical_race_results rr JOIN historical_races r ON r.id=rr.race_id JOIN historical_drivers d ON d.id=rr.driver_id JOIN historical_constructors k ON k.id=rr.constructor_id
+      LEFT JOIN historical_identity_details who ON who.external_identity_id=d.external_identity_id LEFT JOIN historical_identity_details team ON team.external_identity_id=k.external_identity_id
+      WHERE r.season_year=$1 ORDER BY r.round, rr.position_display_order`, [y]);
+    return { data: rows };
   }
 
   // F1DB's official-style season classification source rows, not sums of race points.
@@ -118,7 +158,7 @@ export class HistoricalController {
     const { rows } = await this.db.query(`SELECT st.position_display_order, st.position_number,
       st.position_text, st.points::text AS championship_points, st.championship_won,
       COALESCE(d.id,c.id)::text AS entity_id,
-      COALESCE(d.display_name,c.display_name) AS entity_name,
+      COALESCE(d.display_name,c.display_name) AS entity_name, who.fields->>'common_name' AS entity_common_name,
       st.engine_manufacturer_external_id, st.source_locator, sr.release_tag,
       sr.sha256 AS release_sha256, st.content_hash,
       CASE WHEN st.season_year < 2026 OR (st.season_year=2026 AND sr.release_tag='v2026.23.0') THEN 'source_reported_final' ELSE 'provisional' END AS classification_status
@@ -126,6 +166,7 @@ export class HistoricalController {
       JOIN source_releases sr ON sr.id=st.release_id
       LEFT JOIN historical_drivers d ON d.id=st.driver_id
       LEFT JOIN historical_constructors c ON c.id=st.constructor_id
+      LEFT JOIN historical_identity_details who ON who.external_identity_id=COALESCE(d.external_identity_id,c.external_identity_id)
       WHERE st.season_year=$1 AND st.entity_kind=$2
       ORDER BY st.position_display_order`, [y, entity]);
     return { data: rows };
@@ -213,6 +254,22 @@ export class HistoricalController {
       JOIN historical_races r ON r.id = rr.race_id
       WHERE rr.driver_id = $1
       GROUP BY r.season_year ORDER BY r.season_year DESC`, [driverId]);
+    return { data: rows };
+  }
+
+  /** Every recorded entry of a career in order; the page decides which rows are starts from position_text. */
+  @Get('drivers/:id/entries')
+  async driverEntries(@Param('id') id: string) {
+    const driverId = integer(id, 0, 1, 2147483647, 'id');
+    const { rows } = await this.db.query(`SELECT r.id::text AS race_id, re.external_id AS race_external_id, r.season_year, r.round, r.race_date::text, r.official_name,
+      c.id::text AS circuit_id, c.display_name AS circuit_name, place.fields->>'common_name' AS circuit_common_name, layout.external_layout_id,
+      k.id::text AS constructor_id, k.display_name AS constructor, team.fields->>'common_name' AS constructor_common_name,
+      rr.position_number, rr.position_text, rr.laps, rr.reason_retired, rr.shared_car, rr.pole_position, rr.fastest_lap
+      FROM historical_race_results rr JOIN historical_races r ON r.id=rr.race_id JOIN external_identities re ON re.id=r.external_identity_id
+      JOIN historical_constructors k ON k.id=rr.constructor_id LEFT JOIN historical_identity_details team ON team.external_identity_id=k.external_identity_id
+      LEFT JOIN historical_circuits c ON c.id=r.circuit_id LEFT JOIN historical_identity_details place ON place.external_identity_id=c.external_identity_id
+      LEFT JOIN historical_race_circuit_facts f ON f.race_id=r.id LEFT JOIN historical_circuit_layouts layout ON layout.id=f.layout_id
+      WHERE rr.driver_id=$1 ORDER BY r.season_year, r.round, rr.position_display_order`, [driverId]);
     return { data: rows };
   }
 
@@ -316,6 +373,8 @@ export class HistoricalController {
       MIN(r.season_year) AS first_season, MAX(r.season_year) AS last_season,
       COUNT(DISTINCT rr.race_id) FILTER (WHERE rr.position_number = 1)::int AS wins,
       COUNT(*) FILTER (WHERE rr.position_number BETWEEN 1 AND 3)::int AS podium_finishes,
+      COUNT(*) FILTER (WHERE rr.pole_position)::int AS poles, COUNT(rr.pole_position)::int AS pole_flags_recorded,
+      COUNT(DISTINCT rr.race_id) FILTER (WHERE rr.fastest_lap)::int AS fastest_laps,
       SUM(rr.points)::text AS driver_points,
       COUNT(rr.id) FILTER (WHERE rr.points IS NULL)::int AS points_missing
       FROM historical_constructors c
@@ -487,9 +546,14 @@ export class HistoricalController {
     const raceId = integer(id, 0, 1, 2147483647, 'id');
     const { rows } = await this.db.query(`SELECT r.id::text AS id, r.season_year, r.round,
       r.race_date::text, r.official_name, c.id::text AS circuit_id, c.display_name AS circuit_name,
-      e.external_id FROM historical_races r
+      e.external_id, place.fields->>'common_name' AS circuit_common_name, place.fields->>'country' AS country, ce.external_id AS circuit_external_id,
+      layout.external_layout_id, f.course_length_km::text AS course_length_km, f.turns, f.laps, f.distance_km::text AS distance_km
+      FROM historical_races r
       JOIN external_identities e ON e.id = r.external_identity_id
-      LEFT JOIN historical_circuits c ON c.id = r.circuit_id WHERE r.id = $1`, [raceId]);
+      LEFT JOIN historical_circuits c ON c.id = r.circuit_id LEFT JOIN external_identities ce ON ce.id = c.external_identity_id
+      LEFT JOIN historical_identity_details place ON place.external_identity_id = c.external_identity_id
+      LEFT JOIN historical_race_circuit_facts f ON f.race_id = r.id LEFT JOIN historical_circuit_layouts layout ON layout.id = f.layout_id
+      WHERE r.id = $1`, [raceId]);
     if (!rows.length) throw new NotFoundException('Race not found');
     return { data: rows };
   }
@@ -503,11 +567,12 @@ export class HistoricalController {
       d.id::text AS driver_id, d.display_name AS driver,
       c.id::text AS constructor_id, c.display_name AS constructor, rr.points::text AS points,
       rr.laps, rr.reason_retired, rr.shared_car, rr.pole_position, rr.fastest_lap,
-      person.fields->>'common_name' AS driver_common_name
+      person.fields->>'common_name' AS driver_common_name, team.fields->>'common_name' AS constructor_common_name
       FROM historical_race_results rr
       JOIN historical_drivers d ON d.id = rr.driver_id
       JOIN historical_constructors c ON c.id = rr.constructor_id
       LEFT JOIN historical_identity_details person ON person.external_identity_id = d.external_identity_id
+      LEFT JOIN historical_identity_details team ON team.external_identity_id = c.external_identity_id
       WHERE rr.race_id = $1 ORDER BY rr.position_display_order LIMIT $2 OFFSET $3`, [race, l, o]);
     return { data: rows, limit: l, offset: o };
   }

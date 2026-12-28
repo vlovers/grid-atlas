@@ -1,7 +1,7 @@
 .kicker {
-  font-size:.75rem;
-  letter-spacing:.15em;
-  text-transform:uppercase;
+  font-size:.9375rem;
+  letter-spacing: normal;
+  text-transform:none;
   font-weight:700;
   color:var(--accent-ink);
   line-height:1.6;
@@ -18,7 +18,7 @@
   scroll-padding-inline:4px;
   padding:8px 4px 28px;
   overscroll-behavior-inline:contain;
-  scrollbar-color:#ef604f #1c2933;
+  scrollbar-color:var(--accent-ink) var(--background);
   scrollbar-width:thin;
 }
 .rail>* {
@@ -34,7 +34,7 @@
   margin-top:12px;
 }
 .railControls>span {
-  font-size:.85rem;
+  font-size:.9375rem;
   color:var(--muted);
 }
 .railControls>div {
@@ -45,29 +45,29 @@
 .railControls button {
   width:52px;
   min-height:48px;
-  background:#18242e;
-  border:1px solid #61717f;
+  background:var(--surface);
+  border:1px solid var(--line);
   color:var(--ink);
   font-size:1.5rem;
 }
 .railControls button:hover:not(:disabled) {
   background:var(--accent);
-  color:#0b0f14;
+  color:var(--background);
 }
 .storyCard {
-  --poster:#ef604f;
-  background:#151f28;
+  --poster:var(--accent-ink);
+  background:var(--surface);
   min-width:0;
   position:relative;
 }
 .mint {
-  --poster:#88d5c8;
+  --poster:var(--muted);
 }
 .violet {
-  --poster:#c0a8ed;
+  --poster:var(--muted);
 }
 .gold {
-  --poster:#e8ba76;
+  --poster:var(--accent-ink);
 }
 .storyCard>a {
   height:100%;
@@ -79,16 +79,16 @@
   position:relative;
   min-height:290px;
   overflow:hidden;
-  background:radial-gradient(ellipse at 70% 20%,#364653,#0d1720 75%);
+  background:radial-gradient(ellipse at 70% 20%,var(--graphite),var(--surface) 75%);
 }
 .mint .cardArt {
-  background:linear-gradient(140deg,#497e78,#0a2735);
+  background:linear-gradient(140deg,var(--ink),var(--surface));
 }
 .violet .cardArt {
-  background:linear-gradient(140deg,#69577e,#1a203d);
+  background:linear-gradient(140deg,var(--graphite),var(--surface));
 }
 .gold .cardArt {
-  background:linear-gradient(140deg,#ae8054,#2a2124);
+  background:linear-gradient(140deg,var(--ink),var(--surface));
 }
 .cardArt>div {
   inset:-10%;
@@ -98,13 +98,13 @@
   position:absolute;
   left:20px;
   bottom:-10px;
-  color:#f3f0e8;
+  color:var(--ink);
   font-size:5.2rem;
   font-weight:900;
   line-height:1;
   letter-spacing:-.085em;
   mix-blend-mode:screen;
-  text-shadow:0 1px 30px #0b0f1455;
+  text-shadow:0 1px 30px color-mix(in srgb, var(--background) 33%, transparent);
 }
 .corner {
   position:absolute;
@@ -114,10 +114,10 @@
   place-items:center;
   width:44px;
   height:44px;
-  background:#0b0f14bb;
+  background:color-mix(in srgb, var(--background) 73%, transparent);
   color:var(--ink);
   font-size:1.4rem;
-  border:1px solid #ffffff55;
+  border:1px solid color-mix(in srgb, var(--ink) 33%, transparent);
 }
 .cardBody {
   padding:28px;
@@ -127,7 +127,7 @@
   border-top:3px solid var(--poster);
 }
 .cardBody .kicker {
-  font-size:.7rem;
+  font-size:.9375rem;
   color:var(--poster);
   margin-bottom:12px;
 }
@@ -140,8 +140,8 @@
   text-wrap:balance;
 }
 .cardDetail {
-  font-size:.85rem;
-  color:#b7c3cc;
+  font-size:.9375rem;
+  color:var(--muted);
   line-height:1.6;
   margin:0 0 16px;
 }
@@ -150,7 +150,7 @@
   justify-content:space-between;
   align-items:center;
   gap:20px;
-  font-size:.85rem;
+  font-size:.9375rem;
   font-weight:700;
   min-height:44px;
   margin-top:auto;
@@ -178,8 +178,8 @@
   padding:48px 40px;
   margin-bottom:48px;
   overflow:hidden;
-  background:#131e28;
-  border-top:1px solid #51636e;
+  background:var(--surface);
+  border-top:1px solid var(--line);
 }
 .entityArt {
   position:absolute;
@@ -191,7 +191,7 @@
   content:'';
   position:absolute;
   inset:0;
-  background:linear-gradient(90deg,#131e28,transparent 60%);
+  background:linear-gradient(90deg,var(--surface),transparent 60%);
 }
 .entityArt>span {
   position:absolute;
@@ -201,7 +201,7 @@
   line-height:1;
   font-weight:900;
   letter-spacing:-.08em;
-  color:#ffffff19;
+  color:color-mix(in srgb, var(--ink) 10%, transparent);
 }
 .entityCopy {
   max-width:78%;
@@ -218,7 +218,7 @@
   font-size:1.05rem;
   line-height:1.7;
   max-width:58ch;
-  color:#bfccd5;
+  color:var(--muted);
 }
 .entityLead :global(.lead) {
   font-size:inherit;
@@ -230,8 +230,8 @@
   text-underline-offset:5px;
 }
 .artCredit {
-  font-size:.7rem;
-  color:#b0c0ca;
+  font-size:.9375rem;
+  color:var(--muted);
   position:relative;
   margin:32px 0 0;
 }
@@ -243,13 +243,13 @@
   display:inline-flex;
   align-items:center;
   gap:10px;
-  background:#111b23ed;
-  border:1px solid #71848f;
+  background:color-mix(in srgb, var(--surface) 93%, transparent);
+  border:1px solid var(--line);
   padding:8px 14px;
   min-height:44px;
   color:var(--ink);
-  font-size:.75rem;
-  box-shadow:0 4px 20px #0005;
+  font-size:.9375rem;
+  box-shadow:0 4px 20px color-mix(in srgb, var(--line) 33%, transparent);
 }
 .motionControl>span {
   font-size:1rem;
@@ -275,7 +275,7 @@
     font-size:4.3rem;
   }
   .railControls>span {
-    font-size:.8rem;
+    font-size:.9375rem;
     max-width:22ch;
   }
   .railControls button {
@@ -294,7 +294,7 @@
     opacity:.65;
   }
   .entityArt:after {
-    background:linear-gradient(0deg,#131e28,transparent);
+    background:linear-gradient(0deg,var(--surface),transparent);
   }
   .entityArt>span {
     font-size:7rem;
@@ -314,7 +314,7 @@
     right:12px;
     bottom:12px;
     padding:8px 10px;
-    font-size:.7rem;
+    font-size:.9375rem;
     max-width:calc(100vw - 24px);
   }
 }
@@ -360,7 +360,7 @@
   width:min(68%,640px);
   height:75%;
   object-fit:contain;
-  filter:drop-shadow(0 12px 24px #050a0fcc) drop-shadow(0 0 22px #90e0df77);
+  filter:drop-shadow(0 12px 24px color-mix(in srgb, var(--background) 80%, transparent)) drop-shadow(0 0 22px color-mix(in srgb, var(--muted) 47%, transparent));
 }
 .artCredit a {color:inherit;text-decoration:underline;text-underline-offset:3px}
 .artCredit a:focus-visible {outline:2px solid currentColor;outline-offset:3px}
@@ -370,3 +370,7 @@
 @media(forced-colors:active) {
   .circuitHeroOutline {filter:none}
 }
+
+/* The site has little motion left, so its switch stands quietly above the footer instead of floating over the text. */
+.motionControl { position: static; display: flex; align-items: center; gap: 8px; margin: 28px auto -40px; min-height: 44px; padding: 0; background: none; border: 0; box-shadow: none; color: var(--muted); font: 500 15px var(--font-sans); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line); backdrop-filter: none; }
+.motionControl:hover { color: var(--ink); }

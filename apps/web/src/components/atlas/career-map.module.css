@@ -17,11 +17,11 @@
   letter-spacing:-.03em;
 }
 .map figcaption>span {
-  font-size:.8rem;
+  font-size:.9375rem;
   color:var(--muted);
 }
 .map>p {
-  font-size:.75rem;
+  font-size:.9375rem;
   line-height:1.7;
   color:var(--muted);
   margin:24px 0 0;
@@ -40,7 +40,7 @@
   display:contents;
 }
 .key {
-  font-size:.7rem;
+  font-size:.9375rem;
   color:var(--muted);
   display:flex;
   align-items:center;
@@ -50,57 +50,57 @@
   padding:16px 6px;
   text-align:center;
   color:var(--muted);
-  font-size:.75rem;
+  font-size:.9375rem;
   font-variant-numeric:tabular-nums;
-  border-bottom:1px solid #99a6b244;
+  border-bottom:1px solid color-mix(in srgb, var(--line) 27%, transparent);
 }
 .name {
   display:flex;
   align-items:center;
   gap:12px;
   font-weight:700;
-  font-size:.85rem;
+  font-size:.9375rem;
   padding:22px 24px 22px 0;
   border-bottom:1px solid var(--line);
   max-width:220px;
 }
 .name>span {
-  font-size:.65rem;
+  font-size:.875rem;
   color:var(--accent-ink);
   font-weight:400;
 }
 .observed,.gap {
   display:grid;
   place-items:center;
-  font-size:.75rem;
+  font-size:.9375rem;
   font-variant-numeric:tabular-nums;
   position:relative;
   min-height:64px;
   border-bottom:1px solid var(--line);
 }
 .observed {
-  background:linear-gradient(0deg,transparent 37%,#ef604f88 38%,#ef604f88 62%,transparent 63%);
+  background:linear-gradient(0deg,transparent 37%,color-mix(in srgb, var(--accent) 53%, transparent) 38%,color-mix(in srgb, var(--accent) 53%, transparent) 62%,transparent 63%);
   color:var(--ink);
 }
 .observed>span {
-  border:1px solid #fa8b7a;
-  background:#422a29;
+  border:1px solid var(--accent-ink);
+  background:var(--surface);
   min-width:30px;
   height:30px;
   display:grid;
   place-items:center;
   border-radius:50%;
-  font-size:.75rem;
+  font-size:.9375rem;
 }
 .observed:hover>span {
   background:var(--accent);
-  color:#0b0f14;
+  color:var(--background);
 }
 .gap:before {
   content:'';
   height:1px;
   width:12px;
-  background:#65717b44;
+  background:color-mix(in srgb, var(--ink) 27%, transparent);
 }
 @media(max-width:650px) {
   .map {
@@ -111,14 +111,14 @@
     font-size:1.1rem;
   }
   .map figcaption>span {
-    font-size:.75rem;
+    font-size:.9375rem;
   }
   .name {
     max-width:160px;
     padding-right:16px;
   }
   .map>p {
-    font-size:.75rem;
+    font-size:.9375rem;
   }
 }
 @media(prefers-reduced-motion:no-preference) {

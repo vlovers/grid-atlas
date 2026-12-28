@@ -1,6 +1,6 @@
 .introduction, .journey, .chapters { min-width: 0; }
-.kicker { font: .75rem/1.6 var(--font-mono); letter-spacing: .12em; color: var(--accent-ink); }
-.introduction .lead { font: 400 clamp(1.2rem, 2vw, 1.6rem)/1.65 var(--font-display); color: var(--ink); max-width: 58ch; }
+.kicker { font: .9375rem/1.6 var(--font-mono); letter-spacing: normal; color: var(--accent-ink); }
+.introduction .lead { font: 700 clamp(1.2rem, 2vw, 1.6rem)/1.65 var(--font-display); color: var(--ink); max-width: 58ch; }
 .cards { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; padding: 0; margin: 2rem 0; }
 .cards > li { min-width: 0; padding: 1.5rem 0; border-top: 2px solid var(--accent-ink); display: flex; flex-direction: column; align-items: start; }
 .cards:has(> li:only-child), .chapters > ol:has(> li:only-child) { grid-template-columns: minmax(0, 1fr); }
@@ -20,7 +20,7 @@
 @media(forced-colors: active) { .cards > li, .chapters li { border-color: CanvasText; } }
 
 .recordCover { margin: 0; min-height: 22rem; display: flex; flex-direction: column; justify-content: center; padding: clamp(1.5rem, 4vw, 3rem); background: var(--surface); color: var(--ink); border-top: 3px solid var(--accent-ink); }
-.recordCover strong { font: 400 clamp(5rem, 10vw, 10rem)/1 var(--font-display); letter-spacing: -.05em; color: var(--gold); }
+.recordCover strong { font: 700 clamp(5rem, 10vw, 10rem)/1 var(--font-display); letter-spacing: -.05em; color: var(--gold); }
 .recordCover svg { width: 100%; height: auto; color: var(--accent-ink); }
-.recordCover figcaption { color: var(--muted); font-size: .85rem; line-height: 1.7; }
+.recordCover figcaption { color: var(--muted); font-size: .9375rem; line-height: 1.7; }
 .recordCover a { align-self: start; padding-block: .75rem; min-height: 44px; }

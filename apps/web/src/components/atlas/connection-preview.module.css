@@ -5,7 +5,7 @@
 .canvas {
   position:relative;
   height:360px;
-  background:radial-gradient(ellipse,#1c303d88,transparent 70%);
+  background:radial-gradient(ellipse,color-mix(in srgb, var(--surface) 53%, transparent),transparent 70%);
 }
 .canvas svg {
   position:absolute;
@@ -15,7 +15,7 @@
   pointer-events:none;
 }
 .canvas path {
-  stroke:#ef604faa;
+  stroke:color-mix(in srgb, var(--accent-ink) 67%, transparent);
   stroke-width:1.5;
   stroke-dasharray:6 5;
   fill:none;
@@ -34,7 +34,7 @@
   gap:8px;
   text-align:center;
   line-height:1.2;
-  background:#131c25;
+  background:var(--surface);
   border:1px solid var(--accent);
   font-weight:700;
   font-size:1rem;
@@ -43,7 +43,7 @@
 }
 .focus>span {
   color:var(--muted);
-  font-size:.7rem;
+  font-size:.9375rem;
   font-weight:400;
 }
 .canvas ul {
@@ -79,8 +79,8 @@
   min-height:68px;
   padding:14px;
   background:var(--background);
-  border:1px solid #61717f;
-  font-size:.85rem;
+  border:1px solid var(--line);
+  font-size:.9375rem;
   line-height:1.4;
 }
 .canvas li strong {
@@ -88,7 +88,7 @@
 }
 .canvas li a>span {
   color:var(--accent-ink);
-  font-size:.75rem;
+  font-size:.9375rem;
   display:flex;
   justify-content:space-between;
 }
@@ -97,7 +97,7 @@
   background:var(--surface);
 }
 .preview figcaption {
-  font-size:.75rem;
+  font-size:.9375rem;
   line-height:1.7;
   color:var(--muted);
   text-align:center;
@@ -122,7 +122,7 @@
     max-width:80%;
     width:auto;
     min-width:150px;
-    border-radius:0;
+    border-radius: 0;
     font-size:1rem;
     min-height:80px;
   }
@@ -140,11 +140,11 @@
   .canvas li a {
     height:100%;
     padding:12px;
-    font-size:.8rem;
+    font-size:.9375rem;
   }
   .preview figcaption {
     text-align:left;
-    font-size:.75rem;
+    font-size:.9375rem;
   }
 }
 @media(prefers-reduced-motion:no-preference) {

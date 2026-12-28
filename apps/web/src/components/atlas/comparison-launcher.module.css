@@ -16,15 +16,15 @@
   display:flex;
   flex-direction:column;
   gap:12px;
-  font-size:.8rem;
+  font-size:.9375rem;
   min-width:0;
 }
 .years select {
-  color:#101820;
+  color:var(--background);
   background:transparent;
   border:0;
-  border-bottom:1px solid #7f8b92;
-  border-radius:0;
+  border-bottom:1px solid var(--line);
+  border-radius: 0;
   font-size:clamp(1.5rem,3vw,2.4rem);
   letter-spacing:-.05em;
   padding:10px 0;
@@ -33,7 +33,7 @@
 }
 .note {
   color:var(--muted);
-  font-size:.8rem;
+  font-size:.9375rem;
   line-height:1.6;
   margin:20px 0;
   max-width:52ch;
@@ -44,11 +44,11 @@
   gap:24px;
   padding:14px 20px;
   font-weight:700;
-  font-size:.9rem;
+  font-size:.9375rem;
   min-height:48px;
-  background:#14212a;
-  color:#f3f0e8;
-  border:1px solid #14212a;
+  background:var(--surface);
+  color:var(--ink);
+  border:1px solid var(--line);
   width:100%;
 }
 @media(max-width:700px) {

@@ -12,9 +12,9 @@
 }
 .kicker {
   color: var(--muted);
-  font-size: 0.76rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-size: .9375rem;
+  letter-spacing: normal;
+  text-transform: none;
 }
 .hero {
   display: grid;
@@ -48,13 +48,13 @@
   place-items: center;
   min-height: 130px;
   overflow: hidden;
-  background: radial-gradient(ellipse at 50% 50%, #ef604f12, transparent 70%);
+  background: radial-gradient(ellipse at 50% 50%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 70%);
 }
 .heroMarker:before,
 .heroMarker:after {
   content: "";
   position: absolute;
-  border: 1px solid #ef604f55;
+  border: 1px solid color-mix(in srgb, var(--accent-ink) 33%, transparent);
   border-radius: 50%;
   width: 90%;
   height: 46%;
@@ -63,7 +63,7 @@
 .heroMarker:after {
   width: 65%;
   height: 72%;
-  border-color: #718a9a44;
+  border-color: color-mix(in srgb, var(--line) 27%, transparent);
   transform: rotate(28deg);
 }
 .heroMarker > span {
@@ -77,7 +77,7 @@
 .heroMarker small {
   position: absolute;
   bottom: 0;
-  letter-spacing: 0.4em;
+  letter-spacing: normal;
   color: var(--muted);
 }
 .search {
@@ -105,7 +105,7 @@
 .timeline label {
   display: grid;
   gap: 8px;
-  font-size: 0.85rem;
+  font-size: .9375rem;
   color: var(--muted);
 }
 .search label:has(input) {
@@ -117,7 +117,7 @@
   background: var(--background);
   border: 1px solid var(--muted);
   color: var(--ink);
-  border-radius: 3px;
+  border-radius: 0;
   padding: 10px 12px;
   max-width: 100%;
   min-width: 0;
@@ -166,10 +166,10 @@
 .searchResults span,
 .searchResults small {
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: .9375rem;
 }
 .searchResults strong {
-  font: 500 1.8rem/1.15 var(--font-display);
+  font: 700 1.8rem/1.15 var(--font-display);
   letter-spacing: -0.015em;
   padding-right: 18px;
 }
@@ -195,7 +195,7 @@
 }
 .trail {
   margin: 12px 0;
-  font-size: 0.85rem;
+  font-size: .9375rem;
   color: var(--muted);
   align-items: center;
 }
@@ -241,17 +241,17 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #667986;
+  background: var(--ink);
   margin-top: 8px;
 }
 .yearRail a[aria-current] {
   color: var(--ink);
-  background: linear-gradient(0deg, #ef604f15, transparent);
+  background: linear-gradient(0deg, color-mix(in srgb, var(--accent) 8%, transparent), transparent);
   border-color: var(--accent);
 }
 .yearRail a[aria-current] i {
   background: var(--accent);
-  box-shadow: 0 0 0 5px #ef604f22;
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent-ink) 13%, transparent);
 }
 .workbench {
   min-width: 0;
@@ -277,7 +277,7 @@
   font-weight: 400;
 }
 .mapHeading > a {
-  font-size: 0.85rem;
+  font-size: .9375rem;
 }
 .workspace {
   display: grid;
@@ -296,8 +296,8 @@
   gap: 8px;
   min-height: 64px;
   padding: 10px 16px;
-  border-bottom: 1px solid #ffffff12;
-  font-size: 0.8rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 7%, transparent);
+  font-size: .9375rem;
   color: var(--muted);
 }
 .mapToolbar > div {
@@ -311,7 +311,7 @@
   border: 1px solid var(--muted);
   color: var(--ink);
   min-width: 44px;
-  border-radius: 2px;
+  border-radius: 0;
 }
 .mapToolbar a {
   padding: 10px;
@@ -330,7 +330,7 @@
 .canvas :global(.react-flow) {
   background: transparent;
   --xy-controls-button-background-color-default: var(--surface);
-  --xy-controls-button-background-color-hover-default: #2b3b49;
+  --xy-controls-button-background-color-hover-default: var(--background);
   --xy-controls-button-color-default: var(--ink);
   --xy-controls-button-border-color-default: var(--muted);
   --xy-attribution-background-color-default: var(--surface);
@@ -345,13 +345,13 @@
 }
 .canvas :global(.react-flow__node) {
   border: none;
-  border-radius: 4px;
+  border-radius: 0;
 }
 .canvas :global(.react-flow__node.selected) .identity {
   border-color: var(--accent-ink);
   box-shadow:
-    0 0 0 3px #ef604f33,
-    0 14px 40px #0006;
+    0 0 0 3px color-mix(in srgb, var(--accent-ink) 20%, transparent),
+    0 14px 40px color-mix(in srgb, var(--line) 40%, transparent);
 }
 .canvas :global(.react-flow__node:focus-visible) {
   outline: 3px solid var(--focus-ring);
@@ -371,18 +371,18 @@
   background: linear-gradient(135deg, var(--surface-raised), var(--surface));
   border: 1px solid var(--muted);
   box-sizing: border-box;
-  border-radius: 4px;
+  border-radius: 0;
   transition:
     border-color 0.2s,
     box-shadow 0.2s;
 }
 .identity span {
-  font-size: 10px;
+  font-size: 14px;
   line-height: 1.25;
   flex-shrink: 0;
   color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
+  text-transform: none;
+  letter-spacing: normal;
 }
 .identity strong {
   font-size: 19px;
@@ -396,7 +396,7 @@
   -webkit-box-orient: vertical;
 }
 .identity small {
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.25;
   flex-shrink: 0;
   color: var(--muted);
@@ -406,15 +406,15 @@
   height: 200px;
   border-color: var(--accent-ink);
   padding: 20px;
-  background: linear-gradient(145deg, #71332b, #211a1c 65%);
-  box-shadow: 0 0 60px #ef604f15;
+  background: linear-gradient(145deg, var(--burgundy), var(--surface) 65%);
+  box-shadow: 0 0 60px color-mix(in srgb, var(--accent-ink) 8%, transparent);
 }
 .core strong {
   font-size: 28px;
   letter-spacing: -0.055em;
 }
 .core em {
-  color: #eeb6a8;
+  color: var(--muted);
   font-size: 32px;
   font-weight: 700;
   letter-spacing: -0.05em;
@@ -422,7 +422,7 @@
 }
 .help {
   color: var(--muted);
-  font-size: 0.83rem;
+  font-size: .9375rem;
   line-height: 1.7;
 }
 .mapPanel > .help,
@@ -447,7 +447,7 @@
   margin: 16px 0;
 }
 .pair {
-  font-size: 0.9rem;
+  font-size: .9375rem;
   color: var(--muted);
   line-height: 1.6;
 }
@@ -465,11 +465,11 @@
   justify-content: space-between;
   gap: 20px;
   padding: 10px 0;
-  border-bottom: 1px solid #ffffff15;
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 8%, transparent);
 }
 .counts dt {
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: .9375rem;
   max-width: 19ch;
 }
 .counts dd {
@@ -481,7 +481,7 @@
   display: flex;
   min-height: 44px;
   align-items: center;
-  font-size: 0.9rem;
+  font-size: .9375rem;
   line-height: 1.6;
 }
 .inspector .pivot {
@@ -499,7 +499,7 @@
   margin-top: 28px;
   padding-top: 20px;
   border-top: 1px solid var(--line);
-  font-size: 0.8rem;
+  font-size: .9375rem;
 }
 .share a {
   min-height: 44px;
@@ -511,7 +511,7 @@
 }
 .share span {
   width: 100%;
-  color: #c5d5c8;
+  color: var(--muted);
 }
 .empty {
   min-height: 260px;
@@ -526,7 +526,7 @@
   font-size: 6rem;
   font-weight: 800;
   letter-spacing: -0.06em;
-  color: #6b7e8f;
+  color: var(--muted);
 }
 .empty h3 {
   font-size: 1.7rem;
@@ -546,7 +546,7 @@
 }
 .connectionSection p {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: .9375rem;
 }
 .connectionList {
   display: grid;
@@ -576,13 +576,13 @@
 .connectionList span,
 .connectionList small {
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: .9375rem;
 }
 .connectionList strong {
   font-size: 1.1rem;
 }
 .connectionList button[aria-pressed="true"] {
-  background: #ef604f17;
+  background: color-mix(in srgb, var(--accent) 9%, transparent);
   box-shadow: inset 3px 0 var(--accent-ink);
 }
 .connectionList li > a {
@@ -596,13 +596,13 @@
 .continue {
   padding: 10px 20px;
   border-top: 1px solid var(--line);
-  font-size: 0.85rem;
+  font-size: .9375rem;
 }
 .sources {
   padding: 10px 20px;
   border-top: 1px solid var(--line);
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: .9375rem;
   line-height: 1.8;
 }
 .sources summary {
@@ -632,8 +632,8 @@
   border-color: var(--accent-ink);
 }
 .related span {
-  font-size: 0.72rem;
-  letter-spacing: 0.15em;
+  font-size: .9375rem;
+  letter-spacing: normal;
   color: var(--muted);
 }
 .related h2 {
@@ -644,7 +644,7 @@
 }
 .related p {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: .9375rem;
   line-height: 1.7;
 }
 @media (min-width: 1500px) {
@@ -719,7 +719,7 @@
     padding: 20px 16px;
   }
   .mapHeading .kicker {
-    font-size: 0.7rem;
+    font-size: .9375rem;
   }
   .canvas {
     height: 430px;
@@ -740,7 +740,7 @@
     gap: 10px;
   }
   .counts dt {
-    font-size: 0.72rem;
+    font-size: .9375rem;
   }
   .counts dd {
     font-size: 1.8rem;

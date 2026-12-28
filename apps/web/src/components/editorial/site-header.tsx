@@ -1,23 +1,30 @@
 import { Suspense } from 'react';
 import { getTranslations } from 'next-intl/server';
-import { AtlasNavigation } from '@/components/atlas/navigation';
+import { SiteMenu } from '@/components/atlas/site-menu';
 import LanguageSwitcher from '@/i18n/language-switcher';
 import styles from '@/components/atlas/shell.module.css';
 
+/** The four exploring tools, in the header menu and on the home page. */
+export const exploreItems = (locale: 'uk' | 'en') => locale === 'uk' ? [
+  { href: '/stories', label: 'Історії', note: 'Суперництва, дощові гонки й несподівані перемоги' },
+  { href: '/atlas', label: 'Атлас історії', note: 'Хто за кого їздив: мережа пілотів і команд' },
+  { href: '/time-machine', label: 'Машина часу', note: 'Два роки однієї кар’єри поруч' },
+  { href: '/lineage', label: 'Родоводи команд', note: 'Як команди змінювали власників і назви' },
+] : [
+  { href: '/stories', label: 'Stories', note: 'Rivalries, races in the rain and unexpected wins' },
+  { href: '/atlas', label: 'History Atlas', note: 'Who drove for whom: the network of drivers and teams' },
+  { href: '/time-machine', label: 'Time Machine', note: 'Two years of one career side by side' },
+  { href: '/lineage', label: 'Team lineage', note: 'How teams changed owners and names' },
+];
+
 export async function SiteHeader({ locale }: { locale: 'uk' | 'en' }) {
-  const t = await getTranslations({ locale, namespace: 'UI' });
-  return <header className={styles.header} data-testid="site-header">
-    <a href={`/${locale}`} className={styles.brand} aria-label="GRID ATLAS">
-      <strong>GRID<wbr /><span>ATLAS</span></strong><span>{locale === 'uk' ? 'ІСТОРІЯ В РУСІ' : 'HISTORY LIVES HERE'}</span>
-    </a>
-    <AtlasNavigation locale={locale} label={t('mainNavigation')} items={[
-      { href: '/search', label: t('search') },
-      { href: '/stories', label: locale === 'uk' ? 'Історії пілотів' : 'Driver stories' },
-      { href: '/drivers', label: t('driversTitle') }, { href: '/constructors', label: t('constructorsTitle') },
-      { href: '/circuits', label: t('circuitsTitle') }, { href: '/seasons', label: t('seasons') },
-      { href: '/atlas', label: locale === 'uk' ? 'Атлас історії' : 'History Atlas' },
-      { href: '/time-machine', label: t('timeMachineNav') }, { href: '/lineage', label: t('lineageTitle') },
-    ]} />
-    <Suspense><LanguageSwitcher /></Suspense>
-  </header>;
+  const t = await getTranslations({ locale, namespace: 'UI' }), uk = locale === 'uk';
+  return <header className={styles.header} data-testid="site-header"><div>
+    <a href={`/${locale}`} className={styles.brand}>Grid Atlas</a>
+    <SiteMenu locale={locale} main={[{ href: '/seasons', label: t('seasons') }, { href: '/races', label: t('grandsPrix') }, { href: '/drivers', label: t('driversTitle') },
+      { href: '/constructors', label: uk ? 'Команди' : 'Teams' }, { href: '/circuits', label: t('circuitsTitle') }]} explore={exploreItems(locale)}
+      copy={{ navigation: t('mainNavigation'), explore: uk ? 'Досліджувати' : 'Explore', menu: uk ? 'Меню' : 'Menu', close: uk ? 'Закрити' : 'Close', search: uk ? 'Пошук в архіві' : 'Search the archive',
+        find: t('search'), placeholder: uk ? 'Пілот, траса, рік' : 'Driver, circuit, year', theme: uk ? 'Змінити тему' : 'Change theme' }} />
+    <div className={styles.language}><Suspense><LanguageSwitcher /></Suspense></div>
+  </div></header>;
 }

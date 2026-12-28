@@ -1,5 +1,9 @@
-.breadcrumbs { max-width: 1400px; margin: auto; padding: 24px max(5vw, 24px) 0; color: #b4bec8; font-size: 14px; }
-.breadcrumbs ol { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
-.breadcrumbs li { overflow-wrap: anywhere; }
+.breadcrumbs { max-width: var(--measure); margin: auto; padding: 2px var(--gutter) 0; color: var(--muted); font-size: 15px; line-height: 1.4; }
+.breadcrumbs ol { display: flex; flex-wrap: wrap; gap: 0 8px; list-style: none; padding: 0; margin: 0; }
+.breadcrumbs li { overflow-wrap: anywhere; min-height: 32px; display: inline-flex; align-items: center; }
 .breadcrumbs li + li::before { content: '/'; margin-right: 8px; }
-.breadcrumbs a { text-decoration: underline; }
+.breadcrumbs a:hover { color: var(--accent-ink); text-decoration: underline; }
+@media (max-width: 700px) {
+  .breadcrumbs ol { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; white-space: nowrap; }
+  .breadcrumbs li { overflow-wrap: normal; flex: none; }
+}

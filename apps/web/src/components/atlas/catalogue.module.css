@@ -1,32 +1,32 @@
 .catalogue { padding-top: 3rem; }
 .heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; gap: 2rem; margin-bottom: 2rem; }
-.catalogue .heading h1 { display: block; font: 500 clamp(2.8rem, 5vw, 5.5rem)/1.16 var(--font-display); letter-spacing: 0; margin: .75rem 0 0; overflow-wrap: break-word; }
+.catalogue .heading h1 { display: block; font: 700 clamp(2.8rem, 5vw, 5.5rem)/1.16 var(--font-display); letter-spacing: 0; margin: .75rem 0 0; overflow-wrap: break-word; }
 .heading :global(.lead) { font-size: 1rem; line-height: 1.8; margin: 0; max-width: 48ch; }
 .catalogue .search { max-width: none; background: var(--surface); padding: clamp(1rem, 3vw, 2rem); margin: 0; border-top: 1px solid var(--line); }
-.catalogue .search label { font-size: .85rem; color: var(--ink); font-weight: 600; }
+.catalogue .search label { font-size: .9375rem; color: var(--ink); font-weight: 600; }
 .catalogue .search input { background: transparent; border: 0; border-bottom: 1px solid var(--muted); font-size: 1rem; padding: .75rem 0; flex: 1 1 min(100%, 16rem); width: 100%; }
 .catalogue .search :global(.actions) { display: flex; flex-wrap: wrap; min-width: 0; gap: .75rem; }
 .catalogue .search :global(.actions) > * { min-width: 0; max-width: 100%; }
-.searchTip { color: var(--muted); max-width: 75ch; font-size: .8rem; line-height: 1.7; margin: 1rem 0 0; }
-.status { color: var(--muted); font-size: .85rem; padding: 1.25rem 0; margin: 0; border-bottom: 1px solid var(--line); }
-.indexMeta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem; color: var(--muted); font-size: .75rem; padding: 1rem 0; }
+.searchTip { color: var(--muted); max-width: 75ch; font-size: .9375rem; line-height: 1.7; margin: 1rem 0 0; }
+.status { color: var(--muted); font-size: .9375rem; padding: 1.25rem 0; margin: 0; border-bottom: 1px solid var(--line); }
+.indexMeta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem; color: var(--muted); font-size: .9375rem; padding: 1rem 0; }
 .indexMeta p { margin: 0; }
 .indexMeta strong { font-size: 1.4rem; color: var(--ink); margin-right: .5rem; }
 .catalogue .index { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3rem; margin-top: 0; }
 .catalogue .index > a { background: transparent; border: 0; border-top: 1px solid var(--line); padding: 1.3rem 0; min-height: 0; display: grid; grid-template-columns: 2rem minmax(0, 1fr) 1.5rem; gap: 1rem; align-items: start; }
 .catalogue .index > a:hover { background: var(--surface); text-decoration: none; }
 .catalogue .index > a:hover h2 { color: var(--accent-ink); }
-.catalogue .index h2 { font: 500 clamp(1.5rem, 2.2vw, 2rem)/1.18 var(--font-display); margin: 0; letter-spacing: 0; overflow-wrap: break-word; }
+.catalogue .index h2 { font: 700 clamp(1.5rem, 2.2vw, 2rem)/1.18 var(--font-display); margin: 0; letter-spacing: 0; overflow-wrap: break-word; }
 .catalogue .index, .catalogue .index > a, .catalogue .index > a > div { min-width: 0; }
-.ordinal { margin-top: .25rem; font: .7rem/1.5 var(--font-mono); color: var(--accent-ink); }
+.ordinal { margin-top: .25rem; font: .9375rem/1.5 var(--font-mono); color: var(--accent-ink); }
 .arrow { color: var(--accent-ink); font-size: 1.4rem; }
-.period { font: .72rem/1.6 var(--font-mono); color: var(--muted); margin: .5rem 0; }
+.period { font: .9375rem/1.6 var(--font-mono); color: var(--muted); margin: .5rem 0; }
 .cardStats { display: flex; gap: .75rem 1.5rem; flex-wrap: wrap; margin: .75rem 0; }
 .cardStats div { display: flex; flex-direction: column-reverse; }
-.cardStats dt { font: .65rem/1.6 var(--font-sans); color: var(--muted); }
+.cardStats dt { font: .875rem/1.6 var(--font-sans); color: var(--muted); }
 .cardStats dd { font: 1.1rem/1.5 var(--font-mono); margin: 0; }
-.profileAction { font-size: .72rem; display: inline-flex; min-height: 44px; align-items: center; text-decoration: underline; text-underline-offset: .3em; }
-.countNote { color: var(--muted); font-size: .8rem; margin-top: 1.5rem; max-width: 75ch; }
+.profileAction { font-size: .9375rem; display: inline-flex; min-height: 44px; align-items: center; text-decoration: underline; text-underline-offset: .3em; }
+.countNote { color: var(--muted); font-size: .9375rem; margin-top: 1.5rem; max-width: 75ch; }
 .empty { padding: 3rem 1.5rem; text-align: center; border-bottom: 1px solid var(--line); }
 .empty > span { font-size: 3rem; color: var(--accent-ink); }
 .empty > p { color: var(--muted); }

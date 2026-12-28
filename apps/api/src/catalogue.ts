@@ -48,6 +48,7 @@ export function catalogueQuery(kind: CatalogueKind, query: CatalogueQuery, limit
         MIN(r.season_year) AS first_season, MAX(r.season_year) AS last_season, bool_or(r.season_year BETWEEN COALESCE($5,0) AND COALESCE($6,9999)) AS in_years
         FROM historical_race_results rr JOIN historical_races r ON r.id=rr.race_id GROUP BY 1`
     : `SELECT r.circuit_id AS id, COUNT(*)::int AS races, MIN(r.season_year) AS first_season, MAX(r.season_year) AS last_season,
+        array_agg(DISTINCT r.season_year ORDER BY r.season_year) AS seasons,
         bool_or(r.season_year BETWEEN COALESCE($5,0) AND COALESCE($6,9999)) AS in_years FROM historical_races r GROUP BY 1`;
   const where = ['($3::bigint[] IS NULL OR x.id=ANY($3::bigint[]))', "($4::text IS NULL OR details.fields->>'" + PLACE[kind] + "'=$4)",
     '(($5::int IS NULL AND $6::int IS NULL) OR facts.in_years)'];
@@ -58,7 +59,10 @@ export function catalogueQuery(kind: CatalogueKind, query: CatalogueQuery, limit
   const text = `WITH facts AS (${facts}), page AS (SELECT x.id AS entity_id, x.id::text AS id, x.display_name AS name, e.external_id,
       details.fields->>'common_name' AS common_name, details.fields->>'${PLACE[kind]}' AS ${PLACE[kind]},
       COALESCE(facts.races,0) AS races, ${people ? 'COALESCE(facts.wins,0) AS wins,' : ''} facts.first_season, facts.last_season${
-      people ? `, ${titles(COLUMN[kind])} AS titles` : ''}
+      people ? `, ${titles(COLUMN[kind])} AS titles` : `, facts.seasons, (details.fields->>'latitude')::float8 AS latitude, (details.fields->>'longitude')::float8 AS longitude,
+      (SELECT json_build_object('id', l.external_layout_id, 'length_km', l.length_km::text, 'turns', l.turns) FROM historical_races lr
+        JOIN historical_race_circuit_facts lf ON lf.race_id=lr.id JOIN historical_circuit_layouts l ON l.id=lf.layout_id
+        WHERE lr.circuit_id=x.id ORDER BY lr.season_year DESC, lr.round DESC LIMIT 1) AS last_layout`}
       FROM historical_${kind} x JOIN external_identities e ON e.id=x.external_identity_id
       LEFT JOIN historical_identity_details details ON details.external_identity_id=e.id
       LEFT JOIN facts ON facts.id=x.id WHERE ${where.join(' AND ')})
