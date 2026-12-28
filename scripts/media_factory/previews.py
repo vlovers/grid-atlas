@@ -35,7 +35,7 @@ for record in sorted(pool["files"], key=lambda r: -r["score"]):
     elif any(bin(int(mark["hash"], 16) ^ int(other["hash"], 16)).count("1") <= 8 for other in kept):
         dropped["duplicate"] += 1
     else:
-        kept.append({**record, **mark})
+        kept.append({**mark, **record})
 order = {record["sha1"]: n for n, record in enumerate(pool["files"])}
 kept.sort(key=lambda r: order[r["sha1"]])
 pool["files"], pool["report"]["pictures"] = kept, {"checked": len(order), "dropped": dropped, "http": STATS}

@@ -92,7 +92,8 @@ def main():
                 marks = json.loads((WORK / "harvest-marks.json").read_text())
                 for record in chosen:
                     mark = marks[f"{record['sha1']}.jpg"]
-                    record.update(mark)
+                    # the size of the original stays; the mark knows only the preview
+                    record.update({k: v for k, v in mark.items() if k not in ("width", "height")})
                     bad = "unreadable" if "error" in mark else "flat or blurred" if mark["contrast"] < 18 or mark["sharpness"] < 25 else "duplicate" if any(close(mark["hash"], h) for h in prints) else None
                     if bad:
                         reasons[bad], record["out"] = reasons[bad] + 1, bad

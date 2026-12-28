@@ -174,7 +174,7 @@ def main():
     if bad:
         raise SystemExit(json.dumps(bad, ensure_ascii=False, indent=1))
 
-    titles, live = ["File:" + pool[p["sha1"]]["title"] for p in picks], {}
+    titles, live = ["File:" + pool[p["sha1"]]["title"] for p in picks if not pool[p["sha1"]].get("external")], {}
     for i in range(0, len(titles), 25):
         data = api(action="query", prop="revisions|imageinfo", rvprop="ids|content", rvslots="main", iiprop="sha1|size", titles="|".join(titles[i:i + 25]))
         live.update({p["title"][5:]: p for p in data["query"]["pages"]})
@@ -219,7 +219,9 @@ def main():
 
     assets, evidence = [], []
     for pick in picks:
-        r, page = pool[pick["sha1"]], live[pool[pick["sha1"]]["title"]]
+        r = pool[pick["sha1"]]
+        # a picture from another index has no Commons page; its file on disk is the one the index names
+        page = live[r["title"]] if not r.get("external") else {"imageinfo": [{"sha1": r["sha1"]}], "revisions": [{"revid": None, "slots": {"main": {"content": ""}}}]}
         if page["imageinfo"][0]["sha1"] != pick["sha1"]:
             raise ValueError(f"{r['title']}: the file on Commons has changed since the search")
         text = page["revisions"][0]["slots"]["main"]["content"]
@@ -248,7 +250,7 @@ def main():
                 r["restrictions"], "Tobacco branding is visible: editorial candidate only; the owner decides on publication after a rights and legal check." if pick["tobacco"] else "", "Share-alike: a cropped or altered version stays under the same licence." if "SA" in r["licence"] else "",
                 "The public-domain claim needs a human decision on its legal basis and country." if r["licence"] == "Public domain" else "", *author_requests(text)) if x]},
             "image": {"mime": "image/png" if pick["sha1"] in tiffs else "image/jpeg" if r["mime"] == "image/tiff" else r["mime"], "width": r["width"], "height": r["height"]}, "status": "candidate", "review": None,
-            "delivery": {"local_path": None, "remote_url": None}, "source_revision": f"Commons page oldid={revision}; file SHA-1 {pick['sha1']}; file timestamp {r['uploaded']}",
+            "delivery": {"local_path": None, "remote_url": None}, "source_revision": f"{r['index']}; file SHA-1 {pick['sha1']}" if r.get("external") else f"Commons page oldid={revision}; file SHA-1 {pick['sha1']}; file timestamp {r['uploaded']}",
             "inspected_on": args.inspected_on, "content_sha256": files[pick["sha1"]][1], "modifications": ("TIFF original converted to PNG without loss. " if pick["sha1"] in tiffs else "") + ("" if files[pick["sha1"]][1] else f"Made from the {rendition(r['width'])} px copy published by Commons; the original was not downloaded and its SHA-1 is the one Commons states. ") + f"Web copy: resized to at most {2560 if pick.get('cover') else 1600} px and saved as WebP. No retouching, no crop.",
             "rights_note": f"Evidence level {tier}: {reason}. Collected automatically; a human has not confirmed the rights yet.",
             "alt": pick["alt"], "caption": pick["caption"], "layout": None})

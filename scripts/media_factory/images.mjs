@@ -43,7 +43,7 @@ export async function measure(file) {
   const mean = data.reduce((a, b) => a + b, 0) / data.length;
   const sharpness = data.reduce((a, b) => a + (b - mean) ** 2, 0) / data.length;
   return { hash: await fingerprint(file), contrast: Math.round(channels[0].stdev), sharpness: Math.round(sharpness), ratio: +(info.width / info.height).toFixed(2),
-    colour: Math.round(spread / (64 * 64)), focus };
+    width: meta.info.width, height: meta.info.height, colour: Math.round(spread / (64 * 64)), focus };
 }
 
 async function sheet(items, out, columns = 6, cell = 250) {
