@@ -17,33 +17,6 @@
    "checker": "corners-check-hockenheimring-1",
    "checked_on": "2026-12-28"
   },
-  "71683cade796759d": {
-   "en": "In qualifying in 1982 Niki Lauda arrived too fast at the right-hander at the end of the pit straight, slid onto the grass and through a catch fence, and hurt his right wrist.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
-     "offset": 4363,
-     "length": 207,
-     "sha256": "41352aab0d9aa2ade165157fac0961fd3ee129f2879de1fc6f03dc9194dbcbdc"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
-     "offset": 4571,
-     "length": 278,
-     "sha256": "de8fea20bcc9de00d7e08ed87d4ee1cc8ce162a2424c1996dde96b397bac7ec2"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
-     "offset": 4850,
-     "length": 197,
-     "sha256": "2384ce902913a73b3fe2079c891f2be6a5cc2b8cfab362b6f2645d7c4c3c4128"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
-  },
   "7a08167a74859bea": {
    "en": "In 1991 Nigel Mansell made a dragster-like start and was gone into the first right-hander leading out of the stadium.",
    "verdict": "supported",
@@ -354,7 +327,27 @@
    ],
    "note": "human_review",
    "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsport-total.com/formel-1/news/der-alte-hockenheimring-auf-spurensuche-im-hardtwald-18071903",
+      "offset": 704,
+      "length": 166,
+      "sha256": "1c6ce90b9d9f53dbc82f58860dc3b07b198535ddb7762a502634c270edb263f9"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1977.html",
+      "offset": 0,
+      "length": 407,
+      "sha256": "c5eac348d92e8242ff5ecc7c1bb745d738da52a8077e5b66621e457f8d9552ac"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "d855a4a4a6110a1d": {
    "en": "On the first lap in 2005, as the field accelerated towards the hairpin, Takuma Sato ran into the back of Giancarlo Fisichella and knocked off part of his rear wing.",
@@ -469,7 +462,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2010.html",
+      "offset": 2523,
+      "length": 233,
+      "sha256": "92111d24b394970d0fabaa8090d1d5cd330153b44396d10d9d017471e3f5d1e4"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2010/0725/268522-ferrari/",
+      "offset": 0,
+      "length": 460,
+      "sha256": "5887423f38e221fec862873e965f4ec8aa780f4cf8ac1343d5751e888de1cae3"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2010.html",
+      "offset": 662,
+      "length": 223,
+      "sha256": "33c8b53d2ccc91e2b69c71f3016336803abd79a888e54aa741427222dd2a5fb8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2010.html",
+      "offset": 900,
+      "length": 131,
+      "sha256": "88d174e76524d8c1ac4a02f0c4ee8723b00644eaea0bb9157ae213a8952e8285"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "ac2385f3015d7399": {
    "en": "In 2012 Sebastian Vettel passed Jenson Button by leaving the track at the hairpin, and the stewards, ruling that he had gained an advantage, added 20 seconds to his race time, which cost him his podium place.",
@@ -502,7 +527,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time of the stewards' ruling",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/vettel-penalty-drops-him-to-fifth.html",
+      "offset": 120,
+      "length": 195,
+      "sha256": "28a73b5c9ceea4aa40ffbd2cb5fcc1ae073daaea3f6154a151f85027db06d9fa"
+     },
+     {
+      "url": "https://www.grandprix.com/news/vettel-penalty-drops-him-to-fifth.html",
+      "offset": 316,
+      "length": 105,
+      "sha256": "dacbfdb8832dab96dc72aeaf5fecd296f9c089ef207d460c962c0f500671b402"
+     },
+     {
+      "url": "https://www.grandprix.com/news/vettel-penalty-drops-him-to-fifth.html",
+      "offset": 773,
+      "length": 76,
+      "sha256": "5f00f8c9a8dd39ed6ea8eff09ab139abe822db5b0c29752208ab9c61b12af078"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "14d8698389fee3ce": {
    "en": "By 2016 a domed kerb had been added at the exit of the Turn 6 hairpin to discourage drivers from running wide.",
@@ -630,33 +682,6 @@
     }
    ],
    "note": "corrected by the checker",
-   "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
-  },
-  "044cfbd899dff261": {
-   "en": "Jim Clark, twice world champion, was killed on 7 April 1968 during a Formula Two race on one of Hockenheim's long straights, and the first chicane was later built close to the spot.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.circuitsofthepast.com/hockenheim-circuit/",
-     "offset": 3570,
-     "length": 76,
-     "sha256": "0d31fe8934602e3ec877a29b75233301d2ba35bd6abf76f7629e3f5ca4b0fae4"
-    },
-    {
-     "url": "https://www.circuitsofthepast.com/hockenheim-circuit/",
-     "offset": 3647,
-     "length": 140,
-     "sha256": "bc68ad7ed057d92fe97653bdc56036cb6417af6b0982bebffa214ecfe08bfc14"
-    },
-    {
-     "url": "https://www.motorsport-total.com/formel-1/news/der-alte-hockenheimring-auf-spurensuche-im-hardtwald-18071903",
-     "offset": 960,
-     "length": 211,
-     "sha256": "a75bfe4d976456152ac23de89dac38add900a0a5c541e26a74f947bdfc338182"
-    }
-   ],
-   "note": "human_review",
    "checker": "corners-check-hockenheimring-1",
    "checked_on": "2026-12-28"
   },
@@ -835,7 +860,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=35357",
+      "offset": 1708,
+      "length": 195,
+      "sha256": "cb99d8a30ee00313b8a0b44256076d4e3b71a049520df184194f6e2d2ff95b7e"
+     },
+     {
+      "url": "https://www.circuitsofthepast.com/hockenheim-circuit/",
+      "offset": 4638,
+      "length": 56,
+      "sha256": "29dbc5cd6bfd8994d15360edc7ae428f44556d9d0b6ed9da2e0abe8760174d9a"
+     },
+     {
+      "url": "https://www.racefans.net/?p=11281",
+      "offset": 1531,
+      "length": 223,
+      "sha256": "6ec78a1551c309c2c4ac13dd785b8b2a2ab2df07f50364ff4e73512fa3ef60b7"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "f273eb821622bae9": {
    "en": "The new chicane of 1982 forced most cars down to second gear and some even to first.",
@@ -882,27 +934,6 @@
     }
    ],
    "note": "corrected by the checker",
-   "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
-  },
-  "8599bcc407f60b6c": {
-   "en": "In practice in 1991 Erik Comas's Ligier overturned at the Ostkurve chicane; he escaped injury, but the crash raised concern over the tyre barriers.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/1991-german-grand-prix/",
-     "offset": 7820,
-     "length": 113,
-     "sha256": "9835b5d6e7691ef3bb64d43da3f6e78741cf4ac2adc69b65cfa3dc4fbc737bf1"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/1991-german-grand-prix/",
-     "offset": 7934,
-     "length": 126,
-     "sha256": "266150b92e781d23d643b42cde1806f0b4d2eb3f46dd675fd188058a6ee2be66"
-    }
-   ],
-   "note": "human_review",
    "checker": "corners-check-hockenheimring-1",
    "checked_on": "2026-12-28"
   },
@@ -1009,7 +1040,34 @@
    ],
    "note": "human_review",
    "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1993/10/so-near-yet-so-far",
+      "offset": 6626,
+      "length": 186,
+      "sha256": "3397547aca85e50782f54d1a79c858dc34bc2d77a2ca108b0abd864c345c5fa2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1993/10/so-near-yet-so-far",
+      "offset": 7691,
+      "length": 68,
+      "sha256": "92484f3c1580daa91a7f5a17be842f5378df6eac4fcdbc3abe5a879f0344f049"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1993/10/so-near-yet-so-far",
+      "offset": 8103,
+      "length": 96,
+      "sha256": "eecd9dbf9d1891fd809aacfa208a5e36cd33aa79e5f1214896c1af109acb5ac4"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "e464fdb8eb6ab779": {
    "en": "The Ostkurve, or East Corner, came into being in 1938, when the circuit was shortened.",
@@ -1086,7 +1144,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans for the corner; the death in the 1980 test is in grandprix.com and Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=11281",
+      "offset": 1531,
+      "length": 223,
+      "sha256": "6ec78a1551c309c2c4ac13dd785b8b2a2ab2df07f50364ff4e73512fa3ef60b7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1980.html",
+      "offset": 0,
+      "length": 373,
+      "sha256": "d7659568af3c37877762fb10c0444c32ec45022721d5f6938bd1791f02e06d6b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1980/33/the-german-grand-prix/",
+      "offset": 346,
+      "length": 381,
+      "sha256": "1f2d6d0b1f186e7977ba131285155dbf8b8a46894cacce7cac55295c74c77f66"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "324d2ddaae03ae23": {
    "en": "With a chicane built in front of it in 1982, the Ostkurve lost the challenge it had offered the drivers as a very fast corner.",
@@ -1252,7 +1337,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport at the time, with Warwick's own words",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1993/10/so-near-yet-so-far",
+      "offset": 6201,
+      "length": 424,
+      "sha256": "336e1f14e5eaab2aa98631f3c83c2e1124658d8f061920867a81fbd920f3ea8e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1993/28/dark-days-at-hockenheim/",
+      "offset": 4733,
+      "length": 128,
+      "sha256": "06d38159d740fe359bd4b0e2144eddde3c215b1195f8866248ae84efa5076d20"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1993/28/dark-days-at-hockenheim/",
+      "offset": 4891,
+      "length": 73,
+      "sha256": "2508cbf052265a4cdc12411d1fd258dd4c582c2a5e862b82db86fc5634edb557"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1993/28/dark-days-at-hockenheim/",
+      "offset": 4965,
+      "length": 113,
+      "sha256": "e930efa1c1685369153deba1debf66087ee25a041b0010948ccc9e0be6843782"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "b109912dc353a1b3": {
    "en": "For 1994 the third chicane was redesigned, made slower and named after Ayrton Senna.",
@@ -1293,7 +1411,28 @@
    ],
    "note": "human_review",
    "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time, with Alesi's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 15539,
+      "length": 120,
+      "sha256": "cf3abf268e410f636ed7c0e4a68efb4289ac7f99d77a00df4deb9caa44aa59ba"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-2000.html",
+      "offset": 19132,
+      "length": 89,
+      "sha256": "b23f2825a84b11b92b9a2ec470c2647cb92a752d4f0ef66f0976af7f229369e6"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "c3ad3bbbc7e5b813": {
    "en": "In 1977 the cars came back into the stadium through a sharp right-hander.",
@@ -1688,7 +1827,28 @@
    ],
    "note": "human_review",
    "checker": "corners-check-hockenheimring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report of the race",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-win-in-extraordinary-rain-hit-german-gp.4tqxtGz9gKxhlk9KCf0uZZ",
+      "offset": 5853,
+      "length": 222,
+      "sha256": "df2185a78a4c54d64adeb9a201501311d09feb5594ab6230ccd0814f7eea5a45"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-win-in-extraordinary-rain-hit-german-gp.4tqxtGz9gKxhlk9KCf0uZZ",
+      "offset": 6076,
+      "length": 155,
+      "sha256": "cf9cb5cfb10de1a632effe07d7275a770445d83a9fb897836e90b54f383a31a1"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   },
   "e1f7776870e22b73": {
    "en": "At the chaotic 1978 start the green light came on early, and the drivers at the back rounded the last corner hard on the throttle to catch the front of the field.",
@@ -1811,6 +1971,142 @@
    ],
    "checker": "corners-check-hockenheimring-1",
    "checked_on": "2026-12-28"
+  },
+  "d88eb796d8161172": {
+   "en": "Jim Clark, twice world champion, was killed on 7 April 1968 during a Formula Two race on the flat-out forest run between Hockenheim's stadium section and the Ostkurve, and the first chicane was later built close to the spot.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.circuitsofthepast.com/hockenheim-circuit/",
+     "offset": 3647,
+     "length": 140,
+     "sha256": "bc68ad7ed057d92fe97653bdc56036cb6417af6b0982bebffa214ecfe08bfc14"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/50-years-on-remembering-jackie-stewarts-epic-nurburgring-victory.10GBDb9O4aAQUS00sQmAm2",
+     "offset": 3903,
+     "length": 452,
+     "sha256": "09c6cc19c86b43ed63308a180c4c50790440a0ebbc064d3cfc5e7d4e98ff59ca"
+    },
+    {
+     "url": "https://www.motorsport-total.com/formel-1/news/der-alte-hockenheimring-auf-spurensuche-im-hardtwald-18071903",
+     "offset": 960,
+     "length": 211,
+     "sha256": "a75bfe4d976456152ac23de89dac38add900a0a5c541e26a74f947bdfc338182"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-7",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.circuitsofthepast.com/hockenheim-circuit/",
+      "offset": 3647,
+      "length": 140,
+      "sha256": "bc68ad7ed057d92fe97653bdc56036cb6417af6b0982bebffa214ecfe08bfc14"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/50-years-on-remembering-jackie-stewarts-epic-nurburgring-victory.10GBDb9O4aAQUS00sQmAm2",
+      "offset": 3903,
+      "length": 452,
+      "sha256": "09c6cc19c86b43ed63308a180c4c50790440a0ebbc064d3cfc5e7d4e98ff59ca"
+     },
+     {
+      "url": "https://www.motorsport-total.com/formel-1/news/der-alte-hockenheimring-auf-spurensuche-im-hardtwald-18071903",
+      "offset": 960,
+      "length": 211,
+      "sha256": "a75bfe4d976456152ac23de89dac38add900a0a5c541e26a74f947bdfc338182"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "cad95340731b00c6": {
+   "en": "In practice in 1982 Niki Lauda arrived too fast at the right-hander at the end of the pit straight, slid onto the grass and through a catch fence, and hurt his right wrist.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+     "offset": 4571,
+     "length": 278,
+     "sha256": "de8fea20bcc9de00d7e08ed87d4ee1cc8ce162a2424c1996dde96b397bac7ec2"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+     "offset": 4850,
+     "length": 197,
+     "sha256": "2384ce902913a73b3fe2079c891f2be6a5cc2b8cfab362b6f2645d7c4c3c4128"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-3",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time (September 1982)",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+      "offset": 4571,
+      "length": 278,
+      "sha256": "de8fea20bcc9de00d7e08ed87d4ee1cc8ce162a2424c1996dde96b397bac7ec2"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1982/41/german-grand-prix-16/",
+      "offset": 4850,
+      "length": 197,
+      "sha256": "2384ce902913a73b3fe2079c891f2be6a5cc2b8cfab362b6f2645d7c4c3c4128"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "c0a9744ac9db383c": {
+   "en": "In practice in 1991 Erik Comas crashed heavily at the Ostkurve chicane and his Ligier overturned.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1991-german-grand-prix/",
+     "offset": 7820,
+     "length": 113,
+     "sha256": "9835b5d6e7691ef3bb64d43da3f6e78741cf4ac2adc69b65cfa3dc4fbc737bf1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1991.html",
+     "offset": 359,
+     "length": 382,
+     "sha256": "f0cdb646a5837a96336f5cb3a694af2dcc4b3842405d940d8b7885cb0187098a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-3",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1991-german-grand-prix/",
+      "offset": 7820,
+      "length": 113,
+      "sha256": "9835b5d6e7691ef3bb64d43da3f6e78741cf4ac2adc69b65cfa3dc4fbc737bf1"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1991.html",
+      "offset": 359,
+      "length": 382,
+      "sha256": "f0cdb646a5837a96336f5cb3a694af2dcc4b3842405d940d8b7885cb0187098a"
+     }
+    ],
+    "checker": "corners-sensitive-7",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

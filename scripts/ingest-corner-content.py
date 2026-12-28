@@ -25,8 +25,18 @@ people = {}
 for year in seasons.ENTITIES.values():
     for d in year['drivers']:
         people.setdefault(d['id'], d)
-seasons.ENTITIES['corners'] = dict(drivers=list(people.values()), constructors=[], circuits=[])
 DRIVER_ID = {d['page']: d['id'] for d in people.values()}
+
+
+def mentions(bodies, loc):
+    """Links to drivers. Only those whose surname stem occurs at all are tried: the archive holds hundreds."""
+    text = ' '.join(bodies)
+    def near(d):
+        name = d['name'] if loc == 'en' else seasons.GLOSSARY['drivers'].get(d['id'], '')
+        return d['id'] in seasons.KNOWN_AS or (name and re.sub(r'[аеєиіїйоуюяь]$', '', re.split(r'[ -]', name)[-1]) in text)
+    seasons.ENTITIES['corners'] = dict(drivers=[d for d in people.values() if near(d)], constructors=[], circuits=[])
+    return seasons.mentions('corners', bodies, loc)
+
 
 # `before 2022`, `the 2022 season` and `until 1998` date a rebuilding, not a race
 YEAR = r'(?<!before )(?<!until )(?<!since )(?<![Ff]rom )(?<!\d[-–])(?<!before the )(?<!ahead of )(?<!ahead of the )(?<![Ff]or )(?<!to )(?<!winter of )\b(?:19[5-9]\d|20[0-2]\d)\b(?! season| works|[-–]\d{4})'
@@ -37,6 +47,15 @@ def approved(verdict, en):
     if verdict.get('verdict') != 'supported' or (second and second.get('checker') == verdict.get('checker')):
         return False
     return second.get('status') == 'AI_VERIFIED' or not ('human_review' in (verdict.get('note') or '') or races.SENSITIVE.search(en))
+
+
+ROMAN = dict(XI=11, XII=12, XIII=13, XIV=14, XV=15, XVI=16, XVII=17, XVIII=18, XIX=19, XX=20, XXI=21)
+
+
+def plain(text):
+    """For comparing figures only: `5.148 km` and `5,148 км` are one length, and Ukrainian writes centuries in Roman numerals."""
+    text = re.sub(r'\b(\d{1,2})[.,](\d{3})(?=\s*(?:km|км)\b)', r'\1\2', text)
+    return re.sub(r'\b([XVI]+)(?= (?:століт|ст\.))', lambda m: str(ROMAN.get(m[1], m[1])), text)
 
 
 def labels(points):
@@ -85,7 +104,7 @@ def circuit(path):
     rows = [x for s in dossier['sections'] for x in s['sentences']]
     if not rows or not all(approved(verdicts.get(key_of(x), {}), x['en']) for x in rows):
         return None
-    lost = [f"{n}: {x['en'][:60]}" for x in rows for n in seasons.unmatched(x['en'], x['uk'])]
+    lost = [f"{n}: {x['en'][:60]}" for x in rows for n in seasons.unmatched(plain(x['en']), plain(x['uk']))]
     if lost:
         raise ValueError(f'EN/UK numeric mismatch: {name}: {lost}')
     layouts = []
@@ -112,11 +131,13 @@ def circuit(path):
             parts = [dict(en=' '.join(x['en'] for x, _ in rest), uk=' '.join(x['uk'] for x, _ in rest))] if rest else []
             parts += [dict(en=x['en'], uk=x['uk'], race=dict(key=r[0], page=str(r[1]['id']), year=int(r[0][:4]))) for x, r in events]
             for loc in ('en', 'uk'):
-                for part, found in zip(parts, seasons.mentions('corners', [q[loc] for q in parts], loc)):
+                for part, found in zip(parts, mentions([q[loc] for q in parts], loc)):
                     part.setdefault('links', {})[loc] = [dict(text=m['text'], driver=DRIVER_ID[m['page']]) for m in found]
             urls = list(dict.fromkeys(e['url'] for x in told for e in [*verdicts[key_of(x)].get('evidence', []), *(verdicts[key_of(x)].get('sensitive') or {}).get('evidence', [])]))
             corners.append(dict(key=c['key'], name=spot.get('name', c['name']), place=c.get('place') if spot.get('name', c['name']) is None else None, aliases=c['aliases'] if numbering or 'name' not in spot else [],
                                 numbers=spot['numbers'], points=spot['points'], parts=parts, sources=urls))
+        if not corners:
+            continue  # a historical layout nobody has marked yet: the page does not offer it
         numbers = [n for c in corners for n in c['numbers']]
         if numbering and sorted(numbers) != list(range(1, len(numbers)+1)):
             raise ValueError(f'{layout}: turn numbers {numbers}')

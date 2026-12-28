@@ -20,10 +20,13 @@ function Prose({ body, links }: Pick<CornerItem['parts'][number], 'body' | 'link
   return <>{parts}{body.slice(at)}</>;
 }
 
+/** A corner without a sourced name is called by its number, or by its place where no dated map numbers it. */
+const heading = (c: CornerItem, uk: boolean) => c.name ?? c.place ?? (c.numbers.length ? `${uk ? 'Поворот' : 'Turn'} ${c.numbers.join(', ')}` : uk ? 'Поворот без назви' : 'Unnamed corner');
+
 function Story({ corner, uk, heading: Heading }: { corner: CornerItem; uk: boolean; heading: 'h3' | 'h4' }) {
   return <>
-    {corner.numbers.length > 0 && <p className={styles.number}>{uk ? (corner.numbers.length > 1 ? 'Повороти' : 'Поворот') : (corner.numbers.length > 1 ? 'Turns' : 'Turn')} {corner.numbers.join(', ')}</p>}
-    <Heading>{corner.name ?? corner.place ?? (uk ? 'Поворот без назви' : 'Unnamed corner')}{corner.original && <small> {corner.original}</small>}{!corner.name && corner.place && <small> {uk ? 'без підтвердженої назви' : 'no confirmed name'}</small>}</Heading>
+    {corner.numbers.length > 0 && (corner.name ?? corner.place) && <p className={styles.number}>{uk ? (corner.numbers.length > 1 ? 'Повороти' : 'Поворот') : (corner.numbers.length > 1 ? 'Turns' : 'Turn')} {corner.numbers.join(', ')}</p>}
+    <Heading>{heading(corner, uk)}{corner.original && <small> {corner.original}</small>}{!corner.name && corner.place && <small> {uk ? 'без підтвердженої назви' : 'no confirmed name'}</small>}</Heading>
     {corner.aliases.length > 0 && <p className={styles.alias}>{uk ? 'Також' : 'Also'}: {corner.aliases.map(a => a.period ? `${a.name} (${a.period})` : a.name).join(', ')}</p>}
     {corner.parts.filter(x => !x.event).map(x => <p key={x.body} className={styles.prose}><Prose {...x} /></p>)}
     {corner.parts.some(x => x.event) && <ul className={styles.events} aria-label={uk ? 'Події на цьому повороті' : 'Events at this corner'}>{corner.parts.filter(x => x.event).map(x => <li key={x.body}><Prose {...x} />
@@ -39,7 +42,7 @@ export function CornerMap({ layouts, locale }: { layouts: CornerView[]; locale: 
   const layout = layouts.find(l => l.id === layoutId) ?? layouts[0];
   const index = Math.max(0, layout.corners.findIndex(c => c.key === cornerKey)), corner = layout.corners[index];
   const years = (l: CornerView) => l.first === l.last ? `${l.first}` : `${l.first}–${l.last}`;
-  const title = (c: CornerItem) => c.name ?? c.place ?? (uk ? 'Поворот без назви' : 'Unnamed corner');
+  const title = (c: CornerItem) => heading(c, uk);
   const open = (key: string, reveal: boolean) => { setCornerKey(key);
     if (reveal) requestAnimationFrame(() => panel.current?.scrollIntoView({ block: 'nearest', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })); };
   const step = (by: number) => open(layout.corners[(index + by + layout.corners.length) % layout.corners.length].key, false);
@@ -55,7 +58,7 @@ export function CornerMap({ layouts, locale }: { layouts: CornerView[]; locale: 
           <svg viewBox={`${-EDGE} ${-EDGE} ${SPAN} ${SPAN}`} aria-hidden="true" focusable="false">{layout.corners.flatMap(c => c.points.map((p, i) => <g key={`${c.key}-${i}`} data-current={c.key === corner.key || undefined}>
             <line x1={p[0]} y1={p[1]} x2={c.labels[i][0]} y2={c.labels[i][1]} /><circle cx={p[0]} cy={p[1]} r={5} /></g>))}</svg>
           {layout.corners.flatMap(c => c.points.map((_, i) => <button type="button" key={`${c.key}-${i}`} style={{ left: place(c.labels[i][0]), top: place(c.labels[i][1]) }}
-            aria-pressed={c.key === corner.key} aria-controls={`${id}-panel`} aria-label={c.numbers[i] ? `${c.numbers[i]}, ${title(c)}` : title(c)} onClick={() => open(c.key, true)}>
+            aria-pressed={c.key === corner.key} aria-controls={`${id}-panel`} aria-label={c.numbers[i] && (c.name ?? c.place) ? `${c.numbers[i]}, ${title(c)}` : title(c)} onClick={() => open(c.key, true)}>
             {c.numbers[i] ?? <span aria-hidden="true">•</span>}</button>))}
         </div>
         <figcaption><a href={layout.artwork.source}>{layout.artwork.author}</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. {uk ? 'Позначки додано приблизно; це ілюстрація, а не масштабна карта.' : 'Markers are approximate; an illustration, not a scale map.'}{' '}
@@ -67,7 +70,7 @@ export function CornerMap({ layouts, locale }: { layouts: CornerView[]; locale: 
       </div>
     </div>
     <ol className={styles.index} aria-label={uk ? 'Повороти за порядком кола' : 'Corners in lap order'}>{layout.corners.map(c => <li key={c.key}><button type="button" aria-pressed={c.key === corner.key} aria-controls={`${id}-panel`} onClick={() => open(c.key, true)}>
-      {c.numbers.length > 0 && <span>{c.numbers.join('/')}</span>}{title(c)}</button></li>)}</ol>
+      {c.numbers.length > 0 && (c.name ?? c.place) && <span>{c.numbers.join('/')}</span>}{title(c)}</button></li>)}</ol>
     <details className={styles.all}><summary>{uk ? 'Прочитати всі повороти поспіль' : 'Read all the corners in order'}</summary>
       {layout.corners.map(c => <article key={c.key}><Story corner={c} uk={uk} heading="h4" /></article>)}</details>
   </div>;
