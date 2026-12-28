@@ -8,7 +8,8 @@ import { sha256 } from '../packages/editorial-policy/src/index.ts';
 
 const dir = 'apps/web/src/components/editorial/race-stories/', json = path => JSON.parse(readFileSync(path, 'utf8'));
 const bundles = readdirSync(dir).map(f => json(dir + f)), stories = bundles.flatMap(b => b.stories);
-const facts = json('docs/editorial/races/archive/f1db-v2026.23.0-race-facts.json').races, tiers = json('docs/editorial/races/tiers.json');
+const byRelease = ['v2026.17.0', 'v2026.23.0'].map(v => [v, json(`docs/editorial/races/archive/f1db-${v}-race-facts.json`)]);
+const facts = Object.assign({}, ...byRelease.map(([, x]) => x.races)), tiers = json('docs/editorial/races/tiers.json');
 
 test('the bundles are what the ingest writes from checked dossiers', () => {
   execFileSync('python3', ['scripts/ingest-race-content.py', '--check'], { stdio: 'pipe' });
@@ -21,6 +22,16 @@ test('every published story is readable, belongs to its race and has a tier', ()
     assert.ok(facts[s.race] && 'ABC'.includes(tiers[s.race]), s.race);
     assert.equal(raceKey(Number(s.race.slice(0, 4)), facts[s.race].round), s.race);
   }
+});
+
+test('facts carry the release they were built from, and a story names it', () => {
+  for (const [release, file] of byRelease) for (const [race, f] of Object.entries(file.races)) {
+    assert.ok(file.release === release && f.lines[0].startsWith(`F1DB ${release}:`), race);
+    assert.equal(race.startsWith('2026'), release === 'v2026.23.0', race);
+  }
+  assert.equal(Object.keys(facts).length, 1172);
+  const of = race => byRelease.find(([, file]) => file.races[race])[0];
+  for (const s of stories) assert.equal(s.dataset_release, of(s.race), s.race);
 });
 
 test('a changed text, a foreign release and a duplicate are refused', () => {
