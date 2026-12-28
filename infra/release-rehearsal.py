@@ -42,7 +42,7 @@ def main():
     releases=lambda: psql("SELECT string_agg(release_tag,',' ORDER BY release_tag) FROM source_releases")
     drivers=lambda: psql("SELECT md5(string_agg(e.external_id||t.id,'' ORDER BY t.id)) FROM historical_drivers t JOIN external_identities e ON e.id=t.external_identity_id WHERE t.id<=917")
 
-    step('previous release checkout','git','worktree','add','--detach',previous,args.previous,cwd=ops.ROOT)
+    step('previous release checkout','git','worktree','add','--detach',previous,args.previous,cwd=ops.ROOT,umask=0o022)  # ops.py keeps new files private; images need readable sources
     storage=args.project+'-storage'
     try:
         step('initialize',sys.executable,ops.ROOT/'infra/ops.py','init',directory,'--project',args.project,'--port',args.port)

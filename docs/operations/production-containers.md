@@ -1,5 +1,7 @@
 # Production containers and operational readiness
 
+Step-by-step commands for staging and production: [RELEASE-COMMANDS.md](RELEASE-COMMANDS.md).
+
 Status: implementation and **local** rehearsal for the unified encyclopedia baseline
 `8df2c219`. No public deployment, infrastructure purchase or domain registration is
 authorized by this work. The parallel redesign remains outside this PR. Do not
@@ -143,8 +145,8 @@ provider/DOCKER-USER layer; do not assume UFW alone filters Docker port publishi
 
 Nginx limits HTML to 10 requests/second and API to 20, with 40-request bursts and 429
 responses. Asset files are exempt. Limits use the TCP peer, ignoring spoofed forwarded
-addresses. If a CDN is later introduced, explicitly configure trusted proxy ranges
-before relying on client-IP limits. GET/HEAD only at this public read-only edge.
+addresses. With `EDGE=cloudflare` the ranges in `infra/cloudflare-ips.txt` are trusted to
+name the reader, and any other source gets 403. GET/HEAD only at this public read-only edge.
 HSTS, frame denial, nosniff, referrer/permissions policy and a same-origin CSP are set
 on responses including errors. Existing Next inline scripts/styles require
 `unsafe-inline`; this is not claimed as a nonce-based CSP. No security feature is
@@ -227,6 +229,9 @@ python3 infra/ops.py --env /srv/grid-atlas/staging/config.env deploy
 python3 infra/ops.py --env /srv/grid-atlas/staging/config.env rollback
 ```
 
+`rollback --with-database` returns the previous code together with the backup taken before
+that deployment; the replaced database is kept. `infra/release-rehearsal.py` rehearses it.
+
 New/different migration files block automatic deployment unless the operator has
 rehearsed backward compatibility/restoration and explicitly uses `deploy
 --allow-migrations`. Automatic application rollback is permitted only with an
@@ -256,8 +261,13 @@ Backups run on startup and every 24 hours. `pg_dump -Fc --no-owner` streams
 through age authenticated encryption. Completed files get SHA-256 sidecars; a success
 manifest is written only after all configured off-host copies succeed. Failures
 retry in five minutes. Only successful backups prune the local 14-copy retention.
-Monitor checks API readiness, UK web availability, backup age (25 hours) and volume
-filesystem use (>80% alerts). It records JSON and can send a generic HTTPS webhook.
+Monitor checks API readiness, UK web availability, backup age (25 hours), filesystem use
+(over 80%), the served certificate (14 days), the last restore check (8 days, not in the
+local environment) and server errors: nginx reports every 5xx to it over the private
+network, and more than five in five minutes is a problem. It records JSON. The webhook gets
+one message after two failed probes, a reminder every six hours and one on recovery. After
+every healthy probe it calls the optional heartbeat address, so an outside service notices
+a dead server. `.github/workflows/uptime.yml` probes the public site; it is off by default.
 The proxy and application stdout are JSON records; PostgreSQL retains native stderr
 diagnostics through bounded Docker logs. Host disk/inodes, SSH, OS updates and public
 uptime/TLS expiry still need operator/external monitoring. No paid monitoring service
@@ -285,6 +295,20 @@ It stops the services, checks that the copy is complete, swaps both names in one
 transaction and starts the services again. The replaced database is kept as
 `grid_replaced_<time>`; nothing is dropped. Aim for **RPO ≤24h**;
 RTO depends on off-host fetch/host replacement and must be timed on the selected host.
+`restore-check` proves the backup without touching the live database: it takes the off-host
+copy, restores it into a temporary database, compares the row count of every table with
+the counts stored at backup time and drops only that temporary database.
+`infra/systemd` holds a weekly timer.
+
+## Photographs
+
+Page addresses stay `/media/...`. With `MEDIA_ORIGIN` nginx reads them from object storage
+and falls back to the copy in the web image. `media-sync` uploads only files that the
+published registry lists with the same checksum, and never deletes. Rights approval is
+unchanged: an unapproved photograph is not in the registry, so it cannot be uploaded.
+
+## Restore measurements
+
 Local restore measurements are evidence of functionality, not a production RTO SLA.
 
 After any future public activation run the existing verifier against the **actual
