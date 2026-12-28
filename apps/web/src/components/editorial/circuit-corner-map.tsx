@@ -4,7 +4,7 @@ import { useId, useRef, useState } from 'react';
 import { Link } from '@/i18n/navigation';
 import styles from './circuit-corner-map.module.css';
 
-type CornerItem = { key: string; name: string | null; original: string | null; aliases: { name: string; period: string | null }[];
+type CornerItem = { key: string; name: string | null; place: string | null; original: string | null; aliases: { name: string; period: string | null }[];
   numbers: number[]; points: [number, number][]; labels: [number, number][];
   parts: { body: string; links: { text: string; href: string }[]; race: { href: string; year: number } | null; event: boolean }[]; sources: { url: string; label: string }[] };
 export type CornerView = { id: string; km: number; first: number; last: number; numbering: { year: number; source: string } | null;
@@ -23,7 +23,7 @@ function Prose({ body, links }: Pick<CornerItem['parts'][number], 'body' | 'link
 function Story({ corner, uk, heading: Heading }: { corner: CornerItem; uk: boolean; heading: 'h3' | 'h4' }) {
   return <>
     {corner.numbers.length > 0 && <p className={styles.number}>{uk ? (corner.numbers.length > 1 ? 'Повороти' : 'Поворот') : (corner.numbers.length > 1 ? 'Turns' : 'Turn')} {corner.numbers.join(', ')}</p>}
-    <Heading>{corner.name ?? (uk ? 'Поворот без назви' : 'Unnamed corner')}{corner.original && <small lang="fr"> {corner.original}</small>}</Heading>
+    <Heading>{corner.name ?? corner.place ?? (uk ? 'Поворот без назви' : 'Unnamed corner')}{corner.original && <small> {corner.original}</small>}{!corner.name && corner.place && <small> {uk ? 'без підтвердженої назви' : 'no confirmed name'}</small>}</Heading>
     {corner.aliases.length > 0 && <p className={styles.alias}>{uk ? 'Також' : 'Also'}: {corner.aliases.map(a => a.period ? `${a.name} (${a.period})` : a.name).join(', ')}</p>}
     {corner.parts.filter(x => !x.event).map(x => <p key={x.body} className={styles.prose}><Prose {...x} /></p>)}
     {corner.parts.some(x => x.event) && <ul className={styles.events} aria-label={uk ? 'Події на цьому повороті' : 'Events at this corner'}>{corner.parts.filter(x => x.event).map(x => <li key={x.body}><Prose {...x} />
@@ -39,7 +39,7 @@ export function CornerMap({ layouts, locale }: { layouts: CornerView[]; locale: 
   const layout = layouts.find(l => l.id === layoutId) ?? layouts[0];
   const index = Math.max(0, layout.corners.findIndex(c => c.key === cornerKey)), corner = layout.corners[index];
   const years = (l: CornerView) => l.first === l.last ? `${l.first}` : `${l.first}–${l.last}`;
-  const title = (c: CornerItem) => c.name ?? (uk ? 'Поворот без назви' : 'Unnamed corner');
+  const title = (c: CornerItem) => c.name ?? c.place ?? (uk ? 'Поворот без назви' : 'Unnamed corner');
   const open = (key: string, reveal: boolean) => { setCornerKey(key);
     if (reveal) requestAnimationFrame(() => panel.current?.scrollIntoView({ block: 'nearest', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })); };
   const step = (by: number) => open(layout.corners[(index + by + layout.corners.length) % layout.corners.length].key, false);

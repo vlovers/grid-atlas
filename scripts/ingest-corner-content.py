@@ -115,7 +115,7 @@ def circuit(path):
                 for part, found in zip(parts, seasons.mentions('corners', [q[loc] for q in parts], loc)):
                     part.setdefault('links', {})[loc] = [dict(text=m['text'], driver=DRIVER_ID[m['page']]) for m in found]
             urls = list(dict.fromkeys(e['url'] for x in told for e in [*verdicts[key_of(x)].get('evidence', []), *(verdicts[key_of(x)].get('sensitive') or {}).get('evidence', [])]))
-            corners.append(dict(key=c['key'], name=spot.get('name', c['name']), aliases=c['aliases'] if numbering or 'name' not in spot else [],
+            corners.append(dict(key=c['key'], name=spot.get('name', c['name']), place=c.get('place') if spot.get('name', c['name']) is None else None, aliases=c['aliases'] if numbering or 'name' not in spot else [],
                                 numbers=spot['numbers'], points=spot['points'], parts=parts, sources=urls))
         numbers = [n for c in corners for n in c['numbers']]
         if numbering and sorted(numbers) != list(range(1, len(numbers)+1)):

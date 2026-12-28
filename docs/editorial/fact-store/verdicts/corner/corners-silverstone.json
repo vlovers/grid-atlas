@@ -188,7 +188,22 @@
    ],
    "note": "human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of August 1991, attributed in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1991/17/formula-one-british-grand-prix-2/",
+      "offset": 8451,
+      "length": 229,
+      "sha256": "0ef0fdda859928fddb83943283239fb1f0a8a2a20a3ab6df6df7ffe587cbf1da"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "3fb596138c7d76be": {
    "en": "A later Motor Sport retrospective has de Cesaris losing control out of Abbey and striking the wall further on, at Bridge.",
@@ -215,7 +230,22 @@
    ],
    "note": "human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport retrospective, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-bridge-to-the-past-silverstones-lost-great-corner",
+      "offset": 4885,
+      "length": 185,
+      "sha256": "6f43315b4cb03d3a31646a6422a1593a01081ea9d10685adbf5e9ed814621270"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "8df99eb20ab000cd": {
    "en": "After the tragedies at Imola in 1994 a chicane was built into the flat-out Abbey, 18 days before the British Grand Prix, to slow the cars before Bridge.",
@@ -262,7 +292,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=266310",
+      "offset": 3349,
+      "length": 122,
+      "sha256": "e2a741b952583c1c8c53b550226690f2a2c80ec23a7391d007b3693a6c4bb8c1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-bridge-to-the-past-silverstones-lost-great-corner",
+      "offset": 5228,
+      "length": 254,
+      "sha256": "a57f22153ef1ba0f36313f40f2c2c4ce9d4d5eb729518647462f841819129be0"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "340a877019033e6b": {
    "en": "In the 1994 race David Coulthard, hunting down Jean Alesi's Ferrari, tried to get past at Abbey after being rebuffed at Stowe.",
@@ -407,7 +457,39 @@
    ],
    "note": "human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
+      "offset": 609,
+      "length": 239,
+      "sha256": "682fe12b5f663519d1d9ae1ebf1d162cd7e84894aaf1fc8fb6e309b2d4da4181"
+     },
+     {
+      "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
+      "offset": 849,
+      "length": 37,
+      "sha256": "8edfe908ec5d82ab2283eb20f39729b9bc32dd12d3df0cbacdbef1c45bd4beb4"
+     },
+     {
+      "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
+      "offset": 1158,
+      "length": 170,
+      "sha256": "84e671bf661704cc5095c49e80473875c327f071a15f096437a99ab089c52986"
+     },
+     {
+      "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
+      "offset": 1329,
+      "length": 115,
+      "sha256": "3c9468eb2e8d44473631132b46a08536a6931a0e1ff2086bd69e6ad6bf3eb5db"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "030a42133c556408": {
    "en": "The run-off area at Abbey was modified after Zhou Guanyu's 2022 accident to prevent a repeat.",
@@ -434,7 +516,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Silverstone on its own circuit (Turn 1 run-off); Mercedes guide places the accident in the Turn 1 section",
+    "evidence": [
+     {
+      "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
+      "offset": 1445,
+      "length": 93,
+      "sha256": "bc78e4846b175a2c5b716f36d5b563688ccf51621aede95a25bf3afaf2a3e2d8"
+     },
+     {
+      "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
+      "offset": 499,
+      "length": 469,
+      "sha256": "43498bf165bef837358696d35f5ec78b8ae5b7543569d33b3f5b86df6c64b2d6"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "019e23b6f1557597": {
    "en": "Farm takes its name from a nearby farm that the straight of the original circuit used to run past.",
@@ -1206,7 +1309,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of August 1969",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1969/14/british-grand-prix-2/",
+      "offset": 7484,
+      "length": 275,
+      "sha256": "55e0bff3a8cf0f0bf3e6683dff89d07676214f62e21fccbc2bf5c12eb11ec335"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1969/14/british-grand-prix-2/",
+      "offset": 7760,
+      "length": 133,
+      "sha256": "e5a04318e0946a032e712ba852745ced1b400f89fbee9d440dccc11c4b05dbb6"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1969/14/british-grand-prix-2/",
+      "offset": 7894,
+      "length": 186,
+      "sha256": "b39830586b193aa8591176cdefda20901dce86a98ea82e659f31d342df703683"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1969/14/british-grand-prix-2/",
+      "offset": 8081,
+      "length": 44,
+      "sha256": "30f857bd58c56a24d8498fc816f885598840ca951f39f4810d0af2046fd52928"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "fd25bd195c837817": {
    "en": "In 1973 Ronnie Peterson took his Lotus through Woodcote at about 235 km/h lap after lap, sliding on full power with opposite lock.",
@@ -1266,7 +1402,33 @@
    ],
    "note": "human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1973/25/rac-british-grand-prix-a-momentous-occasion/",
+      "offset": 18702,
+      "length": 162,
+      "sha256": "3b8356913820eb60deec62dc03b3af52d3279f655eee790e7c1d2e4cf4ecd62d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1973/25/rac-british-grand-prix-a-momentous-occasion/",
+      "offset": 20642,
+      "length": 332,
+      "sha256": "766e57f8b893464bca136e0b9f4bf462c759bbfafe162e5336676c72df08a8ad"
+     },
+     {
+      "url": "https://www.silverstone.co.uk/news/formula-1-70-facts-70-years-silverstone",
+      "offset": 1104,
+      "length": 456,
+      "sha256": "b0907e889e038f88169f5f3da5e0d1568da58b9c2f348a6c7fd483a9c097873a"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "b1f08fd2b7d9a0c9": {
    "en": "A chicane was introduced at Woodcote before the 1975 British Grand Prix to slow the cars.",
@@ -1361,7 +1523,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of September 1975",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1975/45/the-british-grand-prix-chaotic/",
+      "offset": 13429,
+      "length": 197,
+      "sha256": "60c7eed61e429cf73ef650aa3bc94a7d5492f777ad07a6f6610db0328ffd166a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1975/45/the-british-grand-prix-chaotic/",
+      "offset": 13720,
+      "length": 168,
+      "sha256": "042f31ef015dc78a099631155721433dfa56d35bd7f422d5b0b8a6c0d58dea95"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1975.html",
+      "offset": 3301,
+      "length": 65,
+      "sha256": "e1534640193058b2453a83f5d71237cd13477a7423a8fe1079d9053614ee561d"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "a3271e414d7ed65c": {
    "en": "In 1977 James Hunt attacked John Watson under braking for the Woodcote chicane on four laps running, but Watson did not crack.",
@@ -1481,38 +1670,6 @@
    "checker": "corners-check-silverstone-1",
    "checked_on": "2026-12-28"
   },
-  "95d8d4f971096aca": {
-   "en": "Gerhard Berger's engine died in 1988 as he left the Woodcote chicane on the last lap, and he fell from sixth place to ninth.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
-     "offset": 0,
-     "length": 82,
-     "sha256": "2e50372f33d425cdfe98bb1bf520531d99e1bd70d5108cf7d9702a835e24de3f"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
-     "offset": 13528,
-     "length": 73,
-     "sha256": "c76bb59052efa1088283672deaf797e8e7262f634be5d8a58d8ff64781fd7599"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
-     "offset": 13602,
-     "length": 148,
-     "sha256": "722fbc952690c85e668063cc30c65a06e17efc72fd40f77b83b90e7ad4a05c58"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
-     "offset": 13751,
-     "length": 171,
-     "sha256": "364a754f4fc5f0cf573736e636c63a5110516e0e3c3ed72273366fdc858ab271"
-    }
-   ],
-   "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
-  },
   "9c8cdcdc0818220d": {
    "en": "In 1989 Nicola Larini arrived at Woodcote to find FISA president Jean-Marie Balestre walking across the track, and managed to avoid him.",
    "verdict": "supported",
@@ -1544,7 +1701,28 @@
    ],
    "note": "human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "no contact, injury or ruling",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1989.html",
+      "offset": 1794,
+      "length": 177,
+      "sha256": "68b63e1dfbad81e6f2e41663019290e4955ed4f966e8cc3a267dcb6f0c12262f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1989.html",
+      "offset": 1972,
+      "length": 111,
+      "sha256": "f37a0da309838d90675ebccebc568ffa160b617788c762cbbc62f6b1b5e96615"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "b2d0fd1fba6290ab": {
    "en": "The 1991 rebuild left Woodcote itself unchanged, while removal of the chicane before it promised higher speeds on to the pit straight.",
@@ -1609,7 +1787,45 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1998.html",
+      "offset": 2058,
+      "length": 191,
+      "sha256": "4192d6f334531b55570638d5a75fea06a475b36fbda23d4739ffe5f461de8e92"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1998.html",
+      "offset": 2446,
+      "length": 140,
+      "sha256": "870a0afd05de6ad495cfdcd3a1ca19fe51f17d701aa38b124df3d51768ec9b96"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1998.html",
+      "offset": 2649,
+      "length": 81,
+      "sha256": "47982311521b28b3f13cbe68d7deeaa2504a48e71dd3e52a29102a9d2d701047"
+     },
+     {
+      "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
+      "offset": 4637,
+      "length": 113,
+      "sha256": "0f10019d909ac3b1c9cc59af5e0c39867a1b0946f66db558371e8084e284abdc"
+     },
+     {
+      "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
+      "offset": 4751,
+      "length": 100,
+      "sha256": "e11932890800277de8c5100d399e11ee74916f79e9af64c41700d182e44915a6"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "98dd6e01fcdff226": {
    "en": "For modern cars Woodcote is little more than a flick as they accelerate towards Copse, though before the start moved it was the corner that ended the lap.",
@@ -1904,60 +2120,6 @@
      "sha256": "2a1f5b1df3ac4998db05f46068d7449a5c19490553c98e7fe19fb69892f0d26d"
     }
    ],
-   "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
-  },
-  "374efb803d370494": {
-   "en": "On the first lap in 2021 title rivals Lewis Hamilton and Max Verstappen collided at Copse, and Verstappen's race ended in the tyre barrier.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
-     "offset": 6740,
-     "length": 103,
-     "sha256": "8a5bde22bc897f938382ea132e7fa6fc3fb1f0571d58a8559bf1e3d74f354973"
-    },
-    {
-     "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
-     "offset": 5062,
-     "length": 136,
-     "sha256": "96ce247a013ac132cf5f295b037a72ba95fbc91d1152dc5e99515916fb631840"
-    },
-    {
-     "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
-     "offset": 6844,
-     "length": 94,
-     "sha256": "b5bd65b50a51b03dc040fef89410fa21c8fa23f86855230278143c300a873943"
-    },
-    {
-     "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
-     "offset": 6939,
-     "length": 230,
-     "sha256": "7ef0b46df6dd61fda4e4bafbfc0c5ddb472eabf52dab17e1d8f0aa1fd70af30e"
-    }
-   ],
-   "note": "human_review",
-   "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
-  },
-  "d46d4a6666877fd9": {
-   "en": "Later in the 2021 race Hamilton completed his recovery by passing Charles Leclerc for the lead on the exit of Copse on the penultimate lap.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
-     "offset": 5062,
-     "length": 136,
-     "sha256": "96ce247a013ac132cf5f295b037a72ba95fbc91d1152dc5e99515916fb631840"
-    },
-    {
-     "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
-     "offset": 5199,
-     "length": 171,
-     "sha256": "8f89723069c7042219dfab0285a00cdecfe41daca9c9e3600c9819557c61ec14"
-    }
-   ],
-   "note": "corrected by the checker",
    "checker": "corners-check-silverstone-1",
    "checked_on": "2026-12-28"
   },
@@ -2747,7 +2909,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 247,
+      "length": 207,
+      "sha256": "f217f77c1461c69318bf039f1db15ced5ce3d703542c392571d5ad23c3fa7673"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 597,
+      "length": 279,
+      "sha256": "8699317f95a9a96fd71e476a9c86ad9ccd62115af5888a87ae2121e0b7610c67"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/schumacher-s-title-hopes-dashed-1.205654",
+      "offset": 1558,
+      "length": 179,
+      "sha256": "d51ec43b6241f8ada32ee729636b00858c1881ff6f6b46d6e6b0de99d475b557"
+     },
+     {
+      "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
+      "offset": 10597,
+      "length": 134,
+      "sha256": "d9c6d45809ec50c127bd9e9b268f0129796d4120e3d6fe577bfe95c09f732933"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "473473b892f0cdb8": {
    "en": "David Coulthard drove round the outside of Rubens Barrichello at Stowe in 2000 to take the lead.",
@@ -2766,33 +2960,6 @@
      "sha256": "de365f8cddcc17ccc09165c955cf597408d57a1786201d88a36a9745b8f351b8"
     }
    ],
-   "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
-  },
-  "5c2cbacd2dd0b940": {
-   "en": "In first practice in 2008 Felipe Massa hit oil from Fernando Alonso's failed engine and crashed heavily at Stowe, without injury.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
-     "offset": 3101,
-     "length": 110,
-     "sha256": "297d43faf129748e96fba4861f6b27195ae8979aab03c19bb3347470830c1b1b"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
-     "offset": 3437,
-     "length": 124,
-     "sha256": "861a5d453bcc3578463098e485c2cd50c6ae9f2623e1bc0463cbad9db66b48cc"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
-     "offset": 3562,
-     "length": 86,
-     "sha256": "ad912ff30f262366e46d991a5c79dfd9a9456eec8c4b03ba06076a8ae84a47d4"
-    }
-   ],
-   "note": "human_review",
    "checker": "corners-check-silverstone-1",
    "checked_on": "2026-12-28"
   },
@@ -2974,7 +3141,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
+      "offset": 7371,
+      "length": 142,
+      "sha256": "b00542ed06252ebfaf8dbda9108d26394e2715b02d895730cb0ba957507a25ce"
+     },
+     {
+      "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
+      "offset": 11294,
+      "length": 116,
+      "sha256": "58eb1ecf6ee5bf55a1bacea2f137a299c8d300eaa4414f9ca0629ce22307514c"
+     },
+     {
+      "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
+      "offset": 11411,
+      "length": 139,
+      "sha256": "5933f2f78cb8e1078ba5ffe3b6b4a05a7f46a4e411c6116a07f205760bc74914"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "fef5bbcf5945c5c9": {
    "en": "Club honours the Royal Automobile Club and its clubhouse in Pall Mall, London.",
@@ -3037,7 +3230,40 @@
    ],
    "note": "human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of September 1975 for the marshal's injury",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1975.html",
+      "offset": 3367,
+      "length": 237,
+      "sha256": "b3852f1002be2ff41fae2877fca5575d2639732eecf82feee36b9aecb5ad6f51"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1975.html",
+      "offset": 3605,
+      "length": 21,
+      "sha256": "820cb2b78ba56da83bb66dbe7b89a66f08d02b17d01c85a2956ebc1f79483648"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1975/45/the-british-grand-prix-chaotic/",
+      "offset": 14536,
+      "length": 238,
+      "sha256": "e44b075fd94ee36b737e7c9d2790bbad825e9a02fc49401144cdb3ab6dde650e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1975/45/the-british-grand-prix-chaotic/",
+      "offset": 15110,
+      "length": 131,
+      "sha256": "641fa9f8be25d6f2c70d5a6a765d8f776dbdb52b45f28d87a79273e43434e711"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "a95e8a0ef1f0bc7c": {
    "en": "Drivers were taking Club flat in qualifying before 1991, and the rebuild was meant to put an end to that.",
@@ -3177,7 +3403,28 @@
     }
    ],
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a pass; nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
+      "offset": 7902,
+      "length": 108,
+      "sha256": "270c80e5ba224caeb38abd0fe963bec9d284aa0f1685430cb7f571f7fd0ee878"
+     },
+     {
+      "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
+      "offset": 12320,
+      "length": 251,
+      "sha256": "40d9c2e3b0e288736be9de539638117251ab5bf34463a6d201be1f86672b1998"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "5ed181e2b293fd4b": {
    "en": "The Bridge right-hander was created for 1991 and named after the bridge that crossed the track there.",
@@ -3331,7 +3578,27 @@
    ],
    "note": "human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-bridge-to-the-past-silverstones-lost-great-corner",
+      "offset": 6289,
+      "length": 172,
+      "sha256": "034326df3e65bd5a82fe38fb69d55e56fd91a437c9043c0ea5b2cc35635ec9e7"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2004-british-grand-prix/",
+      "offset": 11280,
+      "length": 337,
+      "sha256": "a2df230796edca9dc4c59137d5ad2edbfa632afc7d9edb2e06c0f6685ffa5cb0"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   },
   "cee7051bfdc71d71": {
    "en": "Bridge dropped off the Grand Prix lap when the Arena layout was introduced in 2010.",
@@ -3458,7 +3725,231 @@
    ],
    "note": "human_review",
    "checker": "corners-check-silverstone-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of August 1995",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1995/30/british-grand-prix-3/",
+      "offset": 2616,
+      "length": 68,
+      "sha256": "c494b3bed91d62607c00cedee7223b8e67fc03e2f778c50f5d66104ec40cd207"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1995/30/british-grand-prix-3/",
+      "offset": 2685,
+      "length": 103,
+      "sha256": "3cce18891ba010ea5060e1e7440041bf41825d7b689beb9d39fc578a6e26b2c1"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "406ea8607a996841": {
+   "en": "The engine of Gerhard Berger's Ferrari died in 1988 as he left the Woodcote chicane on the last lap, and he fell from sixth place to ninth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
+     "offset": 13528,
+     "length": 73,
+     "sha256": "c76bb59052efa1088283672deaf797e8e7262f634be5d8a58d8ff64781fd7599"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
+     "offset": 13602,
+     "length": 148,
+     "sha256": "722fbc952690c85e668063cc30c65a06e17efc72fd40f77b83b90e7ad4a05c58"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
+     "offset": 13751,
+     "length": 171,
+     "sha256": "364a754f4fc5f0cf573736e636c63a5110516e0e3c3ed72273366fdc858ab271"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-4",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of August 1988; the Ukrainian named Ferrari and the English did not",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
+      "offset": 13528,
+      "length": 73,
+      "sha256": "c76bb59052efa1088283672deaf797e8e7262f634be5d8a58d8ff64781fd7599"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
+      "offset": 13602,
+      "length": 148,
+      "sha256": "722fbc952690c85e668063cc30c65a06e17efc72fd40f77b83b90e7ad4a05c58"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
+      "offset": 13751,
+      "length": 171,
+      "sha256": "364a754f4fc5f0cf573736e636c63a5110516e0e3c3ed72273366fdc858ab271"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "e493a91bfc3eb1ce": {
+   "en": "On the first lap in 2021 title rivals Lewis Hamilton and Max Verstappen collided at Copse; Verstappen's race ended in the tyre barrier, Hamilton was given a ten-second penalty, and the stewards dismissed Red Bull's request for a review.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
+     "offset": 6939,
+     "length": 230,
+     "sha256": "7ef0b46df6dd61fda4e4bafbfc0c5ddb472eabf52dab17e1d8f0aa1fd70af30e"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/breaking-stewards-dismiss-red-bull-request-to-review-hamiltons-british-grand.4tB8ExYNrCExZN3QXSPMUP",
+     "offset": 69,
+     "length": 516,
+     "sha256": "3e29d45389793b94338d094c693a4c7d16fc46fec7cafc211270ae0c90a51656"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/12365547/red-bull-launch-challenge-against-lewis-hamiltons-penalty-in-max-verstappen-british-gp-crash",
+     "offset": 826,
+     "length": 501,
+     "sha256": "4c6656a615edbe9bb82f4c489677e6c1bb6e3a2f4eb826f8abf24dea19c4ce41"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-4",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
+      "offset": 6939,
+      "length": 230,
+      "sha256": "7ef0b46df6dd61fda4e4bafbfc0c5ddb472eabf52dab17e1d8f0aa1fd70af30e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-stewards-dismiss-red-bull-request-to-review-hamiltons-british-grand.4tB8ExYNrCExZN3QXSPMUP",
+      "offset": 69,
+      "length": 516,
+      "sha256": "3e29d45389793b94338d094c693a4c7d16fc46fec7cafc211270ae0c90a51656"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12365547/red-bull-launch-challenge-against-lewis-hamiltons-penalty-in-max-verstappen-british-gp-crash",
+      "offset": 826,
+      "length": 501,
+      "sha256": "4c6656a615edbe9bb82f4c489677e6c1bb6e3a2f4eb826f8abf24dea19c4ce41"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "b2d7a7a476394c07": {
+   "en": "Later in the 2021 race Hamilton completed his recovery by passing Charles Leclerc for the lead on the exit of Copse on the penultimate lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
+     "offset": 5199,
+     "length": 171,
+     "sha256": "8f89723069c7042219dfab0285a00cdecfe41daca9c9e3600c9819557c61ec14"
+    },
+    {
+     "url": "https://press.pirelli.com/2021-british-grand-prix---sunday-0/",
+     "offset": 639,
+     "length": 498,
+     "sha256": "091e224ea36b9e3cdc787091fc92674babd0b31df88f4003cc9d7084b64ed3f9"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-overcomes-first-lap-collision-with-verstappen-to-hunt-down-leclerc.AgFOAxlzlpWSTiHS0Hsbe",
+     "offset": 0,
+     "length": 460,
+     "sha256": "58194c2b197fef7a203ea4eea785d8a36a89b5caa14bc294ba5f39275c07305e"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-4",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sporting pass; only the unidiomatic Ukrainian wording is changed",
+    "evidence": [
+     {
+      "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
+      "offset": 5199,
+      "length": 171,
+      "sha256": "8f89723069c7042219dfab0285a00cdecfe41daca9c9e3600c9819557c61ec14"
+     },
+     {
+      "url": "https://press.pirelli.com/2021-british-grand-prix---sunday-0/",
+      "offset": 639,
+      "length": 498,
+      "sha256": "091e224ea36b9e3cdc787091fc92674babd0b31df88f4003cc9d7084b64ed3f9"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-overcomes-first-lap-collision-with-verstappen-to-hunt-down-leclerc.AgFOAxlzlpWSTiHS0Hsbe",
+      "offset": 0,
+      "length": 460,
+      "sha256": "58194c2b197fef7a203ea4eea785d8a36a89b5caa14bc294ba5f39275c07305e"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "340367e8d0b846ef": {
+   "en": "In first practice in 2008 Felipe Massa hit oil from Fernando Alonso's failed engine and crashed heavily at Stowe, without injury.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
+     "offset": 3437,
+     "length": 124,
+     "sha256": "861a5d453bcc3578463098e485c2cd50c6ae9f2623e1bc0463cbad9db66b48cc"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
+     "offset": 3562,
+     "length": 86,
+     "sha256": "ad912ff30f262366e46d991a5c79dfd9a9456eec8c4b03ba06076a8ae84a47d4"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-4",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "accident without injury or blame; only the Ukrainian word for engine oil is corrected",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
+      "offset": 3437,
+      "length": 124,
+      "sha256": "861a5d453bcc3578463098e485c2cd50c6ae9f2623e1bc0463cbad9db66b48cc"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
+      "offset": 3562,
+      "length": 86,
+      "sha256": "ad912ff30f262366e46d991a5c79dfd9a9456eec8c4b03ba06076a8ae84a47d4"
+     }
+    ],
+    "checker": "corners-sensitive-4",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

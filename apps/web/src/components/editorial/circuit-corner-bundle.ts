@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 type Bilingual = { en: string; uk: string };
 type DriverMention = { text: string; driver: string };
 export type Corner = {
-  key: string; name: Bilingual | null; aliases: { name: string; period: string | null }[];
+  key: string; name: Bilingual | null; /** where an unnamed corner lies, never a name */ place: Bilingual | null; aliases: { name: string; period: string | null }[];
   numbers: number[]; points: [number, number][]; labels: [number, number][];
   /** The description comes first, without a race; every other part tells one event of one race. */
   parts: (Bilingual & { race?: { key: string; page: string; year: number }; links: { en: DriverMention[]; uk: DriverMention[] } })[];
