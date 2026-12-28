@@ -19,6 +19,8 @@ import styles from '@/app/[locale]/circuits/[id]/circuit.module.css';
 import { circuitReaderDescription } from './circuit-reader-cohort';
 import { CircuitBiography, CircuitMoments, AutomatedVerificationNote } from './circuit-narrative';
 import { CircuitDossierSections, hasPublishedCircuitDossier } from './circuit-dossier-sections';
+import { cornerBundleFor } from './circuit-corner-data';
+import { CornerExplorer } from './circuit-corner-explorer';
 import { CircuitResultStatistics } from './circuit-result-statistics';
 
 const CIRCUIT_PAGE_SIZE = 25;
@@ -53,6 +55,7 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
   const approvedPhoto = selectMediaCollection(publication, { type: 'circuit', id: circuit.external_id })[0];
   const circuitPath = `/circuits/${id}`;
   // A checked dossier replaces the older one-paragraph teaser instead of repeating it.
+  const cornerBundle = await cornerBundleFor(circuit.external_id);
   const dossierOnly = hasPublishedCircuitDossier(circuit.external_id);
   return <><SeoBreadcrumbs locale={locale} crumbs={crumbs.map((crumb, index) => index === crumbs.length - 1 ? { ...crumb, path: pageHref(circuitPath, page) } : crumb)} description={circuitReaderDescription(circuit.name, locale)} /><section className={`page ${styles.dossier}`} data-testid="circuit-dossier">
     <EditorialHero title={circuit.name} eyebrow={uk ? 'ТРАСА / ІСТОРІЯ ФОРМУЛИ-1' : 'THE CIRCUIT / FORMULA 1 HISTORY'}
@@ -66,7 +69,7 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
       ...(!publishedArticle && !dossierOnly ? [{ id: 'circuit-moments', label: uk ? 'Події та джерела' : 'Events & sources' }] : []),
       ...(publishedArticle ? [{ id: 'circuit-reviewed-article', label: uk ? 'Редакційна стаття' : 'Editorial article' }] : []),
       { id: 'circuit-race-journey', label: uk ? 'Гонки різних епох' : 'Races across eras' },
-      { id: 'circuit-corners', label: uk ? 'Назви поворотів' : 'Corner names' },
+      { id: 'circuit-corners', label: cornerBundle ? (uk ? 'Повороти' : 'Corners') : uk ? 'Назви поворотів' : 'Corner names' },
       { id: 'circuit-layouts', label: uk ? 'Зміни траси' : 'Changing layouts' },
       { id: 'circuit-statistics', label: uk ? 'Пілоти й конструктори' : 'Drivers & constructors' },
       ...(publication.some(asset => asset.kind !== 'circuit-diagram') ? [{ id: 'circuit-photos', label: uk ? 'Фотоархів' : 'Image archive' }] : []),
@@ -96,11 +99,12 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
     </p>}
     {!publishedArticle && !dossierOnly && <section id="circuit-moments" tabIndex={-1}><CircuitMoments circuitId={circuit.external_id} locale={lang} history={history} allowExpandedEdition={false} /></section>}
     <CircuitReadingJourney model={reading} circuitId={id} name={circuit.name} locale={lang} />
+    {cornerBundle ? <section id="circuit-corners" tabIndex={-1}><CornerExplorer bundle={cornerBundle} locale={lang} raceIds={new Set(history.map(race => race.race_id))} /></section> :
     <section id="circuit-corners" tabIndex={-1} className={styles.cornerStatus} data-testid="circuit-corner-status">
       <h2>{uk ? 'Назви, які потребують своєї епохи' : 'Names need their own era'}</h2>
       <p>{uk ? 'Назви й номери поворотів не переносяться з сучасної конфігурації на давнішу. Окремий довідник назв з’явиться лише після перевірки джерел і конкретної конфігурації; дослідницькі позначення тут не показано.' : 'Corner names and numbers do not carry automatically from a modern layout to an earlier one. A separate name guide requires reviewed sources and an exact period configuration; research labels are not displayed here.'}</p>
       <a href="#circuit-layouts">{uk ? 'Перевірити конфігурацію гонки' : 'Inspect the event configuration'} ↓</a>
-    </section>
+    </section>}
     <section id="circuit-layouts" tabIndex={-1}>
       <CircuitConfigurationChapters model={reading} circuitId={id} name={circuit.name} locale={lang} />
       {reading.unknownRace && <p role="status" data-testid="circuit-unknown-race">{uk ? 'Ця гонка не пов’язана з трасою в архіві. Оберіть подію з наведених записів.' : 'That race is not linked to this circuit in the archive. Choose an event from the records below.'} <Link href={circuitPath}>{uk ? 'Скинути вибір' : 'Reset selection'}</Link></p>}

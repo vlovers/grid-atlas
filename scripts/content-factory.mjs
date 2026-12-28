@@ -249,9 +249,12 @@ const races = () => { const tiers = json(RACE_TIERS), base = seasons(), pages = 
     const value = { tier: tiers[id], angle: angles[id], season, elsewhere, proofs: season.flatMap(s => s.proofs), near: [...new Set([...season.flatMap(s => s.proofs.map(e => e.url)), ...elsewhere.flatMap(x => x.urls), ...(pages[year] ?? [])])] };
     cache.set(id, value); return value; };
   return constructorTools({ at, json, save, snapshot, names, kind: 'race', context, articles: new Map(Object.keys(list).map(id => [id, { sections: [], research_limitations: 'The story names the sources it rests on; events they do not describe are left out.' }])) }); };
+/** The corners of one circuit. `R4` on a sentence means it holds for layout 4 only; without a mark it holds wherever the corner stood. */
+const corners = () => constructorTools({ at, json, save, snapshot, names, kind: 'corner', context: id => { const f = `.grid-atlas/corners/marks/${id}.json`; return existsSync(at(f)) ? json(f) : { marks: [], known: [] }; },
+  articles: new Map(Object.keys(json('docs/editorial/circuit-corners/archive/f1db-v2026.17.0-corner-facts.json').corners).map(id => [id, { sections: [], research_limitations: 'A corner without a sourced name stays unnamed, and turn numbers appear only for the layout of a dated numbered map.' }])) });
 /** Seasons are named by their year and races by year and round, so one command serves every category. */
-const toolsFor = id => /^\d{4}$/.test(id) ? seasons() : /^\d{4}-\d{2}$/.test(id) ? races() : constructors();
-const toolsOfCategory = cat => cat === 'seasons' ? seasons() : cat === 'races' ? races() : constructors();
+const toolsFor = id => id.startsWith('corners-') ? corners() : /^\d{4}$/.test(id) ? seasons() : /^\d{4}-\d{2}$/.test(id) ? races() : constructors();
+const toolsOfCategory = cat => cat === 'seasons' ? seasons() : cat === 'races' ? races() : cat === 'corners' ? corners() : constructors();
 const toolsOf = file => toolsFor(readFileSync(resolve(file), 'utf8').match(/^@(\S+)/m)?.[1] ?? '');
 const today = () => new Date().toISOString().slice(0, 10);
 

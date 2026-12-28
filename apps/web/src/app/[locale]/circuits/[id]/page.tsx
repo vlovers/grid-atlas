@@ -4,6 +4,8 @@ import { LicensedMedia } from '@/components/media/licensed-media';
 import { selectMediaCollection, type MediaAsset } from '@/components/media/registry';
 import mediaPublication from '@/components/media/publication.json';
 import { cornerGuideFor } from '@/components/editorial/circuit-corner-model';
+import { cornerBundleFor } from '@/components/editorial/circuit-corner-data';
+import { CornerExplorer } from '@/components/editorial/circuit-corner-explorer';
 import { CircuitCornerGuide, legacyNamedCircuitIds } from '@/components/editorial/circuit-corner-guide';
 import { CircuitLayoutGallery } from '@/components/editorial/circuit-layout-gallery';
 import { EditorialHero, EditorialTabs, SourceAttribution, ArchiveDisclosure } from '@/components/editorial/primitives';
@@ -77,7 +79,8 @@ export default async function CircuitPage({ params, searchParams }: Props) {
   const coverArtwork = selectCircuitCoverArtwork(layouts);
   const approvedPhoto = selectMediaCollection(mediaPublication.assets as MediaAsset[], { type: 'circuit', id: circuit.external_id })[0];
   const circuitPath = `/circuits/${id}`;
-  const hasCorners = legacyNamedCircuitIds.includes(circuit.external_id) || Boolean(cornerGuideFor(circuit.external_id, layouts.map(layout => layout.external_layout_id)));
+  const cornerBundle = await cornerBundleFor(circuit.external_id);
+  const hasCorners = Boolean(cornerBundle) || legacyNamedCircuitIds.includes(circuit.external_id) || Boolean(cornerGuideFor(circuit.external_id, layouts.map(layout => layout.external_layout_id)));
   const hasMoments = hasPublicCircuitMoments(circuit.external_id);
   return <><SeoBreadcrumbs locale={locale} crumbs={crumbs.map((crumb, index) => index === crumbs.length - 1 ? { ...crumb, path: pageHref(circuitPath, page) } : crumb)} description={description} /><section className={`page ${styles.dossier}`} data-testid="circuit-dossier">
     <EditorialHero title={circuit.name} eyebrow={uk ? 'ТРАСА / ІСТОРІЯ ФОРМУЛИ-1' : 'THE CIRCUIT / FORMULA 1 HISTORY'}
@@ -97,7 +100,7 @@ export default async function CircuitPage({ params, searchParams }: Props) {
     <section id="circuit-biography" tabIndex={-1}><CircuitBiography circuitId={circuit.external_id} locale={lang} />
       {identities[0] && <IdentityFacts identity={identities[0]} locale={lang} />}
     </section>
-    {hasCorners && <section id="circuit-corners" tabIndex={-1}><CircuitCornerGuide circuitId={circuit.external_id} locale={lang} availableLayouts={layouts.map(layout => layout.external_layout_id)} /></section>}
+    {hasCorners && <section id="circuit-corners" tabIndex={-1}>{cornerBundle ? <CornerExplorer bundle={cornerBundle} locale={lang} raceIds={new Set(history.map(race => race.race_id))} /> : <CircuitCornerGuide circuitId={circuit.external_id} locale={lang} availableLayouts={layouts.map(layout => layout.external_layout_id)} />}</section>}
     {hasMoments && <section id="circuit-moments" tabIndex={-1}><CircuitMoments circuitId={circuit.external_id} locale={lang} history={history} /></section>}
     <section id="circuit-layouts" tabIndex={-1}>
       <CircuitExperience layouts={layouts} events={technicalEvents} locale={lang} archiveArtwork={layouts.flatMap(layout => { const artwork = CIRCUIT_ARTWORK.get(layout.external_layout_id); return artwork ? [artwork] : []; })} />
