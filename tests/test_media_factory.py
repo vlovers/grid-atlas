@@ -61,7 +61,7 @@ class Links(unittest.TestCase):
 
     def pick(self, **links):
         text = {"uk": "Джим Кларк у Спа, 1965 рік", "en": "Jim Clark at Spa in 1965"}
-        return {"id": "a", "subject": {"type": "driver", "id": "jim-clark"}, "year": 1965, "alt": text, "caption": text,
+        return {"id": "a", "subject": {"type": "driver", "id": "jim-clark"}, "year": 1965, "tobacco": False, "alt": text, "caption": text,
                 "links": {"drivers": ["jim-clark"], "races": ["5"], "seasons": [1965], **links}}
 
     def test_links_must_agree_with_the_archive(self):
@@ -71,6 +71,7 @@ class Links(unittest.TestCase):
         self.assertEqual(check(self.pick(circuits=["monza"])), ["race 5 was held at spa"])
         self.assertIn("x did not enter race 5", check(self.pick(drivers=["jim-clark", "x"])))
         self.assertIn("unknown race 9", check(self.pick(races=["9"])))
+        self.assertEqual(check({**self.pick(), "tobacco": None}), ["say whether tobacco branding is visible"])
         self.assertIn("race 5 belongs to 1965", check({**self.pick(), "year": 1966}))
 
     def test_record_hash_matches_the_identity_snapshot_rule(self):

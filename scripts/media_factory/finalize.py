@@ -2,7 +2,7 @@
 
 Usage: python3 scripts/media_factory/finalize.py <pool.json> <picks.json> <f1db.zip> <out folder> --inspected-on YYYY-MM-DD
 A pick is {"sha1", "id", "subject", "kind", "year", "links": {"drivers", "constructors", "circuits", "races", "seasons"},
-"alt": {"uk", "en"}, "caption": {"uk", "en"}, "focus": [x, y], "seen": "what the picture shows and how that was checked"}.
+"alt": {"uk", "en"}, "caption": {"uk", "en"}, "focus": [x, y], "tobacco": true|false, "seen": "what the picture shows and how that was checked"}.
 Nothing here approves a picture: status stays "candidate", review stays null.
 """
 import argparse
@@ -56,6 +56,8 @@ class Facts:
             born = self.rows["driver"].get(d, {}).get("dateOfBirth")
             if born and pick["year"] and pick["year"] < int(born[:4]):
                 found.append(f"{d} was not born in {pick['year']}")
+        if not isinstance(pick.get("tobacco"), bool):
+            found.append("say whether tobacco branding is visible")
         for field in ("alt", "caption"):
             for locale in ("uk", "en"):
                 text = pick[field].get(locale, "")
@@ -122,14 +124,14 @@ def main():
             "source_url": next((u.replace("http://", "https://") for u in links), r["page_url"]), "file_page_url": r["page_url"], "creator": creator,
             "attribution": r["attribution"] or f"{creator} · {r['licence']} · Wikimedia Commons",
             "license": {"identifier": r["licence"], "url": licence_url, "restrictions": [x for x in (
-                r["restrictions"], "Share-alike: a cropped or altered version stays under the same licence." if "SA" in r["licence"] else "",
+                r["restrictions"], "Tobacco branding is visible: editorial candidate only; the owner decides on publication after a rights and legal check." if pick["tobacco"] else "", "Share-alike: a cropped or altered version stays under the same licence." if "SA" in r["licence"] else "",
                 "The public-domain claim needs a human decision on its legal basis and country." if r["licence"] == "Public domain" else "") if x]},
             "image": {"mime": r["mime"], "width": r["width"], "height": r["height"]}, "status": "candidate", "review": None,
             "delivery": {"local_path": None, "remote_url": None}, "source_revision": f"Commons page oldid={revision}; file SHA-1 {pick['sha1']}; file timestamp {r['uploaded']}",
             "inspected_on": args.inspected_on, "content_sha256": files[pick["sha1"]][1], "modifications": "Web copy: resized to at most 1600 px and saved as WebP. No retouching, no crop.",
             "rights_note": f"Evidence level {r['tier']}: {r['tier_reason']}. Collected automatically; a human has not confirmed the rights yet.",
             "alt": pick["alt"], "caption": pick["caption"], "layout": None})
-        evidence.append({"id": pick["id"], "links": pick["links"], "focus": pick["focus"], "identity_check": pick["seen"], "evidence_level": r["tier"], "licence_templates": templates,
+        evidence.append({"id": pick["id"], "links": pick["links"], "focus": pick["focus"], "identity_check": pick["seen"], "evidence_level": r["tier"], "tobacco_branding": pick["tobacco"], "licence_templates": templates,
                          "source_links": links[:4], "original_bytes": files[pick["sha1"]][2], "commons_description": r["description"][:300], "web": web[pick["id"]]})
     from pathlib import Path
     out = Path(args.out)
