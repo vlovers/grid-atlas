@@ -27,7 +27,8 @@
 | Ескізи й дублікати | `previews.py`, `images.mjs hash` | виконано: 741 → 731 |
 | Контактні листи JPG | `images.mjs sheet`, `contact_sheet.py` | виконано |
 | Звірка фактів, оригінали, веб-копії, записи реєстру | `finalize.py`, `images.mjs web` | виконано для 100 фото: `pilot-100/` |
-| Сторінка приймання | `review-page.mjs`, `review-client.js` | групи, фільтри, пакетне приймання; чекає на рішення власника |
+| Сторінка приймання всієї медіатеки | `review-page.mjs`, `review-client.js`, `library.mjs` | фільтри за сутністю, епохою, правами, якістю, призначенням, джерелом; сторінки по 60 фото; чекає на рішення власника |
+| Масштабування | `inventory.py`, `scale_plan.py`, `harvest.py`, `describe.py`, `external.py`, `coverage.py` | працює, тести є |
 | Витрати токенів і часу | `usage.py` | читає журнал сеансу |
 | Перенесення підтверджених у реєстр | `promote.mjs`, `publication.ts` | правила мають тести; на справжніх даних не запускалось |
 
@@ -65,7 +66,19 @@
 
 ## Стан партій
 
-**`batch-500/` чекає на приймання:** 500 записів, перші 100 перенесено з пілота без змін.
+Медіатека складається з готових частин: `batch-500/` (500 записів разом із пілотом) і `library/<номер>/`, по 250 записів у контрольній точці. Номер означає, скільки всього записів є після цієї частини. Усі записи мають стан `candidate`. Звіт: [масштабування](SCALE-REPORT.md), [покриття й прогалини](COVERAGE.md).
+
+### Як додати наступну частину
+
+1. **Запас джерел:** `inventory.py` перевіряє назви всіх пілотів, моделей і трас, по 50 в одному запиті.
+2. **Черга:** `scale_plan.py` ставить першими сутності без фото.
+3. **Збір:** `harvest.py <план> <pool> <папка листів> --known <попередні pool>`. Його можна зупинити й запустити знову: оглянуте не пропонується вдруге.
+4. **Перегляд листів** по 63 фото. Одне фото, одна позначка, наприклад `767 cw` або `775 k y=1973`. Формат описано на початку `describe.py`.
+5. **Записи:** `describe.py` складає зв'язки, підписи двома мовами, ролі й тютюнову позначку з F1DB та категорій джерела. Поле `text: "template"` у доказах позначає автоматичний підпис.
+6. **Частина:** `finalize.py … --library <готові частини>` відмовить, якщо фото або назва вже є в медіатеці.
+7. **Покриття:** `coverage.py <F1DB> <out.json> <out.md> <частини>`.
+
+Фото з Openverse і K-samsök готує `external.py`. Ліцензію там заявляє індекс, а не перевірена сторінка автора, тому всі вони лишаються на окремій перевірці прав. Openverse дає анонімному клієнту 10 пошуків на добу.
 
 ## Стан пілота
 
@@ -86,11 +99,11 @@
    ```sh
    python3 scripts/media_factory/finalize.py .grid-atlas/media/pool.json .grid-atlas/media/picks.json /tmp/grid-atlas-f1db/f1db-json-splitted.zip docs/media/media-factory/pilot-100 --inspected-on РРРР-ММ-ДД
    ```
-7. **Сторінка приймання:** `node scripts/media_factory/review-page.mjs docs/media/media-factory/pilot-100 .grid-atlas/media/web .grid-atlas/media/review.html`
+7. **Сторінка приймання:** `node scripts/media_factory/review-page.mjs .grid-atlas/media/web .grid-atlas/media/review.html docs/media/media-factory/batch-500 docs/media/media-factory/library/*`
 8. **Звіт:** токени, швидкість, частка відхилених (`report` у `pool.json`), прогноз масштабування.
-9. **Після рішення власника** і лише з його файлом `decisions.json`: `node scripts/media_factory/promote.mjs docs/media/media-factory/pilot-100 .grid-atlas/media/web decisions.json`. Без `--write` показує план і нічого не змінює.
+9. **Після рішення власника** і лише з його файлом `decisions.json`: `node scripts/media_factory/promote.mjs .grid-atlas/media/web decisions.json docs/media/media-factory/batch-500 docs/media/media-factory/library/*`. Без `--write` показує план і нічого не змінює.
 
-Перевірки: `python3 -m unittest tests.test_media_factory`, `node --test tests/media-factory-promotion.test.mjs`, `pnpm exec eslint scripts tests`.
+Перевірки: `python3 -m unittest tests.test_media_factory tests.test_media_describe tests.test_media_external`, `node --test tests/media-factory-promotion.test.mjs`, `pnpm exec eslint scripts tests`.
 
 ### Нова партія поверх наявної
 
