@@ -30,8 +30,8 @@ function resolve(slug: string) { return editorialStoryPreviews.find(item => item
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const story = resolve(slug);
-  if ((locale !== 'uk' && locale !== 'en') || !story) notFound();
-  return withSocial(locale, `/stories/moments/${slug}`, { ...routeMetadata(locale, `/stories/moments/${slug}`), title: `${story[locale].title} — Grid Atlas`, description: story[locale].summary, robots: { index: isAiReviewedStory(slug), follow: true } });
+  if ((locale !== 'uk' && locale !== 'en') || !story || !isAiReviewedStory(slug)) notFound();
+  return withSocial(locale, `/stories/moments/${slug}`, { ...routeMetadata(locale, `/stories/moments/${slug}`), title: `${story[locale].title} — Grid Atlas`, description: story[locale].summary, robots: { index: true, follow: true } });
 }
 
 /** Deliberately separate from the existing /stories/[slug] driver routes.
@@ -40,8 +40,7 @@ export default async function EditorialMoment({ params }: Props) {
   const { locale, slug } = await params;
   if (locale !== 'uk' && locale !== 'en') notFound();
   const story = resolve(slug);
-  if (!story) notFound();
-  const published = isAiReviewedStory(slug);
+  if (!story || !isAiReviewedStory(slug)) notFound();
   const uk = locale === 'uk';
   const copy = story[locale];
   const related = relatedEditorialMoments(slug);
@@ -55,7 +54,7 @@ export default async function EditorialMoment({ params }: Props) {
   return <article className={kit.page}>
     <nav className={styles.langs} aria-label={uk ? 'Навігація' : 'Navigation'}><a href={`/${locale}/stories`}>{uk ? 'Усі історії' : 'All stories'}</a><a href={`/${siblingLocale}/stories/moments/${slug}`} hrefLang={siblingLocale} lang={siblingLocale}>{uk ? 'Read in English' : 'Читати українською'}</a></nav>
     <header className={styles.cover}>
-      <div><p className={kit.kick}>{story.year}, <span data-testid="story-review-label">{published ? 'AI-reviewed' : (uk ? 'AI-перевірка джерел · чернетка' : 'AI source-check · draft')}</span></p>
+      <div><p className={kit.kick}>{story.year}, <span data-testid="story-review-label">AI-reviewed</span></p>
         <h1 className={kit.h1}>{copy.title}</h1><p className={kit.lead}>{copy.summary}</p>
         {visual && <p className={styles.motif}>{visual?.motif[locale]}</p>}
         <Go href="#research-chapters">{uk ? 'Читати історію' : 'Read the story'}</Go></div>
@@ -78,7 +77,7 @@ export default async function EditorialMoment({ params }: Props) {
     </Section>
     {slug in editorialResultHighlights && <Section id="result-highlights" title={uk ? 'Що показує протокол' : 'What the result sheet shows'}>
       <ul className={styles.facts}>{editorialResultHighlights[slug as keyof typeof editorialResultHighlights].map(item => <li key={item.id}><b>{item.metric}</b><p>{item[locale]}</p><a href={item.sourceUrl} rel="noopener noreferrer" target="_blank">{uk ? 'Протокол F1' : 'F1 classification'}</a></li>)}</ul>
-      <p className={kit.caption}>{published ? (uk ? 'Дані з офіційних протоколів Формули-1.' : 'Results from official Formula 1 classifications.') : (uk ? 'Дані з офіційного протоколу. Редакційна перевірка всього тексту триває.' : 'Official classification data. The full manuscript still awaits editorial review.')}</p>
+      <p className={kit.caption}>{uk ? 'Дані з офіційних протоколів Формули-1.' : 'Results from official Formula 1 classifications.'}</p>
     </Section>}
     <div className={styles.more}>
       {['massa-2008', 'brawn-2009'].includes(slug) && <details aria-labelledby="season-winners"><summary id="season-winners">{uk ? 'Усі переможці сезону' : 'Every race winner that season'}</summary>
@@ -92,7 +91,7 @@ export default async function EditorialMoment({ params }: Props) {
     <Section id="official-results" title={uk ? 'Джерела' : 'Sources'}>
       <div className={styles.facts}><div className={styles.plain}><h3 className={kit.kick}>{uk ? 'Офіційні результати' : 'Official race results'}</h3><ul>{(editorialOfficialResults[slug] ?? []).map(source => <li key={source.year}><a href={source.url} target="_blank" rel="noopener noreferrer">{uk ? `Сезон ${source.year}, Formula 1` : `${source.year} season, Formula 1`}</a></li>)}</ul></div>
         <div className={styles.plain}><h3 className={kit.kick}>{uk ? 'Історичні джерела цієї статті' : 'Historical sources for this story'}</h3><ul>{(editorialEvidenceLinks[slug] ?? []).map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}</ul></div></div>
-      <Note label={uk ? 'Статус матеріалу' : 'Article status'}><p id="preview-status">{published ? (uk ? 'Текст перевірено за джерелами за участю ШІ (AI-reviewed).' : 'The text was checked against its sources with AI assistance (AI-reviewed).') : (uk ? 'Стаття проходить фінальну перевірку джерел; публікацію ще не затверджено.' : 'Source review is still in progress; publication has not yet been approved.')}</p>
+      <Note label={uk ? 'Статус матеріалу' : 'Article status'}><p>{uk ? 'Текст перевірено за джерелами за участю ШІ (AI-reviewed). Перевірка ШІ не є людським редакційним схваленням.' : 'The text was checked against its sources with AI assistance (AI-reviewed). AI review does not constitute human editorial approval.'}</p>
         <p><OutlineCredit layouts={[art.layout, ...art.races.map(r => r.layout)]} locale={locale} /></p></Note>
     </Section>
     <Section id="related-moments" title={uk ? 'Читати далі' : 'Keep reading'}><ul className={kit.more}>{related.map(item => <li key={item.slug}><Link href={`/stories/moments/${item.slug}`}><h3>{item[locale].title}</h3><p>{item[locale].summary}</p></Link></li>)}</ul></Section>

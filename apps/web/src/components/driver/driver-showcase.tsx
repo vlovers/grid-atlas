@@ -11,6 +11,7 @@ import type { MediaAsset } from '@/components/media/registry';
 import { PublishedChapters } from '@/components/stories/published-chapters';
 import { releasePilot } from '@/components/stories/release-model';
 import type { RaceStory } from '@/components/editorial/race-story-bundle';
+import { EntityStoryLinks } from '@/components/stories/entity-story-links';
 import { circuitIdOfLayout, circuitName, countryName, decimal, longDate, number, personName, plural, raceTitle, retirementReason, sentences, unit, yearRanges } from '@/content/names';
 import type { DriverEntry, PublishedArticle } from '@/lib/api';
 import { CareerChart, Teammates } from './career';
@@ -94,6 +95,7 @@ export function DriverShowcase({ driver, career, seasons, entries, teammates, to
       {identity}
       <Note label={t.sourceTitle}><p>{t.sourceNote}</p><p>{t.reviewNote}</p>{career && <><p>{career.attribution}</p><dl><dt>{t.resultEntries}</dt><dd>{number(career.summary.result_entries, locale)}</dd><dt>{t.points}</dt><dd>{career.summary.recorded_points ?? t.unavailable}</dd><dt>{t.missingPoints}</dt><dd>{number(career.summary.points_missing, locale)}</dd></dl>
         <ul>{career.observations.map(o => <li key={`${o.release_tag}:${o.artifact_name}:${o.sha256}`}>{o.release_tag}, {o.artifact_name} <code>{o.sha256}</code></li>)}</ul></>}</Note><p className={kit.caption}><Link href="/sources">{t.sourceLink}</Link></p></Section>
+    <EntityStoryLinks kind="driver" externalId={driver.external_id} locale={locale} />
     <MediaCollection assets={media} subject={{ type: 'driver', id: driver.external_id }} label={name} locale={locale} />
     <p style={{ marginTop: 40 }}><Go href="/drivers">{uk ? 'Усі пілоти' : 'All drivers'}</Go></p>
   </div>;

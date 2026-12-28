@@ -13,6 +13,7 @@ import { MediaCollection } from '@/components/media/collection';
 import publication from '@/components/media/publication.json';
 import type { MediaAsset } from '@/components/media/registry';
 import { ParticipationHistory } from '@/components/participation/history';
+import { EntityStoryLinks } from '@/components/stories/entity-story-links';
 import { TeamStory, WinShare } from '@/components/team/story';
 import styles from '@/components/team/team.module.css';
 import { countryName, decimal, number, personName, plural, unit, sentences } from '@/content/names';
@@ -108,6 +109,7 @@ export default async function ConstructorProfile({ params, searchParams }: Props
       <div data-testid="constructor-archive-overview"><Note label={uk ? 'Джерела та пояснення статистики' : 'Sources and statistics'}><p>{uk ? 'Гонки та склади наведено за результатами, а не за контрактами чи заявками на весь сезон. Спільні автомобілі можуть мати кількох переможців; гонки конструктора рахуються один раз. Очки пілотів – сума за гонки, окрема від заліку Кубка конструкторів.' : 'Races and line-ups come from results, not contracts or season-long entries. Shared cars can have several winners; a constructor’s race counts once. Driver points are race-result sums, separate from Constructors’ Championship standings.'}</p></Note><p className={kit.caption}><Link href="/sources">{t('sourceLink')}</Link></p></div>
       {identities[0] && <IdentityFacts identity={identities[0]} locale={locale} />}
       <div id="constructor-classifications" tabIndex={-1}><ChampionshipTable rows={championships} locale={locale} kind="constructors" scope="career" /></div></Section>
+    <EntityStoryLinks kind="constructor" externalId={team.external_id} locale={locale} />
     <MediaCollection assets={publication.assets as MediaAsset[]} subject={{ type: 'constructor', id: team.external_id }} label={name} locale={locale} />
     <Section id="constructor-relations" title={t('historicalRelations')} note={t('relationsLead')}>{lineage.length ? <ul className={styles.relations}>{lineage.map(edge => <li key={edge.id}><p className={kit.kick}>{t.has(edge.relation_type) ? t(edge.relation_type) : edge.relation_type} {edge.effective_year ?? t('unknownDate')}</p>
       <h3><Link href={`/constructors/${edge.subject_id}`}>{edge.subject_name}</Link> → <Link href={`/constructors/${edge.object_id}`}>{edge.object_name}</Link></h3><p>{edge.evidence_note}</p><p className={styles.cite}><a href={edge.source_url} target="_blank" rel="noopener noreferrer">{t('source')}: {edge.source_title}, {edge.source_publisher}</a></p></li>)}</ul> : <p>{t('noVerifiedRelations')}</p>}

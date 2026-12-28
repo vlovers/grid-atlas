@@ -1,6 +1,7 @@
 import { Suspense } from 'react';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { archiveCopy } from '@/components/editorial/archive-copy';
+import { ArchiveStoryJourneys } from '@/components/editorial/archive-story-journeys';
 import { ArchiveFeatures } from '@/components/editorial/archive-features';
 import { CircuitCatalogueFeatures } from '@/components/editorial/circuit-catalogue-features';
 import { kit } from '@/components/kit';
@@ -50,6 +51,7 @@ export default async function Catalogue({ path, title, description, searchParams
       {next && <a className={kit.go} href={getPathname({ locale, href: pageHref(path, page + 1, q, filters) })}>{t('next')} →</a>}
     </nav>
     {page === 1 && !q && !filtered && records.length > 0 && <Suspense fallback={<p role="status">{a.loading}</p>}>{kind === 'circuits' ? <CircuitCatalogueFeatures fallback={records} locale={locale} /> : <ArchiveFeatures kind={kind} fallback={records} locale={locale} />}</Suspense>}
+    {page === 1 && !q && !filtered && kind !== 'circuits' && <ArchiveStoryJourneys kind={kind} locale={locale} />}
     <details className={kit.note}><summary>{uk ? 'Про статистику' : 'About these figures'}</summary><p>{kind === 'circuits' ? (uk ? 'Пораховано етапи в календарях F1DB. Незавершений сезон може містити майбутні гонки без результатів.' : 'Counts use F1DB calendar events. An incomplete season may include future races without results.') : (uk ? 'Гонки — різні Гран-прі з результатом, зокрема сходи та випадки без старту; це не кількість офіційних стартів. Спільні автомобілі не подвоюють перемоги. Титули наведено лише за підсумковими заліками F1DB; відсутній залік не означає відсутність титулів.' : 'Races count distinct Grands Prix with a result, including retirements and non-starts; these are not official starts. Shared drives do not double wins. Titles use final F1DB standings only; missing standings do not establish an absence of titles.')}</p></details>
   </div>;
 }
