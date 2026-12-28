@@ -1,6 +1,6 @@
 # Поточний інтерфейс: фактичний стан
 
-Знято 28 грудня 2026 року з гілки `integration/grid-atlas-next` на локальній базі F1DB v2026.23.0. Це опис того, що є, а не пропозиція дизайну. Знімки зроблено до того, як контури з'явилися в блоці «Зміни траси» на 72 сторінках трас; решта вигляду та сама. Структура сторінок: [PAGE-INVENTORY.md](PAGE-INVENTORY.md). Дані: [DATA-CAPABILITIES.md](DATA-CAPABILITIES.md).
+Знято 28 грудня 2026 року з гілки `integration/grid-atlas-next` на локальній базі F1DB v2026.23.0. Це опис того, що є, а не пропозиція дизайну. Структура сторінок: [PAGE-INVENTORY.md](PAGE-INVENTORY.md). Дані: [DATA-CAPABILITIES.md](DATA-CAPABILITIES.md).
 
 ## Інтеграційна основа
 
