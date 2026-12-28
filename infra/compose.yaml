@@ -121,7 +121,7 @@ services:
     volumes: [archive:/archive, backups:/backups]
     networks: [database, egress]
     depends_on: {postgres: {condition: service_healthy}}
-    mem_limit: 1g
+    mem_limit: 2g
     command: [status]
   init-volumes:
     <<: *app

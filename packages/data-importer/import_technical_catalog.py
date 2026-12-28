@@ -108,6 +108,8 @@ CREATE TEMP TABLE result_tech_stage(locator TEXT,hash TEXT,payload JSONB) ON COM
 ANALYZE tech_stage;
 ANALYZE season_tech_stage;
 ANALYZE result_tech_stage;
+ANALYZE data_sources, source_releases, external_identities, source_observations, historical_races, historical_drivers, historical_constructors, historical_race_results, historical_entrants;
+SET LOCAL enable_nestloop = off;
 INSERT INTO external_identities(source_id,entity_kind,external_id)
 SELECT r.source_id,st.kind,st.external_id FROM tech_stage st CROSS JOIN tech_release r
 ON CONFLICT(source_id,entity_kind,external_id) DO NOTHING;
@@ -176,6 +178,7 @@ DO $$ BEGIN
  IF EXISTS (SELECT 1 FROM historical_result_technical_associations a JOIN resolved_results st ON st.result_id=a.result_id AND st.release_id=a.release_id WHERE a.content_hash<>st.hash) THEN RAISE EXCEPTION 'Result technical snapshot drift'; END IF;
  IF EXISTS (SELECT 1 FROM historical_season_technical_associations a JOIN resolved_seasons st ON st.locator=a.source_locator AND st.release_id=a.release_id WHERE a.content_hash<>st.hash OR a.source_payload<>st.payload) THEN RAISE EXCEPTION 'Season technical snapshot drift'; END IF;
 END $$;
+SET LOCAL enable_nestloop = on;
 INSERT INTO historical_result_technical_associations(result_id,release_id,engine_manufacturer_id,tyre_manufacturer_id,source_locator,content_hash)
 SELECT result_id,release_id,manufacturer_id,tyre_id,locator,hash FROM resolved_results
 ON CONFLICT(result_id,release_id) DO NOTHING;

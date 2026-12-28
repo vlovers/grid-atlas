@@ -97,6 +97,10 @@ END $correction$;""")
     return '\n'.join(commands), changes
 
 
+# Every step doubles some tables; without fresh statistics the planner picks nested loops that run for minutes.
+REFRESH = '\nANALYZE external_identities, source_observations, historical_drivers, historical_constructors, historical_entrants, historical_races, historical_race_results;\n'
+
+
 def transaction_part(sql):
     return sql.replace('\\set ON_ERROR_STOP on', '').replace('BEGIN;', '', 1).rsplit('COMMIT;', 1)[0]
 
@@ -150,7 +154,7 @@ def main():
     report = {'baseline': 'v2026.17.0', 'candidate': 'v2026.23.0', 'sha256': digest,
               'collections': comparison, 'source_corrections': changed, 'editorial_writes': 0, 'applied': False}
     if args.apply:
-        sql = '\\set ON_ERROR_STOP on\nBEGIN;\nSET LOCAL grid_atlas.f1db_atomic_upgrade = true;\nSELECT pg_advisory_xact_lock(17021951);\n' + '\n'.join(map(transaction_part, parts)) + '\n' + correction_sql + '\n' + transaction_part(after) + '\nCOMMIT;\n'
+        sql = '\\set ON_ERROR_STOP on\nBEGIN;\nSET LOCAL grid_atlas.f1db_atomic_upgrade = true;\nSELECT pg_advisory_xact_lock(17021951);\n' + REFRESH.join(map(transaction_part, parts)) + '\n' + correction_sql + REFRESH + transaction_part(after) + '\nCOMMIT;\n'
         subprocess.run(['psql', os.environ['DATABASE_URL'], '-X', '-v', 'ON_ERROR_STOP=1'], input=sql, text=True, check=True)
         report['applied'] = True
     Path(args.report).write_text(json.dumps(report, indent=2) + '\n')

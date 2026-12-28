@@ -123,6 +123,9 @@ COPY session_stage FROM STDIN WITH (FORMAT csv);
 {csv_text(rows)}\\.
 ANALYZE session_subjects;
 ANALYZE session_stage;
+ANALYZE data_sources, source_releases, external_identities, source_observations, historical_races, historical_drivers, historical_constructors, historical_race_results;
+-- Right after an import the planner expects one row and would loop over 220,000 of them; hash joins take under a second.
+SET LOCAL enable_nestloop = off;
 DO $guard$ BEGIN
  IF NOT EXISTS (SELECT 1 FROM source_releases r JOIN data_sources s ON s.id=r.source_id
   WHERE s.slug='f1db' AND r.release_tag='{RELEASE}' AND r.artifact_name='{ASSET}' AND r.sha256='{digest}')
@@ -167,6 +170,7 @@ CREATE TEMP TABLE resolved_sessions ON COMMIT DROP AS
  LEFT JOIN historical_constructors c ON c.external_identity_id=ec.id
  LEFT JOIN historical_race_results rr ON st.collection='race-results' AND rr.race_id=r.id
   AND rr.position_display_order=st.display_order AND rr.driver_id=d.id AND rr.constructor_id=c.id;
+SET LOCAL enable_nestloop = on;
 DO $resolved$ BEGIN
  IF (SELECT count(*) FROM resolved_sessions) <> (SELECT count(*) FROM session_stage)
   OR EXISTS (SELECT 1 FROM resolved_sessions WHERE year<>actual_year OR round<>actual_round

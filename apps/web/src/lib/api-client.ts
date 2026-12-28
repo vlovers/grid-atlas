@@ -63,7 +63,8 @@ export async function requestApi(path: string, options: Options = {}): Promise<u
     let text: string, body: unknown;
     try { text = await response.text(); body = JSON.parse(text); }
     catch { throw new ApiRequestError(signal.aborted ? 'timeout' : 'contract'); }
-    remember(path, text, seconds);
+    // An answer the API itself marks as private is never kept, whatever its address.
+    if (!/\b(?:no-store|private)\b/i.test(response.headers.get('cache-control') ?? '')) remember(path, text, seconds);
     return body;
   } catch (error) {
     const safe = error instanceof ApiRequestError ? error : new ApiRequestError(signal.aborted ? 'timeout' : 'transport');

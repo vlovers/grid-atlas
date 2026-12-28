@@ -13,6 +13,8 @@ on:
       - 'packages/data-importer/**'
       - 'scripts/import-f1db.sh'
       - 'scripts/prepare-real-archive.sh'
+      - 'scripts/verify-archive-release.py'
+      - 'data/technical-*/**'
       - 'scripts/audit-circuit-result-flags.py'
       - 'scripts/verify-real-archive.py'
       - 'scripts/audit-archive-search.cjs'
@@ -56,6 +58,8 @@ on:
       - 'packages/data-importer/**'
       - 'scripts/import-f1db.sh'
       - 'scripts/prepare-real-archive.sh'
+      - 'scripts/verify-archive-release.py'
+      - 'data/technical-*/**'
       - 'scripts/audit-circuit-result-flags.py'
       - 'scripts/verify-real-archive.py'
       - 'scripts/audit-archive-search.cjs'
@@ -272,7 +276,9 @@ jobs:
           sudo apt-get update && sudo apt-get install -y postgresql-client
           pnpm exec playwright install --with-deps chromium
       - name: Import the baseline and apply the audited upgrade
-        run: bash scripts/prepare-real-archive.sh v2026.23.0 /tmp/f1db
+        run: |
+          bash scripts/prepare-real-archive.sh v2026.23.0 /tmp/f1db
+          python3 scripts/verify-archive-release.py --archive "$F1DB_ARCHIVE" --release v2026.23.0
       - name: Build the production API and web
         env:
           API_BASE_URL: http://127.0.0.1:3350
@@ -283,7 +289,7 @@ jobs:
           test -n "$CONSTRUCTOR"
           printf 'SMOKE_YEAR=%s\nSMOKE_DRIVER_ID=%s\nSMOKE_CONSTRUCTOR_ID=%s\n' "$YEAR" "$DRIVER" "$CONSTRUCTOR" >> "$GITHUB_ENV"
           python3 scripts/select-real-archive-stress.py
-      - name: Serve many visitors at once from the production build
+      - name: Serve many visitors at once, then compare every profile with the archive
         run: |
           HOST=127.0.0.1 PORT=3350 node apps/api/dist/main.js > /tmp/load-api.log 2>&1 &
           API_PID=$!
@@ -292,6 +298,7 @@ jobs:
           trap 'kill "$API_PID" "$WEB_PID" 2>/dev/null || true' EXIT
           for i in $(seq 1 60); do curl --fail --silent http://127.0.0.1:3351/en > /dev/null && break; sleep 1; done
           node scripts/load-pages.mjs http://127.0.0.1:3351 --visitors 30 --seconds 30
+          F1DB_RELEASE=v2026.23.0 python3 scripts/audit-encyclopedia.py --archive "$F1DB_ARCHIVE" --checksums "$F1DB_CHECKSUMS" --api-url http://127.0.0.1:3350/api --web-url http://127.0.0.1:3351 --output /tmp/encyclopedia-23.json | tail -5
       - name: Test the upgraded archive via production web browser
         env:
           F1DB_RELEASE: v2026.23.0
