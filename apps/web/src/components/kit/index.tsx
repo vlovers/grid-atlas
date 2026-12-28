@@ -9,8 +9,8 @@ export { styles as kit };
 const Arrow = () => <svg viewBox="0 0 26 14" aria-hidden="true"><path d="M0 7h24M18 1l6 6-6 6" /></svg>;
 export const Go = ({ href, children }: { href: string; children: ReactNode }) => href.startsWith('#') ? <a href={href} className={styles.go}>{children}<Arrow /></a> : <Link href={href} className={styles.go}>{children}<Arrow /></Link>;
 
-export function Section({ id, title, note, more, children, testId, className = '' }: { id: string; title: string; note?: ReactNode; more?: ReactNode; children: ReactNode; testId?: string; className?: string }) {
-  return <section id={id} tabIndex={-1} aria-labelledby={`${id}-title`} className={`${styles.section} ${className}`} data-testid={testId}>
+export function Section({ id, title, note, more, children, testId, constructorId, className = '' }: { id: string; title: string; note?: ReactNode; more?: ReactNode; children: ReactNode; testId?: string; /** names the archive identity whose text this is */ constructorId?: string; className?: string }) {
+  return <section id={id} tabIndex={-1} aria-labelledby={`${id}-title`} className={`${styles.section} ${className}`} data-testid={testId} data-constructor-id={constructorId}>
     <header className={styles.head}><h2 id={`${id}-title`}>{title}</h2>{note && <p>{note}</p>}{more}</header>{children}</section>;
 }
 
