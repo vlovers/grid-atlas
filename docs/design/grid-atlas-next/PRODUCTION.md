@@ -43,9 +43,11 @@
 
 Знімки з тютюновим брендингом лишаються кандидатами до окремої юридичної перевірки й у `publication.json` не потрапляють.
 
-## Старі компоненти без ужитку
+## Видалені старі компоненти
 
-Їх не видалено: потрібен окремий дозвіл. Головні групи: `components/atlas/{career-signature,comparison-launcher,connection-preview,season-browser}`, `components/driver/{driver-season-chart,showcase.module.css}`, `components/editorial/{archive-highlights,archive-plate,circuit-cover,circuit-layout-gallery,circuit-newcomer-guide,circuit-reading-journey,race-cover,race-story,record-graphic}`, `components/stories/{archive-journey,archive-rhythm,race-classification,race-constructor-field,story-card,story-rail,story-reader}`, старі `*.module.css` біля маршрутів. Частину з них читають тести.
+51 файл попереднього інтерфейсу видалено окремим комітом: за графом імпортів від усіх маршрутів, стилів і динамічних `import()` до них не вело жодного шляху. Правила, які охороняли їхні тести, перенесено на чинні компоненти.
+
+Навмисно лишилися, хоч застосунок їх не імпортує: редакційні дані й докази (`circuit-*-stories.json`, `circuit-corner-guides.json`, `circuit-historical-*`, `stories/editorial-*.ts`), стенди `components/{discovery,media}/**/preview` та бібліотека `components/discovery`, яку перевіряє окремий набір у CI.
 
 ## Знімки
 

@@ -58,3 +58,4 @@
   .index li, .layouts button { flex: none; }
   .length b { font-size: 32px; }
 }
+@media (forced-colors: active) { .map path { stroke: CanvasText; } .map g[data-current] circle { fill: Highlight; stroke: Highlight; } }

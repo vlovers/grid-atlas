@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ED = ROOT / "apps/web/src/components/editorial"
-SOURCE = (ED / "circuit-extra-stories.tsx").read_text(encoding="utf-8")
+SOURCE = (ED / "circuit-narrative.tsx").read_text(encoding="utf-8")
 PAGE = (ED / "circuit-production-page.tsx").read_text(encoding="utf-8")
 
 class CircuitReadingJourneysTests(unittest.TestCase):
@@ -100,7 +100,10 @@ class CircuitReadingJourneysTests(unittest.TestCase):
     def test_year_extraction_does_not_invent_race_ids(self):
         years = [int(match.group(0)) for match in re.finditer(r"\b(?:19|20)\d{2}\b", "1973–1975")]
         self.assertEqual(years, [1973, 1975])
-        self.assertIn("return year ? Number(year[0]) : null", SOURCE)
+        # A range such as this one is not a race identifier: only a single full year is.
+        helper = (ED / "circuit-public-moments.ts").read_text(encoding="utf-8")
+        self.assertIn("return /^\\d{4}$/.test(label) ? Number(label) : null", helper)
+        self.assertIn("parseSingleCircuitYear(", SOURCE)
 
 if __name__ == "__main__":
     unittest.main()
