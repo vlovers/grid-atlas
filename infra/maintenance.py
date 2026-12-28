@@ -8,6 +8,8 @@ import json
 import os
 from pathlib import Path
 import re
+import socket
+import ssl
 import subprocess
 import sys
 import tempfile
@@ -141,17 +143,67 @@ def backup():
     (BACKUPS/(filename+'.sha256')).write_text(digest+'\n')
     remote=os.environ.get('OFFSITE_REMOTE','')
     if remote:
-        # rclone's provider credentials stay in a mounted file, never process arguments.
         for path in (final,BACKUPS/(filename+'.sha256')):
-            result=subprocess.run(['rclone','--config','/run/secrets/rclone_config','copyto',str(path),remote.rstrip('/')+'/'+os.environ['ATLAS_ENVIRONMENT']+'/'+path.name],capture_output=True)
-            if result.returncode: raise ValueError('Off-host backup copy failed')
-    state=dict(completed_at=time.time(),file=filename,sha256=digest,bytes=final.stat().st_size,
+            rclone('copyto',str(path),remote.rstrip('/')+'/'+os.environ['ATLAS_ENVIRONMENT']+'/'+path.name)
+    state=dict(completed_at=time.time(),rows=row_counts(),file=filename,sha256=digest,bytes=final.stat().st_size,
                offsite_copied=bool(remote),release_sha=os.environ.get('GRID_ATLAS_RELEASE_SHA'))
     temporary=BACKUPS/'last-success.partial';temporary.write_text(json.dumps(state));temporary.replace(BACKUPS/'last-success.json')
     # Never prune unless dump/encryption and configured off-site copy all succeeded.
     for old in sorted(BACKUPS.glob('grid-atlas-*.dump.age'),reverse=True)[int(os.environ.get('BACKUP_KEEP','14')):]:
         old.unlink();old.with_name(old.name+'.sha256').unlink(missing_ok=True)
     log('backup_completed',**state)
+
+
+def row_counts():
+    """What a restored copy must hold: every table of the archive and of the editorial work."""
+    tables=sql("SELECT tablename FROM pg_tables WHERE schemaname='public' ORDER BY 1").split()
+    return {table:int(sql(f'SELECT count(*) FROM public."{table}"')) for table in tables}
+
+
+def rclone(*args):
+    # Provider credentials stay in the mounted file, never in process arguments; provider messages are not printed.
+    if subprocess.run(['rclone','--config','/run/secrets/rclone_config',*args],capture_output=True).returncode:
+        raise ValueError('Object storage operation failed')
+
+
+def fetch_offsite(filename):
+    """Bring the newest off-host copy back under another name: the check must prove the copy that survives a lost server."""
+    if Path(filename).name!=filename or not filename.endswith('.dump.age'): raise ValueError('Invalid backup filename')
+    remote=os.environ.get('OFFSITE_REMOTE','')
+    if not remote: raise ValueError('No off-host destination')
+    for suffix in ('','.sha256'):
+        rclone('copyto',remote.rstrip('/')+'/'+os.environ['ATLAS_ENVIRONMENT']+'/'+filename+suffix,str(BACKUPS/('check-'+filename+suffix)))
+    log('offsite_copy_fetched',file=filename)
+
+
+def finish_restore_check(database):
+    """Compare the restored copy with the counts taken at backup time, then drop this temporary database only."""
+    if not re.fullmatch(r'grid_restore_check_[0-9]+',database): raise ValueError('Only a temporary check database can be dropped')
+    expected=json.loads((BACKUPS/'last-success.json').read_text())['rows']
+    path=connection('grid_owner',database,'/run/secrets/owner_password')
+    try: found=row_counts()
+    finally: Path(path).unlink(missing_ok=True)
+    admin=connection('postgres','postgres','/run/secrets/admin_password')
+    try: sql(f'DROP DATABASE {database}')
+    finally: Path(admin).unlink(missing_ok=True)
+    if found!=expected: raise ValueError('Restored copy differs from the backed up database')
+    log('restore_check_passed',tables=len(found),rows=sum(found.values()))
+
+
+def record_restore_check(offsite):
+    for path in BACKUPS.glob('check-grid-atlas-*'): path.unlink()
+    state=dict(completed_at=time.time(),offsite=offsite=='offsite')
+    temporary=BACKUPS/'last-restore-check.partial';temporary.write_text(json.dumps(state));temporary.replace(BACKUPS/'last-restore-check.json')
+    log('restore_check_recorded',**state)
+
+
+def media_upload():
+    remote=os.environ.get('MEDIA_REMOTE','')
+    if not remote: raise ValueError('MEDIA_REMOTE is not configured')
+    # copy never deletes: a photograph of the previous release must survive a rollback.
+    rclone('copy','--checksum','--header-upload','Cache-Control: public, max-age=604800','/media',remote.rstrip('/')+'/media')
+    rclone('check','--one-way','/media',remote.rstrip('/')+'/media')
+    log('media_uploaded',files=sum(p.is_file() for p in Path('/media').rglob('*')))
 
 
 def restore(filename, database):
@@ -197,7 +249,57 @@ def backup_health():
         raise ValueError('No off-host backup success')
 
 
+def restore_check_problem():
+    if os.environ.get('ATLAS_ENVIRONMENT')=='local': return None
+    path=BACKUPS/'last-restore-check.json'
+    if not path.exists(): return 'restore_never_checked'
+    return 'restore_check_older_than_8_days' if time.time()-json.loads(path.read_text())['completed_at']>8*86400 else None
+
+
+def certificate_problem():
+    """The certificate the proxy really serves, not the file on disk."""
+    try: pem=ssl.get_server_certificate(('proxy',8443),timeout=10)
+    except OSError: return 'proxy'
+    expires=subprocess.run(['openssl','x509','-noout','-checkend',str(14*86400)],input=pem,text=True,capture_output=True)
+    return 'certificate_expires_within_14_days' if expires.returncode else None
+
+
+class Alerts:
+    """One message when something breaks or changes, a reminder every six hours, one message when all is well again."""
+    REMIND=6*3600
+    def __init__(self): self.known=[];self.sent_at=0
+    def message(self,problems,now):
+        problems=sorted(problems)
+        if problems==self.known and (not problems or now-self.sent_at<self.REMIND): return None
+        return 'Recovered: '+', '.join(self.known) if not problems else 'Problems: '+', '.join(problems)
+    def delivered(self,problems,now): self.known=sorted(problems);self.sent_at=now
+
+
+def post_alert(webhook,text,state):
+    # "text" and "content" are what common chat webhooks read; other receivers get the full state.
+    body=dict(state,text='Grid Atlas '+os.environ['ATLAS_ENVIRONMENT']+'. '+text);body['content']=body['text']
+    with urlopen(Request(webhook,data=json.dumps(body).encode(),headers={'Content-Type':'application/json'}),timeout=10): pass
+
+
+def optional_url(variable):
+    value=Path(os.environ[variable]).read_text().strip()
+    if value and not value.startswith('https://'): raise ValueError('Alert and heartbeat addresses must use HTTPS')
+    return value
+
+
+def server_errors(listener,seen,now):
+    """5xx answers reported by the proxy over UDP: more than five in five minutes is a problem, one is not."""
+    while True:
+        try: listener.recv(8192)
+        except BlockingIOError: break
+        seen.append(now)
+    seen[:]=[at for at in seen if now-at<300]
+    return len(seen)
+
+
 def monitor():
+    listener=socket.socket(socket.AF_INET,socket.SOCK_DGRAM);listener.bind(('0.0.0.0',5514));listener.setblocking(False)
+    seen=[];alerts=Alerts();before=[]
     while True:
         problems=[]
         for name,url in [('api','http://api:3001/api/ready'),('web','http://web:3000/uk/sources')]:
@@ -209,15 +311,24 @@ def monitor():
         except Exception: problems.append('backup')
         disk=os.statvfs('/backups');used=1-disk.f_bavail/disk.f_blocks
         if used>0.8: problems.append('disk_over_80_percent')
-        state=dict(checked_at=time.time(),healthy=not problems,problems=problems,disk_used_fraction=round(used,3))
+        # Container health covers what a restart or a deployment depends on; the rest only warns the operator.
+        healthy=not problems;failed=server_errors(listener,seen,time.time())
+        warnings=[p for p in (certificate_problem(),restore_check_problem(),'server_errors' if failed>5 else None) if p]
+        state=dict(checked_at=time.time(),healthy=healthy,problems=problems+warnings,server_errors_5_minutes=failed,disk_used_fraction=round(used,3))
         Path('/tmp/monitor.json').write_text(json.dumps(state))
         log('monitor_probe',**state)
-        webhook=Path(os.environ['ALERT_WEBHOOK_FILE']).read_text().strip()
-        if problems and webhook:
-            if not webhook.startswith('https://'): raise ValueError('Alert webhook must use HTTPS')
-            try:
-                with urlopen(Request(webhook,data=json.dumps(state).encode(),headers={'Content-Type':'application/json'}),timeout=10): pass
+        webhook=optional_url('ALERT_WEBHOOK_FILE')
+        # A single failed probe, for instance while a release starts, is not news yet.
+        lasting=[p for p in state['problems'] if p in before];before=state['problems'];text=alerts.message(lasting,time.time())
+        if webhook and text:
+            try: post_alert(webhook,text,state);alerts.delivered(lasting,time.time())
             except Exception: log('alert_delivery_failed')
+        # An outside service warns when this signal stops: a dead server cannot report itself.
+        heartbeat=optional_url('HEARTBEAT_URL_FILE')
+        if healthy and heartbeat:
+            try:
+                with urlopen(heartbeat,timeout=10): pass
+            except Exception: log('heartbeat_failed')
         time.sleep(60)
 
 
@@ -237,6 +348,9 @@ def main():
         if not state['healthy'] or time.time()-state['checked_at']>120: raise ValueError('Monitoring probe unhealthy/stale')
         return
     if command=='backup-health': return backup_health()
+    if command=='fetch-offsite': return fetch_offsite(sys.argv[2])
+    if command=='record-restore-check': return record_restore_check(sys.argv[2])
+    if command=='media-upload': return media_upload()
     password_path=connection()
     try:
         if command=='migrate': run(['python3','packages/database/scripts/migrate.py']);grants()
@@ -251,6 +365,7 @@ def main():
                 time.sleep(86400)
         elif command=='restore': restore(sys.argv[2],sys.argv[3])
         elif command=='promote': promote(sys.argv[2])
+        elif command=='finish-restore-check': finish_restore_check(sys.argv[2])
         elif command=='fingerprint':
             tables=['historical_drivers','historical_constructors','historical_circuits','historical_races','historical_race_results','schema_migrations','source_releases']
             fingerprints={table:json.loads(sql(f"SELECT json_build_object('rows',count(*),'md5',md5(string_agg(row_to_json(t)::text,'' ORDER BY row_to_json(t)::text))) FROM {table} t")) for table in tables}

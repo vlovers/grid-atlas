@@ -1,0 +1,28 @@
+name: Public availability
+# Checks the site from outside the server. Off until the owner sets the repository variables UPTIME_ENABLED=true and PUBLIC_SITE_URL.
+# A failed run is reported by GitHub to the repository's subscribers.
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: uptime
+  cancel-in-progress: true
+jobs:
+  probe:
+    if: vars.UPTIME_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read the public pages and the certificate
+        env:
+          SITE: ${{ vars.PUBLIC_SITE_URL }}
+        run: |
+          [[ "$SITE" =~ ^https://[a-zA-Z0-9.-]+$ ]]
+          for path in /api/ready /uk /en /uk/seasons /en/sources; do
+            curl --fail --silent --show-error --output /dev/null --max-time 20 --retry 2 --retry-delay 10 --retry-all-errors --write-out "%{http_code} %{time_total}s $path\n" "$SITE$path"
+          done
+          host="${SITE#https://}"
+          openssl s_client -connect "$host:443" -servername "$host" </dev/null 2>/dev/null | openssl x509 -noout -enddate -checkend 1209600

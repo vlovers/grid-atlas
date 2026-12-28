@@ -98,7 +98,7 @@ services:
       - "${BIND_ADDRESS:-127.0.0.1}:${HTTP_PORT:-8080}:8080"
       - "${BIND_ADDRESS:-127.0.0.1}:${HTTPS_PORT:-8443}:8443"
     networks: [edge, web, api]
-    depends_on: {web: {condition: service_healthy}}
+    depends_on: {web: {condition: service_healthy}, monitor: {condition: service_started}}
     mem_limit: 128m
     cpus: 0.5
     healthcheck:
@@ -159,7 +159,8 @@ services:
       PASSWORD_FILE: /run/secrets/backup_password
       AGE_RECIPIENT: ${AGE_RECIPIENT:?}
       OFFSITE_REMOTE: ${OFFSITE_REMOTE:-}
-      BACKUP_KEEP: "14"
+      MEDIA_REMOTE: ${MEDIA_REMOTE:-}
+      BACKUP_KEEP: ${BACKUP_KEEP:-14}
     secrets: [backup_password, rclone_config]
     volumes: [backups:/backups]
     networks: [database, egress]
@@ -177,10 +178,11 @@ services:
     image: ${IMAGE_PREFIX}/tools:${RELEASE_SHA}
     networks: [web, api, egress]
     volumes: [backups:/backups:ro]
-    secrets: [alert_webhook]
+    secrets: [alert_webhook, heartbeat_url]
     environment:
       <<: *env
       ALERT_WEBHOOK_FILE: /run/secrets/alert_webhook
+      HEARTBEAT_URL_FILE: /run/secrets/heartbeat_url
     command: [monitor]
     mem_limit: 128m
     healthcheck:
@@ -208,3 +210,4 @@ secrets:
   backup_identity: {file: "${DEPLOY_ROOT}/secrets/backup_identity"}
   rclone_config: {file: "${DEPLOY_ROOT}/secrets/rclone_config"}
   alert_webhook: {file: "${DEPLOY_ROOT}/secrets/alert_webhook"}
+  heartbeat_url: {file: "${DEPLOY_ROOT}/secrets/heartbeat_url"}

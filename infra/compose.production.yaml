@@ -1,0 +1,10 @@
+# Production on 4 vCPU and 8 GB. Everything else comes from compose.yaml; ops.py adds this file by ATLAS_ENVIRONMENT.
+x-logs: &logs
+  driver: local
+  options: {max-size: "50m", max-file: "5"}
+services:
+  postgres: {logging: *logs, command: [postgres, -c, shared_buffers=512MB, -c, effective_cache_size=1536MB, -c, log_min_duration_statement=2000]}
+  api: {logging: *logs}
+  web: {logging: *logs}
+  proxy: {logging: *logs, mem_limit: 256m, cpus: 1.0}
+  backup: {environment: {BACKUP_KEEP: "30"}}

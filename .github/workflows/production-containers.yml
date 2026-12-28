@@ -34,3 +34,20 @@ jobs:
       - name: Stop disposable services
         if: always()
         run: docker compose --env-file /tmp/grid-atlas-rehearsal/config.env -f infra/compose.yaml down
+  release-rollback:
+    # Previous release -> this one with its migrations and archive -> code and database back -> forward again.
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Rehearse the release and its rollback
+        run: python3 infra/release-rehearsal.py --previous 18b3485a50ec017814ab7999e5434471fcf9a522 --directory /tmp/grid-atlas-release --output /tmp/grid-atlas-receipts/release.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: release-rollback-receipt
+          path: /tmp/grid-atlas-receipts/
+          if-no-files-found: warn

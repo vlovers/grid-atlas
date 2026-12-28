@@ -1,0 +1,12 @@
+# Weekly proof that the newest off-host backup restores. %i is staging or production.
+[Unit]
+Description=Grid Atlas restore check (%i)
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+User=grid-atlas
+WorkingDirectory=/srv/grid-atlas
+ExecStart=/bin/sh -c 'sha=$(sed -n "s/^RELEASE_SHA=//p" %i/config.env) && exec python3 "releases/$sha/infra/ops.py" --env "%i/config.env" restore-check'
+TimeoutStartSec=2h
