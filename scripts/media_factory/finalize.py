@@ -4,6 +4,7 @@ Usage: python3 scripts/media_factory/finalize.py <pool.json> <picks.json> <f1db.
 A pick is {"sha1", "id", "subject", "kind", "year", "links": {"drivers", "constructors", "circuits", "races", "seasons"},
 "alt": {"uk", "en"}, "caption": {"uk", "en"}, "focus": [x, y], "tobacco": true|false,
 "roles": "main role first" as a list of ROLES, "identity": "confirmed"|"unconfirmed", "brands": "tobacco names seen"?, "cover": {"fit": "wide"|"tall", "top": true|false}?, "seen": "what the picture shows and how that was checked"}.
+--library names the finished parts, whose files and ids must not appear again.
 --base takes a finished batch into the new one without touching its records; --base-marks adds {"id": {"roles", "identity"}} to it.
 Nothing here approves a picture: status stays "candidate", review stays null.
 """
@@ -143,7 +144,7 @@ def main():
     parser = argparse.ArgumentParser()
     for name in ("pool", "picks", "archive", "out"):
         parser.add_argument(name)
-    parser.add_argument("--inspected-on", required=True), parser.add_argument("--base"), parser.add_argument("--base-marks")
+    parser.add_argument("--inspected-on", required=True), parser.add_argument("--base"), parser.add_argument("--base-marks"), parser.add_argument("--library", nargs="*", default=[])
     args = parser.parse_args()
     pool = {r["sha1"]: r for r in json.load(open(args.pool))["files"]}
     picks, facts = json.load(open(args.picks)), Facts(args.archive)
@@ -151,6 +152,12 @@ def main():
     bad = {k: v for k, v in bad.items() if v}
     base = {name: json.load(open(f"{args.base}/{name}.json")) for name in ("candidates", "evidence", "identities")} if args.base else None
     marks = json.load(open(args.base_marks)) if args.base_marks else {}
+    for folder in args.library:
+        for a in json.load(open(f"{folder}/candidates.json"))["assets"]:
+            sha = re.search(r"SHA-1 (\w+)", a["source_revision"])[1]
+            for p in picks:
+                if p["id"] == a["id"] or p["sha1"] == sha:
+                    bad.setdefault(p["id"], []).append(f"already in {folder} as {a['id']}")
     if base:
         taken = {a["id"] for a in base["candidates"]["assets"]} | {re.search(r"SHA-1 (\w+)", a["source_revision"])[1] for a in base["candidates"]["assets"]}
         repeated = [p["id"] for p in picks if p["id"] in taken or p["sha1"] in taken]
@@ -241,7 +248,7 @@ def main():
             "rights_note": f"Evidence level {tier}: {reason}. Collected automatically; a human has not confirmed the rights yet.",
             "alt": pick["alt"], "caption": pick["caption"], "layout": None})
         requests = author_requests(text)
-        evidence.append({"id": pick["id"], "roles": pick["roles"], "checks": separate_checks(tier, pick["tobacco"], pick["identity"], requests), "links": pick["links"], "focus": pick["focus"], "identity_check": pick["seen"], "evidence_level": tier, "tobacco_branding": pick["tobacco"], "tobacco_names": pick.get("brands") or None, "cover": pick.get("cover"), "licence_templates": templates,
+        evidence.append({"id": pick["id"], "roles": pick["roles"], "checks": separate_checks(tier, pick["tobacco"], pick["identity"], requests), "links": pick["links"], "focus": pick["focus"], "identity_check": pick["seen"], "evidence_level": tier, "tobacco_branding": pick["tobacco"], "tobacco_names": pick.get("brands") or None, "cover": pick.get("cover"), **({"quality": pick["quality"], "text": pick["text"]} if "quality" in pick else {}), "licence_templates": templates,
                          "source_links": links[:4], "original_bytes": files[pick["sha1"]][2], "commons_description": r["description"][:300], "web": web[pick["id"]]})
     from pathlib import Path
     out = Path(args.out)

@@ -31,9 +31,19 @@ export async function measure(file) {
   const { channels } = await image.clone().greyscale().stats();
   const { data, info } = await image.clone().resize(320, 320, { fit: 'inside' }).greyscale()
     .convolve({ width: 3, height: 3, kernel: [0, 1, 0, 1, -4, 1, 0, 1, 0], offset: 128 }).raw().toBuffer({ resolveWithObject: true });
+  // how colourful the picture is
+  const small = await image.clone().resize(64, 64, { fit: 'fill' }).toColourspace('srgb').removeAlpha().raw().toBuffer();
+  let spread = 0;
+  for (let i = 0; i + 2 < small.length; i += 3) spread += Math.max(small[i], small[i + 1], small[i + 2]) - Math.min(small[i], small[i + 1], small[i + 2]);
+  // the position of the best wide crop, in the terms of CSS background-position
+  const meta = await image.clone().toBuffer({ resolveWithObject: true });
+  const scale = Math.max(300 / meta.info.width, 136 / meta.info.height), room = [meta.info.width * scale - 300, meta.info.height * scale - 136];
+  const crop = await sharp(meta.data).resize(300, 136, { fit: 'cover', position: sharp.strategy.attention }).toBuffer({ resolveWithObject: true });
+  const focus = [crop.info.cropOffsetLeft, crop.info.cropOffsetTop].map((v, i) => room[i] < 2 ? 0.5 : Math.round(Math.min(1, Math.max(0, Math.abs(v ?? room[i] / 2) / room[i])) * 100) / 100);
   const mean = data.reduce((a, b) => a + b, 0) / data.length;
   const sharpness = data.reduce((a, b) => a + (b - mean) ** 2, 0) / data.length;
-  return { hash: await fingerprint(file), contrast: Math.round(channels[0].stdev), sharpness: Math.round(sharpness), ratio: +(info.width / info.height).toFixed(2) };
+  return { hash: await fingerprint(file), contrast: Math.round(channels[0].stdev), sharpness: Math.round(sharpness), ratio: +(info.width / info.height).toFixed(2),
+    colour: Math.round(spread / (64 * 64)), focus };
 }
 
 async function sheet(items, out, columns = 6, cell = 250) {

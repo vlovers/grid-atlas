@@ -48,6 +48,26 @@ SKIP = re.compile(r"helmet|grave|monument|memorial|stamp|museum|statue|sculpture
                   r"kart|rally|indianapolis|le mans|videos|audio|by country|award|map|building|hotel|station|concert|festival crowd", re.I)
 
 
+WANTED = dict(prop="imageinfo|categories", iiprop="extmetadata|size|sha1|url|mime|timestamp|user", iiurlwidth=500,
+              iiextmetadatafilter="LicenseShortName|LicenseUrl|Artist|Credit|Attribution|ImageDescription|DateTimeOriginal|Restrictions|Assessments|UsageTerms|ObjectName", cllimit=500)
+
+
+def named(titles):
+    """Metadata of up to 50 files known by name: one request instead of fifty."""
+    pages, extra = {}, {}
+    for _ in range(4):
+        data = api(action="query", titles="|".join(titles), redirects=1, **WANTED, **extra)
+        for page in data["query"]["pages"]:
+            kept = pages.setdefault(page["title"], page)
+            if kept is not page:
+                kept["categories"] = kept.get("categories", []) + page.get("categories", [])
+                kept["imageinfo"] = kept.get("imageinfo") or page.get("imageinfo")
+        extra = data.get("continue")
+        if not extra:
+            break
+    return list(pages.values())
+
+
 def listing(category, flat=False):
     """(files with metadata, subcategories) of one category, up to 200 files. A flat listing asks for files only."""
     params = dict(action="query", generator="categorymembers", gcmtitle="Category:" + category, gcmtype="file" if flat else "file|subcat", gcmlimit=100 if flat else 50,
