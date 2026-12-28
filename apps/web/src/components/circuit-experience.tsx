@@ -79,7 +79,7 @@ const labels = {
 
 export function CircuitExperience({ layouts, events, locale, initialRaceId, approvedDiagrams = [], archiveArtwork = [], readerMode = false }: {
   layouts: Layout[]; events: Event[]; locale: 'uk' | 'en'; initialRaceId?: string; approvedDiagrams?: MediaAsset[]; readerMode?: boolean;
-  archiveArtwork?: { layout_id: string; path: string; source_url: string }[];
+  archiveArtwork?: { layout_id: string; d: string; source_url: string }[];
 }) {
   const t = labels[locale];
   const initialEvent = events.find(event => event.race_id === initialRaceId);
@@ -141,8 +141,7 @@ export function CircuitExperience({ layouts, events, locale, initialRaceId, appr
     <figure className={`${styles.trackVisual} ${readerMode && !diagram && !outline ? styles.trackNote : ''}`} data-testid="circuit-track-visual">
       <div className={styles.trackGlow} aria-hidden="true" />
       {outline ? <>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className={styles.trackOutline} src={outline.path} width={500} height={500} loading="lazy" alt={`${t.graphic}: ${current?.external_layout_id}`} />
+        <svg className={styles.trackOutline} viewBox="-8 -8 516 516" role="img" aria-label={`${t.graphic}: ${current?.external_layout_id}`} data-outline={outline.layout_id}><path d={outline.d} fill="none" stroke="currentColor" strokeWidth="9" strokeLinejoin="round" /></svg>
         <figcaption className={styles.trackCredit}><span>{t.illustration}</span><CircuitOutlineCredit source={outline.source_url} locale={locale} /></figcaption>
       </> : diagram ? <>
         <ImageFrame source={diagram.delivery.local_path ?? diagram.delivery.remote_url} width={diagram.image.width!} height={diagram.image.height!}

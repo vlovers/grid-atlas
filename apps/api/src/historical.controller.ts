@@ -273,6 +273,25 @@ export class HistoricalController {
     return { data: rows };
   }
 
+  /** Everyone who had an entry for the same constructor in the same race, with both sides counted over exactly those races. */
+  @Get('drivers/:id/teammates')
+  async teammates(@Param('id') id: string) {
+    const driverId = integer(id, 0, 1, 2147483647, 'id');
+    const { rows } = await this.db.query(`WITH line AS (SELECT rr.driver_id, rr.race_id, rr.constructor_id, bool_or(rr.position_number=1) AS win, bool_or(rr.position_number<=3) AS podium, bool_or(rr.pole_position) AS pole
+          FROM historical_race_results rr WHERE rr.position_text NOT IN ('DNS','DNQ','DNPQ','DNP','EX') GROUP BY 1,2,3),
+        pair AS (SELECT other.driver_id, own.race_id, bool_or(own.win) AS win, bool_or(own.podium) AS podium, bool_or(own.pole) AS pole, bool_or(other.win) AS other_win, bool_or(other.podium) AS other_podium, bool_or(other.pole) AS other_pole
+          FROM line own JOIN line other ON other.race_id=own.race_id AND other.constructor_id=own.constructor_id AND other.driver_id<>own.driver_id WHERE own.driver_id=$1 GROUP BY 1,2)
+      SELECT d.id::text AS driver_id, d.display_name AS driver, who.fields->>'common_name' AS driver_common_name, COUNT(*)::int AS races,
+        array_agg(DISTINCT r.season_year ORDER BY r.season_year) AS seasons,
+        COUNT(*) FILTER (WHERE win)::int AS wins, COUNT(*) FILTER (WHERE podium)::int AS podiums, COUNT(*) FILTER (WHERE pole)::int AS poles,
+        COUNT(*) FILTER (WHERE other_win)::int AS other_wins, COUNT(*) FILTER (WHERE other_podium)::int AS other_podiums, COUNT(*) FILTER (WHERE other_pole)::int AS other_poles,
+        (SELECT COUNT(DISTINCT st.season_year)::int FROM historical_championship_standings st JOIN source_releases sr ON sr.id=st.release_id
+          WHERE st.driver_id=d.id AND st.championship_won AND (st.season_year<2026 OR sr.release_tag='v2026.23.0')) AS other_titles
+      FROM pair JOIN historical_races r ON r.id=pair.race_id JOIN historical_drivers d ON d.id=pair.driver_id LEFT JOIN historical_identity_details who ON who.external_identity_id=d.external_identity_id
+      GROUP BY d.id, d.display_name, who.fields ORDER BY races DESC, d.display_name COLLATE "C", d.id LIMIT 12`, [driverId]);
+    return { data: rows };
+  }
+
   @Get('drivers/:id/seasons/:year/results')
   async driverSeasonResults(@Param('id') id: string, @Param('year') year: string) {
     const driverId = integer(id, 0, 1, 2147483647, 'id');
@@ -503,12 +522,12 @@ export class HistoricalController {
       COUNT(rr.pole_position)::int AS pole_flags_recorded,
       COUNT(rr.fastest_lap)::int AS fastest_lap_flags_recorded,
       COALESCE(json_agg(DISTINCT jsonb_build_object(
-        'driver_id', d.id::text, 'driver_name', d.display_name,
-        'constructor_id', c.id::text, 'constructor_name', c.display_name
+        'driver_id', d.id::text, 'driver_name', d.display_name, 'driver_common_name', who.fields->>'common_name',
+        'constructor_id', c.id::text, 'constructor_name', c.display_name, 'constructor_common_name', team.fields->>'common_name'
       )) FILTER (WHERE rr.pole_position IS TRUE), '[]'::json) AS pole_sitters,
       COALESCE(json_agg(DISTINCT jsonb_build_object(
-        'driver_id', d.id::text, 'driver_name', d.display_name,
-        'constructor_id', c.id::text, 'constructor_name', c.display_name
+        'driver_id', d.id::text, 'driver_name', d.display_name, 'driver_common_name', who.fields->>'common_name',
+        'constructor_id', c.id::text, 'constructor_name', c.display_name, 'constructor_common_name', team.fields->>'common_name'
       )) FILTER (WHERE rr.fastest_lap IS TRUE), '[]'::json) AS fastest_lap_drivers,
       COALESCE(jsonb_agg(DISTINCT jsonb_build_object(
         'source_locator', rr.flags_source_locator, 'content_hash', rr.flags_content_hash,
@@ -516,14 +535,16 @@ export class HistoricalController {
       )) FILTER (WHERE rr.flags_release_id IS NOT NULL AND
         (rr.pole_position IS TRUE OR rr.fastest_lap IS TRUE)), '[]'::jsonb) AS classification_sources,
       COALESCE(json_agg(DISTINCT jsonb_build_object(
-        'driver_id', d.id::text, 'driver_name', d.display_name,
-        'constructor_id', c.id::text, 'constructor_name', c.display_name
+        'driver_id', d.id::text, 'driver_name', d.display_name, 'driver_common_name', who.fields->>'common_name',
+        'constructor_id', c.id::text, 'constructor_name', c.display_name, 'constructor_common_name', team.fields->>'common_name'
       )) FILTER (WHERE rr.position_number = 1), '[]'::json) AS winners
       FROM historical_races r
       LEFT JOIN historical_race_results rr ON rr.race_id = r.id
       LEFT JOIN source_releases flags_release ON flags_release.id=rr.flags_release_id
       LEFT JOIN historical_drivers d ON d.id = rr.driver_id
       LEFT JOIN historical_constructors c ON c.id = rr.constructor_id
+      LEFT JOIN historical_identity_details who ON who.external_identity_id = d.external_identity_id
+      LEFT JOIN historical_identity_details team ON team.external_identity_id = c.external_identity_id
       WHERE r.circuit_id = $1
       GROUP BY r.id, r.season_year, r.round, r.race_date, r.official_name
       ORDER BY r.season_year DESC, r.round DESC, r.id DESC`, [circuitId]);

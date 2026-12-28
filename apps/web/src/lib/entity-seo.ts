@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { getTranslations } from 'next-intl/server';
 import { getData } from './api';
 import { validId } from './catalogue';
-import { raceTitle } from '@/content/names';
+import { personName, raceTitle } from '@/content/names';
 import { routeMetadata, withSocial, type Crumb } from './seo';
 
 export type EntityKind = 'drivers' | 'constructors' | 'seasons' | 'races' | 'circuits' | 'entrants';
@@ -26,7 +26,8 @@ export const entitySeo = cache(async (kind: EntityKind, id: string, locale: stri
   const [record] = await getData<Record>(`/api/${kind}/${id}`);
   if (!record) notFound();
   const t = await getTranslations({ locale, namespace: 'UI' });
-  const title = kind === 'seasons' ? t('seasonTitle', { year: id })
+  const [identity] = kind === 'drivers' ? await getData<{ fields: { common_name?: string } }>(`/api/drivers/${id}/identity`) : [];
+  const title = kind === 'drivers' ? personName({ name: record.name, common_name: identity?.fields.common_name }, locale === 'en' ? 'en' : 'uk') : kind === 'seasons' ? t('seasonTitle', { year: id })
     : kind === 'races' ? raceTitle(record, locale === 'en' ? 'en' : 'uk') : kind === 'constructors' ? `${record.name} — ${t('constructor')}${constructorSpan(record)}`
     : kind === 'entrants' ? `${record.name} — ${t('entrant')}` : record.name;
   const description = `${title} — ${t(sections[kind][1])}`;

@@ -13,7 +13,7 @@ import type { MediaAsset } from '@/components/media/registry';
 import { RaceStory } from '@/components/race/story';
 import { WhatIf } from '@/components/race/what-if';
 import styles from '@/components/race/race.module.css';
-import { circuitName, countryName, decimal, longDate, personName, plural, raceTitle, retirementReason } from '@/content/names';
+import { circuitName, countryName, decimal, longDate, personName, unit, raceTitle, retirementReason } from '@/content/names';
 import { getData, getOptionalArchiveData, type DriverEntry, type Race, type RaceProfile, type Result } from '@/lib/api';
 import { validId } from '@/lib/catalogue';
 import { finalRacePoints, titleRace } from '@/lib/title-race';
@@ -60,7 +60,7 @@ export default async function RacePage({ params }: Props) {
   const teams = [...Map.groupBy(results, r => r.constructor_id)].sort((a, b) => a[1][0].position_display_order - b[1][0].position_display_order);
   const facts = [
     ...(winners.length ? [{ value: '1', label: <><b>{people(winners)}</b><br />{winners.map(team).filter((x, i, all) => all.indexOf(x) === i).join(', ')}</> }] : []),
-    ...(race.laps ? [{ value: race.laps, label: race.course_length_km ? `${plural(race.laps, locale, ['коло', 'кола', 'кіл'], ['lap', 'laps']).replace(/^\S+\s/, '')} ${uk ? 'по' : 'of'} ${decimal(race.course_length_km, locale)} ${uk ? 'км' : 'km'}` : t('laps') }] : []),
+    ...(race.laps ? [{ value: race.laps, label: race.course_length_km ? `${unit(race.laps, locale, ['коло', 'кола', 'кіл'], ['lap', 'laps'])} ${uk ? 'по' : 'of'} ${decimal(race.course_length_km, locale)} ${uk ? 'км' : 'km'}` : t('laps') }] : []),
     { value: results.filter(r => r.position_number).length || results.length, label: results.some(r => r.position_number) ? (uk ? `класифіковано з ${results.length}` : `classified of ${results.length}`) : (uk ? 'записів у протоколі' : 'entries recorded') },
   ];
   const more = <div className={styles.nearby}><h3>{uk ? 'Поруч в архіві' : 'Nearby in the archive'}</h3><ul>

@@ -34,7 +34,7 @@
 .panel { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 24px 36px; align-items: start; }
 .panel[data-one] { grid-template-columns: minmax(0, 42em); }
 .cite { font-size: 14px !important; color: var(--muted); }
-.cite a { min-height: 24px; display: inline-block; }
+.cite a { display: inline; }
 .matrix { border-collapse: separate; border-spacing: 0; min-width: 860px; font-size: 15px; font-variant-numeric: tabular-nums; }
 .matrix :is(th, td) { padding: 0; height: 34px; border: 0; text-align: center; }
 .matrix thead th { font: 500 13px var(--font-sans); height: 26px; }

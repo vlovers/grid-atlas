@@ -1,6 +1,6 @@
 'use client';
 
-import { useId, useRef, useState } from 'react';
+import { useId, useRef, useState, type ReactNode } from 'react';
 import { Link } from '@/i18n/navigation';
 import { CircuitOutlineCredit } from '@/components/circuit-outline-credit';
 import styles from './circuit-corner-map.module.css';
@@ -9,7 +9,7 @@ type CornerItem = { key: string; name: string | null; place: string | null; orig
   numbers: number[]; points: [number, number][]; labels: [number, number][];
   parts: { body: string; links: { text: string; href: string }[]; race: { href: string; year: number } | null; event: boolean }[]; sources: { url: string; label: string }[] };
 export type CornerView = { id: string; km: number; first: number; last: number; numbering: { year: number; source: string } | null;
-  artwork: { path: string; source: string } | null; corners: CornerItem[] };
+  artwork: { d: string; source: string } | null; corners: CornerItem[] };
 
 /** The outline is 500 units wide; numbers may stand a little outside it. */
 const EDGE = 30, SPAN = 500 + 2 * EDGE, place = (n: number) => `${((n + EDGE) / SPAN) * 100}%`;
@@ -37,7 +37,8 @@ function Story({ corner, uk, heading: Heading }: { corner: CornerItem; uk: boole
   </>;
 }
 
-export function CornerMap({ layouts, locale }: { layouts: CornerView[]; locale: 'en' | 'uk' }) {
+/** `intro` is the page title: the map is the cover of the circuit, and on a phone it stands between the title and the text. */
+export function CornerMap({ layouts, locale, intro }: { layouts: CornerView[]; locale: 'en' | 'uk'; intro?: ReactNode }) {
   const uk = locale === 'uk', id = useId(), panel = useRef<HTMLDivElement>(null);
   const [layoutId, setLayoutId] = useState(layouts[0].id), [cornerKey, setCornerKey] = useState(layouts[0].corners[0].key);
   const layout = layouts.find(l => l.id === layoutId) ?? layouts[0];
@@ -46,17 +47,16 @@ export function CornerMap({ layouts, locale }: { layouts: CornerView[]; locale: 
   const title = (c: CornerItem) => heading(c, uk);
   const open = (key: string, reveal: boolean) => { setCornerKey(key);
     if (reveal) requestAnimationFrame(() => panel.current?.scrollIntoView({ block: 'nearest', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })); };
+  const l10n = (km: number) => km.toLocaleString(uk ? 'uk-UA' : 'en-GB');
   const step = (by: number) => open(layout.corners[(index + by + layout.corners.length) % layout.corners.length].key, false);
-  return <div>
+  return <><div className={styles.explorer}><div className={styles.head}>{intro}
     {layouts.length > 1 && <div className={styles.layouts} role="group" aria-label={uk ? 'Конфігурація траси' : 'Circuit layout'}>
-      {layouts.map(l => <button type="button" key={l.id} aria-pressed={l.id === layout.id} onClick={() => setLayoutId(l.id)}>{years(l)}<small>{l.km.toLocaleString(uk ? 'uk-UA' : 'en-GB')} {uk ? 'км' : 'km'}</small></button>)}
+      {layouts.map(l => <button type="button" key={l.id} aria-pressed={l.id === layout.id} onClick={() => setLayoutId(l.id)}>{years(l)}</button>)}
     </div>}
-    <div className={styles.explorer}>
+    <p className={styles.length}><b>{l10n(layout.km)} {uk ? 'км' : 'km'}</b> {years(layout)}</p></div>
       {layout.artwork && <figure className={styles.figure}>
         <div className={styles.map} data-testid="corner-map" data-layout={layout.id} role="group" aria-label={uk ? `Карта поворотів, ${years(layout)}` : `Corner map, ${years(layout)}`}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={layout.artwork.path} width={500} height={500} alt="" />
-          <svg viewBox={`${-EDGE} ${-EDGE} ${SPAN} ${SPAN}`} aria-hidden="true" focusable="false">{layout.corners.flatMap(c => c.points.map((p, i) => <g key={`${c.key}-${i}`} data-current={c.key === corner.key || undefined}>
+          <svg viewBox={`${-EDGE} ${-EDGE} ${SPAN} ${SPAN}`} aria-hidden="true" focusable="false" data-outline={layout.id}><path d={layout.artwork.d} />{layout.corners.flatMap(c => c.points.map((p, i) => <g key={`${c.key}-${i}`} data-current={c.key === corner.key || undefined}>
             <line x1={p[0]} y1={p[1]} x2={c.labels[i][0]} y2={c.labels[i][1]} /><circle cx={p[0]} cy={p[1]} r={5} /></g>))}</svg>
           {layout.corners.flatMap(c => c.points.map((_, i) => <button type="button" key={`${c.key}-${i}`} style={{ left: place(c.labels[i][0]), top: place(c.labels[i][1]) }}
             aria-pressed={c.key === corner.key} aria-controls={`${id}-panel`} aria-label={c.numbers[i] && (c.name ?? c.place) ? `${c.numbers[i]}, ${title(c)}` : title(c)} onClick={() => open(c.key, true)}>
@@ -70,9 +70,8 @@ export function CornerMap({ layouts, locale }: { layouts: CornerView[]; locale: 
         <div className={styles.steps}><button type="button" onClick={() => step(-1)}>← {uk ? 'Попередній' : 'Previous'}</button><button type="button" onClick={() => step(1)}>{uk ? 'Наступний' : 'Next'} →</button></div>
       </div>
     </div>
-    <ol className={styles.index} aria-label={uk ? 'Повороти за порядком кола' : 'Corners in lap order'}>{layout.corners.map(c => <li key={c.key}><button type="button" aria-pressed={c.key === corner.key} aria-controls={`${id}-panel`} onClick={() => open(c.key, true)}>
+    <div className={styles.below}><ol className={styles.index} aria-label={uk ? 'Повороти за порядком кола' : 'Corners in lap order'}>{layout.corners.map(c => <li key={c.key}><button type="button" aria-pressed={c.key === corner.key} aria-controls={`${id}-panel`} onClick={() => open(c.key, true)}>
       {c.numbers.length > 0 && (c.name ?? c.place) && <span>{c.numbers.join('/')}</span>}{title(c)}</button></li>)}</ol>
     <details className={styles.all}><summary>{uk ? 'Прочитати всі повороти поспіль' : 'Read all the corners in order'}</summary>
-      {layout.corners.map(c => <article key={c.key}><Story corner={c} uk={uk} heading="h4" /></article>)}</details>
-  </div>;
+      {layout.corners.map(c => <article key={c.key}><Story corner={c} uk={uk} heading="h4" /></article>)}</details></div></>;
 }

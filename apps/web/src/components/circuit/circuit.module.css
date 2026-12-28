@@ -1,0 +1,55 @@
+.cover { padding-top: 10px; min-width: 0; }
+.photo { margin: 28px calc(-1 * var(--gutter)) 0; }
+.moments { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 32px clamp(24px, 3.4vw, 48px); }
+.moments[data-lead] { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr); }
+.moments b { display: block; font: 700 clamp(46px, 5vw, 72px)/.95 var(--font-display); letter-spacing: -.05em; color: var(--accent-ink); margin-bottom: 12px; }
+.moments[data-lead] article:first-child b { font-size: clamp(64px, 8vw, 116px); }
+.moments h3, .acc summary, .changes h3 { font: 700 21px/1.25 var(--font-display); letter-spacing: -.025em; margin: 0 0 8px; }
+.moments[data-lead] article:first-child h3 { font-size: clamp(24px, 2.2vw, 31px); }
+.moments p { margin: 0 0 8px; }
+.moments article { min-width: 0; }
+.cite { font-size: 14px; line-height: 1.45; color: var(--muted); }
+.cite a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line); display: inline; }
+.two { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 36px clamp(28px, 4.4vw, 64px); align-items: start; }
+.two[data-one] { grid-template-columns: minmax(0, 46em); }
+.acc details { border-top: 1px solid var(--line); }
+.acc summary { cursor: pointer; padding: 13px 0; margin: 0; }
+.acc summary:hover { color: var(--accent-ink); }
+.acc details > div { padding-bottom: 14px; max-width: 42em; }
+.acc p { margin: 0 0 8px; }
+.changes { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.changes li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 18px; align-items: start; }
+.changes svg { width: 92px; height: 92px; }
+.changes h3 { margin: 0 0 4px; }
+.changes p { margin: 0 0 4px; font-size: 16px; line-height: 1.5; }
+.kings { display: none; }
+.kingsChart { margin: 0; overflow-x: auto; }
+.kingsChart svg { width: 100%; min-width: 760px; }
+.kingsChart text { font: 500 15px var(--font-sans); fill: var(--muted); }
+.kingsChart text[data-name] { font-weight: 600; font-size: 16px; fill: var(--ink); }
+.kingsChart a:hover text { fill: var(--accent-ink); }
+.search { display: flex; max-width: 540px; background: var(--surface); height: 52px; margin: 0 0 12px; }
+.search input { flex: 1; min-width: 0; border: 0; background: none; padding: 0 16px; color: inherit; font-size: 17px; }
+.search button { border: 0; background: var(--accent); color: #fff; font-weight: 600; font-size: 16px; padding: 0 20px; cursor: pointer; }
+.label { display: block; margin-bottom: 8px; }
+.pages { display: flex; gap: 28px; margin-top: 12px; }
+@media (max-width: 1100px) { .two { grid-template-columns: minmax(0, 1fr); } .moments[data-lead] { grid-template-columns: 1fr 1fr; } .moments[data-lead] article:first-child { grid-column: 1 / -1; } }
+@media (max-width: 700px) {
+  .moments, .moments[data-lead] { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .kingsChart { display: none; }
+  .kings { display: block; list-style: none; margin: 0; padding: 0; }
+  .kings li { display: grid; grid-template-columns: 36px 1fr; padding: 9px 0; align-items: baseline; }
+  .kings b { font: 700 25px/1 var(--font-display); }
+  .kings [data-first] b { color: var(--accent-ink); }
+  .kings small { display: block; font-size: 15px; color: var(--muted); }
+  .changes li { grid-template-columns: 64px minmax(0, 1fr); gap: 14px; }
+  .changes svg { width: 64px; height: 64px; }
+}
+
+.statistics :global(.circuit-statistics-grid) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px clamp(28px, 4.4vw, 64px); align-items: start; }
+.statistics h2 { font: 700 clamp(28px, 2.9vw, 42px)/1.1 var(--font-display); letter-spacing: -.035em; margin: 0 0 8px; }
+.statistics h3 { font: 700 21px/1.25 var(--font-display); letter-spacing: -.025em; margin: 14px 0 6px; }
+.statistics summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; }
+.statistics :is(th, td) { border: 0; padding-block: 7px; background: none; }
+.statistics code { overflow-wrap: anywhere; font-size: 14px; }
+@media (max-width: 700px) { .statistics :global(.circuit-statistics-grid) { grid-template-columns: minmax(0, 1fr); } }

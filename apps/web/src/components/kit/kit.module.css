@@ -30,6 +30,7 @@
 .note p { margin: 0 0 10px; max-width: 46em; }
 
 .reader { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 20px clamp(28px, 4.4vw, 64px); align-items: start; }
+.tabs { position: relative; }
 .tabs button { display: grid; grid-template-columns: 62px 1fr; width: 100%; min-height: 44px; padding: 9px 12px 9px 0; background: none; border: 0; text-align: left; font: 400 17px/1.35 var(--font-sans); color: var(--muted); cursor: pointer; }
 .tabs b { font: 700 17px/1.35 var(--font-display); }
 .tabs button:hover, .tabs [aria-selected=true] { color: var(--ink); }
@@ -96,3 +97,6 @@
 }
 @media (max-width: 360px) { .stats dd { font-size: 26px; } }
 @media print { .subnav { position: static; } .reader .panel[data-off] { display: block !important; } }
+.page code { overflow-wrap: anywhere; }
+.rows tbody th { font: inherit; color: var(--ink); padding: 9px 0; line-height: 1.35; text-align: left; }
+@media (max-width: 700px) { .rows tbody th { padding: 8px 0; } }

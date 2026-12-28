@@ -11,7 +11,7 @@ export type CareerRace = { id: string; year: number; round: number; name: string
 export type CareerResult = { driver_id: string; constructor_id: string; position_display_order: number;
   position_number: number | null; position_text: string; points: string | null; shared_car: boolean; reason_retired: string | null };
 export type RaceMoment = { race: CareerRace; results: CareerResult[] };
-export type Participation = { year: number; related_id: string; related_name: string; races: number;
+export type Participation = { year: number; related_id: string; related_name: string; related_common_name?: string | null; races: number;
   result_entries: number; winning_races: number; recorded_points: string | null; points_missing: number;
   first_race: CareerRace; last_race: CareerRace };
 export type DriverCareer = {

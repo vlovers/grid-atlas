@@ -12,7 +12,7 @@ import { SectionNav } from '@/components/kit/section-nav';
 import { TabReader } from '@/components/kit/tabs';
 import { TitleFight, type FightDriver } from '@/components/season/title-fight';
 import styles from '@/components/season/season.module.css';
-import { circuitIdOfLayout, circuitName, decimal, grandPrix, longDate, personName, plural } from '@/content/names';
+import { circuitIdOfLayout, circuitName, decimal, grandPrix, longDate, personName, plural, unit } from '@/content/names';
 import { getData, type Race } from '@/lib/api';
 import { seasonIsProvisional } from '@/lib/season-status';
 
@@ -64,7 +64,7 @@ export default async function SeasonPage({ params }: Props) {
       <h1><span>{title.replace(year, '')}</span>{year}</h1>
       <p className={styles.lead}>{first?.entity_id ? <>{provisional ? (uk ? 'Чемпіонат триває. Лідирує ' : 'The championship is still running. The leader is ') : (uk ? 'Чемпіон світу – ' : 'World champion: ')}<Link href={`/drivers/${first.entity_id}`}>{name(first)}</Link>{provisional ? '.' : `, ${plural(Number(first.championship_points), locale, ['очко', 'очки', 'очок'], ['point', 'points'])}.`}</> : (uk ? 'Заліку чемпіонату для цього сезону немає.' : 'Championship standings are unavailable for this season.')}
         {cup?.entity_id && !provisional && <> {uk ? 'Кубок конструкторів – ' : 'Constructors’ title: '}<Link href={`/constructors/${cup.entity_id}`}>{teamName(cup)}</Link>.</>}</p>
-      <Stats testId="statistic-strip" items={[{ value: races.length, label: plural(races.length, locale, ['гонка', 'гонки', 'гонок'], ['race', 'races']).replace(/^\S+\s/, '') }, ...(winners.size ? [{ value: winners.size, label: plural(winners.size, locale, ['переможець', 'переможці', 'переможців'], ['winner', 'winners']).replace(/^\S+\s/, '') }] : []),
+      <Stats testId="statistic-strip" items={[{ value: races.length, label: unit(races.length, locale, ['гонка', 'гонки', 'гонок'], ['race', 'races']) }, ...(winners.size ? [{ value: winners.size, label: unit(winners.size, locale, ['переможець', 'переможці', 'переможців'], ['winner', 'winners']) }] : []),
         { value: new Set(lineups.map(l => l.driver_id)).size, label: uk ? 'пілотів' : 'drivers' }, { value: field.length, label: uk ? 'команд' : 'teams' }]} />
       <p className={kit.caption}>{uk ? 'Очки чемпіонату' : 'Championship points'}: F1DB</p></div>
       {cover ? <Photo asset={cover} label={title} locale={locale} cover /> : drawn.length > 0 && <figure className={styles.mosaic}><div>{drawn.map(r => <Outline key={r.id} layout={r.external_layout_id} width={14} />)}</div><figcaption className={kit.caption}>{uk ? 'Траси сезону. ' : 'Circuits of the season. '}<OutlineCredit layouts={drawn.map(r => r.external_layout_id)} locale={locale} /></figcaption></figure>}</header>

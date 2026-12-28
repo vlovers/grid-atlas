@@ -4,6 +4,8 @@ Usage: python3 scripts/build-web-names.py <f1db-json-splitted.zip> [--check]
 - content/grand-prix-races.json: which Grand Prix a race was, by its F1DB id; the archive database keeps only the official name
 - content/person-names.json: Ukrainian names from the approved search dictionary, first form, by the F1DB common name
 - components/circuit-outline-paths.json: the drawn line of every outline file with confirmed origin
+- content/driver-moments.json: for a driver, by the full name of the archive, the race-story sections that tell most about them;
+  one a season at most, nine in all, in the order of time. Counting mentions selects; it does not judge
 """
 import json
 import pathlib
@@ -22,12 +24,29 @@ uk = json.loads((ROOT / "apps/api/src/search-names.json").read_text())
 names = {d["name"]: uk[d["id"]][0] for d in read("drivers") if d["id"] in uk}
 rights = json.loads((WEB / "src/components/circuit-outline-rights.json").read_text())["files"]
 paths = {i: re.search(r'\sd="([^"]+)"', (WEB / f"public/circuit-layouts/{i}.svg").read_text())[1] for i in sorted(rights)}
+moments = {}
+for path in sorted((WEB / "src/components/editorial/race-stories").glob("*.json")):
+    for story in json.loads(path.read_text())["stories"]:
+        # a story links the first mention only, so the linked names are counted in every section of it
+        linked = {l["page"]: l["text"].split()[-1] for part in story["sections"] for l in part["links"]["en"] if l["kind"] == "driver"}
+        for page, surname in linked.items():
+            word = re.compile(rf"\b{re.escape(surname)}\b")
+            for index, part in enumerate(story["sections"]):
+                score = len(word.findall(part["title"]["en"])) * 3 + len(word.findall(part["body"]["en"]))
+                best = moments.setdefault(page, {})
+                if score >= 2 and score > best.get(path.stem, (0,))[0]:
+                    best[path.stem] = (score, story["race"], index)
+chosen = {}
+for page, seasons in sorted(moments.items()):
+    top = sorted(seasons.values(), key=lambda m: (-m[0], m[1]))[:9]
+    if top:
+        chosen[page] = [[race, index] for _, race, index in sorted(top, key=lambda m: m[1])]
 ok = True
-for path, value in (("content/grand-prix-races.json", races), ("content/person-names.json", names), ("components/circuit-outline-paths.json", paths)):
+for path, value in (("content/grand-prix-races.json", races), ("content/person-names.json", names), ("components/circuit-outline-paths.json", paths), ("content/driver-moments.json", chosen)):
     text = json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("]],", "]],\n") + "\n"
     if "--check" in sys.argv:
         ok &= (WEB / "src" / path).read_text() == text
     else:
         (WEB / "src" / path).write_text(text)
-print("names", len(names), "outlines", len(paths), "races", sum(map(len, races.values())), "" if ok else "OUTDATED")
+print("names", len(names), "outlines", len(paths), "races", sum(map(len, races.values())), "drivers with moments", len(chosen), "" if ok else "OUTDATED")
 sys.exit(0 if ok else 1)

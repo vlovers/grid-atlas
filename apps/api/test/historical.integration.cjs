@@ -171,6 +171,10 @@ test('calendar, season summary and career entries add facts without inventing mi
   assert.ok(entries.every(row => row.pole_position === null && row.race_id && row.position_text));
   assert.equal((await fetch(`${base}/api/drivers/x/entries`)).status, 400);
   assert.deepEqual(await get('drivers/999999/entries'), []);
+  const [mate] = await get('drivers/1/teammates');
+  assert.equal(mate.driver_id, '2'); // the shared car of the fixture
+  assert.deepEqual([mate.races, mate.wins, mate.other_wins, mate.poles], [1, 1, 1, 0]);
+  assert.deepEqual(await get('drivers/999999/teammates'), []);
   assert.ok((await get('circuits')).every(row => Object.hasOwn(row, 'seasons') && Object.hasOwn(row, 'latitude') && Object.hasOwn(row, 'last_layout')));
 });
 

@@ -102,3 +102,15 @@
 .readerShell .eventTable thead th { white-space: nowrap; overflow-wrap: normal; word-break: normal; }
 .readerShell .eventTable :is(th,td):first-child { min-width: 4.5rem; }
 .readerShell .eventTable .provenance { max-width: 22rem; }
+
+/* V2.1 proportions */
+.shell { padding-block: 0; border: 0; }
+.kicker { display: none; }
+.shell h2 { font-size: clamp(28px, 2.9vw, 42px); letter-spacing: -.035em; }
+.shell h3 { font-size: clamp(21px, 1.8vw, 26px); letter-spacing: -.025em; }
+.lead { font-size: 17px; line-height: 1.5; }
+.trackVisual { border: 0; min-height: 18rem; }
+.trackCredit { font-size: 14px; line-height: 1.45; }
+.yearExplorer, .compare, .eraRail { border: 0; padding-block: 0; }
+.measurements > div { border: 0; padding-top: 0; }
+.measurements strong { font: 700 clamp(26px, 2.4vw, 34px)/1.1 var(--font-display); letter-spacing: -.04em; margin-top: 2px; }
