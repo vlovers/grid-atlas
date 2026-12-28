@@ -1,3 +1,4 @@
+import { archiveChecksum } from './release';
 import { displayName } from './display-name';
 import { expectConfirmedOutlinesOnly, expectCornerSection } from '../browser/circuit-outline';
 import { test, expect } from '@playwright/test';
@@ -14,6 +15,7 @@ const evidence = 'docs/design/circuit-production-reader/screenshots';
 for (const locale of ['en', 'uk'] as const) {
   test(`${locale}: 20 genuine circuit pages join their exact period records, sources and rights-safe reader`, async ({ page, request }, info) => {
     test.setTimeout(180_000);
+    const checksum = await archiveChecksum(request, api);
     const catalogue = (await (await request.get(`${api}/circuits?limit=100`)).json()).data;
     expect(catalogue).toHaveLength(78);
     const errors: string[] = []; page.on('pageerror', error => errors.push(error.message));
@@ -28,7 +30,7 @@ for (const locale of ['en', 'uk'] as const) {
       expect(event.external_race_id).toBe(record.external_race_id);
       expect(Number(event.course_length_km)).toBe(record.length_km);
       expect(event.turns).toBe(record.turns);
-      expect(event.release_sha256).toBe(fixture.source.sha256);
+      expect(event.release_sha256).toBe(checksum);
       const race = (await (await request.get(`${api}/races/${event.race_id}`)).json()).data[0];
       expect(race.external_id).toBe(record.external_race_id);
       const response = await page.goto(`/${locale}/circuits/${circuit.id}?race=${event.race_id}`);
