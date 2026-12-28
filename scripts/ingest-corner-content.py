@@ -29,7 +29,7 @@ seasons.ENTITIES['corners'] = dict(drivers=list(people.values()), constructors=[
 DRIVER_ID = {d['page']: d['id'] for d in people.values()}
 
 # `before 2022`, `the 2022 season` and `until 1998` date a rebuilding, not a race
-YEAR = r'(?<!before )(?<!until )(?<!since )(?<!from )(?<!before the )(?<!ahead of )(?<!ahead of the )(?<![Ff]or )(?<!to )(?<!winter of )\b(?:19[5-9]\d|20[0-2]\d)\b(?! season| works|[-–]\d{4})'
+YEAR = r'(?<!before )(?<!until )(?<!since )(?<![Ff]rom )(?<!\d[-–])(?<!before the )(?<!ahead of )(?<!ahead of the )(?<![Ff]or )(?<!to )(?<!winter of )\b(?:19[5-9]\d|20[0-2]\d)\b(?! season| works|[-–]\d{4})'
 
 
 def approved(verdict, en):
@@ -123,7 +123,9 @@ def circuit(path):
         spots = labels([p for c in corners for p in c['points']])
         for c in corners:
             c['labels'] = [spots.pop(0) for _ in c['points']]
-        layouts.append(dict(id=layout, km=float(km), first=int(first), last=int(last), numbering=numbering, corners=corners))
+        length = float(km)
+        length = int(length) if length.is_integer() else length  # JavaScript reads 10.0 as 10, and the digests would differ
+        layouts.append(dict(id=layout, km=length, first=int(first), last=int(last), numbering=numbering, corners=corners))
     text = dict(circuit_id=name, dataset_release=FACTS['release'], layouts=layouts[::-1], research_limitations=dossier['research_limitations'])
     day = max(v['checked_on'] for v in verdicts.values())
     return dict(text, edition=dict(content_sha256=shared.digest(text), actor='automated', decision='automated_verified', verified_on=day))

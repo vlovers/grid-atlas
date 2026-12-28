@@ -127,7 +127,34 @@
    ],
    "note": "human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of October 1978, written at the time, for the death and the place; monzanet for the bottleneck before the first chicane",
+    "evidence": [
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 1697,
+      "length": 99,
+      "sha256": "ad4e732b2989e9f4b9ff5a79f931b4b70660917a678a7af788c24b52b5c829fa"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+      "offset": 15118,
+      "length": 248,
+      "sha256": "2b8a60d9eb4e80d8b5fe6fd4426e9a3536d975812c12b842e9dbcdf89bc4694f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+      "offset": 19210,
+      "length": 103,
+      "sha256": "0f6ac77af2d30352667b6f20852078b7bcfc906b730c574de975df900a179b91"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "4c9dfd4dc950d3ae": {
    "en": "With two laps left in 1988, race leader Ayrton Senna came up to lap Jean-Louis Schlesser's Williams at the first chicane; the cars touched and the McLaren was stranded.",
@@ -187,7 +214,27 @@
    ],
    "note": "corrected by the checker",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1999.html",
+      "offset": 1019,
+      "length": 499,
+      "sha256": "8eec2ddf58afaf226102ce07bbafb2b98620eb763c53225d331cdb52daf51c36"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-italian-grand-prix/",
+      "offset": 10343,
+      "length": 502,
+      "sha256": "90b11031dd87d085f154a0bffe3a3a3c426e017b11b7678a51a99e581b2e52df"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "76360190ec10cad1": {
    "en": "In the summer of 2000 the double chicane of the Rettifilo was redrawn as a single right-left, narrower and slower.",
@@ -371,7 +418,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report of October 1956, written at the time (place, about 130 mph = 209 km/h, scratches and bruises); 6 for practice",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1956/30/gran-premio-deuropa/",
+      "offset": 5573,
+      "length": 164,
+      "sha256": "d676fdcebe77d5cb76e7819aa8b0de0906dc7062c03f9906a45a792ad64d3697"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1956/30/gran-premio-deuropa/",
+      "offset": 5738,
+      "length": 172,
+      "sha256": "4747f77dc5ae14fe9b5288f1363c2f27cae17e0c5470b96d5c7b3093e074f6e7"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1956-italian-grand-prix/",
+      "offset": 4106,
+      "length": 346,
+      "sha256": "5e5146b630377395b73acfd81b20477f3ec3810dfcad564be2c58dffa40d7723"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "b515c0422d41a6e7": {
    "en": "On the 17th lap in 1966 a tyre on Ginther's Honda failed in the Curva Grande; the car crashed into the trees, but Ginther was unhurt.",
@@ -657,7 +731,33 @@
    ],
    "note": "human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 3325,
+      "length": 49,
+      "sha256": "69e086d25f8db0f0f65b9b31127e55c9c4cbf16217ef5437acfd920391260feb"
+     },
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 3375,
+      "length": 96,
+      "sha256": "adc516fb99dd43c2661e72042f6e099cf1ff7cb16f659332d5dcbbe3bb971925"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-monza-got-its-name.53lIthEwI2Ko9BC8YRnuZK",
+      "offset": 1417,
+      "length": 393,
+      "sha256": "9888b17006d13658cab16992ec22bf5bd597c43d2b8c9213d464a05f1af2b192"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "f20272b852f1dc7d": {
    "en": "A first-lap crash at the Roggia in 2000 threw debris that fatally injured a volunteer firefighter.",
@@ -684,7 +784,33 @@
    ],
    "note": "human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 3585,
+      "length": 97,
+      "sha256": "2b460db33010276a184ba9527c08d339c910f23275531d9bb4713671a04737f4"
+     },
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 3683,
+      "length": 63,
+      "sha256": "3fd5f3f9e04b16513d83cc4070bbf431e920c878a00c7e864f74694f5db88f55"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 164,
+      "length": 534,
+      "sha256": "b88d8e0171fc4b6300747b72dec112574d039d95af9f0219d279d16c35d18e1d"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "368ef108ff567f6e": {
    "en": "The Roggia is today a very narrow left-right, reached at 335 km/h and taken after long braking down to 110-120 km/h.",
@@ -775,7 +901,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of 2019, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 23134,
+      "length": 100,
+      "sha256": "32fa23d6aa0825b8d0207b9e3643ae753c9b2f0385966f5867dc71dc00769b6c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 23235,
+      "length": 140,
+      "sha256": "652a38141abd4645ba4d24c4d3414b84ad1d6e588dab04fbd09626c26235680f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 953,
+      "length": 275,
+      "sha256": "4b4f8f845020abeee5f4b0f9ad135644406107c72211d82f3c882805095d7681"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 23559,
+      "length": 107,
+      "sha256": "57f45109b5c5194239ce43e8723a64a29274587f6446763466f5eb54df2a9687"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "32c7267ff9479ae0": {
    "en": "The first Lesmo was originally the Curva delle Querce, the corner of the oaks, and by 1927 was known as the little curve of Lesmo, after the town nearby.",
@@ -1147,7 +1306,28 @@
    ],
    "note": "human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report of October 1963, written at the time; 5 for qualifying practice and serious injuries",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1963/40/34th-italian-grand-prix/",
+      "offset": 11188,
+      "length": 213,
+      "sha256": "337843e93673275487d819a5402b15a8a548286017936ee31795d997345ae55b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1963.html",
+      "offset": 135,
+      "length": 369,
+      "sha256": "94d9d17eef7205c6ed1f33c3d368a708de6be819e6457191c98dde194b6189ac"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "9470b343d09fd968": {
    "en": "On the 51st lap in 1967 Jo Siffert's left rear tyre suddenly deflated as he accelerated through the second Lesmo, spinning his Cooper into the guard-rail.",
@@ -1276,7 +1456,39 @@
    ],
    "note": "human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1981/46/the-italian-grand-prix-10/",
+      "offset": 19115,
+      "length": 185,
+      "sha256": "c1d562b7500b0f901e41aabbb79db51ddd2c199b5d2f0f2fcf2761562c73b544"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1981/46/the-italian-grand-prix-10/",
+      "offset": 19301,
+      "length": 186,
+      "sha256": "27be1ed87a61b4947dcdf6f2662ac44c089878a82efd657bce30f9ca1c7e589f"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1981.html",
+      "offset": 1922,
+      "length": 65,
+      "sha256": "6fd770a431acbd62f53ca59368ef3fecf50c4dbce0bb9f6a3a5dcff5b9626015"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1981.html",
+      "offset": 1988,
+      "length": 106,
+      "sha256": "beddd945eeae1c14ce19fc4a062602b3cf7380898a6347db8f9b7802f10d2d9c"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "6c592f444323d354": {
    "en": "The reworking of 1994–1995 bent the second Lesmo almost into an elbow, with a tighter radius that cut its speed sharply.",
@@ -1494,7 +1706,34 @@
    ],
    "note": "human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit's own history (monzanet) states the place, the year, the Ferrari sports car and the private session",
+    "evidence": [
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 6617,
+      "length": 54,
+      "sha256": "3851419e98f5cbfbf395761c1e83391e1c241928b43e4cc96c30da5ca6d52628"
+     },
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 6672,
+      "length": 120,
+      "sha256": "48bc959bce97fb533c308755a2c0ae037dc429ebce18987d8b5226f59f26da65"
+     },
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 7350,
+      "length": 153,
+      "sha256": "4aaaa022ae5551471e042afa185c4b166f6fc66c5608c47c99746df7e5346063"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "2799a2dce323b1d6": {
    "en": "In 1972 a chicane was built at the entry to the old left-hand bend to cut the high speeds there.",
@@ -1660,7 +1899,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit's own history (monzanet)",
+    "evidence": [
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 7628,
+      "length": 29,
+      "sha256": "ec6173696e9cfbe167206a5fede5812b0d93e5aa39302885d71153ac08ce1ac2"
+     },
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 7658,
+      "length": 57,
+      "sha256": "f1f1c77bab72ebad53242c45cb574ebc75c2b50cc54e0a05e23b33125e0e0e68"
+     },
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 7716,
+      "length": 176,
+      "sha256": "efd7cfde01886839d73dd312e8c01939586ecf701208516fd5e964924ee2aeb5"
+     },
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 7893,
+      "length": 52,
+      "sha256": "f09cbc1c4e05be77d1d373b892b71ded0330a5d6d5e8b17e878e25ac8b0b5ff2"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "d2a6c0931c87da34": {
    "en": "David Coulthard, having taken pole in 1995, slid into the sand at the Ascari chicane on the reconnaissance lap, but a red flag on the opening lap let him take the restart.",
@@ -1775,7 +2047,33 @@
    ],
    "note": "human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 8288,
+      "length": 170,
+      "sha256": "4a15249283c665c7096c904b44c886518f3f499e8f219fcab1295bf9d76c6ffd"
+     },
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 8459,
+      "length": 75,
+      "sha256": "555536ac7e1cb56fd3392d657fa6e00b02a7cb979ae1a288e094fa8c39cde909"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2007-italian-grand-prix/",
+      "offset": 4067,
+      "length": 363,
+      "sha256": "b39eae7e3101615b50d20ae68b7ba6da8f80092492db8469b724ac55b15b30aa"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "39042e9f7b34a620": {
    "en": "Sebastian Vettel spun at Ascari in 2019, touched Lance Stroll as he rejoined and was given a ten-second stop-and-go penalty.",
@@ -1802,7 +2100,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2019-italian-grand-prix/",
+      "offset": 9772,
+      "length": 134,
+      "sha256": "9bec51c12ff6e4211767d3ea6da405488b3ff870fc18e5d85306fffcdf669d91"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2019-italian-grand-prix/",
+      "offset": 9907,
+      "length": 117,
+      "sha256": "dfca4da402e1ddf460aa09054fb3b4a1525feecd8c6366ded19acd7d53771a4b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 18343,
+      "length": 498,
+      "sha256": "96125911a9e92e758790627f720653eef880cd83555063788f1286a9981c5bc1"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "6668382c8f6bfcc4": {
    "en": "The kerbs at Ascari were flattened for 2024, and Daniel Ricciardo said they were now very flat.",
@@ -1888,7 +2212,27 @@
    ],
    "note": "human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.mercedesamgf1.com/news/explained-how-the-monza-corners-got-their-names",
+      "offset": 3386,
+      "length": 140,
+      "sha256": "35ca54e6facf38be0647a2788ffaaa851d1c3f2f931508512e1b0bfff11fcdba"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/monza-to-rename-the-parabolica-in-honour-of-michele-alboreto-during-italian.2DPL2VOdDU8nM7Ik0pJDKJ",
+      "offset": 0,
+      "length": 460,
+      "sha256": "482a4cf5db59478116802dedd8177b87cfbbeb481829b956b174c7d07d1b8b6a"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "85efd7e2c7ae2495": {
    "en": "When Monza gained its banking in 1955, a new south corner, the Curva Sud of race reports, was built to join the two straights of the old road course.",
@@ -1987,7 +2331,33 @@
    ],
    "note": "human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/high-risk-high-interest-a-brief-history-of-italian-banking.6L8HuEEFfOmwpMc5Y555VJ",
+      "offset": 4462,
+      "length": 177,
+      "sha256": "39773ee3e0f293d5b98bce6f4bd5453f8fd5938b7dd2bd0cf34ee934a16bf27a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/high-risk-high-interest-a-brief-history-of-italian-banking.6L8HuEEFfOmwpMc5Y555VJ",
+      "offset": 4640,
+      "length": 160,
+      "sha256": "5f3a065c04df9d42441a2663a7c2b898bd9ecdacbc83bce9692923c0db8f46e5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-2015/74/autodromo-di-monza-lap-93-years/",
+      "offset": 3139,
+      "length": 337,
+      "sha256": "98971f3c85c89ae613fcbff28d3f288ec8ce7085625b4bfa5f6c60009ed14f85"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "2f62d978697c9b76": {
    "en": "In 1962 Baghetti, who had just been leading, spun at the South Curve on lap 60 and dropped to the back of the leading pack.",
@@ -2111,7 +2481,39 @@
    ],
    "note": "human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 9990,
+      "length": 125,
+      "sha256": "a03032e24744f3a82c80c65a2bd31fd84597ac6be0aa9e0bd214efc6925d3e2d"
+     },
+     {
+      "url": "https://www.lotusdriversguide.com/Racing/teamlotus.php",
+      "offset": 3575,
+      "length": 299,
+      "sha256": "7e924ff8c09b2b6035fc29f5fef61aae744dab15f77b4b791ee54f9efd76cf8e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+      "offset": 987,
+      "length": 146,
+      "sha256": "b5a15a091a9b4c2b840a71302d6c1d808c536bc26f26f5ff67298c5c2b19eda5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+      "offset": 9586,
+      "length": 210,
+      "sha256": "1c616f7a9297028164261b3e0686e3005c02880db4788580830637efbcc45e60"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "97427ff2f90d02c7": {
    "en": "The 1971 finish turned on position at the Parabolica: Cevert and Ronnie Peterson braked too late side by side and slid wide, and Peter Gethin slipped past to win.",
@@ -2475,7 +2877,34 @@
    ],
    "note": "human_review",
    "checker": "corners-check-monza-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit's own history (monzanet)",
+    "evidence": [
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 6550,
+      "length": 66,
+      "sha256": "7581300bc21e36cba196baeb99822954fd250dac3e01b8f496e8fd4f0550832f"
+     },
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 6672,
+      "length": 120,
+      "sha256": "48bc959bce97fb533c308755a2c0ae037dc429ebce18987d8b5226f59f26da65"
+     },
+     {
+      "url": "https://www.monzanet.it/en/circuit/",
+      "offset": 7350,
+      "length": 153,
+      "sha256": "4aaaa022ae5551471e042afa185c4b166f6fc66c5608c47c99746df7e5346063"
+     }
+    ],
+    "checker": "corners-sensitive-3",
+    "checked_on": "2026-12-28"
+   }
   },
   "a329d1ae4d21ff33": {
    "en": "On the 10 km course the lap came back from Lesmo round the Ascari curve and onto the back straight.",
