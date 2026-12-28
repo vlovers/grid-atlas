@@ -71,7 +71,8 @@ class Archive:
         self.uk = {**extra, **glossary["drivers"]}
         self.uk_circuit = glossary["circuits"]
         # longest names first, so that "Ferrari 312 T2" wins over "Ferrari 312"
-        self.models = sorted(self.chassis, key=len, reverse=True)
+        self.models = {name.lower(): name for name in self.chassis}
+        self.model = re.compile(rf"(?<!\w)({'|'.join(re.escape(m) for m in sorted(self.models, key=len, reverse=True))})(?!\w)")
 
     def result(self, race, driver):
         return next((r for r in self.results.get(race, []) if r["driverId"] == driver), None)
@@ -91,7 +92,8 @@ class Archive:
                     found["drivers"].append(people[name])
         for c in text:
             clean = re.sub(r"^File:|[-_]", " ", c) if c is record["title"] else c
-            model = next((m for m in self.models if re.search(rf"(?<![\w]){re.escape(m)}(?![\w])", clean, re.I)), None)
+            named = self.model.search(clean.lower())
+            model = self.models[named[1]] if named else None
             if model and (not found["model"] or len(model) > len(found["model"])):
                 found["model"] = model
         if found["model"]:
@@ -274,6 +276,9 @@ def pick(line, record, archive, writer, people):
         x["model"] = None
     if view in "pg":
         x["teams"], x["model"] = [], None
+    if x["race"] and x["model"] and "r" not in keys and archive.model_years[x["model"]] and archive.races[x["race"]]["year"] > max(archive.model_years[x["model"]]) + 1:
+        # an old car shown on the weekend of a later race
+        x["race"], x["drivers"] = None, x["drivers"] if view in "phg" else []
     if x["race"]:
         r = archive.races[x["race"]]
         x["year"], x["circuit"] = r["year"], r["circuitId"]
