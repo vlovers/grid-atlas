@@ -19,12 +19,14 @@ export const exploreItems = (locale: 'uk' | 'en') => locale === 'uk' ? [
 
 export async function SiteHeader({ locale }: { locale: 'uk' | 'en' }) {
   const t = await getTranslations({ locale, namespace: 'UI' }), uk = locale === 'uk';
+  const main = [{ href: '/seasons', label: t('seasons') }, { href: '/races', label: t('grandsPrix') }, { href: '/drivers', label: t('driversTitle') }, { href: '/constructors', label: uk ? 'Команди' : 'Teams' }, { href: '/circuits', label: t('circuitsTitle') }];
   return <header className={styles.header} data-testid="site-header"><div>
     <a href={`/${locale}`} className={styles.brand}>Grid Atlas</a>
-    <SiteMenu locale={locale} main={[{ href: '/seasons', label: t('seasons') }, { href: '/races', label: t('grandsPrix') }, { href: '/drivers', label: t('driversTitle') },
-      { href: '/constructors', label: uk ? 'Команди' : 'Teams' }, { href: '/circuits', label: t('circuitsTitle') }]} explore={exploreItems(locale)}
+    <SiteMenu locale={locale} main={main} language={<Suspense><LanguageSwitcher /></Suspense>} explore={exploreItems(locale)}
       copy={{ navigation: t('mainNavigation'), explore: uk ? 'Досліджувати' : 'Explore', menu: uk ? 'Меню' : 'Menu', close: uk ? 'Закрити' : 'Close', search: uk ? 'Пошук в архіві' : 'Search the archive',
         find: t('search'), placeholder: uk ? 'Пілот, траса, рік' : 'Driver, circuit, year', theme: uk ? 'Змінити тему' : 'Change theme' }} />
     <div className={styles.language}><Suspense><LanguageSwitcher /></Suspense></div>
-  </div></header>;
+  </div>
+    {/* the phone menu is a dialog and needs scripts; without them the same links stand in the header */}
+    <noscript><nav className={styles.plain} aria-label={t('mainNavigation')}>{[...main, ...exploreItems(locale), { href: '/search', label: t('search') }].map(item => <a key={item.href} href={`/${locale}${item.href}`}>{item.label}</a>)}</nav></noscript></header>;
 }

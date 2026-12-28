@@ -1,3 +1,4 @@
+import { mainNavigation } from './main-navigation';
 import { test, expect } from '@playwright/test';
 import uk from '../../apps/web/messages/uk.json';
 import en from '../../apps/web/messages/en.json';
@@ -55,9 +56,9 @@ for (const [locale, messages] of [['uk', uk], ['en', en]] as const) {
       await page.getByRole('link', { name: 'Synthetic shared-car race', exact: true }).first().click();
       await expect(page.getByRole('heading', { level: 1 })).toHaveText('Synthetic shared-car race');
       await expect(page.getByText(t.sharedCar, { exact: true })).toHaveCount(2);
-      await expect(page.getByRole('link', { name: 'driver-a ↗' })).toHaveAttribute('href', path('/drivers/1'));
-      await expect(page.getByRole('link', { name: 'alpha ↗', exact: true }).first()).toHaveAttribute('href', path('/constructors/1'));
-      await page.getByRole('link', { name: `← ${t.seasonTitle.replace('{year}', '1950')}` }).click();
+      await expect(page.getByRole('link', { name: 'driver-a', exact: true }).first()).toHaveAttribute('href', path('/drivers/1'));
+      await expect(page.getByRole('link', { name: 'alpha', exact: true }).first()).toHaveAttribute('href', path('/constructors/1'));
+      await page.getByTestId('race-visual-journey').locator(`a[href="${path('/seasons/1950')}"]`).first().click();
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(t.seasonTitle.replace('{year}', '1950'));
     });
 
@@ -78,7 +79,7 @@ for (const [locale, messages] of [['uk', uk], ['en', en]] as const) {
 
     test('source page preserves registered release, checksum and attribution', async ({ page }) => {
       await page.goto(path(''));
-      await page.getByRole('link', { name: `${t.sourceLink} ↗` }).click();
+      await page.getByRole('link', { name: t.sourceLink }).last().click();
       await expect(page.getByRole('heading', { name: /SYNTHETIC.*vfixture/ })).toBeVisible();
       await expect(page.getByText('a'.repeat(64), { exact: true })).toBeVisible();
       await expect(page.getByRole('link', { name: 'CC BY 4.0' })).toHaveAttribute('href', 'https://creativecommons.org/licenses/by/4.0/');
@@ -93,8 +94,9 @@ for (const [locale, messages] of [['uk', uk], ['en', en]] as const) {
       await expect(page.getByRole('link', { name: 'verified fixture ↗' })).toHaveAttribute('href', 'https://example.org/constructor/verified');
       await page.getByRole('button', { name: t.zoomIn }).click();
       await expect(page.getByText(t.zoom.replace('{percent}', '125'), { exact: true })).toBeVisible();
-      expect(await page.locator('svg rect').first().evaluate(node => getComputedStyle(node).fill)).toBe('rgb(9, 11, 13)');
-      expect(Number(await page.locator('svg line').first().getAttribute('x2'))).toBeLessThan(Number(await page.locator('svg rect').nth(1).getAttribute('x')));
+      // the map is drawn on the page colour of the current theme
+      expect(await page.locator('main svg rect').first().evaluate(node => getComputedStyle(node).fill)).toBe(await page.evaluate(() => getComputedStyle(document.documentElement).backgroundColor));
+      expect(Number(await page.locator('main svg line').first().getAttribute('x2'))).toBeLessThan(Number(await page.locator('main svg rect').nth(1).getAttribute('x')));
     });
 
     test('navigation and metadata are localized with no Russian interface copy', async ({ page }) => {
@@ -110,7 +112,7 @@ for (const [locale, messages] of [['uk', uk], ['en', en]] as const) {
       await page.goto(path('/drivers'));
       await expect(page).toHaveTitle(`${t.driversTitle} | GRID ATLAS`);
       await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', t.driversLead);
-      await expect(page.getByRole('navigation', { name: t.mainNavigation }).getByRole('link', { name: t.circuitsTitle })).toBeVisible();
+      await expect((await mainNavigation(page, t.mainNavigation)).getByRole('link', { name: t.circuitsTitle })).toBeVisible();
     });
   });
 }

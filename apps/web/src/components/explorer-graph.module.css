@@ -358,7 +358,7 @@
 }
 .list li {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: minmax(0, 1fr) minmax(0, auto);
   align-items: baseline;
   gap: 0.5rem;
   padding: 1.1rem 0;

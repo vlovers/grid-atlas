@@ -9,7 +9,7 @@ export type MenuCopy = { navigation: string; explore: string; menu: string; clos
 const active = (pathname: string, href: string) => pathname === href || pathname.startsWith(`${href}/`);
 
 /** Plain anchors keep archive navigation working without scripts and independent of speculative prefetches. */
-export function SiteMenu({ locale, main, explore, copy }: { locale: string; main: MenuItem[]; explore: MenuItem[]; copy: MenuCopy }) {
+export function SiteMenu({ locale, main, explore, copy, language }: { locale: string; main: MenuItem[]; explore: MenuItem[]; copy: MenuCopy; language?: React.ReactNode }) {
   const pathname = usePathname(), [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null), trigger = useRef<HTMLButtonElement>(null), dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
@@ -39,7 +39,7 @@ export function SiteMenu({ locale, main, explore, copy }: { locale: string; main
       <form action={`/${locale}/search`} method="get" role="search" className={styles.find}><input type="search" name="q" maxLength={100} placeholder={copy.placeholder} aria-label={copy.search} /><button type="submit">{copy.find}</button></form>
       <nav aria-label={copy.navigation} className={styles.dialogMain}>{main.map(item => <a key={item.href} {...link(item)}>{item.label}</a>)}</nav>
       <nav aria-label={copy.explore} className={styles.dialogExplore}><p>{copy.explore}</p>{explore.map(item => <a key={item.href} {...link(item)}>{item.label}<span>{item.note}</span></a>)}</nav>
-      <div className={styles.dialogEnd}><ThemeButton label={copy.theme}>{copy.theme}</ThemeButton><a href={`/${locale === 'uk' ? 'en' : 'uk'}${pathname === '/' ? '' : pathname}`} lang={locale === 'uk' ? 'en' : 'uk'} hrefLang={locale === 'uk' ? 'en' : 'uk'}>{locale === 'uk' ? 'English' : 'Українська'}</a></div>
+      <div className={styles.dialogEnd}><ThemeButton label={copy.theme}>{copy.theme}</ThemeButton>{language}</div>
     </dialog>
   </>;
 }

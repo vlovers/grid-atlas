@@ -1,3 +1,4 @@
+import { openLanguages } from "./main-navigation";
 import { chooseOption } from './select-option';
 import { test, expect } from "@playwright/test";
 import { historyAtlasCopy } from "../../apps/web/src/components/history-atlas/copy";
@@ -235,6 +236,7 @@ for (const locale of ["en", "uk"] as const) {
         () => document.documentElement.scrollWidth <= innerWidth,
       ),
     ).toBe(true);
+    await openLanguages(page);
     await page
       .getByRole("link", {
         name: locale === "en" ? "УКР — Українська" : "EN — English",

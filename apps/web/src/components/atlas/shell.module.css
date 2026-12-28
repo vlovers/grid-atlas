@@ -42,3 +42,5 @@
 @media (max-width: 700px) { .header > div { height: 60px; gap: 8px; } .brand { font-size: 21px; } .tools > a.icon { display: none; } }
 @media (max-width: 360px) { .dialogMain a { font-size: 22px; } }
 @media (forced-colors: active) { .explore, .dialog { border: 1px solid CanvasText; } }
+.plain { display: none; }
+@media (max-width: 1100px) { .plain { display: flex; flex-wrap: wrap; gap: 0 20px; padding: 0 var(--gutter) 10px; } .plain a { line-height: 44px; } }

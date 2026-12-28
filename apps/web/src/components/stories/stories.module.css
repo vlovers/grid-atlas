@@ -374,3 +374,4 @@
 /* The site has little motion left, so its switch stands quietly above the footer instead of floating over the text. */
 .motionControl { position: static; display: flex; align-items: center; gap: 8px; margin: 28px auto -40px; min-height: 44px; padding: 0; background: none; border: 0; box-shadow: none; color: var(--muted); font: 500 15px var(--font-sans); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line); backdrop-filter: none; }
 .motionControl:hover { color: var(--ink); }
+@media (prefers-reduced-motion: reduce) { .motionControl { display: none; } }

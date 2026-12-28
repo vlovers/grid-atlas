@@ -1,24 +1,23 @@
+import { mainNavigation } from './main-navigation';
 import { test, expect } from '@playwright/test';
-import { storyCopy } from '../../apps/web/src/components/stories/copy';
 import uk from '../../apps/web/messages/uk.json';
 import en from '../../apps/web/messages/en.json';
 
 for (const locale of ['uk', 'en'] as const) {
-  const t = storyCopy[locale]; const ui = (locale === 'uk' ? uk : en).UI;
+  const ui = (locale === 'uk' ? uk : en).UI;
   test(`${locale}: art-led front page keeps no-result discovery honest and circuits actionable`, async ({ page }) => {
     const remote: string[] = [];
     page.on('request', request => { if (!['127.0.0.1', 'localhost'].includes(new URL(request.url()).hostname)) remote.push(request.url()); });
     await page.goto(`/${locale}`);
     const home = page.getByTestId('atlas-home');
-    await expect(home.getByTestId('home-season-cover')).toBeVisible();
-    await expect(home.getByText(t.noMoments, { exact: true })).toBeVisible();
-    await expect(home.getByTestId('season-perspectives')).toContainText(t.narrativeEmpty);
-    await expect(home.getByTestId('season-perspectives').locator('a[href*="/explorer/"]')).toHaveCount(0);
-    await expect(home.getByTestId('career-signature')).not.toBeVisible();
+    await expect(home.getByTestId('home-season-scale')).toBeVisible();
+    // The fixture has none of the chosen stories or drivers: no story and no rival is invented for it.
+    await expect(home.getByTestId('home-lead-story')).toHaveCount(0);
+    await expect(home.locator('#front-page')).toHaveCount(0);
+    await expect(home.locator('a[href*="/explorer/"]')).toHaveCount(0);
     await expect(home.locator('img')).toHaveCount(0);
-    const circuitRail = home.getByRole('region', { name: `${locale === 'uk' ? 'Стрічка історій' : 'Story rail'}: ${t.circuitsTitle}` });
-    await expect(circuitRail.getByRole('link', { name: /100%_ Test Circuit/ })).toHaveAttribute('href', `/${locale}/circuits/1`);
-    await circuitRail.getByRole('link', { name: /100%_ Test Circuit/ }).press('Enter');
+    await page.goto(`/${locale}/circuits`);
+    await page.locator('.driver-grid').getByRole('link', { name: /100%_ Test Circuit/ }).press('Enter');
     await expect(page.getByTestId('editorial-hero').getByRole('heading', { level: 1 })).toHaveText('100%_ Test Circuit');
     expect(remote).toEqual([]);
   });
@@ -45,14 +44,12 @@ for (const locale of ['uk', 'en'] as const) {
     await page.goto(`/${locale}/drivers/1`);
     const profile = page.getByTestId('driver-showcase');
     await expect(profile.locator('details[open]')).toHaveCount(0);
-    await expect(profile.getByTestId('driver-opening')).toContainText('Synthetic shared-car race');
-    await expect(profile.getByTestId('driver-opening').getByRole('heading', { level: 3 }).getByRole('link')).toHaveAttribute('href', `/${locale}/races/1`);
-    await profile.locator('#driver-graphic > summary').press('Enter');
-    await expect(profile.getByTestId('career-signature')).toBeVisible();
-    await profile.locator('#driver-graphic > summary').press('Enter');
-    await profile.getByTestId('driver-opening').getByRole('heading', { level: 3 }).getByRole('link').press('Enter');
+    const opening = profile.locator('#driver-moments h3 a').first();
+    await expect(opening).toHaveText('Synthetic shared-car race');
+    await expect(opening).toHaveAttribute('href', `/${locale}/races/1`);
+    await opening.press('Enter');
     await expect(page.getByTestId('editorial-hero').getByRole('heading', { level: 1 })).toHaveText('Synthetic shared-car race');
-    await expect(page.getByRole('link', { name: 'driver-a ↗' })).toHaveAttribute('href', `/${locale}/drivers/1`);
+    await expect(page.locator('main').getByRole('link', { name: 'driver-a', exact: true }).first()).toHaveAttribute('href', `/${locale}/drivers/1`);
     expect(errors).toEqual([]);
   });
 
@@ -65,7 +62,8 @@ for (const locale of ['uk', 'en'] as const) {
       await expect(page.locator('main h1')).toHaveCount(1);
       await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
       expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
-      await expect(page.getByRole('navigation', { name: ui.mainNavigation })).toBeVisible();
+      // On a phone the navigation is one press away.
+      await expect(await mainNavigation(page, ui.mainNavigation)).toBeVisible();
     }
   });
 }

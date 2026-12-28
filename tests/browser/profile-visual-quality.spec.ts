@@ -18,7 +18,7 @@ for (const locale of ['en', 'uk'] as const) {
         expect(target).toMatch(/^#[a-z-]+$/);
         await expect(page.locator(target!)).toHaveCount(1);
       }
-      if (kind !== 'circuits') await expect(page.getByTestId('profile-record-graphic')).toBeVisible();
+      await expect(page.getByTestId('statistic-strip').first()).toBeVisible();
       // A 720-CSS-pixel viewport is the reflow width of a 1440px desktop at 200% zoom.
       await page.setViewportSize({ width: 720, height: 1000 });
       await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });

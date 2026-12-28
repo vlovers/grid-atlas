@@ -15,7 +15,7 @@ for (const locale of ['uk', 'en'] as const) {
     const eras = page.getByTestId('constructor-key-eras');
     await expect(eras).toBeVisible();
     await expect(eras.locator('a[href*="/seasons/"]').first()).toBeVisible();
-    await expect(eras).toContainText(locale === 'uk' ? 'не рейтинг' : 'not official championship');
+    await expect(eras).toContainText(locale === 'uk' ? 'окрема від заліку Кубка конструкторів' : 'separate from Constructors’ Championship standings');
   });
 
   test(`${locale}: season and race pages expose evidence journeys`, async ({ page }) => {
@@ -24,9 +24,7 @@ for (const locale of ['uk', 'en'] as const) {
     await expect(season).toBeVisible();
     await expect(season.locator('a[href*="/races/"]').first()).toBeVisible();
     await page.goto(`/${locale}/races/1`);
-    const race = page.getByTestId('race-evidence-journey');
-    await expect(race).toBeVisible();
-    await expect(race.locator('a[href*="/seasons/"]').first()).toBeVisible();
-    await expect(race.locator('a[href*="/drivers/"]').first()).toBeVisible();
+    await expect(page.getByTestId('race-visual-journey').locator('a[href*="/seasons/"]').first()).toBeVisible();
+    await expect(page.getByTestId('race-classification-visual').locator('a[href*="/drivers/"]').first()).toBeVisible();
   });
 }

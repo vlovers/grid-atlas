@@ -15,7 +15,8 @@ const collections = [
 ];
 const publicStories = collections.flatMap(([file]) => json(publicPath + file));
 const legacyIds = ['monaco', 'silverstone', 'monza', 'suzuka', 'spa-francorchamps'];
-const page = read('apps/web/src/app/[locale]/circuits/[id]/page.tsx');
+// One template renders every circuit; the route only hands it the address.
+const page = read(editorial + 'circuit-production-page.tsx');
 const biography = read(editorial + 'circuit-narrative.tsx');
 const publicModel = read(editorial + 'circuit-public-moments.ts');
 const release = read(editorial + 'circuit-release.ts');

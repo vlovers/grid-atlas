@@ -36,15 +36,13 @@ for (const locale of ['uk', 'en'] as const) {
     }
     await page.goto(`/${locale}/drivers?q=no-match`);
     await expect(page.getByTestId('archive-features')).toHaveCount(0);
-    await expect(page.locator('form[role="search"] input')).toHaveValue('no-match');
+    await expect(page.locator('main form[role="search"] input[type="search"]')).toHaveValue('no-match');
   });
 
   test(`${locale}: decade navigation works by keyboard and every recorded year stays linked`, async ({ page }) => {
     await page.goto(`/${locale}/seasons`);
-    const control = page.locator('button[aria-controls="imported-years"]').last();
-    await control.press('Enter');
-    await expect(control).toHaveAttribute('aria-pressed', 'true');
-    await expect(page.locator('#imported-years a').first()).toBeVisible();
+    await page.locator('a[href="#decade-1950"]').press('Enter');
+    await expect(page).toHaveURL(/#decade-1950$/);
     const year = page.locator('#decade-1950 a[href$="/seasons/1950"]').first();
     await year.press('Enter');
     await expect(page).toHaveURL(new RegExp(`/${locale}/seasons/1950$`));

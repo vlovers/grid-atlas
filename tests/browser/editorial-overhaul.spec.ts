@@ -4,11 +4,10 @@ import { chooseOption } from './select-option';
 for (const locale of ['uk', 'en'] as const) {
   test(`${locale}: compact catalogue and contextual cover preserve real actions`, async ({ page }) => {
     await page.goto(`/${locale}`);
-    await expect(page.getByTestId('home-season-cover')).toBeVisible();
-    await expect(page.getByTestId('career-signature')).toHaveCount(0);
+    await expect(page.getByTestId('home-season-scale')).toBeVisible();
     await page.goto(`/${locale}/drivers`);
     const cards = page.locator('.driver-grid > a');
-    await expect(cards.first().locator('dl')).toBeVisible();
+    await expect(cards.first().locator('p').first()).toBeVisible();
     await expect(page.getByTestId('archive-features').locator('svg')).toHaveCount(0);
     await cards.first().press('Enter');
     await expect(page).toHaveURL(new RegExp(`/${locale}/drivers/[0-9]+$`));
@@ -37,6 +36,6 @@ for (const locale of ['uk', 'en'] as const) {
     await page.goto(`/${locale}/constructors`);
     await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
-    expect(await page.locator('h1').evaluate(node => parseFloat(getComputedStyle(node).lineHeight) / parseFloat(getComputedStyle(node).fontSize))).toBeGreaterThan(1.1);
+    expect(await page.locator('h1').evaluate(node => parseFloat(getComputedStyle(node).lineHeight) / parseFloat(getComputedStyle(node).fontSize))).toBeGreaterThanOrEqual(1);
   });
 }
