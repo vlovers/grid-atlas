@@ -1,0 +1,36 @@
+name: Production container rehearsal
+on:
+  pull_request:
+    paths: ['infra/**', '.dockerignore', 'apps/web/next.config.ts', '.github/workflows/production-containers.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  local-stack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Validate operational safety boundaries
+        run: python3 -m unittest discover -s tests -p test_production_operations.py -v
+      - name: Build isolated production images and import pinned archive
+        run: |
+          python3 infra/ops.py init /tmp/grid-atlas-rehearsal --project grid-atlas-rehearsal
+          python3 infra/ops.py --env /tmp/grid-atlas-rehearsal/config.env build
+          python3 infra/ops.py --env /tmp/grid-atlas-rehearsal/config.env keygen
+          python3 infra/ops.py --env /tmp/grid-atlas-rehearsal/config.env bootstrap
+      - name: Verify all dossiers and runtime boundaries through HTTPS
+        run: python3 infra/verify.py --env /tmp/grid-atlas-rehearsal/config.env --output /tmp/grid-atlas-receipts
+      - name: Recreate database container and restore encrypted backup
+        run: python3 infra/recovery-drill.py --env /tmp/grid-atlas-rehearsal/config.env --output /tmp/grid-atlas-receipts/recovery.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: local-container-receipts
+          path: /tmp/grid-atlas-receipts/
+          if-no-files-found: warn
+      - name: Stop disposable services
+        if: always()
+        run: docker compose --env-file /tmp/grid-atlas-rehearsal/config.env -f infra/compose.yaml down

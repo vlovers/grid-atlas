@@ -1,0 +1,80 @@
+{
+  "local_only": true,
+  "publicly_deployed": 0,
+  "sha": "29fed0e98e67a891480f551c076f07f47cd72974",
+  "origin": "https://localhost:18445",
+  "security_headers": true,
+  "rate_limit_429": 127,
+  "spoofed_forwarding_did_not_bypass": true,
+  "runtime_privileges": true,
+  "private_database": true,
+  "driver_search_statistics": true,
+  "resources": [
+    {
+      "BlockIO": "0B / 9.21MB",
+      "CPUPerc": "4.12%",
+      "Container": "096d226fe83d",
+      "ID": "096d226fe83d",
+      "MemPerc": "5.18%",
+      "MemUsage": "106.1MiB / 2GiB",
+      "Name": "grid-atlas-release-test-postgres-1",
+      "NetIO": "19.7MB / 18MB",
+      "PIDs": "15"
+    },
+    {
+      "BlockIO": "0B / 0B",
+      "CPUPerc": "0.01%",
+      "Container": "dd921db8c790",
+      "ID": "dd921db8c790",
+      "MemPerc": "7.31%",
+      "MemUsage": "9.359MiB / 128MiB",
+      "Name": "grid-atlas-release-test-proxy-1",
+      "NetIO": "95.4MB / 97.4MB",
+      "PIDs": "6"
+    },
+    {
+      "BlockIO": "0B / 0B",
+      "CPUPerc": "3.09%",
+      "Container": "4f2c6a751504",
+      "ID": "4f2c6a751504",
+      "MemPerc": "16.36%",
+      "MemUsage": "251.3MiB / 1.5GiB",
+      "Name": "grid-atlas-release-test-web-1",
+      "NetIO": "12.7MB / 94.3MB",
+      "PIDs": "18"
+    },
+    {
+      "BlockIO": "0B / 2.24MB",
+      "CPUPerc": "0.00%",
+      "Container": "4f47b552743b",
+      "ID": "4f47b552743b",
+      "MemPerc": "4.31%",
+      "MemUsage": "11.03MiB / 256MiB",
+      "Name": "grid-atlas-release-test-backup-1",
+      "NetIO": "7.66MB / 68.4kB",
+      "PIDs": "1"
+    },
+    {
+      "BlockIO": "0B / 0B",
+      "CPUPerc": "0.01%",
+      "Container": "d6e6a4065ae9",
+      "ID": "d6e6a4065ae9",
+      "MemPerc": "11.46%",
+      "MemUsage": "87.98MiB / 768MiB",
+      "Name": "grid-atlas-release-test-api-1",
+      "NetIO": "11.9MB / 18.6MB",
+      "PIDs": "18"
+    },
+    {
+      "BlockIO": "0B / 0B",
+      "CPUPerc": "0.00%",
+      "Container": "3a6b52008287",
+      "ID": "3a6b52008287",
+      "MemPerc": "9.49%",
+      "MemUsage": "12.15MiB / 128MiB",
+      "Name": "grid-atlas-release-test-monitor-1",
+      "NetIO": "76.6kB / 5.41kB",
+      "PIDs": "1"
+    }
+  ]
+}
