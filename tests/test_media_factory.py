@@ -142,6 +142,7 @@ class Links(unittest.TestCase):
     def test_a_bare_site_address_is_no_source(self):
         self.assertEqual(finalize.source_page(["http://de.wikipedia.org", "http://a.org/x"]), "https://a.org/x")
         self.assertIsNone(finalize.source_page(["https://de.wikipedia.org/"]))
+        self.assertIsNone(finalize.source_page(["https://http://a.org/x", "https:///x", "https://a.org/?id=1", "https://a.org:x/y"]))
 
     def test_record_hash_matches_the_identity_snapshot_rule(self):
         import json

@@ -82,7 +82,8 @@ def barred_source(credit, links):
 
 def source_page(links):
     """The first link to an exact page: a bare site address proves nothing and the registry refuses it."""
-    return next((u.replace("http://", "https://") for u in links if re.match(r"https?://[^/]+/.", u)), None)
+    exact = (u.replace("http://", "https://").rstrip(".,;)'") for u in links)
+    return next((u for u in exact if re.fullmatch(r"https://[\w-]+(\.[\w-]+)+/[^\s?#][^\s]*", u)), None)
 
 
 class Facts:
@@ -234,6 +235,10 @@ def main():
         # an unnamed author stays unnamed; the uploader is not presented as the author
         creator = re.sub(r"^(.+?) \1$", r"\1", r["creator"] or r["credit"]) or None
         licence_url = r["licence_url"] or LICENCE_URLS.get(r["licence"])
+        basis = next((t for t in templates if re.match(r"PD[ -]", t)), None)
+        if not licence_url and basis and not base:
+            # the page that states the claimed legal basis of the public domain
+            licence_url = "https://commons.wikimedia.org/wiki/Template:" + re.sub(r"\s+", "_", basis.strip())
         assets.append({
             "id": pick["id"], "subject": {"type": pick["subject"]["type"], "id": str(pick["subject"]["id"])}, "kind": pick["kind"], "ai_generated": False,
             "historical_context": {"year": pick["year"], "description": pick["caption"]["en"], "source_url": r["page_url"]},
