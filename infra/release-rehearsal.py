@@ -11,7 +11,7 @@ import sys
 import time
 import ops
 
-MINIO='minio/minio:latest'
+STORAGE='rclone/rclone:1.71@sha256:3103526c506266a9ecdf064efe99bf3677d92ef6407af124d8c56b4f49cbaa51'
 KEY,SECRET='rehearsal','rehearsal-only-not-a-secret'
 
 
@@ -50,13 +50,13 @@ def main():
         psql("INSERT INTO content_claims(subject_driver_id,statement) SELECT min(id),'Synthetic rehearsal text' FROM historical_drivers")
         first,addresses=fingerprint(),drivers();assert releases()=='v2026.17.0'
 
-        # Object storage of the rehearsal: one private bucket for backups, one readable bucket for photographs.
-        step('object storage','docker','run','-d','--rm','--name',storage,'--network',args.project+'_egress','--network-alias','storage',
-             '-e','MINIO_ROOT_USER='+KEY,'-e','MINIO_ROOT_PASSWORD='+SECRET,MINIO,'server','/data')
+        # Object storage of the rehearsal: private S3 for backups and uploads, plain reading for photographs.
+        step('object storage','docker','run','-d','--rm','--name',storage,'--network',args.project+'_egress','--network-alias','storage','--entrypoint','sh',STORAGE,'-c',
+             'mkdir -p /srv/backups /srv/photos/atlas/media; echo rehearsal > /srv/photos/atlas/media/rehearsal.webp; '
+             f'rclone serve http /srv/photos --addr :9001 & exec rclone serve s3 /srv --addr :9000 --auth-key {KEY},{SECRET}')
         step('object storage: photo network','docker','network','connect','--alias','storage',args.project+'_edge',storage)
-        step('object storage: buckets','docker','exec',storage,'sh','-c',f'until mc alias set s http://127.0.0.1:9000 {KEY} {SECRET}; do sleep 1; done; mc mb s/backups s/photos; mc anonymous set download s/photos; echo rehearsal > /tmp/p.webp; mc cp /tmp/p.webp s/photos/atlas/media/rehearsal.webp')
-        (directory/'secrets/rclone_config').write_text(f'[store]\ntype = s3\nprovider = Minio\nendpoint = http://storage:9000\naccess_key_id = {KEY}\nsecret_access_key = {SECRET}\n')
-        env.write_text(env.read_text().replace('OFFSITE_REMOTE=\n','OFFSITE_REMOTE=store:backups/atlas\n').replace('MEDIA_ORIGIN=\n','MEDIA_ORIGIN=http://storage:9000/photos/atlas\n').replace('MEDIA_REMOTE=\n','MEDIA_REMOTE=store:photos/atlas\n'))
+        (directory/'secrets/rclone_config').write_text(f'[store]\ntype = s3\nprovider = Other\nforce_path_style = true\nendpoint = http://storage:9000\naccess_key_id = {KEY}\nsecret_access_key = {SECRET}\n')
+        env.write_text(env.read_text().replace('OFFSITE_REMOTE=\n','OFFSITE_REMOTE=store:backups/atlas\n').replace('MEDIA_ORIGIN=\n','MEDIA_ORIGIN=http://storage:9001/atlas\n').replace('MEDIA_REMOTE=\n','MEDIA_REMOTE=store:photos/atlas\n'))
 
         release(candidate);current('candidate: build','build')
         refusal=current('candidate: deploy refuses new migrations','deploy',fails=True);assert '--allow-migrations' in refusal
