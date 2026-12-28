@@ -286,7 +286,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time of the 2007 race",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2007.html",
+      "offset": 794,
+      "length": 71,
+      "sha256": "bf12af973fbe8884c222eef582d675e1a1db85d492eacd57fe98eaec3cfe0d4a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2007.html",
+      "offset": 3689,
+      "length": 193,
+      "sha256": "36fd8402c8b66aebcc028daed51c6227aa76d4e2fa622c37532e7d4d10854a54"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "abb259b288e0e6f2": {
    "en": "On the first lap in 2020 Alexander Albon locked up heavily into Turn 3 and clipped Daniel Ricciardo's Renault.",
@@ -301,7 +322,22 @@
    ],
    "note": "human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com race report written at the time, the championship's own site",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-takes-record-equalling-91st-victory-at-eifel-gp-as-ricciardo-claims.5z1UB37DlpHwKWM9GBM90M",
+      "offset": 3843,
+      "length": 296,
+      "sha256": "ce75e71b662e3c789882189e025b74380611b12746500c31d19b78fc08872f95"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "e14a6789c84de2ac": {
    "en": "In 1984 the road ran downhill from the first corner to the Valvoline Corner.",
@@ -650,21 +686,6 @@
    "checker": "corners-check-nurburgring-1",
    "checked_on": "2026-12-28"
   },
-  "0f529caeeccd92de": {
-   "en": "In 2020 Daniil Kvyat cut the final chicane on lap 17 and Albon went past, but then moved back across too early and tore the nose off the AlphaTauri.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-record-equalling-91st-victory-at-eifel-gp-as-ricciardo-claims.5z1UB37DlpHwKWM9GBM90M",
-     "offset": 6030,
-     "length": 288,
-     "sha256": "c40739bfbf44c45379afc1ef11509696c2c2584008a0ddd0739e752987df3b11"
-    }
-   ],
-   "note": "human_review",
-   "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
-  },
   "6cf025289d7dce00": {
    "en": "In 1984 the last corner was a fairly fast hairpin onto the start straight, where Alain Prost spun before the start and hit a rescue car.",
    "verdict": "supported",
@@ -839,7 +860,22 @@
    ],
    "note": "human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of September 1985, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1985/25/german-grand-prix-9/",
+      "offset": 14515,
+      "length": 164,
+      "sha256": "4df97f454aa2cfd48c57e96919dafcbab59e4cf6816dcf2c51853393765338ae"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "ea7ce12734f06467": {
    "en": "Tilke said of the quick Castrol-S that it tended to leave the cars running one behind another with long gaps between them.",
@@ -881,7 +917,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/luxembourg-gp-1997.html",
+      "offset": 10992,
+      "length": 204,
+      "sha256": "583c2ef2f8f8449a5483ce6a8d75a16900989eaf22631709408cf53609c4303b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/luxembourg-gp-1997.html",
+      "offset": 160,
+      "length": 322,
+      "sha256": "5f082db27f64c0f886ac48946a509d9f0e2c2c8dd32eecc113c280c28d2fb21c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1997-luxembourg-grand-prix/",
+      "offset": 9914,
+      "length": 334,
+      "sha256": "e1e4d636fa46e1ace64181527885283a1e6405b7e2bf64ddb719786f12646136"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "ca056324d9e64639": {
    "en": "In 1999 Heinz-Harald Frentzen was leading when his Jordan cut out as he went into the first corner after his pit stop.",
@@ -922,7 +984,22 @@
    ],
    "note": "human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time of the 2001 race",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/european-gp-2001.html",
+      "offset": 1081,
+      "length": 153,
+      "sha256": "2d5e3e4c505040ec380ecea24cadaa5e5a9c854c3f6254315cc2067224866ab3"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "c4b6c20fdcafedf1": {
    "en": "The Südkehre, or South Turn, belonged to the start-and-finish loop together with the two straights, the Nordkehre and a concrete link curve.",
@@ -1140,7 +1217,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of September 1968, written at the time; the same article, quoted at 4f52afb07912aeaf (4), records the wet conditions",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1968/46/the-german-grand-prix-11/",
+      "offset": 22491,
+      "length": 199,
+      "sha256": "9c722b086dc2a9c46abfdbd8e3eb57e532b82d92513787d36900d1b6cfb5f7b3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1968/46/the-german-grand-prix-11/",
+      "offset": 22691,
+      "length": 220,
+      "sha256": "1732af5f8bbcc8449ec597badcb61bb9054c6f0c8585bea5e4cf007bda91f77d"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "405e0b4b49e3dc5e": {
    "en": "In 1969 Ickx went past Stewart on the inside under braking for the Nordkehre, slid wide with locked wheels, and Stewart dived back into the lead.",
@@ -1321,7 +1419,34 @@
    ],
    "note": "human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of September 1972, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1972/48/the-34th-german-grand-prix/",
+      "offset": 26753,
+      "length": 164,
+      "sha256": "6bbc34d9edca05497ff4e7314e849c598756c0c2826a4e5e08fa3dc9923e05b4"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1972/48/the-34th-german-grand-prix/",
+      "offset": 26918,
+      "length": 162,
+      "sha256": "b528f086c858a98265632dba8660f90244d54eaab9077f29b996e4c9fa1ffdab"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1972/48/the-34th-german-grand-prix/",
+      "offset": 27081,
+      "length": 360,
+      "sha256": "77bbbc99d0a2cf3e495ed1f47e5a9a806fc28d8912dfddca97f3727e60b62100"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "6646ac3156ce46fb": {
    "en": "Quiddelbacher Höhe is named after the ridge it runs along near the village of Quiddelbach.",
@@ -1467,7 +1592,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1969/47/german-grand-prix-7/",
+      "offset": 8882,
+      "length": 166,
+      "sha256": "5f30b817d335016ab438e10a446ea82df83d0190face5b6c982f8c9d6c5d456b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1969.html",
+      "offset": 226,
+      "length": 384,
+      "sha256": "1bb27108f64ea07b5d854e0aca674f4eec215e393c9b588c4bedc7d730b4fb03"
+     },
+     {
+      "url": "https://newsroom.porsche.com/en/2019/history/porsche-works-driver-gerhard-mitter-50-death-anniversary-18284.html",
+      "offset": 2550,
+      "length": 342,
+      "sha256": "45008d452baab15dd00a1e3af00433a6f2d5a3e9640be820c59fead09d711364"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "f9ab1432547e4fcb": {
    "en": "On the first lap after the restart in 1976 Ronnie Peterson lost control of his March over the brow at Flugplatz and crashed heavily, but stepped out unhurt.",
@@ -1494,7 +1645,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1976/34/german-grand-prix-15",
+      "offset": 17369,
+      "length": 125,
+      "sha256": "4d8c46d2f00968993027c87a847d69b17e89a36816b5c52343b764eff4d4d873"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1976/34/german-grand-prix-15",
+      "offset": 17495,
+      "length": 75,
+      "sha256": "bc6905b6b3e1444177b8562bb7ae5331943bd2185b8b3ee3bc4d939457847154"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1976.html",
+      "offset": 3091,
+      "length": 149,
+      "sha256": "36d7247c5079c2ffa25a33c9bef340b9888297a7c059363d08315996af3ca710"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "a7152ff72c8a2a93": {
    "en": "The Schwedenkreuz, or Swedish cross, takes its name from a stone cross beside the track in memory of Hans Friedrich Datenberg, mayor of Kelberg, robbed and killed there by Swedish soldiers in 1638.",
@@ -1527,7 +1704,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "the circuit itself on its own history",
+    "evidence": [
+     {
+      "url": "https://www.nuerburgring.de/news/roadto100-teil-7-nordschleife-sektion-3-schwedenkreuz-aremberg?locale=en",
+      "offset": 3771,
+      "length": 100,
+      "sha256": "3d404df2522341c810260d80b09aa58ae65de1dd259f55b38a452bffd10e1c6e"
+     },
+     {
+      "url": "https://www.nuerburgring.de/news/roadto100-teil-7-nordschleife-sektion-3-schwedenkreuz-aremberg?locale=en",
+      "offset": 3872,
+      "length": 155,
+      "sha256": "3296177dd6b92ed853a57ac13c8b2dea4ba07b03090bd678bcbb561108cf7f3b"
+     },
+     {
+      "url": "https://www.nuerburgring.de/news/roadto100-teil-7-nordschleife-sektion-3-schwedenkreuz-aremberg?locale=en",
+      "offset": 4028,
+      "length": 159,
+      "sha256": "38a67293f7a3722ff02362e402f90bb7e3ccbfc6b44b0ce542806ed1173a31fa"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "eb125765ba95f165": {
    "en": "From Flugplatz the track ran through a dip and over the following crest, past the old cross.",
@@ -1902,7 +2106,22 @@
     }
    ],
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a nickname only; the stored page gives this passage under its Kallenhard heading",
+    "evidence": [
+     {
+      "url": "https://theisen-motorsport.de/nuerburgring/mythos-nordschleife/",
+      "offset": 4377,
+      "length": 138,
+      "sha256": "5ac5dd4a08bdbb26fe5eeea7b0f8b3c4891c570541b8e27cf24d6a122bb76eb4"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "6abe1764d51c335e": {
    "en": "Seifen is an old Celtic word for a valley, and a militia training ground once lay in the valley at Wehrseifen.",
@@ -2018,7 +2237,27 @@
    ],
    "note": "human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1954.html",
+      "offset": 581,
+      "length": 238,
+      "sha256": "8486c193915d4982efee42547121ec7f4251363b64001f2cb575e924b69635d2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1954-german-grand-prix/",
+      "offset": 1810,
+      "length": 454,
+      "sha256": "2bd34069ef62a054e3a02db71f9ecec62c6545423adf4cbf9670f8fc4d07d566"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "4f52afb07912aeaf": {
    "en": "In 1968 Stewart overtook Amon on the tricky, adverse-camber descent to Adenau Bridge, on his way into the lead.",
@@ -2045,7 +2284,34 @@
    ],
    "note": "corrected by the checker",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "records Chris Amon (1, 4) and Stewart (2), and the descent to Adenau Bridge (2)",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/24291228/fifty-years-jackie-stewart-legendary-nurburgring-triumph",
+      "offset": 9520,
+      "length": 69,
+      "sha256": "9e7050b1b1ee870b4ca715ab4e3c4b8e56a1d911dbd32f6ebfa7369d519293d5"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/24291228/fifty-years-jackie-stewart-legendary-nurburgring-triumph",
+      "offset": 9590,
+      "length": 114,
+      "sha256": "db6dc7ca997b98503cdee17308bb73c0cecf12f4aa88c1fd8d33a1856b2d854e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1968/46/the-german-grand-prix-11/",
+      "offset": 22531,
+      "length": 522,
+      "sha256": "e5175f5aae354610cecfdbedbd0389e20204a932137698e681cc3c8510ad24a9"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "94f401e7b5092d21": {
    "en": "The old bridge at Breidscheid, 8 metres wide, was demolished and built anew between the autumn of 1972 and the spring of 1973.",
@@ -2234,7 +2500,34 @@
    ],
    "note": "human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report of September 1964, written at the time; grandprix.com agrees on the place",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1964/29/26th-german-grand-prix/",
+      "offset": 10301,
+      "length": 167,
+      "sha256": "9e26c245c3f88bfd3965ef411430b2dad3089afd69275948675174aefe1ad089"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1964/29/26th-german-grand-prix/",
+      "offset": 10469,
+      "length": 270,
+      "sha256": "fe672bd753edfdf18a6b2b3621d38b3f20511a8b025c2f5fc2fade562a44be65"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1964.html",
+      "offset": 684,
+      "length": 427,
+      "sha256": "c835bb8531a5a15ea598926c0885a2db25b04abb3e413b46804e337a427aa50e"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "dc586a7cc41a426a": {
    "en": "On the second lap in 1976 Niki Lauda's Ferrari went through the catch fencing into an earth bank and bounced back onto the track in flames, on the fast left-hander that comes after Adenau Bridge and before Bergwerk.",
@@ -2279,7 +2572,51 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1976.html",
+      "offset": 2134,
+      "length": 141,
+      "sha256": "cddcf92080cfb3d27d3244ecb4355aa37f3bfcc907101116611e35512bb82160"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1976.html",
+      "offset": 2276,
+      "length": 115,
+      "sha256": "1bee48b964db29d43e3a3490ce7c14a138ae7e8c1e2698f00f26e5687d937a20"
+     },
+     {
+      "url": "https://mobile.nuerburgring.de/news/categories/100-years",
+      "offset": 16108,
+      "length": 259,
+      "sha256": "9a96d22f594ed017ed6024f0cfadc0f2b470d47e957c8bb71b8de69f4533dd2b"
+     },
+     {
+      "url": "https://mobile.nuerburgring.de/news/categories/100-years",
+      "offset": 16368,
+      "length": 117,
+      "sha256": "1a9dfe64119a327fd3b7bdd7376374b132dbea21579feed504b8e12526796c44"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1976/34/german-grand-prix-15",
+      "offset": 14766,
+      "length": 111,
+      "sha256": "3720e24dd6e5fe116dfa99fcbab6b69996ee374904ecf2a583f024d9cd26fedd"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2000/68/nurburgring/",
+      "offset": 14202,
+      "length": 196,
+      "sha256": "933a5fba86ceaaaa868335e7f6d6d7964a2e003ca52236c7665f8ee27c0565a8"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "df786b6295df87fa": {
    "en": "Guy Edwards, Harald Ertl, Brett Lunger and Arturo Merzario stopped and tried to get Lauda out of the flames, and he was taken to hospital with burns.",
@@ -2306,7 +2643,39 @@
    ],
    "note": "human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1976.html",
+      "offset": 2392,
+      "length": 116,
+      "sha256": "3a8f643c905095c588e527663125a19924e2d6b26c802791f233275e6e1b499e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1976.html",
+      "offset": 2509,
+      "length": 149,
+      "sha256": "65fe7e8c1fb03dd99a14ba9328afa5ec5582152baa1ef2173a886881988ba055"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1976/34/german-grand-prix-15",
+      "offset": 15285,
+      "length": 187,
+      "sha256": "5a4fdb36e147826ccd8cf599f016fe4907d95a6b5547076ff6fd4c75e0de1927"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/niki-laudas-1976-comeback-at-monza-f1s-best-drives-7.2unsQDzPIUws9wefP9N27Y.2unsQDzPIUws9wefP9N27Y",
+      "offset": 756,
+      "length": 428,
+      "sha256": "73ae3a0c20a5159fbbcdbad64b22c886160a6ed6be406220475875ae7a4e26b8"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "2dda0fde26914ba7": {
    "en": "Kesselchen, the little cauldron, got its name during construction because the track runs through a basin in the valley here.",
@@ -3091,7 +3460,39 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1958.html",
+      "offset": 1453,
+      "length": 112,
+      "sha256": "943ce0eb65acd5c5e6bf2bc71cd0a15bf2b7cab5e83a1851fcd93df11f4f80f4"
+     },
+     {
+      "url": "https://www.grandprix.com/races/german-gp-1958.html",
+      "offset": 1636,
+      "length": 61,
+      "sha256": "ac72f1c2444bf3dbe685ba4b34df43dda40d006453ece21d3134103ece1d40f5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1958/22/xx-grosser-preis-von-deutschland/",
+      "offset": 23935,
+      "length": 270,
+      "sha256": "036dd7ea5dbf7aecdfe5c37057baa27381f7f4593956de460847a316ae73dabf"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1958/22/xx-grosser-preis-von-deutschland/",
+      "offset": 24206,
+      "length": 336,
+      "sha256": "3dee28cb7f74c5199ad85e801362ec1fd650698e02faf96a45590070dab0b31e"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "53d56cd2fe5ad7c6": {
    "en": "In practice in 1971 Regazzoni landed badly over a new hump at Pflanzgarten, created when the preceding bends were smoothed, and damaged his Ferrari.",
@@ -3126,7 +3527,28 @@
    ],
    "note": "corrected by the checker",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the Motor Sport paragraph running from passage 1 to passage 2 names Cevert just before \"The Frenchman\"",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1972/48/the-34th-german-grand-prix/",
+      "offset": 8784,
+      "length": 136,
+      "sha256": "a3cc1b4fa4ecb032ba86ae979e2d44768d65ee6d0daaa918f99d9bf3c023fc8d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1972/48/the-34th-german-grand-prix/",
+      "offset": 8972,
+      "length": 324,
+      "sha256": "556a36cbd194e2212bad0b4238573887e59db1d033d1359f8f70bf8e6ea53bd7"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "b40c02a1658f07c0": {
    "en": "Schwalbenschwanz, the swallowtail, takes its name from the shape of the track, which from above looks like a swallow's tail.",
@@ -3234,7 +3656,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.nordschleife-btg.net/nordschleife/sections/",
+      "offset": 7770,
+      "length": 124,
+      "sha256": "a9ea65b722e8f6f901372a4be957c1c222a94788a3d4d7e7cf4e6b8c31310a46"
+     },
+     {
+      "url": "https://theisen-motorsport.de/nuerburgring/mythos-nordschleife/",
+      "offset": 9041,
+      "length": 117,
+      "sha256": "5cb69111e45db682e4e45d0cadb6f97ab56904f0137039a2be36dec72777fafa"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "91cd030b89a9236d": {
    "en": "Galgenkopf is a long right-hander that leads onto the Döttinger Höhe straight.",
@@ -3463,7 +3905,27 @@
     }
    ],
    "checker": "corners-check-nurburgring-1",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.nordschleife-btg.net/nordschleife/sections/",
+      "offset": 1176,
+      "length": 83,
+      "sha256": "d009d7e79ca90296b1048152c437a89dfeff5a87436fe7c161afe3745c8aa1b6"
+     },
+     {
+      "url": "https://theisen-motorsport.de/nuerburgring/mythos-nordschleife/",
+      "offset": 9525,
+      "length": 111,
+      "sha256": "35b7015da297a001ef5aec880cdb4539d3ac0b7fd39188b8f03a3e6059023018"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   },
   "8c9ce864a445b669": {
    "en": "In 1964 Clark led the opening lap, but Surtees's Ferrari was right on his tail as they came over the brow of Tiergarten and past the pits.",
@@ -3597,6 +4059,59 @@
    "note": "corrected by the checker",
    "checker": "corners-check-nurburgring-1",
    "checked_on": "2026-12-28"
+  },
+  "a3ef33171b060a62": {
+   "en": "In 2020 Daniil Kvyat cut the final chicane and Albon went past, but then moved back across too early and tore the nose off the AlphaTauri; Albon was given a five-second penalty, which he did not serve because he retired.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-record-equalling-91st-victory-at-eifel-gp-as-ricciardo-claims.5z1UB37DlpHwKWM9GBM90M",
+     "offset": 6030,
+     "length": 288,
+     "sha256": "c40739bfbf44c45379afc1ef11509696c2c2584008a0ddd0739e752987df3b11"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/946357/1/kvyat-hits-out-unprofessional-albon-after-collision-f1-eifel-gp",
+     "offset": 1636,
+     "length": 502,
+     "sha256": "fa08784abe0adcfd8a0f1e07e5a9a20c3ed19e89d75269f76470746a35f33389"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-eifel-grand-prix/",
+     "offset": 8412,
+     "length": 509,
+     "sha256": "9cff2b62dba242c57ef52e472bf09b9af1717cddfab607bf69283ade18fb79ad"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-6",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-takes-record-equalling-91st-victory-at-eifel-gp-as-ricciardo-claims.5z1UB37DlpHwKWM9GBM90M",
+      "offset": 6030,
+      "length": 288,
+      "sha256": "c40739bfbf44c45379afc1ef11509696c2c2584008a0ddd0739e752987df3b11"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/946357/1/kvyat-hits-out-unprofessional-albon-after-collision-f1-eifel-gp",
+      "offset": 1636,
+      "length": 502,
+      "sha256": "fa08784abe0adcfd8a0f1e07e5a9a20c3ed19e89d75269f76470746a35f33389"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-eifel-grand-prix/",
+      "offset": 8412,
+      "length": 509,
+      "sha256": "9cff2b62dba242c57ef52e472bf09b9af1717cddfab607bf69283ade18fb79ad"
+     }
+    ],
+    "checker": "corners-sensitive-6",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }
