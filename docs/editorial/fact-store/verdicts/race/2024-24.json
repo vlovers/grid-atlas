@@ -666,7 +666,45 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-26",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://skysports.com/f1/news/12433/13269445/abu-dhabi-gp-max-verstappen-hits-out-at-f1-stewards-over-penalty-before-issing-oscar-piastri-apology",
+      "offset": 1244,
+      "length": 171,
+      "sha256": "f3cb384ee46a52a05107d7838f4a36accd0ff8c6625ed7c99189029d51e86b11"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-and-piastri-give-their-take-on-first-lap-clash-as-both-endure.4NzTFagtVBRUXiCGTVgm3w",
+      "offset": 858,
+      "length": 254,
+      "sha256": "8f566136fe51e951fa2241b2465b0b6c649b9e6e8c193de38dbb26f26151277e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-and-piastri-give-their-take-on-first-lap-clash-as-both-endure.4NzTFagtVBRUXiCGTVgm3w",
+      "offset": 1663,
+      "length": 174,
+      "sha256": "344af9e420204bc84c97bfa902b6ccfd4d9354a5e1c781f0040363b57ef38ded"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2024-abu-dhabi-grand-prix/",
+      "offset": 22862,
+      "length": 193,
+      "sha256": "715497ac2d0d52740279816b3667db6f419489b56e7a09a4c26900aa59979960"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2024-abu-dhabi-grand-prix/",
+      "offset": 20841,
+      "length": 131,
+      "sha256": "2d9bc7870f1e44ee30833e04023631225a9ab1d3209337c96a117ab39e091b76"
+     }
+    ],
+    "checker": "race-sensitive-59",
+    "checked_on": "2026-12-28"
+   }
   },
   "85edfb4ce0b55325": {
    "en": "Verstappen, furious over the radio, later apologised to Piastri.",

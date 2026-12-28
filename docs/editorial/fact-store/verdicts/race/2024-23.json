@@ -341,7 +341,27 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-26",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-qatar-grand-prix/",
+      "offset": 3183,
+      "length": 134,
+      "sha256": "9102b6e7dec8a77edc45dde637a6e22cd97bca8840b52256fc3e67d717949cdd"
+     },
+     {
+      "url": "https://www.planetf1.com/news/qatar-grand-prix-2024-report",
+      "offset": 802,
+      "length": 173,
+      "sha256": "c365bbe3d0135ac4359f3f2df89b058e96d88746db7041d5de4760773dcd048a"
+     }
+    ],
+    "checker": "race-sensitive-59",
+    "checked_on": "2026-12-28"
+   }
   },
   "eb3c40a94b6d9b38": {
    "en": "Norris did not slow enough, and Verstappen was quick to notice.",
@@ -374,7 +394,39 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-26",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-qatar-grand-prix/",
+      "offset": 21991,
+      "length": 115,
+      "sha256": "c4ca5e7a4a2c12c8928f00471cb000608222f16abc3c4365b66fa2e99d61f845"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/2024/12/01/max-verstappen-wins-qatar-grand-prix-after-lando-norris-penalty-and-puncture-chaos",
+      "offset": 4270,
+      "length": 205,
+      "sha256": "ede52b4a390b6e233a6e0505a70426bb703a8815d3ce801e0e2d0d4104e5c401"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13264475/qatar-gp-lando-norris-confused-by-10-second-stop-go-penalty-for-speeding-under-yellow-flags",
+      "offset": 1407,
+      "length": 43,
+      "sha256": "25b7eefb32c63f71ad1b6b18f7011f864d8b50432119b671eef334c915a8f4e0"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13264475/qatar-gp-lando-norris-confused-by-10-second-stop-go-penalty-for-speeding-under-yellow-flags",
+      "offset": 1525,
+      "length": 151,
+      "sha256": "a6d87fae0b66809c6565cfcb3837f3c9561a52357960b290d330ea32cc5b7e1c"
+     }
+    ],
+    "checker": "race-sensitive-59",
+    "checked_on": "2026-12-28"
+   }
   },
   "8fab1fe0cafe5058": {
    "en": "Five laps after that Norris was given a 10-second stop-and-go, a penalty served standing in the pit box with no work on the car.",
@@ -407,7 +459,33 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-26",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-qatar-grand-prix/",
+      "offset": 22425,
+      "length": 121,
+      "sha256": "c5969ce10b08c4431aab7d94755bc6651e8f244cf6d95102ec56c9fffe4c31bd"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/2024/12/01/max-verstappen-wins-qatar-grand-prix-after-lando-norris-penalty-and-puncture-chaos",
+      "offset": 4270,
+      "length": 205,
+      "sha256": "ede52b4a390b6e233a6e0505a70426bb703a8815d3ce801e0e2d0d4104e5c401"
+     },
+     {
+      "url": "https://www.planetf1.com/news/qatar-grand-prix-2024-report",
+      "offset": 5294,
+      "length": 389,
+      "sha256": "428b560ea629a417f086a7b96f56363b6da98737c30a2306237340d063758427"
+     }
+    ],
+    "checker": "race-sensitive-59",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }
