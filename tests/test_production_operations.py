@@ -1,11 +1,14 @@
 """Release safety boundaries independent of Docker availability."""
+import http.server
 import importlib.util
 import json
 import os
 from pathlib import Path
 import socket
 import tempfile
+import threading
 import unittest
+import unittest.mock
 
 spec=importlib.util.spec_from_file_location('production_ops',Path(__file__).resolve().parents[1]/'infra/ops.py')
 ops=importlib.util.module_from_spec(spec)
@@ -153,6 +156,18 @@ class ProductionSafety(unittest.TestCase):
         self.assertEqual(alerts.message(['web'],60),'Problems: web');alerts.delivered(['web'],60)
         self.assertIsNone(alerts.message(['web'],120));self.assertIn('web',alerts.message(['web'],60+6*3600))
         self.assertEqual(alerts.message([],180),'Recovered: web');alerts.delivered([],180);self.assertIsNone(alerts.message([],240))
+
+    def test_alert_reaches_the_receiver_with_text_and_state(self):
+        received=[]
+        class Receiver(http.server.BaseHTTPRequestHandler):
+            def do_POST(self):
+                received.append(json.loads(self.rfile.read(int(self.headers['Content-Length']))));self.send_response(204);self.end_headers()
+            def log_message(self,*args): pass
+        server=http.server.HTTPServer(('127.0.0.1',0),Receiver);self.addCleanup(server.server_close)
+        thread=threading.Thread(target=server.handle_request);thread.start()
+        with unittest.mock.patch.dict(os.environ,ATLAS_ENVIRONMENT='staging'):
+            maintenance.post_alert(f'http://127.0.0.1:{server.server_port}/','Problems: web',dict(problems=['web']))
+        thread.join(5);self.assertEqual(received,[dict(problems=['web'],text='Grid Atlas staging. Problems: web',content='Grid Atlas staging. Problems: web')])
 
     def test_server_errors_are_counted_for_five_minutes(self):
         listener=socket.socket(socket.AF_INET,socket.SOCK_DGRAM);self.addCleanup(listener.close);listener.bind(('127.0.0.1',0));listener.setblocking(False)
