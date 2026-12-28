@@ -105,8 +105,11 @@
 }
 
 /*
- * Metric-matched fallbacks: until the brand faces swap in, Arial is scaled to the same advance width and line box
+ * Metric-matched fallbacks: until the brand faces swap in, a system font is scaled to the same advance width and line box
  * (measured from the shipped Cyrillic and Latin subsets), so the swap does not reflow headings and text.
+ * Liberation Sans and Arimo have the widths of Arial (Linux); Roboto is measured apart (Android). A face without a local font is skipped.
  */
-@font-face { font-family: 'Atlas Display Fallback'; src: local('Arial Bold'), local('Arial'); size-adjust: 99.5%; ascent-override: 107.5%; descent-override: 30.1%; line-gap-override: 0%; }
-@font-face { font-family: 'Atlas Sans Fallback'; src: local('Arial'), local('Helvetica'); size-adjust: 106.4%; ascent-override: 91.2%; descent-override: 22.6%; line-gap-override: 0%; }
+@font-face { font-family: 'Atlas Display Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arial'); size-adjust: 99.5%; ascent-override: 107.5%; descent-override: 30.1%; line-gap-override: 0%; }
+@font-face { font-family: 'Atlas Display Android'; src: local('Roboto Bold'), local('Roboto-Bold'); size-adjust: 105.4%; ascent-override: 101.1%; descent-override: 28.5%; line-gap-override: 0%; }
+@font-face { font-family: 'Atlas Sans Fallback'; src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'), local('Arimo'), local('Helvetica'); size-adjust: 106.4%; ascent-override: 91.2%; descent-override: 22.6%; line-gap-override: 0%; }
+@font-face { font-family: 'Atlas Sans Android'; src: local('Roboto'), local('Roboto-Regular'); size-adjust: 106.1%; ascent-override: 91.3%; descent-override: 22.7%; line-gap-override: 0%; }

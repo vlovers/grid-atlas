@@ -1,3 +1,4 @@
+import { archiveChecksum } from './release';
 import { displayName } from './display-name';
 import { test, expect } from '@playwright/test';
 import { execFileSync } from 'node:child_process';
@@ -12,6 +13,7 @@ const source: { source_sha256: string; circuits: { circuit_id: string; poles: Me
 for (const locale of ['en', 'uk'] as const) {
   test(`${locale}: all 72 circuit pole/fastest-lap tables match independent pinned source flags`, async ({ page, request }) => {
     test.setTimeout(180_000);
+    expect(source.source_sha256, 'the compared archive is the one this database holds').toBe(await archiveChecksum(request, 'http://127.0.0.1:3350/api'));
     const circuits = (await (await request.get('http://127.0.0.1:3350/api/circuits?limit=100')).json()).data;
     // The source names entities in full; the page shows the names readers know.
     const all = async (kind: string) => { const rows = []; for (let offset = 0; ; offset += 100) { const { data } = await (await request.get(`http://127.0.0.1:3350/api/${kind}?limit=100&offset=${offset}`)).json(); rows.push(...data); if (data.length < 100) return rows; } };

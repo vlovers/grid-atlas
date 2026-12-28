@@ -11,6 +11,11 @@ from scripts.editorial_review import validate_review
 from scripts.export_approved_editorial import export
 
 
+def reviewed_after(doc):
+    """The day after the newest source access: the date can then never be the reason a revision is refused."""
+    return max(dt.date.fromisoformat(source['accessed_on']) for source in doc['sources']) + dt.timedelta(days=1)
+
+
 class BiographyBatch2Tests(unittest.TestCase):
     def changed_batch(self):
         directory = tempfile.TemporaryDirectory()
@@ -56,7 +61,7 @@ class BiographyBatch2Tests(unittest.TestCase):
             doc = load_json(path)
             review = load_json(BATCH / 'reviews' / path.name.replace('.json', '.review.json'))
             with self.subTest(file=path.name), self.assertRaisesRegex(ValueError, 'independent approval'):
-                export(doc, review, {doc['driver_id']}, dt.date(2026, 10, 24))
+                export(doc, review, {doc['driver_id']}, reviewed_after(doc))
 
     def test_machine_actor_cannot_fill_a_human_review_slot(self):
         doc = load_json(BATCH / 'dossiers/jim-clark.en.json')
@@ -65,7 +70,7 @@ class BiographyBatch2Tests(unittest.TestCase):
         review['claim_reviews'][claim] = {'actor': 'ai', 'reviewer': 'automated test',
             'reviewed_on': '2026-10-24', 'revision_sha256': 'a' * 64, 'note': 'must be rejected'}
         with self.assertRaisesRegex(ValueError, 'only human decisions'):
-            validate_review(doc, review, {doc['driver_id']}, dt.date(2026, 10, 24))
+            validate_review(doc, review, {doc['driver_id']}, reviewed_after(doc))
 
     def test_translation_cannot_drop_or_reassign_evidence(self):
         batch = self.changed_batch()

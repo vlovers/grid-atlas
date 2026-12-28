@@ -1,3 +1,4 @@
+import { archiveChecksum } from './release';
 import { displayName } from './display-name';
 import { test, expect } from '@playwright/test';
 import { expectConfirmedOutlinesOnly, expectCornerSection } from '../browser/circuit-outline';
@@ -8,6 +9,7 @@ const api = 'http://127.0.0.1:3350/api';
 for (const locale of ['en', 'uk'] as const) {
   test(`${locale}: all 72 canonical readers retain exact event links and honest publication states`, async ({ page, request }, info) => {
     test.setTimeout(240_000);
+    const checksum = await archiveChecksum(request, api);
     const catalogue = (await (await request.get(`${api}/circuits?limit=100`)).json()).data;
     expect(catalogue).toHaveLength(78);
     const errors: string[] = [];
@@ -18,7 +20,7 @@ for (const locale of ['en', 'uk'] as const) {
       const technical = (await (await request.get(`${api}/circuits/${circuit.id}/technical-history`)).json()).data;
       const first = technical.find((row: { external_race_id: string }) => row.external_race_id === target.first_race_id);
       expect(first, target.circuit_id).toBeTruthy();
-      expect(first.release_sha256).toBe(targets.source.sha256);
+      expect(first.release_sha256).toBe(checksum);
       const response = await page.goto(`/${locale}/circuits/${circuit.id}?race=${first.race_id}`);
       expect(response?.status(), target.circuit_id).toBe(200);
       await expect(page.locator('html')).toHaveAttribute('lang', locale);
