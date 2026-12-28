@@ -193,7 +193,7 @@ class Writer:
         who, car, place = ", ".join(people), x["model"] or (", ".join(self.a.teams[t]["name"] for t in x["teams"]) or None), self.place(x, locale)
         grey = ("Чорно-білий знімок: " if uk else "Black and white photograph: ") if x["grey"] else ""
         track = self.track(x["circuit"], locale) if x["circuit"] else ""
-        if len(people) > 1:
+        if len(people) > 1 and view != "m":
             car = None
         driven = (f"{who} на {car}" if uk else f"{who} in {'the ' if x['model'] else 'a '}{car}") if who and car else who or car
         if view == "p":
@@ -201,9 +201,13 @@ class Writer:
         elif view == "h":
             alt = f"{who}, {'кокпіт' if uk else 'in the cockpit of'} {car or ('гоночної машини' if uk else 'a racing car')}"
             first, fact = driven, self.finish(x, locale) if x["race"] else self.career(x["drivers"][0], locale)
+        elif view == "m" and who and car:
+            # a car on show is not being driven: the driver is named as the one it belongs to
+            alt, first = (f"{car} на стоянці або виставці" if uk else f"{car} racing car on display"), car
+            fact = " ".join(t for t in ((f"З машиною пов'язані: {who}." if uk else f"Associated with the car: {who}."), self.model(x, locale)) if t)
         elif view in "ckmw":
             state = {"c": ("на трасі", "on track"), "k": ("у боксах", "in the pits"), "m": ("на стоянці або виставці", "on display"), "w": ("з пошкодженнями", "with damage")}[view][0 if uk else 1]
-            alt = f"{car or ('гоночна машина' if uk else 'racing car')} {state}" + ((f", пілот {who}" if uk else f", driven by {who}") if who else "")
+            alt = f"{(car if x['model'] else (f'гоночна машина {car}' if uk else f'{car} racing car')) if car else ('гоночна машина' if uk else 'racing car')} {state}" + ((f", пілот {who}" if uk else f", driven by {who}") if who else "")
             first, fact = driven, self.finish(x, locale) if who and x["race"] else self.model(x, locale)
         elif view == "g":
             alt, first = (f"{who or 'учасники гонок'}, сцена поза трасою" if uk else f"{who or 'racing people'} away from the track"), who or car
@@ -274,6 +278,10 @@ def pick(line, record, archive, writer, people):
         x["year"] = int(titled[0])
     if len(x["drivers"]) > 1:
         x["model"] = None
+    if view == "m" and "r" not in keys:
+        # the race named by the source is the one the car took part in, not the day of the picture
+        x["race"] = None
+        x["year"] = int(keys["y"]) if keys.get("y", "-") != "-" else record["year"]
     if view in "pg":
         x["teams"], x["model"] = [], None
     if x["race"] and x["model"] and "r" not in keys and archive.model_years[x["model"]] and archive.races[x["race"]]["year"] > max(archive.model_years[x["model"]]) + 1:
