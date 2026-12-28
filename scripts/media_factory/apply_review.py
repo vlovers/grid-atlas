@@ -9,6 +9,7 @@ import re
 import sys
 from pathlib import Path
 
+from common import ROOT
 from describe import Archive, picture_type
 
 SHOW = re.compile(r"музе|вистав|експон|museum|display|exhibit|show car|motor show", re.I)
@@ -34,6 +35,8 @@ def kind_of(asset, entry, archive):
 
 def main():
     archive, review, parts = Archive(sys.argv[1], None), json.load(open(sys.argv[2])), [Path(p) for p in sys.argv[3:]]
+    names = json.load(open(ROOT / "docs/media/media-factory/library-sources/uk-names.json"))
+    unproven = set(names["drivers"]) - set(names["attested"])
     counted, missing = collections.Counter(), set(review["changes"])
     for part in parts:
         path = part / "evidence.json"
@@ -42,6 +45,8 @@ def main():
             entry.setdefault("picture", None)
             if not entry["picture"]:
                 entry["picture"] = kind_of(assets[entry["id"]], entry, archive)
+            # a transcription nobody has published yet waits for an editor
+            entry["names_to_check"] = [d for d in entry["links"].get("drivers", []) if d in unproven] if entry.get("text") == "template" else []
             change = review["changes"].get(entry["id"])
             if change:
                 missing.discard(entry["id"])

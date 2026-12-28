@@ -53,7 +53,7 @@
     if (face) { face.style.backgroundImage = `url("${x.small}")`; face.style.backgroundPosition = x.focus; }
     article.append(el('a', { href: x.file, target: '_blank' }, el('img', { loading: 'lazy', src: x.small, alt: x.altUk, width: x.w, height: x.h })), el('h3', {}, name(x.entity), ' ', el('small', {}, x.year || 'рік невідомий')),
       el('p', { className: 'marks' }, ...x.roles.map((r, i) => el('span', { className: i ? 'role' : 'role main' }, name(r))), el('span', { className: `q${x.quality}` }, name(`q${x.quality}`)), x.top && el('span', { className: 'top' }, '★ рекомендована обкладинка'),
-        ...x.checks.map(c => el('span', { className: 'held' }, `${name(c)}${c === 'tobacco' && x.brands ? `: ${x.brands}` : ''}`))), el('p', { className: 'kind' }, name(x.picture)), crop || '', face || '', caption(x),
+        ...x.checks.map(c => el('span', { className: 'held' }, `${name(c)}${c === 'tobacco' && x.brands ? `: ${x.brands}` : ''}`))), el('p', { className: 'kind' }, name(x.picture)), crop || '', face || '', caption(x), x.unproven && el('p', { className: 'lB' }, `Українське ім'я перевірити: ${x.unproven}`),
       el('details', {}, el('summary', {}, `Докази прав: ${x.tier}, ${x.licence}`), proof(x)),
       el('details', {}, el('summary', {}, "Зв'язки, alt, файл"), el('p', {}, x.links), el('p', {}, `Alt: ${x.altUk} / ${x.altEn}`), el('p', {}, `Оригінал ${x.size}, ${x.mp} Мп. ${x.template ? 'Підпис складено автоматично з F1DB.' : 'Підпис написано вручну.'}`)),
       el('div', { className: 'v' }, el('label', {}, seen, ' Докази прав переглянуто'), ...x.checks.map((c, i) => el('label', { className: 'held' }, checks[i], ` ${L.questions[c]}`)), note, approve,

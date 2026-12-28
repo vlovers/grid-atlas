@@ -20,7 +20,7 @@ from common import ROOT, STATS, WORK, api, f1db, fetch
 
 LICENCE_URLS = {"CC0 1.0": "https://creativecommons.org/publicdomain/zero/1.0/"}
 # sizes that Commons keeps ready; any other size would have to be made for us
-STEPS = (1920, 1280, 960)
+STEPS = (1920, 1280, 960, 500)
 # hero: a large cover; portrait: a recognisable person; editorial: shows an event or tells a story; gallery: complements a set; thumbnail: reads at a small size
 ROLES = ("portrait", "hero", "editorial", "gallery", "thumbnail")
 KINDS = {"driver": "drivers", "constructor": "constructors", "circuit": "circuits", "race": "races"}
@@ -197,7 +197,8 @@ def main():
             return pick["sha1"], path, hashlib.sha256(body).hexdigest(), len(body)
         path = originals / f"{pick['sha1']}-{step}.jpg"
         if not path.exists():
-            path.write_bytes(fetch(record["thumb_url"].replace("/500px-", f"/{step}px-"), pace=4))
+            seen = WORK / "previews" / f"{pick['sha1']}.jpg"
+            path.write_bytes(seen.read_bytes() if step == 500 and seen.exists() else fetch(record["thumb_url"].replace("/500px-", f"/{step}px-"), pace=4))
         return pick["sha1"], path, None, None
 
     # small originals last: their long pauses must not hold back the quick copies

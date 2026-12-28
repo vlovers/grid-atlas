@@ -31,7 +31,7 @@ EVENTS = [(re.compile(p, re.I), uk, en) for p, uk, en in (
     (r"24 (hours|heures) (of |du )?le mans", "«24 години Ле-Мана»", "24 Hours of Le Mans"), (r"essen motor show", "автосалон в Ессені", "Essen Motor Show"), (r"brooklands museum", "музей Бруклендс", "Brooklands Museum"),
     (r"race of champions", "«Гонка чемпіонів»", "Race of Champions"), (r"international trophy", "International Trophy у Сільверстоуні", "International Trophy, Silverstone"), (r"formula e\b", "гонки Формули E", "Formula E event"))]
 # liveries that carried tobacco names; a picture from these years is held for a separate check even when nothing can be read at preview size
-TOBACCO = [tuple(x.split(":")) for x in """mclaren:1974:1996:Marlboro|mclaren:1997:2005:West|ferrari:1973:2010:Marlboro|lotus:1968:1971:Gold Leaf|lotus:1972:1978:John Player Special|lotus:1981:1986:John Player Special|lotus:1987:1990:Camel|williams:1991:1993:Camel|williams:1994:1997:Rothmans|williams:1998:1999:Winfield|benetton:1989:1993:Camel|benetton:1994:2001:Mild Seven|renault:2002:2006:Mild Seven|bar:1999:2005:Lucky Strike|honda:2006:2006:Lucky Strike|jordan:1991:1991:Marlboro|jordan:1993:1995:Barclay|jordan:1996:2005:Benson & Hedges|ligier:1976:1995:Gitanes|prost:1997:2000:Gauloises|arrows:1984:1986:Barclay|zakspeed:1985:1989:West|brm:1972:1974:Marlboro|iso-marlboro:1973:1974:Marlboro|alfa-romeo:1980:1983:Marlboro|tyrrell:1992:1994:Cabin|shadow:1978:1980:Samson|hill:1975:1975:Embassy|embassy-hill:1975:1975:Embassy|lola:1974:1974:Embassy|lola:1993:1993:Chesterfield|dallara:1988:1992:Marlboro|bms-scuderia-italia:1988:1993:Marlboro|surtees:1977:1978:Chesterfield|minardi:1993:1995:Marlboro|march:1976:1977:John Player Special|toyota:2002:2005:Marlboro""".split("|")]
+TOBACCO = [tuple(x.split(":")) for x in """mclaren:1974:1996:Marlboro|mclaren:1997:2005:West|ferrari:1973:2010:Marlboro|lotus:1968:1971:Gold Leaf|lotus:1972:1978:John Player Special|lotus:1981:1986:John Player Special|lotus:1987:1990:Camel|williams:1991:1993:Camel|williams:1994:1997:Rothmans|williams:1998:1999:Winfield|benetton:1989:1993:Camel|benetton:1994:2001:Mild Seven|renault:2002:2006:Mild Seven|bar:1999:2005:Lucky Strike|honda:2006:2006:Lucky Strike|jordan:1991:1991:Marlboro|jordan:1993:1995:Barclay|jordan:1996:2005:Benson & Hedges|ligier:1976:1995:Gitanes|prost:1997:2000:Gauloises|arrows:1984:1986:Barclay|zakspeed:1985:1989:West|brm:1972:1974:Marlboro|iso-marlboro:1973:1974:Marlboro|alfa-romeo:1980:1983:Marlboro|tyrrell:1992:1994:Cabin|shadow:1978:1980:Samson|hill:1975:1975:Embassy|embassy-hill:1975:1975:Embassy|lola:1974:1974:Embassy|lola:1993:1993:Chesterfield|dallara:1988:1992:Marlboro|bms-scuderia-italia:1988:1993:Marlboro|surtees:1977:1978:Chesterfield|minardi:1993:1995:Marlboro|march:1977:1977:Rothmans|toyota:2002:2005:Marlboro""".split("|")]
 
 
 def count_uk(n, one, few, many):
@@ -46,9 +46,9 @@ PICTURE = {"period_race": ("знімок із гоночного вікенду"
            "replica": ("репліка, не оригінал", "replica, not the original"), "circuit": ("траса", "circuit"), "undated": ("рік знімка невідомий", "year of the picture unknown")}
 
 
-def picture_type(view, year, race, drivers, model, teams, archive, replica=False):
-    if replica:
-        return "replica"
+def picture_type(view, year, race, drivers, model, teams, archive, replica=False, later_run=False):
+    if replica or later_run:
+        return "replica" if replica else "modern_run"
     if view in "ta":
         return "circuit"
     if race and view != "m":
@@ -62,7 +62,9 @@ def picture_type(view, year, race, drivers, model, teams, archive, replica=False
         if any(a <= year <= b for a, b in spans):
             return "career"
         return "after_career" if all(year > b for _, b in spans) else "before_career" if all(year < a for a, _ in spans) else "career"
-    years = archive.model_years.get(model) or {y for t in teams for y in archive.active.get("team:" + t, ())}
+    years = (archive.model_years.get(model) if model else None) or {y for t in teams for y in archive.active.get("team:" + t, ())}
+    if not years and view == "m":
+        years = {y for d in drivers for y in archive.active.get(d, ())}
     if years and year > max(years) + 1:
         return "exhibit" if view == "m" else "modern_run"
     return "period"
@@ -257,10 +259,18 @@ class Writer:
             # a car on show is not being driven: the driver is named as the one it belongs to
             alt, first = (f"{car} на стоянці або виставці" if uk else f"{car} racing car on display"), car
             fact = " ".join(t for t in ((f"{'Пілоти, яких' if len(people) > 1 else 'Пілот, якого'} називає джерело: {who}." if uk else f"Driver{'s' * (len(people) > 1)} named by the source: {who}."), self.model(x, locale)) if t)
+        elif view == "m" and who:
+            # only the driver is known: the picture still shows a car, not the person
+            alt, first = ("Гоночна машина на стоянці або виставці" if uk else "Racing car on display"), ("Гоночна машина на стоянці або виставці" if uk else "Racing car on display")
+            fact = f"{'Пілоти, яких' if len(people) > 1 else 'Пілот, якого'} називає джерело: {who}." if uk else f"Driver{'s' * (len(people) > 1)} named by the source: {who}."
         elif view in "ckmw":
             state = {"c": ("на трасі", "on track"), "k": ("у боксах", "in the pits"), "m": ("на стоянці або виставці", "on display"), "w": ("з пошкодженнями", "with damage")}[view][0 if uk else 1]
             alt = f"{(car if x['model'] else (f'гоночна машина {car}' if uk else f'{car} racing car')) if car else ('гоночна машина' if uk else 'racing car')} {state}" + ((f", пілот {who}" if uk else f", driven by {who}") if who else "")
             first, fact = driven, self.finish(x, locale) if who and x["race"] else self.model(x, locale)
+            if x.get("crew") and who:
+                # an endurance car has two or three drivers; nobody knows who is at the wheel
+                alt = f"гоночна машина екіпажу на трасі, у складі {who}" if uk else f"car of a crew on track, one of the drivers: {who}"
+                first = f"Машина екіпажу, один із пілотів: {who}" if uk else f"Car of a crew, one of the drivers: {who}"
         elif view == "g":
             alt, first = (f"{who or 'учасники гонок'}, сцена поза трасою" if uk else f"{who or 'racing people'} away from the track"), who or car
             fact = self.career(x["drivers"][0], locale) if len(people) == 1 else self.winner(x, locale) if x["race"] and not people else ""
@@ -304,7 +314,7 @@ def pick(line, record, archive, writer, people):
     _, view, flags, keys = parse_mark(line)
     x = archive.link(record, people)
     subject = record["subject"]
-    if subject["type"] == "driver" and subject["id"] not in x["drivers"] and view in "phgb":
+    if subject["type"] == "driver" and subject["id"] not in x["drivers"] and (view in "phgb" or keys.get("c") == "-" and not x["drivers"]):
         x["drivers"].insert(0, subject["id"])
     if subject["type"] == "constructor" and not x["teams"]:
         x["teams"] = [subject["id"]]
@@ -374,11 +384,11 @@ def pick(line, record, archive, writer, people):
     if x["date"] and x["date"].endswith("-01-01") and not x["race"]:
         # the first of January is how sources write a year
         x["date"] = None
-    x["type"] = picture_type(view, x["year"], x["race"], x["drivers"], x["model"], x["teams"], archive, keys.get("replica") == "1")
+    x["type"] = picture_type(view, x["year"], x["race"], x["drivers"], x["model"], x["teams"], archive, keys.get("replica") == "1", keys.get("run") == "1")
     source = " | ".join([record["title"], record["description"], *record["categories"]])
     x["event"] = next(((uk, en) for p, uk, en in EVENTS if p.search(source)), None) if not x["race"] else None
     clean = lambda key: keys.get(key, "").replace("_", " ")
-    x |= {"view": view, "grey": record.get("colour", 99) < 6, "extra": (clean("uk"), clean("en"))}
+    x |= {"view": view, "crew": keys.get("crew") == "1", "grey": record.get("colour", 99) < 6, "extra": (clean("uk"), clean("en"))}
     if bool(x["extra"][0]) != bool(x["extra"][1]):
         raise ValueError("an extra sentence needs both languages")
     (alt_uk, cap_uk), (alt_en, cap_en) = writer.texts(x, "uk"), writer.texts(x, "en")

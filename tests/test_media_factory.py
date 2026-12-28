@@ -130,7 +130,7 @@ class Links(unittest.TestCase):
         self.assertEqual(common.retry_pause("Mon, 28 Dec 2026 14:18:14 GMT", 9), 120)
 
     def test_the_largest_ready_copy_is_taken(self):
-        self.assertEqual([finalize.rendition(w) for w in (6000, 1921, 1920, 1000, 960)], [1920, 1920, 1280, 960, None])
+        self.assertEqual([finalize.rendition(w) for w in (6000, 1921, 1920, 1000, 960, 500)], [1920, 1920, 1280, 960, 500, None])
 
     def test_a_free_label_does_not_admit_a_barred_source(self):
         self.assertTrue(finalize.barred_source("Rainer W. Schlegelmilch, SportWeek", []))

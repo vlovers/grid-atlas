@@ -49,7 +49,9 @@ def main():
     changed = 0
     for rule in rules:
         if rule["keep"] not in where:
-            raise SystemExit(f"canonical record is missing: {rule['keep']}")
+            if rule["drop"] in where:
+                print("waits for its full picture:", rule["drop"])
+            continue
         if rule["drop"] not in where:
             continue
         found = place(web, rule["keep"], rule["drop"]) if rule["relation"] == "crop" else None
