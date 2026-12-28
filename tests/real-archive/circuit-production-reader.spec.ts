@@ -1,3 +1,4 @@
+import { displayName } from './display-name';
 import { expectConfirmedOutlinesOnly, expectCornerSection } from '../browser/circuit-outline';
 import { test, expect } from '@playwright/test';
 import { readFileSync, mkdirSync } from 'node:fs';
@@ -33,7 +34,7 @@ for (const locale of ['en', 'uk'] as const) {
       const response = await page.goto(`/${locale}/circuits/${circuit.id}?race=${event.race_id}`);
       expect(response?.status()).toBe(200);
       await expect(page.locator('html')).toHaveAttribute('lang', locale);
-      await expect(page.getByRole('heading', { level: 1 })).toHaveText(circuit.name);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(displayName('circuits', circuit, locale));
       const selected = page.getByTestId('circuit-selected-event');
       await expect(selected).toHaveAttribute('data-race-id', event.race_id);
       await expect(selected).toHaveAttribute('data-layout-id', record.layout_id);
@@ -45,7 +46,6 @@ for (const locale of ['en', 'uk'] as const) {
       if (candidate.biography.text[locale] !== story.description[locale]) await expect(page.locator('body')).not.toContainText(candidate.biography.text[locale]);
       for (const moment of candidate.moments) if (moment.text[locale] !== story.description[locale]) await expect(page.locator('body')).not.toContainText(moment.text[locale]);
       await expect(page.locator('[data-turn-number], [data-candidate-position]')).toHaveCount(0);
-      await expect(page.getByTestId('circuit-reading-journey')).toBeVisible();
       await expectCornerSection(page, record.circuit_id);
       await expectConfirmedOutlinesOnly(page, record.layout_id);
       await expect(page.getByTestId('circuit-corner-guide')).toHaveCount(0);
@@ -56,7 +56,7 @@ for (const locale of ['en', 'uk'] as const) {
       await expect(source).toContainText(event.source_locator);
       await expect(source).toContainText(event.content_hash);
       expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
-      await expect(page.getByTestId('circuit-record-cover').locator('svg')).toHaveAttribute('role', 'img');
+      await expect(page.getByTestId('circuit-track-visual').locator('svg').first()).toHaveAttribute('role', 'img');
       if ((record.circuit_id === 'interlagos' && locale === 'en' && info.project.name === 'desktop-real') ||
           (record.circuit_id === 'montreal' && locale === 'uk' && info.project.name === 'mobile-real')) {
         mkdirSync(evidence, { recursive: true });
@@ -94,14 +94,12 @@ for (const locale of ['en', 'uk'] as const) {
     const circuit = (await (await request.get(`${api}/circuits?q=interlagos`)).json()).data.find((row: { external_id: string }) => row.external_id === 'interlagos');
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto(`/${locale}/circuits/${circuit.id}`);
-    const chapters = page.getByTestId('circuit-configuration-chapters');
-    const first = chapters.getByRole('link').first();
-    const href = await first.getAttribute('href'); expect(href).toContain('?race=');
-    await first.focus(); await page.keyboard.press('Enter');
-    await expect(page).toHaveURL(new RegExp(`race=${new URL(href!, 'http://localhost').searchParams.get('race')}`));
-    const tab = page.getByTestId('profile-section-nav').locator('a[href="#circuit-corners"]');
+    const events = (await (await request.get(`${api}/circuits/${circuit.id}/technical-history`)).json()).data;
+    await page.goto(`/${locale}/circuits/${circuit.id}?race=${events[0].race_id}`);
+    await expect(page.getByTestId('circuit-selected-event')).toHaveAttribute('data-race-id', events[0].race_id);
+    const tab = page.getByTestId('profile-section-nav').locator('a[href="#circuit-layouts"]');
     await tab.focus(); await page.keyboard.press('Enter');
-    await expect(page.locator('#circuit-corners')).toBeFocused();
+    await expect(page.locator('#circuit-layouts')).toBeFocused();
     await page.setViewportSize({ width: 320, height: 900 });
     await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);

@@ -40,8 +40,8 @@ for (const locale of ['en','uk'] as const) {
   test(`${locale}: selecting an identity defaults to recorded seasons rather than current years`,async ({page,request})=>{
     const senna = await identity(request,'drivers','ayrton-senna');
     await page.goto(`/${locale}/time-machine`);
-    await page.locator('input[name=q]').fill('ayrton-senna');
-    await page.locator('form').filter({has:page.locator('input[name=q]')}).getByRole('button').click();
+    await page.locator('main input[name=q]').fill('ayrton-senna');
+    await page.locator('main form').filter({has:page.locator('input[name=q]')}).getByRole('button').click();
     await page.getByRole('link').filter({hasText:senna.name}).click();
     await expect(page.getByTestId('comparison-career')).toContainText(senna.name);
     const from = page.locator('input[name=from][type=number]');

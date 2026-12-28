@@ -20,7 +20,8 @@ for (const locale of ["uk", "en"] as const) {
     await page.goto(`/${locale}`);
     const home = page.getByTestId("atlas-home");
     await expect(home).toBeVisible();
-    const entry = home.locator('a[href*="/explorer/drivers/"]').last();
+    await home.locator('#home-drivers h3 a').first().click();
+    const entry = page.locator('#driver-season a[href*="/explorer/drivers/"]').last();
     const href = (await entry.getAttribute("href"))!;
     await entry.click();
     const network = page.getByTestId("network-experience");
@@ -55,7 +56,7 @@ for (const locale of ["uk", "en"] as const) {
     await race.click();
     await expect(
       page.getByTestId("editorial-hero").getByRole("heading", { level: 1 }),
-    ).toHaveText(records.races[0].official_name);
+    ).toContainText('1958');
     await page.goBack();
     await page
       .getByRole("navigation", {

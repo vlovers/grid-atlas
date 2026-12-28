@@ -71,3 +71,4 @@
   .calendar h3 { font-size: 15px; } .calendar p { font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { .rank li, .rank i { transition: none; } }
+.calendar p { hyphens: auto; overflow-wrap: anywhere; }

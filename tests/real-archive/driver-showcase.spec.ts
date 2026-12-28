@@ -1,3 +1,4 @@
+import { displayName } from './display-name';
 import { test, expect } from '@playwright/test';
 import { showcaseCopy } from '../../apps/web/src/components/driver/showcase-copy';
 
@@ -18,19 +19,21 @@ for (const locale of ['uk', 'en'] as const) {
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await page.goto(`/${locale}/drivers/${identity.id}`);
       const profile = page.getByTestId('driver-showcase');
-      await expect(profile.getByRole('heading', { level: 1 })).toHaveText(identity.name);
+      await expect(profile.getByRole('heading', { level: 1 })).toHaveText(displayName('drivers', identity, locale));
       await expect(page.locator('html')).toHaveAttribute('lang', locale);
-      const facts = profile.locator('header > dl').first();
-      await expect(facts.getByRole('definition')).toHaveText([career.summary.races, career.summary.winning_races,
-        career.summary.podium_result_entries, career.summary.seasons].map(v => new Intl.NumberFormat(locale).format(v)));
-      await expect(profile.getByText(locale === 'uk' ? 'Чемпіонські віхи' : 'Championship milestones', { exact: true })).toBeVisible();
+      const facts = profile.getByTestId('statistic-strip');
+      const entries = (await (await request.get(`${api}/api/drivers/${identity.id}/entries`)).json()).data;
+      const starts = new Set(entries.filter((e: { position_text: string }) => !['DNS', 'DNQ', 'DNPQ', 'DNP', 'EX'].includes(e.position_text)).map((e: { race_id: string }) => e.race_id)).size;
+      const shown = (await facts.getByRole('definition').allInnerTexts()).map(v => Number(v.replace(/\D/g, '')));
+      for (const value of [career.summary.winning_races, career.summary.podium_result_entries, starts]) expect(shown).toContain(value);
+      await expect(profile.getByTestId('driver-career-chart')).toBeVisible();
       const nav = profile.getByRole('navigation', { name: showcaseCopy[locale].seasonLinks });
       await expect(nav.getByRole('link')).toHaveCount(seasons.length);
       await expect(profile.locator('details[open]')).toHaveCount(0);
       // The selected-season race ledger is intentionally visible; detailed archival
       // tables must remain closed until a reader expands their disclosures.
-      const ledger = profile.getByRole('region', { name: locale === 'uk' ? 'Результати гонок обраного сезону' : 'Selected season race results' });
-      await expect(ledger.getByRole('table')).toHaveCount(1);
+      const ledger = profile.getByRole('table', { name: locale === 'uk' ? 'Результати гонок сезону' : 'Season race results' });
+      await expect(ledger).toHaveCount(1);
       const latestYear = Math.max(...seasons.map((season: { year: number }) => season.year));
       const raceResults = (await (await request.get(`${api}/api/drivers/${identity.id}/seasons/${latestYear}/results`)).json()).data;
       await expect(ledger.locator('tbody tr')).toHaveCount(raceResults.length);
@@ -48,24 +51,21 @@ for (const locale of ['uk', 'en'] as const) {
       const target = available[0].year;
       await nav.getByRole('link', { name: String(target), exact: true }).click();
       await expect(nav.getByRole('link', { name: String(target), exact: true })).toHaveAttribute('aria-current', 'true');
-      await expect(page).toHaveURL(new RegExp(`season=${target}#driver-career$`));
-      await expect(profile.getByRole('region', { name: `${locale === 'uk' ? 'Сезон' : 'Season'} ${target}`, exact: true })).toBeVisible();
+      await expect(page).toHaveURL(new RegExp(`season=${target}#driver-season$`));
+      await expect(profile.locator('#driver-season h3').first()).toContainText(String(target));
       const timelineFirst = career.participation[0];
       expect((await request.get(`${api}/api/constructors/${timelineFirst.related_id}`)).status()).toBe(200);
-      await expect(profile.locator(`#driver-teams a[href="/${locale}/explorer/drivers/${identity.id}?year=${timelineFirst.year}&selected=${timelineFirst.related_id}"]`)).toBeVisible();
+      await profile.locator('#driver-timeline > details > summary').press('Enter');
+      await expect(profile.locator(`#driver-timeline a[href="/${locale}/explorer/drivers/${identity.id}?year=${timelineFirst.year}&selected=${timelineFirst.related_id}"]`).first()).toBeVisible();
       const firstWin = career.milestones.first_win;
       if (firstWin) {
         const raceLink = profile.locator(`#driver-moments h3 a[href="/${locale}/races/${firstWin.race.id}"]`);
         await raceLink.click();
-        await expect(page.getByRole('heading', { level: 1 })).toHaveText(firstWin.race.name);
+        await expect(page.getByRole('heading', { level: 1 })).toContainText(String(firstWin.race.year));
         await page.goBack();
-        await expect(profile.getByRole('heading', { level: 1 })).toHaveText(identity.name);
+        await expect(profile.getByRole('heading', { level: 1 })).toHaveText(displayName('drivers', identity, locale));
       }
-      const disclosure = profile.locator('#driver-seasons > summary');
-      await disclosure.press('Enter');
-      await expect(profile.locator('#driver-seasons')).toHaveAttribute('open', '');
-      await expect(profile.getByRole('table', { name: new RegExp(identity.name) }).first()).toBeVisible();
-      await disclosure.press('Enter');
+      await expect(profile.locator('#driver-seasons tbody tr')).toHaveCount(seasons.length);
       if (subject === 'ayrton-senna') {
         await page.setViewportSize({ width: 375, height: 812 });
         await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });

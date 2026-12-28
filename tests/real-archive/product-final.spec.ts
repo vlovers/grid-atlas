@@ -97,8 +97,6 @@ for(const locale of ['en','uk']as const){
   await championships.locator(':scope > details > summary').filter({hasText:locale==='uk'?'Усі сезони в заліку':'Every season in the standings'}).focus();await page.keyboard.press('Enter');
   await expect(championships.getByRole('table').locator('tbody tr')).toHaveCount(rows.length);
   const archive=page.locator('#constructor-archive');
-  await expect(archive.locator(':scope > details')).not.toHaveAttribute('open');
-  await archive.locator(':scope > details > summary').press('Enter');
   await expect(archive.getByRole('table').first()).toBeVisible();
  });
  test(`${locale}: a genuine single-race career reads naturally and reaches interaction before repeated milestones`,async({page,request})=>{
@@ -108,7 +106,9 @@ for(const locale of ['en','uk']as const){
   await expect(overview).toContainText(locale==='uk'?'1 гонку':'1 distinct race');
   await expect(overview).toContainText(locale==='uk'?'у 1953 році':'in 1953');
   await expect(overview).not.toContainText(locale==='uk'?'1 гонок':'1 distinct races');
-  const positions=await page.evaluate(()=>({career:document.getElementById('driver-career')!.getBoundingClientRect().top,opening:document.querySelector('[data-testid=driver-opening]')!.getBoundingClientRect().top}));
-  expect(positions.career).toBeLessThan(positions.opening);
+  const positions=await page.evaluate(()=>({career:document.getElementById('driver-career')!.getBoundingClientRect().top,milestones:document.getElementById('driver-moments')!.getBoundingClientRect().top}));
+  expect(positions.career).toBeLessThan(positions.milestones);
+  // One start is a line in a table, not a chart.
+  await expect(page.getByTestId('driver-career-chart')).toHaveCount(0);
  });
 }

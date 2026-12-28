@@ -1,3 +1,4 @@
+import { displayName } from './display-name';
 import { test, expect } from '@playwright/test';
 
 for (const locale of ['en', 'uk'] as const) {
@@ -13,8 +14,7 @@ for (const locale of ['en', 'uk'] as const) {
       const route = `/${locale}/${kind}/${identity.id}`;
       const response = await page.goto(`${route}?season=1988`);
       expect(response?.status()).toBe(200);
-      const profile = (await (await request.get(`${api}/${kind}/${identity.id}`)).json()).data[0];
-      await expect(page.locator('main h1')).toHaveText(profile.name);
+      await expect(page.locator('main h1')).toHaveText(displayName(kind, identity, locale));
       await expect(page.locator('html')).toHaveAttribute('lang', locale);
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `http://127.0.0.1:3351${route}`);
       for (const language of ['en', 'uk']) await expect(page.locator(`link[rel="alternate"][hreflang="${language}"]`)).toHaveAttribute('href', `http://127.0.0.1:3351/${language}/${kind}/${identity.id}`);
@@ -23,15 +23,15 @@ for (const locale of ['en', 'uk'] as const) {
       if (kind === 'circuits') expect(description).toContain(locale === 'en' ? 'period-specific layout records' : 'записи конфігурацій різних епох');
       if (kind !== 'circuits') {
         const seasons = (await (await request.get(`${api}/${kind}/${identity.id}/seasons`)).json()).data;
-        const desc = await page.getByTestId('profile-record-graphic').locator('desc').textContent();
-        for (const season of seasons) expect(desc).toContain(`${season.year}: ${kind === 'drivers' ? season.starts : season.races}`);
+        const table = page.locator(kind === 'drivers' ? '#driver-seasons' : '#constructor-archive table').locator('tbody tr').filter({ has: page.locator('th a[href*="/seasons/"]') });
+        await expect(kind === 'drivers' ? table : page.locator('#constructor-archive > table tbody tr')).toHaveCount(seasons.length);
       } else {
         const table = page.getByTestId('circuit-history-table');
         await expect(table).toBeVisible();
         await expect(table.locator('tbody tr')).toHaveCount(25);
         // An upstream SVG file is not an independently cleared publication asset.
         await expect(page.getByTestId('editorial-hero').locator('img')).toHaveCount(0);
-        await expect(page.getByTestId('circuit-record-cover').locator('svg')).toHaveAttribute('role', 'img');
+        await expect(page.getByTestId('circuit-track-visual').locator('svg').first()).toHaveAttribute('role', 'img');
       }
       for (const width of [1440, 834, 390]) {
         await page.setViewportSize({ width, height: 1000 });
@@ -64,7 +64,8 @@ for (const locale of ['en', 'uk'] as const) {
       await expect(page.locator('main h1')).toHaveCount(1);
       const nav = page.getByTestId('profile-section-nav');
       for (const link of await nav.getByRole('link').all()) await expect(page.locator((await link.getAttribute('href'))!)).toHaveCount(1);
-      if (external === 'first' || external === 'adderly-fong') await expect(page.getByTestId('profile-record-graphic')).toHaveCount(0);
+      // No empty chart for an identity without a race.
+      if (external === 'first' || external === 'adderly-fong') await expect(page.getByTestId('driver-career-chart').or(page.locator('#team-history-tab-0'))).toHaveCount(0);
       await page.emulateMedia({ forcedColors: 'active', reducedMotion: 'reduce' });
       await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
       expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), external).toBeLessThanOrEqual(1);

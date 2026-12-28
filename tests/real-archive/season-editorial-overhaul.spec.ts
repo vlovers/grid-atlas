@@ -17,11 +17,15 @@ for (const locale of ['uk', 'en'] as const) {
     }
   });
 
-  test(`${locale}: pinned 2026 remains provisional and never becomes a completed retrospective`, async ({ page }) => {
+  test(`${locale}: 2026 is a completed season only when the imported release closed it`, async ({ page, request }) => {
+    const standings = (await (await request.get('http://127.0.0.1:3350/api/seasons/2026/standings/drivers')).json()).data;
+    const provisional = standings.some((row: { classification_status: string }) => row.classification_status === 'provisional');
     await page.goto(`/${locale}/seasons/2026`);
     const cover = page.getByTestId('season-cover');
-    await expect(cover).toContainText(locale === 'uk' ? 'Попередній залік' : 'Provisional standings');
-    await expect(page.getByRole('note')).toContainText(locale === 'uk' ? 'ще не завершено' : 'incomplete');
+    if (provisional) {
+      await expect(cover).toContainText(locale === 'uk' ? 'Чемпіонат триває' : 'still running');
+      await expect(page.getByRole('note').first()).toContainText(locale === 'uk' ? 'ще не завершено' : 'incomplete');
+    } else await expect(cover).toContainText(locale === 'uk' ? 'Чемпіон світу' : 'World champion');
     await expect(page.getByTestId('season-stories')).toHaveCount(0);
     await expect(page.getByTestId('season-calendar')).toBeVisible();
   });

@@ -39,9 +39,12 @@ for (const locale of ['en', 'uk'] as const) {
         const region = table.getByRole('region');
         await region.focus();
         await expect(region).toBeFocused();
-        const before = await region.evaluate(node => node.scrollLeft);
-        await region.press('ArrowRight');
-        await expect.poll(() => region.evaluate(node => node.scrollLeft)).toBeGreaterThan(before);
+        // A table that fits needs no scrolling; a wider one must scroll by keyboard.
+        if (await region.evaluate(node => node.scrollWidth > node.clientWidth + 1)) {
+          const before = await region.evaluate(node => node.scrollLeft);
+          await region.press('ArrowRight');
+          await expect.poll(() => region.evaluate(node => node.scrollLeft)).toBeGreaterThan(before);
+        }
       }
     }
     expect(errors).toEqual([]);

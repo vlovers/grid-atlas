@@ -1,3 +1,4 @@
+import { displayName } from './display-name';
 import { expect, test } from '@playwright/test';
 
 const api = 'http://127.0.0.1:3350/api';
@@ -10,7 +11,7 @@ for (const locale of ['uk', 'en'] as const) {
       const identity = (await (await request.get(`${api}/${kind}/${entity.id}/identity`)).json()).data[0];
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await page.goto(`/${locale}/${kind}/${entity.id}`);
-      await expect(page.getByRole('heading', { level: 1 })).toHaveText(entity.name);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(displayName(kind, entity, locale));
       const facts = page.getByTestId('identity-facts');
       await expect(facts).toBeVisible();
       await expect(facts).toContainText(identity.fields.full_name);
@@ -29,7 +30,7 @@ for (const locale of ['uk', 'en'] as const) {
       await page.screenshot({ path: identityScreenshot, scale: 'css' });
       await testInfo.attach(`identity-${kind}-${locale}`, { path: identityScreenshot, contentType: 'image/png' });
       if (kind === 'constructors') {
-        const roster = page.getByRole('region', { name: locale === 'uk' ? 'Пілоти команди в обраному сезоні' : 'Constructor drivers in selected season' });
+        const roster = page.getByRole('list', { name: locale === 'uk' ? 'Пілоти команди в обраному сезоні' : 'Constructor drivers in selected season' });
         const race = roster.locator('a[href*="/races/"]').first();
         await expect(race).toBeVisible();
         await race.click();
@@ -52,7 +53,7 @@ for (const locale of ['uk', 'en'] as const) {
         await winner.click();
         await expect(page.getByTestId('driver-showcase')).toBeVisible();
       } else {
-        await expect(page.getByRole('columnheader', { name: locale === 'uk' ? 'Номер у гонці' : 'Race number' })).toBeVisible();
+        await expect(page.getByRole('columnheader', { name: locale === 'uk' ? 'Номер' : 'Number', exact: true, includeHidden: true }).first()).toBeAttached();
       }
     });
   }

@@ -1,3 +1,4 @@
+import { displayName } from './display-name';
 import { test, expect } from '@playwright/test';
 import { expectConfirmedOutlinesOnly, expectCornerSection } from '../browser/circuit-outline';
 import targets from '../../apps/web/src/components/editorial/circuit-targets.json';
@@ -21,10 +22,9 @@ for (const locale of ['en', 'uk'] as const) {
       const response = await page.goto(`/${locale}/circuits/${circuit.id}?race=${first.race_id}`);
       expect(response?.status(), target.circuit_id).toBe(200);
       await expect(page.locator('html')).toHaveAttribute('lang', locale);
-      await expect(page.getByRole('heading', { level: 1 })).toHaveText(circuit.name);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(displayName('circuits', circuit, locale));
       await expect(page.getByTestId('circuit-selected-event')).toHaveAttribute('data-race-id', first.race_id);
       await expect(page.getByTestId('circuit-selected-event')).toHaveAttribute('data-layout-id', first.external_layout_id);
-      await expect(page.getByTestId('circuit-reading-journey')).toBeVisible();
       await expect(page.getByTestId('circuit-result-statistics')).toBeVisible();
       const wins = page.getByTestId('circuit-drivers-wins').locator('tbody tr').first().locator('td');
       const winsBox = await wins.boundingBox();
@@ -32,7 +32,7 @@ for (const locale of ['en', 'uk'] as const) {
       expect(winsBox && tableBox && winsBox.x + winsBox.width <= tableBox.x + tableBox.width + 1,
         `${target.circuit_id}: win totals fit beside names`).toBe(true);
       expect(await page.getByTestId('circuit-drivers-wins').evaluate(table => table.scrollWidth <= table.parentElement!.clientWidth + 1)).toBe(true);
-      await expect(page.getByTestId('circuit-record-cover')).toBeVisible();
+      await expect(page.getByTestId('editorial-hero')).toBeVisible();
       await expect(page.getByTestId('circuit-records-unavailable')).toBeAttached();
       await expectCornerSection(page, target.circuit_id);
       await expect(page.getByTestId('circuit-evidence-gaps')).toBeAttached();

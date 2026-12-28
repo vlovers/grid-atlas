@@ -1,3 +1,4 @@
+import { openLanguages } from '../browser/main-navigation';
 import { chooseOption } from '../browser/select-option';
 import { test, expect } from '@playwright/test';
 import { releasePilots } from '../../apps/web/src/components/stories/release-model';
@@ -71,7 +72,8 @@ for (const locale of ['uk', 'en'] as const) {
     await page.goBack();
     await expect(page.getByTestId('story-selected-season')).toContainText('1993');
     const other = uk ? 'en' : 'uk';
-    await page.locator(`header a[hreflang=${other}]`).press('Enter');
+    await openLanguages(page);
+    await page.locator(`header a[hreflang=${other}]`).filter({ visible: true }).press('Enter');
     await expect(page).toHaveURL(new RegExp(`/${other}/stories/ayrton-senna\\?year=1993`));
     await expect(page.getByTestId('story-selected-season')).toBeVisible();
     await expect(page.getByTestId('story-selected-season')).toContainText('1993');

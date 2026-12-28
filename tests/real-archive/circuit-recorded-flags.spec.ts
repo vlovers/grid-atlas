@@ -1,3 +1,4 @@
+import { displayName } from './display-name';
 import { test, expect } from '@playwright/test';
 import { execFileSync } from 'node:child_process';
 
@@ -12,6 +13,10 @@ for (const locale of ['en', 'uk'] as const) {
   test(`${locale}: all 72 circuit pole/fastest-lap tables match independent pinned source flags`, async ({ page, request }) => {
     test.setTimeout(180_000);
     const circuits = (await (await request.get('http://127.0.0.1:3350/api/circuits?limit=100')).json()).data;
+    // The source names entities in full; the page shows the names readers know.
+    const all = async (kind: string) => { const rows = []; for (let offset = 0; ; offset += 100) { const { data } = await (await request.get(`http://127.0.0.1:3350/api/${kind}?limit=100&offset=${offset}`)).json(); rows.push(...data); if (data.length < 100) return rows; } };
+    const shown = { drivers: new Map<string, string>(), constructors: new Map<string, string>() };
+    for (const kind of ['drivers', 'constructors'] as const) for (const row of await all(kind)) shown[kind].set(row.name, displayName(kind, row, locale));
     const errors: string[] = [];
     page.on('pageerror', error => errors.push(error.message));
     for (const expected of source.circuits) {
@@ -28,7 +33,7 @@ for (const locale of ['en', 'uk'] as const) {
           const actual: Ranking[] = [];
           for (const row of rows) actual.push({ name: (await row.locator('th').innerText()).trim(), count: Number(await row.locator('td').innerText()) });
           const sort = (a: Ranking, b: Ranking) => a.name.localeCompare(b.name, 'en');
-          expect(actual.sort(sort)).toEqual(metric[kind].map(({ name, count }) => ({ name, count })).sort(sort));
+          expect(actual.sort(sort)).toEqual(metric[kind].map(({ name, count }) => ({ name: shown[kind].get(name)!, count })).sort(sort));
           expect(await table.evaluate(node => node.scrollWidth <= node.parentElement!.clientWidth + 1)).toBe(true);
         }
       }

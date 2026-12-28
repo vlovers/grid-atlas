@@ -53,3 +53,4 @@
 .statistics :is(th, td) { border: 0; padding-block: 7px; background: none; }
 .statistics code { overflow-wrap: anywhere; font-size: 14px; }
 @media (max-width: 700px) { .statistics :global(.circuit-statistics-grid) { grid-template-columns: minmax(0, 1fr); } }
+.statistics :global(.circuit-statistics-grid) table[data-testid] { min-width: 0; }
