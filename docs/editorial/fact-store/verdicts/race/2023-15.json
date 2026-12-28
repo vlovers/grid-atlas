@@ -359,7 +359,28 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "classification and routine in-race penalty",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2023-singapore-grand-prix/",
+      "offset": 7125,
+      "length": 116,
+      "sha256": "029aae3549009279e87d338c83071cab7c803313d0936629f2793561b34314e7"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2023-singapore-grand-prix/",
+      "offset": 6010,
+      "length": 570,
+      "sha256": "8e0407a34c6b3f662843e8de5111d7dbc889d679f50b595063b9f9fdb547c3b6"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "ff41cf0a278eb46f": {
    "en": "It was Sainz's second Grand Prix win, and Ferrari's 243rd.",

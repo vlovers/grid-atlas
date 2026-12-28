@@ -22,7 +22,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12990921/united-states-gp-mercedes-say-they-will-learn-from-lewis-hamilton-disqualification-in-austin",
+      "offset": 956,
+      "length": 263,
+      "sha256": "41bded88a2dae30c780471369848d162df614ab7a5d48b08d4ecfd18055151cb"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2023-united-states-grand-prix/",
+      "offset": 8709,
+      "length": 570,
+      "sha256": "46aac6f03ec9a23bf069f1e841b7bb3270c6c36f632aad220af4d9029686cd32"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "6564530e8f80f9b9": {
    "en": "Under each floor runs a plank with skid blocks, and the rules limit how far it may be worn away, which in effect limits how low a car can run.",
@@ -63,7 +83,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-why-hamilton-and-leclerc-were-disqualified-from-the-united-states.35mNgpUwUVjJiePtPjEWWQ",
+      "offset": 818,
+      "length": 199,
+      "sha256": "d5478c23975e43dc43c484065dada6a712c724601af545438e9ca2f0b17e59e8"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12990921/united-states-gp-mercedes-say-they-will-learn-from-lewis-hamilton-disqualification-in-austin",
+      "offset": 5031,
+      "length": 378,
+      "sha256": "1ca33e0ff2a94659034c81020f2818b936ef2fa0cfa95746c68e7cdd6c2e13e8"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "78d33e07d8484d16": {
    "en": "The last two passed.",
@@ -78,7 +118,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12990921/united-states-gp-mercedes-say-they-will-learn-from-lewis-hamilton-disqualification-in-austin",
+      "offset": 5141,
+      "length": 148,
+      "sha256": "a5460222c297f991c7ae06034399453de36ef3b6ef81b365792415135cfb1bd3"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-why-hamilton-and-leclerc-were-disqualified-from-the-united-states.35mNgpUwUVjJiePtPjEWWQ",
+      "offset": 461,
+      "length": 476,
+      "sha256": "9f4b1184a81e22976e3edf3e6a6b798675d49ec759a0de4b9648e7fa336a5a18"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "49c0a0be8d81888c": {
    "en": "The stewards recorded that both teams accepted the measurements and said the wear was probably the result of the bumpy track and the sprint timetable.",
@@ -93,7 +153,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' document quoted at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-why-hamilton-and-leclerc-were-disqualified-from-the-united-states.35mNgpUwUVjJiePtPjEWWQ",
+      "offset": 3097,
+      "length": 348,
+      "sha256": "d3759c504eeba20bcb60ff4f04baad41d5bc1d42dd258147f5be9e1996a65123"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "636c7dfa10e3c401": {
    "en": "On such a weekend there is a single practice session before qualifying, after which the cars are in parc fermé and can barely be altered.",
@@ -122,7 +197,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' document quoted at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-why-hamilton-and-leclerc-were-disqualified-from-the-united-states.35mNgpUwUVjJiePtPjEWWQ",
+      "offset": 3566,
+      "length": 156,
+      "sha256": "844aeac3175310b0eb3bf06163c29f906fe406982ac5497104690167ec5be09a"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "51ea97667b07470c": {
    "en": "The stewards did not suggest that the breach was intentional.",
@@ -137,7 +227,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-why-hamilton-and-leclerc-were-disqualified-from-the-united-states.35mNgpUwUVjJiePtPjEWWQ",
+      "offset": 8613,
+      "length": 184,
+      "sha256": "94dc5d06ca9d409d2dc027a27d4d33d3ebb0585bc7a27d9fb3c0e9e6ebe42339"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "11a944d5e9cb900f": {
    "en": "Andrew Shovlin, Mercedes's trackside engineering director, spoke of disappointment at losing the podium, and the team promised to learn; Toto Wolff said it had to take the penalty \"on the chin\".",
@@ -164,7 +269,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12990921/united-states-gp-mercedes-say-they-will-learn-from-lewis-hamilton-disqualification-in-austin",
+      "offset": 733,
+      "length": 222,
+      "sha256": "68a8f88d56a6bb5d7af678af8f46fdec529e693e7663f8c8caf06a47a1b86a71"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12990921/united-states-gp-mercedes-say-they-will-learn-from-lewis-hamilton-disqualification-in-austin",
+      "offset": 1220,
+      "length": 135,
+      "sha256": "d913c8604804401e03d80679cb1bd1dff5a3a85514b026d67e6f7f8692b6efb9"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-why-hamilton-and-leclerc-were-disqualified-from-the-united-states.35mNgpUwUVjJiePtPjEWWQ",
+      "offset": 8335,
+      "length": 121,
+      "sha256": "7ea6153597784b06c4a13edf63394f5af8d20cc396aa76de1ec72b1b37c8a95b"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "d5355fdaf8abc560": {
    "en": "Afterwards some asked why, with half the sample failing, more cars were not inspected.",
@@ -199,7 +330,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "revised classification",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2023-united-states-grand-prix/",
+      "offset": 2342,
+      "length": 132,
+      "sha256": "ade4aee1f90764b496eb168c356808d878b97ecf27a7c9232bedfdfe767f0024"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2023-united-states-grand-prix/",
+      "offset": 2475,
+      "length": 104,
+      "sha256": "8d1b25d09128aa3adcf1494539cbf4ad13782422023274a4d9d8e22db937cc3c"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "8d9f23e7c94e1a8f": {
    "en": "Ferrari, though it lost a car too, outscored Mercedes by 24 points to 18 over the weekend and closed to within 22 in the constructors' table.",

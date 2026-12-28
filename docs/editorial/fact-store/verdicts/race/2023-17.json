@@ -174,7 +174,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12981280/qatar-gp-fia-to-consider-changes-for-extreme-weather-conditions-after-claims-of-dangerous-heat",
+      "offset": 916,
+      "length": 257,
+      "sha256": "49e5c6ab2213d983cbc09836c0cb716c1fb089495805866110d74251c7de7f0e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/still-too-early-to-be-racing-in-qatar-f1-drivers-go-flat-out-in-hellish-gp",
+      "offset": 533,
+      "length": 241,
+      "sha256": "a01e1c68d781c9717930291f0a2e1b04cfb0545a22194b2dccd3973a5405d4ea"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "d915410713ffa15d": {
    "en": "Esteban Ocon was sick in his helmet, George Russell felt close to passing out near the end, and Alexander Albon and Lance Stroll went to the medical centre; Stroll had nearly fainted getting out of his car.",
@@ -195,7 +215,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/still-too-early-to-be-racing-in-qatar-f1-drivers-go-flat-out-in-hellish-gp",
+      "offset": 533,
+      "length": 241,
+      "sha256": "a01e1c68d781c9717930291f0a2e1b04cfb0545a22194b2dccd3973a5405d4ea"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12981280/qatar-gp-fia-to-consider-changes-for-extreme-weather-conditions-after-claims-of-dangerous-heat",
+      "offset": 916,
+      "length": 257,
+      "sha256": "49e5c6ab2213d983cbc09836c0cb716c1fb089495805866110d74251c7de7f0e"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "3ea424f4fab5e814": {
    "en": "Lando Norris called the conditions too dangerous.",
@@ -210,7 +250,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Norris's words in a Sky Sports report at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12981280/qatar-gp-fia-to-consider-changes-for-extreme-weather-conditions-after-claims-of-dangerous-heat",
+      "offset": 753,
+      "length": 162,
+      "sha256": "4a77aa192688cddac738fdbe9e5f0383ad3c5f0273a3d3532f71fc8b26557e32"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "23a5ec1327a37393": {
    "en": "The FIA answered that drivers, elite athletes as they are, \"should not be expected to compete under conditions that could jeopardise their health or safety\", and began an analysis to draw up recommendations for extreme weather.",
@@ -237,7 +292,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA statement",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12981280/qatar-gp-fia-to-consider-changes-for-extreme-weather-conditions-after-claims-of-dangerous-heat",
+      "offset": 1955,
+      "length": 228,
+      "sha256": "80def0b7abd7cbf76db1d16325cf6a32891684a560ce32197b217d8a93b4fa96"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12981280/qatar-gp-fia-to-consider-changes-for-extreme-weather-conditions-after-claims-of-dangerous-heat",
+      "offset": 2933,
+      "length": 130,
+      "sha256": "6295225407be65c3b61eb8f0e877c292ff5accb7f6e5ed41dc520e8cf74b4f3c"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12981280/qatar-gp-fia-to-consider-changes-for-extreme-weather-conditions-after-claims-of-dangerous-heat",
+      "offset": 3479,
+      "length": 142,
+      "sha256": "2809079dd0f556b009d61e34cf14dc73051c7d3f86fc3ace85695c5c49ea9b23"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "69c12269fdb46e94": {
    "en": "Sky Sports' Martin Brundle took the opposite view: races like this are what make drivers look like heroes.",
@@ -284,7 +366,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2023-qatar-grand-prix/",
+      "offset": 2657,
+      "length": 166,
+      "sha256": "e22ed28e0d91becdafc86ee95e1ce836f16230502178b36379b74d56eca83858"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/still-too-early-to-be-racing-in-qatar-f1-drivers-go-flat-out-in-hellish-gp",
+      "offset": 4491,
+      "length": 130,
+      "sha256": "f2a83ea3bec47dfec3f3b324e6bcfd71dfa0b981e443bea7c110fafe816eb02a"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "c36880442265306c": {
    "en": "Russell fought back to fourth, and Piastri and Norris followed the champion home.",

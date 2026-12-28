@@ -82,7 +82,28 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine grid penalty and result",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2023-canadian-grand-prix/",
+      "offset": 4775,
+      "length": 46,
+      "sha256": "0e800cb968247333c7298d5923650490701852ad990f2e3ae38807cbca585af3"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2023-canadian-grand-prix/",
+      "offset": 6354,
+      "length": 119,
+      "sha256": "92ba96786299df652c791f0bd6be28236184e0e503611ba935c71a4a8ccea255"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "23855634cc5a65fb": {
    "en": "Ferrari showed the value of the same plan from further back: Charles Leclerc and Carlos Sainz started tenth and eleventh, stopped once each and finished fourth and fifth.",

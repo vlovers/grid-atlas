@@ -29,7 +29,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine post-race track limits penalties",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2023-austrian-grand-prix/",
+      "offset": 2248,
+      "length": 88,
+      "sha256": "8ec709dbdb42957993b8d2c43f655753c8d3a2ced8279d1da29204e9e686f1a9"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "551049fa38728029": {
    "en": "Max Verstappen, who started from pole, was not among those waiting: he won, stopping four times and setting the fastest lap on the 71st and last.",

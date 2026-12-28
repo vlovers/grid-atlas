@@ -62,7 +62,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2023-abu-dhabi-grand-prix/",
+      "offset": 6104,
+      "length": 98,
+      "sha256": "f0825ab4672c3e31d992477b2a239110af127868d9d44b659b52130bf61fa7ac"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/p2-is-all-that-mattered-leclerc-explains-late-race-tactics-with-perez-in-bid.6w7vZo2dvczq6hqRPArV0m",
+      "offset": 643,
+      "length": 566,
+      "sha256": "84804cbbe3968ef12cf194eab029e7f783c29748a136ac9aebd5027867f7c4b4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2023-abu-dhabi-grand-prix/",
+      "offset": 6816,
+      "length": 129,
+      "sha256": "64aad1d372b8131912e25f356172065c12884ea06fc834937a240b8985661812"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "9fc136b346a09916": {
    "en": "Leclerc deliberately eased off to give the Red Bull his slipstream and help it away.",

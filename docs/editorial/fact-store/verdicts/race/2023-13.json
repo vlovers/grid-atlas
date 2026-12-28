@@ -117,7 +117,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "AlphaTauri's own statement and report at the time",
+    "evidence": [
+     {
+      "url": "https://racingnews365.com/ricciardo-out-of-dutch-gp-lawson-set-for-f1-debut",
+      "offset": 620,
+      "length": 176,
+      "sha256": "68bff9ec426dce01214ab1f353661ac8f803799f866a9de33b6a1b3fb3a91b8f"
+     },
+     {
+      "url": "https://racingnews365.com/ricciardo-out-of-dutch-gp-lawson-set-for-f1-debut",
+      "offset": 1416,
+      "length": 235,
+      "sha256": "7116a18032e96f54c97f25045921c74df976edbacb295d81298d9f6d7a7c3a3c"
+     },
+     {
+      "url": "https://racingnews365.com/ricciardo-out-of-dutch-gp-lawson-set-for-f1-debut",
+      "offset": 1652,
+      "length": 232,
+      "sha256": "fca5404d14c0edbf4ee2b920e94ea6b1abf584ea2e3ef764558bb3e03d3e42e8"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "99b15252ee05a747": {
    "en": "Rain at the start split the field between those who changed tyres at once and those who waited.",

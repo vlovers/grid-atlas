@@ -110,7 +110,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted in contemporaneous formula1.com report",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/breaking-fernando-alonsos-saudi-arabian-grand-prix-podium-reinstated-after.1QaHGAtZu9W5k6nYsnR1id",
+      "offset": 1115,
+      "length": 263,
+      "sha256": "f367117a58d730b3369036bff2aaf4487f700bb2399f155ca2536ece4166d970"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

@@ -260,7 +260,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time, April 2023",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/2023/04/03/wolff-calls-for-clarity-on-red-flags-after-chaos-in-australia",
+      "offset": 3753,
+      "length": 112,
+      "sha256": "f6b8e73b80e08a951e40bc0fe306bc69b2e8251cb0e077790ee3bdc9d85827f2"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/2023/04/03/wolff-calls-for-clarity-on-red-flags-after-chaos-in-australia",
+      "offset": 4173,
+      "length": 225,
+      "sha256": "97c48091b485ac8125d401917c8b8dd002439689860a3336133342f37ddf0b6c"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "bf810f3db90c061b": {
    "en": "Again a safety car came first and a red flag followed, leaving a standing start and two laps.",
@@ -437,7 +458,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12848272/three-red-flags-at-the-australian-gp-did-the-fia-get-it-right",
+      "offset": 11224,
+      "length": 219,
+      "sha256": "2518dd84403b593219ab6adabe8cd5cfd3d20b6ebb567ec138c61eaea4c3f319"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferraris-appeal-over-carlos-sainzs-australian-grand-prix-penalty-dismissed.5qqHDZRjWqY6TKw24HUK3T",
+      "offset": 279,
+      "length": 473,
+      "sha256": "c19473c3dbf249cfd9435897bf537fda50f2127c4c456dafc5c0eefb361d94ec"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "cfddf3636c071e80": {
    "en": "With the whole field bunched, that dropped him to twelfth and promoted Lance Stroll to fourth, while Nico Hülkenberg, who had climbed to fourth before the flag, was put back to seventh.",
@@ -465,7 +506,34 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "classification after the restart order and penalty",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12848272/three-red-flags-at-the-australian-gp-did-the-fia-get-it-right",
+      "offset": 11618,
+      "length": 202,
+      "sha256": "880bf33502eefad095ec835786203a7a35efc9391a9942e551da2aac7e3721aa"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12848272/three-red-flags-at-the-australian-gp-did-the-fia-get-it-right",
+      "offset": 11821,
+      "length": 300,
+      "sha256": "cbc8c8416c2275cd66f66b0a43b960a17e5fd78ca82edcb06f6ef08052c2ce77"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12848272/three-red-flags-at-the-australian-gp-did-the-fia-get-it-right",
+      "offset": 12122,
+      "length": 192,
+      "sha256": "ae582a2a790df8011a50e058edeb8fb4d62b48ac478885e4266f9e38cb0cd3be"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "63952a500de5e94c": {
    "en": "Sainz called it \"the most unfair penalty I have seen in my life\".",
@@ -480,7 +548,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sainz's own words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12848272/three-red-flags-at-the-australian-gp-did-the-fia-get-it-right",
+      "offset": 13649,
+      "length": 55,
+      "sha256": "99ba73362fd0eed5bf9a236f2f9f1838764a49482447c77126d04c020c71a66e"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "9c47061bf8225f1f": {
    "en": "Ferrari asked for a review, but the stewards found nothing new in the evidence and said that the car's own telemetry supported their decision.",
@@ -513,7 +596,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA stewards' decision quoted at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferraris-appeal-over-carlos-sainzs-australian-grand-prix-penalty-dismissed.5qqHDZRjWqY6TKw24HUK3T",
+      "offset": 1153,
+      "length": 212,
+      "sha256": "5d33c1d34df40529d322ad05381dd6baf54ba4b5f6d019f8e7ba0cdcc4b39db8"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferraris-appeal-over-carlos-sainzs-australian-grand-prix-penalty-dismissed.5qqHDZRjWqY6TKw24HUK3T",
+      "offset": 2687,
+      "length": 315,
+      "sha256": "6ece49f6adb207a368bb0a39499d2722019cde728332de91e6295e657b4d5026"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "8bd9cf5b3d05ffa3": {
    "en": "The team replied that it was disappointed and believed it had given them enough.",
@@ -534,7 +638,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ferrari's own statement",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferraris-appeal-over-carlos-sainzs-australian-grand-prix-penalty-dismissed.5qqHDZRjWqY6TKw24HUK3T",
+      "offset": 3230,
+      "length": 188,
+      "sha256": "623d03f4af1d99874217ea520ec8b2d37a967f6d9c9d58a2a0bbbf50ee33053b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferraris-appeal-over-carlos-sainzs-australian-grand-prix-penalty-dismissed.5qqHDZRjWqY6TKw24HUK3T",
+      "offset": 3419,
+      "length": 253,
+      "sha256": "8b73b5f27b4063b3f23b188c94bb86f7e4aac03e859102334cd519798bf5811a"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "f677ad723f50c7e3": {
    "en": "Haas protested the restored order, its team boss Guenther Steiner apparently aggrieved that Nico Hülkenberg had been moved down, and the FIA dismissed the protest several hours later.",
@@ -555,7 +680,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky Sports report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12848272/three-red-flags-at-the-australian-gp-did-the-fia-get-it-right",
+      "offset": 13072,
+      "length": 235,
+      "sha256": "13ea52a2d1859f822e1b157568e2120cb3943f35f40ac663d2f9c352a038953a"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12848272/three-red-flags-at-the-australian-gp-did-the-fia-get-it-right",
+      "offset": 13308,
+      "length": 134,
+      "sha256": "b6f49f5fd100f2155bb58ef8ca708e7c547b53c3b40480b0053bcb6a8b146f4a"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "6c94d8ecff95e8ba": {
    "en": "The winner was no happier with the afternoon: in his view a safety car and a rolling restart would have avoided the crashes, and the officials had \"created the problems themselves\".",
@@ -576,7 +722,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-66",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Verstappen's own words in a Sky Sports report at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12848272/three-red-flags-at-the-australian-gp-did-the-fia-get-it-right",
+      "offset": 7883,
+      "length": 145,
+      "sha256": "f9478e64b6dcee4cc9ecb92918397b9f8cea63a3681eb8e1fea3631db1406d73"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12848272/three-red-flags-at-the-australian-gp-did-the-fia-get-it-right",
+      "offset": 8029,
+      "length": 86,
+      "sha256": "1937bed8ef1760e3cdb0e6ce9f6b642211c35c5568a70717fb59a6f5b48c3d85"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
   },
   "733bc20df2f1b76b": {
    "en": "Russell thought the red flags unnecessary, Lando Norris suspected a wish to improve the show, and Alonso had complained over the radio about the second one.",
