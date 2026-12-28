@@ -3,7 +3,7 @@ import { CircuitOutlineCredit } from '@/components/circuit-outline-credit';
 
 import { EditorialSelect } from './editorial/select';
 import { useMemo, useState } from 'react';
-import Link from 'next/link';
+import NextLink from 'next/link';
 
 import type { MediaAsset } from './media/registry';
 import { ImageFrame } from './media/image-frame';
@@ -171,7 +171,7 @@ export function CircuitExperience({ layouts, events, locale, initialRaceId, appr
       </div>}
     </div>
     {selectedEvent && <div className={styles.eventContext} data-testid="circuit-selected-event" data-race-id={selectedEvent.race_id} data-layout-id={current?.external_layout_id ?? ''}>
-      <h3><Link href={`/${locale}/races/${selectedEvent.race_id}`}>{selectedEvent.season_year} · {selectedEvent.race_name}</Link></h3>
+      <h3><NextLink prefetch={false} href={`/${locale}/races/${selectedEvent.race_id}`}>{selectedEvent.season_year} · {selectedEvent.race_name}</NextLink></h3>
       <p>{locale === 'uk' ? 'Параметри саме цієї гонки' : 'Measurements for this event'}: {selectedEvent.course_length_km} km · {selectedEvent.turns} {t.turns.toLowerCase()}</p>
       <a href={`?race=${encodeURIComponent(selectedEvent.race_id)}#circuit-layouts`}>{locale === 'uk' ? 'Посилання на запис цієї гонки' : 'Permalink to this event record'} ↗</a>
       {!current && <p>{t.noLayoutForYear}</p>}
@@ -211,7 +211,7 @@ export function CircuitExperience({ layouts, events, locale, initialRaceId, appr
       {matching.length ? <>
         <div className={styles.eventScroll} role="region" tabIndex={0} aria-label={t.measurements}>
           <table className={styles.eventTable}><thead><tr><th scope="col">{t.year}</th><th scope="col">{t.grandPrix}</th><th scope="col">{t.length}</th><th scope="col">{t.turns}</th><th scope="col">{t.laps}</th><th scope="col">{t.distance}</th><th scope="col">{t.source}</th></tr></thead>
-            <tbody>{visible.map(e => <tr key={e.race_id} data-race-id={e.race_id}><th scope="row">{e.season_year}</th><td><Link href={`/${locale}/races/${e.race_id}`}>{e.race_name} ↗</Link></td><td>{e.course_length_km} km</td><td>{e.turns}</td><td>{e.laps}</td><td>{e.distance_km} km</td><td><details className={styles.provenance}><summary>{t.source} · {e.release_tag}</summary>{e.source_locator ? <code>{e.source_locator}</code> : <p>{locale === 'uk' ? 'Точне місце в джерелі не надано.' : 'An exact source locator is not available.'}</p>}{e.content_hash && <code>{e.content_hash}</code>}</details></td></tr>)}</tbody>
+            <tbody>{visible.map(e => <tr key={e.race_id} data-race-id={e.race_id}><th scope="row">{e.season_year}</th><td><NextLink prefetch={false} href={`/${locale}/races/${e.race_id}`}>{e.race_name} ↗</NextLink></td><td>{e.course_length_km} km</td><td>{e.turns}</td><td>{e.laps}</td><td>{e.distance_km} km</td><td><details className={styles.provenance}><summary>{t.source} · {e.release_tag}</summary>{e.source_locator ? <code>{e.source_locator}</code> : <p>{locale === 'uk' ? 'Точне місце в джерелі не надано.' : 'An exact source locator is not available.'}</p>}{e.content_hash && <code>{e.content_hash}</code>}</details></td></tr>)}</tbody>
           </table>
         </div>
         {!showAll && matching.length > visible.length && <button type="button" className={styles.more} onClick={() => setShowAll(true)}>{t.showAll} ({matching.length})</button>}

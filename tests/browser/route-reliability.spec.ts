@@ -43,3 +43,14 @@ for (const [locale, messages] of [['uk', uk], ['en', en]] as const) {
     }
   });
 }
+
+test('scrolling a page full of links asks the server for nothing until a link is pressed', async ({ page }) => {
+  const early: string[] = [];
+  page.on('request', request => { if (request.url().includes('_rsc=')) early.push(request.url()); });
+  for (const path of ['/en/seasons', '/en/seasons/1950', '/en/drivers/1', '/en/stories']) {
+    await page.goto(path);
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+    await page.waitForTimeout(400);
+  }
+  expect(early).toEqual([]);
+});
