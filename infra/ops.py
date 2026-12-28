@@ -118,6 +118,19 @@ class Deployment:
         # Nginx upstream addresses must be resolved again after container recreation.
         self.compose('up','-d','--no-build','--force-recreate','--wait','--wait-timeout','90','proxy')
         self.smoke()
+    def upgrade_archive(self):
+        """Backup first, then one transaction. A failure leaves the old archive serving; success is checked against the source."""
+        if not self.state(): raise ValueError('Bootstrap first')
+        self.tool('backup',service='backup')
+        saved=json.loads(self.compose('run','--rm','--no-deps','--entrypoint','cat','backup','/backups/last-success.json',capture_output=True,text=True).stdout)
+        print('Backup before the archive upgrade: '+saved['file'],flush=True)
+        self.tool('import');self.smoke()
+    def promote(self,database):
+        """Serve a verified grid_restore_* database. The replaced one is renamed, never dropped."""
+        services=('proxy','web','api','backup','monitor')
+        self.compose('stop',*services)
+        try: self.tool('promote',database,service='admin')
+        finally: self.activate()
     def rollback(self):
         state=self.state();previous=state.get('previous')
         if not previous: raise ValueError('No recorded previous release')
@@ -154,8 +167,9 @@ def main():
     parser.add_argument('--env',type=Path)
     commands=parser.add_subparsers(dest='command',required=True)
     init=commands.add_parser('init');init.add_argument('directory',type=Path);init.add_argument('--project',default='grid-atlas-local');init.add_argument('--port',type=int,default=8443)
-    for name in ('validate','build','bootstrap','deploy','rollback','status','backup','keygen'): commands.add_parser(name)
+    for name in ('validate','build','bootstrap','deploy','rollback','status','backup','keygen','upgrade-archive'): commands.add_parser(name)
     restore=commands.add_parser('restore');restore.add_argument('file');restore.add_argument('database')
+    promote=commands.add_parser('promote-restore');promote.add_argument('database')
     deploy=commands.choices['deploy'];deploy.add_argument('--allow-migrations',action='store_true')
     args=parser.parse_args()
     if args.command=='init': return initialize(args)
@@ -201,6 +215,8 @@ def main():
         elif command=='rollback': public_gate(deployment.values);deployment.rollback()
         elif command=='status': deployment.compose('ps');deployment.tool('status')
         elif command=='backup': deployment.tool('backup',service='backup')
+        elif command=='upgrade-archive': public_gate(deployment.values);deployment.upgrade_archive()
+        elif command=='promote-restore': public_gate(deployment.values);deployment.promote(args.database)
         elif command=='restore': deployment.tool('restore',args.file,args.database,service='admin')
 
 

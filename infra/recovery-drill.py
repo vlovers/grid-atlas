@@ -27,9 +27,12 @@ def main():
     # Reapply existing migrations/imports: checksums and row fingerprints must remain identical.
     deployment.tool('import')
     assert fingerprint()==before,'Repeated import changed the archive'
+    # The restored copy takes over; the replaced database stays under another name.
+    deployment.promote(target)
+    assert fingerprint()==before,'Promoted database differs'
     deployment.smoke()
     receipt=dict(local_only=True,container_recreation_persisted=True,encrypted_restore_identical=True,overwrite_refused=True,
-        repeat_import_idempotent=True,backup_sha256=state['sha256'],backup_bytes=state['bytes'],restored_database=target,fingerprints=before)
+        repeat_import_idempotent=True,restored_copy_promoted=True,backup_sha256=state['sha256'],backup_bytes=state['bytes'],restored_database=target,fingerprints=before)
     args.output.parent.mkdir(parents=True,exist_ok=True);args.output.write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt))
 
 

@@ -49,6 +49,7 @@ WORKDIR /app
 COPY packages/database/ ./packages/database/
 COPY packages/data-importer/ ./packages/data-importer/
 COPY scripts/ ./scripts/
+COPY data/technical-research/ ./data/technical-research/
 COPY infra/ ./infra/
 ARG RELEASE_SHA
 LABEL org.opencontainers.image.revision=$RELEASE_SHA

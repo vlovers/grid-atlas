@@ -64,5 +64,23 @@ class ProductionSafety(unittest.TestCase):
         self.assertIn('Disallow: /',rendered)
         self.assertNotIn('@STAGING_',rendered)
 
+    def test_archive_upgrade_takes_a_backup_first_and_never_starts_unbootstrapped(self):
+        path=self.root/'config.env';path.write_text(''.join(k+'='+v+'\n' for k,v in self.values.items()))
+        deployment=ops.Deployment(path);steps=[]
+        deployment.tool=lambda *args,**kwargs: steps.append(args[0])
+        deployment.smoke=lambda: steps.append('smoke')
+        deployment.compose=lambda *args,**kwargs: type('R',(),{'stdout':'{"file":"x.dump.age"}'})()
+        with self.assertRaisesRegex(ValueError,'Bootstrap first'): deployment.upgrade_archive()
+        (self.root/'release-state.json').write_text('{"current":{}}')
+        deployment.upgrade_archive()
+        self.assertEqual(steps,['backup','import','smoke'])
+
+    def test_production_pins_both_releases_and_never_imports_the_newer_one_into_an_empty_database(self):
+        root=Path(__file__).resolve().parents[1]
+        text=(root/'infra/maintenance.py').read_text();importer=(root/'packages/data-importer/import_seasons.py').read_text()
+        for digest in ('0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8','05ed5fda08177dfd69eae523955acbf46c032f5cdf01315388463bcc7f9c681e'):
+            self.assertIn(digest,text);self.assertIn(digest,importer)
+        self.assertLess(text.index("'scripts/import-f1db.sh',str(baseline"),text.index("'scripts/upgrade-f1db.py'"))
+
 
 if __name__=='__main__': unittest.main()

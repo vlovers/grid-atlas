@@ -18,8 +18,12 @@ from urllib.request import Request, urlopen
 os.umask(0o077)
 BACKUPS=Path('/backups')
 ARCHIVE=Path('/archive')
-RELEASE='v2026.17.0'
-ARCHIVE_SHA='0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8'
+# Page addresses carry database numbers. They stay the same only when the baseline is imported once and then upgraded:
+# a direct import of the newer release into an empty database gives 616 drivers other addresses.
+BASELINE='v2026.17.0'
+RELEASE='v2026.23.0'
+ARCHIVE_SHA={BASELINE:'0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8',
+             RELEASE:'05ed5fda08177dfd69eae523955acbf46c032f5cdf01315388463bcc7f9c681e'}
 
 
 def log(event, **fields):
@@ -66,18 +70,49 @@ def grants():
     log('runtime_read_grants_applied')
 
 
-def fetch_archive():
-    ARCHIVE.mkdir(exist_ok=True)
+def fetch_archive(release):
+    folder=ARCHIVE/release;folder.mkdir(parents=True,exist_ok=True)
     for filename in ('checksums_sha256.txt','f1db-json-splitted.zip'):
-        destination=ARCHIVE/filename
+        destination=folder/filename
         if destination.exists(): continue
         partial=destination.with_suffix(destination.suffix+'.partial')
         run(['curl','--fail','--location','--retry','3','--proto','=https','--tlsv1.2',
-             f'https://github.com/f1db/f1db/releases/download/{RELEASE}/{filename}','-o',str(partial)])
+             f'https://github.com/f1db/f1db/releases/download/{release}/{filename}','-o',str(partial)])
         partial.replace(destination)
-    if hashlib.file_digest((ARCHIVE/'f1db-json-splitted.zip').open('rb'),'sha256').hexdigest()!=ARCHIVE_SHA:
+    if hashlib.file_digest((folder/'f1db-json-splitted.zip').open('rb'),'sha256').hexdigest()!=ARCHIVE_SHA[release]:
         raise ValueError('Pinned archive checksum mismatch')
-    log('pinned_archive_verified',release=RELEASE,sha256=ARCHIVE_SHA)
+    log('pinned_archive_verified',release=release,sha256=ARCHIVE_SHA[release])
+    return folder
+
+
+def held_releases():
+    if sql("SELECT to_regclass('public.source_releases') IS NOT NULL")!='t': return []
+    return sql("SELECT r.release_tag FROM source_releases r JOIN data_sources s ON s.id=r.source_id WHERE s.slug='f1db' ORDER BY 1").split()
+
+
+def import_archive():
+    """Bring any database to the pinned release: empty, holding the baseline, or already there. One transaction does the upgrade."""
+    baseline,candidate=fetch_archive(BASELINE),fetch_archive(RELEASE)
+    held=held_releases()
+    if set(held)-{BASELINE,RELEASE}: raise ValueError('Unknown archive release in this database')
+    identities=Path('/tmp/identities-before.json')
+    if RELEASE not in held:
+        run(['bash','scripts/import-f1db.sh',str(baseline/'f1db-json-splitted.zip'),str(baseline/'checksums_sha256.txt')])
+        verify_archive(BASELINE,'--save-ids',str(identities))
+    else:
+        run(['python3','packages/database/scripts/migrate.py'])
+        verify_archive(RELEASE,'--save-ids',str(identities))
+    run(['python3','scripts/upgrade-f1db.py','--baseline',str(baseline/'f1db-json-splitted.zip'),'--archive',str(candidate/'f1db-json-splitted.zip'),
+         '--checksums',str(candidate/'checksums_sha256.txt'),'--report','/tmp/upgrade-report.json','--apply'],stdout=subprocess.DEVNULL)
+    grants()
+    verify_archive(RELEASE,'--ids',str(identities))
+    log('archive_ready',release=RELEASE,previously=held)
+
+
+def verify_archive(release,*args):
+    run(['python3','scripts/verify-archive-release.py','--archive',str(ARCHIVE/release/'f1db-json-splitted.zip'),'--release',release,*args],
+        stdout=subprocess.DEVNULL)
+    log('archive_matches_source',release=release)
 
 
 def backup():
@@ -143,6 +178,18 @@ def restore(filename, database):
         if decrypted.poll() is None: decrypted.kill();decrypted.wait()
 
 
+def promote(database):
+    if not re.fullmatch(r'grid_restore_[a-z0-9_]+',database): raise ValueError('Only a grid_restore_* database can be promoted')
+    for table,least in (('historical_drivers',917),('historical_constructors',187),('historical_circuits',78),('historical_races',1172)):
+        count=int(subprocess.check_output(['psql','-XAt','-v','ON_ERROR_STOP=1','-d',database,'-c',f'SELECT count(*) FROM {table}'],text=True))
+        if count<least: raise ValueError('Restored database is incomplete')
+    kept='grid_replaced_'+datetime.now(timezone.utc).strftime('%Y%m%d%H%M%S')
+    # Both renames in one transaction: there is never a moment without a grid_atlas database.
+    subprocess.run(['psql','-X','-v','ON_ERROR_STOP=1','-d','postgres'],check=True,text=True,stdout=subprocess.DEVNULL,
+        input=f'BEGIN;ALTER DATABASE grid_atlas RENAME TO {kept};ALTER DATABASE {database} RENAME TO grid_atlas;COMMIT;')
+    log('restored_database_promoted',serving=database,replaced_kept_as=kept)
+
+
 def backup_health():
     state=json.loads((BACKUPS/'last-success.json').read_text())
     if time.time()-state['completed_at']>90000: raise ValueError('Backup is stale')
@@ -194,8 +241,7 @@ def main():
     try:
         if command=='migrate': run(['python3','packages/database/scripts/migrate.py']);grants()
         elif command=='import':
-            fetch_archive()
-            run(['bash','scripts/import-f1db.sh','/archive/f1db-json-splitted.zip','/archive/checksums_sha256.txt']);grants()
+            import_archive()
         elif command=='grants': grants()
         elif command=='backup': backup()
         elif command=='backup-loop':
@@ -204,6 +250,7 @@ def main():
                 except Exception: log('backup_failed');time.sleep(300);continue
                 time.sleep(86400)
         elif command=='restore': restore(sys.argv[2],sys.argv[3])
+        elif command=='promote': promote(sys.argv[2])
         elif command=='fingerprint':
             tables=['historical_drivers','historical_constructors','historical_circuits','historical_races','historical_race_results','schema_migrations','source_releases']
             fingerprints={table:json.loads(sql(f"SELECT json_build_object('rows',count(*),'md5',md5(string_agg(row_to_json(t)::text,'' ORDER BY row_to_json(t)::text))) FROM {table} t")) for table in tables}

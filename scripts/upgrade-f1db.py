@@ -141,10 +141,16 @@ def main():
         parts.append(builder(rows, checksum))
     layouts = importlib.import_module('import_circuit_layouts')
     parts.append(layouts.build_sql(*layouts.read_circuit_facts(args.archive, args.checksums)))
+    # Release-scoped snapshots: the candidate's own rows are added, those of the baseline stay as they were.
+    # Research assertions are not repeated: they stay bound to the exact snapshot their evidence was checked against.
+    catalogue = importlib.import_module('import_technical_catalog')
+    parts.append(catalogue.build_sql(*catalogue.read_catalog(args.archive, args.checksums)))
+    sessions = importlib.import_module('import_race_sessions')
+    after = sessions.build_sql(*sessions.read_sessions(args.archive, args.checksums))
     report = {'baseline': 'v2026.17.0', 'candidate': 'v2026.23.0', 'sha256': digest,
               'collections': comparison, 'source_corrections': changed, 'editorial_writes': 0, 'applied': False}
     if args.apply:
-        sql = '\\set ON_ERROR_STOP on\nBEGIN;\nSET LOCAL grid_atlas.f1db_atomic_upgrade = true;\nSELECT pg_advisory_xact_lock(17021951);\n' + '\n'.join(map(transaction_part, parts)) + '\n' + correction_sql + '\nCOMMIT;\n'
+        sql = '\\set ON_ERROR_STOP on\nBEGIN;\nSET LOCAL grid_atlas.f1db_atomic_upgrade = true;\nSELECT pg_advisory_xact_lock(17021951);\n' + '\n'.join(map(transaction_part, parts)) + '\n' + correction_sql + '\n' + transaction_part(after) + '\nCOMMIT;\n'
         subprocess.run(['psql', os.environ['DATABASE_URL'], '-X', '-v', 'ON_ERROR_STOP=1'], input=sql, text=True, check=True)
         report['applied'] = True
     Path(args.report).write_text(json.dumps(report, indent=2) + '\n')
