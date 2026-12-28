@@ -122,7 +122,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "The Race",
+    "evidence": [
+     {
+      "url": "https://www.the-race.com/formula-1/winners-losers-f1-2026-hungarian-grand-prix/",
+      "offset": 9095,
+      "length": 122,
+      "sha256": "a8030978aa20902df81ec877a7bed349490901a2db569ec7a992d8b7dfa17bbe"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/winners-losers-f1-2026-hungarian-grand-prix/",
+      "offset": 9218,
+      "length": 262,
+      "sha256": "6c3b9e16b5703e203e3e9fa59ac4a0fa79e29c5be3a77da7cf80226bf8be5437"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "b3f040a712e5cd27": {
    "en": "Over the radio Piastri was blunter still: he shouted for the Williams to get out of the way and called its driver an idiot.",
@@ -149,7 +170,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com race report with Piastri's own radio words",
+    "evidence": [
+     {
+      "url": "https://formula1.com/en/latest/article/norris-beats-verstappen-and-antonelli-to-victory-in-dramatic-hungarian-gp.5JQmohRAKABD2asRsMWogj",
+      "offset": 9205,
+      "length": 108,
+      "sha256": "2a876eb70e503c8320ed4b80b8dc0a29ecec2412725d38591acc1b29894c7a39"
+     },
+     {
+      "url": "https://formula1.com/en/latest/article/norris-beats-verstappen-and-antonelli-to-victory-in-dramatic-hungarian-gp.5JQmohRAKABD2asRsMWogj",
+      "offset": 9314,
+      "length": 39,
+      "sha256": "fa4049242ab95f1e91a948a15d30c49022502591ee3e09f77e4f6193fb52fc10"
+     },
+     {
+      "url": "https://formula1.com/en/latest/article/norris-beats-verstappen-and-antonelli-to-victory-in-dramatic-hungarian-gp.5JQmohRAKABD2asRsMWogj",
+      "offset": 9366,
+      "length": 88,
+      "sha256": "23dd50a628fce9f15575c88579d5718a77a504bb8aec9b13383ae666a686c873"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "68195ae81d81c843": {
    "en": "Norris used the clear road, stopped on lap 39 and came out ahead.",

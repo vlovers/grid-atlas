@@ -75,7 +75,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/2026/03/29/formula-one-drivers-demand-urgent-action-after-oliver-bearmans-scary-crash-at-japan-gp/",
+      "offset": 1355,
+      "length": 244,
+      "sha256": "36d7ef09054fb79af711c4c79520d50c170fc86e30af3bcd7b164ecc715c1e6f"
+     },
+     {
+      "url": "https://www.the-race.com/formula-1/fia-response-to-contribution-of-closing-speeds-in-bearman-crash",
+      "offset": 323,
+      "length": 427,
+      "sha256": "6d743de8d86325fa67e6a135b981093ddde5a792a3baf1839ca9f941d6dd7533"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/2026/03/29/formula-one-drivers-demand-urgent-action-after-oliver-bearmans-scary-crash-at-japan-gp/",
+      "offset": 1107,
+      "length": 146,
+      "sha256": "b691c61193d26b393d1c1097cb19f3713c9562efd2a3daf5179df88f828f4bb7"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "027848d9522ce997": {
    "en": "The crash also decided the race. Oscar Piastri had snatched the lead at the start, while Antonelli dropped from pole to sixth.",
@@ -151,7 +177,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/2026/03/29/formula-one-drivers-demand-urgent-action-after-oliver-bearmans-scary-crash-at-japan-gp/",
+      "offset": 2548,
+      "length": 251,
+      "sha256": "47b3ad62708eb8d8fbee62f559ef285b05b886425f97290ab3ad0660c2912b69"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "c4c785b9061c5b4c": {
    "en": "\"We've been warning them about this happening,\" said Carlos Sainz. He asked what the same closing speeds would do between the walls of Baku, Singapore or Las Vegas.",
@@ -172,7 +213,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sainz's own words, reported at the time by the Irish Times",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/2026/03/29/formula-one-drivers-demand-urgent-action-after-oliver-bearmans-scary-crash-at-japan-gp/",
+      "offset": 2907,
+      "length": 56,
+      "sha256": "c7d88aa0ff414bbb69d432c1afca65bcbdfbeba1b6bc06c5d2444bd6a4ac9d1d"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/2026/03/29/formula-one-drivers-demand-urgent-action-after-oliver-bearmans-scary-crash-at-japan-gp/",
+      "offset": 3274,
+      "length": 117,
+      "sha256": "8b12a5c80983b0550312e104c236b16d78cad4309bf5d2642be95e12816275df"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "38754c4b737e4908": {
    "en": "Haas principal Ayao Komatsu agreed that his driver had been lucky, and Stella wanted the matter moved to the top of the agenda.",
@@ -193,7 +255,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time, quoting the principals",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/sport/2026/03/29/formula-one-drivers-demand-urgent-action-after-oliver-bearmans-scary-crash-at-japan-gp/",
+      "offset": 2226,
+      "length": 86,
+      "sha256": "f59c4609002225406595ac924c35cf3306ae72df187ba45638cddff76dc80ab1"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/2026/03/29/formula-one-drivers-demand-urgent-action-after-oliver-bearmans-scary-crash-at-japan-gp/",
+      "offset": 3623,
+      "length": 53,
+      "sha256": "d132361bbe10122e5f3ed0e5b0eaadfe26f10077961dbc6ea6d2b16f6780c9c5"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "6571bfa7ed250688": {
    "en": "The FIA said it had meetings planned for April to look at how the new rules were working, with a five-week gap before the next race in Miami.",

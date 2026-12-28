@@ -221,7 +221,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/sports/2026/11/2/kimi-antonelli-becomes-formula-ones-youngest-world-champion-in-mexico-city",
+      "offset": 4351,
+      "length": 33,
+      "sha256": "b7c402c2d0485927ec4a3f0b1fc63604a22ab4d13c0b8312f41f22e571599514"
+     },
+     {
+      "url": "https://www.aljazeera.com/sports/2026/11/2/kimi-antonelli-becomes-formula-ones-youngest-world-champion-in-mexico-city",
+      "offset": 4385,
+      "length": 29,
+      "sha256": "28e5305fc34200e9088395c014ab9df041a44b3fcd26ee7b10caaeac49180376"
+     },
+     {
+      "url": "https://www.aljazeera.com/sports/2026/11/2/kimi-antonelli-becomes-formula-ones-youngest-world-champion-in-mexico-city",
+      "offset": 4415,
+      "length": 205,
+      "sha256": "c1aa006287fff71815eec0953188c15d6e829702a1413c63b39b25ffee57534c"
+     },
+     {
+      "url": "https://roundtable.io/sports/f1/news/2026-f1-mexican-gp-the-race-in-five-acts",
+      "offset": 973,
+      "length": 137,
+      "sha256": "89fee2f3424e010d8c98bc993fa55e35553e5b743bf2c3b9535bf4dd15ce557c"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "a5d8854003a3cb2a": {
    "en": "After the race he went further, saying it was not Leclerc's age but a mentality that says: \"Either I win or none of us do.\"",
@@ -260,7 +292,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words, reported at the time by Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-lack-of-respect-ferraris-authority-problem-is-getting-out-of-hand/",
+      "offset": 6199,
+      "length": 130,
+      "sha256": "04b2238bbf22c5ad9ec60b652bfdfb6d6030b3cc795e84f2cf54c5bb825dbe33"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-lack-of-respect-ferraris-authority-problem-is-getting-out-of-hand/",
+      "offset": 3152,
+      "length": 61,
+      "sha256": "7c410d61cceffcaaa93e6c4063fa8f680e0023630e5dcf93a26d1521173ba495"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-lack-of-respect-ferraris-authority-problem-is-getting-out-of-hand/",
+      "offset": 6392,
+      "length": 31,
+      "sha256": "6453a722e9a96721c730d03e6c33fff0e0b88cbed7a5b2468e410f0e6cc06a71"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-lack-of-respect-ferraris-authority-problem-is-getting-out-of-hand/",
+      "offset": 6447,
+      "length": 57,
+      "sha256": "5371a498f01ae0eb2d27a8cbda4de257983610f49876096a628e75140a6ee71b"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "e5e6b389ba52ddef": {
    "en": "According to Hamilton, it had been talked over before the race: a driver leaving the road at the first corner was to hand the position back.",
@@ -281,7 +346,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words, reported at the time by Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-lack-of-respect-ferraris-authority-problem-is-getting-out-of-hand/",
+      "offset": 1388,
+      "length": 111,
+      "sha256": "97687f92679799d8c0b7631244f22f531715f091af6a1384cf68925f31c0269f"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-lack-of-respect-ferraris-authority-problem-is-getting-out-of-hand/",
+      "offset": 1622,
+      "length": 114,
+      "sha256": "cdf10241f3b111f8e05480b74991e7b84c2ad9fe05de54df27d3ea0add29cec7"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "08c5a14f48334ac3": {
    "en": "Leclerc accepted that the penalty was deserved \"in a way\", but held that the case was less clear-cut, and that with Verstappen already past Hamilton, keeping second was worth the risk.",
@@ -302,7 +388,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Leclerc's own words, reported at the time by Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-lack-of-respect-ferraris-authority-problem-is-getting-out-of-hand/",
+      "offset": 2309,
+      "length": 132,
+      "sha256": "e8063bf63ae3578891e4bfad4303300c9ae32c433ed24e30610cf3720c0406d9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-lack-of-respect-ferraris-authority-problem-is-getting-out-of-hand/",
+      "offset": 2556,
+      "length": 103,
+      "sha256": "186b2591605b5967dd979ac85d318789ef9d14bf748a658746ea2dba85cd2c05"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "cb63ffbe2f9b460d": {
    "en": "Leclerc said he would talk to Hamilton, while Motor Sport argued that Ferrari had let a possible one-two slip and had a problem of authority.",
@@ -329,7 +436,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-lack-of-respect-ferraris-authority-problem-is-getting-out-of-hand/",
+      "offset": 0,
+      "length": 95,
+      "sha256": "24eb67f3e31eb04110763c4c74714da69423fd3250c385ed7fdd184a2b978746"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-lack-of-respect-ferraris-authority-problem-is-getting-out-of-hand/",
+      "offset": 96,
+      "length": 106,
+      "sha256": "306b38ff0f1424a4602c016b311e22d18aa68c90049f9fc4a1543472a9675ff9"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/a-lack-of-respect-ferraris-authority-problem-is-getting-out-of-hand/",
+      "offset": 8739,
+      "length": 55,
+      "sha256": "9fe907989bb3ece15f5253d557cbc2bb392ffac85ea16297e6972fa940423fb6"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "3fd88f57aef773bc": {
    "en": "Antonelli stayed clear of it all. Mercedes left him out, hoping for a Safety Car, and it came a lap after he had finally stopped.",
@@ -376,7 +510,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/mexico-city-lowdown-all-the-key-moments-as-antonelli-secures-maiden-title-and-verstappen-denies-ferrari-victory.3mPqECWFPlJsdg4jUOZUXz",
+      "offset": 1659,
+      "length": 283,
+      "sha256": "7c334bd11e76e1007ce51de8ff2b00a6ef7ad9f10b2c04adf5c44a2819b435e6"
+     },
+     {
+      "url": "https://www.aljazeera.com/sports/2026/11/2/kimi-antonelli-becomes-formula-ones-youngest-world-champion-in-mexico-city",
+      "offset": 3210,
+      "length": 238,
+      "sha256": "69a8d447dcf80813c9d3f5cfb714cd1d0d8c40efb0290befbc4cea638f06c295"
+     },
+     {
+      "url": "https://www.aljazeera.com/sports/2026/11/2/kimi-antonelli-becomes-formula-ones-youngest-world-champion-in-mexico-city",
+      "offset": 1026,
+      "length": 261,
+      "sha256": "bd11770fd9b10802a2e6eaee33eb6c876943f9176f13cad4444be2977a2026f6"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "0e9fc50d761c4c29": {
    "en": "Bottas walked to the ambulance giving a thumbs-up and was later released from the medical centre.",
@@ -397,7 +557,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Al Jazeera (Reuters) report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.aljazeera.com/sports/2026/11/2/kimi-antonelli-becomes-formula-ones-youngest-world-champion-in-mexico-city",
+      "offset": 3449,
+      "length": 146,
+      "sha256": "b117c668522ee21e2f0a8e8a3ae4cd7d9083ad6b40196e90398ee6304e120e14"
+     },
+     {
+      "url": "https://www.aljazeera.com/sports/2026/11/2/kimi-antonelli-becomes-formula-ones-youngest-world-champion-in-mexico-city",
+      "offset": 3596,
+      "length": 47,
+      "sha256": "497d678e6928edb57a9996a28844eca928a2a5dc875aba773d20231164115623"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "25edda76a2556d67": {
    "en": "That meant a second standing start, again from fourth. Antonelli got away cleanly and then passed Leclerc into Turn 1 on lap 48 for third.",
@@ -513,7 +694,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/mexico-city-lowdown-all-the-key-moments-as-antonelli-secures-maiden-title-and-verstappen-denies-ferrari-victory.3mPqECWFPlJsdg4jUOZUXz",
+      "offset": 5295,
+      "length": 160,
+      "sha256": "a8d0517750149b82b2a6c8f04a710e2b0e5ea7955285e45dc7a0035fc6b6562a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/mexico-city-lowdown-all-the-key-moments-as-antonelli-secures-maiden-title-and-verstappen-denies-ferrari-victory.3mPqECWFPlJsdg4jUOZUXz",
+      "offset": 5456,
+      "length": 265,
+      "sha256": "cf7e3d0d95858002ea63d5d9ab1b431a4f66076ab7e289b8f42df43f4328075a"
+     },
+     {
+      "url": "https://www.aljazeera.com/sports/2026/11/2/kimi-antonelli-becomes-formula-ones-youngest-world-champion-in-mexico-city",
+      "offset": 4705,
+      "length": 104,
+      "sha256": "eb4ea2d7683e5efd327d1f8c9b640f82aa0fd825dfc7883888644f8040ec5a97"
+     },
+     {
+      "url": "https://www.silverstone.co.uk/news/f1-2026-mexico-city-grand-prix-results-victory-verstappen-antonelli-becomes-youngest-ever",
+      "offset": 4246,
+      "length": 444,
+      "sha256": "03919d85181e7fbb966a83368657d315c2f8edceed5e19ee8aaaf445ce8948f8"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "b98e299d508d8dfe": {
    "en": "\"I believe he was racing for the victory here,\" said Toto Wolff, who said the team had let him down.",

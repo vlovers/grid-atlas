@@ -47,7 +47,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/formula-1-and-fia-confirm-malaysia-will-join-2026-calendar-as-host-venue-for-bahrain-grand-prix.6lL7vjFEM2VVynRHvg1TCf",
+      "offset": 767,
+      "length": 192,
+      "sha256": "2d2efd365f3cc771d58f7269ab2a2b5c5bd607a95b92f962370102481549a8bf"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2026-bahrain-grand-prix/",
+      "offset": 2505,
+      "length": 149,
+      "sha256": "0f328efe45efe1c773ec05767ab803623801b00068f1b8a5b96a002d37394956"
+     },
+     {
+      "url": "https://www.thenationalnews.com/sport/f1/2026/10/04/max-verstappen-wins-rain-delayed-bahrain-gp-as-kimi-antonelli-takes-firm-grip-on-title-race/",
+      "offset": 4723,
+      "length": 440,
+      "sha256": "355195c961ee5f5f49406a0ff3ffdc695c0a7a6074ce8eb94f58e790af92f3ed"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2026-bahrain-grand-prix/",
+      "offset": 2655,
+      "length": 160,
+      "sha256": "2c90a3f16b12c41b5e83c8c4ed1d2edaf7bdf5faf9f96f336c9d5b6d97e110b5"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "4982ac3230385a1a": {
    "en": "That way a Grand Prix that would otherwise have vanished was saved.",

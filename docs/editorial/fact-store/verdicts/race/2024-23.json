@@ -428,8 +428,8 @@
     "checked_on": "2026-12-28"
    }
   },
-  "8fab1fe0cafe5058": {
-   "en": "Five laps after that Norris was given a 10-second stop-and-go, a penalty served standing in the pit box with no work on the car.",
+  "acd8b1176417cded": {
+   "en": "Five laps after the restart Norris was given a 10-second stop-and-go, a penalty served standing in the pit box with no work on the car.",
    "verdict": "supported",
    "evidence": [
     {
@@ -458,34 +458,8 @@
     }
    ],
    "note": "human_review",
-   "checker": "race-confirm-26",
-   "checked_on": "2026-12-28",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "two_independent",
-    "evidence": [
-     {
-      "url": "https://www.formulaonehistory.com/2024-qatar-grand-prix/",
-      "offset": 22425,
-      "length": 121,
-      "sha256": "c5969ce10b08c4431aab7d94755bc6651e8f244cf6d95102ec56c9fffe4c31bd"
-     },
-     {
-      "url": "https://www.irishtimes.com/sport/2024/12/01/max-verstappen-wins-qatar-grand-prix-after-lando-norris-penalty-and-puncture-chaos",
-      "offset": 4270,
-      "length": 205,
-      "sha256": "ede52b4a390b6e233a6e0505a70426bb703a8815d3ce801e0e2d0d4104e5c401"
-     },
-     {
-      "url": "https://www.planetf1.com/news/qatar-grand-prix-2024-report",
-      "offset": 5294,
-      "length": 389,
-      "sha256": "428b560ea629a417f086a7b96f56363b6da98737c30a2306237340d063758427"
-     }
-    ],
-    "checker": "race-sensitive-59",
-    "checked_on": "2026-12-28"
-   }
+   "checker": "race-sensitive-60",
+   "checked_on": "2026-12-28"
   }
  }
 }

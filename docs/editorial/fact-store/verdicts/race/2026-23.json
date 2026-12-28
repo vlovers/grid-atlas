@@ -62,7 +62,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Reuters report written at the time with Verstappen's own words",
+    "evidence": [
+     {
+      "url": "https://www.businessday.co.za/sport/f-one/2026-12-06-verstappen-wins-emotional-abu-dhabi-finale-for-grieving-family/",
+      "offset": 447,
+      "length": 146,
+      "sha256": "a19e97f85cb787166453184f3917534bf9f15adf004787233e7d10089bc9878e"
+     },
+     {
+      "url": "https://www.businessday.co.za/sport/f-one/2026-12-06-verstappen-wins-emotional-abu-dhabi-finale-for-grieving-family/",
+      "offset": 1254,
+      "length": 255,
+      "sha256": "29e8941dc07f437cbd1db2cb3359cec0d97eef48ddf32d66451687c046919b8e"
+     },
+     {
+      "url": "https://www.businessday.co.za/sport/f-one/2026-12-06-verstappen-wins-emotional-abu-dhabi-finale-for-grieving-family/",
+      "offset": 1678,
+      "length": 91,
+      "sha256": "f4e5ff0cdae4d0c0e671c2eb50ef4971a8350e1573ca2ccfaf6d5cd70be3aa36"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "0b9a139dfa9abb2b": {
    "en": "The same Sunday was also his last race with Gianpiero Lambiase, his long-time race engineer, who was leaving for McLaren.",
@@ -258,7 +285,27 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+      "offset": 11651,
+      "length": 309,
+      "sha256": "b1a32b47176ca0628b83c93979c26eea8af1c7e1802556f9668226c561c05aca"
+     },
+     {
+      "url": "https://www.silverstone.co.uk/news/f1-2026-abu-dhabi-grand-prix-results-verstappen-takes-emotional-win-season-finale",
+      "offset": 4209,
+      "length": 115,
+      "sha256": "2d084eb3bb67d8d4485df7f571f372ce03c56bf0738dc629bbaf658d3fe02d62"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "706ef345b74754a8": {
    "en": "He dropped to fifth, and McLaren lost third place in the constructors' standings to Red Bull by a single point.",
@@ -274,7 +321,33 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+      "offset": 11651,
+      "length": 309,
+      "sha256": "b1a32b47176ca0628b83c93979c26eea8af1c7e1802556f9668226c561c05aca"
+     },
+     {
+      "url": "https://www.silverstone.co.uk/news/f1-2026-abu-dhabi-grand-prix-results-verstappen-takes-emotional-win-season-finale",
+      "offset": 361,
+      "length": 435,
+      "sha256": "3aaa6e8a00fa1dc49a5a2de06352ed16ebc50b9f50d314aedf48c9916ec1652f"
+     },
+     {
+      "url": "https://www.businessday.co.za/sport/f-one/2026-12-06-verstappen-wins-emotional-abu-dhabi-finale-for-grieving-family/",
+      "offset": 2394,
+      "length": 355,
+      "sha256": "d1ae9a5a85fc55c43ab897d02ecb3d0529413f726290b0e10dfad30586b64605"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

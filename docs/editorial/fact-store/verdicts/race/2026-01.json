@@ -248,7 +248,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/explained-the-engine-compression-row-that-risks-overshadowing-f1s-new-era",
+      "offset": 253,
+      "length": 227,
+      "sha256": "7394c1812cfc3dc75a88216584871e981b41eaa860c650da3a24b5251218b17e"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/explained-the-engine-compression-row-that-risks-overshadowing-f1s-new-era",
+      "offset": 841,
+      "length": 178,
+      "sha256": "caa8d40c2ff29d21cc1f71602308eaefd45398a2e108477232e5f78a98f93741"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/explained-the-engine-compression-row-that-risks-overshadowing-f1s-new-era",
+      "offset": 2999,
+      "length": 234,
+      "sha256": "301156221c1765631fc29fb6e33d9e1c409221edb31aea86fdfc154ec5428ae5"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/explained-the-engine-compression-row-that-risks-overshadowing-f1s-new-era",
+      "offset": 11558,
+      "length": 186,
+      "sha256": "e0819aa38db15363004de2fe7180a021b2f9ffc421f6c229828cb565bac82e09"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "d09261edc80c8ac7": {
    "en": "Mercedes' Toto Wolff answered that rivals were sending secret letters and inventing tests that did not exist; the FIA had confirmed that the engine complied with the rules as written.",
@@ -275,7 +308,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Wolff's own words; the FIA confirmation as reported at the time by Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/explained-the-engine-compression-row-that-risks-overshadowing-f1s-new-era",
+      "offset": 8183,
+      "length": 138,
+      "sha256": "a11cd24d1ceb6e48dd6ef3f819510ee61b6365c341c0162c8354d1717093e5ff"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/explained-the-engine-compression-row-that-risks-overshadowing-f1s-new-era",
+      "offset": 4339,
+      "length": 153,
+      "sha256": "095d3b0c99a8ada1de29c5befd35e20a51c7a5e339000e54bc3eaa256ccf3570"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "4464bdcbbe743fb8": {
    "en": "Then the strategists took over. Isack Hadjar's Red Bull stopped, officials called a Virtual Safety Car, which makes everyone slow down, and both Mercedes drivers dived into the pits on lap 12.",

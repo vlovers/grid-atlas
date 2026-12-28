@@ -56,7 +56,28 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-69",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "crash without injury; F1DB noted: accident on lap 0",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2026-dutch-grand-prix/",
+      "offset": 22047,
+      "length": 171,
+      "sha256": "e82d76ae068c259f87d1712ba4f53a2a25ee39939387070bcdb91b15367dc3d2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2026-dutch-grand-prix/",
+      "offset": 22219,
+      "length": 180,
+      "sha256": "ce675e90959f2f42f748c866143269294c422fcc5f151e757c3fdc2ef6cd9015"
+     }
+    ],
+    "checker": "race-sensitive-60",
+    "checked_on": "2026-12-28"
+   }
   },
   "cb3660d9a5f20c59": {
    "en": "Lando Norris started from pole, lost the lead to Kimi Antonelli at the restart, took it back and won.",
