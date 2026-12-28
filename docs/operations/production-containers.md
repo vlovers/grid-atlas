@@ -103,9 +103,13 @@ persistent environment. The private initialization directory contains generated
 credentials and the recovery identity: preserve it outside Git. Never publish it as
 a CI artifact. CI uploads only sanitized verification receipts.
 
-Bootstrap applies all existing migrations and imports **v2026.17.0** using the
-existing import script in dependency order. Both the published checksum list and a
-hard-coded archive SHA-256 are checked. Repeat imports are checksum/idempotency
+Bootstrap applies all existing migrations and brings the archive to **v2026.23.0**:
+the v2026.17.0 baseline is imported once, then `scripts/upgrade-f1db.py` applies the
+newer release in one transaction. Never import v2026.23.0 into an empty database: page
+addresses contain database ids, and a direct import gives 616 drivers other addresses.
+For each release both the published checksum list and a hard-coded archive SHA-256 are
+checked, and `scripts/verify-archive-release.py` compares results, standings and career
+totals with the official file. Repeat imports are checksum/idempotency
 checked. Imports run only as the owner, not the runtime user. Archive/data volume
 paths are independent of release images. Text dossiers remain versioned in the
 standalone web image, with source references and uncertainties unchanged.
@@ -230,6 +234,22 @@ identical schema fingerprint. A schema-changing failure stops for recovery; it d
 not run down migrations, destroy data or falsely claim rollback. PostgreSQL major
 upgrades require a separate dump/restore/compatibility operation.
 
+## Archive upgrade
+
+```sh
+python3 infra/ops.py --env /srv/grid-atlas/production/config.env upgrade-archive
+```
+
+It takes an encrypted backup and prints its name, imports the pinned releases, checks
+the result against the official archive, checks that page addresses are unchanged and
+runs the HTTPS smoke test. The site keeps serving meanwhile. The web cache holds API
+answers for up to 60 seconds, so old figures may remain that long after the commit.
+
+- Failure before the commit: the release transaction rolls back and the previous
+  release keeps serving. Migrations and the repeated baseline import commit separately.
+- Failure in the check **after** the commit: the new data is already being served.
+  Restore the printed backup and promote it, as described below.
+
 ## Backup, recovery and monitoring
 
 Backups run on startup and every 24 hours. `pg_dump -Fc --no-owner` streams
@@ -255,10 +275,15 @@ Before restoring a remote backup, copy the encrypted file **and its SHA sidecar*
 into the private backup volume using the maintenance profile. Restore targets must
 be new `grid_restore_*` databases; checksum, decryption and pg_restore errors fail
 closed. Compare logical fingerprints, counts and source releases. Promotion of a
-restored database is deliberately an explicit incident operation: stop API/web,
-preserve the damaged database under a dated quarantine name, rename the verified
-recovery database to `grid_atlas` as admin, recheck grants/readiness, then restart
-API/web/proxy. Never overwrite or drop the only original copy. Aim for **RPO ≤24h**;
+restored database is deliberately an explicit incident operation:
+
+```sh
+python3 infra/ops.py --env /srv/grid-atlas/production/config.env promote-restore grid_restore_YYYYMMDD
+```
+
+It stops the services, checks that the copy is complete, swaps both names in one
+transaction and starts the services again. The replaced database is kept as
+`grid_replaced_<time>`; nothing is dropped. Aim for **RPO ≤24h**;
 RTO depends on off-host fetch/host replacement and must be timed on the selected host.
 Local restore measurements are evidence of functionality, not a production RTO SLA.
 
