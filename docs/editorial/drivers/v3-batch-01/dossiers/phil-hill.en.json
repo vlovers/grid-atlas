@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "driver_id": "phil-hill",
+  "locale": "en",
+  "title": "Phil Hill — America's first world champion",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "hill-f1-hall",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/Phil_Hill.html",
+      "title": "Hall of Fame — Phil Hill (1961)",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "hill-imshof",
+      "source_url": "https://www.motorsportshalloffame.com/inductees/phil-hill/",
+      "title": "Phil Hill — Class of 1991",
+      "publisher": "International Motorsports Hall of Fame",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "imshof"
+    },
+    {
+      "source_id": "hill-motorsportcom",
+      "source_url": "https://au.motorsport.com/f1/news/phil-hill-americas-first-formula-1-world-champion/4782985/",
+      "title": "Phil Hill – America's first F1 champion and Le Mans legend",
+      "publisher": "Motorsport.com",
+      "author": "David Malsher-Lopez",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportcom"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "phil-hill-v3-birth-early",
+      "topic": "early_career",
+      "statement": "Phil Hill was born in Miami on 20 April 1927. Formula 1's Hall of Fame profile and the International Motorsports Hall of Fame both say his love of cars began when an aunt gave him a Model T Ford. He studied business administration at the University of Southern California, left without finishing, and worked around garages and racing midgets.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1927-04-20, placeOfBirth=Miami; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Early life and Early racing paragraphs: Model T from aunt, USC business studies, mechanic's helper",
+          "supports": true
+        },
+        {
+          "source_id": "hill-imshof",
+          "locator": "Biography opening: Model T, USC business administration, Offenhauser midgets",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-sportscars",
+      "topic": "early_career",
+      "statement": "Hill built his reputation in sports cars before Formula 1. Formula 1's profile says he began racing an MG-TC in 1947 and became America's best sports car racer by the mid-1950s; the Hall of Fame record adds that he won the first road race at Pebble Beach in 1950 and that a victory at Nassau Speed Week in 1955 led to a factory sports car drive the following year.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Early racing paragraph: MG-TC from 1947, best American sports car racer by mid-1950s",
+          "supports": true
+        },
+        {
+          "source_id": "hill-imshof",
+          "locator": "Racing paragraph: Pebble Beach 1950, Nassau Speed Week 1955 and factory ride",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "Sportscar success and push for F1 section: sports car wins at Sebring, Buenos Aires, Road America and Monterey",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-le-mans",
+      "topic": "key_events",
+      "statement": "Hill won the 24 Hours of Le Mans with Belgian driver Olivier Gendebien. Formula 1's profile and Motorsport.com both count three victories, the latter placing the 1961 win together and a third success in 1962, and the Hall of Fame record calls him the first American to win the race.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Le Mans and Formula 1 entry paragraph: three Le Mans wins with Gendebien",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1961 sportscars and Le Mans; 1962 and leaving Ferrari sections: wins with Gendebien, third in 1962",
+          "supports": true
+        },
+        {
+          "source_id": "hill-imshof",
+          "locator": "Le Mans paragraph: won with Gendebien, first American winner",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-f1-entry",
+      "topic": "teams_seasons",
+      "statement": "Hill's Formula 1 career began in 1958. Motorsport.com says he first drove Jo Bonnier's Maserati at the French Grand Prix, finishing seventh, and F1DB shows three further 1958 starts for Ferrari. Formula 1's profile says Enzo Ferrari had doubted his suitability for single-seaters, but that the deaths of Luigi Musso and Peter Collins brought his promotion to the Ferrari Formula 1 team, where he helped Mike Hawthorn win the title.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1958 round 6 constructorId=maserati position 7; 1958 constructorId=ferrari, 3 races; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Le Mans and Formula 1 entry paragraph: Ferrari's doubts, Musso and Collins, 1958 promotion",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1958 debut section: Bonnier's Maserati at the French GP, seventh",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-monza-1960",
+      "topic": "key_events",
+      "statement": "Hill won his first Grand Prix at Monza in 1960, driving a Ferrari from pole position. Motorsport.com describes it as the last Grand Prix victory for a front-engined Ferrari and notes that many leading teams were absent because of a boycott. He had finished fourth in the 1959 standings without a win.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1960 round 9 positionNumber=1 polePosition=true constructorId=ferrari; seasons-driver-standings 1959 position 4; no wins 1958-1959; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Le Mans and Formula 1 entry paragraph: first win at 1960 Italian Grand Prix",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1959 season and 1960 season sections: no win in 1959; Monza last front-engined Ferrari win, boycott",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-1961-title",
+      "topic": "championships",
+      "statement": "Hill won the 1961 world championship with Ferrari, scoring 34 points to 33 for team-mate Wolfgang von Trips, and winning in Belgium and Italy. The season was dominated by Ferrari's rear-engined 156, nicknamed Sharknose, under the new 1.5-litre formula. He was the first American to become Formula 1 world champion.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1961 (hill 1st 34 championshipWon, von-trips 2nd 33); races-race-results 1961 positionNumber=1 rounds 3 and 7 constructorId=ferrari; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Introduction and 1961 title paragraphs: first American champion, Sharknose, one-point margin",
+          "supports": true
+        },
+        {
+          "source_id": "hill-imshof",
+          "locator": "Formula 1 title paragraph: won by a single point, 34-33",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1961 title section: Sharknose, close fight with von Trips",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-von-trips",
+      "topic": "key_events",
+      "statement": "The title fight with Ferrari team-mate von Trips ended at Monza, where von Trips died in a crash that also killed 14 spectators. Hill won the race and the championship; Formula 1's profile says he was a pallbearer at von Trips's funeral and found the experience profoundly mournful.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1961 round 7 (Italy) positionNumber=1; seasons-driver-standings 1961; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "1961 title paragraph: von Trips's fatal Monza crash, 14 spectators, pallbearer",
+          "supports": true
+        },
+        {
+          "source_id": "hill-imshof",
+          "locator": "Formula 1 title paragraph: von Trips died in crash at Monza, Hill won race and title",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1961 title section: Monza crash involving Clark's Lotus, 14 spectators, Hill's win",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-after-ferrari",
+      "topic": "teams_seasons",
+      "statement": "Ferrari was uncompetitive in 1962 and Hill won no Grand Prix that year, finishing sixth. After Ferrari he drove for ATS in 1963 and Cooper in 1964, seasons Formula 1's profile and Motorsport.com both call disappointing, and Formula 1's profile says he retired from single-seaters in 1964.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1962 (6th, 14 points), 1964 (19th, 1 point); races-race-results constructorId=ats 1963 (5 races), constructorId=cooper 1964 (9 races); exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Later career paragraph: another Ferrari season, then ATS and Cooper, retired from single-seaters 1964",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1962 and leaving Ferrari; post-Ferrari career sections: uncompetitive Ferrari, ATS and Cooper disappointing",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-style",
+      "topic": "driving_style",
+      "statement": "Formula 1's profile describes Hill as careful and easy on his cars, courageous despite his fears, and especially strong on demanding circuits such as Spa and the Nürburgring and in wet conditions. Motorsport.com likewise calls him a cautious, mechanically sympathetic driver who left a safety margin, in the manner of Juan Manuel Fangio, and who showed his full speed only when needed.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Driving style paragraph: careful, easy on cars, courage, Spa, Nurburgring, wet conditions",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "Driving style section: cautious, mechanically sympathetic, safety margin, Fangio approach",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-retirement-later",
+      "topic": "significance",
+      "statement": "Hill carried on in sports car racing after leaving Formula 1; the Hall of Fame record lists Nürburgring 1000 km and BOAC 500 wins and says he retired at 39, though Motorsport.com places the Nürburgring win in 1966 and his retirement at 40. Formula 1's profile says he built a successful car restoration business in California, and Motorsport.com notes that he wrote for Road & Track.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hill-imshof",
+          "locator": "Later years paragraph: Nurburgring 1000 and BOAC 500 wins, retired at 39",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "Post-Ferrari career and later life sections: 1966 Nurburgring win, retired at 40, Road & Track",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Later career paragraph: sports cars and California restoration business",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-death",
+      "topic": "death",
+      "statement": "Hill died on 28 August 2008, aged 81, after a long illness. Formula 1's profile and Motorsport.com both attribute his death to Parkinson's disease. Motorsport.com adds that he is remembered as a smart, safe and complete driver by contemporaries such as Stirling Moss and Tony Brooks.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfDeath=2008-08-28; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Reflection and death paragraph: died 2008 aged 81, Parkinson's disease",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "Later life and legacy section: died 28 August 2008, Parkinson's, tributes from Brooks and Moss",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Hill 48 starts from 52 entries, 3 wins, 6 pole positions, 6 fastest laps and 16 podiums, with one world championship. His three victories came at Monza in 1960, in Belgium in 1961 and at Monza in 1961.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=48, totalRaceEntries=52, totalRaceWins=3, totalPolePositions=6, totalFastestLaps=6, totalPodiums=16, totalChampionshipWins=1; races-race-results positionNumber=1; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Introduction: first American Formula 1 World Champion",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "From Miami to American sports cars",
+      "claim_ids": [
+        "phil-hill-v3-birth-early",
+        "phil-hill-v3-sportscars"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Le Mans and the call to Formula 1",
+      "claim_ids": [
+        "phil-hill-v3-le-mans",
+        "phil-hill-v3-f1-entry"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "The first win",
+      "claim_ids": [
+        "phil-hill-v3-monza-1960"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "1961: the title",
+      "claim_ids": [
+        "phil-hill-v3-1961-title"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "A team-mate rivalry ends at Monza",
+      "claim_ids": [
+        "phil-hill-v3-von-trips"
+      ]
+    },
+    {
+      "section_id": "after",
+      "title": "After Ferrari",
+      "claim_ids": [
+        "phil-hill-v3-after-ferrari"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Driving style",
+      "claim_ids": [
+        "phil-hill-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Later life and legacy",
+      "claim_ids": [
+        "phil-hill-v3-retirement-later",
+        "phil-hill-v3-death",
+        "phil-hill-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Sources conflict on when Hill joined Ferrari's sports car team (1955 versus 1956), on why he left Ferrari after 1962, and on his retirement year and age; the text reports the conflicting details attributed or omits them.",
+    "F1DB lists 1966 entries for Lotus, McLaren and Eagle and a 1962 Porsche entry; no source read explains them, so they are not discussed.",
+    "The Ferrari corporate magazine pages could not be retrieved and are not cited. Hill's marriage and personal interests are single-source and omitted.",
+    "Related entities for the reader to link: drivers Wolfgang von Trips, Mike Hawthorn and Olivier Gendebien; teams Ferrari, ATS and Cooper; 1961 season and 1961 Italian Grand Prix."
+  ],
+  "media": []
+}

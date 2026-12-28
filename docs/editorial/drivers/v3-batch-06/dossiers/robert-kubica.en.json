@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "driver_id": "robert-kubica",
+  "locale": "en",
+  "title": "Robert Kubica — Poland's first Grand Prix winner",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "kubica-motorsport",
+      "source_url": "https://motorsportmagazine.com/database/drivers/robert-kubica",
+      "title": "Robert Kubica — Motor Sport database profile",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    },
+    {
+      "source_id": "kubica-f1-canada",
+      "source_url": "https://www.formula1.com/en/latest/article/canada-08-how-bmw-sauber-sacrificed-heidfeld-for-kubicas-breakthrough-win.6IYrIHUioMzSYqeNf8Un6G",
+      "title": "Canada '08: How BMW-Sauber sacrificed Heidfeld for Kubica's breakthrough win",
+      "publisher": "Formula 1",
+      "author": "Mark Hughes",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "kubica-f1-words",
+      "source_url": "https://www.formula1.com/en/latest/article/in-his-own-words-kubica-on-his-08-canadian-gp-win.3Bs5Ap5XuM8sCWiimqGCuM",
+      "title": "In his own words: Kubica on his '08 Canadian GP win",
+      "publisher": "Formula 1",
+      "author": "Lawrence Barretto",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "robert-kubica-v3-birth-early",
+      "topic": "birth",
+      "statement": "Robert Kubica was born on 7 December 1984 in Kraków. Motor Sport says he started karting in Poland and across Europe, moved into cars in 2001, was runner-up in the 2002 Italian Formula Renault Championship and won the 2005 Formula Renault 3.5 title, which led to a BMW Sauber reserve role for 2006.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1984-12-07, placeOfBirth=Kraków; exact driverId/id=robert-kubica; see assertions/robert-kubica.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kubica-motorsport",
+          "locator": "Early racing career and Formula 1 with BMW Sauber paragraphs: karting, 2001 cars, 2002 runner-up, 2005 FR3.5 title, reserve role",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "robert-kubica-v3-debut-2006",
+      "topic": "teams_seasons",
+      "statement": "Kubica made his Grand Prix debut at the 2006 Hungarian Grand Prix with BMW Sauber and finished third at Monza in only his third race, according to Motor Sport; F1DB confirms six starts that year. He was sixth in the 2007 standings with 39 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: bmw-sauber 2006 (6 races, first round 13 hungary), round 15 positionNumber=3; seasons-driver-standings 2007 position 6, 39 points; exact driverId/id=robert-kubica; see assertions/robert-kubica.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kubica-motorsport",
+          "locator": "Formula 1 with BMW Sauber paragraph: debut in Hungary 2006, third at Monza in his third race, sixth in 2007",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "robert-kubica-v3-canada-win",
+      "topic": "key_events",
+      "statement": "Kubica won the 2008 Canadian Grand Prix for BMW Sauber after qualifying second behind Lewis Hamilton, his only Formula 1 victory. Formula 1's accounts describe Hamilton running into Kimi Räikkönen's stationary Ferrari at the pit-lane exit, and Mark Hughes says the team then ordered Nick Heidfeld, who had rejoined from the pits ahead of him, to let Kubica through, giving BMW Sauber its first win and first one-two. Kubica's own account recalls his 2007 Montreal crash, from which he walked away with a sprained ankle.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2008 round 7 (canada) positionNumber=1 constructorId=bmw-sauber; exact driverId/id=robert-kubica; see assertions/robert-kubica.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kubica-f1-canada",
+          "locator": "Grid and fuel, Pit lane incident, Heidfeld's 1-2 and team orders, Result and firsts paragraphs",
+          "supports": true
+        },
+        {
+          "source_id": "kubica-f1-words",
+          "locator": "Revisiting the scene and Making the most of his chance sections: 2007 crash, qualifying second, two-stop strategy",
+          "supports": true
+        },
+        {
+          "source_id": "kubica-motorsport",
+          "locator": "2008 Canada win section: first victory, Hamilton and Räikkönen collision",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "robert-kubica-v3-season-2008",
+      "topic": "teams_seasons",
+      "statement": "In 2008 F1DB shows Kubica on pole in Bahrain, second in Monaco, and on the podium six times in all, ending fourth in the standings with 75 points. Motor Sport says the Canada win briefly put him top of the championship, and Formula 1's interview adds that BMW Sauber then turned its focus to 2009.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2008 round 3 (bahrain) gridPositionNumber=1; round 6 (monaco) positionNumber=2; podium rounds 2, 3, 6, 12, 14, 16; seasons-driver-standings 2008 position 4, 75 points; exact driverId/id=robert-kubica; see assertions/robert-kubica.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kubica-motorsport",
+          "locator": "Formula 1 with BMW Sauber paragraph: Bahrain pole, Monaco second, briefly top of the championship, slipped to fourth",
+          "supports": true
+        },
+        {
+          "source_id": "kubica-f1-words",
+          "locator": "What might have been section: led championship, team shifted focus to 2009",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "robert-kubica-v3-renault-2010",
+      "topic": "teams_seasons",
+      "statement": "BMW's 2009 car struggled and the team left Formula 1 after that season, Motor Sport records; F1DB gives Kubica fourteenth with 17 points in 2009. In 2010 he replaced Fernando Alonso at Renault, finished second in Australia and third in Monaco and Belgium, and was eighth with 136 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: renault 2010 round 2 (australia) positionNumber=2, round 6 (monaco) positionNumber=3, round 13 (belgium) positionNumber=3; seasons-driver-standings 2009 position 14, 17 points; 2010 position 8, 136 points; exact driverId/id=robert-kubica; see assertions/robert-kubica.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kubica-motorsport",
+          "locator": "Formula 1 and Switch to Renault sections: 2009 BMW withdrawal, 2010 Renault replacing Alonso, results",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "robert-kubica-v3-rally-crash",
+      "topic": "key_events",
+      "statement": "In February 2011 Kubica crashed a Škoda Fabia heavily on the Ronde di Andora rally and suffered severe arm and leg injuries; Motor Sport says he left hospital in April and spent the rest of the year recovering. Formula 1's interview adds that he returned after six years, testing for Renault and Williams.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "kubica-motorsport",
+          "locator": "Switch to Renault and rallying accident section: February 2011 crash, hospital in April, recovery",
+          "supports": true
+        },
+        {
+          "source_id": "kubica-f1-words",
+          "locator": "Background closing section: 2011 rally crash, return after six years to test",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "robert-kubica-v3-williams-return",
+      "topic": "teams_seasons",
+      "statement": "Kubica returned to race in Formula 1 with Williams in 2019 after serving as reserve driver in 2018. F1DB gives him 21 starts and nineteenth place with one point, which Motor Sport says was the team's only point of the year, scored at the German Grand Prix after penalties to others; it adds that he was outqualified by George Russell at every race. F1DB also lists two starts for Alfa Romeo in 2021.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: williams 2019 (21 races); alfa-romeo 2021 (2 races); seasons-driver-standings 2019 position 19, 1 point; exact driverId/id=robert-kubica; see assertions/robert-kubica.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kubica-motorsport",
+          "locator": "Formula 1 return with Williams section: 2018 reserve, 2019 race seat, German GP point, outqualified by Russell",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "robert-kubica-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Kubica 99 starts, 1 win, 12 podiums, 1 pole position, 1 fastest lap and 274 points, with no world championships. Formula 1's interview notes seven podiums after the Canada win, consistent with the archive.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=99, totalRaceWins=1, totalPodiums=12, totalPolePositions=1, totalFastestLaps=1, totalPoints=274, totalChampionshipWins=0; exact driverId/id=robert-kubica; see assertions/robert-kubica.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kubica-f1-words",
+          "locator": "Background closing section: 47 more Grands Prix and seven podiums after Canada",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Karting to BMW Sauber",
+      "claim_ids": [
+        "robert-kubica-v3-birth-early"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "BMW Sauber",
+      "claim_ids": [
+        "robert-kubica-v3-debut-2006"
+      ]
+    },
+    {
+      "section_id": "wins",
+      "title": "Canada 2008",
+      "claim_ids": [
+        "robert-kubica-v3-canada-win",
+        "robert-kubica-v3-season-2008"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Renault",
+      "claim_ids": [
+        "robert-kubica-v3-renault-2010"
+      ]
+    },
+    {
+      "section_id": "later",
+      "title": "Rally crash and return",
+      "claim_ids": [
+        "robert-kubica-v3-rally-crash",
+        "robert-kubica-v3-williams-return"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Career totals",
+      "claim_ids": [
+        "robert-kubica-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Only two publishers are used (Formula 1 and Motor Sport); the two Formula 1 articles share one independence group. A BMW press release was seen only in search results and was not read.",
+    "Formula 1's Canada article does not mention Poland, so the claim that this was the first win by a Polish driver is not asserted; the Motor Sport page's remark on Poland is single-source.",
+    "Not sourced and omitted: his 2020 DTM season, the WRC2 title and endurance career, the details of the 2011 injuries, and driving style.",
+    "Related entities for the reader to link: drivers Nick Heidfeld, Lewis Hamilton, Kimi Räikkönen and George Russell; teams BMW Sauber, Renault, Williams and Alfa Romeo; the 2008 Canadian Grand Prix."
+  ],
+  "media": []
+}

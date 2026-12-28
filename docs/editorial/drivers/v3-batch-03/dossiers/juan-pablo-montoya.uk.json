@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "driver_id": "juan-pablo-montoya",
+  "locale": "uk",
+  "title": "Хуан Пабло Монтойя — семиразовий переможець Гран-прі",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "montoya-mclaren",
+      "source_url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/juan-pablo-montoya/",
+      "title": "Juan Pablo Montoya — McLaren heritage profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "montoya-f1",
+      "source_url": "https://www.formula1.com/en/latest/article/beyond-the-grid-legends-juan-pablo-montoyas-race-for-the-2003-championship.pg1Mnxbgseok3aMEoG56N",
+      "title": "Beyond the Grid Legends: Juan Pablo Montoya's race for the 2003 championship",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "montoya-autosport",
+      "source_url": "https://www.autosport.com/f1/news/montoya-succeeds-where-champions-failed-5063190/5063190/",
+      "title": "Montoya succeeds where champions failed",
+      "publisher": "Autosport",
+      "author": "Alan Baldwin",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    },
+    {
+      "source_id": "montoya-motorsportcom",
+      "source_url": "https://www.motorsport.com/f1/news/montoya-williams-monaco-win-2003/6523021/",
+      "title": "Montoya's Williams Monaco win, 2003",
+      "publisher": "Motorsport.com",
+      "author": "Pablo Elizalde",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportcom"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "juan-pablo-montoya-v3-path-cart",
+      "topic": "early_career",
+      "statement": "Хуан Пабло Монтойя народився 20 вересня 1975 року. Профіль McLaren повідомляє, що він виграв чемпіонат Формули 3000 1998 року, у 1999-му переїхав до США й одразу став чемпіоном CART; зазначено, що лише він і Найджел Менселл вигравали CART новачками. Репортаж Autosport 2003 року додає, що в 2000 році він виграв Індіанаполіс 500.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1975-09-20; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Introduction paragraph: 1998 F3000 title, 1999 CART title as a rookie",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-autosport",
+          "locator": "Montoya's reaction paragraph: 2000 Indianapolis 500 win",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-debut-monza",
+      "topic": "key_events",
+      "statement": "Монтойя дебютував у Формулі 1 з Williams у 2001 році, провівши всі 17 гонок сезону, а у вересні здобув першу перемогу на Гран-прі в Монці, стартувавши з поулу. Motorsport.com зазначає, що ця перша перемога прийшла лише через кілька днів після терактів 11 вересня. У 2001 році він завершив чемпіонат шостим із 31 очком.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2001 round 15 positionNumber=1 gridPositionNumber=1 constructorId=williams; williams 2001 17 races; seasons-driver-standings 2001 position 6 (31 points); exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Indy 500 and Williams section: 2001 debut, first win at Italian GP",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-motorsportcom",
+          "locator": "Win and context paragraph: maiden Italian GP victory days after 11 September",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-poles-2002",
+      "topic": "teams_seasons",
+      "statement": "У 2002 році Монтойя здобув сім поулів за Williams, які, за Motorsport.com, йому не вдалося перетворити на перемоги, і завершив чемпіонат третім із 50 очками. Профіль McLaren зазначає, що вдруге на Гран-прі він переміг лише у 2003 році.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2002 gridPositionNumber=1 (7 races); seasons-driver-standings 2002 position 3 (50 points); no race wins in 2002; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-motorsportcom",
+          "locator": "Win and context paragraph: seven poles in 2002 without a win",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Indy 500 and Williams section: no win until 2003",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-monaco-2003",
+      "topic": "key_events",
+      "statement": "Монтойя виграв Гран-прі Монако 2003 року, стартувавши з третього місця, — його друга перемога на Гран-прі й перша для Williams у Монако за 20 років; другим фінішував Кімі Ряйкконен. У репортажі Autosport сказано, що він переміг Ряйкконена, а Міхаель Шумахер був третім, і що команда перед цим 22 гонки не вигравала; профіль McLaren додає другу перемогу того року — на Гран-прі Німеччини.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2003 round 7 (Monaco) and round 12 (Germany) positionNumber=1 constructorId=williams; round 7 gridPositionNumber=3; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-autosport",
+          "locator": "Opening and context paragraphs: Monaco 2003, 20-year Williams wait, 22-race drought, Raikkonen second",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-motorsportcom",
+          "locator": "Win and Williams drought paragraphs: second career win, 20 years without a Monaco win",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Indy 500 and Williams section: 2003 Monaco and German wins",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-title-2003",
+      "topic": "championships",
+      "statement": "Сторінка подкасту Формули 1 повідомляє, що перед двома останніми гонками 2003 року Монтойя відставав на три очки від лідера Міхаеля Шумахера в триланковій боротьбі за участі Кімі Ряйкконена, і згадує зіткнення з Рубенсом Барікелло, яке поховало його титульні шанси. У підсумку він став третім у чемпіонаті з 82 очками позаду Шумахера (93) та Ряйкконена (91).",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2003 positions 1-3 (Schumacher 93, Raikkonen 91, Montoya 82); exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-f1",
+          "locator": "2003 title fight and season's ending paragraphs: three points behind, three-way fight, Barrichello collision",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-williams-exit",
+      "topic": "teams_seasons",
+      "statement": "Монтойя завершив кар'єру в Williams перемогою на Гран-прі Бразилії 2004 року, вже домовившись про перехід до McLaren на 2005 рік. За F1DB, у 2004 році він став п'ятим у чемпіонаті з 58 очками. Загалом за Williams F1DB фіксує чотири перемоги: Італія 2001, Монако та Німеччина 2003 і Бразилія 2004.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2004 round 18 positionNumber=1 constructorId=williams gridPositionNumber=2; seasons-driver-standings 2004 position 5 (58 points); williams wins 2001-2004; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Indy 500 and Williams section: ended Williams spell with 2004 Brazilian GP win before joining McLaren",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-autosport",
+          "locator": "Context paragraphs: Williams-era wins listed alongside Monaco",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-mclaren-2005",
+      "topic": "key_events",
+      "statement": "У McLaren у 2005 році, поруч із Кімі Ряйкконеном, Монтойя виграв Гран-прі Великої Британії, Італії та Бразилії й посів четверте місце в чемпіонаті з 60 очками, як свідчать F1DB та профіль McLaren.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2005 positionNumber=1 rounds 11, 15, 17 constructorId=mclaren; seasons-driver-standings 2005 position 4 (60 points); mclaren 2005 17 races; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "McLaren 2005-2006 section: team-mate Raikkonen, British, Italian and Brazilian wins",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-leaves-f1",
+      "topic": "key_events",
+      "statement": "У 2006 році форма Монтойї погіршилася: F1DB показує десять гонок за McLaren і восьме місце з 26 очками. Профіль McLaren пише, що він віддавав перевагу життю й гонкам у США та залишив Формулу 1 заради NASCAR після Гран-прі США 2006 року в Індіанаполісі. Пізніше, у 2021 і 2022 роках, він повернувся до McLaren в IndyCar у складі Arrow McLaren.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: mclaren 2006 (10 races); seasons-driver-standings 2006 position 8 (26 points); exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "McLaren 2006 and Arrow McLaren sections: form drop, NASCAR move after Indianapolis, 2021-2022 return",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "juan-pablo-montoya-v3-legacy",
+      "topic": "significance",
+      "statement": "Профіль McLaren називає Монтойю одним із найзахопливіших нещодавніх пілотів команди, який так і не розкрив свого потенціалу повністю. Autosport описує його виступ у Монако 2003 року як майже бездоганний, а Motorsport.com каже, що там він зберігав спокій під тиском. Закріплений набір F1DB фіксує за ним 94 старти, 7 перемог, 13 поулів, 12 найшвидших кіл і 30 подіумів без чемпіонського титулу.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=94, totalRaceWins=7, totalPolePositions=13, totalFastestLaps=12, totalPodiums=30, totalChampionshipWins=0; exact driverId/id=juan-pablo-montoya; see assertions/juan-pablo-montoya.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-mclaren",
+          "locator": "Introduction paragraph: exciting but never fully realised potential",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-autosport",
+          "locator": "Driving style and race craft paragraph: near-flawless Monaco drive",
+          "supports": true
+        },
+        {
+          "source_id": "montoya-motorsportcom",
+          "locator": "Race unfolding paragraph: calm under pressure",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Від CART до Формули 1",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-path-cart"
+      ]
+    },
+    {
+      "section_id": "williams",
+      "title": "Williams, 2001–2004",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-debut-monza",
+        "juan-pablo-montoya-v3-poles-2002",
+        "juan-pablo-montoya-v3-monaco-2003",
+        "juan-pablo-montoya-v3-williams-exit"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "Титульна боротьба 2003 року",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-title-2003"
+      ]
+    },
+    {
+      "section_id": "mclaren",
+      "title": "McLaren і відхід",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-mclaren-2005",
+        "juan-pablo-montoya-v3-leaves-f1"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Спадщина",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-legacy"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Профіль McLaren називає 95 Гран-прі, а закріплений набір F1DB — 94 старти, тому використано дані F1DB. Сторінка McLaren також згадує перемогу в Індіанаполіс 500 без року поруч із дебютом 2001 року; використано дату Autosport — 2000 рік.",
+    "Сторінка Формули 1 є анонсом подкасту, а не статтею; вона згадує зіткнення з Барікелло 2003 року й інцидент із Шумахером в Імолі 2004 року без подробиць, тому далі вони не розписані. Стосунки з керівництвом Williams, про які згадують інші джерела, не стверджуються.",
+    "Без джерел і тому пропущено: раннє життя Монтойї поза датою народження, суперництво з Ральфом Шумахером і манера їзди поза оцінками Монако.",
+    "Пов'язані сутності для перехресних посилань: пілоти Міхаель Шумахер, Ральф Шумахер, Кімі Ряйкконен і Рубенс Барікелло; команди Williams і McLaren; сезон 2003 і Гран-прі Монако 2003 року."
+  ],
+  "media": []
+}

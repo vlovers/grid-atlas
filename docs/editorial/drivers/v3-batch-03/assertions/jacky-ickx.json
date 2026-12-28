@@ -1,0 +1,490 @@
+{
+  "assertions": [
+    {
+      "id": "jacky-ickx-identity",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-birth-early"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "jacky-ickx"
+      },
+      "select": [
+        "dateOfBirth"
+      ],
+      "expected": [
+        [
+          "1945-01-01"
+        ]
+      ]
+    },
+    {
+      "id": "jacky-ickx-totals",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "jacky-ickx"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          116,
+          8,
+          13,
+          14,
+          25,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "jacky-ickx-wins",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-1968",
+        "jacky-ickx-v3-brabham-1969",
+        "jacky-ickx-v3-ferrari-1970",
+        "jacky-ickx-v3-ferrari-exit",
+        "jacky-ickx-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1968,
+          6,
+          "ferrari"
+        ],
+        [
+          1969,
+          7,
+          "brabham"
+        ],
+        [
+          1969,
+          9,
+          "brabham"
+        ],
+        [
+          1970,
+          9,
+          "ferrari"
+        ],
+        [
+          1970,
+          11,
+          "ferrari"
+        ],
+        [
+          1970,
+          13,
+          "ferrari"
+        ],
+        [
+          1971,
+          4,
+          "ferrari"
+        ],
+        [
+          1972,
+          8,
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "jacky-ickx-1968-grid",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-1968"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "year": 1968,
+        "round": 6
+      },
+      "select": [
+        "positionNumber",
+        "gridPositionNumber"
+      ],
+      "expected": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "jacky-ickx-standings",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-1968",
+        "jacky-ickx-v3-brabham-1969",
+        "jacky-ickx-v3-ferrari-exit",
+        "jacky-ickx-v3-lotus-late"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jacky-ickx",
+        "year": [
+          1968,
+          1969,
+          1971,
+          1972,
+          1974
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1968,
+          4,
+          27
+        ],
+        [
+          1969,
+          2,
+          37
+        ],
+        [
+          1971,
+          4,
+          19
+        ],
+        [
+          1972,
+          4,
+          27
+        ],
+        [
+          1974,
+          10,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "jacky-ickx-1969-top2",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-brabham-1969"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1969,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          "jackie-stewart",
+          1,
+          63
+        ],
+        [
+          "jacky-ickx",
+          2,
+          37
+        ]
+      ]
+    },
+    {
+      "id": "jacky-ickx-1970-top2",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-1970"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1970,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          "jochen-rindt",
+          1,
+          45
+        ],
+        [
+          "jacky-ickx",
+          2,
+          40
+        ]
+      ]
+    },
+    {
+      "id": "jacky-ickx-1972-germany-grid",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-exit"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "year": 1972,
+        "round": 8
+      },
+      "select": [
+        "positionNumber",
+        "gridPositionNumber"
+      ],
+      "expected": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "jacky-ickx-matra-1966",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-path-f1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "matra",
+        "year": [
+          1966
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 1
+    },
+    {
+      "id": "jacky-ickx-matra-1967",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-path-f1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "matra",
+        "year": [
+          1967
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 1
+    },
+    {
+      "id": "jacky-ickx-cooper-1967",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-path-f1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "cooper",
+        "year": [
+          1967
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 2
+    },
+    {
+      "id": "jacky-ickx-ferrari-1968-races",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-1968"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "ferrari",
+        "year": [
+          1968
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 10
+    },
+    {
+      "id": "jacky-ickx-ferrari-1973-races",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-exit"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "ferrari",
+        "year": [
+          1973
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 10
+    },
+    {
+      "id": "jacky-ickx-mclaren-1973-result",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-exit"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "mclaren",
+        "year": 1973
+      },
+      "select": [
+        "round",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          11,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "jacky-ickx-mclaren-1973",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-exit"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "mclaren",
+        "year": [
+          1973
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 1
+    },
+    {
+      "id": "jacky-ickx-lotus-1974",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-lotus-late"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "lotus",
+        "year": [
+          1974
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 15
+    },
+    {
+      "id": "jacky-ickx-lotus-1975",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-lotus-late"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "lotus",
+        "year": [
+          1975
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 9
+    },
+    {
+      "id": "jacky-ickx-wolf-1976",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-lotus-late"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "wolf-williams",
+        "year": [
+          1976
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 8
+    },
+    {
+      "id": "jacky-ickx-ensign-1976-78",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-lotus-late"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "ensign",
+        "year": [
+          1976,
+          1977,
+          1978
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 9
+    },
+    {
+      "id": "jacky-ickx-ligier-1979",
+      "driver_id": "jacky-ickx",
+      "claim_ids": [
+        "jacky-ickx-v3-lotus-late"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacky-ickx",
+        "constructorId": "ligier",
+        "year": [
+          1979
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 8
+    }
+  ]
+}

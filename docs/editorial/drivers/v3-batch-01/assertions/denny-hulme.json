@@ -1,0 +1,499 @@
+{
+  "assertions": [
+    {
+      "id": "denny-hulme-birth",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-origins"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "denny-hulme"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1936-06-18",
+          "Motueka"
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-1965-standing",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-brabham"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "denny-hulme",
+        "year": 1965
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          11,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-1966-standing",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-brabham"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "denny-hulme",
+        "year": 1966
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          4,
+          18
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-1965-brabham-entries",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-brabham"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "denny-hulme",
+        "year": 1965,
+        "constructorId": "brabham"
+      },
+      "select": "count",
+      "expected": 6
+    },
+    {
+      "id": "denny-hulme-1967-standing",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-title"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "denny-hulme",
+        "year": 1967
+      },
+      "select": [
+        "positionNumber",
+        "points",
+        "championshipWon"
+      ],
+      "expected": [
+        [
+          1,
+          51,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-1967-brabham-standing",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-title"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jack-brabham",
+        "year": 1967
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2,
+          46
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-1967-clark-standing",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-title"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jim-clark",
+        "year": 1967
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          3,
+          41
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-1967-wins",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-title"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "denny-hulme",
+        "year": 1967,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId"
+      ],
+      "expected": [
+        [
+          152
+        ],
+        [
+          157
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-1967-win-races",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-title"
+      ],
+      "table": "races",
+      "where": {
+        "id": [
+          152,
+          157
+        ]
+      },
+      "select": [
+        "id",
+        "grandPrixId",
+        "year"
+      ],
+      "expected": [
+        [
+          152,
+          "monaco",
+          1967
+        ],
+        [
+          157,
+          "germany",
+          1967
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-1968-standing",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-mclaren-move"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "denny-hulme",
+        "year": 1968
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          3,
+          33
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-mclaren-entries",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "denny-hulme",
+        "constructorId": "mclaren"
+      },
+      "select": "count",
+      "expected": 86
+    },
+    {
+      "id": "denny-hulme-career-totals",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-wins",
+        "denny-hulme-v3-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "denny-hulme"
+      },
+      "select": [
+        "totalRaceWins",
+        "totalRaceStarts",
+        "totalPodiums",
+        "totalFastestLaps",
+        "totalPolePositions"
+      ],
+      "expected": [
+        [
+          8,
+          112,
+          33,
+          9,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-all-wins",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-wins"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "denny-hulme",
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "year",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          152,
+          1967,
+          "brabham"
+        ],
+        [
+          157,
+          1967,
+          "brabham"
+        ],
+        [
+          170,
+          1968,
+          "mclaren"
+        ],
+        [
+          171,
+          1968,
+          "mclaren"
+        ],
+        [
+          184,
+          1969,
+          "mclaren"
+        ],
+        [
+          210,
+          1972,
+          "mclaren"
+        ],
+        [
+          227,
+          1973,
+          "mclaren"
+        ],
+        [
+          236,
+          1974,
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-win-races",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-wins"
+      ],
+      "table": "races",
+      "where": {
+        "id": [
+          170,
+          171,
+          184,
+          210,
+          227,
+          236
+        ]
+      },
+      "select": [
+        "id",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          170,
+          "italy"
+        ],
+        [
+          171,
+          "canada"
+        ],
+        [
+          184,
+          "mexico"
+        ],
+        [
+          210,
+          "south-africa"
+        ],
+        [
+          227,
+          "sweden"
+        ],
+        [
+          236,
+          "argentina"
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-mclaren-win-count",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-wins"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "denny-hulme",
+        "positionNumber": 1,
+        "constructorId": "mclaren"
+      },
+      "select": "distinct_races",
+      "expected": 6
+    },
+    {
+      "id": "denny-hulme-pole",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "denny-hulme",
+        "polePosition": true
+      },
+      "select": [
+        "raceId",
+        "year"
+      ],
+      "expected": [
+        [
+          223,
+          1973
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-pole-race",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-totals"
+      ],
+      "table": "races",
+      "where": {
+        "id": 223
+      },
+      "select": [
+        "grandPrixId",
+        "year"
+      ],
+      "expected": [
+        [
+          "south-africa",
+          1973
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-1974-standing",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-last"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "denny-hulme",
+        "year": 1974
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          7,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-1974-round1",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-last"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "denny-hulme",
+        "year": 1974,
+        "round": 1,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId"
+      ],
+      "expected": [
+        [
+          236
+        ]
+      ]
+    },
+    {
+      "id": "denny-hulme-death",
+      "driver_id": "denny-hulme",
+      "claim_ids": [
+        "denny-hulme-v3-death"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "denny-hulme"
+      },
+      "select": [
+        "dateOfDeath"
+      ],
+      "expected": [
+        [
+          "1992-10-04"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "assertions": [
+    {
+      "id": "jo-siffert-identity",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-birth-early",
+        "jo-siffert-v3-death"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "jo-siffert"
+      },
+      "select": [
+        "dateOfBirth",
+        "dateOfDeath"
+      ],
+      "expected": [
+        [
+          "1936-07-07",
+          "1971-10-24"
+        ]
+      ]
+    },
+    {
+      "id": "jo-siffert-totals",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "jo-siffert"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceEntries",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "bestChampionshipPosition"
+      ],
+      "expected": [
+        [
+          96,
+          100,
+          2,
+          2,
+          4,
+          6,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "jo-siffert-1962-lotus",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-formula-junior"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jo-siffert",
+        "year": [
+          1962
+        ],
+        "constructorId": "lotus"
+      },
+      "select": "distinct_races",
+      "expected": 5
+    },
+    {
+      "id": "jo-siffert-1964-podium",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-walker-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jo-siffert",
+        "year": 1964,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "round",
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          9,
+          3,
+          "brabham"
+        ]
+      ]
+    },
+    {
+      "id": "jo-siffert-constructors-1964-69",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-walker-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jo-siffert",
+        "year": [
+          1964,
+          1965,
+          1966,
+          1967,
+          1968,
+          1969
+        ],
+        "constructorId": [
+          "brabham"
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 20
+    },
+    {
+      "id": "jo-siffert-cooper-lotus-count",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-walker-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jo-siffert",
+        "year": [
+          1966,
+          1967
+        ],
+        "constructorId": "cooper"
+      },
+      "select": "distinct_races",
+      "expected": 18
+    },
+    {
+      "id": "jo-siffert-lotus-1968-69",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-walker-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jo-siffert",
+        "year": [
+          1968,
+          1969
+        ],
+        "constructorId": "lotus"
+      },
+      "select": "distinct_races",
+      "expected": 22
+    },
+    {
+      "id": "jo-siffert-wins",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-brands-hatch-1968",
+        "jo-siffert-v3-austria-1971",
+        "jo-siffert-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jo-siffert",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId",
+        "gridPositionNumber"
+      ],
+      "expected": [
+        [
+          1968,
+          7,
+          "lotus",
+          4
+        ],
+        [
+          1971,
+          8,
+          "brm",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "jo-siffert-1968-second",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-brands-hatch-1968"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1968,
+        "round": 7,
+        "positionNumber": 2
+      },
+      "select": [
+        "driverId"
+      ],
+      "expected": [
+        [
+          "chris-amon"
+        ]
+      ]
+    },
+    {
+      "id": "jo-siffert-1971-second",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-austria-1971"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1971,
+        "round": 8,
+        "positionNumber": 2
+      },
+      "select": [
+        "driverId"
+      ],
+      "expected": [
+        [
+          "emerson-fittipaldi"
+        ]
+      ]
+    },
+    {
+      "id": "jo-siffert-poles",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-austria-1971",
+        "jo-siffert-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jo-siffert",
+        "polePosition": true
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1968,
+          12,
+          "lotus"
+        ],
+        [
+          1971,
+          8,
+          "brm"
+        ]
+      ]
+    },
+    {
+      "id": "jo-siffert-1970-march",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-march-brm"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jo-siffert",
+        "year": [
+          1970
+        ],
+        "constructorId": "march"
+      },
+      "select": "distinct_races",
+      "expected": 13
+    },
+    {
+      "id": "jo-siffert-1970-standings",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-march-brm"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jo-siffert",
+        "year": 1970
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "jo-siffert-1971-brm",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-march-brm"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jo-siffert",
+        "year": [
+          1971
+        ],
+        "constructorId": "brm"
+      },
+      "select": "distinct_races",
+      "expected": 11
+    },
+    {
+      "id": "jo-siffert-1971-standing",
+      "driver_id": "jo-siffert",
+      "claim_ids": [
+        "jo-siffert-v3-austria-1971"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jo-siffert",
+        "year": 1971
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          5,
+          19
+        ]
+      ]
+    }
+  ]
+}

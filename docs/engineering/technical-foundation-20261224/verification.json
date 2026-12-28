@@ -1,0 +1,61 @@
+{
+  "implementation_sha": "a8d1c1a8cf51dbd9dc008f53e3f668aba0c14284",
+  "local": {
+    "foundation": "PASS",
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "node": {
+      "passed": 1076,
+      "failed": 0
+    },
+    "python_discovery": {
+      "tests": 498,
+      "failed": 0,
+      "skipped": 1
+    },
+    "api_integration": {
+      "passed": 101,
+      "failed": 0,
+      "skipped": 1
+    },
+    "synthetic_browser": {
+      "passed": 570,
+      "failed": 0,
+      "minutes": 6.3
+    },
+    "real_archive_browser": {
+      "passed": 276,
+      "failed": 0,
+      "minutes": 16.9
+    },
+    "upgrade_postgres": {
+      "passed": 5,
+      "failed": 0,
+      "seconds": 43.018
+    },
+    "last_importer_unit": {
+      "passed": 6,
+      "failed": 0
+    },
+    "frozen_install": "PASS in fresh clone",
+    "documentation_links": "PASS"
+  },
+  "remote_observation": {
+    "sha": "a8d1c1a8cf51dbd9dc008f53e3f668aba0c14284",
+    "passed_runs": {
+      "foundation": 51635885549,
+      "api": 51635885537,
+      "visual_accessibility": 51635885519,
+      "f1db_import": 51635885650
+    },
+    "in_progress_runs": {
+      "web": 51635885518,
+      "real_archive": 51635885530
+    }
+  },
+  "limitations": [
+    "No deployment/merge/publication",
+    "Final documentation-only handoff head CI must be checked separately",
+    "Read exact methods and limits in performance, operations, search and compatibility contracts"
+  ]
+}

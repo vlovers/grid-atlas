@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "driver_id": "valtteri-bottas",
+  "locale": "uk",
+  "title": "Валттері Боттас — переможець Mercedes без титулу",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "bottas-motorsportmag",
+      "source_url": "https://www.motorsportmagazine.com/database/drivers/valtteri-bottas/",
+      "title": "Valtteri Bottas — Motor Sport Database driver profile",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportmagazine"
+    },
+    {
+      "source_id": "bottas-f1",
+      "source_url": "https://www.formula1.com/en/drivers/valtteri-bottas",
+      "title": "Valtteri Bottas — Formula 1 driver profile",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "bottas-therace",
+      "source_url": "https://www.the-race.com/formula-1/valtteri-bottas-mercedes-f1-return-how-good-was-failed-first-stint",
+      "title": "Bottas returns to Mercedes - where he 'failed' the first time",
+      "publisher": "The Race",
+      "author": "Scott Mitchell-Malm (interview); article attribution to be confirmed by editor",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "therace"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "valtteri-bottas-v3-birth-juniors",
+      "topic": "early_career",
+      "statement": "Валттері Боттас народився в Настолі (Фінляндія) 28 серпня 1989 року. Профіль Motor Sport повідомляє, що у 2008 році він виграв і Єврокубок Формули Рено, і Північноєвропейський кубок у складі Motopark Academy, у 2009 і 2010 роках ставав третім у Євросерії Формули 3 з ART Grand Prix, а в 2011-му виграв чемпіонат GP3 з ART.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1989-08-28, placeOfBirth=Nastola, countryOfBirthCountryId=finland; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Biography paragraph: born in Nastola, Finland, 1989",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Junior titles section: 2008 Eurocup and NEC, 2009-2010 Formula 3 Euroseries third, 2011 GP3 title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-williams",
+      "topic": "teams_seasons",
+      "statement": "Боттас був резервним і п'ятничним тест-пілотом Williams у 2012 році, а з 2013-го став основним гонщиком. За даними F1DB, він посів 17-те місце у заліку 2013 року та четверте у 2014-му зі 186 очками, що стало найкращим результатом його років у Williams; за 2014-2016 роки він дев'ять разів піднімався на подіум, шість із них — у 2014-му.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=williams 2013-2016; podiums 2014 rounds 8, 9, 10, 12, 16, 19; 2015 rounds 7, 17; 2016 round 7; seasons-driver-standings 2013 position 17, 2014 position 4 points 186; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Williams (2012-2013) section: reserve and Friday driver in 2012, race driver in 2013",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Biography paragraph: Williams debut in 2013",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-mercedes-move",
+      "topic": "teams_seasons",
+      "statement": "Боттас перейшов до Mercedes на 2017 рік після завершення кар'єри Ніко Росберга. Motor Sport пише, що того року він виграв три гонки, зокрема в Сочі й Абу-Дабі, і став третім у чемпіонаті; за F1DB, він набрав 305 очок. Профіль Формули 1 зазначає, що разом із Льюїсом Гамілтоном він допоміг команді виграти Кубок конструкторів.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2017 rounds 4, 9, 20 positionNumber=1 constructorId=mercedes; races 2017 round 4 grandPrixId=russia, round 20 grandPrixId=abu-dhabi; seasons-driver-standings 2017 position 3 points 305; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Mercedes (2017-2021) section: joined after Rosberg's retirement, three wins and third in 2017",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Mercedes (2017-2021) paragraph: 2017 wins, constructors' title with Hamilton",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-hamilton-years",
+      "topic": "teams_seasons",
+      "statement": "Профіль Формули 1 повідомляє, що у 2018 році Боттас не виграв жодної гонки, тоді як Гамілтон виграв 11, і Боттас назвав це своїм найгіршим сезоном у Формулі 1; за F1DB, він був п'ятим із 247 очками. Motor Sport додає, що він говорив про те, що думав завершити кар'єру після прохання поступитися Гамілтону. У 2019-му він виграв чотири гонки й став другим із 326 очками, у 2020-му виграв дві й знову був другим, а в 2021-му здобув одну перемогу, після чого Mercedes із ним попрощалася.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: mercedes wins 2019 rounds 1, 4, 17, 19; 2020 rounds 1, 10; 2021 round 16; none in 2018; lewis-hamilton 2018 wins=11; seasons-driver-standings 2018 position 5, 2019 position 2 points 326, 2020 position 2 points 223; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Mercedes (2017-2021) paragraph: 2018 worst season, 2019 four wins and second, 2020 two wins, 2021 one win and exit",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Style paragraph: 2018 retirement thoughts after being asked to move aside",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-mercedes-totals",
+      "topic": "key_events",
+      "statement": "За даними F1DB, усі десять перемог Боттаса та 20 поулів припадають на його п'ять сезонів у Mercedes. The Race пише, що за його часу Mercedes п'ять разів поспіль вигравала Кубок конструкторів, що він здобув 58 подіумів за команду, а його десять перемог перевищують кількість перемог Хуана Мануеля Фанхіо за Mercedes.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: positionNumber=1 rows all constructorId=mercedes 2017-2021 (10); polePosition=true rows constructorId=mercedes (20); exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-therace",
+          "locator": "Key numbers section: 10 wins, 20 poles, 58 podiums, five straight constructors' titles",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-hamilton-russell",
+      "topic": "key_events",
+      "statement": "Motor Sport пише, що Боттас здебільшого поступався Гамілтону, але переміг його в Австралії 2019 року — F1DB підтверджує цю перемогу з Гамілтоном на другому місці — і довів боротьбу за титул 2019 року до фінальних етапів. У тому ж профілі згадується його зіткнення з Джорджем Расселлом в Імолі 2021 року та ляпас по шолому, за який Тото Вольф зробив зауваження. The Race передає слова Боттаса про те, що Гамілтон — найкращий гонщик в історії Формули 1.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2019 round 1 bottas positionNumber=1, lewis-hamilton positionNumber=2; races 2019 round 1 grandPrixId=australia; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Rivalries section: Hamilton, Australia 2019, Russell at Imola 2021 and Wolff's rebuke",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-therace",
+          "locator": "Hamilton comparison section: Bottas calls Hamilton the best in F1 history",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-style-verdict",
+      "topic": "driving_style",
+      "statement": "Motor Sport описує Боттаса як сильного кваліфікаційного гонщика зі стабільним темпом на одному колі, який відкрито самокритичний. The Race дає суворішу оцінку його років у Mercedes: у найкращі дні він був непереможним, але таких днів було надто мало, а помилки, аварії, штрафи й невезіння знецінювали сильні результати; сезон 2021 року з чотирма поулами й однією перемогою видання вважає типовим.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Style section: strong qualifier, consistent one-lap pace, self-critical",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-therace",
+          "locator": "Consistency and bad luck section: errors, crashes, penalties; 2021 as a typical summary",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-sauber-years",
+      "topic": "teams_seasons",
+      "statement": "У 2022 році Боттас перейшов до Alfa Romeo, замінивши Кімі Райкконена й ставши напарником новачка Чжоу Гуаньюя. За даними F1DB, він був десятим у 2022-му з 49 очками, 15-м у 2023-му з 10 очками та 22-м у 2024-му, вже в складі Kick Sauber, без очок. Motor Sport додає, що найкращим його результатом у 2024 році було 11-те місце в Катарі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: alfa-romeo 2022-2023, kick-sauber 2024; seasons-driver-standings 2022 position 10 points 49, 2023 position 15 points 10, 2024 position 22 points 0; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Alfa Romeo / Kick Sauber (2022-2024) paragraph: replaced Raikkonen, mentored Zhou",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Alfa Romeo / Sauber section: 2022 tenth, 2023 ten points, 2024 none, 11th in Qatar",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-reserve-cadillac",
+      "topic": "teams_seasons",
+      "statement": "Профілі Формули 1 і Motor Sport кажуть, що 2025 рік Боттас провів резервним пілотом Mercedes; у F1DB немає жодної гоночної заявки Боттаса за 2025 рік. Закріплений архів F1DB далі показує його в Cadillac у 2026 році: 17 заявок на гонки, жодного очка та 22-ге місце в заліку на цей момент даних, а профіль Формули 1 називає напарником Серхіо Переса.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: no 2025 rows; constructorId=cadillac 2026 (17 races); seasons-driver-standings 2026 position 22 points 0; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-f1",
+          "locator": "Mercedes reserve and Cadillac paragraphs: 2025 reserve role, Cadillac with Perez",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Later career section: 2025 reserve driver, 2026 Cadillac return",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "valtteri-bottas-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Боттасом 264 заявки, 263 старти, 10 перемог, 20 поулів, 19 найшвидших кіл і 67 подіумів, 1797 очок у чемпіонаті, дві перемоги в спринтах та жодного титулу. Профіль Motor Sport називає його стабільним швидким гонщиком, який не вигравав чемпіонату й запам'ятався роками в Mercedes та публічним образом поза трасою.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceEntries=264, totalRaceStarts=263, totalRaceWins=10, totalPolePositions=20, totalFastestLaps=19, totalPodiums=67, totalChampionshipPoints=1797, totalSprintRaceWins=2, totalChampionshipWins=0; exact driverId/id=valtteri-bottas; see assertions/valtteri-bottas.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "bottas-motorsportmag",
+          "locator": "Legacy section: consistent, quick, ten wins and 20 poles, no title, off-track profile",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Від картингу до GP3",
+      "claim_ids": [
+        "valtteri-bottas-v3-birth-juniors"
+      ]
+    },
+    {
+      "section_id": "williams",
+      "title": "Williams",
+      "claim_ids": [
+        "valtteri-bottas-v3-williams"
+      ]
+    },
+    {
+      "section_id": "mercedes",
+      "title": "Mercedes, 2017-2021",
+      "claim_ids": [
+        "valtteri-bottas-v3-mercedes-move",
+        "valtteri-bottas-v3-hamilton-years",
+        "valtteri-bottas-v3-mercedes-totals"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Гамілтон і Расселл",
+      "claim_ids": [
+        "valtteri-bottas-v3-hamilton-russell"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Сильні сторони й прогалини",
+      "claim_ids": [
+        "valtteri-bottas-v3-style-verdict"
+      ]
+    },
+    {
+      "section_id": "later",
+      "title": "Alfa Romeo, Sauber, резервна роль і Cadillac",
+      "claim_ids": [
+        "valtteri-bottas-v3-sauber-years",
+        "valtteri-bottas-v3-reserve-cadillac"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Підсумки кар'єри",
+      "claim_ids": [
+        "valtteri-bottas-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Живі сторінки Формули 1 і Motor Sport містять пізніші результати 2026 року, ніж закріплений реліз F1DB (наприклад, 268 заявок проти 264), тому подано лише закріплені цифри.",
+    "Текст профілю Motor Sport подає кілька місць у заліках, що розходяться з F1DB (зокрема в описі сезонів 2014-2016); за розбіжності використано лише F1DB.",
+    "У вилученому тексті статті The Race не було видно підпису автора (вона цитує давніше інтерв'ю Скотта Мітчелла-Малма); поле автора — заготовка для підтвердження редактором.",
+    "Без джерел і тому пропущено: захоплення Боттаса ралі та Movember, його особисте життя й обставини підписання з Cadillac.",
+    "Пов'язані сутності для перехресних посилань: пілоти Льюїс Гамілтон, Джордж Расселл, Ніко Росберг, Чжоу Гуаньюй і Серхіо Перес; команди Williams, Mercedes, Alfa Romeo, Sauber і Cadillac; сезон 2019."
+  ],
+  "media": []
+}

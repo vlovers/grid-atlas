@@ -1,0 +1,353 @@
+{
+  "assertions": [
+    {
+      "id": "heikki-kovalainen-identity",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-birth-early"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "heikki-kovalainen"
+      },
+      "select": [
+        "dateOfBirth",
+        "dateOfDeath",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1981-10-19",
+          null,
+          "Suomussalmi"
+        ]
+      ]
+    },
+    {
+      "id": "heikki-kovalainen-totals",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "heikki-kovalainen"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceEntries",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalPoints",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          111,
+          112,
+          1,
+          1,
+          2,
+          4,
+          105,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "heikki-kovalainen-renault-2007",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-renault-2007"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "constructorId": "renault",
+        "year": [
+          2007
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 17
+    },
+    {
+      "id": "heikki-kovalainen-fuji-2007",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-renault-2007"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "year": 2007,
+        "round": 15
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2,
+          "renault"
+        ]
+      ]
+    },
+    {
+      "id": "heikki-kovalainen-mclaren-2008",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "constructorId": "mclaren",
+        "year": [
+          2008
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 18
+    },
+    {
+      "id": "heikki-kovalainen-malaysia-2008",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "year": 2008,
+        "round": 2
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          3,
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "heikki-kovalainen-silverstone-pole-2008",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "year": 2008,
+        "round": 9
+      },
+      "select": [
+        "gridPositionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "heikki-kovalainen-monza-2008",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "year": 2008,
+        "round": 14
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2,
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "heikki-kovalainen-hungary-2008",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-hungary-win"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "year": 2008,
+        "round": 11
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "heikki-kovalainen-mclaren-2009",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-mclaren-exit"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "constructorId": "mclaren",
+        "year": [
+          2009
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 17
+    },
+    {
+      "id": "heikki-kovalainen-lotus-racing-2010",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-lotus-caterham"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "constructorId": "lotus-racing",
+        "year": [
+          2010
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 19
+    },
+    {
+      "id": "heikki-kovalainen-lotus-racing-2011",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-lotus-caterham"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "constructorId": "lotus-racing",
+        "year": [
+          2011
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 19
+    },
+    {
+      "id": "heikki-kovalainen-caterham-2012",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-lotus-caterham"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "constructorId": "caterham",
+        "year": [
+          2012
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 20
+    },
+    {
+      "id": "heikki-kovalainen-lotus-f1-2013",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-lotus-caterham"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "constructorId": "lotus-f1",
+        "year": [
+          2013
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 2
+    },
+    {
+      "id": "heikki-kovalainen-standings",
+      "driver_id": "heikki-kovalainen",
+      "claim_ids": [
+        "heikki-kovalainen-v3-renault-2007",
+        "heikki-kovalainen-v3-mclaren-move",
+        "heikki-kovalainen-v3-mclaren-exit",
+        "heikki-kovalainen-v3-lotus-caterham"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "heikki-kovalainen",
+        "year": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2007,
+          7,
+          30
+        ],
+        [
+          2008,
+          7,
+          53
+        ],
+        [
+          2009,
+          12,
+          22
+        ],
+        [
+          2010,
+          20,
+          0
+        ],
+        [
+          2011,
+          22,
+          0
+        ],
+        [
+          2012,
+          22,
+          0
+        ]
+      ]
+    }
+  ]
+}

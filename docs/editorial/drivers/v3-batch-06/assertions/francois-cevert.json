@@ -1,0 +1,265 @@
+{
+  "assertions": [
+    {
+      "id": "francois-cevert-identity",
+      "driver_id": "francois-cevert",
+      "claim_ids": [
+        "francois-cevert-v3-birth-early",
+        "francois-cevert-v3-death-1973"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "francois-cevert"
+      },
+      "select": [
+        "dateOfBirth",
+        "dateOfDeath",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1944-02-25",
+          "1973-10-06",
+          "Paris"
+        ]
+      ]
+    },
+    {
+      "id": "francois-cevert-totals",
+      "driver_id": "francois-cevert",
+      "claim_ids": [
+        "francois-cevert-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "francois-cevert"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceEntries",
+        "totalRaceWins",
+        "totalPodiums",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPoints",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          47,
+          48,
+          1,
+          13,
+          0,
+          2,
+          89,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "francois-cevert-tecno-1969",
+      "driver_id": "francois-cevert",
+      "claim_ids": [
+        "francois-cevert-v3-early-f1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "francois-cevert",
+        "constructorId": "tecno",
+        "year": [
+          1969
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 1
+    },
+    {
+      "id": "francois-cevert-march-1970",
+      "driver_id": "francois-cevert",
+      "claim_ids": [
+        "francois-cevert-v3-early-f1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "francois-cevert",
+        "constructorId": "march",
+        "year": [
+          1970
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 9
+    },
+    {
+      "id": "francois-cevert-tyrrell-1971",
+      "driver_id": "francois-cevert",
+      "claim_ids": [
+        "francois-cevert-v3-1971-season"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "francois-cevert",
+        "constructorId": "tyrrell",
+        "year": [
+          1971
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 11
+    },
+    {
+      "id": "francois-cevert-1971-podiums",
+      "driver_id": "francois-cevert",
+      "claim_ids": [
+        "francois-cevert-v3-1971-season"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "francois-cevert",
+        "year": 1971,
+        "positionNumber": [
+          2,
+          3
+        ]
+      },
+      "select": [
+        "round",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          9,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "francois-cevert-us-1971",
+      "driver_id": "francois-cevert",
+      "claim_ids": [
+        "francois-cevert-v3-1971-us-gp"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "francois-cevert",
+        "year": 1971,
+        "round": 11
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "tyrrell"
+        ]
+      ]
+    },
+    {
+      "id": "francois-cevert-1973-podiums",
+      "driver_id": "francois-cevert",
+      "claim_ids": [
+        "francois-cevert-v3-1972-73"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "francois-cevert",
+        "year": 1973,
+        "positionNumber": [
+          2,
+          3
+        ]
+      },
+      "select": [
+        "round",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "francois-cevert-standings",
+      "driver_id": "francois-cevert",
+      "claim_ids": [
+        "francois-cevert-v3-early-f1",
+        "francois-cevert-v3-1971-season",
+        "francois-cevert-v3-1972-73"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "francois-cevert",
+        "year": [
+          1970,
+          1971,
+          1972,
+          1973
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1970,
+          22,
+          1
+        ],
+        [
+          1971,
+          3,
+          26
+        ],
+        [
+          1972,
+          6,
+          15
+        ],
+        [
+          1973,
+          4,
+          47
+        ]
+      ]
+    }
+  ]
+}

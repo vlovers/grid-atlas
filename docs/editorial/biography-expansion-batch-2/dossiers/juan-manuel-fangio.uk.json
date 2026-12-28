@@ -84,12 +84,12 @@
     {
       "claim_id": "juan-manuel-fangio-b2-balcarce",
       "topic": "early_career",
-      "statement": "Шлях Хуана-Мануеля Фанхіо до Формули-1 почався в майстернях аргентинського Балькарсе, а не в європейському молодіжному чемпіонаті. Він народився 24 червня 1911 року й ще школярем опановував роботу з металом та обслуговування автомобілів. Місцеві гаражі поєднали для нього щоденне ремесло ремонту з можливістю самому вийти на старт.",
+      "statement": "Шлях Хуана-Мануеля Фанхіо до Формули-1 почався в аргентинському Балькарсе, а не в європейському молодіжному чемпіонаті. Він народився 24 червня 1911 року й почав працювати механіком в одинадцять років. Практична робота з ремонту автомобілів передувала гоночній кар’єрі, яка приведе його до Європи.",
       "status": "needs_review",
       "evidence": [
         {
-          "source_id": "fangio-cultura",
-          "locator": "La largada: birth in Balcarce; Cerri, Capettini, Carlini and Viggiano workshops",
+          "source_id": "fangio-hall",
+          "locator": "Birth in Balcarce, 24 June 1911; began working as a mechanic eleven years later",
           "supports": true
         }
       ]
@@ -110,7 +110,7 @@
     {
       "claim_id": "juan-manuel-fangio-b2-alfa",
       "topic": "championships",
-      "statement": "У дебютному чемпіонаті 1950 року Фанхіо представляв Alfa Romeo й став другим після Джузеппе Фаріни. Наступного сезону він уже здобув титул. Перемоги у Швейцарії, Франції та Іспанії показують, що чемпіонство складалося на різних трасах.",
+      "statement": "У дебютному чемпіонаті 1950 року Фанхіо представляв Alfa Romeo й став другим після Джузеппе Фаріни. У 1951 році він здобув титул.",
       "status": "needs_review",
       "evidence": [
         {
@@ -134,6 +134,11 @@
         {
           "source_id": "f1db",
           "locator": "1953 final standing and Italian GP race result; exact driverId/id=juan-manuel-fangio; see statistics-assertions.json for typed checks and archive-validation.json for executed record hashes",
+          "supports": true
+        },
+        {
+          "source_id": "fangio-hall",
+          "locator": "1952 Monza accident and broken neck",
           "supports": true
         }
       ]
@@ -206,6 +211,11 @@
         {
           "source_id": "fangio-germany",
           "locator": "Race result rows 1–3; Hawthorn +3.600s",
+          "supports": true
+        },
+        {
+          "source_id": "fangio-hall",
+          "locator": "1957 German GP: delayed Maserati pit stop, pursuit and passing Hawthorn and Collins",
           "supports": true
         }
       ]

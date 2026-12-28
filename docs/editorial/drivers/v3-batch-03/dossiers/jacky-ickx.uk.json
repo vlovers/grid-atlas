@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "driver_id": "jacky-ickx",
+  "locale": "uk",
+  "title": "Жакі Ікс — переможець за Ferrari і Brabham, шестиразовий переможець Ле-Мана",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "ickx-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/database/drivers/jacky-ickx",
+      "title": "Jacky Ickx — Motor Sport Magazine Motorsport Database biography",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportmag"
+    },
+    {
+      "source_id": "ickx-mclaren",
+      "source_url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/jacky-ickx/",
+      "title": "Jacky Ickx — McLaren heritage profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "jacky-ickx-v3-birth-early",
+      "topic": "early_career",
+      "statement": "Жакі Ікс народився 1 січня 1945 року. Обидва джерела кажуть, що його батько Жак був автомобільним журналістом. Motor Sport додає, що Ікс почав із мотоциклетних гонок у 1960 році, а потім перейшов на кузовні автомобілі й виграв клас понад 1600 кубів Чемпіонату Європи з туристичних автомобілів 1965 року на Ford Mustang. Профіль McLaren так само згадує мотоциклетні тріали, а відтак кузовні перегони на Lotus Cortina.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1945-01-01; exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Early life paragraph: journalist father, motorcycles from 1960, 1965 touring-car class win",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "Early life paragraph: journalist father, motorcycle trials, Lotus Cortina saloons",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-path-f1",
+      "topic": "early_career",
+      "statement": "За даними Motor Sport, Ікс виступав у Формулі 3 і Формулі 2 за команду Matra Кена Тіррела у 1966 році та виграв перший Чемпіонат Європи Формули 2 у 1967-му. Профіль McLaren повідомляє, що у 22 роки він проїхав Гран-прі Німеччини 1967 року на Tyrrell із двигуном Matra й ішов серед шістки лідерів, доки не відмовила підвіска. F1DB фіксує Ікса за Matra на Гран-прі Німеччини 1966 і 1967 років та ще у двох гонках 1967 року за Cooper.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=matra 1966 (1 race) and 1967 (1 race, round 7); constructorId=cooper 1967 (2 races); exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Early life paragraph: 1966 Tyrrell Matra F3/F2, 1967 European F2 title",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "Path to F1 paragraph: Matra-powered Tyrrell at 1967 German GP, suspension failure",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-ferrari-1968",
+      "topic": "teams_seasons",
+      "statement": "Ferrari підписала Ікса після його успіхів у Формулі 2, повідомляє Motor Sport. У 1968 році він виграв Гран-прі Франції в Руані під дощем за Ferrari і завершив чемпіонат четвертим; за Motor Sport, зламана нога після аварії на тренуванні в Канаді поклала край його титульним сподіванням. За F1DB, того року він провів за Ferrari десять гонок.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1968 round 6 positionNumber=1 constructorId=ferrari gridPositionNumber=3; ferrari 1968 10 races; seasons-driver-standings 1968 position 4 (27 points); exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Ferrari (1968) paragraph: signing, wet Rouen win, broken leg in Canada, fourth overall",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-brabham-1969",
+      "topic": "championships",
+      "statement": "За даними Motor Sport, суперечка між нафтовими спонсорами формульної й спортпрототипної програм Ferrari привела Ікса в Brabham у 1969 році. Він виграв Гран-прі Німеччини та Канади за Brabham, обидва рази б'ючись колесо в колесо із Джекі Стюартом, і завершив чемпіонат другим позаду Стюарта. Профіль McLaren також згадує його перемогу на Нюрбургрингу 1969 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1969 positionNumber=1 rounds 7 (Germany) and 9 (Canada), constructorId=brabham; seasons-driver-standings 1969 position 2 (Ickx 37, Stewart 63); exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Brabham (1969) paragraph: sponsor dispute, German and Canadian wins, runner-up to Stewart",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "1973 McLaren paragraph: already won at the Nurburgring in 1969 and 1972",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-ferrari-1970",
+      "topic": "championships",
+      "statement": "Повернувшись до Ferrari у 1970 році, Ікс виграв Гран-прі Австрії, Канади та Мексики. Motor Sport називає його головним суперником Lotus 72 Йохена Рінда і розповідає, що на Гран-прі Іспанії він обгорів в аварії з Джекі Олівером, але не пропустив жодної гонки. Рінд загинув у Монці й посмертно став чемпіоном, а Ікс залишився другим із 40 очками проти 45 у Рінда.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1970 positions 1-2 (Rindt 45, Ickx 40); races-race-results 1970 positionNumber=1 rounds 9, 11, 13 constructorId=ferrari; exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Ferrari 1970 title fight paragraph: Spanish GP fire, duel with Rindt, Rindt killed at Monza, posthumous champion",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-ferrari-exit",
+      "topic": "teams_seasons",
+      "statement": "У 1971 і 1972 роках Ікс обидва рази фінішував у чемпіонаті четвертим, вигравши за Ferrari Гран-прі Нідерландів 1971 року та Гран-прі Німеччини 1972 року; німецька перемога з поулу стала його останньою у Формулі 1. За Motor Sport, він залишив Ferrari після 1973 року. Профіль McLaren додає, що McLaren виставила його на третьому заводському M23 на Гран-прі Німеччини 1973 року, де він фінішував третім позаду Tyrrell Джекі Стюарта та Франсуа Севера.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1971 position 4 and 1972 position 4; races-race-results 1971 round 4 and 1972 round 8 positionNumber=1 constructorId=ferrari; ferrari 1973 10 races, mclaren 1973 1 race; exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Later F1 paragraph: fourth in 1971 and 1972, left Ferrari after 1973",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "1973 McLaren paragraph: third works M23 at German GP, third place behind Stewart and Cevert",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-lotus-late",
+      "topic": "teams_seasons",
+      "statement": "Motor Sport називає два сезони Ікса в Lotus розчарувальними, але зазначає, що в 1974 році він виграв позачемпіонську Race of Champions, а до 1979 року лише епізодично виступав у Формулі 1 за Williams, Wolf, Ensign та Ligier. F1DB фіксує 15 гонок за Lotus у 1974 році та 9 у 1975-му, вісім стартів за Wolf-Williams у 1976-му, виступи за Ensign із 1976 по 1978 рік і вісім гонок за Ligier у 1979-му. У 1974 році він став десятим у чемпіонаті з 12 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: lotus 1974 (15 races) and 1975 (9 races); wolf-williams 1976 (8); ensign 1976-1978; ligier 1979 (8); seasons-driver-standings 1974 position 10, 12 points; exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Later F1 paragraph: two frustrating Lotus seasons, 1974 Race of Champions, occasional F1 to 1979",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-style-endurance",
+      "topic": "driving_style",
+      "statement": "Motor Sport описує Ікса як чудового гонщика в мокрих умовах і майстра Нюрбургринга, універсального пілота Формули 1, спортпрототипів, кузовних авто та ралі. Видання зараховує йому шість перемог у 24 годинах Ле-Мана, першу з яких здобуто у 1969 році з Джекі Олівером, і зазначає, що саме спортпрототипна кар'єра принесла йому головну славу. Профіль McLaren називає його вихованим, красномовним і талановитим пілотом, чиї ранні обіцянки чемпіонського титулу так і не здійснилися.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Style and Le Mans paragraphs: wet-weather skill, Nurburgring, six Le Mans wins, sports-car reputation",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "Overview paragraph: civilised, articulate, talented, never champion",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-monaco-1984",
+      "topic": "key_events",
+      "statement": "Профіль McLaren повідомляє, що після завершення гоночної кар'єри Ікс став директором перегонів Гран-прі Монако, а його ліцензію відкликали після гонки 1984 року, яку виграв Ален Прост після того, як Ікс зупинив її червоним прапором під зливою. У профілі сказано, що критики вказували на його зв'язки з Porsche, виробником турбомотора TAG для McLaren, а самі автори оцінюють таке ставлення як обурливе. Motor Sport лише зазначає, що згодом він був головним стюардом у Монако.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "ickx-mclaren",
+          "locator": "Later years paragraph: Clerk of the Course, licence withdrawn after 1984 Monaco GP, Porsche link criticism, profile's own judgement",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Legacy paragraph: retired after 1985, later chief steward at Monaco",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jacky-ickx-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Іксом 116 стартів, 8 перемог, 13 поулів, 14 найшвидших кіл і 25 подіумів без чемпіонського титулу. Вісім перемог він здобув за Ferrari (1968, 1970, 1971, 1972) і Brabham (1969). Motor Sport називає вісім перемог скромним здобутком з огляду на його ранні обіцянки.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=116, totalRaceWins=8, totalPolePositions=13, totalFastestLaps=14, totalPodiums=25, totalChampionshipWins=0; races-race-results positionNumber=1 years and constructors; exact driverId/id=jacky-ickx; see assertions/jacky-ickx.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "ickx-motorsport",
+          "locator": "Legacy paragraph: eight wins, modest return given early promise",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Родина і перші гонки",
+      "claim_ids": [
+        "jacky-ickx-v3-birth-early",
+        "jacky-ickx-v3-path-f1"
+      ]
+    },
+    {
+      "section_id": "ferrari-brabham",
+      "title": "Ferrari і Brabham, 1968–1969",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-1968",
+        "jacky-ickx-v3-brabham-1969"
+      ]
+    },
+    {
+      "section_id": "title-fights",
+      "title": "Титульна боротьба 1970 року",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-1970"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Від Ferrari до останніх сезонів",
+      "claim_ids": [
+        "jacky-ickx-v3-ferrari-exit",
+        "jacky-ickx-v3-lotus-late"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Манера їзди та перегони на витривалість",
+      "claim_ids": [
+        "jacky-ickx-v3-style-endurance"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Пізніша роль і спадщина",
+      "claim_ids": [
+        "jacky-ickx-v3-monaco-1984",
+        "jacky-ickx-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Джерела по-різному датують дебют Ікса у Формулі 1 (McLaren: Гран-прі Німеччини 1967 року; Motor Sport: Монца 1967 року на Cooper-Maserati); F1DB має запис про Matra у 1966 році, тому дату дебюту не стверджено.",
+    "Прочитано лише двох видавців поза F1DB (Motor Sport і McLaren); сторінка Зали слави formula1.com була недоступна. Результати Ле-Мана, перемога в Race of Champions та епізод із ліцензією в Монако 1984 року спираються на одне джерело кожен і подані з атрибуцією.",
+    "Без джерел і тому пропущено: подробиці суперництва Ікса зі Стюартом поза поєдинками 1969 року, стосунки з напарниками у Ferrari, подальше життя та місце народження.",
+    "Пов'язані сутності для перехресних посилань: пілоти Йохен Рінд, Джекі Стюарт, Клей Регаццоні та Джекі Олівер; команди Ferrari, Brabham, Lotus і McLaren; сезони 1969 і 1970."
+  ],
+  "media": []
+}

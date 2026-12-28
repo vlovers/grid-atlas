@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "driver_id": "heikki-kovalainen",
+  "locale": "uk",
+  "title": "Хейкі Ковальйнен — переможець Гран-прі Угорщини 2008 року",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "kov-mclaren",
+      "source_url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/heikki-kovalainen/",
+      "title": "Heikki Kovalainen — McLaren heritage profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "kov-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/may-2026/104/heikki-kovalainen-on-f1-pressure-mclaren-years-and-the-cost-of-chasing-greatness",
+      "title": "Heikki Kovalainen on F1 pressure, McLaren years and the cost of chasing greatness",
+      "publisher": "Motor Sport Magazine",
+      "author": "Matt Bishop",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "heikki-kovalainen-v3-birth-early",
+      "topic": "birth",
+      "statement": "Хейкі Ковальйнен народився 19 жовтня 1981 року в Суомуссальмі на сході Фінляндії, далеко від звичних центрів автоспорту. Motor Sport пише, що його інтерес почався з батькових ралійних автомобілів, родина мала скромні статки, а він брався за випадкові підробітки, щоб допомогти фінансувати картинг.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1981-10-19, placeOfBirth=Suomussalmi; exact driverId/id=heikki-kovalainen; see assertions/heikki-kovalainen.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kov-mclaren",
+          "locator": "Page metadata: born 19 October 1981",
+          "supports": true
+        },
+        {
+          "source_id": "kov-motorsport",
+          "locator": "Opening section: Suomussalmi, father's rally cars, modest family, odd jobs, karting",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "heikki-kovalainen-v3-junior-ladder",
+      "topic": "early_career",
+      "statement": "За даними Motor Sport, допомога місцевого спонсора допомогла Ковальйнену піднятися драбиною. Він увійшов до програми молодих пілотів Renault, виграв титул World Series by Nissan 2004 року, у 2005-му став віцечемпіоном GP2 позаду Ніко Росберга, а 2006-го був тест-пілотом Renault.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "kov-motorsport",
+          "locator": "Junior ladder and Renault years paragraphs: sponsorship, Renault programme, World Series by Nissan 2004, GP2 runner-up 2005, test driver 2006",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "heikki-kovalainen-v3-renault-2007",
+      "topic": "teams_seasons",
+      "statement": "Ковальйнен дебютував у Формулі 1 в Renault у 2007 році. Motor Sport пише, що старт був нерівним і викликав критику Флавіо Бріаторе, але він прогресував; за F1DB він був другим на Гран-прі Японії у Фудзі, про що згадує і McLaren, та сьомим у заліку з 30 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: renault 2007 (17 races), round 15 (japan) positionNumber=2; seasons-driver-standings 2007 position 7, 30 points; exact driverId/id=heikki-kovalainen; see assertions/heikki-kovalainen.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kov-mclaren",
+          "locator": "Joining McLaren paragraphs: debuted with Renault in 2007, second at Fuji in the wet",
+          "supports": true
+        },
+        {
+          "source_id": "kov-motorsport",
+          "locator": "Renault years paragraph: rocky 2007 debut, Briatore criticism, second in Japan",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "heikki-kovalainen-v3-mclaren-move",
+      "topic": "teams_seasons",
+      "statement": "Коли наприкінці 2007 року Фернандо Алонсо залишив McLaren, команда підписала Ковальйнена як напарника Льюїса Гемілтона на MP4-23, болідові, на якому Гемілтон виграв титул 2008 року. F1DB фіксує за ним 18 гонок у 2008-му: третє місце в Малайзії, поул на Гран-прі Великої Британії, друге місце в Італії та сьоме місце в заліку з 53 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: mclaren 2008 (18 races), round 2 (malaysia) positionNumber=3, round 9 (great-britain) gridPositionNumber=1, round 14 (italy) positionNumber=2; seasons-driver-standings 2008 position 7, 53 points; exact driverId/id=heikki-kovalainen; see assertions/heikki-kovalainen.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kov-mclaren",
+          "locator": "Joining McLaren paragraphs: Alonso's departure, partnered Hamilton in the MP4-23",
+          "supports": true
+        },
+        {
+          "source_id": "kov-motorsport",
+          "locator": "McLaren and Hungary paragraph: replaced Alonso alongside Hamilton, seventh in 2008",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "heikki-kovalainen-v3-hungary-win",
+      "topic": "key_events",
+      "statement": "Ковальйнен виграв Гран-прі Угорщини 2008 року за McLaren, і це його єдина перемога у Формулі 1. Профіль McLaren пише, що вона прийшла після відмови боліда Феліпе Масси наприкінці гонки, і називає її заслуженою, тоді як Motor Sport зазначає, що сам Ковальйнен вважав свій виступ слабшим за результат.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2008 round 11 (hungary) positionNumber=1 constructorId=mclaren; exact driverId/id=heikki-kovalainen; see assertions/heikki-kovalainen.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kov-mclaren",
+          "locator": "2008 Hungary paragraph: won after Massa's late failure, only F1 victory",
+          "supports": true
+        },
+        {
+          "source_id": "kov-motorsport",
+          "locator": "McLaren and Hungary paragraph: only win, felt performance did not match result",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "heikki-kovalainen-v3-mclaren-exit",
+      "topic": "teams_seasons",
+      "statement": "F1DB фіксує за Ковальйненом 17 гонок за McLaren у 2009 році й дванадцяте місце з 22 очками. Автор Motor Sport, який тоді був директором McLaren із комунікацій, пише, що у 2009 році повідомив Ковальйнену про те, що той не залишиться на 2010 рік, а сам Ковальйнен вважає 2009-й найбільшим жалем кар'єри; профіль McLaren вказує термін його роботи в команді як 2008–2009.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: mclaren 2009 (17 races); seasons-driver-standings 2009 position 12, 22 points; exact driverId/id=heikki-kovalainen; see assertions/heikki-kovalainen.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kov-motorsport",
+          "locator": "McLaren and Hungary paragraph and opening note: told in 2009 he would not stay, 2009 as biggest regret",
+          "supports": true
+        },
+        {
+          "source_id": "kov-mclaren",
+          "locator": "Career span metadata: McLaren 2008 to 2009",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "heikki-kovalainen-v3-lotus-caterham",
+      "topic": "teams_seasons",
+      "statement": "З 2010 року Ковальйнен виступав за нову команду Тоні Фернандеса, яку F1DB веде як Lotus Racing у 2010 і 2011 роках та Caterham у 2012-му; в жодному з цих сезонів він не набрав очок (двадцяте, двадцять друге та двадцять друге місця в заліку). F1DB додає ще дві гонки за Lotus F1 у 2013 році. Motor Sport зазначає, що результати в Lotus були слабкими.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: lotus-racing 2010 (19), 2011 (19); caterham 2012 (20); lotus-f1 2013 (2 races); seasons-driver-standings 2010 position 20, 2011 22, 2012 22, all 0 points; exact driverId/id=heikki-kovalainen; see assertions/heikki-kovalainen.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kov-motorsport",
+          "locator": "Lotus and Caterham paragraph: lost McLaren seat, joined Lotus, poor results",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "heikki-kovalainen-v3-beyond-f1",
+      "topic": "key_events",
+      "statement": "За повідомленням Motor Sport, поза Формулою 1 Ковальйнен перейшов до Super GT в Японії, виграв титул у класі GT500 у 2016 році, а згодом став чемпіоном Японії з ралі у 2022, 2023 та 2025 роках.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "kov-motorsport",
+          "locator": "Later career paragraph: Super GT GT500 title 2016, Japanese Rally Championship 2022, 2023 and 2025",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "heikki-kovalainen-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Ковальйненом 111 стартів (112 заявок), 1 перемогу, 1 поул, 2 найшвидші кола, 4 подіуми та 105 очок без чемпіонських титулів. Профіль McLaren так само рахує 112 Гран-прі й одну перемогу.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=111, totalRaceEntries=112, totalRaceWins=1, totalPolePositions=1, totalFastestLaps=2, totalPodiums=4, totalPoints=105, totalChampionshipWins=0; exact driverId/id=heikki-kovalainen; see assertions/heikki-kovalainen.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "kov-mclaren",
+          "locator": "Page metadata: 112 Grands Prix, one win",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Від Суомуссальмі до Renault",
+      "claim_ids": [
+        "heikki-kovalainen-v3-birth-early",
+        "heikki-kovalainen-v3-junior-ladder"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Дебют у Renault",
+      "claim_ids": [
+        "heikki-kovalainen-v3-renault-2007"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "McLaren",
+      "claim_ids": [
+        "heikki-kovalainen-v3-mclaren-move",
+        "heikki-kovalainen-v3-mclaren-exit"
+      ]
+    },
+    {
+      "section_id": "wins",
+      "title": "Угорщина 2008",
+      "claim_ids": [
+        "heikki-kovalainen-v3-hungary-win"
+      ]
+    },
+    {
+      "section_id": "later",
+      "title": "Lotus, Caterham і далі",
+      "claim_ids": [
+        "heikki-kovalainen-v3-lotus-caterham",
+        "heikki-kovalainen-v3-beyond-f1"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Підсумки кар'єри",
+      "claim_ids": [
+        "heikki-kovalainen-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Профіль McLaren не містить подробиць про 2009 рік і завершення роботи в команді; використано лише розповідь автора Motor Sport та F1DB. Сторінка бази даних Motor Sport не мала тексту біографії й не використовувалася.",
+    "Motor Sport згадує четверте місце в Канаді 2007 року, благодійну обіцянку та питання здоров'я 2024 року; їх немає в архіві чи другому джерелі, тому їх пропущено.",
+    "Манеру пілотування та суперництво (зокрема з Гемілтоном) не підкріплено джерелами, тому їх пропущено.",
+    "Пов'язані сутності для перехресних посилань: пілоти Льюїс Гемілтон, Фернандо Алонсо та Феліпе Масса; команди Renault, McLaren, Lotus Racing, Caterham і Lotus F1; Гран-прі Угорщини 2008 року."
+  ],
+  "media": []
+}

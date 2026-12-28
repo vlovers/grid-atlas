@@ -1,0 +1,660 @@
+{
+  "schema_version": 1,
+  "driver_id": "alain-prost",
+  "locale": "uk",
+  "title": "Ален Прост — «Професор» і його чотири титули",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "prost-hall",
+      "source_url": "https://www.formula1.com/en/information/drivers-hall-of-fame-alain-prost.6xkomcqkRL5K0HgmPX4zAH",
+      "title": "Hall of Fame — Alain Prost",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "prost-mclaren",
+      "source_url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/alain-prost/",
+      "title": "Alain Prost — McLaren heritage profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "prost-wiki",
+      "source_url": "https://en.wikipedia.org/wiki/Alain_Prost",
+      "title": "Alain Prost",
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "wikipedia"
+    },
+    {
+      "source_id": "prost-wiki-1993pt",
+      "source_url": "https://en.wikipedia.org/wiki/1993_Portuguese_Grand_Prix",
+      "title": "1993 Portuguese Grand Prix",
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "wikipedia"
+    },
+    {
+      "source_id": "prost-wiki-1989jp",
+      "source_url": "https://en.wikipedia.org/wiki/1989_Japanese_Grand_Prix",
+      "title": "1989 Japanese Grand Prix",
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "wikipedia"
+    },
+    {
+      "source_id": "prost-wiki-1990jp",
+      "source_url": "https://en.wikipedia.org/wiki/1990_Japanese_Grand_Prix",
+      "title": "1990 Japanese Grand Prix",
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "alain-prost-nationality",
+      "topic": "identity",
+      "statement": "Ален Марі Паскаль Прост — французький автогонщик, народжений у Франції, а в закріпленому наборі F1DB його громадянство зазначено як французьке.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: fullName=Alain Marie Pascal Prost, countryOfBirthCountryId=france, nationalityCountryId=france; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "Early life paragraph: born near Saint-Chamond in France",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-birth",
+      "topic": "birth",
+      "statement": "Прост народився 24 лютого 1955 року в Лоретті, в регіоні Луара у Франції; профіль Формули 1 вказує місце поблизу Сен-Шамона. У дитинстві він був непосидючим, займався боротьбою, катанням на роликах і футболом, у чотирнадцять років на сімейному відпочинку на півдні Франції відкрив для себе картинг, а 1974 року залишив школу заради гонок.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1955-02-24, placeOfBirth=Lorette; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "Early life and Karting paragraphs: birth near Saint-Chamond, childhood sports, kart at 14, left school 1974",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Early life and junior career section: born 24 February 1955 in Lorette; kart discovery at 14; full-time racer in 1974",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-v3-junior-ladder",
+      "topic": "early_career",
+      "statement": "1975 року Прост виграв чемпіонат Франції з картингу серед дорослих. У 1976-му він став чемпіоном Франції у Формулі Рено, а в 1977-му — чемпіоном Європи, після чого перейшов до Формули 3, де, за Вікіпедією, виграв французький титул у 1978 і 1979 роках та європейський у 1979-му з командою Oreca. Профіль Формули 1 підсумовує цей шлях як два титули у Формулі Рено та чемпіонства Франції й Європи у Формулі 3.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "prost-wiki",
+          "locator": "Junior career section: 1975 karting title, 1976 and 1977 Formula Renault, French F3 1978 and 1979, European F3 1979 with Oreca",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "Karting and Junior ladder paragraphs: 1975 French karting title, two Formula Renault titles, F3 titles",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-junior-career",
+      "topic": "early_career",
+      "statement": "До дебюту у Формулі 1 Прост виграв європейський чемпіонат Формули 3 1979 року та випробував болід McLaren на трасі Поль-Рікар.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "prost-mclaren",
+          "locator": "1980 paragraph: 1979 European F3 title, test at Paul Ricard, signing",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Junior career section: 1979 European Formula Three title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-v3-mclaren-1980",
+      "topic": "teams_seasons",
+      "statement": "Прост дебютував у Формулі 1 за McLaren на Гран-прі Аргентини 1980 року й фінішував шостим. За даними F1DB, він набрав п'ять очок за чотири результативні фінші та посів шістнадцяте місце в чемпіонаті, хоча Вікіпедія називає п'ятнадцяте. Сезон ускладнювали невдалий McLaren M29 і кілька аварій, зокрема зламаний зап'ясток; наприкінці року він залишив команду, маючи ще два роки контракту, пославшись на ненадійні болід і звинувачення в аваріях, які, на його думку, лягали на нього.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1980 round 1 P6 and 13 rows constructorId=mclaren; seasons-driver-standings 1980 position 16, 5 points; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Formula One debut and McLaren (1980) section: sixth on debut, contract left with two years remaining",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "McLaren debut (1980) paragraph: points four times, accidents, broken wrist, doubts about the team",
+          "supports": true
+        },
+        {
+          "source_id": "prost-mclaren",
+          "locator": "1980 paragraph: struggling M29 ground-effect car",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-first-victory",
+      "topic": "key_events",
+      "statement": "Його першу перемогу у Формулі 1 було здобуто на Гран-прі Франції 1981 року в Діжоні за кермом Renault.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races 1981 round 8 grandPrixId=france date=1981-07-05; races-race-results 1981 round 8 P1 constructorId=renault; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "Renault (1981-83) paragraph: first win at the 1981 French Grand Prix, Dijon",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Renault (1981–1983) section: first win at the French Grand Prix at Dijon",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-v3-renault-years",
+      "topic": "teams_seasons",
+      "statement": "У Renault Прост виграв дев'ять гонок за три сезони: три в 1981 році (Франція, Нідерланди та Італія), дві в 1982-му (Південна Африка та Бразилія, остання присуджена після двох дискваліфікацій) і чотири в 1983-му. Він був п'ятим у 1981 році, четвертим у 1982-му та другим у 1983-му, на два очка позаду Нельсона П'ке. Після того як у фінальній гонці в Південній Африці його зупинив відмовлений турбокомпресор, Renault звільнила його за два дні. Профіль Формули 1 додає, що він конфліктував з керівництвом команди й відчував, що французькі вболівальники більше підтримують його напарника Рене Арну.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results constructorId=renault positionNumber=1 (9 rows: 1981 rounds 8, 12, 13; 1982 rounds 1, 2; 1983 rounds 3, 6, 9, 11); seasons-driver-standings 1981 P5, 1982 P4, 1983 P2 with 57 vs Piquet 59; 1983 round 15 DNF Turbo; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Renault (1981–1983) section: wins in Netherlands and Italy 1981, South Africa and Brazil 1982, runner-up to Piquet by two points, dismissal two days after the finale",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "Renault paragraph: nine wins in three seasons, clashes with management, Arnoux and French fans",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-teams",
+      "topic": "teams_seasons",
+      "statement": "Кар'єра Проста у Формулі 1 почалася з McLaren у 1980 році. У 1981–1983 роках він виступав за Renault, у 1984–1989 знову за McLaren, у 1990–1991 — за Ferrari. Пропустивши 1992 рік, він повернувся до Williams у 1993 році.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results constructorIds by year: mclaren 1980, renault 1981-1983, mclaren 1984-1989, ferrari 1990-1991, williams 1993; no rows for 1992; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "Whole profile: team sequence and 1992 sabbatical",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Career sections: team sequence",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-1984",
+      "topic": "key_events",
+      "statement": "У 1984 році Прост виграв сім гонок, але чемпіоном з перевагою в пів очка став його напарник по McLaren Нікі Лауда. Сама кількість перемог не визначала титул.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1984 Prost 7 wins; seasons-driver-standings 1984 Lauda 72, Prost 71.5; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-mclaren",
+          "locator": "1984 paragraph: seven wins, Lauda champion by half a point",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Return to McLaren (1984-89) section: lost the title by half a point",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-v3-1984-half-point",
+      "topic": "key_events",
+      "statement": "Півочка з'явилося через Монако, де гонку 1984 року було зупинено достроково, коли лідирував Прост, тож нараховували лише половину очок: у F1DB за ту перемогу записано 4,5 очка. Сезон Прост завершив із 71,5 очка, Лауда — із 72, і профіль McLaren називає це найтіснішим фінішем у боротьбі за титул в історії Формули 1. McLaren також ставить рік у технічний контекст: дозаправку під час гонки заборонили, а команда мала ексклюзивний доступ до економного турбодвигуна TAG V6.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1984 round 6 (monaco) Prost P1 points=4.5; seasons-driver-standings 1984 Lauda 72, Prost 71.5; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Return to McLaren section: Monaco stopped early with Prost leading, source of the half point",
+          "supports": true
+        },
+        {
+          "source_id": "prost-mclaren",
+          "locator": "1984 paragraph: refuelling ban, exclusive TAG engine, closest title finish",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-context",
+      "topic": "significance",
+      "statement": "У 1984 році заборона дозаправлення під час гонок підвищила важливість економії пального. Історичний огляд McLaren пов'язує це з болідом команди з двигуном TAG і результатами Проста.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "prost-mclaren",
+          "locator": "1984 paragraph: refuelling ban and exclusive Porsche-built TAG turbo V6",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-v3-titles-85-86",
+      "topic": "championships",
+      "statement": "Свій перший титул Прост здобув у 1985 році, виграв п'ять гонок і набрав 73 очки, ставши першим чемпіоном світу Формули 1 з Франції; за профілем McLaren, він забезпечив його четвертим місцем на Гран-прі Європи за дві гонки до кінця. У 1986-му він мінімально захистив титул — 72 очки проти 70 в Найджела Менселла та 69 в Нельсона П'ке — і став першим чемпіоном, який переміг два роки поспіль, після Джека Бебема в 1959–1960 роках.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1985 Prost 73 (P1); 1986 Prost 72, Mansell 70, Piquet 69; races-race-results 1985 round 14 (europe) Prost P4; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-mclaren",
+          "locator": "1985 and 1986 paragraphs: first title, clinch with fourth place, first back-to-back champion since Brabham",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "McLaren return paragraph: first French champion, titles 1985 and 1986",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-v3-record-87",
+      "topic": "key_events",
+      "statement": "У 1987 році, коли двигун TAG у McLaren добігав кінця свого розвитку, Прост виграв три гонки, зокрема Гран-прі Португалії, що дало йому 28 перемог у кар'єрі й перевершило рекорд Джекі Стюарта. У чемпіонаті того року він був четвертим.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1981-1987 positionNumber=1 totals 28 wins; 1987 wins rounds 1, 3, 12 (round 12 portugal); seasons-driver-standings 1987 position 4; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "McLaren return paragraph: broke Jackie Stewart's win record in 1987, reaching 28",
+          "supports": true
+        },
+        {
+          "source_id": "prost-mclaren",
+          "locator": "1987 paragraph: TAG engine near end of development, three wins, past Stewart's total",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-rivalry",
+      "topic": "significance",
+      "statement": "Прост і Айртон Сенна стали напарниками по McLaren у 1988 році. Їхнє суперництво супроводжувало сезон, коли команда виграла 15 із 16 гонок, і тривало після переходу Проста до Ferrari.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1988 constructorId=mclaren: 15 wins (Senna 8, Prost 7); exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-mclaren",
+          "locator": "1988 paragraph: McLaren-Honda MP4/4, Senna and Prost won 15 of 16 races",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "Senna rivalry paragraph",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-1988-classification",
+      "topic": "championships",
+      "statement": "У підсумковій таблиці 1988 року Прост посів друге місце з 87 очками, поступившись Сенні з 90, хоча виграв сім гонок проти восьми в Сенни та набирав очки майже в кожному старті.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1988 Senna 90, Prost 87; races-race-results 1988 Prost 7 wins and 14 podiums; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Return to McLaren section: Senna took the 1988 title by three points",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-v3-suzuka-feud",
+      "topic": "key_events",
+      "statement": "Апогеєм ворожнечі став Сузука. У 1989 році два McLaren зіткнулися на шикані, коли Сенна боровся за титул; Прост зійшов, Сенну дискваліфікували за недозволене повернення на трасу, і Прост здобув третій титул — 76 очок проти 60. За Вікіпедією, стосунки зіпсувалися після Імоли 1989 року, а профіль Проста у Формулі 1 каже, що після титулу він перейшов до Ferrari. У 1990 році Просту, що вже їхав у Ferrari, на першому повороті в бік в'їхав Сенна, і Сенна став чемпіоном; Вікіпедія стверджує, що Сенна навмисно в'їхав у Проста, тоді як профіль Проста у Формулі 1 каже, що в 1989 році Прост виштовхнув Сенну, тож два профілі подають винуватця 1989 року протилежно.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1989 round 15 Senna DSQ, Prost DNF; 1990 round 15 both DNF Collision; seasons-driver-standings 1989 Prost 76, Senna 60; 1990 Senna 78, Prost 71; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki-1989jp",
+          "locator": "Race and aftermath: collision on lap 47, disqualification, Prost champion",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki-1990jp",
+          "locator": "Race section: first-corner collision, Senna's title",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Senna rivalry and Ferrari sections: Imola 1989 dispute, 1990 collision described as deliberate",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "Senna rivalry paragraph: Prost forced Senna off in 1989, Senna took the title in 1990",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-titles",
+      "topic": "championships",
+      "statement": "Прост здобув титули чемпіона світу серед пілотів у 1985, 1986 і 1989 роках з McLaren, а в 1993 році — з Williams.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalChampionshipWins=4; seasons-driver-standings position 1 in 1985, 1986, 1989, 1993; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "McLaren return and Williams paragraphs: titles 1985, 1986, 1989, 1993",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Career sections: four titles",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-v3-ferrari-years",
+      "topic": "teams_seasons",
+      "statement": "У Ferrari 1990 року Прост виграв п'ять гонок і став віцечемпіоном з 71 очком. Болід 1991 року був неконкурентним: уперше за десять років він не виграв жодної гонки, посів п'яте місце, а Ferrari звільнила його за один етап до кінця сезону після публічної критики команди. У F1DB за той сезон у нього п'ятнадцять заявок — він пропустив фінал в Австралії. 1992 рік Прост провів поза перегонами, працюючи телекоментатором.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results constructorId=ferrari 1990 5 wins and 16 rows, 1991 15 rows and no wins; seasons-driver-standings 1990 P2 71, 1991 P5 34; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "Ferrari (1990-91) and Sabbatical paragraphs: five wins, no win in 1991, dismissal, television work in 1992",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Ferrari (1990–1991) section: 1990 five wins, 1991 uncompetitive, dismissed with one race left",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-1993",
+      "topic": "key_events",
+      "statement": "Друге місце на Гран-прі Португалії 1993 року в Ешторілі забезпечило Просту четвертий титул. Він повернувся після річної перерви, став напарником Деймона Гілла та того вікенду оголосив про завершення кар'єри наприкінці сезону.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1993 round 14 (portugal, driversChampionshipDecider=true) Prost P2 for williams; Hill also williams; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki-1993pt",
+          "locator": "Retirement announcement and Clinching the title bullets: announced on the Friday before the race, second behind Schumacher secured the title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-v3-williams-1993",
+      "topic": "championships",
+      "statement": "Повернувшись у Williams-Renault 1993 року, Прост виграв сім гонок, стартувавши з поулу в тринадцяти, і здобув титул із 99 очками, на 26 випередивши Айртона Сенну. За Вікіпедією, він забезпечив його за два етапи до кінця, маючи 87 очок: в Ешторілі переміг Міхаель Шумахер, а Гілл був третім. Сенна мав замінити його у Williams на 1994 рік, і профіль Формули 1 каже, що Прост завершив кар'єру, не бажаючи бачити Сенну своїм напарником. В останній гонці в Аделаїді він піднявся на подіум і пішов з рекордними 51 перемогою.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results 1993 Prost 7 wins, grid 1 in 13 races, last race round 16 australia P2; seasons-driver-standings 1993 Prost 99, Senna 73; drivers totalRaceWins=51; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki-1993pt",
+          "locator": "Winner and Williams-and-Senna bullets: Schumacher won, Prost second, Hill third, Senna to replace Prost",
+          "supports": true
+        },
+        {
+          "source_id": "prost-hall",
+          "locator": "Williams and retirement paragraph: seven wins, 51 career wins, fourth title, retirement faced with Senna",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Sabbatical and Williams section: podium at the final race in Adelaide, record 51 wins",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-style",
+      "topic": "driving_style",
+      "statement": "Огляд Формули 1 описує манеру Проста як ощадливе використання шин і гальм на початку гонки зі збереженням темпу для пізньої атаки. Прізвисько «Професор» відображає цю аналітичну репутацію.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "prost-hall",
+          "locator": "Driving style paragraph: slower than Senna on raw pace, conserved brakes and tyres, late challenge, The Professor",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Driving style and nickname section: calculated, smooth, mechanical sympathy; some critics thought him too cautious",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-v3-after-racing",
+      "topic": "significance",
+      "statement": "Завершивши кар'єру, Прост повернувся до телеробіт та став радником і тест-пілотом McLaren. У 1997 році він викупив команду Ligier і керував нею як Prost Grand Prix до закриття наприкінці 2001 року. Вікіпедія додає, що з 2017 до 2021 року він був радником Renault, пізніше Alpine, і співвласником команди Renault e.dams у Формулі E, яка виграла три командні чемпіонства поспіль до сезону 2016–2017.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "prost-hall",
+          "locator": "Later career paragraph: television, McLaren adviser and tester, Ligier purchase in 1997, Prost Grand Prix closed 2001",
+          "supports": true
+        },
+        {
+          "source_id": "prost-wiki",
+          "locator": "Team owner and later roles section: Renault advisory role 2017-2021 and Renault e.dams",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "alain-prost-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Простом 202 заявки та 199 стартів, 51 перемогу, 106 подіумів, 33 поули й 41 найшвидше коло за чотири титули чемпіона світу. Профіль McLaren так само подає 51 перемогу у 202 Гран-прі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceEntries=202, totalRaceStarts=199, totalRaceWins=51, totalPodiums=106, totalPolePositions=33, totalFastestLaps=41, totalChampionshipWins=4; exact driverId/id=alain-prost; see assertions/alain-prost.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "prost-mclaren",
+          "locator": "Opening summary: four titles and 51 races won across 202 Grands Prix",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Картинг, Формула Рено та Формула 3",
+      "claim_ids": [
+        "alain-prost-nationality",
+        "alain-prost-birth",
+        "alain-prost-v3-junior-ladder",
+        "alain-prost-junior-career"
+      ]
+    },
+    {
+      "section_id": "early-f1",
+      "title": "Дебют у McLaren і Renault",
+      "claim_ids": [
+        "alain-prost-v3-mclaren-1980",
+        "alain-prost-first-victory",
+        "alain-prost-v3-renault-years",
+        "alain-prost-teams"
+      ]
+    },
+    {
+      "section_id": "mclaren",
+      "title": "McLaren: титули та рекорди",
+      "claim_ids": [
+        "alain-prost-1984",
+        "alain-prost-v3-1984-half-point",
+        "alain-prost-context",
+        "alain-prost-v3-titles-85-86",
+        "alain-prost-v3-record-87"
+      ]
+    },
+    {
+      "section_id": "senna",
+      "title": "Суперництво із Сенною",
+      "claim_ids": [
+        "alain-prost-rivalry",
+        "alain-prost-1988-classification",
+        "alain-prost-v3-suzuka-feud"
+      ]
+    },
+    {
+      "section_id": "ferrari-williams",
+      "title": "Ferrari, перерва і Williams",
+      "claim_ids": [
+        "alain-prost-titles",
+        "alain-prost-v3-ferrari-years",
+        "alain-prost-1993",
+        "alain-prost-v3-williams-1993"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Стиль",
+      "claim_ids": [
+        "alain-prost-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Подальші ролі та спадщина",
+      "claim_ids": [
+        "alain-prost-v3-after-racing",
+        "alain-prost-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Позиція Проста в чемпіонаті 1980 року — шістнадцята за F1DB (п'ять очок) і п'ятнадцята за Вікіпедією; у досьє використано F1DB і зазначено розбіжність.",
+    "Провину за зіткнення в Сузуці 1989 року профілі Проста й Сенни у Формулі 1 подають протилежно, а умисність зіткнення 1990 року спирається на пізніше визнання Сенни за переказом Вікіпедії (вказано рік без точної дати); жодна з версій не прийнята як факт.",
+    "Без джерел і тому пропущено: покрокові розповіді про сезони 1982 і 1983 понад результати, місце Ferrari в Кубку конструкторів 1990 року та будь-які твердження про те, що Ferrari платила йому за відсутність у перегонах 1992 року.",
+    "Різницю в титулі 1988 року подано лише як офіційні 90 проти 87; правило зарахування очок у джерелі не прочитано, тому його не описано.",
+    "Пов'язані сутності для перехресних посилань: пілоти Айртон Сенна, Нікі Лауда, Нельсон П'ке, Найджел Менселл, Рене Арну та Деймон Гілл; команди McLaren, Renault, Ferrari, Williams і Prost Grand Prix; Гран-прі Монако 1984, Японії 1989 і 1990 та Португалії 1993 років."
+  ],
+  "media": []
+}

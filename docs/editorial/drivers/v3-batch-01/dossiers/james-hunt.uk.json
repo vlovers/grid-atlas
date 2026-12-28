@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "driver_id": "james-hunt",
+  "locale": "uk",
+  "title": "Джеймс Гант — чемпіон 1976 року",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "hunt-f1-hall",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/James_Hunt.html",
+      "title": "Hall of Fame — James Hunt (1976)",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "hunt-mclaren",
+      "source_url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/james-hunt/",
+      "title": "James Hunt — McLaren heritage profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "hunt-goodwood",
+      "source_url": "https://www.goodwood.com/grr/f1/remembering-james-hunts-10-f1-wins/",
+      "title": "Remembering James Hunt's 10 F1 wins",
+      "publisher": "Goodwood Road & Racing",
+      "author": "Simon Ostler",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "goodwood"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "james-hunt-v3-birth-early",
+      "topic": "early_career",
+      "statement": "Джеймс Гант народився 29 серпня 1947 року. Профіль у Залі слави Формули-1 змальовує сина біржового маклера як непосидючу, бунтівливу дитину, яка у вісімнадцять років, побачивши клубну гонку в Сільверстоуні, вирішила стати чемпіоном світу. Батьки відмовилися його фінансувати, тож він брався за випадкові підробітки й близько двох років готував розбитий Mini.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1947-08-29; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Early life section: birth date, stockbroker family, Silverstone club race at 18, parents declined funding, wrecked Mini",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-junior-crashes",
+      "topic": "early_career",
+      "statement": "Гант піднімався через Формулу Ford і Формулу-3 з репутацією аварійного пілота. У профілі Формули-1 зазначено, що він отримав прізвисько Hunt the Shunt, а в історичному профілі McLaren сказано, що через імпульсивну манеру їзди й численні аварії наприкінці 1972 року на ньому майже поставили хрест як на гонщику.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Formula Ford and Formula Three section: serious crashes and the Hunt the Shunt nickname",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Early career paragraph: Formula Ford 1600, Formula 3, impulsive style, nearly written off by end of 1972",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-hesketh-path",
+      "topic": "teams_seasons",
+      "statement": "Підтримка лорда Гескета привела Ганта у Формулу-2 в 1973 році, а потім і у Формулу-1. У дебютному сезоні на March він фінішував четвертим у Сільверстоуні, третім у Зандворті та другим в Воткінс-Глені. Профіль McLaren додає, що в Воткінс-Глені він усю гонку не відставав від Lotus Ронні Петерсона.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results rows for 1973: round 9 (4th), round 10 (3rd), round 15 (2nd), constructorId=march; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Hesketh (1973) paragraph: Formula 2, March 731, Silverstone 4th, Zandvoort 3rd, Watkins Glen 2nd",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-hesketh-win",
+      "topic": "key_events",
+      "statement": "Hesketh Racing із болідом конструкції Гарві Постлтвейта подарувала Гантові прорив у 1975 році. Він виграв Гран-прі Нідерландів у Зандворті, стримавши Ferrari Нікі Лауди, і завершив сезон четвертим у чемпіонаті. За розповіддю Goodwood, він очолив гонку на 15-му колі після раннього заїзду на слікові шини на підсихаючій трасі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1975 round 8 positionNumber=1 constructorId=hesketh; seasons-driver-standings 1975 position 4; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Hesketh 1974-75 paragraph: Postlethwaite-designed 308, first win at Zandvoort over Lauda",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-goodwood",
+          "locator": "Win 1 (1975 Dutch GP): early slicks, lead on lap 15, held off Lauda",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-mclaren-move",
+      "topic": "teams_seasons",
+      "statement": "Коли наприкінці 1975 року Hesketh закрилася через брак коштів, Гант посів місце в McLaren, що звільнилося після відходу Емерсона Фіттіпальді, і став напарником Йохена Масса в 1976 році. У McLaren він залишався до 1978 року, а за даними F1DB у 1979-му провів сім гонок за Wolf.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=mclaren 1976-1978 (16, 17, 16 races); constructorId=wolf 1979 (7 races); exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Move to McLaren paragraph: Hesketh closure, Fittipaldi's departure, partner Jochen Mass",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Joining McLaren paragraph: replaced Fittipaldi for 1976",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-1976-wins",
+      "topic": "championships",
+      "statement": "У 1976 році Гант виграв шість гонок, усі за McLaren: в Іспанії, Франції, Німеччині, Нідерландах, Канаді та США. Перемогу в Іспанії спершу анулювали, бо болід визнали надто широким, а згодом відновили після апеляції, тоді як результат Гран-прі Великої Британії в Брендс-Гетчі скасували дискваліфікацією за недозволений рестарт, і це рішення залишилося чинним.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1976 positionNumber=1 rounds 4, 8, 10, 12, 14, 15, constructorId=mclaren; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "1976 title fight paragraph: six wins that season",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "McLaren and the 1976 title paragraph: Spanish disqualification and appeal, Brands Hatch disqualification upheld",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-goodwood",
+          "locator": "Wins 2 to 7 (1976): Spain reinstatement; France, Germany, Netherlands, Canada, United States",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-1976-title",
+      "topic": "championships",
+      "statement": "Чемпіонат 1976 року вирішився в останній гонці, Гран-прі Японії у Фудзі. За профілем McLaren, Гантові треба було надолужити 17 очок за три останні гонки: він виграв у Канаді та США, а потім фінішував третім під зливою, тоді як Лауда зійшов після двох кіл. Гант став чемпіоном, набравши 69 очок проти 68 у Лауди.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1976 (hunt 1st 69, lauda 2nd 68); races 1976 round 16 driversChampionshipDecider=true; race result round 16 third place; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Clinching the title paragraph: 17 points to recover, Canada and USA wins, third at Fuji, Lauda out after two laps",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "1976 title fight paragraph: third at Japan sufficed",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-lauda-rivalry",
+      "topic": "key_events",
+      "statement": "Головний суперник Ганта був водночас його близьким другом. І профіль Формули-1, і профіль McLaren розповідають про дружбу Ганта з Нікі Лаудою, а McLaren зазначає, що після важких опіків Лауди на Гран-прі Німеччини Гант усе одно не покладався на невеликий відрив в очках, знаючи, наскільки цілеспрямований Лауда. Goodwood пише, що Гант виграв скорочену гонку в Німеччині після рестарту, що відбувся через аварію Лауди.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "1976 title fight paragraph: closest friend among drivers was Lauda, who was injured at the Nurburgring",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Lauda rivalry paragraph: rivals and friends, burned at German GP",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-goodwood",
+          "locator": "Win 4 (1976 German GP): Lauda crash, restart, Hunt won the shortened race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-1977-wins",
+      "topic": "key_events",
+      "statement": "У 1977 році Гант виграв ще три гонки: Гран-прі Великої Британії в Сільверстоуні, Гран-прі США та Гран-прі Японії у Фудзі, а в чемпіонаті став п'ятим. Профіль McLaren пояснює слабшу форму тим, що McLaren M26 був менш зручним для пілота, ніж M23. Далі результати погіршилися: у 1978-му він був тринадцятим з вісьмома очками, а в 1979-му, за даними F1DB, провів сім гонок за Wolf, після чого, як повідомляють профілі Формули-1 і McLaren, завершив кар'єру посеред сезону, по-різному описуючи причини.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1977 positionNumber=1 rounds 10, 15, 17; seasons-driver-standings 1977 position 5 and 1978 position 13; 1979 constructorId=wolf 7 races; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Retirement and later life paragraph: retired mid-1979 after a few Wolf races",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-goodwood",
+          "locator": "Wins 8 to 10 (1977): Silverstone, Watkins Glen, Fuji",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "1977 and retirement paragraph: M26 less driver-friendly than M23",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-temper-style",
+      "topic": "driving_style",
+      "statement": "Профіль Формули-1 змальовує Ганта як агресивного гонщика, чия репутація випереджала результати, і стверджує, що стабільним переможцем він став лише тоді, коли навчився тримати під контролем свій вибуховий темперамент. У тому самому тексті сказано, що страх перед гонками його так і не залишив, і це проявлялося у хвилюванні перед стартом. Профіль McLaren так само пов'язує його ранні аварії з імпульсивною манерою їзди.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Formula Three and Joining McLaren paragraphs: aggressive racer, fear, temper controlled before consistent wins",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Early career paragraph: impulsive style led to crashes",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-legacy-death",
+      "topic": "death",
+      "statement": "Після завершення виступів Гант став телекоментатором BBC; за профілем Формули-1, він долучився до трансляцій у 1980 році разом із Мюрреєм Волкером і здобув повагу в цій ролі. Він помер 15 червня 1993 року у віці 45 років від серцевого нападу, як вказано в профілі Формули-1. Профіль завершується відгуком Лауди, який назвав Ганта найхаризматичнішою особистістю в історії Формули-1.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfDeath=1993-06-15; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-f1-hall",
+          "locator": "Retirement and later life paragraph and closing tribute: BBC commentary, heart attack, Lauda's remark",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-mclaren",
+          "locator": "Later life and death paragraph: BBC commentator, died young in 1993",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "james-hunt-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Гантом 92 старти, 10 перемог, 14 поулів, 8 найшвидших кіл і 23 подіуми за один чемпіонський титул. Усі десять перемог припадають на 1975–1977 роки, і ретроспектива Goodwood перелічує кожну з них.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=92, totalRaceWins=10, totalPolePositions=14, totalFastestLaps=8, totalPodiums=23, totalChampionshipWins=1; races-race-results positionNumber=1 years; exact driverId/id=james-hunt; see assertions/james-hunt.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hunt-goodwood",
+          "locator": "Whole article: ten wins listed, 1975 to 1977",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Нетрадиційний початок",
+      "claim_ids": [
+        "james-hunt-v3-birth-early",
+        "james-hunt-v3-junior-crashes"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "До Формули-1 з Hesketh",
+      "claim_ids": [
+        "james-hunt-v3-hesketh-path",
+        "james-hunt-v3-hesketh-win"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Перехід до McLaren",
+      "claim_ids": [
+        "james-hunt-v3-mclaren-move"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "1976 рік: чемпіонство",
+      "claim_ids": [
+        "james-hunt-v3-1976-wins",
+        "james-hunt-v3-1976-title"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Суперник і друг",
+      "claim_ids": [
+        "james-hunt-v3-lauda-rivalry"
+      ]
+    },
+    {
+      "section_id": "wins",
+      "title": "1977 рік і останні сезони",
+      "claim_ids": [
+        "james-hunt-v3-1977-wins"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Темперамент і манера пілотування",
+      "claim_ids": [
+        "james-hunt-v3-temper-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Після гонок і спадщина",
+      "claim_ids": [
+        "james-hunt-v3-legacy-death",
+        "james-hunt-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Місце народження не вказано: F1DB подає Белмонт, а профіль Формули-1 — Лондон, тому жодне з них не стверджується.",
+    "Профілі Формули-1 і McLaren по-різному описують завершення кар'єри 1979 року; використано лише спільний факт про відхід посеред сезону.",
+    "Без джерел і тому пропущено: результати Ганта у Формулі-3 і Формулі-2, виступи Hesketh у 1974 році понад дані F1DB та стосунки Ганта з Массом.",
+    "Пов'язані сутності для перехресних посилань: пілоти Нікі Лауда, Джоді Шектер і Йохен Масс; команди Hesketh, McLaren, Wolf; Гран-прі Японії 1976 року та сезон 1976."
+  ],
+  "media": []
+}

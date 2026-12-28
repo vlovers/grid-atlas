@@ -11,6 +11,7 @@ export async function SiteHeader({ locale }: { locale: 'uk' | 'en' }) {
       <strong>GRID<wbr /><span>ATLAS</span></strong><span>{locale === 'uk' ? 'ІСТОРІЯ В РУСІ' : 'HISTORY LIVES HERE'}</span>
     </a>
     <AtlasNavigation locale={locale} label={t('mainNavigation')} items={[
+      { href: '/search', label: t('search') },
       { href: '/stories', label: locale === 'uk' ? 'Історії пілотів' : 'Driver stories' },
       { href: '/drivers', label: t('driversTitle') }, { href: '/constructors', label: t('constructorsTitle') },
       { href: '/circuits', label: t('circuitsTitle') }, { href: '/seasons', label: t('seasons') },

@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "driver_id": "felipe-massa",
+  "locale": "uk",
+  "title": "Феліпе Масса — переможець за Ferrari та майже чемпіон 2008 року",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "massa-racefans",
+      "source_url": "https://www.racefans.net/felipe-massa/",
+      "title": "Felipe Massa biography",
+      "publisher": "RaceFans",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "racefans"
+    },
+    {
+      "source_id": "massa-autosport",
+      "source_url": "https://www.autosport.com/f1/feature/5551/dont-forget-how-good-massa-was",
+      "title": "Don't forget how good Massa was",
+      "publisher": "Autosport",
+      "author": "Edd Straw",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "felipe-massa-v3-birth-juniors",
+      "topic": "early_career",
+      "statement": "Феліпе Масса народився в Сан-Паулу 25 квітня 1981 року. RaceFans приписує йому італійський та європейський титули у Формулі Рено та чемпіонство у Формулі 3000 2001 року із шістьма перемогами у восьми гонках італійської серії; сторінка непослідовно називає цю серію, тому точна назва тут не стверджується.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1981-04-25, placeOfBirth=São Paulo; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "Early life section: Formula Renault titles and 2001 Formula 3000 championship",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-sauber",
+      "topic": "teams_seasons",
+      "statement": "Пітер Заубер найняв Массу на 2002 рік замість Кімі Райкконена, і RaceFans називає перший сезон Масси строкатим від помилок, з дискваліфікацією на одну гонку після зіткнення з Педро де ла Росою в Монці. Сезон 2003 року він пропустив як тест-пілот Ferrari за домовленістю через менеджера Ніколя Тодта, а потім повернувся до Sauber на 2004 і 2005 роки. За даними F1DB, за Sauber він стартував лише у 2002, 2004 та 2005 роках.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=sauber 2002 (16 races), 2004 (18), 2005 (19); no 2003 entries; seasons-driver-standings 13th, 12th, 13th; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "Path to F1 and Teams sections: Sauber hire in 2002, Monza suspension, 2003 Ferrari testing via Todt, 2004-2005 return",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-ferrari-2006",
+      "topic": "teams_seasons",
+      "statement": "Масса перейшов до Ferrari на 2006 рік, і Autosport зазначає, що того року він навчався поруч із Міхаелем Шумахером. RaceFans фіксує його перші дві перемоги у Формулі 1 цього сезону: в Туреччині з поула та на домашньому Гран-прі Бразилії, хоча в обох випадках гонка Шумахера була зіпсована. За даними F1DB, він став третім у заліку 2006 року з 80 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2006 rounds 14 and 18 positionNumber=1 constructorId=ferrari, round 14 polePosition=true; seasons-driver-standings 2006 position 3 points 80; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "Wins section: 2006 Istanbul from pole and home Brazilian win",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Career paragraph: learned alongside Schumacher at Ferrari in 2006",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-ferrari-2007",
+      "topic": "key_events",
+      "statement": "У 2007 році Масса виграв три гонки за Ferrari й завершив сезон четвертим у заліку з 94 очками. Autosport згадує перемоги в Бахрейні та Іспанії, де він утримав позицію проти Алонсо, а потім виграв, і пише, що він залишався в боротьбі за титул до відмови задньої підвіски в Монці.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2007 rounds 3, 4, 12 positionNumber=1 constructorId=ferrari; races 2007 round 3 grandPrixId=bahrain, round 4 grandPrixId=spain; seasons-driver-standings 2007 position 4 points 94; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Career paragraph: 2007 title hunt ended by Monza suspension failure, Bahrain win, Barcelona win over Alonso",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-2008-title-fight",
+      "topic": "championships",
+      "statement": "У 2008 році Масса виграв шість гонок і прибув до фінального Гран-прі Бразилії, відстаючи від Льюїса Гамілтона на сім очок. Autosport і RaceFans описують, як він узяв поул і виграв удома та був чемпіоном за позицією, доки Гамілтон на останньому повороті не обігнав Тімо Глока й не посів потрібне п'яте місце. За даними F1DB, Гамілтон мав 98 очок, а Масса був другим із 97. RaceFans додає, що Масса втратив дві ймовірні перемоги на Хунгароринзі та в Сінгапурі з незалежних від нього причин, а обидва джерела хвалять його гідну поведінку після поразки.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2008 wins rounds 3, 5, 8, 12, 13, 18 (round 18 polePosition=true); seasons-driver-standings 2008 hamilton 98, massa 97; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "2008 season section: final race, Hamilton passes Glock, Hungaroring and Singapore lost wins, reaction in defeat",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Career and 2008 title loss paragraphs: seven points behind, pole and dominant win, Hamilton fifth on last corner, dignity",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-hungary-2009",
+      "topic": "key_events",
+      "statement": "Під час кваліфікації Гран-прі Угорщини 2009 року пружина, що відірвалася від боліда Рубенса Баррікелло, влучила в шолом Масси; його болід вдарився об огородження, і пілота доправили до лікарні гелікоптером. Autosport називає аварію небезпечною для життя і зазначає, що вона сталася після вдалої першої половини сезону, зокрема першого подіуму року на Нюрбургрингу. Він повністю одужав, але повернувся до гонок лише у 2010 році. За даними F1DB, у 2009 році він має лише десять заявок на гонки та 11-те місце із 22 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2009 ferrari 10 entries, round 9 positionNumber=3; seasons-driver-standings 2009 position 11 points 22; 2010 ferrari 19 entries; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "2009 accident section: spring from Barrichello's car, helmet, barrier, airlifted, full recovery, returned 2010",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Career and 2009 accident paragraphs: Nurburgring podium, life-threatening qualifying crash, full recovery",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-alonso-years",
+      "topic": "teams_seasons",
+      "statement": "Після повернення Масса більше не вигравав за Ferrari: за даними F1DB, остання його перемога датується 2008 роком, а в заліках 2010-2013 років він посідав шосте, шосте, сьоме та восьме місця. Autosport нагадує про Гран-прі Німеччини 2010 року, де він мав пропустити напарника Фернандо Алонсо, коли здавався переможцем, і пов'язує його подальші проблеми з нестійкими до заносу шинами Pirelli та з Алонсо в ролі напарника.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2010 position 6, 2011 position 6, 2012 position 7, 2013 position 8; 2010 round 11 massa positionNumber=2 and fernando-alonso positionNumber=1; no wins after 2008; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Ferrari and Alonso paragraph: Hockenheim 2010 order, Pirelli oversteer, Alonso as team-mate",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-williams",
+      "topic": "teams_seasons",
+      "statement": "Масса перейшов до Williams на 2014 рік і, за RaceFans, виступав там до 2016 року, а також у 2017-му після того, як скасував заплановане завершення кар'єри. За даними F1DB, він був сьомим у 2014 році зі 134 очками та шостим у 2015-му зі 121, маючи п'ять подіумів за ці два сезони, а потім 11-м і у 2016, і у 2017 роках.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=williams 2014 podiums rounds 13, 18, 19; 2015 podiums rounds 8, 12; seasons-driver-standings 2014 position 7 points 134, 2015 position 6 points 121, 2016 position 11, 2017 position 11; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "Teams section: Williams 2014-2016, plus 2017 after reversing planned retirement",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-style",
+      "topic": "driving_style",
+      "statement": "Autosport описує Массу як пілота, що заходить у повороти на високій швидкості та зберігає високу мінімальну швидкість у них, у манері, яку видання називає нетрадиційною й не надто точною, але такою, що пасувала недостатньо поворотним шинам Bridgestone 2008 року. RaceFans пише, що він формував свою манеру за прикладом Міхаеля Шумахера.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "massa-autosport",
+          "locator": "Driving style paragraph: high corner entry and minimum speed, Bridgestone understeer",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "Path to F1 section: modelled his driving on Schumacher",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Массою 271 заявку, 269 стартів, 11 перемог, 16 поулів, 15 найшвидших кіл і 41 подіум, 1167 очок у чемпіонаті та жодного титулу. Усі одинадцять перемог він здобув за Ferrari у 2006-2008 роках. На думку Autosport, він був би гідним чемпіоном 2008 року, не будучи видатним у масштабі всіх часів, і запам'ятався характером, професіоналізмом та командною грою.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceEntries=271, totalRaceStarts=269, totalRaceWins=11, totalPolePositions=16, totalFastestLaps=15, totalPodiums=41, totalChampionshipPoints=1167, totalChampionshipWins=0; races-race-results positionNumber=1 years; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Legacy paragraph: worthy 2008 champion, not an all-time great, character and professionalism",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Початок кар'єри",
+      "claim_ids": [
+        "felipe-massa-v3-birth-juniors",
+        "felipe-massa-v3-sauber"
+      ]
+    },
+    {
+      "section_id": "ferrari",
+      "title": "Ferrari і перші перемоги",
+      "claim_ids": [
+        "felipe-massa-v3-ferrari-2006",
+        "felipe-massa-v3-ferrari-2007"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "2008: титул, що вислизнув",
+      "claim_ids": [
+        "felipe-massa-v3-2008-title-fight"
+      ]
+    },
+    {
+      "section_id": "accident",
+      "title": "Аварія 2009 року",
+      "claim_ids": [
+        "felipe-massa-v3-hungary-2009"
+      ]
+    },
+    {
+      "section_id": "later",
+      "title": "Ferrari після 2009 року та Williams",
+      "claim_ids": [
+        "felipe-massa-v3-alonso-years",
+        "felipe-massa-v3-williams"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Манера їзди",
+      "claim_ids": [
+        "felipe-massa-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Підсумки кар'єри та спадщина",
+      "claim_ids": [
+        "felipe-massa-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "RaceFans непослідовно називає серію титулу Формули 3000 2001 року (італійська чи європейська); у твердженні серію не названо.",
+    "Сторінка RaceFans згадує і нещодавню судову справу щодо титулу 2008 року; це триваюча справа поза межами закріпленого архіву, тому її не викладено.",
+    "Без джерел і тому пропущено: бразильські роки Масси у картингу та Формулі Шевроле, а також його подальші виступи у Формулі E.",
+    "Пов'язані сутності для перехресних посилань: пілоти Льюїс Гамілтон, Фернандо Алонсо, Міхаель Шумахер і Рубенс Баррікелло; команди Sauber, Ferrari і Williams; Гран-прі Бразилії 2008 та Гран-прі Угорщини 2009 року."
+  ],
+  "media": []
+}

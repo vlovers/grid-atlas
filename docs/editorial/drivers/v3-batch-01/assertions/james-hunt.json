@@ -1,0 +1,351 @@
+{
+  "assertions": [
+    {
+      "id": "james-hunt-identity",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-birth-early",
+        "james-hunt-v3-legacy-death"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "james-hunt"
+      },
+      "select": [
+        "dateOfBirth",
+        "dateOfDeath"
+      ],
+      "expected": [
+        [
+          "1947-08-29",
+          "1993-06-15"
+        ]
+      ]
+    },
+    {
+      "id": "james-hunt-totals",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "james-hunt"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          92,
+          10,
+          14,
+          8,
+          23,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "james-hunt-1973-podium-rows",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-hesketh-path"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "james-hunt",
+        "year": 1973,
+        "positionNumber": [
+          2,
+          3,
+          4
+        ]
+      },
+      "select": [
+        "round",
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          9,
+          4,
+          "march"
+        ],
+        [
+          10,
+          3,
+          "march"
+        ],
+        [
+          15,
+          2,
+          "march"
+        ]
+      ]
+    },
+    {
+      "id": "james-hunt-wins",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-hesketh-win",
+        "james-hunt-v3-1976-wins",
+        "james-hunt-v3-1977-wins",
+        "james-hunt-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "james-hunt",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1975,
+          8,
+          "hesketh"
+        ],
+        [
+          1976,
+          4,
+          "mclaren"
+        ],
+        [
+          1976,
+          8,
+          "mclaren"
+        ],
+        [
+          1976,
+          10,
+          "mclaren"
+        ],
+        [
+          1976,
+          12,
+          "mclaren"
+        ],
+        [
+          1976,
+          14,
+          "mclaren"
+        ],
+        [
+          1976,
+          15,
+          "mclaren"
+        ],
+        [
+          1977,
+          10,
+          "mclaren"
+        ],
+        [
+          1977,
+          15,
+          "mclaren"
+        ],
+        [
+          1977,
+          17,
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "james-hunt-standings",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-hesketh-win",
+        "james-hunt-v3-1977-wins"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "james-hunt",
+        "year": [
+          1975,
+          1977,
+          1978
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1975,
+          4,
+          33
+        ],
+        [
+          1977,
+          5,
+          40
+        ],
+        [
+          1978,
+          13,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "james-hunt-1976-standings",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-1976-title"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 1976,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          "james-hunt",
+          1,
+          69
+        ],
+        [
+          "niki-lauda",
+          2,
+          68
+        ]
+      ]
+    },
+    {
+      "id": "james-hunt-1976-decider",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-1976-title"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1976,
+        "round": 16
+      },
+      "select": [
+        "grandPrixId",
+        "driversChampionshipDecider"
+      ],
+      "expected": [
+        [
+          "japan",
+          true
+        ]
+      ]
+    },
+    {
+      "id": "james-hunt-1976-japan-result",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-1976-title"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "james-hunt",
+        "year": 1976,
+        "round": 16
+      },
+      "select": [
+        "positionNumber",
+        "gridPositionNumber"
+      ],
+      "expected": [
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "james-hunt-mclaren-races",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "james-hunt",
+        "constructorId": "mclaren",
+        "year": [
+          1976
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 16
+    },
+    {
+      "id": "james-hunt-mclaren-races-1977",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "james-hunt",
+        "constructorId": "mclaren",
+        "year": [
+          1977
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 17
+    },
+    {
+      "id": "james-hunt-mclaren-races-1978",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "james-hunt",
+        "constructorId": "mclaren",
+        "year": [
+          1978
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 16
+    },
+    {
+      "id": "james-hunt-wolf-races",
+      "driver_id": "james-hunt",
+      "claim_ids": [
+        "james-hunt-v3-mclaren-move",
+        "james-hunt-v3-1977-wins"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "james-hunt",
+        "constructorId": "wolf",
+        "year": [
+          1979
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 7
+    }
+  ]
+}

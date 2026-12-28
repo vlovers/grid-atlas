@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "driver_id": "riccardo-patrese",
+  "locale": "uk",
+  "title": "Ріккардо Патрезе — шестиразовий переможець і ветеран за кількістю стартів",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "patrese-motorsport",
+      "source_url": "https://motorsportmagazine.com/archive/article/july-2002/24/legends-riccardo-patrese",
+      "title": "Nigel Roebuck's F1 Legends: Riccardo Patrese",
+      "publisher": "Motor Sport Magazine",
+      "author": "Nigel Roebuck",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportmag"
+    },
+    {
+      "source_id": "patrese-autosport-1982",
+      "source_url": "https://www.autosport.com/f1/news/patrese-1982s-forgotten-hero-5098962/5098962/",
+      "title": "Patrese: 1982's forgotten hero",
+      "publisher": "Autosport",
+      "author": "Edd Straw",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    },
+    {
+      "source_id": "patrese-autosport-williams",
+      "source_url": "https://www.autosport.com/f1/news/the-no-ego-williams-ace-foiled-by-90s-f1s-technology-push/6533390/",
+      "title": "The no-ego Williams ace foiled by 90s F1's technology push",
+      "publisher": "Autosport (GP Racing)",
+      "author": "Nigel Roebuck",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "riccardo-patrese-v3-early-shadow-arrows",
+      "topic": "early_career",
+      "statement": "Ріккардо Патрезе народився 17 квітня 1954 року. Motor Sport пише, що він був чемпіоном світу з картингу в 1974 році й прийшов у Формулу 1 через Формулу 3 із Shadow у 1977-му; Autosport зазначає, що того року він провів дев'ять гонок за Shadow, а потім чотири роки з 1978-го виступав за Arrows, де був близьким до першої перемоги. F1DB фіксує дев'ять гонок за Shadow у 1977 році та 14, 15, 14 і 15 гонок за Arrows із 1978 по 1981 рік.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1954-04-17; races-race-results: shadow 1977 (9 races); arrows 1978-1981 (14, 15, 14, 15 races); exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Early career paragraph: 1974 karting champion, Shadow 1977 via F3, years at Arrows",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-1982",
+          "locator": "Career background paragraph: nine Shadow starts, four years at Arrows from 1978",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-monza-1978",
+      "topic": "key_events",
+      "statement": "І Motor Sport, і Autosport повідомляють, що після аварії на Гран-прі Італії 1978 року, в якій смертельно травмувався Ронні Петерсон, інші пілоти звинуватили в інциденті на старті Патрезе. Motor Sport додає, що частина пілотів погрожувала бойкотувати наступну гонку у Вотткінс-Глені, якщо його не знімуть із заявки, і що Патрезе відкидав цю провину; Autosport називає звинувачення несправедливим. Дані F1DB використано лише для його сезону 1978 року в Arrows.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=arrows 1978 (14 races); seasons-driver-standings 1978 position 12 (11 points); exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Early career section: Monza 1978 blame, Watkins Glen boycott threat",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-1982",
+          "locator": "Career background paragraph: unfairly blamed for the Monza accident",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-brabham-monaco",
+      "topic": "key_events",
+      "statement": "У 1982 році Патрезе перейшов у Brabham напарником Нельсона Піке й виграв першу гонку Гран-прі в Монако. За розповіддю Autosport, на передостанньому колі він розвернувся, завів болід поштовхом і повернув собі лідерство, коли пальне закінчилося в Дідьє Піроні та Андреа де Чезариса. F1DB підтверджує перемогу зі старту з другого місця; сезон він завершив десятим у чемпіонаті.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1982 round 6 positionNumber=1 gridPositionNumber=2 constructorId=brabham; seasons-driver-standings 1982 position 10; exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-1982",
+          "locator": "Brabham season and Monaco section: joined Brabham with Piquet, spin, bump-start, rivals out of fuel",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Brabham and Monaco win paragraph: first win at Monaco in 1982",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-brabham-alfa",
+      "topic": "teams_seasons",
+      "statement": "У 1983 році Патрезе виграв Гран-прі Південної Африки за Brabham, свою другу перемогу, і став дев'ятим у чемпіонаті. Motor Sport пише, що Берні Екклстоун замінив його Тео Фабі на 1984 рік, після чого він два сезони провів в Alfa Romeo, які Роубак називає пустелею, а потім повернувся до Brabham у 1986 і 1987 роках. Екклстоун порекомендував його Френку Вільямсу у 1987-му, і за F1DB того року він провів одну гонку за Williams.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1983 round 15 positionNumber=1 constructorId=brabham gridPositionNumber=3; alfa-romeo 1984 and 1985 (16 races each); brabham 1986 (16) and 1987 (15); williams 1987 (1); exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Brabham and the Monaco win paragraph: Kyalami win, Fabi replacement, Alfa Romeo years, Brabham return, Ecclestone's recommendation",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-williams-1988-91",
+      "topic": "teams_seasons",
+      "statement": "Роубак називає Williams найпліднішою співпрацею в кар'єрі Патрезе й пише, що Патрік Гед цінував його безкорисливість і відсутність его. За F1DB, він був третім у чемпіонаті 1989 року (40 очок), сьомим у 1990-му та знову третім у 1991-му (53 очки). Він виграв Гран-прі Сан-Марино 1990 року, а в 1991-му — Гран-прі Мексики та Португалії, здобувши того року чотири поули; обидва матеріали Роубака розповідають про його поул в Ештурілі на запасному болі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: williams 1988-1992; 1990 round 3, 1991 rounds 6 and 13 positionNumber=1; 1991 gridPositionNumber=1 (4 races); seasons-driver-standings 1989 position 3, 1990 position 7, 1991 position 3; exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-williams",
+          "locator": "Williams years (1988-92) and 1991 sections: Head's view, four poles, wins in Mexico and Portugal, Estoril spare car",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Williams years paragraph: most productive partnership, Estoril pole and win",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-1992-second",
+      "topic": "championships",
+      "statement": "У 1992 році Патрезе став другим у чемпіонаті з 56 очками позаду напарника Найджела Менселла (108) і виграв Гран-прі Японії. Обидва матеріали Роубака кажуть, що Williams із активною підвіскою підходив йому менше, бо він надавав перевагу відчуттю пасивних боліди, і що того року він рідко міг зрівнятися з Менселлом у швидкості.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1992 positions 1-2 (Mansell 108, Patrese 56); races-race-results 1992 round 15 positionNumber=1 constructorId=williams; exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Williams years paragraph: active cars, rarely matched Mansell, second in the championship",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-williams",
+          "locator": "1992 section: active suspension, preferred passive cars, second to Mansell",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-benetton-end",
+      "topic": "teams_seasons",
+      "statement": "Патрезе підписав контракт із Benetton на 1993 рік, коли Williams, здавалося, мала виставити Менселла й Проста; Менселл після цього завершив кар'єру, але, за Роубаком, Патрезе дотримав слова. Він був напарником Міхаеля Шумахера в розчарувальному сезоні 1993 року, фінішував п'ятим із 20 очками, а його кар'єра у Формулі 1 завершилася після 256 стартів.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: benetton 1993 (16 races); seasons-driver-standings 1993 position 5 (20 points); drivers row: totalRaceStarts=256; exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Benetton and end of career paragraph: signed expecting Mansell and Prost, Mansell retired, 1993 with Schumacher",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-williams",
+          "locator": "Move to Benetton section: honoured the commitment, 1993 disappointing",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-character",
+      "topic": "driving_style",
+      "statement": "Роубак пише, що Патрезе не міг щотижня рівнятися із Сеною чи Простом, але був чудовий, коли мав мотивацію, а його сором'язливість та зосередженість у молодості часто сприймали за пихатість. Він змальовує привітну, невиклично простої вдачі людину, яка любила класичну музику й моделі залізниць та влаштовувала механікам вечері наприкінці сезону. Матеріал Autosport додає, що він віддавав перевагу відчуттю боліди з пасивною підвіскою.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Style, reputation and character section: not a match for Senna or Prost every week, shyness read as arrogance, music, model trains, mechanics' dinners",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-williams",
+          "locator": "Career totals and character section: gentleman, mechanics, passive-suspension preference",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "riccardo-patrese-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Патрезе 256 стартів, 6 перемог, 8 поулів, 13 найшвидших кіл і 37 подіумів без чемпіонського титулу. Autosport зазначає, що шість перемог — менше, ніж його клас міг би обіцяти, а Роубак підсумовує, що гонки приносили йому більше задоволення, ніж багатьом славнішим колегам.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=256, totalRaceWins=6, totalPolePositions=8, totalFastestLaps=13, totalPodiums=37, totalChampionshipWins=0; races-race-results positionNumber=1 years; exact driverId/id=riccardo-patrese; see assertions/riccardo-patrese.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-autosport-williams",
+          "locator": "Career totals paragraph: six wins fewer than expected",
+          "supports": true
+        },
+        {
+          "source_id": "patrese-motorsport",
+          "locator": "Legacy paragraph: more pleasure from racing than many more celebrated colleagues",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Картинг, Shadow і Arrows",
+      "claim_ids": [
+        "riccardo-patrese-v3-early-shadow-arrows",
+        "riccardo-patrese-v3-monza-1978"
+      ]
+    },
+    {
+      "section_id": "brabham",
+      "title": "Brabham, Alfa Romeo і перша перемога",
+      "claim_ids": [
+        "riccardo-patrese-v3-brabham-monaco",
+        "riccardo-patrese-v3-brabham-alfa"
+      ]
+    },
+    {
+      "section_id": "williams",
+      "title": "Роки у Williams",
+      "claim_ids": [
+        "riccardo-patrese-v3-williams-1988-91",
+        "riccardo-patrese-v3-1992-second"
+      ]
+    },
+    {
+      "section_id": "end",
+      "title": "Benetton і завершення кар'єри",
+      "claim_ids": [
+        "riccardo-patrese-v3-benetton-end"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Характер і манера",
+      "claim_ids": [
+        "riccardo-patrese-v3-character"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Спадщина",
+      "claim_ids": [
+        "riccardo-patrese-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Матеріал Autosport 2012 року називає для Патрезе 23 очки й десяте місце у 1982-му, тоді як F1DB має 21 очко; використано лише десяте місце. Матеріали Autosport 2021 року та Motor Sport 2002 року належать Найджелу Роубаку й частково перетинаються; незалежні видавці — Motor Sport і Autosport.",
+    "Провину за інцидент на старті в Монці 1978 року подано лише як думку інших пілотів; джерела не встановлюють відповідальності, і вона не стверджується.",
+    "Без джерел і тому пропущено: майже-перемога Патрезе в Канаді 1982 року понад оцінку Autosport, аварія в Імолі 1983 року, стосунки з Бутсеном і Сеною у Williams та раннє життя поза картингом.",
+    "Пов'язані сутності для перехресних посилань: пілоти Найджел Менселл, Нельсон Піке, Ронні Петерсон і Міхаель Шумахер; команди Brabham, Williams, Arrows і Benetton; Гран-прі Монако 1982 року та сезон 1992."
+  ],
+  "media": []
+}

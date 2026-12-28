@@ -1,0 +1,517 @@
+{
+  "assertions": [
+    {
+      "id": "jenson-button-identity",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-v3-early"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "jenson-button"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1980-01-19",
+          "Frome"
+        ]
+      ]
+    },
+    {
+      "id": "jenson-button-totals",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "jenson-button"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceEntries",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          306,
+          309,
+          15,
+          8,
+          8,
+          50,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "jenson-button-wins",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-first-win",
+        "jenson-button-brawn",
+        "jenson-button-2009-start",
+        "jenson-button-mclaren",
+        "jenson-button-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jenson-button",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId",
+        "polePosition"
+      ],
+      "expected": [
+        [
+          2006,
+          13,
+          "honda",
+          false
+        ],
+        [
+          2009,
+          1,
+          "brawn",
+          true
+        ],
+        [
+          2009,
+          2,
+          "brawn",
+          true
+        ],
+        [
+          2009,
+          4,
+          "brawn",
+          false
+        ],
+        [
+          2009,
+          5,
+          "brawn",
+          true
+        ],
+        [
+          2009,
+          6,
+          "brawn",
+          true
+        ],
+        [
+          2009,
+          7,
+          "brawn",
+          false
+        ],
+        [
+          2010,
+          2,
+          "mclaren",
+          false
+        ],
+        [
+          2010,
+          4,
+          "mclaren",
+          false
+        ],
+        [
+          2011,
+          7,
+          "mclaren",
+          false
+        ],
+        [
+          2011,
+          11,
+          "mclaren",
+          false
+        ],
+        [
+          2011,
+          15,
+          "mclaren",
+          false
+        ],
+        [
+          2012,
+          1,
+          "mclaren",
+          false
+        ],
+        [
+          2012,
+          12,
+          "mclaren",
+          true
+        ],
+        [
+          2012,
+          20,
+          "mclaren",
+          false
+        ]
+      ]
+    },
+    {
+      "id": "jenson-button-standings",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-v3-debut-2000",
+        "jenson-button-v3-benetton-renault",
+        "jenson-button-v3-bar-honda-rise",
+        "jenson-button-v3-honda-lean",
+        "jenson-button-brawn",
+        "jenson-button-mclaren",
+        "jenson-button-v3-mclaren-late"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jenson-button"
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points",
+        "championshipWon"
+      ],
+      "expected": [
+        [
+          2000,
+          8,
+          12,
+          false
+        ],
+        [
+          2001,
+          17,
+          2,
+          false
+        ],
+        [
+          2002,
+          7,
+          14,
+          false
+        ],
+        [
+          2003,
+          9,
+          17,
+          false
+        ],
+        [
+          2004,
+          3,
+          85,
+          false
+        ],
+        [
+          2005,
+          9,
+          37,
+          false
+        ],
+        [
+          2006,
+          6,
+          56,
+          false
+        ],
+        [
+          2007,
+          15,
+          6,
+          false
+        ],
+        [
+          2008,
+          18,
+          3,
+          false
+        ],
+        [
+          2009,
+          1,
+          95,
+          true
+        ],
+        [
+          2010,
+          5,
+          214,
+          false
+        ],
+        [
+          2011,
+          2,
+          270,
+          false
+        ],
+        [
+          2012,
+          5,
+          188,
+          false
+        ],
+        [
+          2013,
+          9,
+          73,
+          false
+        ],
+        [
+          2014,
+          8,
+          126,
+          false
+        ],
+        [
+          2015,
+          16,
+          16,
+          false
+        ],
+        [
+          2016,
+          15,
+          21,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "jenson-button-2000-williams",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-v3-debut-2000"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jenson-button",
+        "year": 2000,
+        "constructorId": "williams"
+      },
+      "select": "distinct_races",
+      "expected": 17
+    },
+    {
+      "id": "jenson-button-2004-podiums",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-v3-bar-honda-rise"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jenson-button",
+        "year": 2004,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": "count",
+      "expected": 10
+    },
+    {
+      "id": "jenson-button-2004-pole",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-v3-bar-honda-rise"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jenson-button",
+        "year": 2004,
+        "polePosition": true
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "jenson-button-hungary-2006",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-first-win"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jenson-button",
+        "year": 2006,
+        "round": 13
+      },
+      "select": [
+        "constructorId",
+        "gridPositionNumber",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "honda",
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "jenson-button-2009-poles",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-2009-start"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jenson-button",
+        "year": 2009,
+        "polePosition": true
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "id": "jenson-button-brazil-2009",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-v3-brazil-2009"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": [
+          "jenson-button",
+          "rubens-barrichello",
+          "sebastian-vettel"
+        ],
+        "year": 2009,
+        "round": 16
+      },
+      "select": [
+        "driverId",
+        "gridPositionNumber",
+        "positionNumber",
+        "polePosition"
+      ],
+      "expected": [
+        [
+          "sebastian-vettel",
+          15,
+          4,
+          false
+        ],
+        [
+          "jenson-button",
+          14,
+          5,
+          false
+        ],
+        [
+          "rubens-barrichello",
+          1,
+          8,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "jenson-button-abu-dhabi-2009",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-v3-brazil-2009"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jenson-button",
+        "year": 2009,
+        "round": 17
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "id": "jenson-button-monaco-2017",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-v3-farewell"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jenson-button",
+        "year": 2017
+      },
+      "select": [
+        "round",
+        "constructorId",
+        "positionText",
+        "reasonRetired"
+      ],
+      "expected": [
+        [
+          6,
+          "mclaren",
+          "DNF",
+          "Collision damage"
+        ]
+      ]
+    },
+    {
+      "id": "jenson-button-mclaren-late-wins",
+      "driver_id": "jenson-button",
+      "claim_ids": [
+        "jenson-button-v3-mclaren-late"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jenson-button",
+        "year": [
+          2013,
+          2014,
+          2015,
+          2016
+        ],
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 0
+    }
+  ]
+}

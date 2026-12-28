@@ -1,0 +1,577 @@
+{
+  "assertions": [
+    {
+      "id": "gilles-villeneuve-birth",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-origins"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "gilles-villeneuve"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1950-01-18",
+          "Saint-Jean-sur-Richelieu"
+        ]
+      ]
+    },
+    {
+      "id": "gilles-villeneuve-1977-mclaren",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-mclaren"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gilles-villeneuve",
+        "year": 1977,
+        "constructorId": "mclaren"
+      },
+      "select": [
+        "round",
+        "positionNumber",
+        "gridPositionNumber"
+      ],
+      "expected": [
+        [
+          10,
+          11,
+          9
+        ]
+      ]
+    },
+    {
+      "id": "british-gp-1977-round",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-mclaren"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1977,
+        "round": 10
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "great-britain"
+        ]
+      ]
+    },
+    {
+      "id": "gilles-villeneuve-1977-ferrari",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-ferrari"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gilles-villeneuve",
+        "year": 1977,
+        "constructorId": "ferrari"
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          16
+        ],
+        [
+          17
+        ]
+      ]
+    },
+    {
+      "id": "gilles-villeneuve-1978-82-ferrari",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-ferrari"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gilles-villeneuve",
+        "year": [
+          1978,
+          1979,
+          1980,
+          1981,
+          1982
+        ],
+        "constructorId": "ferrari"
+      },
+      "select": "count",
+      "expected": 65
+    },
+    {
+      "id": "gilles-villeneuve-1978-82-all",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-ferrari"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gilles-villeneuve",
+        "year": [
+          1978,
+          1979,
+          1980,
+          1981,
+          1982
+        ]
+      },
+      "select": "count",
+      "expected": 65
+    },
+    {
+      "id": "gilles-villeneuve-1980-1981-standings",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-ferrari"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "gilles-villeneuve",
+        "year": [
+          1980,
+          1981
+        ]
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          14,
+          6
+        ],
+        [
+          7,
+          25
+        ]
+      ]
+    },
+    {
+      "id": "gilles-villeneuve-1978-canada",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-canada78"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gilles-villeneuve",
+        "year": 1978,
+        "round": 16
+      },
+      "select": [
+        "positionNumber",
+        "gridPositionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          3,
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "canada-gp-1978-round",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-canada78"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1978,
+        "round": 16
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "canada"
+        ]
+      ]
+    },
+    {
+      "id": "gilles-villeneuve-1979-wins",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-season79"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gilles-villeneuve",
+        "year": 1979,
+        "positionNumber": 1
+      },
+      "select": [
+        "round"
+      ],
+      "expected": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          15
+        ]
+      ]
+    },
+    {
+      "id": "gilles-villeneuve-1979-standing",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-season79",
+        "gilles-villeneuve-v3-ferrari"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "gilles-villeneuve",
+        "year": 1979
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2,
+          47
+        ]
+      ]
+    },
+    {
+      "id": "jody-scheckter-1979-standing",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-season79"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jody-scheckter",
+        "year": 1979
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1,
+          51
+        ]
+      ]
+    },
+    {
+      "id": "jody-scheckter-1979-ferrari",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-season79"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jody-scheckter",
+        "year": 1979,
+        "constructorId": "ferrari"
+      },
+      "select": "distinct_races",
+      "expected": 15
+    },
+    {
+      "id": "french-gp-1979-top-three",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-dijon"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1979,
+        "round": 8,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "jean-pierre-jabouille",
+          1
+        ],
+        [
+          "gilles-villeneuve",
+          2
+        ],
+        [
+          "rene-arnoux",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "french-gp-1979-round",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-dijon"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1979,
+        "round": 8
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "france"
+        ]
+      ]
+    },
+    {
+      "id": "gilles-villeneuve-1981-wins",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-y1981"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gilles-villeneuve",
+        "year": 1981,
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "gridPositionNumber"
+      ],
+      "expected": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "races-1981-monaco",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-y1981"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1981,
+        "round": 6
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "monaco"
+        ]
+      ]
+    },
+    {
+      "id": "races-1981-spain",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-y1981"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1981,
+        "round": 7
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "spain"
+        ]
+      ]
+    },
+    {
+      "id": "san-marino-1982-top-two",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-imola82"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 1982,
+        "round": 4,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "didier-pironi",
+          1
+        ],
+        [
+          "gilles-villeneuve",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "races-1982-san-marino",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-imola82"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1982,
+        "round": 4
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "san-marino"
+        ]
+      ]
+    },
+    {
+      "id": "gilles-villeneuve-death",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-death"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "gilles-villeneuve"
+      },
+      "select": [
+        "dateOfDeath"
+      ],
+      "expected": [
+        [
+          "1982-05-08"
+        ]
+      ]
+    },
+    {
+      "id": "gilles-villeneuve-1982-belgium",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-death"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "gilles-villeneuve",
+        "year": 1982,
+        "round": 5
+      },
+      "select": [
+        "positionText",
+        "reasonRetired"
+      ],
+      "expected": [
+        [
+          "DNS",
+          "Fatal accident in qualifying"
+        ]
+      ]
+    },
+    {
+      "id": "races-1982-belgium",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-death"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1982,
+        "round": 5
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "belgium"
+        ]
+      ]
+    },
+    {
+      "id": "gilles-villeneuve-totals",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-legacy"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "gilles-villeneuve"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPodiums",
+        "totalPolePositions",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          67,
+          6,
+          13,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "jacques-villeneuve-1997",
+      "driver_id": "gilles-villeneuve",
+      "claim_ids": [
+        "gilles-villeneuve-v3-legacy"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "year": 1997
+      },
+      "select": [
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1
+        ]
+      ]
+    }
+  ]
+}

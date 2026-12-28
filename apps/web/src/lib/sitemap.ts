@@ -33,9 +33,18 @@ export async function sitemapPaths(read: Read): Promise<string[]> {
   for (const season of seasons) {
     if (typeof season.year !== 'number' || !Number.isInteger(season.year) || season.year < 1950 || season.year > 2200) throw new Error('Invalid sitemap season');
     paths.add(`/seasons/${season.year}`);
-    await paginate(`/api/seasons/${season.year}/races`, 'races');
+
   }
-  for (const kind of ['drivers', 'constructors', 'circuits']) await paginate(`/api/${kind}`, kind);
+  // Four workers bound database pressure while removing one round-trip per season
+  // from the critical path. Pagination inside each catalogue remains sequential.
+  const jobs = [
+    ...seasons.map(season => () => paginate(`/api/seasons/${season.year}/races`, 'races')),
+    ...['drivers', 'constructors', 'circuits'].map(kind => () => paginate(`/api/${kind}`, kind)),
+  ];
+  let next = 0;
+  await Promise.all(Array.from({ length: 4 }, async () => {
+    while (next < jobs.length) await jobs[next++]();
+  }));
   // Entrants have no catalogue API. Include those already discoverable through
   // published, verified lineage, without reading proposed or rejected claims.
   for (const edge of await read('/api/lineage/network')) {
