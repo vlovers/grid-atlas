@@ -1,6 +1,6 @@
 # Довідник поворотів: стан на 28 грудня 2026 року
 
-Гілка `content/circuit-corners`, поверх `content/races-2020s` (PR №452).
+Гілка `content/circuit-corners` (PR №453), поверх `content/races-2020s` (PR №452).
 
 | | Траси | Конфігурації | Стан |
 |---|---|---|---|
