@@ -43,3 +43,19 @@ test('unsupported locales and unknown dotted paths have Ukrainian fallbacks', as
     await expect(page.locator('a[href^="/ru"]')).toHaveCount(0);
   }
 });
+
+// The page keeps its scripts waiting: a press on the menu button must not be lost.
+test('the phone menu opens before the scripts arrive and stays open when they do', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'the menu button is shown on phones');
+  let release!: () => void; const scripts = new Promise<void>(done => { release = done; });
+  await page.route('**/_next/static/**/*.js', async route => { await scripts; await route.continue(); });
+  await page.goto('/en/drivers/1', { waitUntil: 'commit' });
+  await page.getByTestId('site-header').locator('button[aria-haspopup="dialog"]').click();
+  const menu = page.getByRole('dialog');
+  await expect(menu).toBeVisible();
+  release();
+  await page.waitForLoadState('networkidle');
+  await expect(menu).toBeVisible();
+  await menu.getByRole('button', { name: 'Close', exact: true }).click();
+  await expect(menu).not.toBeVisible();
+});

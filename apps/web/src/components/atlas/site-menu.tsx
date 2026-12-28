@@ -6,6 +6,8 @@ import styles from './shell.module.css';
 export type MenuItem = { href: string; label: string; note?: string };
 export type MenuCopy = { navigation: string; explore: string; menu: string; close: string; search: string; find: string; placeholder: string; theme: string };
 
+/** The browser itself opens and closes the menu, so the button works before the scripts load; older browsers use the click handler. */
+const invoke = (command: 'show-modal' | 'close') => ({ commandfor: 'site-menu', command });
 const active = (pathname: string, href: string) => pathname === href || pathname.startsWith(`${href}/`);
 
 /** Plain anchors keep archive navigation working without scripts and independent of speculative prefetches. */
@@ -19,7 +21,9 @@ export function SiteMenu({ locale, main, explore, copy, language }: { locale: st
     document.addEventListener('keydown', key); document.addEventListener('pointerdown', outside); document.addEventListener('focusin', outside);
     return () => { document.removeEventListener('keydown', key); document.removeEventListener('pointerdown', outside); document.removeEventListener('focusin', outside); };
   }, [open]);
-  useEffect(() => { setOpen(false); dialog.current?.close(); }, [pathname]);
+  // Only a change of page closes the menu: it may have been opened before the scripts arrived.
+  const shown = useRef(pathname);
+  useEffect(() => { if (shown.current === pathname) return; shown.current = pathname; setOpen(false); dialog.current?.close(); }, [pathname]);
   const link = (item: MenuItem) => ({ href: `/${locale}${item.href}`, 'aria-current': active(pathname, item.href) ? 'page' as const : undefined });
   return <>
     <nav aria-label={copy.navigation} className={styles.navigation}>
@@ -32,10 +36,10 @@ export function SiteMenu({ locale, main, explore, copy, language }: { locale: st
     <div className={styles.tools}>
       <a className={styles.icon} href={`/${locale}/search`} aria-label={copy.search}><svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="9.5" cy="9.5" r="6.5" /><path d="M14.5 14.500l5 5" /></svg></a>
       <ThemeButton label={copy.theme} className={styles.icon}><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M18.5 13.300A8 8 0 0 1 8.700 3.500a8 8 0 1 0 9.800 9.800z" /></svg></ThemeButton>
-      <button type="button" className={styles.menuButton} aria-haspopup="dialog" onClick={() => dialog.current?.showModal()}>{copy.menu}</button>
+      <button type="button" className={styles.menuButton} aria-haspopup="dialog" {...invoke('show-modal')} onClick={event => { if (!('commandForElement' in event.currentTarget)) dialog.current?.showModal(); }}>{copy.menu}</button>
     </div>
-    <dialog ref={dialog} className={styles.dialog} aria-label={copy.menu}>
-      <div className={styles.dialogTop}><strong>Grid Atlas</strong><button type="button" onClick={() => dialog.current?.close()}>{copy.close}</button></div>
+    <dialog ref={dialog} id="site-menu" className={styles.dialog} aria-label={copy.menu}>
+      <div className={styles.dialogTop}><strong>Grid Atlas</strong><button type="button" {...invoke('close')} onClick={event => { if (!('commandForElement' in event.currentTarget)) dialog.current?.close(); }}>{copy.close}</button></div>
       <form action={`/${locale}/search`} method="get" role="search" className={styles.find}><input type="search" name="q" maxLength={100} placeholder={copy.placeholder} aria-label={copy.search} /><button type="submit">{copy.find}</button></form>
       <nav aria-label={copy.navigation} className={styles.dialogMain}>{main.map(item => <a key={item.href} {...link(item)}>{item.label}</a>)}</nav>
       <nav aria-label={copy.explore} className={styles.dialogExplore}><p>{copy.explore}</p>{explore.map(item => <a key={item.href} {...link(item)}>{item.label}<span>{item.note}</span></a>)}</nav>
