@@ -13,6 +13,7 @@
 | `participation/history`, `atlas/career-map` | часова смуга «команда × рік» |
 | `championship-table`, `editorial/archive-table`, `stories/race-classification` | таблиці з правильними заголовками й клавіатурою |
 | `media/*` | правила ліцензій і підписів. Чекають на перші фото |
+| `circuit-layout-registry`, `circuit-outline-credit` | єдиний вхід і єдиний підпис для контурів трас. Нові шаблони беруть контур лише звідси |
 | `seo-breadcrumbs`, `lib/seo`, `lib/entity-seo`, `lib/sitemap` | від них залежать адреси й індексація |
 
 Шар перевірки даних (`*-bundle.ts`, `*-data.ts`, `*-encyclopedia.ts`) не чіпати: він не дає показати неперевірений або змінений текст.
