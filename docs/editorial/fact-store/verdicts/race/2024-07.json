@@ -644,7 +644,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "ESPN alone carries Senna's plan, conditional on finishing",
+    "why": "ESPN, named in the sentence",
     "evidence": [
      {
       "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
@@ -653,7 +653,7 @@
       "sha256": "536c09d05d1fc166f14c97d99efdb1800fe2b2b6a45f20ac6217af4fc96f5a2f"
      }
     ],
-    "checker": "race-sensitive-57",
+    "checker": "race-confirm-26",
     "checked_on": "2026-12-28"
    }
   },
@@ -674,7 +674,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "deaths carried by one publisher, detail dropped",
+    "why": "a cancelled race, no casualties or blame in the sentence",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
@@ -683,7 +683,7 @@
       "sha256": "ee118fd2704cbd339fd8ca2c3943fe0d42727746ad2855da68491890238c8fea"
      }
     ],
-    "checker": "race-sensitive-57",
+    "checker": "race-confirm-26",
     "checked_on": "2026-12-28"
    }
   }

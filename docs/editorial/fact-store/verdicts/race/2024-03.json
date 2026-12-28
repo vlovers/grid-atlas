@@ -2,27 +2,6 @@
  "race_id": "2024-03",
  "note": "AI checker, separate from the writer. Not a human review.",
  "verdicts": {
-  "bbd71c441c57d470": {
-   "en": "Carlos Sainz had had his appendix out two weeks earlier and spent a long spell in bed, and he arrived in Melbourne unsure whether he could get through the weekend.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2024-australian-grand-prix/",
-     "offset": 3973,
-     "length": 223,
-     "sha256": "7c376b5a23387a8bffd516af176b3677e89db67d0fa26efdb86a3830d0622928"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2024-australian-grand-prix/",
-     "offset": 10980,
-     "length": 185,
-     "sha256": "5e47b8d1b05d279f447e814cc79c07ea7cf927aebc339336cbfc3ff95e5f0990"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
-  },
   "8e654a67d9b05b72": {
    "en": "He qualified second, but 58 laps were another question.",
    "verdict": "supported",
@@ -359,6 +338,45 @@
     }
    ],
    "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "53c40910d642a67a": {
+   "en": "Carlos Sainz had undergone surgery for appendicitis a little over two weeks earlier, had built his days around getting better, timing his rest, walks and meals, and came to Melbourne unsure whether he could get through the weekend.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-australian-grand-prix/",
+     "offset": 3973,
+     "length": 223,
+     "sha256": "7c376b5a23387a8bffd516af176b3677e89db67d0fa26efdb86a3830d0622928"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-australian-grand-prix/",
+     "offset": 10980,
+     "length": 185,
+     "sha256": "5e47b8d1b05d279f447e814cc79c07ea7cf927aebc339336cbfc3ff95e5f0990"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article.life-is-crazy-sometimes-sainz-overjoyed-after-rollercoaster-ride-from.5V1BkINJayPberbc0aFvbl.html",
+     "offset": 493,
+     "length": 252,
+     "sha256": "f1850092e363b7080651f27ce17563b9d7691c766c84fef1b3dc754c3f4ffb23"
+    },
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/39798895/sainz-win-life-rollercoaster",
+     "offset": 6365,
+     "length": 99,
+     "sha256": "5476cc991b3c14ccab16a23b3a39aee02e54efc6c5e2b8bba3a7d9143b785d2d"
+    },
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/39798895/sainz-win-life-rollercoaster",
+     "offset": 7903,
+     "length": 127,
+     "sha256": "2f12910eebb6c7af0a46f9ce83e3a54dcf8afd7162e5666684238ead89964e03"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-26",
    "checked_on": "2026-12-28"
   }
  }

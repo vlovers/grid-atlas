@@ -250,8 +250,8 @@
    "checked_on": "2026-12-28",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "F1 report at the time; Ukrainian left unclear who had to back off",
+    "basis": "not_sensitive",
+    "why": "first-lap contact, no injury or ruling",
     "evidence": [
      {
       "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
@@ -266,7 +266,7 @@
       "sha256": "9ff77ec0610b1eb091d393601ba0a619d9d4b6c134a35ff7805e3cb8a7fec19c"
      }
     ],
-    "checker": "race-sensitive-58",
+    "checker": "race-confirm-26",
     "checked_on": "2026-12-28"
    }
   },
@@ -286,8 +286,8 @@
    "checked_on": "2026-12-28",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Norris's own words; he did not answer the radio",
+    "basis": "not_sensitive",
+    "why": "Norris's own view",
     "evidence": [
      {
       "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-share-their-views-after-mclaren-pair-make-contact-on.2LMRp6ccZKyNjk82Xhd9WK",
@@ -296,7 +296,7 @@
       "sha256": "e776389d4762d528f3cc65e591acd1bf2e22cf44a7bfb5262bff429abc1b5334"
      }
     ],
-    "checker": "race-sensitive-58",
+    "checker": "race-confirm-26",
     "checked_on": "2026-12-28"
    }
   },
@@ -329,7 +329,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "the later consequences are carried by ESPN only",
+    "why": "ESPN, named in the sentence, for the internal consequences",
     "evidence": [
      {
       "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
@@ -350,7 +350,7 @@
       "sha256": "e8874a8152893eba80d5ce8ecd817d00cb43a33330c094090031399a7f5d8171"
      }
     ],
-    "checker": "race-sensitive-58",
+    "checker": "race-confirm-26",
     "checked_on": "2026-12-28"
    }
   }

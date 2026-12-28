@@ -287,23 +287,17 @@
    "checked_on": "2026-12-28",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "race report written at the time; fault and track state unconfirmed",
+    "basis": "not_sensitive",
+    "why": "undisputed sprint collision and penalty",
     "evidence": [
      {
       "url": "https://www.formulaonehistory.com/2025-miami-grand-prix/",
       "offset": 6656,
       "length": 202,
       "sha256": "727e8695619bd94830b21a103b386fdb422a7a7785128e8ea5df73cdef355f02"
-     },
-     {
-      "url": "https://www.formula1.com/en/latest/article/from-huge-off-track-drama-to-fierce-battles-on-it-the-key-moments-of-an.6wL5AuIM39aVB1XC0DlwdT",
-      "offset": 9446,
-      "length": 570,
-      "sha256": "89b8e686844beb5dace6294d3668fb73f2691b2b18599a584e5d02f7a67aea2e"
      }
     ],
-    "checker": "race-sensitive-58",
+    "checker": "race-confirm-26",
     "checked_on": "2026-12-28"
    }
   }

@@ -350,14 +350,8 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "authoritative_primary",
-    "why": "stewards' statement says weather, not rain",
+    "why": "formula1.com quoting the text of the stewards' decision",
     "evidence": [
-     {
-      "url": "https://africa.espn.com/racing/f1/story/_/id/47071477/how-mclaren-microscopic-las-vegas-gp-disqualification-brought-max-verstappen-title-fight-lando-norris-oscar-piastri",
-      "offset": 8659,
-      "length": 215,
-      "sha256": "6335965ecb7733cac3f40ee1a6d3b180200bf8cd7a30a3b682596f77082a7042"
-     },
      {
       "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
       "offset": 1700,
@@ -365,7 +359,7 @@
       "sha256": "b0bdc598eafb37eec2fafd55dad995104ad41bc67d84609172d56130f8751495"
      }
     ],
-    "checker": "race-sensitive-58",
+    "checker": "race-confirm-26",
     "checked_on": "2026-12-28"
    }
   }

@@ -173,48 +173,6 @@
    "checker": "race-checker-67",
    "checked_on": "2026-12-28"
   },
-  "d32cfbf49f2fc932": {
-   "en": "McLaren later altered the wing after talking to the FIA; the engineer Gary Anderson put its benefit at only about 0.65 km/h.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
-     "offset": 7916,
-     "length": 146,
-     "sha256": "82f41934e57f2727f9c0b476b47e5a4e299af679dffac0e165bd39acdd5b7fa4"
-    },
-    {
-     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
-     "offset": 8275,
-     "length": 187,
-     "sha256": "8ede6299cfdbaeadbcbed4b317d40533ebaec3f5a10c32062f2adfb85e2c981d"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-67",
-   "checked_on": "2026-12-28",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "single_publisher_named",
-    "why": "The Race, named in the sentence before",
-    "evidence": [
-     {
-      "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
-      "offset": 7916,
-      "length": 146,
-      "sha256": "82f41934e57f2727f9c0b476b47e5a4e299af679dffac0e165bd39acdd5b7fa4"
-     },
-     {
-      "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
-      "offset": 8275,
-      "length": 187,
-      "sha256": "8ede6299cfdbaeadbcbed4b317d40533ebaec3f5a10c32062f2adfb85e2c981d"
-     }
-    ],
-    "checker": "race-sensitive-57",
-    "checked_on": "2026-12-28"
-   }
-  },
   "d2b654556c90ca51": {
    "en": "The fight for third ended on the penultimate lap, when Pérez and Carlos Sainz collided.",
    "verdict": "supported",
@@ -267,7 +225,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "single_publisher_named",
-    "why": "The Race alone describes the onboard pictures",
+    "why": "The Race, named in the sentence",
     "evidence": [
      {
       "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
@@ -282,9 +240,42 @@
       "sha256": "f1cec69bfa8aeda900c63755cb48789ee8e091dc282b05c4e2be64624d92122b"
      }
     ],
-    "checker": "race-sensitive-57",
+    "checker": "race-confirm-26",
     "checked_on": "2026-12-28"
    }
+  },
+  "9ffc15257184d010": {
+   "en": "McLaren said that the wing complied with the regulations and had passed every FIA deflection test, but altered it after talks with the federation; the engineer Gary Anderson put its benefit at only about 0.65 km/h.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 7916,
+     "length": 146,
+     "sha256": "82f41934e57f2727f9c0b476b47e5a4e299af679dffac0e165bd39acdd5b7fa4"
+    },
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 8275,
+     "length": 187,
+     "sha256": "8ede6299cfdbaeadbcbed4b317d40533ebaec3f5a10c32062f2adfb85e2c981d"
+    },
+    {
+     "url": "https://www.planetf1.com/news/mclaren-rear-wing-changes-following-fia-conversations-after-baku",
+     "offset": 1516,
+     "length": 211,
+     "sha256": "d8b53fa6edb401088aab9f4fe8dd2e9f2aaa89fc1e34f105dceaddad3055a11f"
+    },
+    {
+     "url": "https://speedcafe.com/mclaren-changes-flexi-wing-after-fia-request/",
+     "offset": 1873,
+     "length": 261,
+     "sha256": "b447d3c1a28f18fac84527d2a6a4b0bf7cf97228efd34ff1b3953a2df1bc87fa"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-confirm-26",
+   "checked_on": "2026-12-28"
   }
  }
 }

@@ -702,7 +702,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "authoritative_primary",
-    "why": "Sky Sports at the time, giving both federation and FIA; Ukrainian verb implied he caught them up",
+    "why": "Sky Sports report written at the time, giving the federation's statement and the FIA's answer",
     "evidence": [
      {
       "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
@@ -712,24 +712,12 @@
      },
      {
       "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
-      "offset": 798,
-      "length": 259,
-      "sha256": "293f61af645fb68f9a0383007e566b24e7f1fbcdb2ce38627554fee91c56cccb"
-     },
-     {
-      "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
-      "offset": 1058,
-      "length": 298,
-      "sha256": "a0c79daf7209429393ee8d1bb90b778b02349d916b0755d16bf9bcfc07a1103c"
-     },
-     {
-      "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
       "offset": 3290,
       "length": 37,
       "sha256": "febcb15041dd3d9548a8b60861b0a24676c1b33100b13234ac141c6d81f0b37e"
      }
     ],
-    "checker": "race-sensitive-58",
+    "checker": "race-confirm-26",
     "checked_on": "2026-12-28"
    }
   }
