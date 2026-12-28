@@ -2,13 +2,14 @@
 
 import { useId, useRef, useState } from 'react';
 import { Link } from '@/i18n/navigation';
+import { CircuitOutlineCredit } from '@/components/circuit-outline-credit';
 import styles from './circuit-corner-map.module.css';
 
 type CornerItem = { key: string; name: string | null; place: string | null; original: string | null; aliases: { name: string; period: string | null }[];
   numbers: number[]; points: [number, number][]; labels: [number, number][];
   parts: { body: string; links: { text: string; href: string }[]; race: { href: string; year: number } | null; event: boolean }[]; sources: { url: string; label: string }[] };
 export type CornerView = { id: string; km: number; first: number; last: number; numbering: { year: number; source: string } | null;
-  artwork: { path: string; author: string; source: string } | null; corners: CornerItem[] };
+  artwork: { path: string; source: string } | null; corners: CornerItem[] };
 
 /** The outline is 500 units wide; numbers may stand a little outside it. */
 const EDGE = 30, SPAN = 500 + 2 * EDGE, place = (n: number) => `${((n + EDGE) / SPAN) * 100}%`;
@@ -61,7 +62,7 @@ export function CornerMap({ layouts, locale }: { layouts: CornerView[]; locale: 
             aria-pressed={c.key === corner.key} aria-controls={`${id}-panel`} aria-label={c.numbers[i] && (c.name ?? c.place) ? `${c.numbers[i]}, ${title(c)}` : title(c)} onClick={() => open(c.key, true)}>
             {c.numbers[i] ?? <span aria-hidden="true">•</span>}</button>))}
         </div>
-        <figcaption><a href={layout.artwork.source}>{layout.artwork.author}</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. {uk ? 'Позначки додано приблизно; це ілюстрація, а не масштабна карта.' : 'Markers are approximate; an illustration, not a scale map.'}{' '}
+        <figcaption><CircuitOutlineCredit source={layout.artwork.source} locale={locale} annotated />. {uk ? 'Позначки додано приблизно; це ілюстрація, а не масштабна карта.' : 'Markers are approximate; an illustration, not a scale map.'}{' '}
           {layout.numbering ? <a href={layout.numbering.source}>{uk ? `Нумерація: схема FIA ${layout.numbering.year} року` : `Numbering: FIA map, ${layout.numbering.year}`} ↗</a> : (uk ? 'Для цієї конфігурації датованої схеми з номерами не знайдено, тому номерів немає.' : 'No dated numbered map of this layout was found, so it carries no numbers.')}</figcaption>
       </figure>}
       <div className={styles.side}>

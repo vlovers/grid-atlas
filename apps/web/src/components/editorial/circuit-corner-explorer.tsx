@@ -19,7 +19,7 @@ export async function CornerExplorer({ bundle, locale, raceIds }: { bundle: Corn
   const layouts: CornerView[] = bundle.layouts.map(layout => {
     const artwork = CIRCUIT_ARTWORK.get(layout.id);
     return { id: layout.id, km: layout.km, first: layout.first, last: layout.last, numbering: layout.numbering,
-      artwork: artwork ? { path: artwork.path, author: artwork.author, source: artwork.source_url } : null,
+      artwork: artwork ? { path: artwork.path, source: artwork.source_url } : null,
       corners: layout.corners.map(c => ({ key: c.key, name: c.name?.[locale] ?? null, place: c.place?.[locale] ?? null, original: c.name && c.name.en !== c.name[locale] ? c.name.en : null,
         aliases: c.aliases, numbers: c.numbers, points: c.points, labels: c.labels,
         parts: c.parts.map(x => ({ body: x[locale], links: x.links[locale].flatMap(m => { const href = address.get(m.driver); return href ? [{ text: m.text, href }] : []; }),

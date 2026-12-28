@@ -15,10 +15,8 @@ test('home circuit illustrations require the exact archived layout identities', 
 });
 
 test('home imagery preserves author license and bilingual exact layout labels', () => {
-  assert.match(home, /circuitArtworks\[index\]\.author/);
-  assert.match(home, /circuitArtworks\[index\]\.license/);
-  assert.match(home, /circuitArtworks\[index\]\.source_url/);
-  assert.match(home, /https:\/\/creativecommons\.org\/licenses\/by\/4\.0\//);
+  // Author, licence and changes come from the one shared attribution (tests/circuit-outline-rights.test.mjs).
+  assert.match(home, /<CircuitOutlineCredit source=\{circuitArtworks\[index\]\.source_url\}/);
   assert.match(home, /<article className=\{styles\.circuit\}/);
   assert.ok(home.includes('<h3><a href={path(`/circuits/${circuit.id}`)}>{circuit.name}</a></h3>'));
   assert.ok(home.includes('<span className={styles.readLink} aria-hidden="true">{s.circuitLink} ↗</span>'));

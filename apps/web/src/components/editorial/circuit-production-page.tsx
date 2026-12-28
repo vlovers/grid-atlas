@@ -19,6 +19,7 @@ import styles from '@/app/[locale]/circuits/[id]/circuit.module.css';
 import { circuitReaderDescription } from './circuit-reader-cohort';
 import { CircuitBiography, CircuitMoments, AutomatedVerificationNote } from './circuit-narrative';
 import { CircuitDossierSections, hasPublishedCircuitDossier } from './circuit-dossier-sections';
+import { CIRCUIT_ARTWORK } from '@/components/circuit-layout-registry';
 import { cornerBundleFor } from './circuit-corner-data';
 import { CornerExplorer } from './circuit-corner-explorer';
 import { CircuitResultStatistics } from './circuit-result-statistics';
@@ -110,7 +111,7 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
     <section id="circuit-layouts" tabIndex={-1}>
       <CircuitConfigurationChapters model={reading} circuitId={id} name={circuit.name} locale={lang} />
       {reading.unknownRace && <p role="status" data-testid="circuit-unknown-race">{uk ? 'Ця гонка не пов’язана з трасою в архіві. Оберіть подію з наведених записів.' : 'That race is not linked to this circuit in the archive. Choose an event from the records below.'} <Link href={circuitPath}>{uk ? 'Скинути вибір' : 'Reset selection'}</Link></p>}
-      <CircuitExperience readerMode key={reading.selected?.race.race_id ?? 'none'} layouts={layouts} events={readerEvents} locale={lang}
+      <CircuitExperience readerMode archiveArtwork={layouts.flatMap(layout => CIRCUIT_ARTWORK.get(layout.external_layout_id) ?? [])} key={reading.selected?.race.race_id ?? 'none'} layouts={layouts} events={readerEvents} locale={lang}
         initialRaceId={reading.selected?.event?.race_id ?? 'unavailable'} approvedDiagrams={publication.filter(asset => asset.kind === 'circuit-diagram' &&
           asset.layout?.id === reading.selected?.layout?.external_layout_id && asset.layout!.race_ids.includes(reading.selected?.event?.external_race_id ?? ''))} />
     </section>
