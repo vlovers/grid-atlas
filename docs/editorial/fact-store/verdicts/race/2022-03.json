@@ -157,7 +157,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "undisputed sporting penalties",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2022-australian-grand-prix/",
+      "offset": 5431,
+      "length": 130,
+      "sha256": "d7fa2218b92de30de18edc9b5ed1e14100e4bf32bf2cba419d6236eb6a6098c2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2022-australian-grand-prix/",
+      "offset": 6348,
+      "length": 115,
+      "sha256": "31125e2c98820d0c737564e9ff635ae7dbdfde9ad148f8f209b8ad98f32b50ee"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "29c42cb7fb01c02b": {
    "en": "He started last, stopped only once and still brought home the final point for tenth.",

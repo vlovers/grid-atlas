@@ -491,7 +491,33 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-25",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-hungarian-grand-prix/",
+      "offset": 10692,
+      "length": 167,
+      "sha256": "fb53befd6bd831f6abcaae329eb96eb954d213ab3fe0528e053019e759d677da"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/magnussen-and-grosjean-demoted-one-place-each-after-post-race-time-penalties.68eIgefxYp9xYWOvKkJh9A",
+      "offset": 906,
+      "length": 348,
+      "sha256": "5dd1cf967f32c442445b3465bd88ef0b34f60acd733e9058c1cd56e04382ab54"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/haas-unrepentant-over-hungary-penalties-we-would-do-the-same-thing-again.5CFKuzHlKihL4mzI23241m",
+      "offset": 1182,
+      "length": 276,
+      "sha256": "ae61d52499e331e0023c337ee6da1d9a8a83b992925718940d47b9118847cc8a"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "d77350cd074d9ec8": {
    "en": "Haas was unrepentant: team principal Guenther Steiner said they would do the same thing again.",
@@ -518,7 +544,28 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-25",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Steiner's own words to Formula1.com",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/haas-unrepentant-over-hungary-penalties-we-would-do-the-same-thing-again.5CFKuzHlKihL4mzI23241m",
+      "offset": 1634,
+      "length": 53,
+      "sha256": "b7a3502659a90127bd5e1d4f438d31946d216d66cb6b3d90ff427dddc371fa39"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/haas-unrepentant-over-hungary-penalties-we-would-do-the-same-thing-again.5CFKuzHlKihL4mzI23241m",
+      "offset": 251,
+      "length": 376,
+      "sha256": "d7d8598f19ec6476731b80e07d66ddbe44c91a19d04fea35496c4db925f83ff5"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

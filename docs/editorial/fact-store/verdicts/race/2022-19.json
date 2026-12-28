@@ -15,7 +15,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com obituary published the day he died",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/obituary-remembering-dietrich-mateschitz-red-bull-and-alphatauris-quiet.7CNRiGEhYVanRPbQAx79y",
+      "offset": 0,
+      "length": 460,
+      "sha256": "501c41409d8a784661ab1ccc44db8067ad3129f4f382dcbb9e314f537be74749"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2022-united-states-grand-prix/",
+      "offset": 2390,
+      "length": 132,
+      "sha256": "6f2b032237ff9e44856c3f5585625a40237f2ee065dbfada88895a5184b6a4a3"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "25eb5847528bf3cd": {
    "en": "On Sunday Max Verstappen won, and Red Bull secured their first constructors' championship since 2013.",
@@ -132,7 +153,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA's own announcement",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/fia-implement-procedural-measures-based-findings-review-incidents-2022-japanese-grand-prix",
+      "offset": 13766,
+      "length": 124,
+      "sha256": "abfeff1dacda5ec98fd31e528b160027cec3a204be5482e288670e3f8e813f70"
+     },
+     {
+      "url": "https://www.fia.com/news/fia-implement-procedural-measures-based-findings-review-incidents-2022-japanese-grand-prix",
+      "offset": 13891,
+      "length": 252,
+      "sha256": "a6ff80505bb789941e248f40e5b5cc2f7b0cd24a4c3341c4384747658bb34674"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "0f78257bc5368366": {
    "en": "The victory was Verstappen's 33rd, and for Red Bull it was the 90th, a mark only four constructors had reached before.",

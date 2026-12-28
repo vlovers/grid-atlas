@@ -159,7 +159,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2023/32/why-red-bull-and-verstappen-were-so-dominant-in-2022",
+      "offset": 4355,
+      "length": 133,
+      "sha256": "92917d80d3ddf5eb0e7a9517bc15ae0ea9079b4f588507d9f3bd54c1f1ab0deb"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "d9ca0998171fe2bf": {
    "en": "Ferrari did not argue: team principal Mattia Binotto admitted mistakes in its judgement and its calls, and said that Leclerc should have been called in at least a lap earlier, or else left out on the full wets, perhaps to switch straight to slicks later.",
@@ -186,7 +201,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Binotto's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article.we-made-mistakes-in-our-judgement-says-binotto-after-ferrari-lose-out-on.HjkNvqnKNnvA4xOKk7C2B.html",
+      "offset": 950,
+      "length": 155,
+      "sha256": "c0c4905e94780484412d5f693400a49e45899ae45c5384a8096ab32ba88b8d31"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article.we-made-mistakes-in-our-judgement-says-binotto-after-ferrari-lose-out-on.HjkNvqnKNnvA4xOKk7C2B.html",
+      "offset": 1106,
+      "length": 82,
+      "sha256": "1fee669f11c6db9b3353f5233e82ca14c8d9324a10e1589e36c5f7b74ea367f3"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article.we-made-mistakes-in-our-judgement-says-binotto-after-ferrari-lose-out-on.HjkNvqnKNnvA4xOKk7C2B.html",
+      "offset": 1713,
+      "length": 284,
+      "sha256": "222011f5b5320b52a97c4ca334eb222e67b09c827eb2a251d55d4b31bcde87bf"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "7565b7d3e2de38d0": {
    "en": "Red Bull's other driver, Verstappen, was third, so the champion still headed the table, with Leclerc nine points behind and Pérez 15.",

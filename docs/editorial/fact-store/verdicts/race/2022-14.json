@@ -378,7 +378,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA publication of the Contract Recognition Board decision",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/decision-contract-recognition-board-02092022",
+      "offset": 7973,
+      "length": 570,
+      "sha256": "6fa976fa6d741b542e39578ac00cd80b8bda75c5000d571ede91cd9b9343109f"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/timeline-how-the-oscar-piastri-saga-unfolded.3SgAcTkt9El6qM1W7p6HzW",
+      "offset": 2760,
+      "length": 220,
+      "sha256": "17104d96ec0f4f9f047e926d0a3487aae8332cb76f2ef43d591900de5d7ad24e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/timeline-how-the-oscar-piastri-saga-unfolded.3SgAcTkt9El6qM1W7p6HzW",
+      "offset": 3171,
+      "length": 138,
+      "sha256": "b40c90678e1e0c289033a628fb9a30acfb70d750603443a42b90cfd663338a30"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "e10c8d0a4ccb715d": {
    "en": "Before that hearing the talk had been that McLaren were simply swapping one Australian for another.",
@@ -393,7 +420,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "paddock talk about a driver swap",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/timeline-how-the-oscar-piastri-saga-unfolded.3SgAcTkt9El6qM1W7p6HzW",
+      "offset": 2981,
+      "length": 129,
+      "sha256": "f66a6043ca8e93aca4b92f46cf653651a22bcd9b166bfe77b0cc905693df6d17"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

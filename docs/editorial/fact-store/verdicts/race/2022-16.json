@@ -53,7 +53,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA's own statement",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-explain-decision-to-end-italian-grand-prix-behind-safety-car.1oJCkEFiO2wmWjMRKWJvqd",
+      "offset": 1030,
+      "length": 264,
+      "sha256": "7ead7c34dedc395499df30744c5e9974e59f499178a4e674a2f4b29ba8292f60"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-explain-decision-to-end-italian-grand-prix-behind-safety-car.1oJCkEFiO2wmWjMRKWJvqd",
+      "offset": 1295,
+      "length": 230,
+      "sha256": "848549cc644868ca54c190caa391fd8ac6087977afb7f2825d2d799c7c11d6be"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "587a3c307f351495": {
    "en": "Christian Horner of Red Bull, whose driver won, thought there had been more than enough time to restart, and Leclerc complained over the radio that the track was clear.",
@@ -80,7 +101,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Horner's and Leclerc's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-explain-decision-to-end-italian-grand-prix-behind-safety-car.1oJCkEFiO2wmWjMRKWJvqd",
+      "offset": 758,
+      "length": 271,
+      "sha256": "5de0748e2177e3a9cac4a8333a70522ab914d05b6618dd468141d0a543688950"
+     },
+     {
+      "url": "https://www.racefans.net/2022/09/11/fia-explains-failure-to-restart-italian-gp-after-horner-claims-they-had-enough-time/",
+      "offset": 2417,
+      "length": 67,
+      "sha256": "287ab05610537ea114d005e206709133b6aa20e50fa2254f694b5bea5b01c1ef"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "c2ce33d3f26f0e0a": {
    "en": "Ferrari's Mattia Binotto called the handling simply wrong: the cars should have been released much sooner.",
@@ -107,7 +149,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Binotto's own words",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/34570837/safety-car-finish-monza-was-simply-wrong",
+      "offset": 7849,
+      "length": 147,
+      "sha256": "f724984e075366df1356390b32424e80370e5411084c36fca450ebb47b630563"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/34570837/safety-car-finish-monza-was-simply-wrong",
+      "offset": 7997,
+      "length": 84,
+      "sha256": "be23066b558eaf86e05cfb58ae251ca5abf71d0bb3140c8047fc0b63394a9771"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/34570837/safety-car-finish-monza-was-simply-wrong",
+      "offset": 8312,
+      "length": 64,
+      "sha256": "1f8ce329e60adda8e54938cc5a4d6db157344d6a2aacd4d5d3a832b3d81badb4"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "467410505ff59a75": {
    "en": "Max Verstappen won it from seventh on the grid, and Charles Leclerc, the pole-sitter, was left with no chance to answer.",

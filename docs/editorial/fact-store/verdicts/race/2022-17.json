@@ -21,7 +21,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "undisputed sporting penalty",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2022-singapore-grand-prix/",
+      "offset": 2200,
+      "length": 103,
+      "sha256": "75b6ae3679ad74ba02f7e995aebca0f19bf632ec021940c9948e4ed79bc31541"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2022-singapore-grand-prix/",
+      "offset": 6658,
+      "length": 107,
+      "sha256": "9b0064b6327d1943b261bcc920bb5c897e8dc84eeb11d1bc015700fbddcf4151"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "b68d35e882b829f6": {
    "en": "He had built a big enough cushion: even with the penalty Charles Leclerc was still more than two and a half seconds behind.",

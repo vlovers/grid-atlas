@@ -45,7 +45,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "tyre choice",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2022-hungarian-grand-prix/",
+      "offset": 2151,
+      "length": 110,
+      "sha256": "82a9e31cdf8ba292abdbb89a4fd1ba8aeb476eac6cfbee3bef4b9e2192932ce6"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "5542131626f15244": {
    "en": "Leclerc called the strategy a disaster.",
@@ -60,7 +75,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Leclerc's own words in a Sky Sports report at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12662820/leclercs-fury-at-ferrari-strategy-it-was-a-disaster-for-me",
+      "offset": 0,
+      "length": 143,
+      "sha256": "219173f48a848457f0c00d34158da994f198eda536efdc3c7c7ca0723e3b31d7"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "8256db273d28e160": {
    "en": "Team principal Mattia Binotto conceded that the tyre had been the wrong choice, though Ferrari's simulation had promised that it would come good after about 11 laps, but thought that the car had simply not been fast enough to win that day.",
@@ -99,7 +129,40 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Binotto's own words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/binotto-says-hungarian-gp-wasnt-winnable-for-ferrari-and-that-tyre-choice.zMEnpvYjUfzItiQsAKQCI",
+      "offset": 389,
+      "length": 206,
+      "sha256": "521b53858505fa27f5da7462460084df0f9ae410574a0870ba6d28663ee25e78"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/binotto-says-hungarian-gp-wasnt-winnable-for-ferrari-and-that-tyre-choice.zMEnpvYjUfzItiQsAKQCI",
+      "offset": 1244,
+      "length": 384,
+      "sha256": "804abbc0e86a3c40cf84daaea88c692f6226056e0257dff1899fdc241173ed59"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/binotto-says-hungarian-gp-wasnt-winnable-for-ferrari-and-that-tyre-choice.zMEnpvYjUfzItiQsAKQCI",
+      "offset": 2879,
+      "length": 189,
+      "sha256": "d3fa28ef54acbf8c0ee10f1995bae8c013af693e4086255f6a70a5e8d260f830"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/binotto-says-hungarian-gp-wasnt-winnable-for-ferrari-and-that-tyre-choice.zMEnpvYjUfzItiQsAKQCI",
+      "offset": 3489,
+      "length": 121,
+      "sha256": "3bff868c2f0d04ebc9ef342b2353aaadeb32016da69b83de016cd320a37d2709"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   },
   "73fa0eede9d4f3b4": {
    "en": "Leclerc had to return for a third stop on lap 54, one more than any of the five cars that finished ahead of him.",
@@ -191,7 +254,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-65",
-   "checked_on": "2026-12-27"
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "retirement and signing announcements",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/timeline-how-the-oscar-piastri-saga-unfolded.3SgAcTkt9El6qM1W7p6HzW",
+      "offset": 877,
+      "length": 289,
+      "sha256": "1444d5c07aaca43bf8a510e5ebe2c5fb478bcf8055fcea262e2b5b9d3d1e0e56"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/timeline-how-the-oscar-piastri-saga-unfolded.3SgAcTkt9El6qM1W7p6HzW",
+      "offset": 1448,
+      "length": 239,
+      "sha256": "b0fdc060a2707bdaecd69461bf42140ebc60b6d433b1ae63b188ceb718140320"
+     }
+    ],
+    "checker": "race-sensitive-55",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }
