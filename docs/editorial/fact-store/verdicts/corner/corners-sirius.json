@@ -1,0 +1,100 @@
+{
+ "corner_id": "corners-sirius",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "86fb1699ba71b280": {
+   "en": "Turn 1 is a kink on the approach to the first braking zone.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-100th-f1-victory-after-late-rain-shower-denies-long-time.4pIst5Rju75ZKdmtcfIJpE",
+     "offset": 4791,
+     "length": 180,
+     "sha256": "79a8dca1a7b1ae8d5a63d9df7f36797c86f473b477b3d29d3a36d341cc53717a"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-100th-f1-victory-after-late-rain-shower-denies-long-time.4pIst5Rju75ZKdmtcfIJpE",
+     "offset": 4972,
+     "length": 83,
+     "sha256": "fae74cc2a3f68df8a9ecedf2507ac1ae828dd6521a54dabd4d62d1a9b481a7b7"
+    }
+   ],
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "46135293afe67432": {
+   "en": "Turn 2 is Sochi's main overtaking point.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2021/russia",
+     "offset": 2088,
+     "length": 220,
+     "sha256": "0eada3356a2b479facf97af362f1f8e9837e35a88eb205ac05347af538708a7c"
+    }
+   ],
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "bf239d4442edba9d": {
+   "en": "Turn 3 is a 750 m constant-radius left-hander that takes the drivers around the outside of the Poyushchiye fountain.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2021/russia",
+     "offset": 1356,
+     "length": 194,
+     "sha256": "9833663e10594772b2699e9db9c9c21cd1360096165abd659a3ce08938f0c591"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "4d709c5f3ce3387c": {
+   "en": "In 2021 Norris took the lead from Sainz by going down the inside of Turn 12.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/hamilton-takes-100th-f1-victory-after-late-rain-shower-denies-long-time.4pIst5Rju75ZKdmtcfIJpE",
+     "offset": 6034,
+     "length": 216,
+     "sha256": "7ad8804651af545d598256f84992c74ed0bdd4c3caa917b62ee14d31e0d98e18"
+    }
+   ],
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "8b23aaba52d55be7": {
+   "en": "According to Formula One History, Carlos Sainz crashed heavily at Turn 13 on Saturday, and his Toro Rosso was buried under the barriers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+     "offset": 4014,
+     "length": 136,
+     "sha256": "dc3d894979a9bcdb533d3caa38d94b8c2b0e97938d94ae898d652331f121f0f6"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-49",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2015-russian-grand-prix/",
+      "offset": 4014,
+      "length": 136,
+      "sha256": "dc3d894979a9bcdb533d3caa38d94b8c2b0e97938d94ae898d652331f121f0f6"
+     }
+    ],
+    "checker": "race-confirm-21",
+    "checked_on": "2026-12-27"
+   },
+   "taken_from": "race:2015-15"
+  }
+ }
+}

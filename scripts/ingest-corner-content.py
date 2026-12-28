@@ -125,7 +125,8 @@ def circuit(path):
             events, rest = [], []
             for x in told:
                 year = next(iter(re.findall(YEAR, x['en'])), None) if x.get('rounds') else None
-                race = next(((key, f) for key, f in held if year and key[:4] == year and on_layout(key, layout)), None)
+                # a sentence taken over from a race story names its race itself
+                race = next(((key, f) for key, f in held if (key == x['race'] if x.get('race') else year and key[:4] == year) and on_layout(key, layout)), None)
                 (events if race else rest).append((x, race))
             events.sort(key=lambda e: e[1][0][:4])  # by year; within a year the order of the text
             parts = [dict(en=' '.join(x['en'] for x, _ in rest), uk=' '.join(x['uk'] for x, _ in rest))] if rest else []

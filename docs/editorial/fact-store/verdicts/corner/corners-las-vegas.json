@@ -1,0 +1,60 @@
+{
+ "corner_id": "corners-las-vegas",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "fc101b8dd0010ec7": {
+   "en": "Under the lights, at ten in the evening, Max Verstappen dived ahead of Leclerc into Turn 1 and pushed the Ferrari wide, for which he got five seconds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+     "offset": 2639,
+     "length": 45,
+     "sha256": "4ac6681dae7e49f5db332cbba39778db3ff7593d31e1e2ee85bd9be2b8ca837f"
+    },
+    {
+     "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+     "offset": 4249,
+     "length": 205,
+     "sha256": "274773effac83dca38fc362805da95e1afebaa24b8255afe1e2adc4e42c77a1f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+     "offset": 2175,
+     "length": 121,
+     "sha256": "f6e23e4379192f59afae200758c5cf023f647d098b697cecf5d293a5391ca9f1"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+      "offset": 2639,
+      "length": 45,
+      "sha256": "4ac6681dae7e49f5db332cbba39778db3ff7593d31e1e2ee85bd9be2b8ca837f"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+      "offset": 4249,
+      "length": 205,
+      "sha256": "274773effac83dca38fc362805da95e1afebaa24b8255afe1e2adc4e42c77a1f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+      "offset": 2175,
+      "length": 121,
+      "sha256": "f6e23e4379192f59afae200758c5cf023f647d098b697cecf5d293a5391ca9f1"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   },
+   "taken_from": "race:2023-21"
+  }
+ }
+}
