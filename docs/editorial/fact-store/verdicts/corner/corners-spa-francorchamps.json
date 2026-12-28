@@ -3063,8 +3063,8 @@
    "checked_on": "2026-12-28",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "GrandPrix.com race report written at the time; deliberate act has no official finding, so it is attributed",
+    "basis": "single_publisher_named",
+    "why": "GrandPrix.com, named in the sentence, is the only publisher of the deliberate run-off detail",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
@@ -3073,7 +3073,7 @@
       "sha256": "feb932b986100f0a4b253bfa21ab846b6f2e4175e02856511a88858a55011ec3"
      }
     ],
-    "checker": "corners-sensitive-1",
+    "checker": "corners-sensitive-2",
     "checked_on": "2026-12-28"
    }
   },
@@ -3099,8 +3099,8 @@
    "checked_on": "2026-12-28",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "GrandPrix.com race report written at the time; Ukrainian phrasing only",
+    "basis": "not_sensitive",
+    "why": "a late overtake with a light touch, no accident, injury or finding; both details are in GrandPrix.com's race report",
     "evidence": [
      {
       "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
@@ -3115,7 +3115,7 @@
       "sha256": "3850c640d84423d0baf943e58fd8b87e5c7f95766ecaa9fa561c34293c3f6e10"
      }
     ],
-    "checker": "corners-sensitive-1",
+    "checker": "corners-sensitive-2",
     "checked_on": "2026-12-28"
    }
   },
@@ -3162,6 +3162,12 @@
       "sha256": "36ee5484127274dd3f3893e6676acabaef161b2881fc8c93faa3cf9a7601d4fb"
      },
      {
+      "url": "https://www.grandprix.com/races/belgian-gp-1993.html",
+      "offset": 0,
+      "length": 341,
+      "sha256": "0907cbfb35732ad1db744bc8deca2894587c5ce1777e100686ddfb2cdb5c6709"
+     },
+     {
       "url": "https://www.motorsportmagazine.com/archive/article/october-1993/10/968-motor-sport-october-1993/",
       "offset": 9825,
       "length": 83,
@@ -3180,7 +3186,7 @@
       "sha256": "5021602ec93e92b42a6114c3221e3f14b3a29c4148be8e2c352e0921e36b111a"
      }
     ],
-    "checker": "corners-sensitive-1",
+    "checker": "corners-sensitive-2",
     "checked_on": "2026-12-28"
    }
   },
@@ -3227,6 +3233,12 @@
       "sha256": "232c4d605671fedb2c19f89e72d04e27ad20e9e29666135df26f6f79d9ab8118"
      },
      {
+      "url": "https://www.formulaonehistory.com/1987-belgian-grand-prix/",
+      "offset": 10352,
+      "length": 362,
+      "sha256": "917c7905f1e8e4cf02f1040b89610177429186ddbd41001ed071af371589e52b"
+     },
+     {
       "url": "https://www.grandprix.com/races/belgian-gp-1987.html",
       "offset": 994,
       "length": 108,
@@ -3237,15 +3249,9 @@
       "offset": 1103,
       "length": 96,
       "sha256": "dea62c7c6c06f12db1b99dfc08e2efa893185526baf08afe193f00540ea93a58"
-     },
-     {
-      "url": "https://www.formulaonehistory.com/1987-belgian-grand-prix/",
-      "offset": 10352,
-      "length": 362,
-      "sha256": "917c7905f1e8e4cf02f1040b89610177429186ddbd41001ed071af371589e52b"
      }
     ],
-    "checker": "corners-sensitive-1",
+    "checker": "corners-sensitive-2",
     "checked_on": "2026-12-28"
    }
   },
@@ -3272,7 +3278,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "authoritative_primary",
-    "why": "Formula1.com report written at the time; Ukrainian was ungrammatical and could read as a broken rear axle",
+    "why": "Formula 1's official website, race report written at the time of the 2016 Belgian Grand Prix",
     "evidence": [
      {
       "url": "https://www.formula1.com/en/latest/headlines/2016/8/belgian-race-red-flagged-after-huge-magnussen-crash.html",
@@ -3287,7 +3293,7 @@
       "sha256": "c804f2f309ab08bec5482ae19f404bed0dcf6db6df54e55f5c91c27d4cdc5f7e"
      }
     ],
-    "checker": "corners-sensitive-1",
+    "checker": "corners-sensitive-2",
     "checked_on": "2026-12-28"
    }
   },
@@ -3314,7 +3320,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "authoritative_primary",
-    "why": "Mercedes team history on the collision with its driver's car; Ukrainian phrasing only",
+    "why": "Mercedes on its own history; Mercedes was McLaren's engine partner in the 1998 race",
     "evidence": [
      {
       "url": "https://www.mercedesamgf1.com/news/f1-explained-how-the-spa-francorchamps-corners-got-their-names",
@@ -3329,7 +3335,7 @@
       "sha256": "3315c5c648e5ae5fe8704bc0d498363a72e4eedf46635cac83a2ef8a3155e9d5"
      }
     ],
-    "checker": "corners-sensitive-1",
+    "checker": "corners-sensitive-2",
     "checked_on": "2026-12-28"
    }
   },
@@ -3350,7 +3356,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "Frère's year of death rests on one source and is dropped",
+    "why": "corner naming only",
     "evidence": [
      {
       "url": "https://365daysofmotoring.com/born-on-this-day-paul-frere-racing-driver-and-journalist-from-belgium/",
@@ -3359,7 +3365,7 @@
       "sha256": "20dca1e079b1d8ff3bfdc68e5c423db9a89cbd63b5bdd87db51b87e4fb98280b"
      }
     ],
-    "checker": "corners-sensitive-1",
+    "checker": "corners-sensitive-2",
     "checked_on": "2026-12-28"
    }
   },
@@ -3398,9 +3404,15 @@
       "offset": 1148,
       "length": 144,
       "sha256": "c0fc83797a9b03315ebe393a8c47e356a45b69e0944306105b04d736047e5607"
+     },
+     {
+      "url": "https://www.grandprix.com/drivers/chris-bristow.html",
+      "offset": 0,
+      "length": 302,
+      "sha256": "d5cd67a67aa333c912305784d748f99d7ee824a6d27a94d1faddaf4a14a25d9f"
      }
     ],
-    "checker": "corners-sensitive-1",
+    "checker": "corners-sensitive-2",
     "checked_on": "2026-12-28"
    }
   },
@@ -3438,9 +3450,14 @@
    "checked_on": "2026-12-28",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Motor Sport race report written at the time; Ukrainian put the fuel on the cockpit and used a calque",
+    "basis": "two_independent",
     "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1966.html",
+      "offset": 1295,
+      "length": 178,
+      "sha256": "6312a65ac78817a721d605d92e36c7fa2e6e7fe106a65bd2cae08e440bf9a19d"
+     },
      {
       "url": "https://www.motorsportmagazine.com/archive/article/july-1966/20/reflections-on-the-belgian-grand-prix/",
       "offset": 6733,
@@ -3458,15 +3475,9 @@
       "offset": 6985,
       "length": 502,
       "sha256": "40d37e852120975e1c2bb3adf6d268a8dba4dc4115cd18bdb6c2ae084aba970a"
-     },
-     {
-      "url": "https://www.grandprix.com/races/belgian-gp-1966.html",
-      "offset": 1295,
-      "length": 178,
-      "sha256": "6312a65ac78817a721d605d92e36c7fa2e6e7fe106a65bd2cae08e440bf9a19d"
      }
     ],
-    "checker": "corners-sensitive-1",
+    "checker": "corners-sensitive-2",
     "checked_on": "2026-12-28"
    }
   }

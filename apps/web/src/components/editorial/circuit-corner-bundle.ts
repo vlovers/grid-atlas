@@ -5,8 +5,9 @@ type DriverMention = { text: string; driver: string };
 export type Corner = {
   key: string; name: Bilingual | null; aliases: { name: string; period: string | null }[];
   numbers: number[]; points: [number, number][]; labels: [number, number][];
-  body: Bilingual | null; links: { en: DriverMention[]; uk: DriverMention[] };
-  races: { race: string; page: string; year: number; name: string }[]; sources: string[];
+  /** The description comes first, without a race; every other part tells one event of one race. */
+  parts: (Bilingual & { race?: { key: string; page: string; year: number }; links: { en: DriverMention[]; uk: DriverMention[] } })[];
+  sources: string[];
 };
 export type CornerLayout = { id: string; km: number; first: number; last: number; numbering: { year: number; source: string } | null; corners: Corner[] };
 export type CornerBundle = { circuit_id: string; dataset_release: string; layouts: CornerLayout[]; research_limitations: string;
@@ -27,7 +28,7 @@ export function readCornerBundle(value: unknown, circuitId: string): CornerBundl
       if (layout.numbering ? !https(layout.numbering.source) || numbers.some((n, i) => n !== i + 1) : numbers.length) return false;
       return new Set(layout.corners.map(c => c.key)).size === layout.corners.length && layout.corners.every(c =>
         c.points.length === c.labels.length && [...c.points, ...c.labels].every(inside) &&
-        (c.body ? Boolean(c.body.en.trim() && c.body.uk.trim()) && c.sources.length > 0 && c.sources.every(https) : true));
+        c.parts.every(x => Boolean(x.en.trim() && x.uk.trim())) && (!c.parts.length || c.sources.length > 0) && c.sources.every(https));
     });
     return sound ? bundle : null;
   } catch { return null; }

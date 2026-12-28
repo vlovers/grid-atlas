@@ -28,6 +28,9 @@ for year in seasons.ENTITIES.values():
 seasons.ENTITIES['corners'] = dict(drivers=list(people.values()), constructors=[], circuits=[])
 DRIVER_ID = {d['page']: d['id'] for d in people.values()}
 
+# `before 2022`, `the 2022 season` and `until 1998` date a rebuilding, not a race
+YEAR = r'(?<!before )(?<!until )(?<!since )(?<!from )(?<!before the )(?<!ahead of )(?<!ahead of the )(?<![Ff]or )(?<!to )(?<!winter of )\b(?:19[5-9]\d|20[0-2]\d)\b(?! season| works|[-–]\d{4})'
+
 
 def approved(verdict, en):
     second = verdict.get('sensitive') or {}
@@ -52,8 +55,8 @@ def labels(points):
                 if i < j:
                     dx, dy = b[0]-a[0], b[1]-a[1]
                     gap = math.hypot(dx, dy) or .01
-                    if gap < 46:
-                        push = (46-gap)/2
+                    if gap < 54:
+                        push = (54-gap)/2
                         a[0] -= dx/gap*push; a[1] -= dy/gap*push
                         b[0] += dx/gap*push; b[1] += dy/gap*push
             for x, y in points:
@@ -99,14 +102,21 @@ def circuit(path):
             if spot['numbers'] and (not numbering or len(spot['numbers']) != len(spot['points'])):
                 raise ValueError(f"{layout} {c['key']}: numbers need a dated map, and each its place")
             told = [x for x in sections.get(c['key'], {'sentences': []})['sentences'] if not x.get('rounds') or int(order) in x['rounds']]
-            body = {loc: ' '.join(x[loc] for x in told) for loc in ('en', 'uk')} if told else None
-            links = {loc: [dict(text=m['text'], driver=DRIVER_ID[m['page']]) for m in seasons.mentions('corners', [body[loc]], loc)[0]] for loc in ('en', 'uk')} if told else {'en': [], 'uk': []}
-            # only sentences bound to a layout tell an event of it; a bare year elsewhere may be a rebuilding
-            years = sorted({y for x in told if x.get('rounds') for y in re.findall(r'\b(?:19[5-9]\d|20[0-2]\d)\b', x['en'])})
-            events = [dict(race=key, page=str(f['id']), year=int(key[:4]), name=f['name'][5:]) for key, f in held if key[:4] in years and on_layout(key, layout)]
+            # A sentence bound to a layout and to the year of a race on it tells an event; the rest describes the corner.
+            events, rest = [], []
+            for x in told:
+                year = next(iter(re.findall(YEAR, x['en'])), None) if x.get('rounds') else None
+                race = next(((key, f) for key, f in held if year and key[:4] == year and on_layout(key, layout)), None)
+                (events if race else rest).append((x, race))
+            events.sort(key=lambda e: e[1][0][:4])  # by year; within a year the order of the text
+            parts = [dict(en=' '.join(x['en'] for x, _ in rest), uk=' '.join(x['uk'] for x, _ in rest))] if rest else []
+            parts += [dict(en=x['en'], uk=x['uk'], race=dict(key=r[0], page=str(r[1]['id']), year=int(r[0][:4]))) for x, r in events]
+            for loc in ('en', 'uk'):
+                for part, found in zip(parts, seasons.mentions('corners', [q[loc] for q in parts], loc)):
+                    part.setdefault('links', {})[loc] = [dict(text=m['text'], driver=DRIVER_ID[m['page']]) for m in found]
             urls = list(dict.fromkeys(e['url'] for x in told for e in [*verdicts[key_of(x)].get('evidence', []), *(verdicts[key_of(x)].get('sensitive') or {}).get('evidence', [])]))
             corners.append(dict(key=c['key'], name=spot.get('name', c['name']), aliases=c['aliases'] if numbering or 'name' not in spot else [],
-                                numbers=spot['numbers'], points=spot['points'], body=body, links=links, races=events, sources=urls))
+                                numbers=spot['numbers'], points=spot['points'], parts=parts, sources=urls))
         numbers = [n for c in corners for n in c['numbers']]
         if numbering and sorted(numbers) != list(range(1, len(numbers)+1)):
             raise ValueError(f'{layout}: turn numbers {numbers}')

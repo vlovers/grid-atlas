@@ -17,7 +17,7 @@
 .map line { stroke: var(--gold); stroke-width: 1.5; }
 .map circle { fill: var(--gold); }
 .map g[data-current] circle { fill: var(--accent); r: 8px; }
-.map > button { position: absolute; transform: translate(-50%, -50%); width: clamp(26px, 8%, 44px); aspect-ratio: 1; padding: 0; border-radius: 50%; border-color: var(--gold); display: grid; place-items: center; font: .78rem/1 var(--font-mono); }
+.map > button { position: absolute; transform: translate(-50%, -50%); width: clamp(26px, 8%, 44px); min-width: 0; min-height: 0; aspect-ratio: 1; padding: 0; border-radius: 50%; border-color: var(--gold); display: grid; place-items: center; font: .78rem/1 var(--font-mono); }
 .figure figcaption { color: var(--muted); font-size: .72rem; line-height: 1.7; margin-top: .75rem; }
 .side { min-width: 0; }
 .panel { border: 1px solid var(--line); padding: clamp(1.1rem, 3vw, 1.8rem); scroll-margin: 1rem; }
@@ -26,8 +26,9 @@
 .number { color: var(--accent-ink); font-family: var(--font-display); margin: 0; }
 .alias { color: var(--muted); font-size: .85rem; margin: 0 0 .6rem; }
 .prose { line-height: 1.7; }
-.races { display: flex; flex-wrap: wrap; gap: .25rem .5rem; align-items: center; }
-.races a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; border: 1px solid var(--line); }
+.events { padding-left: 1.1rem; margin-block: 1rem; display: grid; gap: .75rem; line-height: 1.65; }
+.events li::marker { color: var(--gold); }
+.race { display: inline-block; padding-block: .3rem; white-space: nowrap; color: var(--accent-ink); }
 .sources { font-size: .82rem; }
 .sources summary, .all summary { cursor: pointer; min-height: 44px; align-content: center; }
 .sources a { display: inline-flex; align-items: center; min-height: 32px; overflow-wrap: anywhere; }

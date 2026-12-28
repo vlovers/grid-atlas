@@ -43,7 +43,7 @@ test('every published circuit reads back, shows all its layouts and links only r
   for (const b of bundles) {
     assert.ok(readCornerBundle(b, b.circuit_id), b.circuit_id);
     assert.deepEqual(b.layouts.map(l => l.id).sort(), [...new Set(structures.find(s => s.circuit_id === b.circuit_id).corners.flatMap(c => Object.keys(c.at)))].sort());
-    for (const l of b.layouts) for (const c of l.corners) for (const r of c.races) assert.equal(facts.layout_of[r.race], l.id, `${l.id} ${c.key} ${r.race}`);
+    for (const l of b.layouts) for (const c of l.corners) for (const { race } of c.parts) if (race) assert.equal(facts.layout_of[race.key], l.id, `${l.id} ${c.key} ${race.key}`);
   }
 });
 

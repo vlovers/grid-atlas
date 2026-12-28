@@ -9,7 +9,7 @@ const publisher = (url: string) => new URL(url).hostname.replace(/^www\./, '');
 /** The corners of a circuit by historical layout. Text comes only from a bundle whose digest was checked. */
 export async function CornerExplorer({ bundle, locale, raceIds }: { bundle: CornerBundle; locale: 'en' | 'uk'; raceIds: ReadonlySet<string> }) {
   const uk = locale === 'uk';
-  const drivers = [...new Set(bundle.layouts.flatMap(l => l.corners.flatMap(c => c.links[locale].map(m => m.driver))))];
+  const drivers = [...new Set(bundle.layouts.flatMap(l => l.corners.flatMap(c => c.parts.flatMap(x => x.links[locale].map(m => m.driver)))))];
   const found = await Promise.all(drivers.map(async id => {
     const answer = await getOptionalArchiveData<Driver>(`/api/drivers?q=${encodeURIComponent(id)}&limit=5`);
     const row = answer.status === 'available' ? answer.value.find(d => d.external_id === id) : undefined;
@@ -21,9 +21,9 @@ export async function CornerExplorer({ bundle, locale, raceIds }: { bundle: Corn
     return { id: layout.id, km: layout.km, first: layout.first, last: layout.last, numbering: layout.numbering,
       artwork: artwork ? { path: artwork.path, author: artwork.author, source: artwork.source_url } : null,
       corners: layout.corners.map(c => ({ key: c.key, name: c.name?.[locale] ?? null, original: c.name && c.name.en !== c.name[locale] ? c.name.en : null,
-        aliases: c.aliases, numbers: c.numbers, points: c.points, labels: c.labels, body: c.body?.[locale] ?? null,
-        links: c.links[locale].flatMap(m => { const href = address.get(m.driver); return href ? [{ text: m.text, href }] : []; }),
-        races: c.races.filter(r => raceIds.has(r.page)).map(r => ({ href: `/races/${r.page}`, label: `${r.year}` })),
+        aliases: c.aliases, numbers: c.numbers, points: c.points, labels: c.labels,
+        parts: c.parts.map(x => ({ body: x[locale], links: x.links[locale].flatMap(m => { const href = address.get(m.driver); return href ? [{ text: m.text, href }] : []; }),
+          race: x.race && raceIds.has(x.race.page) ? { href: `/races/${x.race.page}`, year: x.race.year } : null, event: Boolean(x.race) })),
         sources: c.sources.map(url => ({ url, label: publisher(url) })) })) };
   });
   return <div className={styles.section} data-testid="corner-explorer">

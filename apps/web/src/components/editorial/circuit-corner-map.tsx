@@ -5,19 +5,19 @@ import { Link } from '@/i18n/navigation';
 import styles from './circuit-corner-map.module.css';
 
 type CornerItem = { key: string; name: string | null; original: string | null; aliases: { name: string; period: string | null }[];
-  numbers: number[]; points: [number, number][]; labels: [number, number][]; body: string | null;
-  links: { text: string; href: string }[]; races: { href: string; label: string }[]; sources: { url: string; label: string }[] };
+  numbers: number[]; points: [number, number][]; labels: [number, number][];
+  parts: { body: string; links: { text: string; href: string }[]; race: { href: string; year: number } | null; event: boolean }[]; sources: { url: string; label: string }[] };
 export type CornerView = { id: string; km: number; first: number; last: number; numbering: { year: number; source: string } | null;
   artwork: { path: string; author: string; source: string } | null; corners: CornerItem[] };
 
 /** The outline is 500 units wide; numbers may stand a little outside it. */
 const EDGE = 30, SPAN = 500 + 2 * EDGE, place = (n: number) => `${((n + EDGE) / SPAN) * 100}%`;
 
-function Prose({ body, links }: { body: string; links: CornerItem['links'] }) {
+function Prose({ body, links }: Pick<CornerItem['parts'][number], 'body' | 'links'>) {
   const spots = links.map(l => ({ ...l, at: body.indexOf(l.text) })).filter(l => l.at >= 0).sort((a, b) => a.at - b.at);
   let at = 0;
   const parts = spots.flatMap(s => { if (s.at < at) return []; const before = body.slice(at, s.at); at = s.at + s.text.length; return [before, <Link key={s.at} href={s.href}>{s.text}</Link>]; });
-  return <p className={styles.prose}>{parts}{body.slice(at)}</p>;
+  return <>{parts}{body.slice(at)}</>;
 }
 
 function Story({ corner, uk, heading: Heading }: { corner: CornerItem; uk: boolean; heading: 'h3' | 'h4' }) {
@@ -25,8 +25,10 @@ function Story({ corner, uk, heading: Heading }: { corner: CornerItem; uk: boole
     {corner.numbers.length > 0 && <p className={styles.number}>{uk ? (corner.numbers.length > 1 ? 'Повороти' : 'Поворот') : (corner.numbers.length > 1 ? 'Turns' : 'Turn')} {corner.numbers.join(', ')}</p>}
     <Heading>{corner.name ?? (uk ? 'Поворот без назви' : 'Unnamed corner')}{corner.original && <small lang="fr"> {corner.original}</small>}</Heading>
     {corner.aliases.length > 0 && <p className={styles.alias}>{uk ? 'Також' : 'Also'}: {corner.aliases.map(a => a.period ? `${a.name} (${a.period})` : a.name).join(', ')}</p>}
-    {corner.body ? <Prose body={corner.body} links={corner.links} /> : <p className={styles.prose}>{uk ? 'Для цієї конфігурації перевіреного опису поки немає.' : 'There is no checked description for this layout yet.'}</p>}
-    {corner.races.length > 0 && <p className={styles.races}>{uk ? 'Гонки' : 'Races'}: {corner.races.map(r => <Link key={r.href} href={r.href} aria-label={uk ? `Гран-прі ${r.label} року на цій трасі` : `The ${r.label} Grand Prix at this circuit`}>{r.label}</Link>)}</p>}
+    {corner.parts.filter(x => !x.event).map(x => <p key={x.body} className={styles.prose}><Prose {...x} /></p>)}
+    {corner.parts.some(x => x.event) && <ul className={styles.events} aria-label={uk ? 'Події на цьому повороті' : 'Events at this corner'}>{corner.parts.filter(x => x.event).map(x => <li key={x.body}><Prose {...x} />
+      {x.race && <> <Link className={styles.race} href={x.race.href}>{uk ? `Гонка ${x.race.year} року` : `The ${x.race.year} race`}<span aria-hidden="true"> ↗</span></Link></>}</li>)}</ul>}
+    {corner.parts.length === 0 && <p className={styles.prose}>{uk ? 'Для цієї конфігурації перевіреного опису поки немає.' : 'There is no checked description for this layout yet.'}</p>}
     {corner.sources.length > 0 && <details className={styles.sources}><summary>{uk ? 'Джерела' : 'Sources'} ({corner.sources.length})</summary><ul>{corner.sources.map(s => <li key={s.url}><a href={s.url} rel="noreferrer">{s.label} ↗</a></li>)}</ul></details>}
   </>;
 }
