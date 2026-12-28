@@ -75,7 +75,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "career facts",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-british-grand-prix/",
+      "offset": 4874,
+      "length": 97,
+      "sha256": "a581075731733dc077bd3a86623c79db7aa1a6d8656eb6a006012eaca346c79a"
+     },
+     {
+      "url": "https://www.thenationalnews.com/sport/f1/2024/12/09/f1-2024-year-in-review-masterful-max-verstappen-and-mclaren-crowned-constructors-champions-in-abu-dhabi",
+      "offset": 12590,
+      "length": 163,
+      "sha256": "a794616d0b1f3b6181b5d992e61ba0beb1fe7e0b10d1e8053f5d0ba07275bd65"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "8b928930444eeceb": {
    "en": "This was his last chance to win the race at home for the team that had carried him to so much.",
@@ -636,7 +657,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.silverstone.co.uk/news/2024-f1-season-numbers",
+      "offset": 5172,
+      "length": 175,
+      "sha256": "4a5ccbaf5a856e99404e7ea6a45e59b9ff33c4f8ccbf6f4384978ef88c19b0fa"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2024-dutch-grand-prix/",
+      "offset": 10559,
+      "length": 414,
+      "sha256": "d2d6405ff79e6039dd5f420443d2296a6ab394a7f574f779cb92919c89076b94"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "8ddb697324191b73": {
    "en": "Verstappen, second on a day when he had not had the pace, left with 255 points and a lead of 84 over Norris.",

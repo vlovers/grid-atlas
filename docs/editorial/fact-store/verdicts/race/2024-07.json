@@ -27,7 +27,33 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+      "offset": 6803,
+      "length": 278,
+      "sha256": "79050590cbdccc839bf3ac9b758106ade4547e278e0903cf6d77c9c2ede009ae"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/insight-joining-vettels-run-for-the-ages-as-f1-remembers-senna-and.4PIrDBOp7QC4rURK6ejHE8",
+      "offset": 1307,
+      "length": 325,
+      "sha256": "c414b9b19c10a5831246e08db0b6f8052b098530c52ef45c6c545d797ea8ec2d"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/insight-joining-vettels-run-for-the-ages-as-f1-remembers-senna-and.4PIrDBOp7QC4rURK6ejHE8",
+      "offset": 0,
+      "length": 460,
+      "sha256": "3f4594afe29457ac7d72bcfe7ac7bcc5c8057f547c2acf65c55d3ac11e348486"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "8b3e019ebf190123": {
    "en": "Sebastian Vettel, working with Senna's family, led the paddock on a run round the track on Thursday, and before the race he drove a McLaren MP4/8, with a Brazilian and an Austrian flag held up on the last lap.",
@@ -48,37 +74,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
-  },
-  "079d927718d72f51": {
-   "en": "Senna had meant to carry the Austrian one for Ratzenberger in 1994.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
-     "offset": 8513,
-     "length": 219,
-     "sha256": "536c09d05d1fc166f14c97d99efdb1800fe2b2b6a45f20ac6217af4fc96f5a2f"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
-  },
-  "1b01216d433b230e": {
-   "en": "It was also the first Grand Prix here since floods, severe and deadly, had cancelled the 2023 race.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
-     "offset": 2360,
-     "length": 144,
-     "sha256": "ee118fd2704cbd339fd8ca2c3943fe0d42727746ad2855da68491890238c8fea"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "describes the tribute run and flags only",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+      "offset": 6803,
+      "length": 278,
+      "sha256": "79050590cbdccc839bf3ac9b758106ade4547e278e0903cf6d77c9c2ede009ae"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+      "offset": 7082,
+      "length": 97,
+      "sha256": "cbb8ee39eda17c3c051ad1758a1f3a541b65257b1372fff7d581895f6bcdf006"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "6b1035f8a220e46d": {
    "en": "Verstappen arrived leading the championship by 33 points from his team-mate Sergio Pérez and by 38 from Leclerc, with Norris a further 15 behind the Ferrari driver.",
@@ -609,6 +626,66 @@
    ],
    "checker": "race-checker-67",
    "checked_on": "2026-12-28"
+  },
+  "d4b8c46a6ecc5212": {
+   "en": "According to ESPN, Senna had meant to carry the Austrian one for Ratzenberger in 1994 had he finished the race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+     "offset": 8513,
+     "length": 219,
+     "sha256": "536c09d05d1fc166f14c97d99efdb1800fe2b2b6a45f20ac6217af4fc96f5a2f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-57",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "ESPN alone carries Senna's plan, conditional on finishing",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/40178013/vettel-pays-tribute-senna-ratzenberger-mclaren-imola",
+      "offset": 8513,
+      "length": 219,
+      "sha256": "536c09d05d1fc166f14c97d99efdb1800fe2b2b6a45f20ac6217af4fc96f5a2f"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "bda85dcc62419574": {
+   "en": "It was also the first Grand Prix here since floods had cancelled the 2023 race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+     "offset": 2360,
+     "length": 144,
+     "sha256": "ee118fd2704cbd339fd8ca2c3943fe0d42727746ad2855da68491890238c8fea"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-57",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "deaths carried by one publisher, detail dropped",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-emilia-romagna-grand-prix/",
+      "offset": 2360,
+      "length": 144,
+      "sha256": "ee118fd2704cbd339fd8ca2c3943fe0d42727746ad2855da68491890238c8fea"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

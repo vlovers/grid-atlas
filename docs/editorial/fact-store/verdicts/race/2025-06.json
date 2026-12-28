@@ -31,21 +31,6 @@
    "checker": "race-checker-68",
    "checked_on": "2026-12-28"
   },
-  "a9b95326ffa42976": {
-   "en": "The weekend had already been rough on him: in Saturday's wet-to-dry Sprint he hit Antonelli in the pit lane and finished last.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2025-miami-grand-prix/",
-     "offset": 6656,
-     "length": 202,
-     "sha256": "727e8695619bd94830b21a103b386fdb422a7a7785128e8ea5df73cdef355f02"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
-  },
   "515ca1450c7e2be8": {
    "en": "Norris had won that short race with a well-timed stop under the safety car, while Leclerc wrecked his Ferrari before even reaching the grid.",
    "verdict": "supported",
@@ -279,6 +264,48 @@
    ],
    "checker": "race-checker-68",
    "checked_on": "2026-12-28"
+  },
+  "3f55b541eebf365c": {
+   "en": "The weekend had already been rough on him: in Saturday's Sprint he and Antonelli collided in the pit lane, and a ten-second penalty left him last.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-miami-grand-prix/",
+     "offset": 6656,
+     "length": 202,
+     "sha256": "727e8695619bd94830b21a103b386fdb422a7a7785128e8ea5df73cdef355f02"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/from-huge-off-track-drama-to-fierce-battles-on-it-the-key-moments-of-an.6wL5AuIM39aVB1XC0DlwdT",
+     "offset": 9446,
+     "length": 570,
+     "sha256": "89b8e686844beb5dace6294d3668fb73f2691b2b18599a584e5d02f7a67aea2e"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-58",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time; fault and track state unconfirmed",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-miami-grand-prix/",
+      "offset": 6656,
+      "length": 202,
+      "sha256": "727e8695619bd94830b21a103b386fdb422a7a7785128e8ea5df73cdef355f02"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-huge-off-track-drama-to-fierce-battles-on-it-the-key-moments-of-an.6wL5AuIM39aVB1XC0DlwdT",
+      "offset": 9446,
+      "length": 570,
+      "sha256": "89b8e686844beb5dace6294d3668fb73f2691b2b18599a584e5d02f7a67aea2e"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

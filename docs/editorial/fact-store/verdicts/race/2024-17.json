@@ -173,27 +173,6 @@
    "checker": "race-checker-67",
    "checked_on": "2026-12-28"
   },
-  "eb57196e671a9f2e": {
-   "en": "The McLaren itself drew attention, because onboard pictures seemed to show the upper part of its rear wing bending at speed and shedding drag.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
-     "offset": 7384,
-     "length": 181,
-     "sha256": "5c5302f90f57f76499208b6eae38ff945a8a9d9730590956ef20866aafd6cda6"
-    },
-    {
-     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
-     "offset": 7566,
-     "length": 269,
-     "sha256": "f1cec69bfa8aeda900c63755cb48789ee8e091dc282b05c4e2be64624d92122b"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
-  },
   "d32cfbf49f2fc932": {
    "en": "McLaren later altered the wing after talking to the FIA; the engineer Gary Anderson put its benefit at only about 0.65 km/h.",
    "verdict": "supported",
@@ -213,7 +192,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "The Race, named in the sentence before",
+    "evidence": [
+     {
+      "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+      "offset": 7916,
+      "length": 146,
+      "sha256": "82f41934e57f2727f9c0b476b47e5a4e299af679dffac0e165bd39acdd5b7fa4"
+     },
+     {
+      "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+      "offset": 8275,
+      "length": 187,
+      "sha256": "8ede6299cfdbaeadbcbed4b317d40533ebaec3f5a10c32062f2adfb85e2c981d"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "d2b654556c90ca51": {
    "en": "The fight for third ended on the penultimate lap, when Pérez and Carlos Sainz collided.",
@@ -243,6 +243,48 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-67",
    "checked_on": "2026-12-28"
+  },
+  "a6293c6c764c79f3": {
+   "en": "The McLaren itself drew attention: onboard pictures, as The Race described them, seemed to show the upper part of its rear wing bending at speed and shedding drag.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 7384,
+     "length": 181,
+     "sha256": "5c5302f90f57f76499208b6eae38ff945a8a9d9730590956ef20866aafd6cda6"
+    },
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 7566,
+     "length": 269,
+     "sha256": "f1cec69bfa8aeda900c63755cb48789ee8e091dc282b05c4e2be64624d92122b"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-57",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "The Race alone describes the onboard pictures",
+    "evidence": [
+     {
+      "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+      "offset": 7384,
+      "length": 181,
+      "sha256": "5c5302f90f57f76499208b6eae38ff945a8a9d9730590956ef20866aafd6cda6"
+     },
+     {
+      "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+      "offset": 7566,
+      "length": 269,
+      "sha256": "f1cec69bfa8aeda900c63755cb48789ee8e091dc282b05c4e2be64624d92122b"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

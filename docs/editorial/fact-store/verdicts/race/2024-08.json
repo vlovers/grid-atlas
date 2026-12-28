@@ -57,34 +57,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
-  },
-  "884f47e3815de684": {
-   "en": "All three drivers were unhurt, but the race was stopped and the barriers had to be repaired.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2024-monaco-grand-prix/",
-     "offset": 16086,
-     "length": 164,
-     "sha256": "a0dad65e3568edc41c018ba6e281e1e2299b392c34ccb611308815564d2e0049"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2024-monaco-grand-prix/",
-     "offset": 16345,
-     "length": 115,
-     "sha256": "5d8b5464862481d3814fe032f22915cea61585dbf649c0aac32ad25824442d77"
-    },
-    {
-     "url": "https://www.formulaonehistory.com/2024-monaco-grand-prix/",
-     "offset": 16781,
-     "length": 126,
-     "sha256": "6f9716d0de1f26ce6d22f297b2b86430457d42c7d6c3549d5971adc457611952"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-monaco-grand-prix/",
+      "offset": 16086,
+      "length": 164,
+      "sha256": "a0dad65e3568edc41c018ba6e281e1e2299b392c34ccb611308815564d2e0049"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/40223330/monaco-gp-crash-perez-stunned-magnussen-not-investigated",
+      "offset": 5886,
+      "length": 570,
+      "sha256": "39269d98c819926a7563da3a0f79cd93858bc70a3648f0982e6eeb0bf3a6c2fd"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2024-monaco-grand-prix/",
+      "offset": 15954,
+      "length": 131,
+      "sha256": "b23d32ef3a37064c47295992ca05f0f90c74b13c45496046936a9b654f123e05"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/perez-magnussen-and-hulkenberg-share-contrasting-views-on-start-pile-up-in.6RtIJGc09okzvJdq0nIjBw",
+      "offset": 0,
+      "length": 460,
+      "sha256": "7376f99f3bebf94a7039332283dd1cf15b2f213ef34d76c467f95b0b735f2137"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "a460b2532a0e5fce": {
    "en": "Pérez called Magnussen's driving dangerous and was baffled that the stewards did not investigate; Magnussen said that he had been squeezed towards the wall with nowhere to go.",
@@ -117,7 +122,39 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/perez-magnussen-and-hulkenberg-share-contrasting-views-on-start-pile-up-in.6RtIJGc09okzvJdq0nIjBw",
+      "offset": 2093,
+      "length": 102,
+      "sha256": "c59e356ea3b83b5262ec7e0de24b6de08df1fefa3e6493a500cebfd421044e6b"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/40223330/monaco-gp-crash-perez-stunned-magnussen-not-investigated",
+      "offset": 6232,
+      "length": 188,
+      "sha256": "0bb489213b12e6542e5bf73c89f28b711c3ebc7ec29f4c5581779c5eec6f5f82"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/40223330/monaco-gp-crash-perez-stunned-magnussen-not-investigated",
+      "offset": 6659,
+      "length": 174,
+      "sha256": "d49cbdfc342df4f90cae559409747fd67078edeeaa74f2533082daaf911b46aa"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/40223330/monaco-gp-crash-perez-stunned-magnussen-not-investigated",
+      "offset": 6834,
+      "length": 162,
+      "sha256": "9c84362555c1be66bd7110bc5e6832221cea7aca2e17edb454885189a38a5daf"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "9e9358b6663f4fee": {
    "en": "The same lap saw the two Alpines collide, and a puncture for Carlos Sainz after contact with Oscar Piastri.",
@@ -281,6 +318,48 @@
    "f1db": "pinned archive row",
    "checker": "race-checker-67",
    "checked_on": "2026-12-28"
+  },
+  "5f2fef07140318ed": {
+   "en": "The race was stopped and the barriers had to be repaired.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-monaco-grand-prix/",
+     "offset": 16086,
+     "length": 164,
+     "sha256": "a0dad65e3568edc41c018ba6e281e1e2299b392c34ccb611308815564d2e0049"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-monaco-grand-prix/",
+     "offset": 16781,
+     "length": 126,
+     "sha256": "6f9716d0de1f26ce6d22f297b2b86430457d42c7d6c3549d5971adc457611952"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-57",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "\"unhurt\" has one publisher only, dropped",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-monaco-grand-prix/",
+      "offset": 16086,
+      "length": 164,
+      "sha256": "a0dad65e3568edc41c018ba6e281e1e2299b392c34ccb611308815564d2e0049"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2024-monaco-grand-prix/",
+      "offset": 16781,
+      "length": 126,
+      "sha256": "6f9716d0de1f26ce6d22f297b2b86430457d42c7d6c3549d5971adc457611952"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

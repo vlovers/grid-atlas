@@ -159,7 +159,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "no blame stated",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-seals-commanding-win-in-action-packed-mexico-city-gp-to-take-world.5ztiajHhdtqagu0qQLx0vS",
+      "offset": 5143,
+      "length": 193,
+      "sha256": "d446ed2f4af60e22e50cf1eb4127b777a5e5cac650b9aef200e665b6d36fbf9e"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "5076ebcf640a9e52": {
    "en": "Behind Norris the order was Leclerc, Hamilton, Verstappen and George Russell, who complained that Verstappen had not been made to give a place back.",
@@ -180,7 +195,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official F1/FIA report",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-seals-commanding-win-in-action-packed-mexico-city-gp-to-take-world.5ztiajHhdtqagu0qQLx0vS",
+      "offset": 5143,
+      "length": 193,
+      "sha256": "d446ed2f4af60e22e50cf1eb4127b777a5e5cac650b9aef200e665b6d36fbf9e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-seals-commanding-win-in-action-packed-mexico-city-gp-to-take-world.5ztiajHhdtqagu0qQLx0vS",
+      "offset": 5337,
+      "length": 235,
+      "sha256": "72e06b9e3ae19a2e6848397c2fb16e4e2d86cbfbc558d3713c46fc408c0e19fa"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "81cf5de69e679bc2": {
    "en": "His one stop, on lap 34, never put the lead in doubt, and McLaren's gentle use of the tyres on an abrasive day let him push harder than anyone.",
@@ -274,7 +310,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official F1/FIA report",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-seals-commanding-win-in-action-packed-mexico-city-gp-to-take-world.5ztiajHhdtqagu0qQLx0vS",
+      "offset": 6761,
+      "length": 317,
+      "sha256": "741928d8a8dffd1325e049290b0a79d8483d6e71577d7926ccad9c05653ef9c7"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/mexico-city-lowdown-all-the-key-moments-as-norris-retakes-the-title-lead-and.22ejaiHWqLrPoIEacXJC57",
+      "offset": 7100,
+      "length": 251,
+      "sha256": "23429c144c8b857269f9dd2826f4c4d99fb6fa2a83aa728b20c4ffb9aee14eb2"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "b76042ea1489f3b2": {
    "en": "It may well have cost him a first podium in red.",
@@ -530,45 +587,6 @@
    "checker": "race-checker-68",
    "checked_on": "2026-12-28"
   },
-  "d1f7a0acec53155d": {
-   "en": "Early in the race Liam Lawson had come upon two marshals crossing the road to clear debris; the Mexican motorsport federation blamed him for not slowing enough, but the FIA said that he was not at fault.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
-     "offset": 268,
-     "length": 242,
-     "sha256": "b8993ccaf8359ed5e5f21491ed1c1ba60dc46be0ddb42a5f3094286d1f0e417b"
-    },
-    {
-     "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
-     "offset": 610,
-     "length": 187,
-     "sha256": "a5d7eff483f89ae5a79c9bf641ef58795fd82660abd93bc384a149f905edb157"
-    },
-    {
-     "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
-     "offset": 798,
-     "length": 259,
-     "sha256": "293f61af645fb68f9a0383007e566b24e7f1fbcdb2ce38627554fee91c56cccb"
-    },
-    {
-     "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
-     "offset": 1058,
-     "length": 298,
-     "sha256": "a0c79daf7209429393ee8d1bb90b778b02349d916b0755d16bf9bcfc07a1103c"
-    },
-    {
-     "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
-     "offset": 3290,
-     "length": 37,
-     "sha256": "febcb15041dd3d9548a8b60861b0a24676c1b33100b13234ac141c6d81f0b37e"
-    }
-   ],
-   "note": "corrected by the checker; human_review",
-   "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
-  },
   "bfc5df6f42793fcb": {
    "en": "Piastri, without a podium for four races, said he would have to drive the car very differently for what was left.",
    "verdict": "supported",
@@ -648,6 +666,72 @@
    ],
    "checker": "race-checker-68",
    "checked_on": "2026-12-28"
+  },
+  "c50a89744dad6f28": {
+   "en": "Early in the race Liam Lawson had come upon two marshals crossing the road to clear debris; the Mexican motorsport federation blamed him for not slowing enough, but the FIA said that he was not at fault.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
+     "offset": 268,
+     "length": 242,
+     "sha256": "b8993ccaf8359ed5e5f21491ed1c1ba60dc46be0ddb42a5f3094286d1f0e417b"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
+     "offset": 798,
+     "length": 259,
+     "sha256": "293f61af645fb68f9a0383007e566b24e7f1fbcdb2ce38627554fee91c56cccb"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
+     "offset": 1058,
+     "length": 298,
+     "sha256": "a0c79daf7209429393ee8d1bb90b778b02349d916b0755d16bf9bcfc07a1103c"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
+     "offset": 3290,
+     "length": 37,
+     "sha256": "febcb15041dd3d9548a8b60861b0a24676c1b33100b13234ac141c6d81f0b37e"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-58",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky Sports at the time, giving both federation and FIA; Ukrainian verb implied he caught them up",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
+      "offset": 268,
+      "length": 242,
+      "sha256": "b8993ccaf8359ed5e5f21491ed1c1ba60dc46be0ddb42a5f3094286d1f0e417b"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
+      "offset": 798,
+      "length": 259,
+      "sha256": "293f61af645fb68f9a0383007e566b24e7f1fbcdb2ce38627554fee91c56cccb"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
+      "offset": 1058,
+      "length": 298,
+      "sha256": "a0c79daf7209429393ee8d1bb90b778b02349d916b0755d16bf9bcfc07a1103c"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13461335/liam-lawson-fia-says-racing-bulls-driver-not-at-fault-for-near-miss-with-marshals-during-mexico-city-gp",
+      "offset": 3290,
+      "length": 37,
+      "sha256": "febcb15041dd3d9548a8b60861b0a24676c1b33100b13234ac141c6d81f0b37e"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

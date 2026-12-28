@@ -72,7 +72,22 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-sao-paulo-grand-prix/",
+      "offset": 24793,
+      "length": 219,
+      "sha256": "436543f986324e21948c7067f32b76973ae49994ac8773b2cfda37da308b2ffd"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "fc84b3085fceea02": {
    "en": "Lando Norris started that race from pole and won it.",

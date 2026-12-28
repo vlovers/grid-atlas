@@ -162,7 +162,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-bahrain-grand-prix/",
+      "offset": 23420,
+      "length": 171,
+      "sha256": "28a23f2ed5aa2739ed9511798c6f8e49e5583339b0be9977b88c977e3119f26b"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "cd602a8b39c17144": {
    "en": "Nico Hülkenberg's Sauber had worn the rearmost skid block, part of the plank that protects the floor, below the 9 mm limit.",
@@ -183,7 +198,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time, citing the FIA technical delegate",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-bahrain-grand-prix/",
+      "offset": 23958,
+      "length": 149,
+      "sha256": "cff92672ab1efc13b1ec71921053b96f0950e086bf4718de69dcebaa6cc4425f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-bahrain-grand-prix/",
+      "offset": 24108,
+      "length": 258,
+      "sha256": "7481751c06563a37ff4f74e3bd404bc1088ea8642fe0cb41ad4270e474f3be17"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "013e868c57a537ee": {
    "en": "The three measurements read 8.4, 8.5 and 8.4 mm, and his 13th place was gone.",
@@ -204,7 +240,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-bahrain-grand-prix/",
+      "offset": 23592,
+      "length": 198,
+      "sha256": "7f30fca078851a59a39ddffb2878d6e459808259eb48d202b10f64cb8f6ad945"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-bahrain-grand-prix/",
+      "offset": 24108,
+      "length": 258,
+      "sha256": "7481751c06563a37ff4f74e3bd404bc1088ea8642fe0cb41ad4270e474f3be17"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "fd49c020c2aceb22": {
    "en": "Behind the leaders, Max Verstappen, hampered by his brakes in qualifying and then by two slow pit stops, still took sixth from Pierre Gasly in the closing laps.",

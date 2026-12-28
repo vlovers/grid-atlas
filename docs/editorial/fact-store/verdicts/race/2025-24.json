@@ -83,21 +83,6 @@
    "checker": "race-checker-68",
    "checked_on": "2026-12-28"
   },
-  "14944fabfb810179": {
-   "en": "The champion's first title had been won on this same track, in the disputed finale of 2021.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formulaonehistory.com/2025-abu-dhabi-grand-prix/",
-     "offset": 6331,
-     "length": 298,
-     "sha256": "f66e5d95777703a6dec3dac6f87db8f5fe440adde6eac837a81c878ec8f603a7"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
-  },
   "a423353a76916608": {
    "en": "It was also the last race for the current generation of ground-effect cars, which are sucked towards the road by the shape of their floors, before new rules in 2026.",
    "verdict": "supported",
@@ -344,7 +329,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-abu-dhabi-grand-prix/",
+      "offset": 28870,
+      "length": 155,
+      "sha256": "7dba0d60b3a5cc0cfeabc253f419323d63f4276c6f070740ed9e85d5fb63a90a"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "2761ef569bc04871": {
    "en": "Two investigations opened at once: Tsunoda for forcing him off, Norris for leaving the track and gaining time.",
@@ -359,7 +359,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-abu-dhabi-grand-prix/",
+      "offset": 29050,
+      "length": 129,
+      "sha256": "20086fea1ac5d9e209326b911f3094dace0ddf516a50c830eeb7032d58dda17a"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "6e1ab49c131ceb1e": {
    "en": "For a while the championship waited on the stewards.",
@@ -380,7 +395,22 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "narrative link, no blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-abu-dhabi-grand-prix/",
+      "offset": 29278,
+      "length": 114,
+      "sha256": "dd75984dfa5d6fef3b6409c0567db20ad8594bbb6de8a4a3e836c4625209e039"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "1c5d2d6aa0d6f639": {
    "en": "Five seconds went to Tsunoda and nothing to Norris.",
@@ -395,7 +425,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-abu-dhabi-grand-prix/",
+      "offset": 29393,
+      "length": 82,
+      "sha256": "8a6172bef74a45bf91b3a53f8ac33159c25e9de0afc844d5e7934318645dadc6"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "7771d13e4ad92811": {
    "en": "Ahead, Piastri ran a long first stint and led until Verstappen, on newer tyres, swept past him down the back straight.",
@@ -538,6 +583,36 @@
    ],
    "checker": "race-checker-68",
    "checked_on": "2026-12-28"
+  },
+  "0aedecfb3078419c": {
+   "en": "The champion's first title had been won on this same track, in the finale of 2021.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-abu-dhabi-grand-prix/",
+     "offset": 6331,
+     "length": 298,
+     "sha256": "f66e5d95777703a6dec3dac6f87db8f5fe440adde6eac837a81c878ec8f603a7"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-58",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "'disputed' dropped: one publisher, retrospective on 2021, and the sentence reads well without it",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-abu-dhabi-grand-prix/",
+      "offset": 6331,
+      "length": 298,
+      "sha256": "f66e5d95777703a6dec3dac6f87db8f5fe440adde6eac837a81c878ec8f603a7"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

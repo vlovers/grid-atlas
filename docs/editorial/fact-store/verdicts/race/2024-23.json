@@ -111,7 +111,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "states only the timeline; the FIA's explanation follows",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-qatar-grand-prix/",
+      "offset": 21837,
+      "length": 153,
+      "sha256": "15b45a3dcb10ea80d1bce6331f82bbd27485cd231c22981bd5d6e0997005a3de"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "2ec2cdb3613ea4f6": {
    "en": "The FIA explained that a safety car was not normally sent out for a small amount of debris off the racing line.",
@@ -126,7 +141,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA statement quoted by formula1.com",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-explain-key-decisions-during-qatar-grand-prix-including-safety-car.3yHdxqVUyINnY41tkiIt3y",
+      "offset": 1304,
+      "length": 151,
+      "sha256": "a18e556a06e058380dbe9bd9566c2c1c6ec2722f3b587c37030f901617220f6e"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "729462839da578d5": {
    "en": "Norris appeared not to slow enough, and Verstappen was quick to notice.",
@@ -156,7 +186,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-qatar-grand-prix/",
+      "offset": 22107,
+      "length": 188,
+      "sha256": "7ea8e339994cf6557f641d684c76d56921d76c5614eee33dfc342b2fb188af1c"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13264475/qatar-gp-lando-norris-confused-by-10-second-stop-go-penalty-for-speeding-under-yellow-flags",
+      "offset": 4170,
+      "length": 570,
+      "sha256": "bd6b0ad55e9ffcad69d484b698dca166d86722fb059733329c95d9efbc4a8aec"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-explain-key-decisions-during-qatar-grand-prix-including-safety-car.3yHdxqVUyINnY41tkiIt3y",
+      "offset": 1000,
+      "length": 331,
+      "sha256": "c34c99e010fe6856a90af7b70741c2bf8aee9db511a9c4aa0593f5acc9767fee"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "264058288c954348": {
    "en": "Only now, on lap 36, did the safety car appear.",
@@ -226,7 +282,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Norris's own words and the FIA statement",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13264475/qatar-gp-lando-norris-confused-by-10-second-stop-go-penalty-for-speeding-under-yellow-flags",
+      "offset": 603,
+      "length": 141,
+      "sha256": "5f97b4b273663e85d70e7d732485f14e18f4f13f4a102089570fafb9a90599f3"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13264475/qatar-gp-lando-norris-confused-by-10-second-stop-go-penalty-for-speeding-under-yellow-flags",
+      "offset": 745,
+      "length": 177,
+      "sha256": "75565d2d1b7b866916c91d02411d4ff797f86307a25ca827d8f7e8b0ad087d76"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/fia-explain-key-decisions-during-qatar-grand-prix-including-safety-car.3yHdxqVUyINnY41tkiIt3y",
+      "offset": 2788,
+      "length": 137,
+      "sha256": "b5b083e7931dbb8d418fd85645022ea6f939dd3b89a6fd83582f88c38749e72c"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "e85ac1d25c2b42cb": {
    "en": "He dropped to the back and recovered only to tenth, with the fastest lap.",

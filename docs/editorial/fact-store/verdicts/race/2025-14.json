@@ -188,7 +188,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-hungarian-grand-prix/",
+      "offset": 20334,
+      "length": 193,
+      "sha256": "a40993eac5230f64cb3f796d4d7b0d4a2b0977e50e885798ce4096bae41aec0e"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-hungarian-grand-prix/",
+      "offset": 2985,
+      "length": 570,
+      "sha256": "9b320fa7ed6db215ae9f85de73ad6dac0e7decc68ca7ac6d5a2b70f6a5446c87"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "10abe3ebaa20b7a7": {
    "en": "It was Norris's ninth victory and, by his own account, the first taken on the alternative strategy, and it left him nine points behind his team-mate at the summer break.",

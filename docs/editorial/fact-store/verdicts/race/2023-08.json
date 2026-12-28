@@ -202,7 +202,27 @@
    "f1db": "pinned archive row",
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-unsportsmanlike-behaviour-why-lando-norris-was-handed-a-5-second.MogkJXDE5PAt7RanrnUpW",
+      "offset": 2155,
+      "length": 399,
+      "sha256": "ff5a2aa7766e1fa20ab80b56a3d728aeb65b9bdf765ef12ca84a36c3a554ddfa"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12906866/lando-norris-penalty-at-canadian-gp-surprising-and-sets-new-f1-precedent-says-mclaren-boss-andrea-stella",
+      "offset": 753,
+      "length": 188,
+      "sha256": "dd3bb8bfd795fd776d345ff79f3420fac08f6a73a158473116720be338f0e22f"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "449bbe9f6832a34e": {
    "en": "They held that he had slowed behind the safety car to open a gap to his team-mate Oscar Piastri before a double pit stop; Norris answered that he had been warming his tyres and that it made no sense to him.",
@@ -247,7 +267,51 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-unsportsmanlike-behaviour-why-lando-norris-was-handed-a-5-second.MogkJXDE5PAt7RanrnUpW",
+      "offset": 2555,
+      "length": 130,
+      "sha256": "bf06237da4be962a42574328b34f581e761cf9d8494a905d78bff145bfadc8ae"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-unsportsmanlike-behaviour-why-lando-norris-was-handed-a-5-second.MogkJXDE5PAt7RanrnUpW",
+      "offset": 4245,
+      "length": 237,
+      "sha256": "a69256b741ecfc0e9a31d810d8d1e4163e7a46012ff45f6cc38d7bae3cbc3eb1"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/explained-unsportsmanlike-behaviour-why-lando-norris-was-handed-a-5-second.MogkJXDE5PAt7RanrnUpW",
+      "offset": 5209,
+      "length": 142,
+      "sha256": "36c57b47cb4b5861211e6abb943c306a193c014a83661255dc24fe8ce2fca79e"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12906866/lando-norris-penalty-at-canadian-gp-surprising-and-sets-new-f1-precedent-says-mclaren-boss-andrea-stella",
+      "offset": 1286,
+      "length": 151,
+      "sha256": "cf8e0e47397af59659ed36ea39355d6f116c2a8fa2a80779a2e057aa6cb7ae1e"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12906866/lando-norris-penalty-at-canadian-gp-surprising-and-sets-new-f1-precedent-says-mclaren-boss-andrea-stella",
+      "offset": 1438,
+      "length": 121,
+      "sha256": "0adf70faef2b48289368f88b801fc7d07838bca510e507c2d817ef79097a3d60"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/12906866/lando-norris-penalty-at-canadian-gp-surprising-and-sets-new-f1-precedent-says-mclaren-boss-andrea-stella",
+      "offset": 4938,
+      "length": 128,
+      "sha256": "a11e9c82103d60074d4052f9e508419057c9bedf6d9f7e153bf92d3e7b2bd395"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

@@ -21,7 +21,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-singapore-grand-prix/",
+      "offset": 9936,
+      "length": 205,
+      "sha256": "74ea8ac0fb7fe71c2e15d81f7da2fbf9a8075b211859c8d44efd7c288efb4b5b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
+      "offset": 595,
+      "length": 213,
+      "sha256": "b5d65e43e630d88eed1899539af696867a95d6abb522e2f4ed9c72951774628d"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "c02934667bdccc2d": {
    "en": "The arithmetic was all on its side: to keep the contest alive Mercedes needed to outscore it by at least 31 points that weekend.",
@@ -56,7 +77,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-singapore-grand-prix/",
+      "offset": 9936,
+      "length": 205,
+      "sha256": "74ea8ac0fb7fe71c2e15d81f7da2fbf9a8075b211859c8d44efd7c288efb4b5b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-singapore-grand-prix/",
+      "offset": 4758,
+      "length": 228,
+      "sha256": "6afff1f6c73a35a9b065f6f7c57560214e77e961c491b32e50d92d4a286f88b8"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "9137db76fc9b4fb4": {
    "en": "Third and fourth places for Lando Norris and Oscar Piastri were enough for a second team title running, McLaren's first back-to-back since 1991.",
@@ -99,28 +141,6 @@
    "checker": "race-checker-68",
    "checked_on": "2026-12-28"
   },
-  "8d046f92b8234668": {
-   "en": "Norris, starting fifth, dived inside his team-mate, clipped the back of Max Verstappen's Red Bull and then banged wheels with Piastri, who had to back off to stay out of the wall.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
-     "offset": 1359,
-     "length": 246,
-     "sha256": "6406d6affcdfeeac2380f8d8ae59022b2b6e9b790454ac32f674b26bb75e3fe7"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
-     "offset": 1606,
-     "length": 219,
-     "sha256": "9ff77ec0610b1eb091d393601ba0a619d9d4b6c134a35ff7805e3cb8a7fec19c"
-    }
-   ],
-   "f1db": "pinned archive row",
-   "note": "human_review",
-   "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
-  },
   "7280dbcc1aa670e5": {
    "en": "Piastri asked over the radio whether the team was \"cool with Lando just barging me out of the way\".",
    "verdict": "supported",
@@ -134,49 +154,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
-  },
-  "eae5a597424a8d07": {
-   "en": "Norris called it good racing.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-share-their-views-after-mclaren-pair-make-contact-on.2LMRp6ccZKyNjk82Xhd9WK",
-     "offset": 1501,
-     "length": 20,
-     "sha256": "e776389d4762d528f3cc65e591acd1bf2e22cf44a7bfb5262bff429abc1b5334"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
-  },
-  "4b1c146e948a5bf2": {
-   "en": "McLaren's chief executive Zak Brown repeated that the team was letting them race, the stewards took no action, and the team, after a later review, imposed unnamed \"consequences\" on Norris.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
-     "offset": 1142,
-     "length": 41,
-     "sha256": "de96070ff55c23e6659473be6601e4ad93672ddc46a2c5bef84cccd5eea69556"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
-     "offset": 1990,
-     "length": 135,
-     "sha256": "a19a0c6c0b7eee7eab27f185f2f7c2619ccffe8578c0841aff2be773f016dc5e"
-    },
-    {
-     "url": "https://www.espn.com/f1/story/_/id/47150332",
-     "offset": 21244,
-     "length": 195,
-     "sha256": "e8874a8152893eba80d5ce8ecd817d00cb43a33330c094090031399a7f5d8171"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Piastri's radio words",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-share-their-views-after-mclaren-pair-make-contact-on.2LMRp6ccZKyNjk82Xhd9WK",
+      "offset": 1007,
+      "length": 109,
+      "sha256": "c8b2464d41d9b72f1e5bf2be667be1021a795f8871e4cdd9d75ad140053a1a16"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "14f7591ca8758672": {
    "en": "George Russell was far from all this: he won from pole, ahead of Verstappen, and led every lap.",
@@ -212,7 +205,154 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-singapore-grand-prix/",
+      "offset": 19976,
+      "length": 195,
+      "sha256": "b336080ac770052ed1581ecfa64bb394c9ee1184fc0806a05ecae079ff2dc269"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-singapore-grand-prix/",
+      "offset": 23749,
+      "length": 214,
+      "sha256": "0bbe7b20e5bae73cb8538bca15bf7f16958e774c93b686438c67e9ffcf1ab1ed"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "030d3fe7334600e1": {
+   "en": "Norris, starting fifth, dived inside his team-mate, clipped the back of Max Verstappen's Red Bull and then banged wheels with Piastri, who had to back off to stay out of the wall.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
+     "offset": 1359,
+     "length": 246,
+     "sha256": "6406d6affcdfeeac2380f8d8ae59022b2b6e9b790454ac32f674b26bb75e3fe7"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
+     "offset": 1606,
+     "length": 219,
+     "sha256": "9ff77ec0610b1eb091d393601ba0a619d9d4b6c134a35ff7805e3cb8a7fec19c"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-58",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "F1 report at the time; Ukrainian left unclear who had to back off",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
+      "offset": 1359,
+      "length": 246,
+      "sha256": "6406d6affcdfeeac2380f8d8ae59022b2b6e9b790454ac32f674b26bb75e3fe7"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
+      "offset": 1606,
+      "length": 219,
+      "sha256": "9ff77ec0610b1eb091d393601ba0a619d9d4b6c134a35ff7805e3cb8a7fec19c"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "283569ff77b35df2": {
+   "en": "Norris called it good racing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-share-their-views-after-mclaren-pair-make-contact-on.2LMRp6ccZKyNjk82Xhd9WK",
+     "offset": 1501,
+     "length": 20,
+     "sha256": "e776389d4762d528f3cc65e591acd1bf2e22cf44a7bfb5262bff429abc1b5334"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-58",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Norris's own words; he did not answer the radio",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-share-their-views-after-mclaren-pair-make-contact-on.2LMRp6ccZKyNjk82Xhd9WK",
+      "offset": 1501,
+      "length": 20,
+      "sha256": "e776389d4762d528f3cc65e591acd1bf2e22cf44a7bfb5262bff429abc1b5334"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "2f62a77888300498": {
+   "en": "McLaren's chief executive Zak Brown repeated that the team was letting them race, the stewards took no action, and, according to ESPN, the team later reviewed the incident and imposed unnamed \"consequences\" on Norris.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
+     "offset": 1142,
+     "length": 41,
+     "sha256": "de96070ff55c23e6659473be6601e4ad93672ddc46a2c5bef84cccd5eea69556"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
+     "offset": 1990,
+     "length": 135,
+     "sha256": "a19a0c6c0b7eee7eab27f185f2f7c2619ccffe8578c0841aff2be773f016dc5e"
+    },
+    {
+     "url": "https://www.espn.com/f1/story/_/id/47150332",
+     "offset": 21244,
+     "length": 195,
+     "sha256": "e8874a8152893eba80d5ce8ecd817d00cb43a33330c094090031399a7f5d8171"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-58",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "the later consequences are carried by ESPN only",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
+      "offset": 1142,
+      "length": 41,
+      "sha256": "de96070ff55c23e6659473be6601e4ad93672ddc46a2c5bef84cccd5eea69556"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/clearly-just-hard-racing-mclarens-brown-and-stella-give-verdict-on-norris.1cEdvCBHmLSoFPKF73dmAW",
+      "offset": 1990,
+      "length": 135,
+      "sha256": "a19a0c6c0b7eee7eab27f185f2f7c2619ccffe8578c0841aff2be773f016dc5e"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/47150332",
+      "offset": 21244,
+      "length": 195,
+      "sha256": "e8874a8152893eba80d5ce8ecd817d00cb43a33330c094090031399a7f5d8171"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

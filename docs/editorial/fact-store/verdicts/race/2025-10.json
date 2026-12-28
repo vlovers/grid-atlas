@@ -30,7 +30,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky Sports report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13384800/toto-wolff-mercedes-boss-slams-red-bulls-canadian-grand-prix-protest-against-george-russell-as-petty-and-embarrassing",
+      "offset": 896,
+      "length": 486,
+      "sha256": "be938f9e92fc6c9133689f50b9934bbbec70d57dd58042fde172edea947d628d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-canadian-grand-prix/",
+      "offset": 22383,
+      "length": 183,
+      "sha256": "0b8c80b5d49c9736ff53fafa07f2777f9fb9824b1b3518e9edde5bf6aaf344b6"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "783595ed721c37ab": {
    "en": "Toto Wolff of Mercedes called the protest petty and embarrassing; Red Bull's Christian Horner said that his team had no regrets.",
@@ -63,7 +84,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Wolff's and Horner's own words, reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13384800/toto-wolff-mercedes-boss-slams-red-bulls-canadian-grand-prix-protest-against-george-russell-as-petty-and-embarrassing",
+      "offset": 822,
+      "length": 183,
+      "sha256": "cf9174f838a2dfb5a89c7e3e8b0d8e7282a5c7455f3d8425a6efeddc9749668e"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2025-06-17-wolff-dismisses-red-bull-protest-as-petty-and-embarrassing/",
+      "offset": 2564,
+      "length": 152,
+      "sha256": "19b33247404bb043a0f19082be0742df8e9f123328e2bf8630dc9d5e438ae331"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "51cd8ec1caec28cb": {
    "en": "The safety car owed its appearance to McLaren.",
@@ -110,7 +152,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/47150332",
+      "offset": 12365,
+      "length": 273,
+      "sha256": "899b3b9ac36ab36240de6a984070c1b4940ce7c5b21c66b7503d3b45d09ea56f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-canadian-grand-prix/",
+      "offset": 21783,
+      "length": 57,
+      "sha256": "1485e7f0e4c95e22eb352e50acfcaefd50476fc5edb3ecb0776c1e95248e9eb0"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-canadian-grand-prix/",
+      "offset": 22016,
+      "length": 121,
+      "sha256": "19221efbb519494c1997565872cfd6c0ff5681267864cec2019434ded5343b6b"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "11382cdb79839532": {
    "en": "\"It was all my mistake,\" Norris said.",
@@ -125,7 +193,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Norris's own words",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/47150332",
+      "offset": 12899,
+      "length": 143,
+      "sha256": "7b4c6137ef96b14f7ecbc7d8c6ba07b271bc2290a73b892cf6aa9d29da0155e9"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

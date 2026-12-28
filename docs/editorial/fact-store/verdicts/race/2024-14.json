@@ -124,7 +124,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "weighing, no finding stated",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 3225,
+      "length": 110,
+      "sha256": "8a6aea6ed0b6794c9d434648806abc589aea1a40f265e36f7a6a7996f0846a62"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "7584febecab40900": {
    "en": "It came to 796.5 kg, 1.5 kg under the minimum of 798.",
@@ -139,7 +154,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky Sports report at the time giving the official weight",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 1120,
+      "length": 108,
+      "sha256": "e8c7c45117c8739526d797f7bf3bb436f5b7fa0141ce9d0ce1435dff312456fc"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "7f56c96592e41fef": {
    "en": "At first it had read exactly 798, but it fell below once the remaining fuel had been drained, as the rules require.",
@@ -154,7 +184,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sky Sports report at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 1229,
+      "length": 142,
+      "sha256": "4619165d6adedab323c21479cbad5c50607530cdb18da47a00e1b28dc5292366"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "68cc1bbf591a1327": {
    "en": "Wolff suspected the strategy itself: tyres kept on for much longer lose more rubber, and rubber weighs something.",
@@ -175,7 +220,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Wolff's explanation reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 4136,
+      "length": 168,
+      "sha256": "c975d1bdeb13026cdc15fc0cefa08e111291b829c7f944552d69a79d2a6f679e"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 4305,
+      "length": 179,
+      "sha256": "36a5bd32e7a8ccbfb73ce920637f4ca36699605c5db89b6bf0275ab4a7042f88"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "f0014304c6daf871": {
    "en": "He added that this was no excuse.",
@@ -190,7 +256,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Wolff's own words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 4597,
+      "length": 89,
+      "sha256": "630098ec48122c20a690a0e150dd5448829bbc3a566ec4be01bba3fbe1223fc9"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "19ec19e71656d020": {
    "en": "The stewards did not have to look far.",
@@ -205,7 +286,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "the team confirmed the reading at the hearing",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 3635,
+      "length": 144,
+      "sha256": "6ff6189aa99dfd1cd86e745a67f09852343ea93650ccda9481a42b3e47112e34"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "86cc4a8896c14427": {
    "en": "Both FIA scales gave the same figure, and the team's representative accepted the reading, saw nothing that could excuse it and called it a genuine mistake by Mercedes.",
@@ -232,7 +328,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision quoted by Sky Sports",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 3225,
+      "length": 110,
+      "sha256": "8a6aea6ed0b6794c9d434648806abc589aea1a40f265e36f7a6a7996f0846a62"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 3635,
+      "length": 144,
+      "sha256": "6ff6189aa99dfd1cd86e745a67f09852343ea93650ccda9481a42b3e47112e34"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 3780,
+      "length": 115,
+      "sha256": "747c4af687ee03a164b40b491a518c71a30efdc9d39909a2821306554369a1fa"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "5849c0419a9b895d": {
    "en": "Russell was disqualified, so Hamilton won, for the second time in three races.",
@@ -253,7 +376,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 718,
+      "length": 162,
+      "sha256": "96c19530981318f50c109d861c4bfdc46d4c516269c716a9ff9a7d662ba5e684"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 1857,
+      "length": 207,
+      "sha256": "5bceff39dc7749137495c574e6897ac30e9e16e93d3ded9bff83caaf51bda8cb"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2024-belgian-grand-prix/",
+      "offset": 4755,
+      "length": 398,
+      "sha256": "71d2e6348d64a8faaa917b316f34ad88bfa2db194c25035fe0bf8e15a1f2dd79"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "99e39558fe6d5459": {
    "en": "Wolff said the team would not appeal and apologised to his driver.",
@@ -274,7 +423,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 4772,
+      "length": 149,
+      "sha256": "29cb62aa0ffa43baa10ef07a70f3f06548dff814220898f76ffe94bb39f3a379"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/wolff-apologises-to-russell-after-mercedes-mistake-leads-to-belgian-gp.3iQ5OuQj81l7DQbCaYKKt9",
+      "offset": 1365,
+      "length": 99,
+      "sha256": "19580833576be2d956bbd96bddce7789bbed87035b7dc460967f890d26b89cfc"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "3238386c7f241e66": {
    "en": "Russell called it heartbreaking, and wrote that he took pride in having crossed the line first.",
@@ -295,7 +464,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Russell's own post",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 2442,
+      "length": 159,
+      "sha256": "a30db76dbbce6d1883d850e02a97a7acda3e32a9937aba7b26459e7de030f43f"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13186145/belgian-gp-lewis-hamilton-inherits-win-as-george-russell-disqualified-for-mercedes-car-being-underweight",
+      "offset": 2602,
+      "length": 79,
+      "sha256": "ab31e1dcd2f8f20ed4afcd40a53ef3eac5c21ab31b9b0ab2e28e55e3bd2d9557"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

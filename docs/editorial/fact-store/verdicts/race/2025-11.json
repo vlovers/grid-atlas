@@ -127,7 +127,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-austrian-grand-prix/",
+      "offset": 20738,
+      "length": 184,
+      "sha256": "7cbe40e1c7e11496ed364baa90cd1b87c1c7c708296e1c4cab5c9aac21e5123a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-austrian-grand-prix/",
+      "offset": 20923,
+      "length": 189,
+      "sha256": "575850473c57f2c154a8b1b8e0226c312047e71deffc21dcb9d0987c601e0300"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "eed22d771c98250a": {
    "en": "Lando Norris, on pole by half a second, was left to deal with Oscar Piastri.",

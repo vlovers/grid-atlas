@@ -86,7 +86,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "routine pit-lane start under technical rules",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-united-states-grand-prix/",
+      "offset": 20070,
+      "length": 82,
+      "sha256": "5bace526cc465e2006191acec2eb0fb775d71230dd42bddd5d122dee5d1a0203"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "4fdcd0875e3a377f": {
    "en": "From there he still came through to sixth.",

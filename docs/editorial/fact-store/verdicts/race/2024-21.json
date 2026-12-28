@@ -147,7 +147,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-wins-chaotic-sao-paulo-grand-prix-after-stunning-recovery-from.1DIc8pzRmGbC3jHJmvtBi1",
+      "offset": 659,
+      "length": 395,
+      "sha256": "5489f52e89a3d2142d78f722460737f9b8c0e20e569816e94e058a2282f9017d"
+     },
+     {
+      "url": "https://skysports.com/f1/news/12433/13248306/sao-paulo-gp-max-verstappen-halts-lando-norris-title-charge-as-esteban-ocon-and-pierre-gasly-cash-in",
+      "offset": 7399,
+      "length": 164,
+      "sha256": "665844064fd2602d3d3482c55d1001a504b39c3029fcf38275ad5618642d8fe3"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "3b4a197bc8345241": {
    "en": "When the race did start, George Russell took the lead from pole-sitter Norris, and Verstappen began passing people.",
@@ -334,7 +354,33 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-sao-paulo-grand-prix/",
+      "offset": 25960,
+      "length": 119,
+      "sha256": "6789ad0b908b51ffd798f92dcfb8d47a4c50a1e3d5fb3a1d1f894bcb97a02f16"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-wins-chaotic-sao-paulo-grand-prix-after-stunning-recovery-from.1DIc8pzRmGbC3jHJmvtBi1",
+      "offset": 11118,
+      "length": 152,
+      "sha256": "f7de23f7560830d3b43b001108eae5394cfe08be2131198a4b94f8f1449ee657"
+     },
+     {
+      "url": "https://skysports.com/f1/news/12433/13248306/sao-paulo-gp-max-verstappen-halts-lando-norris-title-charge-as-esteban-ocon-and-pierre-gasly-cash-in",
+      "offset": 8722,
+      "length": 197,
+      "sha256": "f1a31a95156935dc2b34e7bd63998058085902aee95b465c90fcf0bdb4a6cc70"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "219559c37306c6df": {
    "en": "Norris, who had stopped just before the red flag, called Red Bull lucky to profit from a rule that nobody agreed with; his own team, he said, had been a bit unlucky, nothing more.",
@@ -367,7 +413,40 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Norris's own words",
+    "evidence": [
+     {
+      "url": "https://skysports.com/f1/news/12433/13247748/sao-paulo-gp-lando-norris-says-max-verstappen-got-lucky-in-benefitting-from-rule-no-one-agrees-with",
+      "offset": 758,
+      "length": 257,
+      "sha256": "de0583c9b6fdaf9890e41be51b9de97db24edebe672e8074ceef9e8604bd4f1a"
+     },
+     {
+      "url": "https://skysports.com/f1/news/12433/13247748/sao-paulo-gp-lando-norris-says-max-verstappen-got-lucky-in-benefitting-from-rule-no-one-agrees-with",
+      "offset": 2781,
+      "length": 84,
+      "sha256": "d137311f05f47868663af2def155cd368f82c76361c4e074a18faa03fd7a9303"
+     },
+     {
+      "url": "https://skysports.com/f1/news/12433/13247748/sao-paulo-gp-lando-norris-says-max-verstappen-got-lucky-in-benefitting-from-rule-no-one-agrees-with",
+      "offset": 2980,
+      "length": 61,
+      "sha256": "406c137e534fde11d5781a7c5ebef0ba7cae2318982207fc35bae7a2719a138a"
+     },
+     {
+      "url": "https://skysports.com/f1/news/12433/13247748/sao-paulo-gp-lando-norris-says-max-verstappen-got-lucky-in-benefitting-from-rule-no-one-agrees-with",
+      "offset": 3246,
+      "length": 39,
+      "sha256": "8081c48648c86fdf8bdc4c47ee7b12bfd7aa439d7e7f3c6514ec96d1449b5d9c"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "50f92eea3e9df5c2": {
    "en": "His team principal Andrea Stella said Norris had already asked for new tyres.",
@@ -388,7 +467,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Stella's own words",
+    "evidence": [
+     {
+      "url": "https://skysports.com/f1/news/12433/13248306/sao-paulo-gp-max-verstappen-halts-lando-norris-title-charge-as-esteban-ocon-and-pierre-gasly-cash-in",
+      "offset": 9118,
+      "length": 132,
+      "sha256": "4e76bd73106966b7ce24883c458963f0de96d46c8ec2f0bbc29033055155e751"
+     },
+     {
+      "url": "https://skysports.com/f1/news/12433/13248306/sao-paulo-gp-max-verstappen-halts-lando-norris-title-charge-as-esteban-ocon-and-pierre-gasly-cash-in",
+      "offset": 9251,
+      "length": 63,
+      "sha256": "1a8a846afca1263941dae9f2a2a0ae4826def23618c3a78fb94b7c2b04051010"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "0e08cd25d92dab75": {
    "en": "Verstappen's own account was that Red Bull had made the right calls and stayed calm.",

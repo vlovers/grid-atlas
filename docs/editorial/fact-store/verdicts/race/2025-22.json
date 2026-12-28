@@ -21,7 +21,28 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' statement quoted by F1",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
+      "offset": 1396,
+      "length": 202,
+      "sha256": "5611c756af0542df2b16651df23a1706c4bbe33c7da82ada03cf4325eabb0ee4"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
+      "offset": 1599,
+      "length": 100,
+      "sha256": "729d1724770e66e5cfd645726d642470ed20f962f63bd5757608e56827c92cae"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "b6f4ee33863e04af": {
    "en": "Lando Norris had lost second place and Oscar Piastri fourth.",
@@ -42,7 +63,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official F1/FIA report",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
+      "offset": 356,
+      "length": 174,
+      "sha256": "c9d50e0ee624ca5b6db385c95c21e531119e371326a8b9ec39d0edf92e9063e4"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
+      "offset": 682,
+      "length": 161,
+      "sha256": "cbe7395b5b915b1323aa62e7f7f8744db554604df9fe0e5451985e748856764b"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "e5578432cf5c2c6d": {
    "en": "The rule is simple.",
@@ -98,7 +140,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report written at the time",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/racing/f1/story/_/id/47071477/how-mclaren-microscopic-las-vegas-gp-disqualification-brought-max-verstappen-title-fight-lando-norris-oscar-piastri",
+      "offset": 4312,
+      "length": 92,
+      "sha256": "d52eab82fefa62b8b9c5d745348ea68d1ed9cfd9d90355387b5d8b56ed0a18f1"
+     },
+     {
+      "url": "https://africa.espn.com/racing/f1/story/_/id/47071477/how-mclaren-microscopic-las-vegas-gp-disqualification-brought-max-verstappen-title-fight-lando-norris-oscar-piastri",
+      "offset": 5487,
+      "length": 349,
+      "sha256": "eb67646e29cc0696735fd78ac219ea6b9bcf46b664e469e9c6aa04f9bb265b4f"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "404bf8b51ee084c2": {
    "en": "McLaren pleaded mitigating circumstances.",
@@ -113,7 +176,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' statement quoted by F1",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
+      "offset": 1700,
+      "length": 240,
+      "sha256": "b0bdc598eafb37eec2fafd55dad995104ad41bc67d84609172d56130f8751495"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "332723bdf2051688": {
    "en": "Andrea Stella, the team principal, said both cars had bounced in the race in a way they had not in practice, striking the road again and again.",
@@ -128,28 +206,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
-  },
-  "a8a91a79811655d0": {
-   "en": "That bouncing is called porpoising, and the team also cited a rain-hit first day and shortened sessions that had left little time to test.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://africa.espn.com/racing/f1/story/_/id/47071477/how-mclaren-microscopic-las-vegas-gp-disqualification-brought-max-verstappen-title-fight-lando-norris-oscar-piastri",
-     "offset": 8659,
-     "length": 215,
-     "sha256": "6335965ecb7733cac3f40ee1a6d3b180200bf8cd7a30a3b682596f77082a7042"
-    },
-    {
-     "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
-     "offset": 1700,
-     "length": 240,
-     "sha256": "b0bdc598eafb37eec2fafd55dad995104ad41bc67d84609172d56130f8751495"
-    }
-   ],
-   "note": "human_review",
-   "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Stella's statement quoted at the time",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/racing/f1/story/_/id/47071477/how-mclaren-microscopic-las-vegas-gp-disqualification-brought-max-verstappen-title-fight-lando-norris-oscar-piastri",
+      "offset": 8875,
+      "length": 219,
+      "sha256": "a4e7cca2846d48d223f9c83312a923b2954e595236a73958108c9578367341d3"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "7594a0b279aa8698": {
    "en": "The stewards rejected the plea, while recording the FIA's firm view that nothing had been done deliberately.",
@@ -164,7 +236,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' statement quoted by F1",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
+      "offset": 1941,
+      "length": 201,
+      "sha256": "e361436fb6ee312fed0d7a8356b7132a99f6096f750f11435b6e86651b495e87"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "9781f71104b3e148": {
    "en": "Max Verstappen had won, after Norris ran wide at the first corner while defending from pole.",
@@ -211,7 +298,76 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official F1/FIA report",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
+      "offset": 844,
+      "length": 192,
+      "sha256": "e470c616216d75534298f0afefd6d86fcee2b2872c20789f411ceb6d350ca524"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
+      "offset": 1037,
+      "length": 108,
+      "sha256": "e9ecca503f863e7af4daa0e4f240ba104228a2a508ce649ebf1d5ade43993b6d"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-huge-off-track-drama-to-fierce-battles-on-it-the-key-moments-of-an.6wL5AuIM39aVB1XC0DlwdT",
+      "offset": 12309,
+      "length": 190,
+      "sha256": "d23d96e51a48486c509c1f8abf10fa66efad2a7ec9e4c419803f05ca4336f959"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "e0c865c4e54c6d11": {
+   "en": "That bouncing is called porpoising, and the team also cited the weather on the first day and shortened sessions that had left little time to test.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://africa.espn.com/racing/f1/story/_/id/47071477/how-mclaren-microscopic-las-vegas-gp-disqualification-brought-max-verstappen-title-fight-lando-norris-oscar-piastri",
+     "offset": 8659,
+     "length": 215,
+     "sha256": "6335965ecb7733cac3f40ee1a6d3b180200bf8cd7a30a3b682596f77082a7042"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
+     "offset": 1700,
+     "length": 240,
+     "sha256": "b0bdc598eafb37eec2fafd55dad995104ad41bc67d84609172d56130f8751495"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-58",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' statement says weather, not rain",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/racing/f1/story/_/id/47071477/how-mclaren-microscopic-las-vegas-gp-disqualification-brought-max-verstappen-title-fight-lando-norris-oscar-piastri",
+      "offset": 8659,
+      "length": 215,
+      "sha256": "6335965ecb7733cac3f40ee1a6d3b180200bf8cd7a30a3b682596f77082a7042"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/norris-and-piastri-disqualified-from-las-vegas-gp-as-mclarens-fail-post-race.10uHwsN6mLfCNoZ6nKQvPy",
+      "offset": 1700,
+      "length": 240,
+      "sha256": "b0bdc598eafb37eec2fafd55dad995104ad41bc67d84609172d56130f8751495"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

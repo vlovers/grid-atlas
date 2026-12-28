@@ -92,7 +92,28 @@
    "f1db": "pinned archive row",
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official F1/FIA report",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/f1-ferraris-leclerc-and-hamilton-and-alpines-gasly-disqualified-china",
+      "offset": 7517,
+      "length": 244,
+      "sha256": "130b2637fccfd5d50520d68e75074e296354b7ac8466be709369697c2ab34015"
+     },
+     {
+      "url": "https://www.fia.com/news/f1-ferraris-leclerc-and-hamilton-and-alpines-gasly-disqualified-china",
+      "offset": 8182,
+      "length": 310,
+      "sha256": "ab1d0c520d8b76a3ef1eaf6ce77471416b0538c5a6d0933e6c57527d1ae92c67"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "28f146ea6d6e5246": {
    "en": "Charles Leclerc's Ferrari and Pierre Gasly's Alpine were each a kilogram short of the 800 kg minimum.",
@@ -107,7 +128,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA report of the stewards' decision",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/f1-ferraris-leclerc-and-hamilton-and-alpines-gasly-disqualified-china",
+      "offset": 8182,
+      "length": 310,
+      "sha256": "ab1d0c520d8b76a3ef1eaf6ce77471416b0538c5a6d0933e6c57527d1ae92c67"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "becc591a9fd7550b": {
    "en": "Lewis Hamilton's Ferrari failed on a different check: the plank under the floor, which limits how low a car may run, had worn too thin.",
@@ -128,7 +164,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "official F1/FIA report",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/f1-ferraris-leclerc-and-hamilton-and-alpines-gasly-disqualified-china",
+      "offset": 7762,
+      "length": 210,
+      "sha256": "b510107535dbb96685deee33ff5c5a2d723526028c4041ca3dc1480cb6a0781a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/from-huge-off-track-drama-to-fierce-battles-on-it-the-key-moments-of-an.6wL5AuIM39aVB1XC0DlwdT",
+      "offset": 2249,
+      "length": 319,
+      "sha256": "a54dfa9dba0c0dfac5d3b20b78fe61e23b8a2e7a776fa0f658c3a5a3305e35df"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "c236e44fe6d67c6a": {
    "en": "At least 9 mm must remain; his was 0.4 mm short on the left and in the middle, and 0.5 mm short on the right.",
@@ -143,7 +200,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "FIA report of the stewards' decision",
+    "evidence": [
+     {
+      "url": "https://www.fia.com/news/f1-ferraris-leclerc-and-hamilton-and-alpines-gasly-disqualified-china",
+      "offset": 7762,
+      "length": 210,
+      "sha256": "b510107535dbb96685deee33ff5c5a2d723526028c4041ca3dc1480cb6a0781a"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "dd9282b2d9a476e9": {
    "en": "Ferrari said that it had misjudged the plank wear by a small margin, that a single stop had left Leclerc's tyres very heavily worn, and that it had not intended to gain any advantage.",
@@ -188,7 +260,34 @@
    ],
    "note": "corrected by the checker; human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ferrari statement quoted by F1",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-issue-statement-after-leclerc-and-hamilton-are-disqualified-in-china.4eAwebgnai6mwxRHkQmk0R",
+      "offset": 1718,
+      "length": 131,
+      "sha256": "c1e0a6e0181e55e0e6cf8790f67130396f4597155adf38aa37eaabc50e0fde7b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-issue-statement-after-leclerc-and-hamilton-are-disqualified-in-china.4eAwebgnai6mwxRHkQmk0R",
+      "offset": 2657,
+      "length": 153,
+      "sha256": "01fad6e805c1162f2d3824a5482af0e36cde425d2a79f993664b8ffd959260ab"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-issue-statement-after-leclerc-and-hamilton-are-disqualified-in-china.4eAwebgnai6mwxRHkQmk0R",
+      "offset": 2826,
+      "length": 46,
+      "sha256": "07c6e2ae437d2c28c9278698973118e3a0fc692b581cc771a6f488b8a9e00374"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "cee9c2b8818e5a06": {
    "en": "Leclerc had also damaged his front wing on the opening lap, when he touched his team-mate's rear tyre.",

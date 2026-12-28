@@ -105,7 +105,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a designer's departure, no death, blame, money or ruling",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+      "offset": 6769,
+      "length": 352,
+      "sha256": "2ce02f4fa4ec2a79cec1f72f01257f80fae00c67577917b2b421edb28230de74"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13193260/christian-horner-appeal-against-red-bull-team-principal-over-controlling-behaviour-allegations-dismissed",
+      "offset": 3087,
+      "length": 338,
+      "sha256": "211e4bb4bbe8613293a85f2b5ca2004d3f4ae541044d91ae5045dc627e839540"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "bd7fda7ff54102ac": {
    "en": "McLaren, meanwhile, had brought what was almost a new car: fresh wings, a new floor, reshaped bodywork and sidepod inlets, and revised front suspension.",

@@ -416,7 +416,22 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-australian-grand-prix/",
+      "offset": 23488,
+      "length": 166,
+      "sha256": "5cb1a86c93bd8dc22e40d60b7c04cde644a16da8edc1357bd01604c8fef9adc9"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "34c1aa6833d3f2a8": {
    "en": "Mercedes asked for a review and brought new footage from the camera on his roll hoop, and the penalty was struck out.",
@@ -437,7 +452,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-australian-grand-prix/",
+      "offset": 23815,
+      "length": 186,
+      "sha256": "4786edb3c59aba42b0d713b19d6a50affbbfef1a36a12a2e0df782a523fad406"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-australian-grand-prix/",
+      "offset": 23655,
+      "length": 159,
+      "sha256": "51900f221dd02c764a64d9e07fa38f5e02328e7b0d96edfa848563787893b30f"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   },
   "e0906e1d32c8b21e": {
    "en": "The day was not the setback for Piastri that it looked: a week later he won in China, and by the fifth round he had taken the championship lead.",

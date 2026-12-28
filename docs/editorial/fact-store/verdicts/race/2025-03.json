@@ -94,7 +94,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-68",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-japanese-grand-prix/",
+      "offset": 24132,
+      "length": 91,
+      "sha256": "ed86646ff6a1294e07d1c28daaba58f893a933895840d5937ef756722f8ee4e9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-japanese-grand-prix/",
+      "offset": 24224,
+      "length": 125,
+      "sha256": "9c80abf1d761632980139e1a0ec86a765707989f9601c90cb0478471e1da9cc1"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }

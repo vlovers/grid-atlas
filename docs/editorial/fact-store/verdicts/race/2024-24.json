@@ -96,7 +96,34 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "qualifying result and a routine component grid penalty",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-abu-dhabi-grand-prix/",
+      "offset": 4604,
+      "length": 132,
+      "sha256": "81862351eae5f7537c769c17d7cbd76fe554ca2abf5cac8dd18ba076ad6fcf4d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2024-abu-dhabi-grand-prix/",
+      "offset": 17781,
+      "length": 85,
+      "sha256": "a8d7012f6b37f8b180048acdb4980907dcab425908647671ff487a712c086897"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2024-abu-dhabi-grand-prix/",
+      "offset": 21734,
+      "length": 297,
+      "sha256": "55ec8853f19a2344598a150babde50a5b1bc8c6cb350236f5f2d4260efe59e62"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "cf4de137f731e759": {
    "en": "It was Norris's eighth pole of the season, more than any McLaren driver had managed in one year this century.",
@@ -166,7 +193,27 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-abu-dhabi-grand-prix/",
+      "offset": 22451,
+      "length": 160,
+      "sha256": "5fab4a3bfd628abaf08a485f05d0fae385273a7cb8f03f71b7d246211fb51e70"
+     },
+     {
+      "url": "https://www.thenationalnews.com/sport/f1/2024/12/09/f1-2024-year-in-review-masterful-max-verstappen-and-mclaren-crowned-constructors-champions-in-abu-dhabi",
+      "offset": 4574,
+      "length": 440,
+      "sha256": "949990a7cb50d84bf0d5e38e096e99204b6140afee8929e61622e2463d707c9b"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   },
   "6901c831bb4afdd3": {
    "en": "Piastri was left facing backwards as the field streamed past, had to pit at the end of the lap and soon ran into the back of Franco Colapinto's Williams.",
@@ -575,7 +622,28 @@
    ],
    "note": "human_review",
    "checker": "race-checker-67",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "team moves",
+    "evidence": [
+     {
+      "url": "https://www.thenationalnews.com/sport/f1/2024/12/09/f1-2024-year-in-review-masterful-max-verstappen-and-mclaren-crowned-constructors-champions-in-abu-dhabi",
+      "offset": 12590,
+      "length": 163,
+      "sha256": "a794616d0b1f3b6181b5d992e61ba0beb1fe7e0b10d1e8053f5d0ba07275bd65"
+     },
+     {
+      "url": "https://www.thenationalnews.com/sport/f1/2024/12/09/f1-2024-year-in-review-masterful-max-verstappen-and-mclaren-crowned-constructors-champions-in-abu-dhabi",
+      "offset": 12754,
+      "length": 53,
+      "sha256": "19162f7f73607ea1e69878354e3e63534daf7493f244cea71c55024a7d260170"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }
