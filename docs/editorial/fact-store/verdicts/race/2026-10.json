@@ -96,7 +96,39 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-27",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+      "offset": 132,
+      "length": 141,
+      "sha256": "17e99f1c649ff0f88b09af3d728244346602927569ab2ab2afd344e77301f10d"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/2026-07-20-russell-numb-to-the-disappointment-after-belgian-grand-prix-blow/",
+      "offset": 1402,
+      "length": 132,
+      "sha256": "ef0d2ad40e41af8ce07d0d0bca2a414b9ff0f9fd1af28014e81bdf5a1536440c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2026-belgian-grand-prix/",
+      "offset": 19582,
+      "length": 108,
+      "sha256": "4c86d15d1f5d12de61e0fe4792db55750bab59cb0160ceab216e02d804f51f2d"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2026-belgian-grand-prix/",
+      "offset": 19691,
+      "length": 197,
+      "sha256": "0dbf0522b093347fa1eff33fe05097b50f57475c6f57df5566ee6d5450e5eff3"
+     }
+    ],
+    "checker": "race-sensitive-61",
+    "checked_on": "2026-12-28"
+   }
   },
   "ab8adccd8098aa22": {
    "en": "Russell himself called it a racing incident.",
@@ -123,7 +155,27 @@
    ],
    "note": "human_review",
    "checker": "race-confirm-27",
-   "checked_on": "2026-12-28"
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+      "offset": 1216,
+      "length": 67,
+      "sha256": "bf1e3822f28b9fd60ed73a12f9336ab68a84137a23aa3dee6d35cb60f1e1281a"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/2026-07-20-russell-numb-to-the-disappointment-after-belgian-grand-prix-blow/",
+      "offset": 2420,
+      "length": 46,
+      "sha256": "8ae67211a521be9133e670a35453f112f55e41132f77864b036bf90c8b2c6078"
+     }
+    ],
+    "checker": "race-sensitive-61",
+    "checked_on": "2026-12-28"
+   }
   }
  }
 }
