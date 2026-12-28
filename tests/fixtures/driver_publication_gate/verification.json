@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "driver_id": "fixture-driver",
+  "revision_sha256": "706e968ee28ec19061c090dc46c8fb8a95345a0a93f067eeb32b33851af6a0c4",
+  "verified_on": "2026-12-13",
+  "decision": {
+    "actor": "automated",
+    "decision": "automated_verified",
+    "revision_sha256": "706e968ee28ec19061c090dc46c8fb8a95345a0a93f067eeb32b33851af6a0c4",
+    "verifier": "synthetic-script"
+  },
+  "f1db": {
+    "archive_sha256": "17441fdc0fdae2aa9a8c3d584451512f6f781f96c3faa54eb258c30a51398abb",
+    "results": [
+      {
+        "assertion_id": "a1",
+        "passed": true
+      }
+    ]
+  },
+  "source_checks": [
+    {
+      "source_id": "src-a",
+      "source_url": "https://example.org/a",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "fetched_on": "2026-12-12",
+      "content_sha256": "435e280ac0411adc964ea05c50fee9bf1c4396b56676dd334779988a11b2117f",
+      "claims": [
+        {
+          "claim_id": "fixture-driver-birth",
+          "verdict": "supports"
+        },
+        {
+          "claim_id": "fixture-driver-early",
+          "verdict": "supports"
+        }
+      ]
+    },
+    {
+      "source_id": "src-b",
+      "source_url": "https://example.net/b",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "fetched_on": "2026-12-12",
+      "content_sha256": "91ec8fced23ea52949b0f92d33765404f73f1a19abbe5d778649fec091db1e24",
+      "claims": [
+        {
+          "claim_id": "fixture-driver-early",
+          "verdict": "supports"
+        }
+      ]
+    }
+  ],
+  "gaps": [],
+  "names": [
+    {
+      "claim_id": "fixture-driver-birth",
+      "en": [
+        "Exampleton"
+      ],
+      "uk": [
+        "Екземплтоні"
+      ]
+    }
+  ],
+  "reviews": []
+}
