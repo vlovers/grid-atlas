@@ -24,8 +24,9 @@ STATS = {"requests": 0, "cached": 0, "bytes": 0, "waits": 0, "waited_s": 0}
 
 
 def retry_pause(header, attempt):
-    """The server's own pause is kept in full; asking again earlier only prolongs the block."""
-    return int(header) if header and header.isdigit() else min(120, 3 * 2 ** attempt)
+    """The server's own pause is kept in full; repeated refusals make it longer, never shorter."""
+    own = min(120, 3 * 2 ** attempt)
+    return max(int(header), own) if header and header.isdigit() else own
 
 
 def fetch(url, pace=1.0, limit=60_000_000, tries=8):

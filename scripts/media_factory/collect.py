@@ -1,7 +1,8 @@
 """Walk the Commons categories of every subject of a plan and keep the files that pass the automatic rules.
 
 Usage: python3 scripts/media_factory/collect.py <plan.json> <pool.json> [--per-subject 6]
-The plan is a list of {"group", "subject": {"type", "id"}, "categories", "must"?, "years"?, "budget"?}. A rejected file keeps its reason,
+The plan is a list of {"group", "subject": {"type", "id"}, "categories", "must"?, "years"?, "budget"?, "flat"?, "keep"?, "series"?}. With "flat" the
+categories are exact and their subcategories are not walked. --known names earlier pools, whose files are not offered again. A rejected file keeps its reason,
 so the share of rejected candidates is measured, not estimated. Passing here is NOT a rights approval.
 """
 import argparse
@@ -14,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 from common import STATS, WORK, api, fold, licence, plain
 
 AGENCY = re.compile(r"getty|motorsport ?images|\blat (images|photographic)|sutton images|\bxpb\b|shutterstock|alamy|corbis|\bafp\b|reuters|"
-                    r"associated press|formula1\.com|pinterest|google images", re.I)
+                    r"associated press|formula1\.com|pinterest|google images|schlegelmilch|ercole colombo|ferrari archive|ferrari\.com|wall?pa?per ?access|wallaper", re.I)
 NOT_PHOTO = re.compile(r"\b(stamps?|logos?|drawings?|paintings?|statues?|sculptures?|busts?|graves?|plaques?|posters?|autographs?|signatures?|helmets?|"
                        r"maps?|diagrams?|scale models?|toys?|lego|murals?|wax|caricatures?|screenshots?|video games?|renderings?|"
                        r"trophy|trophies|flags?|coins?|banknotes?|memorials?|monuments?|street signs?|museum rooms?)\b", re.I)
@@ -47,9 +48,9 @@ SKIP = re.compile(r"helmet|grave|monument|memorial|stamp|museum|statue|sculpture
                   r"kart|rally|indianapolis|le mans|videos|audio|by country|award|map|building|hotel|station|concert|festival crowd", re.I)
 
 
-def listing(category):
-    """(files with metadata, subcategories) of one category, up to 200 files."""
-    params = dict(action="query", generator="categorymembers", gcmtitle="Category:" + category, gcmtype="file|subcat", gcmlimit=50,
+def listing(category, flat=False):
+    """(files with metadata, subcategories) of one category, up to 200 files. A flat listing asks for files only."""
+    params = dict(action="query", generator="categorymembers", gcmtitle="Category:" + category, gcmtype="file" if flat else "file|subcat", gcmlimit=100 if flat else 50,
                   prop="imageinfo|categories", iiprop="extmetadata|size|sha1|url|mime|timestamp|user", iiurlwidth=500,
                   iiextmetadatafilter="LicenseShortName|LicenseUrl|Artist|Credit|Attribution|ImageDescription|DateTimeOriginal|Restrictions|Assessments|UsageTerms|ObjectName",
                   cllimit=500, redirects=1)
@@ -71,6 +72,11 @@ def listing(category):
 
 def walk(row):
     """The categories of a subject and, up to a limit, the subcategories closest to the wanted years."""
+    if row.get("flat"):
+        files = {}
+        for name in row["categories"]:
+            files.update({p["title"]: p for p in listing(name, flat=True)[0]})
+        return list(files.values())
     first, last = row.get("years") or (0, 0)
     budget, queue, seen, files = row.get("budget", 5), list(row["categories"]), set(), {}
     while queue and budget > 0:
@@ -137,18 +143,18 @@ def judge(page, row):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("plan"), parser.add_argument("pool"), parser.add_argument("--per-subject", type=int, default=6)
+    parser.add_argument("plan"), parser.add_argument("pool"), parser.add_argument("--per-subject", type=int, default=6), parser.add_argument("--known", nargs="*", default=[])
     args = parser.parse_args()
     plan, began = json.load(open(args.plan)), time.time()
     with ThreadPoolExecutor(3) as pool:
         found = list(pool.map(lambda row: walk(row), plan))
-    seen, reasons, out, total = set(), collections.Counter(), [], 0
+    seen, reasons, out, total = {"File:" + r["title"] for path in args.known for r in json.load(open(path))["files"]}, collections.Counter(), [], 0
     for row, pages in zip(plan, found):
         good = []
         for page in pages:
             total += 1
             if page["title"] in seen:
-                reasons["already found for another subject"] += 1
+                reasons["already found"] += 1
                 continue
             record, reason = judge(page, row)
             if record:
@@ -160,7 +166,7 @@ def main():
         series, chosen = collections.Counter(), []
         for record in good:
             mark = (record["creator"], re.sub(r"[\d\W_]+", "", record["title"])[:18])
-            if series[mark] < 2 and len(chosen) < args.per_subject:
+            if series[mark] < row.get("series", 2) and len(chosen) < row.get("keep", args.per_subject):
                 series[mark] += 1
                 chosen.append(record)
         reasons["passed, below the best of the subject"] += len(good) - len(chosen)

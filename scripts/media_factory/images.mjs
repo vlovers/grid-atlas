@@ -4,11 +4,12 @@
  * node scripts/media_factory/images.mjs sheet <items.json> <out.jpg> [columns] [cell]
  *   items: [{ file, title, lines?: string[] }]
  * node scripts/media_factory/images.mjs web <jobs.json> <folder>      jobs: [{ id, file, max? }]
+ *   also writes <folder>/small/<id>.webp for the acceptance page; finished copies of the same source are kept
  * node scripts/media_factory/images.mjs png <file.tiff> <out.png>
  */
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
-import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const root = path.resolve(import.meta.dirname, '../..');
@@ -59,18 +60,28 @@ if (process.argv[1] === import.meta.filename) {
   } else if (command === 'sheet') {
     await sheet(JSON.parse(await readFile(input, 'utf8')), out, Number(columns) || 6, Number(cell) || 250);
   } else if (command === 'web') {
-    await mkdir(out, { recursive: true });
-    const jobs = JSON.parse(await readFile(input, 'utf8')), index = {};
+    await mkdir(path.join(out, 'small'), { recursive: true });
+    const old = async name => { try { return JSON.parse(await readFile(path.join(out, name), 'utf8')); } catch { return {}; } };
+    const index = await old('index.json'), sources = await old('sources.json');
+    const all = JSON.parse(await readFile(input, 'utf8')), jobs = all.filter(({ id, file, max = 1600 }) => !index[id] || sources[id] !== `${file}@${max}`);
     for (let i = 0; i < jobs.length; i += 4)
       await Promise.all(jobs.slice(i, i + 4).map(async ({ id, file, max = 1600 }) => {
         // metadata of the camera and its owner is not carried over; credit lives in the registry
         const { data, info } = await sharp(file, { limitInputPixels: 400e6 }).rotate().resize(max, max, { fit: 'inside', withoutEnlargement: true })
           .toColourspace('srgb').webp({ quality: 80, effort: 5 }).toBuffer({ resolveWithObject: true });
         await writeFile(path.join(out, `${id}.webp`), data);
+        await rm(path.join(out, 'small', `${id}.webp`), { force: true });
+        sources[id] = `${file}@${max}`;
         index[id] = { sha256: createHash('sha256').update(data).digest('hex'), width: info.width, height: info.height, bytes: data.length };
       }));
     await writeFile(path.join(out, 'index.json'), JSON.stringify(index, null, 1));
-    console.log(jobs.length, 'web copies');
+    // earlier batches have no small copies yet
+    const have = new Set(await readdir(path.join(out, 'small'))), need = Object.keys(index).filter(id => !have.has(`${id}.webp`));
+    for (let i = 0; i < need.length; i += 8)
+      await Promise.all(need.slice(i, i + 8).map(id => sharp(path.join(out, `${id}.webp`)).resize(640, 640, { fit: 'inside', withoutEnlargement: true })
+        .webp({ quality: 72 }).toFile(path.join(out, 'small', `${id}.webp`))));
+    await writeFile(path.join(out, 'sources.json'), JSON.stringify(sources, null, 1));
+    console.log(jobs.length, 'web copies,', all.length - jobs.length, 'kept');
   } else if (command === 'png') {
     await sharp(input).png({ compressionLevel: 6 }).toFile(out);
   } else throw new Error('usage: images.mjs hash|sheet|web|png …');

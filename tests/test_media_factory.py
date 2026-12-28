@@ -51,6 +51,18 @@ class Rules(unittest.TestCase):
         self.assertEqual(level(), "C3")
 
 
+class FlatPlan(unittest.TestCase):
+    def test_a_flat_row_reads_its_own_categories_only(self):
+        asked = []
+        original, collect.listing = collect.listing, lambda name, flat=False: (asked.append((name, flat)) or [page(title=f"File:{name}.jpg")], ["below"])
+        try:
+            found = collect.walk({"flat": True, "categories": ["One", "Two"]})
+        finally:
+            collect.listing = original
+        self.assertEqual(asked, [("One", True), ("Two", True)])
+        self.assertEqual([p["title"] for p in found], ["File:One.jpg", "File:Two.jpg"])
+
+
 class Links(unittest.TestCase):
     def facts(self):
         facts = finalize.Facts.__new__(finalize.Facts)
@@ -61,7 +73,7 @@ class Links(unittest.TestCase):
 
     def pick(self, **links):
         text = {"uk": "Джим Кларк у Спа, 1965 рік", "en": "Jim Clark at Spa in 1965"}
-        return {"id": "a", "subject": {"type": "driver", "id": "jim-clark"}, "year": 1965, "tobacco": False, "alt": text, "caption": text,
+        return {"id": "a", "subject": {"type": "driver", "id": "jim-clark"}, "year": 1965, "tobacco": False, "identity": "confirmed", "roles": ["gallery"], "alt": text, "caption": text,
                 "links": {"drivers": ["jim-clark"], "races": ["5"], "seasons": [1965], **links}}
 
     def test_links_must_agree_with_the_archive(self):
@@ -79,6 +91,22 @@ class Links(unittest.TestCase):
         self.assertEqual(check({**self.pick(), "brands": "Marlboro"}), ["tobacco names without the tobacco mark"])
         self.assertEqual(check({**self.pick(), "cover": {"fit": "square"}}), ["cover must be wide or tall"])
         self.assertEqual(check({**self.pick(), "tobacco": True, "brands": "Marlboro", "cover": {"fit": "wide", "top": True}}), [])
+
+    def test_roles_need_what_they_promise(self):
+        check = self.facts().problems
+        self.assertEqual(check({**self.pick(), "roles": []}), ["roles must be a list of known roles without repeats"])
+        self.assertEqual(check({**self.pick(), "roles": ["poster"]}), ["roles must be a list of known roles without repeats"])
+        self.assertEqual(check({**self.pick(), "roles": ["hero"]}), ["a hero needs a checked cover crop"])
+        self.assertIn("a portrait needs a linked driver", check({**self.pick(drivers=[]), "roles": ["portrait"]}))
+        self.assertEqual(check({**self.pick(), "identity": None}), ["say whether the people are confirmed"])
+
+    def test_disputed_pictures_are_held_for_a_separate_check(self):
+        held = finalize.separate_checks
+        self.assertEqual(held("A1", False, "confirmed", []), [])
+        self.assertEqual(held("B1", False, "confirmed", ["The file page says the picture was retouched."]), [])
+        self.assertEqual(held("C2", True, "unconfirmed", []), ["rights", "identity", "tobacco"])
+        self.assertEqual(held("B2", False, "confirmed", []), ["rights"])
+        self.assertEqual(held("A3", False, "confirmed", finalize.author_requests("do not alter this image without asking")), ["rights"])
 
     def test_the_file_page_can_raise_the_evidence_level(self):
         labw = "{{Landesarchiv-bw-image|id=W 134 Nr. 1|permlink=5-1}} {{LABW|Landesarchiv}}"
@@ -98,7 +126,18 @@ class Links(unittest.TestCase):
     def test_the_pause_of_the_server_is_kept_in_full(self):
         self.assertEqual(common.retry_pause("600", 0), 600)
         self.assertEqual(common.retry_pause(None, 1), 6)
+        self.assertEqual(common.retry_pause("1", 4), 48, "a short answer repeated many times still means: slow down")
         self.assertEqual(common.retry_pause("Mon, 28 Dec 2026 14:18:14 GMT", 9), 120)
+
+    def test_the_largest_ready_copy_is_taken(self):
+        self.assertEqual([finalize.rendition(w) for w in (6000, 1921, 1920, 1000, 960)], [1920, 1920, 1280, 960, None])
+
+    def test_a_free_label_does_not_admit_a_barred_source(self):
+        self.assertTrue(finalize.barred_source("Rainer W. Schlegelmilch, SportWeek", []))
+        self.assertTrue(finalize.barred_source("Ferrari Archive", []))
+        self.assertTrue(finalize.barred_source("Unknown", ["https://content-eu.invisioncic.com/a/b.jpg"]))
+        self.assertTrue(finalize.barred_source("[2]", ["https://www.blog.example/wp-content/uploads/2015/07/g04.jpg"]))
+        self.assertFalse(finalize.barred_source("Joop van Bilsen / Anefo", ["https://hdl.handle.net/10648/a"]))
 
     def test_a_bare_site_address_is_no_source(self):
         self.assertEqual(finalize.source_page(["http://de.wikipedia.org", "http://a.org/x"]), "https://a.org/x")
