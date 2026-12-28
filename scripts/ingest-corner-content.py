@@ -95,7 +95,8 @@ def circuit(path):
             spot = c['at'].get(layout)
             if spot is None:
                 continue
-            if bool(spot['numbers']) != bool(numbering) or (numbering and len(spot['numbers']) != len(spot['points'])):
+            # a bend that the dated map leaves without a number stays without one here too
+            if spot['numbers'] and (not numbering or len(spot['numbers']) != len(spot['points'])):
                 raise ValueError(f"{layout} {c['key']}: numbers need a dated map, and each its place")
             told = [x for x in sections.get(c['key'], {'sentences': []})['sentences'] if not x.get('rounds') or int(order) in x['rounds']]
             body = {loc: ' '.join(x[loc] for x in told) for loc in ('en', 'uk')} if told else None
