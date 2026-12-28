@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { CircuitOutlineCredit } from '@/components/circuit-outline-credit';
 import type { RaceMoment } from '@/components/driver/showcase-model';
 import type { CircuitArtwork } from '@/components/circuit-layout-registry';
 import styles from './race-cover.module.css';
@@ -19,6 +20,6 @@ export function RaceCover({ moment, driverName, driverId, locale, artwork, first
       <p>{race.date ?? (uk ? `Етап ${race.round}` : `Round ${race.round}`)}</p>
       <div className={styles.finish}><span>{uk ? 'Результат' : 'Result'}</span><strong>{moment.results.map(row => row.position_text).join(' / ') || '—'}</strong><a href={`/${locale}/drivers/${driverId}`}>{uk ? 'Історія кар’єри' : 'Career history'} ↗</a></div>
     </figcaption>
-    <details className={styles.credit}><summary>{uk ? 'Джерела та ілюстрація' : 'Sources & illustration'}</summary><p>F1DB · <a href={`/${locale}/sources`}>{uk ? 'Дані гонки' : 'Race data'}</a>{artwork && <> · <a href={artwork.source_url}>{artwork.author}</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · {artwork.layout_id} · {uk ? 'Ілюстрація конфігурації; не масштабна карта.' : 'Layout illustration; not a scale map.'}</>}</p></details>
+    <details className={styles.credit}><summary>{uk ? 'Джерела та ілюстрація' : 'Sources & illustration'}</summary><p>F1DB · <a href={`/${locale}/sources`}>{uk ? 'Дані гонки' : 'Race data'}</a>{artwork && <> · <CircuitOutlineCredit source={artwork.source_url} locale={locale} /> · {artwork.layout_id} · {uk ? 'Ілюстрація конфігурації; не масштабна карта.' : 'Layout illustration; not a scale map.'}</>}</p></details>
   </figure>;
 }

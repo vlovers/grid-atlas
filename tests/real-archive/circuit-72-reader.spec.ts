@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { expectConfirmedOutlinesOnly, expectCornerSection } from '../browser/circuit-outline';
 import targets from '../../apps/web/src/components/editorial/circuit-targets.json';
 
 const api = 'http://127.0.0.1:3350/api';
@@ -33,10 +34,10 @@ for (const locale of ['en', 'uk'] as const) {
       expect(await page.getByTestId('circuit-drivers-wins').evaluate(table => table.scrollWidth <= table.parentElement!.clientWidth + 1)).toBe(true);
       await expect(page.getByTestId('circuit-record-cover')).toBeVisible();
       await expect(page.getByTestId('circuit-records-unavailable')).toBeAttached();
-      await expect(page.getByTestId('circuit-corner-status')).toBeVisible();
+      await expectCornerSection(page, target.circuit_id);
       await expect(page.getByTestId('circuit-evidence-gaps')).toBeAttached();
       await expect(page.getByTestId('circuit-reviewed-article')).toHaveCount(0);
-      await expect(page.getByTestId('circuit-dossier').locator('img')).toHaveCount(0);
+      await expectConfirmedOutlinesOnly(page, first.external_layout_id);
       await expect(page.locator('[data-turn-number], [data-candidate-position]')).toHaveCount(0);
       const identity = page.getByTestId('identity-facts');
       await identity.locator(':scope > details > summary').click();

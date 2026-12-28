@@ -1,4 +1,5 @@
 import { CIRCUIT_ARTWORK } from '@/components/circuit-layout-registry';
+import { CircuitOutlineCredit } from '@/components/circuit-outline-credit';
 import styles from './circuit-layout-gallery.module.css';
 
 type Layout = { external_layout_id: string; effective: boolean };
@@ -23,7 +24,7 @@ export function CircuitLayoutGallery({ layouts, title, locale }: { layouts: read
       </div>
       <figcaption><strong>{asset.layout_id}</strong>
         {asset.effective && <span className={styles.tag}>{locale === 'uk' ? 'Чинна в архіві' : 'Effective in archive'}</span>}
-        <span className={styles.credit}><a href={asset.source_url} target="_blank" rel="noopener noreferrer">{asset.author} ↗</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">{asset.license}</a></span>
+        <span className={styles.credit}><CircuitOutlineCredit source={asset.source_url} locale={locale} /></span>
       </figcaption>
     </figure>)}</div>
   </section>;

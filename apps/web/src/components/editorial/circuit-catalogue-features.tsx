@@ -1,4 +1,5 @@
 import { getData, type CatalogueEntity } from '@/lib/api';
+import { CircuitOutlineCredit } from '@/components/circuit-outline-credit';
 import { Link } from '@/i18n/navigation';
 import { featuredIdentities } from '@/components/atlas/discovery-model';
 import { selectCircuitCoverArtwork } from '@/components/circuit-layout-registry';
@@ -24,7 +25,7 @@ export async function CircuitCatalogueFeatures({ fallback, locale }: { fallback:
       <p>{profile?.first_season ?? '—'}–{profile?.last_season ?? '—'} · {profile?.races ?? '—'} GP</p>
       {artwork && <figure>{/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={artwork.path} width={500} height={500} loading="lazy" alt={`${entity.name} · ${artwork.layout_id}`} />
-        <figcaption><a href={artwork.source_url}>{artwork.author}</a> · <a href="https://creativecommons.org/licenses/by/4.0/">{artwork.license}</a> · {artwork.layout_id}</figcaption>
+        <figcaption>{artwork.layout_id} · <CircuitOutlineCredit source={artwork.source_url} locale={uk ? 'uk' : 'en'} /></figcaption>
       </figure>}
       <Link className={styles.action} href={`/circuits/${entity.id}`}>{uk ? 'Історія траси' : 'Explore the circuit'} ↗</Link>
     </article>)}</div>
