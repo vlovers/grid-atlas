@@ -2,6 +2,8 @@ import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import { Go, Section, kit } from '@/components/kit';
+import tools from '@/components/kit/tools.module.css';
 import { getData } from '@/lib/api';
 
 export const dynamic = 'force-dynamic';
@@ -25,20 +27,16 @@ export default async function EntrantPage({ params }: Props) {
     getData<Entrant>(`/api/entrants/${id}`),
     getData<Edge>(`/api/entrants/${id}/lineage`),
   ]);
-const labels: Record<string,string> = { renamed_to: t('renamed_to'), assets_acquired_by: t('assets_acquired_by'), operations_succeeded_by: t('operations_succeeded_by') };
+  const labels: Record<string,string> = { renamed_to: t('renamed_to'), assets_acquired_by: t('assets_acquired_by'), operations_succeeded_by: t('operations_succeeded_by') };
   const entrant = entities[0];
   if (!entrant) notFound();
-  return <section className="page">
-    <p className="eyebrow">{t('archive')} / {t('entrant')} · {entrant.external_id}</p>
-    <h1>{entrant.name}</h1>
-    <p className="lead">{t('entrantLead')}</p>
-    <h2>{t('verifiedRelations')}</h2>
-    {edges.length ? <div className="lineup-grid">{edges.map(edge => <article className="lineup-team" key={edge.id}>
-      <p className="eyebrow">{labels[edge.relation_type] ?? edge.relation_type} · {edge.effective_year ?? t('unknownYear')}</p>
-      <h3><Link href={`/entrants/${edge.subject_id}`}>{edge.subject_name}</Link> → <Link href={`/entrants/${edge.object_id}`}>{edge.object_name}</Link></h3>
-      <p>{edge.evidence_note}</p>
-      <a className="back" href={edge.source_url} target="_blank" rel="noopener noreferrer">{t('source')}: {edge.source_title} · {edge.source_publisher} ↗</a>
-    </article>)}</div> : <p>{t('noEntrantRelations')}</p>}
-    <Link className="back" href="/constructors">← {t('constructorCatalogue')}</Link>
-  </section>;
+  return <div className={kit.page}>
+    <header className={tools.top}><div><p className={kit.kick}>{t('entrant')}</p><h1 className={kit.h1}>{entrant.name}</h1><p className={tools.lead}>{t('entrantLead')}</p></div></header>
+    <Section id="entrant-relations" title={t('verifiedRelations')}>
+      {edges.length ? <ul className={kit.more}>{edges.map(edge => <li key={edge.id}><h3><Link href={`/entrants/${edge.subject_id}`}>{edge.subject_name}</Link> → <Link href={`/entrants/${edge.object_id}`}>{edge.object_name}</Link></h3>
+        <p>{labels[edge.relation_type] ?? edge.relation_type}, {edge.effective_year ?? t('unknownYear')}. {edge.evidence_note}</p><p><a className={kit.link} href={edge.source_url} target="_blank" rel="noopener noreferrer">{t('source')}: {edge.source_title}, {edge.source_publisher}</a></p></li>)}</ul> : <p>{t('noEntrantRelations')}</p>}
+      <Go href="/constructors">{t('constructorCatalogue')}</Go>
+    </Section>
+    <p className={kit.caption}>F1DB: {entrant.external_id}</p>
+  </div>;
 }

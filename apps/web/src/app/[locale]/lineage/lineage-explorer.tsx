@@ -57,7 +57,7 @@ const labels: Record<string,string> = {
      const prefix = edge.entity_type === 'constructor' ? 'constructors' : 'entrants';
      return <div className="lineage-edge" role="listitem" key={edge.entity_type + '-' + edge.id}>
        <Link className="lineage-node" href={`/${prefix}/${edge.subject_id}`}><small>{edge.entity_type === 'constructor' ? t('constructor') : t('entrant')}</small><strong>{edge.subject_name}</strong></Link>
-       <div className="lineage-arrow"><span>{edge.effective_year ?? t('unknownYear')}</span><span aria-hidden="true">→</span><small>{labels[edge.relation_type] ?? edge.relation_type}</small><a href={edge.source_url} target="_blank" rel="noopener noreferrer" aria-label={t('sourceLabel', { title: edge.source_title })}>{t('source')} ↗</a></div>
+       <div className="lineage-arrow"><span>{edge.effective_year ?? t('unknownYear')}</span><span aria-hidden="true">→</span><small>{labels[edge.relation_type] ?? edge.relation_type}</small><a href={edge.source_url} target="_blank" rel="noopener noreferrer" aria-label={t('sourceLabel', { title: edge.source_title })}>{t("source")}</a></div>
        <Link className="lineage-node" href={`/${prefix}/${edge.object_id}`}><small>{edge.entity_type === 'constructor' ? t('constructor') : t('entrant')}</small><strong>{edge.object_name}</strong></Link>
      </div>;
    })}</div> : <p>{edges.length ? t('noFilteredRelations') : t('noPublishedRelations')}</p>}

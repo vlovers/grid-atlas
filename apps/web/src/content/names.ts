@@ -1,7 +1,8 @@
 import persons from './person-names.json';
 import races from './grand-prix-races.json';
 export { circuitName, circuitIdOfLayout, countryList, countryName, retirementReason } from './place-names';
-export type Locale = 'uk' | 'en';
+import { number, plural, unit, type Locale } from './plural';
+export { number, plural, unit, type Locale };
 
 /** The name a reader knows. The full legal name stays on the profile and in structured data. */
 export const personName = (row: { common_name?: string | null; name: string }, locale: Locale): string =>
@@ -29,10 +30,6 @@ export function grandPrix(race: RaceIdentity, locale: Locale): string {
 }
 export const raceTitle = (race: RaceIdentity, locale: Locale) => { const name = grandPrix(race, locale); return name === race.official_name ? name : locale === 'uk' ? `${name} ${race.season_year}` : `${race.season_year} ${name}`; };
 
-/** Only the word, for a number shown apart from it. */
-export const unit = (n: number, locale: Locale, uk: [string, string, string], en: [string, string]) => locale === 'en' ? en[n === 1 ? 0 : 1] : uk[n % 10 === 1 && n % 100 !== 11 ? 0 : n % 10 > 1 && n % 10 < 5 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2];
-export const plural = (n: number, locale: Locale, uk: [string, string, string], en: [string, string]) => `${number(n, locale)} ${unit(n, locale, uk, en)}`;
-export const number = (value: number, locale: Locale) => new Intl.NumberFormat(locale).format(value);
 export const decimal = (value: string | number, locale: Locale) => { const text = String(Number(value)); return locale === 'uk' ? text.replace('.', ',') : text; };
 export const longDate = (value: string | null, locale: Locale) => value ? new Intl.DateTimeFormat(locale === 'uk' ? 'uk' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${value}T00:00:00Z`)).replace(/\s*р\.$/, '') : null;
 export const sentences = (text: string, count: number) => (text.match(/[^.!?]+[.!?]+[»”"]?(\s|$)/g) ?? [text]).slice(0, count).join('').trim();

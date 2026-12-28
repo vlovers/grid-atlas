@@ -1,3 +1,4 @@
+import { knownName } from './display-name';
 import { displayName } from './display-name';
 import { test, expect } from '@playwright/test';
 
@@ -33,12 +34,12 @@ for (const locale of ['uk', 'en'] as const) {
     await home.getByTestId('home-circuit-map').getByRole('button', { name: locale === 'uk' ? 'Європа' : 'Europe', exact: true }).click();
     await page.goto(`/${locale}/time-machine?kind=driver&id=${senna.id}&from=${years.at(-2)}&to=${years.at(-1)}`);
     await expect(page).toHaveURL(new RegExp(`/${locale}/time-machine\\?kind=driver&id=${senna.id}&from=${years.at(-2)}&to=${years.at(-1)}$`));
-    await expect(page.getByRole('heading', { level: 2, name: senna.name, exact: true })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2, name: knownName('driver', senna.name, locale), exact: true })).toBeVisible();
     await page.goto(`/${locale}`);
     await page.screenshot({ path: testInfo.outputPath(`atlas-${locale}.png`), fullPage: true, scale: 'css' });
     await home.getByRole('searchbox').fill('ayrton-senna');
     await home.getByRole('searchbox').press('Enter');
-    await page.getByTestId('global-search').getByRole('link', { name: senna.name }).click();
+    await page.getByTestId('global-search').getByRole('link', { name: knownName('driver', senna.name, locale) }).click();
     await expect(page).toHaveURL(new RegExp(`/${locale}/drivers/${senna.id}$`));
     await expect(page.getByTestId('driver-showcase').getByRole('heading', { level: 1 })).toHaveText(displayName('drivers', senna, locale));
     expect(remote).toEqual([]);

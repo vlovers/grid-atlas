@@ -1,3 +1,4 @@
+import { knownName } from './display-name';
 import { displayName } from './display-name';
 import { test, expect } from '@playwright/test';
 import { showcaseCopy } from '../../apps/web/src/components/driver/showcase-copy';
@@ -75,7 +76,7 @@ for (const locale of ['uk', 'en'] as const) {
       await expect(compare).toHaveAttribute('href', `/${locale}/time-machine?kind=driver&id=${identity.id}&from=${available[0].year}&to=${available.at(-1).year}`);
       await compare.click();
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(locale === 'uk' ? 'Машина часу' : 'Time Machine');
-      await expect(page.getByRole('heading', { level: 2, name: identity.name, exact: true })).toBeVisible();
+      await expect(page.getByRole('heading', { level: 2, name: knownName('driver', identity.name, locale), exact: true })).toBeVisible();
     });
   }
 }

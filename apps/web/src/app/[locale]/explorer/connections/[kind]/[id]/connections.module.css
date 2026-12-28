@@ -1,0 +1,9 @@
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr) 170px 190px; gap: 0 28px; align-items: center; min-height: 50px; font-size: 16px; }
+.list strong { font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+.list i { height: 14px; width: calc(var(--w) * 100%); min-width: 3px; background: var(--ink); }
+.list span { color: var(--muted); font-variant-numeric: tabular-nums; }
+.list a { display: inline-flex; align-items: center; min-height: 44px; }
+.list a:last-child { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.list a:hover { color: var(--accent-ink); }
+@media (max-width: 900px) { .list li { grid-template-columns: minmax(0, 1fr) auto; padding: 6px 0 10px; } .list i { grid-column: 1 / -1; grid-row: 2; height: 6px; } }

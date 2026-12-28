@@ -20,7 +20,7 @@ for (const locale of ['uk', 'en'] as const) {
   test(`${locale}: stories keep missing canonical records distinct from invented content`, async ({ page }) => {
     const errors: string[] = []; page.on('pageerror', e => errors.push(e.message));
     await page.goto(`/${locale}/stories`);
-    await expect(page.getByRole('heading', { level: 1 })).toContainText(uk ? 'Історії пілотів' : 'Driver stories');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(uk ? 'Історії' : 'Stories');
     await expect(page.locator('main article')).toHaveCount(5);
     await expect(page.locator('main img')).toHaveCount(0);
     await expect(page.locator('main a[href*="/stories/ayrton-senna"]')).toHaveCount(0);
@@ -62,8 +62,8 @@ for (const locale of ['uk', 'en'] as const) {
     try {
       const page = await context.newPage();
       expect((await page.goto(`http://127.0.0.1:3340/${locale}/stories`))?.status()).toBe(200);
-      await expect(page.locator('main h1')).toContainText(uk ? 'Історії пілотів' : 'Driver stories');
-      const summary = page.locator('main > div details > summary').filter({ hasText: uk ? 'Джерела та пояснення' : 'Sources and reading notes' });
+      await expect(page.locator('main h1')).toHaveText(uk ? 'Історії' : 'Stories');
+      const summary = page.locator('main details > summary').filter({ hasText: uk ? 'Джерела та пояснення' : 'Sources and reading notes' });
       await expect(summary).toBeVisible();
       await summary.press('Enter');
       await expect(summary.locator('..')).toHaveAttribute('open', '');

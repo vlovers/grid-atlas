@@ -1,0 +1,15 @@
+.releases { display: grid; grid-template-columns: 1fr 1fr; gap: 24px clamp(28px, 4.4vw, 64px); }
+.releases h3 { font: 700 23px/1.2 var(--font-display); letter-spacing: -.03em; margin: 0 0 6px; }
+.releases article:first-child h3 { font-size: clamp(30px, 3.6vw, 52px); line-height: 1; letter-spacing: -.045em; }
+.releases article:only-child { grid-column: 1 / -1; }
+.releases h3 a:hover { color: var(--accent-ink); }
+.releases p { margin: 0; font-size: 16px; }
+.releases code { overflow-wrap: anywhere; font-family: var(--font-sans); }
+.text { max-width: 46em; margin: 24px 0 0; }
+.parts { display: grid; grid-template-columns: 1fr 1fr; gap: 30px clamp(28px, 4.4vw, 64px); }
+.parts h3 { font: 700 23px/1.2 var(--font-display); letter-spacing: -.025em; margin: 0 0 6px; }
+.parts p { margin: 0; max-width: 38em; }
+.parts p + p { margin-top: 8px; }
+.reading { columns: 2; column-gap: clamp(28px, 4.4vw, 64px); }
+.reading p { margin: 0 0 14px; break-inside: avoid; }
+@media (max-width: 800px) { .releases, .parts { grid-template-columns: minmax(0, 1fr); } .reading { columns: 1; } }

@@ -22,7 +22,7 @@ const en = {
     "The map shows a part of the season’s connections. The list includes every loaded association; additional records are available through pagination.",
   all: "Browse all season connections",
   list: "All loaded connections",
-  evidence: "Race evidence / selected pair",
+  evidence: "Race evidence for the selected pair",
   loading: "Loading exact race records…",
   error:
     "Race records are temporarily unavailable. The evidence page remains available.",
@@ -64,7 +64,7 @@ const uk: Record<keyof typeof en, string> = {
     "Мапа показує частину зв’язків сезону. Список містить усі завантажені зв’язки; інші записи доступні через сторінки.",
   all: "Усі зв’язки сезону",
   list: "Усі завантажені зв’язки",
-  evidence: "Записи гонок / вибрана пара",
+  evidence: "Гонки вибраної пари",
   loading: "Завантаження точних записів гонок…",
   error:
     "Записи гонок тимчасово недоступні. Сторінка підтверджень залишається доступною.",

@@ -1,5 +1,6 @@
 import { openLanguages } from '../browser/main-navigation';
 import { chooseOption } from '../browser/select-option';
+import { displayName } from './display-name';
 import { test, expect } from '@playwright/test';
 import { releasePilots } from '../../apps/web/src/components/stories/release-model';
 for (const locale of ['uk', 'en'] as const) {
@@ -15,7 +16,7 @@ for (const locale of ['uk', 'en'] as const) {
       const driver = drivers.find((d: { external_id: string }) => d.external_id === pilot.slug);
       expect(driver).toBeTruthy();
       await page.goto(`/${locale}/stories/${pilot.slug}`);
-      await expect(page.getByRole('heading', { level: 1 })).toHaveText(driver.name);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(displayName('drivers', driver, locale));
       await expect(page.getByTestId('story-editorial-empty')).toBeVisible();
       await expect(page.getByTestId('published-chapters')).toHaveCount(0);
       await expect(page.locator('#story-races article')).toHaveCount(4);
@@ -55,7 +56,7 @@ for (const locale of ['uk', 'en'] as const) {
     const panel = page.getByTestId('story-selected-season');
     await expect(panel).toContainText('1988');
     await expect(panel).toContainText('McLaren');
-    const atlas = panel.getByRole('link', { name: uk ? 'Відкрити зв’язок в Атласі ↗' : 'Open connection in Atlas ↗' });
+    const atlas = panel.getByRole('link', { name: uk ? 'Відкрити зв’язок в Атласі' : 'Open connection in Atlas' });
     await atlas.press('Enter');
     await expect(page).toHaveURL(/\/atlas\?kind=driver&id=\d+&year=1988&selected=\d+/);
     await expect(page.getByTestId('history-atlas')).toBeVisible();

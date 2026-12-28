@@ -4,7 +4,10 @@ import {
   getExplorerGraph,
 } from "@/lib/explorer-api";
 import ExplorerGraph from "../explorer-graph";
+import { shownGraph } from "./shown";
 import { explorerCopy } from "./copy";
+import { kit } from "@/components/kit";
+import tools from "@/components/kit/tools.module.css";
 import styles from "../explorer-graph.module.css";
 export type ExplorerPageProps = {
   params: Promise<{ id: string; locale: string }>;
@@ -39,71 +42,28 @@ export async function SeasonExplorer({
   const graph =
     year === null
       ? null
-      : await (kind === "driver"
-          ? getExplorerGraph(id, year)
-          : getConstructorExplorerGraph(id, year));
+      : shownGraph(await (kind === "driver" ? getExplorerGraph(id, year) : getConstructorExplorerGraph(id, year)), locale);
   const focus = graph?.nodes.find((node) => node.key === graph.focus);
   const focusPath = `/${locale}/${kind === "driver" ? "drivers" : "constructors"}/${id}`;
   return (
-    <section className={`page ${styles.page}`}>
-      <header className={styles.pageHeading}>
+    <section className={kit.page}>
+      <header className={tools.top}>
         <div>
-          <p className={styles.kicker}>{t.kicker}</p>
-          <h1>{focus?.name ?? t.title}</h1>
-          <p>{t.intro}</p>
+          <p className={kit.kick}><a href={focusPath}>{kind === "driver" ? (uk ? "Повернутися до пілота" : "Back to driver") : (uk ? "Повернутися до конструктора" : "Back to constructor")}</a></p>
+          <h1 className={kit.h1}>{focus?.name ?? t.title}</h1>
+          <p className={tools.lead}>{t.intro}</p>
         </div>
         <form method="get" className={styles.yearForm}>
-          <label htmlFor="explorer-year">
-            {uk ? "Сезон" : "Season"}
-            <input
-              id="explorer-year"
-              name="year"
-              type="number"
-              min="1950"
-              max="2200"
-              step="1"
-              defaultValue={year ?? ""}
-              required
-            />
-          </label>
-          <button type="submit">{uk ? "Показати" : "Explore"} ↗</button>
+          <label htmlFor="explorer-year">{uk ? "Сезон" : "Season"}<input id="explorer-year" name="year" type="number" min="1950" max="2200" step="1" defaultValue={year ?? ""} required /></label>
+          <button type="submit" className={tools.go}>{uk ? "Показати" : "Explore"}</button>
         </form>
       </header>
-      {query.year !== undefined && year === null && (
-        <p role="alert">
-          {uk
-            ? "Вкажіть рік від 1950 до 2200."
-            : "Choose a year from 1950 to 2200."}
-        </p>
-      )}
-      <nav
-        className={styles.journeyLinks}
-        aria-label={uk ? "Подальше дослідження" : "Continue exploring"}
-      >
-        {year !== null && <a href={`/${locale}/atlas?kind=${kind}&id=${id}&year=${year}${selected ? `&selected=${selected}` : ''}`}>{uk ? 'Відкрити Атлас історії' : 'Open History Atlas'} ↗</a>}
-        <a href={focusPath}>
-          ←{" "}
-          {kind === "driver"
-            ? uk
-              ? "Повернутися до пілота"
-              : "Back to driver"
-            : uk
-              ? "Повернутися до конструктора"
-              : "Back to constructor"}
-        </a>
-        {year !== null && (
-          <>
-            <a href={`/${locale}/seasons/${year}`}>
-              {t.season} {year} ↗
-            </a>
-            <a
-              href={`/${locale}/time-machine?kind=${kind}&id=${id}&from=${year === 2200 ? 2199 : year}&to=${year === 2200 ? 2200 : year + 1}`}
-            >
-              {t.machine} ↗
-            </a>
-          </>
-        )}
-      </nav>
+      {query.year !== undefined && year === null && <p role="alert" className={tools.notice}>{uk ? "Вкажіть рік від 1950 до 2200." : "Choose a year from 1950 to 2200."}</p>}
+      {year !== null && <nav className={tools.links} aria-label={uk ? "Подальше дослідження" : "Continue exploring"}>
+        <a href={`/${locale}/atlas?kind=${kind}&id=${id}&year=${year}${selected ? `&selected=${selected}` : ""}`}>{uk ? "Відкрити Атлас історії" : "Open History Atlas"}</a>
+        <a href={`/${locale}/seasons/${year}`}>{t.season} {year}</a>
+        <a href={`/${locale}/time-machine?kind=${kind}&id=${id}&from=${year === 2200 ? 2199 : year}&to=${year === 2200 ? 2200 : year + 1}`}>{t.machine}</a>
+      </nav>}
       {graph && (
         <>
           {graph.edges.length > 0 ? (
@@ -130,7 +90,7 @@ export async function SeasonExplorer({
             </div>
           )}
           {graph.truncated && (
-            <p role="status">
+            <p role="status" className={tools.notice}>
               {kind === "driver"
                 ? uk
                   ? `Показано лише перші ${graph.limit} конструкторів.`
@@ -147,7 +107,7 @@ export async function SeasonExplorer({
               </a>
             </p>
           )}
-          <details className={styles.caption}><summary>{uk ? "Джерела та пояснення" : "Sources and context"}</summary><p>
+          <details className={tools.quiet}><summary>{uk ? "Джерела та пояснення" : "Sources and context"}</summary><p>
             {uk
               ? "Це зв’язки за результатами гонок, а не підтвердження офіційних стартів, контрактів або правонаступництва."
               : "These are result-record associations, not proof of official starts, contracts or team succession."}

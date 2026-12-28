@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState, useId } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "@/i18n/navigation";
 import type { ExplorerGraph as Graph } from "@/lib/explorer-contract";
 import {
@@ -13,6 +13,7 @@ import {
 } from "./explorer/network-model";
 import { explorerCopy, recordCountLabel } from "./explorer/copy";
 import { EvidencePreviewPanel } from "./explorer/evidence-preview";
+import tools from "@/components/kit/tools.module.css";
 import styles from "./explorer-graph.module.css";
 type Props = { graph: Graph; locale: "en" | "uk"; selectedId?: string };
 
@@ -41,7 +42,6 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
     baseY: number;
   } | null>(null);
   const viewport = useRef<HTMLDivElement>(null);
-  const gradient = useId().replace(/:/g, "") + "-network";
   const selected =
     graph.edges.find((edge) => edge.key === selectedKey) ?? graph.edges[0];
   const selectedNode = selected && nodeFor(selected.to);
@@ -55,6 +55,7 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
   const positions = compact
     ? visible.map((_, i) => ({ x: 560, y: 590 + i * 136 }))
     : networkPositions(visible.length);
+  const most = Math.max(1, ...graph.edges.map((edge) => edge.races));
   const previous =
     graph.edges[selectedIndex - 1] &&
     nodeFor(graph.edges[selectedIndex - 1].to);
@@ -143,21 +144,8 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
       data-testid="network-experience"
     >
       <header className={styles.header}>
-        <div>
-          <p>{t.kicker}</p>
-          <strong>
-            {uk ? "Карта сезону" : "Season map"} · {graph.year}
-          </strong>
-        </div>
-        <span>
-          {constructorFocus
-            ? uk
-              ? "Конструктор у центрі"
-              : "Constructor at center"
-            : uk
-              ? "Пілот у центрі"
-              : "Driver at center"}
-        </span>
+        <h2>{uk ? "Карта сезону" : "Season map"} {graph.year}</h2>
+        <p>{t.observed}</p>
       </header>
       {selectedId && initial < 0 && (
         <p role="status" className={styles.caption}>
@@ -166,33 +154,6 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
       )}
       <div className={styles.workspace}>
         <div className={styles.canvasPanel}>
-          <div className={styles.toolbar} role="group" aria-label={t.controls}>
-            <button
-              type="button"
-              aria-label={t.zoomOut}
-              disabled={view.zoom <= 1}
-              onClick={() =>
-                setView((v) => ({ ...v, zoom: fitZoom(v.zoom - 0.25) }))
-              }
-            >
-              −
-            </button>
-            <output aria-live="polite">{Math.round(view.zoom * 100)}%</output>
-            <button
-              type="button"
-              aria-label={t.zoomIn}
-              disabled={view.zoom >= 2.5}
-              onClick={() =>
-                setView((v) => ({ ...v, zoom: fitZoom(v.zoom + 0.25) }))
-              }
-            >
-              +
-            </button>
-            <button type="button" onClick={reset}>
-              {t.reset} ⊙
-            </button>
-            <a href="#network-list">{t.list} ↓</a>
-          </div>
           <div
             ref={viewport}
             className={styles.mapViewport}
@@ -271,7 +232,9 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
               viewBox={
                 compact
                   ? `260 210 600 ${480 + visible.length * 136}`
-                  : `0 0 ${NETWORK_WIDTH} ${NETWORK_HEIGHT}`
+                  : visible.length < 5
+                    ? `0 170 ${NETWORK_WIDTH} 380` // a few names need no empty field around them
+                    : `0 0 ${NETWORK_WIDTH} ${NETWORK_HEIGHT}`
               }
               className={styles.map}
               role="img"
@@ -281,54 +244,19 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
                   : `${constructorFocus ? "Constructor connections to drivers" : "Driver connections to constructors"}: ${visible.length} in season ${graph.year}`
               }
             >
-              <defs>
-                <radialGradient id={gradient}>
-                  <stop stopColor="#EF604F" stopOpacity=".24" />
-                  <stop offset="1" stopColor="#EF604F" stopOpacity="0" />
-                </radialGradient>
-                <marker
-                  id={`${gradient}-arrow`}
-                  markerWidth="8"
-                  markerHeight="8"
-                  refX="7"
-                  refY="4"
-                  orient="auto"
-                >
-                  <path d="M0 0L8 4L0 8Z" fill="#99A6B2" />
-                </marker>
-              </defs>
+
               <g
                 data-testid="network-transform"
                 transform={`translate(${560 + view.x} ${360 + view.y}) scale(${view.zoom}) translate(-560 -360)`}
               >
-                <circle cx="560" cy="360" r="260" fill={`url(#${gradient})`} />
-                <circle
-                  className={styles.orbitOuter}
-                  cx="560"
-                  cy="360"
-                  r="114"
-                  fill="none"
-                  stroke="#EF604F"
-                  strokeDasharray="4 12"
-                />
-                <circle
-                  className={styles.orbitInner}
-                  cx="560"
-                  cy="360"
-                  r="142"
-                  fill="none"
-                  stroke="#99A6B2"
-                  strokeOpacity=".25"
-                  strokeDasharray="2 20"
-                />
                 {visible.map((edge, index) => {
                   const { x, y } = positions[index];
                   return (
                     <path
                       key={edge.key}
                       data-network-edge
-                      markerEnd={`url(#${gradient}-arrow)`}
-                      className={
+                      strokeWidth={2 + (edge.races / most) * 6}
+                            className={
                         edge.key === selected?.key
                           ? styles.selectedLine
                           : styles.connectionLine
@@ -346,9 +274,6 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
                   cx="560"
                   cy="360"
                   r="100"
-                  fill="#0B0F14"
-                  stroke="#EF604F"
-                  strokeWidth="2"
                 />
                 <text
                   x="560"
@@ -358,11 +283,11 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
                 >
                   {constructorFocus
                     ? uk
-                      ? "КОНСТРУКТОР"
-                      : "CONSTRUCTOR"
+                      ? "Конструктор"
+                      : "Constructor"
                     : uk
-                      ? "ПІЛОТ"
-                      : "DRIVER"}
+                      ? "Пілот"
+                      : "Driver"}
                 </text>
                 {nodeLines(focus.name, 19).map((line, i) => (
                   <text
@@ -411,12 +336,6 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
                         y={y - 54}
                         width={compact ? 460 : 248}
                         height="108"
-                        rx="4"
-                      />
-                      <circle
-                        cx={x - (compact ? 210 : 106)}
-                        cy={y - 35}
-                        r="3"
                       />
                       {nodeLines(node.name, compact ? 34 : 25).map(
                         (line, j) => (
@@ -445,29 +364,18 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
               </g>
             </svg>
           </div>
-          <div className={styles.canvasFooter}>
-            <span>
-              <i /> {t.observed}
-            </span>
-            <div role="group" aria-label={t.pan}>
-              {[
-                [t.left, "←", 70, 0],
-                [t.up, "↑", 0, 70],
-                [t.down, "↓", 0, -70],
-                [t.right, "→", -70, 0],
-              ].map(([label, symbol, x, y]) => (
-                <button
-                  key={label}
-                  type="button"
-                  aria-label={String(label)}
-                  onClick={() => pan(Number(x), Number(y))}
-                >
-                  {symbol}
-                </button>
+          <div className={styles.toolbar} role="group" aria-label={t.controls}>
+            <button type="button" aria-label={t.zoomOut} disabled={view.zoom <= 1} onClick={() => setView((v) => ({ ...v, zoom: fitZoom(v.zoom - 0.25) }))}>−</button>
+            <output aria-live="polite">{Math.round(view.zoom * 100)}%</output>
+            <button type="button" aria-label={t.zoomIn} disabled={view.zoom >= 2.5} onClick={() => setView((v) => ({ ...v, zoom: fitZoom(v.zoom + 0.25) }))}>+</button>
+            <span role="group" aria-label={t.pan} className={styles.pan}>
+              {([[t.left, "←", 70, 0], [t.up, "↑", 0, 70], [t.down, "↓", 0, -70], [t.right, "→", -70, 0]] as const).map(([label, symbol, x, y]) => (
+                <button key={label} type="button" aria-label={label} onClick={() => pan(x, y)}>{symbol}</button>
               ))}
-            </div>
+            </span>
+            <button type="button" className={styles.reset} onClick={reset}>{t.reset}</button>
           </div>
-          <nav className={styles.windowNav} aria-label={t.window}>
+          {graph.edges.length > pageSize && <nav className={styles.windowNav} aria-label={t.window}>
             <button
               disabled={windowIndex === 0}
               onClick={() => {
@@ -475,7 +383,7 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
                 reset();
               }}
             >
-              {t.previous} ←
+              ← {t.previous}
             </button>
             <span>
               {windowIndex * pageSize + 1}–
@@ -492,16 +400,47 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
             >
               {t.next} →
             </button>
-          </nav>
-          <p id="network-help" className={styles.caption}>
-            {t.help}
-          </p>
-          <p className={styles.caption}>{t.slice}</p>
-          <p className={styles.caption}>
-            {uk
-              ? "Лінії показують записи результатів, а не контракти чи правонаступництво."
-              : "Lines represent recorded results, not contracts or team succession."}
-          </p>
+          </nav>}
+          <p id="network-help" className={styles.srOnly}>{t.help}</p>
+      <section
+        id="network-list"
+        className={styles.connectionList}
+        aria-label={t.list}
+      >
+        <header>
+          <h3>{uk ? "Усі зв’язки на карті" : "Every connection of the map"}</h3>
+          <a
+            href={`/${locale}/explorer/connections/${constructorFocus ? "constructors" : "drivers"}/${focus.entity_id}?year=${graph.year}&offset=0`}
+          >
+            {t.all}
+          </a>
+        </header>
+        <ul className={styles.list}>
+          {graph.edges.map((edge) => {
+            const node = nodeFor(edge.to);
+            return (
+              <li key={edge.key}>
+                <button type="button" aria-pressed={edge.key === selected?.key} onClick={() => choose(node.entity_id)}>{node.name}</button>
+                <span>{recordCountLabel(edge.races, locale, "races")}{edge.result_entries !== edge.races && `, ${recordCountLabel(edge.result_entries, locale, "entries")}`}</span>
+                <i aria-hidden="true" style={{ "--w": edge.races / most } as React.CSSProperties} />
+                <noscript>
+                  <a
+                    href={`${graphHref}&selected=${node.entity_id}#explorer-inspector`}
+                  >
+                    {uk ? "Деталі зв’язку" : "Connection details"}
+                  </a>
+                </noscript>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+          <details className={tools.quiet}>
+            <summary>{uk ? "Що показує карта" : "What the map shows"}</summary>
+            <p>{uk ? "Лінії показують записи результатів, а не контракти чи правонаступництво. Товщина лінії – кількість гонок." : "Lines represent recorded results, not contracts or team succession. The thickness is the number of races."}</p>
+            <p>{t.slice}</p>
+            <p>{t.help}</p>
+          </details>
         </div>
         {selected && selectedNode && (
           <aside
@@ -547,10 +486,7 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
                 <span aria-disabled="true">{uk ? "Наступний" : "Next"} →</span>
               )}
             </nav>
-            <h2 aria-live="polite">
-              {uk ? "Деталі зв’язку" : "Connection details"}:{" "}
-              {selectedNode.name}
-            </h2>
+            <h2 aria-live="polite">{selectedNode.name}</h2>
             <p>
               {focus?.name} → {selectedNode.name} · {selected.year}
             </p>
@@ -559,8 +495,8 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
                 href={`${graphHref}&selected=${selectedNode.entity_id}#explorer-inspector`}
               >
                 {uk
-                  ? "Постійне посилання на цей зв’язок ↗"
-                  : "Open a link to this connection ↗"}
+                  ? "Постійне посилання на цей зв’язок"
+                  : "Open a link to this connection"}
               </a>
             </p>
             <dl className={styles.facts}>
@@ -621,7 +557,7 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
               <a
                 href={`/${locale}/time-machine?kind=${constructorFocus ? "constructor" : "driver"}&id=${focus?.entity_id}&from=${graph.year === 2200 ? 2199 : graph.year}&to=${graph.year === 2200 ? 2200 : graph.year + 1}`}
               >
-                {t.machine} ↗
+                {t.machine}
               </a>
             </p>
             <details
@@ -677,11 +613,11 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
               >
                 {constructorFocus
                   ? uk
-                    ? "Дослідити зв’язки цього пілота →"
-                    : "Explore this driver’s connections →"
+                    ? "Дослідити зв’язки цього пілота"
+                    : "Explore this driver’s connections"
                   : uk
-                    ? "Дослідити зв’язки цього конструктора →"
-                    : "Explore this constructor’s connections →"}
+                    ? "Дослідити зв’язки цього конструктора"
+                    : "Explore this constructor’s connections"}
               </a>
             </p>
             <p>
@@ -689,66 +625,22 @@ export default function ExplorerGraph({ graph, locale, selectedId }: Props) {
                 href={`/${locale}/explorer/evidence/${constructorFocus ? selectedNode.entity_id : focus?.entity_id}/${constructorFocus ? focus?.entity_id : selectedNode.entity_id}?year=${graph.year}&from=${constructorFocus ? "constructor" : "driver"}&selected=${selectedNode.entity_id}`}
               >
                 {uk
-                  ? "Переглянути гонки, що підтверджують зв’язок →"
-                  : "See races behind this connection →"}
+                  ? "Переглянути гонки, що підтверджують зв’язок"
+                  : "See races behind this connection"}
               </a>
             </p>
             <Link href={`/${neighborRoute}/${selectedNode.entity_id}`}>
               {constructorFocus
                 ? uk
-                  ? "Відкрити профіль пілота →"
-                  : "Open driver profile →"
+                  ? "Відкрити профіль пілота"
+                  : "Open driver profile"
                 : uk
-                  ? "Відкрити профіль конструктора →"
-                  : "Open constructor profile →"}
+                  ? "Відкрити профіль конструктора"
+                  : "Open constructor profile"}
             </Link>
           </aside>
         )}
       </div>
-      <section
-        id="network-list"
-        className={styles.connectionList}
-        aria-label={t.list}
-      >
-        <header>
-          <h2>{uk ? "Зафіксовані зв’язки" : "Recorded connections"}</h2>
-          <a
-            href={`/${locale}/explorer/connections/${constructorFocus ? "constructors" : "drivers"}/${focus.entity_id}?year=${graph.year}&offset=0`}
-          >
-            {t.all} ↗
-          </a>
-        </header>
-        <ul className={styles.list}>
-          {graph.edges.map((edge) => {
-            const node = nodeFor(edge.to);
-            return (
-              <li key={edge.key}>
-                <button
-                  type="button"
-                  aria-pressed={edge.key === selected?.key}
-                  onClick={() => choose(node.entity_id)}
-                >
-                  {node.name}
-                </button>
-                <span>
-                  {recordCountLabel(edge.races, locale, "races")} ·{" "}
-                  {recordCountLabel(edge.result_entries, locale, "entries")}
-                </span>
-                <Link href={`/${neighborRoute}/${node.entity_id}`}>
-                  {uk ? "Профіль" : "Profile"} ↗
-                </Link>
-                <noscript>
-                  <a
-                    href={`${graphHref}&selected=${node.entity_id}#explorer-inspector`}
-                  >
-                    {uk ? "Деталі зв’язку" : "Connection details"}
-                  </a>
-                </noscript>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
     </section>
   );
 }

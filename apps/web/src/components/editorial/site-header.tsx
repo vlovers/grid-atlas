@@ -9,12 +9,12 @@ export const exploreItems = (locale: 'uk' | 'en') => locale === 'uk' ? [
   { href: '/stories', label: 'Історії', note: 'Суперництва, дощові гонки й несподівані перемоги' },
   { href: '/atlas', label: 'Атлас історії', note: 'Хто за кого їздив: мережа пілотів і команд' },
   { href: '/time-machine', label: 'Машина часу', note: 'Два роки однієї кар’єри поруч' },
-  { href: '/lineage', label: 'Родоводи команд', note: 'Як команди змінювали власників і назви' },
+  { href: '/lineage', label: 'Родоводи команд', note: 'Розділ готується: лише підтверджені зміни назв і власників' },
 ] : [
   { href: '/stories', label: 'Stories', note: 'Rivalries, races in the rain and unexpected wins' },
   { href: '/atlas', label: 'History Atlas', note: 'Who drove for whom: the network of drivers and teams' },
   { href: '/time-machine', label: 'Time Machine', note: 'Two years of one career side by side' },
-  { href: '/lineage', label: 'Team lineage', note: 'How teams changed owners and names' },
+  { href: '/lineage', label: 'Team lineage', note: 'In preparation: only confirmed changes of name and owner' },
 ];
 
 export async function SiteHeader({ locale }: { locale: 'uk' | 'en' }) {

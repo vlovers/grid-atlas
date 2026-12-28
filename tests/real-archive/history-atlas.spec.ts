@@ -1,3 +1,4 @@
+import { knownName } from './display-name';
 import { test, expect } from "@playwright/test";
 import { historyAtlasCopy } from "../../apps/web/src/components/history-atlas/copy";
 import {
@@ -34,7 +35,7 @@ for (const locale of ["en", "uk"] as const) {
     const atlas = page.getByTestId("history-atlas");
     const inspector = atlas.getByRole("complementary");
     await expect(inspector.getByRole("heading", { level: 3 })).toHaveText(
-      connection.name,
+      knownName('constructor', connection.name, locale),
     );
     await expect(inspector.getByRole("definition")).toHaveText([
       String(graph.edges[0].races),
@@ -46,14 +47,14 @@ for (const locale of ["en", "uk"] as const) {
       .getAttribute("href"))!;
     await inspector.getByRole("link", { name: new RegExp(t.pivot) }).click();
     await expect(atlas.getByRole("heading", { level: 2 })).toHaveText(
-      `${connection.name} · 1988`,
+      `${knownName('constructor', connection.name, locale)} · 1988`,
     );
     await page
       .getByRole("navigation", { name: t.trail })
-      .getByRole("link", { name: /Ayrton Senna/ })
+      .getByRole("link", { name: new RegExp(knownName('driver', senna.name, locale)) })
       .click();
     await expect(inspector.getByRole("heading", { level: 3 })).toHaveText(
-      connection.name,
+      knownName('constructor', connection.name, locale),
     );
     await expect(page).toHaveURL(
       new RegExp(
@@ -105,7 +106,7 @@ for (const locale of ["en", "uk"] as const) {
     await expect(canvas.locator(`[data-id="${last.key}"]`)).toBeVisible();
     await expect(
       atlas.getByRole("complementary").getByRole("heading", { level: 3 }),
-    ).toHaveText(last.name);
+    ).toHaveText(knownName('driver', last.name, locale));
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= innerWidth,

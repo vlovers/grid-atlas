@@ -29,7 +29,7 @@
 
 .lineage-graph{display:flex;flex-direction:column;gap:14px;margin:26px 0}
 .lineage-edge{display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,170px) minmax(0,1fr);align-items:center;gap:14px}
-.lineage-node{display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--accent-ink);border-radius: 0;padding:18px;min-width:0;overflow-wrap:anywhere}
+.lineage-node{display:flex;flex-direction:column;gap:8px;background:var(--surface);padding:18px;min-width:0;overflow-wrap:anywhere}
 .lineage-node:hover{background:var(--surface)}
 .lineage-node strong{font-size:17px}
 .lineage-arrow{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;color:var(--accent-ink);font-weight:700}
@@ -48,9 +48,9 @@ input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px so
 .catalogue-search input{flex:1 1 240px}
 .lineage-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0}
 .lineage-controls label{display:flex;flex-direction:column;gap:6px;max-width:100%}
-.lineage-controls button{min-width:44px;min-height:44px;padding:10px 16px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius: 0}
-.lineage-controls button[aria-pressed=true]{border-color:var(--accent-ink);background:var(--burgundy)}
-.lineage-controls input,.lineage-controls select{width:100%}
+.lineage-controls button{min-width:44px;min-height:44px;padding:10px 16px;background:none;color:var(--muted);border:0;font-weight:500}
+.lineage-controls button[aria-pressed=true]{background:var(--ink);color:var(--background)}
+.lineage-controls input,.lineage-controls select{width:100%}.lineage-controls input{min-height:44px;border:0;background:var(--surface);color:var(--ink);padding:0 14px}
 .result-note{display:block;margin-top:5px}
 .mobile-hint{display:none;color:var(--muted);font-size:15px}
 .source-card{border:1px solid var(--line);padding:24px;margin:24px 0;overflow-wrap:anywhere}
@@ -97,7 +97,6 @@ html[lang=uk] .page :is(h1,h2,h3) { letter-spacing: -.015em; line-height: 1.12; 
 }
 @media (max-width: 700px) {
   .lineage-controls { display: grid; grid-template-columns: minmax(0,1fr); }
-  .page .lineage-node { border-radius: 0; background: var(--surface); border-color: var(--line); }
 }
 
 /* Editorial type: the same licensed serif and sans coverage in UK and EN. */

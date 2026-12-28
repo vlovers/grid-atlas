@@ -1,3 +1,4 @@
+import { knownName } from './display-name';
 import { test, expect, type APIRequestContext } from '@playwright/test';
 import { glossary } from '../../apps/web/src/content/glossary';
 import { historyAtlasCopy } from '../../apps/web/src/components/history-atlas/copy';
@@ -26,8 +27,8 @@ for (const locale of ['en','uk'] as const) {
     const mclarenIdentity = await identity(request,'constructors','mclaren');
     expect(comparison.data.added.map((r:{entity_id:string})=>r.entity_id)).toContain(mclarenIdentity.id);
     await expect(page.getByTestId('comparison-period-notice')).toHaveCount(0);
-    await page.locator('button').filter({hasText:mclarenIdentity.name}).click();
-    await expect(page.getByRole('heading',{name:mclarenIdentity.name,exact:true}).first()).toBeVisible();
+    await page.locator('button').filter({hasText:knownName('constructor',mclarenIdentity.name,locale)}).click();
+    await expect(page.getByRole('heading',{name:knownName('constructor',mclarenIdentity.name,locale),exact:true}).first()).toBeVisible();
     const evidence = page.locator('main a[href*="/explorer/evidence/"]');
     expect(await evidence.count()).toBeGreaterThan(0);
     const href = await evidence.first().getAttribute('href');
@@ -42,8 +43,8 @@ for (const locale of ['en','uk'] as const) {
     await page.goto(`/${locale}/time-machine`);
     await page.locator('main input[name=q]').fill('ayrton-senna');
     await page.locator('main form').filter({has:page.locator('input[name=q]')}).getByRole('button').click();
-    await page.getByRole('link').filter({hasText:senna.name}).click();
-    await expect(page.getByTestId('comparison-career')).toContainText(senna.name);
+    await page.getByRole('link').filter({hasText:knownName('driver',senna.name,locale)}).click();
+    await expect(page.getByTestId('comparison-career')).toContainText(knownName('driver',senna.name,locale));
     const from = page.locator('input[name=from][type=number]');
     const to = page.locator('input[name=to][type=number]');
     expect(Number(await from.inputValue())).toBeGreaterThanOrEqual(1984);
@@ -56,7 +57,7 @@ for (const locale of ['en','uk'] as const) {
     if (!network.data.length) await expect(page.getByTestId('lineage-reviewed-empty')).toContainText(t.lineageEmptyNote);
     const search = page.getByTestId('lineage-archive-search');
     await search.locator('input[name=q]').fill('Ferrari');
-    await search.getByRole('button',{name:locale==='uk'?'Знайти ↗':'Search ↗'}).press('Enter');
+    await search.getByRole('button',{name:locale==='uk'?'Знайти':'Search'}).press('Enter');
     await expect(page).toHaveURL(/q=Ferrari/);
     const ferrari = await identity(request,'constructors','ferrari');
     await expect(search.locator(`a[href="/${locale}/constructors/${ferrari.id}"]`)).toBeVisible();
@@ -66,15 +67,15 @@ for (const locale of ['en','uk'] as const) {
     const careerSearch=page.getByTestId('atlas-career-overview');
     await careerSearch.locator('input[name=careerQ]').fill('Hamilton');
     await careerSearch.getByRole('button').click();
-    await expect(careerSearch).toContainText(hamilton.name);
+    await expect(careerSearch).toContainText(knownName('driver',hamilton.name,locale));
   });
   test(`${locale}: Atlas shows all recorded career constructors, exact years and a complete single-race history`,async ({page,request})=>{
     const senna = await identity(request,'drivers','ayrton-senna');
     await page.goto(`/${locale}/atlas?kind=driver&id=${senna.id}&year=1988`);
     const overview = page.getByTestId('atlas-career-overview');
     const teams=await Promise.all(['toleman','lotus','mclaren','williams'].map(external=>identity(request,'constructors',external)));
-    for (const team of teams) await expect(overview.getByRole('heading',{name:team.name,exact:true})).toBeVisible();
-    const lotus = overview.getByRole('listitem').filter({has:page.getByRole('heading',{name:teams[1].name,exact:true})});
+    for (const team of teams) await expect(overview.getByRole('heading',{name:knownName('constructor',team.name,locale),exact:true})).toBeVisible();
+    const lotus = overview.getByRole('listitem').filter({has:page.getByRole('heading',{name:knownName('constructor',teams[1].name,locale),exact:true})});
     await lotus.locator('summary').click();
     await expect(lotus.locator('a[href*="year=1987"]')).toHaveCount(2);
     const single = await identity(request,'drivers','adolfo-schwelm-cruz');
@@ -105,7 +106,7 @@ for (const locale of ['en','uk'] as const) {
     const currentSelection=new URL(page.url()).searchParams.get('selected');
     await career.getByRole('link',{name:'← '+t.previous,exact:true}).click();
     await expect(page).toHaveURL(new RegExp(`selected=${currentSelection}`));
-    await atlas.getByRole('link',{name:historyAtlasCopy[locale].all+' ↗',exact:true}).click();
+    await atlas.getByRole('link',{name:historyAtlasCopy[locale].all,exact:true}).click();
     await expect(page).toHaveURL(/\/explorer\/connections\/constructors\//);
     const next = page.locator('a[href*="offset=25"]');
     await expect(next).toBeVisible(); await next.click();

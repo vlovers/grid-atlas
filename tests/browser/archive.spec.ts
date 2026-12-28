@@ -82,7 +82,7 @@ for (const [locale, messages] of [['uk', uk], ['en', en]] as const) {
       await page.getByRole('link', { name: t.sourceLink }).last().click();
       await expect(page.getByRole('heading', { name: /SYNTHETIC.*vfixture/ })).toBeVisible();
       await expect(page.getByText('a'.repeat(64), { exact: true })).toBeVisible();
-      await expect(page.getByRole('link', { name: 'CC BY 4.0' })).toHaveAttribute('href', 'https://creativecommons.org/licenses/by/4.0/');
+      await expect(page.getByRole('link', { name: 'CC BY 4.0', exact: true })).toHaveAttribute('href', 'https://creativecommons.org/licenses/by/4.0/');
     });
 
     test('lineage evidence, keyboard selection and zoom are localized', async ({ page }) => {

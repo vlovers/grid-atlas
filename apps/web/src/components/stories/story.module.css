@@ -1,0 +1,88 @@
+/* Stories: the shelf, the long read and the five careers. Reading sizes repeat the Grand Prix story of V2.1. */
+.lead { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px clamp(28px, 4.4vw, 64px); align-items: center; margin-top: 30px; }
+.lead h2 { font: 700 clamp(34px, 4.4vw, 62px)/1.04 var(--font-display); letter-spacing: -.04em; word-spacing: .05em; margin: 0 0 14px; text-wrap: balance; }
+.lead h2 a:hover { color: var(--accent-ink); }
+.lead p { margin: 0 0 12px; }
+.art { min-width: 0; }
+.art svg { display: block; width: 100%; height: clamp(230px, 40vw, 460px); }
+.shelf { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 32px; }
+.shelf .art svg { height: 150px; width: 150px; margin-bottom: 14px; }
+.shelf[data-count="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.shelf h3 { font: 700 clamp(21px, 1.9vw, 27px)/1.18 var(--font-display); letter-spacing: -.03em; margin: 0 0 6px; }
+.shelf a { display: block; }
+.shelf a:hover h3, .shelf h3 a:hover { color: var(--accent-ink); }
+.shelf p { margin: 0; font-size: 16px; line-height: 1.5; }
+.shelf p:first-of-type { color: var(--muted); }
+.careers { display: grid; }
+.careers article { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) auto; gap: 4px 32px; align-items: baseline; padding: 14px 0; }
+.careers h3 { font: 700 clamp(26px, 3vw, 42px)/1.08 var(--font-display); letter-spacing: -.04em; margin: 0; }
+.careers h3 a:hover { color: var(--accent-ink); }
+.careers p { margin: 0; color: var(--muted); font-size: 17px; }
+.careers p:last-child { font-variant-numeric: tabular-nums; }
+.seasonStories { list-style: none; margin: 0; padding: 0; }
+.seasonStories a { display: grid; grid-template-columns: minmax(130px, 210px) minmax(0, 1fr); gap: 0 20px; padding: 8px 0; min-height: 44px; line-height: 1.4; }
+.seasonStories span { color: var(--muted); font-size: 16px; }
+.seasonStories b { font-weight: 600; }
+.seasonStories a:hover b { color: var(--accent-ink); }
+
+.cover { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px clamp(28px, 4.4vw, 64px); align-items: center; padding-top: clamp(10px, 2vw, 28px); }
+.cover .art svg { height: clamp(200px, 30vw, 380px); }
+.cover:not(:has(> :nth-child(2))) { grid-template-columns: minmax(0, 1fr); }
+.langs { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 24px; font-size: 16px; font-weight: 500; }
+.langs a { min-height: 44px; display: inline-flex; align-items: center; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.langs a:hover { color: var(--accent-ink); }
+.motif { margin: 14px 0 0; font: 600 18px/1.4 var(--font-sans); }
+.read { display: grid; grid-template-columns: minmax(0, 40em) minmax(0, 1fr); gap: 0 clamp(36px, 6vw, 96px); padding-top: clamp(40px, 4.6vw, 70px); }
+.prose > section { padding-bottom: 30px; scroll-margin-top: 20px; }
+.prose h3 { font: 700 clamp(23px, 2.1vw, 29px)/1.18 var(--font-display); letter-spacing: -.03em; margin: 0 0 10px; }
+.prose p { margin: 0 0 14px; font-size: 18.5px; line-height: 1.66; }
+.prose p a { text-decoration: underline; text-decoration-color: var(--accent-ink); text-underline-offset: .2em; }
+.photo { margin: 0 0 30px; }
+.side > div { position: sticky; top: 24px; display: grid; gap: 28px; }
+.side h3, .side h2 { font: 700 21px/1.25 var(--font-display); letter-spacing: -.02em; margin: 0 0 6px; }
+.side :is(ol, ul) { list-style: none; margin: 0; padding: 0; }
+.side li a { display: block; padding: 7px 0; font-size: 16px; line-height: 1.35; font-weight: 500; }
+.side li a:hover { color: var(--accent-ink); }
+.side li span { color: var(--muted); font-size: 16px; }
+.races { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 30px 32px; }
+.races svg { display: block; height: 120px; width: 120px; margin-bottom: 12px; }
+.races h3 { font: 700 23px/1.2 var(--font-display); letter-spacing: -.03em; margin: 0 0 4px; }
+.races p { margin: 0 0 4px; font-size: 16px; line-height: 1.5; }
+.races a:hover { color: var(--accent-ink); }
+.facts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 24px 32px; }
+.facts b { display: block; font: 700 clamp(28px, 3vw, 42px)/1.05 var(--font-display); letter-spacing: -.045em; overflow-wrap: anywhere; }
+.facts p { margin: 6px 0; font-size: 16px; line-height: 1.5; }
+.plain ul { list-style: none; margin: 0; padding: 0; }
+.plain li { padding: 5px 0; line-height: 1.4; }
+.facts a, .plain a { font-size: 16px; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.facts a:hover, .plain a:hover { color: var(--accent-ink); }
+.more { margin-top: 26px; }
+.more summary { cursor: pointer; min-height: 48px; display: flex; align-items: center; font: 700 21px/1.3 var(--font-display); letter-spacing: -.02em; }
+.more summary:hover { color: var(--accent-ink); }
+.more details summary { font: 600 17px/1.4 var(--font-sans); letter-spacing: 0; }
+.more p, .more li { max-width: 44em; }
+.winners { padding-left: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 22px 40px; }
+.winners h3 { font: 600 17px/1.4 var(--font-sans); margin: 8px 0 2px; }
+.winners p { margin: 0 0 6px; font-size: 16px; line-height: 1.5; }
+
+.season { background: var(--surface); padding: 22px clamp(20px, 2.6vw, 38px); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px clamp(24px, 4vw, 60px); align-items: center; margin-top: 22px; }
+.season > strong { font: 700 clamp(56px, 8vw, 112px)/.95 var(--font-display); letter-spacing: -.055em; }
+.season h3 { font: 700 23px/1.2 var(--font-display); letter-spacing: -.025em; margin: 0 0 4px; }
+.season p { margin: 0 0 4px; }
+.season a, .context a { text-decoration: underline; text-decoration-color: var(--accent-ink); text-underline-offset: 4px; }
+.pickYear { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin-top: 14px; }
+.pickYear label { width: 100%; font-size: 16px; color: var(--muted); }
+.pickYear button[role=combobox], .pickYear select { width: 150px; min-height: 52px; font-weight: 600; }
+.pickYear button[type=submit] { min-height: 52px; }
+.published { max-width: 44em; }
+.published h3 { font: 700 clamp(24px, 2.2vw, 32px)/1.14 var(--font-display); letter-spacing: -.03em; margin: 0 0 8px; }
+.published summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; }
+.published details details summary { font-weight: 500; color: var(--muted); font-size: 16px; }
+.published a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1100px) { .shelf, .shelf[data-count="4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); } .read { display: block; } .side > div { position: static; margin-bottom: 26px; } .careers article { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (max-width: 700px) {
+  .lead, .cover { grid-template-columns: minmax(0, 1fr); gap: 14px; } .lead .art, .cover .art { order: -1; } .lead .art svg, .cover .art svg { height: 190px; }
+  .shelf, .shelf[data-count="4"] { grid-template-columns: minmax(0, 1fr); gap: 26px; } .shelf .art svg { height: 110px; width: 110px; }
+  .careers article { grid-template-columns: minmax(0, 1fr); padding: 10px 0; } .seasonStories a { grid-template-columns: minmax(0, 1fr); }
+  .prose p { font-size: 18px; } .season { grid-template-columns: minmax(0, 1fr); margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+}

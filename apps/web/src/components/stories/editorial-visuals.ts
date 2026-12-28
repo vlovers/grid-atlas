@@ -1,4 +1,4 @@
-import type { ArtKind } from './motorsport-art';
+type ArtKind = 'velocity' | 'apex' | 'duel' | 'grid' | 'helmet';
 
 /** Original, interpretive vector illustration directions. Never historical photo or circuit geometry. */
 export const editorialVisualDirections: Record<string, { kind: ArtKind; tone: 'coral' | 'mint' | 'violet' | 'gold'; motif: { en: string; uk: string } }> = {

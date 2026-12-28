@@ -1,3 +1,4 @@
+import { knownName } from './display-name';
 import { test, expect } from "@playwright/test";
 import { explorerCopy } from "../../apps/web/src/components/explorer/copy";
 import { machineCopy } from "../../apps/web/src/app/[locale]/time-machine/copy";
@@ -114,11 +115,11 @@ for (const locale of ["uk", "en"] as const) {
       network.locator('[data-network-node][aria-current="true"]'),
     ).toHaveAttribute(
       "aria-label",
-      new RegExp(finalNode.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")),
+      new RegExp(knownName('driver', finalNode.name, locale).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")),
     );
     await expect(
       network.getByRole("complementary").getByRole("heading", { level: 2 }),
-    ).toContainText(finalNode.name);
+    ).toContainText(knownName('driver', finalNode.name, locale));
     for (const width of [isMobile ? 1440 : 375, isMobile ? 375 : 1440]) {
       await page.setViewportSize({ width, height: width < 600 ? 812 : 1000 });
       await expect(network.locator("svg")).toHaveAttribute(
