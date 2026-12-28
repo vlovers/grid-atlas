@@ -3611,14 +3611,8 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "authoritative_primary",
-    "why": "Motor Sport race report of August 1988; the Ukrainian named Ferrari and the English did not",
+    "why": "Motor Sport race report written at the time (August 1988)",
     "evidence": [
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
-      "offset": 13528,
-      "length": 73,
-      "sha256": "c76bb59052efa1088283672deaf797e8e7262f634be5d8a58d8ff64781fd7599"
-     },
      {
       "url": "https://www.motorsportmagazine.com/archive/article/august-1988/56/formula-one-british-grand-prix/",
       "offset": 13602,
@@ -3632,7 +3626,7 @@
       "sha256": "364a754f4fc5f0cf573736e636c63a5110516e0e3c3ed72273366fdc858ab271"
      }
     ],
-    "checker": "corners-sensitive-4",
+    "checker": "corners-sensitive-5",
     "checked_on": "2026-12-28"
    }
   },
@@ -3685,7 +3679,7 @@
       "sha256": "4c6656a615edbe9bb82f4c489677e6c1bb6e3a2f4eb826f8abf24dea19c4ce41"
      }
     ],
-    "checker": "corners-sensitive-4",
+    "checker": "corners-sensitive-5",
     "checked_on": "2026-12-28"
    }
   },
@@ -3718,28 +3712,16 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "sporting pass; only the unidiomatic Ukrainian wording is changed",
+    "why": "sporting overtake, nothing sensitive",
     "evidence": [
      {
       "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
       "offset": 5199,
       "length": 171,
       "sha256": "8f89723069c7042219dfab0285a00cdecfe41daca9c9e3600c9819557c61ec14"
-     },
-     {
-      "url": "https://press.pirelli.com/2021-british-grand-prix---sunday-0/",
-      "offset": 639,
-      "length": 498,
-      "sha256": "091e224ea36b9e3cdc787091fc92674babd0b31df88f4003cc9d7084b64ed3f9"
-     },
-     {
-      "url": "https://www.formula1.com/en/latest/article/hamilton-overcomes-first-lap-collision-with-verstappen-to-hunt-down-leclerc.AgFOAxlzlpWSTiHS0Hsbe",
-      "offset": 0,
-      "length": 460,
-      "sha256": "58194c2b197fef7a203ea4eea785d8a36a89b5caa14bc294ba5f39275c07305e"
      }
     ],
-    "checker": "corners-sensitive-4",
+    "checker": "corners-sensitive-5",
     "checked_on": "2026-12-28"
    }
   },
@@ -3765,77 +3747,22 @@
    "checked_on": "2026-12-28",
    "sensitive": {
     "status": "AI_VERIFIED",
-    "basis": "not_sensitive",
-    "why": "accident without injury or blame; only the Ukrainian word for engine oil is corrected",
+    "basis": "two_independent",
     "evidence": [
      {
-      "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
-      "offset": 3437,
-      "length": 124,
-      "sha256": "861a5d453bcc3578463098e485c2cd50c6ae9f2623e1bc0463cbad9db66b48cc"
+      "url": "https://www.grandprix.com/races/british-gp-2008-practice-1-report-massa-a-big-hit.html",
+      "offset": 96,
+      "length": 507,
+      "sha256": "6414faf55fdb5c8e6ef9396d49a34c5771c81d3a8102bbe642ce89e2eaf2f15c"
      },
      {
-      "url": "https://www.formulaonehistory.com/2008-british-grand-prix/",
-      "offset": 3562,
-      "length": 86,
-      "sha256": "ad912ff30f262366e46d991a5c79dfd9a9456eec8c4b03ba06076a8ae84a47d4"
+      "url": "https://www.irishtimes.com/news/massa-fastest-despite-crash-1.1222471",
+      "offset": 325,
+      "length": 495,
+      "sha256": "ecd7eaaa5c3c7b9ecf48edd4aa9d51caff20ffa448f6c513a32028cbc88b099b"
      }
     ],
-    "checker": "corners-sensitive-4",
-    "checked_on": "2026-12-28"
-   }
-  },
-  "3c149819909b6a67": {
-   "en": "In the 1956 race the throttle of Tony Brooks's BRM stuck at Abbey; the car overturned and threw him out, and Motor Sport records that he escaped with a broken jaw and a chipped ankle.",
-   "verdict": "supported",
-   "evidence": [
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
-     "offset": 5560,
-     "length": 95,
-     "sha256": "0c2b1631ecf9c83780142c5f72ea3544b7f027ed1735114e505f8f3ff794b591"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
-     "offset": 5656,
-     "length": 132,
-     "sha256": "5e296fcec8b9f8edf2e9115190fd8e1587c314695446a2ac841e7b510de67b36"
-    },
-    {
-     "url": "https://www.motorsportmagazine.com/archive/article/march-1973/52/tony-brooks-looks-back",
-     "offset": 7394,
-     "length": 546,
-     "sha256": "6a949e819fd408aab8417415baa20d70593b1f20113664085479b4bcb268b33e"
-    }
-   ],
-   "note": "corrected in the sensitive check",
-   "checker": "corners-sensitive-4",
-   "checked_on": "2026-12-28",
-   "sensitive": {
-    "status": "AI_VERIFIED",
-    "basis": "authoritative_primary",
-    "why": "Brooks's own words in Motor Sport, March 1973, for the throttle and being thrown out; the injuries rest on Motor Sport alone and are attributed to it",
-    "evidence": [
-     {
-      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
-      "offset": 5560,
-      "length": 95,
-      "sha256": "0c2b1631ecf9c83780142c5f72ea3544b7f027ed1735114e505f8f3ff794b591"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
-      "offset": 5656,
-      "length": 132,
-      "sha256": "5e296fcec8b9f8edf2e9115190fd8e1587c314695446a2ac841e7b510de67b36"
-     },
-     {
-      "url": "https://www.motorsportmagazine.com/archive/article/march-1973/52/tony-brooks-looks-back",
-      "offset": 7394,
-      "length": 546,
-      "sha256": "6a949e819fd408aab8417415baa20d70593b1f20113664085479b4bcb268b33e"
-     }
-    ],
-    "checker": "corners-sensitive-4",
+    "checker": "corners-sensitive-3",
     "checked_on": "2026-12-28"
    }
   },
@@ -3892,15 +3819,9 @@
       "offset": 4,
       "length": 495,
       "sha256": "eabeba6bf3f44a14d381bf29ec08b596ad3d55a3047cbe656b2e2827d1181d3c"
-     },
-     {
-      "url": "https://www.skysports.com/f1/news/12433/11430583/british-gp-why-was-kimi-raikkonen-penalty-10-not-five-seconds",
-      "offset": 319,
-      "length": 495,
-      "sha256": "d946dfe00fcafc04e1ab9e9904af9d424c626288c279e1a18d4b05f4866fc8ae"
      }
     ],
-    "checker": "corners-sensitive-4",
+    "checker": "corners-sensitive-5",
     "checked_on": "2026-12-28"
    }
   },
@@ -3953,6 +3874,12 @@
       "sha256": "b00542ed06252ebfaf8dbda9108d26394e2715b02d895730cb0ba957507a25ce"
      },
      {
+      "url": "https://www.skysports.com/f1/news/12433/11762786/sebastian-vettel-takes-blame-for-max-verstappen-british-gp-shunt",
+      "offset": 626,
+      "length": 482,
+      "sha256": "38caa0e8136daf1501ed058d33ee31963e983ee2eb28cccd43330779dd9249eb"
+     },
+     {
       "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
       "offset": 11294,
       "length": 116,
@@ -3963,21 +3890,9 @@
       "offset": 11411,
       "length": 139,
       "sha256": "5933f2f78cb8e1078ba5ffe3b6b4a05a7f46a4e411c6116a07f205760bc74914"
-     },
-     {
-      "url": "https://www.skysports.com/f1/news/12433/11762786/sebastian-vettel-takes-blame-for-max-verstappen-british-gp-shunt",
-      "offset": 626,
-      "length": 482,
-      "sha256": "38caa0e8136daf1501ed058d33ee31963e983ee2eb28cccd43330779dd9249eb"
-     },
-     {
-      "url": "https://www.formula1.com/en/latest/article/verstappen-doesnt-know-how-he-got-car-to-finish-as-vettel-admits-blame-for.7sdX7chtOvorqVA3TgXrJ2",
-      "offset": 247,
-      "length": 490,
-      "sha256": "63a767e9dc00c915bc81ec4ac114ae8959f2010038deb105c7508d609a90ff22"
      }
     ],
-    "checker": "corners-sensitive-4",
+    "checker": "corners-sensitive-5",
     "checked_on": "2026-12-28"
    }
   },
@@ -4010,7 +3925,7 @@
    "sensitive": {
     "status": "AI_VERIFIED",
     "basis": "not_sensitive",
-    "why": "sporting pass; adds that the places were taken back",
+    "why": "sporting overtakes, nothing sensitive",
     "evidence": [
      {
       "url": "https://www.mercedesamgf1.com/news/explained-how-the-silverstone-corners-got-their-names",
@@ -4019,19 +3934,67 @@
       "sha256": "270c80e5ba224caeb38abd0fe963bec9d284aa0f1685430cb7f571f7fd0ee878"
      },
      {
-      "url": "https://www.silverstone.co.uk/news/lap-through-ages-silverstone-celebrates-75-years-memorable-moments",
-      "offset": 12320,
-      "length": 251,
-      "sha256": "40d9c2e3b0e288736be9de539638117251ab5bf34463a6d201be1f86672b1998"
-     },
-     {
       "url": "https://www.racefans.net/?p=482462",
       "offset": 6714,
       "length": 515,
       "sha256": "e9a051ed70184434235fe9cac1fc15eca171370fc1734f6c57f8fcaac3b5aff3"
      }
     ],
-    "checker": "corners-sensitive-4",
+    "checker": "corners-sensitive-5",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "1dce5ec74c3de349": {
+   "en": "In the 1956 race the throttle of Tony Brooks's BRM stuck at Abbey; the car overturned and threw him out, and Motor Sport records that he escaped with a broken jaw and a chipped ankle.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 5560,
+     "length": 95,
+     "sha256": "0c2b1631ecf9c83780142c5f72ea3544b7f027ed1735114e505f8f3ff794b591"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+     "offset": 5656,
+     "length": 132,
+     "sha256": "5e296fcec8b9f8edf2e9115190fd8e1587c314695446a2ac841e7b510de67b36"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/march-1973/52/tony-brooks-looks-back",
+     "offset": 7394,
+     "length": 546,
+     "sha256": "6a949e819fd408aab8417415baa20d70593b1f20113664085479b4bcb268b33e"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "corners-sensitive-5",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence, is the only publisher for the injuries; 3 carries Brooks's own account of the Abbey crash",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+      "offset": 5560,
+      "length": 95,
+      "sha256": "0c2b1631ecf9c83780142c5f72ea3544b7f027ed1735114e505f8f3ff794b591"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/1956-british-grand-prix-britain-makes-its-move",
+      "offset": 5656,
+      "length": 132,
+      "sha256": "5e296fcec8b9f8edf2e9115190fd8e1587c314695446a2ac841e7b510de67b36"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/march-1973/52/tony-brooks-looks-back",
+      "offset": 7394,
+      "length": 546,
+      "sha256": "6a949e819fd408aab8417415baa20d70593b1f20113664085479b4bcb268b33e"
+     }
+    ],
+    "checker": "corners-sensitive-3",
     "checked_on": "2026-12-28"
    }
   }
