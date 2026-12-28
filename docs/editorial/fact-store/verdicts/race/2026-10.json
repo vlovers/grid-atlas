@@ -53,8 +53,8 @@
    "checker": "race-checker-69",
    "checked_on": "2026-12-28"
   },
-  "e48e8937e9ee67f3": {
-   "en": "His team-mate George Russell was out on the opening lap after contact with Lewis Hamilton, who was penalised five seconds for it.",
+  "a841cf104bfd0078": {
+   "en": "His team-mate George Russell was out on the opening lap after contact with Lewis Hamilton, to whom the stewards gave five seconds for causing it.",
    "verdict": "supported",
    "evidence": [
     {
@@ -74,10 +74,55 @@
      "offset": 19954,
      "length": 277,
      "sha256": "8ea837752205a929c8977d6edad7a7e8db7b527201a463c3ca4955ae01949819"
+    },
+    {
+     "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+     "offset": 132,
+     "length": 141,
+     "sha256": "17e99f1c649ff0f88b09af3d728244346602927569ab2ab2afd344e77301f10d"
+    },
+    {
+     "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+     "offset": 1284,
+     "length": 117,
+     "sha256": "66f126d2a1340af9a97c46fa9ff915f085d18e1fe61febd3b5457d0faa6ab4a9"
+    },
+    {
+     "url": "https://www.timeslive.co.za/motoring/2026-07-20-russell-numb-to-the-disappointment-after-belgian-grand-prix-blow/",
+     "offset": 1402,
+     "length": 132,
+     "sha256": "ef0d2ad40e41af8ce07d0d0bca2a414b9ff0f9fd1af28014e81bdf5a1536440c"
     }
    ],
    "note": "human_review",
-   "checker": "race-checker-69",
+   "checker": "race-confirm-27",
+   "checked_on": "2026-12-28"
+  },
+  "ab8adccd8098aa22": {
+   "en": "Russell himself called it a racing incident.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+     "offset": 274,
+     "length": 139,
+     "sha256": "d251fc9f260fb8c3a5e3a7406ea63a48405b66fc521b5c4df6a4fe6eafb0ffc8"
+    },
+    {
+     "url": "https://www.planetf1.com/news/fia-lewis-hamilton-penalty-george-russell-clash-belgian-gp",
+     "offset": 1216,
+     "length": 67,
+     "sha256": "bf1e3822f28b9fd60ed73a12f9336ab68a84137a23aa3dee6d35cb60f1e1281a"
+    },
+    {
+     "url": "https://www.timeslive.co.za/motoring/2026-07-20-russell-numb-to-the-disappointment-after-belgian-grand-prix-blow/",
+     "offset": 2420,
+     "length": 46,
+     "sha256": "8ae67211a521be9133e670a35453f112f55e41132f77864b036bf90c8b2c6078"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-confirm-27",
    "checked_on": "2026-12-28"
   }
  }
