@@ -1,0 +1,92 @@
+{
+ "race_id": "2023-09",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "c0f308a1a9003cc7": {
+   "en": "The chequered flag in Spielberg did not settle who had finished where.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-austrian-grand-prix/",
+     "offset": 2134,
+     "length": 113,
+     "sha256": "fba8352c13a49a6dc1907bb1ca8ec635fb06d2d7333ea95a8df646364e276841"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "2488539c681ec931": {
+   "en": "After the race the stewards went through the track limits offences, the occasions when drivers ran beyond the white lines, and penalised eight drivers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-austrian-grand-prix/",
+     "offset": 2248,
+     "length": 88,
+     "sha256": "8ec709dbdb42957993b8d2c43f655753c8d3a2ced8279d1da29204e9e686f1a9"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "551049fa38728029": {
+   "en": "Max Verstappen, who started from pole, was not among those waiting: he won, stopping four times and setting the fastest lap on the 71st and last.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-austrian-grand-prix/",
+     "offset": 3500,
+     "length": 323,
+     "sha256": "d829acbe4b767259901a67de5195ec26bd1e515e8d1c438716bd73fcf5e94a7e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "d643230585886a43": {
+   "en": "Carlos Sainz lost fourth place, which went to Lando Norris, and Lewis Hamilton slipped as well.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-austrian-grand-prix/",
+     "offset": 2337,
+     "length": 105,
+     "sha256": "86c2c6f5f536a87b195e273d436305e4c48077ccf22d361b1fddb79d3dde0691"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2023-austrian-grand-prix/",
+     "offset": 9333,
+     "length": 106,
+     "sha256": "63c6b95db89326335cdecc0f8f6f2f949371bee80659966fd0769c3de2b12da5"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2023-austrian-grand-prix/",
+     "offset": 9440,
+     "length": 109,
+     "sha256": "44ed9b9156f65b25b28c26c2dfb47e8ac46611537d243ec3eb2bc08cb389233d"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "e78039b36db100d5": {
+   "en": "The biggest bill went to Esteban Ocon: two penalties of five seconds and two of ten, 30 seconds in all, on top of a finish that had already been outside the points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-austrian-grand-prix/",
+     "offset": 9911,
+     "length": 147,
+     "sha256": "90a9b8fefa2e7ca088bfd06b15c9410c2391caaf4eec94447cc44067b75f693b"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  }
+ }
+}
