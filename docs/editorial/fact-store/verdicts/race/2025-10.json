@@ -1,0 +1,131 @@
+{
+ "race_id": "2025-10",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "6e38256e0d88c8e5": {
+   "en": "George Russell had pole in Montreal and won, but the result was not safe for nearly six hours after the flag.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-canadian-grand-prix/",
+     "offset": 22383,
+     "length": 183,
+     "sha256": "0b8c80b5d49c9736ff53fafa07f2777f9fb9824b1b3518e9edde5bf6aaf344b6"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28"
+  },
+  "4c2ddf4083a78713": {
+   "en": "Red Bull protested that he had driven erratically behind the safety car, and the stewards finally threw the protest out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-canadian-grand-prix/",
+     "offset": 22383,
+     "length": 183,
+     "sha256": "0b8c80b5d49c9736ff53fafa07f2777f9fb9824b1b3518e9edde5bf6aaf344b6"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28"
+  },
+  "783595ed721c37ab": {
+   "en": "Toto Wolff of Mercedes called the protest petty and embarrassing; Red Bull's Christian Horner said that his team had no regrets.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/13384800/toto-wolff-mercedes-boss-slams-red-bulls-canadian-grand-prix-protest-against-george-russell-as-petty-and-embarrassing",
+     "offset": 822,
+     "length": 183,
+     "sha256": "cf9174f838a2dfb5a89c7e3e8b0d8e7282a5c7455f3d8425a6efeddc9749668e"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/13384800/toto-wolff-mercedes-boss-slams-red-bulls-canadian-grand-prix-protest-against-george-russell-as-petty-and-embarrassing",
+     "offset": 2587,
+     "length": 28,
+     "sha256": "0b82f7420cda01b5c852806a55cac3fbc2b667cb16477b49248616d4110b07aa"
+    },
+    {
+     "url": "https://www.timeslive.co.za/motoring/motorsport/2025-06-17-wolff-dismisses-red-bull-protest-as-petty-and-embarrassing/",
+     "offset": 542,
+     "length": 147,
+     "sha256": "7f2ebd500897357299a15d0149aa0c68288fdfbb0731e649c63a7ac7325876ce"
+    },
+    {
+     "url": "https://www.timeslive.co.za/motoring/motorsport/2025-06-17-wolff-dismisses-red-bull-protest-as-petty-and-embarrassing/",
+     "offset": 2564,
+     "length": 152,
+     "sha256": "19b33247404bb043a0f19082be0742df8e9f123328e2bf8630dc9d5e438ae331"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28"
+  },
+  "51cd8ec1caec28cb": {
+   "en": "The safety car owed its appearance to McLaren.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-canadian-grand-prix/",
+     "offset": 21783,
+     "length": 57,
+     "sha256": "1485e7f0e4c95e22eb352e50acfcaefd50476fc5edb3ecb0776c1e95248e9eb0"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2025-canadian-grand-prix/",
+     "offset": 22016,
+     "length": 121,
+     "sha256": "19221efbb519494c1997565872cfd6c0ff5681267864cec2019434ded5343b6b"
+    }
+   ],
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28"
+  },
+  "7364fdcc227c5bcc": {
+   "en": "Four laps from the end Lando Norris, fighting Oscar Piastri for fourth, drove into the back of his team-mate's car and put himself out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.espn.com/f1/story/_/id/47150332",
+     "offset": 12365,
+     "length": 273,
+     "sha256": "899b3b9ac36ab36240de6a984070c1b4940ce7c5b21c66b7503d3b45d09ea56f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2025-canadian-grand-prix/",
+     "offset": 21783,
+     "length": 57,
+     "sha256": "1485e7f0e4c95e22eb352e50acfcaefd50476fc5edb3ecb0776c1e95248e9eb0"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2025-canadian-grand-prix/",
+     "offset": 22016,
+     "length": 121,
+     "sha256": "19221efbb519494c1997565872cfd6c0ff5681267864cec2019434ded5343b6b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28"
+  },
+  "11382cdb79839532": {
+   "en": "\"It was all my mistake,\" Norris said.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.espn.com/f1/story/_/id/47150332",
+     "offset": 12899,
+     "length": 143,
+     "sha256": "7b4c6137ef96b14f7ecbc7d8c6ba07b271bc2290a73b892cf6aa9d29da0155e9"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28"
+  }
+ }
+}
