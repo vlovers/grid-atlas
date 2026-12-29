@@ -32,9 +32,10 @@ export function seasonPhotos(open: readonly MediaAsset[], year: number, champion
   return { cover: title[0] ?? large[0] ?? all.find(wide) ?? all[0], all };
 }
 
-/** A story shows its own people in its own years. Without a photograph that may open it, the outline of the circuit stays. */
-export function storyPhotos(open: readonly MediaAsset[], story: { people: readonly string[]; races: readonly string[]; years: readonly number[] }, look: Look = presentationOf): MediaAsset[] {
-  if (!story.years.length) return [];
+/** A story shows its own people in its own years. Without a photograph that may open it, the outline of the circuit stays.
+ *  The text of a story about one race may add its people at other Grands Prix of that year, up to two pictures, only while the race itself has fewer; the page names the event under them. */
+export function storyPhotos(open: readonly MediaAsset[], story: { people: readonly string[]; races: readonly string[]; years: readonly number[] }, look: Look = presentationOf): { cover?: MediaAsset; text: MediaAsset[] } {
+  if (!story.years.length) return { text: [] };
   // a story of one Grand Prix opens only with that Grand Prix; a story of a season or of years may open with its hero
   const event = story.races.length === 1 && new Set(story.years).size === 1;
   const from = Math.min(...story.years), to = Math.max(...story.years), here = (a: MediaAsset) => story.people.filter(id => look(a.id).people.includes(id) || (a.subject.type === 'driver' && a.subject.id === id));
@@ -46,5 +47,8 @@ export function storyPhotos(open: readonly MediaAsset[], story: { people: readon
   const moment = (a: MediaAsset) => look(a.id).races.length ? `${look(a.id).races[0]}:${here(a).sort()}` : a.id;
   const list = open.filter(a => yearOf(a) !== null && yearOf(a)! >= from && yearOf(a)! <= to && contemporary(a, look) && (here(a).length > 0 || (own(a) && a.subject.type !== 'driver'))).sort((a, b) => rank(a) - rank(b)); // equal photographs keep the order of the registry, which is an editorial choice
   const single = list.filter((a, i) => list.findIndex(b => moment(b) === moment(a)) === i), first = single.find(a => !stranger(a) && (own(a) || (!event && here(a).includes(story.people[0]))));
-  return first ? [first, ...single.filter(a => a !== first)].slice(0, 5) : [];
+  const others = single.filter(a => a !== first);
+  if (!event) return { cover: first, text: first ? others.slice(0, 4) : [] };
+  const there = others.filter(own).slice(0, 4), context = others.filter(a => !own(a) && here(a).length > 0 && look(a.id).picture === 'period_race');
+  return { cover: first, text: [...there, ...context.slice(0, Math.max(0, 2 - there.length))] };
 }

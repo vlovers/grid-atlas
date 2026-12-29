@@ -13,7 +13,7 @@ import styles from './atlas/catalogue.module.css';
 import { circuitName, countryList, countryName, decimal, number, personName, plural } from '@/content/names';
 import { getPathname } from '@/i18n/navigation';
 import { getData, type CatalogueEntity } from '@/lib/api';
-import { catalogueParams, pageHref, PAGE_SIZE, MAX_OFFSET, type CatalogueFilters, type CatalogueParams } from '@/lib/catalogue';
+import { catalogueParams, pageHref, MAX_OFFSET, PAGE_SIZE, PICTURE_PAGE_SIZE, type CatalogueFilters, type CatalogueParams } from '@/lib/catalogue';
 
 type Props = { path: '/drivers' | '/constructors' | '/circuits'; title: string; description: string; searchParams: Promise<CatalogueParams> };
 const DECADES = [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
@@ -22,12 +22,12 @@ const DECADES = [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
 export default async function Catalogue({ path, title, description, searchParams }: Props) {
   const t = await getTranslations('UI'), locale = await getLocale() as 'uk' | 'en', uk = locale === 'uk', copy = atlasCopy[locale], a = archiveCopy[locale];
   const kind = path.slice(1) as 'drivers' | 'constructors' | 'circuits', people = kind !== 'circuits', home = getPathname({ locale, href: path });
-  const { page, offset, q, filters, view } = catalogueParams(await searchParams), { decade, achievement, place, sort } = filters, order = !people && (sort === 'wins' || sort === 'titles') ? undefined : sort;
-  const query = new URLSearchParams({ limit: String(PAGE_SIZE), offset: String(offset), q, ...(decade ? { from: decade, to: String(Number(decade) + 9) } : {}), ...(people && achievement ? { achievement } : {}), ...(place ? { place } : {}), ...(order ? { sort: order } : {}) });
+  const { page, offset, size, q, filters, view } = catalogueParams(await searchParams, people), { decade, achievement, place, sort } = filters, order = !people && (sort === 'wins' || sort === 'titles') ? undefined : sort;
+  const query = new URLSearchParams({ limit: String(size), offset: String(offset), q, ...(decade ? { from: decade, to: String(Number(decade) + 9) } : {}), ...(people && achievement ? { achievement } : {}), ...(place ? { place } : {}), ...(order ? { sort: order } : {}) });
   const records = await getData<CatalogueEntity>(`/api${path}?${query}`);
   query.set('limit', '1');
-  query.set('offset', String(offset + PAGE_SIZE));
-  const next = records.length === PAGE_SIZE && offset + PAGE_SIZE <= MAX_OFFSET && (await getData<CatalogueEntity>(`/api${path}?${query}`)).length > 0;
+  query.set('offset', String(offset + size));
+  const next = records.length === size && offset + size <= MAX_OFFSET && (await getData<CatalogueEntity>(`/api${path}?${query}`)).length > 0;
   const to = (change: CatalogueFilters) => getPathname({ locale, href: pageHref(path, 1, q, { ...filters, ...change }, view) }), filtered = Object.keys(filters).length > 0;
   const chip = (label: string, change: CatalogueFilters, on: boolean) => <a key={label} href={to(change)} aria-current={on ? 'true' : undefined}>{label}</a>;
   const name = (r: CatalogueEntity) => kind === 'drivers' ? personName(r, locale) : kind === 'circuits' ? circuitName(r, locale) : r.common_name ?? r.name;
@@ -46,7 +46,7 @@ export default async function Catalogue({ path, title, description, searchParams
       <form method="get" action={home} className={styles.place}><label htmlFor="catalogue-place">{uk ? 'Країна' : 'Country'}</label><select id="catalogue-place" name="place" defaultValue={place ?? ''}><option value="">{uk ? 'Усі країни' : 'All countries'}</option>{countryList.map(c => [c, countryName(c, locale)!]).sort((x, y) => x[1].localeCompare(y[1], locale)).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select>
         {Object.entries({ q, decade, achievement, sort, view }).map(([key, value]) => value && <input key={key} type="hidden" name={key} value={value} />)}<button type="submit">{uk ? 'Застосувати' : 'Apply'}</button></form>
     </div>
-    {people && <nav className={`${kit.chips} ${styles.views}`} aria-label={uk ? 'Вигляд каталогу' : 'Catalogue view'}>{([[uk ? 'Фотографії' : 'Pictures', undefined], [uk ? 'Список' : 'List', 'list']] as const).map(([label, value]) => <a key={label} href={getPathname({ locale, href: pageHref(path, page, q, filters, value) })} aria-current={view === value ? 'true' : undefined}>{label}</a>)}</nav>}
+    {people && <nav className={`${kit.chips} ${styles.views}`} aria-label={uk ? 'Вигляд каталогу' : 'Catalogue view'}>{([[uk ? 'Фотографії' : 'Pictures', undefined], [uk ? 'Список' : 'List', 'list']] as const).map(([label, value]) => <a key={label} href={getPathname({ locale, href: pageHref(path, Math.floor(offset / (value ? PAGE_SIZE : PICTURE_PAGE_SIZE)) + 1, q, filters, value) })} aria-current={view === value ? 'true' : undefined}>{label}</a>)}</nav>}
     <p role="status" className={styles.status}>{t('catalogueStatus', { page, count: records.length })}{q && `. ${t('queryStatus', { query: q })}`}{records.length > 0 && <>. {copy.range}: {number(offset + 1, locale)}–{number(offset + records.length, locale)}. {next ? copy.more : copy.final}</>}{filtered && <> <a className={kit.link} href={getPathname({ locale, href: pageHref(path, 1, q, {}, view) })}>{uk ? 'Скинути фільтри' : 'Clear filters'}</a></>}</p>
     {records.length ? <ShowAll total={records.length} limit={100} phone={pictures ? 24 : 100} more={uk ? `Показати всіх на сторінці: ${records.length}` : `Show everyone on this page: ${records.length}`} less={uk ? 'Згорнути' : 'Show fewer'}><div data-items className={`driver-grid ${styles.index}`} data-kind={kind} data-view={people ? view ?? 'pictures' : undefined}>{records.map(r => <a href={getPathname({ locale, href: `${path}/${r.id}` })} key={r.id}>{kind === 'circuits' && <Outline layout={r.last_layout?.id} width={16} />}{pictures && <CatalogueFace asset={pictures.get(r.id)} name={name(r)} kind={kind as 'drivers' | 'constructors'} />}<h2>{name(r)}</h2><p>{[countryName(kind === 'drivers' ? r.nationality : r.country, locale), period(r)].filter(Boolean).join(', ')}</p>{(r.races ?? 0) > 0 && <p>{facts(r)}</p>}</a>)}</div></ShowAll>
       : <p className={styles.empty}>{q || filtered ? t('noMatches') : t('noRecords')}</p>}

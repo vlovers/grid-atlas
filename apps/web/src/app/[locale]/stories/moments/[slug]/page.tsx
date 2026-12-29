@@ -49,7 +49,7 @@ export default async function EditorialMoment({ params }: Props) {
   const visual = editorialVisualDirections[slug];
   const photo = approvedEditorialPhoto(slug);
   const [protagonists, races, art] = await Promise.all([resolveEditorialPeople(slug), resolveEditorialRaces(slug), storyArt(slug)]);
-  const [cover, ...photos] = art.photos, every = Math.max(1, Math.floor((chapters?.length ?? 1) / (photos.length + 1)));
+  const cover = art.photo, photos = art.text, every = Math.max(1, Math.floor((chapters?.length ?? 1) / (photos.length + 1)));
   const people = <><h3 id="story-people">{uk ? 'Дійові особи' : 'The people'}</h3><ul>{protagonists.map(person => <li key={person.externalId}>{person.id ? <Link href={`/drivers/${person.id}`}>{uk ? person.uk : person.en}</Link> : <span>{uk ? person.uk : person.en}</span>}</li>)}</ul></>;
   return <article className={kit.page}>
     <nav className={styles.langs} aria-label={uk ? 'Навігація' : 'Navigation'}><a href={`/${locale}/stories`}>{uk ? 'Усі історії' : 'All stories'}</a><a href={`/${siblingLocale}/stories/moments/${slug}`} hrefLang={siblingLocale} lang={siblingLocale}>{uk ? 'Read in English' : 'Читати українською'}</a></nav>

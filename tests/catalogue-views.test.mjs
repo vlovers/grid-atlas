@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { catalogueParams, pageHref } from '../apps/web/src/lib/catalogue.ts';
+import { catalogueParams, PAGE_SIZE, pageHref, PICTURE_PAGE_SIZE } from '../apps/web/src/lib/catalogue.ts';
 
 test('the view of a catalogue lives in its address and keeps search, filters, order and page', () => {
   const asked = catalogueParams({ q: 'senna', decade: '1980', achievement: 'champion', place: 'Brazil', sort: 'wins', view: 'list', page: '2' });
@@ -10,6 +10,13 @@ test('the view of a catalogue lives in its address and keeps search, filters, or
   assert.equal(pageHref('/drivers', asked.page, asked.q, asked.filters, asked.view), '/drivers?q=senna&decade=1980&achievement=champion&place=Brazil&sort=wins&view=list&page=2');
   assert.equal(catalogueParams({ view: 'anything' }).view, undefined);
   assert.equal(pageHref('/drivers', 1), '/drivers', 'the usual view has the usual address');
+});
+
+test('a page of pictures holds whole rows, a page of text holds a hundred', () => {
+  for (const columns of [8, 6, 3, 2]) assert.equal(PICTURE_PAGE_SIZE % columns, 0);
+  assert.deepEqual([catalogueParams({ page: '3' }, true)].map(p => [p.size, p.offset]), [[48, 96]]);
+  assert.deepEqual([catalogueParams({ page: '3', view: 'list' }, true)].map(p => [p.size, p.offset]), [[PAGE_SIZE, 200]]);
+  assert.equal(catalogueParams({ page: '3' }).offset, 200, 'circuits and other lists are unchanged');
 });
 
 test('photographs of a catalogue are credited, a missing one is neutral, and circuits keep their outlines', () => {

@@ -31,10 +31,10 @@ for (const locale of ['uk', 'en'] as const) {
   });
 
   test(`${locale}: driver index exposes page counts without inventing a total and supports empty/reset states`, async ({ page }) => {
-    await page.goto(`/${locale}/drivers?q=Synthetic&page=2`);
+    await page.goto(`/${locale}/drivers?q=Synthetic&page=3`);
     const catalogue = page.getByTestId('driver-catalogue');
-    await expect(catalogue).toContainText(ui.catalogueStatus.replace('{page}', '2').replace('{count}', '5'));
-    await expect(catalogue).toContainText('101–105');
+    await expect(catalogue).toContainText(ui.catalogueStatus.replace('{page}', '3').replace('{count}', '9'));
+    await expect(catalogue).toContainText('97–105');
     await expect(catalogue).toContainText(copy.final);
     await expect((await mainNavigation(page, ui.mainNavigation)).getByRole('link', { name: ui.driversTitle, exact: true })).toHaveAttribute('aria-current', 'page');
     await page.keyboard.press('Escape');
@@ -44,7 +44,7 @@ for (const locale of ['uk', 'en'] as const) {
     await expect(catalogue.getByText(ui.noMatches, { exact: true })).toBeVisible();
     await page.getByRole('link', { name: ui.resetSearch }).click();
     await expect(page).toHaveURL(new RegExp(`/${locale}/drivers$`));
-    await expect(catalogue.locator('.driver-grid > a')).toHaveCount(100);
+    await expect(catalogue.locator('.driver-grid > a')).toHaveCount(48);
   });
 
   test(`${locale}: career map opens actual seasonal evidence with keyboard and the dossier works without media`, async ({ page }) => {
