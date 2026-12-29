@@ -401,6 +401,9 @@ def pick(line, record, archive, writer, people):
         subject = {"type": "circuit", "id": x["circuit"]}
     elif subject["type"] == "driver" and subject["id"] not in x["drivers"] or subject["type"] == "constructor" and subject["id"] not in x["teams"] or subject["type"] == "race" and subject["id"] != x["race"]:
         subject = {"type": "driver", "id": x["drivers"][0]} if x["drivers"] else {"type": "constructor", "id": x["teams"][0]} if x["teams"] else {"type": "race", "id": x["race"]}
+    if view == "p" and x["drivers"] and subject["type"] == "race":
+        # the site shows a race by its own photographs; a face belongs to the page of its driver
+        subject = {"type": "driver", "id": x["drivers"][0]}
     fit = "tall" if "v" in flags else "wide" if flags & {"w", "*"} else None
     if fit and not fits("hero", record["width"], record["height"]):
         fit = None

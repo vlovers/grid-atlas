@@ -11,6 +11,7 @@ from pathlib import Path
 
 from common import ROOT
 from describe import Archive, picture_type
+from finalize import record_hash
 
 SHOW = re.compile(r"музе|вистав|експон|museum|display|exhibit|show car|motor show", re.I)
 
@@ -33,6 +34,20 @@ def kind_of(asset, entry, archive):
     return "modern_run" if kind == "after_career" and links.get("constructors") and view == "c" else kind
 
 
+def portraits_to_drivers(assets, entries, identities, archive):
+    """The pages of the site look for photographs by the subject only: a face filed under a race never reaches its driver."""
+    links, have, moved = {e["id"]: e["links"].get("drivers", []) for e in entries}, {(s["type"], s["id"]) for s in identities["subjects"]}, 0
+    for asset in assets:
+        if asset["kind"] == "portrait" and asset["subject"]["type"] == "race" and len(links[asset["id"]]) == 1:
+            driver = links[asset["id"]][0]
+            asset["subject"], moved = {"type": "driver", "id": driver}, moved + 1
+            if ("driver", driver) not in have:
+                have.add(("driver", driver))
+                row = archive.drivers[driver]
+                identities["subjects"].append({"type": "driver", "id": driver, "name": row["fullName"], "record_sha256": record_hash(row)})
+    return moved
+
+
 def main():
     archive, review, parts = Archive(sys.argv[1], None), json.load(open(sys.argv[2])), [Path(p) for p in sys.argv[3:]]
     names = json.load(open(ROOT / "docs/media/media-factory/library-sources/uk-names.json"))
@@ -40,7 +55,11 @@ def main():
     counted, missing = collections.Counter(), set(review["changes"])
     for part in parts:
         path = part / "evidence.json"
-        data, assets = json.loads(path.read_text()), {a["id"]: a for a in json.loads((part / "candidates.json").read_text())["assets"]}
+        records, known = json.loads((part / "candidates.json").read_text()), json.loads((part / "identities.json").read_text())
+        data, assets = json.loads(path.read_text()), {a["id"]: a for a in records["assets"]}
+        if portraits_to_drivers(records["assets"], data["entries"], known, archive):
+            for name, value in (("candidates", records), ("identities", known)):
+                (part / f"{name}.json").write_text(json.dumps(value, ensure_ascii=False, indent=1) + "\n")
         for entry in data["entries"]:
             entry.setdefault("picture", None)
             if not entry["picture"]:

@@ -32,7 +32,7 @@
 
   /** Why this picture cannot be approved alone yet; empty when it can. */
   const missing = (x, d) => [!d.evidence_reviewed && 'позначте, що докази прав переглянуто', x.checks.some(c => !d.resolved.includes(c)) && 'закрийте кожну окрему перевірку',
-    !d.note.trim() && 'напишіть причину'].filter(Boolean);
+    !d.note.trim() && 'напишіть причину', x.gaps.length && `доповніть запис: ${x.gaps.join('; ')}`].filter(Boolean);
   function card(x) {
     const d = state.d[x.id] || {}, seen = el('input', { type: 'checkbox', className: 'seen', checked: !!d.evidence_reviewed });
     const checks = x.checks.map(c => el('input', { type: 'checkbox', className: 'check', value: c, checked: (d.resolved || []).includes(c) }));
@@ -116,7 +116,7 @@
   const opened = new Set(), ready = () => batch.filter(x => $(`b-${x.id}`)?.checked);
   const count = () => { $('b-count').textContent = `Позначено ${ready().length} з ${batch.length}`; $('b-go').disabled = !ready().length; };
   function openBatch(list) {
-    const open = list.filter(x => !verdict(x)), free = open.filter(x => !x.checks.length);
+    const open = list.filter(x => !verdict(x)), free = open.filter(x => !x.checks.length && !x.gaps.length);
     batch = free.slice(0, LIMIT); opened.clear();
     $('b-info').textContent = `${batch.length} фото в пакеті. ${open.length - free.length} залишено на окремій перевірці (спірні права, непідтверджена особа або тютюновий брендинг).${free.length > LIMIT ? ` Ще ${free.length - LIMIT} увійдуть до наступного пакета.` : ''}`;
     $('b-rows').replaceChildren(...batch.map(x => {

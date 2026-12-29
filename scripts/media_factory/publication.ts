@@ -1,5 +1,5 @@
 /** From a candidate to the exact record a human approves, and from the human's decisions to the public registry. */
-import { mediaFingerprint, type MediaAsset } from '../../apps/web/src/components/media/registry.ts';
+import { mediaFingerprint, publicationProblems, type MediaAsset } from '../../apps/web/src/components/media/registry.ts';
 
 export type WebCopy = { sha256: string; width: number; height: number; bytes: number };
 export type Decisions = { reviewer: string; reviewed_on: string;
@@ -22,6 +22,11 @@ export function publicationPayload(candidate: MediaAsset, web: WebCopy): MediaAs
     rights_note: candidate.rights_note?.replace(' Collected automatically; a human has not confirmed the rights yet.', '') ?? null };
 }
 
+/** What the source does not state and the site must show: such a picture cannot be approved until the record is completed. */
+export function missingFacts(candidate: MediaAsset, web: WebCopy): string[] {
+  return publicationProblems(publicationPayload(candidate, web), '9999-12-31').filter(p => !p.startsWith('review'));
+}
+
 /** Only approvals of a named person, with a reason, after the proof was read, and for exactly the record shown, pass. */
 export function approvedAssets(candidates: readonly MediaAsset[], web: Record<string, WebCopy>, input: Decisions,
   checks: Record<string, readonly string[]>): MediaAsset[] {
@@ -37,6 +42,8 @@ export function approvedAssets(candidates: readonly MediaAsset[], web: Record<st
     if (checks[id].length && decision.batch) throw new Error(`${id}: needs a separate check and cannot be approved in a group`);
     const open = checks[id].filter(c => !decision.resolved?.includes(c));
     if (open.length) throw new Error(`${id}: open checks: ${open.join(', ')}`);
+    const missing = missingFacts(candidate, web[id]);
+    if (missing.length) throw new Error(`${id}: the record is not complete: ${missing.join('; ')}`);
     const payload = publicationPayload(candidate, web[id]), fingerprint = mediaFingerprint(payload);
     if (decision.fingerprint !== fingerprint) throw new Error(`${id}: the record changed after it was reviewed`);
     return [{ ...payload, status: 'verified' as const,
