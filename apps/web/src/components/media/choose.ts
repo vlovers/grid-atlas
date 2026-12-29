@@ -27,7 +27,9 @@ export function takePhoto(list: readonly MediaAsset[], used: Set<string>, tests:
 export function seasonPhotos(open: readonly MediaAsset[], year: number, champion: string | null, look: Look = presentationOf): { cover?: MediaAsset; all: MediaAsset[] } {
   const all = open.filter(a => yearOf(a) === year && contemporary(a, look) && (a.subject.type === 'race' || look(a.id).races.length > 0));
   const large = all.filter(a => wide(a) && (a.image.width ?? 0) >= 900);
-  return { cover: large.find(a => champion !== null && look(a.id).people.includes(champion)) ?? large[0] ?? all.find(wide) ?? all[0], all };
+  // the champion alone rather than somewhere in a group
+  const title = champion === null ? [] : large.filter(a => look(a.id).people.includes(champion)).sort((a, b) => look(a.id).people.length - look(b.id).people.length);
+  return { cover: title[0] ?? large[0] ?? all.find(wide) ?? all[0], all };
 }
 
 /** A story shows its own people in its own years. It opens only with its race or its first-named person; otherwise the outline of the circuit stays. */

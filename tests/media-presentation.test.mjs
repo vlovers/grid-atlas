@@ -83,11 +83,11 @@ test('a page takes a photograph once, and only from its own year', () => {
 });
 
 test('a season opens with its champion and never with another year', () => {
-  const rows = [asset('start', 'race', '1', 1975), asset('champion', 'race', '2', 1975), asset('next', 'race', '3', 1976), asset('portrait', 'driver', 'champ', 1975)];
-  const see = look({ champion: { people: ['champ'], races: ['2'] } });
+  const rows = [asset('start', 'race', '1', 1975), asset('group', 'race', '2', 1975), asset('champion', 'race', '2', 1975), asset('next', 'race', '3', 1976), asset('portrait', 'driver', 'champ', 1975)];
+  const see = look({ group: { people: ['one', 'two', 'champ'], races: ['2'] }, champion: { people: ['champ'], races: ['2'] } });
   assert.equal(seasonPhotos(rows, 1975, 'champ', see).cover?.id, 'champion');
   assert.equal(seasonPhotos(rows, 1975, null, see).cover?.id, 'start');
-  assert.deepEqual(ids(seasonPhotos(rows, 1975, null, see).all), ['start', 'champion']);
+  assert.deepEqual(ids(seasonPhotos(rows, 1975, null, see).all), ['start', 'group', 'champion']);
   assert.equal(seasonPhotos(rows, 1950, null, see).cover, undefined);
 });
 
