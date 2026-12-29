@@ -51,6 +51,8 @@ if (process.argv[1] === import.meta.filename) {
   save('registry.json', registry); save('identities.json', { subjects });
   save('library.json', { schema_version: 1, status: 'candidates only, not approved for publication', library_commit: git('rev-parse', 'HEAD'), library_has_uncommitted_changes: Boolean(git('status', '--porcelain', '--', 'docs/media/media-factory')),
     site_commit: git('-C', siteRoot, 'rev-parse', 'HEAD'), f1db: releases.map(r => r.release), frames: FRAMES, records });
+  // the format of the site has no field for the point that a crop must keep
+  writeFileSync(path.join(out, 'focus.json'), `{\n${[...entries].sort((a, b) => a.id < b.id ? -1 : 1).map(v => `"${v.id}": ${JSON.stringify(v.focus)}`).join(',\n')}\n}\n`);
   copyFileSync(path.join(import.meta.dirname, '../../docs/media/media-factory/ui/README.md'), path.join(out, 'README.md'));
   console.log(records.length, 'records,', records.filter(r => r.priority).length, 'priority,', records.filter(r => r.missing_for_publication.length).length, 'incomplete, links checked in', releases.map(r => r.release).join(' and '));
 }

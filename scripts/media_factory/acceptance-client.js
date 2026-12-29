@@ -13,7 +13,7 @@
   let stale = 0;
   for (const x of items) if (state.d[x.id] && state.d[x.id].fingerprint !== x.print) { delete state.d[x.id]; stale += 1; }
   const verdict = x => state.d[x.id]?.verdict || '', decided = () => items.filter(x => verdict(x));
-  let shown = [], now = 0, place = 0, focus = false, last = null;
+  let shown = [], now = 0, place = 0, focus = true, last = null;
 
   /** The places as they are after the decisions so far: a rejected cover gives its place to the next picture. */
   function placesOf(x) {
@@ -45,8 +45,9 @@
     // small cards of the home page are enlarged up to twice, large covers are reduced to the width of the window
     const zoom = Math.min(width < 300 ? 2 : 1, view.clientWidth / width);
     box.style.zoom = zoom;
-    $('about').replaceChildren(ratio ? cut ? `Рамка ${width} × ${Math.round(width / ratio)}: сайт показує фото від верхнього краю, низ (${Math.round((1 - width / ratio / full) * 100)}% висоти) не видно. ` : `Рамка ${width} × ${Math.round(width / ratio)}: фото видно повністю, решту займає підпис. ` : `Ширина ${width}: сайт показує фото повністю. `, zoom < 1 ? `Масштаб ${Math.round(zoom * 100)}%. ` : zoom > 1 ? `Збільшено в ${zoom.toFixed(1)} раза. ` : '');
-    if (ratio) { const b = el('button', { onclick: () => { focus = !focus; stage(x); } }, 'З точкою фокуса (пропозиція для UI)'); b.setAttribute('aria-pressed', focus); $('about').append(b); }
+    const size = `Рамка ${width} × ${Math.round(width / (ratio || 1))}: `;
+    $('about').replaceChildren(!ratio ? `Ширина ${width}: сайт показує фото повністю. ` : focus ? `${size}кадр навколо точки фокуса, як у локальному preview. ` : cut ? `${size}фото від верхнього краю, низ (${Math.round((1 - width / ratio / full) * 100)}% висоти) не видно. ` : `${size}фото видно повністю, решту займає підпис. `, zoom < 1 ? `Масштаб ${Math.round(zoom * 100)}%. ` : zoom > 1 ? `Збільшено в ${zoom.toFixed(1)} раза. ` : '');
+    if (ratio) { const b = el('button', { onclick: () => { focus = !focus; stage(x); } }, focus ? 'Показати без фокуса, як у гілці V2.1' : 'Показати з фокусом, як у preview'); $('about').append(b); }
   }
 
   const reasons = x => ['Сторінку файлу переглянуто: автор і ліцензія збігаються із записом',
