@@ -5,6 +5,7 @@ The pool is saved after every row; a second start continues where the first one 
 """
 import argparse
 import collections
+import fcntl
 import json
 import re
 import subprocess
@@ -28,6 +29,11 @@ def main():
     args = parser.parse_args()
     path, sheets, until = Path(args.pool), Path(args.sheets), time.time() + 60 * args.minutes
     sheets.mkdir(parents=True, exist_ok=True)
+    guard = open(path.with_suffix(".lock"), "w")
+    try:
+        fcntl.flock(guard, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        raise SystemExit(f"another harvest is writing {path}") from None
     state = json.loads(path.read_text()) if path.exists() else {"done": [], "found": 0, "reasons": {}, "sheets": 0, "shown": 0, "files": []}
     known, prints = {r["title"] for r in state["files"]}, [r["hash"] for r in state["files"] if r.get("hash") and not r.get("out")]
     for name in args.known:
