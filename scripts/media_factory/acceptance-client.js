@@ -10,8 +10,10 @@
   // the store is shared with the page of the whole library; decisions about other pictures stay as they are
   const state = load(KEY), here = { device: 'wide', lang: 'uk', later: {}, saved: 0, ...load(HERE) };
   state.d = state.d || {};
+  // a changed record needs a new decision; the earlier reason is kept as a hint, the proof has to be read again
+  const again = (id, d) => { here.later[id] = { note: d.note || '', evidence_reviewed: false, changed: true }; };
   let stale = 0;
-  for (const x of items) if (state.d[x.id] && state.d[x.id].fingerprint !== x.print) { delete state.d[x.id]; stale += 1; }
+  for (const x of items) if (state.d[x.id] && state.d[x.id].fingerprint !== x.print) { again(x.id, state.d[x.id]); delete state.d[x.id]; stale += 1; }
   const verdict = x => state.d[x.id]?.verdict || '', decided = () => items.filter(x => verdict(x));
   let shown = [], now = 0, place = 0, focus = true, last = null;
 
@@ -60,7 +62,7 @@
     seen.onchange = undo; note.onchange = undo;
     note.onkeydown = event => { if (event.key === 'Enter') { event.preventDefault(); decide('approve'); } };
     $('card').dataset.v = verdict(x); $('card').dataset.id = x.id;
-    $('card').replaceChildren(el('p', {}, `${now + 1} з ${shown.length} · ${L.groups[x.group]}${here.later[x.id]?.later ? ' · відкладено' : ''}`), el('h2', {}, L.names[x.entity]), el('p', {}, `${x.year || 'рік невідомий'} · ${L.pictures[x.picture]}`), x.unproven && el('p', { className: 'lB' }, `Українське ім'я перевірити: ${x.unproven}`),
+    $('card').replaceChildren(el('p', {}, `${now + 1} з ${shown.length} · ${L.groups[x.group]}${here.later[x.id]?.later ? ' · відкладено' : ''}${here.later[x.id]?.changed ? ' · запис змінився після рішення' : ''}`), el('h2', {}, L.names[x.entity]), el('p', {}, `${x.year || 'рік невідомий'} · ${L.pictures[x.picture]}`), x.unproven && el('p', { className: 'lB' }, `Українське ім'я перевірити: ${x.unproven}`),
       el('h3', {}, 'Місце на сайті'), el('ul', { className: 'where' }, ...placesOf(x).map(p => el('li', {}, p.where)), el('li', {}, 'загальна медіатека')),
       el('h3', {}, 'Джерело, ліцензія, докази'), el('p', {}, el('b', { className: `l${x.level}` }, `${L.levels[x.level]} (${x.tier})`)), el('p', {}, 'Автор: ', x.creator || 'джерело не називає'),
       el('p', {}, 'Ліцензія: ', x.licenceUrl ? link(x.licenceUrl, x.licence) : x.licence || 'не вказано'), el('p', {}, link(x.page, 'Сторінка файлу'), x.origin !== x.page && ' · ', x.origin !== x.page && link(x.origin, 'Першоджерело')), el('p', {}, L.proof[x.tier]), x.limits && el('p', {}, x.limits.startsWith('Share-alike') ? 'Умова: змінена версія лишається під тією самою ліцензією.' : x.limits), x.templates && el('p', {}, `Позначки джерела: ${x.templates}`),
@@ -100,7 +102,7 @@
   }
   function arrange(id) {
     const g = $('group').value, s = $('state').value;
-    shown = items.filter(x => (!g || x.group === g) && (!s || (s === 'open' ? !verdict(x) : s === 'later' ? !verdict(x) && here.later[x.id]?.later : verdict(x) === s)));
+    shown = items.filter(x => (!g || x.group === g) && (!s || (s === 'open' ? !verdict(x) : s === 'later' ? !verdict(x) && here.later[x.id]?.later : s === 'changed' ? !verdict(x) && here.later[x.id]?.changed : verdict(x) === s)));
     now = Math.max(0, shown.findIndex(x => x.id === id)); place = 0; draw();
   }
   for (const id of ['group', 'state']) $(id).onchange = () => arrange(here.id);
@@ -128,11 +130,11 @@
   $('import').onclick = () => $('file').click();
   $('file').onchange = async () => {
     try {
-      const data = JSON.parse(await $('file').files[0].text()), report = { new: 0, own: 0, old: 0 };
-      if (!data.decisions || typeof data.decisions !== 'object') throw new Error('це не файл рішень');
-      for (const [id, d] of Object.entries(data.decisions)) if (byId.has(id)) { if (byId.get(id).print !== d.fingerprint) report.old += 1; else if (verdict(byId.get(id))) report.own += 1; else { state.d[id] = d; report.new += 1; } }
+      const data = JSON.parse(await $('file').files[0].text()), { merged, report, text } = globalThis.mergeDecisions(state.d, data, items, $('reviewer').value);
+      state.d = merged;
+      for (const id of report.stale) again(id, data.decisions[id]);
       if (!$('reviewer').value.trim()) $('reviewer').value = data.reviewer || '';
-      save(); arrange(here.id); say(`Додано рішень: ${report.new}. Тут уже були: ${report.own}. Застарілі, бо запис змінився: ${report.old}.`);
+      save(); arrange(here.id); say(text);
     } catch (error) { say(`Файл не прочитано: ${error.message}`); }
     $('file').value = '';
   };

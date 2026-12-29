@@ -11,7 +11,8 @@ import { linkProblems } from '../scripts/media_factory/identities.mjs';
 import { audit, derive, samePicture, widths } from '../scripts/media_factory/pipeline.mjs';
 import { isPriority, places, siteOrder } from '../scripts/media_factory/placement.mjs';
 import { approvedAssets, publicationPayload } from '../scripts/media_factory/publication.ts';
-import { paths, publish, withdraw } from '../scripts/media_factory/registry-files.mjs';
+import { check } from '../scripts/media_factory/check-decisions.mjs';
+import { addSizes, paths, present, publish, withdraw } from '../scripts/media_factory/registry-files.mjs';
 import { auditPublicMedia } from '../scripts/validate-media-registry.mjs';
 
 const sharp = createRequire(createRequire(path.resolve('apps/web/package.json')).resolve('next'))('sharp');
@@ -92,7 +93,7 @@ async function checkout(t) {
   }
   const approve = (...ids) => approvedAssets(assets, Object.fromEntries([...evidence].map(([id, e]) => [id, e.web])), { reviewer: 'Synthetic Reviewer', reviewed_on: day, decisions: Object.fromEntries(ids.map(id => [id, { verdict: 'approve', note: 'synthetic', evidence_reviewed: true, fingerprint: mediaFingerprint(publicationPayload(assets.find(a => a.id === id), evidence.get(id).web)) }])) }, Object.fromEntries(assets.map(a => [a.id, []])));
   const run = (approved, write = true) => publish({ root, web, approved, evidence, subjects: [{ type: 'driver', id: 'synthetic' }], asOf: day, write });
-  return { root, web, at, approve, run, registry: () => JSON.parse(readFileSync(at.registry, 'utf8')), shown: () => selectMediaCollection(JSON.parse(readFileSync(at.registry, 'utf8')).assets, { type: 'driver', id: 'synthetic' }, day).map(a => a.id) };
+  return { root, web, at, approve, run, evidence, assets, registry: () => JSON.parse(readFileSync(at.registry, 'utf8')), shown: () => selectMediaCollection(JSON.parse(readFileSync(at.registry, 'utf8')).assets, { type: 'driver', id: 'synthetic' }, day).map(a => a.id) };
 }
 
 test('publishing in several sittings keeps the order of the site; without --write nothing changes', async t => {
@@ -123,4 +124,63 @@ test('a withdrawn photograph leaves the site and never comes back under the same
   assert.equal(JSON.parse(readFileSync(c.at.log, 'utf8')).withdrawals[0].reason, 'synthetic');
   auditPublicMedia(c.registry().assets, c.at.files);
   assert.throws(() => c.run(c.approve('face')), /never returns/); assert.throws(() => go(), /already withdrawn/);
+});
+
+test('a new crop, new links and a new order keep every approval', async t => {
+  const c = await checkout(t), shown = () => JSON.parse(readFileSync(c.at.presentation, 'utf8')).records;
+  c.run(c.approve('set', 'face'));
+  assert.deepEqual(shown().face, { focus: [0.5, 0.5], people: ['synthetic'], races: [], picture: 'period_race' });
+  const signed = new Map(c.registry().assets.map(a => [a.id, a]));
+  Object.assign(c.evidence.get('face'), { focus: [0.2, 0.7], roles: ['gallery'] }); c.evidence.get('set').roles = ['portrait'];
+  assert.deepEqual(present({ root: c.root, evidence: c.evidence, write: false }), { changed: ['face'], moved: true });
+  assert.deepEqual(shown().face.focus, [0.5, 0.5]);
+  present({ root: c.root, evidence: c.evidence, write: true });
+  assert.deepEqual(shown().face.focus, [0.2, 0.7]);
+  assert.deepEqual(c.shown(), ['set', 'face'], 'another cover, both still approved');
+  for (const a of c.registry().assets) assert.deepEqual(a, signed.get(a.id), 'the signed record is untouched');
+  // the decision itself also survives, so the same file publishes again
+  c.run(c.approve('set', 'face'));
+  withdraw({ root: c.root, ids: ['face'], by: 'Synthetic Person', reason: 'synthetic', on: day, write: true });
+  assert.deepEqual(Object.keys(shown()), ['set']);
+});
+
+test('a change of the licence, the source, the author or the picture needs a new review', async t => {
+  const c = await checkout(t), web = Object.fromEntries([...c.evidence].map(([id, e]) => [id, e.web])), checks = { face: [] }, face = c.assets.find(a => a.id === 'face');
+  const decisions = { reviewer: 'Synthetic Reviewer', reviewed_on: day, decisions: { face: { verdict: 'approve', note: 'synthetic', evidence_reviewed: true, fingerprint: mediaFingerprint(publicationPayload(face, web.face)) } } };
+  const pass = (change, copy = web.face) => approvedAssets([{ ...face, ...change }], { face: copy }, decisions, checks);
+  assert.equal(pass({}).length, 1);
+  for (const change of [{ license: { ...face.license, identifier: 'CC BY 4.0' } }, { license: { ...face.license, url: 'https://example.org/other' } }, { license: { ...face.license, restrictions: ['new'] } }, { source_url: 'https://example.org/b' }, { file_page_url: 'https://example.org/b' },
+    { creator: 'Another' }, { attribution: 'Another' }, { rights_note: 'Another level of evidence' }, { source_revision: 'r2' }, { subject: { type: 'driver', id: 'other' } }]) assert.throws(() => pass(change), /changed after it was reviewed/, JSON.stringify(change));
+  assert.throws(() => pass({}, { ...web.face, sha256: 'c'.repeat(64) }), /changed after it was reviewed/, 'other bytes');
+  assert.throws(() => approvedAssets([face], { face: web.face }, decisions, { face: ['rights'] }), /open checks/, 'a new doubt about the rights');
+  const stale = check(decisions, [{ ...face, creator: 'Another' }], [c.evidence.get('face')]);
+  assert.deepEqual([stale.approved, stale.refused.length], [0, 1]);
+});
+
+test('a saved file brings back only whole decisions of the same person about unchanged records', () => {
+  const box = {}; new Function('globalThis', readFileSync('scripts/media_factory/decisions-merge.js', 'utf8'))(box);
+  const items = ['a', 'b', 'c', 'held', 'gap'].map(id => ({ id, print: `p-${id}`, checks: id === 'held' ? ['tobacco'] : [], gaps: id === 'gap' ? ['no author'] : [] })), yes = (id, change = {}) => ({ verdict: 'approve', note: 'n', evidence_reviewed: true, resolved: [], batch: null, fingerprint: `p-${id}`, ...change });
+  const file = { reviewer: 'One', decisions: { a: yes('a'), b: yes('b', { verdict: 'reject', note: '' }), c: yes('c', { fingerprint: 'old' }), held: yes('held'), gap: yes('gap'), other: yes('other') } }, own = { a: yes('a', { verdict: 'reject' }) };
+  const { merged, report } = box.mergeDecisions(own, file, items, 'One');
+  assert.deepEqual(report, { added: 1, same: 0, different: 1, stale: ['c'], invalid: ['held', 'gap'], elsewhere: 1 });
+  assert.equal(merged.a.verdict, 'reject'); assert.deepEqual(Object.keys(merged).sort(), ['a', 'b', 'other']); assert.deepEqual(Object.keys(own), ['a']);
+  assert.equal(box.mergeDecisions({}, { ...file, decisions: { held: yes('held', { resolved: ['tobacco'] }) } }, items, '').report.added, 1);
+  assert.equal(box.mergeDecisions({}, { ...file, decisions: { a: yes('a', { note: ' ' }), b: yes('b', { evidence_reviewed: false }), c: null } }, items, '').report.invalid.length, 3);
+  assert.throws(() => box.mergeDecisions({}, file, items, 'Two'), /інша людина/);
+  for (const bad of [null, [], {}, { decisions: [] }]) assert.throws(() => box.mergeDecisions({}, bad, items, ''), /не файл рішень/);
+});
+
+test('sizes belong to the signed file, never exceed it and leave with the photograph', async t => {
+  const c = await checkout(t), out = path.join(c.root, 'made'), e = c.evidence.get('face'), original = path.join(c.root, 'o.jpg'), folder = 'sizes/driver/face', rows = () => JSON.parse(readFileSync(c.at.renditions, 'utf8')).records;
+  await noise(1000, 750, 4).jpeg().toFile(original);
+  const files = await derive(original, path.join(out, folder)), list = (signed = e.web.sha256) => writeFileSync(path.join(out, 'manifest.json'), JSON.stringify({ photographs: [{ id: 'face', folder, signed: { sha256: signed }, files }] }));
+  list(); assert.deepEqual(addSizes({ root: c.root, files: out, write: true }), {}, 'nothing for a photograph that is not approved');
+  c.run(c.approve('set', 'face')); const before = readFileSync(c.at.registry, 'utf8');
+  addSizes({ root: c.root, files: out, write: true });
+  assert.deepEqual(rows().face.files.map(f => f.path), ['/media/w320/driver/face.avif', '/media/w320/driver/face.webp'], 'the signed file is 400 px wide');
+  assert.equal(rows().face.source_sha256, e.web.sha256); assert.equal(readFileSync(c.at.registry, 'utf8'), before);
+  const gone = () => rows().face === undefined && !existsSync(path.join(c.at.files, 'media/w320/driver/face.webp'));
+  list('0'.repeat(64)); addSizes({ root: c.root, files: out, write: true }); assert.ok(gone(), 'sizes of another file are not used');
+  list(); addSizes({ root: c.root, files: out, write: true }); assert.ok(!gone());
+  withdraw({ root: c.root, ids: ['face'], by: 'Synthetic Person', reason: 'synthetic', on: day, write: true }); assert.ok(gone());
 });

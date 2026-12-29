@@ -34,7 +34,8 @@
 | Місця на сайті, порядок обкладинок, зв'язки F1DB | `placement.mjs`, `identities.mjs` | тести є |
 | Пакет для UI | `package.mjs` | 2751 запис |
 | Оригінали, AVIF і WebP, мініатюри | `pipeline.mjs`, `originals.py` | тести є; перевірено на 40 файлах із синтетичними рішеннями |
-| Відкликання | `withdraw.mjs`, `registry-files.mjs` | тести є |
+| Відкликання; кадри, порядок і розміри без нового приймання | `withdraw.mjs`, `present.mjs`, `sizes.mjs`, `registry-files.mjs` | тести є |
+| Перевірка файлу рішень, резервна копія | `check-decisions.mjs`, `decisions-merge.js`, `backup.py` | перевірено експорт, імпорт і відновлення |
 | Масштабування | `inventory.py`, `scale_plan.py`, `harvest.py`, `describe.py`, `external.py`, `coverage.py` | працює, тести є |
 | Витрати токенів і часу | `usage.py` | читає журнал сеансу |
 | Перенесення підтверджених у реєстр | `promote.mjs`, `publication.ts` | тести є; у справжній копії сайту не запускалось |

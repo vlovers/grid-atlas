@@ -146,5 +146,15 @@
     el('a', { href: URL.createObjectURL(blob), download: 'decisions.json' }).click();
     $('message').textContent = `Збережено рішень: ${Object.keys(decisions).length}.`;
   };
+  $('import').onclick = () => $('file').click();
+  $('file').onchange = async () => {
+    try {
+      const data = JSON.parse(await $('file').files[0].text()), { merged, text } = globalThis.mergeDecisions(state.d, data, items, $('reviewer').value);
+      state.d = merged;
+      if (!$('reviewer').value.trim()) $('reviewer').value = data.reviewer || '';
+      save(); arrange(); $('message').textContent = text;
+    } catch (error) { $('message').textContent = `Файл не прочитано: ${error.message}`; }
+    $('file').value = '';
+  };
   save(); arrange();
 })();
