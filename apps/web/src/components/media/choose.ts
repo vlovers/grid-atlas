@@ -40,7 +40,7 @@ export function storyPhotos(open: readonly MediaAsset[], story: { people: readon
   const rank = (a: MediaAsset) => { const cast = here(a); return (own(a) ? 0 : 20) - cast.length * 4 + (cast.length ? story.people.indexOf(cast[0]) * 6 : 12) + ((a.image.width ?? 0) < 900 ? 10 : 0) + Math.max(0, look(a.id).people.length - cast.length); };
   // two frames of the same moment tell the same thing twice
   const moment = (a: MediaAsset) => look(a.id).races.length ? `${look(a.id).races[0]}:${here(a).sort()}` : a.id;
-  const list = open.filter(a => yearOf(a) !== null && yearOf(a)! >= from && yearOf(a)! <= to && contemporary(a, look) && (here(a).length > 0 || own(a))).sort((a, b) => rank(a) - rank(b) || a.id.localeCompare(b.id));
+  const list = open.filter(a => yearOf(a) !== null && yearOf(a)! >= from && yearOf(a)! <= to && contemporary(a, look) && (here(a).length > 0 || own(a))).sort((a, b) => rank(a) - rank(b)); // equal photographs keep the order of the registry, which is an editorial choice
   const single = list.filter((a, i) => list.findIndex(b => moment(b) === moment(a)) === i), first = single.find(a => own(a) || here(a).includes(story.people[0]));
   return first ? [first, ...single.filter(a => a !== first)].slice(0, 5) : [];
 }

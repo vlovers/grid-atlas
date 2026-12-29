@@ -95,7 +95,8 @@ test('a story without a photograph of its race or its hero stays without a cover
   const story = { people: ['hero', 'rival'], races: ['1034'], years: [2020] }, see = look({ testing: { people: ['rival'], races: ['1027'] }, old: { people: ['hero'] }, own: { people: ['hero'], races: ['1034'] }, own2: { people: ['hero'], races: ['1034'] } });
   const rival = asset('testing', 'race', '1027', 2020), old = asset('old', 'driver', 'hero', 2021), own = asset('own', 'driver', 'hero', 2020), again = asset('own2', 'driver', 'hero', 2020);
   assert.deepEqual(storyPhotos([rival, old], story, see), [], 'neither the rival elsewhere nor the hero of another year');
-  assert.deepEqual(ids(storyPhotos([rival, again, own, old], story, see)), ['own', 'testing'], 'its own race first, one frame of a moment');
+  assert.deepEqual(ids(storyPhotos([rival, again, own, old], story, see)), ['own2', 'testing'], 'its own race first, one frame of a moment');
+  assert.deepEqual(ids(storyPhotos([own, again], story, see)), ['own'], 'between equals the order of the registry decides, not the alphabet');
   assert.deepEqual(storyPhotos([own], { ...story, years: [] }, see), []);
 });
 
