@@ -30,8 +30,8 @@ export function photosOf(subject: MediaSubject): MediaAsset[] {
   return (grouped.by.get(`${subject.type}:${subject.id}`) ?? []).filter(a => subjectMediaKinds(subject).includes(a.kind));
 }
 /** `frame` fills a named shape around the focus point; without it the whole photograph is shown. `card` leaves the enlarged view to the page behind it. */
-export function Photo({ asset, label, locale, cover = false, frame, card = false, sizes }: { asset: MediaAsset; label: string; locale: 'uk' | 'en'; cover?: boolean; frame?: keyof typeof FRAMES; card?: boolean; sizes?: string }) {
-  return <div className={cover ? styles.cover : styles.photo} data-card={card || undefined}><LicensedMedia assets={[asset]} assetId={asset.id} subject={asset.subject} label={label} locale={locale} presentation={cover ? 'hero' : 'archive'} ratio={frame ? FRAMES[frame] ?? undefined : undefined} card={card} sizes={sizes ?? (cover ? '(max-width: 700px) 100vw, 55vw' : undefined)} /></div>;
+export function Photo({ asset, label, locale, cover = false, frame, card = false, sizes, described }: { asset: MediaAsset; label: string; locale: 'uk' | 'en'; cover?: boolean; frame?: keyof typeof FRAMES; card?: boolean; sizes?: string; described?: boolean }) {
+  return <div className={cover ? styles.cover : styles.photo} data-card={card || undefined}><LicensedMedia assets={[asset]} assetId={asset.id} subject={asset.subject} label={label} locale={locale} presentation={cover ? 'hero' : 'archive'} ratio={frame ? FRAMES[frame] ?? undefined : undefined} card={card} described={described} sizes={sizes ?? (cover ? '(max-width: 700px) 100vw, 55vw' : undefined)} /></div>;
 }
 
 export function Note({ label, children }: { label: string; children: ReactNode }) {

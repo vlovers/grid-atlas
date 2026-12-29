@@ -60,12 +60,12 @@ export default async function EditorialMoment({ params }: Props) {
         <Go href="#research-chapters">{uk ? 'Читати історію' : 'Read the story'}</Go></div>
       {photo ? <figure className={styles.art} style={{ margin: 0 }}><Image src={photo.src} alt={photo.alt[locale]} width={1200} height={800} sizes="(max-width: 760px) 100vw, 560px" style={{ width: '100%', height: 'auto' }} />
         <figcaption className={kit.caption}>{photo.caption[locale]}. {uk ? 'Фото' : 'Photo'}: {photo.creator}, <a href={photo.sourceUrl} rel="noopener noreferrer">{uk ? 'джерело' : 'source'}</a>, <a href={photo.licenseUrl} rel="noopener noreferrer">{photo.license}</a>. {photo.changes}</figcaption></figure>
-        : cover ? <Photo asset={cover} label={copy.title} locale={locale} cover /> : art.layout && <div className={styles.art}><Outline layout={art.layout} width={7} /></div>}
+        : cover ? <Photo asset={cover} label={copy.title} locale={locale} cover described={art.elsewhere.has(cover.id)} /> : art.layout && <div className={styles.art}><Outline layout={art.layout} width={7} /></div>}
     </header>
     <SectionNav label={uk ? 'Перейти до розділу' : 'Jump to section'} items={[...(chapters ? [{ id: 'research-chapters', label: uk ? 'Історія' : 'The story' }] : []), { id: 'story-races', label: uk ? 'Гонки та результати' : 'Races and results' }, { id: 'official-results', label: uk ? 'Джерела' : 'Sources' }]} />
     {chapters ? <section id="research-chapters" tabIndex={-1} className={styles.read} aria-label={uk ? 'Історія в деталях' : 'The story in depth'} style={{ outline: 'none' }}>
       <div className={styles.prose}>{chapters.map((chapter, index) => <Fragment key={index}><section id={`chapter-${index + 1}`}><h3 id={`chapter-${index + 1}-title`}>{chapter.heading}</h3>{chapter.paragraphs.map((paragraph, p) => <p key={p}>{paragraph}</p>)}</section>
-        {(index + 1) % every === 0 && photos[(index + 1) / every - 1] && <div className={styles.photo}><Photo asset={photos[(index + 1) / every - 1]} label={copy.title} locale={locale} /></div>}</Fragment>)}</div>
+        {(index + 1) % every === 0 && photos[(index + 1) / every - 1] && <div className={styles.photo}><Photo asset={photos[(index + 1) / every - 1]} label={copy.title} locale={locale} described={art.elsewhere.has(photos[(index + 1) / every - 1].id)} /></div>}</Fragment>)}</div>
       <aside className={styles.side} aria-label={uk ? 'Контекст' : 'Context'}><div>
         <nav aria-label={uk ? 'Розділи статті' : 'Article chapters'}><h3>{uk ? 'Розділи' : 'Chapters'}</h3><ol>{chapters.map((chapter, index) => <li key={index}><a href={`#chapter-${index + 1}`}>{chapter.heading}</a></li>)}</ol></nav>
         <div>{people}</div></div></aside>

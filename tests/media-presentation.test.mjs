@@ -98,9 +98,12 @@ test('a story without a photograph of its race or its hero stays without a cover
   assert.deepEqual(ids(storyPhotos([rival, again, own, old], story, see)), ['own2', 'testing'], 'its own race first, one frame of a moment');
   assert.deepEqual(ids(storyPhotos([own, again], story, see)), ['own'], 'between equals the order of the registry decides, not the alphabet');
   const there = { races: ['1034'], people: ['somebody'] }, others = look({ portrait: there, view: there, own: { people: ['hero'] }, start: { races: ['1034'] } });
+  const season = { ...story, races: ['1034', '1035'] }, another = look({ hero: { people: ['hero'], races: ['1027'] } }), hero = asset('hero', 'driver', 'hero', 2020);
+  assert.deepEqual(storyPhotos([hero], story, another), [], 'the hero at another race never opens the story of one race');
+  assert.deepEqual(ids(storyPhotos([hero], season, another)), ['hero'], 'the story of a season may open with its hero');
   const portrait = asset('portrait', 'driver', 'somebody', 2020), view = asset('view', 'race', '1034', 2020);
   assert.deepEqual(storyPhotos([portrait, view], story, others), [], 'somebody else at the same race never opens the story');
-  assert.deepEqual(ids(storyPhotos([portrait, view, own], story, others)), ['own', 'view'], 'a view of the race may follow, a portrait of somebody else may not');
+  assert.deepEqual(ids(storyPhotos([portrait, view, own], season, others)), ['own', 'view'], 'a view of the race may follow, a portrait of somebody else may not');
   assert.deepEqual(ids(storyPhotos([asset('start', 'race', '1034', 2020)], story, others)), ['start'], 'the race itself, without named people, may open it');
   assert.deepEqual(storyPhotos([own], { ...story, years: [] }, see), []);
 });

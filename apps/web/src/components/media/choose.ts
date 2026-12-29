@@ -32,9 +32,11 @@ export function seasonPhotos(open: readonly MediaAsset[], year: number, champion
   return { cover: title[0] ?? large[0] ?? all.find(wide) ?? all[0], all };
 }
 
-/** A story shows its own people in its own years. It opens only with its race or its first-named person; otherwise the outline of the circuit stays. */
+/** A story shows its own people in its own years. Without a photograph that may open it, the outline of the circuit stays. */
 export function storyPhotos(open: readonly MediaAsset[], story: { people: readonly string[]; races: readonly string[]; years: readonly number[] }, look: Look = presentationOf): MediaAsset[] {
   if (!story.years.length) return [];
+  // a story of one Grand Prix opens only with that Grand Prix; a story of a season or of years may open with its hero
+  const event = story.races.length === 1 && new Set(story.years).size === 1;
   const from = Math.min(...story.years), to = Math.max(...story.years), here = (a: MediaAsset) => story.people.filter(id => look(a.id).people.includes(id) || (a.subject.type === 'driver' && a.subject.id === id));
   const own = (a: MediaAsset) => story.races.some(race => takenAt(a, race, look));
   // somebody else at the same race: a view of the race may stand in the text, a portrait may not, and neither opens the story
@@ -43,6 +45,6 @@ export function storyPhotos(open: readonly MediaAsset[], story: { people: readon
   // two frames of the same moment tell the same thing twice
   const moment = (a: MediaAsset) => look(a.id).races.length ? `${look(a.id).races[0]}:${here(a).sort()}` : a.id;
   const list = open.filter(a => yearOf(a) !== null && yearOf(a)! >= from && yearOf(a)! <= to && contemporary(a, look) && (here(a).length > 0 || (own(a) && a.subject.type !== 'driver'))).sort((a, b) => rank(a) - rank(b)); // equal photographs keep the order of the registry, which is an editorial choice
-  const single = list.filter((a, i) => list.findIndex(b => moment(b) === moment(a)) === i), first = single.find(a => !stranger(a) && (own(a) || here(a).includes(story.people[0])));
+  const single = list.filter((a, i) => list.findIndex(b => moment(b) === moment(a)) === i), first = single.find(a => !stranger(a) && (own(a) || (!event && here(a).includes(story.people[0]))));
   return first ? [first, ...single.filter(a => a !== first)].slice(0, 5) : [];
 }

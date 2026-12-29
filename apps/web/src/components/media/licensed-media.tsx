@@ -20,12 +20,12 @@ const copy = {
 export type LicensedMediaProps = {
   assets: readonly MediaAsset[]; assetId?: string; subject: MediaSubject; label: string;
   locale: 'uk' | 'en'; raceId?: string; diagram?: boolean; approvedRemoteOrigins?: readonly string[]; asOf?: string; presentation?: 'hero' | 'archive';
-  /** A frame of another shape, filled around the focus point. */ ratio?: number; sizes?: string; /** A card that is itself a link to the story: the credit stays, the enlarged view is on the page behind it. */ card?: boolean;
+  /** A frame of another shape, filled around the focus point. */ ratio?: number; sizes?: string; /** A card that is itself a link to the story: the credit stays, the enlarged view is on the page behind it. */ card?: boolean; described?: boolean;
 };
 
 /** Server-side rights gate. Candidate manifests are never imported by this module. */
 export function LicensedMedia({ assets, assetId, subject, label, locale, raceId, diagram = false,
-  approvedRemoteOrigins = [], asOf, presentation = 'archive', ratio, sizes, card = false }: LicensedMediaProps) {
+  approvedRemoteOrigins = [], asOf, presentation = 'archive', ratio, sizes, card = false, described }: LicensedMediaProps) {
   const candidate = selectMedia(assets, assetId, subject, raceId, approvedRemoteOrigins, asOf);
   const asset = candidate && (!diagram || candidate.kind === 'circuit-diagram') ? candidate : null;
   const t = copy[locale], view = asset ? viewOf(asset) : null, drawing = asset?.kind === 'circuit-diagram';
@@ -37,7 +37,7 @@ export function LicensedMedia({ assets, assetId, subject, label, locale, raceId,
       failed={t.failed} eager={presentation === 'hero'} />
     {!asset && <figcaption className={styles.caption}>{diagram ? t.layoutDetail : t.detail}</figcaption>}
     {asset && view && !drawing && !card && <PhotoZoom asset={asset} view={view} locale={locale} label={label} />}
-    {asset && (drawing ? <MediaCaption asset={asset} locale={locale} /> : <Credit asset={asset} later={view?.later ?? null} locale={locale} />)}
+    {asset && (drawing ? <MediaCaption asset={asset} locale={locale} /> : <Credit asset={asset} described={described} later={view?.later ?? null} locale={locale} />)}
   </figure>;
 }
 

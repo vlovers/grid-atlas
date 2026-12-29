@@ -37,8 +37,8 @@ export function DriverShowcase({ driver, career, seasons, entries, teammates, to
   const mates = teammates.filter(m => m.wins + m.poles + m.podiums + m.other_wins + m.other_poles + m.other_podiums > 0);
   const uk = locale === 'uk', t = showcaseCopy[locale], fields = identityDetails?.fields ?? {}, pilot = releasePilot(driver.external_id);
   const name = personName({ name: driver.name, common_name: fields.common_name as string | undefined }, locale), full = String(fields.full_name ?? driver.name), shots = photosOf({ type: 'driver', id: driver.external_id }), cover = shots[0], used = new Set(cover ? [cover.id] : []);
-  // a chapter gets a photograph of that race, or at least of that year; otherwise the outline of the circuit
-  const chapterPhotos = told.map(({ entry }) => takePhoto(shots, used, [a => takenAt(a, entry.race_external_id), a => a.historical_context.year === entry.season_year])), raced = new Set(entries.map(e => e.season_year));
+  // a chapter tells about one race: it gets a photograph of that race or the outline of its circuit, never another race of the year
+  const chapterPhotos = told.map(({ entry }) => takePhoto(shots, used, [a => takenAt(a, entry.race_external_id)])), raced = new Set(entries.map(e => e.season_year));
   const careerPhotos = [0, 1, 2].map(() => takePhoto(shots, used, [a => raced.has(a.historical_context.year ?? 0) && a.kind === 'photograph', a => raced.has(a.historical_context.year ?? 0)])).filter(x => x !== undefined), rest = shots.filter(a => !used.has(a.id)).length;
   const starts = entries.filter(e => !absent.has(e.position_text)), won = starts.filter(e => e.position_number === 1), wins = races(won), podiums = races(starts.filter(e => (e.position_number ?? 9) < 4)), poles = races(entries.filter(e => e.pole_position)), count = races(starts), missed = races(entries) - count;
   const years = [...new Set(seasons.map(s => s.year))].sort((a, b) => a - b), selected = seasons.find(s => String(s.year) === selectedSeason) ?? seasons.at(-1), titles = championships.filter(c => c.championship_won && c.year).map(c => c.year!).sort((a, b) => a - b);
