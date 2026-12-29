@@ -286,7 +286,7 @@ class Writer:
             raise ValueError(view)
         alt = grey + alt if grey else alt[0].upper() + alt[1:]
         extra = " ".join(t for t in (x["extra"][0 if uk else 1], self.when_made(x, locale)) if t)
-        start = f"{first}. {place[0].upper() + place[1:]}" if first and x["race"] else f"{first}, {place}" if first else place[0].upper() + place[1:]
+        start = f"{first.removesuffix('.')}. {place[0].upper() + place[1:]}" if first and x["race"] else f"{first}, {place}" if first else place[0].upper() + place[1:]
         return alt, " ".join(t for t in (start + ".", extra, fact) if t)
 
 

@@ -26,9 +26,9 @@ const proof = (id, change = {}) => ({ id, roles: ['gallery'], checks: [], cover:
 const noise = (w, h, seed = 7) => { const px = Buffer.alloc(w * h * 3); let v = seed; for (let y = 0; y < h; y += 1) for (let x = 0; x < w; x += 1) { if (!(x % 40) && !(y % 40)) v = (v * 48271) % 2147483647; const at = (y * w + x) * 3, cell = ((Math.floor(x / 120) * 73 + Math.floor(y / 120) * 151 + seed * 31) * 2654435761 >>> 0) % 256; px[at] = cell; px[at + 1] = (cell + v % 9) % 256; px[at + 2] = 255 - cell; } return sharp(px, { raw: { width: w, height: h, channels: 3 } }); };
 
 test('the first record of a subject is its cover: a face of the racing years for a driver, a checked cover for the others', () => {
-  const all = [['later', { roles: ['portrait'], picture: 'after_career' }], ['car', { roles: ['hero'], cover: { fit: 'wide', top: true } }], ['set', {}], ['pair', { roles: ['portrait'], links: { drivers: ['synthetic', 'other'] } }], ['face', { roles: ['portrait'] }]];
+  const all = [['later', { roles: ['portrait'], picture: 'after_career' }], ['car', { roles: ['hero'], cover: { fit: 'wide', top: true } }], ['set', {}], ['near', { roles: ['editorial', 'portrait'] }], ['pair', { roles: ['portrait'], links: { drivers: ['synthetic', 'other'] } }], ['face', { roles: ['portrait'] }]];
   const order = type => siteOrder(all.map(([id]) => record(id, { subject: { type, id: 'synthetic' } })), new Map(all.map(([id, c]) => [id, proof(id, c)]))).map(a => a.id);
-  assert.deepEqual(order('driver'), ['face', 'pair', 'car', 'later', 'set']);
+  assert.deepEqual(order('driver'), ['face', 'pair', 'car', 'near', 'later', 'set']);
   assert.equal(order('constructor')[0], 'car');
   assert.equal(isPriority(proof('x', { roles: ['portrait'] })), true);
   assert.equal(isPriority(proof('x', { roles: ['portrait'], checks: ['tobacco'] })), false);

@@ -25,7 +25,7 @@ export function rank(asset, entry) {
   const main = entry.roles[0], top = entry.cover?.top ? 0 : 1, cover = entry.cover ? 0 : 1, later = ORDER[entry.picture] ?? 3;
   const first = asset.subject.type === 'driver'
     // the first photograph of a driver is also the 3:4 card on the home page: a face, and of the years when the driver raced
-    ? [main === 'portrait' ? later > 3 ? 2 : 0 : top ? 3 : 1, later, (entry.links?.drivers ?? []).length > 1 ? 1 : 0, asset.image.width / asset.image.height > 1.2 ? 1 : 0, top]
+    ? [main === 'portrait' ? later > 3 ? 3 : 0 : !top ? 1 : entry.roles.includes('portrait') ? 2 : 4, later, (entry.links?.drivers ?? []).length > 1 ? 1 : 0, asset.image.width / asset.image.height > 1.2 ? 1 : 0, top]
     : [top, main === 'portrait' ? 1 : 0, cover, later];
   return [...first, -(entry.quality?.rating ?? 2), entry.evidence_level, asset.id];
 }

@@ -5,6 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts/media_factory"))
 import describe  # noqa: E402
+from refresh_facts import refresh  # noqa: E402
 import harvest  # noqa: E402
 
 ARCHIVE = Path("/tmp/grid-atlas-f1db/f1db-json-splitted.zip")
@@ -87,6 +88,19 @@ class Records(unittest.TestCase):
 
     def test_small_pictures_never_become_covers(self):
         self.assertNotIn("cover", self.make("c*", "Andretti.jpg", ["Lotus 78 of Mario Andretti"], width=1200, height=800))
+
+    def test_a_newer_release_changes_only_the_sentences_of_the_factory(self):
+        pairs = {"driver": [("На рахунку 1 старт.", "На рахунку 2 старти."), ("1 start.", "2 starts.")]}
+        asset = lambda: {"caption": {"uk": "Хтось. На рахунку 1 старт.", "en": "Someone Jr.. 1 start."}, "historical_context": {"description": "Someone Jr.. 1 start.", "year": 2000}}
+        entry = {"text": "template", "links": {"drivers": ["driver"]}}
+        fresh = asset()
+        self.assertTrue(refresh(fresh, entry, pairs))
+        self.assertEqual(fresh["caption"], {"uk": "Хтось. На рахунку 2 старти.", "en": "Someone Jr. 2 starts."})
+        self.assertEqual(fresh["historical_context"]["description"], "Someone Jr. 2 starts.")
+        self.assertFalse(refresh(fresh, entry, pairs))
+        written = asset()
+        self.assertFalse(refresh(written, {"links": {"drivers": ["driver"]}}, pairs))
+        self.assertEqual(written, asset())
 
 
 if __name__ == "__main__":
