@@ -9,7 +9,7 @@ import { mediaFingerprint, selectMediaCollection } from '../apps/web/src/compone
 import { crops, describe } from '../scripts/media_factory/package.mjs';
 import { linkProblems } from '../scripts/media_factory/identities.mjs';
 import { audit, derive, samePicture, widths } from '../scripts/media_factory/pipeline.mjs';
-import { isPriority, places, siteOrder } from '../scripts/media_factory/placement.mjs';
+import { framesOf, isPriority, placesOf, sequences, siteOrder } from '../scripts/media_factory/placement.mjs';
 import { approvedAssets, publicationPayload } from '../scripts/media_factory/publication.ts';
 import { check } from '../scripts/media_factory/check-decisions.mjs';
 import { addSizes, paths, present, publish, withdraw } from '../scripts/media_factory/registry-files.mjs';
@@ -36,12 +36,21 @@ test('the first record of a subject is its cover: a face of the racing years for
   assert.equal(isPriority(proof('x', { cover: { fit: 'wide', top: false } })), false);
 });
 
-test('a place on the home page is named before the page of the subject', () => {
-  const site = { home: { lead: '1', rivals: ['2', '3'], drivers: ['synthetic'], constructors: [] }, stories: [{ title: 'S', races: ['2'], drivers: [] }] };
-  assert.deepEqual(places({ type: 'driver', id: 'synthetic' }, site).first.map(p => p.frame), ['home-face', 'driver-cover']);
-  assert.deepEqual(places({ type: 'race', id: '2' }, site).first.map(p => p.frame), ['home-big', 'race-cover', 'story']);
-  assert.deepEqual(places({ type: 'race', id: '3' }, site).first.map(p => p.frame), ['home-rest', 'race-cover']);
-  const [one] = describe([record('x')], new Map([['x', proof('x', { focus: [1, 0.5] })]]), site);
+test('every place takes the first photograph of the right time, and the next one after a refusal', () => {
+  const site = { home: { lead: '1', rivals: ['2', '3'], drivers: ['synthetic'], constructors: [] }, stories: [{ slug: 's', title: 'S', races: ['2'], drivers: [], years: [1965] }] };
+  // the rules of the site itself are replaced by the simplest ones: the first photograph of the year
+  const choose = { seasonPhotos: (open, year) => ({ cover: open.find(a => a.historical_context.year === year) }), storyPhotos: open => open.slice(0, 1) };
+  const race = { type: 'race', id: '2' }, links = { drivers: ['synthetic'], constructors: [], circuits: [], races: ['2'], seasons: [1965] };
+  const all = [['old', { picture: 'after_career', links }], ['face', { links }], ['own', { links }], ['spare', { links }]], records = all.map(([id]) => record(id, id === 'own' || id === 'spare' ? { subject: race } : {})), evidence = new Map(all.map(([id, c]) => [id, proof(id, c)]));
+  const list = sequences(records, evidence, site, {}, choose), of = (id, gone) => placesOf(records.find(a => a.id === id), list, new Set(gone)).map(p => p.frame), ids = key => list.find(s => s.key === key).ids;
+  assert.deepEqual(ids('race:2'), ['own', 'spare', 'face'], 'its own first, then a driver there; never a later picture');
+  assert.deepEqual(ids('season:1965'), ['old', 'face', 'own', 'spare']);
+  assert.deepEqual(of('own'), ['home-big', 'race-cover']); assert.deepEqual(of('spare'), ['text']); assert.deepEqual(of('spare', ['own']), ['home-big', 'race-cover']);
+  assert.deepEqual(of('old').slice(0, 3), ['home-face', 'driver-cover', 'catalogue-driver']); assert.deepEqual(of('face'), ['gallery']);
+  const ratios = Object.fromEntries('driver-cover team-cover race-cover season-cover story-cover text circuit-cover gallery home-lead home-big home-rest home-face home-season catalogue-driver catalogue-team'.split(' ').map(k => [k, k === 'circuit-cover' ? 2.4 : null]));
+  assert.deepEqual(framesOf(ratios)['circuit-cover'], { wide: [1438, 2.4, null], phone: [388, 1.6, null] });
+  assert.throws(() => framesOf({ ...ratios, gallery: undefined, text: 1 }) && framesOf({}), /no such frame/);
+  const [one] = describe([record('x')], new Map([['x', proof('x', { focus: [1, 0.5] })]]), []);
   assert.equal(one.file, '/media/driver/x.webp');
   assert.deepEqual(one.missing_for_publication, []);
   assert.deepEqual(crops(1600, 800, [1, 0.5])['3:4'], [0.625, 0, 0.375, 1]);

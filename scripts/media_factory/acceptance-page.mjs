@@ -7,7 +7,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { cards, e, embed, levels, pictures } from './cards.mjs';
 import { f1dbRows } from './identities.mjs';
-import { FRAMES, isPriority, places, siteOrder, sitePlaces } from './placement.mjs';
+import { isPriority, NEXT, placesOf, siteOrder, sitePlaces } from './placement.mjs';
 
 const [web, out, archive, ...folders] = process.argv.slice(2), { items, assets, evidence } = cards(web, out, folders), site = sitePlaces();
 const byId = new Map(items.map(x => [x.id, x])), rounds = new Map(f1dbRows(archive, 'races').map(r => [String(r.id), r]));
@@ -18,15 +18,15 @@ const proof = { A1: 'Фото оприлюднив архів, що зберіг
 const wanted = siteOrder(assets.filter(a => isPriority(evidence.get(a.id))), evidence), position = new Map();
 const kind = { photograph: ['Фотографія', 'Photograph'], portrait: ['Портрет', 'Portrait'] };
 const list = wanted.map(a => {
-  const x = byId.get(a.id), key = x.entity, at = places(a.subject, site), n = position.get(key) ?? 0, race = a.subject.type === 'race' ? rounds.get(a.subject.id) : null;
+  const x = byId.get(a.id), key = x.entity, at = placesOf(a, site.sequences), n = position.get(key) ?? 0;
   position.set(key, n + 1);
-  const group = n ? 'more' : at.first.some(p => p.frame.startsWith('home')) ? 'home' : a.subject.type;
-  return { ...x, order: n, ...at, group, season: race?.year ?? null, round: race?.round ?? null, focus: evidence.get(a.id).focus, w: evidence.get(a.id).web.width, h: evidence.get(a.id).web.height, kind: kind[a.kind], credit: a.attribution };
+  const group = at.some(p => p.frame.startsWith('home') && p.frame !== 'home-season') ? 'home' : at[0] === NEXT[a.subject.type] ? 'more' : n ? 'race' : a.subject.type;
+  return { ...x, order: n, group, focus: evidence.get(a.id).focus, w: evidence.get(a.id).web.width, h: evidence.get(a.id).web.height, kind: kind[a.kind], credit: a.attribution };
 });
-const groups = { home: 'Головна сторінка', constructor: 'Обкладинки команд', circuit: 'Обкладинки трас', race: 'Обкладинки гонок', driver: 'Обкладинки пілотів', more: 'Другі й наступні фото' };
+const groups = { home: 'Головна сторінка', constructor: 'Обкладинки команд', circuit: 'Обкладинки трас', race: 'Обкладинки гонок, сезонів та історій', driver: 'Обкладинки пілотів', more: 'Другі й наступні фото' };
 const order = Object.keys(groups);
 list.sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group));
-const labels = { names: Object.fromEntries([...new Set(list.map(x => x.entity))].map(k => [k, called(...k.split(/:(.*)/s))])), levels, proof, pictures, groups, frames: FRAMES };
+const labels = { names: Object.fromEntries([...new Set(list.map(x => x.entity))].map(k => [k, called(...k.split(/:(.*)/s))])), levels, proof, pictures, groups, frames: site.frames, sequences: site.sequences, next: NEXT };
 const style = `:root{color-scheme:light;--ink:#17161a;--muted:#5c5a55;--line:#d9d5cb;--red:#b8191f;--ok:#2f7d4f}*{box-sizing:border-box}body{margin:0;background:#f4f1ea;color:var(--ink);font:15px/1.5 system-ui,sans-serif}
 header{position:sticky;top:0;z-index:2;background:var(--ink);color:#f4f1ea;padding:8px 20px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}header h1{font-size:16px;margin:0}header .bar{flex:1 1 160px;height:8px;background:#48464c;display:flex}header .bar i{background:#6cc08d}header .bar i+i{background:#d9705f}
 button,input,select{font:inherit;padding:6px 11px}button{cursor:pointer;background:#fff;border:1px solid #9b968a;color:var(--ink)}button:disabled{opacity:.45;cursor:default}button[aria-pressed=true]{background:var(--ink);color:#fff}:focus-visible{outline:3px solid #2a6fdb;outline-offset:2px}

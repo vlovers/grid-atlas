@@ -15,13 +15,12 @@
   let stale = 0;
   for (const x of items) if (state.d[x.id] && state.d[x.id].fingerprint !== x.print) { again(x.id, state.d[x.id]); delete state.d[x.id]; stale += 1; }
   const verdict = x => state.d[x.id]?.verdict || '', decided = () => items.filter(x => verdict(x));
-  let shown = [], now = 0, place = 0, focus = true, last = null;
+  let shown = [], now = 0, place = 0, last = null;
 
   /** The places as they are after the decisions so far: a rejected cover gives its place to the next picture. */
   function placesOf(x) {
-    const before = items.filter(y => y.entity === x.entity && y.order < x.order && verdict(y) !== 'reject').length, list = before ? x.next : x.first;
-    const season = x.season && !before && !items.some(y => y.season === x.season && y.round < x.round && verdict(y) !== 'reject') ? [{ frame: 'season-cover', where: `обкладинка сезону ${x.season}` }] : [];
-    return [...list, ...season];
+    const first = L.sequences.filter(s => s.ids.find(id => !byId.has(id) || verdict(byId.get(id)) !== 'reject') === x.id);
+    return [...first.flatMap(s => s.frames), ...(first.some(s => s.key === x.entity) ? [] : [L.next[x.type]])];
   }
   function save() {
     state.reviewer = $('reviewer').value;
@@ -36,20 +35,20 @@
     const list = placesOf(x);
     place = Math.min(place, list.length - 1);
     $('places').replaceChildren(...list.map((p, i) => { const b = el('button', { onclick: () => { place = i; stage(x); } }, p.where); b.setAttribute('aria-pressed', i === place); return b; }));
-    const [width, ratio] = L.frames[list[place].frame][here.device], view = $('view'), uk = here.lang === 'uk', full = width * x.h / x.w, cut = ratio && full > width / ratio + 1;
-    const box = el('div', { className: `shot ${ratio ? focus ? 'focus' : 'cut' : ''} ${width < 300 ? 'small' : ''}` });
+    const [most, ratio, high] = L.frames[list[place].frame][here.device], view = $('view'), uk = here.lang === 'uk';
+    // a frame with proportions is filled around the focus point; without them the whole photograph is shown, only not too high
+    const width = !ratio && high ? Math.min(most, Math.round(high * x.w / x.h)) : most;
+    const box = el('div', { className: `shot ${ratio ? 'focus' : ''}` });
     box.style.width = `${width}px`;
     if (ratio) box.style.height = `${width / ratio}px`;
     const img = el('img', { src: x.file, alt: uk ? x.altUk : x.altEn, width: x.w, height: x.h });
     img.style.objectPosition = x.focus.map(v => `${v * 100}%`).join(' ');
     box.append(el('figure', {}, el('div', { className: 'box' }, img), el('figcaption', {}, el('p', { className: 'k' }, `${x.kind[uk ? 0 : 1]}${x.year ? ` / ${x.year}` : ''}`), el('p', { className: 'c', lang: here.lang }, uk ? x.uk : x.en), el('p', { className: 'k' }, `${x.credit || ''} · ${x.licence || ''}`))));
     view.replaceChildren(box);
-    // small cards of the home page are enlarged up to twice, large covers are reduced to the width of the window
+    // small cards are enlarged up to twice, large covers are reduced to the width of the window
     const zoom = Math.min(width < 300 ? 2 : 1, view.clientWidth / width);
     box.style.zoom = zoom;
-    const size = `Рамка ${width} × ${Math.round(width / (ratio || 1))}: `;
-    $('about').replaceChildren(!ratio ? `Ширина ${width}: сайт показує фото повністю. ` : focus ? `${size}кадр навколо точки фокуса, як у локальному preview. ` : cut ? `${size}фото від верхнього краю, низ (${Math.round((1 - width / ratio / full) * 100)}% висоти) не видно. ` : `${size}фото видно повністю, решту займає підпис. `, zoom < 1 ? `Масштаб ${Math.round(zoom * 100)}%. ` : zoom > 1 ? `Збільшено в ${zoom.toFixed(1)} раза. ` : '');
-    if (ratio) { const b = el('button', { onclick: () => { focus = !focus; stage(x); } }, focus ? 'Показати без фокуса, як у гілці V2.1' : 'Показати з фокусом, як у preview'); $('about').append(b); }
+    $('about').textContent = [ratio ? `Рамка ${width} × ${Math.round(width / ratio)}: кадр навколо точки фокуса.` : `Ширина ${width}: фото видно повністю.`, zoom < 1 ? `Масштаб ${Math.round(zoom * 100)}%.` : zoom > 1 ? `Збільшено в ${zoom.toFixed(1)} раза.` : ''].filter(Boolean).join(' ');
   }
 
   const reasons = x => ['Сторінку файлу переглянуто: автор і ліцензія збігаються із записом',
