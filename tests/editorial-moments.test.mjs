@@ -431,7 +431,7 @@ test('all ten stories are illustrated by approved photographs or the licensed ci
     assert.ok(page.includes('<OutlineCredit layouts='), 'the author of the outlines is named');
     assert.ok(!page.includes('MotorsportArt'));
   }
-  assert.ok(story.includes('mediaFor('), 'photographs pass the media registry');
+  assert.ok(story.includes('storyPhotos(publishedMedia()'), 'photographs pass the media registry');
   assert.ok(story.includes('external_layout_id'), 'the outline is that of the recorded race');
   assert.ok(css.includes('@media (max-width: 700px)'), 'mobile layout must exist');
   assert.ok(!art.includes('https://'), 'art direction must not embed externally sourced unlicensed imagery');

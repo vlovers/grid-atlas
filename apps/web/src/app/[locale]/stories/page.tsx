@@ -37,7 +37,7 @@ export default async function Stories({ params, searchParams }: Props) {
     return { year, rows: heads.flatMap(h => { const race = races.find(r => r.round === h.round); return race?.external_layout_id ? [{ id: race.id, name: grandPrix({ ...race, season_year: year }, locale), title: h.title[locale] }] : []; }) };
   }))).filter(s => s.rows.length).sort((a, b) => a.year - b.year);
   const origin = siteOrigin(), title = uk ? 'Історії' : 'Stories', [first, ...rest] = reviewed;
-  const picture = (index: number, label: string) => { const { photo, layout } = art[index]; return photo ? <Photo asset={photo} label={label} locale={locale} /> : <Outline layout={layout} width={index ? 9 : 7} />; };
+  const picture = (index: number, label: string) => { const { photo, layout } = art[index]; return photo ? <Photo asset={photo} label={label} locale={locale} described={art[index].elsewhere.has(photo.id)} frame={index ? 'gallery' : undefined} sizes={index ? '(max-width: 700px) 100vw, 30vw' : undefined} /> : <Outline layout={layout} width={index ? 9 : 7} />; };
   return <div className={kit.page}>
     {origin && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(pageStructuredData(origin, locale, [{ name: 'Grid Atlas', path: '/' }, { name: title, path: '/stories' }], title)) }} />}
     <header className={tools.top}><div><h1 className={kit.h1}>{title}</h1><p className={tools.lead}>{uk ? 'Поворотні моменти, сміливі рішення та гонки, які хочеться згадувати.' : 'Turning points, bold decisions and races worth remembering.'}</p></div></header>

@@ -9,7 +9,6 @@
 .try a { display: inline-block; line-height: 44px; margin-left: 10px; color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent-ink); text-underline-offset: 4px; }
 .picture { height: clamp(330px, 46vh, 470px); background: var(--surface); overflow: hidden; }
 .picture > svg { width: 100%; height: 100%; padding: 36px; }
-.picture > div, .picture figure, .picture picture { height: 100%; }
 .leadText { display: grid; grid-template-columns: 1fr 1.15fr; gap: 8px 32px; padding-top: 18px; }
 .leadText h2 { font: 700 clamp(25px, 2.4vw, 34px)/1.12 var(--font-display); letter-spacing: -.035em; margin: 0; }
 .leadText p { margin-top: 0; }
@@ -18,7 +17,7 @@
 .now h3 { font: 700 clamp(24px, 2.2vw, 32px)/1.14 var(--font-display); letter-spacing: -.03em; margin: 0; }
 .now p:not(.year) { margin: 6px 0 4px; min-height: 3.3em; max-width: 27em; }
 .shot { margin: 0; }
-.shot > div { aspect-ratio: 16/9; background: var(--surface); display: grid; grid-template-columns: repeat(8, 1fr); gap: 5% 3%; padding: 5%; align-content: center; overflow: hidden; }
+.shot:not([data-photo]) > div { aspect-ratio: 16/9; background: var(--surface); display: grid; grid-template-columns: repeat(8, 1fr); gap: 5% 3%; padding: 5%; align-content: center; overflow: hidden; }
 .shot svg { width: 100%; aspect-ratio: 1.2; }
 .scrub { position: relative; margin-top: 26px; }
 .scrub svg { display: block; width: 100%; }

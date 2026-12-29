@@ -1,4 +1,5 @@
 import { Link } from '@/i18n/navigation';
+import { ShowAll } from '@/components/kit/show-all';
 import { ArchiveTable } from './archive-table';
 import type { CircuitReadingModel } from './circuit-reader-model';
 
@@ -10,8 +11,8 @@ export function CircuitResultStatistics({ model, locale }: { model: CircuitReadi
       const title = kind === 'drivers' ? (uk ? 'Пілоти' : 'Drivers') : (uk ? 'Конструктори' : 'Constructors');
       const rows = kind === 'drivers' ? drivers : constructors;
       return <div key={kind}><h3>{title}</h3>{rows.length
-        ? <ArchiveTable label={title} locale={locale}><table data-testid={`circuit-${kind}-${metric}`}><thead><tr><th scope="col">{title}</th><th scope="col">{metric === 'wins' ? (uk ? 'Перемоги' : 'Wins') : (uk ? 'Гонки' : 'Races')}</th></tr></thead>
-          <tbody>{rows.map(row => <tr key={row.id}><th scope="row"><Link href={`/${kind}/${row.id}`}>{row.name}</Link></th><td>{row.count}</td></tr>)}</tbody></table></ArchiveTable>
+        ? <ShowAll total={rows.length} limit={12} phone={8} more={`${uk ? 'Показати всіх' : 'Show all'}: ${rows.length}`} less={uk ? 'Згорнути' : 'Show fewer'}><ArchiveTable label={title} locale={locale}><table data-testid={`circuit-${kind}-${metric}`}><thead><tr><th scope="col">{title}</th><th scope="col">{metric === 'wins' ? (uk ? 'Перемоги' : 'Wins') : (uk ? 'Гонки' : 'Races')}</th></tr></thead>
+          <tbody>{rows.map(row => <tr key={row.id}><th scope="row"><Link href={`/${kind}/${row.id}`}>{row.name}</Link></th><td>{row.count}</td></tr>)}</tbody></table></ArchiveTable></ShowAll>
         : <p>{uk ? 'В архіві немає відповідних записів.' : 'No matching records are available in the archive.'}</p>}</div>;
     })}</div>;
   const sources = [...new Map(model.records.flatMap(({ race }) => race.classification_sources ?? [])

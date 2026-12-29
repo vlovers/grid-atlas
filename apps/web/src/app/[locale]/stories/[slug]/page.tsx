@@ -78,7 +78,7 @@ export default async function DriverStory({ params, searchParams }: Props) {
     <Section id="story-teams" title={uk ? 'Роки та конструктори' : 'Years and constructors'} note={eras.map(era => `${team(era.name)}, ${yearRanges(era.years)}`).join('; ')}>
       <CareerMap rows={career.participation} driverId={driver.id} locale={locale} />
       <p className={kit.caption}>{uk ? 'Команди показано за результатами гонок. Дані не визначають термінів контрактів.' : 'Teams are drawn from race results. These records do not establish contract dates.'}</p>
-      {photos.map(photo => <Photo key={photo.id} asset={photo} label={driver.name} locale={locale} />)}
+      {photos.length > 0 && <div className={styles.pair}>{photos.slice(0, 3).map(photo => <Photo key={photo.id} asset={photo} label={driver.name} locale={locale} frame="gallery" />)}</div>}
     </Section>
     <Section id="story-connections" title={uk ? 'Один сезон, дві траєкторії' : 'One season, two trajectories'} className={styles.context}>
       {related ? <><p>{name} {uk ? 'і' : 'and'} {knownName('driver', related.profile.name, locale)}, {pilot.peerYear}. {uk ? 'Спільний сезон сам по собі не є доказом історичного суперництва.' : 'Sharing a season does not itself establish a historical rivalry.'}</p><Go href={`/drivers/${related.profile.id}?season=${pilot.peerYear}#driver-career`}>{knownName('driver', related.profile.name, locale)}</Go></> : <p>{uk ? 'Для іншої перспективи потрібні записи обох пілотів за той самий сезон.' : 'Another perspective requires observed records for both drivers in the same season.'}</p>}

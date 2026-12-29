@@ -6,7 +6,9 @@ import type { ChampionshipRow } from '@/components/championship-table';
 import { linked } from '@/components/editorial/season-history';
 import { seasonDescription, seasonHistory, seasonNeighbours } from '@/components/editorial/season-encyclopedia';
 import { SeasonStories } from '@/components/editorial/season-stories';
-import { Go, Note, Photo, Section, Stats, kit, photosOf } from '@/components/kit';
+import { Go, Note, Photo, Section, Stats, kit } from '@/components/kit';
+import { seasonPhotos, takenAt, takePhoto } from '@/components/media/choose';
+import { publishedMedia } from '@/components/media/library';
 import { Outline, OutlineCredit, outlinePath } from '@/components/kit/outline';
 import { SectionNav } from '@/components/kit/section-nav';
 import { TabReader } from '@/components/kit/tabs';
@@ -14,7 +16,7 @@ import { SeasonCalendar, shortPrix, winnersOf } from '@/components/season/calend
 import { TitleFight, type FightDriver } from '@/components/season/title-fight';
 import styles from '@/components/season/season.module.css';
 import { decimal, personName, plural, unit } from '@/content/names';
-import { getData, type Race } from '@/lib/api';
+import { getData, type Race, type SeasonSummary } from '@/lib/api';
 import { seasonIsProvisional } from '@/lib/season-status';
 
 type Lineup = { constructor_id: string; constructor_name: string; driver_id: string; driver_name: string; races: number; wins: number };
@@ -34,9 +36,9 @@ export default async function SeasonPage({ params }: Props) {
   const t = await getTranslations('UI'), { year } = await params, y = Number(year);
   if (!/^[0-9]{4}$/.test(year) || y < 1950 || y > 2200) notFound();
   await getData<{ year: number }>(`/api/seasons/${year}`);
-  const [calendar, lineups, drivers, teams, entries] = await Promise.all([
+  const [calendar, lineups, drivers, teams, entries, summary] = await Promise.all([
     getData<Race>(`/api/seasons/${year}/races?limit=100`), getData<Lineup>(`/api/seasons/${year}/lineups`),
-    getData<ChampionshipRow>(`/api/seasons/${year}/standings/drivers`), getData<ChampionshipRow>(`/api/seasons/${year}/standings/constructors`), getData<Entry>(`/api/seasons/${year}/results`),
+    getData<ChampionshipRow>(`/api/seasons/${year}/standings/drivers`), getData<ChampionshipRow>(`/api/seasons/${year}/standings/constructors`), getData<Entry>(`/api/seasons/${year}/results`), getData<SeasonSummary>('/api/seasons/summary'),
   ]);
   const locale = await getLocale() as 'uk' | 'en', uk = locale === 'uk', races = [...calendar].sort((a, b) => a.round - b.round), provisional = seasonIsProvisional(y, [...drivers, ...teams]);
   const history = seasonHistory(y), { earlier, later } = seasonNeighbours(y), rows = Map.groupBy(entries, e => e.driver_id);
@@ -50,7 +52,7 @@ export default async function SeasonPage({ params }: Props) {
   const address = new Map([...lineups.flatMap(row => [[`driver:${row.driver_name}`, `/drivers/${row.driver_id}`], [`constructor:${row.constructor_name}`, `/constructors/${row.constructor_id}`]] as const),
     ...races.map(race => [`circuit:${race.circuit_name}`, `/circuits/${race.circuit_id}`] as const)]);
   // the registry knows photographs of races; a season shows those of its own rounds
-  const [cover, ...photos] = races.flatMap(r => photosOf({ type: 'race', id: r.external_id })), drawn = races.filter(r => outlinePath(r.external_layout_id)), references = history ? [...new Map(history.sections.flatMap(s => s.sources).map(s => [s.url, s])).values()] : [];
+  const { cover, all: shots } = seasonPhotos(publishedMedia(), y, (first?.championship_won && summary.find(s => s.year === y)?.champion_external_id) || null), used = new Set(cover ? [cover.id] : []), photos = (seasonHistory(y)?.sections ?? []).map(s => takePhoto(shots, used, (s.rounds ?? []).flatMap(n => races.filter(r => r.round === n)).map(r => a => takenAt(a, r.external_id)))), drawn = races.filter(r => outlinePath(r.external_layout_id)), references = history ? [...new Map(history.sections.flatMap(s => s.sources).map(s => [s.url, s])).values()] : [];
   const field = [...Map.groupBy(lineups, l => l.constructor_id)], title = t('seasonTitle', { year });
   const matrix = (list: ChampionshipRow[]) => <table className={styles.matrix}><thead><tr><th scope="col" style={{ textAlign: 'left' }}>{t('driver')}</th>{run.map(r => <th key={r.id} scope="col"><abbr title={prix(r)} style={{ textDecoration: 'none' }}>{shortCode(prix(r))}</abbr></th>)}</tr></thead>
     <tbody>{list.filter(d => d.entity_id && rows.has(d.entity_id)).map(d => <tr key={d.position_display_order}><th scope="row"><Link href={`/drivers/${d.entity_id}`}>{name(d)}</Link></th>{run.map(r => { const e = rows.get(d.entity_id!)!.filter(x => x.round === r.round).sort((a, b) => (a.position_number ?? 99) - (b.position_number ?? 99))[0];

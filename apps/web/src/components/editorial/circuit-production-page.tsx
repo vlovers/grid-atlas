@@ -19,6 +19,8 @@ import { selectMediaCollection } from '@/components/media/registry';
 import SeoBreadcrumbs from '@/components/seo-breadcrumbs';
 import { circuitName, countryName, decimal, longDate, personName, unit, raceTitle, sentences } from '@/content/names';
 import { getData, getOptionalPublishedCircuitArticle } from '@/lib/api';
+import { ShowAll } from '@/components/kit/show-all';
+import { FRAMES } from '@/components/media/frames';
 import { catalogueParams, pageHref, type CatalogueParams } from '@/lib/catalogue';
 import { entitySeo } from '@/lib/entity-seo';
 import { cornerBundleFor } from './circuit-corner-data';
@@ -64,7 +66,7 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
   const readerEvents = reading.records.flatMap(record => record.event ? [record.event] : []);
   const maxWins = reading.driverWins[0]?.count ?? 0, leaders = reading.driverWins.filter(driver => driver.count === maxWins).slice(0, 3);
   const { crumbs, description } = await entitySeo('circuits', id, locale), publication = await readCircuitPublication(circuit.external_id, layouts, readerEvents);
-  const approvedPhoto = selectMediaCollection(publication, { type: 'circuit', id: circuit.external_id })[0], circuitPath = `/circuits/${id}`;
+  const approvedPhoto = selectMediaCollection(publication, { type: 'circuit', id: circuit.external_id })[0], circuitPath = `/circuits/${id}`, gallery = publication.some(asset => asset.kind !== 'circuit-diagram' && asset.id !== approvedPhoto?.id);
   const cornerBundle = await cornerBundleFor(circuit.external_id), dossier = circuitDossier(circuit.external_id), name = circuitName({ ...circuit, common_name: String(identities[0]?.fields.common_name ?? '') || null }, lang);
   const cornerGuide = !cornerBundle && !cohort && (legacyNamedCircuitIds.includes(circuit.external_id) || Boolean(cornerGuideFor(circuit.external_id, layouts.map(layout => layout.external_layout_id))));
   const parts = dossier && !publishedArticle ? dossier.sections.filter(s => s.text[lang]?.trim()) : [], order = ['origins', 'formula1_history', 'historical_fact', 'legacy_present_day'];
@@ -83,18 +85,18 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
         : <LayoutCover locale={lang} intro={intro} name={name} credit={<OutlineCredit layouts={drawn.map(a => a.layout_id)} locale={lang} />} layouts={[...layouts].sort((a, b) => (b.last_recorded_year ?? 0) - (a.last_recorded_year ?? 0)).map(l => ({ id: l.external_layout_id, km: decimal(l.length_km, lang), turns: l.turns, first: l.first_recorded_year, last: l.last_recorded_year, d: outlinePath(l.external_layout_id), text: changes.find(c => c.layout_id === l.external_layout_id)?.change[lang] ?? null }))} />}
       {!cornerBundle && !cornerGuide && releaseNote}
     </section>
-    {approvedPhoto && <div className={styles.photo}><LicensedMedia assets={publication} assetId={approvedPhoto.id} subject={{ type: 'circuit', id: circuit.external_id }} label={name} locale={lang} presentation="hero" /></div>}
-    <SectionNav label={uk ? 'Розділи траси' : 'Circuit sections'} items={[
+    {approvedPhoto && <div className={styles.photo}><LicensedMedia assets={publication} assetId={approvedPhoto.id} subject={{ type: 'circuit', id: circuit.external_id }} label={name} locale={lang} presentation="hero" ratio={FRAMES['circuit-cover']} sizes="100vw" /></div>}
+    <SectionNav label={uk ? 'Розділи траси' : 'Circuit sections'} top={uk ? 'На початок сторінки' : 'Back to the top'} items={[
       ...(moments.length ? [{ id: 'circuit-memorable', label: uk ? 'Події' : 'Moments' }] : []), ...(repeat ? [{ id: 'circuit-winners', label: uk ? 'Переможці' : 'Winners' }] : []),
       ...(publishedArticle ? [{ id: 'circuit-reviewed-article', label: uk ? 'Стаття' : 'Article' }] : [{ id: 'circuit-biography', label: uk ? 'Історія' : 'History' }]),
       ...(cornerGuide ? [{ id: 'circuit-corner-names', label: uk ? 'Повороти' : 'Corners' }] : []), { id: 'circuit-layouts', label: uk ? 'Конфігурації' : 'Layouts' }, { id: 'circuit-statistics', label: uk ? 'Статистика' : 'Statistics' },
-      ...(publication.some(asset => asset.kind !== 'circuit-diagram') ? [{ id: 'circuit-photos', label: uk ? 'Фотоархів' : 'Image archive' }] : []), { id: 'circuit-history', label: uk ? 'Усі Гран-прі' : 'All Grands Prix' }, { id: 'circuit-sources', label: uk ? 'Джерела' : 'Sources' }]} />
+      ...(gallery ? [{ id: 'circuit-photos', label: uk ? 'Фотоархів' : 'Image archive' }] : []), { id: 'circuit-history', label: uk ? 'Усі Гран-прі' : 'All Grands Prix' }, { id: 'circuit-sources', label: uk ? 'Джерела' : 'Sources' }]} />
     {moments.length > 0 && <Section id="circuit-memorable" title={uk ? 'Гонки, які тут не забули' : 'Races remembered here'}><div className={styles.moments} data-lead={moments.length === 3 || undefined}>{moments.map(s => { const told = history.filter(r => r.season_year === s.year); return <article key={s.id} data-dossier-kind={s.kind}><b>{s.year}</b><h3>{s.title[lang]}</h3><p>{s.text[lang]}</p>
       {told.length === 1 && <p><Link className={kit.link} href={`/races/${told[0].race_id}`}>{told[0].race_name}</Link></p>}<Sources sources={s.sources} locale={lang} /></article>; })}</div></Section>}
     {repeat && <Section id="circuit-winners" title={least === 3 ? (uk ? 'Хто перемагав тут щонайменше тричі' : 'Who won here three times or more') : (uk ? 'Хто перемагав тут не раз' : 'Who won here more than once')}><RepeatWinners model={reading} locale={lang} least={least} /></Section>}
     {publishedArticle ? <CircuitReviewedArticle article={publishedArticle} locale={lang} /> : dossier ? <Section id="circuit-biography" testId="circuit-biography" title={uk ? 'Історія траси' : 'Circuit history'}>
       <div className={styles.two} data-one={!changes.length || undefined} data-testid="circuit-dossier-sections"><div className={styles.acc}>{chapters.map((s, i) => <details key={s.id} open={i === 0} data-dossier-kind={s.kind}><summary>{s.title[lang]}{s.year ? `, ${s.year}` : ''}</summary><div><p>{s.text[lang]}</p><Sources sources={s.sources} locale={lang} /></div></details>)}</div>
-        {changes.length > 0 && <ol className={styles.changes} aria-label={uk ? 'Зміни конфігурацій' : 'Layout changes'}>{changes.map(c => <li key={c.layout_id}><Outline layout={c.layout_id} width={16} /><div><h3>{c.seasons.replace('-', '–').replace(/^(\d+)–\1$/, '$1')}</h3><p className={kit.quiet}>{[c.length_km && `${decimal(c.length_km, lang)} ${uk ? 'км' : 'km'}`, c.turns && (uk ? `поворотів: ${c.turns}` : `${c.turns} turns`)].filter(Boolean).join(', ')}</p><p>{c.change[lang]}</p><Sources sources={c.sources} locale={lang} /></div></li>)}</ol>}</div>
+        {changes.length > 0 && <ShowAll total={changes.length} limit={4} more={uk ? `Показати всі зміни: ${changes.length}` : `Show all changes: ${changes.length}`} less={uk ? 'Згорнути' : 'Show fewer'}><ol data-items className={styles.changes} aria-label={uk ? 'Зміни конфігурацій' : 'Layout changes'}>{changes.map(c => <li key={c.layout_id}><Outline layout={c.layout_id} width={16} /><div><h3>{c.seasons.replace('-', '–').replace(/^(\d+)–\1$/, '$1')}</h3><p className={kit.quiet}>{[c.length_km && `${decimal(c.length_km, lang)} ${uk ? 'км' : 'km'}`, c.turns && (uk ? `поворотів: ${c.turns}` : `${c.turns} turns`)].filter(Boolean).join(', ')}</p><p>{c.change[lang]}</p><Sources sources={c.sources} locale={lang} /></div></li>)}</ol></ShowAll>}</div>
       {changes.some(c => outlinePath(c.layout_id)) && <p className={kit.caption}><OutlineCredit layouts={changes.map(c => c.layout_id)} locale={lang} /></p>}
       <AutomatedVerificationNote locale={lang} /></Section>
       : <section id="circuit-biography" tabIndex={-1} className={kit.section}><CircuitBiography circuitId={circuit.external_id} locale={lang} allowExpandedEdition={false} /></section>}
@@ -116,17 +118,17 @@ export async function CircuitProductionPage({ circuit, id, locale, query }: Prop
           asset.layout?.id === reading.selected?.layout?.external_layout_id && asset.layout!.race_ids.includes(reading.selected?.event?.external_race_id ?? ''))} />
     </section>
     <div className={`${kit.section} ${styles.statistics}`}><CircuitResultStatistics model={reading} locale={lang} /></div>
-    {publication.some(asset => asset.kind !== 'circuit-diagram') && <section id="circuit-photos" tabIndex={-1} className={kit.section} aria-label={uk ? 'Фотоархів траси' : 'Circuit image archive'}>
-      <MediaCollection assets={publication} subject={{ type: 'circuit', id: circuit.external_id }} label={name} locale={lang} />
+    {gallery && <section id="circuit-photos" tabIndex={-1} className={kit.section} aria-label={uk ? 'Фотоархів траси' : 'Circuit image archive'}>
+      <MediaCollection exclude={new Set(approvedPhoto ? [approvedPhoto.id] : [])} assets={publication} subject={{ type: 'circuit', id: circuit.external_id }} label={name} locale={lang} />
     </section>}
     <Section id="circuit-history" title={uk ? 'Усі Гран-прі' : 'All Grands Prix'} note={<span role="status">{uk ? 'Знайдено гонок' : 'Races found'}: {filtered.length}</span>}>
       <form action={`/${locale}${circuitPath}#circuit-history`} role="search">
         <label className={styles.label} htmlFor="circuit-race-query">{uk ? 'Рік, назва гонки або переможець' : 'Year, race name or winner'}</label>
         <div className={styles.search}><input id="circuit-race-query" name="q" type="search" defaultValue={q} maxLength={100} /><button type="submit">{t('search')}</button></div>{q && <a className={kit.link} href={`/${locale}${circuitPath}#circuit-history`}>{t('resetSearch')}</a>}
       </form>
-      {visible.length ? <table className={kit.rows} data-testid="circuit-history-table"><thead><tr><th scope="col">{t('season')}</th><th scope="col" data-l>{t('grandsPrix')}</th><th scope="col" data-l>{uk ? 'Переможці' : 'Winners'}</th><th scope="col" data-l data-wide>{uk ? 'Дата' : 'Date'}</th></tr></thead>
+      {visible.length ? <ShowAll total={visible.length} limit={12} phone={8} more={uk ? `Показати всі гонки на сторінці: ${visible.length}` : `Show every race on this page: ${visible.length}`} less={uk ? 'Згорнути' : 'Show fewer'}><table className={kit.rows} data-testid="circuit-history-table"><thead><tr><th scope="col">{t('season')}</th><th scope="col" data-l>{t('grandsPrix')}</th><th scope="col" data-l>{uk ? 'Переможці' : 'Winners'}</th><th scope="col" data-l data-wide>{uk ? 'Дата' : 'Date'}</th></tr></thead>
         <tbody>{visible.map(race => <tr key={race.race_id}><th scope="row"><Link href={`/seasons/${race.season_year}`}>{race.season_year}</Link></th><td data-l><Link href={`/races/${race.race_id}`} title={race.official_name}>{race.race_name.replace(` ${race.season_year}`, '').replace(`${race.season_year} `, '')}</Link></td>
-          <td data-l>{race.winners.length ? race.winners.map(winner => <div key={`${winner.driver_id}:${winner.constructor_id}`}><Link href={`/drivers/${winner.driver_id}`}>{winner.driver_name}</Link>, <Link className={kit.quiet} href={`/constructors/${winner.constructor_id}`}>{winner.constructor_name}</Link></div>) : '—'}</td><td data-l data-wide>{longDate(race.race_date, lang) ?? '—'}</td></tr>)}</tbody></table> : <p>{q ? t('noMatches') : t('noCircuitRaces')}</p>}
+          <td data-l>{race.winners.length ? race.winners.map(winner => <div key={`${winner.driver_id}:${winner.constructor_id}`}><Link href={`/drivers/${winner.driver_id}`}>{winner.driver_name}</Link>, <Link className={kit.quiet} href={`/constructors/${winner.constructor_id}`}>{winner.constructor_name}</Link></div>) : '—'}</td><td data-l data-wide>{longDate(race.race_date, lang) ?? '—'}</td></tr>)}</tbody></table></ShowAll> : <p>{q ? t('noMatches') : t('noCircuitRaces')}</p>}
       <nav className={styles.pages} aria-label={t('circuitPages')}>
         {page > 1 && <a className={kit.go} href={`/${locale}${pageHref(circuitPath, page - 1, q)}#circuit-history`}>← {t('previous')}</a>}
         {offset + CIRCUIT_PAGE_SIZE < filtered.length && <a className={kit.go} href={`/${locale}${pageHref(circuitPath, page + 1, q)}#circuit-history`}>{t('next')} →</a>}

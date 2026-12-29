@@ -1,4 +1,5 @@
-export type CatalogueParams = { page?: string | string[]; q?: string | string[]; decade?: string | string[]; achievement?: string | string[]; place?: string | string[]; sort?: string | string[] };
+export type CatalogueParams = { page?: string | string[]; q?: string | string[]; decade?: string | string[]; achievement?: string | string[]; place?: string | string[]; sort?: string | string[]; view?: string | string[] };
+export type CatalogueView = 'list' | undefined;
 export type CatalogueFilters = { decade?: string; achievement?: string; place?: string; sort?: string };
 export const PAGE_SIZE = 100;
 export const MAX_OFFSET = 100000;
@@ -14,13 +15,16 @@ export function catalogueParams(params: CatalogueParams) {
   if (params.achievement === 'winner' || params.achievement === 'champion') filters.achievement = params.achievement;
   if (typeof params.place === 'string' && params.place.trim()) filters.place = params.place.trim().slice(0, 100);
   if (typeof params.sort === 'string' && ['races', 'wins', 'titles', 'first', 'last'].includes(params.sort)) filters.sort = params.sort;
-  return { page, offset: (page - 1) * PAGE_SIZE, q, filters };
+  // pictures are the usual view; the text list is asked for
+  const view: CatalogueView = params.view === 'list' ? 'list' : undefined;
+  return { page, offset: (page - 1) * PAGE_SIZE, q, filters, view };
 }
 
-export function pageHref(path: string, page: number, q = '', filters: CatalogueFilters = {}) {
+export function pageHref(path: string, page: number, q = '', filters: CatalogueFilters = {}, view?: CatalogueView) {
   const params = new URLSearchParams();
   if (q) params.set('q', q);
   for (const [name, value] of Object.entries(filters)) if (value) params.set(name, value);
+  if (view) params.set('view', view);
   if (page > 1) params.set('page', String(page));
   return params.size ? `${path}?${params}` : path;
 }

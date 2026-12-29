@@ -102,7 +102,7 @@ for (const locale of ['uk','en'] as const) {
       await expect(collection.locator('img')).toHaveCount(1);
       await expect(collection).toContainText('Synthetic Fixture Creator');
       await expect(collection.getByRole('link',{name:'Synthetic license fixture'})).toHaveAttribute('href','https://example.org/test-license');
-      await expect(collection.locator('figcaption')).toContainText(variant!=='gallery-verified'?(locale==='uk'?'Ілюстрація боліда':'Car illustration'):(locale==='uk'?'Портрет':'Portrait'));
+      if(variant!=='gallery-verified')await expect(collection.locator('figcaption')).toContainText(locale==='uk'?'Ілюстрація боліда':'Car illustration');
       if(variant==='gallery-ai')await expect(collection.locator('figcaption')).toContainText(locale==='uk'?'Згенерована ШІ ілюстрація · не архівна фотографія':'AI-generated illustration · not archival photography');
     }
     for (const variant of ['gallery-withdrawn','gallery-stale']) {
@@ -125,6 +125,10 @@ for (const locale of ['uk', 'en'] as const) {
     await page.goto(`${previewURL}/${locale}?test=gallery-multiple`);
     const collection = page.getByTestId('media-collection');
     await expect(collection.locator('figure')).toHaveCount(8);
+    // a phone shows four at first; the others are in the page and open on request
+    const more = collection.getByRole('button', { name: /(?:Show all photographs|Показати всі фото): 8/ });
+    if (await more.isVisible()) { await expect(collection.locator('figure:visible')).toHaveCount(4); await more.click(); await expect(more).toHaveCount(0); }
+    await expect(collection.locator('figure:visible')).toHaveCount(8);
     await expect(collection.locator('img')).toHaveCount(8);
     const frame = collection.locator('figure > div').first();
     expect(await frame.evaluate(el => getComputedStyle(el).borderTopWidth)).toBe('1px');

@@ -55,7 +55,7 @@ export default async function RacePage({ params }: Props) {
   const people = (rows: Result[]) => rows.map((r, i) => <span key={r.position_display_order}>{i > 0 && ', '}<Link href={`/drivers/${r.driver_id}`}>{driver(r)}</Link></span>);
   const address = new Map([...results.flatMap(row => [[`driver:${row.driver}`, `/drivers/${row.driver_id}`], [`constructor:${row.constructor}`, `/constructors/${row.constructor_id}`]] as const),
     ...[race, ...rounds].flatMap(row => row.circuit_id && row.circuit_name ? [[`circuit:${row.circuit_name}`, `/circuits/${row.circuit_id}`] as const] : [])]);
-  const [cover, ...photos] = photosOf({ type: 'race', id: race.external_id }), drawn = outlinePath(race.external_layout_id);
+  const [cover, ...others] = photosOf({ type: 'race', id: race.external_id }), photos = others.slice(0, told ? 3 : 0), used = new Set([cover, ...photos].flatMap(a => a ? [a.id] : [])), rest = others.filter(a => !used.has(a.id) && a.subject.type === 'race'), drawn = outlinePath(race.external_layout_id);
   const near = [race.round - 1, race.round + 1].flatMap(n => rounds.filter(r => r.round === n)), most = Math.max(1, ...results.map(r => r.laps ?? 0));
   const teams = [...Map.groupBy(results, r => r.constructor_id)].sort((a, b) => a[1][0].position_display_order - b[1][0].position_display_order);
   const facts = [
@@ -87,7 +87,7 @@ export default async function RacePage({ params }: Props) {
       <ol className={styles.teams}>{teams.map(([key, rows]) => <li key={key}><h3><Link href={`/constructors/${key}`}>{team(rows[0])}</Link></h3>
         <ul>{rows.map(r => <li key={r.position_display_order}><span>{r.position_text}</span><Link href={`/drivers/${r.driver_id}`}>{driver(r)}</Link></li>)}</ul></li>)}</ol>
     </Section>}
-    {photos.length > 0 && <MediaCollection assets={publication.assets as MediaAsset[]} subject={{ type: 'race', id: race.external_id }} label={title} locale={locale} />}
+    {rest.length > 0 && <MediaCollection exclude={used} assets={publication.assets as MediaAsset[]} subject={{ type: 'race', id: race.external_id }} label={title} locale={locale} />}
     <Section id="race-context" title={uk ? 'Куди далі' : 'Where next'} testId="race-visual-journey">
       <ul className={styles.near}><li><Link href={`/seasons/${race.season_year}`}><span>{uk ? 'Увесь сезон' : 'The whole season'}</span>{season}</Link></li>
         {place && <li><Link href={`/circuits/${race.circuit_id}`}><span>{uk ? 'Історія траси' : 'History of the circuit'}</span>{place}</Link></li>}

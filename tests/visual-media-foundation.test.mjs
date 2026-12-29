@@ -5,7 +5,7 @@ import test from 'node:test';
 const chart = readFileSync('apps/web/src/components/driver/career.tsx', 'utf8');
 const tokens = readFileSync('apps/web/src/app/styles.css', 'utf8') + readFileSync('apps/web/src/app/tokens.css', 'utf8');
 const mediaCss = readFileSync('apps/web/src/components/media/media.module.css', 'utf8');
-const gallery = readFileSync('apps/web/src/components/media/collection.module.css', 'utf8');
+const gallery = readFileSync('apps/web/src/components/media/collection.module.css', 'utf8') + readFileSync('apps/web/src/components/media/gallery.module.css', 'utf8');
 const publication = JSON.parse(readFileSync('apps/web/src/components/media/publication.json', 'utf8'));
 
 test('data graphic keeps source-driven chart and accessible label with progressive motion', () => {
@@ -25,11 +25,13 @@ test('empty imagery stays compact and no unapproved asset is published', () => {
 });
 
 test('approved-media gallery layout stays responsive and optional', () => {
-  assert.match(gallery, /grid-template-columns: repeat\(auto-fit/);
-  assert.match(gallery, /\.gallery:has\(> :nth-child\(3\)\)/);
-  assert.match(gallery, /@media \(hover: hover\) and \(prefers-reduced-motion: no-preference\)/);
-  assert.match(gallery, /@media \(prefers-reduced-motion: reduce\)/);
-  assert.match(gallery, /transition: none/);
+  assert.match(gallery, /\.gallery \{ display: grid; grid-template-columns: repeat\(4, minmax\(0, 1fr\)\)/);
+  assert.match(gallery, /max-width: 1100px\) \{ \.gallery \{ grid-template-columns: repeat\(3/);
+  assert.match(gallery, /max-width: 700px\) \{ \.gallery \{ grid-template-columns: repeat\(2/);
+  assert.doesNotMatch(gallery, /transform|transition/, 'the sheet itself does not move');
+  const sheet = readFileSync('apps/web/src/components/media/gallery.tsx', 'utf8');
+  assert.match(sheet, /<ShowAll total=\{assets\.length\} limit=\{8\} phone=\{4\}/, 'a long collection opens on request');
+  assert.match(sheet, /<Credit asset=\{asset\}/, 'the author and the licence stay under every picture');
 });
 
 test('reviewed real photos reveal progressively while motion opt-out is respected', () => {

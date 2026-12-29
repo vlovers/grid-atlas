@@ -1,8 +1,8 @@
-.cover { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 14px 60px; align-items: flex-end; padding-top: 6px; }
-.cover h1 { font: 700 clamp(44px, 7.4vw, 110px)/.98 var(--font-display); letter-spacing: -.05em; margin: 0; text-wrap: balance; overflow-wrap: break-word; }
+.cover { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px clamp(28px, 4vw, 56px); align-items: center; padding-top: 6px; }
+.cover[data-plain] { grid-template-columns: minmax(0, 50em); }
+.cover h1 { font: 700 clamp(44px, 5.8vw, 86px)/.98 var(--font-display); letter-spacing: -.05em; margin: 0; text-wrap: balance; overflow-wrap: break-word; }
 .cover p { margin: 0; }
-.cover > div:last-child > p { font-size: 19px; line-height: 1.55; max-width: 36em; }
-.photo { margin: 24px calc(-1 * var(--gutter)) 0; }
+.cover h1 ~ p { font-size: 18px; line-height: 1.55; max-width: 34em; margin-top: 12px; }
 .stats { margin-top: 24px; }
 .chart svg { display: block; width: 100%; }
 .chart text { font: 500 14px var(--font-sans); fill: var(--muted); font-variant-numeric: tabular-nums; }
@@ -39,8 +39,7 @@
 .relations p { margin: 0; }
 @media (max-width: 1100px) { .panel { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 700px) {
-  .cover { display: block; }
-  .cover > div:last-child > p { font-size: 18px; margin-top: 10px; }
+  .cover { display: flex; flex-direction: column; align-items: stretch; gap: 16px; }
   .legend { margin-bottom: 18px; }
   .strip { height: 50px; }
   .top { grid-template-columns: 1fr 1fr; gap: 18px 14px; }
