@@ -24,7 +24,9 @@ for (const locale of ['en', 'uk'] as const) {
       if (kind !== 'circuits') {
         const seasons = (await (await request.get(`${api}/${kind}/${identity.id}/seasons`)).json()).data;
         const table = page.locator(kind === 'drivers' ? '#driver-seasons' : '#constructor-archive table').locator('tbody tr').filter({ has: page.locator('th a[href*="/seasons/"]') });
-        await expect(kind === 'drivers' ? table : page.locator('#constructor-archive > table tbody tr')).toHaveCount(seasons.length);
+        await expect(kind === 'drivers' ? table : page.locator('#constructor-archive table').first().locator('tbody tr')).toHaveCount(seasons.length); // every season is in the page before the list is opened
+        const open = page.locator(kind === 'drivers' ? '#driver-seasons' : '#constructor-archive').getByRole('button', { name: /(?:Показати всі сезони|Show all seasons)/ });
+        if (await open.isVisible()) { await open.click(); await expect(table.last()).toBeVisible(); }
       } else {
         const table = page.getByTestId('circuit-history-table');
         await expect(table).toBeVisible();
