@@ -37,10 +37,12 @@ export function storyPhotos(open: readonly MediaAsset[], story: { people: readon
   if (!story.years.length) return [];
   const from = Math.min(...story.years), to = Math.max(...story.years), here = (a: MediaAsset) => story.people.filter(id => look(a.id).people.includes(id) || (a.subject.type === 'driver' && a.subject.id === id));
   const own = (a: MediaAsset) => story.races.some(race => takenAt(a, race, look));
-  const rank = (a: MediaAsset) => { const cast = here(a); return (own(a) ? 0 : 20) - cast.length * 4 + (cast.length ? story.people.indexOf(cast[0]) * 6 : 12) + ((a.image.width ?? 0) < 900 ? 10 : 0) + Math.max(0, look(a.id).people.length - cast.length); };
+  // somebody else at the same race: a view of the race may stand in the text, a portrait may not, and neither opens the story
+  const stranger = (a: MediaAsset) => here(a).length === 0 && (a.subject.type === 'driver' || look(a.id).people.length > 0);
+  const rank = (a: MediaAsset) => { const cast = here(a); return (own(a) ? 0 : 20) + (stranger(a) ? 40 : 0) - cast.length * 4 + (cast.length ? story.people.indexOf(cast[0]) * 6 : 12) + ((a.image.width ?? 0) < 900 ? 10 : 0) + Math.max(0, look(a.id).people.length - cast.length); };
   // two frames of the same moment tell the same thing twice
   const moment = (a: MediaAsset) => look(a.id).races.length ? `${look(a.id).races[0]}:${here(a).sort()}` : a.id;
-  const list = open.filter(a => yearOf(a) !== null && yearOf(a)! >= from && yearOf(a)! <= to && contemporary(a, look) && (here(a).length > 0 || own(a))).sort((a, b) => rank(a) - rank(b)); // equal photographs keep the order of the registry, which is an editorial choice
-  const single = list.filter((a, i) => list.findIndex(b => moment(b) === moment(a)) === i), first = single.find(a => own(a) || here(a).includes(story.people[0]));
+  const list = open.filter(a => yearOf(a) !== null && yearOf(a)! >= from && yearOf(a)! <= to && contemporary(a, look) && (here(a).length > 0 || (own(a) && a.subject.type !== 'driver'))).sort((a, b) => rank(a) - rank(b)); // equal photographs keep the order of the registry, which is an editorial choice
+  const single = list.filter((a, i) => list.findIndex(b => moment(b) === moment(a)) === i), first = single.find(a => !stranger(a) && (own(a) || here(a).includes(story.people[0])));
   return first ? [first, ...single.filter(a => a !== first)].slice(0, 5) : [];
 }
