@@ -57,6 +57,12 @@ pnpm lint && pnpm typecheck && pnpm test && pnpm build
 
 Змінюються лише `publication.json`, `docs/media/pilot-identities.json` і `apps/web/public/media/`. Усе перевіряється до першого запису; чужі записи лишаються на місці. Можна публікувати частинами: порядок обкладинок щоразу складається заново.
 
+**Перша публікація зупинить CI, і це очікувано.** 12 тестів інтеграційної гілки вимагають порожнього реєстру або мають фіксовану дату, ранішу за перевірку фото. У тому самому PR їх треба свідомо оновити, не послаблюючи перевірки прав:
+
+- `tests/circuit-completion-matrix.test.mjs`: перегенерувати матриці;
+- `tests/content-media-coverage.test.mjs`, `tests/editorial-media-intake.test.mjs`, `tests/editorial-preview-quality.test.mjs`, `tests/visual-media-foundation.test.mjs`;
+- `tests/media-batch-290.test.mjs` (2), `tests/media-first-wave-decisions.test.mjs` (2), `tests/media-readiness.test.mjs`, `tests/media-registry.test.mjs`, `tests/media-research-batch.test.mjs`.
+
 Далі людина переглядає PR і сторінки двома мовами. Після merge і deploy файли до сховища надсилає `media-sync` (`infra/ops.py` інтеграційної гілки).
 
 ## 4. Відкликання

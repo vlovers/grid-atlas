@@ -17,7 +17,7 @@ const ORDER = { period_race: 0, circuit: 0, career: 1, period: 1, before_career:
 export const FRAMES = {
   'driver-cover': { wide: [633], phone: [354] }, 'full-cover': { wide: [1438], phone: [388] }, 'race-cover': { wide: [628], phone: [354] }, 'season-cover': { wide: [733], phone: [354] }, story: { wide: [733], phone: [354] },
   'driver-text': { wide: [521], phone: [354] }, archive: { wide: [633], phone: [354] }, 'home-team': { wide: [566], phone: [354] }, 'home-face': { wide: [200, 3 / 4], phone: [162, 3 / 4] },
-  'home-lead': { wide: [770, 770 / 414], phone: [388, 1.6] }, 'home-big': { wide: [733, 1.6], phone: [388, 1.6] }, 'home-rest': { wide: [212, 4 / 3], phone: [149, 4 / 3] },
+  'home-lead': { wide: [770, 770 / 414], phone: [388, 1.6] }, 'home-big': { wide: [733, 1.6], phone: [388, 1.6] }, 'home-rest': { wide: [218, 4 / 3], phone: [126, 4 / 3] },
 };
 
 /** Smaller is earlier. Lists are compared from left to right. */

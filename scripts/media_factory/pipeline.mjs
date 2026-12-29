@@ -72,14 +72,16 @@ if (process.argv[1] === import.meta.filename) {
   if (check) report(audit(out, json(listed)));
   else {
     const { assets, entries } = readLibrary(folders), evidence = new Map(entries.map(e => [e.id, e])), decisions = json(file);
-    const approved = siteOrder(approvedAssets(assets, Object.fromEntries(entries.map(e => [e.id, e.web])), decisions, Object.fromEntries(entries.map(e => [e.id, e.checks]))), evidence).slice(0, limit);
+    const all = siteOrder(approvedAssets(assets, Object.fromEntries(entries.map(e => [e.id, e.web])), decisions, Object.fromEntries(entries.map(e => [e.id, e.checks]))), evidence), approved = all.slice(0, limit);
     const release = readArchive(archive), links = approved.flatMap(a => linkProblems(a, evidence.get(a.id), release).map(p => `${a.id}: ${p}`));
     if (links.length) throw new Error(links.join('\n'));
     const source = new Map(assets.map(a => [a.id, a])), jobs = approved.map(a => ({ id: a.id, page: a.file_page_url, sha1: /SHA-1 ([0-9a-f]{40})/.exec(a.source_revision)[1], mime: source.get(a.id).image.mime }));
     mkdirSync(out, { recursive: true });
     writeFileSync(path.join(out, 'jobs.json'), JSON.stringify(jobs, null, 1));
     execFileSync('python3', [path.join(import.meta.dirname, 'originals.py'), path.join(out, 'jobs.json'), path.join(out, 'originals'), '--pace', pace, ...(cache ? ['--cache', cache] : [])], { stdio: 'inherit' });
-    const originals = json(path.join(out, 'originals/index.json')), problems = json(path.join(out, 'originals/problems.json')), old = new Map((existsSync(listed) ? json(listed).photographs : []).map(p => [p.id, p])), photographs = [];
+    const originals = json(path.join(out, 'originals/index.json')), problems = json(path.join(out, 'originals/problems.json')), old = new Map((existsSync(listed) ? json(listed).photographs : []).map(p => [p.id, p]));
+    // what an earlier run finished stays, as long as the same record is still approved
+    const ready = new Map(all.flatMap(a => old.get(a.id)?.signed.sha256 === a.content_sha256 ? [[a.id, old.get(a.id)]] : [])), store = () => writeFileSync(listed, `${JSON.stringify({ schema_version: 1, photographs: all.flatMap(a => ready.get(a.id) ?? []) }, null, 1)}\n`);
     for (const a of approved) {
       const original = originals[a.id], folder = `sizes/${a.subject.type}/${a.id}`, signed = path.join(web, `${a.id}.webp`), before = old.get(a.id);
       if (!original || problems[a.id]) continue;
@@ -90,18 +92,18 @@ if (process.argv[1] === import.meta.filename) {
       const to = path.join(out, 'site', a.delivery.local_path);
       mkdirSync(path.dirname(to), { recursive: true }); copyFileSync(signed, to);
       if (!done) rmSync(path.join(out, folder), { recursive: true, force: true });
-      photographs.push({ id: a.id, subject: a.subject, links: evidence.get(a.id).links, folder, recipe, original: done ? before.original : { ...original, width: same.width, height: same.height }, signed: { path: a.delivery.local_path, sha256: a.content_sha256, width: a.image.width, height: a.image.height },
+      ready.set(a.id, { id: a.id, subject: a.subject, links: evidence.get(a.id).links, folder, recipe, original: done ? before.original : { ...original, width: same.width, height: same.height }, signed: { path: a.delivery.local_path, sha256: a.content_sha256, width: a.image.width, height: a.image.height },
         files: done ? before.files : await derive(at, path.join(out, folder)), credit: { creator: a.creator, attribution: a.attribution, license: a.license.identifier, license_url: a.license.url, restrictions: a.license.restrictions, source_url: a.source_url, file_page_url: a.file_page_url, changes: 'Resized and saved in another format. No retouching, no crop.' },
         review: { reviewer: a.review.reviewer, reviewed_on: a.review.reviewed_on, payload_sha256: a.review.payload_sha256 } });
-      writeFileSync(listed, `${JSON.stringify({ schema_version: 1, photographs }, null, 1)}\n`);
+      store();
     }
     // sizes of photographs that are no longer approved go away; originals stay
-    const manifest = { schema_version: 1, photographs }, kept = new Set(photographs.map(p => p.id));
-    for (const p of old.values()) if (!kept.has(p.id)) { rmSync(path.join(out, p.folder), { recursive: true, force: true }); rmSync(path.join(out, 'site', p.signed.path), { force: true }); }
-    writeFileSync(listed, `${JSON.stringify(manifest, null, 1)}\n`);
+    for (const p of old.values()) if (!ready.has(p.id)) { rmSync(path.join(out, p.folder), { recursive: true, force: true }); rmSync(path.join(out, 'site', p.signed.path), { force: true }); }
+    store();
+    const manifest = json(listed), { photographs } = manifest;
     writeFileSync(path.join(out, 'ATTRIBUTION.md'), `# Photographs\n\n${photographs.map(p => `- **${p.id}**: ${p.credit.attribution}. [${p.credit.license}](${p.credit.license_url}). [Source](${p.credit.source_url}). ${p.credit.changes}`).join('\n')}\n`);
     for (const [id, why] of Object.entries(problems)) console.log(`${id}: ${why}`);
-    console.log(photographs.length, 'photographs ready of', approved.length);
+    console.log(photographs.length, 'photographs ready of', all.length);
     report(audit(out, manifest));
   }
 }
