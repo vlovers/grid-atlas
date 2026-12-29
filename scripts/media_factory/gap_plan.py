@@ -18,7 +18,7 @@ LOCAL = {"germany": ["Großer Preis von Deutschland"], "italy": ["Gran Premio d'
 
 
 def phrase(words):
-    return " OR ".join(f'"{w}"' for w in dict.fromkeys(words))
+    return [f'"{w}"' for w in dict.fromkeys(words)][:4]
 
 
 def must(words):
@@ -29,7 +29,7 @@ def person(driver, extra, keep):
     names = [driver["name"], *extra]
     plain = f"{driver['firstName']} {driver['lastName']}"
     names += [plain] if fold(plain) != fold(driver["name"]) else []
-    return {"group": "driver", "subject": {"type": "driver", "id": driver["id"]}, "name": driver["id"], "categories": [], "search": [phrase(names)], "must": must(names), "rare": True, "keep": keep, "series": 2}
+    return {"group": "driver", "subject": {"type": "driver", "id": driver["id"]}, "name": driver["id"], "categories": [], "search": phrase(names), "must": must(names), "rare": True, "keep": keep, "series": 2}
 
 
 def main():
@@ -54,18 +54,18 @@ def main():
         titles = [gp["fullName"], *LOCAL.get(r["grandPrixId"], [])]
         sites = [place["placeName"], place["name"]]
         base = {"group": "race", "subject": {"type": "race", "id": r["id"]}, "name": f"{year} {gp['name']}", "categories": [], "years": [year, year], "rare": year < 1970, "keep": 5, "series": 3}
-        return [{**base, "search": [f"{year} {t}" for t in titles[:2]] + [f'{year} "{sites[1]}"'], "must": must([*titles, *sites])}]
+        return [{**base, "search": phrase([f"{year} {titles[0]}", *(f"{t} {year}" for t in titles[1:3])]), "must": must([*titles, *sites])}]
 
     rows += [x for r in races if r["year"] == 1956 for x in race(r)]
     for i in (c["id"] for c in gaps["circuits_without_picture"]):
         words = [places[i]["fullName"], *other["circuits"].get(i, [])]
-        rows.append({"group": "circuit", "subject": {"type": "circuit", "id": i}, "name": i, "categories": [], "search": [phrase(words)], "must": must(words), "rare": True, "keep": 8, "series": 4})
+        rows.append({"group": "circuit", "subject": {"type": "circuit", "id": i}, "name": i, "categories": [], "search": phrase(words), "must": must(words), "rare": True, "keep": 8, "series": 4})
     rows += [person(drivers[i], say(i), 4) for i in sorted(empty, key=rank) if not drivers[i]["totalRaceWins"] and drivers[i]["totalRaceStarts"]]
     for c in gaps["constructors_without_picture"]:
         # one-word names such as Hall or Moore find everything but the car
         words = [*other["constructors"].get(c["id"], []), *(n for n in chassis.get(c["id"], [])[:4] if " " in n)]
         if words:
-            rows.append({"group": "constructor", "subject": {"type": "constructor", "id": c["id"]}, "name": c["id"], "categories": [], "search": [phrase(words)], "must": must(words), "rare": True, "keep": 4, "series": 2})
+            rows.append({"group": "constructor", "subject": {"type": "constructor", "id": c["id"]}, "name": c["id"], "categories": [], "search": phrase(words), "must": must(words), "rare": True, "keep": 4, "series": 2})
     rows += [x for r in sorted(races, key=lambda r: r["year"]) if r["year"] < 1970 and r["year"] != 1956 for x in race(r)]
     rows += [person(drivers[i], say(i), 3) for i in sorted(faceless, key=rank) if not drivers[i]["totalRaceWins"]]
     rows += [x for r in sorted(races, key=lambda r: r["year"]) if 1970 <= r["year"] < 2000 for x in race(r)]

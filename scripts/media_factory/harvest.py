@@ -103,7 +103,8 @@ def main():
                         prints.append(mark["hash"])
                     known.add(record["title"])
                     state["files"].append(record)
-            done.add(key)
+            if not row.get("refused"):
+                done.add(key)
             sheet()
             state |= {"done": sorted(done), "reasons": dict(reasons)}
             path.with_suffix(".tmp").write_text(json.dumps(state, ensure_ascii=False))

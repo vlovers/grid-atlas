@@ -70,6 +70,9 @@ def api(host=None, **params):
         data = json.loads(fetch((f"https://{host}/w/api.php" if host else API) + "?" + query))
         if data.get("error", {}).get("code") not in ("maxlag", "cirrussearch-too-busy-error"):
             break
+        if attempt == 1 and data["error"]["code"].startswith("cirrus"):
+            # a full-text search that is refused twice is left for another day
+            break
         time.sleep(15 * (attempt + 1))
     if "error" in data:
         raise RuntimeError(data["error"])

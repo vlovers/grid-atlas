@@ -69,6 +69,8 @@ if (process.argv[1] === import.meta.filename) {
   const count = n => { let c = 0; while (n) { c += 1; n &= n - 1n; } return c; };
   for (let i = 0; i < items.length; i += 1) for (let j = i + 1; j < items.length; j += 1) {
     const a = items[i], b = items[j];
+    // with --extra the finished library was compared before: only the new pictures are asked about
+    if (extra.length && j < assets.length) continue;
     const d = count(bits[i][0] ^ bits[j][0]), p = count(bits[i][1] ^ bits[j][1]), related = a.keys.some(k => b.keys.includes(k)) || (a.creator && a.creator === b.creator && a.series === b.series);
     const same = a.sha === b.sha || a.sha256 === b.sha256, crop = !same && (related || a.bare === b.bare) ? [cropMatch(a, b), cropMatch(b, a)].sort((x, y) => y.score - x.score)[0] : null;
     const kind = same ? 'same bytes' : a.bare === b.bare && a.bare.length > 8 ? 'same title' : d <= 10 && p <= 14 ? 'same picture' : crop && crop.score >= 0.93 ? 'crop' : d <= 14 && p <= 18 ? 'similar' : crop?.score >= 0.84 ? 'possible crop' : a.series === b.series && a.series.length > 12 && a.creator === b.creator ? 'series' : null;

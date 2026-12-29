@@ -101,7 +101,16 @@ def search(row):
     for words in row["search"]:
         extra = {}
         for _ in range(3):
-            data = api(action="query", generator="search", gsrsearch=words, gsrnamespace=6, gsrlimit=40, **WANTED, **extra)
+            try:
+                data = api(action="query", generator="search", gsrsearch=words, gsrnamespace=6, gsrlimit=40, **WANTED, **extra)
+            except RuntimeError as error:
+                if "cirrus" not in str(error):
+                    raise
+                # the row stays open, so that the next run asks again
+                row["refused"] = True
+                print("search refused:", words, flush=True)
+                time.sleep(20)
+                break
             for page in data.get("query", {}).get("pages", []):
                 kept = files.setdefault(page["title"], page)
                 if kept is not page:
