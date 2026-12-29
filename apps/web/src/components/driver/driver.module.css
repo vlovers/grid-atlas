@@ -1,4 +1,4 @@
-.cover { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 20px 44px; align-items: end; padding-top: 6px; }
+.cover { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 20px 44px; align-items: center; padding-top: 6px; }
 .cover[data-plain] { grid-template-columns: minmax(0, 46em); }
 .dates { margin: 6px 0 0; color: var(--muted); font-size: 17px; }
 .actions { display: flex; flex-wrap: wrap; gap: 4px 30px; margin-top: 14px; }
@@ -16,7 +16,7 @@
 .teams h3 { font: 700 clamp(22px, 2vw, 29px)/1.15 var(--font-display); letter-spacing: -.03em; margin: 0 0 3px; }
 .teams p { margin: 0; font-size: 16px; line-height: 1.5; }
 .teams a:hover { color: var(--accent-ink); }
-.photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 32px; margin-top: 36px; }
+.photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 36px; }
 .chart { position: relative; margin-top: 16px; }
 .chart svg { display: block; width: 100%; }
 .chart text { font: 500 14px var(--font-sans); fill: var(--muted); font-variant-numeric: tabular-nums; }
@@ -70,3 +70,4 @@
 }
 .single h3 { font: 700 clamp(24px, 2.2vw, 32px)/1.14 var(--font-display); letter-spacing: -.03em; margin: 4px 0 12px; }
 .single p { margin: 0 0 12px; max-width: 42em; }
+@media (max-width: 700px) { .photos { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 72vw; gap: 10px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; margin-right: calc(-1 * var(--gutter)); padding-right: var(--gutter); } .photos > * { scroll-snap-align: start; } }

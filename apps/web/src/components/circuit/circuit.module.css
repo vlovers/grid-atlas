@@ -54,3 +54,6 @@
 .statistics code { overflow-wrap: anywhere; font-size: 14px; }
 @media (max-width: 700px) { .statistics :global(.circuit-statistics-grid) { grid-template-columns: minmax(0, 1fr); } }
 .statistics :global(.circuit-statistics-grid) table[data-testid] { min-width: 0; }
+.photo figure { border: 0; }
+.photo [data-credit] { padding-inline: var(--gutter); }
+@media (max-width: 700px) { .photo [data-fill] { aspect-ratio: 1.6 !important; } }

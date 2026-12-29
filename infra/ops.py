@@ -182,7 +182,11 @@ class Deployment:
         """Upload the photographs of this release. The registry is the only list: every file must be published there with this checksum."""
         folder=ROOT/'apps/web/public/media'
         assets=json.loads((ROOT/'apps/web/src/components/media/publication.json').read_text())['assets']
-        listed={a['delivery']['local_path']:a['content_sha256'] for a in assets if a['delivery']['local_path']}
+        listed={a['delivery']['local_path']:a['content_sha256'] for a in assets if a['status']=='verified' and a['delivery']['local_path']}
+        sizes=json.loads((ROOT/'apps/web/src/components/media/renditions.json').read_text())['records'];source={a['id']:a['content_sha256'] for a in assets if a['status']=='verified'}
+        for name,record in sizes.items():
+            if source.get(name)!=record['source_sha256']: raise ValueError('Sizes exist for a photograph that is not published')
+            listed.update({f['path']:f['sha256'] for f in record['files']})
         found={'/media/'+p.relative_to(folder).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in folder.rglob('*') if p.is_file()} if folder.exists() else {}
         if found!=listed: raise ValueError('Photographs on disk differ from the approved registry')
         if not found: return print('The registry holds no photographs yet; nothing to upload')

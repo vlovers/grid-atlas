@@ -5,11 +5,16 @@ export const LIBRARY_PAGE = 24;
 export type LibraryFilter = { type?: MediaSubject['type']; decade?: number; page?: number };
 const today = () => new Date().toISOString().slice(0, 10);
 
+let kept: { day: string; list: MediaAsset[] } | undefined;
 /** Every picture a visitor may see: verified by a person, complete in rights and text, and of a kind that fits its subject. */
 export function publishedMedia(assets: readonly MediaAsset[] = publication.assets as MediaAsset[], asOf = today()): MediaAsset[] {
+  if (assets === publication.assets && kept?.day === asOf) return kept.list;
   const seen = new Map<string, number>();
   for (const asset of assets) seen.set(asset.id, (seen.get(asset.id) ?? 0) + 1);
-  return assets.filter(asset => asset.status === 'verified' && seen.get(asset.id) === 1 && subjectMediaKinds(asset.subject).includes(asset.kind) && !publicationProblems(asset, asOf).length);
+  const list = assets.filter(asset => asset.status === 'verified' && seen.get(asset.id) === 1 && subjectMediaKinds(asset.subject).includes(asset.kind) && !publicationProblems(asset, asOf).length);
+  // the registry is part of the build: its answer changes only with the day
+  if (assets === publication.assets) kept = { day: asOf, list };
+  return list;
 }
 
 export function readLibraryFilter(query: Record<string, string | string[] | undefined>): LibraryFilter {

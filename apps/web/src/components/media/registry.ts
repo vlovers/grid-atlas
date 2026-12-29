@@ -186,6 +186,8 @@ export function subjectMediaKinds(subject: MediaSubject): readonly MediaAsset['k
 /** Bounded presentation still applies the same live rights and withdrawal gate. */
 export function selectMediaCollection(assets: readonly MediaAsset[], subject: MediaSubject,
   asOf = new Date().toISOString().slice(0, 10)): MediaAsset[] {
-  const kinds = subjectMediaKinds(subject);
-  return assets.filter(asset => kinds.includes(asset.kind) && selectMedia(assets, asset.id, subject, undefined, [], asOf));
+  const kinds = subjectMediaKinds(subject), own = assets.filter(asset => key(asset.subject) === key(subject)), ids = new Map<string, number>();
+  // an id must be unique in the whole registry, not only within its subject
+  for (const asset of assets) ids.set(asset.id, (ids.get(asset.id) ?? 0) + 1);
+  return own.filter(asset => ids.get(asset.id) === 1 && kinds.includes(asset.kind) && selectMedia(own, asset.id, subject, undefined, [], asOf));
 }

@@ -136,13 +136,19 @@ class ProductionSafety(unittest.TestCase):
 
     def test_only_registered_photographs_are_uploaded(self):
         deployment=self.deployment();root=ops.ROOT;self.addCleanup(setattr,ops,'ROOT',root);ops.ROOT=self.root
-        registry=self.root/'apps/web/src/components/media/publication.json';registry.parent.mkdir(parents=True);registry.write_text('{"assets":[]}')
+        registry=self.root/'apps/web/src/components/media/publication.json';registry.parent.mkdir(parents=True);registry.write_text('{"assets":[]}');(registry.parent/'renditions.json').write_text('{"schema_version":1,"records":{}}')
         deployment.media_sync();self.assertEqual(self.steps,[])
         photo=self.root/'apps/web/public/media/a.webp';photo.parent.mkdir(parents=True);photo.write_bytes(b'candidate')
         with self.assertRaisesRegex(ValueError,'approved registry'): deployment.media_sync()
         digest=ops.hashlib.sha256(b'candidate').hexdigest()
-        registry.write_text(json.dumps(dict(assets=[dict(content_sha256=digest,delivery=dict(local_path='/media/a.webp'))])))
+        registry.write_text(json.dumps(dict(assets=[dict(id='a',status='verified',content_sha256=digest,delivery=dict(local_path='/media/a.webp'))])))
         deployment.media_sync();self.assertEqual(self.steps,['run'])
+        small=self.root/'apps/web/public/media/w384/a.webp';small.parent.mkdir();small.write_bytes(b'small')
+        with self.assertRaisesRegex(ValueError,'approved registry'): deployment.media_sync()
+        sizes=dict(schema_version=1,records=dict(a=dict(source_sha256=digest,files=[dict(path='/media/w384/a.webp',sha256=ops.hashlib.sha256(b'small').hexdigest())])))
+        (registry.parent/'renditions.json').write_text(json.dumps(sizes));deployment.media_sync();self.assertEqual(self.steps,['run','run'])
+        sizes['records']['a']['source_sha256']='0'*64;(registry.parent/'renditions.json').write_text(json.dumps(sizes))
+        with self.assertRaisesRegex(ValueError,'not published'): deployment.media_sync()
 
     def test_secret_values_need_https_and_stay_private(self):
         deployment=self.deployment()

@@ -23,7 +23,6 @@
 .stats dd { margin: 0; font: 700 clamp(30px, 3.6vw, 52px)/1 var(--font-display); letter-spacing: -.045em; }
 .stats dt { font-size: 16px; line-height: 1.35; color: var(--muted); margin-top: 6px; }
 .stats dt b { color: var(--ink); font-weight: 600; }
-.cover { min-height: 320px; background: var(--surface); }
 .photo { background: var(--surface); }
 .note { margin-top: 28px; color: var(--muted); font-size: 16px; }
 .note summary { cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line); }
@@ -102,5 +101,29 @@
 @media (max-width: 700px) { .rows tbody th { padding: 8px 0; } }
 .rows a { display: inline-block; padding-block: 2px; }
 /* a caption stands on the page, not on a grey strip */
-.photo, .photo figure, .photo figcaption, .cover figure:is(figure, .cover), .cover figure:is(figure, .cover) figcaption { background: none; border: 0; }
-.photo figcaption, .cover figcaption { padding-inline: 0; }
+.photo, .photo figure, .photo figcaption, .cover figure, .cover figcaption { background: none; border: 0; }
+
+/* A cover shows the whole photograph: as wide as its column, but never taller than the first screen. */
+.cover figure { width: min(100%, calc(clamp(300px, 62vh, 600px) * var(--shape, 1.5))); margin-left: auto; }
+/* In a card the photograph fills the frame of the card and the credit lies on its edge. */
+.photo[data-card], .photo[data-card] figure, .photo[data-card] figure > div { width: 100%; height: 100%; min-height: 0; margin: 0; aspect-ratio: auto !important; border: 0; }
+.photo[data-card] [data-credit] { position: absolute; right: 0; bottom: 0; max-width: 100%; box-sizing: border-box; padding: 1px 7px; font-size: 12px; color: #fff; background: rgb(0 0 0 / .66); }
+.photo[data-card] [data-credit] a { color: #fff; }
+/* The first rows of a long list; the others are in the page and open on request. */
+.showAll > button { display: inline-flex; align-items: center; min-height: 44px; margin-top: 14px; padding: 0; background: none; border: 0; font: 600 17px var(--font-sans); color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent-ink); text-underline-offset: 5px; cursor: pointer; }
+.showAll > button:hover { color: var(--accent-ink); }
+.showAll[data-only-phone] > button { display: none; }
+.showAll[data-limit='4'] :is(tbody > tr, [data-items] > *):nth-child(n+5), .showAll[data-limit='8'] :is(tbody > tr, [data-items] > *):nth-child(n+9), .showAll[data-limit='12'] :is(tbody > tr, [data-items] > *):nth-child(n+13) { display: none; }
+@media (max-width: 700px) {
+  .cover figure { width: 100%; }
+  .showAll[data-only-phone] > button { display: inline-flex; }
+  .showAll[data-phone='4'] :is(tbody > tr, [data-items] > *):nth-child(n+5), .showAll[data-phone='8'] :is(tbody > tr, [data-items] > *):nth-child(n+9), .showAll[data-phone='12'] :is(tbody > tr, [data-items] > *):nth-child(n+13), .showAll[data-phone='24'] :is(tbody > tr, [data-items] > *):nth-child(n+25) { display: none; }
+}
+@media print { .showAll :is(tr, [data-items] > *) { display: revert !important; } .showAll > button { display: none; } }
+/* Sections of a long page: the row scrolls on a phone, and the way up is always at its end. */
+.subnav { display: flex; }
+.subnav nav { flex: 1; min-width: 0; }
+.subnav > a { flex: none; padding-left: 18px; border-bottom: 1px solid var(--line); color: var(--muted); }
+.subnav > a[hidden] { display: none; }
+@media (max-width: 700px) { .subnav nav { margin-right: 0; padding-right: 12px; mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); } .subnav > a { padding-left: 10px; } }
+.offscreen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
