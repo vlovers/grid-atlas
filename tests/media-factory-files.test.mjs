@@ -39,14 +39,14 @@ test('the first record of a subject is its cover: a face of the racing years for
 test('every place takes the first photograph of the right time, and the next one after a refusal', () => {
   const site = { home: { lead: '1', rivals: ['2', '3'], drivers: ['synthetic'], constructors: [] }, stories: [{ slug: 's', title: 'S', races: ['2'], drivers: [], years: [1965] }] };
   // the rules of the site itself are replaced by the simplest ones: the first photograph of the year
-  const choose = { seasonPhotos: (open, year) => ({ cover: open.find(a => a.historical_context.year === year) }), storyPhotos: open => open.slice(0, 1) };
+  const choose = { seasonPhotos: (open, year) => ({ cover: open.find(a => a.historical_context.year === year) }), storyPhotos: open => ({ cover: open[0], text: open.slice(1, 3) }) };
   const race = { type: 'race', id: '2' }, links = { drivers: ['synthetic'], constructors: [], circuits: [], races: ['2'], seasons: [1965] };
   const all = [['old', { picture: 'after_career', links }], ['face', { links }], ['own', { links }], ['spare', { links }]], records = all.map(([id]) => record(id, id === 'own' || id === 'spare' ? { subject: race } : {})), evidence = new Map(all.map(([id, c]) => [id, proof(id, c)]));
   const list = sequences(records, evidence, site, {}, choose), of = (id, gone) => placesOf(records.find(a => a.id === id), list, new Set(gone)).map(p => p.frame), ids = key => list.find(s => s.key === key).ids;
   assert.deepEqual(ids('race:2'), ['own', 'spare', 'face'], 'its own first, then a driver there; never a later picture');
   assert.deepEqual(ids('season:1965'), ['old', 'face', 'own', 'spare']);
-  assert.deepEqual(of('own'), ['home-big', 'race-cover']); assert.deepEqual(of('spare'), ['text']); assert.deepEqual(of('spare', ['own']), ['home-big', 'race-cover']);
-  assert.deepEqual(of('old').slice(0, 3), ['home-face', 'driver-cover', 'catalogue-driver']); assert.deepEqual(of('face'), ['gallery']);
+  assert.deepEqual(of('own'), ['home-big', 'race-cover', 'text']); assert.deepEqual(of('spare'), ['text']); assert.deepEqual(ids('text:s'), ['face', 'own']); assert.deepEqual(of('spare', ['own']), ['home-big', 'race-cover']);
+  assert.deepEqual(of('old').slice(0, 3), ['home-face', 'driver-cover', 'catalogue-driver']); assert.deepEqual(of('face'), ['gallery', 'text'], 'one of several in the text of the story');
   const ratios = Object.fromEntries('driver-cover team-cover race-cover season-cover story-cover text circuit-cover gallery home-lead home-big home-rest home-face home-season catalogue-driver catalogue-team'.split(' ').map(k => [k, k === 'circuit-cover' ? 2.4 : null]));
   assert.deepEqual(framesOf(ratios)['circuit-cover'], { wide: [1438, 2.4, null], phone: [388, 1.6, null] });
   assert.throws(() => framesOf({ ...ratios, gallery: undefined, text: 1 }) && framesOf({}), /no such frame/);

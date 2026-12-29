@@ -71,14 +71,19 @@ export function sequences(ordered, evidence, { home, stories }, champions, choos
   }
   for (const year of [...new Set(open.map(a => a.historical_context.year))].filter(y => y >= 1950).sort())
     add(`season:${year}`, drain(rest => choose.seasonPhotos(rest, year, champions[year] ?? null, look).cover), [at('home-season', `головна, шкала сезонів, ${year}`), at('season-cover', `обкладинка сезону ${year}`)]);
-  for (const s of stories) add(`story:${s.slug}`, drain(rest => choose.storyPhotos(rest, { people: s.drivers, races: s.races, years: s.years }, look)[0]), [at('story-cover', `історія «${s.title}»`)]);
+  for (const s of stories) {
+    const shown = rest => choose.storyPhotos(rest, { people: s.drivers, races: s.races, years: s.years }, look), mine = a => a.subject.type === 'race' && s.races.includes(a.subject.id) || look(a.id).races.some(id => s.races.includes(id)), text = shown(open).text;
+    add(`story:${s.slug}`, drain(rest => shown(rest).cover), [at('story-cover', `історія «${s.title}»`)]);
+    // the text holds several photographs at once; `all` means that none of them waits for another
+    for (const [key, list, note] of [['text', text.filter(mine), ''], ['context', text.filter(a => !mine(a)), ', під фото названо іншу гонку']]) if (list.length) out.push({ key: `${key}:${s.slug}`, all: true, ids: list.map(a => a.id), frames: [at('text', `текст історії «${s.title}»${note}`)] });
+  }
   return out;
 }
 export const NEXT = { driver: { frame: 'gallery', where: 'розповідь і фотоархів на сторінці пілота' }, constructor: { frame: 'gallery', where: 'розділи історії та фотоархів на сторінці команди' }, circuit: { frame: 'gallery', where: 'фотоархів на сторінці траси' }, race: { frame: 'text', where: 'розповідь і фотоархів на сторінці гонки' } };
 /** The places of one photograph when `gone` are rejected. */
 export function placesOf(asset, list, gone = new Set()) {
-  const first = list.filter(s => s.ids.find(id => !gone.has(id)) === asset.id);
-  return [...first.flatMap(s => s.frames), ...(first.some(s => s.key === `${asset.subject.type}:${asset.subject.id}`) ? [] : [NEXT[asset.subject.type]])];
+  const first = list.filter(s => !s.all && s.ids.find(id => !gone.has(id)) === asset.id), among = list.filter(s => s.all && s.ids.includes(asset.id));
+  return [...first.flatMap(s => s.frames), ...(first.some(s => s.key === `${asset.subject.type}:${asset.subject.id}`) ? [] : [NEXT[asset.subject.type]]), ...among.flatMap(s => s.frames)];
 }
 export const sitePlaces = () => JSON.parse(readFileSync(PLACES, 'utf8'));
 

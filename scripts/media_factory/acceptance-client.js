@@ -19,8 +19,8 @@
 
   /** The places as they are after the decisions so far: a rejected cover gives its place to the next picture. */
   function placesOf(x) {
-    const first = L.sequences.filter(s => s.ids.find(id => !byId.has(id) || verdict(byId.get(id)) !== 'reject') === x.id);
-    return [...first.flatMap(s => s.frames), ...(first.some(s => s.key === x.entity) ? [] : [L.next[x.type]])];
+    const first = L.sequences.filter(s => !s.all && s.ids.find(id => !byId.has(id) || verdict(byId.get(id)) !== 'reject') === x.id);
+    return [...first.flatMap(s => s.frames), ...(first.some(s => s.key === x.entity) ? [] : [L.next[x.type]]), ...L.sequences.filter(s => s.all && s.ids.includes(x.id)).flatMap(s => s.frames)];
   }
   function save() {
     state.reviewer = $('reviewer').value;

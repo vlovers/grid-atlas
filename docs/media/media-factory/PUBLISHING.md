@@ -81,7 +81,7 @@ pnpm lint && pnpm typecheck && pnpm test && pnpm build
 
 Змінюються лише `publication.json`, `presentation.json`, `docs/media/pilot-identities.json` і `apps/web/public/media/`. Усе перевіряється до першого запису; чужі записи лишаються на місці. Можна публікувати частинами: порядок обкладинок щоразу складається заново.
 
-**Розміри для екранів** додавати лише після того, як у гілці сайту є підтримка `renditions.json` (`feat/media-ui`). До того перевірка `/media/` відхилить ці файли.
+**Розміри для екранів** додавати після `promote.mjs`. Підтримка `renditions.json` уже є в `integration/grid-atlas-2.0`; старіші копії сайту відхилять ці файли.
 
 ```sh
 node scripts/media_factory/sizes.mjs .grid-atlas/media/files --root <копія сайту> --write
