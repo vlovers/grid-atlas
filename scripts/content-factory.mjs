@@ -425,7 +425,7 @@ function reuseSources(years) {
 function driverMatrix() {
   const c = drivers(), done = decisions(), tiers = json(DRIVER_TIERS), draft = new Map(readFileSync(at('docs/editorial/drivers/production/DRIVERS_917.csv'), 'utf8').split('\n').slice(1).map(l => l.split(',')).filter(l => l.includes('yes')).map(l => [l[0], true]));
   return Object.entries(c.facts).map(([id, f]) => { const { tier, priority } = tiers[id], d = c.dossier(id), s = d ? c.state({ tier, guide: DRIVER_GUIDE[tier] }, id, SENSITIVE, done) : {}, [a, b] = (s.sensitive_check ?? '0/0').split('/'), ready = s.structural_check === 'passed' && s.claim_check === 'all_supported' && s.stored_evidence === 'matches' && a === b;
-    return { driver_id: id, name: f.name, priority, tier, starts: f.starts, wins: f.wins, titles: f.titles, first: f.first ?? '', last: f.last ?? '', older_draft: draft.has(id) ? 'yes' : 'no', sections: s.sections ?? 0, sentences: s.sentences ?? 0, words_en: s.words_en ?? 0, words_uk: s.words_uk ?? 0, source_hosts: s.source_hosts ?? 0,
+    return { driver_id: id, name: f.name.replace(',', ''), priority, tier, starts: f.starts, wins: f.wins, titles: f.titles, first: f.first ?? '', last: f.last ?? '', older_draft: draft.has(id) ? 'yes' : 'no', sections: s.sections ?? 0, sentences: s.sentences ?? 0, words_en: s.words_en ?? 0, words_uk: s.words_uk ?? 0, source_hosts: s.source_hosts ?? 0,
       structural_check: s.structural_check ?? '', claim_check: s.claim_check ?? '', stored_evidence: s.stored_evidence ?? '', sensitive_check: s.sensitive_check ?? '', open_questions: s.open_questions ?? 0, status: ready ? 'AUTOMATED_CHECK_PASSED' : d ? 'NEEDS_CHECK' : draft.has(id) ? 'DRAFT' : 'NO_BIOGRAPHY', publication: ready ? 'NEEDS_EDITOR_DECISION' : '' }; });
 }
 
