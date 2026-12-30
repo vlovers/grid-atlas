@@ -27,3 +27,27 @@
 ## 5. Злиття PR #456 у `main` і розгортання
 
 Без Вашої команди не виконуються.
+
+## 6. Два виправлені речення: Лас-Вегас і Лусаїл, 2026
+
+Старі, хибні речення вже прибрано з сайту. Нові чекають: їх написав і звірив я, тому моя перевірка **не є незалежною**. Усе потрібне для рішення нижче; повні записи в `docs/editorial/circuit-evidence/pending-review.json`.
+
+**Лас-Вегас**
+
+- UK: «У 2026 році Ферстаппен переміг тут утретє, випередивши Ландо Норріса й Оскара Піастрі.»
+- EN: "In 2026 Verstappen won there for the third time, ahead of Lando Norris and Oscar Piastri."
+- [Formula1.com](https://www.formula1.com/en/results/2026/races/1300/aa/race-result), таблиця: 1 Verstappen 50 кіл, 1:27:39.624; 2 Norris +0,639; 3 Piastri +1,529.
+- F1DB v2026.23.0, перемоги Ферстаппена в Лас-Вегасі: 2023, 2025, 2026. Отже, «утретє» правильно.
+
+**Лусаїл**
+
+- UK: «Гонки 2023, 2024 і 2025 років виграв Макс Ферстаппен, а у 2026-му переміг Кімі Антонеллі з Mercedes; другим став його напарник Джордж Расселл.»
+- EN: "Max Verstappen won the 2023, 2024 and 2025 races, and Kimi Antonelli won in 2026 for Mercedes, with team-mate George Russell second."
+- [Formula1.com](https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT): Antonelli "claimed his 10th win of the season with victory in the Qatar Grand Prix", випередивши Расселла й Піастрі.
+- F1DB: перемоги Ферстаппена в Катарі 2023, 2024, 2025; Антонеллі 2026.
+
+Як вирішити: відповісти «приймаю обидва» або дати правку. Далі речення потраплять на сторінки з Вашим рішенням у записі.
+
+## 7. Українські написання імен
+
+Для 483 пилотів, яких не було в словнику, додано українські написання (`docs/editorial/names/uk-name-glossary.json`): уже вжиті в опублікованих текстах форми збережено, решту передано практичною транскрипцією. Мовний редактор їх ще не переглядав, тож на сторінках списків ці імена поки латиницею.
