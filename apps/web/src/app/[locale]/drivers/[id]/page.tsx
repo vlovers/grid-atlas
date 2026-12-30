@@ -5,7 +5,8 @@ import type { Metadata } from 'next';
 import moments from '@/content/driver-moments.json';
 import { raceStory } from '@/components/editorial/race-story-data';
 import { entitySeo } from '@/lib/entity-seo';
-import { getData, getOptionalPublishedArticle, type DriverEntry } from '@/lib/api';
+import { driverBiography } from '@/components/editorial/driver-biography-data';
+import { getData, getOptionalPublishedArticle, type CatalogueEntity, type DriverEntry } from '@/lib/api';
 import { DriverShowcase, type Teammate, type Told } from '@/components/driver/driver-showcase';
 import type { DriverProfile, DriverCareer, DriverSeason, DriverSeasonResult } from '@/components/driver/showcase-model';
 import type { MediaAsset } from '@/components/media/registry';
@@ -42,7 +43,9 @@ export default async function DriverProfilePage({ params, searchParams }: Props)
     const [season, round] = race.split('-').map(Number), entry = entries.find(e => e.season_year === season && e.round === round), section = entry && (await raceStory(season, round))?.story.sections[index];
     return entry && section ? { entry, section } : null;
   }))).filter(x => x !== null);
-  return <DriverShowcase driver={driver} career={careers[0] ?? null} seasons={seasons} entries={entries} teammates={teammates} told={told}
+  // People, teams and circuits of the biography carry canonical identifiers; only then are the three catalogues read.
+  const life = await driverBiography(driver.external_id), address = life ? new Map((await Promise.all((['drivers', 'constructors', 'circuits'] as const).map(async kind => (await getData<CatalogueEntity>(`/api/${kind}`)).map(x => [`${kind.slice(0, -1)}:${x.external_id}`, `/${kind}/${x.id}`] as const)))).flat()) : undefined;
+  return <DriverShowcase driver={driver} life={life} address={address} career={careers[0] ?? null} seasons={seasons} entries={entries} teammates={teammates} told={told}
     identity={identities[0] && <IdentityFacts identity={identities[0]} locale={locale} />} identityDetails={identities[0]} championships={championships}
     article={article.value} editorialUnavailable={article.status === 'unavailable'} media={mediaPublication.assets as MediaAsset[]} locale={locale}
     selectedSeason={year === null ? undefined : String(year)} seasonResults={seasonResults} />;

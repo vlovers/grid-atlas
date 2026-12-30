@@ -16,6 +16,8 @@ import type { RaceStory } from '@/components/editorial/race-story-bundle';
 import { EntityStoryLinks } from '@/components/stories/entity-story-links';
 import { circuitIdOfLayout, circuitName, countryName, decimal, longDate, number, personName, plural, raceTitle, retirementReason, sentences, unit, yearRanges } from '@/content/names';
 import type { DriverEntry, PublishedArticle } from '@/lib/api';
+import type { Biography as BiographyText } from '@/components/editorial/driver-biography-bundle';
+import { Biography } from './biography';
 import { CareerChart, Teammates } from './career';
 import { CareerEraRail } from './career-era-rail';
 import { driverArchiveOverview, raceMoments, seasonPoints, timeMachinePath, type DriverCareer, type DriverProfile, type DriverSeason, type DriverSeasonResult } from './showcase-model';
@@ -24,7 +26,7 @@ import styles from './driver.module.css';
 
 export type Teammate = { driver_id: string; driver: string; driver_common_name: string | null; races: number; seasons: number[]; wins: number; podiums: number; poles: number; other_wins: number; other_podiums: number; other_poles: number };
 export type Told = { entry: DriverEntry; section: RaceStory['sections'][number] };
-type Props = { driver: DriverProfile; career: DriverCareer | null; seasons: DriverSeason[]; entries: DriverEntry[]; teammates: Teammate[]; told: Told[]; editorialUnavailable?: boolean; article: PublishedArticle | null; media: readonly MediaAsset[];
+type Props = { driver: DriverProfile; career: DriverCareer | null; seasons: DriverSeason[]; entries: DriverEntry[]; teammates: Teammate[]; told: Told[]; editorialUnavailable?: boolean; article: PublishedArticle | null; life?: { biography: BiographyText; approved: boolean } | null; address?: Map<string, string>; media: readonly MediaAsset[];
   locale: 'uk' | 'en'; selectedSeason?: string; seasonResults: DriverSeasonResult[]; identity?: React.ReactNode; identityDetails?: IdentityDetails; championships: ChampionshipRow[] };
 
 /** Entries that never became a start; they stay in the season results. */
@@ -32,7 +34,7 @@ const absent = new Set(['DNS', 'DNQ', 'DNPQ', 'DNP', 'EX']);
 const races = (list: readonly DriverEntry[]) => new Set(list.map(e => e.race_id)).size;
 
 /** One public template for every driver: all facts and numeric destinations originate in public APIs. */
-export function DriverShowcase({ driver, career, seasons, entries, teammates, told, article, editorialUnavailable, media, locale, selectedSeason, seasonResults, identity, identityDetails, championships }: Props) {
+export function DriverShowcase({ driver, career, seasons, entries, teammates, told, article, life: written, address, editorialUnavailable, media, locale, selectedSeason, seasonResults, identity, identityDetails, championships }: Props) {
   // a comparison made of zeros tells nothing: such a teammate stays in the season results only
   const mates = teammates.filter(m => m.wins + m.poles + m.podiums + m.other_wins + m.other_poles + m.other_podiums > 0);
   const uk = locale === 'uk', t = showcaseCopy[locale], fields = identityDetails?.fields ?? {}, pilot = releasePilot(driver.external_id);
@@ -74,8 +76,8 @@ export function DriverShowcase({ driver, career, seasons, entries, teammates, to
     {told.length > 0 && <Section id="driver-overview" testId="driver-overview" title={told.length > 1 ? (uk ? 'Моменти кар’єри' : 'Moments of a career') : (uk ? 'Момент кар’єри' : 'A moment of the career')} note={uk ? 'З історій Гран-прі' : 'From the Grand Prix stories'}>
       {told.length > 1 ? <TabReader id="driver-stories" label={uk ? 'Моменти' : 'Moments'} items={told.map((x, i) => ({ key: x.section.id, mark: x.entry.season_year, name: x.section.title[locale], panel: chapter(x, i) }))} /> : <div className={styles.single}>{chapter(told[0], 0)}</div>}</Section>}
     <Section id="driver-biography" title={t.biography}>
-      {editorialUnavailable ? <p role="status" data-testid="editorial-unavailable">{uk ? 'Редакційний матеріал тимчасово недоступний. Архівні записи доступні нижче.' : 'Editorial content is temporarily unavailable. Archive records remain available below.'}</p> : article && <div className={styles.bio}><PublishedChapters article={article} locale={locale} /></div>}
-      {!article && <div className={styles.bio}>{overview && <div data-testid="driver-archive-overview"><p>{overview.paragraphs[0]}</p>{missed > 0 && count > 0 && <p data-testid="driver-starts-note">{uk ? `Із них ${plural(count, locale, ['старт', 'старти', 'стартів'], ['', ''])}. Ще ${plural(missed, locale, ['участь', 'участі', 'участей'], ['', ''])} без старту: ` : `Of these, ${plural(count, locale, ['', '', ''], ['was a start', 'were starts'])}. Another ${plural(missed, locale, ['', '', ''], ['entry', 'entries'])} without a start: `}{noStart.slice(0, 5).map((e, i) => <span key={e.race_id}>{i > 0 && ', '}<Link className={kit.link} href={`/races/${e.race_id}`}>{nameOf(e)}</Link> ({e.position_text})</span>)}{noStart.length > 5 && (uk ? ` та ще ${noStart.length - 5}` : ` and ${noStart.length - 5} more`)}.</p>}{overview.paragraphs.slice(1, 3).map((p, i) => <p key={i}>{p}</p>)}</div>}
+      {written ? <Biography text={written.biography} approved={written.approved} locale={locale} address={address ?? new Map()} /> : editorialUnavailable ? <p role="status" data-testid="editorial-unavailable">{uk ? 'Редакційний матеріал тимчасово недоступний. Архівні записи доступні нижче.' : 'Editorial content is temporarily unavailable. Archive records remain available below.'}</p> : article && <div className={styles.bio}><PublishedChapters article={article} locale={locale} /></div>}
+      {!article && !written && <div className={styles.bio}>{overview && <div data-testid="driver-archive-overview"><p>{overview.paragraphs[0]}</p>{missed > 0 && count > 0 && <p data-testid="driver-starts-note">{uk ? `Із них ${plural(count, locale, ['старт', 'старти', 'стартів'], ['', ''])}. Ще ${plural(missed, locale, ['участь', 'участі', 'участей'], ['', ''])} без старту: ` : `Of these, ${plural(count, locale, ['', '', ''], ['was a start', 'were starts'])}. Another ${plural(missed, locale, ['', '', ''], ['entry', 'entries'])} without a start: `}{noStart.slice(0, 5).map((e, i) => <span key={e.race_id}>{i > 0 && ', '}<Link className={kit.link} href={`/races/${e.race_id}`}>{nameOf(e)}</Link> ({e.position_text})</span>)}{noStart.length > 5 && (uk ? ` та ще ${noStart.length - 5}` : ` and ${noStart.length - 5} more`)}.</p>}{overview.paragraphs.slice(1, 3).map((p, i) => <p key={i}>{p}</p>)}</div>}
         {!editorialUnavailable && <details className={kit.note}><summary>{t.unpublished}</summary><p>{t.unpublishedNote}</p></details>}</div>}</Section>
     {teams.length > 0 && <Section id="driver-career" title={uk ? 'Кар’єра' : 'Career'}>
       {wins > 0 && <div className={styles.big}><b>{wins}</b><p>{uk ? `${unit(wins, locale, ['перемога', 'перемоги', 'перемог'], ['', ''])} у ${plural(count, locale, ['старті', 'стартах', 'стартах'], ['', ''])} за ${plural(teams.length, locale, ['команду', 'команди', 'команд'], ['', ''])}` : `${unit(wins, locale, ['', '', ''], ['win', 'wins'])} in ${plural(count, locale, ['', '', ''], ['start', 'starts'])} for ${plural(teams.length, locale, ['', '', ''], ['team', 'teams'])}`}</p></div>}

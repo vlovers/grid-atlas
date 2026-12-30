@@ -52,7 +52,7 @@ export function driverContexts({ at, json, save, snapshot, pages }) {
     take.sort((a, b) => a.from.split(':')[1].localeCompare(b.from.split(':')[1]));
     const text = url => (snapshot(url) ?? '').split('\n').map(x => x.replace(/\s+/g, ' ').trim()).filter(x => x.length >= 40 && !shared.has(`${new URL(url).hostname} ${x}`)).join(' ').length;
     const seen = new Set(), rank = u => /motorsportmagazine/.test(u) ? 0 : /grandprix\.com|formula1\.com/.test(u) ? 1 : /formulaonehistory/.test(u) ? 3 : 2, mine = [...own.get(id)].map(url => ({ url, chars: text(url) })).filter(x => x.chars > 350 && !seen.has(sourceId(x.url)) && seen.add(sourceId(x.url))).sort((a, b) => rank(a.url) - rank(b.url) || b.chars - a.chars).slice(0, 18);
-    writeFileSync(at(`${CONTEXT}${id}.json`), `${JSON.stringify({ tier, own: mine, known: take.map(({ score, ...k }) => k), known_total: known.get(id).length, drafts: drafts.get(id) ?? [] }, null, 1)}\n`);
+    writeFileSync(at(`${CONTEXT}${id}.json`), `${JSON.stringify({ tier, own: mine, known: take.map(({ from, en, uk, f1db, proofs }) => ({ from, en, uk, f1db, proofs })), known_total: known.get(id).length, drafts: drafts.get(id) ?? [] }, null, 1)}\n`);
     const t = tally[tier] ??= { drivers: 0, with_page: 0, two_pages: 0, chars: 0, known: 0, drafts: 0 }; t.drivers++; t.with_page += mine.length > 0; t.two_pages += mine.length > 1; t.chars += mine.reduce((n, x) => n + x.chars, 0); t.known += take.length; t.drafts += drafts.has(id); }
   console.log(JSON.stringify(tally));
 }

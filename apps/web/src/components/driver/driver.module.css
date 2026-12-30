@@ -9,6 +9,10 @@
 .cite a { display: inline; }
 .bio { max-width: 46em; }
 .bio p { margin: 0 0 10px; }
+.life { max-width: 42em; margin-bottom: 26px; }
+.life h3 { font: 700 clamp(22px, 2vw, 29px)/1.18 var(--font-display); letter-spacing: -.028em; margin: 0 0 10px; text-wrap: balance; }
+.life p { margin: 0 0 12px; font-size: 18px; line-height: 1.64; }
+.life p a { text-decoration: underline; text-decoration-color: var(--accent-ink); text-underline-offset: .2em; }
 .big { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 20px clamp(28px, 5vw, 80px); align-items: end; margin-bottom: 34px; }
 .big b { font: 700 clamp(120px, 19.5vw, 284px)/.84 var(--font-display); letter-spacing: -.065em; color: var(--accent-ink); margin-left: -.05em; }
 .big p { margin: 0; font: 700 clamp(22px, 2.3vw, 33px)/1.15 var(--font-display); letter-spacing: -.03em; max-width: 16em; text-wrap: balance; }
