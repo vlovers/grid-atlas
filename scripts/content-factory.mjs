@@ -17,8 +17,9 @@
  *   pack|build|morepack|extend|checkpack|accept  constructors, see content-factory-constructors.mjs
  *   reuse <year>...            pages already cached for other articles that speak about these seasons
  *   races                      checked season sentences by Grand Prix, docs/editorial/races/season-facts-by-race.json
+ *   drivers                    pages, checked sentences and drafts about each driver, see content-factory-drivers.mjs
  *   batch constructors         tiers and measured gaps of all 187 constructors
- *   matrix [constructors]      states of all 78 circuits or 187 constructors
+ *   matrix [constructors|seasons|races|drivers]  states of all entities of a category
  *   review constructors        the constructors' queue for a person
  *
  * A passing check proves structure and token support only. Factual status comes from `verdicts`.
@@ -28,6 +29,7 @@ import { execFileSync } from 'node:child_process';
 import { dirname, join, resolve } from 'node:path';
 import { F1dbIndex, checkCandidate, displayedBlocks, extractClaims, findPassages, loadCorpus, missingTokens, normalizeWhitespace, sourceId, ukNameMap } from '../packages/editorial-evidence/src/index.ts';
 import { constructorTools } from './content-factory-constructors.mjs';
+import { CONTEXT, DRIVER_FACTS, DRIVER_GUIDE, DRIVER_TIERS, driverContexts } from './content-factory-drivers.mjs';
 import { AI_VERIFIED, SENSITIVE, needsSecondCheck, sensitiveTools } from './content-factory-sensitive.mjs';
 import { sha256 } from '../packages/editorial-policy/src/index.ts';
 
@@ -252,9 +254,14 @@ const races = () => { const tiers = json(RACE_TIERS), base = seasons(), pages = 
 /** The corners of one circuit. `R4` on a sentence means it holds for layout 4 only; without a mark it holds wherever the corner stood. */
 const corners = () => constructorTools({ at, json, save, snapshot, names, kind: 'corner', context: id => { const f = `.grid-atlas/corners/marks/${id}.json`; return existsSync(at(f)) ? json(f) : { marks: [], known: [] }; },
   articles: new Map(Object.keys(json('docs/editorial/circuit-corners/archive/f1db-v2026.17.0-corner-facts.json').corners).map(id => [id, { sections: [], research_limitations: 'A corner without a sourced name stays unnamed, and turn numbers appear only for the layout of a dated numbered map.' }])) });
+/** Biographies: every identity of the archive; the pages and checked sentences about each are gathered by `drivers context`. */
+const drivers = () => { let boiler; const context = id => { const f = `${CONTEXT}${id}.json`; return existsSync(at(f)) ? json(f) : { tier: 'C', own: [], known: [], drafts: [] }; };
+  Object.defineProperty(context, 'boiler', { get: () => boiler ??= new Set(existsSync(at('.grid-atlas/drivers/boiler.json')) ? json('.grid-atlas/drivers/boiler.json') : []) });
+  return constructorTools({ at, json, save, snapshot, names, kind: 'driver', context, articles: new Map(driverIds().map(id => [id, { sections: [], research_limitations: 'The article names the sources it rests on; what they do not tell about this life is left out.' }])) }); };
+let driverList; const driverIds = () => driverList ??= Object.keys(json(DRIVER_FACTS).drivers);
 /** Seasons are named by their year and races by year and round, so one command serves every category. */
-const toolsFor = id => id.startsWith('corners-') ? corners() : /^\d{4}$/.test(id) ? seasons() : /^\d{4}-\d{2}$/.test(id) ? races() : constructors();
-const toolsOfCategory = cat => cat === 'seasons' ? seasons() : cat === 'races' ? races() : cat === 'corners' ? corners() : constructors();
+const toolsFor = id => id.startsWith('corners-') ? corners() : /^\d{4}$/.test(id) ? seasons() : /^\d{4}-\d{2}$/.test(id) ? races() : driverIds().includes(id) ? drivers() : constructors();
+const toolsOfCategory = cat => cat === 'seasons' ? seasons() : cat === 'races' ? races() : cat === 'corners' ? corners() : cat === 'drivers' ? drivers() : constructors();
 const toolsOf = file => toolsFor(readFileSync(resolve(file), 'utf8').match(/^@(\S+)/m)?.[1] ?? '');
 const today = () => new Date().toISOString().slice(0, 10);
 
@@ -414,6 +421,14 @@ function reuseSources(years) {
   save(file, all);
 }
 
+/** One of the owner's six states for every driver. A finished text still waits for the editor: nothing here is a human approval. */
+function driverMatrix() {
+  const c = drivers(), done = decisions(), tiers = json(DRIVER_TIERS), draft = new Map(readFileSync(at('docs/editorial/drivers/production/DRIVERS_917.csv'), 'utf8').split('\n').slice(1).map(l => l.split(',')).filter(l => l.includes('yes')).map(l => [l[0], true]));
+  return Object.entries(c.facts).map(([id, f]) => { const { tier, priority } = tiers[id], d = c.dossier(id), s = d ? c.state({ tier, guide: DRIVER_GUIDE[tier] }, id, SENSITIVE, done) : {}, [a, b] = (s.sensitive_check ?? '0/0').split('/'), ready = s.structural_check === 'passed' && s.claim_check === 'all_supported' && s.stored_evidence === 'matches' && a === b;
+    return { driver_id: id, name: f.name, priority, tier, starts: f.starts, wins: f.wins, titles: f.titles, first: f.first ?? '', last: f.last ?? '', older_draft: draft.has(id) ? 'yes' : 'no', sections: s.sections ?? 0, sentences: s.sentences ?? 0, words_en: s.words_en ?? 0, words_uk: s.words_uk ?? 0, source_hosts: s.source_hosts ?? 0,
+      structural_check: s.structural_check ?? '', claim_check: s.claim_check ?? '', stored_evidence: s.stored_evidence ?? '', sensitive_check: s.sensitive_check ?? '', open_questions: s.open_questions ?? 0, status: ready ? 'AUTOMATED_CHECK_PASSED' : d ? 'NEEDS_CHECK' : draft.has(id) ? 'DRAFT' : 'NO_BIOGRAPHY', publication: ready ? 'NEEDS_EDITOR_DECISION' : '' }; });
+}
+
 const RACES = 'docs/editorial/races/season-facts-by-race.json';
 /** Checked sentences and their sources by Grand Prix, from the round marks of the season articles: the start of each race's own story. */
 function raceFacts() {
@@ -450,6 +465,7 @@ if (process.argv[1] === import.meta.filename) {
   else if (command === 'store') store(args);
   else if (command === 'reuse') reuseSources(args);
   else if (command === 'races') raceFacts();
-  else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' && args[0] === 'constructors' ? constructorMatrix() : command === 'matrix' && args[0] === 'seasons' ? seasonMatrix() : command === 'matrix' && args[0] === 'races' ? raceMatrix() : command === 'matrix' ? matrix().map(r => ({ ...r, status: r.structural_check === 'passed' && r.claim_check === 'all_supported' && r.sensitive_check.split('/')[0] === r.sensitive_check.split('/')[1] ? 'EDITORIAL_READY' : 'blocked' })) : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
+  else if (command === 'drivers') driverContexts({ at, json, save, snapshot, pages: Object.values(statuses()).filter(r => r.url && r.text_chars >= 200).map(r => r.url) });
+  else if (command === 'matrix' || command === 'batch') { const rows = command === 'matrix' && args[0] === 'constructors' ? constructorMatrix() : command === 'matrix' && args[0] === 'seasons' ? seasonMatrix() : command === 'matrix' && args[0] === 'races' ? raceMatrix() : command === 'matrix' && args[0] === 'drivers' ? driverMatrix() : command === 'matrix' ? matrix().map(r => ({ ...r, status: r.structural_check === 'passed' && r.claim_check === 'all_supported' && r.sensitive_check.split('/')[0] === r.sensitive_check.split('/')[1] ? 'EDITORIAL_READY' : 'blocked' })) : constructorRows().map(r => r.row); console.log([Object.keys(rows[0]).join(','), ...rows.map(r => Object.values(r).join(','))].join('\n')); }
   else { console.error('see the header for commands'); process.exitCode = 2; }
 }

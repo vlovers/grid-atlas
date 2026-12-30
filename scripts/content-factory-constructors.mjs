@@ -28,7 +28,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
   // races before 2026 rest on the release the site is pinned to
   const facts = Object.assign({}, ...(kind === 'race' ? ['v2026.17.0', 'v2026.23.0'] : kind === 'corner' ? ['v2026.17.0'] : ['v2026.23.0']).map(v => json(`${BASE}archive/f1db-${v}-${kind}-facts.json`)[`${kind}s`]));
   // The season of 2026 is complete only in the later release; everything else rests on the release the site serves.
-  const release = id => kind !== 'constructor' && kind !== 'corner' && +id.slice(0, 4) >= 2026 ? 'v2026.23.0' : 'v2026.17.0';
+  const release = id => kind === 'driver' || (kind !== 'constructor' && kind !== 'corner' && +id.slice(0, 4) >= 2026) ? 'v2026.23.0' : 'v2026.17.0';
   const extra = existsSync(at(sourcesFile)) ? json(sourcesFile) : {}, reused = kind === 'season' && existsSync(at('.grid-atlas/season-reuse.json')) ? json('.grid-atlas/season-reuse.json') : {};
   const keyOf = s => sha256(`${s.en}\n${s.uk}`).slice(0, 16);
   const dossier = id => existsSync(at(`${DOSSIERS}${id}.json`)) ? json(`${DOSSIERS}${id}.json`) : null;
@@ -89,10 +89,23 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
       return rows.length ? [{ url, letter: LETTER[i], rows }] : []; });
   }
 
+  /** A driver: the pages about them, without the menus their site repeats, and from every other page only what checked sentences rest on. */
+  function driverEvidence(id) {
+    const file = `${LETTERS}${id}.json`, known = existsSync(at(file)) ? json(file) : [], c = context(id), own = new Set(c.own.map(x => x.url)), marks = c.known.flatMap(k => k.proofs);
+    const urls = [...new Set([...known, ...own, ...marks.map(m => m.url)])].filter(u => known.includes(u) || snapshot(u)).slice(0, LETTER.length); if (urls.length > known.length) save(file, urls);
+    const shared = context.boiler; let left = own.size, purse = { S: 62000, A: 40000, B: 24000, C: 14000 }[c.tier];
+    return urls.flatMap((url, i) => { const raw = snapshot(url); if (!raw) return []; const text = normalizeWhitespace(raw), host = new URL(url).hostname, mine = marks.filter(m => m.url === url), rows = []; let offset = 0, size = 0; const share = own.has(url) ? purse / left : 0;
+      for (const line of raw.split('\n').map(normalizeWhitespace)) for (const s of line.split(SPLIT)) { if (s.length <= 15) continue; const from = text.indexOf(s, offset); if (from >= 0) offset = from;
+        const hit = from >= 0 && mine.some(m => m.offset < from + s.length && m.offset + m.length > from), prose = own.has(url) && line.length >= 40 && !shared.has(`${host} ${line}`) && size < share; if (prose) size += s.length;
+        rows.push({ n: `${LETTER[i]}${rows.length + 1}`, text: s, off: !hit && !prose, from }); }
+      if (own.has(url)) { purse -= size; left--; } return rows.length ? [{ url, letter: LETTER[i], rows }] : []; });
+  }
+
   /** Numbered sentences of every readable source: a1.. for the first, b1.. for the second. */
   function evidence(id, cap = Infinity) {
     if (kind === 'race') return raceEvidence(id);
     if (kind === 'corner') return cornerEvidence(id);
+    if (kind === 'driver') return driverEvidence(id);
     // Letters are kept per constructor and only ever appended to, so a reference never changes its meaning.
     const file = `${LETTERS}${id}.json`, known = existsSync(at(file)) ? json(file) : [];
     const reuse = (reused[id] ?? []).filter(u => !(extra[id] ?? []).includes(u)), urls = [...new Set([...known, ...articles.get(id).sections.flatMap(s => s.sources.map(x => x.url)), ...(extra[id] ?? []), ...reuse, ...(dossier(id)?.sections.flatMap(s => s.sources.map(x => x.url)) ?? [])])].filter(u => known.includes(u) || (!/wikipedia\.org|github\.com/.test(u) && snapshot(u)));
@@ -125,7 +138,17 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
   const slug = s => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/ł/g, 'l').replace(/ø/g, 'o').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const ukNames = id => { const g = json('docs/editorial/names/uk-name-glossary.json'), f = facts[id], found = f.drivers.map(d => [d, g.drivers[slug(d)]]).filter(x => x[1]); return `UK NAMES ${[...found.map(([d, u]) => `${d} = ${u}`), g.circuits[f.circuit] && `${f.circuit} = ${g.circuits[f.circuit]}`].filter(Boolean).join('; ')}`; };
 
+  /** Spellings that the pages of this pack will need, so that a writer looks up only what is missing. */
+  function driverNames(id, text) {
+    const g = json('docs/editorial/names/uk-name-glossary.json'), en = i => facts[i]?.name ?? i.split('-').map(w => w[0].toUpperCase() + w.slice(1)).join(' '), hit = n => text.includes(n) || (n.includes(' ') && n.split(' ').at(-1).length > 5 && text.includes(n.split(' ').at(-1)));
+    const all = [...Object.entries(g.drivers).map(([i, u]) => [en(i), u]), ...Object.entries(g.people), ...Object.entries(g.circuits).map(([i, u]) => [en(i), u])].filter(([n]) => n !== facts[id].name && hit(n)).map(([n, u]) => `${n} = ${u}`);
+    return [`UK NAME of the driver: ${g.drivers[id] ?? 'none yet; transcribe by the practical rules of the driver’s own language and say so in a ! line'}`, `UK NAMES ${all.join('; ')}`];
+  }
+
   function pack(id, cap) {
+    if (kind === 'driver') { const c = context(id), pages = evidence(id), codes = proofs => [...new Set(proofs.flatMap(e => pages.find(p => p.url === e.url)?.rows.filter(r => r.from < e.offset + e.length && r.from + r.text.length > e.offset).map(r => r.n) ?? []))], letters = urls => [...new Set(urls.flatMap(u => pages.find(p => p.url === u)?.letter ?? []))].join(' ');
+      const sources = pages.flatMap(s => { const rows = s.rows.filter(r => !r.off); return rows.length ? [`SOURCE ${s.letter} ${s.url}`, ...rows.map(r => `${r.n} ${r.text}`)] : []; });
+      return [`@${id} tier ${c.tier}`, factLines(id), ...driverNames(id, `${sources.join('\n')}\n${factLines(id)}`), ...c.drafts.map(d => `DRAFT ${d.en} || ${d.uk} (${letters(d.urls)})`), ...c.known.map(k => `KNOWN ${k.from} ${k.en} [${[...codes(k.proofs), ...(k.f1db ? ['f1db'] : [])].join(' ')}]`), ...sources].join('\n'); }
     if (kind === 'race') { const pages = evidence(id), c = context(id); return [`@${id} tier ${c.tier}`, factLines(id), c.angle && `ANGLE ${c.angle}`, ukNames(id), ...already(id, pages), ...pages.flatMap(s => { const rows = s.rows.filter(r => !r.off); return rows.length ? [`SOURCE ${s.letter} ${s.url}`, ...rows.map(r => `${r.n} ${r.text}`)] : []; })].filter(Boolean).join('\n'); }
     if (kind === 'corner') return [`@${id}`, factLines(id), ...context(id).known, ...evidence(id).flatMap(x => { const rows = x.rows.filter(r => !r.off); return rows.length ? [`SOURCE ${x.letter} ${x.url}`, ...rows.map(r => `${r.n} ${r.text}`)] : []; })].join('\n');
     const a = articles.get(id), d = dossier(id), used = names.filter(n => (facts[id].drivers ?? Object.values(facts[id].years).flatMap(y => y.drivers ?? [])).some(x => n.en.includes(x.split(' ').at(-1))));
@@ -199,7 +222,7 @@ export function constructorTools({ at, json, save, snapshot, names, articles, ki
   function checkpack(id) {
     const r = refs(id), items = open(id).map(s => ({ ...s, ref: r[keyOf(s)] })), used = new Map(); if (!items.length) return '';
     const out = items.map((s, i) => { const found = locate(id, s); found.passages.forEach(p => used.set(p.ref, p.text)); const w = warn(id, s, found); return `[${i + 1}] ${s.en} || ${s.uk} [${s.ref.join(' ')}]${w ? `\n    ! ${w}` : ''}`; });
-    return [`@${id}`, factLines(id), ...(kind === 'race' || kind === 'corner' ? dossier(id).sections.map((s, i) => `TITLE ${i + 1} | ${s.title.en} | ${s.title.uk}`) : []), ...out, ...[...used].sort((x, y) => x[0][0].localeCompare(y[0][0]) || x[0].slice(1) - y[0].slice(1)).map(([n, t]) => `${n} ${t}`)].join('\n');
+    return [`@${id}`, factLines(id), ...(kind === 'race' || kind === 'corner' || kind === 'driver' ? dossier(id).sections.map((s, i) => `TITLE ${i + 1} | ${s.title.en} | ${s.title.uk}`) : []), ...out, ...[...used].sort((x, y) => x[0][0].localeCompare(y[0][0]) || x[0].slice(1) - y[0].slice(1)).map(([n, t]) => `${n} ${t}`)].join('\n');
   }
 
   function accept(file, checker, today) {
