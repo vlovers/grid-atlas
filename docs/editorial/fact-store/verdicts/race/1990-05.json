@@ -1,0 +1,276 @@
+{
+ "race_id": "1990-05",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "4f86d2e6769fa729": {
+   "en": "The track was damp at the start in Montreal, and Gerhard Berger moved early from second on the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1990.html",
+     "offset": 504,
+     "length": 60,
+     "sha256": "1fa4d5f32ac7c45759616af5ccb03f255e83a2dc25cf876ab065aa9f7e92039a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1990.html",
+     "offset": 565,
+     "length": 116,
+     "sha256": "588ea4db7501350a64915fb039b53f1e8264b2e6b311142977975386e7694436"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1990-canadian-grand-prix/",
+     "offset": 14226,
+     "length": 102,
+     "sha256": "83f0df1f700f33d5ce95fbdb543e6f87499b77ab0e399c89ff76838e12710ea3"
+    }
+   ],
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27"
+  },
+  "5c3cf7e11fce020c": {
+   "en": "The stewards added one minute to his time, and McLaren told its drivers on the radio.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+     "offset": 12342,
+     "length": 165,
+     "sha256": "46b62bb09ee163ddf32a7e2095278d21d56b6dfe4afea7d7b848c3b07acca64b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written in 1990",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+      "offset": 12342,
+      "length": 165,
+      "sha256": "46b62bb09ee163ddf32a7e2095278d21d56b6dfe4afea7d7b848c3b07acca64b"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "8849c82dd6aa322f": {
+   "en": "What followed was a race run on two sets of figures.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+     "offset": 14099,
+     "length": 376,
+     "sha256": "53dab6710e2dcac9aa3e14b8764bf475853c2ec7dd98f3f75b9ee6597a8e70ad"
+    }
+   ],
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27"
+  },
+  "fb1565e49eb9021c": {
+   "en": "Berger led on the road and pushed hard to pull out the margin he needed, but the automatic timing ignored the penalty and printed the order on the track instead of the real one.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+     "offset": 14099,
+     "length": 376,
+     "sha256": "53dab6710e2dcac9aa3e14b8764bf475853c2ec7dd98f3f75b9ee6597a8e70ad"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+     "offset": 16812,
+     "length": 137,
+     "sha256": "39b898e2e5083e97bf6fe723df6553a7dbc0b170acc13a2868fa56a584f2f3a0"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "timing and race positions only",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+      "offset": 14099,
+      "length": 376,
+      "sha256": "53dab6710e2dcac9aa3e14b8764bf475853c2ec7dd98f3f75b9ee6597a8e70ad"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+      "offset": 16812,
+      "length": 137,
+      "sha256": "39b898e2e5083e97bf6fe723df6553a7dbc0b170acc13a2868fa56a584f2f3a0"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "36d98912c0e25dad": {
+   "en": "Ayrton Senna, told how things stood, let his team-mate go by: to stay ahead on time he needed only to hold Berger in view and within sixty seconds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+     "offset": 14476,
+     "length": 188,
+     "sha256": "7099d34b3378289001ad7af55c0e787c0ad4a72ce772843e88c8c975e87a0fec"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1990-canadian-grand-prix/",
+     "offset": 14329,
+     "length": 157,
+     "sha256": "6410cf2bb990b9559c714fb1f251001d2557ee01e171b39844b7c389bb44997a"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27"
+  },
+  "1b3aa64c72779c34": {
+   "en": "Behind them, the Ferraris and Nelson Piquet's Benetton fought for second place, and none of them could see the McLaren they were also racing on time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+     "offset": 14665,
+     "length": 186,
+     "sha256": "324a6ee135ad4c5ca45ec304711d00867a1ad85a00813ca56928c867b248f13d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+     "offset": 17171,
+     "length": 195,
+     "sha256": "886d0b43cf9701808ecd1e65a9a92dc63ae1b7606b1b849e4b8f8a228d56029e"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27"
+  },
+  "ef8a794a672a4df7": {
+   "en": "Alessandro Nannini, who led briefly before making his own stop for slick tyres, then hit a large animal that had wandered out near the river, a groundhog by grandprix.com's account; its remains had to be pulled out of his Benetton's sidepod.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1990.html",
+     "offset": 819,
+     "length": 89,
+     "sha256": "bf6bb7f546c3a1c0cc5598a0164de58db6a50318520fe41e66fd35940fec63fc"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1990.html",
+     "offset": 909,
+     "length": 130,
+     "sha256": "675e2b878f0d5f0bfb425f9f69dae8c018fd7833f1d88fce3b0c60ca56545671"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+     "offset": 12856,
+     "length": 198,
+     "sha256": "6b6b465afb04aa5b51702877c676bfe8fd2a76c34174d7e28190a657eb93c300"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1990/14/canadian-grand-prix-a-bit-confused/",
+     "offset": 13381,
+     "length": 485,
+     "sha256": "8afbc93fe921565a349de2601a1bfc229d697287bcd50d7ad233f14e35a864b2"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27"
+  },
+  "221d3847f48408c9": {
+   "en": "Later Nannini spun off and left the Benetton in the run-off, and five laps afterwards Jean Alesi slid into it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1990.html",
+     "offset": 1526,
+     "length": 112,
+     "sha256": "7f9a7629a340e731ea5029fd622fa453c8c650573683ebecff6f39ccefe20b15"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1990.html",
+     "offset": 1639,
+     "length": 86,
+     "sha256": "742b9ceaf8cb6cc2d1d9321ea69cabad42e9329bd2508b34502f33787517753a"
+    }
+   ],
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27"
+  },
+  "da68a16f222a17ec": {
+   "en": "Berger crossed the line first, far ahead, and the minute dropped him to fourth, less than a second ahead of Alain Prost.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=346",
+     "offset": 3956,
+     "length": 141,
+     "sha256": "8501a45e4ae4fc591c5da6ec8566c3abe11396d61fb2f61c6e3870c14a13d8a2"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1990-canadian-grand-prix/",
+     "offset": 14818,
+     "length": 89,
+     "sha256": "2f1bb9f6ec7466121922505cc5d6e2d92bc69e4ca51595d8d961e118742e99b7"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "result and undisputed time penalty, F1DB noted",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=346",
+      "offset": 3956,
+      "length": 141,
+      "sha256": "8501a45e4ae4fc591c5da6ec8566c3abe11396d61fb2f61c6e3870c14a13d8a2"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1990-canadian-grand-prix/",
+      "offset": 14818,
+      "length": 89,
+      "sha256": "2f1bb9f6ec7466121922505cc5d6e2d92bc69e4ca51595d8d961e118742e99b7"
+     }
+    ],
+    "checker": "race-sensitive-25",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ff9deb2f7fbbc54f": {
+   "en": "Senna won, Piquet was second, and McLaren missed a one-two only because of that early start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1990-canadian-grand-prix/",
+     "offset": 14908,
+     "length": 118,
+     "sha256": "32f05e9040b4937a3bcb8a7ab2436e776c08f4cfafe337b106967ecae2b9b54f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1990-canadian-grand-prix/",
+     "offset": 15027,
+     "length": 88,
+     "sha256": "12ba53fe46d06b41ff041dee4008fecd60e353dfea0047e7be5a7043fa50bce3"
+    }
+   ],
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

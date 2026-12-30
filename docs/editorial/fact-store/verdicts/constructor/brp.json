@@ -1,0 +1,381 @@
+{
+ "constructor_id": "brp",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "35edeba94f983484": {
+   "en": "The British Racing Partnership was set up in the late 1950s by Alfred Moss, father of Stirling Moss, and Ken Gregory, Stirling's manager.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 1009,
+     "length": 294,
+     "sha256": "257a9a3c3d43deb11f67b0e13bc8ca85776012278c10e3bc75daa475adc1a39a"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 76,
+     "length": 113,
+     "sha256": "9424286bf39a9db34d80a8c7b63abc5df39c7cf1d30fb57b3a18d03af4270b03"
+    }
+   ],
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "7b7d5891c085f64d": {
+   "en": "It aimed to give Moss cars when his contracts left him free and to help young British drivers climb the racing ladder.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 1009,
+     "length": 294,
+     "sha256": "257a9a3c3d43deb11f67b0e13bc8ca85776012278c10e3bc75daa475adc1a39a"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 190,
+     "length": 190,
+     "sha256": "65969a71cec780e2c3f83e78ec6b6a432d949693a4500a0cb8803fa72ba750fc"
+    }
+   ],
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "69664ae1cd115720": {
+   "en": "The team began as a private entrant, running other makers' chassis such as Cooper, BRM and Lotus.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 1304,
+     "length": 161,
+     "sha256": "8408b81f3ab18ecf40196b1fe4a9c5e73fbc16f8c6bab9fb67e57e6adf3b92cc"
+    }
+   ],
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "52d1b4477808bec2": {
+   "en": "In 1959 Moss took a BRP-entered BRM P25 to second place in the British Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 1466,
+     "length": 155,
+     "sha256": "5c2a4b944cd808f70521c9428fd58ec3929bda6fae2cb4ea44f4ccbb7c126ca7"
+    }
+   ],
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "c1427fb8187bb4f0": {
+   "en": "For 1960 Gregory secured a major deal with Yeoman Credit, and the team raced under the sponsor's name with Cooper-Climax cars.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 1990,
+     "length": 102,
+     "sha256": "e6fcbafd4aca90eea172302adf3ba91dccdbd7ab1f85b0100762e83bc4ca6815"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 924,
+     "length": 111,
+     "sha256": "aa14d9ab9dea030f42588bf379949b1acb7d599fe2bfb14f7f4010d36b27fb13"
+    }
+   ],
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "6d8fda16de26efec": {
+   "en": "Olivier Gendebien finished third in one of them at the Belgian Grand Prix, but Chris Bristow was killed the same day.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 1036,
+     "length": 198,
+     "sha256": "9fa99f5f5857cfcf75abf10e6b18f91352361464d2563bf4991c0496a797a865"
+    }
+   ],
+   "note": "human_review",
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+      "offset": 1036,
+      "length": 198,
+      "sha256": "9fa99f5f5857cfcf75abf10e6b18f91352361464d2563bf4991c0496a797a865"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1976/26/looking-back-innes-ireland/",
+      "offset": 6272,
+      "length": 520,
+      "sha256": "9355a257015396dbfb1567efbb8e356514987901a54ea4d53ebc746144f20cad"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/spa-circuit-how-safety-and-speed-shaped-an-f1-classic",
+      "offset": 3590,
+      "length": 479,
+      "sha256": "c19c2281a1f196204b6eccd1ce18a15f7f5d9f44fb5e46ff6a845e6cc436ef62"
+     }
+    ],
+    "checker": "sens-checker-4",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "6e969baf66ed2878": {
+   "en": "Backing from United Dominions Trust followed, and the team ran as UDT Laystall in 1961 and 1962 with Lotus cars.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 2258,
+     "length": 138,
+     "sha256": "ec250adc6f91e8418b0ba55ba7f67ce2f0afaa95764b530cbe52a4633ca1dfdf"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 1472,
+     "length": 242,
+     "sha256": "6d68a769aa885f67540fb3ef4fd2cfcf059f11c15533474ce5d1a7ecb55851e4"
+    }
+   ],
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "1ab29bfc64a196a1": {
+   "en": "Unable to buy the new Lotus 25, the team decided to build its own single-seaters.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 2613,
+     "length": 119,
+     "sha256": "a674371f4bf4f776d1b3c00fdebfc1cb22a253d2c075c19e3b2ada5b50913278"
+    }
+   ],
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "2ee08ccb933838b3": {
+   "en": "Tony Robinson designed a monocoque car that followed the Lotus 25 concept and carried a BRM V8.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 2733,
+     "length": 150,
+     "sha256": "0a1cf3b949d5e63a4e9c9f9e5e1c5843816dc20d7f85f38c5a8f25f737859306"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 2223,
+     "length": 85,
+     "sha256": "1401ddc1dc34c79a177cf954f0c5e874b633c6f9094c3383c406a74953c872fd"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 2309,
+     "length": 88,
+     "sha256": "05b8e794e84b86081bd1fbe4d9e935067f639a5cc7f7685e69a54a83aca4fa18"
+    }
+   ],
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "3803b033dc5fa811": {
+   "en": "Under the BRP name again, the car made its debut in the summer of 1963, and Innes Ireland finished fourth in the Netherlands and Italy.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 2884,
+     "length": 122,
+     "sha256": "f8760e80ec0b41eeaa97174f7b05ba4bc954371c5a5ba5f38e2cacf536d9e685"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 2309,
+     "length": 88,
+     "sha256": "05b8e794e84b86081bd1fbe4d9e935067f639a5cc7f7685e69a54a83aca4fa18"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 2398,
+     "length": 140,
+     "sha256": "cd5170a5093d955c42c2a252e2c327ec20ab19843b03d78e3ae225e640be8c5e"
+    }
+   ],
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "caea1156f68a3779": {
+   "en": "Trevor Taylor joined Ireland for 1964, and Ireland won the non-championship Daily Mirror Trophy at Snetterton.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 2539,
+     "length": 119,
+     "sha256": "e4df183b70275a54013192d1ea383ad21e739ca28306f117adbb557c94f5a7a9"
+    },
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 3007,
+     "length": 217,
+     "sha256": "d1bfa4463b3f0ba7df415182d035426c5920d4eabe3226f18661bd3111410482"
+    }
+   ],
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "b62807a5250f3bcb": {
+   "en": "The constructors' association turned down BRP's application for membership, depriving the team of start money that was an essential part of its income.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 3308,
+     "length": 190,
+     "sha256": "8476fc8bd681cd288c953007ba628fbe847101059db571e470561424ec0afd22"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 2659,
+     "length": 145,
+     "sha256": "cfe8695bf739cac947c1764950de4c9233b7ac1c53e9669578372d32a61d8730"
+    }
+   ],
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "f9bef2691effdb81": {
+   "en": "BRP left Formula 1 after 1964 and built cars for the 1965 Indianapolis 500, where driver Masten Gregory ran fourth before his gearbox failed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 3499,
+     "length": 92,
+     "sha256": "33ec4df06de4f6cbab87242f52cf542d73d42f3f06e9f6c5c6574473645bcb77"
+    },
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 3592,
+     "length": 204,
+     "sha256": "9892b52fe963c19dd97285f1d3b14ea3307da7c16dea2500cdd36b75040be50e"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 2805,
+     "length": 131,
+     "sha256": "09bac6f8ba6c2220c23cf4b88103f76a58456ae62ba7f367f61f4ae5887a5cda"
+    },
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 1472,
+     "length": 242,
+     "sha256": "6d68a769aa885f67540fb3ef4fd2cfcf059f11c15533474ce5d1a7ecb55851e4"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "1b681954234723ae": {
+   "en": "Plans for a return came to nothing, the company closed, and Ken Gregory moved into the jet charter business.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/constructors/british-racing-partnership.html",
+     "offset": 2937,
+     "length": 168,
+     "sha256": "2d27d4d197901b8eb57ce235b6c11a708334394b1ee57a5af948e18c2e687421"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "cons-checker-7",
+   "checked_on": "2026-12-24"
+  },
+  "42c8d2849cfd7195": {
+   "en": "The sponsor withdrew at the end of that season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 2093,
+     "length": 164,
+     "sha256": "29f045cb00a215930a27bd60522efe4abd42ca943e4d455f5d7918e698e74928"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-8",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "only a sponsor's withdrawal, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.statsf1.com/en/brp.aspx",
+      "offset": 2093,
+      "length": 164,
+      "sha256": "29f045cb00a215930a27bd60522efe4abd42ca943e4d455f5d7918e698e74928"
+     }
+    ],
+    "checker": "sens-checker-8",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "15014ea27f5aab14": {
+   "en": "Harry Schell was killed at Silverstone during the 1960 International Trophy meeting, and the sponsor withdrew at the end of that season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/page/june-1960/15",
+     "offset": 59,
+     "length": 570,
+     "sha256": "9d71e7e09de1c08d3cda2c8e7abfc674dac657458f6aaa4fdbd14db4bde6f5e8"
+    },
+    {
+     "url": "https://www.statsf1.com/en/brp.aspx",
+     "offset": 1983,
+     "length": 394,
+     "sha256": "5d1bf383d171fa1134383453344fd7cbd19e4beadb8eb198078274cdf20597a6"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport report written at the time (June 1960); the team history for the sponsor",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/page/june-1960/15",
+      "offset": 59,
+      "length": 570,
+      "sha256": "9d71e7e09de1c08d3cda2c8e7abfc674dac657458f6aaa4fdbd14db4bde6f5e8"
+     },
+     {
+      "url": "https://www.statsf1.com/en/brp.aspx",
+      "offset": 1983,
+      "length": 394,
+      "sha256": "5d1bf383d171fa1134383453344fd7cbd19e4beadb8eb198078274cdf20597a6"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
+  }
+ }
+}

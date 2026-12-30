@@ -105,3 +105,17 @@ test('story sitemap requires an actual canonical F1DB identity, not a similar ex
     assert.equal(paths.includes('/stories/lewis-hamilton'), false);
   }
 });
+
+test('sitemap bounds concurrent reads and excludes noindex History Atlas with deterministic output', async () => {
+  let active=0, peak=0;
+  const paths = await sitemapPaths(async path => {
+    active++; peak=Math.max(peak,active);
+    await new Promise(resolve=>setImmediate(resolve));
+    active--;
+    if (path==='/api/seasons') return Array.from({length:77},(_,i)=>({year:1950+i}));
+    return [];
+  });
+  assert.ok(peak>1 && peak<=4);
+  assert.ok(!paths.includes('/atlas'));
+  assert.deepEqual(paths,[...paths].sort());
+});

@@ -1,0 +1,114 @@
+{
+ "race_id": "2004-01",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "bebe46a6ca9243a4": {
+   "en": "McLaren had unveiled its new car earlier than any rival, and in Melbourne grandprix.com declared the result a disaster already well under way.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+     "offset": 6399,
+     "length": 63,
+     "sha256": "3752c6370d3eae9a1936671068d32119fb37da22d6a54b2331369d8f7495dd9f"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+     "offset": 6463,
+     "length": 33,
+     "sha256": "36597c9c7311c75804036a2b1cb2c1031f6fa89f328016a0dafd8876343a5475"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+     "offset": 6497,
+     "length": 45,
+     "sha256": "431968901d26c0b2e048d4adb529fafbf4a160da859d9021dd457406f9b24403"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+     "offset": 6543,
+     "length": 106,
+     "sha256": "2e56b4fc2f27603f604e24e997ab08608e7ebbf9f4ab85f38288b70f5cc7b17b"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "sporting verdict on a new car, attributed to grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+      "offset": 6463,
+      "length": 33,
+      "sha256": "36597c9c7311c75804036a2b1cb2c1031f6fa89f328016a0dafd8876343a5475"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+      "offset": 6497,
+      "length": 45,
+      "sha256": "431968901d26c0b2e048d4adb529fafbf4a160da859d9021dd457406f9b24403"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+      "offset": 6543,
+      "length": 106,
+      "sha256": "2e56b4fc2f27603f604e24e997ab08608e7ebbf9f4ab85f38288b70f5cc7b17b"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "6ab20fba1343b988": {
+   "en": "The worrying part was neither Kimi Räikkönen's engine failure nor David Coulthard's eighth place but the list of fastest laps, which put the team two seconds behind Ferrari.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+     "offset": 6855,
+     "length": 121,
+     "sha256": "9a790ba5fac47c11eb88cbd09f8f22f307720852e997c78883bd5b5d65532736"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+     "offset": 6977,
+     "length": 116,
+     "sha256": "20158aa00d30188df644181aa49daa546e482d2fac38038fd8cd5e49910fedd3"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "bd16415ef2eabd52": {
+   "en": "McLaren offered a complicated explanation, saying among other things that the low air temperature had magnified the problem, and promised a recovery plan.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+     "offset": 7409,
+     "length": 272,
+     "sha256": "1b05c159d28e2def2e4a13ddc908232ef546e893b377d8f8eb2cb3117f3dd7a7"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "9ce144e89bc2a6f5": {
+   "en": "The press room was less solemn: its verdict was that the McLaren people ought to be singing \"Three Wheels on My Technical Package, but I'm still rolling along\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2004.html",
+     "offset": 7734,
+     "length": 174,
+     "sha256": "0725f0444a46dda8bb0a3be522d68c44ebc3fb404793f88304ec1b7c35c52b22"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

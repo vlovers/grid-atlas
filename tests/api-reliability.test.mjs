@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
-import { ApiRequestError, apiOrigin, arrayData, requestApi, requestArray, optionalEnrichment } from '../apps/web/src/lib/api-client.ts';
+import { ApiRequestError, apiOrigin, cacheSeconds, arrayData, requestApi, requestArray, optionalEnrichment } from '../apps/web/src/lib/api-client.ts';
 
 test('readiness contract tracks every checked-in migration and exact checksum', () => {
   const contract = JSON.parse(readFileSync('apps/api/src/schema-contract.json', 'utf8'));
@@ -39,7 +39,7 @@ test('the request budget bounds waiting for headers and JSON body', async () => 
     const pending = requestApi('/api/races/1', { ...options, timeoutMs: 10, log: () => {}, request: async (_url, { signal }) => {
       observedSignal = signal;
       const wait = () => new Promise((_resolve, reject) => signal.addEventListener('abort', () => reject(signal.reason), { once: true }));
-      if (body) return { ok: true, json: wait };
+      if (body) return { ok: true, text: wait };
       return wait();
     } });
     // AbortSignal.timeout is unref'd; retain a timer while testing synthetic I/O.
@@ -48,6 +48,27 @@ test('the request budget bounds waiting for headers and JSON body', async () => 
     clearTimeout(keepAlive);
     assert.equal(observedSignal.aborted, true);
   }
+});
+
+test('an answer is reused only for the set time and never for withdrawable texts, searches or failures', async () => {
+  let calls = 0; const ask = (path, change = {}) => requestApi(path, { ...options, keepSeconds: 60, log: () => {}, request: async () => { calls += 1; return new Response(JSON.stringify({ data: [calls] })); }, ...change });
+  const first = await ask('/api/test-cache/1'); first.data.push('changed by a caller');
+  assert.deepEqual(await ask('/api/test-cache/1'), { data: [1] }); assert.equal(calls, 1);
+  for (const path of ['/api/drivers/1/article?locale=uk', '/api/lineage/network', '/api/drivers?q=senna']) { const before = calls; await ask(path); await ask(path); assert.equal(calls, before + 2, path); }
+  await ask('/api/test-cache/2', { keepSeconds: 0 }); const before = calls; await ask('/api/test-cache/2', { keepSeconds: 0 }); assert.equal(calls, before + 1);
+  for (const marked of ['no-store', 'private, no-store, max-age=0', 'Private']) { const from = calls, request = async () => { calls += 1; return new Response('{"data":[]}', { headers: { 'cache-control': marked } }); }; await ask(`/api/test-cache/${marked.length}`, { request }); await ask(`/api/test-cache/${marked.length}`, { request }); assert.equal(calls, from + 2, marked); }
+  const answers = await Promise.all(['uk', 'en'].map(locale => ask(`/api/test-cache/9?locale=${locale}`))); assert.notDeepEqual(answers[0], answers[1], 'every address has its own answer');
+  const sent = []; await ask('/api/test-cache/10', { request: async (_url, init) => { sent.push(init); return new Response('{"data":[]}'); } }); assert.equal(sent[0].headers, undefined, 'no visitor header or cookie reaches the archive, so nothing personal can come back');
+  await assert.rejects(ask('/api/test-cache/3', { request: async () => new Response('', { status: 503 }) }), { reason: 'http' });
+  assert.ok((await ask('/api/test-cache/3')).data.length, 'a failure is not remembered');
+  assert.equal(cacheSeconds(undefined), 0); assert.equal(cacheSeconds('60'), 60); assert.equal(cacheSeconds('-5'), 0);
+});
+
+test('a kept answer ends with its time', async context => {
+  context.mock.timers.enable({ apis: ['Date'], now: 1_000_000 });
+  let calls = 0; const ask = () => requestApi('/api/test-cache/time', { ...options, keepSeconds: 60, request: async () => new Response(JSON.stringify({ data: [++calls] })) });
+  await ask(); context.mock.timers.tick(59_000); await ask(); assert.equal(calls, 1);
+  context.mock.timers.tick(2_000); assert.deepEqual(await ask(), { data: [2] });
 });
 
 test('optional enrichment distinguishes absent content from an outage and never swallows programming errors', async () => {

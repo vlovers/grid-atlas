@@ -1,0 +1,19 @@
+{
+  "local_only": true,
+  "postgres_bootstrap_revision": "917b2c84dad291b8ba9b35728fb22850c71ecb83",
+  "fresh_volume": true,
+  "roles": [
+    "grid_backup",
+    "grid_owner",
+    "grid_reader"
+  ],
+  "runtime_tcp_authentication": {
+    "current_user": "grid_reader",
+    "readonly": "on",
+    "rolsuper": false,
+    "rolcreatedb": false,
+    "rolcreaterole": false
+  },
+  "passwords_in_process_arguments": false,
+  "note": "Password-file values reach psql through protected environment and get-environment variables, not argv; no credentials recorded."
+}

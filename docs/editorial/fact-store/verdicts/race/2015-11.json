@@ -1,0 +1,204 @@
+{
+ "race_id": "2015-11",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "e61bbf1c6c148370": {
+   "en": "Sebastian Vettel tried to get through the Belgian Grand Prix on a single tyre change, the only driver classified at Spa to stop just once.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-belgian-grand-prix/",
+     "offset": 9681,
+     "length": 104,
+     "sha256": "0b737c12fd11a14b1aa7561cefe6d3ebd2dd23e2c83a72a77271b4424c57a628"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "f8554b9ffe6d7ec2": {
+   "en": "It was working well enough to hold him in third, with Romain Grosjean chasing the Ferrari in a Lotus.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-belgian-grand-prix/",
+     "offset": 9681,
+     "length": 104,
+     "sha256": "0b737c12fd11a14b1aa7561cefe6d3ebd2dd23e2c83a72a77271b4424c57a628"
+    }
+   ],
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27"
+  },
+  "a85ffbc4a3cb584f": {
+   "en": "With fewer than two laps left, a rear tyre failed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-belgian-grand-prix/",
+     "offset": 9786,
+     "length": 115,
+     "sha256": "5480a0a923501b7c88080dee019e7b99218862b21c50a10ffdd42244a8123998"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a tyre failure with no injury or blame stated",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2015-belgian-grand-prix/",
+      "offset": 9786,
+      "length": 115,
+      "sha256": "5480a0a923501b7c88080dee019e7b99218862b21c50a10ffdd42244a8123998"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "36007efd5092aa04": {
+   "en": "Vettel called such failures unacceptable and insisted that the strategy, chosen together with the team, had never been risky.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/headlines/2015/9/findings-of-pirellis-vettel-tyre-investigation-revealed.html",
+     "offset": 1347,
+     "length": 225,
+     "sha256": "22d85a8c6ee5a6a41fb15903222228812a1a5e54d9017103ad88b71ac3fa378c"
+    },
+    {
+     "url": "https://www.aljazeera.com/amp/sports/2015/8/24/vettel-blasts-pirelli-after-200mph-blowout-in-belgium",
+     "offset": 1441,
+     "length": 203,
+     "sha256": "8cc586fc17d5b5b9fcae55343836e76de83203a57145c3ad0c94b9e0bdde8ca8"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Vettel's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/headlines/2015/9/findings-of-pirellis-vettel-tyre-investigation-revealed.html",
+      "offset": 1347,
+      "length": 225,
+      "sha256": "22d85a8c6ee5a6a41fb15903222228812a1a5e54d9017103ad88b71ac3fa378c"
+     },
+     {
+      "url": "https://www.aljazeera.com/amp/sports/2015/8/24/vettel-blasts-pirelli-after-200mph-blowout-in-belgium",
+      "offset": 1441,
+      "length": 203,
+      "sha256": "8cc586fc17d5b5b9fcae55343836e76de83203a57145c3ad0c94b9e0bdde8ca8"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "20a1c18fceced9fe": {
+   "en": "Pirelli's investigation found that a cut from debris was the most likely cause, and that a tyre with only about 30 per cent of its tread left had been more vulnerable to it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/headlines/2015/9/findings-of-pirellis-vettel-tyre-investigation-revealed.html",
+     "offset": 161,
+     "length": 245,
+     "sha256": "7d0a2256bf0cfed7af7ae6ad729a485535f85b23ce8a88c7eb05227de4243506"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/headlines/2015/9/findings-of-pirellis-vettel-tyre-investigation-revealed.html",
+     "offset": 1056,
+     "length": 290,
+     "sha256": "e5d45afe670356463b006df9ae24f25e3a162c9038f14775e01798ac513872cd"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com report of the time on Pirelli's official investigation",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/headlines/2015/9/findings-of-pirellis-vettel-tyre-investigation-revealed.html",
+      "offset": 161,
+      "length": 245,
+      "sha256": "7d0a2256bf0cfed7af7ae6ad729a485535f85b23ce8a88c7eb05227de4243506"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/headlines/2015/9/findings-of-pirellis-vettel-tyre-investigation-revealed.html",
+      "offset": 1056,
+      "length": 290,
+      "sha256": "e5d45afe670356463b006df9ae24f25e3a162c9038f14775e01798ac513872cd"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0c98b96047d3af82": {
+   "en": "Grosjean inherited the place, a first podium since 2013 for a Lotus team short of money all year, and Vettel was classified twelfth, out of the points. Lewis Hamilton won.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2015-belgian-grand-prix/",
+     "offset": 9786,
+     "length": 115,
+     "sha256": "5480a0a923501b7c88080dee019e7b99218862b21c50a10ffdd42244a8123998"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2015-belgian-grand-prix/",
+     "offset": 9902,
+     "length": 86,
+     "sha256": "a9e7653781a0ba00bbf42b3fac5599bc49dfdc1650e5fd146146ae73460bd6d0"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+     "offset": 10244,
+     "length": 252,
+     "sha256": "2f4b22e84ee0afcb790fd68f0f0f55da2a1caeeff4ae02fc00706f8da9bfff93"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-59",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Formula1.com season review written at the time states the team's financial problems",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/2015-season-review-hamilton-supreme-when-it-mattered.5ffxGgb6C96PSS1q72OH9r",
+      "offset": 10244,
+      "length": 252,
+      "sha256": "2f4b22e84ee0afcb790fd68f0f0f55da2a1caeeff4ae02fc00706f8da9bfff93"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2015-belgian-grand-prix/",
+      "offset": 9786,
+      "length": 115,
+      "sha256": "5480a0a923501b7c88080dee019e7b99218862b21c50a10ffdd42244a8123998"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2015-belgian-grand-prix/",
+      "offset": 9902,
+      "length": 86,
+      "sha256": "a9e7653781a0ba00bbf42b3fac5599bc49dfdc1650e5fd146146ae73460bd6d0"
+     }
+    ],
+    "checker": "race-sensitive-49",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

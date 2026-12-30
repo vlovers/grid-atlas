@@ -9,10 +9,10 @@ for (const locale of ['uk', 'en'] as const) {
     const count = await links.count();
     expect(count).toBeGreaterThanOrEqual(1);
     expect(count).toBeGreaterThanOrEqual(1);
-    await expect(journey).toContainText(locale === 'uk' ? 'Календар Гран-прі' : 'Grand Prix calendar');
+    await expect(journey).toContainText(locale === 'uk' ? /гон\S+ сезону/ : /races? of the season/);
     const first = await links.first().getAttribute('href');
     expect(first).toContain(`/${locale}/races/`);
-    await links.first().click();
+    await journey.locator('h3 a').first().click();
     await expect(page).toHaveURL(new RegExp(`/${locale}/races/[0-9]+`));
     await expect(page.getByTestId('race-visual-journey')).toBeVisible();
   });
@@ -32,6 +32,6 @@ for (const locale of ['uk', 'en'] as const) {
     await expect(journey).toBeVisible();
     await expect(journey.locator('a[href*="/seasons/"]').first()).toBeVisible();
     await expect(journey.locator('a[href*="/circuits/"]').first()).toBeVisible();
-    await expect(journey).toContainText(locale === 'uk' ? 'Перша позиція у протоколі' : 'First-position result entry');
+    await expect(journey).toContainText(locale === 'uk' ? 'Спільні автомобілі дають кілька рядків для одного місця' : /[Ss]hared (cars|drives)/);
   });
 }

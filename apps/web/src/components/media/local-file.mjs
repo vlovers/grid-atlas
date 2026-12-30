@@ -33,6 +33,20 @@ export function assertSimpleSvg(source) {
   }
 }
 
+/** Smaller copies are allowed only for a published photograph, from its signed bytes, and with the recorded checksums. */
+export function validateRenditions(asset, record, publicRoot) {
+  if (!record) return [];
+  if (asset?.status !== 'verified') throw new Error(`${asset?.id ?? 'unknown'}: sizes exist for a photograph that is not published`);
+  if (record.source_sha256 !== asset.content_sha256) throw new Error(`${asset.id}: sizes were made from another file`);
+  const base = realpathSync(publicRoot);
+  return record.files.map(file => {
+    const path = realpathSync(join(base, file.path.slice(1)));
+    if (!path.startsWith(base + sep)) throw new Error(`${asset.id}: file escapes public directory`);
+    if (createHash('sha256').update(readFileSync(path)).digest('hex') !== file.sha256) throw new Error(`${asset.id}: checksum mismatch in ${file.path}`);
+    return file.path;
+  });
+}
+
 export function validateLocalFile(asset, publicRoot) {
   if (asset.status !== 'verified' || !asset.delivery.local_path) return;
   const base = realpathSync(publicRoot);

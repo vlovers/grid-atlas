@@ -1,0 +1,769 @@
+{
+ "race_id": "1978-14",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "d77e32b1e01e0c4d": {
+   "en": "As Motor Sport described it, the starter at Monza switched on the red light the moment Andretti's Lotus and Villeneuve's Ferrari halted at the line, with others still out of place and the rear half of the field not yet there.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 14513,
+     "length": 246,
+     "sha256": "d8ebace2922425fdddcea19016cd654afdae8768bde461666a5ab202935bad39"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time, attributed",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+      "offset": 14513,
+      "length": 246,
+      "sha256": "d8ebace2922425fdddcea19016cd654afdae8768bde461666a5ab202935bad39"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "c73b7e76e7d67b2e": {
+   "en": "In the reporter's judgement, green then followed far too soon.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 14760,
+     "length": 166,
+     "sha256": "d7fcb5cdb7585cf6c7a5246adadc91cb57190587dd776569f8495d73f7458e65"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time, attributed to the reporter",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+      "offset": 14760,
+      "length": 166,
+      "sha256": "d7fcb5cdb7585cf6c7a5246adadc91cb57190587dd776569f8495d73f7458e65"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "199730a58292b63c": {
+   "en": "The cars at the back, still on the move, caught the others fast, and the middle of the field was more crowded than usual.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 14927,
+     "length": 190,
+     "sha256": "5e21c787a4f04f0025620610acfeed7231a4c55ff04fc23650b9647dd8d3e8dd"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 1519,
+     "length": 156,
+     "sha256": "2c731c40cde8d440d4d7c3a35c0a0c80d990a7b03330939eda6d6f5d4a4fba51"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "bd029eaaa1ae4f9f": {
+   "en": "Peterson was in that middle, and not in the car he wanted.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 1460,
+     "length": 44,
+     "sha256": "c7a4b850c5aba6d56afec720bb1a729d28d6859494b4549e8f73f92dcffc8450"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 1760,
+     "length": 124,
+     "sha256": "2d07e254392a14109b328d99ff4d8494aab7d769bb6b7711d1a4a59f026692ed"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "a43944e5db1af924": {
+   "en": "The engine of his Lotus 79 had broken early in Friday practice, brake and gearbox trouble followed on Saturday, and after a crash in the Sunday warm-up he had to race an old 78, a car he said he did not like.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+     "offset": 4277,
+     "length": 227,
+     "sha256": "942e11a0085d9147567375b7d1a33546e5f13c3e05d82a8571cad43d88864091"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+     "offset": 4505,
+     "length": 77,
+     "sha256": "15ae6bbe41019c5a7b34761e615ffa8350ea880fc690dccb487cd41ed369a61c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 13199,
+     "length": 154,
+     "sha256": "e411ce72bb516fbaa8c9fa6b3698e6efbda55b13ec7b459d3c82c7823871c5a8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 13487,
+     "length": 87,
+     "sha256": "80e5c589527320a48bf28441629179fff12e0c4cdb6ff8fc5edf493299336da9"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 1357,
+     "length": 102,
+     "sha256": "c681ecfd08e312393ef9ca4026ee9288639becf8eb6826e0f1bdb29554a8acdb"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 1460,
+     "length": 44,
+     "sha256": "c7a4b850c5aba6d56afec720bb1a729d28d6859494b4549e8f73f92dcffc8450"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "e629b0963e1a0b7e": {
+   "en": "He and Andretti were 12 points apart with three races left, and the Swede was bound by contract to support him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+     "offset": 2810,
+     "length": 225,
+     "sha256": "ecf286f894d1f33fd009f1b4aaece452a9d18527339a57f4cd3ee8cfd36ca1fa"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+     "offset": 5337,
+     "length": 105,
+     "sha256": "83e89cb5dad58c359b59983f8e2219d8ddf633f25a872fe4d4ec6b698e231aa0"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "e1d102fec6bf9140": {
+   "en": "The journalist Freddy af Petersens later described hearing Andretti propose after qualifying that they follow the contract at Monza and then race each other for the title, \"and the hell with the contract\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+     "offset": 5468,
+     "length": 178,
+     "sha256": "e143ffd872a4a5d38ffc5b8d320dd3c1ae66f340974efe86e3e77bc12f3a13da"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+     "offset": 5647,
+     "length": 201,
+     "sha256": "c496a2439396e119d452b1a3958dff3d25396f5c03c4f162d6db322e73331f1b"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "87308a1ee02e2d3f": {
+   "en": "The field funnelled into the short run to the first chicane, and there came a burst of white smoke, a McLaren no longer under control and then a wall of fire.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 15118,
+     "length": 248,
+     "sha256": "2b8a60d9eb4e80d8b5fe6fd4426e9a3536d975812c12b842e9dbcdf89bc4694f"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+      "offset": 15118,
+      "length": 248,
+      "sha256": "2b8a60d9eb4e80d8b5fe6fd4426e9a3536d975812c12b842e9dbcdf89bc4694f"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "c428386465b56e3a": {
+   "en": "By Motor Sport's account at the time, Patrese was on the right trying to pass Hunt as the track narrowed; the Arrows hit the McLaren, which was thrown into Peterson's Lotus, and the Lotus went into the guard-rail and was then struck by Vittorio Brambilla's Surtees.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 15689,
+     "length": 381,
+     "sha256": "b12f2a43bcb122230f5877a464b93f386b97ccfd8e86571eac70916f541db12d"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time, attributed",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+      "offset": 15689,
+      "length": 381,
+      "sha256": "b12f2a43bcb122230f5877a464b93f386b97ccfd8e86571eac70916f541db12d"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "94e9b26cf949bc8a": {
+   "en": "Hunt blamed Patrese, but the point is disputed: Arrows chief Oliver said that Dutch television film showed Patrese crossing in front of the McLaren with feet to spare and never touching it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+     "offset": 6767,
+     "length": 225,
+     "sha256": "ce34befb3f5c26ea9f88deef93dd077aa07c797f30702f933a30fa90b99b9a5b"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+     "offset": 6993,
+     "length": 31,
+     "sha256": "4ac48fae33cb392df5d5a94dea54bd35a19f0cdb0a5657910e3b161b50d8ca0b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+     "offset": 10448,
+     "length": 191,
+     "sha256": "b47d0025a22873293f8e6c90a1960b76accdc1139f15bde16a4c9b75ac949df1"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+      "offset": 6767,
+      "length": 225,
+      "sha256": "ce34befb3f5c26ea9f88deef93dd077aa07c797f30702f933a30fa90b99b9a5b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+      "offset": 6993,
+      "length": 31,
+      "sha256": "4ac48fae33cb392df5d5a94dea54bd35a19f0cdb0a5657910e3b161b50d8ca0b"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+      "offset": 10448,
+      "length": 191,
+      "sha256": "b47d0025a22873293f8e6c90a1960b76accdc1139f15bde16a4c9b75ac949df1"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "f561e90b6f356c8a": {
+   "en": "Hunt and Clay Regazzoni went into the flames and hauled Peterson out, and the marshals soon had the blaze under control.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 16235,
+     "length": 165,
+     "sha256": "40a1a89a693e8b926fff9da80aa412630850020df14ea9066eee7b2d8b36beb2"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 2632,
+     "length": 120,
+     "sha256": "289b40b6e08092da26362431f8f29f47490a0abe1e2b989ee6409770ff55e928"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+      "offset": 16235,
+      "length": 165,
+      "sha256": "40a1a89a693e8b926fff9da80aa412630850020df14ea9066eee7b2d8b36beb2"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 2632,
+      "length": 120,
+      "sha256": "289b40b6e08092da26362431f8f29f47490a0abe1e2b989ee6409770ff55e928"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+      "offset": 7116,
+      "length": 349,
+      "sha256": "0fc7425fe885b99399ecc4c6ba7a26342f8d3261483117f49c43936f965052ab"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "fcdf2541931b9f4f": {
+   "en": "Patrick Tambay missed it all: he had pulled into the pits at the end of the pace lap to have his gear change looked at.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 14312,
+     "length": 147,
+     "sha256": "aca84ae63489b199e197df3084e5141c19e8bb8d1fb4c8f740d7d61a91410484"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 14460,
+     "length": 52,
+     "sha256": "394e843696876bea77a72b2c1a15305209798786b57629fea762792a1bcac97d"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "0a14481ec32b80ce": {
+   "en": "It was nearly five o'clock before the wreckage had been cleared, and then, on the way round to the grid, Scheckter's Wolf stopped answering the steering at Lesmo and smashed into the guard-rail at around 130 mph (209 km/h).",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 17639,
+     "length": 82,
+     "sha256": "e6702606fdd0aaf23fbac8f18dd06aa88e072ed63a20ce640d58f7e8c37dca14"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 17861,
+     "length": 71,
+     "sha256": "97b2103a67b27872d23bbfb57d713468ba5c389b6b81a4df2f903c634fb8535e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 17933,
+     "length": 221,
+     "sha256": "4ebf27656765bffdcf4c0e5bb6a7a77ce81510debc50de1adf0c65adbba158ff"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "c106182e0cfbf8f8": {
+   "en": "He was unhurt, but the barrier leaned so badly that some of the drivers climbed out of their cars and rushed to race control to hold the start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 18155,
+     "length": 119,
+     "sha256": "4de7ff2c27735b15eae80597f728c6ff4f1dfbd2f1591bd68497288735462775"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 18275,
+     "length": 267,
+     "sha256": "c716d838161c108a29596b7c702969a02c187f739fdd3118b564ce1ba6904fcf"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+      "offset": 18155,
+      "length": 119,
+      "sha256": "4de7ff2c27735b15eae80597f728c6ff4f1dfbd2f1591bd68497288735462775"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+      "offset": 18275,
+      "length": 267,
+      "sha256": "c716d838161c108a29596b7c702969a02c187f739fdd3118b564ce1ba6904fcf"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "34f0f8cd187aaa0b": {
+   "en": "The crowd, told very little, whistled while the sun sank.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 18685,
+     "length": 243,
+     "sha256": "b048c46edd7c66d1561945226bee535abbe583527a6e1fc4fd7735af624b4071"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "ce20f47524907b40": {
+   "en": "The race was cut from 52 laps to 40, which still allowed full points, and started again shortly after six.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 18929,
+     "length": 280,
+     "sha256": "2dfe073b4df7ad8522a66254ef19e7377168c3bc3258f613c9be6fdcf8b6acb8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 19332,
+     "length": 114,
+     "sha256": "b3a944676d399c1acbf1b381ca77383eb404a5296b7c593d2d9058eb19c05c82"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "bcc62dbc300cbd62": {
+   "en": "Andretti and Villeneuve both jumped this start and were each given a minute's penalty, so Andretti, first on the road, was placed sixth and Lauda won.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/90/italian-grand-prix/",
+     "offset": 578,
+     "length": 225,
+     "sha256": "18b9c8f173ff5f764c2a63c3bd4e4f0d1bcd70d5a56e645e97c3e2df467ed228"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 3339,
+     "length": 136,
+     "sha256": "dbd43b748d9db065743cd4493554ac45d5f99409d9945eb2959ba8808e42f70d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 3806,
+     "length": 206,
+     "sha256": "0600c39aec40339b4253bbdc8711dd1e4115768d57f0b47269075dffd0d600a9"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/90/italian-grand-prix/",
+      "offset": 578,
+      "length": 225,
+      "sha256": "18b9c8f173ff5f764c2a63c3bd4e4f0d1bcd70d5a56e645e97c3e2df467ed228"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 3339,
+      "length": 136,
+      "sha256": "dbd43b748d9db065743cd4493554ac45d5f99409d9945eb2959ba8808e42f70d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 3806,
+      "length": 206,
+      "sha256": "0600c39aec40339b4253bbdc8711dd1e4115768d57f0b47269075dffd0d600a9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1978-italian-grand-prix/",
+      "offset": 1974,
+      "length": 444,
+      "sha256": "33d1e7917efad088d165e0045218445ec1113976eeb98eb9eae15dd6f066348e"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "aa3e1b97dcdb353c": {
+   "en": "With Peterson now out for the rest of the season, Andretti was champion, and there was no celebrating.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 4013,
+     "length": 123,
+     "sha256": "cfff4a32a8f24ab5157a5dea9b75d0289ec1df9556441e20a93a2608abbe2db9"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "0560bb009b0ac53f": {
+   "en": "He had an operation on his legs that night, complications followed as a clot formed in his bloodstream, and he slipped into a coma and died early the next morning.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 4219,
+     "length": 53,
+     "sha256": "fc2de9e5e874da49b3d54c0c48a43102d0bead6970e60ae816694b5587ff5807"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 4273,
+     "length": 131,
+     "sha256": "7635683b4701a277f7d04d98c2e7a6420ec0fd468f5c9c0090b3ef215586b30b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1978-italian-grand-prix/",
+     "offset": 2084,
+     "length": 214,
+     "sha256": "b1595b0fc9835648853bf90f3c2f2b87026a1217eac55fe012e740da41b61a0c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 4219,
+      "length": 53,
+      "sha256": "fc2de9e5e874da49b3d54c0c48a43102d0bead6970e60ae816694b5587ff5807"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 4273,
+      "length": 131,
+      "sha256": "7635683b4701a277f7d04d98c2e7a6420ec0fd468f5c9c0090b3ef215586b30b"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1978-italian-grand-prix/",
+      "offset": 2084,
+      "length": 214,
+      "sha256": "b1595b0fc9835648853bf90f3c2f2b87026a1217eac55fe012e740da41b61a0c"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "913aac0da30e4559": {
+   "en": "Motor Sport later wrote that he died not of his injuries but of an embolism.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+     "offset": 3398,
+     "length": 247,
+     "sha256": "770c3b74f3c021f89c34e0601f049b30e5864054dd714fef5b179ca955820c48"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+      "offset": 3398,
+      "length": 247,
+      "sha256": "770c3b74f3c021f89c34e0601f049b30e5864054dd714fef5b179ca955820c48"
+     }
+    ],
+    "checker": "race-sensitive-14",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "2d93022917d541c6": {
+   "en": "Monza lost the Italian Grand Prix for 1980: it did carry out the safety work, but by then a contract had been agreed with Imola.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1980.html",
+     "offset": 49,
+     "length": 102,
+     "sha256": "410bcb6d39ead259b4d065226f3a702ad0f18dfa1cad363d3d083a8837a2dc22"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1980.html",
+     "offset": 152,
+     "length": 91,
+     "sha256": "9ee486103966b7b1f016cd5f6a532bf0ab4eb3758eadc3b22b37569690d2e65c"
+    }
+   ],
+   "checker": "race-checker-22",
+   "checked_on": "2026-12-26"
+  },
+  "9e5ea08631125ef8": {
+   "en": "As Motor Sport told it much later, an Italian legal investigation cleared Patrese of any wrongdoing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+     "offset": 4402,
+     "length": 176,
+     "sha256": "a98a21daaf10353a2c1bb8384a00b07ef3b102d7f3080532032f0f906c30ea05"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-14",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/98/patrese-more-sinned-against-sinning",
+      "offset": 4402,
+      "length": 176,
+      "sha256": "a98a21daaf10353a2c1bb8384a00b07ef3b102d7f3080532032f0f906c30ea05"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "6e0417986c196f93": {
+   "en": "According to grandprix.com, the 78 was torn apart and burst into flames.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 2575,
+     "length": 56,
+     "sha256": "6a6a5be5ed7df65e17de3075f682751a500504b89d681046d1c0ac6ad7bb3d4d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-14",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 2575,
+      "length": 56,
+      "sha256": "6a6a5be5ed7df65e17de3075f682751a500504b89d681046d1c0ac6ad7bb3d4d"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c1ed6c34c6079340": {
+   "en": "He was flown to hospital with badly broken legs, while Brambilla, with severe head injuries, went by ambulance.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+     "offset": 16401,
+     "length": 170,
+     "sha256": "c25d3573c40a54aa1a3c05986fb818e3a1b365995b0235a59f079eb8dafc6a88"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-14",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, October 1978",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1978/27/the-49th-italian-grand-prix",
+      "offset": 16401,
+      "length": 170,
+      "sha256": "c25d3573c40a54aa1a3c05986fb818e3a1b365995b0235a59f079eb8dafc6a88"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "36fba0a934c84c07": {
+   "en": "According to grandprix.com, Peterson's injuries had not seemed dangerous.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+     "offset": 4137,
+     "length": 81,
+     "sha256": "935d33a4b0746b9535e9bcdf7f5d09c7bca1f5a10556bf891cf989f16cc99e02"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-14",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1978.html",
+      "offset": 4137,
+      "length": 81,
+      "sha256": "935d33a4b0746b9535e9bcdf7f5d09c7bca1f5a10556bf891cf989f16cc99e02"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

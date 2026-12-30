@@ -1,0 +1,109 @@
+{
+ "race_id": "2010-13",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "039d1814ffd5bfbb": {
+   "en": "When rain came back on lap 34 at Spa, Robert Kubica was second, and stopping for intermediates also meant changing front wing and steering wheel settings.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+     "offset": 2036,
+     "length": 81,
+     "sha256": "89fef573f480b9f12e3ab1283ca76d257a179473525863ce09f15c6319392e5b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+     "offset": 2662,
+     "length": 159,
+     "sha256": "e5c28f8062123f157a270500c9a3ff63d0cd74876f6f15c9ec6b182f9d53705d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+     "offset": 3624,
+     "length": 198,
+     "sha256": "79b24df06a7739e3b8e6a96abe38e2964dc9eaa80fa94bf9604246ea05ea6098"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "614eda62fefcb483": {
+   "en": "The leader, Lewis Hamilton, had just slid off at Rivage on slicks and carried on.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+     "offset": 2332,
+     "length": 164,
+     "sha256": "83b3eb7b9c24a9d50484fafa798f611680942979766a0d846eba8e5c97144373"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "ad438a153a68a8ec": {
+   "en": "The track was too slippery for Kubica to make those changes on the move, so he tried to fit them in along the pit lane.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+     "offset": 2662,
+     "length": 159,
+     "sha256": "e5c28f8062123f157a270500c9a3ff63d0cd74876f6f15c9ec6b182f9d53705d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+     "offset": 2840,
+     "length": 112,
+     "sha256": "d098556b6e5fee52efeec355ab7f3674976fd4b5331a8d6631e1c3186694d054"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "362bd908b5fc7230": {
+   "en": "He ran out of time, locked his wheels, hit members of his own crew, none of them hurt, and lost second place to Mark Webber.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+     "offset": 2497,
+     "length": 164,
+     "sha256": "19f7823057494d546264c5f84a557813887cfd1089ca347686b3631ee3b9b19c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+     "offset": 2840,
+     "length": 112,
+     "sha256": "d098556b6e5fee52efeec355ab7f3674976fd4b5331a8d6631e1c3186694d054"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "R and Kubica's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+      "offset": 2497,
+      "length": 164,
+      "sha256": "19f7823057494d546264c5f84a557813887cfd1089ca347686b3631ee3b9b19c"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2010.html",
+      "offset": 2840,
+      "length": 112,
+      "sha256": "d098556b6e5fee52efeec355ab7f3674976fd4b5331a8d6631e1c3186694d054"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

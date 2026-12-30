@@ -1,32 +1,72 @@
+/* Grid Atlas 2.0, V2.1: docs/design/grid-atlas-next/direction-v21/README.md is the approved reference. */
 :root {
-  --background: #090b0d;
-  --surface: #141719;
-  --surface-raised: #1c2022;
-  --graphite: #24282b;
-  --ink: #f0ece4;
-  --muted: #a9adb0;
-  --accent: #c43d35;
-  --accent-ink: #ed8278;
-  --burgundy: #572622;
-  --gold: #b49a70;
-  --line: #34383b;
-  --font-display: 'Atlas Serif', 'Atlas Serif Fallback', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Atlas Sans', 'Atlas Sans Fallback', Arial, Helvetica, sans-serif;
-  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
-  --chart-records: #a9adb0;
-  --chart-wins: #ed8278;
-  --chart-podiums: #b49a70;
-  --chart-earlier: #c1c7ce;
-  --chart-later: #d6bc8a;
-  --focus-ring: #d6bc8a;
-  --measure: 1640px;
-  --measure-reading: 720px;
-  --gutter: clamp(20px, 4.5vw, 80px);
-  --space-section: clamp(4rem, 7vw, 8rem);
-  --space-block: clamp(1.5rem, 3vw, 3rem);
+  --background: #fafaf8;
+  --surface: #f0efec;
+  --surface-raised: #e7e6e2;
+  --graphite: #dddcd7;
+  --ink: #16171a;
+  --muted: #595b62;
+  /* fill behind white text; the same in both themes */
+  --accent: #cc1a1f;
+  /* red as text, line or mark on the page */
+  --accent-ink: #c5181d;
+  --burgundy: #f4dad6;
+  --gold: #595b62;
+  --line: #d9d8d3;
+  /* marks of secondary data: at least 3:1 on the page and on the surface */
+  --mark: #86857f;
+  --land: #d6d5cf;
+  --font-display: 'Atlas Display', 'Atlas Display Fallback', 'Atlas Display Android', Arial, Helvetica, sans-serif;
+  --font-sans: 'Atlas Sans', 'Atlas Sans Fallback', 'Atlas Sans Android', Arial, Helvetica, sans-serif;
+  /* figures are tabular, not monospaced */
+  --font-mono: var(--font-sans);
+  --chart-records: var(--mark);
+  --chart-wins: var(--accent-ink);
+  --chart-podiums: var(--ink);
+  --chart-earlier: var(--mark);
+  --chart-later: var(--accent-ink);
+  --focus-ring: var(--accent-ink);
+  --measure: 1440px;
+  --measure-reading: 40em;
+  --gutter: clamp(16px, 4.4vw, 64px);
+  --space-section: clamp(60px, 7.4vw, 114px);
+  --space-block: clamp(24px, 3vw, 44px);
   --motion-micro: 180ms;
-  --motion-content: 450ms;
-  --motion-cinematic: 800ms;
+  --motion-content: 350ms;
+  --motion-cinematic: 650ms;
   --ease-editorial: cubic-bezier(.2, .7, .2, 1);
+  color-scheme: light;
+}
+:root[data-theme=dark] {
+  --background: #111215;
+  --surface: #1b1d21;
+  --surface-raised: #25282d;
+  --graphite: #31343a;
+  --ink: #f3f2ef;
+  --muted: #adafb6;
+  --accent-ink: #ff5650;
+  --burgundy: #4a2221;
+  --gold: #adafb6;
+  --line: #383b42;
+  --mark: #81858f;
+  --land: #3a3f47;
   color-scheme: dark;
+}
+/* The same values again: without a stored choice the system decides, also when scripts are off. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) {
+    --background: #111215;
+    --surface: #1b1d21;
+    --surface-raised: #25282d;
+    --graphite: #31343a;
+    --ink: #f3f2ef;
+    --muted: #adafb6;
+    --accent-ink: #ff5650;
+    --burgundy: #4a2221;
+    --gold: #adafb6;
+    --line: #383b42;
+    --mark: #81858f;
+    --land: #3a3f47;
+    color-scheme: dark;
+  }
 }

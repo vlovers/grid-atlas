@@ -1,0 +1,56 @@
+{
+ "constructor_id": "marchese",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "ac372c7d36c08fa0": {
+   "en": "Marchese was an American constructor founded by Carl Marchese (1905-1984).",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/marchese.aspx",
+     "offset": 110,
+     "length": 166,
+     "sha256": "f33c0607db51bb9444c5e53dde0c16cc4f68f84083c9f477dadeb2202d38597c"
+    }
+   ],
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "dfc75c47875fc04e": {
+   "en": "Bardahl entered its Offenhauser-engined cars at the Indianapolis 500 for Myron Fohr in 1950 and Chuck Stevenson in 1951.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "a6bf11a9e4768f8a": {
+   "en": "Fohr finished 11th and Stevenson 20th.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "261f500ca72a5d19": {
+   "en": "The best starting position for a Marchese was 16th, and the cars covered 226 laps in all.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/en/marchese.aspx",
+     "offset": 110,
+     "length": 166,
+     "sha256": "f33c0607db51bb9444c5e53dde0c16cc4f68f84083c9f477dadeb2202d38597c"
+    },
+    {
+     "url": "https://www.statsf1.com/en/marchese.aspx",
+     "offset": 411,
+     "length": 18,
+     "sha256": "9f2357d1ed06ad35537d3d3a0a8bf3a2702744c2040c75a27c4739493025e280"
+    }
+   ],
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

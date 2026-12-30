@@ -1,3 +1,4 @@
+import { displayName } from './display-name';
 import { test, expect } from '@playwright/test';
 const api=process.env.V3_API||'http://127.0.0.1:3350';
 for (const locale of ['en','uk'] as const) {
@@ -8,9 +9,9 @@ for (const locale of ['en','uk'] as const) {
       const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
       const r=await page.goto(`/${locale}/${kind}/${entity.id}`);expect(r?.status()).toBe(200);
       await page.waitForLoadState('networkidle');
-      await expect(page.getByRole('heading',{level:1})).toHaveText(entity.name);
+      await expect(page.getByRole('heading',{level:1})).toHaveText(displayName(kind, entity, locale));
       await expect(page.locator('head title')).not.toHaveText(/undefined|404|Error/);
-      expect(await page.evaluate((sample)=>document.fonts.check('500 48px "Atlas Serif"',sample),locale==='uk'?'Історія ї ґ є':'History')).toBe(true);
+      expect(await page.evaluate((sample)=>document.fonts.check('700 48px "Atlas Display"',sample),locale==='uk'?'Історія ї ґ є':'History')).toBe(true);
       await page.evaluate(()=>document.documentElement.style.fontSize='200%');
       expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
       const identity=page.getByTestId('identity-facts');
@@ -20,17 +21,12 @@ for (const locale of ['en','uk'] as const) {
       if (await fields.count()) { await fields.locator('summary').click();await expect(fields.locator('code').first()).toBeVisible(); }
       expect(errors).toEqual([]);
       if(kind==='drivers') {
-        const chart=page.getByTestId('driver-season-chart');
-        await expect(chart).toContainText(locale==='uk'?'Спільна шкала':'Shared scale');
-        await chart.locator('details > summary').click();
-        await expect(chart.getByRole('table')).toBeVisible();
         const seasonApi=await (await request.get(`${api}/api/drivers/${entity.id}/seasons`)).json();
-        expect(await chart.getByRole('table').locator('tbody tr').count()).toBe(seasonApi.data.length);
+        const table=page.locator('#driver-seasons');
+        await expect(table.locator('tbody tr')).toHaveCount(seasonApi.data.length);
         const first=[...seasonApi.data].sort((a,b)=>a.year-b.year)[0];
-        await expect(chart.getByRole('table').locator('tbody tr').first()).toContainText(String(first.year));
-        await expect(chart.getByRole('table').locator('tbody tr').first().locator('td')).toHaveText([String(first.starts),String(first.wins),String(first.podiums)]);
-        const zeroBars=chart.locator('[aria-hidden=true] > span[style*="0%"]');
-        for(const bar of await zeroBars.all()) {const height=await bar.evaluate(el=>el.getBoundingClientRect().height);const style=await bar.getAttribute('style');if(/height:\s*0%/.test(style??''))expect(height).toBe(0);}
+        await expect(table.locator('tbody tr').first()).toContainText(String(first.year));
+        await expect(page.getByTestId('driver-career-chart').getByRole('slider')).toBeAttached();
       }
     });
   }

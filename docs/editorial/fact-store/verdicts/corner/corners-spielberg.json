@@ -1,0 +1,78 @@
+{
+ "corner_id": "corners-spielberg",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "625592924d31e300": {
+   "en": "The Rindt corner is named for Austria's first Formula 1 champion.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2025/austria",
+     "offset": 1911,
+     "length": 233,
+     "sha256": "716a8c3507171c5b44915601ae0330d5617c5a3226bf57728e789e4d010de0eb"
+    }
+   ],
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "43374a055ef46816": {
+   "en": "Verstappen's first attempt to pass Leclerc at Turn 3 failed because the Ferrari fought back round the outside.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-austrian-grand-prix/",
+     "offset": 10553,
+     "length": 107,
+     "sha256": "8c115b3f0e23e2a79abac34890bc763af669b0e9712e1b07bce08ac826cb13ad"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "taken_from": "race:2019-09"
+  },
+  "955d4a54c5b7e34f": {
+   "en": "The front of the race had lost the reigning champion on the opening lap, when Kimi Antonelli misjudged his braking for Turn 3 and ran into Max Verstappen's Red Bull.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-austrian-grand-prix/",
+     "offset": 20738,
+     "length": 184,
+     "sha256": "7cbe40e1c7e11496ed364baa90cd1b87c1c7c708296e1c4cab5c9aac21e5123a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2025-austrian-grand-prix/",
+     "offset": 20923,
+     "length": 189,
+     "sha256": "575850473c57f2c154a8b1b8e0226c312047e71deffc21dcb9d0987c601e0300"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-austrian-grand-prix/",
+      "offset": 20738,
+      "length": 184,
+      "sha256": "7cbe40e1c7e11496ed364baa90cd1b87c1c7c708296e1c4cab5c9aac21e5123a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2025-austrian-grand-prix/",
+      "offset": 20923,
+      "length": 189,
+      "sha256": "575850473c57f2c154a8b1b8e0226c312047e71deffc21dcb9d0987c601e0300"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   },
+   "taken_from": "race:2025-11"
+  }
+ }
+}

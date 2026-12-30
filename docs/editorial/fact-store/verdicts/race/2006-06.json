@@ -1,0 +1,139 @@
+{
+ "race_id": "2006-06",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "f1e10c2d3431f921": {
+   "en": "There were 131,000 spectators at Montmeló to watch Fernando Alonso win, while his team-mate Giancarlo Fisichella finished third, unable to match his pace.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+     "offset": 103,
+     "length": 302,
+     "sha256": "8d6b5d52e5b168f024918aae2b023518beebcd6e0badbbceb762f39829311f83"
+    },
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+     "offset": 607,
+     "length": 156,
+     "sha256": "31fe6429f6818846c261e96a3292f35b2d00abbedc147528651eade32e2a132b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+     "offset": 764,
+     "length": 197,
+     "sha256": "0b75dd51a2c087ae4aabddbead0501326460e89b985cfa1a6b11250baf6946d8"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "f57c125fda9a7f40": {
+   "en": "The Italian even lost about four seconds with a mistake on lap 26, though it did not change where he ended up.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+     "offset": 764,
+     "length": 197,
+     "sha256": "0b75dd51a2c087ae4aabddbead0501326460e89b985cfa1a6b11250baf6946d8"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "8898b45bf3622d7c": {
+   "en": "The gap worried more than one afternoon's result.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+     "offset": 962,
+     "length": 117,
+     "sha256": "9f2b002c5ddc38492494f6a5997f1f8b0ee3e347b51340ea32c241c9703e8a48"
+    },
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+     "offset": 1080,
+     "length": 98,
+     "sha256": "79e69f833eb5c4f671498577b5836743b4680d2b1bc64084a2e0635e643c644b"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "cc666a0fa16b40fd": {
+   "en": "Alonso was due to leave for McLaren, and if the Italian could not lead the team, Renault risked changing both drivers at once.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+     "offset": 962,
+     "length": 117,
+     "sha256": "9f2b002c5ddc38492494f6a5997f1f8b0ee3e347b51340ea32c241c9703e8a48"
+    },
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+     "offset": 1179,
+     "length": 242,
+     "sha256": "f08fdd2b7135029094f4a2b05eb65056727b0d95a85c99b9713c8eea6d30dbea"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "driver line-up question",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+      "offset": 1179,
+      "length": 242,
+      "sha256": "f08fdd2b7135029094f4a2b05eb65056727b0d95a85c99b9713c8eea6d30dbea"
+     },
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+      "offset": 962,
+      "length": 117,
+      "sha256": "9f2b002c5ddc38492494f6a5997f1f8b0ee3e347b51340ea32c241c9703e8a48"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "78f693de63d8c0e0": {
+   "en": "One option was to put Heikki Kovalainen into the second car as soon as possible, so that he could learn to race before he was needed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+     "offset": 1179,
+     "length": 242,
+     "sha256": "f08fdd2b7135029094f4a2b05eb65056727b0d95a85c99b9713c8eea6d30dbea"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "driver line-up option",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/spanish-gp-2006.html",
+      "offset": 1179,
+      "length": 242,
+      "sha256": "f08fdd2b7135029094f4a2b05eb65056727b0d95a85c99b9713c8eea6d30dbea"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

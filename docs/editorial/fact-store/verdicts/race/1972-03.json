@@ -1,0 +1,117 @@
+{
+ "race_id": "1972-03",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "08ee5021cdae06a4": {
+   "en": "The Spanish race director did not flick his flag down to start the race, as most drivers expected, but lowered it in a slow, steady movement.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+     "offset": 12847,
+     "length": 105,
+     "sha256": "1e80d9a679e45f31cd6e7eebe20d1a11feec273fbabbaf38854041cb5cde7224"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+     "offset": 12953,
+     "length": 145,
+     "sha256": "a91198f5a7b7a0600736b7f0b013bfa2683c23bd4dd8f53cee066a158eab7335"
+    }
+   ],
+   "checker": "race-checker-17",
+   "checked_on": "2026-12-26"
+  },
+  "433914182a352a65": {
+   "en": "Denny Hulme was away the moment the starter so much as tensed, while Jacky Ickx and Emerson Fittipaldi waited until the flag was visibly moving.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+     "offset": 13099,
+     "length": 189,
+     "sha256": "c0296b9c1ce8ac4f3e7a238cbc8d1f83842592b550e4eafb33c63c49fa9c97fe"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-17",
+   "checked_on": "2026-12-26"
+  },
+  "0f3ccc0d811592b2": {
+   "en": "All eyes went to the McLaren, so few saw Ronnie Peterson's March swoop wide, rush back into the pack and bounce off Jean-Pierre Beltoise's BRM, after which it promptly spun.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+     "offset": 13289,
+     "length": 367,
+     "sha256": "bdb51a6f0b8abd9949047310095e61e2e687c4567a304f382665a0dbc6995c8b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+     "offset": 13657,
+     "length": 214,
+     "sha256": "76cb90eb6183617167eafa09d8c4ff544c733be674a1e52ad7925eeb1bfbe133"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-17",
+   "checked_on": "2026-12-26"
+  },
+  "470da3fe67fdaf3a": {
+   "en": "In the scramble Graham Hill's Brabham was punted aside and stalled, and he joined in dead last.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+     "offset": 13657,
+     "length": 214,
+     "sha256": "76cb90eb6183617167eafa09d8c4ff544c733be674a1e52ad7925eeb1bfbe133"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+     "offset": 13872,
+     "length": 112,
+     "sha256": "20cc902e208c5fad17350f0944f68f5c39a150092da55bc3c3523d4b0fb4f137"
+    }
+   ],
+   "checker": "race-checker-17",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "start-line contact, nobody hurt and no blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+      "offset": 13657,
+      "length": 214,
+      "sha256": "76cb90eb6183617167eafa09d8c4ff544c733be674a1e52ad7925eeb1bfbe133"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+      "offset": 13872,
+      "length": 112,
+      "sha256": "20cc902e208c5fad17350f0944f68f5c39a150092da55bc3c3523d4b0fb4f137"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "b3bd17f85dd0ae2d": {
+   "en": "Hulme's flying start kept him ahead only until lap five.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1972/25/the-spanish-grand-prix-4/",
+     "offset": 14341,
+     "length": 113,
+     "sha256": "1aa1be0b2b5ba1780a8c9479042fad16130f5568eeba017d7128d8ddd1b70816"
+    }
+   ],
+   "checker": "race-checker-17",
+   "checked_on": "2026-12-26"
+  }
+ }
+}

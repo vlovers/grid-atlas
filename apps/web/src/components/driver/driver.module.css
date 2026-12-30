@@ -1,0 +1,73 @@
+.cover { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 20px 44px; align-items: center; padding-top: 6px; }
+.cover[data-plain] { grid-template-columns: minmax(0, 46em); }
+.dates { margin: 6px 0 0; color: var(--muted); font-size: 17px; }
+.actions { display: flex; flex-wrap: wrap; gap: 4px 30px; margin-top: 14px; }
+.panel { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 24px 36px; align-items: start; }
+.panel figure svg { width: 100%; height: 280px; padding: 8px; }
+.panel figure { margin: 0; }
+.cite { font-size: 14px !important; line-height: 1.45; color: var(--muted); }
+.cite a { display: inline; }
+.bio { max-width: 46em; }
+.bio p { margin: 0 0 10px; }
+.big { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 20px clamp(28px, 5vw, 80px); align-items: end; margin-bottom: 34px; }
+.big b { font: 700 clamp(120px, 19.5vw, 284px)/.84 var(--font-display); letter-spacing: -.065em; color: var(--accent-ink); margin-left: -.05em; }
+.big p { margin: 0; font: 700 clamp(22px, 2.3vw, 33px)/1.15 var(--font-display); letter-spacing: -.03em; max-width: 16em; text-wrap: balance; }
+.teams { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 28px 32px; list-style: none; margin: 0; padding: 0; }
+.teams h3 { font: 700 clamp(22px, 2vw, 29px)/1.15 var(--font-display); letter-spacing: -.03em; margin: 0 0 3px; }
+.teams p { margin: 0; font-size: 16px; line-height: 1.5; }
+.teams a:hover { color: var(--accent-ink); }
+.photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 36px; }
+.chart { position: relative; margin-top: 16px; }
+.chart svg { display: block; width: 100%; }
+.chart text { font: 500 14px var(--font-sans); fill: var(--muted); font-variant-numeric: tabular-nums; }
+.chart text[data-on] { fill: var(--ink); font-weight: 600; }
+.chart input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: crosshair; touch-action: pan-y; }
+.chart:has(input:focus-visible) { outline: 2px solid var(--accent-ink); outline-offset: 6px; }
+.pick { display: grid; grid-template-columns: 110px minmax(0, 1fr) 140px; gap: 16px 32px; align-items: center; margin-top: 20px; min-height: 136px; background: var(--surface); padding: 18px 26px; }
+.pick b { font: 700 78px/.9 var(--font-display); letter-spacing: -.06em; }
+.pick b[data-win] { color: var(--accent-ink); }
+.pick svg { width: 100%; height: 100px; }
+.pick h3 { font: 700 clamp(21px, 1.8vw, 25px)/1.22 var(--font-display); letter-spacing: -.025em; margin: 0 0 2px; }
+.pick h3 a { text-decoration: underline; text-decoration-color: var(--accent-ink); text-underline-offset: 4px; }
+.pick p { margin: 0; font-size: 16px; line-height: 1.45; }
+.duelNote { margin: 12px 0 20px; }
+.duel { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px clamp(24px, 4vw, 56px); }
+.duel p { display: flex; justify-content: space-between; align-items: baseline; margin: 0; }
+.duel b { font: 700 clamp(42px, 4.6vw, 66px)/1 var(--font-display); letter-spacing: -.05em; }
+.duel b[data-own] { color: var(--accent-ink); }
+.duel div > div { display: flex; gap: 4px; height: 12px; margin-top: 8px; }
+.duel div > div[data-empty] { background: var(--surface-raised); }
+.duel i { background: var(--mark); }
+.duel i:first-child { background: var(--accent-ink); }
+.won { display: grid; grid-template-columns: repeat(auto-fill, minmax(116px, 1fr)); gap: 26px 18px; list-style: none; margin: 0; padding: 0; align-items: end; }
+.won svg { width: 100%; height: 84px; }
+.won b { display: block; font: 700 27px/1 var(--font-display); margin-top: 10px; }
+.won span { display: block; font-size: 15px; line-height: 1.35; }
+.won a:hover { color: var(--accent-ink); }
+.won[data-lead] li:nth-child(-n+2) { grid-column: span 2; }
+.won[data-lead] li:nth-child(-n+2) svg { height: 150px; }
+.won[data-lead] li:nth-child(-n+2) b { font-size: 58px; color: var(--accent-ink); }
+.milestones { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 24px 32px; list-style: none; margin: 0; padding: 0; }
+.milestones b { display: block; font: 700 34px/1 var(--font-display); letter-spacing: -.045em; margin-bottom: 8px; }
+.milestones h3 { font: 700 20px/1.25 var(--font-display); letter-spacing: -.02em; margin: 0; }
+.milestones p { margin: 0; font-size: 16px; line-height: 1.45; color: var(--muted); }
+.milestones a:hover { color: var(--accent-ink); }
+.sub { padding-top: 52px; }
+.sub > h3 { font: 700 clamp(24px, 2.2vw, 32px)/1.14 var(--font-display); letter-spacing: -.03em; margin: 0 0 12px; }
+@media (max-width: 1100px) { .panel { grid-template-columns: minmax(0, 1fr); } .panel figure svg { height: 200px; } }
+@media (max-width: 700px) {
+  .cover { display: flex; flex-direction: column; align-items: stretch; gap: 16px; }
+  .panel figure { order: -1; } .panel figure svg { height: 150px; }
+  .big { gap: 14px 18px; margin-bottom: 22px; } .big b { font-size: clamp(96px, 30vw, 124px); }
+  .pick { grid-template-columns: 54px 1fr; margin: 14px calc(-1 * var(--gutter)) 0; padding: 14px var(--gutter); gap: 12px; align-items: start; min-height: 150px; }
+  .pick b { font-size: 48px; } .pick svg { display: none; }
+  .duel { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .won { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px 12px; }
+  .won { align-items: start; }
+  .won li, .won[data-lead] li:nth-child(n+3) { grid-column: span 2; }
+  .won[data-lead] li:nth-child(-n+2) { grid-column: span 3; }
+  .won svg { height: 58px; } .won[data-lead] li:nth-child(-n+2) svg { height: 110px; }
+}
+.single h3 { font: 700 clamp(24px, 2.2vw, 32px)/1.14 var(--font-display); letter-spacing: -.03em; margin: 4px 0 12px; }
+.single p { margin: 0 0 12px; max-width: 42em; }
+@media (max-width: 700px) { .photos { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 72vw; gap: 10px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; margin-right: calc(-1 * var(--gutter)); padding-right: var(--gutter); } .photos > * { scroll-snap-align: start; } }

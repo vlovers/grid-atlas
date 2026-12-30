@@ -1,0 +1,225 @@
+{
+ "race_id": "2000-14",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "59c372baf3880f91": {
+   "en": "Paolo Gislimberti, a fire marshal, was on duty at Monza's second chicane, where a collision on the opening lap sent wheels and debris over the track.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2000.html",
+     "offset": 11265,
+     "length": 66,
+     "sha256": "f49ac93720bc2bfd53619f5ba83195410fe383096f4ac6cb757228e54b75c370"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+     "offset": 1440,
+     "length": 251,
+     "sha256": "a3d136c320786b3dd94300cc837539df4fc53e48ad48284b3448107472b688e8"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+     "offset": 1692,
+     "length": 131,
+     "sha256": "fb17d67880c217801f1bc8395b0787c98163ffa7793515e4b2866ab2003cf226"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2000.html",
+     "offset": 9799,
+     "length": 97,
+     "sha256": "91cb1b82098a8582b2d76d8ffd99b99eca8116ea46562071ce0ad01c3db43080"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+     "offset": 92,
+     "length": 131,
+     "sha256": "e15ab6f343691e9042b79580d028cadc8deccfe0dcdf94ba472cf0fcb984d462"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2000.html",
+      "offset": 11265,
+      "length": 66,
+      "sha256": "f49ac93720bc2bfd53619f5ba83195410fe383096f4ac6cb757228e54b75c370"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+      "offset": 1440,
+      "length": 251,
+      "sha256": "a3d136c320786b3dd94300cc837539df4fc53e48ad48284b3448107472b688e8"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+      "offset": 1692,
+      "length": 131,
+      "sha256": "fb17d67880c217801f1bc8395b0787c98163ffa7793515e4b2866ab2003cf226"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2000.html",
+      "offset": 9799,
+      "length": 97,
+      "sha256": "91cb1b82098a8582b2d76d8ffd99b99eca8116ea46562071ce0ad01c3db43080"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+      "offset": 92,
+      "length": 131,
+      "sha256": "e15ab6f343691e9042b79580d028cadc8deccfe0dcdf94ba472cf0fcb984d462"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "21bf88c549ea2e52": {
+   "en": "He was struck and suffered grave head and chest injuries. He was treated beside the circuit and taken to hospital in Monza, where he died.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+     "offset": 400,
+     "length": 119,
+     "sha256": "aff3f99d60be3b87363bd17052f872db57c334dc6acdbdca171aa485e644f3d8"
+    },
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+     "offset": 698,
+     "length": 122,
+     "sha256": "a3589a27ce157ec7c19e86c97f2a8d3ef32c06d18fe1c21322e655fc55d4cc50"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+     "offset": 2291,
+     "length": 154,
+     "sha256": "cc9d5cca4ce80c4c632908f9b540a9afc9336346f97cff32f7681cbce7790969"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 400,
+      "length": 119,
+      "sha256": "aff3f99d60be3b87363bd17052f872db57c334dc6acdbdca171aa485e644f3d8"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 698,
+      "length": 122,
+      "sha256": "a3589a27ce157ec7c19e86c97f2a8d3ef32c06d18fe1c21322e655fc55d4cc50"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/italy-s-f1-future-threatened-1.1101636",
+      "offset": 2291,
+      "length": 154,
+      "sha256": "cc9d5cca4ce80c4c632908f9b540a9afc9336346f97cff32f7681cbce7790969"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "668ab660d45009c2": {
+   "en": "Accounts differ on what hit him: some name a wheel, one also allows for the nose of a car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+     "offset": 520,
+     "length": 177,
+     "sha256": "b83c66bc1df9a3256379c59636d5b232773b9df272756212ebfcfa8b2bed84f3"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2000.html",
+     "offset": 11265,
+     "length": 66,
+     "sha256": "f49ac93720bc2bfd53619f5ba83195410fe383096f4ac6cb757228e54b75c370"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+     "offset": 4313,
+     "length": 197,
+     "sha256": "ab38ba945b9bdebf31ed75577164c14121441f0872655dabc43927f50c72243b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2000/0911/151380-italiangp/",
+      "offset": 520,
+      "length": 177,
+      "sha256": "b83c66bc1df9a3256379c59636d5b232773b9df272756212ebfcfa8b2bed84f3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+      "offset": 4313,
+      "length": 197,
+      "sha256": "ab38ba945b9bdebf31ed75577164c14121441f0872655dabc43927f50c72243b"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "a70af93da8c3a059": {
+   "en": "His wife Elena was expecting a child at the time, Motor Sport has written. Their daughter Lisa was born in December, three months after her father's death.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+     "offset": 4511,
+     "length": 81,
+     "sha256": "347cf785b1913868833585bbb08c34fc37a910fbb66629ac2a5b148bd4e01a4d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+     "offset": 4593,
+     "length": 77,
+     "sha256": "3f3d70ad5b9dc843991d8566f14e6f2a1dbe528989c7147d871e6130c10639cf"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Motor Sport, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+      "offset": 4511,
+      "length": 81,
+      "sha256": "347cf785b1913868833585bbb08c34fc37a910fbb66629ac2a5b148bd4e01a4d"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/racing-marshals-real-heroes-who-sometimes-pay-the-ultimate-price/",
+      "offset": 4593,
+      "length": 77,
+      "sha256": "3f3d70ad5b9dc843991d8566f14e6f2a1dbe528989c7147d871e6130c10639cf"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

@@ -1,0 +1,330 @@
+{
+  "assertions": [
+    {
+      "id": "juan-pablo-montoya-identity",
+      "driver_id": "juan-pablo-montoya",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-path-cart"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "juan-pablo-montoya"
+      },
+      "select": [
+        "dateOfBirth"
+      ],
+      "expected": [
+        [
+          "1975-09-20"
+        ]
+      ]
+    },
+    {
+      "id": "juan-pablo-montoya-totals",
+      "driver_id": "juan-pablo-montoya",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-legacy"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "juan-pablo-montoya"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          94,
+          7,
+          13,
+          12,
+          30,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "juan-pablo-montoya-wins",
+      "driver_id": "juan-pablo-montoya",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-debut-monza",
+        "juan-pablo-montoya-v3-poles-2002",
+        "juan-pablo-montoya-v3-monaco-2003",
+        "juan-pablo-montoya-v3-williams-exit",
+        "juan-pablo-montoya-v3-mclaren-2005",
+        "juan-pablo-montoya-v3-legacy"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "juan-pablo-montoya",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2001,
+          15,
+          "williams"
+        ],
+        [
+          2003,
+          7,
+          "williams"
+        ],
+        [
+          2003,
+          12,
+          "williams"
+        ],
+        [
+          2004,
+          18,
+          "williams"
+        ],
+        [
+          2005,
+          11,
+          "mclaren"
+        ],
+        [
+          2005,
+          15,
+          "mclaren"
+        ],
+        [
+          2005,
+          17,
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "juan-pablo-montoya-grids",
+      "driver_id": "juan-pablo-montoya",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-debut-monza",
+        "juan-pablo-montoya-v3-monaco-2003",
+        "juan-pablo-montoya-v3-williams-exit"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "juan-pablo-montoya",
+        "positionNumber": 1,
+        "year": [
+          2001,
+          2003,
+          2004
+        ],
+        "round": [
+          15,
+          7,
+          18
+        ]
+      },
+      "select": [
+        "year",
+        "round",
+        "gridPositionNumber"
+      ],
+      "expected": [
+        [
+          2001,
+          15,
+          1
+        ],
+        [
+          2003,
+          7,
+          3
+        ],
+        [
+          2004,
+          18,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "juan-pablo-montoya-standings",
+      "driver_id": "juan-pablo-montoya",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-debut-monza",
+        "juan-pablo-montoya-v3-poles-2002",
+        "juan-pablo-montoya-v3-williams-exit",
+        "juan-pablo-montoya-v3-mclaren-2005",
+        "juan-pablo-montoya-v3-leaves-f1"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "juan-pablo-montoya",
+        "year": [
+          2001,
+          2002,
+          2004,
+          2005,
+          2006
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2001,
+          6,
+          31
+        ],
+        [
+          2002,
+          3,
+          50
+        ],
+        [
+          2004,
+          5,
+          58
+        ],
+        [
+          2005,
+          4,
+          60
+        ],
+        [
+          2006,
+          8,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "juan-pablo-montoya-2003-top3",
+      "driver_id": "juan-pablo-montoya",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-title-2003"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 2003,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          "michael-schumacher",
+          1,
+          93
+        ],
+        [
+          "kimi-raikkonen",
+          2,
+          91
+        ],
+        [
+          "juan-pablo-montoya",
+          3,
+          82
+        ]
+      ]
+    },
+    {
+      "id": "juan-pablo-montoya-2002-poles",
+      "driver_id": "juan-pablo-montoya",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-poles-2002"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "juan-pablo-montoya",
+        "year": 2002,
+        "gridPositionNumber": 1
+      },
+      "select": "distinct_races",
+      "expected": 7
+    },
+    {
+      "id": "juan-pablo-montoya-2002-wins",
+      "driver_id": "juan-pablo-montoya",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-poles-2002"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "juan-pablo-montoya",
+        "year": 2002,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "juan-pablo-montoya-williams-2001",
+      "driver_id": "juan-pablo-montoya",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-debut-monza"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "juan-pablo-montoya",
+        "constructorId": "williams",
+        "year": [
+          2001
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 17
+    },
+    {
+      "id": "juan-pablo-montoya-mclaren-2005-races",
+      "driver_id": "juan-pablo-montoya",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-mclaren-2005"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "juan-pablo-montoya",
+        "constructorId": "mclaren",
+        "year": [
+          2005
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 17
+    },
+    {
+      "id": "juan-pablo-montoya-mclaren-2006-races",
+      "driver_id": "juan-pablo-montoya",
+      "claim_ids": [
+        "juan-pablo-montoya-v3-leaves-f1"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "juan-pablo-montoya",
+        "constructorId": "mclaren",
+        "year": [
+          2006
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 10
+    }
+  ]
+}

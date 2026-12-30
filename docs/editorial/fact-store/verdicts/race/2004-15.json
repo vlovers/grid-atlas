@@ -1,0 +1,72 @@
+{
+ "race_id": "2004-15",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "3406f6263df620e8": {
+   "en": "Jarno Trulli drifted through the Italian Grand Prix looking, to the grandprix.com reporter, like a man who did not want to be there.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2004.html",
+     "offset": 6328,
+     "length": 209,
+     "sha256": "a5d815f639a61fa723970ae27cd2976a07b1285477ea15742f43321e2d4873e8"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "8d7e7a6261fe5126": {
+   "en": "Then, in the last three laps, he suddenly went far faster than at any time that afternoon.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2004.html",
+     "offset": 6538,
+     "length": 212,
+     "sha256": "da680cbb81c7e4c45f789554cf8fed4b5df1405a3cb9deb101d5950b6755106d"
+    }
+   ],
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27"
+  },
+  "68cf6feb0d6b4cfb": {
+   "en": "Renault had decided to drop him, and he had not scored since.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2004.html",
+     "offset": 6751,
+     "length": 100,
+     "sha256": "4a74be9b5426609f0877f61bd79a636f062d2a7af90ae785f7fddf1329c7ddc2"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-48",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "team decision and points record",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2004.html",
+      "offset": 6751,
+      "length": 100,
+      "sha256": "4a74be9b5426609f0877f61bd79a636f062d2a7af90ae785f7fddf1329c7ddc2"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0d4c0016cbd47791": {
+   "en": "That burst gained Trulli nothing: he finished tenth.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-confirm-16",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

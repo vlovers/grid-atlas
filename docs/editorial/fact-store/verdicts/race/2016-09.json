@@ -1,0 +1,258 @@
+{
+ "race_id": "2016-09",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "8e60c77c62ae92f1": {
+   "en": "Lewis Hamilton had led in Austria, lost the advantage with a slow pit stop and then came back hard at Nico Rosberg.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/features/2016/12/f1-2016-season-review-rosberg-hamilton.html",
+     "offset": 6487,
+     "length": 90,
+     "sha256": "59d90313854c638ead6e7184f3af8a0d48c01ee4d6300babb0c80ccda550401f"
+    }
+   ],
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "0d813718c10ee72d": {
+   "en": "On the last lap the two Mercedes collided.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
+     "offset": 1999,
+     "length": 96,
+     "sha256": "f10bfe0f585f587c1c407baa3ab60694168f7e4c6f7892dddf9012053321bae8"
+    }
+   ],
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "2a026f7784bdde0e": {
+   "en": "Hamilton went on to win, while Rosberg's damaged car fell to fourth and Max Verstappen and Kimi Räikkönen got past it onto the podium.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
+     "offset": 1999,
+     "length": 96,
+     "sha256": "f10bfe0f585f587c1c407baa3ab60694168f7e4c6f7892dddf9012053321bae8"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
+     "offset": 2096,
+     "length": 138,
+     "sha256": "6ae0cb63232ab8bf4cb45ac22ac2eb87ab1f906a79461fd7cffcbd518c13b3af"
+    }
+   ],
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "e07f563a61597feb": {
+   "en": "Rosberg disagreed: he had held the inside line and left room, he said, and was surprised that Hamilton turned in.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+     "offset": 1723,
+     "length": 131,
+     "sha256": "cfc04d88f48c7b96aeac8203e77db7432a4818569039b0a651bbd5162543acb3"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+     "offset": 2677,
+     "length": 193,
+     "sha256": "10de90ca89be2a3e7bc84712a5e742d872ad86951be26b7954b19c2ee6636ed1"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Rosberg's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+      "offset": 1723,
+      "length": 131,
+      "sha256": "cfc04d88f48c7b96aeac8203e77db7432a4818569039b0a651bbd5162543acb3"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+      "offset": 2677,
+      "length": 193,
+      "sha256": "10de90ca89be2a3e7bc84712a5e742d872ad86951be26b7954b19c2ee6636ed1"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "dfc3b2eb75264a74": {
+   "en": "Their team boss, Toto Wolff, called the collision brainless.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+     "offset": 3290,
+     "length": 111,
+     "sha256": "2dc33e3e56aa80787666c037f8ce1b8353d5c17208cb2466dfddc6a09e47b812"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+     "offset": 3402,
+     "length": 253,
+     "sha256": "cb827b86f727af60edfb4b6f42026895171da160d287ce30ba9ffd9b7ed55c22"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+      "offset": 3290,
+      "length": 111,
+      "sha256": "2dc33e3e56aa80787666c037f8ce1b8353d5c17208cb2466dfddc6a09e47b812"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/16730257/hamilton-wins-austria-last-lap-rosberg-clash",
+      "offset": 10303,
+      "length": 321,
+      "sha256": "d6f1bca1811118309229bc8d01a3e916138ef7649063038957f0cca048f82116"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "9c39bc7506a04d96": {
+   "en": "The penalty did not move Rosberg a single place.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
+     "offset": 10337,
+     "length": 91,
+     "sha256": "722583a5d55769177e5c1230238a9f1602e063070cb156142d2d939006c43ac6"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "effect of the penalty on the classification only",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
+      "offset": 10337,
+      "length": 91,
+      "sha256": "722583a5d55769177e5c1230238a9f1602e063070cb156142d2d939006c43ac6"
+     }
+    ],
+    "checker": "race-sensitive-50",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "f89ea95d680911e9": {
+   "en": "The crash itself had done the damage: Rosberg's lead over Hamilton fell from 24 points to 11.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-60",
+   "checked_on": "2026-12-27"
+  },
+  "03978ae1c3299869": {
+   "en": "The stewards held Rosberg responsible, for not leaving Hamilton racing room, and added 10 seconds to his time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
+     "offset": 12074,
+     "length": 96,
+     "sha256": "fef1d83278b134f30ad7f37432705730119185903cdaaef98a915eed9555a789"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+     "offset": 734,
+     "length": 270,
+     "sha256": "d8916b6b35a320d0146e3df7928b1a893400e80fd51bde6c6f11f215149ed33d"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-61",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2016-austrian-grand-prix/",
+      "offset": 12074,
+      "length": 96,
+      "sha256": "fef1d83278b134f30ad7f37432705730119185903cdaaef98a915eed9555a789"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/10332574/nico-disagrees-with-stewards",
+      "offset": 734,
+      "length": 270,
+      "sha256": "d8916b6b35a320d0146e3df7928b1a893400e80fd51bde6c6f11f215149ed33d"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "12eb4188f00633ee": {
+   "en": "Hamilton's answer was that he had gone as wide as he could, leaving space for three cars on the inside.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.tntsports.co.uk/formula-1/hamilton-rosberg-wolff-on-austria-clash_sto5673377/story.shtml",
+     "offset": 6670,
+     "length": 108,
+     "sha256": "3797541699e0e91caa4bed63bb91d4ab311737981d65fa98cb482edad2292c59"
+    },
+    {
+     "url": "https://www.tntsports.co.uk/formula-1/hamilton-rosberg-wolff-on-austria-clash_sto5673377/story.shtml",
+     "offset": 7226,
+     "length": 144,
+     "sha256": "c1f3b009b43be57fb1bfb43ddd9f94a8b89723b0fbab89ecf5522de885a890b6"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-61",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.tntsports.co.uk/formula-1/hamilton-rosberg-wolff-on-austria-clash_sto5673377/story.shtml",
+      "offset": 7226,
+      "length": 144,
+      "sha256": "c1f3b009b43be57fb1bfb43ddd9f94a8b89723b0fbab89ecf5522de885a890b6"
+     },
+     {
+      "url": "https://www.tntsports.co.uk/formula-1/hamilton-rosberg-wolff-on-austria-clash_sto5673377/story.shtml",
+      "offset": 6670,
+      "length": 108,
+      "sha256": "3797541699e0e91caa4bed63bb91d4ab311737981d65fa98cb482edad2292c59"
+     }
+    ],
+    "checker": "race-sensitive-51",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

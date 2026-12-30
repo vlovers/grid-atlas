@@ -13,6 +13,8 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import threading
+import time
 from urllib.parse import urlsplit
 from urllib.request import urlopen
 import xml.etree.ElementTree as ET
@@ -28,6 +30,7 @@ def main():
     for key in ('web', 'api', 'output'):
         parser.add_argument('--'+key, required=True)
     parser.add_argument('--production', action='store_true')
+    parser.add_argument('--requests-per-second', type=float, default=0, help='Bound requests against a rate-limited origin; zero is unlimited')
     args = parser.parse_args()
     args.web = args.web.rstrip('/')
     args.api = args.api.rstrip('/')
@@ -41,7 +44,18 @@ def main():
     elif urlsplit(args.web).hostname not in ('localhost', '127.0.0.1'):
         parser.error('Use --production explicitly for a public origin')
 
+    if args.requests_per_second < 0:
+        parser.error('Request rate must be nonnegative')
+    request_lock = threading.Lock()
+    next_request = [0.0]
+
     def get(url):
+        if args.requests_per_second:
+            with request_lock:
+                delay = next_request[0] - time.monotonic()
+                if delay > 0:
+                    time.sleep(delay)
+                next_request[0] = time.monotonic() + 1 / args.requests_per_second
         with urlopen(url, timeout=120) as response:
             assert response.status == 200 and response.url == url, ('Unexpected status or redirect', url)
             return response.read().decode()
@@ -51,6 +65,7 @@ def main():
     circuits = {p.stem:json.loads(p.read_text()) for p in (ROOT/'apps/web/src/components/editorial/circuit-dossiers').glob('*.json')}
     facts = {c['circuit_id']:c for c in json.loads((ROOT/'docs/editorial/circuit-completion/archive/f1db-v2026.17.0-circuit-facts.json').read_text())['circuits']}
     profiles = {p['constructor_id']:p for p in json.loads((ROOT/'docs/editorial/constructors/encyclopedia-187/profiles.json').read_text())['profiles']}
+    baseline = 'v2026.23.0' not in {s['release_tag'] for s in json.loads(get(f'{args.api}/api/sources'))['data']}
     entities = []
     for kind, content, expected in [('circuits', circuits, 78), ('constructors', constructors, 187)]:
         rows = []
@@ -64,8 +79,10 @@ def main():
             if kind == 'circuits':
                 assert row['races'] == len(facts[cid]['races']), cid
             else:
+                # The profiles were written on v2026.17.0. A newer archive only adds races; its exact totals are compared by verify-archive-release.py.
                 observed = profiles[cid]['result_observations']
-                assert row['races'] == observed['distinct_races'] and row['wins'] == observed['distinct_winning_races'], cid
+                counted, written = (row['races'], row['wins']), (observed['distinct_races'], observed['distinct_winning_races'])
+                assert counted == written if baseline else counted[0] >= written[0] and counted[1] >= written[1], cid
             entities.append((kind, row, content[cid]))
 
     def verify(task):

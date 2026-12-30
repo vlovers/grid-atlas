@@ -1,5 +1,6 @@
 import { getLocale } from "next-intl/server";
 import { historyAtlasCopy } from "@/components/history-atlas/copy";
+import { kit } from "@/components/kit";
 import { NoScriptTextLink } from "@/components/explorer/text-link";
 export default async function LoadingAtlas() {
   const locale = await getLocale();
@@ -8,9 +9,8 @@ export default async function LoadingAtlas() {
   // inside the loading boundary while the map itself is being revealed.
   const textLink = await NoScriptTextLink();
   return (
-    <section className="page" role="status">
-      <p className="eyebrow">GRID ATLAS</p>
-      <h1>{t.loading}</h1>
+    <section className={kit.page} role="status">
+      <h1 className={kit.h1}>{t.loading}</h1>
       {textLink}
     </section>
   );

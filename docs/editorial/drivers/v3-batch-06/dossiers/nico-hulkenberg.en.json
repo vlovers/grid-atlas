@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "driver_id": "nico-hulkenberg",
+  "locale": "en",
+  "title": "Nico Hülkenberg — the long wait for a podium",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "hulk-motorsport",
+      "source_url": "https://motorsportmagazine.com/database/drivers/nico-hulkenberg",
+      "title": "Nico Hülkenberg — Motor Sport database profile",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    },
+    {
+      "source_id": "hulk-autosport",
+      "source_url": "https://www.autosport.com/f1/news/nico-hulkenberg-ends-unwanted-streak-with-first-podium-at-british-gp-i-was-in-denial/10739982/",
+      "title": "Nico Hulkenberg ends unwanted streak with first podium at British GP",
+      "publisher": "Autosport",
+      "author": "Lydia Mee",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "autosport"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "nico-hulkenberg-v3-birth-early",
+      "topic": "birth",
+      "statement": "Nico Hülkenberg was born on 19 August 1987 in Emmerich am Rhein. Motor Sport says he was a national karting champion, won the 2005 German Formula BMW title and the 2006/07 A1GP title with Germany.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1987-08-19, placeOfBirth=Emmerich am Rhein; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Karting and early car racing section: karting champion, 2005 Formula BMW, 2006/07 A1GP",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-junior-titles",
+      "topic": "early_career",
+      "statement": "Motor Sport records that Hülkenberg won the 2008 Formula 3 Euroseries with ART Grand Prix and the 2009 GP2 title with ART, after taking pole and victory in a GP2 Asia feature race in Losail.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Karting and early car racing section: 2008 F3 Euroseries title with ART, Losail GP2 Asia pole and win, 2009 GP2 title",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-williams-pole",
+      "topic": "key_events",
+      "statement": "Hülkenberg's Formula 1 career began with Williams in 2010, when F1DB places him fourteenth with 22 points. He took pole position at the Brazilian Grand Prix that year, which Motor Sport calls a surprise. In 2011 Pastor Maldonado took his Williams seat and he was a Force India test and reserve driver.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: williams 2010 (19 races), round 18 (brazil) gridPositionNumber=1; seasons-driver-standings 2010 position 14, 22 points; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Formula 1 in the midfield paragraph: 2010 Williams, 14th, Brazil pole, 2011 replaced by Maldonado, Force India reserve",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-force-india-sauber",
+      "topic": "teams_seasons",
+      "statement": "Hülkenberg drove for Force India in 2012, finishing eleventh with 63 points and fifth at the Brazilian Grand Prix after leading, per Motor Sport. He moved to Sauber in 2013 (tenth, 51 points) and returned to Force India for 2014 (ninth, 96 points).",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: force-india 2012 (20 races), round 20 (brazil) positionNumber=5; sauber 2013 (19); force-india 2014 (19); seasons-driver-standings 2012 position 11, 63; 2013 position 10, 51; 2014 position 9, 96; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Formula 1 in the midfield paragraph: 2012-2014 Force India and Sauber, fifth in Brazil, 10th and 9th",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-le-mans-2015",
+      "topic": "key_events",
+      "statement": "In 2015 Hülkenberg won the 24 Hours of Le Mans in a Porsche 919 Hybrid with Earl Bamber and Nick Tandy, which Motor Sport says made him the first current Formula 1 driver to win the race since 1991. That year F1DB has him tenth in the Formula 1 standings with 58 points for Force India.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: force-india 2015 (19 races); seasons-driver-standings 2015 position 10, 58 points; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Victory at Le Mans paragraph: 2015 Porsche 919 with Bamber and Tandy, first current F1 driver since 1991",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-renault-years",
+      "topic": "teams_seasons",
+      "statement": "Hülkenberg joined Renault in 2017. F1DB shows tenth in 2017 with 43 points, seventh in 2018 with 69 points (also noted by Motor Sport) and fourteenth in 2019 with 37, after which Esteban Ocon replaced him for 2020.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: renault 2017 (20), 2018 (21), 2019 (21); seasons-driver-standings 2017 position 10, 43; 2018 position 7, 69; 2019 position 14, 37; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Works Renault driver paragraph: joined 2017, seventh in 2018, replaced by Ocon for 2020",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-standins-return",
+      "topic": "teams_seasons",
+      "statement": "In 2020 he stood in at Racing Point for three races, which Motor Sport says included seventh at the 70th Anniversary Grand Prix and eighth at the Eifel Grand Prix. He also made two starts for Aston Martin in 2022, scoring no points, before returning full-time with Haas in 2023 (sixteenth, 9 points) and 2024 (eleventh, 41 points).",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: racing-point 2020 (3 races); aston-martin 2022 (2 races); haas 2023 (22), 2024 (24); seasons-driver-standings 2020 position 15, 10 points; 2022 position 22, 0; 2023 position 16, 9; 2024 position 11, 41; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "2020 stand-in appearances and F1 return paragraphs: Racing Point seventh and eighth, Haas from 2023, 11th in 2024",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-first-podium",
+      "topic": "key_events",
+      "statement": "Hülkenberg finished third in the 2025 British Grand Prix for Sauber, his first Formula 1 podium. Autosport says he started last on the road and timed his first stop for intermediate tyres perfectly in mixed conditions, then held off Lewis Hamilton, and it counts 238 earlier starts without a podium; F1DB shows him starting nineteenth. The result lifted him to ninth in the standings and Sauber to sixth in the constructors' standings, according to Autosport.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: kick-sauber 2025 round 12 (great-britain) positionNumber=3 gridPositionNumber=19; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-autosport",
+          "locator": "Starting position, wet/dry strategy, record starts and Sauber context paragraphs",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Podium record and 2025 Silverstone podium section: first podium in 2025 British GP",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "nico-hulkenberg-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Hülkenberg 266 starts (271 entries), no wins, 1 podium, 1 pole position, 2 fastest laps and 635 points, with no world championships. Motor Sport notes that he left F1 in 2019 holding the record for most Grands Prix without a podium, a record the 2025 British Grand Prix result ended.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=266, totalRaceEntries=271, totalRaceWins=0, totalPodiums=1, totalPolePositions=1, totalFastestLaps=2, totalPoints=635, totalChampionshipWins=0; exact driverId/id=nico-hulkenberg; see assertions/nico-hulkenberg.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hulk-motorsport",
+          "locator": "Works Renault driver and Podium record paragraphs: record starts without a podium until 2025",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Karting and junior titles",
+      "claim_ids": [
+        "nico-hulkenberg-v3-birth-early",
+        "nico-hulkenberg-v3-junior-titles"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Williams, Force India and Sauber",
+      "claim_ids": [
+        "nico-hulkenberg-v3-williams-pole",
+        "nico-hulkenberg-v3-force-india-sauber"
+      ]
+    },
+    {
+      "section_id": "wins",
+      "title": "Le Mans 2015",
+      "claim_ids": [
+        "nico-hulkenberg-v3-le-mans-2015"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Renault, stand-ins and Haas",
+      "claim_ids": [
+        "nico-hulkenberg-v3-renault-years",
+        "nico-hulkenberg-v3-standins-return"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "Silverstone 2025",
+      "claim_ids": [
+        "nico-hulkenberg-v3-first-podium"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Career totals",
+      "claim_ids": [
+        "nico-hulkenberg-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "Hülkenberg is an active-era driver: nothing is stated beyond the pinned archive and the pages read. Details of his 2025 Sauber season beyond the British Grand Prix and of his 2026 Audi season are not asserted; the archive records are not narrated.",
+    "The 2015 Le Mans win and the junior titles come from Motor Sport's database page alone; no second publisher was read for them.",
+    "Motor Sport's text lists the team of his 2022 appearances only through the archive; Autosport's start-count (238 earlier starts) is attributed rather than asserted from F1DB.",
+    "Not sourced and omitted: driving style, rivalries and the circumstances of the Racing Point stand-in appearances.",
+    "Related entities for the reader to link: drivers Pastor Maldonado, Esteban Ocon and Lewis Hamilton; teams Williams, Force India, Sauber, Renault, Racing Point, Aston Martin and Haas; the 2025 British Grand Prix."
+  ],
+  "media": []
+}

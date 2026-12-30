@@ -1,22 +1,23 @@
+import type { ReactNode } from 'react';
 import { getLocale, getTranslations } from 'next-intl/server';
-import { getData, type Driver, type Season, type CatalogueEntity } from '@/lib/api';
-import { routeMetadata, withSocial } from '@/lib/seo';
-import { atlasCopy } from '@/components/atlas/copy';
-import { featuredIdentities } from '@/components/atlas/discovery-model';
-import { ConnectionPreview } from '@/components/atlas/connection-preview';
-import { ComparisonLauncher } from '@/components/atlas/comparison-launcher';
-import { SeasonBrowser } from '@/components/atlas/season-browser';
-import { StoryRail } from '@/components/stories/story-rail';
-import { storyCopy } from '@/components/stories/copy';
-import { openingRecord, sharedSeason } from '@/components/stories/story-model';
-import type { DriverCareer, DriverSeason } from '@/components/driver/showcase-model';
-import { selectCircuitCoverArtwork } from '@/components/circuit-layout-registry';
-import { EditorialHero, SectionHeading, SourceAttribution } from '@/components/editorial/primitives';
+import { Link } from '@/i18n/navigation';
+import { constructorHistory } from '@/components/editorial/constructor-encyclopedia';
 import { editorialCopy } from '@/components/editorial/copy';
-import { RaceCover } from '@/components/editorial/race-cover';
-import { CIRCUIT_ARTWORK } from '@/components/circuit-layout-registry';
-import type { CircuitTechnicalEvent } from '@/components/circuit-experience';
-import styles from './home.module.css';
+import { raceStory } from '@/components/editorial/race-story-data';
+import { exploreItems } from '@/components/editorial/site-header';
+import { CircuitMap } from '@/components/home/circuit-map';
+import { scaleSeasons } from '@/components/home/scale-data';
+import { SeasonScale } from '@/components/home/season-scale';
+import { Go, Photo, Section, kit, photosOf } from '@/components/kit';
+import { Outline, OutlineCredit, outlinePath } from '@/components/kit/outline';
+import { TabReader } from '@/components/kit/tabs';
+import { editorialStoryPreviews } from '@/components/stories/editorial-previews';
+import { isAiReviewedStory } from '@/components/stories/editorial-publication';
+import { homeSelection } from '@/content/home-selection';
+import { circuitName, countryName, decimal, number, personName, plural, raceTitle, sentences, unit } from '@/content/names';
+import { getCount, getData, type CatalogueEntity, type Race, type SeasonSummary } from '@/lib/api';
+import { routeMetadata, withSocial } from '@/lib/seo';
+import styles from '@/components/home/home.module.css';
 
 export const dynamic = 'force-dynamic';
 export const generateMetadata = async () => {
@@ -25,128 +26,61 @@ export const generateMetadata = async () => {
   return withSocial(locale, '/', { ...routeMetadata(locale, '/'), title: { absolute: t('metadataTitle') }, description: t('metadataDescription') });
 };
 
+const marks: ReactNode[] = [
+  <path key="a" d="M0 20h150M0 44h210M0 68h110" stroke="currentColor" strokeWidth="7" />,
+  <g key="b"><path d="M30 20L110 48 190 16M30 76L110 48 190 80M30 20L30 76" stroke="var(--mark)" strokeWidth="3" fill="none" />{[[30, 20], [30, 76], [190, 16], [190, 80]].map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r="8" fill="currentColor" />)}<circle cx="110" cy="48" r="13" fill="var(--accent-ink)" /></g>,
+  <g key="c" fill="none" strokeWidth="6"><path d="M0 74L30 60 60 66 90 30" stroke="var(--mark)" /><path d="M120 70L150 34 180 40 210 14" stroke="var(--accent-ink)" /></g>,
+  <g key="d"><path d="M0 48h70C100 48 100 18 130 18h80M70 48C100 48 100 78 130 78h80" stroke="currentColor" strokeWidth="6" fill="none" /><circle cx="70" cy="48" r="10" fill="var(--accent-ink)" /></g>,
+];
+const span = (a: number | null | undefined, b: number | null | undefined) => !a ? null : !b || a === b ? String(a) : `${a}–${b}`;
+
 export default async function Home() {
-  const locale = await getLocale() as 'uk' | 'en';
-  const t = atlasCopy[locale]; const s = storyCopy[locale]; const e = editorialCopy[locale];
-  const names = ['ayrton-senna', 'juan-manuel-fangio', 'lewis-hamilton'];
-  const circuitNames = ['monaco', 'spa-francorchamps', 'suzuka'];
-  // All discovery is bounded and canonical identities are resolved per import.
-  const [seasons, fallback, matches, circuitMatches, circuitFallback, pairedMatches] = await Promise.all([
-    getData<Season>('/api/seasons'), getData<Driver>('/api/drivers?limit=3'),
-    Promise.all(names.map(name => getData<Driver>(`/api/drivers?q=${name}&limit=10`))),
-    Promise.all(circuitNames.map(name => getData<CatalogueEntity>(`/api/circuits?q=${name}&limit=5`))),
-    getData<CatalogueEntity>('/api/circuits?limit=3'), getData<Driver>('/api/drivers?q=alain-prost&limit=5'),
+  const locale = await getLocale() as 'uk' | 'en', uk = locale === 'uk', copy = editorialCopy[locale], picks = [homeSelection.lead, ...homeSelection.rivals];
+  const [summary, circuits, drivers, constructors, driverCount, constructorCount, calendars] = await Promise.all([
+    getData<SeasonSummary>('/api/seasons/summary'), getData<CatalogueEntity>('/api/circuits?limit=100'), getData<CatalogueEntity>('/api/drivers?sort=titles&limit=60'), getData<CatalogueEntity>('/api/constructors?sort=wins&limit=60'),
+    getCount('/api/drivers?limit=1'), getCount('/api/constructors?limit=1'),
+    Promise.all([...new Set(picks.map(p => p.season))].map(async season => [season, await getData<Race>(`/api/seasons/${season}/races`)] as const)),
   ]);
-  const identities = featuredIdentities(matches.map((rows, i) => rows.find(d => d.external_id === names[i])), fallback);
-  const load = async (driver: Driver) => {
-    const [careers, years] = await Promise.all([getData<DriverCareer>(`/api/drivers/${driver.id}/career?locale=${locale}`), getData<DriverSeason>(`/api/drivers/${driver.id}/seasons`)]);
-    return { driver, career: careers[0], years };
-  };
-  const pairedIdentity = pairedMatches.find(d => d.external_id === 'alain-prost');
-  const [featured, paired] = await Promise.all([Promise.all(identities.map(load)), pairedIdentity ? load(pairedIdentity) : null]);
-  const circuits = featuredIdentities(circuitMatches.map((rows, i) => rows.find(c => c.external_id === circuitNames[i])), circuitFallback);
-  // Only display an SVG if the archived circuit API confirms its exact layout identity.
-  const circuitArtworks = await Promise.all(circuits.map(async circuit => {
-    const layouts = await getData<{ external_layout_id: string; effective: boolean }>(`/api/circuits/${circuit.id}/layouts`);
-    return selectCircuitCoverArtwork(layouts);
-  }));
-  const constructorNames = ['mclaren', 'ferrari', 'williams'];
-  const [constructorMatches, constructorFallback] = await Promise.all([
-    Promise.all(constructorNames.map(name => getData<CatalogueEntity>(`/api/constructors?q=${name}&limit=5`))),
-    getData<CatalogueEntity>('/api/constructors?limit=3'),
-  ]);
-  const constructorIdentities = featuredIdentities(constructorMatches.map((rows, i) => rows.find(c => c.external_id === constructorNames[i])), constructorFallback);
-  const constructors = await Promise.all(constructorIdentities.map(async constructor => ({ constructor,
-    career: (await getData<DriverCareer>(`/api/constructors/${constructor.id}/career?locale=${locale}`))[0] ?? null,
-  })));
-  const focus = featured[0];
-  const years = [...new Set(focus?.years.map(row => row.year) ?? [])].sort((a, b) => a - b);
-  const associations = [...new Map((focus?.career?.participation ?? []).map(row => [row.related_id, row])).values()];
-  const moments = featured.flatMap(item => { const moment = openingRecord(item.career); return moment ? [{ ...item, moment }] : []; });
-  const cover = moments[0];
-  const pairYear = focus && paired ? sharedSeason(focus.years, paired.years) : null;
-  const path = (value: string) => `/${locale}${value}`;
-  const num = (n: number) => new Intl.NumberFormat(locale).format(n);
-  const coverEvents = cover?.moment.race.circuit_id ? await getData<CircuitTechnicalEvent>(`/api/circuits/${cover.moment.race.circuit_id}/technical-history`) : [];
-  const coverLayout = coverEvents.find(event => event.race_id === cover?.moment.race.id)?.external_layout_id;
-  const coverArtwork = coverLayout ? CIRCUIT_ARTWORK.get(coverLayout) : undefined;
-  const range = (first: number | null | undefined, last: number | null | undefined) => first == null ? '—' : first === last ? String(first) : `${first}—${last}`;
-  return <div className={styles.home} data-testid="atlas-home">
-    <section className={styles.masthead} aria-label={e.edition}>
-      <div className={styles.editionLine}><p>{e.edition}</p><span>{e.volume}</span></div>
-      <EditorialHero title={e.homeTitle} eyebrow={e.cover} context={cover?.driver.name ?? focus?.driver.name}
-        lead={e.homeLead} media={cover ? <RaceCover moment={cover.moment} driverName={cover.driver.name} driverId={cover.driver.id} locale={locale} artwork={coverArtwork} firstWin={Boolean(cover.career?.milestones.first_win)} /> : <div className={styles.coverEmpty} data-testid="home-season-cover"><p className={styles.eyebrow}>{e.seasons}</p><h2>{s.erasTitle}</h2><nav aria-label={locale === 'uk' ? 'Сезони на обкладинці' : 'Cover seasons'}>{seasons.slice(0, 6).map(season => <a key={season.year} href={path(`/seasons/${season.year}`)}>{season.year} ↗</a>)}</nav></div>}
-        actions={<><a href={cover ? path(`/races/${cover.moment.race.id}`) : '#atlas-seasons'}><span className={styles.roundArrow} aria-hidden="true">↗</span>{cover ? s.start : t.start}</a>
-          {(cover?.driver ?? focus?.driver) && <a href={path(`/drivers/${(cover?.driver ?? focus!.driver).id}`)}>{e.openDossier} ↗</a>}</>} />
-      <div className={styles.coverFooter}>
-        <form className={styles.search} action={path('/drivers')} role="search"><label htmlFor="home-search">{t.search}</label><div><input id="home-search" name="q" type="search" maxLength={100} placeholder={t.placeholder} /><button type="submit" aria-label={t.searchAction}>↗</button></div></form>
-        <nav className={styles.contents} aria-label={e.contents}><a href="#home-drivers-title">01 / {e.drivers}</a><a href="#home-constructors-title">02 / {e.constructors}</a><a href="#atlas-seasons">03 / {e.seasons}</a></nav>
-      </div>
-    </section>
-    <div className={styles.editionStrip}><span>{t.live}</span><strong>{num(seasons.length)} {t.seasons}</strong><span>{seasons.length ? `${Math.min(...seasons.map(row => row.year))}—${Math.max(...seasons.map(row => row.year))}` : '—'}</span><a href={path('/sources')}>{e.source} ↗</a></div>
+  const byYear = new Map(calendars), seasons = [...summary].sort((a, b) => a.year - b.year), races = seasons.reduce((n, s) => n + s.races, 0);
+  /** A choice is shown only when the archive holds the race and its published story. */
+  const told = (await Promise.all(picks.map(async pick => {
+    const race = byYear.get(pick.season)?.find(r => r.round === pick.round), section = race && (await raceStory(pick.season, pick.round))?.story.sections[pick.section];
+    return race && section ? { race, section, sentences: 'sentences' in pick ? pick.sentences : 2, title: raceTitle({ ...race, season_year: pick.season }, locale), photo: photosOf({ type: 'race', id: race.external_id })[0], lead: pick === homeSelection.lead } : null;
+  }))).filter(x => x !== null), lead = told.find(x => x.lead), rivals = told.filter(x => !x.lead);
+  const pick = <T extends { external_id: string }>(rows: T[], ids: readonly string[]) => { const found = ids.flatMap(id => rows.find(r => r.external_id === id) ?? []); return found.length ? found : rows.slice(0, ids.length); };
+  const legends = pick(drivers, homeSelection.drivers), chosen = pick(constructors, homeSelection.constructors), teams = await Promise.all(chosen.map(async team => ({ team, history: constructorHistory(team.external_id), photo: photosOf({ type: 'constructor', id: team.external_id }).find(a => a.image.width! > a.image.height!), seasons: await getData<{ year: number; wins: number }>(`/api/constructors/${team.id}/seasons`) })));
+  const circuitLabel = (c: CatalogueEntity) => circuitName({ external_id: c.external_id, common_name: c.common_name, name: c.name }, locale), last = (c: CatalogueEntity) => outlinePath(c.last_layout?.id) ? c.last_layout!.id : null;
+  const scale = scaleSeasons(summary, circuits, locale);
+  const mapped = circuits.filter(c => c.latitude != null && c.longitude != null && (c.races ?? 0) > 0).map(c => ({ id: c.id, name: circuitLabel(c), country: countryName(c.country, locale), lat: c.latitude!, lon: c.longitude!, races: c.races ?? 0, decades: [...new Set((c.seasons ?? []).map(y => Math.floor(y / 10) * 10))], layout: last(c),
+    text: `${[countryName(c.country, locale), plural(c.races ?? 0, locale, ['гонка', 'гонки', 'гонок'], ['race', 'races']), span(c.first_season, c.last_season)].filter(Boolean).join(', ')}.${c.last_layout ? ` ${uk ? 'Довжина кола' : 'Lap'}: ${decimal(c.last_layout.length_km, locale)} ${uk ? 'км' : 'km'}.` : ''}` })).sort((a, b) => a.name.localeCompare(b.name, locale));
+  const most = Math.max(1, ...teams.flatMap(x => x.seasons.map(s => s.wins))), first = seasons[0]?.year ?? 1950, years = seasons.length;
+  const examples = [legends.find(d => d.external_id === homeSelection.examples.drivers), chosen.find(c => c.external_id === homeSelection.examples.constructors), circuits.find(c => c.external_id === homeSelection.examples.circuits)];
+  const tries = [...examples.map((row, i) => row && { href: `/${['drivers', 'constructors', 'circuits'][i]}/${row.id}`, label: i === 0 ? personName(row, locale) : i === 1 ? row.common_name ?? row.name : circuitLabel(row) }), summary.some(s => s.year === homeSelection.examples.season) && { href: `/seasons/${homeSelection.examples.season}`, label: String(homeSelection.examples.season) }].filter(x => !!x);
+  const picture = (x: (typeof told)[number], width = 9, frame: 'home-lead' | 'home-big' | 'home-rest' = 'home-rest') => x.photo ? <Photo asset={x.photo} label={x.title} locale={locale} frame={frame} card sizes={frame === 'home-rest' ? '(max-width: 700px) 36vw, 18vw' : '(max-width: 700px) 100vw, 55vw'} /> : <Outline layout={x.race.external_layout_id} width={width} />;
+  const card = (x: (typeof told)[number], big: boolean) => <article key={x.race.id} className={big ? styles.big : undefined}><div className={styles.image}>{picture(x, 9, big ? 'home-big' : 'home-rest')}</div><Link href={`/races/${x.race.id}`}><p className={kit.kick}>{x.title}</p><h3>{x.section.title[locale]}</h3><p data-lede={!big || undefined}>{sentences(x.section.body[locale], x.sentences)}</p></Link></article>;
 
-    <section className={styles.people} aria-labelledby="home-drivers-title" data-story-reveal>
-      <SectionHeading kicker={e.people} title={e.peopleTitle} note={e.peopleNote} id="home-drivers-title" />
-      <div className={styles.peopleLayout}>{featured.map(({ driver, career }, index) => <a key={driver.id} className={index === 0 ? styles.personLead : styles.personRow} href={path(`/drivers/${driver.id}`)}>
-        <span className={styles.ordinal}>0{index + 1} / {e.dossier}</span><h3>{driver.name}</h3>
-        <span className={styles.personYears}>{range(career?.summary.first_season, career?.summary.last_season)}</span>
-        <span className={styles.readLink}>{e.openDossier} ↗</span>
-      </a>)}</div>
-      {!featured.length && <p className={styles.note}>{t.noDrivers}</p>}<a className={styles.textLink} href={path('/drivers')}>{e.allDrivers} ↗</a>
+  return <div data-testid="atlas-home">
+    <section className={styles.first} data-testid="editorial-hero" aria-labelledby="home-title">
+      <div className={styles.say}><h1 id="home-title">{copy.homeTitle}</h1>
+        <p>{copy.homeLead}{years > 0 && ` ${uk ? `${plural(years, locale, ['сезон', 'сезони', 'сезонів'], ['', ''])}, ${number(races, locale)} Гран-прі, ${plural(driverCount, locale, ['пілот', 'пілоти', 'пілотів'], ['', ''])}.` : `${plural(years, locale, ['', '', ''], ['season', 'seasons'])}, ${plural(races, locale, ['', '', ''], ['Grand Prix', 'Grands Prix'])}, ${plural(driverCount, locale, ['', '', ''], ['driver', 'drivers'])}.`}`}</p>
+        <form className={styles.find} action={`/${locale}/search`} role="search"><input name="q" type="search" maxLength={100} aria-label={uk ? 'Пошук в архіві' : 'Search the archive'} placeholder={uk ? 'Пілот, траса, рік' : 'Driver, circuit, year'} /><button type="submit">{uk ? 'Знайти' : 'Search'}</button></form>
+        {tries.length > 0 && <p className={styles.try}>{uk ? 'Наприклад:' : 'For example:'}{tries.map(x => <Link key={x.href} href={x.href}>{x.label}</Link>)}</p>}</div>
+      {lead && <div data-testid="home-lead-story"><div className={styles.picture}>{picture(lead, 7, 'home-lead')}</div><div className={styles.leadText}><div><p className={kit.kick}>{lead.title}</p><h2>{lead.section.title[locale]}</h2></div><div><p>{sentences(lead.section.body[locale], 2)}</p><Go href={`/races/${lead.race.id}#race-story`}>{uk ? 'Читати історію' : 'Read the story'}</Go></div></div></div>}
     </section>
-
-    <section className={styles.section} aria-labelledby="home-constructors-title" data-story-reveal data-testid="featured-constructors">
-      <SectionHeading kicker={e.machines} title={e.machinesTitle} note={e.machinesNote} id="home-constructors-title" />
-      <div className={styles.constructorList}>{constructors.map(({ constructor, career }, index) => <a key={constructor.id} href={path(`/constructors/${constructor.id}`)}>
-        <span className={styles.ordinal}>0{index + 1}</span><h3>{constructor.name}</h3>
-        <span className={styles.constructorYears}>{range(career?.summary.first_season, career?.summary.last_season)}<small>{e.years}</small></span>
-        <span className={styles.constructorWins}>{career ? num(career.summary.winning_races) : '—'}<small>{t.winningRaces}</small></span><span aria-hidden="true">↗</span>
-      </a>)}</div><a className={styles.textLink} href={path('/constructors')}>{e.allConstructors} ↗</a>
-    </section>
-
-    <section id="atlas-seasons" className={`${styles.section} ${styles.era}`} aria-labelledby="home-seasons-title" data-story-reveal>
-      <SectionHeading kicker={s.eras} title={s.erasTitle} note={s.erasNote} id="home-seasons-title" /><SeasonBrowser seasons={seasons} locale={locale} /><a className={styles.textLink} href={path('/seasons')}>{t.allSeasons} ↗</a>
-    </section>
-
-    <section id="front-page" className={styles.section} aria-labelledby="home-moments-title" data-story-reveal>
-      <SectionHeading kicker={s.featured} title={s.moments} note={s.momentNote} id="home-moments-title" />
-      {moments.length ? <StoryRail label={s.moments} locale={locale}>{moments.map(({ driver, career, moment }) => <a className={styles.moment} key={driver.id} href={path(`/races/${moment.race.id}`)}>
-        <span className={styles.ordinal}>{driver.name} / {career?.milestones.first_win ? s.firstWin : s.firstRace}</span><span className={styles.momentYear}>{moment.race.year}</span><h3>{moment.race.name}</h3><span className={styles.readLink}>{s.openRace} ↗</span>
-      </a>)}</StoryRail> : <p className={styles.note}>{s.noMoments}</p>}
-    </section>
-
-    <section className={styles.narrative} aria-labelledby="home-narrative-title" data-testid="season-perspectives" data-story-reveal>
-      <div className={styles.narrativeNumber} aria-hidden="true">{pairYear ?? '↔'}</div>
-      <div className={styles.narrativeCopy}><p className={styles.eyebrow}>{s.narrative}</p><h2 id="home-narrative-title">{pairYear ? s.narrativeTitle : s.narrativeEmpty}</h2><p className={styles.note}>{pairYear ? s.narrativeNote : s.narrativeEmptyNote}</p>
-        {pairYear && focus && paired ? <div className={styles.pairLinks}>{[focus, paired].map(item => <a key={item.driver.id} href={path(`/explorer/drivers/${item.driver.id}?year=${pairYear}`)}><span>{pairYear} / {s.perspective}</span><strong>{item.driver.name} ↗</strong></a>)}</div> : <a className={styles.textLink} href={path('/drivers')}>{t.allDrivers} ↗</a>}
-      </div>
-    </section>
-
-    <section className={styles.section} aria-labelledby="home-circuits-title" data-story-reveal>
-      <SectionHeading kicker={s.circuits} title={s.circuitsTitle} note={s.circuitsNote} id="home-circuits-title" />
-      <StoryRail label={s.circuitsTitle} locale={locale}>{circuits.map((circuit, index) => <article className={styles.circuit} key={circuit.id}>
-        <span className={styles.ordinal}>0{index + 1} / {s.circuits}</span><h3><a href={path(`/circuits/${circuit.id}`)}>{circuit.name}</a></h3><span className={styles.circuitId}>{circuit.external_id}</span>
-        {circuitArtworks[index] && <figure className={styles.circuitPreview}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={circuitArtworks[index].path} width={500} height={500} loading="lazy" alt={locale === 'uk'
-            ? `Контур конфігурації ${circuitArtworks[index].layout_id} траси ${circuit.name}`
-            : `Layout ${circuitArtworks[index].layout_id} outline of ${circuit.name}`} />
-          <figcaption>{locale === 'uk' ? 'Історична конфігурація' : 'Historical layout'}: {circuitArtworks[index].layout_id} · <a href={circuitArtworks[index].source_url} target="_blank" rel="noopener noreferrer">{circuitArtworks[index].author} ↗</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">{circuitArtworks[index].license} ↗</a></figcaption>
-        </figure>}
-        <span className={styles.readLink} aria-hidden="true">{s.circuitLink} ↗</span>
-      </article>)}</StoryRail>
-    </section>
-
-    <section className={styles.machine} aria-labelledby="home-machine-title" data-story-reveal>
-      <div><p className={styles.eyebrow}>{t.machine}</p><h2 id="home-machine-title">{s.machineTitle}</h2><p className={styles.note}>{s.machineNote}</p></div>
-      <div className={styles.machineBody}>{focus && years.length > 1 ? <ComparisonLauncher id={focus.driver.id} name={focus.driver.name} years={years} locale={locale} /> : <a className={styles.textLink} href={path('/time-machine')}>{t.compare} ↗</a>}</div>
-    </section>
-
-    <section className={`${styles.section} ${styles.explorer}`} aria-labelledby="home-explorer-title" data-story-reveal>
-      <div className={styles.explorerVisual}>{focus && associations.length > 0 ? <ConnectionPreview id={focus.driver.id} name={focus.driver.name} rows={associations} locale={locale} /> : <p>{t.noConnections}</p>}</div>
-      <div><p className={styles.eyebrow}>{e.connections}</p><h2 id="home-explorer-title">{e.connectionsTitle}</h2><p className={styles.note}>{e.connectionsNote}</p><a className={styles.textLink} href={focus && years.length ? path(`/atlas?kind=driver&id=${focus.driver.id}&year=${years[0]}`) : path('/atlas')}>{e.atlas} ↗</a>
-        <a className={styles.textLink} href={focus && years.length ? path(`/explorer/drivers/${focus.driver.id}?year=${years[0]}`) : path('/drivers')}>{focus && years.length ? t.graph : t.allDrivers} ↗</a></div>
-    </section>
-    <SourceAttribution locale={locale}>{focus?.career?.observations[0]?.release_tag ? `F1DB / ${focus.career.observations[0].release_tag}` : 'GRID ATLAS / F1DB'}</SourceAttribution>
+    <div className={kit.page} style={{ paddingTop: 0 }}>
+      {scale.length > 0 && <Section id="atlas-seasons" title={uk ? `${plural(years, locale, ['сезон', 'сезони', 'сезонів'], ['', ''])} на одній шкалі` : `${plural(years, locale, ['', '', ''], ['season', 'seasons'])} on one scale`} more={<Go href="/seasons">{uk ? 'Усі сезони' : 'All seasons'}</Go>}><SeasonScale seasons={scale} initial={scale.some(s => s.year === homeSelection.season) ? homeSelection.season : scale.at(-1)!.year} locale={locale} open={uk ? 'Відкрити сезон' : 'Open the season'} /></Section>}
+      {rivals.length > 0 && <Section id="front-page" title={uk ? 'Коли все вирішує суперник' : 'When a rival decides it all'} more={<Go href="/races">{uk ? 'Усі Гран-прі' : 'All Grands Prix'}</Go>}><div className={styles.col}>{card(rivals[0], true)}<div className={styles.rest}>{rivals.slice(1).map(x => card(x, false))}</div></div></Section>}
+      {legends.length > 0 && <Section id="home-drivers" title={uk ? 'Легендарні пілоти' : 'Legendary drivers'} more={<Go href="/drivers">{uk ? `Усі ${number(driverCount, locale)}` : `All ${number(driverCount, locale)}`}</Go>}><ol className={styles.faces}>{legends.map(d => { const photo = photosOf({ type: 'driver', id: d.external_id }).find(a => !told.some(x => x.photo?.id === a.id)); return <li key={d.id}><div className={styles.face}>{photo ? <Photo asset={photo} label={personName(d, locale)} locale={locale} frame="home-face" card sizes="(max-width: 1100px) 42vw, 17vw" /> : <b aria-hidden="true">{d.wins ?? 0}<small>{unit(d.wins ?? 0, locale, ['перемога', 'перемоги', 'перемог'], ['win', 'wins'])}</small></b>}</div>
+        <h3><Link href={`/drivers/${d.id}`}>{personName(d, locale)}</Link></h3><p>{[d.titles && plural(d.titles, locale, ['титул', 'титули', 'титулів'], ['title', 'titles']), plural(d.wins ?? 0, locale, ['перемога', 'перемоги', 'перемог'], ['win', 'wins'])].filter(Boolean).join(', ')}<br />{span(d.first_season, d.last_season)}</p></li>; })}</ol></Section>}
+    </div>
+    {mapped.length > 0 && <CircuitMap locale={locale} circuits={mapped} title={uk ? `${plural(mapped.length, locale, ['траса', 'траси', 'трас'], ['', ''])} світу` : `${plural(mapped.length, locale, ['', '', ''], ['circuit', 'circuits'])} of the world`} />}
+    <div className={kit.page} style={{ paddingTop: 0 }}>
+      {teams.length > 0 && <Section id="home-constructors" testId="featured-constructors" title={uk ? 'Команди та їхні найкращі роки' : 'Teams and their best years'} more={<Go href="/constructors">{uk ? `Усі ${constructorCount}` : `All ${constructorCount}`}</Go>}><div className={styles.teams}><TabReader id="home-team" label={uk ? 'Команди' : 'Teams'} items={teams.map(({ team, history, photo, seasons: list }) => ({ key: team.id, mark: team.common_name ?? team.name,
+        name: <svg viewBox={`0 0 ${Math.max(1, years) * 5} 42`} preserveAspectRatio="none" aria-hidden="true"><rect y="41" width={years * 5} height="1" fill="var(--mark)" />{list.map(s => <rect key={s.year} x={(s.year - first) * 5} y={41 - s.wins / most * 40} width="3.6" height={s.wins / most * 40} fill="currentColor" />)}</svg>,
+        panel: <>{photo && <Photo asset={photo} label={team.name} locale={locale} />}<h3>{history?.sections[0].title[locale] ?? team.common_name ?? team.name}</h3>{history && <p>{sentences(history.sections[0].body[locale], 3)}</p>}<p className={`${kit.quiet} ${kit.small}`}>{[plural(team.wins ?? 0, locale, ['перемога', 'перемоги', 'перемог'], ['win', 'wins']), team.titles ? plural(team.titles, locale, ['Кубок конструкторів', 'Кубки конструкторів', 'Кубків конструкторів'], ['constructors’ title', 'constructors’ titles']) : null, span(team.first_season, team.last_season)].filter(Boolean).join(', ')}</p><Go href={`/constructors/${team.id}`}>{uk ? 'Історія команди' : 'The story of the team'}</Go></> }))} /></div></Section>}
+      <Section id="home-stories" title={uk ? 'Одна гонка, один вибір' : 'One race, one choice'} more={<Go href="/stories">{uk ? 'Усі історії' : 'All stories'}</Go>}><ul className={kit.more}>{editorialStoryPreviews.filter(x => isAiReviewedStory(x.slug)).map(x => <li key={x.slug}><Link href={`/stories/moments/${x.slug}`}><h3>{x[locale].title}</h3><p>{sentences(x[locale].summary, 2)}</p></Link></li>)}</ul></Section>
+      <Section id="home-explore" title={uk ? 'Досліджуйте по-своєму' : 'Explore it your way'}><div className={styles.tools}>{exploreItems(locale).map((x, i) => <Link key={x.href} href={x.href}><svg viewBox="0 0 220 96" aria-hidden="true">{marks[i]}{i === 0 && <path d="M0 20h40M0 44h70M0 68h24" stroke="var(--accent-ink)" strokeWidth="7" />}</svg><h3>{x.label}</h3><p>{x.note}</p></Link>)}</div></Section>
+      <p className={kit.caption} style={{ marginTop: 48 }}><OutlineCredit layouts={[lead?.race.external_layout_id, ...circuits.map(last)]} locale={locale} />{' '}<Link href="/sources">{uk ? 'Джерела даних' : 'Data sources'}</Link></p>
+    </div>
   </div>;
 }

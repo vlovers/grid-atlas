@@ -1,0 +1,623 @@
+{
+  "assertions": [
+    {
+      "id": "rubens-barrichello-identity",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-birth-juniors"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "rubens-barrichello"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1972-05-23",
+          "São Paulo"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-totals",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "rubens-barrichello"
+      },
+      "select": [
+        "totalRaceEntries",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalChampionshipPoints",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          326,
+          322,
+          11,
+          14,
+          17,
+          68,
+          658,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-jordan-years",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-jordan"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "rubens-barrichello",
+        "constructorId": "jordan",
+        "year": [
+          1993,
+          1994,
+          1995,
+          1996
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 65
+    },
+    {
+      "id": "rubens-barrichello-wins",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-ferrari-first-win",
+        "rubens-barrichello-v3-ferrari-seasons",
+        "rubens-barrichello-v3-honda-brawn",
+        "rubens-barrichello-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "rubens-barrichello",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2000,
+          11,
+          "ferrari"
+        ],
+        [
+          2002,
+          9,
+          "ferrari"
+        ],
+        [
+          2002,
+          13,
+          "ferrari"
+        ],
+        [
+          2002,
+          15,
+          "ferrari"
+        ],
+        [
+          2002,
+          16,
+          "ferrari"
+        ],
+        [
+          2003,
+          11,
+          "ferrari"
+        ],
+        [
+          2003,
+          16,
+          "ferrari"
+        ],
+        [
+          2004,
+          15,
+          "ferrari"
+        ],
+        [
+          2004,
+          16,
+          "ferrari"
+        ],
+        [
+          2009,
+          11,
+          "brawn"
+        ],
+        [
+          2009,
+          13,
+          "brawn"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-first-win-grid",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-ferrari-first-win"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "rubens-barrichello",
+        "year": 2000,
+        "round": 11
+      },
+      "select": [
+        "positionNumber",
+        "gridPositionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          18,
+          "ferrari"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-german-gp-2000",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-ferrari-first-win"
+      ],
+      "table": "races",
+      "where": {
+        "year": 2000,
+        "round": 11
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "germany"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-podiums-1994-97",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-jordan",
+        "rubens-barrichello-v3-stewart"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "rubens-barrichello",
+        "year": [
+          1994,
+          1995,
+          1997
+        ],
+        "positionNumber": [
+          2,
+          3
+        ]
+      },
+      "select": [
+        "year",
+        "round",
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1994,
+          2,
+          3,
+          "jordan"
+        ],
+        [
+          1995,
+          6,
+          2,
+          "jordan"
+        ],
+        [
+          1997,
+          5,
+          2,
+          "stewart"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-stewart-1999-podiums",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-stewart"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "rubens-barrichello",
+        "year": 1999,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "round",
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          3,
+          3,
+          "stewart"
+        ],
+        [
+          7,
+          3,
+          "stewart"
+        ],
+        [
+          14,
+          3,
+          "stewart"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-poles",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-jordan",
+        "rubens-barrichello-v3-stewart"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "rubens-barrichello",
+        "polePosition": true,
+        "year": [
+          1994,
+          1999
+        ]
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1994,
+          11,
+          "jordan"
+        ],
+        [
+          1999,
+          7,
+          "stewart"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-pole-austria",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-austria-2002"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "rubens-barrichello",
+        "polePosition": true,
+        "year": 2002,
+        "round": 6
+      },
+      "select": [
+        "round",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-belgium-1994",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-jordan"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1994,
+        "round": 11
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "belgium"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-france-1999",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-stewart"
+      ],
+      "table": "races",
+      "where": {
+        "year": 1999,
+        "round": 7
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "france"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-austria-2002",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-austria-2002"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "year": 2002,
+        "round": 6,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          "michael-schumacher",
+          1
+        ],
+        [
+          "rubens-barrichello",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-austria-gp-id",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-austria-2002"
+      ],
+      "table": "races",
+      "where": {
+        "year": 2002,
+        "round": 6
+      },
+      "select": [
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          "austria"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-standings",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-ferrari-seasons",
+        "rubens-barrichello-v3-honda-brawn",
+        "rubens-barrichello-v3-williams-end"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "rubens-barrichello",
+        "year": [
+          2002,
+          2004,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2002,
+          2,
+          77
+        ],
+        [
+          2004,
+          2,
+          114
+        ],
+        [
+          2006,
+          7,
+          30
+        ],
+        [
+          2007,
+          20,
+          0
+        ],
+        [
+          2008,
+          14,
+          11
+        ],
+        [
+          2009,
+          3,
+          77
+        ],
+        [
+          2010,
+          10,
+          47
+        ],
+        [
+          2011,
+          17,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-schumacher-standings",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-ferrari-seasons"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "michael-schumacher",
+        "year": [
+          2002,
+          2004
+        ],
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "points"
+      ],
+      "expected": [
+        [
+          2002,
+          144
+        ],
+        [
+          2004,
+          148
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-2008-podium",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-honda-brawn"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "rubens-barrichello",
+        "year": 2008,
+        "positionNumber": 3
+      },
+      "select": [
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          9,
+          "honda"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-button-wins-2009",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-honda-brawn"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jenson-button",
+        "year": 2009,
+        "positionNumber": 1
+      },
+      "select": [
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "brawn"
+        ],
+        [
+          2,
+          "brawn"
+        ],
+        [
+          4,
+          "brawn"
+        ],
+        [
+          5,
+          "brawn"
+        ],
+        [
+          6,
+          "brawn"
+        ],
+        [
+          7,
+          "brawn"
+        ]
+      ]
+    },
+    {
+      "id": "rubens-barrichello-williams-years",
+      "driver_id": "rubens-barrichello",
+      "claim_ids": [
+        "rubens-barrichello-v3-williams-end"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "rubens-barrichello",
+        "constructorId": "williams",
+        "year": [
+          2010,
+          2011
+        ],
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": "count",
+      "expected": 0
+    }
+  ]
+}

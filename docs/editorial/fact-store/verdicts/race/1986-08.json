@@ -1,0 +1,89 @@
+{
+ "race_id": "1986-08",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "78ee6ba3cc3d52a9": {
+   "en": "Patrick Tambay came back at Paul Ricard from the leg injuries of Canada to find a new engineer waiting for him at Haas Lola.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1986.html",
+     "offset": 313,
+     "length": 138,
+     "sha256": "6617a5356a8a7a74f6cb898e6e82403c371236e17980f9526623d76eef5aa3c3"
+    },
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1986.html",
+     "offset": 452,
+     "length": 95,
+     "sha256": "89af68aa47f1b5e9e4041a12c6f5194b295a88947575b739cdfd22a53aa621cc"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1986.html",
+      "offset": 313,
+      "length": 138,
+      "sha256": "6617a5356a8a7a74f6cb898e6e82403c371236e17980f9526623d76eef5aa3c3"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1986-french-grand-prix/",
+      "offset": 3173,
+      "length": 393,
+      "sha256": "c1f84e6cee620f5b5ad16d49e350f2ac69a236abc6f91b970c263f65434c95be"
+     },
+     {
+      "url": "https://www.grandprix.com/races/french-gp-1986.html",
+      "offset": 452,
+      "length": 95,
+      "sha256": "89af68aa47f1b5e9e4041a12c6f5194b295a88947575b739cdfd22a53aa621cc"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "d490bf5befa79341": {
+   "en": "The team had hired him from March's IndyCar programme, the American single-seater series, and his name was Adrian Newey.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1986.html",
+     "offset": 452,
+     "length": 95,
+     "sha256": "89af68aa47f1b5e9e4041a12c6f5194b295a88947575b739cdfd22a53aa621cc"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "223930ccddc2de6a": {
+   "en": "The same days brought another glimpse of what was coming: FISA, the sport's governing authority, announced plans for a new formula in 1989, with 3.5-litre engines and no turbochargers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/french-gp-1986.html",
+     "offset": 548,
+     "length": 126,
+     "sha256": "7cabc12572751918005408e6763653295ad8786c2060d9750bba1e0321e804fd"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "216fae7fb2004d24": {
+   "en": "Tambay started 13th and ran until lap 64, when his brakes ended the afternoon.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

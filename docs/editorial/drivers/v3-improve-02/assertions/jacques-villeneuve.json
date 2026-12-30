@@ -1,0 +1,437 @@
+{
+  "assertions": [
+    {
+      "id": "jacques-villeneuve-identity",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-v3-early"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "jacques-villeneuve"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1971-04-09",
+          "Saint-Jean-sur-Richelieu"
+        ]
+      ]
+    },
+    {
+      "id": "jacques-villeneuve-totals",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-v3-career-totals",
+        "jacques-villeneuve-title"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "jacques-villeneuve"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceEntries",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalPoints",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          163,
+          165,
+          11,
+          13,
+          9,
+          23,
+          235,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "jacques-villeneuve-wins",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-debut",
+        "jacques-villeneuve-title",
+        "jacques-villeneuve-v3-career-totals"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "positionNumber": 1
+      },
+      "select": [
+        "year",
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1996,
+          4,
+          "williams"
+        ],
+        [
+          1996,
+          10,
+          "williams"
+        ],
+        [
+          1996,
+          12,
+          "williams"
+        ],
+        [
+          1996,
+          15,
+          "williams"
+        ],
+        [
+          1997,
+          2,
+          "williams"
+        ],
+        [
+          1997,
+          3,
+          "williams"
+        ],
+        [
+          1997,
+          6,
+          "williams"
+        ],
+        [
+          1997,
+          9,
+          "williams"
+        ],
+        [
+          1997,
+          11,
+          "williams"
+        ],
+        [
+          1997,
+          14,
+          "williams"
+        ],
+        [
+          1997,
+          15,
+          "williams"
+        ]
+      ]
+    },
+    {
+      "id": "jacques-villeneuve-1997-poles",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-title"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "year": 1997,
+        "polePosition": true
+      },
+      "select": "count",
+      "expected": 10
+    },
+    {
+      "id": "jacques-villeneuve-1996-debut-round",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-debut"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "year": 1996,
+        "round": [
+          1,
+          16
+        ]
+      },
+      "select": [
+        "round",
+        "gridPositionNumber",
+        "positionText",
+        "reasonRetired"
+      ],
+      "expected": [
+        [
+          1,
+          1,
+          "2",
+          null
+        ],
+        [
+          16,
+          1,
+          "DNF",
+          "Wheel"
+        ]
+      ]
+    },
+    {
+      "id": "jacques-villeneuve-suzuka-1997",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-v3-suzuka"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "year": 1997,
+        "round": 16
+      },
+      "select": [
+        "positionText",
+        "reasonRetired"
+      ],
+      "expected": [
+        [
+          "DSQ",
+          "Ignored yellow flags in practice"
+        ]
+      ]
+    },
+    {
+      "id": "jacques-villeneuve-jerez-1997",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-v3-jerez"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "year": 1997,
+        "round": 17
+      },
+      "select": [
+        "gridPositionNumber",
+        "positionNumber",
+        "polePosition"
+      ],
+      "expected": [
+        [
+          1,
+          3,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "jacques-villeneuve-standings",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-debut",
+        "jacques-villeneuve-title",
+        "jacques-villeneuve-v3-williams-1998",
+        "jacques-villeneuve-v3-bar",
+        "jacques-villeneuve-v3-late-career"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "jacques-villeneuve"
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points",
+        "championshipWon"
+      ],
+      "expected": [
+        [
+          1996,
+          2,
+          78,
+          false
+        ],
+        [
+          1997,
+          1,
+          81,
+          true
+        ],
+        [
+          1998,
+          5,
+          21,
+          false
+        ],
+        [
+          2000,
+          7,
+          17,
+          false
+        ],
+        [
+          2001,
+          7,
+          12,
+          false
+        ],
+        [
+          2002,
+          12,
+          4,
+          false
+        ],
+        [
+          2003,
+          16,
+          6,
+          false
+        ],
+        [
+          2004,
+          21,
+          0,
+          false
+        ],
+        [
+          2005,
+          14,
+          9,
+          false
+        ],
+        [
+          2006,
+          15,
+          7,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "jacques-villeneuve-1998-podiums",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-v3-williams-1998"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "year": 1998,
+        "positionNumber": [
+          1,
+          2,
+          3
+        ]
+      },
+      "select": [
+        "round",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "jacques-villeneuve-bar-races",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-v3-bar"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "constructorId": "bar",
+        "year": [
+          1999,
+          2000,
+          2001,
+          2002,
+          2003
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 82
+    },
+    {
+      "id": "jacques-villeneuve-renault-2004",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-v3-late-career"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "year": 2004,
+        "constructorId": "renault"
+      },
+      "select": "distinct_races",
+      "expected": 3
+    },
+    {
+      "id": "jacques-villeneuve-sauber-2005",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-v3-late-career"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "year": 2005,
+        "constructorId": "sauber"
+      },
+      "select": "distinct_races",
+      "expected": 19
+    },
+    {
+      "id": "jacques-villeneuve-bmw-sauber-2006",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-v3-late-career"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "year": 2006,
+        "constructorId": "bmw-sauber"
+      },
+      "select": "distinct_races",
+      "expected": 12
+    },
+    {
+      "id": "jacques-villeneuve-last-race-2006",
+      "driver_id": "jacques-villeneuve",
+      "claim_ids": [
+        "jacques-villeneuve-v3-late-career"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "jacques-villeneuve",
+        "year": 2006,
+        "round": 12
+      },
+      "select": [
+        "positionText",
+        "reasonRetired"
+      ],
+      "expected": [
+        [
+          "DNF",
+          "Accident"
+        ]
+      ]
+    }
+  ]
+}

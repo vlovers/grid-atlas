@@ -1,0 +1,395 @@
+{
+  "schema_version": 1,
+  "driver_id": "jody-scheckter",
+  "locale": "en",
+  "title": "Jody Scheckter — from wild man to champion",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "scheckter-f1-hall",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/Jody_Scheckter.html",
+      "title": "Hall of Fame — Jody Scheckter (1979)",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "scheckter-mclaren",
+      "source_url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/jody-scheckter/",
+      "title": "Jody Scheckter — McLaren heritage profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "scheckter-sky",
+      "source_url": "https://www.skysports.com/f1/news/7762484/f1-legends-jody-scheckter",
+      "title": "F1 Legends: Jody Scheckter",
+      "publisher": "Sky Sports",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "skysports"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "jody-scheckter-v3-birth-early",
+      "topic": "early_career",
+      "statement": "Jody Scheckter was born on 29 January 1950 in East London, South Africa. Formula 1's Hall of Fame profile says his father owned a Renault dealership where he trained as an engineering apprentice, and that he raced motorcycles and saloon cars. In his first national race he was black-flagged for dangerous driving, a detail Sky Sports repeats.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1950-01-29, placeOfBirth=East London; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Early life paragraph: Renault dealership, apprenticeship, motorcycle and saloon racing, black flag",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Early career section: black-flagged in first national race",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-europe-scholarship",
+      "topic": "early_career",
+      "statement": "Scheckter won the 1970 South African Formula Ford series, which earned him the Driver to Europe scholarship and took him to Britain; Sky Sports dates the move to 1971, and McLaren's profile says he progressed quickly through Formula Ford and Formula 3. In Britain he gained the nickname South African Wild Man for fast but crash-prone driving.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Early life and Move to England paragraphs: 1970 Formula Ford series, scholarship, Wild Man nickname",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Early career section: 1970 South African Formula Ford title, scholarship, move to Britain in 1971",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Rise to McLaren paragraph: moved to the UK in 1971 and progressed through Formula Ford and F3",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-mclaren-debut",
+      "topic": "teams_seasons",
+      "statement": "Scheckter made his Grand Prix debut at the 1972 United States Grand Prix at Watkins Glen in a works McLaren M19A, finishing ninth. In 1973 he drove five more races for McLaren, and led the French Grand Prix early on before contact with Emerson Fittipaldi's Lotus.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1972 round 12 constructorId=mclaren positionNumber=9; 1973 constructorId=mclaren, 5 races; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Rise to McLaren paragraph: 1972 US GP in M19A; 1973 French GP lead in M23",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "McLaren debut section: ninth at the 1972 US Grand Prix",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "1973 crashes paragraph: led French GP start, collided with Fittipaldi",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-silverstone-1973",
+      "topic": "key_events",
+      "statement": "At the 1973 British Grand Prix Scheckter's McLaren ran wide at Woodcote on the opening lap and spun across the track, triggering a multi-car pile-up that stopped the race. Formula 1's profile says eight cars were destroyed and that Andrea de Adamich broke a leg; McLaren's profile confirms the race was stopped. McLaren rested him for a time afterwards.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "1973 crashes paragraph: Woodcote, eight cars, de Adamich, GPDA call for a ban, McLaren rested him",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "British GP 1973 paragraph: ran wide at Woodcote, multi-car crash, race stopped",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "1972 controversies section: Silverstone pile-up and suspension from four races",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-tyrrell",
+      "topic": "teams_seasons",
+      "statement": "Ken Tyrrell signed Scheckter for 1974 to replace the retired Jackie Stewart. McLaren's profile says Tyrrell's guidance made him more controlled, and Formula 1's profile says Tyrrell taught him to stop making mistakes and finish races. He won the Swedish and British Grands Prix in 1974 and finished third in the championship, then won in South Africa in 1975 and in Sweden in 1976.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=tyrrell wins 1974 rounds 7 and 10, 1975 round 3, 1976 round 7; seasons-driver-standings 1974 position 3; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Tyrrell and Cevert and Tyrrell years paragraphs: signed for 1974, mistakes reduced, win tally",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Tyrrell years paragraph: replaced Stewart, more controlled, won British and Swedish GPs in 1974",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Tyrrell (1974) section: signed to replace Stewart, consistency added to speed",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-six-wheeler",
+      "topic": "key_events",
+      "statement": "Scheckter's 1976 Swedish Grand Prix victory came in Tyrrell's six-wheeled P34. Formula 1's Hall of Fame caption notes it as the only Grand Prix win by a driver in a six-wheeled car.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1976 round 7 positionNumber=1 constructorId=tyrrell; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Tyrrell P34 photo caption: 1976 Swedish Grand Prix, only win in a six-wheeled car",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-wolf",
+      "topic": "teams_seasons",
+      "statement": "In 1977 Scheckter joined the new Walter Wolf team, whose car was designed by Harvey Postlethwaite and run by Peter Warr. He won three races, in Argentina, Monaco and Canada, and finished second to Lauda in the championship with 55 points to 72. The team faded in 1978 and he was seventh in the standings.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1977 constructorId=wolf positionNumber=1 rounds 1, 6, 16; seasons-driver-standings 1977 (lauda 1st 72, scheckter 2nd 55) and 1978 (7th, 24 points); exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Walter Wolf Racing paragraph: Postlethwaite, Warr, three wins, runner-up to Lauda",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Tyrrell years, Wolf and Ferrari paragraph: moved to Wolf, three wins, second behind Lauda",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-ferrari-1979",
+      "topic": "championships",
+      "statement": "Scheckter joined Ferrari for 1979 and won the world championship in the 312T4 with 51 points, four ahead of his team-mate Gilles Villeneuve. He won three races that year, in Belgium, Monaco and Italy, as did Villeneuve, according to Formula 1's profile.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1979 (scheckter 1st 51, villeneuve 2nd 47, championshipWon); races-race-results 1979 constructorId=ferrari positionNumber=1 rounds 6, 7, 13; drivers totalChampionshipWins=1; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Ferrari and retirement paragraph: 1979 312T4, beat Villeneuve to the title",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "1979 championship paragraph: three wins each for Scheckter and Villeneuve",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Introduction and 1979 title section: Ferrari world champion, three wins, beat Villeneuve",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-style",
+      "topic": "driving_style",
+      "statement": "Formula 1's profile contrasts a conservative, points-focused approach by Scheckter with Villeneuve's faster style in 1979 and reports that Enzo Ferrari praised his measured management of races. McLaren's and Sky Sports' accounts agree that the early wild-man reputation gave way, under Tyrrell, to consistency added to raw speed.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "1979 championship paragraph and Tyrrell years paragraph: points-focused approach, Ferrari's praise",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Tyrrell years paragraph: became more controlled",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Tyrrell (1974) section: consistency added to speed",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-retirement",
+      "topic": "teams_seasons",
+      "statement": "Ferrari's 312T5 was not competitive in 1980: the F1DB record shows Scheckter nineteenth in the standings with two points. He retired at the end of that season, aged thirty, after completing his Ferrari contract.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1980 (19th, 2 points); races-race-results 1980 constructorId=ferrari, 14 races; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Ferrari and retirement paragraph: 312T5 uncompetitive, retired at end of 1980",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Retirement and later life paragraph: retired at 30 after fulfilling 1980 contract",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-later-life",
+      "topic": "significance",
+      "statement": "After retiring Scheckter built a business career: Formula 1's profile says he founded and sold a high-technology security company in the United States, managed the racing careers of his sons Tomas and Toby, and later started an organic farm in England.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "scheckter-f1-hall",
+          "locator": "Retirement and later life paragraph: security company, sons' careers, organic farm",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "jody-scheckter-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Scheckter 112 starts from 113 entries, 10 wins, 3 pole positions, 5 fastest laps and 33 podiums, with one world championship. Sky Sports notes that he remains the only South African to win the Formula 1 drivers' title.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=112, totalRaceEntries=113, totalRaceWins=10, totalPolePositions=3, totalFastestLaps=5, totalPodiums=33, totalChampionshipWins=1; exact driverId/id=jody-scheckter; see assertions/jody-scheckter.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-sky",
+          "locator": "Introduction: only South African driver to win the F1 title",
+          "supports": true
+        },
+        {
+          "source_id": "scheckter-mclaren",
+          "locator": "Key facts infobox: 113 Grands Prix, 10 wins, one world title",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "From South Africa to Britain",
+      "claim_ids": [
+        "jody-scheckter-v3-birth-early",
+        "jody-scheckter-v3-europe-scholarship"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "McLaren and the Silverstone crash",
+      "claim_ids": [
+        "jody-scheckter-v3-mclaren-debut",
+        "jody-scheckter-v3-silverstone-1973"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Tyrrell and the six-wheeler",
+      "claim_ids": [
+        "jody-scheckter-v3-tyrrell",
+        "jody-scheckter-v3-six-wheeler"
+      ]
+    },
+    {
+      "section_id": "wolf",
+      "title": "Wolf, 1977",
+      "claim_ids": [
+        "jody-scheckter-v3-wolf"
+      ]
+    },
+    {
+      "section_id": "title",
+      "title": "Ferrari and the 1979 title",
+      "claim_ids": [
+        "jody-scheckter-v3-ferrari-1979"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Style: from wild man to points collector",
+      "claim_ids": [
+        "jody-scheckter-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Retirement and legacy",
+      "claim_ids": [
+        "jody-scheckter-v3-retirement",
+        "jody-scheckter-v3-later-life",
+        "jody-scheckter-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "The Ferrari corporate pages could not be retrieved, so Ferrari is not cited; the Sky Sports page is a video feature with partly inconsistent dating of the 1973 incidents and is used only for corroboration.",
+    "Whether the 1979 title was clinched at Monza is not stated by any source read, so it is omitted.",
+    "Not sourced and omitted: Scheckter's Cevert-related experiences and the suspension length after Silverstone 1973 (sources differ).",
+    "Related entities for the reader to link: drivers Gilles Villeneuve, Niki Lauda, Ronnie Peterson and Jackie Stewart; teams Tyrrell, Wolf, Ferrari and McLaren; 1979 season; 1976 Swedish Grand Prix."
+  ],
+  "media": []
+}

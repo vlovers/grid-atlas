@@ -29,18 +29,19 @@ Module._extensions['.css'] = (module, filename) => {
 const { ComponentPreview } = require('./fixtures.tsx');
 const componentCss = readFileSync(join(componentRoot, 'discovery.module.css'), 'utf8').replace(/\.([a-zA-Z][\w-]*)/g, '.atlas-$1');
 // Include existing app CSS to catch cascade collisions before Agent 1 integrates.
-const appCss = readFileSync(resolve(componentRoot, '../../app/styles.css'), 'utf8');
+// colours live in tokens.css, as in the application itself
+const appCss = ['tokens.css', 'styles.css'].map(file => readFileSync(resolve(componentRoot, '../../app', file), 'utf8')).join('\n');
 const previewCss = `
-  body{background:#0d1116;color:#eff2f4;margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.5}
-  .preview-header,.preview-footer{padding:24px max(5vw,20px);border-bottom:1px solid #4b5864;font-size:12px;letter-spacing:.08em}
+  body{background:var(--background);color:var(--ink);margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.5}
+  .preview-header,.preview-footer{padding:24px max(5vw,20px);border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.08em}
   .preview-header{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-weight:700}
   .preview-header nav{display:flex;flex-wrap:wrap;gap:16px}.preview-header a{display:inline-flex;align-items:center;min-height:44px}
   .preview-main{max-width:1160px;margin:auto;padding:64px max(5vw,20px)}
-  .preview-kicker{font-size:11px;letter-spacing:.12em;color:#ff7968;font-weight:700}
+  .preview-kicker{font-size:11px;letter-spacing:.12em;color:var(--accent-ink);font-weight:700}
   .preview-main h1{font-size:clamp(40px,6vw,76px);letter-spacing:-.055em;line-height:1.05;margin:20px 0}
-  .preview-intro{font-size:20px;color:#b4bec8;max-width:52ch}
+  .preview-intro{font-size:20px;color:var(--muted);max-width:52ch}
   .preview-section{margin-top:56px}.preview-section h2{font-size:24px;margin:0 0 20px;letter-spacing:-.025em}
-  .preview-footer{color:#b4bec8;border-top:1px solid #4b5864;border-bottom:0;letter-spacing:0}
+  .preview-footer{color:var(--muted);border-top:1px solid var(--line);border-bottom:0;letter-spacing:0}
 `;
 
 const destinations = new Map([

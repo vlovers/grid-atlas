@@ -1,0 +1,127 @@
+{
+ "race_id": "1981-12",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "fa8ae3549645f199": {
+   "en": "The Motor Sport reporter needed a good ten minutes to get from the Zandvoort pits to his press stand, through crowds, deep sand and a dark, foul-smelling staircase, only to sit down right opposite the Williams pit he had just left.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+     "offset": 112,
+     "length": 130,
+     "sha256": "121a667dbc9d24f305ecd064bdd7509f3ac316f32294fc91a9e5a25ddd81bbd9"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+     "offset": 243,
+     "length": 361,
+     "sha256": "9fdb43bbf6cff9cea6aef3a5d3149fb81db94c5f5aa7de9c8ceef9c69c12946d"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "19d9259d0e35a10a": {
+   "en": "From there he was so busy watching Alan Jones hunt Alain Prost that he missed what he called the goof of the day.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+     "offset": 22456,
+     "length": 51,
+     "sha256": "9d38eab898264e2a111e02931b21feb55b0516290dbe21821ac48b5a2c97756d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+     "offset": 23137,
+     "length": 72,
+     "sha256": "f8480f52c25a162a56d31cec9ca0e34845ef3849bb48c06d85f186a238141699"
+    }
+   ],
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  },
+  "0a41e23f18df5870": {
+   "en": "On lap 18 Carlos Reutemann, after sixteen laps behind Jacques Laffite's Ligier, dived down the inside; by the account in Motor Sport, he hit the other car as Laffite took his usual line.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+     "offset": 22508,
+     "length": 88,
+     "sha256": "9ceab1bfa8d25676eb40287e82c7383096e22de65dc7ebfc2fc90f2a3dc57f57"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+     "offset": 22597,
+     "length": 138,
+     "sha256": "9a4db02bc47c26f29155eb3c0138a7741756a368760fe9740a800381505659c3"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+     "offset": 22736,
+     "length": 128,
+     "sha256": "7bcdc2353326ccfdc4283c890fda0136776dfd5fd269d6fae1515d6f8c8ded50"
+    },
+    {
+     "url": "https://www.grandprix.com/races/dutch-gp-1981.html",
+     "offset": 1916,
+     "length": 45,
+     "sha256": "250fbd7721f5af8b0b4fe61b584b0ee67fffb668dc1c588110fe1ec5157e5030"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+      "offset": 22597,
+      "length": 138,
+      "sha256": "9a4db02bc47c26f29155eb3c0138a7741756a368760fe9740a800381505659c3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+      "offset": 22736,
+      "length": 128,
+      "sha256": "7bcdc2353326ccfdc4283c890fda0136776dfd5fd269d6fae1515d6f8c8ded50"
+     },
+     {
+      "url": "https://www.grandprix.com/races/dutch-gp-1981.html",
+      "offset": 1916,
+      "length": 45,
+      "sha256": "250fbd7721f5af8b0b4fe61b584b0ee67fffb668dc1c588110fe1ec5157e5030"
+     }
+    ],
+    "checker": "race-sensitive-16",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "19946019154578ad": {
+   "en": "Both were out, and the Argentine left Zandvoort level on 45 points with Nelson Piquet.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1981/79/dutch-gp/",
+     "offset": 22865,
+     "length": 162,
+     "sha256": "625c2ed917c0ce51151b2e855c2f3dc631f4902278c0c1f120f9f25b439185e5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/dutch-gp-1981.html",
+     "offset": 2337,
+     "length": 71,
+     "sha256": "bc505d6b45645389faade1d164379076886aa3bd106c8c36eae07a9b5b1bfdec"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-26",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "constructor_id": "elder",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "35afa80683c912c3": {
+   "en": "The American constructor Elder was founded by Edgar Elder (1923-1995).",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/fr/elder.aspx",
+     "offset": 104,
+     "length": 178,
+     "sha256": "84a0ea07ef1423ea7362bca25840f620dedb969a64e5cfc6c7e713554a6727b4"
+    }
+   ],
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "2720becb6e58209f": {
+   "en": "Ray Crawford both entered and drove the Elder, powered by an Offenhauser engine, in the 1959 Indianapolis 500.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "45927a03d0297bb3": {
+   "en": "He started 32nd, completed 115 laps and was classified 23rd.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.statsf1.com/fr/elder.aspx",
+     "offset": 104,
+     "length": 178,
+     "sha256": "84a0ea07ef1423ea7362bca25840f620dedb969a64e5cfc6c7e713554a6727b4"
+    },
+    {
+     "url": "https://www.statsf1.com/fr/elder.aspx",
+     "offset": 456,
+     "length": 23,
+     "sha256": "82622c20bee690202c033260f84155dffef928c1f3bf1b72c413196741584451"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  },
+  "c9d8a68d2476829c": {
+   "en": "That race was the only world championship start for the Elder constructor.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-4",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

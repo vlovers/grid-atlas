@@ -1,0 +1,372 @@
+{
+ "race_id": "2010-12",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "30298b83524bce88": {
+   "en": "With five laps left, the only thing at stake between Rubens Barrichello and Michael Schumacher was the single point for 10th place.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 6053,
+     "length": 198,
+     "sha256": "bd350ad37b965cb56b7160498af88f6037a5694199f4041147e45771f8e94f1a"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "946b0b47e9467be2": {
+   "en": "Far bigger sums were in play at the front, where four drivers had arrived within 34 points of Lewis Hamilton, the championship leader.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "a397f19a14648720": {
+   "en": "Barrichello, a man with almost 300 Grands Prix behind him, went for the Mercedes with a commitment you would not expect of such a veteran.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 6053,
+     "length": 198,
+     "sha256": "bd350ad37b965cb56b7160498af88f6037a5694199f4041147e45771f8e94f1a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an overtake, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 6053,
+      "length": 198,
+      "sha256": "bd350ad37b965cb56b7160498af88f6037a5694199f4041147e45771f8e94f1a"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "a950586872431063": {
+   "en": "Schumacher squeezed him towards the pit wall; Barrichello got through, and the stewards later gave the German a 10-place grid penalty for Spa.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2010-hungarian-grand-prix/",
+     "offset": 10309,
+     "length": 147,
+     "sha256": "73fa4f64a23a43d2ca98156ec82fdef7e4e578c2659ff1cf3d5e182e2dcec045"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 6346,
+     "length": 91,
+     "sha256": "77277a43ab08140c00104da3dbded2e32c041a0ba613592aee441b8e470fb598"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2010-hungarian-grand-prix/",
+      "offset": 10309,
+      "length": 147,
+      "sha256": "73fa4f64a23a43d2ca98156ec82fdef7e4e578c2659ff1cf3d5e182e2dcec045"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 6346,
+      "length": 91,
+      "sha256": "77277a43ab08140c00104da3dbded2e32c041a0ba613592aee441b8e470fb598"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "645d220f8c872e3a": {
+   "en": "The next day Schumacher apologised on his website: he had meant to make the pass hard, he wrote, but not to endanger Barrichello.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/news/schumacher-apologises-to-barrichello-1.1247241",
+     "offset": 788,
+     "length": 64,
+     "sha256": "0d53d58a9af8e9e1d92a15033223faf5a0d2bd40e4ec65bb4b16162d1501bc3f"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/schumacher-apologises-to-barrichello-1.1247241",
+     "offset": 1097,
+     "length": 194,
+     "sha256": "4718b8b7e8e03695a0eb962fab8336c512dfb017a7c1789509f7b9c367bb84b7"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/schumacher-apologises-to-barrichello-1.1247241",
+     "offset": 1292,
+     "length": 61,
+     "sha256": "a9f3fce6c21cc4308ab754baa6ddca640847227fbf194a729537f332193d7f6c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Schumacher's own words",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-apologises-to-barrichello-1.1247241",
+      "offset": 788,
+      "length": 64,
+      "sha256": "0d53d58a9af8e9e1d92a15033223faf5a0d2bd40e4ec65bb4b16162d1501bc3f"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-apologises-to-barrichello-1.1247241",
+      "offset": 1097,
+      "length": 194,
+      "sha256": "4718b8b7e8e03695a0eb962fab8336c512dfb017a7c1789509f7b9c367bb84b7"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/schumacher-apologises-to-barrichello-1.1247241",
+      "offset": 1292,
+      "length": 61,
+      "sha256": "a9f3fce6c21cc4308ab754baa6ddca640847227fbf194a729537f332193d7f6c"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0a19155f1f8954e0": {
+   "en": "The race itself turned on a safety car, brought out after 14 laps by debris from Vitantonio Liuzzi's front wing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 312,
+     "length": 273,
+     "sha256": "0440728231c200182d80787a6ce450ad7c68a720b50fd8025b8bce44641c444f"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "845c9ed1784ae5ae": {
+   "en": "Everyone at the front dived in except Mark Webber, and the pit lane turned into chaos: Nico Rosberg's Mercedes shed a wheel, and Renault released Robert Kubica into Adrian Sutil.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 681,
+     "length": 56,
+     "sha256": "a4a64d49efd2109c72284fd633712c8da7cad7a478e9ceaf2432f3d2d8d423cb"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 738,
+     "length": 121,
+     "sha256": "6f38c19ea18c27417eeafe2210b4dbc69900e4091c563d59093e4ff2a0f05f18"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 860,
+     "length": 122,
+     "sha256": "90a04a3d418a6adc8626f8b693c8f9619411efe9b56984f1ee71419eac2cbd15"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "14ab743eac1a1cad": {
+   "en": "Sebastian Vettel, leading comfortably, then lost radio contact, missed that the restart was coming and fell too far behind the safety car, which earned a drive-through.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 4078,
+     "length": 106,
+     "sha256": "0417bbe82bbc167708a6cd43e65d53a43c8458716abd2d7002b9478686b1bd6b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 4268,
+     "length": 176,
+     "sha256": "4cffd6c54b0b3287579914806625ea4957c2e6ec9f6ba9962219ce4021bae7a8"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 3473,
+     "length": 135,
+     "sha256": "cbe4b76377c048bb8cecabff5269336dbc31e1f228258cf222ac98a4749251e7"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 1210,
+     "length": 150,
+     "sha256": "67b40a1a9eb63ca5656cc672263f3a49cc1efbf2281c012d65da657af6eef99a"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "R and Vettel's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 4078,
+      "length": 106,
+      "sha256": "0417bbe82bbc167708a6cd43e65d53a43c8458716abd2d7002b9478686b1bd6b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 4268,
+      "length": 176,
+      "sha256": "4cffd6c54b0b3287579914806625ea4957c2e6ec9f6ba9962219ce4021bae7a8"
+     },
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 3473,
+      "length": 135,
+      "sha256": "cbe4b76377c048bb8cecabff5269336dbc31e1f228258cf222ac98a4749251e7"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "4403df3ce39225e8": {
+   "en": "\"I was sleeping at the restart,\" he admitted afterwards, having relied too much on the radio.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 4185,
+     "length": 82,
+     "sha256": "b65be2212e04e15f3f846aef1176b4ec9ef6680365c8944c0c57af08232a07ca"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 4268,
+     "length": 176,
+     "sha256": "4cffd6c54b0b3287579914806625ea4957c2e6ec9f6ba9962219ce4021bae7a8"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "dd61497a8e817255": {
+   "en": "Both Vettel and Massa were so baffled that they asked their teams over the radio where Webber had come from, or whether he was behind.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 3213,
+     "length": 55,
+     "sha256": "fe1be2e91578f3402a2728d3889057d9a661ea5b323a0df9cffc7e57d2c102fe"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 3269,
+     "length": 166,
+     "sha256": "b0c689560e812c782e81c122f3023a6bb13439fccf5bbfb2fab0b9ca83fb6741"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "305bb7c345ec27c8": {
+   "en": "Webber, left in clear air, ran the super-soft tyres for 43 laps, far longer than is normally possible, and built enough of a lead to stop and stay ahead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 1538,
+     "length": 178,
+     "sha256": "e34c41490dd5d4b2139e6667d2710d3d3181b5bec0941813f283f45ad0bf37c9"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 1361,
+     "length": 176,
+     "sha256": "427aac2f59680ba8b5fec6b1aede80e84a22db1354cb282f912eae063b9ae2fb"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 3118,
+     "length": 94,
+     "sha256": "c3be04631a0ca25e63fbba7bf067f077e2273f633a4a58f78df41ab5073cd1a3"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "dbba3c7e597800fb": {
+   "en": "Webber won by nearly 18 seconds from Fernando Alonso, whom Vettel could not pass, and took back the championship lead, while Red Bull moved ahead of McLaren.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 119,
+     "length": 192,
+     "sha256": "6965f5f1774cc0e54826a5cfb1bf78dbebdf3d62acb1676e002079c63ca72b60"
+    },
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 5450,
+     "length": 208,
+     "sha256": "f579396de8f4f2b1fd3109574ccd8f18eac3a93b7bc8f21f7cfeee36f78ff7ac"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "7d2ab7a1428aab88": {
+   "en": "The pit lane cost Renault and Mercedes $50,000 each.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+     "offset": 983,
+     "length": 45,
+     "sha256": "0ef383c91dd1ca667b076f9a7a4ad9e536cd31511ce1e9b08e5be95bdc2d3f20"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/hungarian-gp-2010.html",
+      "offset": 983,
+      "length": 45,
+      "sha256": "0ef383c91dd1ca667b076f9a7a4ad9e536cd31511ce1e9b08e5be95bdc2d3f20"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

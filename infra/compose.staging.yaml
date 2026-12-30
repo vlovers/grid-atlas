@@ -1,0 +1,5 @@
+# Staging on a small host (2 vCPU, 4 GB). Everything else comes from compose.yaml; ops.py adds this file by ATLAS_ENVIRONMENT.
+services:
+  postgres: {mem_limit: 1g, cpus: 1.0}
+  web: {mem_limit: 1g, cpus: 1.0}
+  api: {mem_limit: 512m}

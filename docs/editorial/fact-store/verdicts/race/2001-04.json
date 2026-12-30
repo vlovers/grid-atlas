@@ -1,0 +1,64 @@
+{
+ "race_id": "2001-04",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "ac27a4fb3d261e83": {
+   "en": "When Ralf Schumacher won at Imola, he and Michael became the first brothers to have each won a Formula 1 Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2001.html",
+     "offset": 130,
+     "length": 241,
+     "sha256": "9d406ffeb9c004b95622c69261e3e10153fd561b6a163e490536d2082994c79f"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "87c489f3da2b9d55": {
+   "en": "For brothers to be Grand Prix winners at all, grandprix.com reached back to Emilio and Luigi Villoresi in the 1930s.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2001.html",
+     "offset": 130,
+     "length": 241,
+     "sha256": "9d406ffeb9c004b95622c69261e3e10153fd561b6a163e490536d2082994c79f"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "df4056e9893a9f2f": {
+   "en": "The win was a landmark for the suppliers too. Michelin, which had just returned as a second tyre maker, needed only four races to beat Bridgestone, while BMW, as an engine maker, had its victory in 21.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2001.html",
+     "offset": 372,
+     "length": 343,
+     "sha256": "68dfbf391d4d00a985c5c0c1eb190fb2c4ee7d12ae07faec35dc096d1c420052"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "4d98befbb6d3210e": {
+   "en": "Michael himself left early, with a suspension failure.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2001-san-marino-grand-prix/",
+     "offset": 12296,
+     "length": 48,
+     "sha256": "25e841d7bdef60e86b5b5f390b158d27c3534fef5df03ba7d25aafd78635ee6d"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "race_id": "1987-14",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "9af1e4f2e0fae474": {
+   "en": "The field was re-formed in its previous order, and the two parts were added together to give the result.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1987.html",
+     "offset": 2062,
+     "length": 114,
+     "sha256": "3bd26ba1cff5ba665be37bfb7d9f001826de123d62d10eb9fc5d318f65ad1dad"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-mexican-grand-prix/",
+     "offset": 10844,
+     "length": 83,
+     "sha256": "e441ba63840c685265b62d6d0e9a05b48b0f840ec17ee364f1c86ac2b7c0583b"
+    }
+   ],
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "3959747572510fc2": {
+   "en": "So Nelson Piquet could lead the second part on the road and still not be winning.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1987.html",
+     "offset": 2177,
+     "length": 111,
+     "sha256": "8eec01f0bac13a52b91f4fab9734661271528184195f2d5eecddcc62c0c35466"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-mexican-grand-prix/",
+     "offset": 10928,
+     "length": 105,
+     "sha256": "7245bfd2244171e057228761cfdc31496afe564a4fb9afa1c38dc9a8af49e0b2"
+    }
+   ],
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "5db361a55f4f1c8f": {
+   "en": "Nigel Mansell had a cushion from before the stoppage: after a hard fight with his team-mate he settled in behind and guarded the combined time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1987-mexican-grand-prix/",
+     "offset": 10928,
+     "length": 105,
+     "sha256": "7245bfd2244171e057228761cfdc31496afe564a4fb9afa1c38dc9a8af49e0b2"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-mexican-grand-prix/",
+     "offset": 11034,
+     "length": 97,
+     "sha256": "8561305fb70d58c28fcf1407c5b65041baa918c2e23055c5a03c0f09c20d6369"
+    }
+   ],
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "f7caed8a5def94e3": {
+   "en": "Senna retired, and Mansell's sixth win of the season left the title to be decided between the two Williams drivers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1987-mexican-grand-prix/",
+     "offset": 11132,
+     "length": 108,
+     "sha256": "b41ccc74dbcc8bbe9f6684bef148c6b3aef6c629fe996ffb3991e49e13d05726"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-mexican-grand-prix/",
+     "offset": 11308,
+     "length": 126,
+     "sha256": "138db32a36375b29b0a224f1aecc212a3c9a4333176b1f1a7937c499ed8b1a01"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "58b92e9bf132a168": {
+   "en": "As grandprix.com records, Derek Warwick's heavy crash at the last corner, after something broke at the back of his Arrows, brought out the red flag in Mexico City.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1987.html",
+     "offset": 1911,
+     "length": 150,
+     "sha256": "2b5e802bdba781b574b6a2595d06284ed1e4ea271b4bfe3ddf136b5da3deee16"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-22",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/mexican-gp-1987.html",
+      "offset": 1911,
+      "length": 150,
+      "sha256": "2b5e802bdba781b574b6a2595d06284ed1e4ea271b4bfe3ddf136b5da3deee16"
+     }
+    ],
+    "checker": "race-sensitive-23",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

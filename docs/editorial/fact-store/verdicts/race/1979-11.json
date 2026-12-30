@@ -1,0 +1,63 @@
+{
+ "race_id": "1979-11",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "2721fb4c92844e07": {
+   "en": "The people making money out of television and motor racing had crossed swords with Austria's national broadcaster and lost, Motor Sport reported, so nobody had live coverage of this Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1979/29/austrian-grand-prix-5/",
+     "offset": 16643,
+     "length": 290,
+     "sha256": "7bfddfd2babc956a124e83f770514fb989786fd34122fa3dddc6aede9686f111"
+    }
+   ],
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "be0912736369d89e": {
+   "en": "So it was the crowd at the Österreichring that watched Gilles Villeneuve, fifth on the grid, make an amazing start and take the lead ahead of Alan Jones, Niki Lauda and René Arnoux.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1979/29/austrian-grand-prix-5/",
+     "offset": 16643,
+     "length": 290,
+     "sha256": "7bfddfd2babc956a124e83f770514fb989786fd34122fa3dddc6aede9686f111"
+    },
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1979.html",
+     "offset": 969,
+     "length": 79,
+     "sha256": "71279e15261457bbb50d3cad8b5722a2e28569a157728f02631aa5b81948917b"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  },
+  "2a756c95d78477ec": {
+   "en": "Arnoux had taken pole in a turbocharged Renault that benefited from the mountain altitude, yet it was Jones who won, by 36 seconds, Williams's third victory in a row.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/austrian-gp-1979.html",
+     "offset": 483,
+     "length": 144,
+     "sha256": "3b062bddc0e6b3ec8de2d2b699e87f7d433565418c54da0675286d949631869d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1979-austrian-grand-prix/",
+     "offset": 2166,
+     "length": 123,
+     "sha256": "0bb7ba488dfdbe2c0e5613405d1e25e6736341d0300e1cd8afd014d90ed9cf64"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-23",
+   "checked_on": "2026-12-26"
+  }
+ }
+}

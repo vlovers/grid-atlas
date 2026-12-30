@@ -1,0 +1,777 @@
+{
+ "race_id": "2019-14",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "84b3132303231ac8": {
+   "en": "Charles Leclerc gave Ferrari its first victory at Monza since 2010, defending against Lewis Hamilton to the very limit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 95,
+     "length": 106,
+     "sha256": "2dd23014ff1140fccbc4e869d8b099124b2486edf15c295ce0f0e5acd000f3b0"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 953,
+     "length": 275,
+     "sha256": "4b4f8f845020abeee5f4b0f9ad135644406107c72211d82f3c882805095d7681"
+    },
+    {
+     "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+     "offset": 2691,
+     "length": 69,
+     "sha256": "0c02d25e4fc2c49f190354327b5208767df4f3971443b52e62ec455ae0189306"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "race result",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 95,
+      "length": 106,
+      "sha256": "2dd23014ff1140fccbc4e869d8b099124b2486edf15c295ce0f0e5acd000f3b0"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/what-makes-the-italian-grand-prix-special-and-why-you-should-see-it.iAdwIYmBJXcxJQlnKgGfw",
+      "offset": 5049,
+      "length": 431,
+      "sha256": "4738d63daaefb43b4d6fb47a27867121845a24665a375803d765c419c3037313"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e7cae637b15a5aff": {
+   "en": "He arrived a week after his first win, was feted like a rock star at Ferrari's 90th anniversary celebrations in Milan, and then had to live up to it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 1395,
+     "length": 157,
+     "sha256": "f19d52ec7f8725c1e9626b0b4a1b20b8861f6755a3fd3b034ae66855bf5c3c77"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 1553,
+     "length": 200,
+     "sha256": "b79e6fbcb4900e38d07f5f087fd07713106a05b6f0c7001568d9d9825a57d707"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "2fe3dd309833d7e3": {
+   "en": "The title was another matter: Hamilton led the championship with 268 points, and Leclerc had 157.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "e0a93eaa5445dc86": {
+   "en": "On the straights of Monza a tow, the pocket of thinner air behind another car, was worth half a second or more, so nobody wanted to go first.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 731,
+     "length": 61,
+     "sha256": "8d48569a2cdc405155333c5ff2669bef33f9b67895f055ba5114fdbc00bc8587"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 857,
+     "length": 106,
+     "sha256": "f530e0f8016cbff3fc92996d47b2e05124b5f77ba5dffd240749357b924ae7cb"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "12264ea872c11ff7": {
+   "en": "Hamilton had predicted on Thursday that everyone would be hunting for one and that its effect was bigger than the year before.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 731,
+     "length": 61,
+     "sha256": "8d48569a2cdc405155333c5ff2669bef33f9b67895f055ba5114fdbc00bc8587"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 815,
+     "length": 41,
+     "sha256": "ebe756fad740d6b9c243cb5e3003dbd785d728816c7f728fe3dbedea370613d0"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 964,
+     "length": 91,
+     "sha256": "434766eb11895f191c0a4f8c0b07d89ae1ac849ee4d99176c37f078f24f50afe"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "1659ee7bd3caf972": {
+   "en": "For their final runs in qualifying the drivers left the pits together and crawled, jockeying for a place in the queue.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 4960,
+     "length": 161,
+     "sha256": "21ba0e3c51c30f56799d5d19d79e9edcf2357aacaf91c6b4ba20f92187b3bb58"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 5976,
+     "length": 222,
+     "sha256": "bf466cb87568937cb49ec96327f2c2e3e1d6be07365a24e0116e8a4cdfa746b1"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "17dd49474b85e5ff": {
+   "en": "There was a minimum speed for that lap, set as a maximum lap time, and nobody broke it, which suggested it was too generous.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 6926,
+     "length": 175,
+     "sha256": "4abe1d52292f59e518ecf63f01ecc7dadef4ed9a1bbb167dd6f6eeb17fb343b4"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "d2eae9906f2b6edd": {
+   "en": "Only Carlos Sainz reached the line in time to start another timed lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 1056,
+     "length": 209,
+     "sha256": "7f89f1087ab368c912d89de85ce6e72f555df902e10932b059c0b968f12e3b49"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 6799,
+     "length": 126,
+     "sha256": "7d0bebbab53e78e8fbed29536865b199c8c3ddfcb37afb12e945db1925746e29"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "9c0f828deb0b6719": {
+   "en": "Vettel had seen the danger first and was waving at those in front to hurry, but he was boxed in.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 5538,
+     "length": 203,
+     "sha256": "35f884c08577410e5ca96134ff5c36415813926c9509c4fd0befebf936412d8b"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "8e167b7e25b5a785": {
+   "en": "Mercedes' Toto Wolff said everyone had looked like idiots.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 8410,
+     "length": 68,
+     "sha256": "f733deed7d969d373336eeef4bf0cd3dae7146e62d4e5cf78f0f05db373a6136"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 8479,
+     "length": 28,
+     "sha256": "72e689ce10ffade3552f8826af9680ea015d6d25de858fb87547eb4d12635660"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "589c059fafb64dc4": {
+   "en": "Hülkenberg, Sainz and Lance Stroll were reprimanded for driving unnecessarily slowly, and Leclerc kept the pole he had set with his first run.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 8765,
+     "length": 131,
+     "sha256": "f48949da7d7b385bd92086602dfbbc64f3d30f682cd914917d7ee4ad0a92115e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 8897,
+     "length": 84,
+     "sha256": "041e69db10bf4d27d1148f13e486525a6d9ae7d0aadb26860debfcd518b37ae3"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+     "offset": 9342,
+     "length": 159,
+     "sha256": "83219aca5649d0b32877eb85edc0b3e20f8c761b07ad626e47cc3c5af5e9dfde"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport qualifying report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+      "offset": 9342,
+      "length": 159,
+      "sha256": "83219aca5649d0b32877eb85edc0b3e20f8c761b07ad626e47cc3c5af5e9dfde"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+      "offset": 8897,
+      "length": 84,
+      "sha256": "041e69db10bf4d27d1148f13e486525a6d9ae7d0aadb26860debfcd518b37ae3"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-qualifying-report-everyone-looked-idiots",
+      "offset": 8765,
+      "length": 131,
+      "sha256": "f48949da7d7b385bd92086602dfbbc64f3d30f682cd914917d7ee4ad0a92115e"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "b492e7af7e0f45bb": {
+   "en": "The Ferrari was much faster in a straight line than the Mercedes, so even with his rear wing flap open Hamilton struggled to get close enough into the first corner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 368,
+     "length": 63,
+     "sha256": "de04253d221c4aacc25539bef679ff3cfbd7c73babbb94fff958f22d31d047d9"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 503,
+     "length": 194,
+     "sha256": "09147880d243c5958391af315b3aaef9727e1ddc481b67948bd1eb293eca31a2"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "35c38a4f6e0e5ccd": {
+   "en": "The flap was worth little there: with the skinny Monza wings it added only about 4-5 km/h against the usual 13-14.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 20590,
+     "length": 228,
+     "sha256": "ec7ca5bf9ae9d83502d0cb45a9693a19a0013fc8db6b24f40d9f59d95a31c901"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "86b457001584e089": {
+   "en": "Mercedes tried the undercut, stopping first to gain time on new tyres, but Ferrari answered a lap later and Leclerc came out still ahead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 21414,
+     "length": 95,
+     "sha256": "4147a773ac27a0551b089b6b041e527ea1802ce00531e496626e0b10a502e926"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 21665,
+     "length": 129,
+     "sha256": "6f0af5f4454cab441bade231c6d430863f324662e681d90bdaf4c552f1a26ce0"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 21879,
+     "length": 108,
+     "sha256": "09a0a43066530d5b30b928f002474e333afa95509f2a7ace250c749130edc62d"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "27426b95f2660817": {
+   "en": "Leclerc was now on the hard tyre, which Ferrari had chosen after disliking the medium on Friday.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 21988,
+     "length": 80,
+     "sha256": "40d934ca24eb329a3433fbb7239ed73bb688921432154341ea2cffd0b7642c63"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "c08a4b2b854ac602": {
+   "en": "The critical moment came on lap 23, at the Roggia chicane, where Hamilton moved to the outside and Leclerc squeezed him onto the kerb and grass.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 953,
+     "length": 275,
+     "sha256": "4b4f8f845020abeee5f4b0f9ad135644406107c72211d82f3c882805095d7681"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 23134,
+     "length": 100,
+     "sha256": "32fa23d6aa0825b8d0207b9e3643ae753c9b2f0385966f5867dc71dc00769b6c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 23235,
+     "length": 140,
+     "sha256": "652a38141abd4645ba4d24c4d3414b84ad1d6e588dab04fbd09626c26235680f"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 953,
+      "length": 275,
+      "sha256": "4b4f8f845020abeee5f4b0f9ad135644406107c72211d82f3c882805095d7681"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 23134,
+      "length": 100,
+      "sha256": "32fa23d6aa0825b8d0207b9e3643ae753c9b2f0385966f5867dc71dc00769b6c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+      "offset": 23235,
+      "length": 140,
+      "sha256": "652a38141abd4645ba4d24c4d3414b84ad1d6e588dab04fbd09626c26235680f"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e2d2006f632d7ab9": {
+   "en": "Race control showed Leclerc the black and white flag, the equivalent of a yellow card for unsporting behaviour.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+     "offset": 6930,
+     "length": 203,
+     "sha256": "b5e5ceb09cf23edf5eff1372d6693c0c129bd54b723d61ec956ac7ce050d1b4c"
+    },
+    {
+     "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+     "offset": 860,
+     "length": 199,
+     "sha256": "b7cb48fde1ad68b9e329655b5f4cc281d5c4b43d4ec3bb49416b0e5d23e0e1c3"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+      "offset": 6930,
+      "length": 203,
+      "sha256": "b5e5ceb09cf23edf5eff1372d6693c0c129bd54b723d61ec956ac7ce050d1b4c"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 860,
+      "length": 199,
+      "sha256": "b7cb48fde1ad68b9e329655b5f4cc281d5c4b43d4ec3bb49416b0e5d23e0e1c3"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "3c050d6c60bd6e70": {
+   "en": "\"He didn't leave me a car's width there,\" Hamilton protested on the radio.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+     "offset": 1060,
+     "length": 99,
+     "sha256": "a6289e691b4baff716226cd0b32a6396db17e2df2ef33c889dd23bf713df4e89"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's radio words reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 1060,
+      "length": 99,
+      "sha256": "a6289e691b4baff716226cd0b32a6396db17e2df2ef33c889dd23bf713df4e89"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "b46b213184193d86": {
+   "en": "Race director Michael Masi explained that there had been no contact, so a warning rather than a time penalty made sense, though the stewards could have overruled him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+     "offset": 6930,
+     "length": 203,
+     "sha256": "b5e5ceb09cf23edf5eff1372d6693c0c129bd54b723d61ec956ac7ce050d1b4c"
+    },
+    {
+     "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+     "offset": 8250,
+     "length": 143,
+     "sha256": "75396951dda8d2bd7fc5ce26e3bda518dd715a16795c43b06284c638a46a49de"
+    },
+    {
+     "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+     "offset": 9090,
+     "length": 154,
+     "sha256": "efec9cd7e7a4b2ea2b376f633e1caf379382992f0c45fb6190f5815a6bd5c972"
+    },
+    {
+     "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+     "offset": 9281,
+     "length": 238,
+     "sha256": "91428d26f4cf42fe15df5a365156b1cf4ad82a7f3265e7bca9e80bfa886e223b"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "ESPN report at the time with Masi's words",
+    "evidence": [
+     {
+      "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+      "offset": 8250,
+      "length": 143,
+      "sha256": "75396951dda8d2bd7fc5ce26e3bda518dd715a16795c43b06284c638a46a49de"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+      "offset": 9090,
+      "length": 154,
+      "sha256": "efec9cd7e7a4b2ea2b376f633e1caf379382992f0c45fb6190f5815a6bd5c972"
+     },
+     {
+      "url": "https://www.espn.com/f1/story/_/id/27575633/why-leclerc-avoided-penalty-hamilton-duel",
+      "offset": 9281,
+      "length": 238,
+      "sha256": "91428d26f4cf42fe15df5a365156b1cf4ad82a7f3265e7bca9e80bfa886e223b"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c88b6452ab738dea": {
+   "en": "Hamilton asked only for consistency: a rule had been laid down, he said, and then not applied in the same way.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+     "offset": 1160,
+     "length": 137,
+     "sha256": "c5075228620d3d0ef27f031708558b1656aefe3397d3478c225df1f69ab91ccb"
+    },
+    {
+     "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+     "offset": 1298,
+     "length": 194,
+     "sha256": "9b2033d5cd9945e73e67042072db3a740a79074f1e6342d7c0c8b54e6124f0a7"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 1160,
+      "length": 137,
+      "sha256": "c5075228620d3d0ef27f031708558b1656aefe3397d3478c225df1f69ab91ccb"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 1298,
+      "length": 194,
+      "sha256": "9b2033d5cd9945e73e67042072db3a740a79074f1e6342d7c0c8b54e6124f0a7"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "fe77c3aefca73c55": {
+   "en": "Leclerc believed he had left enough space, and said that since his defeat in Austria it was clear drivers could go further in defending.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+     "offset": 2167,
+     "length": 187,
+     "sha256": "4ec71143509428b44df45ad24ae340855c7c11591a6df01073a922b5bf2cc7e2"
+    },
+    {
+     "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+     "offset": 2447,
+     "length": 124,
+     "sha256": "a1513f81046efeee2bb500c829dd9ef381f662271c71d99bb25b164ee4777a0e"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Leclerc's own words",
+    "evidence": [
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 2167,
+      "length": 187,
+      "sha256": "4ec71143509428b44df45ad24ae340855c7c11591a6df01073a922b5bf2cc7e2"
+     },
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 2447,
+      "length": 124,
+      "sha256": "a1513f81046efeee2bb500c829dd9ef381f662271c71d99bb25b164ee4777a0e"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "859c0b66ccbcca12": {
+   "en": "It had been on the limit, he added, but he was happy to race like that.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+     "offset": 2691,
+     "length": 69,
+     "sha256": "0c02d25e4fc2c49f190354327b5208767df4f3971443b52e62ec455ae0189306"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Leclerc's own words",
+    "evidence": [
+     {
+      "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+      "offset": 2691,
+      "length": 69,
+      "sha256": "0c02d25e4fc2c49f190354327b5208767df4f3971443b52e62ec455ae0189306"
+     }
+    ],
+    "checker": "race-sensitive-53",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c3542ca969edb332": {
+   "en": "Leclerc later braked too late for the first chicane and crossed the run-off, but kept his place.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 1559,
+     "length": 108,
+     "sha256": "ac3bc6b2baf75c202ce4f8f03fe5e2a472321d1ddbf586365fdd331bb8c1d5c4"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "eeaf9232757d3bb3": {
+   "en": "Hamilton's tyres gave up before the leader did: he locked a wheel, ran wide and let Valtteri Bottas through.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 1668,
+     "length": 104,
+     "sha256": "fbfe6acdb2058b97b0ae49a69465775b9b110fb8f3a66a91cb35962ee603b635"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2019-italian-grand-prix/",
+     "offset": 10689,
+     "length": 97,
+     "sha256": "15e8dcd2a89eb326c375aa4b746b1c398ae089dab8d9d6e8d5687a72c14205d2"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "a830d63f1a4a4a18": {
+   "en": "On much newer rubber the Finn had a couple of laps in which he looked able to succeed where Hamilton had failed, then made a big error of his own.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 1773,
+     "length": 156,
+     "sha256": "450bf6f547f4df957ec225df43c5e602ff69b2e811db4ae713037a3ff99e94af"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 1930,
+     "length": 139,
+     "sha256": "cbd339647521968276d0a77a05bf6bdf57e0317fe775a8877ee76265cfbddcfd"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/2019-italian-grand-prix-race-report-steely-leclercs-monza-masterclass",
+     "offset": 2070,
+     "length": 116,
+     "sha256": "98178305c2cf2eba4336e799502483fc61fd68be5a0a9cc11876d634ab96cd18"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "533c6b86934e4c25": {
+   "en": "Leclerc won by less than a second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-italian-grand-prix/",
+     "offset": 10865,
+     "length": 101,
+     "sha256": "b4a8aa0b721ad08bf1912e67f121f77bde9c17ecb57927e5e224aeb81fd8fc74"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "7a9cc6ef6db9db0a": {
+   "en": "Sebastian Vettel, by contrast, spun at Ascari, hit Stroll as he rejoined and received a ten-second stop-and-go penalty.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-italian-grand-prix/",
+     "offset": 9772,
+     "length": 134,
+     "sha256": "9bec51c12ff6e4211767d3ea6da405488b3ff870fc18e5d85306fffcdf669d91"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2019-italian-grand-prix/",
+     "offset": 9907,
+     "length": 117,
+     "sha256": "dfca4da402e1ddf460aa09054fb3b4a1525feecd8c6366ded19acd7d53771a4b"
+    }
+   ],
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  },
+  "9bf3877ff1779a16": {
+   "en": "Two wins in eight days carried the 21-year-old past his four-time champion team-mate in the standings, and the crowd below the podium had the home victory it had waited nine years for.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2019-italian-grand-prix/",
+     "offset": 11565,
+     "length": 87,
+     "sha256": "ea0a6ad77a9c0570b3319764c9082ae67fb178d443c3d3a364df670088fd5a49"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2019-italian-grand-prix/",
+     "offset": 11791,
+     "length": 61,
+     "sha256": "ad674d57cd20c91f5ac47b4f5b8b1f69e301a0db0e442193bcec2a550cadd5fd"
+    },
+    {
+     "url": "https://www.timeslive.co.za/motoring/motorsport/2019-09-09-lewis-hamilton-wants-a-word-with-charles-leclerc-about-monza-squeeze/",
+     "offset": 860,
+     "length": 199,
+     "sha256": "b7cb48fde1ad68b9e329655b5f4cc281d5c4b43d4ec3bb49416b0e5d23e0e1c3"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/11877139/f1-2019-conclusions-lewis-hamilton-shines-but-new-contenders-emerge",
+     "offset": 2119,
+     "length": 212,
+     "sha256": "2c0b5f2e2fa7e50e5a0c3dfa0f0652924f5d248bb7f1d73e4855535f61658127"
+    },
+    {
+     "url": "https://www.fia.com/news/f1-leclerc-edges-epic-battle-hamilton-take-monza-victory",
+     "offset": 7523,
+     "length": 238,
+     "sha256": "880d076841d9500dae949133c6eb70d014b3db87ee9c3c0a07a63aec6cadf7f9"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-63",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

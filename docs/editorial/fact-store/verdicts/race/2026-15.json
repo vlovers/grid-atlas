@@ -1,0 +1,56 @@
+{
+ "race_id": "2026-15",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "f93893dc36f16c3f": {
+   "en": "In Baku Max Verstappen was heard complaining that his medium tyres were not good, while Isack Hadjar sat behind him in the other Red Bull.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/russell-narrowly-holds-off-verstappen-to-take-victory-over-the-line-in-chaotic-azerbaijan-gp.5J4lgNh82JDL2GM302irF0",
+     "offset": 7597,
+     "length": 312,
+     "sha256": "bcfd1d8d7fbaf4a6cd8d1b97a7ff4c96cd1bf8578322728a216da31be1fb1966"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28"
+  },
+  "3516b53aaabedcaf": {
+   "en": "Hadjar doubted his team-mate's pace and asked the team to tell him to keep pushing, then changed his mind, saying his own tyres were still fine.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/russell-narrowly-holds-off-verstappen-to-take-victory-over-the-line-in-chaotic-azerbaijan-gp.5J4lgNh82JDL2GM302irF0",
+     "offset": 7597,
+     "length": 312,
+     "sha256": "bcfd1d8d7fbaf4a6cd8d1b97a7ff4c96cd1bf8578322728a216da31be1fb1966"
+    }
+   ],
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28"
+  },
+  "d788093638c94415": {
+   "en": "The race itself went to George Russell, who won from pole, keeping Verstappen behind by 0.2 seconds in a drag race to the line after the field had twice been bunched up by the Safety Car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/race-report/1105717/1/george-russell-resists-max-verstappen-win-dramatic-azerbaijan-gp",
+     "offset": 349,
+     "length": 188,
+     "sha256": "38500f9ff1a9198abb24233b392301b96d489208fc5e2ae1c365adda078dd979"
+    },
+    {
+     "url": "https://www.crash.net/f1/race-report/1105717/1/george-russell-resists-max-verstappen-win-dramatic-azerbaijan-gp",
+     "offset": 538,
+     "length": 219,
+     "sha256": "793acf713d72b86a981814c4c723c484e749f14f8bbd56a87c17c9ca180010dc"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-69",
+   "checked_on": "2026-12-28"
+  }
+ }
+}

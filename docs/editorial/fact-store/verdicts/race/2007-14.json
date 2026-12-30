@@ -1,0 +1,397 @@
+{
+ "race_id": "2007-14",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "79b4a898b0503628": {
+   "en": "At Spa, the day after a hearing in Paris, Max Mosley of the FIA gave his view that McLaren had got off lightly.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+     "offset": 16699,
+     "length": 103,
+     "sha256": "30171bdf14e3165f780d7c988fe350feba03d27ff97ef51d336528c80b75621f"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, written in November 2007",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+      "offset": 16699,
+      "length": 103,
+      "sha256": "30171bdf14e3165f780d7c988fe350feba03d27ff97ef51d336528c80b75621f"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c1bc7a2605638178": {
+   "en": "The team had been stripped of all its constructors' points over the espionage affair and fined 100 million dollars; its drivers kept theirs.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+     "offset": 743,
+     "length": 65,
+     "sha256": "166e96a8468c77a077c1b0311ea6bf95640cfeda885a279e9f67cd209d2070d3"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+     "offset": 809,
+     "length": 59,
+     "sha256": "66f5981ceee9e2ab25f24d97c6f0e6f643d774565b4638be8dc3a0a4ee72194e"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+     "offset": 869,
+     "length": 66,
+     "sha256": "967b147ff92ac07947595b7ac4a081c4f7a806d7ba8d1df9e5446be7a868674e"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+     "offset": 948,
+     "length": 62,
+     "sha256": "6bfe8fe8c316b704baed34c7d40d39fccd3c7620d54c6ca6a7d0aa72d8d00169"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+     "offset": 1222,
+     "length": 59,
+     "sha256": "1bd8925cb1e7f0f91fcb8eb8c57707ddd6a775da55f9d9cec6b92213b95f597e"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+      "offset": 743,
+      "length": 65,
+      "sha256": "166e96a8468c77a077c1b0311ea6bf95640cfeda885a279e9f67cd209d2070d3"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+      "offset": 809,
+      "length": 59,
+      "sha256": "66f5981ceee9e2ab25f24d97c6f0e6f643d774565b4638be8dc3a0a4ee72194e"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+      "offset": 869,
+      "length": 66,
+      "sha256": "967b147ff92ac07947595b7ac4a081c4f7a806d7ba8d1df9e5446be7a868674e"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+      "offset": 948,
+      "length": 62,
+      "sha256": "6bfe8fe8c316b704baed34c7d40d39fccd3c7620d54c6ca6a7d0aa72d8d00169"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+      "offset": 1222,
+      "length": 59,
+      "sha256": "1bd8925cb1e7f0f91fcb8eb8c57707ddd6a775da55f9d9cec6b92213b95f597e"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2007/0913/222666-formulaone/",
+      "offset": 489,
+      "length": 570,
+      "sha256": "d1212e2dfa0fd13c8dfe055fad8357dff2046c9965be431f47a651efc8c0f1b2"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "1df6fa2e48625d1f": {
+   "en": "McLaren maintained that its drivers, engineers and staff had shown the council that no leaked information was used to gain an advantage.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+     "offset": 3252,
+     "length": 60,
+     "sha256": "1000add5fd1219c7669c9a8eaf76605da1fa4a22845c64c067361b16abdf97a6"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+     "offset": 3313,
+     "length": 67,
+     "sha256": "10e20805753bec220a1217efedfa19a4cb6d6370244a7074d8fee2fa787b04b9"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Dennis's own statement reported at the time by the Irish Times",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+      "offset": 3252,
+      "length": 60,
+      "sha256": "1000add5fd1219c7669c9a8eaf76605da1fa4a22845c64c067361b16abdf97a6"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/mclaren-fined-and-stripped-of-points-1.1302512",
+      "offset": 3313,
+      "length": 67,
+      "sha256": "10e20805753bec220a1217efedfa19a4cb6d6370244a7074d8fee2fa787b04b9"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "1a8bbf09239cf2b9": {
+   "en": "\"They were very nearly out of business,\" Mosley said.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+     "offset": 16803,
+     "length": 53,
+     "sha256": "7a4c8f656c946f7b69b0ab19abae0a5b98cb823f5a79ba3bd0d899b2fd7eceec"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Mosley's own words reported by Motor Sport in November 2007",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+      "offset": 16803,
+      "length": 53,
+      "sha256": "7a4c8f656c946f7b69b0ab19abae0a5b98cb823f5a79ba3bd0d899b2fd7eceec"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "8cb92301038acd36": {
+   "en": "Asked whether he considered McLaren guilty, Renault's Pat Symonds answered that he supposed so.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+     "offset": 19765,
+     "length": 72,
+     "sha256": "c4801b08612ceedbb9fa8afca444e359f248727822fb73725ccc72bf04e648aa"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+     "offset": 19838,
+     "length": 34,
+     "sha256": "bafc9c1c5f7f320022ff5799312206990ca591ae73286da952d7d9edde6fcbeb"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Symonds's own words reported by Motor Sport in November 2007",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+      "offset": 19765,
+      "length": 72,
+      "sha256": "c4801b08612ceedbb9fa8afca444e359f248727822fb73725ccc72bf04e648aa"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+      "offset": 19838,
+      "length": 34,
+      "sha256": "bafc9c1c5f7f320022ff5799312206990ca591ae73286da952d7d9edde6fcbeb"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c1022219152cf13c": {
+   "en": "On the track Ferrari needed no help.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2007.html",
+     "offset": 101,
+     "length": 62,
+     "sha256": "ff2f0c0cf71d646ef114ee77654f78832b1edb3ea4dfe0cfa5a5be324301b1a5"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "163f75ef5c759c2c": {
+   "en": "Kimi Räikkönen won from pole, Felipe Massa was second, and the constructors' title was theirs with three races to spare.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2007.html",
+     "offset": 101,
+     "length": 62,
+     "sha256": "ff2f0c0cf71d646ef114ee77654f78832b1edb3ea4dfe0cfa5a5be324301b1a5"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-belgian-grand-prix/",
+     "offset": 1998,
+     "length": 109,
+     "sha256": "9674692a0be488e5ed3c65014808f72dfebab9e63690dc5f5153d1ab9567e6f9"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-belgian-grand-prix/",
+     "offset": 10815,
+     "length": 273,
+     "sha256": "b9b070d6d313048712e77be15e013d3bc6a94611e487e9302de803fab17492eb"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "b86d4f73792bbd2e": {
+   "en": "The winner had little to report beyond a bit of traffic, and Massa mused that he might have carried too much rear wing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2007.html",
+     "offset": 4658,
+     "length": 71,
+     "sha256": "a1443af56d0d7f1222900a83a56f03abed1f551136c744f0dde1e7f8e5b7bc5c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2007.html",
+     "offset": 4894,
+     "length": 28,
+     "sha256": "44fbb212856613523b673fa15fd05e717401ce80e2b6dbcc44c674af4b2d354c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2007.html",
+     "offset": 4923,
+     "length": 43,
+     "sha256": "259d8d214c2df6e0a4abae3c2d5d30211fa4b702429e73bc43841cf8dc42bc32"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "14789fff86dff38e": {
+   "en": "The McLarens, third and fourth, could still fight for the drivers' crown, and there the order mattered.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-belgian-grand-prix/",
+     "offset": 10626,
+     "length": 103,
+     "sha256": "105678136891226070e7633e2c50884498028aad7a8f8119045a2ae2b347a4fc"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-belgian-grand-prix/",
+     "offset": 10815,
+     "length": 273,
+     "sha256": "b9b070d6d313048712e77be15e013d3bc6a94611e487e9302de803fab17492eb"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "fadfb65c1e4d7916": {
+   "en": "Fernando Alonso finished ahead of Lewis Hamilton and cut the gap between them from 3 points to 2.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-belgian-grand-prix/",
+     "offset": 2108,
+     "length": 134,
+     "sha256": "0df8eadeba57769116e6bb4db496518bffc88267e8f558b1a122cdfdff5f9734"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-belgian-grand-prix/",
+     "offset": 10815,
+     "length": 273,
+     "sha256": "b9b070d6d313048712e77be15e013d3bc6a94611e487e9302de803fab17492eb"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "cbc8bba4a0c0eae4": {
+   "en": "The two had settled that between them on the first lap, after which there was little of interest in the race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2007.html",
+     "offset": 4545,
+     "length": 112,
+     "sha256": "8a724562d21627155e1040a78fc56cec3eeddae5123911ecc25ec94dd8c9a062"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "38b1667acf7e8bc0": {
+   "en": "Behind them the afternoon's liveliest driving came from Robert Kubica, sent back to 14th on the grid by a penalty, who passed cars all over the circuit and stopped just short of a point, ninth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2007.html",
+     "offset": 5307,
+     "length": 141,
+     "sha256": "e3bf4887712040826bf341da0e3dea8b8a0c8e5dc7e57d0039be2efa864f15c5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2007.html",
+     "offset": 5449,
+     "length": 41,
+     "sha256": "2d8a1252be4c990a58132b53435eb5c2c5a306a6164b5286a5bc84a5fd514cde"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "63de2e7d8ce442f1": {
+   "en": "The last point went instead to Heikki Kovalainen, who spent much of the race with the BMW Sauber filling his mirrors.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2007.html",
+     "offset": 5148,
+     "length": 158,
+     "sha256": "55d18de0abe4ae34bf67ca9a5d8269b840469c3e37f243ec35fd5314d5de3aaa"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2007.html",
+     "offset": 5307,
+     "length": 141,
+     "sha256": "e3bf4887712040826bf341da0e3dea8b8a0c8e5dc7e57d0039be2efa864f15c5"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

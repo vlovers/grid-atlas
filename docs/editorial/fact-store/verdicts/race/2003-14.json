@@ -1,0 +1,342 @@
+{
+ "race_id": "2003-14",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "d3d3dedb3c947abc": {
+   "en": "When the FIA warned that tread widths might be measured differently from Monza onwards, Michelin's answer was that it could not possibly change the design by 14 September.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://tyrepress.com/2003/09/f1-tyre-ruling-causes-controversy",
+     "offset": 863,
+     "length": 164,
+     "sha256": "f5448dee9f560275d6483f676e953aeea959493fa944a4199d6e3ade6d538523"
+    },
+    {
+     "url": "https://tyrepress.com/2003/09/f1-tyre-ruling-causes-controversy",
+     "offset": 1028,
+     "length": 261,
+     "sha256": "f7813f0ddd207ea90477d774a3014eb99dbd059d564c893b37679e3632957096"
+    }
+   ],
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "e70772c3cacb0696": {
+   "en": "Michelin's Pierre Dupasquier suggested that the five teams on its tyres might boycott the race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://tyrepress.com/2003/09/f1-tyre-ruling-causes-controversy",
+     "offset": 1028,
+     "length": 261,
+     "sha256": "f7813f0ddd207ea90477d774a3014eb99dbd059d564c893b37679e3632957096"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Tyrepress news written at the time",
+    "evidence": [
+     {
+      "url": "https://tyrepress.com/2003/09/f1-tyre-ruling-causes-controversy",
+      "offset": 1028,
+      "length": 261,
+      "sha256": "f7813f0ddd207ea90477d774a3014eb99dbd059d564c893b37679e3632957096"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "06f8dc1aebfbf42c": {
+   "en": "Within days the company had designed and made a narrower front tyre.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+     "offset": 2246,
+     "length": 119,
+     "sha256": "752275652feec81ce21c34444bb68e6c8f56ce6c9e7d0bd2e98718365bddf986"
+    }
+   ],
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "85c424b02e795c7b": {
+   "en": "The two camps saw the affair very differently.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+     "offset": 1582,
+     "length": 351,
+     "sha256": "70a9387a59a1399cc9a8113d7d7ceed66bfc832ec262653f866c352c935696a0"
+    }
+   ],
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "4146dc7c46929b29": {
+   "en": "Ferrari's case was that fronts legal when fresh wore past the 270 mm limit on the road; Michelin held that it had the FIA's written confirmation that its tyres were legal.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+     "offset": 1245,
+     "length": 264,
+     "sha256": "05460a06d880393723e56311819c45ec442bcac7dea9616e75a183e567f0246c"
+    },
+    {
+     "url": "https://www.grandprix.com/news/ferrari-admits-michelin-complaint.html",
+     "offset": 1952,
+     "length": 321,
+     "sha256": "eac38528aaa98c47660280b86c98a084dc4c918b2bf22cf83c29d36ddb5a4d6b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "both positions as reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+      "offset": 1245,
+      "length": 264,
+      "sha256": "05460a06d880393723e56311819c45ec442bcac7dea9616e75a183e567f0246c"
+     },
+     {
+      "url": "https://www.grandprix.com/news/ferrari-admits-michelin-complaint.html",
+      "offset": 1952,
+      "length": 321,
+      "sha256": "eac38528aaa98c47660280b86c98a084dc4c918b2bf22cf83c29d36ddb5a4d6b"
+     },
+     {
+      "url": "https://tyrepress.com/2003/09/f1-tyre-ruling-causes-controversy",
+      "offset": 1644,
+      "length": 341,
+      "sha256": "73dd9ef3ff619d004c2aa42be7c41847d0c085dfc5bdfe66e8ea594f1afcfacb"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "59bd4abae82b2a49": {
+   "en": "When the teams gathered in Italy, Ferrari was suddenly competitive again, partly because of the track and partly, the same report had no doubt, because of the upheaval.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+     "offset": 1934,
+     "length": 91,
+     "sha256": "e0c77986053863bdd44a17fa0c09b4435cf5cd5583ba0e99420042c6099f8b26"
+    },
+    {
+     "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+     "offset": 2026,
+     "length": 101,
+     "sha256": "c2997809bd0a7b5b7c4ac5f6774fe83cc8d64cae6e435c4c89d82135302f5db9"
+    }
+   ],
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "24de3c1a47c8fa7c": {
+   "en": "The press then went after the Italian team at Monza, and its technical director Ross Brawn felt he had been ambushed at a news conference.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+     "offset": 2762,
+     "length": 187,
+     "sha256": "f2d2b4e94b15e1ca4b6d9e60e1f818b6f1b84826a6e9c589e9281f599f24b38a"
+    },
+    {
+     "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+     "offset": 2950,
+     "length": 134,
+     "sha256": "dbdf5af630f4e9d6c64577e24374caeded1ad29c854d514ac1d7b22c55e45882"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+      "offset": 2762,
+      "length": 187,
+      "sha256": "f2d2b4e94b15e1ca4b6d9e60e1f818b6f1b84826a6e9c589e9281f599f24b38a"
+     },
+     {
+      "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+      "offset": 2950,
+      "length": 134,
+      "sha256": "dbdf5af630f4e9d6c64577e24374caeded1ad29c854d514ac1d7b22c55e45882"
+     }
+    ],
+    "checker": "race-sensitive-37",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "74588f5779d502dd": {
+   "en": "Bridgestone did not stand still either: \"It makes no sense to be conservative,\" said its technical manager, Hisao Suganuma, promising something new.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-2003/30/modern-times-5/",
+     "offset": 7269,
+     "length": 143,
+     "sha256": "602ebc389622c7ebb21cf7328b69c739875cdc08b948063833f003cd1c6e0d85"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-2003/30/modern-times-5/",
+     "offset": 7413,
+     "length": 107,
+     "sha256": "c55b9b1c669089203ffca79aa5a14b576ad32e41fe13d5ef7ec53abd5502ac33"
+    }
+   ],
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "82c2400849e3b568": {
+   "en": "The stakes explain the temper: Michael Schumacher came to Monza with 72 points, Juan Pablo Montoya with 71 and Kimi Räikkönen with 70.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+     "offset": 552,
+     "length": 134,
+     "sha256": "dcd7b15ee755be96c83063f1c7957ea2c0b442e479f601e5297a67c42f278ba5"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+     "offset": 687,
+     "length": 112,
+     "sha256": "4a788923c4846f43ab7c037a432b838e1106984c2e07f0ac383a16aba2811e25"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "3a239d69ea5cef03": {
+   "en": "Schumacher took pole by about five hundredths of a second, shut out a brave lunge from Montoya on the first lap and then moved serenely out of reach.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2003/28/modern-times/",
+     "offset": 2366,
+     "length": 173,
+     "sha256": "cfef79f968bdac16c71474a41e05618aef4100569f9e1567e8b22018c0584763"
+    }
+   ],
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "4c512503ad224ab4": {
+   "en": "Michael Schumacher won by 5.3 seconds, his first victory since Canada in June, and the lead was three points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2003.html",
+     "offset": 77,
+     "length": 335,
+     "sha256": "524820e84b5273c213f204382167d82055a9ec217c6a01e3681c20aef9501e25"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-47",
+   "checked_on": "2026-12-27"
+  },
+  "e5650f826c8132e5": {
+   "en": "The FIA took no action in the end, but, grandprix.com wrote, the blow had knocked Michelin off course, just as intended, and badly upset the work its teams had planned on their cars.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+     "offset": 1582,
+     "length": 351,
+     "sha256": "70a9387a59a1399cc9a8113d7d7ceed66bfc832ec262653f866c352c935696a0"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-37",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/review-of-the-year-world-champions-scuderia-ferrari-marlboro.html",
+      "offset": 1582,
+      "length": 351,
+      "sha256": "70a9387a59a1399cc9a8113d7d7ceed66bfc832ec262653f866c352c935696a0"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "20d897d2c320dd9d": {
+   "en": "Montoya had lost his team-mate on Saturday, when Ralf Schumacher, who had crashed in testing, was declared unfit, according to formulaonehistory.com, and test driver Marc Gené took over.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2003-italian-grand-prix/",
+     "offset": 3551,
+     "length": 104,
+     "sha256": "458d48aefe294bd3efdbec76444fbfddfae8e13f8f37899b7e33ff14e11abc3a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2003-italian-grand-prix/",
+     "offset": 3656,
+     "length": 72,
+     "sha256": "f96f92b76aa7a53cd896f3b1bf964c4e687dd9ccdbbee475f6d48ab41dd1bf65"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-37",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2003-italian-grand-prix/",
+      "offset": 3551,
+      "length": 104,
+      "sha256": "458d48aefe294bd3efdbec76444fbfddfae8e13f8f37899b7e33ff14e11abc3a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2003-italian-grand-prix/",
+      "offset": 3656,
+      "length": 72,
+      "sha256": "f96f92b76aa7a53cd896f3b1bf964c4e687dd9ccdbbee475f6d48ab41dd1bf65"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-2003.html",
+      "offset": 432,
+      "length": 406,
+      "sha256": "d89377a6efed2faad049ab6326efabd63820b50e8bfbbcadf7cb1073d2a49f0f"
+     }
+    ],
+    "checker": "race-sensitive-38",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

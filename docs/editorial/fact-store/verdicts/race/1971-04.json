@@ -1,0 +1,119 @@
+{
+ "race_id": "1971-04",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "0c2f7604a325f3ff": {
+   "en": "On a wet Zandvoort afternoon Reine Wisell's race was ended by a short drive in the wrong direction.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1971/59/the-19th-dutch-grand-prix/",
+     "offset": 8568,
+     "length": 125,
+     "sha256": "02aad73df47227ba3057cee675affc9a9ec40bafd4667c54f2288fadda375607"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1971/59/the-19th-dutch-grand-prix/",
+     "offset": 10893,
+     "length": 90,
+     "sha256": "aa63c5f270d46f6969ea7023a112f269eb4cd2661fdce5712581bac99deeff6f"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-16",
+   "checked_on": "2026-12-26"
+  },
+  "c806e309f6351536": {
+   "en": "His Lotus 72 broke off a fight with Ronnie Peterson's March when a rear wheel began working loose, and he pulled up just beyond the pits.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1971/59/the-19th-dutch-grand-prix/",
+     "offset": 10700,
+     "length": 192,
+     "sha256": "866a13b5dc84762a766eb1544d7d0d42c1cac53341bc9eec4782032e01217d39"
+    }
+   ],
+   "checker": "race-checker-16",
+   "checked_on": "2026-12-26"
+  },
+  "2bcf228e36dc79ea": {
+   "en": "To deal with it he selected reverse and backed into the pit lane.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1971/59/the-19th-dutch-grand-prix/",
+     "offset": 10893,
+     "length": 90,
+     "sha256": "aa63c5f270d46f6969ea7023a112f269eb4cd2661fdce5712581bac99deeff6f"
+    },
+    {
+     "url": "https://www.grandprix.com/races/dutch-gp-1971.html",
+     "offset": 1969,
+     "length": 144,
+     "sha256": "4ad0b6c1a136f3bc1ea30508c5a3d1c615a2e4d40730527eed3a1bed605a5ea4"
+    }
+   ],
+   "checker": "race-checker-16",
+   "checked_on": "2026-12-26"
+  },
+  "347258a5cc630543": {
+   "en": "That meant instant disqualification.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1971/59/the-19th-dutch-grand-prix/",
+     "offset": 10893,
+     "length": 90,
+     "sha256": "aa63c5f270d46f6969ea7023a112f269eb4cd2661fdce5712581bac99deeff6f"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-16",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "an undisputed rule applied",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1971/59/the-19th-dutch-grand-prix/",
+      "offset": 10893,
+      "length": 90,
+      "sha256": "aa63c5f270d46f6969ea7023a112f269eb4cd2661fdce5712581bac99deeff6f"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "2b275a381ffc17bd": {
+   "en": "It was a wretched day for Team Lotus, whose debutant David Walker had already gone over the bank and torn the nose off the gas turbine car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1971/59/the-19th-dutch-grand-prix/",
+     "offset": 10391,
+     "length": 308,
+     "sha256": "075b2b2253d0a4c94c7bd6df2794fae68764e3c191da6ed7983c1a320d54b6e2"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1971/59/the-19th-dutch-grand-prix/",
+     "offset": 10700,
+     "length": 192,
+     "sha256": "866a13b5dc84762a766eb1544d7d0d42c1cac53341bc9eec4782032e01217d39"
+    },
+    {
+     "url": "https://www.grandprix.com/races/dutch-gp-1971.html",
+     "offset": 688,
+     "length": 69,
+     "sha256": "6cdf203e6a5f7cc5780c962454117421b7e21a9cd36d40055f2713546257a2d9"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-16",
+   "checked_on": "2026-12-26"
+  }
+ }
+}

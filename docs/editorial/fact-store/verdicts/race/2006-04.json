@@ -1,0 +1,369 @@
+{
+ "race_id": "2006-04",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "e02203b6743d4d43": {
+   "en": "Michael Schumacher had a lead of 11.2 seconds on lap 26, and eight laps later Fernando Alonso was four tenths behind him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 4241,
+     "length": 53,
+     "sha256": "d15f4cd56afece1fe6d20354cae2f34ff830c29a6b16f38eed32a5fcea592459"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "9b54c4354c135dbf": {
+   "en": "The Ferrari had suddenly lost around two seconds a lap, and Schumacher blamed graining, when the tyre surface tears into small rolls and loses grip.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 4340,
+     "length": 67,
+     "sha256": "880d2cd593c13b30ebf837b646f8f21ed359cba5b0dd8f6426161518ac2928a6"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 4408,
+     "length": 77,
+     "sha256": "4160b83845a565e04d843404badb8edc0cff749481b0a8b2fea6086de6206d12"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2006-san-marino-grand-prix/",
+     "offset": 10532,
+     "length": 110,
+     "sha256": "618c819766d797faf02a945c0d2c81b7050972664de80b47e7b4e434e61f8fc0"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "tyre graining, nothing sensitive",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 4340,
+      "length": 67,
+      "sha256": "880d2cd593c13b30ebf837b646f8f21ed359cba5b0dd8f6426161518ac2928a6"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 4408,
+      "length": 77,
+      "sha256": "4160b83845a565e04d843404badb8edc0cff749481b0a8b2fea6086de6206d12"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "7ce5337a5d334bee": {
+   "en": "Bridgestone seemed puzzled, and the reporter for grandprix.com doubted that the tyres were the real issue.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 4486,
+     "length": 169,
+     "sha256": "70788bd691a8a8ef872b8548e294a78ef47ddadc10458d64925e925b6b2755c2"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a reporter's doubt about tyres",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 4486,
+      "length": 169,
+      "sha256": "70788bd691a8a8ef872b8548e294a78ef47ddadc10458d64925e925b6b2755c2"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "44d3df3b4feb3c18": {
+   "en": "At stake was Ferrari's way back into the title fight, for Alonso had arrived with 28 points to the German's 11.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2006-san-marino-grand-prix/",
+     "offset": 3068,
+     "length": 120,
+     "sha256": "327b20ce3e3cb3fd8b6dd5fd192de36ade8f0de6ccd3d71820bc7309f84078e4"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "052d2008ae8d3ef5": {
+   "en": "The reporter's reading was that Ferrari, facing a quicker Renault that might have more fuel aboard, wanted Alonso held up, hoping Renault would pit early.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 4656,
+     "length": 139,
+     "sha256": "7f0aeceaf753419519c0f8a6281ea7f587417ca7927cd3690ad5500457049297"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 4796,
+     "length": 279,
+     "sha256": "bf2a39ac4f24c88129d92005e0e776084eca5e609dd1addb62f7b37b7fea54c7"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "legitimate race tactics, attributed to the reporter",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 4656,
+      "length": 139,
+      "sha256": "7f0aeceaf753419519c0f8a6281ea7f587417ca7927cd3690ad5500457049297"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 4796,
+      "length": 279,
+      "sha256": "bf2a39ac4f24c88129d92005e0e776084eca5e609dd1addb62f7b37b7fea54c7"
+     }
+    ],
+    "checker": "race-sensitive-40",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "4d1f538581ca2ea8": {
+   "en": "The idea made sense at Imola, where overtaking was close to impossible and the order was settled mainly by fuel loads and stops.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 2887,
+     "length": 91,
+     "sha256": "9e628ecdfc51e4f6094673580206169cdc614b1a5cb06ee2ee784690d0da0bfb"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "d2bf14a12631f3e6": {
+   "en": "Ferrari had already gained something early on: with Jenson Button gone from between them, Felipe Massa ran second, and Alonso lost about three seconds stuck behind him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 3426,
+     "length": 196,
+     "sha256": "56c616a72903df19356a48983e0a89f17bccc1ef6d8d33f7edab4dff2a87d5ad"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 3623,
+     "length": 43,
+     "sha256": "91e1950e89598c3f9773ddc6318fcf36f9c5a6eac92ed80ab9794d487b1ae5fc"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 3667,
+     "length": 136,
+     "sha256": "96f3b6cd65ff15fc5fa8b4eacd2bde95cc57b6f829d9d1905457227e0bd753f4"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 3804,
+     "length": 115,
+     "sha256": "128f102b6e9a8fea08be813175b8767213bb017effd50f3cb9a1990fea0eb65c"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "899aea11d9f0a45a": {
+   "en": "Alonso had started only fifth, while Schumacher had taken pole, his 66th, more than Ayrton Senna ever did.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2006-san-marino-grand-prix/",
+     "offset": 8132,
+     "length": 88,
+     "sha256": "df45ae9a89b88fc12ae4aeeb86f2979049b36b1d64449c8a0e588d04efc2350f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "8710df633a1327d7": {
+   "en": "When Renault called Alonso in, Schumacher put in a very fast lap, stopped himself and came out still just ahead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 5076,
+     "length": 94,
+     "sha256": "34b0ea4805704bc644e6cbf60bf703bb699cbc96f003f1a4684c840a01959bf7"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 5171,
+     "length": 127,
+     "sha256": "ff761c75dd976c703f89e2d82233efc387ddb6707fab283623854b5768b50701"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "beabef0b38eb80ab": {
+   "en": "Alonso attacked until a mistake told him to turn the engine down, and Schumacher won.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 5299,
+     "length": 174,
+     "sha256": "b70182288e5c0e42d6396495da14c397daf32fa4de7c177aac11be505c26cb45"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 5474,
+     "length": 44,
+     "sha256": "fb0d75fe75e611321172b4df05d586f9cad58605dbe8b9c1806c5b739fdf4a50"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "2ecbbbcfea793aac": {
+   "en": "It was Ferrari's first victory of the season, and Alonso's lead stood at 15 points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2006-san-marino-grand-prix/",
+     "offset": 2176,
+     "length": 119,
+     "sha256": "2d4974166642f0263546cf15f9bdccb028225eaea1decb459d7fa0e2e1c8a447"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 5538,
+     "length": 70,
+     "sha256": "53ca9aaf943f852a1e25c6d63cd1144a2534c9277ec0907a3f521a84edcb3966"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "6f9914c2edbc2e1d": {
+   "en": "The afternoon had begun with a fright: Super Aguri's Yuji Ide caught Christijan Albers, whose Midland rolled four and a half times.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 1887,
+     "length": 184,
+     "sha256": "7252d76b9ebf5a32900ff1b57695b784a0d7d1229461534c0b1d5f503fe2879e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 2072,
+     "length": 128,
+     "sha256": "498343c3f8a7d19634f8768742745b2235bc6d637dd101c39d86709446af0094"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2006-san-marino-grand-prix/",
+     "offset": 10271,
+     "length": 158,
+     "sha256": "1439c4f8cc8d3221116fdac5d7d339cbd2b829477b9ee0832815d410e5ed7be2"
+    }
+   ],
+   "checker": "race-checker-50",
+   "checked_on": "2026-12-27"
+  },
+  "ae54c7bf4e2eeac6": {
+   "en": "Albers accused the Japanese team's drivers of being far too aggressive; the stewards reprimanded Ide, and, according to formulaonehistory.com, the accident later counted towards the withdrawal of his superlicence.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 2215,
+     "length": 181,
+     "sha256": "49aeac8eb63733bcf3078b8c8c72fbe26457fa543f4137f6ec9e14df8680a633"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 2397,
+     "length": 76,
+     "sha256": "afba069571368ec18313296755f09141e6e94242f485983c1fcd28019360a3df"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+     "offset": 2716,
+     "length": 80,
+     "sha256": "5c2909d407ac28110aa4e22b1d3e513355f915363c443bbca5ff4761042b85e7"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2006-san-marino-grand-prix/",
+     "offset": 10430,
+     "length": 101,
+     "sha256": "7ca7b7599523cf0c948374a821279871e103e58890adac04e8f74ea024696b80"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12433/13336347/liam-lawson-and-yuki-tsunoda-red-bull-swap-confirmed-from-japanese-grand-prix-as-max-verstappen-gets-new-f1-team-mate",
+     "offset": 7602,
+     "length": 408,
+     "sha256": "25682b1e0524cd747e50ec8d2fbb765d900c9a8ffd00565e94643e75c2ef64ff"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-40",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com report at the time for Albers's words and the reprimand; formulaonehistory.com named for the superlicence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 2215,
+      "length": 181,
+      "sha256": "49aeac8eb63733bcf3078b8c8c72fbe26457fa543f4137f6ec9e14df8680a633"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-2006.html",
+      "offset": 2716,
+      "length": 80,
+      "sha256": "5c2909d407ac28110aa4e22b1d3e513355f915363c443bbca5ff4761042b85e7"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2006-san-marino-grand-prix/",
+      "offset": 10430,
+      "length": 101,
+      "sha256": "7ca7b7599523cf0c948374a821279871e103e58890adac04e8f74ea024696b80"
+     }
+    ],
+    "checker": "race-confirm-17",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "race_id": "2013-15",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "6c5af4d7e2c572fa": {
+   "en": "Mark Webber and Sebastian Vettel shared the front row at Suzuka, and a Lotus got past them both.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+     "offset": 11144,
+     "length": 216,
+     "sha256": "29b85f9e47f73a4d92ac6a83861abdae4b7f5978b7ff2b0a0503cb59d4088f93"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-57",
+   "checked_on": "2026-12-27"
+  },
+  "a02d1b41d635ed08": {
+   "en": "Romain Grosjean, fourth on the grid, burst away in what Motor Sport's writer counted among the most explosive starts of the year, and held an authoritative lead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+     "offset": 11144,
+     "length": 216,
+     "sha256": "29b85f9e47f73a4d92ac6a83861abdae4b7f5978b7ff2b0a0503cb59d4088f93"
+    }
+   ],
+   "checker": "race-checker-57",
+   "checked_on": "2026-12-27"
+  },
+  "0ea9d6b06d67d1e6": {
+   "en": "A year earlier Webber had labelled him \"the first-lap nutcase\" after contact at this same track.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+     "offset": 11003,
+     "length": 140,
+     "sha256": "5045dae974ca87195b7e98790fe7a49ec9ba5f6d146a5a854f129293df47e08e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+     "offset": 11144,
+     "length": 216,
+     "sha256": "29b85f9e47f73a4d92ac6a83861abdae4b7f5978b7ff2b0a0503cb59d4088f93"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-57",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Webber's own words quoted by Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+      "offset": 11144,
+      "length": 216,
+      "sha256": "29b85f9e47f73a4d92ac6a83861abdae4b7f5978b7ff2b0a0503cb59d4088f93"
+     }
+    ],
+    "checker": "race-sensitive-47",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e35ecf5eda681df2": {
+   "en": "Red Bull's team principal Christian Horner answered by giving his drivers different strategies: Webber stopped three times, Vettel twice.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+     "offset": 11361,
+     "length": 199,
+     "sha256": "771f4f5a52d86d2335864bb40fa4976373e54eaa038674f56a300a0e0c2d665f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-57",
+   "checked_on": "2026-12-27"
+  },
+  "1dd96a3a98f66a52": {
+   "en": "Lotus tried to half-cover both, the split paid off, and Vettel won.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+     "offset": 11361,
+     "length": 199,
+     "sha256": "771f4f5a52d86d2335864bb40fa4976373e54eaa038674f56a300a0e0c2d665f"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-57",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

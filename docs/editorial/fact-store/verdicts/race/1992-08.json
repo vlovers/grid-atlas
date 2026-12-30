@@ -1,0 +1,105 @@
+{
+ "race_id": "1992-08",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "0ef9069932bc6c65": {
+   "en": "At Magny-Cours he finally got one that counted, third for Benetton after starting seventh.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1992-french-grand-prix/",
+     "offset": 2136,
+     "length": 118,
+     "sha256": "c76c988c9e986d6902cc964857b0d539d9cdaf5c37dcb4e75c78b15f647fe226"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1992-french-grand-prix/",
+     "offset": 14700,
+     "length": 159,
+     "sha256": "8aaaa520f80eeca372554267af2946cb2ff6f1fd6a33e0674e20570af794d30d"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-37",
+   "checked_on": "2026-12-27"
+  },
+  "a8c61dce50951e64": {
+   "en": "It came out of a broken afternoon.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1992-french-grand-prix/",
+     "offset": 2136,
+     "length": 118,
+     "sha256": "c76c988c9e986d6902cc964857b0d539d9cdaf5c37dcb4e75c78b15f647fe226"
+    }
+   ],
+   "checker": "race-checker-37",
+   "checked_on": "2026-12-27"
+  },
+  "df5f0ee76e3f048c": {
+   "en": "Rain brought out the red flag, the race was restarted, and the times of the two parts were added together to decide the result.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1992-french-grand-prix/",
+     "offset": 14087,
+     "length": 119,
+     "sha256": "003b961b0c02bc4eab86bd5fb0df3a4952de378c36742d38f84ef478d4fd29f9"
+    }
+   ],
+   "checker": "race-checker-37",
+   "checked_on": "2026-12-27"
+  },
+  "fecef698c5279c22": {
+   "en": "Another shower later in the afternoon forced everyone to choose tyres once more.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1992-french-grand-prix/",
+     "offset": 14384,
+     "length": 156,
+     "sha256": "7893263a34dbd4936c6157950010cdfc20f1f1e29f64dc299d6d9e835e6f5c5b"
+    }
+   ],
+   "checker": "race-checker-37",
+   "checked_on": "2026-12-27"
+  },
+  "e69d59bb176d54f4": {
+   "en": "Martin Brundle had stood on a podium before 1992, but according to formulaonehistory.com that result did not survive Tyrrell's disqualification in 1984.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1992-french-grand-prix/",
+     "offset": 14700,
+     "length": 159,
+     "sha256": "8aaaa520f80eeca372554267af2946cb2ff6f1fd6a33e0674e20570af794d30d"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-27",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com carries the detail of the 1984 result and is named",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1992-french-grand-prix/",
+      "offset": 14700,
+      "length": 159,
+      "sha256": "8aaaa520f80eeca372554267af2946cb2ff6f1fd6a33e0674e20570af794d30d"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/10-remarkable-injury-comebacks-f1-history-sainz.1YZIALtluJgDZlpinPrZpy",
+      "offset": 9293,
+      "length": 367,
+      "sha256": "adc4c0c11b43de5548f719e6fa6debc73e978f6a6f0bffd07090b9b1223db681"
+     }
+    ],
+    "checker": "race-confirm-9",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

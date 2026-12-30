@@ -1,19 +1,19 @@
 .story { border-top: 1px solid var(--line); padding-block: clamp(2rem, 5vw, 4rem); }
-.kicker { color: var(--accent-ink); text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; }
+.kicker { color: var(--accent-ink); text-transform: none; letter-spacing: normal; font-size: .9375rem; }
 .introduction { font-size: clamp(1rem, 1.5vw, 1.2rem); max-width: 66ch; }
 .timeline { display: grid; gap: 0; margin-block: 2rem; }
 .moment { display: grid; grid-template-columns: minmax(4rem, 7rem) minmax(0, 1fr); gap: 1.5rem; border-top: 1px solid var(--line); padding-block: 1.5rem; }
-.year { font: 500 clamp(1.5rem, 3vw, 2.5rem)/1 var(--font-display); color: var(--accent-ink); }
+.year { font: 700 clamp(1.5rem, 3vw, 2.5rem)/1 var(--font-display); color: var(--accent-ink); }
 .moment h3 { margin: 0 0 .6rem; }
 .moment p { margin: .3rem 0 1rem; }
-.moment a { font-size: .85rem; }
+.moment a { font-size: .9375rem; }
 .explore { margin-top: 2rem; }
 @media(max-width: 500px) { .moment { grid-template-columns: 1fr; gap: .7rem; } }
 
-.review { font-size: .78rem; line-height: 1.5; max-width: 70ch; color: var(--muted); margin: .7rem 0 1.4rem; }
+.review { font-size: .9375rem; line-height: 1.5; max-width: 70ch; color: var(--muted); margin: .7rem 0 1.4rem; }
 
 .storyNext { margin-top: 2rem; border: 1px solid var(--line); padding: clamp(1rem, 3vw, 1.75rem); }
-.storyNextEyebrow { text-transform: uppercase; letter-spacing: .1em; font-weight: 700; font-size: .75rem; color: var(--accent-ink); }
+.storyNextEyebrow { text-transform: none; letter-spacing: normal; font-weight: 700; font-size: .9375rem; color: var(--accent-ink); }
 .storyNextLinks { display: flex; flex-wrap: wrap; align-items: stretch; gap: .65rem; }
 .storyNextLinks a { flex: 1 1 13rem; border: 1px solid var(--line); min-width: 0; padding: .85rem 1rem; text-decoration-thickness: .08em; text-underline-offset: .2em; overflow-wrap: anywhere; }
 .storyNextLinks a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
@@ -25,13 +25,13 @@
 .momentCard h3 { margin-block: .7rem; }
 .momentCard > a { margin-top: auto; }
 .momentCard a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: .25em; }
-.momentCard details { font-size: .75rem; color: var(--muted); }
+.momentCard details { font-size: .9375rem; color: var(--muted); }
 .review summary { cursor: pointer; min-height: 44px; align-content: center; }
 @media (max-width: 1000px) { .momentGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 650px) { .momentGrid { grid-template-columns: 1fr; } }
 
 /* Evidence type stays visible even when the full source explanation is collapsed. */
-.sourceType { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: .2rem .55rem; font-size: .75rem; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+.sourceType { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: .2rem .55rem; font-size: .9375rem; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
 .momentCard details p { max-width: 55ch; line-height: 1.5; }
 .momentCard details a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 

@@ -1,0 +1,232 @@
+{
+ "race_id": "1999-02",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "94a00e6f2dc2789c": {
+   "en": "Friday in São Paulo was Jacques Villeneuve's birthday, and the BAR team's tobacco sponsor, BAT, had a party waiting for him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+     "offset": 362,
+     "length": 242,
+     "sha256": "1ce7e011c41e26cbff00b3517d0d9a15bf0d7665517ca57cb96b757d4e8581b0"
+    }
+   ],
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "77e8fa633436c4da": {
+   "en": "He was not there: fed up with mechanical troubles, the Canadian had stormed off to his hotel.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+     "offset": 362,
+     "length": 242,
+     "sha256": "1ce7e011c41e26cbff00b3517d0d9a15bf0d7665517ca57cb96b757d4e8581b0"
+    }
+   ],
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "b0403dbbd3720f69": {
+   "en": "On Saturday something broke on Ricardo Zonta's car. He crashed heavily, was taken to hospital with a gashed leg and missed his home race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+     "offset": 605,
+     "length": 115,
+     "sha256": "7010005e18018fde7a13a7e5c44f869253d720cc4e958a811cdedc44192df64a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-brazilian-grand-prix/",
+     "offset": 3446,
+     "length": 146,
+     "sha256": "b199d79a595c8983ee037aefe8d1e176d69f38bb540ec039bda779099a723fb0"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+      "offset": 605,
+      "length": 115,
+      "sha256": "7010005e18018fde7a13a7e5c44f869253d720cc4e958a811cdedc44192df64a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-brazilian-grand-prix/",
+      "offset": 3446,
+      "length": 146,
+      "sha256": "b199d79a595c8983ee037aefe8d1e176d69f38bb540ec039bda779099a723fb0"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "8e75c8507784afdf": {
+   "en": "Villeneuve then lost his qualifying times over illegal fuel and was sent to the back of the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+     "offset": 721,
+     "length": 97,
+     "sha256": "323317520bef0c16fd639609e6d27caee0bf2a66c65f34933ec1c34f6fb51741"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-brazilian-grand-prix/",
+     "offset": 7327,
+     "length": 167,
+     "sha256": "2489aa9c56b49472b132489144fd161559c8552342d845003743b0e2bc28b6c2"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+      "offset": 721,
+      "length": 97,
+      "sha256": "323317520bef0c16fd639609e6d27caee0bf2a66c65f34933ec1c34f6fb51741"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1999-brazilian-grand-prix/",
+      "offset": 7327,
+      "length": 167,
+      "sha256": "2489aa9c56b49472b132489144fd161559c8552342d845003743b0e2bc28b6c2"
+     }
+    ],
+    "checker": "race-sensitive-33",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "bcf865981731dd86": {
+   "en": "In the race the lone BAR lasted 49 laps before its hydraulics failed. A reporter at the time wrote that the team was starting to find Formula 1 rather harder than expected.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+     "offset": 819,
+     "length": 87,
+     "sha256": "4b202ffba109273cfea289f626f243eff84fc639ea66be9852b5706c9f1167a5"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "07e98bf91b6d2ed9": {
+   "en": "Up front Mika Häkkinen had a scare of his own. His McLaren's gearbox faltered early on and let Barrichello and Michael Schumacher past.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+     "offset": 1058,
+     "length": 143,
+     "sha256": "d0ea44a802790b00945f883e4694b6faa3163389619cdfac3a488c080e1634ed"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1999-brazilian-grand-prix/",
+     "offset": 9952,
+     "length": 119,
+     "sha256": "3337b862a48425855d149d618d22af9c5da8344ad0a806bcb251a698b2c99642"
+    }
+   ],
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "fee88490043c9291": {
+   "en": "The trouble passed. Barrichello led in front of his own crowd, and a member of the Stewart team remembered the whole grandstand chanting \"Rubinho\" as he came down the straight.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1999-brazilian-grand-prix/",
+     "offset": 9952,
+     "length": 119,
+     "sha256": "3337b862a48425855d149d618d22af9c5da8344ad0a806bcb251a698b2c99642"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-stewart-gps-fairytale-99-victory.2lCDkxrUBfEdyFprakzrJy",
+     "offset": 3504,
+     "length": 88,
+     "sha256": "ef16b90e121d24779f51b9d01811e979e180c719fe39d2035934e6a9572e27f1"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/oral-history-the-inside-story-of-stewart-gps-fairytale-99-victory.2lCDkxrUBfEdyFprakzrJy",
+     "offset": 3482,
+     "length": 21,
+     "sha256": "1884b1675f1e1f0bd9d241ffe78b61f8387703ab870dd5c05bce5637fc39ac95"
+    }
+   ],
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "94b26fb230ec934c": {
+   "en": "But he was on a two-stop plan, and the McLaren was simply too fast for Schumacher to hold through the pit stops. Häkkinen won.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+     "offset": 1240,
+     "length": 49,
+     "sha256": "69ce40c18343416b0fe282d0cba1d52d143f1da0f744f3f8698e39147ca923b5"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+     "offset": 1290,
+     "length": 172,
+     "sha256": "102534368c0fc2a12455babe1ebcde611577d7791d1abd46e4abd7c228afd595"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "68451230d029279e": {
+   "en": "His team-mate was less lucky: David Coulthard's car had to be pushed into the pit lane at the start and joined three laps down.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+     "offset": 907,
+     "length": 67,
+     "sha256": "7d148c60219c1624886445d084502abb420d1bcf3cd087fade461d2333278994"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+     "offset": 975,
+     "length": 82,
+     "sha256": "618f36e86f5094b259d6374b18566a6646d37d850498a8a62a935291bbdb5234"
+    }
+   ],
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  },
+  "507ceb09ae69bdba": {
+   "en": "Heinz-Harald Frentzen, meanwhile, ran out of fuel on the last lap and still finished third, since everyone behind him had been lapped.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-1999.html",
+     "offset": 1463,
+     "length": 137,
+     "sha256": "f81ce67ad5291fa344d61a33497027b9285279d63bd8f4fd4d7088cccb7ab3a8"
+    }
+   ],
+   "checker": "race-checker-43",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

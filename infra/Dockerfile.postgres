@@ -1,0 +1,8 @@
+FROM postgres:17@sha256:2d2b8998d31037bf721cfdf764d76ba74171b4fab3431b7f72c27c56ddbdf9e3
+ARG RELEASE_SHA
+LABEL org.opencontainers.image.revision=$RELEASE_SHA
+COPY infra/postgres/entrypoint.sh /usr/local/bin/grid-postgres
+COPY infra/postgres/init.sh /docker-entrypoint-initdb.d/10-grid-roles.sh
+RUN chmod 755 /usr/local/bin/grid-postgres /docker-entrypoint-initdb.d/10-grid-roles.sh
+ENTRYPOINT ["grid-postgres"]
+CMD ["postgres","-c","shared_buffers=256MB","-c","max_connections=50","-c","password_encryption=scram-sha-256","-c","log_destination=stderr","-c","logging_collector=off","-c","log_statement=none","-c","log_min_error_statement=panic"]

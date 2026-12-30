@@ -1,13 +1,13 @@
-# Next.js 15.5.28: React hydration replay backport
+# Next.js 15.5.31: React hydration replay backport
 
-`next@15.5.28.patch` backports the HostComponent hydration-cursor restoration
+`next@15.5.31.patch` backports the HostComponent hydration-cursor restoration
 from [React PR #35494](https://github.com/react/react/pull/35494)
 ([merged commit](https://github.com/react/react/commit/c186624)). It fixes
 [Grid Atlas #232](https://github.com/vlovers/grid-atlas/issues/232).
 
 Next's App Router uses its **vendored React DOM 19.2.0-canary-0bdb9206-20250818**,
 not the workspace `react-dom` version. Updating only the latter cannot fix this
-path. Keep Next at 15.5.28; pnpm applies the patch during frozen installation and
+path. The security upgrade to 15.5.31 still requires the backport; pnpm applies the patch during frozen installation and
 records its checksum in `pnpm-lock.yaml`.
 
 When a host element has claimed its SSR node, a deferred Flight child can suspend

@@ -1,0 +1,365 @@
+{
+  "assertions": [
+    {
+      "id": "olivier-panis-identity",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-birth-early"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "olivier-panis"
+      },
+      "select": [
+        "dateOfBirth",
+        "dateOfDeath",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1966-09-02",
+          null,
+          "Oullins"
+        ]
+      ]
+    },
+    {
+      "id": "olivier-panis-totals",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "olivier-panis"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceEntries",
+        "totalRaceWins",
+        "totalPodiums",
+        "totalPoints",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          157,
+          158,
+          1,
+          5,
+          76,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "olivier-panis-hockenheim-1994",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-ligier-1994-95"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "year": 1994,
+        "round": 9
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2,
+          "ligier"
+        ]
+      ]
+    },
+    {
+      "id": "olivier-panis-adelaide-1995",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-ligier-1994-95"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "year": 1995,
+        "round": 17
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2,
+          "ligier"
+        ]
+      ]
+    },
+    {
+      "id": "olivier-panis-monaco-1996",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-monaco-1996-win"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "year": 1996,
+        "round": 6
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "ligier"
+        ]
+      ]
+    },
+    {
+      "id": "olivier-panis-prost-1997",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-prost-1997"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "constructorId": "prost",
+        "year": [
+          1997
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 10
+    },
+    {
+      "id": "olivier-panis-brazil-1997",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-prost-1997"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "year": 1997,
+        "round": 2
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          3,
+          "prost"
+        ]
+      ]
+    },
+    {
+      "id": "olivier-panis-spain-1997",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-prost-1997"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "year": 1997,
+        "round": 6
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2,
+          "prost"
+        ]
+      ]
+    },
+    {
+      "id": "olivier-panis-prost-1998",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-prost-decline"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "constructorId": "prost",
+        "year": [
+          1998
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 16
+    },
+    {
+      "id": "olivier-panis-prost-1999",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-prost-decline"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "constructorId": "prost",
+        "year": [
+          1999
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 16
+    },
+    {
+      "id": "olivier-panis-bar-2001",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-bar-toyota"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "constructorId": "bar",
+        "year": [
+          2001
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 17
+    },
+    {
+      "id": "olivier-panis-bar-2002",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-bar-toyota"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "constructorId": "bar",
+        "year": [
+          2002
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 17
+    },
+    {
+      "id": "olivier-panis-toyota-2003",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-bar-toyota"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "constructorId": "toyota",
+        "year": [
+          2003
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 16
+    },
+    {
+      "id": "olivier-panis-toyota-2004",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-bar-toyota"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "olivier-panis",
+        "constructorId": "toyota",
+        "year": [
+          2004
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 17
+    },
+    {
+      "id": "olivier-panis-standings",
+      "driver_id": "olivier-panis",
+      "claim_ids": [
+        "olivier-panis-v3-ligier-1994-95",
+        "olivier-panis-v3-prost-1997",
+        "olivier-panis-v3-prost-decline",
+        "olivier-panis-v3-bar-toyota"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "olivier-panis",
+        "year": [
+          1994,
+          1995,
+          1997,
+          1999,
+          2001,
+          2002,
+          2003,
+          2004
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          1994,
+          11,
+          9
+        ],
+        [
+          1995,
+          8,
+          16
+        ],
+        [
+          1997,
+          9,
+          16
+        ],
+        [
+          1999,
+          15,
+          2
+        ],
+        [
+          2001,
+          14,
+          5
+        ],
+        [
+          2002,
+          14,
+          3
+        ],
+        [
+          2003,
+          15,
+          6
+        ],
+        [
+          2004,
+          14,
+          6
+        ]
+      ]
+    }
+  ]
+}

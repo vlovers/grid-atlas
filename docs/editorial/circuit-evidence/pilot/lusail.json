@@ -20,9 +20,9 @@
    "related_people": "dataset_only",
    "sources_methodology": "cited"
   },
-  "claims": 49,
+  "claims": 48,
   "claims_by_type": {
-   "statistic": 9,
+   "statistic": 8,
    "dated_event": 27,
    "measurement": 2,
    "quotation": 0,
@@ -31,19 +31,19 @@
   },
   "claims_unaligned_uk": 0,
   "name_agreement": {
-   "agree": 23,
+   "agree": 22,
    "differ": 2,
    "uk_unrecognised": 0,
    "no_names": 24
   },
   "dataset_checks": {
-   "supported": 5,
+   "supported": 4,
    "conflict": 0,
    "unmatched": 6
   },
   "factcheck_status": {
    "dataset_conflict": 0,
-   "dataset_supported": 4,
+   "dataset_supported": 3,
    "passages_cover_numbers": 29,
    "passages_partial": 14,
    "no_passage_in_live_sources": 2,
@@ -86,7 +86,7 @@
    "generic": 0,
    "en_uk_issues": 3
   },
-  "evidence_lead_rate": 0.673,
+  "evidence_lead_rate": 0.667,
   "content_complete": false
  },
  "tasks": [
@@ -1450,54 +1450,6 @@
    ]
   },
   {
-   "claim_id": "lusail:legacy_present_day:1#s4",
-   "circuit_id": "lusail",
-   "block_id": "lusail:legacy_present_day:1",
-   "claim_type": "statistic",
-   "importance": "critical",
-   "en": "The F1DB lists races in 2021, 2023, 2024 and 2025, all three of the latest won by Max Verstappen, and the circuit remains an active Formula 1 venue.",
-   "uk": "F1DB наводить гонки 2021, 2023, 2024 і 2025 років, три останні виграв Макс Ферстаппен, і траса залишається діючою трасою Формули 1.",
-   "status": "dataset_supported",
-   "dataset": [
-    {
-     "kind": "race_winner",
-     "status": "supported",
-     "refs": [
-      {
-       "dataset": "f1db",
-       "release": "v2026.17.0",
-       "record": "race:1148",
-       "field": "winner"
-      }
-     ],
-     "detail": "2025: Max Emilian Verstappen matches F1DB winner."
-    }
-   ],
-   "passages": [
-    {
-     "source_id": "src-4f886b37043e",
-     "passage_sha256": "1b403e3d25a87b02fbdba17541919faba553ce0bffa575866e1e21863864dc2c",
-     "offset": 3944,
-     "length": 365,
-     "numbers_covered": false,
-     "names_matched": [
-      "Max",
-      "Verstappen"
-     ],
-     "score": 17
-    },
-    {
-     "source_id": "src-4f886b37043e",
-     "passage_sha256": "63cfec353ca77ee48816ef16f662d56dfd0357c67280b0170af545b0e722b7f2",
-     "offset": 413,
-     "length": 203,
-     "numbers_covered": false,
-     "names_matched": [],
-     "score": 13
-    }
-   ]
-  },
-  {
    "claim_id": "lusail:defining_moment:2021#s1",
    "circuit_id": "lusail",
    "block_id": "lusail:defining_moment:2021",
@@ -1942,11 +1894,11 @@
    "block_id": "lusail:legacy_present_day:1",
    "circuit_id": "lusail",
    "kind": "dossier_legacy_present_day",
-   "en_words": 118,
-   "uk_words": 103,
-   "sentences": 4,
-   "specificity": 0.22,
-   "lexical_diversity": 0.669,
+   "en_words": 90,
+   "uk_words": 82,
+   "sentences": 3,
+   "specificity": 0.189,
+   "lexical_diversity": 0.689,
    "flags": [],
    "en_uk": [
     "number_only_in_en:52.000/8.000",

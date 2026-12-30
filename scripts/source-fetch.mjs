@@ -10,7 +10,8 @@
  * Usage: node scripts/source-fetch.mjs [--limit=N] [--only=<circuit,...>]
  * Output: docs/editorial/circuit-evidence/source-status.json (merged; existing rows kept)
  */
-import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync, existsSync, rmSync, statSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { join, resolve } from 'node:path';
 import { loadCorpus } from '../packages/editorial-evidence/src/ingest.ts';
 import { buildRegistry, htmlToText } from '../packages/editorial-evidence/src/sources.ts';
@@ -19,7 +20,7 @@ import { sha256 } from '../packages/editorial-policy/src/index.ts';
 const root = resolve(import.meta.dirname, '..');
 const SNAPSHOTS = join(root, '.grid-atlas/source-snapshots');
 const STATUS = join(root, 'docs/editorial/circuit-evidence/source-status.json');
-const UA = 'GridAtlasSourceCheck/0.1 (+https://github.com/vlovers/grid-atlas; read-only citation check)';
+const UA = process.env.SOURCE_FETCH_UA ?? 'GridAtlasSourceCheck/0.1 (+https://github.com/vlovers/grid-atlas; read-only citation check)';
 const arg = name => process.argv.find(a => a.startsWith(`--${name}=`))?.slice(name.length + 3);
 const limit = Number(arg('limit') ?? Infinity);
 const only = arg('only')?.split(',');
@@ -27,15 +28,8 @@ const hosts = arg('hosts')?.split(',');          // e.g. --hosts=www.grandprix.c
 const retry = arg('retry')?.split(',');          // e.g. --retry=rate_limited,unreachable
 const delayMs = Number(arg('delay') ?? 1500);    // per-host spacing
 
-const archive = JSON.parse(readFileSync(join(root, 'docs/editorial/circuit-completion/archive/f1db-v2026.17.0-circuit-facts.json'), 'utf8'));
-let registry = buildRegistry(loadCorpus(root).blocks, archive.source.release);
-if (only) registry = registry.filter(r => r.circuits.some(c => only.includes(c)));
-if (hosts) registry = registry.filter(r => hosts.includes(r.host) || hosts.includes(`www.${r.host}`));
 mkdirSync(SNAPSHOTS, { recursive: true });
 mkdirSync(join(root, 'docs/editorial/circuit-evidence'), { recursive: true });
-const status = existsSync(STATUS) ? JSON.parse(readFileSync(STATUS, 'utf8')) : {};
-if (retry) registry = registry.filter(r => retry.includes(status[r.source_id]?.outcome));
-registry = registry.slice(0, limit);
 
 /**
  * robots.txt per RFC 9309: user-agent lines form a group until the first rule line; the most
@@ -43,15 +37,29 @@ registry = registry.slice(0, limit);
  * 4xx → no restrictions; 5xx or unreachable → full disallow. Crawl-delay is honoured.
  */
 const robots = new Map();
+/** Per-host spacing shared by every fetching process, so parallel agents never hit one host together. */
+const HITS = join(root, '.grid-atlas/hosts');
+async function hostTurn(host, delay) {
+  mkdirSync(HITS, { recursive: true });
+  const lock = join(HITS, `${host}.lock`), stamp = join(HITS, `${host}.at`);
+  for (;;) {
+    try { mkdirSync(lock); break; } catch {
+      try { if (Date.now() - statSync(lock).mtimeMs > 60_000) rmSync(lock, { recursive: true, force: true }); } catch { /* released meanwhile */ }
+      await new Promise(r => setTimeout(r, 200));
+    }
+  }
+  try {
+    const last = existsSync(stamp) ? Number(readFileSync(stamp, 'utf8')) : 0;
+    await new Promise(r => setTimeout(r, Math.max(0, last + delay - Date.now())));
+    writeFileSync(stamp, String(Date.now()));
+  } finally { rmSync(lock, { recursive: true, force: true }); }
+}
 async function robotsFor(origin) {
   if (robots.has(origin)) return robots.get(origin);
   let policy = { rules: [], delay: 0, disallowAll: false };
   try {
     // robots.txt is spaced like any other request to the host; 429 or 5xx means "do not crawl".
-    const host = new URL(origin).host;
-    const wait = (lastHit.get(host) ?? 0) + delayMs - Date.now();
-    if (wait > 0) await new Promise(r => setTimeout(r, wait));
-    lastHit.set(host, Date.now());
+    await hostTurn(new URL(origin).host, delayMs);
     const r = await fetch(`${origin}/robots.txt`, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000) });
     if (r.status >= 500 || r.status === 429) policy.disallowAll = true;
     else if (r.ok) policy = parseRobots(await r.text());
@@ -102,13 +110,10 @@ function robotsRule(rule) {
   return new RegExp(`^${body}${anchored ? '$' : ''}`);
 }
 
-const lastHit = new Map();
 async function politeFetch(url) {
   const { host, origin } = new URL(url);
   const crawlDelay = (robots.get(origin)?.delay ?? 0) * 1000;
-  const wait = (lastHit.get(host) ?? 0) + Math.max(delayMs, crawlDelay) - Date.now();
-  if (wait > 0) await new Promise(r => setTimeout(r, wait));
-  lastHit.set(host, Date.now());
+  await hostTurn(host, Math.max(delayMs, crawlDelay));
   return fetch(url, { redirect: 'manual', headers: { 'user-agent': UA, accept: 'text/html,application/xhtml+xml,application/pdf;q=0.8,*/*;q=0.5' }, signal: AbortSignal.timeout(30000) });
 }
 
@@ -125,7 +130,7 @@ async function fetchWithRobots(url) {
   throw new Error('too_many_redirects');
 }
 
-async function check(record) {
+export async function check(record) {
   const row = { url: record.url, source_id: record.source_id, checked_at: new Date().toISOString() };
   try {
     const result = await fetchWithRobots(record.url);
@@ -140,7 +145,9 @@ async function check(record) {
       const bytes = Buffer.from(await response.arrayBuffer());
       return { ...row, outcome: 'live_pdf_no_text', bytes_sha256: sha256(bytes.toString('latin1')), bytes: bytes.length };
     }
-    const html = await response.text();
+    const bytes = Buffer.from(await response.arrayBuffer());
+    const charset = (type.match(/charset=([\w-]+)/i) ?? bytes.toString('latin1', 0, 2048).match(/charset=["']?([\w-]+)/i))?.[1] ?? 'utf-8';
+    const html = (() => { try { return new TextDecoder(charset).decode(bytes); } catch { return bytes.toString('utf8'); } })();
     const text = htmlToText(html);
     const hash = sha256(text);
     writeFileSync(join(SNAPSHOTS, `${hash}.txt`), text);
@@ -152,18 +159,28 @@ async function check(record) {
   }
 }
 
-// Different hosts in parallel, one request at a time per host.
-const byHost = new Map();
-for (const r of registry) { const h = (() => { try { return new URL(r.url).host; } catch { return 'invalid'; } })(); byHost.set(h, [...(byHost.get(h) ?? []), r]); }
-let done = 0;
-await Promise.all([...byHost.values()].map(async queue => {
-  for (const record of queue) {
-    status[record.source_id] = record.issues.includes('invalid_url') ? { url: record.url, source_id: record.source_id, outcome: 'invalid_url' } : await check(record);
-    if (++done % 25 === 0) { writeFileSync(STATUS, `${JSON.stringify(status, null, 1)}\n`); console.log(`${done}/${registry.length}`); }
-  }
-}));
-const sorted = Object.fromEntries(Object.entries(status).sort(([a], [b]) => a.localeCompare(b)));
-writeFileSync(STATUS, `${JSON.stringify(sorted, null, 1)}\n`);
-const tally = {};
-for (const row of Object.values(sorted)) tally[row.outcome] = (tally[row.outcome] ?? 0) + 1;
-console.log(JSON.stringify({ checked: registry.length, tally }));
+async function main() {
+  const archive = JSON.parse(readFileSync(join(root, 'docs/editorial/circuit-completion/archive/f1db-v2026.17.0-circuit-facts.json'), 'utf8'));
+  let registry = buildRegistry(loadCorpus(root).blocks, archive.source.release);
+  if (only) registry = registry.filter(r => r.circuits.some(c => only.includes(c)));
+  if (hosts) registry = registry.filter(r => hosts.includes(r.host) || hosts.includes(`www.${r.host}`));
+  const status = existsSync(STATUS) ? JSON.parse(readFileSync(STATUS, 'utf8')) : {};
+  if (retry) registry = registry.filter(r => retry.includes(status[r.source_id]?.outcome));
+  registry = registry.slice(0, limit);
+  // Different hosts in parallel, one request at a time per host.
+  const byHost = new Map();
+  for (const r of registry) { const h = (() => { try { return new URL(r.url).host; } catch { return 'invalid'; } })(); byHost.set(h, [...(byHost.get(h) ?? []), r]); }
+  let done = 0;
+  await Promise.all([...byHost.values()].map(async queue => {
+    for (const record of queue) {
+      status[record.source_id] = record.issues.includes('invalid_url') ? { url: record.url, source_id: record.source_id, outcome: 'invalid_url' } : await check(record);
+      if (++done % 25 === 0) { writeFileSync(STATUS, `${JSON.stringify(status, null, 1)}\n`); console.log(`${done}/${registry.length}`); }
+    }
+  }));
+  const sorted = Object.fromEntries(Object.entries(status).sort(([a], [b]) => a.localeCompare(b)));
+  writeFileSync(STATUS, `${JSON.stringify(sorted, null, 1)}\n`);
+  const tally = {};
+  for (const row of Object.values(sorted)) tally[row.outcome] = (tally[row.outcome] ?? 0) + 1;
+  console.log(JSON.stringify({ checked: registry.length, tally }));
+}
+if (process.argv[1] === fileURLToPath(import.meta.url)) await main();

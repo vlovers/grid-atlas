@@ -1,0 +1,113 @@
+{
+ "race_id": "1989-09",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "13d6c840d01e9117": {
+   "en": "From fourth on the grid Gerhard Berger made such a start at Hockenheim that he was briefly ahead of both McLarens.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1989.html",
+     "offset": 925,
+     "length": 125,
+     "sha256": "deede0aabd2eebe9bb3255abe78257d532607c324458b9ef3c09b7a541a59898"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "cc3f656cb6327464": {
+   "en": "It did not last: Ayrton Senna and Alain Prost soon went by, and a puncture put the Austrian out after 13 laps.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1989.html",
+     "offset": 925,
+     "length": 125,
+     "sha256": "deede0aabd2eebe9bb3255abe78257d532607c324458b9ef3c09b7a541a59898"
+    },
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1989.html",
+     "offset": 2423,
+     "length": 50,
+     "sha256": "7dd6218b930149949631c3ae1daef61a027ac9c27eaa117f933ddc5c6bf1a527"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "a00f5cd67b6a8243": {
+   "en": "His day left a mark all the same.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1989/16/fair-and-square",
+     "offset": 2434,
+     "length": 81,
+     "sha256": "876b24730748dd464e3420aa5e3b2b76bba744212d9d7a96cefe8f001512d62c"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "790bffa9a9622695": {
+   "en": "Ferrari team boss Cesare Fiorio gave him a dressing-down for holding up Nigel Mansell, the other Ferrari driver, who finished third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1989/16/fair-and-square",
+     "offset": 2434,
+     "length": 81,
+     "sha256": "876b24730748dd464e3420aa5e3b2b76bba744212d9d7a96cefe8f001512d62c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1989/16/fair-and-square",
+     "offset": 2516,
+     "length": 71,
+     "sha256": "7dc72fe4d643f55734d54af29b07116099ee03e64121d528d9fa219f9e0dc8eb"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1989/16/fair-and-square",
+      "offset": 2434,
+      "length": 81,
+      "sha256": "876b24730748dd464e3420aa5e3b2b76bba744212d9d7a96cefe8f001512d62c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1989/16/fair-and-square",
+      "offset": 2516,
+      "length": 71,
+      "sha256": "7dc72fe4d643f55734d54af29b07116099ee03e64121d528d9fa219f9e0dc8eb"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "9c011359264655e0": {
+   "en": "Berger arrived at the next race, in Hungary, still seething.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/september-1989/16/fair-and-square",
+     "offset": 2434,
+     "length": 81,
+     "sha256": "876b24730748dd464e3420aa5e3b2b76bba744212d9d7a96cefe8f001512d62c"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

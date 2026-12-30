@@ -1,0 +1,301 @@
+{
+ "constructor_id": "frank-williams-racing-cars",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "ce2d72d385757c3f": {
+   "en": "Frank Williams began as an amateur driver more noted for crashing than winning, and earned a living by trading cars and spare parts around the European Formula 3 circuit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 1223,
+     "length": 210,
+     "sha256": "7406130f753b39947aae9f8743cc5d4fdf8315c6f6d2ea75bbec7a810b792249"
+    },
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 2274,
+     "length": 175,
+     "sha256": "cfbfc019a4ac490852f9c2aad1355998a9b7f03c488bfbcc158551e91d2f5e54"
+    }
+   ],
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "6cc26fc7d299c6ad": {
+   "en": "The profits bought a racing car for his friend Piers Courage, and the pair moved from Formula 3 through Formula 2 into Formula 1 in 1969.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 2450,
+     "length": 207,
+     "sha256": "5ce0b9c599fec54ef4c840031552f34aa1cbe4eef3de59a2e7788de23e105586"
+    },
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 2658,
+     "length": 137,
+     "sha256": "792f19b14144ce84affd3103d2ca6c51fc3d0c6e5084e4dca7f06a1ef4cc7a97"
+    }
+   ],
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "eaf576d0ad1a6ae4": {
+   "en": "Running a privately bought Brabham with a Ford DFV engine, Courage finished second in Monaco and the United States that season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 3112,
+     "length": 190,
+     "sha256": "13a4de6735af2425e8a17369fdd72ed2e64e8b03ae5a8bb1277a5ffe4264d2d4"
+    },
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 3303,
+     "length": 111,
+     "sha256": "4f31f076f3de694c42e0c545d074b571975bc603828904d8e00e7da746abae4c"
+    }
+   ],
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "3c65af39878434d6": {
+   "en": "In 1970 Williams made a Formula 1 arrangement with De Tomaso, and Courage was killed when his car crashed and burned at the Dutch Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 3415,
+     "length": 254,
+     "sha256": "bbcffca9376d7ad479c28be5ccffd61d6d2a6ac993d2acc3f8537c2230a7e5fe"
+    }
+   ],
+   "note": "human_review",
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+      "offset": 3415,
+      "length": 254,
+      "sha256": "bbcffca9376d7ad479c28be5ccffd61d6d2a6ac993d2acc3f8537c2230a7e5fe"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/de-tomaso-automobili-spa.html",
+      "offset": 2206,
+      "length": 431,
+      "sha256": "38072333f33338d087b1ed7425fbc47b30522037dee7667bf63a2e49dd635143"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/database/teams/williams/",
+      "offset": 131,
+      "length": 534,
+      "sha256": "83c960eff4d829e7fb1c4116f77bebf5356f345051c5379f948921d77a2c2450"
+     },
+     {
+      "url": "https://www.grandprix.com/constructors/williams-f1.html",
+      "offset": 1317,
+      "length": 361,
+      "sha256": "a2faf54ee83c7f8f4cdafc964a51f29c224cc07f9657ba5b882fd44d21d6a5a3"
+     }
+    ],
+    "checker": "sens-checker-5",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "671a71dfc186e653": {
+   "en": "Williams carried on and built his own Formula 1 car with money from the toy maker Politoys.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 3700,
+     "length": 97,
+     "sha256": "19de424b45e7e86eb30e7e1fad9506cf56887d47c76f6f816623a0d59125ef38"
+    },
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 3798,
+     "length": 132,
+     "sha256": "4458e3bf438cd17c1ae2c764d255e7a65fac8bea60f9ae2ad8e77f65e24780a5"
+    }
+   ],
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "4e9a7f88eb788c44": {
+   "en": "The small team lived from one day to the next, with Williams often borrowing money just to get his own car out of the airport car park.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 3931,
+     "length": 180,
+     "sha256": "4207d7080ea394f7b364ae0194f56e3a7eefc8143e797d5441f17713a333c2ce"
+    }
+   ],
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "feeaa7eaaf361733": {
+   "en": "His two mechanics searched through tyres discarded by richer teams to find a usable set for practice.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 4112,
+     "length": 326,
+     "sha256": "2ec9fab2e789c4892901ed43287bc668835f5588d985fa182a71c32087353db5"
+    }
+   ],
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "259f5434dedd80ec": {
+   "en": "The constructor name Frank Williams Racing Cars covers the 1975 season, when the team ran the FW and FW04 with Ford engines.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 3798,
+     "length": 132,
+     "sha256": "4458e3bf438cd17c1ae2c764d255e7a65fac8bea60f9ae2ad8e77f65e24780a5"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "856c29553b419a7b": {
+   "en": "A changing line-up included Arturo Merzario, Jacques Laffite, Tony Brise and Ian Scheckter.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 3931,
+     "length": 180,
+     "sha256": "4207d7080ea394f7b364ae0194f56e3a7eefc8143e797d5441f17713a333c2ce"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "026508f99877c8e7": {
+   "en": "The high point came in the German Grand Prix, where Laffite finished second, and the constructor ended the year ninth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 4653,
+     "length": 63,
+     "sha256": "cf4ee591b7d187cb56bb2ac7c2178334071edb48ac4e1067416feb0a1adb5a14"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "09f83168d05ff9b5": {
+   "en": "The spotless presentation of the cars helped persuade the Austro-Canadian millionaire Walter Wolf to invest, which paid long-standing bills but meant Williams was no longer in control.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 4970,
+     "length": 165,
+     "sha256": "07e069f493c4d21e4e58595f60cd672ae12790616c78255e2d08fc13f5bee116"
+    },
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 5136,
+     "length": 143,
+     "sha256": "8d2cb91db80eda59bb62c46eed21e35c798debf91f95ca6fb526325fe7c287d9"
+    }
+   ],
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "b81de104e38232bd": {
+   "en": "In 1976 he went out on his own again, gathered sponsorship and hired the engineer Patrick Head to design a car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 5280,
+     "length": 38,
+     "sha256": "7026bb4240da8b02ba676b0822fe2a1d74010c63db9fc1a1b47c35807a191341"
+    },
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 5319,
+     "length": 164,
+     "sha256": "2885623754b3294bf4dbfe513a5662bce7818b0321ba3f936dddd342eb20371a"
+    }
+   ],
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "463e2c4ea3cace4d": {
+   "en": "The later success belongs to Williams Grand Prix Engineering, which is distinct from this early operation even though Frank Williams led both.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 5761,
+     "length": 140,
+     "sha256": "356d0e5b3b656d9403713637606815224230045fbe1c023a759b0b3036a8a6d7"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-10",
+   "checked_on": "2026-12-24"
+  },
+  "1d05af17715a5a32": {
+   "en": "With telephone bills unpaid, Williams for a time had to do business from a phone box in Reading.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2022/102/frank-williams-fighting-spirit",
+     "offset": 6546,
+     "length": 488,
+     "sha256": "e26409c5735682888225f41ec4f8ec73f95f073cff2467226c23c11acebcc678"
+    },
+    {
+     "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+     "offset": 4329,
+     "length": 507,
+     "sha256": "1639a36572a46fcaaadd623971539d01cb5899e8119131288fe65708796446df"
+    }
+   ],
+   "checker": "sens-checker-10",
+   "checked_on": "2026-12-25",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/february-2022/102/frank-williams-fighting-spirit",
+      "offset": 6546,
+      "length": 488,
+      "sha256": "e26409c5735682888225f41ec4f8ec73f95f073cff2467226c23c11acebcc678"
+     },
+     {
+      "url": "https://goodwood.com/grr/race/historic/williams-at-40-part-1-franks-rise-from-poverty-to-power",
+      "offset": 4329,
+      "length": 507,
+      "sha256": "1639a36572a46fcaaadd623971539d01cb5899e8119131288fe65708796446df"
+     }
+    ],
+    "checker": "sens-checker-10",
+    "checked_on": "2026-12-25"
+   }
+  }
+ }
+}

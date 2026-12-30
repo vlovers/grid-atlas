@@ -1,0 +1,92 @@
+{
+ "race_id": "2014-05",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "15f90adb2872b03d": {
+   "en": "Daniel Ricciardo had already stood on a Formula 1 podium that season, after finishing second in Melbourne.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+     "offset": 4766,
+     "length": 181,
+     "sha256": "6a16e73a0b6a31acb2d5a2f32aa5222847fffb50c692751923501e0ffa5cbb65"
+    }
+   ],
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "da3bdc57604f5841": {
+   "en": "That result was taken from him because of irregularities in the fuel flow of his Red Bull.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+     "offset": 4766,
+     "length": 181,
+     "sha256": "6a16e73a0b6a31acb2d5a2f32aa5222847fffb50c692751923501e0ffa5cbb65"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/the-2014-season-review-hamiltons-title-but-only-just.MwxjUIs6PAtLrmh3yvaBQ",
+      "offset": 4766,
+      "length": 181,
+      "sha256": "6a16e73a0b6a31acb2d5a2f32aa5222847fffb50c692751923501e0ffa5cbb65"
+     },
+     {
+      "url": "https://www.fia.com/news/ricciardo-excluded-melbourne-result",
+      "offset": 7215,
+      "length": 268,
+      "sha256": "db689040ffb2f590ff5991a84dfa99e1716760ebbf6ac42a152c654f7aaee979"
+     }
+    ],
+    "checker": "race-sensitive-48",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "224afff72dc8fc4f": {
+   "en": "His first officially recognised one came in Barcelona, where he started third, got the better of Valtteri Bottas and finished third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-spanish-grand-prix/",
+     "offset": 2091,
+     "length": 146,
+     "sha256": "71eff404519ae2fd4e349eaac133f6f59a2ac8ddc76c624c8340671e6fc48944"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2014-spanish-grand-prix/",
+     "offset": 9903,
+     "length": 144,
+     "sha256": "3dddc329a24cec8b017bfe0a16e76e20cf0e2259d18b0758f5b6260a448f64f2"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  },
+  "c22eaecf125e6a54": {
+   "en": "It was a long way from the front: Lewis Hamilton won, holding off Nico Rosberg by about six tenths of a second, while Ricciardo was 49 seconds behind the winner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2014-spanish-grand-prix/",
+     "offset": 2006,
+     "length": 84,
+     "sha256": "c69fa62235fe786038e0b31ce298c6f975a80e3b9b34ffcadfbb315105e8dd6a"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-58",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

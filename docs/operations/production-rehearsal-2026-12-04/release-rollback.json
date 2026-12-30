@@ -1,0 +1,33 @@
+{
+  "local_only": true,
+  "deployed_candidate": {
+    "sha": "29fed0e98e67a891480f551c076f07f47cd72974",
+    "schema": "80b065805f4c5967b36481c048755e819785952a1e1eeff6c30b1e06892c7972",
+    "images": {
+      "api": "sha256:333a94eb7a7aa3a1b9c746d75dc7c0344a61f39d1931778eb24ded887e7a2b07",
+      "web": "sha256:eb6c4433ba8818ae6ca675d4d57e7e7b7237385339e88766446b2b26987babc0",
+      "tools": "sha256:bd68d42be8c27628d77b7a40c3b4b12dbe763404ce06dd1d551b3b44f51b7499",
+      "postgres": "sha256:34a4fdedb398587cfac0f6a08893c9431ace2c1fc4e063972fe82b79fa989d25"
+    },
+    "uid": "501",
+    "gid": "20"
+  },
+  "rolled_back_to": {
+    "sha": "aba8c63aa960b3e2ebfe3c5e8355ce0236294d8e",
+    "schema": "80b065805f4c5967b36481c048755e819785952a1e1eeff6c30b1e06892c7972",
+    "images": {
+      "api": "sha256:ae5680a69781b6be7e385b046bf2a4d2e3adc14459e57b28e43b91843c305d9f",
+      "web": "sha256:5fff376cb3a398acb76b3cd02f43998a5171455ab3283df073cf2ba875b73578",
+      "tools": "sha256:68097cd988f34efe673c34e0794879f6cbd1ad92db03a74fe8d3b7af9cf28a5c",
+      "postgres": "sha256:3977e760e5f8ba93dba09bda1cfc66771fc08ffd56a699f89ac10f7e1d001a1e"
+    },
+    "uid": "501",
+    "gid": "20"
+  },
+  "database_unchanged": true,
+  "effective_permissions_unchanged": true,
+  "running_image_ids_verified": true,
+  "https_smoke": true,
+  "public_deployment": false,
+  "verification_note": "Identical 29fed0e9 fingerprint implementation used before and after rollback; application and database image IDs independently inspected."
+}

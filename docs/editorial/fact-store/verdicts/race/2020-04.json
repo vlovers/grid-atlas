@@ -1,0 +1,427 @@
+{
+ "race_id": "2020-04",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "e9e0553fbd7c628d": {
+   "en": "Lewis Hamilton took the chequered flag at Silverstone with his front-left tyre gone, nursing the Mercedes round the final lap while Max Verstappen closed at great speed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 1992,
+     "length": 145,
+     "sha256": "92254c77bd7b18c2f88ac90bd0f8243c858ef4ef39f9cad31955009b5b68b570"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 10808,
+     "length": 146,
+     "sha256": "eadf515b26d8430421ac00f3f998c6068f4e704dceec1571d2d330e3492c10ea"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "73b88fa1097d9e5e": {
+   "en": "He had arrived with only five points in hand over team-mate Valtteri Bottas, and until the closing laps the two Mercedes seemed to have the race under control.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 3163,
+     "length": 119,
+     "sha256": "2d025e9fb506065b1afdd58aa0ee57c5068c8fee3e6203b8fc7991b3ce8cf10b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 10142,
+     "length": 124,
+     "sha256": "089c52327ad45713083a672b5521093ba0f3a9b483fbd526391566c511b8346b"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "76eb02e6ceac5675": {
+   "en": "The trap had been set early, when a second safety car, for Daniil Kvyat's heavy accident, led most of the field to change tyres with a very long stint still to run.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 9872,
+     "length": 60,
+     "sha256": "142e485c6f16451026ec4b695cf986efa4cba4d06af14c4ce9e38847626be1e6"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 9933,
+     "length": 90,
+     "sha256": "4f1870afd96ad034462562b7044cd501da36b8836b71ae835d7bcf5ac119ae70"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "accident and tyre strategy, no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+      "offset": 9872,
+      "length": 60,
+      "sha256": "142e485c6f16451026ec4b695cf986efa4cba4d06af14c4ce9e38847626be1e6"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+      "offset": 9933,
+      "length": 90,
+      "sha256": "4f1870afd96ad034462562b7044cd501da36b8836b71ae835d7bcf5ac119ae70"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "a216787fadcea188": {
+   "en": "For the leaders it meant covering 39 laps on one set.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 9933,
+     "length": 90,
+     "sha256": "4f1870afd96ad034462562b7044cd501da36b8836b71ae835d7bcf5ac119ae70"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "01ec024150c45309": {
+   "en": "Bottas's front-left failed first, and he crawled to the pits and out of the points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 10411,
+     "length": 127,
+     "sha256": "a77a80a6667d2a35fafada249cf4fdbd1f43d8af5086ee0345d2efa5b337b19a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 11113,
+     "length": 86,
+     "sha256": "7e196b7a902268760ebc877d61743b5ddf2fe23cad6bc39293af7ed8889bb3b6"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "tyre failure",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+      "offset": 10411,
+      "length": 127,
+      "sha256": "a77a80a6667d2a35fafada249cf4fdbd1f43d8af5086ee0345d2efa5b337b19a"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+      "offset": 11113,
+      "length": 86,
+      "sha256": "7e196b7a902268760ebc877d61743b5ddf2fe23cad6bc39293af7ed8889bb3b6"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "72b759228f262be3": {
+   "en": "Red Bull reacted by calling Verstappen in from second place for fresh tyres, as insurance against the same thing, with a chance of the fastest-lap point thrown in.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 10539,
+     "length": 150,
+     "sha256": "9bad0c4609e4b63c4075d175e2145a7bd269b7d980cf8e09d8c54148bc41716e"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "5b81620bc2e18638": {
+   "en": "Then Carlos Sainz lost a strong finish to another front-left failure.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 10690,
+     "length": 73,
+     "sha256": "5f5785ae8b7eaf40fe181f23a568d9978c64524aa2eaad913887e483869f1881"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 11113,
+     "length": 86,
+     "sha256": "7e196b7a902268760ebc877d61743b5ddf2fe23cad6bc39293af7ed8889bb3b6"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "tyre failure",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+      "offset": 10690,
+      "length": 73,
+      "sha256": "5f5785ae8b7eaf40fe181f23a568d9978c64524aa2eaad913887e483869f1881"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+      "offset": 11113,
+      "length": 86,
+      "sha256": "7e196b7a902268760ebc877d61743b5ddf2fe23cad6bc39293af7ed8889bb3b6"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "66758b6bb671c5cf": {
+   "en": "Hamilton's turn came on the last lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 10764,
+     "length": 43,
+     "sha256": "1f9f553a237188e7cd14752a2b6e6db46a3e96506056616509a7bc7fcce46729"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "tyre failure",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+      "offset": 10764,
+      "length": 43,
+      "sha256": "1f9f553a237188e7cd14752a2b6e6db46a3e96506056616509a7bc7fcce46729"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "82e0f863ad6d387b": {
+   "en": "His big advantage melted away, but nearly six seconds of it were left at the line: the stop that had protected Verstappen had also taken him too far back.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 10539,
+     "length": 150,
+     "sha256": "9bad0c4609e4b63c4075d175e2145a7bd269b7d980cf8e09d8c54148bc41716e"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 10808,
+     "length": 146,
+     "sha256": "eadf515b26d8430421ac00f3f998c6068f4e704dceec1571d2d330e3492c10ea"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "45c8544bdddcec1b": {
+   "en": "Charles Leclerc collected third for Ferrari.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 2138,
+     "length": 165,
+     "sha256": "c54067652d882ba4aebefd7106b3a277788d1a2f88bb178cc042e5121a7c6f5d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 3592,
+     "length": 119,
+     "sha256": "2072b64d8f03174e422f62331afbefe887320e26385d591102d79ba9a593c149"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 12530,
+     "length": 46,
+     "sha256": "42a160338ac01c421309b30910e7b3bf61674533f917975d789883ddd829a878"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "752a244d85c79566": {
+   "en": "Nico Hülkenberg, called up at short notice to replace Pérez, who had tested positive for the coronavirus, never started because of a clutch failure.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 2138,
+     "length": 165,
+     "sha256": "c54067652d882ba4aebefd7106b3a277788d1a2f88bb178cc042e5121a7c6f5d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 3592,
+     "length": 119,
+     "sha256": "2072b64d8f03174e422f62331afbefe887320e26385d591102d79ba9a593c149"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 12530,
+     "length": 46,
+     "sha256": "42a160338ac01c421309b30910e7b3bf61674533f917975d789883ddd829a878"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+      "offset": 3592,
+      "length": 119,
+      "sha256": "2072b64d8f03174e422f62331afbefe887320e26385d591102d79ba9a593c149"
+     },
+     {
+      "url": "https://www.crash.net/f1/feature/950495/1/10-moments-defined-2020-f1-season-part-1",
+      "offset": 1495,
+      "length": 514,
+      "sha256": "6bad32f0d1735b99e5efbe625c169631af5269b18aa85a0245cccdd546ab0f10"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+      "offset": 12530,
+      "length": 46,
+      "sha256": "42a160338ac01c421309b30910e7b3bf61674533f917975d789883ddd829a878"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "f7c1b470861f937c": {
+   "en": "Hamilton won his third race running, and his lead over Bottas grew from five points to 30.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 11200,
+     "length": 137,
+     "sha256": "c9bfaef8aa59cd244e98e6102d42a0cc0e87c0d9b3899a42b5d76bfea97b8a9d"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "fd207aa559637d73": {
+   "en": "Pirelli's investigation put the failures down to an unusually long stint combined with the faster cars of 2020: worn front-left tyres had been left less protected against the greatest forces its tyres had ever faced.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/long-final-stint-and-biggest-forces-ever-seen-on-tyres-led-to-failures-in.6v9aY8QUAp72Bt5AVmg1hE",
+     "offset": 986,
+     "length": 221,
+     "sha256": "c27fb07fd577daa96521d9f713ee904de37dc713e9369615f476bfece05c38be"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/long-final-stint-and-biggest-forces-ever-seen-on-tyres-led-to-failures-in.6v9aY8QUAp72Bt5AVmg1hE",
+     "offset": 1208,
+     "length": 169,
+     "sha256": "79499aa77428cde0c65af2f3e6202e21fed73ee936c19379e88105d3f55ea910"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/long-final-stint-and-biggest-forces-ever-seen-on-tyres-led-to-failures-in.6v9aY8QUAp72Bt5AVmg1hE",
+     "offset": 1650,
+     "length": 303,
+     "sha256": "cf85db8ac0aed30f0c0d6283d5f21e66714bd3c087d583549c7fc91087deb88b"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/long-final-stint-and-biggest-forces-ever-seen-on-tyres-led-to-failures-in.6v9aY8QUAp72Bt5AVmg1hE",
+     "offset": 2031,
+     "length": 255,
+     "sha256": "313e1a5b874b9fb66b447b4ca57cb847c8f51ac41558d1e6dea83dc68fb0137f"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Pirelli's statement reported at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/long-final-stint-and-biggest-forces-ever-seen-on-tyres-led-to-failures-in.6v9aY8QUAp72Bt5AVmg1hE",
+      "offset": 986,
+      "length": 221,
+      "sha256": "c27fb07fd577daa96521d9f713ee904de37dc713e9369615f476bfece05c38be"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/long-final-stint-and-biggest-forces-ever-seen-on-tyres-led-to-failures-in.6v9aY8QUAp72Bt5AVmg1hE",
+      "offset": 1208,
+      "length": 169,
+      "sha256": "79499aa77428cde0c65af2f3e6202e21fed73ee936c19379e88105d3f55ea910"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/long-final-stint-and-biggest-forces-ever-seen-on-tyres-led-to-failures-in.6v9aY8QUAp72Bt5AVmg1hE",
+      "offset": 1650,
+      "length": 303,
+      "sha256": "cf85db8ac0aed30f0c0d6283d5f21e66714bd3c087d583549c7fc91087deb88b"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/long-final-stint-and-biggest-forces-ever-seen-on-tyres-led-to-failures-in.6v9aY8QUAp72Bt5AVmg1hE",
+      "offset": 2031,
+      "length": 255,
+      "sha256": "313e1a5b874b9fb66b447b4ca57cb847c8f51ac41558d1e6dea83dc68fb0137f"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "b04c6fe58f2b63b6": {
+   "en": "Silverstone had a second race only a week later, which left the teams just days to think about their tyres.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-british-grand-prix/",
+     "offset": 11338,
+     "length": 143,
+     "sha256": "47cadb724334130d9c9a85b79fa75fd7e5151c7273d17efb7da7f0d98b63b349"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

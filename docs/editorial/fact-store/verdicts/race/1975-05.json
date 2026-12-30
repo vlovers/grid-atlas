@@ -1,0 +1,96 @@
+{
+ "race_id": "1975-05",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "839477fbced8b245": {
+   "en": "Monte Carlo had 26 drivers entered, all assuming that they would race, until a week before the event it was decided that only 18 could start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+     "offset": 1070,
+     "length": 242,
+     "sha256": "18aa857d40323c36948e37119ac1c99aa4f12627e71b7e3cade7e7ff7870ae84"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+     "offset": 1313,
+     "length": 257,
+     "sha256": "83d220af1d19837bc83c3a2675c7ba32cb51b40816262765308e854f5e9305b8"
+    }
+   ],
+   "checker": "race-checker-20",
+   "checked_on": "2026-12-26"
+  },
+  "f6fbee63ff89eda6": {
+   "en": "The organisers tightened their bolts, added a third rail in places and clamped the lower two together with heavy steel plates, so that a car could not so easily force them apart.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+     "offset": 594,
+     "length": 282,
+     "sha256": "343be5c8186e6b29b38760ffcf3b991dec36686b1acb24f98c650243b2643b85"
+    }
+   ],
+   "checker": "race-checker-20",
+   "checked_on": "2026-12-26"
+  },
+  "898cbacf1a6d39a8": {
+   "en": "Some took comfort from the average speed, around 80 mph (129 km/h) here against 100 mph (161 km/h) in Barcelona.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+     "offset": 286,
+     "length": 307,
+     "sha256": "d9f3097a518a04f2968ca45085a071caf27bc86a020798a9730f327fb7d30239"
+    }
+   ],
+   "checker": "race-checker-20",
+   "checked_on": "2026-12-26"
+  },
+  "02e0916712720f1b": {
+   "en": "The lobbying, led by Enzo Ferrari's spokesman, came soon after the race at Montjuïc, a circuit very like this one.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+     "offset": 108,
+     "length": 177,
+     "sha256": "8e8043e99e1c96bcf4aa19a95b3e555b41e26cf51c0c9c232da110084b64f887"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+     "offset": 1070,
+     "length": 242,
+     "sha256": "18aa857d40323c36948e37119ac1c99aa4f12627e71b7e3cade7e7ff7870ae84"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-12",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "lobbying over grid size; no death, injury, blame or money",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+      "offset": 1070,
+      "length": 242,
+      "sha256": "18aa857d40323c36948e37119ac1c99aa4f12627e71b7e3cade7e7ff7870ae84"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1975/26/33rd-monaco-grand-prix/",
+      "offset": 108,
+      "length": 177,
+      "sha256": "8e8043e99e1c96bcf4aa19a95b3e555b41e26cf51c0c9c232da110084b64f887"
+     }
+    ],
+    "checker": "race-sensitive-13",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}

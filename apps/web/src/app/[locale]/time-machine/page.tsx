@@ -10,7 +10,11 @@ import {
   type TimeMachineAssociation,
   type TimeMachineCount,
 } from "@/lib/time-machine-api";
-import discoveryStyles from "@/components/history-atlas/discovery.module.css";
+import { Note, kit } from "@/components/kit";
+import tools from "@/components/kit/tools.module.css";
+import { shownComparison } from "@/components/explorer/shown";
+import { knownName } from "@/content/known-name";
+import { personName } from "@/content/names";
 import styles from "./time-machine.module.css";
 import { ComparisonStage } from "./comparison-stage";
 import { machineCopy } from "./copy";
@@ -49,7 +53,6 @@ function formatCount(value: number, locale: string) {
 
 function AssociationCard({
   association,
-  focusName,
   kind,
   id,
   fromYear,
@@ -60,7 +63,6 @@ function AssociationCard({
   association: TimeMachineAssociation;
   kind: "driver" | "constructor";
   id: string;
-  focusName: string;
   fromYear: number;
   toYear: number;
   locale: string;
@@ -79,22 +81,7 @@ function AssociationCard({
     })}`;
   return (
     <article className={styles.association}>
-      <div className={styles.relationship}>
-        <div className={styles.entity}>
-          <span>{t(kind === "driver" ? "driver" : "constructor")}</span>
-          <strong>{focusName}</strong>
-        </div>
-        <span className={styles.connector} aria-hidden="true">
-          <i />
-        </span>
-        <Link
-          className={styles.entity}
-          href={`/${otherExplorer}/${association.entity_id}`}
-        >
-          <span>{t(kind === "driver" ? "constructor" : "driver")}</span>
-          <strong>{association.name}</strong>
-        </Link>
-      </div>
+      <h3><Link href={`/${otherExplorer}/${association.entity_id}`}>{association.name}</Link></h3>
       <div className={styles.seasons}>
         <SeasonCount
           year={fromYear}
@@ -169,11 +156,11 @@ function SeasonCount({
             </div>
           </dl>
           {evidenceHref && (
-            <Link href={evidenceHref}>{t("timeMachineEvidence")} ↗</Link>
+            <Link href={evidenceHref}>{t("timeMachineEvidence")}</Link>
           )}
           {graphHref && (
             <Link href={graphHref}>
-              {t("timeMachineGraphLink", { year })} →
+              {t("timeMachineGraphLink", { year })}
             </Link>
           )}
         </>
@@ -215,9 +202,10 @@ export default async function TimeMachinePage({ params, searchParams }: Props) {
   const entityValid = id === undefined || validId(id);
   const formPath = `/${locale}/time-machine`;
   let entities: CatalogueEntity[] = [];
-  if (!id && search.length > 0) {
+  if (!id) {
+    // Without a search the best known names of the archive are the way in.
     entities = await getData<CatalogueEntity>(
-      `/api/${kind === "driver" ? "drivers" : "constructors"}?${new URLSearchParams({ q: search, limit: "50" })}`,
+      `/api/${kind === "driver" ? "drivers" : "constructors"}?${new URLSearchParams(search ? { q: search, limit: "50" } : { sort: "titles", limit: "9" })}`,
     );
   }
 
@@ -228,131 +216,50 @@ export default async function TimeMachinePage({ params, searchParams }: Props) {
     else if (fromYear === toYear) compareError = t("timeMachineSameYear");
     else if (fromYear > toYear) compareError = t("timeMachineOrderError");
     else
-      comparison = await getTimeMachineComparison(kind, id, fromYear, toYear);
+      comparison = shownComparison(await getTimeMachineComparison(kind, id, fromYear, toYear), locale as "uk" | "en");
   } else if (id) compareError = t("timeMachineInvalidEntity");
 
   const adjacentPairs = career ? neighboringComparisons(career, fromYear, toYear) : [];
   const seasonCaption = (year: number) => {
     const observations = career?.observations.filter(o => o.year === year) ?? [];
-    return kind === 'driver' ? observations.map(o => o.name).join(' · ') : `${observations.length} ${locale === 'uk' ? ukrainianNoun(observations.length, 'пілот', 'пілоти', 'пілотів') : observations.length === 1 ? 'driver' : 'drivers'}`;
+    return kind === 'driver' ? observations.map(o => knownName('constructor', o.name, locale as 'uk' | 'en')).join(', ') : `${observations.length} ${locale === 'uk' ? ukrainianNoun(observations.length, 'пілот', 'пілоти', 'пілотів') : observations.length === 1 ? 'driver' : 'drivers'}`;
   };
   const hasConnections = !!comparison && comparison.added.length + comparison.removed.length + comparison.unchanged.length > 0;
+  const uk = locale === "uk", picker = <form className={tools.picker} action={formPath} method="get">
+    <label>{t("timeMachineFocusType")}<EditorialSelect name="kind" defaultValue={kind}><option value="driver">{t("driver")}</option><option value="constructor">{t("constructor")}</option></EditorialSelect></label>
+    <label>{t("timeMachineSearchLabel")}<input type="search" name="q" maxLength={100} defaultValue={search} placeholder={t("timeMachineSearchPlaceholder")} /></label>
+    {requestedFrom && <input type="hidden" name="from" value={requestedFrom} />}{requestedTo && <input type="hidden" name="to" value={requestedTo} />}
+    <button className={tools.go} type="submit">{t("search")}</button>
+  </form>;
   return (
-    <section className={`page ${styles.page}`}>
-      <header className={styles.pageHeader}>
-        <div>
-          <p className="eyebrow">{machineCopy[locale as "en" | "uk"].kicker}</p>
-          <h1>{t("timeMachineTitle")}</h1>
-          <h2>{machineCopy[locale as "en" | "uk"].title}</h2>
-        </div>
-        <p className="lead">{t("timeMachineLead")}</p>
-      </header>
+    <div className={kit.page}>
+      <header className={tools.top}><div><h1 className={kit.h1}>{t("timeMachineTitle")}</h1><p className={tools.lead}>{t("timeMachineLead")}</p></div></header>
+      {id ? <details className={tools.change} open={!!search}><summary>{words.changeSubject}</summary>{picker}</details> : picker}
 
-      <details className={styles.archiveDisclosure} open={!id || !!search}><summary>{t("timeMachineSearchLabel")}</summary>
-      <form className={styles.entityForm} action={formPath} method="get">
-        <label>
-          {t("timeMachineFocusType")}
-          <EditorialSelect name="kind" defaultValue={kind}>
-            <option value="driver">{t("driver")}</option>
-            <option value="constructor">{t("constructor")}</option>
-          </EditorialSelect>
-        </label>
-        <label>
-          {t("timeMachineSearchLabel")}
-          <input
-            type="search"
-            name="q"
-            maxLength={100}
-            defaultValue={search}
-            placeholder={t("timeMachineSearchPlaceholder")}
-          />
-        </label>
-        {requestedFrom && <input type="hidden" name="from" value={requestedFrom} />}
-        {requestedTo && <input type="hidden" name="to" value={requestedTo} />}
-        <button className="primary" type="submit">
-          {t("search")}
-        </button>
-      </form></details>
+      {!id && <section aria-labelledby="tm-search-results">
+        <h2 id="tm-search-results" className={tools.startsTitle}>{search ? t("timeMachineSearchResults", { count: entities.length }) : t("timeMachineChooseEntity")}</h2>
+        {entities.length ? <ul className={tools.starts}>{entities.map((entity) => {
+          const selection = new URLSearchParams({ kind, id: entity.id, ...(requestedFrom ? { from: requestedFrom } : {}), ...(requestedTo ? { to: requestedTo } : {}) });
+          return <li key={entity.id}><a href={`${formPath}?${selection}`}><strong>{personName(entity, locale as "uk" | "en")}</strong><span>{entity.first_season ? entity.first_season === entity.last_season ? entity.first_season : `${entity.first_season}–${entity.last_season}` : entity.external_id}</span></a></li>;
+        })}</ul> : search && <p>{t("noMatches")}</p>}
+      </section>}
 
-      {search && !id && (
-        <section
-          className={styles.searchResults}
-          aria-labelledby="tm-search-results"
-        >
-          <h2 id="tm-search-results">
-            {t("timeMachineSearchResults", { count: entities.length })}
-          </h2>
-          {entities.length ? (
-            <ul>
-              {entities.map((entity) => {
-                const selection = new URLSearchParams({
-                  kind,
-                  id: entity.id,
-                  ...(requestedFrom ? { from: requestedFrom } : {}),
-                  ...(requestedTo ? { to: requestedTo } : {}),
-                });
-                return (
-                  <li key={entity.id}>
-                    <a href={`${formPath}?${selection}`}>
-                      <span>{entity.external_id}</span>
-                      <strong>{entity.name}</strong>
-                      <span aria-hidden="true">→</span>
-                    </a>
-                  </li>
-                );
-              })}
-            </ul>
-          ) : (
-            <p>{t("noMatches")}</p>
-          )}
-        </section>
-      )}
-
-      {career && (
-        <section className={discoveryStyles.period} aria-labelledby="tm-career-heading" data-testid="comparison-career">
-          <h2 id="tm-career-heading">{career.name}</h2>
-          {career.years.length ? <>
-            <p>{words.available} · <strong>{career.years.length === 1 ? career.years[0] : `${career.years[0]}–${career.years.at(-1)}`}</strong></p>
-            {yearsValid && (!career.years.includes(fromYear) || !career.years.includes(toYear)) && (
-              <div role="status" data-testid="comparison-period-notice">
-                <h3>{[fromYear, toYear].some(y => y < career.years[0] || y > career.years.at(-1)!) ? words.outside : words.gap}</h3>
-                <p>{[fromYear, toYear].some(y => y < career.years[0] || y > career.years.at(-1)!) ? words.outsideNote : words.gapNote}</p>
-              </div>
-            )}
-            <details><summary>{words.available}</summary><nav className={styles.archiveLinks} aria-label={words.available}>
-              {career.years.map(year => <a key={year} href={`/${locale}/atlas?kind=${kind}&id=${id}&year=${year}`}>{year}</a>)}
-            </nav></details>
-          </> : <p role="status">{words.noYears}</p>}
-          {suggestions.length > 0 && <details open={!hasConnections}><summary>{words.suggestions}</summary><nav className={discoveryStyles.comparisonChoices} aria-label={words.suggestions}>
-            {suggestions.map(pair => <a key={pair.from} href={comparisonHref(locale, career, pair.from, pair.to)} aria-current={pair.from === fromYear && pair.to === toYear ? 'page' : undefined}><strong>{pair.from} → {pair.to}</strong><span>{seasonCaption(pair.from)} → {seasonCaption(pair.to)}</span><small>{pair.changed ? words.changed : words.adjacent}</small></a>)}
-          </nav></details>}
-        </section>
-      )}
-      {career && adjacentPairs.length > 0 && <nav className={styles.archiveLinks} aria-label={locale === 'uk' ? 'Сусідні порівняння' : 'Neighboring comparisons'}>{adjacentPairs.map(pair => <a key={pair.direction} href={comparisonHref(locale, career, pair.from, pair.to)}>{pair.direction < 0 ? `← ${words.previousPair}` : `${words.nextPair} →`} · {pair.from}–{pair.to}</a>)}</nav>}
-      {id && entityValid && (
-        <TimeMachineYearForm
-          locale={locale}
-          kind={kind}
-          id={id}
-          fromYear={fromText}
-          toYear={toText}
-          years={career?.years ?? []}
-          labels={{
-            earlier: t("timeMachineEarlierSeason"),
-            later: t("timeMachineLaterSeason"),
-            compare: t("timeMachineCompare"),
-          }}
-        />
-      )}
-
-      {!id && !search && (
-        <div className={styles.startPrompt}>
-          <span className={styles.promptLine} aria-hidden="true" />
-          <p>{t("timeMachineChooseEntity")}</p>
-        </div>
-      )}
+      {career && <section className={styles.subject} aria-labelledby="tm-career-heading" data-testid="comparison-career">
+        <header><h2 id="tm-career-heading">{knownName(kind, career.name, locale as "uk" | "en")}</h2>
+          {career.years.length ? <p>{words.available}: {career.years.length === 1 ? career.years[0] : `${career.years[0]}–${career.years.at(-1)}`}</p> : <p role="status">{words.noYears}</p>}</header>
+        {yearsValid && career.years.length > 0 && (!career.years.includes(fromYear) || !career.years.includes(toYear)) && <div role="status" data-testid="comparison-period-notice" className={tools.notice}>
+          <h3>{[fromYear, toYear].some(y => y < career.years[0] || y > career.years.at(-1)!) ? words.outside : words.gap}</h3>
+          <p>{[fromYear, toYear].some(y => y < career.years[0] || y > career.years.at(-1)!) ? words.outsideNote : words.gapNote}</p>
+        </div>}
+      </section>}
+      {id && entityValid && <TimeMachineYearForm locale={locale} kind={kind} id={id} fromYear={fromText} toYear={toText} years={career?.years ?? []}
+        labels={{ earlier: t("timeMachineEarlierSeason"), later: t("timeMachineLaterSeason"), compare: t("timeMachineCompare") }} />}
+      {career && adjacentPairs.length > 0 && <nav className={tools.links} aria-label={uk ? "Сусідні порівняння" : "Neighboring comparisons"}>{adjacentPairs.map(pair => <a key={pair.direction} href={comparisonHref(locale, career, pair.from, pair.to)}>{pair.direction < 0 ? words.previousPair : words.nextPair}: {pair.from}–{pair.to}</a>)}</nav>}
+      {career && suggestions.length > 0 && <details className={tools.change} open={!hasConnections}><summary>{words.suggestions}</summary><nav className={styles.choices} aria-label={words.suggestions}>
+        {suggestions.map(pair => <a key={pair.from} href={comparisonHref(locale, career, pair.from, pair.to)} aria-current={pair.from === fromYear && pair.to === toYear ? "page" : undefined}><strong>{pair.from} → {pair.to}</strong><span>{seasonCaption(pair.from)} → {seasonCaption(pair.to)}</span><small>{pair.changed ? words.changed : words.adjacent}</small></a>)}
+      </nav></details>}
       {compareError && (
-        <p className={styles.error} role="alert">
+        <p className={tools.notice} role="alert">
           {compareError}
         </p>
       )}
@@ -370,23 +277,21 @@ export default async function TimeMachinePage({ params, searchParams }: Props) {
               wins: t("timeMachineWinningResults"),
             }}
           />}
-          <details className={styles.archiveDisclosure}><summary>{words.sources}</summary><p className={styles.disclaimer}>{t("timeMachineLimitations")}</p><p>{t("timeMachineProvenance")}</p><Link href="/sources">{words.sources} ↗</Link></details>
           {comparison.added.length +
             comparison.removed.length +
             comparison.unchanged.length ===
           0 ? (
-            <p className={styles.empty} role="status">
+            <p className={tools.notice} role="status">
               {t("timeMachineNoAssociations")}
             </p>
           ) : (
-            <details className={styles.archiveDisclosure} data-testid="comparison-details">
+            <details className={tools.change} data-testid="comparison-details">
               <summary>{machineCopy[locale as "en" | "uk"].detail}</summary>
               <div className={styles.groups}>
                 <AssociationGroup
                   title={t("timeMachineAdded")}
                   note={t("timeMachineAddedNote", { year: toYear })}
                   associations={comparison.added}
-                  focusName={comparison.focus.name}
                   kind={kind}
                   id={comparison.focus.entity_id}
                   fromYear={fromYear}
@@ -398,7 +303,6 @@ export default async function TimeMachinePage({ params, searchParams }: Props) {
                   title={t("timeMachineRemoved")}
                   note={t("timeMachineRemovedNote", { year: fromYear })}
                   associations={comparison.removed}
-                  focusName={comparison.focus.name}
                   kind={kind}
                   id={comparison.focus.entity_id}
                   fromYear={fromYear}
@@ -410,7 +314,6 @@ export default async function TimeMachinePage({ params, searchParams }: Props) {
                   title={t("timeMachineUnchanged")}
                   note={t("timeMachineUnchangedNote")}
                   associations={comparison.unchanged}
-                  focusName={comparison.focus.name}
                   kind={kind}
                   id={comparison.focus.entity_id}
                   fromYear={fromYear}
@@ -423,7 +326,7 @@ export default async function TimeMachinePage({ params, searchParams }: Props) {
           )}
 
           <nav
-            className={styles.archiveLinks}
+            className={tools.links}
             aria-label={t("timeMachineSeasonGraphs")}
           >
             <Link
@@ -433,7 +336,7 @@ export default async function TimeMachinePage({ params, searchParams }: Props) {
                   : `/explorer/constructors/${id}?year=${fromYear}`
               }
             >
-              {t("timeMachineGraphFocus", { year: fromYear })} ↗
+              {t("timeMachineGraphFocus", { year: fromYear })}
             </Link>
             <Link
               href={
@@ -442,12 +345,13 @@ export default async function TimeMachinePage({ params, searchParams }: Props) {
                   : `/explorer/constructors/${id}?year=${toYear}`
               }
             >
-              {t("timeMachineGraphFocus", { year: toYear })} ↗
+              {t("timeMachineGraphFocus", { year: toYear })}
             </Link>
           </nav>
+          <Note label={words.sources}><p>{t("timeMachineLimitations")}</p><p>{t("timeMachineProvenance")}</p><p><Link className={kit.link} href="/sources">{uk ? "Джерела даних" : "Data sources"}</Link></p></Note>
         </>
       )}
-    </section>
+    </div>
   );
 }
 
@@ -460,7 +364,6 @@ function AssociationGroup({
   title: string;
   note: string;
   associations: TimeMachineAssociation[];
-  focusName: string;
   kind: "driver" | "constructor";
   id: string;
   fromYear: number;
@@ -475,7 +378,6 @@ function AssociationGroup({
           <h2>{title}</h2>
           <p>{note}</p>
         </div>
-        <span>{associations.length}</span>
       </header>
       {associations.length ? (
         <div className={styles.cards}>
@@ -488,7 +390,7 @@ function AssociationGroup({
           ))}
         </div>
       ) : (
-        <p className={styles.groupEmpty}>
+        <p className={kit.quiet}>
           {cardProps.t("timeMachineGroupEmpty")}
         </p>
       )}

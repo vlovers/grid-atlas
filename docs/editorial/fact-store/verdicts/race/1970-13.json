@@ -1,0 +1,230 @@
+{
+ "race_id": "1970-13",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "796b8bd05fdbc936": {
+   "en": "Jack Brabham announced on the Friday in Mexico City that he would retire after the race, and then drove as though nothing had been decided.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1970.html",
+     "offset": 681,
+     "length": 215,
+     "sha256": "23acccac9fb230d3c50ba763c80b29af643fb2401328ccf9ec7d2d8389e5f883"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-race-lined-human-guard-rails-1970-mexican-grand-prix",
+     "offset": 4254,
+     "length": 151,
+     "sha256": "f252e1903b0f4a8fabdfda76b1bd00e909fa7099876413a04c19863f287182a9"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "16c361688283fd37": {
+   "en": "At 44 he qualified fourth, but at the end of the first lap of the race he was only seventh.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-race-lined-human-guard-rails-1970-mexican-grand-prix",
+     "offset": 4254,
+     "length": 151,
+     "sha256": "f252e1903b0f4a8fabdfda76b1bd00e909fa7099876413a04c19863f287182a9"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 10343,
+     "length": 216,
+     "sha256": "c4d1b0ccefcdd963e8c6cd8fe6e4c9555a8b878845a0ea8862ef8e4cff029618"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "e963ea7a6c93a6bc": {
+   "en": "Practice gave him a scare when a rear suspension part failed, though he escaped unhurt.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1970-mexican-grand-prix/",
+     "offset": 3839,
+     "length": 164,
+     "sha256": "c52173148c235e1f70a2577ae2f7c2b21e56b2167c091e36c2673d4fd230282c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a part failure in practice with no injury",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1970-mexican-grand-prix/",
+      "offset": 3839,
+      "length": 164,
+      "sha256": "c52173148c235e1f70a2577ae2f7c2b21e56b2167c091e36c2673d4fd230282c"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "74d1cd273000107a": {
+   "en": "It was no ordinary afternoon to bow out on: a crowd estimated at up to 200,000 had pulled down fences, the start was an hour late, and by the last laps the spectators were pressing so close that the road kept narrowing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1970.html",
+     "offset": 1008,
+     "length": 181,
+     "sha256": "c27c5a2ab0e7acd454f1b8c4f8946215ce7c5810226b2aa2e84b6f80f2066520"
+    },
+    {
+     "url": "https://www.grandprix.com/races/mexican-gp-1970.html",
+     "offset": 1190,
+     "length": 201,
+     "sha256": "876de3adc1c70dc0108554c9c1e328b67fe6fc020394308b6a615a824e608bc0"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 14905,
+     "length": 101,
+     "sha256": "73a6f7cf28f0fe932f8f0a9650e0aead56430604bf4c5c943e4f3ef0202a72ce"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/mexican-gp-1970.html",
+      "offset": 1008,
+      "length": 181,
+      "sha256": "c27c5a2ab0e7acd454f1b8c4f8946215ce7c5810226b2aa2e84b6f80f2066520"
+     },
+     {
+      "url": "https://www.grandprix.com/races/mexican-gp-1970.html",
+      "offset": 1190,
+      "length": 201,
+      "sha256": "876de3adc1c70dc0108554c9c1e328b67fe6fc020394308b6a615a824e608bc0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+      "offset": 14905,
+      "length": 101,
+      "sha256": "73a6f7cf28f0fe932f8f0a9650e0aead56430604bf4c5c943e4f3ef0202a72ce"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "7dfadfa59b529056": {
+   "en": "By the time Jackie Stewart dived into the pits with a steering column that had shaken loose, Brabham had overtaken Jean-Pierre Beltoise's Matra and was running third behind the two Ferraris.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 11892,
+     "length": 111,
+     "sha256": "5836c2d359042e7a039f69b5d2f9a2b87377e8d852768a044eed286601f0ec76"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 12071,
+     "length": 164,
+     "sha256": "3cc7f5710b04319587368de560c59c6a704a4df1d9247fa23d6dfdfd48ea0129"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "4663641a7b8ba3ab": {
+   "en": "The Tyrrell mechanics needed only a lap to fix it, and Stewart passed Brabham on the road, but that did not change Brabham's place.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 12071,
+     "length": 164,
+     "sha256": "3cc7f5710b04319587368de560c59c6a704a4df1d9247fa23d6dfdfd48ea0129"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 12236,
+     "length": 123,
+     "sha256": "7caaec7578b78916c36bce03a2a4210e7a00db174efc22fe9275c06bc8d30c27"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 12458,
+     "length": 102,
+     "sha256": "55f50ab5aa1497f642ee371d174ee75cec1eda2c1ba825044ded0979a600b864"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "a8dcf0cc62f35840": {
+   "en": "He held a firm third at half distance, and later, only 17 seconds behind Clay Regazzoni, he had Denny Hulme closing on him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 12967,
+     "length": 173,
+     "sha256": "4bcf8e696504a0f4a90cc90ea220335cdf1704ff2c45f1e09374f3796efff16c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 14143,
+     "length": 147,
+     "sha256": "b5153498834d68314d26761b0478cc740eec3faef26135b7e23a5bd9f691a6f0"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "9b8f0ba2d22a07ad": {
+   "en": "Then, soon after lap 50, his engine threw a rod, the part that links a piston to the crankshaft.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 14400,
+     "length": 74,
+     "sha256": "bfff22f530da7125e7c1137bccdc9d5e8b1c787eabe754f377de170d73916d93"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 14522,
+     "length": 131,
+     "sha256": "c1f996be07f11b8ec63ed7ec2013d52546a5851381bdb232be621e97a79bf12d"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "685615057e866f68": {
+   "en": "His race was over, and so was what Motor Sport called a distinguished career.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1970/46/the-9th-mexican-grand-prix/",
+     "offset": 14522,
+     "length": 131,
+     "sha256": "c1f996be07f11b8ec63ed7ec2013d52546a5851381bdb232be621e97a79bf12d"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  }
+ }
+}

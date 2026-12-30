@@ -1,0 +1,1010 @@
+{
+ "race_id": "2008-13",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "8f4940303b662f1e": {
+   "en": "McLaren's defence rested on a number: as the two cars crossed the start line at Spa, Lewis Hamilton was 6 km/h slower than Kimi Räikkönen.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 3352,
+     "length": 73,
+     "sha256": "679662f2ce6d209584f0979ad385a8f32a40f901eec976696eea5a613656240e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 3455,
+     "length": 100,
+     "sha256": "c721a9d17d17cd9c4d042c001c85350e373d7f044828ae57b58d0457fce83dfa"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "McLaren's own statement in the report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 3352,
+      "length": 73,
+      "sha256": "679662f2ce6d209584f0979ad385a8f32a40f901eec976696eea5a613656240e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 3455,
+      "length": 100,
+      "sha256": "c721a9d17d17cd9c4d042c001c85350e373d7f044828ae57b58d0457fce83dfa"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "f4cd7af37681511d": {
+   "en": "Hamilton had just skipped part of the chicane, let the Ferrari back past, and then attacked again at once.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 2424,
+     "length": 92,
+     "sha256": "689a5c8ecb0bcf68039b27e8e8949a811222577ecd3be4647b6c87f2bb1f8208"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 2517,
+     "length": 246,
+     "sha256": "0a5317b465d93148bb6783e92dda5be958c66d2d77046999631318074e927fea"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+     "offset": 9208,
+     "length": 131,
+     "sha256": "7fb6692f488232b436e844c42d29fd4b177cb47c6ad87a2392cbcb08992fa92e"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 2424,
+      "length": 92,
+      "sha256": "689a5c8ecb0bcf68039b27e8e8949a811222577ecd3be4647b6c87f2bb1f8208"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 2517,
+      "length": 246,
+      "sha256": "0a5317b465d93148bb6783e92dda5be958c66d2d77046999631318074e927fea"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+      "offset": 9208,
+      "length": 131,
+      "sha256": "7fb6692f488232b436e844c42d29fd4b177cb47c6ad87a2392cbcb08992fa92e"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "3ba9fe46db475801": {
+   "en": "The stewards decided that this was not enough, added 25 seconds to his time after the race and dropped him from first to third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 875,
+     "length": 54,
+     "sha256": "3f8b6199a27f2accbd6e428eb6cc5548e43d2ea5b81a2f5323d04a17face8d92"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+     "offset": 9584,
+     "length": 166,
+     "sha256": "c34e060ad3dccfacf4e9ee1fd983f894373082d028446ef5a329833f941e3db7"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+     "offset": 11187,
+     "length": 169,
+     "sha256": "7c501cd8cb1ffb3c0fc11cde4f80f3670be883898e668aa0a3fa76a21a83d30f"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 875,
+      "length": 54,
+      "sha256": "3f8b6199a27f2accbd6e428eb6cc5548e43d2ea5b81a2f5323d04a17face8d92"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+      "offset": 9584,
+      "length": 166,
+      "sha256": "c34e060ad3dccfacf4e9ee1fd983f894373082d028446ef5a329833f941e3db7"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e7902e4e0767c076": {
+   "en": "So Felipe Massa, who had started second, won the race: the official sheet has him 10.5 seconds ahead of the penalised Hamilton.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+     "offset": 10314,
+     "length": 42,
+     "sha256": "890c0690e57079da0b91d9805726e74d25f62e8365a71e12bb7b3e4c18a411c9"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+     "offset": 10398,
+     "length": 40,
+     "sha256": "b03ce07a0a457b289c88db7643dee35dcc0f8f7711150466c42e3c2f435966d4"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+      "offset": 10314,
+      "length": 42,
+      "sha256": "890c0690e57079da0b91d9805726e74d25f62e8365a71e12bb7b3e4c18a411c9"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+      "offset": 10398,
+      "length": 40,
+      "sha256": "b03ce07a0a457b289c88db7643dee35dcc0f8f7711150466c42e3c2f435966d4"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/63653/1/fia-throws-out-hamilton-f1-spa-appeal",
+      "offset": 644,
+      "length": 570,
+      "sha256": "077e3b070bf2258319ec32911cc9cb65db05c2c013c1915634bd691b80b73892"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ccbc76fe30a215ad": {
+   "en": "The points made the ruling heavy: Hamilton had come to Belgium with 70 to Massa's 64, and left with 76 to 74 instead of a lead of eight.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "points arithmetic supported by the standings and F1DB",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+      "offset": 12755,
+      "length": 570,
+      "sha256": "a90843d757d54a667255d8d9bb0d9d57bcf17fa98d68d30427c99c3df54ebae5"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "f7e44c5a876e79e6": {
+   "en": "Until the last minutes the race seemed to belong to Räikkönen, who had passed Massa on the first lap by deliberately running wide at La Source, the hairpin after the start, and then taken the lead when Hamilton spun there on lap two.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 3999,
+     "length": 120,
+     "sha256": "103fd17b1b80f54a3afe54cdd6f3e07b922d54dc801d00ef1715c5bf3a759d46"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 4120,
+     "length": 210,
+     "sha256": "feb932b986100f0a4b253bfa21ab846b6f2e4175e02856511a88858a55011ec3"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+     "offset": 8886,
+     "length": 98,
+     "sha256": "c5f4dcf354c242188df0715cda0969977ada51961adcff3b3327e5ecf3abba95"
+    }
+   ],
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  },
+  "af3ecb16e7e58a34": {
+   "en": "Massa later found it strange that his team-mate had closed the line until their wheels nearly touched.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 4331,
+     "length": 36,
+     "sha256": "d13e6d24903acd8c2e36e959627e2e3d495667bac079b4efd1c2128e70585c26"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 4403,
+     "length": 119,
+     "sha256": "209d7d688b8d849f3643836a14d44d96732ccccfababe865cc282d5c661cb260"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 4523,
+     "length": 28,
+     "sha256": "83bd46f39d444f1d33b9d88798291f1765905a21f68c82302f181d6b064666b2"
+    }
+   ],
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  },
+  "9c00f6e01ed277f8": {
+   "en": "McLaren tried a short middle stint to jump ahead at the second stops, traffic spoiled it, and with eight laps left Räikkönen had two seconds in hand.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 4821,
+     "length": 139,
+     "sha256": "cdf0b76523aa5abdcb48284f415d7ac03f08723107b2b640f7fa8f0802d85fcf"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 4961,
+     "length": 120,
+     "sha256": "afe849408eb3c928daf94e85207135eec5f9be087d5e5582caef28d0de9b2e46"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 5082,
+     "length": 98,
+     "sha256": "de68230b0d8bd15c034170081bd3773c7f94085ed5c293cfe21c70340a5f8882"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 5181,
+     "length": 165,
+     "sha256": "18b47197e6b2342d419a8705c4ca1bc63c7f1710bd38ff781fdf763b74cca29c"
+    }
+   ],
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  },
+  "03bb97644b427651": {
+   "en": "Then drops of rain showed at the far end of the track, and Hamilton saw the clouds as he went through Eau Rouge.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 5181,
+     "length": 165,
+     "sha256": "18b47197e6b2342d419a8705c4ca1bc63c7f1710bd38ff781fdf763b74cca29c"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 5643,
+     "length": 117,
+     "sha256": "9aae8c1bbd2abc18f059f5dbbad3842e32c78adfb0c38fca95af79fdd2fea684"
+    }
+   ],
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  },
+  "b5b6519469295314": {
+   "en": "He said he had been praying for rain, because he knew how to deal with it, while the Ferrari in front began to back off.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 5643,
+     "length": 117,
+     "sha256": "9aae8c1bbd2abc18f059f5dbbad3842e32c78adfb0c38fca95af79fdd2fea684"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 5761,
+     "length": 35,
+     "sha256": "2ff8d04db38b60f27b2c02da3b49f990369cf8b3aa3b353bfc946db2d2408350"
+    }
+   ],
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  },
+  "474e57d1e7b18ce0": {
+   "en": "Lap 42 was ending when the pair arrived at the chicane abreast.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 5797,
+     "length": 129,
+     "sha256": "18d3496791829b6bbf5c73240636125552bdbe3d2ef6c5345ed6d252aad1caa7"
+    }
+   ],
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  },
+  "72cfa55896131a54": {
+   "en": "Hamilton's account is that he went round the outside, was squeezed as wide as possible and had to choose between hitting Räikkönen from the artificial grass and cutting left across the chicane.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6029,
+     "length": 67,
+     "sha256": "1104348faebc61ab972cfe3bc7bab1a75850245f3158170548ac8735ec7ee5e2"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6097,
+     "length": 96,
+     "sha256": "5a38fdfe0256f6864fe75806b7d7f7925977bdb18b7362a42d32aa5c778b8859"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6194,
+     "length": 19,
+     "sha256": "670dde7e8fe9c550eb26619b104583acdfa26a1b50e51fdb161c148e76f62e88"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6214,
+     "length": 158,
+     "sha256": "5a2f2c7d57d57225d3e890b209e39d928b1734e04af9c18f52da804c20397536"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 6029,
+      "length": 67,
+      "sha256": "1104348faebc61ab972cfe3bc7bab1a75850245f3158170548ac8735ec7ee5e2"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 6097,
+      "length": 96,
+      "sha256": "5a38fdfe0256f6864fe75806b7d7f7925977bdb18b7362a42d32aa5c778b8859"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 6194,
+      "length": 19,
+      "sha256": "670dde7e8fe9c550eb26619b104583acdfa26a1b50e51fdb161c148e76f62e88"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 6214,
+      "length": 158,
+      "sha256": "5a2f2c7d57d57225d3e890b209e39d928b1734e04af9c18f52da804c20397536"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "7ff66aa244d9b241": {
+   "en": "He came out ahead, gave the place back as his team also told him to, tucked into the slipstream and outbraked the Ferrari into La Source.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6398,
+     "length": 54,
+     "sha256": "ee5673a76367c35f3603374c029d4f51f6f13f856853ce83ce8291e798e2814d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6453,
+     "length": 26,
+     "sha256": "d910254f2a23b9828fd2232982c4f8aad6af85e4cd3285452dcac23b04797096"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6584,
+     "length": 110,
+     "sha256": "5369877e877e01249880b8b1cda570a843d98e2ca8c48ebe6980d4d7e9674cc7"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6695,
+     "length": 128,
+     "sha256": "cf23310bfb662f8f29f6867a7d264d1a3e9849e6ce31526ac77b3aced55f2c68"
+    }
+   ],
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  },
+  "e7880617af67e9c6": {
+   "en": "He said he had eased off and waited until the Ferrari came into view out of his blind spot before getting back on the power.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6521,
+     "length": 62,
+     "sha256": "520eb3d9dfe53126d0dfd2e9ea5fcad7726f07e8c0bca4d92fa217af2ea6c157"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6584,
+     "length": 110,
+     "sha256": "5369877e877e01249880b8b1cda570a843d98e2ca8c48ebe6980d4d7e9674cc7"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 6521,
+      "length": 62,
+      "sha256": "520eb3d9dfe53126d0dfd2e9ea5fcad7726f07e8c0bca4d92fa217af2ea6c157"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 6584,
+      "length": 110,
+      "sha256": "5369877e877e01249880b8b1cda570a843d98e2ca8c48ebe6980d4d7e9674cc7"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "5cdabd3889420340": {
+   "en": "Räikkönen nudged the McLaren from behind at the apex of La Source, frustrated, it seemed to the grandprix.com reporter, at having let a good afternoon slip.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6824,
+     "length": 128,
+     "sha256": "3850c640d84423d0baf943e58fd8b87e5c7f95766ecaa9fa561c34293c3f6e10"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 6824,
+      "length": 128,
+      "sha256": "3850c640d84423d0baf943e58fd8b87e5c7f95766ecaa9fa561c34293c3f6e10"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "1793a8b3f36c9db3": {
+   "en": "Hamilton had said before the ruling that the move was fair and that a penalty would mean something was wrong.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 1022,
+     "length": 67,
+     "sha256": "17e1eda4a10f19c8f999de1f9a2ba37d0cd9764c76473e234a73b35e8da8ad97"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 1090,
+     "length": 101,
+     "sha256": "d199066f074f9a9711a567aed36177e6d9de769c501845e5007f20b95914ab22"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Hamilton's own words",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 1022,
+      "length": 67,
+      "sha256": "17e1eda4a10f19c8f999de1f9a2ba37d0cd9764c76473e234a73b35e8da8ad97"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 1090,
+      "length": 101,
+      "sha256": "d199066f074f9a9711a567aed36177e6d9de769c501845e5007f20b95914ab22"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "c3b289c60df4c36d": {
+   "en": "McLaren appealed, but the FIA's court declared the appeal inadmissible: a drive-through, which the 25 seconds stood for, could not be contested under the rules.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 3715,
+     "length": 85,
+     "sha256": "b41f4b2d12302914cfd7cae2c9dc4852cfc3aca676de19ccf39fb95aa59c18aa"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/63653/1/fia-throws-out-hamilton-f1-spa-appeal",
+     "offset": 2045,
+     "length": 116,
+     "sha256": "cfa1d38d167629fedd100aec7dabe26e18a815a747a3ec5e5414f6ed4bea63fa"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/63653/1/fia-throws-out-hamilton-f1-spa-appeal",
+     "offset": 2318,
+     "length": 104,
+     "sha256": "3287ffd21b34ca82770ee626ff78b30857cbb3f123aa81426543379e844da76d"
+    },
+    {
+     "url": "https://www.crash.net/f1/news/63653/1/fia-throws-out-hamilton-f1-spa-appeal",
+     "offset": 3128,
+     "length": 192,
+     "sha256": "b41c33238a657e257629d2f2d14ebf9e95c198900e69ad3e78e6296f5bdba2b0"
+    },
+    {
+     "url": "https://www.irishtimes.com/news/hamilton-puts-belgian-appeal-loss-to-bed-1.1223749",
+     "offset": 473,
+     "length": 178,
+     "sha256": "77704b9d02ee2dc184becafcc3470fcbe33a70e67a37eb50a6adfce12f10259c"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/news/63653/1/fia-throws-out-hamilton-f1-spa-appeal",
+      "offset": 2318,
+      "length": 104,
+      "sha256": "3287ffd21b34ca82770ee626ff78b30857cbb3f123aa81426543379e844da76d"
+     },
+     {
+      "url": "https://www.irishtimes.com/news/hamilton-puts-belgian-appeal-loss-to-bed-1.1223749",
+      "offset": 473,
+      "length": 178,
+      "sha256": "77704b9d02ee2dc184becafcc3470fcbe33a70e67a37eb50a6adfce12f10259c"
+     },
+     {
+      "url": "https://www.crash.net/f1/news/63653/1/fia-throws-out-hamilton-f1-spa-appeal",
+      "offset": 2045,
+      "length": 116,
+      "sha256": "cfa1d38d167629fedd100aec7dabe26e18a815a747a3ec5e5414f6ed4bea63fa"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "1f33f15871b403af": {
+   "en": "Hamilton maintained that he had cut the chicane only because otherwise the two would have collided.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.irishtimes.com/news/hamilton-puts-belgian-appeal-loss-to-bed-1.1223749",
+     "offset": 2393,
+     "length": 99,
+     "sha256": "9e9385e830bbb873bd46addceda4420ed1698d29196acce9edf434354e1fa1d6"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Irish Times report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.irishtimes.com/news/hamilton-puts-belgian-appeal-loss-to-bed-1.1223749",
+      "offset": 2393,
+      "length": 99,
+      "sha256": "9e9385e830bbb873bd46addceda4420ed1698d29196acce9edf434354e1fa1d6"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "9c68043c81e0b50f": {
+   "en": "In the rain that followed Räikkönen used the run-off at Pouhon, whose rough surface gave him extra grip, and then passed Hamilton while yellow flags warned of Nico Rosberg's spun Williams.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 6953,
+     "length": 142,
+     "sha256": "6a96d3aa8127d8497104ac64c1c55615a48c86babe22aa14f43615e0df2e7e4a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 7096,
+     "length": 89,
+     "sha256": "ff6a36e604cd0bf93e0828a981613ab96717ab53fa347af367808868c1cd5c3b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 7186,
+     "length": 104,
+     "sha256": "dbf0018bd2c026b230f5d9b3bdd0c99ef0e882291331ebcece33ad00af98d5d0"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 7291,
+     "length": 30,
+     "sha256": "622e438f0a4717c6d8c8f90d83b2c47414c97b750b21252a5f2754792c775121"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 7456,
+     "length": 54,
+     "sha256": "d33947e31134144f02c64226a065057ed6b7546a3ce06d7a7c86cb84b0216bca"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 6953,
+      "length": 142,
+      "sha256": "6a96d3aa8127d8497104ac64c1c55615a48c86babe22aa14f43615e0df2e7e4a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 7096,
+      "length": 89,
+      "sha256": "ff6a36e604cd0bf93e0828a981613ab96717ab53fa347af367808868c1cd5c3b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 7186,
+      "length": 104,
+      "sha256": "dbf0018bd2c026b230f5d9b3bdd0c99ef0e882291331ebcece33ad00af98d5d0"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 7291,
+      "length": 30,
+      "sha256": "622e438f0a4717c6d8c8f90d83b2c47414c97b750b21252a5f2754792c775121"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 7456,
+      "length": 54,
+      "sha256": "d33947e31134144f02c64226a065057ed6b7546a3ce06d7a7c86cb84b0216bca"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "81fc0fe598959ae9": {
+   "en": "He had not meant to, the reporter for grandprix.com judged, and it soon ceased to matter: the Finn spun, spun again and hit the wall.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 7511,
+     "length": 19,
+     "sha256": "52d10979629450aa0b7db51dbab5e2fff1694720906f57e3d201d2ef7fe9a4fe"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 7575,
+     "length": 85,
+     "sha256": "38989b29b5692888209f77e1ee7018f577b2ac7a9c6d8906991d3f1f1c5f6d21"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 7764,
+     "length": 96,
+     "sha256": "d7a2b28308cb0a309e6df88e13477e07eac561e9ef2fcecfb33a1fd9eb898cd8"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 7511,
+      "length": 19,
+      "sha256": "52d10979629450aa0b7db51dbab5e2fff1694720906f57e3d201d2ef7fe9a4fe"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 7575,
+      "length": 85,
+      "sha256": "38989b29b5692888209f77e1ee7018f577b2ac7a9c6d8906991d3f1f1c5f6d21"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 7764,
+      "length": 96,
+      "sha256": "d7a2b28308cb0a309e6df88e13477e07eac561e9ef2fcecfb33a1fd9eb898cd8"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "6a2cf767fb359d25": {
+   "en": "The same reporter argued that the stewards had singled out Hamilton and that many people no longer believed Ferrari and McLaren were judged alike, which the FIA disputes; he pointed to Massa's mere fine for an unsafe pit release in Valencia.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 488,
+     "length": 83,
+     "sha256": "9169ef4c5c023b443e0651979a42eab0fa839c745702e07c83f9ff0e05b489f0"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 572,
+     "length": 98,
+     "sha256": "fa27f6e29817a66d59e891767277b166646ca326cc0440d0b4bc58fbb1b82f3e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 772,
+     "length": 25,
+     "sha256": "44c783c5f95fdf63afe55037f20ac2ba79ac5ade617dfda657d8386c962ad05d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 1302,
+     "length": 154,
+     "sha256": "338a842e41dbbf3249bbe572b17830d6fcb7918a0f9cea54a902dd9bd0f25ca7"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 1457,
+     "length": 73,
+     "sha256": "f12cf911a17ae1a1625eae90f839d80e797505042f7cc3c54a0f922aeaaafab1"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com reporter, with the FIA's denial",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 488,
+      "length": 83,
+      "sha256": "9169ef4c5c023b443e0651979a42eab0fa839c745702e07c83f9ff0e05b489f0"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 572,
+      "length": 98,
+      "sha256": "fa27f6e29817a66d59e891767277b166646ca326cc0440d0b4bc58fbb1b82f3e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 772,
+      "length": 25,
+      "sha256": "44c783c5f95fdf63afe55037f20ac2ba79ac5ade617dfda657d8386c962ad05d"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 1302,
+      "length": 154,
+      "sha256": "338a842e41dbbf3249bbe572b17830d6fcb7918a0f9cea54a902dd9bd0f25ca7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 1457,
+      "length": 73,
+      "sha256": "f12cf911a17ae1a1625eae90f839d80e797505042f7cc3c54a0f922aeaaafab1"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "282469ace11c68fa": {
+   "en": "Behind them Nick Heidfeld, who switched to tyres for the wet with barely two laps left, raced past three cars to what became second place.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 8290,
+     "length": 150,
+     "sha256": "1b5c6b25a98c066a58d765c6162673c8a9b24791082dba91ed3024ed27603488"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 8647,
+     "length": 96,
+     "sha256": "2b68af48b309a31b4d337d6b3fbfe4517d9cb093b3920b6d46a08a6820026f8f"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 8786,
+     "length": 128,
+     "sha256": "dac47338a1834644d87c74b3144a58d8e1cab06355038dac2238584d69f7eadc"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 8915,
+     "length": 32,
+     "sha256": "69a7042087cb05237022f96475c57d24928c27c8aea63d3fbd7f8de9c7066d63"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+     "offset": 9584,
+     "length": 166,
+     "sha256": "c34e060ad3dccfacf4e9ee1fd983f894373082d028446ef5a329833f941e3db7"
+    }
+   ],
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  },
+  "f778c5b9a6ebdf76": {
+   "en": "Timo Glock gambled on the same change and was also given 25 seconds, for ignoring waved yellow flags, which cost him the last point.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 8164,
+     "length": 108,
+     "sha256": "9a9609992d7f46975ce5683f94a6f7fc6f16fe2188693d587a12f513db4dd4fc"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+     "offset": 9493,
+     "length": 184,
+     "sha256": "57e7ea62dd0dff487c782b4663744a8402adf739927f11c0312b0ed2043581a4"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+     "offset": 9845,
+     "length": 108,
+     "sha256": "acc540b36e96bad2b80716d57ff79dbca9017b4c54e5272ca6eee95dbbcc40ba"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-2008.html",
+      "offset": 9493,
+      "length": 184,
+      "sha256": "57e7ea62dd0dff487c782b4663744a8402adf739927f11c0312b0ed2043581a4"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+      "offset": 9845,
+      "length": 108,
+      "sha256": "acc540b36e96bad2b80716d57ff79dbca9017b4c54e5272ca6eee95dbbcc40ba"
+     }
+    ],
+    "checker": "race-sensitive-42",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "3a057619cf43ea78": {
+   "en": "Räikkönen scored nothing, stayed on 57 points and slipped behind Robert Kubica in the championship.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-52",
+   "checked_on": "2026-12-27"
+  },
+  "1885f418651ccbfe": {
+   "en": "Cutting the chicane had gained him an advantage, the stewards ruled: according to formulaonehistory.com, the way he had given the place back was not enough.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+     "offset": 9584,
+     "length": 166,
+     "sha256": "c34e060ad3dccfacf4e9ee1fd983f894373082d028446ef5a329833f941e3db7"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+     "offset": 11187,
+     "length": 169,
+     "sha256": "7c501cd8cb1ffb3c0fc11cde4f80f3670be883898e668aa0a3fa76a21a83d30f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-42",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+      "offset": 9584,
+      "length": 166,
+      "sha256": "c34e060ad3dccfacf4e9ee1fd983f894373082d028446ef5a329833f941e3db7"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2008-belgian-grand-prix/",
+      "offset": 11187,
+      "length": 169,
+      "sha256": "7c501cd8cb1ffb3c0fc11cde4f80f3670be883898e668aa0a3fa76a21a83d30f"
+     }
+    ],
+    "checker": "race-confirm-18",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "driver_id": "rubens-barrichello",
+  "locale": "uk",
+  "title": "Рубенс Баррікелло — другий номер Ferrari та рекордсмен за кількістю стартів",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "barrichello-motorsportmag",
+      "source_url": "https://www.motorsportmagazine.com/database/drivers/rubens-barrichello/",
+      "title": "Rubens Barrichello — Motor Sport Database driver profile",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportmagazine"
+    },
+    {
+      "source_id": "barrichello-motorsport-com",
+      "source_url": "https://au.motorsport.com/f1/news/rubens-barrichello-f1-career-stats/4789845/",
+      "title": "Rubens Barrichello F1 career stats",
+      "publisher": "Motorsport.com",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "rubens-barrichello-v3-birth-juniors",
+      "topic": "early_career",
+      "statement": "Рубенс Баррікелло народився в Сан-Паулу 23 травня 1972 року. У профілі бази даних Motor Sport сказано, що він мав успіхи в бразильському картингу, а потім переїхав до Європи, де виграв європейський титул Формули Опель 1990 року з Draco Racing. У 1991 році з першої спроби став чемпіоном британської Формули 3 у складі West Surrey Racing, випередивши Девіда Култхарда, а в 1992-му фінішував третім у Формулі 3000 без перемог.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1972-05-23, placeOfBirth=São Paulo; exact driverId/id=rubens-barrichello; see assertions/rubens-barrichello.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsportmag",
+          "locator": "Early racing career section: Brazilian karting, 1990 Formula Opel title, 1991 British F3 title over Coulthard, 1992 Formula 3000 third",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rubens-barrichello-v3-jordan",
+      "topic": "teams_seasons",
+      "statement": "Баррікелло дебютував у Формулі 1 з Jordan на Гран-прі Південної Африки 1993 року й залишався в команді до 1996-го. Motor Sport згадує його вражаючу їзду по мокрому на Донінгтоні та п'яте місце в Японії 1993 року, третє місце на Гран-прі Тихоокеанського регіону 1994 року, перший поул на Гран-прі Бельгії 1994 року та друге місце в Канаді 1995 року. Motorsport.com нараховує в нього два подіуми за Jordan.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=jordan 1993-1996 (16, 16, 17, 16 races); 1994 round 2 positionNumber=3; 1994 polePosition=true; 1995 round 6 positionNumber=2; exact driverId/id=rubens-barrichello; see assertions/rubens-barrichello.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsportmag",
+          "locator": "Formula 1 with Jordan and Stewart section: 1993 debut, Donington wet, 1994 Pacific third and Belgian pole, 1995 Canada second",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsport-com",
+          "locator": "Podiums by team paragraph: Jordan 2; first pole at the 1994 Belgian GP",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rubens-barrichello-v3-stewart",
+      "topic": "teams_seasons",
+      "statement": "Баррікелло перейшов до нової команди Stewart на 1997-1999 роки. Motor Sport виділяє друге місце на мокрому Монако 1997 року та поул Гран-прі Франції 1999 року, а також третє місце на Гран-прі Європи 1999 року позаду переможця Джонні Герберта. Motorsport.com зараховує йому чотири подіуми за цю команду.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=stewart 1997-1999; 1997 round 5 positionNumber=2; 1999 rounds 3, 7, 14 positionNumber=3; 1999 polePosition=true; exact driverId/id=rubens-barrichello; see assertions/rubens-barrichello.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsportmag",
+          "locator": "Formula 1 with Jordan and Stewart section: 1997 Monaco second, 1999 French pole, 1999 European GP third behind Herbert",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsport-com",
+          "locator": "Podiums by team paragraph: Stewart 4",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rubens-barrichello-v3-ferrari-first-win",
+      "topic": "key_events",
+      "statement": "У 2000 році Баррікелло перейшов до Ferrari й виграв того року Гран-прі Німеччини в Гокенгаймі, стартувавши 18-м на мокрій трасі, — це була його перша перемога в Гран-прі. Motorsport.com називає її першою з дев'яти перемог за Ferrari, а Motor Sport додає, що він провів у Ferrari шість сезонів поруч із Міхаелем Шумахером.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2000 round 11 positionNumber=1 gridPositionNumber=18 constructorId=ferrari; races 2000 round 11 grandPrixId=germany; exact driverId/id=rubens-barrichello; see assertions/rubens-barrichello.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsportmag",
+          "locator": "Grand Prix winner with Ferrari section: wet Hockenheim win from 18th in 2000",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsport-com",
+          "locator": "Records and Achievements: 11 wins, nine with Ferrari, first at the 2000 German GP",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rubens-barrichello-v3-austria-2002",
+      "topic": "key_events",
+      "statement": "На Гран-прі Австрії 2002 року Баррікелло виборов поул і лідирував попереду Шумахера, але на останньому повороті за командною вказівкою пропустив його: Шумахер переміг, Баррікелло став другим. За словами Motor Sport, ця суперечка призвела до того, що FIA заборонила командні розпорядження до кінця десятиліття.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2002 round 6 (grandPrixId=austria) positionNumber=1 michael-schumacher, positionNumber=2 rubens-barrichello; exact driverId/id=rubens-barrichello; see assertions/rubens-barrichello.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsportmag",
+          "locator": "Grand Prix winner with Ferrari section: 2002 Austrian GP pole, final-corner switch, FIA team-orders ban",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rubens-barrichello-v3-ferrari-seasons",
+      "topic": "championships",
+      "statement": "За шість сезонів у Ferrari Баррікелло виграв дев'ять гонок і двічі, у 2002 і 2004 роках, ставав віцечемпіоном, обидва рази позаду Шумахера. За даними F1DB, у 2002-му він мав чотири перемоги й 77 очок, а в 2004-му — дві перемоги й 114 очок, на 34 менше за 148 Шумахера; Motorsport.com зазначає, що два його вікенди з поулом, перемогою та найшвидшим колом припали на Гран-прі Великої Британії 2003 року та Гран-прі Італії 2004 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: ferrari wins 2000 (1), 2002 (4), 2003 (2), 2004 (2); seasons-driver-standings 2002 and 2004 positions 1-2; exact driverId/id=rubens-barrichello; see assertions/rubens-barrichello.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsportmag",
+          "locator": "Grand Prix winner with Ferrari section: nine wins, runner-up 2002 and 2004",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsport-com",
+          "locator": "Key Seasons and Ferrari Role and Records sections: runner-up twice, 34 points behind in 2004, hat tricks 2003 British GP and 2004 Italian GP",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rubens-barrichello-v3-honda-brawn",
+      "topic": "teams_seasons",
+      "statement": "Після Ferrari Баррікелло виступав за Honda з 2006 по 2008 рік; за даними F1DB, він був сьомим у заліку 2006 року, не набрав очок у 2007-му та став 14-м у 2008-му з третім місцем на Гран-прі Великої Британії. Коли команда перетворилася на Brawn у 2009 році, Дженсон Баттон виграв шість із перших семи гонок, а Баррікелло переміг у Валенсії та Монці — вперше за п'ять років — і став третім у чемпіонаті із 77 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2006 position 7, 2007 position 20, 2008 position 14, 2009 position 3 points 77; races-race-results 2009 rounds 11 and 13 positionNumber=1 constructorId=brawn; jenson-button 2009 wins rounds 1, 2, 4, 5, 6, 7; exact driverId/id=rubens-barrichello; see assertions/rubens-barrichello.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsportmag",
+          "locator": "Formula 1 twilight with Honda, Brawn and Williams section: Button's six wins in seven, Barrichello's Valencia and Monza wins, third in the championship",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsport-com",
+          "locator": "Brawn and Retirement section: two Brawn wins, the last of his career",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rubens-barrichello-v3-williams-end",
+      "topic": "teams_seasons",
+      "statement": "У 2010 і 2011 роках Баррікелло виступав за Williams. За даними F1DB, він був десятим у заліку 2010 року із 47 очками та 17-м у 2011-му, без подіумів для команди. Motor Sport пише, що після 2011 року він втратив місце, завершивши 19-сезонну кар'єру у Формулі 1, а Motorsport.com вказує, що останньою його гонкою у Формулі 1 став домашній Гран-прі Бразилії 2011 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=williams 2010 (19 races), 2011 (19 races), no positionNumber<=3; seasons-driver-standings 2010 position 10 points 47, 2011 position 17; exact driverId/id=rubens-barrichello; see assertions/rubens-barrichello.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsportmag",
+          "locator": "Formula 1 twilight section: Williams 2010-2011, lost seat after 2011, 19 seasons",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsport-com",
+          "locator": "Brawn and Retirement section: final F1 race at home Brazilian GP 2011; Podiums by team: none for Williams",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rubens-barrichello-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Баррікелло 326 заявок, 322 старти, 11 перемог, 14 поулів, 17 найшвидших кіл і 68 подіумів, 658 очок за кар'єру та жодного чемпіонства. Motorsport.com називає 322 найбільшою кількістю стартів в історії Формули 1 на момент публікації статті, з дев'ятьма перемогами за Ferrari та двома за Brawn; Motor Sport описує його як невтомного й популярного та пов'язує його кар'єру з правилами щодо командних розпоряджень після Австрії 2002 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceEntries=326, totalRaceStarts=322, totalRaceWins=11, totalPolePositions=14, totalFastestLaps=17, totalPodiums=68, totalChampionshipPoints=658, totalChampionshipWins=0; exact driverId/id=rubens-barrichello; see assertions/rubens-barrichello.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsport-com",
+          "locator": "Records and Achievements section: 322 starts, 11 wins, 14 poles, 17 fastest laps, 68 podiums",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsportmag",
+          "locator": "Legacy comments: evergreen and popular, record starts, team-orders consequences",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "rubens-barrichello-v3-after-f1",
+      "topic": "significance",
+      "statement": "Обидва джерела фіксують тривалу гоночну кар'єру Баррікелло після Формули 1. Motor Sport називає один сезон IndyCar у складі KV Racing у 2012 році (12-те місце), перехід до бразильської Stock Car, де він виграв титул 2014 року, друге місце на 24 годинах Дейтони 2016 року та дебют у Ле-Мані 2017 року. Motorsport.com також згадує виступи в IMSA та Ле-Мані й чемпіонство в Stock Car 2014 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "barrichello-motorsportmag",
+          "locator": "Life after Formula 1 section: 2012 IndyCar with KV Racing, 2014 Stock Car title, 2016 Daytona 24 Hours second, 2017 Le Mans debut",
+          "supports": true
+        },
+        {
+          "source_id": "barrichello-motorsport-com",
+          "locator": "Post-F1 Career and Legacy section: sportscars, IndyCar, 2014 Brazilian Stock Car title",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Картинг і юніорська драбина",
+      "claim_ids": [
+        "rubens-barrichello-v3-birth-juniors"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Jordan і Stewart",
+      "claim_ids": [
+        "rubens-barrichello-v3-jordan",
+        "rubens-barrichello-v3-stewart"
+      ]
+    },
+    {
+      "section_id": "ferrari",
+      "title": "Ferrari, 2000-2005",
+      "claim_ids": [
+        "rubens-barrichello-v3-ferrari-first-win",
+        "rubens-barrichello-v3-ferrari-seasons"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Австрія 2002 і Шумахер",
+      "claim_ids": [
+        "rubens-barrichello-v3-austria-2002"
+      ]
+    },
+    {
+      "section_id": "later",
+      "title": "Honda, Brawn і Williams",
+      "claim_ids": [
+        "rubens-barrichello-v3-honda-brawn",
+        "rubens-barrichello-v3-williams-end"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Підсумки кар'єри та життя після Формули 1",
+      "claim_ids": [
+        "rubens-barrichello-v3-career-totals",
+        "rubens-barrichello-v3-after-f1"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Джерела розходяться щодо кількості стартів: Motor Sport пише про 323, а Motorsport.com і закріплений F1DB — про 322; стверджується лише цифра F1DB.",
+    "Жодне прочитане джерело не описує манеру їзди Баррікелло чи його суперництво з Феліпе Массою, а роки в Honda (2006-2008) підтверджені лише F1DB; твердження обмежено тим, що має джерела.",
+    "Motorsport.com прочитано через австралійську версію сайту; Motorsport.com і Autosport мають спільного власника, тому в інших досьє цього пакета вони вважаються однією групою незалежності.",
+    "Пов'язані сутності для перехресних посилань: пілоти Міхаель Шумахер, Дженсон Баттон, Девід Култхард і Феліпе Масса; команди Jordan, Stewart, Ferrari, Honda, Brawn і Williams; Гран-прі Австрії 2002 року та сезон 2009."
+  ],
+  "media": []
+}

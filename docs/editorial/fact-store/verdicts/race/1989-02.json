@@ -1,0 +1,734 @@
+{
+ "race_id": "1989-02",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "0331ff4213eb5a17": {
+   "en": "After one race the table looked strange for McLaren: Mansell led the championship for Ferrari, Prost had six points and Senna none.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "b979f45b5076c482": {
+   "en": "The team had spent eight days testing at the circuit, where its two drivers tried no fewer than eight versions of the Honda V10, and it showed: Senna took pole, Prost stood beside him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 3382,
+     "length": 122,
+     "sha256": "74a075d24c4dd8f7c5791ea70911b114136b9bbfd392abc5d5578ab8dbcf9f2f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 3597,
+     "length": 124,
+     "sha256": "48502e91841aa4744078702daf961e77449705786f406766f650e62f8696182a"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "5dff91a86dbd97a7": {
+   "en": "At the start of the fourth lap Gerhard Berger's Ferrari failed to turn into Tamburello, a very fast bend, and went straight into the concrete wall.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+     "offset": 967,
+     "length": 177,
+     "sha256": "6660a8c1a06eaeced3377e07e55616cb5b9e1e980e47d1009461110f61f565cb"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+      "offset": 967,
+      "length": 177,
+      "sha256": "6660a8c1a06eaeced3377e07e55616cb5b9e1e980e47d1009461110f61f565cb"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 302,
+      "length": 383,
+      "sha256": "47b57ae3bac1e677252ea76bfd457a3817fd3c40f89939a7378eb060a5c6434a"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "6d7b1ee7b0018a27": {
+   "en": "Motor Sport's reporter put the speed at 170 mph, some 274 km/h.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 566,
+     "length": 314,
+     "sha256": "25147e4ad49bdca389d4ee3791b4ad8eb69b368ea5ae0bb954cf7d13c3a58e1a"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "d8f2433968f50f0b": {
+   "en": "The car scraped along the wall, stopped and burst into flames with the driver still inside.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+     "offset": 1145,
+     "length": 130,
+     "sha256": "bc0746ed2107d904304cac99b9740b5ec247a65cb19029701f91e380c1f8b7ec"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 566,
+     "length": 314,
+     "sha256": "25147e4ad49bdca389d4ee3791b4ad8eb69b368ea5ae0bb954cf7d13c3a58e1a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+      "offset": 1145,
+      "length": 130,
+      "sha256": "bc0746ed2107d904304cac99b9740b5ec247a65cb19029701f91e380c1f8b7ec"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 566,
+      "length": 314,
+      "sha256": "25147e4ad49bdca389d4ee3791b4ad8eb69b368ea5ae0bb954cf7d13c3a58e1a"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "807b7bbb7e17f9e9": {
+   "en": "Berger came out with a cracked shoulder blade, a broken rib and sternum and burns to his hands and chest, and left hospital in Bologna the very next day for Willi Dungl's clinic in Austria.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 566,
+     "length": 314,
+     "sha256": "25147e4ad49bdca389d4ee3791b4ad8eb69b368ea5ae0bb954cf7d13c3a58e1a"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 1040,
+     "length": 221,
+     "sha256": "640e299d0e486d2a8904ec6b77a666dfe4f8ee5909e963751548243aa8c2ee22"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+     "offset": 1388,
+     "length": 105,
+     "sha256": "3863104a56611beb258de7555f1e8eafa9eed0e1471ff5af1a529a9451a54bd0"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 1040,
+      "length": 221,
+      "sha256": "640e299d0e486d2a8904ec6b77a666dfe4f8ee5909e963751548243aa8c2ee22"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+      "offset": 1388,
+      "length": 105,
+      "sha256": "3863104a56611beb258de7555f1e8eafa9eed0e1471ff5af1a529a9451a54bd0"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 566,
+      "length": 314,
+      "sha256": "25147e4ad49bdca389d4ee3791b4ad8eb69b368ea5ae0bb954cf7d13c3a58e1a"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e452c4ca91fca738": {
+   "en": "Why the car went straight on, Ferrari could not say that afternoon; there was talk of a detached front wing, of the suspension, even of the gearbox casing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 1945,
+     "length": 238,
+     "sha256": "110226cd195329c9c3e9bbc715c52eb715d69a2a7ddcb45c17663984613ee33c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 2184,
+     "length": 118,
+     "sha256": "e07725060ec12dab8998a6886f21356c052f4df16b8d3239b2208323a39b3577"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "bbf086320e72dedd": {
+   "en": "Later, RaceFans recounts, Berger asked the circuit whether the wall could be moved back and was told that the river behind it made that impossible.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=345",
+     "offset": 2641,
+     "length": 166,
+     "sha256": "f654aaa2642c6edf5e5daff74723efd76f4f5d248b9a4a77c9f188a0e6f8640c"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "4525e46ccd120a5c": {
+   "en": "That left Mansell with an unpleasant choice, to race an identical Ferrari without knowing what had sent the other one into the wall.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 1945,
+     "length": 238,
+     "sha256": "110226cd195329c9c3e9bbc715c52eb715d69a2a7ddcb45c17663984613ee33c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 2726,
+     "length": 45,
+     "sha256": "d649059010cee6c2872767f2f4fef078c15627c61582bdb484257e970ba68243"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "4d97f622baa391d9": {
+   "en": "Bernie Ecclestone wanted car No. 27 withdrawn, but Mansell climbed in and drove it hard until the gearbox electronics failed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 2534,
+     "length": 46,
+     "sha256": "7341f034539e7d86254c9f63726657aaee59fc4f6cdd38cf926cdda209022af4"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 2581,
+     "length": 39,
+     "sha256": "cc26612ceb9334e78ea8c552f31d6a45a48fcee0fbce9465a020ce74f38647ba"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 2830,
+     "length": 75,
+     "sha256": "5b7cfcae227a256490642a70d852792728b1f83ac4ddc76856f22b134a8d549a"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 7717,
+     "length": 132,
+     "sha256": "ae32b16508b7dafe3b0178815ecb51a3804394cc03cefbe88bbcd690ba6df672"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "a9ab1eb95e303712": {
+   "en": "The race was to be decided on the combined times of its two parts, so Senna already held a small cushion from the first.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 5109,
+     "length": 237,
+     "sha256": "de1934287f96c2391f974ffd8224e713b86ba5cca9693d4c5bf62e62c84d1514"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+     "offset": 1543,
+     "length": 66,
+     "sha256": "cfc1e53d2dfb9ae332a2478df85050710ed898d22588e58781b50bf5f504ba0a"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "9f68ef87639fd91f": {
+   "en": "This time Prost got away better and led on the run to the Tosa hairpin.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+     "offset": 1610,
+     "length": 90,
+     "sha256": "e496841fdc8bc0d3c1d4a73444e7ad5db8b283d88490b1439021759a72d1aea8"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 4481,
+     "length": 95,
+     "sha256": "cd781aeaeb5d2b34a03470496eaa530eddcd66388791352350aecbb652e901d3"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "69452b50bf444f96": {
+   "en": "Senna sat in his slipstream and slipped past on the left.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 4577,
+     "length": 185,
+     "sha256": "46c04cb7b63586cc5a29232ace911231ebbadaef1cd28f5e7d43cb3e001351a3"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "5e4262c4161a72ae": {
+   "en": "The two McLarens then traded very fast laps far ahead of everyone else, until Prost was held behind Thierry Boutsen and, on lap 43, spun at the last corner with a blistered front tyre.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 5347,
+     "length": 160,
+     "sha256": "97bb1f037a4a378deaf27dbffb11e179b13c19cf7be244ce2d40641698b0f354"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 5508,
+     "length": 121,
+     "sha256": "3f5501b51772f2f3834ba844c19dd76644d12208781650f326ba56549a37fd6f"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 5865,
+     "length": 132,
+     "sha256": "0518264c744ff8538a26054ab0421957873287ecb1e6ca05854a60133327f37d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 6236,
+     "length": 75,
+     "sha256": "c0b7141c71df723785557c75e6bdcb878c4af79e6f8e5dfb5c6966ff352418dd"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "9516fa42612e561b": {
+   "en": "Behind them Mansell fought his old Williams team-mate Riccardo Patrese inches apart for third until Patrese's engine failed on the way to Rivazza, pouring smoke.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 6312,
+     "length": 165,
+     "sha256": "3340420b458f31ee62e1baf2ffb47d88b48c1ebae2bfa1183131f29635cfc8af"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 6687,
+     "length": 109,
+     "sha256": "b1cf734025fa0e1e8e09b42d1c1ccf793b3676173ecd3d09d8b3bee9604734ac"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 6979,
+     "length": 112,
+     "sha256": "30f5214df17f7c66119cc0eb65865275d0fff0899da647d306816428c37f311e"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "b13c382d7a56ab5d": {
+   "en": "Mansell jinked past and lasted only two more laps before his own gearbox electronics gave up.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 7092,
+     "length": 76,
+     "sha256": "a1c44aa18904114c00107652e00e4000343fd5fff5a73b9f8715e5e5cb9424d7"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 7606,
+     "length": 110,
+     "sha256": "66896d4e5b8ddef9a9a7a824f7498248079a95aea16224b54c2967a73f693a31"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 7717,
+     "length": 132,
+     "sha256": "ae32b16508b7dafe3b0178815ecb51a3804394cc03cefbe88bbcd690ba6df672"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "391582b81dfbc37c": {
+   "en": "Senna won from pole, 40 seconds ahead of Prost, with everyone else at least a lap down.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "0a981793f9ca17d5": {
+   "en": "Prost left the circuit without speaking to anyone.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 17735,
+     "length": 159,
+     "sha256": "161663a82ba87c3f6590338e1eaf7a3ba819c4107a9770b9ea0e124d3bc4058b"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "265695ce73abdcc4": {
+   "en": "According to Motor Sport's report, the two had agreed, at Senna's suggestion, not to overtake each other in the opening laps, so as not to risk their title chances.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 17895,
+     "length": 197,
+     "sha256": "2d2e4817034df37e7777abd78e9a1745fa493053d036a8b317d0c53e028bb4f3"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 17895,
+      "length": 197,
+      "sha256": "2d2e4817034df37e7777abd78e9a1745fa493053d036a8b317d0c53e028bb4f3"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "18bcdee387229933": {
+   "en": "Prost held that the pass at Tosa broke that promise and felt betrayed; Senna saw nothing wrong in it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 18093,
+     "length": 179,
+     "sha256": "6e8e041a0ae4cdb439e18b232ff4940c0900962027be27ceb1a5217bd2be2ae1"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+     "offset": 1701,
+     "length": 114,
+     "sha256": "e125e39e12ac60db60ff50a9e38ebb69709c9d082006983319a0b939b64bd7a2"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's report written at the time, grandprix.com agreeing on Prost's view",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 18093,
+      "length": 179,
+      "sha256": "6e8e041a0ae4cdb439e18b232ff4940c0900962027be27ceb1a5217bd2be2ae1"
+     },
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+      "offset": 1701,
+      "length": 114,
+      "sha256": "e125e39e12ac60db60ff50a9e38ebb69709c9d082006983319a0b939b64bd7a2"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "5fa962ee0ed7b40c": {
+   "en": "Grandprix.com dates the collapse of their relationship from that day.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+     "offset": 1816,
+     "length": 56,
+     "sha256": "0818e5f56d87640a8acbed027941a17f8ff6d97c7cc180af148b577d230df87b"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "0128971c1e93fa89": {
+   "en": "There was a second quarrel in the pit lane.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 8185,
+     "length": 143,
+     "sha256": "f554c1c81cd57bdf5ea241ccca8e2f12f70d94df74f9c41a3357acf83e0fcd84"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 8329,
+     "length": 217,
+     "sha256": "2d5ea483e7c0096ea36a42fc261496e11587ba439e2afff715e173d63696b387"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "6dc120e4428ce1db": {
+   "en": "Boutsen had picked up a puncture, possibly from Ferrari debris, and the starter would not let Williams change the wheel on the grid, sending the car to the pits instead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 8185,
+     "length": 143,
+     "sha256": "f554c1c81cd57bdf5ea241ccca8e2f12f70d94df74f9c41a3357acf83e0fcd84"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 8329,
+     "length": 217,
+     "sha256": "2d5ea483e7c0096ea36a42fc261496e11587ba439e2afff715e173d63696b387"
+    }
+   ],
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "06f27f76d557a49e": {
+   "en": "Ligier, whose own driver had been black-flagged for repairs, protested, and Boutsen and Alex Caffi were thrown out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 9128,
+     "length": 175,
+     "sha256": "f7863732d9fc44ba11c3da6641678094fba76069533cec2f7f93b70a9981c613"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 10247,
+     "length": 102,
+     "sha256": "7ef623e23ab4dd30527241fb832146b416b356f6524488d09fcce3358d13619a"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 10447,
+     "length": 110,
+     "sha256": "3b6d9b38b78fac9ea392b5b050cec378885297858ac0940e9e1ed0eea960e81c"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 10558,
+     "length": 162,
+     "sha256": "de205e56e8833cc9d0398a00fba8727b466e1062ddfe5033c5dc610878f2b286"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 9128,
+      "length": 175,
+      "sha256": "f7863732d9fc44ba11c3da6641678094fba76069533cec2f7f93b70a9981c613"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 10247,
+      "length": 102,
+      "sha256": "7ef623e23ab4dd30527241fb832146b416b356f6524488d09fcce3358d13619a"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 10447,
+      "length": 110,
+      "sha256": "3b6d9b38b78fac9ea392b5b050cec378885297858ac0940e9e1ed0eea960e81c"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 10558,
+      "length": 162,
+      "sha256": "de205e56e8833cc9d0398a00fba8727b466e1062ddfe5033c5dc610878f2b286"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "85e1ec22e6b028e0": {
+   "en": "McLaren had its one-two, Prost took over the championship lead with 12 points to Senna's nine, and the pair left Imola as rivals in the open.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 18351,
+     "length": 130,
+     "sha256": "a2c029785d446abc2b384af41f2775522eac53e533edccb2a1400c2b2e1c6ad5"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-34",
+   "checked_on": "2026-12-27"
+  },
+  "59b1351bff92ab29": {
+   "en": "According to grandprix.com, the fire crews were so quick that the flames were out in just over 20 seconds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+     "offset": 1276,
+     "length": 111,
+     "sha256": "5b5b85fbb789ef60a0822cf566618826185a278686b49eacd4d81433f6295422"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/san-marino-gp-1989.html",
+      "offset": 1276,
+      "length": 111,
+      "sha256": "5b5b85fbb789ef60a0822cf566618826185a278686b49eacd4d81433f6295422"
+     }
+    ],
+    "checker": "race-confirm-5",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "93dbfc394d58e246": {
+   "en": "According to formulaonehistory.com, both got their places back on appeal, and at Monaco FISA, the sport's governing body, ruled that such tyre changes could be made on the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
+     "offset": 16424,
+     "length": 195,
+     "sha256": "fbc328caac508bf5b538d98cfcaedd671db6c4ea8341756fb5f0b0417514b0ea"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+     "offset": 10721,
+     "length": 184,
+     "sha256": "e6c1ec0db3da80afeb76df45d47deded4722db05c223ad361212224e5be982b5"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named; Motor Sport confirms the FISA rule at Monaco",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
+      "offset": 16424,
+      "length": 195,
+      "sha256": "fbc328caac508bf5b538d98cfcaedd671db6c4ea8341756fb5f0b0417514b0ea"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1989/12/a-miracle",
+      "offset": 10721,
+      "length": 184,
+      "sha256": "e6c1ec0db3da80afeb76df45d47deded4722db05c223ad361212224e5be982b5"
+     }
+    ],
+    "checker": "race-confirm-5",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e46dd6af139cac83": {
+   "en": "The dispute, according to formulaonehistory.com, was over how an understanding made before the race applied once it had been restarted.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
+     "offset": 16020,
+     "length": 141,
+     "sha256": "2d8eb473414db7fc4192a4037c303eda38d30bb962ed4854a8677956b3782026"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-confirm-5",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1989-san-marino-grand-prix/",
+      "offset": 16020,
+      "length": 141,
+      "sha256": "2d8eb473414db7fc4192a4037c303eda38d30bb962ed4854a8677956b3782026"
+     }
+    ],
+    "checker": "race-confirm-6",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

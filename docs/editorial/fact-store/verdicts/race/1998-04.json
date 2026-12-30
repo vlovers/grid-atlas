@@ -1,0 +1,64 @@
+{
+ "race_id": "1998-04",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "a213346c0ebb4858": {
+   "en": "At Imola, Stewart's trouble began with something that happened further up the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1998.html",
+     "offset": 856,
+     "length": 185,
+     "sha256": "d0e68afa543a1665e93949b47a7cefe17579fc9854176d1578456838995144d4"
+    },
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1998.html",
+     "offset": 1042,
+     "length": 131,
+     "sha256": "101fbce25b3b1d31de3aff636f70e32b6335ec951f64c53a8b723e864b23a72e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-42",
+   "checked_on": "2026-12-27"
+  },
+  "581096febcef5188": {
+   "en": "Alexander Wurz's gearbox played up as his Benetton pulled away, and Damon Hill's Jordan hit it from behind.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1998.html",
+     "offset": 856,
+     "length": 185,
+     "sha256": "d0e68afa543a1665e93949b47a7cefe17579fc9854176d1578456838995144d4"
+    }
+   ],
+   "checker": "race-checker-42",
+   "checked_on": "2026-12-27"
+  },
+  "17357919e1c8a2ee": {
+   "en": "In the confusion that followed, Jan Magnussen drove into his own team-mate, Rubens Barrichello, from behind, and Stewart, as one report put it, \"demolished itself\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/san-marino-gp-1998.html",
+     "offset": 1042,
+     "length": 131,
+     "sha256": "101fbce25b3b1d31de3aff636f70e32b6335ec951f64c53a8b723e864b23a72e"
+    }
+   ],
+   "checker": "race-checker-42",
+   "checked_on": "2026-12-27"
+  },
+  "402ed5e62462819e": {
+   "en": "Barrichello did not complete a single lap, and Magnussen's race ended after eight with transmission failure.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-42",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

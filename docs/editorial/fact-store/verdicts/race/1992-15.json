@@ -1,0 +1,104 @@
+{
+ "race_id": "1992-15",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "7604c93d0630436c": {
+   "en": "Among the starters at Suzuka was a man who had been away from Formula 1 for more than ten years: Jan Lammers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1992-japanese-grand-prix/",
+     "offset": 3622,
+     "length": 157,
+     "sha256": "fade1e668ebf83856053260e719080ff64aa86fdfe7a5a5086ace4dd1b139bf8"
+    }
+   ],
+   "checker": "race-checker-37",
+   "checked_on": "2026-12-27"
+  },
+  "bea4b06d8902449d": {
+   "en": "March gave him the seat of Karl Wendlinger.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1992.html",
+     "offset": 951,
+     "length": 116,
+     "sha256": "ac1cee39691efff698f4dca73714eb9239c686d1eef6d707b69443d0cb355eff"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1992-japanese-grand-prix/",
+     "offset": 3622,
+     "length": 157,
+     "sha256": "fade1e668ebf83856053260e719080ff64aa86fdfe7a5a5086ace4dd1b139bf8"
+    }
+   ],
+   "checker": "race-checker-37",
+   "checked_on": "2026-12-27"
+  },
+  "6cb96cbc6b3fa714": {
+   "en": "Why it came free depends on the account: grandprix.com says the team needed more money, while another history says Wendlinger had moved on to prepare for 1993 with Sauber.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1992.html",
+     "offset": 951,
+     "length": 116,
+     "sha256": "ac1cee39691efff698f4dca73714eb9239c686d1eef6d707b69443d0cb355eff"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1992-japanese-grand-prix/",
+     "offset": 3622,
+     "length": 157,
+     "sha256": "fade1e668ebf83856053260e719080ff64aa86fdfe7a5a5086ace4dd1b139bf8"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-37",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/japanese-gp-1992.html",
+      "offset": 951,
+      "length": 116,
+      "sha256": "ac1cee39691efff698f4dca73714eb9239c686d1eef6d707b69443d0cb355eff"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1992-japanese-grand-prix/",
+      "offset": 3622,
+      "length": 157,
+      "sha256": "fade1e668ebf83856053260e719080ff64aa86fdfe7a5a5086ace4dd1b139bf8"
+     }
+    ],
+    "checker": "race-sensitive-27",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "4b397b6acec5cd2f": {
+   "en": "The weekend itself gave him little chance to move up the order in qualifying: rain ruined Saturday, and the Friday times set the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1992.html",
+     "offset": 1068,
+     "length": 73,
+     "sha256": "7e52c4cebcf118af14e4c85e5b223ea392167c9d79952608cfc02f52b0580973"
+    }
+   ],
+   "checker": "race-checker-37",
+   "checked_on": "2026-12-27"
+  },
+  "22a2847979371837": {
+   "en": "Lammers started 23rd, and his return lasted 27 laps before the clutch failed.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-37",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

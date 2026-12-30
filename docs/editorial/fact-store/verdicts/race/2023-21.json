@@ -1,0 +1,683 @@
+{
+ "race_id": "2023-21",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "7f12970c1c158259": {
+   "en": "Formula 1 brought a lot to the Strip: the casinos' backing, a night race past the famous hotels, and a Grand Prix that the owners of its commercial rights, Liberty Media, had organised and promoted themselves for the first time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+     "offset": 1922,
+     "length": 143,
+     "sha256": "b5772b61cdd7062f2079d8f83943680c6e068ebd52c88964196db5e46a5c4d65"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+     "offset": 4294,
+     "length": 210,
+     "sha256": "2cb240a8729aba4b2f3b7f626e427f95fa703ab68525c9f8bc4dc2fa0982e2ac"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "10e7f0b8acfa79b0": {
+   "en": "The city had not had a Formula 1 race since the two held there in 1981 and 1982.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+     "offset": 2981,
+     "length": 188,
+     "sha256": "083bd029466feb997f0634f6d8a9b75af3ab1a5a43b0b11f6147da8ff34d6bb6"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "0aeda2e078a0a88f": {
+   "en": "The drivers' title was long settled, though Mercedes and Ferrari were still disputing second place among the constructors.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+     "offset": 647,
+     "length": 199,
+     "sha256": "33535107e552fc8415b89570d0afe4ff9a175dee3495af13106f70cd65ceac88"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "1419f692f0e87759": {
+   "en": "On Thursday night Carlos Sainz's Ferrari, at speed on the long straight before the final corner, ran over a drain cover whose concrete frame had failed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/38921084/sainz-not-happy-being-handed-10-place-grid-penalty",
+     "offset": 6339,
+     "length": 112,
+     "sha256": "3072a9847174ea468fada0e3046c784553689c49ba0943d7a7c8e409cf3f6ba9"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+     "offset": 952,
+     "length": 184,
+     "sha256": "f33dffded1dabff61dc7a38fc63d9fa6a8b79cd5e4d7df489efe52afab3bd515"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+     "offset": 1251,
+     "length": 165,
+     "sha256": "cabf4d25ea9c5bc97e997699730831a7013b1c4145bcbcc109b0af62dbd9cdf2"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+      "offset": 1251,
+      "length": 165,
+      "sha256": "cabf4d25ea9c5bc97e997699730831a7013b1c4145bcbcc109b0af62dbd9cdf2"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/38921084/sainz-not-happy-being-handed-10-place-grid-penalty",
+      "offset": 6339,
+      "length": 112,
+      "sha256": "3072a9847174ea468fada0e3046c784553689c49ba0943d7a7c8e409cf3f6ba9"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "9afc06ed9f377fc3": {
+   "en": "The impact wrecked the engine, the battery, the control electronics and the survival cell, the shell that protects the driver.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+     "offset": 1827,
+     "length": 56,
+     "sha256": "adf8cab0e0f0cd0a30e9b3dd58db2ecd985f95561360c7850897ba0b90f6af9f"
+    },
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/38921084/sainz-not-happy-being-handed-10-place-grid-penalty",
+     "offset": 7187,
+     "length": 140,
+     "sha256": "d70adb898e0bcc62d9e27dd1c0cd3cb1ea0895dd05ff125f2c391a490f2b54c4"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+      "offset": 1827,
+      "length": 56,
+      "sha256": "adf8cab0e0f0cd0a30e9b3dd58db2ecd985f95561360c7850897ba0b90f6af9f"
+     },
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/38921084/sainz-not-happy-being-handed-10-place-grid-penalty",
+      "offset": 7187,
+      "length": 140,
+      "sha256": "d70adb898e0bcc62d9e27dd1c0cd3cb1ea0895dd05ff125f2c391a490f2b54c4"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "e17927ea501b204d": {
+   "en": "Sainz spoke of a heavy blow to his back and neck, and called the team's work on the car afterwards heroic.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+     "offset": 3769,
+     "length": 148,
+     "sha256": "3e1994e2bd40e1594255b1343dc0249d2d7abfc35a608563ef29dd42212835a3"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sainz's own words in a Sky Sports report at the time",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+      "offset": 3769,
+      "length": 148,
+      "sha256": "3e1994e2bd40e1594255b1343dc0249d2d7abfc35a608563ef29dd42212835a3"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "16baf5f0eabd8570": {
+   "en": "Practice was abandoned after eight minutes; Esteban Ocon's Alpine had also struck the cover.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+     "offset": 1137,
+     "length": 113,
+     "sha256": "4e93b4fd38bae48ec6cb42653d9cb186b8151cf937dd7c44701cdb8ac5a4d38b"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+     "offset": 1251,
+     "length": 165,
+     "sha256": "cabf4d25ea9c5bc97e997699730831a7013b1c4145bcbcc109b0af62dbd9cdf2"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "193834e02d5f5f12": {
+   "en": "The second session started two and a half hours late, and before it began the officials sent the fans home, citing the hour and the difficulty of moving people safely around the circuit, with no apology.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+     "offset": 2387,
+     "length": 171,
+     "sha256": "be32df17da906f3cfb5e975c8998b2fc3fac302ed7caaa397cd9dd0413b527c4"
+    },
+    {
+     "url": "https://www.cbssports.com/motor-sports/news/2023-formula-one-las-vegas-grand-prix-opening-practice-turns-disastrous-after-major-delay-fans-kicked-out",
+     "offset": 2585,
+     "length": 214,
+     "sha256": "814eaf2bf834a20414b8138724b5a5f86e27a02bf96ddb99184a847894f1c338"
+    },
+    {
+     "url": "https://www.cbssports.com/motor-sports/news/2023-formula-one-las-vegas-grand-prix-opening-practice-turns-disastrous-after-major-delay-fans-kicked-out",
+     "offset": 2800,
+     "length": 151,
+     "sha256": "6537739f1f96a49c6405f3acd99793913f91c69d0e2c3b09280886c633b2a1e0"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "CBS report written at the time quoting the officials' statement; Sky on the delay",
+    "evidence": [
+     {
+      "url": "https://www.cbssports.com/motor-sports/news/2023-formula-one-las-vegas-grand-prix-opening-practice-turns-disastrous-after-major-delay-fans-kicked-out",
+      "offset": 2585,
+      "length": 214,
+      "sha256": "814eaf2bf834a20414b8138724b5a5f86e27a02bf96ddb99184a847894f1c338"
+     },
+     {
+      "url": "https://www.cbssports.com/motor-sports/news/2023-formula-one-las-vegas-grand-prix-opening-practice-turns-disastrous-after-major-delay-fans-kicked-out",
+      "offset": 2800,
+      "length": 151,
+      "sha256": "6537739f1f96a49c6405f3acd99793913f91c69d0e2c3b09280886c633b2a1e0"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+      "offset": 2387,
+      "length": 171,
+      "sha256": "be32df17da906f3cfb5e975c8998b2fc3fac302ed7caaa397cd9dd0413b527c4"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "952fc7439232021f": {
+   "en": "Ferrari's team principal Frédéric Vasseur called it \"unacceptable\" and said it would cost the team a fortune.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+     "offset": 2878,
+     "length": 185,
+     "sha256": "dc2dfb6f8ec2594198d093a35c38a1ee92fa2e3345613614cfecd52d1d13e93c"
+    },
+    {
+     "url": "https://www.cbssports.com/motor-sports/news/2023-formula-one-las-vegas-grand-prix-opening-practice-turns-disastrous-after-major-delay-fans-kicked-out",
+     "offset": 3135,
+     "length": 109,
+     "sha256": "dedf3796012226b47ce03b1f1030caf6c33aab484c0bd0676e8432f8992dab25"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+      "offset": 2878,
+      "length": 185,
+      "sha256": "dc2dfb6f8ec2594198d093a35c38a1ee92fa2e3345613614cfecd52d1d13e93c"
+     },
+     {
+      "url": "https://www.cbssports.com/motor-sports/news/2023-formula-one-las-vegas-grand-prix-opening-practice-turns-disastrous-after-major-delay-fans-kicked-out",
+      "offset": 3135,
+      "length": 109,
+      "sha256": "dedf3796012226b47ce03b1f1030caf6c33aab484c0bd0676e8432f8992dab25"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "27f3849efd6734f4": {
+   "en": "Toto Wolff of Mercedes, sitting beside him, saw it quite differently: Liberty had done a phenomenal job, he said, and this was no black eye for the sport.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+     "offset": 2615,
+     "length": 151,
+     "sha256": "b621339b55c3039f4cd021ee6a5612f1213141909269e27a6f564e9ec2c7252f"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+     "offset": 4505,
+     "length": 148,
+     "sha256": "8966cdb54cbc0fc5018864bd9a8acb15f91be5c29e8670ce492872733a2963a8"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+     "offset": 4654,
+     "length": 42,
+     "sha256": "5bcf942b5f51610d5b5548bbfc84e6fe9f83ace4175f67177354875779b767f7"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "e8f7a4bf15edb2c1": {
+   "en": "Vasseur told him that in Ferrari's place he would be upset too.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010062/las-vegas-gp-ferrari-boss-frederic-vasseur-fumes-at-unacceptable-carlos-sainz-damage-as-toto-wolff-defends-f1",
+     "offset": 2615,
+     "length": 151,
+     "sha256": "b621339b55c3039f4cd021ee6a5612f1213141909269e27a6f564e9ec2c7252f"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "8cf37e0697b71bbc": {
+   "en": "Ferrari used the delay to rebuild the car, and Sainz was second fastest in that session, right behind Charles Leclerc.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+     "offset": 2387,
+     "length": 171,
+     "sha256": "be32df17da906f3cfb5e975c8998b2fc3fac302ed7caaa397cd9dd0413b527c4"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "91c54755168763b3": {
+   "en": "Then came worse news.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+     "offset": 3064,
+     "length": 174,
+     "sha256": "c9dcad427378159aeb92b1d624ae77c7bc1d8b35f0d332e0f3d703e46f9bf5ad"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "0ba789ecf944b34d": {
+   "en": "The repair needed a new energy store, the battery of the hybrid system, beyond his permitted number, and that carried ten places on the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12433/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+     "offset": 1239,
+     "length": 157,
+     "sha256": "8b4b8f551c61f52bed32346b839164663e6d13563ccfb48ad542bb72679600dc"
+    },
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+     "offset": 1589,
+     "length": 236,
+     "sha256": "27edeafe1e1b4b8916a9e4484e7e91d4b7a336ab67002fd33314745b040b1912"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' decision reported at the time by Sky Sports",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+      "offset": 1589,
+      "length": 236,
+      "sha256": "27edeafe1e1b4b8916a9e4484e7e91d4b7a336ab67002fd33314745b040b1912"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+      "offset": 1239,
+      "length": 157,
+      "sha256": "8b4b8f551c61f52bed32346b839164663e6d13563ccfb48ad542bb72679600dc"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "33067693743497c7": {
+   "en": "The stewards said they would have waived it if they had the power, because the circumstances were unusual and unfortunate, but the rules gave them none.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+     "offset": 1826,
+     "length": 258,
+     "sha256": "345c239c6b4c6c67572b524788dbfd2d83f5c2e21117143cf4fb2424537b3cd5"
+    },
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/38921084/sainz-not-happy-being-handed-10-place-grid-penalty",
+     "offset": 6685,
+     "length": 142,
+     "sha256": "526c42c10edb29fc9c759e5fce4cabff15b737363578fa37c25759f2ef2a922f"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "stewards' own words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+      "offset": 1826,
+      "length": 258,
+      "sha256": "345c239c6b4c6c67572b524788dbfd2d83f5c2e21117143cf4fb2424537b3cd5"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "7dc2baa4bf6bb89f": {
+   "en": "Sainz said he was being punished for something that was neither his fault nor the team's.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+     "offset": 3064,
+     "length": 174,
+     "sha256": "c9dcad427378159aeb92b1d624ae77c7bc1d8b35f0d332e0f3d703e46f9bf5ad"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Sainz's own words",
+    "evidence": [
+     {
+      "url": "https://www.skysports.com/f1/news/12040/13010297/carlos-sainz-ferrari-driver-in-disbelief-over-10-place-grid-penalty-for-damage-from-las-vegas-gp-manhole-cover",
+      "offset": 3064,
+      "length": 174,
+      "sha256": "c9dcad427378159aeb92b1d624ae77c7bc1d8b35f0d332e0f3d703e46f9bf5ad"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "7d232690ae259730": {
+   "en": "He qualified second and started twelfth, while Leclerc took pole.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "fc101b8dd0010ec7": {
+   "en": "Under the lights, at ten in the evening, Max Verstappen dived ahead of Leclerc into Turn 1 and pushed the Ferrari wide, for which he got five seconds.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+     "offset": 2639,
+     "length": 45,
+     "sha256": "4ac6681dae7e49f5db332cbba39778db3ff7593d31e1e2ee85bd9be2b8ca837f"
+    },
+    {
+     "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+     "offset": 4249,
+     "length": 205,
+     "sha256": "274773effac83dca38fc362805da95e1afebaa24b8255afe1e2adc4e42c77a1f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+     "offset": 2175,
+     "length": 121,
+     "sha256": "f6e23e4379192f59afae200758c5cf023f647d098b697cecf5d293a5391ca9f1"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+      "offset": 2639,
+      "length": 45,
+      "sha256": "4ac6681dae7e49f5db332cbba39778db3ff7593d31e1e2ee85bd9be2b8ca837f"
+     },
+     {
+      "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+      "offset": 4249,
+      "length": 205,
+      "sha256": "274773effac83dca38fc362805da95e1afebaa24b8255afe1e2adc4e42c77a1f"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+      "offset": 2175,
+      "length": 121,
+      "sha256": "f6e23e4379192f59afae200758c5cf023f647d098b697cecf5d293a5391ca9f1"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "fd108c8b299e74b2": {
+   "en": "The penalty dropped him down the order, and on his way back he was hit by George Russell, who was penalised for it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+     "offset": 4693,
+     "length": 125,
+     "sha256": "04db40c8ab7261495e7ee5dde9123a2da5bfb3b8f50465f48f9ba488c1cdaa22"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+     "offset": 7423,
+     "length": 95,
+     "sha256": "7b3a8c4f7c3d13bfe475a0e34719a88b069bd564c97ccb67fab532194f06ef78"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+      "offset": 4693,
+      "length": 125,
+      "sha256": "04db40c8ab7261495e7ee5dde9123a2da5bfb3b8f50465f48f9ba488c1cdaa22"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+      "offset": 7423,
+      "length": 95,
+      "sha256": "7b3a8c4f7c3d13bfe475a0e34719a88b069bd564c97ccb67fab532194f06ef78"
+     }
+    ],
+    "checker": "race-sensitive-56",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "6c92ca48e0a62b98": {
+   "en": "A later safety car let Red Bull bring Verstappen in again, on lap 26, while Leclerc stayed out on older tyres.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+     "offset": 2297,
+     "length": 88,
+     "sha256": "36d9ded261d681084e6510e9eca984fc3de201e887bd5686eb224b582c832f34"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "689dde5975badf4d": {
+   "en": "The result was a real contest at the front between three cars, hardly what the season had led anyone to expect.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2023-las-vegas-grand-prix/",
+     "offset": 2386,
+     "length": 168,
+     "sha256": "e78f1560f915f62c54c491cb34e4c104b1b627ae846729eb0b419aa13475d22b"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "8f16cf88d274e35f": {
+   "en": "Verstappen came out on top and won, singing along to Viva Las Vegas when his team played it over the radio.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+     "offset": 5590,
+     "length": 74,
+     "sha256": "6ad70b7c1b719160eefea127e569248de15d16bf44aa901040624cf7cf9b0f82"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "8c0b9987b6e4b42d": {
+   "en": "Behind him the decision went to the last lap, where Leclerc threw his car inside Sergio Pérez at Turn 14, at the end of the Strip, and took back second place.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+     "offset": 4926,
+     "length": 156,
+     "sha256": "747ad1428d2e8b33e11831a5cd2d4c2f4ea065ebef2474e172fbee51f1b3cf1a"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "49c68b4bc418ae6f": {
+   "en": "Less than two tenths of a second separated them at the flag.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "318c8774b49f53b2": {
+   "en": "Others had climbed a long way too: Esteban Ocon finished fourth from sixteenth on the grid and Lance Stroll fifth from nineteenth.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "171cc9dc05fe46e9": {
+   "en": "It was Verstappen's third win in the United States that year, after Miami and Austin, the first time anyone had won three times in one country in a season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/in-numbers-the-remarkable-records-verstappen-and-red-bull-broke-during-the.5rU6XbfSRwp1wH9Uzp4RxI",
+     "offset": 564,
+     "length": 167,
+     "sha256": "35f157c86a1bb412f412143b440c561ca1a3ef0dd8a3149f54c8dd20a5aa0505"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "6cd2e9d57384a33f": {
+   "en": "After the troubled week, The Guardian's verdict was that the great gamble had paid off and the racing had matched the show.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+     "offset": 647,
+     "length": 199,
+     "sha256": "33535107e552fc8415b89570d0afe4ff9a175dee3495af13106f70cd65ceac88"
+    },
+    {
+     "url": "https://www.theguardian.com/sport/2023/nov/19/formula-one-las-vegas-grand-prix-report-max-verstappen",
+     "offset": 847,
+     "length": 221,
+     "sha256": "f7751bb75e2b6ee3d0de9febc9ecc888cde0b9658405dead18fbf115973faee9"
+    }
+   ],
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  },
+  "5c9641f6c2bc0b73": {
+   "en": "Ferrari, with Sainz sixth, left four points behind Mercedes in the fight for second among the constructors, with one race to go.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-66",
+   "checked_on": "2026-12-28"
+  }
+ }
+}

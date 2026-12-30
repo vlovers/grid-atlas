@@ -1,42 +1,25 @@
-import { EditorialHero, SectionHeading, SourceAttribution } from '@/components/editorial/primitives';
-import { ArchivePlate } from '@/components/editorial/archive-plate';
-import { archiveCopy } from '@/components/editorial/archive-copy';
-import { seasonDecades } from '@/components/atlas/discovery-model';
-import { SeasonBrowser } from '@/components/atlas/season-browser';
-import styles from '@/components/editorial/archive.module.css';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
-import { getData, type Season } from '@/lib/api';
+import { scaleSeasons } from '@/components/home/scale-data';
+import { SeasonScale } from '@/components/home/season-scale';
+import { Section, kit } from '@/components/kit';
+import { OutlineCredit } from '@/components/kit/outline';
+import styles from '@/components/atlas/catalogue.module.css';
+import { personName } from '@/content/names';
 import { localizedMetadata } from '@/i18n/metadata';
+import { getData, type CatalogueEntity, type SeasonSummary } from '@/lib/api';
+
 export const dynamic = 'force-dynamic';
 export const generateMetadata = () => localizedMetadata('seasonsTitle');
 export default async function Seasons() {
-  const t = await getTranslations('UI');
-  const locale = await getLocale() as 'uk' | 'en';
-  const seasons = await getData<Season>('/api/seasons');
-  const a = archiveCopy[locale];
-  const decades = seasonDecades(seasons);
-  const latest = [...seasons].sort((a, b) => b.year - a.year).slice(0, 3);
-  return <section className={`page ${styles.page}`} data-testid="season-index">
-    <EditorialHero title={t('seasonsTitle')} eyebrow={a.index} lead={a.seasonLead}
-      media={<ArchivePlate marker={seasons.length ? String(Math.min(...seasons.map(row => row.year))) : '—'} label={a.years} note={a.scope}
-        entries={latest.map(row => ({ id: String(row.year), href: `/seasons/${row.year}`, title: t('seasonTitle', { year: row.year }), meta: a.calendar }))} />}
-      statistics={[{ label: t('seasons'), value: seasons.length }, { label: a.decade, value: decades.length }]}
-      actions={<a href="#season-decades">{a.decade} ↓</a>} />
-    <SourceAttribution locale={locale} />
-    {seasons.length ? <>
-      <section className={styles.chapter} aria-labelledby="season-decades">
-        <SectionHeading kicker={a.decade} title={a.seasons} id="season-decades" />
-        <SeasonBrowser seasons={seasons} locale={locale} />
-      </section>
-      <section className={styles.eraIndex} aria-labelledby="all-seasons">
-        <SectionHeading kicker={a.index} title={a.archive} id="all-seasons" />
-        <nav className={styles.eraJump} aria-label={a.decade}>{decades.map(({ decade }) => <a href={`#decade-${decade}`} key={decade}>{decade}{locale === 'uk' ? '-ті' : 's'}</a>)}</nav>
-        {decades.map(({ decade, years }) => <section id={`decade-${decade}`} className={styles.decade} key={decade} aria-labelledby={`decade-title-${decade}`}>
-          <h3 id={`decade-title-${decade}`}>{decade}<small>{years.length} {t('seasons')}</small></h3>
-          <div className={styles.yearLinks}>{years.map(year => <Link key={year} href={`/seasons/${year}`} prefetch={false}>{year}<span aria-hidden="true">↗</span></Link>)}</div>
-        </section>)}
-      </section>
-    </> : <p>{t('noSeasons')}</p>}
-  </section>;
+  const t = await getTranslations('UI'), locale = await getLocale() as 'uk' | 'en', uk = locale === 'uk';
+  const [summary, circuits] = await Promise.all([getData<SeasonSummary>('/api/seasons/summary'), getData<CatalogueEntity>('/api/circuits?limit=100')]), scale = scaleSeasons(summary, circuits, locale);
+  const decades = [...Map.groupBy([...summary].sort((a, b) => a.year - b.year), s => Math.floor(s.year / 10) * 10)];
+  return <div className={kit.page} data-testid="season-index">
+    <header className={styles.top} data-testid="editorial-hero"><h1 className={kit.h1}>{t('seasonsTitle')}</h1><p className={kit.lead}>{t('seasonsLead')}</p></header>
+    {scale.length ? <><SeasonScale seasons={scale} initial={scale.at(-1)!.year} locale={locale} open={uk ? 'Відкрити сезон' : 'Open the season'} /><p className={kit.caption}><OutlineCredit layouts={scale.flatMap(s => s.layouts)} locale={locale} /></p>
+      <Section id="all-seasons" title={uk ? 'Чемпіони за роками' : 'Champions by year'} note={uk ? 'Чемпіон і кількість гонок' : 'Champion and number of races'}>
+        <nav className={kit.chips} aria-label={uk ? 'Десятиліття' : 'Decades'}>{decades.map(([decade]) => <a key={decade} href={`#decade-${decade}`}>{uk ? `${decade}-ті` : `${decade}s`}</a>)}</nav>
+        <div className={styles.decades}>{decades.map(([decade, list]) => <section key={decade} id={`decade-${decade}`} aria-labelledby={`decade-title-${decade}`}><h3 id={`decade-title-${decade}`}>{uk ? `${decade}-ті` : `${decade}s`}</h3><ul>{list.map(s => <li key={s.year}><Link href={`/seasons/${s.year}`} prefetch={false}><b>{s.year}</b><span>{s.champion ? personName({ name: s.champion, common_name: s.champion_common_name }, locale) : '–'}</span><small>{s.races}</small></Link></li>)}</ul></section>)}</div></Section></> : <p>{t('noSeasons')}</p>}
+  </div>;
 }

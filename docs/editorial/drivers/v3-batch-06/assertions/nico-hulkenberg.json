@@ -1,0 +1,431 @@
+{
+  "assertions": [
+    {
+      "id": "nico-hulkenberg-identity",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-birth-early"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "nico-hulkenberg"
+      },
+      "select": [
+        "dateOfBirth",
+        "dateOfDeath",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1987-08-19",
+          null,
+          "Emmerich am Rhein"
+        ]
+      ]
+    },
+    {
+      "id": "nico-hulkenberg-totals",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "nico-hulkenberg"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceEntries",
+        "totalRaceWins",
+        "totalPodiums",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPoints",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          266,
+          271,
+          0,
+          1,
+          1,
+          2,
+          635,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "nico-hulkenberg-williams-2010",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-williams-pole"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "williams",
+        "year": [
+          2010
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 19
+    },
+    {
+      "id": "nico-hulkenberg-brazil-pole-2010",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-williams-pole"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "year": 2010,
+        "round": 18
+      },
+      "select": [
+        "gridPositionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "williams"
+        ]
+      ]
+    },
+    {
+      "id": "nico-hulkenberg-fi-2012",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-force-india-sauber"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "force-india",
+        "year": [
+          2012
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 20
+    },
+    {
+      "id": "nico-hulkenberg-sauber-2013",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-force-india-sauber"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "sauber",
+        "year": [
+          2013
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 19
+    },
+    {
+      "id": "nico-hulkenberg-fi-2014",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-force-india-sauber"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "force-india",
+        "year": [
+          2014
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 19
+    },
+    {
+      "id": "nico-hulkenberg-brazil-2012",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-force-india-sauber"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "year": 2012,
+        "round": 20
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          5,
+          "force-india"
+        ]
+      ]
+    },
+    {
+      "id": "nico-hulkenberg-fi-2015",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-le-mans-2015"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "force-india",
+        "year": [
+          2015
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 19
+    },
+    {
+      "id": "nico-hulkenberg-renault-2017",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-renault-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "renault",
+        "year": [
+          2017
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 20
+    },
+    {
+      "id": "nico-hulkenberg-renault-2018",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-renault-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "renault",
+        "year": [
+          2018
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 21
+    },
+    {
+      "id": "nico-hulkenberg-renault-2019",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-renault-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "renault",
+        "year": [
+          2019
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 21
+    },
+    {
+      "id": "nico-hulkenberg-rp-2020",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-standins-return"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "racing-point",
+        "year": [
+          2020
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 3
+    },
+    {
+      "id": "nico-hulkenberg-am-2022",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-standins-return"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "aston-martin",
+        "year": [
+          2022
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 2
+    },
+    {
+      "id": "nico-hulkenberg-haas-2023",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-standins-return"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "haas",
+        "year": [
+          2023
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 22
+    },
+    {
+      "id": "nico-hulkenberg-haas-2024",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-standins-return"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "constructorId": "haas",
+        "year": [
+          2024
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 24
+    },
+    {
+      "id": "nico-hulkenberg-standings",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-williams-pole",
+        "nico-hulkenberg-v3-force-india-sauber",
+        "nico-hulkenberg-v3-le-mans-2015",
+        "nico-hulkenberg-v3-renault-years",
+        "nico-hulkenberg-v3-standins-return"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "year": [
+          2010,
+          2012,
+          2013,
+          2014,
+          2015,
+          2017,
+          2018,
+          2019,
+          2020,
+          2022,
+          2023,
+          2024
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2010,
+          14,
+          22
+        ],
+        [
+          2012,
+          11,
+          63
+        ],
+        [
+          2013,
+          10,
+          51
+        ],
+        [
+          2014,
+          9,
+          96
+        ],
+        [
+          2015,
+          10,
+          58
+        ],
+        [
+          2017,
+          10,
+          43
+        ],
+        [
+          2018,
+          7,
+          69
+        ],
+        [
+          2019,
+          14,
+          37
+        ],
+        [
+          2020,
+          15,
+          10
+        ],
+        [
+          2022,
+          22,
+          0
+        ],
+        [
+          2023,
+          16,
+          9
+        ],
+        [
+          2024,
+          11,
+          41
+        ]
+      ]
+    },
+    {
+      "id": "nico-hulkenberg-silverstone-2025",
+      "driver_id": "nico-hulkenberg",
+      "claim_ids": [
+        "nico-hulkenberg-v3-first-podium"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "nico-hulkenberg",
+        "year": 2025,
+        "round": 12
+      },
+      "select": [
+        "positionNumber",
+        "gridPositionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          3,
+          19,
+          "kick-sauber"
+        ]
+      ]
+    }
+  ]
+}

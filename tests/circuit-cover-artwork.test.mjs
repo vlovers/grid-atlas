@@ -32,19 +32,21 @@ test('legacy artwork lookup stays identity-bound while circuit reader requires i
   assert.doesNotMatch(page, /selectCircuitCoverArtwork|CircuitCover|CircuitLayoutGallery|circuit-layout-manifest/);
 });
 
-test('cover provides bilingual alt text, attribution and fallback decorative art', () => {
-  const header = file('apps/web/src/components/stories/story-header.tsx');
-  assert.match(header, /Контур історичної конфігурації/);
-  assert.match(header, /Historical .* layout outline/);
-  assert.match(header, /circuitArtwork\.source_url/);
-  assert.match(header, /creativecommons\.org\/licenses\/by\/4\.0/);
-  assert.match(header, /<MotorsportArt/);
-  assert.match(header, /rel="noopener noreferrer"/);
+test('every circuit cover has bilingual alt text, attribution and an honest state without an outline', () => {
+  const cover = file('apps/web/src/components/circuit/layout-cover.tsx');
+  assert.match(cover, /Контур траси/);
+  assert.match(cover, /Circuit outline/);
+  assert.match(cover, /role="img" aria-label=/);
+  assert.match(cover, /layout\?\.d && <figure/, 'no outline, no figure: nothing is drawn in its place');
+  assert.match(cover, /<figcaption>\{credit\}<\/figcaption>/);
+  const credit = file('apps/web/src/components/circuit-outline-credit.tsx');
+  assert.match(credit, /href=\{source\}/);
+  assert.match(credit, /creativecommons\.org\/licenses\/by\/4\.0/);
+  assert.match(credit, /noopener noreferrer/);
 });
 
 test('cover remains responsive and respects forced-color mode', () => {
-  const css = file('apps/web/src/components/stories/stories.module.css');
-  assert.match(css, /\.circuitHeroOutline/);
-  assert.match(css, /@media\(max-width:700px\)/);
-  assert.match(css, /@media\(forced-colors:active\)/);
+  const css = file('apps/web/src/components/editorial/circuit-corner-map.module.css');
+  assert.match(css, /@media ?\(max-width: ?\d+px\)/);
+  assert.match(css, /@media ?\(forced-colors: ?active\)/);
 });

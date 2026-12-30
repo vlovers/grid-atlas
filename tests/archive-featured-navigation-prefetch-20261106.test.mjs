@@ -7,7 +7,8 @@ const browser = readFileSync(new URL('./browser/unified-archive.spec.ts', import
 
 test('featured archive cards navigate normally without speculative RSC prefetch', () => {
   assert.match(source, /<h3><Link href=\{`\/\$\{kind\}\/\$\{entity\.id\}`\} prefetch=\{false\}>/);
-  assert.match(source, /<Link href=\{`\/\$\{kind\}\/\$\{entity\.id\}`\} prefetch=\{false\}>\{t\.open\}/);
+  // The V2.1 card has one link, its heading; any other link to a profile must opt out of prefetch too.
+  assert.equal((source.match(/<Link /g) ?? []).length, (source.match(/<Link [^>]*prefetch=\{false\}/g) ?? []).length);
   assert.match(browser, /await link\.press\('Enter'\)/);
   assert.match(browser, /await expect\(page\)\.toHaveURL/);
   assert.match(browser, /page\.on\('pageerror'/);

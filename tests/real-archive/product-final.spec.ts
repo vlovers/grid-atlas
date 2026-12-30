@@ -1,3 +1,4 @@
+import { knownName } from './display-name';
 import { chooseCircuitOption, expectCircuitValue } from '../browser/circuit-select-option';
 import {test,expect,type APIRequestContext} from '@playwright/test';
 import {glossary} from '../../apps/web/src/content/glossary';
@@ -10,7 +11,7 @@ for(const locale of ['en','uk']as const){
   const subject=await identity(request,'drivers','adolfo-schwelm-cruz');
   const [career]=await data(request,`/api/drivers/${subject.id}/career?locale=${locale}`);
   await page.goto(`/${locale}/atlas?kind=driver&id=${subject.id}`);
-  await expect(page.getByRole('heading',{level:1})).toHaveAccessibleName(subject.name);
+  await expect(page.getByRole('heading',{level:1})).toHaveAccessibleName(knownName('driver',subject.name,locale));
   await expect(page.getByTestId('atlas-focus-facts').getByRole('definition')).toHaveText(['1','1','1']);
   expect(career.summary.seasons).toBe(1);expect(career.summary.races).toBe(1);
   await expect(page.getByTestId('atlas-record-count')).toContainText('1');
@@ -36,7 +37,7 @@ for(const locale of ['en','uk']as const){
   await expect(page.getByTestId('comparison-period-notice')).toContainText(words.outside);
   await expect(page.getByTestId('comparison-career')).toContainText('1984–1994');
   const choice=page.getByRole('navigation',{name:words.suggestions}).locator('a[href*="from=1987"][href*="to=1988"]');
-  await expect(choice).toContainText(oldTeam.name);await expect(choice).toContainText(newTeam.name);
+  await expect(choice).toContainText(knownName('constructor',oldTeam.name,locale));await expect(choice).toContainText(knownName('constructor',newTeam.name,locale));
   await choice.focus();await page.keyboard.press('Enter');
   await expect(page).toHaveURL(/from=1987&to=1988/);
   const comparisons=await data(request,`/api/explorer/drivers/${driver.id}/compare?fromYear=1987&toYear=1988`);
@@ -53,7 +54,7 @@ for(const locale of ['en','uk']as const){
   await page.goto(`/${locale}/lineage`);
   await expect(page.getByTestId('lineage-reviewed-empty')).toContainText(words.lineageEmptyNote);
   const start=page.getByRole('navigation',{name:words.startConstructor});
-  await start.getByRole('link',{name:'McLaren ↗',exact:true}).click();
+  await start.getByRole('link',{name:'McLaren',exact:true}).click();
   await expect(page).toHaveURL(/q=McLaren/);
   await expect(page.getByTestId('lineage-archive-search').locator(`a[href="/${locale}/constructors/${team.id}"]`)).toBeVisible();
   await expect(page.locator('.lineage-edge')).toHaveCount(0);
@@ -97,8 +98,6 @@ for(const locale of ['en','uk']as const){
   await championships.locator(':scope > details > summary').filter({hasText:locale==='uk'?'Усі сезони в заліку':'Every season in the standings'}).focus();await page.keyboard.press('Enter');
   await expect(championships.getByRole('table').locator('tbody tr')).toHaveCount(rows.length);
   const archive=page.locator('#constructor-archive');
-  await expect(archive.locator(':scope > details')).not.toHaveAttribute('open');
-  await archive.locator(':scope > details > summary').press('Enter');
   await expect(archive.getByRole('table').first()).toBeVisible();
  });
  test(`${locale}: a genuine single-race career reads naturally and reaches interaction before repeated milestones`,async({page,request})=>{
@@ -108,7 +107,9 @@ for(const locale of ['en','uk']as const){
   await expect(overview).toContainText(locale==='uk'?'1 гонку':'1 distinct race');
   await expect(overview).toContainText(locale==='uk'?'у 1953 році':'in 1953');
   await expect(overview).not.toContainText(locale==='uk'?'1 гонок':'1 distinct races');
-  const positions=await page.evaluate(()=>({career:document.getElementById('driver-career')!.getBoundingClientRect().top,opening:document.querySelector('[data-testid=driver-opening]')!.getBoundingClientRect().top}));
-  expect(positions.career).toBeLessThan(positions.opening);
+  const positions=await page.evaluate(()=>({career:document.getElementById('driver-career')!.getBoundingClientRect().top,milestones:document.getElementById('driver-moments')!.getBoundingClientRect().top}));
+  expect(positions.career).toBeLessThan(positions.milestones);
+  // One start is a line in a table, not a chart.
+  await expect(page.getByTestId('driver-career-chart')).toHaveCount(0);
  });
 }

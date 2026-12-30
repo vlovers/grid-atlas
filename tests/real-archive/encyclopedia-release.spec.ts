@@ -1,3 +1,4 @@
+import { openLanguages } from '../browser/main-navigation';
 import { test, expect, type Page } from '@playwright/test';
 
 /** Release-convergence checks on the genuine import: SEO and social tags, indexing policy, language switching, layout and link targets. */
@@ -86,7 +87,8 @@ for (const locale of ['en', 'uk'] as const) {
     const circuit = await lookup(request, 'circuits', 'aintree');
     await page.goto(`/${locale}/circuits/${circuit}`);
     const other = locale === 'uk' ? 'en' : 'uk';
-    await page.locator(`a[href="/${other}/circuits/${circuit}"]`).first().click();
+    await openLanguages(page);
+    await page.locator(`a[href="/${other}/circuits/${circuit}"]`).filter({ visible: true }).first().click();
     await expect(page).toHaveURL(new RegExp(`/${other}/circuits/${circuit}$`));
     await expect(page.locator('html')).toHaveAttribute('lang', other);
     await expect(page.getByTestId('circuit-dossier-sections')).toBeVisible();

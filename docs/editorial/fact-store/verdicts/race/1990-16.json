@@ -1,0 +1,56 @@
+{
+ "race_id": "1990-16",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "fbb73b6145b69754": {
+   "en": "Gerhard Berger, starting from the front row, was running second in Adelaide when, on the second lap, he accidentally hit the ignition switch in his own cockpit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1990.html",
+     "offset": 755,
+     "length": 205,
+     "sha256": "de53362a359a4abb47ce5fc1dbaf00957368b82a1ab3229a3ba6c6bfdfe01583"
+    }
+   ],
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27"
+  },
+  "19251d8f3d0e2207": {
+   "en": "By the time he had switched it back on, Nigel Mansell had taken the place, and it was the Ferrari that went after Ayrton Senna.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1990.html",
+     "offset": 755,
+     "length": 205,
+     "sha256": "de53362a359a4abb47ce5fc1dbaf00957368b82a1ab3229a3ba6c6bfdfe01583"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1990.html",
+     "offset": 1042,
+     "length": 96,
+     "sha256": "2ccd0f6fc6dcb40062bda2d2e5799a64e78db4c2b45e0712a489c3b7edc8a910"
+    }
+   ],
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27"
+  },
+  "eec43c529d828a38": {
+   "en": "Nelson Piquet won the season finale, which was also the 500th round to count for the drivers' World Championship, although Motor Sport pointed out that it was not, as much of the media claimed, the 500th Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/december-1990/6/far-eastern-fantasy/",
+     "offset": 449,
+     "length": 216,
+     "sha256": "b67af752c35b99bfbd3dbb7b9383c257fa3df0de84c59d55a11eab4868138b7a"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-35",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

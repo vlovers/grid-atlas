@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "driver_id": "felipe-massa",
+  "locale": "en",
+  "title": "Felipe Massa — Ferrari winner and the 2008 near-champion",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "massa-racefans",
+      "source_url": "https://www.racefans.net/felipe-massa/",
+      "title": "Felipe Massa biography",
+      "publisher": "RaceFans",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "racefans"
+    },
+    {
+      "source_id": "massa-autosport",
+      "source_url": "https://www.autosport.com/f1/feature/5551/dont-forget-how-good-massa-was",
+      "title": "Don't forget how good Massa was",
+      "publisher": "Autosport",
+      "author": "Edd Straw",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "felipe-massa-v3-birth-juniors",
+      "topic": "early_career",
+      "statement": "Felipe Massa was born in São Paulo on 25 April 1981. RaceFans credits him with Italian and European Formula Renault titles and with a 2001 Formula 3000 championship, with six wins from eight races in the Italian series; the page labels that title inconsistently, so the exact series is not asserted here.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1981-04-25, placeOfBirth=São Paulo; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "Early life section: Formula Renault titles and 2001 Formula 3000 championship",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-sauber",
+      "topic": "teams_seasons",
+      "statement": "Peter Sauber hired Massa for 2002 to replace Kimi Raikkonen, and RaceFans calls the first season error-strewn, with a one-race suspension after a collision with Pedro de la Rosa at Monza. He spent 2003 on the sidelines with a Ferrari testing deal arranged through his manager Nicolas Todt, then returned to Sauber for 2004 and 2005. F1DB shows Sauber starts only in 2002, 2004 and 2005.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=sauber 2002 (16 races), 2004 (18), 2005 (19); no 2003 entries; seasons-driver-standings 13th, 12th, 13th; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "Path to F1 and Teams sections: Sauber hire in 2002, Monza suspension, 2003 Ferrari testing via Todt, 2004-2005 return",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-ferrari-2006",
+      "topic": "teams_seasons",
+      "statement": "Massa joined Ferrari for 2006, and Autosport says he learned alongside Michael Schumacher that year. RaceFans records his first two Formula 1 wins that season, in Turkey from pole position and at his home race in Brazil, though Schumacher's races had been compromised on both occasions. F1DB shows him third in the 2006 standings with 80 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2006 rounds 14 and 18 positionNumber=1 constructorId=ferrari, round 14 polePosition=true; seasons-driver-standings 2006 position 3 points 80; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "Wins section: 2006 Istanbul from pole and home Brazilian win",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Career paragraph: learned alongside Schumacher at Ferrari in 2006",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-ferrari-2007",
+      "topic": "key_events",
+      "statement": "In 2007 Massa won three races for Ferrari and finished fourth in the standings with 94 points. Autosport recalls wins in Bahrain and Spain, where he held his ground against Alonso and then won, and says he stayed in the title hunt until a rear suspension failure at Monza.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2007 rounds 3, 4, 12 positionNumber=1 constructorId=ferrari; races 2007 round 3 grandPrixId=bahrain, round 4 grandPrixId=spain; seasons-driver-standings 2007 position 4 points 94; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Career paragraph: 2007 title hunt ended by Monza suspension failure, Bahrain win, Barcelona win over Alonso",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-2008-title-fight",
+      "topic": "championships",
+      "statement": "Massa won six races in 2008 and went into the Brazilian finale seven points behind Lewis Hamilton. Autosport and RaceFans both describe him taking pole and winning at home, and being champion on position until Hamilton passed Timo Glock on the final corner for the fifth place he needed. F1DB shows Hamilton with 98 points and Massa second with 97. RaceFans adds that Massa lost two likely wins at the Hungaroring and Singapore for reasons beyond his control, and both sources praise his dignity in defeat.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2008 wins rounds 3, 5, 8, 12, 13, 18 (round 18 polePosition=true); seasons-driver-standings 2008 hamilton 98, massa 97; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "2008 season section: final race, Hamilton passes Glock, Hungaroring and Singapore lost wins, reaction in defeat",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Career and 2008 title loss paragraphs: seven points behind, pole and dominant win, Hamilton fifth on last corner, dignity",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-hungary-2009",
+      "topic": "key_events",
+      "statement": "During qualifying at the 2009 Hungarian Grand Prix a spring that had come off Rubens Barrichello's car struck Massa's helmet; his car then hit a barrier and he was airlifted to hospital. Autosport calls the accident life-threatening and notes it came after a fine first half of the season including his first podium of the year at the Nurburgring. He made a full recovery but did not return to racing until 2010. F1DB lists only ten race entries for him in 2009 and 11th place with 22 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 2009 ferrari 10 entries, round 9 positionNumber=3; seasons-driver-standings 2009 position 11 points 22; 2010 ferrari 19 entries; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "2009 accident section: spring from Barrichello's car, helmet, barrier, airlifted, full recovery, returned 2010",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Career and 2009 accident paragraphs: Nurburgring podium, life-threatening qualifying crash, full recovery",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-alonso-years",
+      "topic": "teams_seasons",
+      "statement": "After his return Massa won no more races for Ferrari: F1DB shows his last win in 2008 and Ferrari finishes of sixth, sixth, seventh and eighth in the 2010 to 2013 standings. Autosport recalls the 2010 German Grand Prix, where he was ordered to let team-mate Fernando Alonso pass when he looked set to win, and ties his later struggles to Pirelli's oversteer-prone tyres and to Alonso as a team-mate.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 2010 position 6, 2011 position 6, 2012 position 7, 2013 position 8; 2010 round 11 massa positionNumber=2 and fernando-alonso positionNumber=1; no wins after 2008; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Ferrari and Alonso paragraph: Hockenheim 2010 order, Pirelli oversteer, Alonso as team-mate",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-williams",
+      "topic": "teams_seasons",
+      "statement": "Massa moved to Williams for 2014 and, per RaceFans, raced there until 2016 and again in 2017 after reversing a planned retirement. F1DB shows him seventh in 2014 with 134 points and sixth in 2015 with 121, with five podiums across those two seasons, then 11th in both 2016 and 2017.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: constructorId=williams 2014 podiums rounds 13, 18, 19; 2015 podiums rounds 8, 12; seasons-driver-standings 2014 position 7 points 134, 2015 position 6 points 121, 2016 position 11, 2017 position 11; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "Teams section: Williams 2014-2016, plus 2017 after reversing planned retirement",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-style",
+      "topic": "driving_style",
+      "statement": "Autosport describes Massa as carrying high speed into corners and keeping his minimum speed high, in a way it calls unclassical and not especially precise, a style that suited the understeering Bridgestone tyres of 2008. RaceFans says he modelled his driving on Michael Schumacher.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "massa-autosport",
+          "locator": "Driving style paragraph: high corner entry and minimum speed, Bridgestone understeer",
+          "supports": true
+        },
+        {
+          "source_id": "massa-racefans",
+          "locator": "Path to F1 section: modelled his driving on Schumacher",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "felipe-massa-v3-career-totals",
+      "topic": "significance",
+      "statement": "The pinned F1DB record gives Massa 271 entries, 269 starts, 11 wins, 16 pole positions, 15 fastest laps and 41 podiums, with 1,167 championship points and no title. All eleven wins came for Ferrari between 2006 and 2008. Autosport's judgement is that he would have been a worthy 2008 champion without being an all-time great, and remembers him for character, professionalism and team play.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceEntries=271, totalRaceStarts=269, totalRaceWins=11, totalPolePositions=16, totalFastestLaps=15, totalPodiums=41, totalChampionshipPoints=1167, totalChampionshipWins=0; races-race-results positionNumber=1 years; exact driverId/id=felipe-massa; see assertions/felipe-massa.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "massa-autosport",
+          "locator": "Legacy paragraph: worthy 2008 champion, not an all-time great, character and professionalism",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Early career",
+      "claim_ids": [
+        "felipe-massa-v3-birth-juniors",
+        "felipe-massa-v3-sauber"
+      ]
+    },
+    {
+      "section_id": "ferrari",
+      "title": "Ferrari and the first wins",
+      "claim_ids": [
+        "felipe-massa-v3-ferrari-2006",
+        "felipe-massa-v3-ferrari-2007"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "2008: the title that slipped away",
+      "claim_ids": [
+        "felipe-massa-v3-2008-title-fight"
+      ]
+    },
+    {
+      "section_id": "accident",
+      "title": "The 2009 accident",
+      "claim_ids": [
+        "felipe-massa-v3-hungary-2009"
+      ]
+    },
+    {
+      "section_id": "later",
+      "title": "Ferrari after 2009 and Williams",
+      "claim_ids": [
+        "felipe-massa-v3-alonso-years",
+        "felipe-massa-v3-williams"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Driving style",
+      "claim_ids": [
+        "felipe-massa-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Career totals and legacy",
+      "claim_ids": [
+        "felipe-massa-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "All passages and both translations require independent human editorial review; page extractions were machine-summarised and the sources were not archived.",
+    "RaceFans labels Massa's 2001 Formula 3000 title inconsistently (Italian or European series); the claim avoids naming the series.",
+    "The RaceFans page also mentions a recent legal case over the 2008 title; it is a developing matter outside the pinned archive and is not summarised.",
+    "Not sourced and omitted: Massa's Brazilian Formula Chevrolet and karting years and his later Formula E career.",
+    "Related entities for the reader to link: drivers Lewis Hamilton, Fernando Alonso, Michael Schumacher and Rubens Barrichello; teams Sauber, Ferrari and Williams; the 2008 Brazilian Grand Prix and 2009 Hungarian Grand Prix."
+  ],
+  "media": []
+}

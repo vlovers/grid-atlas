@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "driver_id": "david-coulthard",
+  "locale": "en",
+  "title": "David Coulthard — consistent front-runner from Williams to McLaren and Red Bull",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "mclaren-heritage",
+      "source_url": "https://www.mclaren.com/racing/heritage/driver/david-coulthard/",
+      "title": "David Coulthard — McLaren heritage driver profile",
+      "publisher": "McLaren Racing",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "mclaren"
+    },
+    {
+      "source_id": "crash-biography",
+      "source_url": "https://www.crash.net/f1/racer/221/david-coulthard?page=5",
+      "title": "David Coulthard — full biography (Crash.net driver profile)",
+      "publisher": "Crash.net",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "crash-net"
+    },
+    {
+      "source_id": "crash-monaco-2006",
+      "source_url": "https://crash.net/f1/news/55837/1/superman-coulthard-flies-to-first-rbr-podium",
+      "title": "Superman Coulthard flies to first RBR podium",
+      "publisher": "Crash.net",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "crash-net"
+    },
+    {
+      "source_id": "gp247-melbourne-1997",
+      "source_url": "https://www.grandprix247.com/2019/03/10/melbourne-flashback-coulthard-ends-winless-streak-in-1997/",
+      "title": "Melbourne Flashback: Coulthard ends winless streak in 1997",
+      "publisher": "GrandPrix247",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Page read through an automated fetch tool on 2026-12-15; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "grandprix247"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "david-coulthard-birth",
+      "topic": "birth",
+      "statement": "David Coulthard was born in Twynholm, in the United Kingdom, and F1DB records his birth date as 27 March 1971. McLaren's heritage profile prints a different day (7 March) in its statistics box, so the exact date should be confirmed against a primary document before publication.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "Drivers record: dateOfBirth, placeOfBirth, nationalityCountryId; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Statistics box at the top of the profile: birth date printed as 7 March 1971 (conflicts with F1DB)",
+          "supports": false
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-junior-path",
+      "topic": "early_career",
+      "statement": "McLaren's heritage profile says Coulthard began in karting and then climbed through the junior single-seater formulae with Paul Stewart Racing. For 1994 he became official test driver for the Williams-Renault team, which placed him inside a leading Formula 1 operation before he had started a world championship race.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Early-career paragraph: karting, Paul Stewart Racing, 1994 Williams-Renault test driver",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, Williams section: test driver role before 1994 race seat",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-debut-1994",
+      "topic": "early_career",
+      "statement": "Ayrton Senna's death at the 1994 San Marino Grand Prix opened a race seat for Coulthard alongside Damon Hill at Williams. F1DB's first Coulthard result is the Spanish Grand Prix, round five of 1994; he completed eight races for Williams that season without winning.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1994 race results: round 5 Spain onward, constructorId=williams; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Early-career paragraph: race seat alongside Damon Hill after Senna died at the 1994 San Marino GP",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, Williams section: test driver who took Senna's seat after Imola 1994",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-williams-1995",
+      "topic": "teams_seasons",
+      "statement": "Coulthard remained with Williams in 1995 and won his first Grand Prix at Estoril, taking the Portuguese Grand Prix from pole position. He finished the season third in the drivers' standings with 49 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1995 Portuguese GP positionNumber=1 with polePosition=true; 1995 final standings; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Paragraph on Williams and move to McLaren: 1995 win at Estoril",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, Williams section: hired for 1995, won in Portugal, third overall",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-mclaren-move",
+      "topic": "teams_seasons",
+      "statement": "For 1996 Coulthard moved to McLaren-Mercedes as team-mate to Mika Häkkinen and stayed through 2004. His first McLaren win came in Melbourne at the start of 1997; GrandPrix247 identifies it as his second career victory and his first since Portugal in 1995. Later that year he also won at Monza.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1996-2004 constructorId=mclaren rows; 1997 positionNumber=1 rows (Australia, Italy); exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Williams-and-McLaren paragraph: 1996 move, partner Häkkinen, Melbourne win in 1997; statistics box: McLaren span 1996 to 2004",
+          "supports": true
+        },
+        {
+          "source_id": "gp247-melbourne-1997",
+          "locator": "Opening paragraph and final race paragraph: second win, first since 1995 Portuguese GP",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-mclaren-wins",
+      "topic": "key_events",
+      "statement": "Twelve of Coulthard's thirteen Grand Prix victories came with McLaren: Australia and Italy in 1997, San Marino in 1998, Britain and Belgium in 1999, Britain, Monaco and France in 2000, Brazil and Austria in 2001, Monaco in 2002 and Australia in 2003. Crash.net notes that Monaco 2002 was McLaren's only win of that season, and that his 2003 Australian win was followed by a difficult run with qualifying.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "All positionNumber=1 rows with constructorId=mclaren; races table year/grandPrixId; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Statistics box and introduction: 13 wins, all but one for McLaren",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, McLaren section: 1997 to 2003 wins, Monaco 2002 as the team's only win that year, 2003 Australia then qualifying struggles",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-runner-up-2001",
+      "topic": "championships",
+      "statement": "Coulthard finished second in the 2001 world championship with 65 points, behind Michael Schumacher, who scored 123. McLaren's profile presents the result against his years alongside Häkkinen at one of the team's strongest periods, and F1DB shows it as his best championship finish; Crash.net adds that he took second after a strong start that included wins in Brazil and Austria.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "2001 final driver standings, positions 1 and 2; drivers record bestChampionshipPosition; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Introduction: second in the 2001 world championship behind Michael Schumacher",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, McLaren section: 2001 start with wins in Austria and Brazil, runner-up",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-consistency",
+      "topic": "teams_seasons",
+      "statement": "Between 1997 and 2002 Coulthard finished inside the top five of the championship every year: third in 1997 and 1998, fourth in 1999, third in 2000, second in 2001 and fifth in 2002. His best points total in that spell was 73 in 2000, when he won three Grands Prix.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1997-2002 final standings; 2000 points total and three 2000 wins; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-hakkinen",
+      "topic": "key_events",
+      "statement": "At McLaren Coulthard was measured against team-mate Mika Häkkinen throughout the period, according to the team's own profile. Crash.net places his 1998 San Marino Grand Prix victory in that context, describing it as a win achieved while Häkkinen was driving the title push. F1DB records the race as both a pole position and a win for Coulthard.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1998 San Marino GP row: positionNumber=1, polePosition=true; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "mclaren-heritage",
+          "locator": "Introduction: McLaren years measured against team-mate Mika Häkkinen",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, McLaren section: San Marino 1998 win while Häkkinen led the title push",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-red-bull",
+      "topic": "teams_seasons",
+      "statement": "Coulthard joined Red Bull Racing for 2005 and drove 72 races for the team through 2008 without winning. He took the team's first podium with third place at Monaco in 2006, a result Crash.net reported with a Superman-film theme and a cape presented with the trophy. His other Red Bull podium came with third in Canada in 2008.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "2005-2008 constructorId=red-bull rows; positionNumber=3 rows; no red-bull wins; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "crash-monaco-2006",
+          "locator": "Opening and sixth paragraphs: first podium for the team, Superman decals, cape with trophy",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, Red Bull section: Monaco 2006 first podium; Canada 2008 third",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "david-coulthard-after-racing",
+      "topic": "significance",
+      "statement": "F1DB lists no Coulthard races after 2008. Crash.net says he stayed with Red Bull as an ambassador, adviser and occasional test driver and joined the BBC commentary team for 2009. His F1DB career totals are 247 entries, 246 starts, 13 wins, 62 podiums, 12 poles, 18 fastest laps and 535 points.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "Drivers record career totals; no race rows after 2008; exact driverId=david-coulthard; see assertions/david-coulthard.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "crash-biography",
+          "locator": "Full biography, Retirement paragraph: ambassador, adviser, occasional tester; BBC commentary from 2009",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Origins and the path to Formula 1",
+      "claim_ids": [
+        "david-coulthard-birth",
+        "david-coulthard-junior-path"
+      ]
+    },
+    {
+      "section_id": "williams",
+      "title": "Debut and Williams, 1994–1995",
+      "claim_ids": [
+        "david-coulthard-debut-1994",
+        "david-coulthard-williams-1995"
+      ]
+    },
+    {
+      "section_id": "mclaren",
+      "title": "McLaren years, 1996–2004",
+      "claim_ids": [
+        "david-coulthard-mclaren-move",
+        "david-coulthard-mclaren-wins"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "Key seasons",
+      "claim_ids": [
+        "david-coulthard-runner-up-2001",
+        "david-coulthard-consistency"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Team-mate rivalry",
+      "claim_ids": [
+        "david-coulthard-hakkinen"
+      ]
+    },
+    {
+      "section_id": "red-bull",
+      "title": "Red Bull Racing, 2005–2008",
+      "claim_ids": [
+        "david-coulthard-red-bull"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Legacy",
+      "claim_ids": [
+        "david-coulthard-after-racing"
+      ]
+    }
+  ],
+  "gaps": [
+    "Birth date conflict: F1DB (27 March 1971) versus McLaren heritage profile (7 March 1971); needs a primary record.",
+    "Age at which he started karting is not stated consistently across consulted sources and is omitted.",
+    "No consulted source stating a driving style was read in verifiable wording, so no driving_style claim is made.",
+    "Family background, schooling and Formula Ford results were not verified in a fetched source and are omitted.",
+    "Reasons for leaving McLaren after 2004 and the Red Bull signing details were not verified and are omitted.",
+    "Related races, teams and seasons are linked by archive identifiers only; no extra narrative sourced."
+  ],
+  "media": []
+}

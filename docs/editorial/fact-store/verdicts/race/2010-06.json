@@ -1,0 +1,119 @@
+{
+ "race_id": "2010-06",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "a26a070ec4c29bf7": {
+   "en": "The fourth safety car of the afternoon was due in after Rascasse on the last lap, and everyone was expected simply to file round the final corner and over the line.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2010.html",
+     "offset": 4585,
+     "length": 238,
+     "sha256": "9562a15ee4e3d1116fb244683787b1308308bf3fe62f4ed7398842c2f961e3ed"
+    },
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2010.html",
+     "offset": 961,
+     "length": 180,
+     "sha256": "f90034ec14016f707dc474307175a99f154af941264d3ff53d35173ad4ddadc9"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "8656b9548907f376": {
+   "en": "Michael Schumacher instead pushed his Mercedes inside Fernando Alonso and took sixth.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/monaco-gp-2010.html",
+     "offset": 4585,
+     "length": 238,
+     "sha256": "9562a15ee4e3d1116fb244683787b1308308bf3fe62f4ed7398842c2f961e3ed"
+    }
+   ],
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27"
+  },
+  "ac600d1f32f3aa3b": {
+   "en": "The stewards ruled that the race was finishing under safety car conditions and gave Schumacher a 20-second penalty, which dropped him to 12th and returned sixth place to Alonso, who had started from the pit lane.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2010-monaco-grand-prix/",
+     "offset": 10010,
+     "length": 160,
+     "sha256": "0ff7d4a52aa59105fe074dc2cd09a58a486d687be7ed1f1aa5fad29aeae80aa4"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2010-monaco-grand-prix/",
+     "offset": 2062,
+     "length": 139,
+     "sha256": "b54979953a94f4f90fe8eed297bddcf7b89ad324888e139c02f607b5b24c9d4a"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "penalty and classification recorded in F1DB, attributed to the stewards",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2010-monaco-grand-prix/",
+      "offset": 10010,
+      "length": 160,
+      "sha256": "0ff7d4a52aa59105fe074dc2cd09a58a486d687be7ed1f1aa5fad29aeae80aa4"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "da056012572ced22": {
+   "en": "Mercedes had believed, Ross Brawn explained, that the track had gone green; days later the FIA itself admitted a lack of clarity in how the rule had been applied.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/news/schumacher-penalised-mercedes-appeals.html",
+     "offset": 1419,
+     "length": 176,
+     "sha256": "943d7368564ecc476e2ff4a41d0773a112d50b7f2faa6f833a8c896f3a052206"
+    },
+    {
+     "url": "https://www.racefans.net/?p=33163",
+     "offset": 1143,
+     "length": 230,
+     "sha256": "1618878b2351d0cc4b45f50fedce584ea82fe9d2f5bc243b1e1ca9a052f7eee5"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Ross Brawn's own words and the FIA statement",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/news/schumacher-penalised-mercedes-appeals.html",
+      "offset": 1419,
+      "length": 176,
+      "sha256": "943d7368564ecc476e2ff4a41d0773a112d50b7f2faa6f833a8c896f3a052206"
+     },
+     {
+      "url": "https://www.racefans.net/?p=33163",
+      "offset": 1143,
+      "length": 230,
+      "sha256": "1618878b2351d0cc4b45f50fedce584ea82fe9d2f5bc243b1e1ca9a052f7eee5"
+     }
+    ],
+    "checker": "race-sensitive-44",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

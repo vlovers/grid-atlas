@@ -1,0 +1,16 @@
+{
+  "before_materialization": {
+    "source_commit": "34cd9db038e9b9a7416f703c22df734bc47e8881",
+    "tests": 5,
+    "passed": 5,
+    "wall_seconds": 162.719
+  },
+  "after_materialization_without_analyze": {
+    "tests": 5,
+    "passed": 5,
+    "wall_seconds": 43.018
+  },
+  "command": "F1DB_BASELINE_ARCHIVE=<official .17 archive> F1DB_CANDIDATE_ARCHIVE=<official .23 archive> DATABASE_URL=<disposable PostgreSQL> python3 -m unittest tests.test_f1db_upgrade -v",
+  "scope": "Fresh owned schema: baseline import, partial-upgrade refusal, conflict rollback, two complete upgrades, all 27,797 normalized results, all existing identity IDs, curated name and claim preservation, downgrade refusal",
+  "limits": "Local observations during verification; not a production capacity guarantee"
+}

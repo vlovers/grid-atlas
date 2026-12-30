@@ -1,0 +1,703 @@
+{
+  "assertions": [
+    {
+      "id": "david-coulthard-identity",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-birth"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "david-coulthard"
+      },
+      "select": [
+        "dateOfBirth",
+        "placeOfBirth",
+        "nationalityCountryId"
+      ],
+      "expected": [
+        [
+          "1971-03-27",
+          "Twynholm",
+          "united-kingdom"
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-1994-williams-races",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-debut-1994"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": 1994,
+        "constructorId": "williams"
+      },
+      "select": "count",
+      "expected": 8
+    },
+    {
+      "id": "david-coulthard-1994-first-race",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-debut-1994"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": 1994,
+        "round": 5
+      },
+      "select": [
+        "constructorId",
+        "raceId"
+      ],
+      "expected": [
+        [
+          "williams",
+          553
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-1994-no-win",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-debut-1994"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": 1994,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "david-coulthard-1995-win",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-williams-1995"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": 1995,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "constructorId",
+        "polePosition"
+      ],
+      "expected": [
+        [
+          577,
+          "williams",
+          true
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-1995-standing",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-williams-1995"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": 1995
+      },
+      "select": [
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          3,
+          49
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-1997-wins",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": 1997,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          598,
+          "mclaren"
+        ],
+        [
+          610,
+          "mclaren"
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-mclaren-race-count",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "constructorId": "mclaren"
+      },
+      "select": "count",
+      "expected": 150
+    },
+    {
+      "id": "david-coulthard-1996-first-mclaren-year",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "constructorId": "mclaren",
+        "year": 1996
+      },
+      "select": "count",
+      "expected": 16
+    },
+    {
+      "id": "david-coulthard-2004-last-mclaren-year",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "constructorId": "mclaren",
+        "year": 2004
+      },
+      "select": "count",
+      "expected": 18
+    },
+    {
+      "id": "david-coulthard-no-mclaren-after-2004",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-mclaren-move"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "constructorId": "mclaren",
+        "year": [
+          2005,
+          2006,
+          2007,
+          2008
+        ]
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "david-coulthard-wins-total",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-mclaren-wins"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "david-coulthard"
+      },
+      "select": [
+        "totalRaceWins"
+      ],
+      "expected": [
+        [
+          13
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-mclaren-win-count",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-mclaren-wins"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "constructorId": "mclaren",
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 12
+    },
+    {
+      "id": "david-coulthard-mclaren-win-races",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-mclaren-wins"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "constructorId": "mclaren",
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId"
+      ],
+      "expected": [
+        [
+          598
+        ],
+        [
+          610
+        ],
+        [
+          618
+        ],
+        [
+          638
+        ],
+        [
+          642
+        ],
+        [
+          650
+        ],
+        [
+          653
+        ],
+        [
+          655
+        ],
+        [
+          666
+        ],
+        [
+          669
+        ],
+        [
+          687
+        ],
+        [
+          698
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-mclaren-win-grandprix",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-mclaren-wins"
+      ],
+      "table": "races",
+      "where": {
+        "id": [
+          598,
+          610,
+          618,
+          638,
+          642,
+          650,
+          653,
+          655,
+          666,
+          669,
+          687,
+          698
+        ]
+      },
+      "select": [
+        "year",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          1997,
+          "australia"
+        ],
+        [
+          1997,
+          "italy"
+        ],
+        [
+          1998,
+          "san-marino"
+        ],
+        [
+          1999,
+          "great-britain"
+        ],
+        [
+          1999,
+          "belgium"
+        ],
+        [
+          2000,
+          "great-britain"
+        ],
+        [
+          2000,
+          "monaco"
+        ],
+        [
+          2000,
+          "france"
+        ],
+        [
+          2001,
+          "brazil"
+        ],
+        [
+          2001,
+          "austria"
+        ],
+        [
+          2002,
+          "monaco"
+        ],
+        [
+          2003,
+          "australia"
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-2002-win-count",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-mclaren-wins"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": 2002,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 1
+    },
+    {
+      "id": "david-coulthard-2001-top-two",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-runner-up-2001"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "year": 2001,
+        "positionNumber": [
+          1,
+          2
+        ]
+      },
+      "select": [
+        "driverId",
+        "points"
+      ],
+      "expected": [
+        [
+          "michael-schumacher",
+          123
+        ],
+        [
+          "david-coulthard",
+          65
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-best-position",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-runner-up-2001"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "david-coulthard"
+      },
+      "select": [
+        "bestChampionshipPosition"
+      ],
+      "expected": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-1997-2002-standings",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-consistency"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": [
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber"
+      ],
+      "expected": [
+        [
+          1997,
+          3
+        ],
+        [
+          1998,
+          3
+        ],
+        [
+          1999,
+          4
+        ],
+        [
+          2000,
+          3
+        ],
+        [
+          2001,
+          2
+        ],
+        [
+          2002,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-2000-points",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-consistency"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": 2000
+      },
+      "select": [
+        "points"
+      ],
+      "expected": [
+        [
+          73
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-2000-wins",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-consistency"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": 2000,
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 3
+    },
+    {
+      "id": "david-coulthard-san-marino-1998",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-hakkinen"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": 1998,
+        "positionNumber": 1
+      },
+      "select": [
+        "raceId",
+        "polePosition"
+      ],
+      "expected": [
+        [
+          618,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-red-bull-races",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-red-bull"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "constructorId": "red-bull"
+      },
+      "select": "count",
+      "expected": 72
+    },
+    {
+      "id": "david-coulthard-red-bull-podiums",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-red-bull"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "constructorId": "red-bull",
+        "positionNumber": 3
+      },
+      "select": [
+        "raceId",
+        "year"
+      ],
+      "expected": [
+        [
+          757,
+          2006
+        ],
+        [
+          792,
+          2008
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-red-bull-podium-grandprix",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-red-bull"
+      ],
+      "table": "races",
+      "where": {
+        "id": [
+          757,
+          792
+        ]
+      },
+      "select": [
+        "year",
+        "grandPrixId"
+      ],
+      "expected": [
+        [
+          2006,
+          "monaco"
+        ],
+        [
+          2008,
+          "canada"
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-red-bull-no-wins",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-red-bull"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "constructorId": "red-bull",
+        "positionNumber": 1
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "david-coulthard-career-totals",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-after-racing"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "david-coulthard"
+      },
+      "select": [
+        "totalRaceEntries",
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPodiums",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPoints"
+      ],
+      "expected": [
+        [
+          247,
+          246,
+          13,
+          62,
+          12,
+          18,
+          535
+        ]
+      ]
+    },
+    {
+      "id": "david-coulthard-no-races-after-2008",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-after-racing"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2013
+        ]
+      },
+      "select": "count",
+      "expected": 0
+    },
+    {
+      "id": "david-coulthard-last-year-2008",
+      "driver_id": "david-coulthard",
+      "claim_ids": [
+        "david-coulthard-after-racing"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "david-coulthard",
+        "year": 2008
+      },
+      "select": "count",
+      "expected": 18
+    }
+  ]
+}

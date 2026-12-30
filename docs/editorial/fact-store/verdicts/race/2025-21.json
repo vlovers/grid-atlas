@@ -1,0 +1,129 @@
+{
+ "race_id": "2025-21",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "854d17b40fe10cdb": {
+   "en": "Interlagos was to welcome Gabriel Bortoleto as the first home driver its crowd had cheered in nearly a decade.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-sao-paulo-grand-prix/",
+     "offset": 3026,
+     "length": 238,
+     "sha256": "dc4d1a3580edbf19b8acc098267a0f188ec5ae7a5600e542826796c0ab184c56"
+    }
+   ],
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28"
+  },
+  "dced54a420dda4bf": {
+   "en": "His weekend went almost entirely wrong.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-sao-paulo-grand-prix/",
+     "offset": 22161,
+     "length": 82,
+     "sha256": "4685c3c3e11e98332e9f8cba38cc141d24e0834603286ec8cd1e699cbf853225"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2025-sao-paulo-grand-prix/",
+     "offset": 24793,
+     "length": 219,
+     "sha256": "436543f986324e21948c7067f32b76973ae49994ac8773b2cfda37da308b2ffd"
+    }
+   ],
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28"
+  },
+  "3ddd95358fdc2979": {
+   "en": "He crashed in the Sprint, and Sauber could not have the car ready for qualifying, so he lined up at the very back of the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-sao-paulo-grand-prix/",
+     "offset": 22161,
+     "length": 82,
+     "sha256": "4685c3c3e11e98332e9f8cba38cc141d24e0834603286ec8cd1e699cbf853225"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2025-sao-paulo-grand-prix/",
+     "offset": 22244,
+     "length": 37,
+     "sha256": "ffb04f1c278d8bdec6c21e4bbd4a8c56ff6daa1b606c3019a10d1f27facaf9e8"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28"
+  },
+  "fe2ee1a710dc0b56": {
+   "en": "In the Grand Prix he had another heavy accident before completing a lap, and the safety car came out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-sao-paulo-grand-prix/",
+     "offset": 24793,
+     "length": 219,
+     "sha256": "436543f986324e21948c7067f32b76973ae49994ac8773b2cfda37da308b2ffd"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2025-sao-paulo-grand-prix/",
+      "offset": 24793,
+      "length": 219,
+      "sha256": "436543f986324e21948c7067f32b76973ae49994ac8773b2cfda37da308b2ffd"
+     }
+    ],
+    "checker": "race-sensitive-58",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "fc84b3085fceea02": {
+   "en": "Lando Norris started that race from pole and won it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-sao-paulo-grand-prix/",
+     "offset": 24191,
+     "length": 208,
+     "sha256": "485e7089f6e4f18bbb0f3f3cfc82886fe9ea13fc0c104e270515dc60290bde50"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2025-sao-paulo-grand-prix/",
+     "offset": 24793,
+     "length": 219,
+     "sha256": "436543f986324e21948c7067f32b76973ae49994ac8773b2cfda37da308b2ffd"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28"
+  },
+  "88fd695919bc6ff9": {
+   "en": "It was the Briton's seventh victory of the season.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2025-sao-paulo-grand-prix/",
+     "offset": 24191,
+     "length": 208,
+     "sha256": "485e7089f6e4f18bbb0f3f3cfc82886fe9ea13fc0c104e270515dc60290bde50"
+    }
+   ],
+   "checker": "race-checker-68",
+   "checked_on": "2026-12-28"
+  }
+ }
+}

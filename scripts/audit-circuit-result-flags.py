@@ -6,12 +6,16 @@ import json
 from pathlib import Path
 import zipfile
 
-from content_factory_circuits import ROOT, source_bundle, records
+from content_factory_circuits import ROOT, records
+from import_seasons import SUPPORTED_RELEASES, verified_seasons
 
 
 def census(archive, checksums):
-    digest, circuits, races, _ = source_bundle(archive, checksums)
+    _, digest = verified_seasons(archive, checksums)
+    if digest not in SUPPORTED_RELEASES.values():
+        raise ValueError('Archive is not an audited F1DB release')
     with zipfile.ZipFile(archive) as bundle:
+        races = records(bundle, 'f1db-races.json')
         results = records(bundle, 'f1db-races-race-results.json')
         drivers = {row['id']: row.get('fullName') or row['name'] for row in records(bundle, 'f1db-drivers.json')}
         constructors = {row['id']: row.get('fullName') or row['name'] for row in records(bundle, 'f1db-constructors.json')}
@@ -19,8 +23,8 @@ def census(archive, checksums):
     for row in results:
         by_race.setdefault(row['raceId'], []).append(row)
     targets = json.loads((ROOT / 'apps/web/src/components/editorial/circuit-targets.json').read_text())
-    if targets['source']['sha256'] != digest:
-        raise ValueError('Target pin differs from source archive')
+    if targets['source']['sha256'] != SUPPORTED_RELEASES['v2026.17.0']:
+        raise ValueError('Targets are not bound to the audited baseline')
     output = []
     for target in targets['targets']:
         events = [race for race in races if race['circuitId'] == target['circuit_id']]

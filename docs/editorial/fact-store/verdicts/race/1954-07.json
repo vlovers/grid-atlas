@@ -1,0 +1,118 @@
+{
+ "race_id": "1954-07",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "8515e56b18c32b0c": {
+   "en": "The team reshuffled its cars, and José Froilán González and Mike Hawthorn ended up in earlier models.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+     "offset": 3253,
+     "length": 136,
+     "sha256": "f46f32709627ee247a80cbced238adb13dd3cf0a30ad2fb3349c30fb4c98d77a"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+     "offset": 3733,
+     "length": 158,
+     "sha256": "4d09027e7eb4c4d65eb4abbb4430387fde42f06c114d84828fea2f6682eb1ab6"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "d59e58448ee52a57": {
+   "en": "González went and beat the Mercedes of Juan Manuel Fangio to pole by two tenths of a second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+     "offset": 3630,
+     "length": 102,
+     "sha256": "945d769974611b52d289975be4eecb36b63d08d5ee7c1a903ed7d0ba40d5b057"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "1c589e5f6b2d5dc0": {
+   "en": "The time was set while the track was merely damp; continuous rain made the second session much slower, so nobody could change the front of the grid.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+     "offset": 3537,
+     "length": 92,
+     "sha256": "ea3e813901221b653607b3383b34434276dd7368c0aa2b58dcd2640435118bc0"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+     "offset": 3909,
+     "length": 52,
+     "sha256": "93c8a6446e3c11f611fe72dadc78078232554764bfd33af2ee3ee74e85eba643"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+     "offset": 4087,
+     "length": 124,
+     "sha256": "df5807ecbae4b64195d34a1c0c9e09ddc2ead8ff3d4252f73ff1d732711b7979"
+    }
+   ],
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "a46e974f1540bf1b": {
+   "en": "In the race Fangio led from the start, but González was still the closest of his pursuers at the finish, 57.8 seconds back.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+     "offset": 5208,
+     "length": 57,
+     "sha256": "3551fc2619961d3efb8df8c5158639d1f5f83db2e3581e32933067cc205e4097"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+     "offset": 5668,
+     "length": 76,
+     "sha256": "4903a7f8ba4f9645aaa7b2e846173081c72b6949f3b4a16d67531cf4015f9037"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-4",
+   "checked_on": "2026-12-26"
+  },
+  "555cd3663d676a71": {
+   "en": "As Formula One History tells it, Ferrari's plans for Bremgarten went wrong in practice, when Robert Manzon crashed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+     "offset": 3253,
+     "length": 136,
+     "sha256": "f46f32709627ee247a80cbced238adb13dd3cf0a30ad2fb3349c30fb4c98d77a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-5",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1954-swiss-grand-prix/",
+      "offset": 3253,
+      "length": 136,
+      "sha256": "f46f32709627ee247a80cbced238adb13dd3cf0a30ad2fb3349c30fb4c98d77a"
+     }
+    ],
+    "checker": "race-sensitive-6",
+    "checked_on": "2026-12-26"
+   }
+  }
+ }
+}

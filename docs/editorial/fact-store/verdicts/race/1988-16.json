@@ -1,0 +1,140 @@
+{
+ "race_id": "1988-16",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "25979f2512ccdf17": {
+   "en": "The last race of Formula 1's turbo era should have been a holiday for McLaren: Ayrton Senna was champion, and the season's argument was over.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+     "offset": 52,
+     "length": 51,
+     "sha256": "cf0eb20829d0f740cb69ed1d11bfa80eb3e7b7384fe52747209b223c98ad6049"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+     "offset": 104,
+     "length": 439,
+     "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
+    }
+   ],
+   "checker": "race-checker-33",
+   "checked_on": "2026-12-27"
+  },
+  "c0a95cfa96320b7d": {
+   "en": "According to formulaonehistory.com, Senna had arrived with a wrist hurt on holiday; he still took pole, and otherwise the mood was relaxed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1988-australian-grand-prix/",
+     "offset": 3758,
+     "length": 84,
+     "sha256": "159990f5fd1b2c5f794b4c169f8db7e0efd4088d03c848e9ded03a0d9cfe8c4e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+     "offset": 104,
+     "length": 439,
+     "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+     "offset": 544,
+     "length": 123,
+     "sha256": "7726ad700ec7da563e6d3703587f092a84c2545bf1d481a42ce0add319269cb7"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-23",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence, carries the wrist; grandprix.com the pole and relaxed mood",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1988-australian-grand-prix/",
+      "offset": 3758,
+      "length": 84,
+      "sha256": "159990f5fd1b2c5f794b4c169f8db7e0efd4088d03c848e9ded03a0d9cfe8c4e"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+      "offset": 544,
+      "length": 123,
+      "sha256": "7726ad700ec7da563e6d3703587f092a84c2545bf1d481a42ce0add319269cb7"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+      "offset": 104,
+      "length": 439,
+      "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "545a3d1fbe656178": {
+   "en": "Instead, according to grandprix.com, Ron Dennis came to Adelaide demanding an apology from Jean-Marie Balestre, president of FISA, which then ran the sport.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+     "offset": 104,
+     "length": 439,
+     "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-23",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+      "offset": 104,
+      "length": 439,
+      "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "e88ef3d98df4e12d": {
+   "en": "According to grandprix.com, the cause was a suggestion that the team had not given Senna and Alain Prost identical machinery.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+     "offset": 104,
+     "length": 439,
+     "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-23",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-1988.html",
+      "offset": 104,
+      "length": 439,
+      "sha256": "7b59de4151cf7d9a26e865caf690b1f16f326dbc121780c726e3b05193550473"
+     }
+    ],
+    "checker": "race-sensitive-24",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

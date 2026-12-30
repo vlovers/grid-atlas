@@ -49,16 +49,17 @@ test('actual production route stops selecting and rendering withdrawn media with
   const state: State = await (await request.get(`${origin}/__fixture`)).json();
   const id = state.media[info.project.name];
   await page.goto(`/en/circuits/${id}`);
-  const image = page.getByTestId('editorial-hero').locator('img');
+  const image = page.getByTestId('circuit-dossier').locator('img').first();
   await expect(image).toBeVisible();
   await expect(image).toHaveAttribute('alt', 'Synthetic square, not historical photography');
   await expect.poll(() => image.evaluate((node: HTMLImageElement) => node.complete && node.naturalWidth === 80)).toBe(true);
   const result = await request.post(`${origin}/__fixture/withdraw-media-${info.project.name}`, { headers: { Authorization: `Bearer ${process.env.CIRCUIT_BROWSER_CONTROL_TOKEN}` } });
   expect(result.ok()).toBeTruthy();
   await page.reload();
-  await expect(page.getByTestId('circuit-dossier').locator('img')).toHaveCount(0);
+  // What is left may only be a rights-confirmed outline; nothing of the withdrawn publication survives.
+  await expect(page.getByTestId('circuit-dossier').locator('img:not([src^="/circuit-layouts/"])')).toHaveCount(0);
   expect(await page.content()).not.toContain('SYNTHETIC MEDIA TEST');
-  await expect(page.getByTestId('circuit-record-cover')).toBeVisible();
+  await expect(page.getByTestId('editorial-hero')).toBeVisible();
 });
 
 for (const locale of ['en', 'uk']) test(`${locale}: real trusted article, sources, keyboard and mobile reflow`, async ({ page, request }, info) => {
@@ -73,7 +74,7 @@ for (const locale of ['en', 'uk']) test(`${locale}: real trusted article, source
   await expect(article.getByRole('link', { name: 'Synthetic evidence' }).first()).toHaveAttribute('href', /^https:\/\/example.org\//);
   await expect(article.getByRole('link', { name: 'Synthetic evidence' }).first()).toHaveAttribute('rel', 'noopener noreferrer');
   await expect(article.getByRole('navigation', { name: locale === 'uk' ? 'Розділи статті' : 'Article chapters' }).getByRole('link')).toHaveCount(2);
-  const tab = page.getByTestId('profile-section-nav').getByRole('link', { name: locale === 'uk' ? /Редакційна стаття/ : /Editorial article/ });
+  const tab = page.getByTestId('profile-section-nav').getByRole('link', { name: locale === 'uk' ? 'Стаття' : 'Article', exact: true });
   await tab.focus(); await page.keyboard.press('Enter'); await expect(article).toBeFocused();
   // macOS Safari uses Option-Tab for links unless full keyboard access is enabled.
   const nextLink = info.project.name === 'webkit' && process.platform === 'darwin' ? 'Alt+Tab' : 'Tab';
@@ -95,10 +96,12 @@ test('UI off makes no editorial request; private and legacy AI drafts do not bec
   expect((await (await request.get(`${origin}/__fixture`)).json()).articleRequests).toBe(state.articleRequests);
   await page.goto(`/en/circuits/${state.private}`);
   await expect(page.getByTestId('circuit-reviewed-article')).toHaveCount(0);
-  await expect(page.getByTestId('circuit-moments')).toBeVisible();
+  // This circuit has a checked dossier: it stands in for the article and replaces the older moment card.
+  await expect(page.getByTestId('circuit-biography')).toBeVisible();
+  await expect(page.getByTestId('circuit-moments')).toHaveCount(0);
   await expect(page.getByTestId('circuit-corner-guide')).toHaveCount(0);
   await expect(page.getByTestId('circuit-record-introduction')).toContainText('No linked race records');
-  await expect(page.getByTestId('circuit-reading-journey')).toContainText('Races will appear here');
+  await expect(page.getByTestId('circuit-record-introduction')).toContainText('Races will appear here');
   await expect(page.getByTestId('circuit-reviewed-article')).toHaveCount(0);
   expect(await page.content()).not.toContain('PRIVATE CIRCUIT DRAFT NEVER RENDER');
   if (info.project.name === 'mobile') await page.screenshot({ path: `${evidencePath}/en-mobile-private-fallback.png` });

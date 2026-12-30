@@ -5,8 +5,7 @@ for (const locale of ['uk', 'en'] as const) {
     await page.goto(`/${locale}/seasons/1950`);
     await expect(page.getByTestId('championship-drivers-season')).toBeVisible();
     await expect(page.getByTestId('championship-constructors-season')).toBeVisible();
-    await expect(page.getByTestId('championship-drivers-season')).toContainText(
-      'F1DB');
+    await expect(page.locator('#season-classifications')).toContainText('F1DB');
   });
 
   test(`${locale}: driver and constructor show source classification history`, async ({ page }) => {

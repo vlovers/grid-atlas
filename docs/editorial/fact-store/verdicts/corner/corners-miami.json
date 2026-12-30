@@ -1,0 +1,104 @@
+{
+ "corner_id": "corners-miami",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "216397e99e730c54": {
+   "en": "Turn 11 is a recognised overtaking point at Miami.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2025/miami",
+     "offset": 2964,
+     "length": 103,
+     "sha256": "53c5cd6533326069317e41855c5de2a9c4273e22ea582f18cb92c7ba0b617683"
+    }
+   ],
+   "checker": "corners-select-1",
+   "checked_on": "2026-12-28"
+  },
+  "2b6c1acff3bf076f": {
+   "en": "Turn 1 is one of Miami's best passing spots.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2025/miami",
+     "offset": 2964,
+     "length": 103,
+     "sha256": "53c5cd6533326069317e41855c5de2a9c4273e22ea582f18cb92c7ba0b617683"
+    }
+   ],
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "2a1428a1573daffa": {
+   "en": "In the 2025 race, leader Verstappen locked up at Turn 1 and went wide, which allowed Norris to pull alongside into Turn 2.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://api.fia.com/news/f1-piastri-wins-miami-grand-prix-ahead-norris-and-russell",
+     "offset": 7369,
+     "length": 312,
+     "sha256": "6a23c072835e7ff5cc818efd4e73a3bda97b1ea08c1026678b78233b2d6037b9"
+    },
+    {
+     "url": "https://api.fia.com/news/f1-piastri-wins-miami-grand-prix-ahead-norris-and-russell",
+     "offset": 7682,
+     "length": 161,
+     "sha256": "f00ea6ab018f09db98dec013ea44f19181ce59bacc8a410291785587466fc96a"
+    },
+    {
+     "url": "https://api.fia.com/news/f1-piastri-wins-miami-grand-prix-ahead-norris-and-russell",
+     "offset": 7844,
+     "length": 81,
+     "sha256": "17b99bcf8feb31ff87cc90b304ec92028f034547aa3280c62e261565f981afa5"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "c69ad9570394def0": {
+   "en": "Turn 13 begins the circuit's main elevation-change sequence.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2025/miami",
+     "offset": 1951,
+     "length": 166,
+     "sha256": "b9bbd9a94ecb70109020124b3720b1afcb78420b41225e66e1e7e6020e364a2d"
+    }
+   ],
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "3d8879a537ff28d2": {
+   "en": "The Turn 14-15 chicane has an uphill approach, with a crest in the middle, and then drops down on exit.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2025/miami",
+     "offset": 2118,
+     "length": 115,
+     "sha256": "525ebd7efd6c4c9426c59ea8a1445b2ecb282471043ebadf7a626a04a9320282"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  },
+  "df92e3eae06fead9": {
+   "en": "Turn 17 is one of Miami's best passing spots.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2025/miami",
+     "offset": 2964,
+     "length": 103,
+     "sha256": "53c5cd6533326069317e41855c5de2a9c4273e22ea582f18cb92c7ba0b617683"
+    }
+   ],
+   "checker": "corners-check-modern-1",
+   "checked_on": "2026-12-28"
+  }
+ }
+}

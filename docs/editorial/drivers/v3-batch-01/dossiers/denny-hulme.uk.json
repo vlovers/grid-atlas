@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "driver_id": "denny-hulme",
+  "locale": "uk",
+  "title": "Денні Галм — неохочий чемпіон",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "hulme-f1hof",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/Denny_Hulme.html",
+      "title": "Denny Hulme — Hall of Fame (HALL OF FAME - 1967)",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "hulme-crash",
+      "source_url": "https://www.crash.net/f1/feature/209173/1/in-memory-of-denny-hulme",
+      "title": "F1: In memory of ... Denny Hulme",
+      "publisher": "Crash.net",
+      "author": "Will Saunders",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "crashnet"
+    },
+    {
+      "source_id": "hulme-msdb",
+      "source_url": "https://motorsportmagazine.com/database/drivers/denny-hulme",
+      "title": "Denny Hulme races, wins and teams | Motorsport Database",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "denny-hulme-v3-origins",
+      "topic": "early_career",
+      "statement": "У F1DB зазначено, що Денні Галм народився 18 червня 1936 року в Мотуеці (Нова Зеландія). Профіль із Залу слави Формули-1 відносить родинну справу до Те-Пуке, де його батько Клайв мав ферму та вантажний автопарк, і розповідає, що Денні залишив школу у 17 років і возив вантажі на далекі відстані.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers record id=denny-hulme: dateOfBirth, placeOfBirth; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "Early-life paragraph: father Clive, farm and trucking business at Te Puke, left school at 17, long-distance cargo work",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-start",
+      "topic": "early_career",
+      "statement": "За профілем із Залу слави, Галм почав із місцевих змагань у Новій Зеландії на автомобілях MG, а 1959 року купив Cooper. До Європи він потрапив завдяки новозеландській стипендійній програмі, а гонки фінансував роботою механіка в Джека Брабема, який згодом став його напарником у Формулі-1.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "Early-racing paragraph: MG cars, Cooper in 1959, scholarship, mechanic for Jack Brabham",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-msdb",
+          "locator": "Biography summary: scholarship to Europe, Formula Junior/Formula 2, mechanic for Jack Brabham",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Section 'From the Farm to F1': Driver to Europe scheme, mechanic for Brabham",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-brabham",
+      "topic": "teams_seasons",
+      "statement": "У F1DB перші результати Галма у Формулі-1 належать до 1965 року в складі Brabham: шість гонок і 11-те місце в заліку з 5 очками. 1966 року він фінішував четвертим із 18 очками. Crash.net описує 1966-й як рік, коли він став штатним заводським пілотом, замінивши Дена Герні.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "Race results 1965-1966 constructorId=brabham and seasons-driver-standings 1965/1966; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Section 'Instant Success': full-time Brabham works driver in 1966, replacing Dan Gurney, fourth in the championship",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-title",
+      "topic": "championships",
+      "statement": "1967 року Галм виграв чемпіонат світу в складі Brabham, набравши 51 очко проти 46 в Джека Брабема і 41 у Джима Кларка. Він переміг у двох гонках сезону: в Монако та в Німеччині. У профілі із Залу слави зазначено, що Brabham-Repco були надійними, але не найшвидшими, а Crash.net описує боротьбу трьох претендентів за титул, яка вирішилася на фінальному етапі в Мексиці.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1967 seasons-driver-standings (positions 1-3) and race-result winners; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "1967 and 'Champion' paragraphs: reliable Brabham-Repco, Monaco and Nürburgring wins, narrow margin over Brabham",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Section 'Instant Success': two wins in 11 races, three-way fight at the Mexican finale",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-mclaren-move",
+      "topic": "teams_seasons",
+      "statement": "На сезон 1968 року Галм приєднався до земляка Брюса Макларена в команді McLaren, а в F1DB він значиться в цій команді в кожному сезоні до 1974-го включно. У заліку 1968 року він був третім із 33 очками. Motor Sport у своїй базі даних також фіксує цей перехід і третє місце.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "Race results constructorId=mclaren 1968-1974 and 1968 standing; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "'Reluctant star' paragraph: joined countryman Bruce McLaren in 1968",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-msdb",
+          "locator": "Biography summary: moved to McLaren in 1968, third in the standings",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-wins",
+      "topic": "key_events",
+      "statement": "За F1DB, Галм здобув вісім перемог у Гран-прі: Монако й Німеччина 1967 року за Brabham, а потім шість за McLaren, а саме Італія та Канада 1968-го, Мексика 1969-го, Південна Африка 1972-го, Швеція 1973-го й Аргентина 1974-го. Профіль із Залу слави також називає шість перемог у McLaren.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "All positionNumber=1 race results for driverId=denny-hulme with races grandPrixId; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "'McLaren years' paragraph: six Grands Prix won for McLaren",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-totals",
+      "topic": "key_events",
+      "statement": "F1DB наводить для Галма 112 стартів, 33 подіуми, 9 найшвидших кіл і один поул. Цей єдиний поул він здобув у Південній Африці 1973 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers totals (totalRaceStarts, totalPodiums, totalFastestLaps, totalPolePositions) and the polePosition=true result; see assertions/denny-hulme.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-canam",
+      "topic": "key_events",
+      "statement": "База даних Motor Sport фіксує титули Галма в Can-Am у 1968 і 1970 роках. Crash.net додає, що титул 1970 року прийшов після важких опіків в Індіанаполісі й був присвячений Брюсові Макларену, який загинув на тестах; за профілем із Залу слави, ця втрата дуже вразила Галма.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hulme-msdb",
+          "locator": "Biography summary: Can-Am champion in 1968 and 1970",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Section 'The McLaren Connection': 1970 Can-Am title after Indianapolis burns, dedicated to Bruce McLaren",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "'McLaren years and decline' paragraph: McLaren's death in 1970 devastated Hulme",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-last",
+      "topic": "teams_seasons",
+      "statement": "Останнім сезоном Галма у Формулі-1 був 1974 рік. Він відкрив його перемогою в Аргентині та завершив сьомим у заліку з 20 очками. Crash.net повідомляє, що він пішов після загибелі свого підопічного Пітера Ревсона, а профіль із Залу слави каже, що через смерті довкола нього він дедалі обачніше ставився до небезпек спорту і залишив гонки у 38 років.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1974 seasons-driver-standings, round-1 win and last season in race results; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "McLaren section: stayed until 1974, retired after Peter Revson's death",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "'McLaren years and decline' paragraph: wary of dangers after Revson's death, retired at 38",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-character",
+      "topic": "significance",
+      "statement": "Профіль із Залу слави називає Галма найстриманішим із чемпіонів: він не любив слави та світських заходів, а прізвисько «Ведмідь» відображало його грубуваті риси та різкий характер. І профіль, і Crash.net згадують, що він двічі отримував «Лимонний приз» від журналістів, а Crash.net додає, що він віддавав перевагу анонімності.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "Introduction and 'Reluctant star' paragraph: low-key champion, nickname, Lemon Prize",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Sections 'Instant Success' and 'The McLaren Connection': irritable with media, twice Lemon Prize, preferred anonymity",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "denny-hulme-v3-death",
+      "topic": "death",
+      "statement": "Галм помер 4 жовтня 1992 року у віці 56 років. Профіль із Залу слави, Crash.net і база даних Motor Sport сходяться в тому, що під час гонки Bathurst 1000 в Австралії він пережив серцевий напад за кермом. База даних Motor Sport називає його єдиним на сьогодні чемпіоном світу Формули-1 з Нової Зеландії, а Crash.net згадує про його посмертне введення до Залу слави новозеландського спорту 1993 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers record: dateOfDeath; see assertions/denny-hulme.json",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-f1hof",
+          "locator": "Final paragraph: died of a heart attack in his car during the 1992 Bathurst race",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-crash",
+          "locator": "Section 'Life After F1': Bathurst 1000 death, age 56, 1993 Hall of Fame induction",
+          "supports": true
+        },
+        {
+          "source_id": "hulme-msdb",
+          "locator": "Biography summary: only New Zealand F1 world champion so far; died 1992 at Bathurst",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Від Нової Зеландії до Європи",
+      "claim_ids": [
+        "denny-hulme-v3-origins",
+        "denny-hulme-v3-start"
+      ]
+    },
+    {
+      "section_id": "brabham",
+      "title": "Роки в Brabham",
+      "claim_ids": [
+        "denny-hulme-v3-brabham"
+      ]
+    },
+    {
+      "section_id": "title-1967",
+      "title": "Чемпіонство 1967 року",
+      "claim_ids": [
+        "denny-hulme-v3-title"
+      ]
+    },
+    {
+      "section_id": "mclaren",
+      "title": "McLaren і Can-Am",
+      "claim_ids": [
+        "denny-hulme-v3-mclaren-move",
+        "denny-hulme-v3-wins",
+        "denny-hulme-v3-totals",
+        "denny-hulme-v3-canam"
+      ]
+    },
+    {
+      "section_id": "end",
+      "title": "Останній сезон",
+      "claim_ids": [
+        "denny-hulme-v3-last"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Характер, смерть і спадщина",
+      "claim_ids": [
+        "denny-hulme-v3-character",
+        "denny-hulme-v3-death"
+      ]
+    }
+  ],
+  "gaps": [
+    "Виховання подається по-різному: F1DB вказує місце народження Мотуека, профіль Залу слави описує ферму та вантажний бізнес у Те-Пуке, а Crash.net називає її тютюновою фермою. Досьє викладає лише те, що каже кожне джерело; редактор має з'ясувати родинне тло до публікації.",
+    "Жодне отримане джерело не описує манеру пілотування Галма як таку; опис манери пропущено, а не виведено з результатів.",
+    "Подробиці із Залу слави та Crash.net (рік стипендії, роки «Лимонного призу», аварія в Лоутоні) прочитано через автоматичне зведення сторінок, а не людським прочитанням; перевірка на рівні уривків ще не проведена.",
+    "Пов'язані сутності (Брюс Макларен, Джек Брабем, Джим Кларк, Пітер Ревсон) охоплено лише в межах тверджень; окремі профілі тут не складалися."
+  ],
+  "media": []
+}

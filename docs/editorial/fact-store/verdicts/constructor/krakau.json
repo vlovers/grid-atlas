@@ -1,0 +1,36 @@
+{
+ "constructor_id": "krakau",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "5b3bb0be2bb30a50": {
+   "en": "Willi Krakau entered a car bearing his own name, fitted with a BMW engine, for the 1952 German Grand Prix.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-1",
+   "checked_on": "2026-12-24"
+  },
+  "56e8a5aad3aac664": {
+   "en": "Harry Merkel was named as its driver but did not start, so the Krakau constructor has one championship entry and no starts.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "cons-checker-1",
+   "checked_on": "2026-12-24"
+  },
+  "4082c4d53f9fc35a": {
+   "en": "The field for that race was filled out by private Ferraris and by cars including Veritas, AFM and BMW specials, types that raced regularly in German events.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/german-gp-1952.html",
+     "offset": 646,
+     "length": 177,
+     "sha256": "fc9043925d59efad9fb2c2b39684ac8eb71284ef9e08583d948df611db0dd313"
+    }
+   ],
+   "checker": "cons-checker-1",
+   "checked_on": "2026-12-24"
+  }
+ }
+}

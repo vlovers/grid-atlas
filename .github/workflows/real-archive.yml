@@ -12,7 +12,14 @@ on:
       - 'packages/database/**'
       - 'packages/data-importer/**'
       - 'scripts/import-f1db.sh'
+      - 'scripts/prepare-real-archive.sh'
+      - 'scripts/verify-archive-release.py'
+      - 'data/technical-*/**'
+      - 'scripts/audit-circuit-result-flags.py'
       - 'scripts/verify-real-archive.py'
+      - 'scripts/audit-archive-search.cjs'
+      - 'scripts/upgrade-f1db.py'
+      - 'tests/test_f1db_upgrade.py'
       - 'scripts/audit-encyclopedia.py'
       - 'scripts/audit-encyclopedia-routes.py'
       - 'scripts/audit-circuit-research-archive.py'
@@ -50,7 +57,14 @@ on:
       - 'packages/database/**'
       - 'packages/data-importer/**'
       - 'scripts/import-f1db.sh'
+      - 'scripts/prepare-real-archive.sh'
+      - 'scripts/verify-archive-release.py'
+      - 'data/technical-*/**'
+      - 'scripts/audit-circuit-result-flags.py'
       - 'scripts/verify-real-archive.py'
+      - 'scripts/audit-archive-search.cjs'
+      - 'scripts/upgrade-f1db.py'
+      - 'tests/test_f1db_upgrade.py'
       - 'scripts/audit-encyclopedia.py'
       - 'scripts/audit-encyclopedia-routes.py'
       - 'scripts/audit-circuit-research-archive.py'
@@ -147,6 +161,15 @@ jobs:
         run: |
           bash scripts/import-f1db.sh /tmp/grid-atlas-f1db/f1db-json-splitted.zip /tmp/grid-atlas-f1db/checksums_sha256.txt
           bash scripts/import-f1db.sh /tmp/grid-atlas-f1db/f1db-json-splitted.zip /tmp/grid-atlas-f1db/checksums_sha256.txt
+      - name: Verify stable F1DB upgrade and conflict rollback in an owned schema
+        env:
+          F1DB_BASELINE_ARCHIVE: /tmp/grid-atlas-f1db/f1db-json-splitted.zip
+          F1DB_CANDIDATE_ARCHIVE: /tmp/grid-atlas-f1db-2026-23/f1db-json-splitted.zip
+        run: |
+          mkdir -p /tmp/grid-atlas-f1db-2026-23
+          curl --fail --location --retry 3 https://github.com/f1db/f1db/releases/download/v2026.23.0/checksums_sha256.txt -o /tmp/grid-atlas-f1db-2026-23/checksums_sha256.txt
+          curl --fail --location --retry 3 https://github.com/f1db/f1db/releases/download/v2026.23.0/f1db-json-splitted.zip -o /tmp/grid-atlas-f1db-2026-23/f1db-json-splitted.zip
+          python3 -m unittest tests.test_f1db_upgrade -v
       - name: Generate 50-driver unpublished evidence cohort
         run: |
           python3 scripts/prepare_bulk_driver_cohort.py --archive /tmp/grid-atlas-f1db/f1db-json-splitted.zip --checksums /tmp/grid-atlas-f1db/checksums_sha256.txt --output /tmp/grid-atlas-bulk-fifty
@@ -166,6 +189,7 @@ jobs:
           API_PID=$!
           trap 'kill "$API_PID" 2>/dev/null || true; cat /tmp/grid-atlas-api.log' EXIT
           python3 scripts/verify-real-archive.py
+          node scripts/audit-archive-search.cjs /tmp/grid-atlas-f1db/f1db-json-splitted.zip /tmp/grid-atlas-f1db/checksums_sha256.txt http://127.0.0.1:3001 /tmp/archive-search.json
 
       - name: Build Next.js web and install browser
         env:
@@ -205,6 +229,7 @@ jobs:
           name: encyclopedia-coverage-and-screenshots
           path: |
             /tmp/encyclopedia-coverage.json
+            /tmp/archive-search.json
             /tmp/circuit-research-archive.json
             /tmp/encyclopedia-routes.json
             test-results/
@@ -214,5 +239,74 @@ jobs:
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: real-archive-browser-failure
+          path: test-results/
+          retention-days: 7
+
+  # The same browser suite on the archive after the audited upgrade, prepared by the script that is used locally.
+  upgraded:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: grid_atlas
+          POSTGRES_PASSWORD: integration_only
+          POSTGRES_DB: grid_atlas
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U grid_atlas -d grid_atlas"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      DATABASE_URL: postgresql://grid_atlas:integration_only@127.0.0.1:5432/grid_atlas
+      GRID_ATLAS_NEXT_DIST_DIR: .next-test
+      F1DB_ARCHIVE: /tmp/f1db/v2026.23.0/f1db-json-splitted.zip
+      F1DB_CHECKSUMS: /tmp/f1db/v2026.23.0/checksums_sha256.txt
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '24'
+      - name: Install pinned toolchain
+        run: |
+          corepack enable && corepack prepare pnpm@10.18.3 --activate
+          pnpm install --frozen-lockfile
+          sudo apt-get update && sudo apt-get install -y postgresql-client
+          pnpm exec playwright install --with-deps chromium
+      - name: Import the baseline and apply the audited upgrade
+        run: |
+          bash scripts/prepare-real-archive.sh v2026.23.0 /tmp/f1db
+          python3 scripts/verify-archive-release.py --archive "$F1DB_ARCHIVE" --release v2026.23.0
+      - name: Build the production API and web
+        env:
+          API_BASE_URL: http://127.0.0.1:3350
+        run: pnpm --filter @grid-atlas/api build && pnpm --filter @grid-atlas/web build
+      - name: Select real browser cases
+        run: |
+          IFS='|' read -r YEAR DRIVER CONSTRUCTOR <<< "$(psql "$DATABASE_URL" -XtA -v ON_ERROR_STOP=1 -c "SELECT CONCAT_WS('|',r.season_year,rr.driver_id,rr.constructor_id) FROM historical_race_results rr JOIN historical_races r ON r.id=rr.race_id ORDER BY r.season_year,rr.driver_id,rr.constructor_id LIMIT 1")"
+          test -n "$CONSTRUCTOR"
+          printf 'SMOKE_YEAR=%s\nSMOKE_DRIVER_ID=%s\nSMOKE_CONSTRUCTOR_ID=%s\n' "$YEAR" "$DRIVER" "$CONSTRUCTOR" >> "$GITHUB_ENV"
+          python3 scripts/select-real-archive-stress.py
+      - name: Serve many visitors at once, then compare every profile with the archive
+        run: |
+          HOST=127.0.0.1 PORT=3350 node apps/api/dist/main.js > /tmp/load-api.log 2>&1 &
+          API_PID=$!
+          API_BASE_URL=http://127.0.0.1:3350 SITE_URL=http://127.0.0.1:3351 node apps/web/node_modules/next/dist/bin/next start apps/web --hostname 127.0.0.1 --port 3351 > /tmp/load-web.log 2>&1 &
+          WEB_PID=$!
+          trap 'kill "$API_PID" "$WEB_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 60); do curl --fail --silent http://127.0.0.1:3351/en > /dev/null && break; sleep 1; done
+          node scripts/load-pages.mjs http://127.0.0.1:3351 --visitors 30 --seconds 30
+          F1DB_RELEASE=v2026.23.0 python3 scripts/audit-encyclopedia.py --archive "$F1DB_ARCHIVE" --checksums "$F1DB_CHECKSUMS" --api-url http://127.0.0.1:3350/api --web-url http://127.0.0.1:3351 --output /tmp/encyclopedia-23.json | tail -5
+      - name: Test the upgraded archive via production web browser
+        env:
+          F1DB_RELEASE: v2026.23.0
+        run: pnpm exec playwright test --config playwright.real-archive.config.ts
+      - name: Upload browser failure evidence
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: upgraded-archive-browser-failure
           path: test-results/
           retention-days: 7

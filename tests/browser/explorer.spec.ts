@@ -13,7 +13,7 @@ for (const locale of ['uk', 'en'] as const) {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('driver-a');
     await expect(page.getByRole('button', { name: 'alpha', exact: true })).toHaveAttribute('aria-pressed', 'true');
     await page.getByRole('spinbutton', { name: locale === 'uk' ? 'Сезон' : 'Season' }).fill('1951');
-    await page.getByRole('button', { name: locale === 'uk' ? 'Показати' : 'Explore' }).click();
+    await page.locator('main').getByRole('button', { name: locale === 'uk' ? 'Показати' : 'Explore' }).click();
     await expect(page).toHaveURL(new RegExp(`/${locale}/explorer/drivers/1\\?year=1951$`));
     await expect(page.getByText(locale === 'uk'
       ? 'У цьому сезоні немає записаних результатів для пілота.'

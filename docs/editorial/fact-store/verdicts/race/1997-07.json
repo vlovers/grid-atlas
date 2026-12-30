@@ -1,0 +1,345 @@
+{
+ "race_id": "1997-07",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "194c63a1f1ac22da": {
+   "en": "Michael Schumacher, Jean Alesi and Giancarlo Fisichella stood on the podium in Montreal and sprayed no champagne.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+     "offset": 819,
+     "length": 225,
+     "sha256": "753ae421f530f141c54eef82bdd2cf9fa02d4344bd28fd1797eb406023377361"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "podium without champagne, no sensitive claim in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 819,
+      "length": 225,
+      "sha256": "753ae421f530f141c54eef82bdd2cf9fa02d4344bd28fd1797eb406023377361"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "96b92b385cb6cb60": {
+   "en": "\"Please understand that we're all very sad about what happened today,\" Alesi said afterwards.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+     "offset": 819,
+     "length": 225,
+     "sha256": "753ae421f530f141c54eef82bdd2cf9fa02d4344bd28fd1797eb406023377361"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "Alesi's quote, names no injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 819,
+      "length": 225,
+      "sha256": "753ae421f530f141c54eef82bdd2cf9fa02d4344bd28fd1797eb406023377361"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "af300a1c8df73c29": {
+   "en": "Olivier Panis's Prost had hit the wall at the fourth turn at high speed, and Professor Sid Watkins treated the Frenchman beside the track.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+     "offset": 689,
+     "length": 129,
+     "sha256": "94a46c481a128a1b91beddfc4ba62f5396e4b953a93a4a552dd3805da2e75e2f"
+    },
+    {
+     "url": "https://www.irishtimes.com/sport/panis-injured-fisichella-on-podium-1.82502",
+     "offset": 2406,
+     "length": 93,
+     "sha256": "e431da37f34f6e094547e8e076673c18f4733e14090acc8c4fd10b8ad7170ca8"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 689,
+      "length": 129,
+      "sha256": "94a46c481a128a1b91beddfc4ba62f5396e4b953a93a4a552dd3805da2e75e2f"
+     },
+     {
+      "url": "https://www.irishtimes.com/sport/panis-injured-fisichella-on-podium-1.82502",
+      "offset": 2406,
+      "length": 93,
+      "sha256": "e431da37f34f6e094547e8e076673c18f4733e14090acc8c4fd10b8ad7170ca8"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ca7aa7d6b0938149": {
+   "en": "Both his legs were broken.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+     "offset": 1183,
+     "length": 56,
+     "sha256": "bd73adec5dc9218ea50b0db66a03bac3ec3ed5499d01b3ad26bf7a0c58b206d9"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 1183,
+      "length": 56,
+      "sha256": "bd73adec5dc9218ea50b0db66a03bac3ec3ed5499d01b3ad26bf7a0c58b206d9"
+     },
+     {
+      "url": "https://www.grandprix.com/races/canadian-gp-1997.html",
+      "offset": 0,
+      "length": 359,
+      "sha256": "80fb24f8c64c538df1a4556137db2cf4b64177a53d6da80bac8df70aa1e71f80"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "6118719047b6eadc": {
+   "en": "The race was stopped with 54 of its 69 laps run, far enough for full points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1997-canadian-grand-prix/",
+     "offset": 10591,
+     "length": 101,
+     "sha256": "167549e81233672b7c66cbdf47d7facd7b873b3179b0df13ffca6249cfb51c96"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1997-canadian-grand-prix/",
+     "offset": 10771,
+     "length": 163,
+     "sha256": "eb092d74fd476f74f2bc01675e60b57fdae9b673f9fff978a58d05cd4367fdd3"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "stoppage distance and points",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1997-canadian-grand-prix/",
+      "offset": 10591,
+      "length": 101,
+      "sha256": "167549e81233672b7c66cbdf47d7facd7b873b3179b0df13ffca6249cfb51c96"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1997-canadian-grand-prix/",
+      "offset": 10771,
+      "length": 163,
+      "sha256": "eb092d74fd476f74f2bc01675e60b57fdae9b673f9fff978a58d05cd4367fdd3"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "17b94095e17c4ad9": {
+   "en": "Panis had been third in the championship, and he would miss the next seven Grands Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+     "offset": 2844,
+     "length": 121,
+     "sha256": "e50cfe95ea8fd8803e0cb2f34fa463f3e2f5567f41e2da8e43462a4135a13c6b"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "championship position and races missed, from F1DB and Motor Sport",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/olivier-panis-how-fate-derailed-french-f1-heros-blossoming-career/",
+      "offset": 2844,
+      "length": 121,
+      "sha256": "e50cfe95ea8fd8803e0cb2f34fa463f3e2f5567f41e2da8e43462a4135a13c6b"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "4dc8666ee9d79b2e": {
+   "en": "The afternoon had already been a strange one.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1997.html",
+     "offset": 70,
+     "length": 169,
+     "sha256": "47f6b78035ab2d9299a83ad4b192e2ae72c353535aa7f607e1b05e6287ceb4c1"
+    }
+   ],
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27"
+  },
+  "00c2d002b9ac002a": {
+   "en": "Jacques Villeneuve, level on the front row with his championship rival, went into the wall in the final turn of lap two and called it a beginner's mistake.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1997.html",
+     "offset": 15556,
+     "length": 86,
+     "sha256": "829475ca601e9b4c5abfa336456a29c2277f12d552aea85fbd0eb0a9ac0c0fa9"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1997.html",
+     "offset": 15730,
+     "length": 60,
+     "sha256": "922d46c60c480ca4f3aa4e51effafd154db32de97bde1287f0abd0d257803764"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27"
+  },
+  "7a931ceff72dc46e": {
+   "en": "David Coulthard then looked like the winner for McLaren.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1997.html",
+     "offset": 383,
+     "length": 213,
+     "sha256": "4986dc30695deccf53748dae61e47d2a66b323d9e40334e96ad6fb809f8e0fbe"
+    }
+   ],
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27"
+  },
+  "91a8e5393e3051b0": {
+   "en": "He made an extra stop over a blistered tyre, a clutch problem stalled the car in the pits, and a moment later Panis crashed.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1997-canadian-grand-prix/",
+     "offset": 10293,
+     "length": 82,
+     "sha256": "c71dd049691a61f39469834fe37677dd25d86eb1ab650137b6a204b7143c0505"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1997-canadian-grand-prix/",
+     "offset": 10376,
+     "length": 81,
+     "sha256": "f205c6dc6ea41e97b338f7bba13bb72cc11a31fd48e7fb94cd33da529d8afd0a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1997.html",
+     "offset": 383,
+     "length": 213,
+     "sha256": "4986dc30695deccf53748dae61e47d2a66b323d9e40334e96ad6fb809f8e0fbe"
+    }
+   ],
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27"
+  },
+  "b9f6dbfce91af2e7": {
+   "en": "Blistering, when an overheated tread bubbles, had worried the Goodyear teams since Saturday, and some had even had their new tyres shaved to let the heat out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1997.html",
+     "offset": 11897,
+     "length": 103,
+     "sha256": "cb19a13581f514a3a7e6c09eb74643bca5361879a00e5940bbfd2ea26333d843"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1997.html",
+     "offset": 13491,
+     "length": 77,
+     "sha256": "afa746d8d162ef428f268eaec7412f0317e3a6eba671e386a3ea8e5194d7f2ff"
+    },
+    {
+     "url": "https://www.grandprix.com/races/canadian-gp-1997.html",
+     "offset": 13569,
+     "length": 150,
+     "sha256": "0234836c42922a36ce5f7751a4fd00ea1498b759c4bcbce4f16425373570e620"
+    }
+   ],
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27"
+  },
+  "99cd2a980270241a": {
+   "en": "Schumacher, who had started from pole, took the win and turned a three-point deficit into a seven-point lead.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27"
+  },
+  "034783540cd22823": {
+   "en": "Fisichella had his first podium, and Alexander Wurz, standing in at Benetton for the unwell Gerhard Berger, made his Formula 1 debut.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1997-canadian-grand-prix/",
+     "offset": 2100,
+     "length": 141,
+     "sha256": "673ff6629fd1ac02c9e43ac093f55c1379232edc5cb2bfda2ce0c432f731a765"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1997-canadian-grand-prix/",
+     "offset": 3318,
+     "length": 92,
+     "sha256": "861bec7bbb8fe4a5fe3ce393fe475495b958ce099fc7a6ac6cabee91a773611d"
+    }
+   ],
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

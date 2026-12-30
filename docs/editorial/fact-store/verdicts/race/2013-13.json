@@ -1,0 +1,81 @@
+{
+ "race_id": "2013-13",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "3a80061702ed5418": {
+   "en": "He finished third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2013-singapore-grand-prix/",
+     "offset": 2136,
+     "length": 113,
+     "sha256": "90be0e16135186dc79750d99cc063deb6ef7e872b1ca26b0ab558bc60f854b1f"
+    }
+   ],
+   "checker": "race-checker-57",
+   "checked_on": "2026-12-27"
+  },
+  "269c45d2a90ac280": {
+   "en": "Sebastian Vettel won the race, and only he and Fernando Alonso reached the flag before the Finn.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-57",
+   "checked_on": "2026-12-27"
+  },
+  "f771a811f09819ca": {
+   "en": "His Lotus came into the pits only twice, the second time on lap 25, which left 36 of the 61 laps to run on one set of tyres.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-57",
+   "checked_on": "2026-12-27"
+  },
+  "b6444db41062b09a": {
+   "en": "Half a year earlier he had won in Melbourne, in what a Motor Sport writer called a comfortable victory stroll.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2014/88/f1-season-review-2/",
+     "offset": 6524,
+     "length": 211,
+     "sha256": "6e805e6b101765000dfd872e9b0361efd6ccb09675b9f30da4e3170547d91a05"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-57",
+   "checked_on": "2026-12-27"
+  },
+  "671a77bff4286d7c": {
+   "en": "According to formulaonehistory.com, Kimi Räikkönen started thirteenth in Singapore, in pain from his back, on a street circuit under lights.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2013-singapore-grand-prix/",
+     "offset": 2136,
+     "length": 113,
+     "sha256": "90be0e16135186dc79750d99cc063deb6ef7e872b1ca26b0ab558bc60f854b1f"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-47",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "formulaonehistory.com, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2013-singapore-grand-prix/",
+      "offset": 2136,
+      "length": 113,
+      "sha256": "90be0e16135186dc79750d99cc063deb6ef7e872b1ca26b0ab558bc60f854b1f"
+     }
+    ],
+    "checker": "race-confirm-20",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

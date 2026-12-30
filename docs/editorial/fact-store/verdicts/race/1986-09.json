@@ -1,0 +1,271 @@
+{
+ "race_id": "1986-09",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "0d88781ecebfe677": {
+   "en": "At Brands Hatch the two Williams drivers were lapping so fast in the race that their best times would have earned a place on the fifth row of that weekend's grid, ahead of both Ferraris.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 744,
+     "length": 266,
+     "sha256": "34b5268fcfd93f2d9a47da2c3f466c49982080c581172f77f789cdc28bf70905"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "445778da82464a27": {
+   "en": "Nelson Piquet had led from pole after the restart, forced by a crash in which Jacques Laffite broke both legs, the end of his Formula 1 career.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 2625,
+     "length": 94,
+     "sha256": "3108ebbcedbe3d284a7ae393b0597c4a3bac73de3b770818266941361d178a90"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 12959,
+     "length": 112,
+     "sha256": "107edf7325d0c184944c4ddcb66d301e28973ffb4e1b4e336fb885ea9c914988"
+    },
+    {
+     "url": "https://www.grandprix.com/races/british-gp-1986.html",
+     "offset": 1676,
+     "length": 106,
+     "sha256": "785eef9e6258b49072175f569055f4c4760991e0ee263273a54c82cadce4702d"
+    },
+    {
+     "url": "https://goodwood.com/grr/f1/1986-f1s-power-year-part-1--boosted-rockets",
+     "offset": 3274,
+     "length": 82,
+     "sha256": "a6645677be4d2f61a9a181df55a17cb54c17c3d7189749c11b9d486779e4b385"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/brands-hatch-f1s-beloved-countryside-amphitheatre",
+     "offset": 8222,
+     "length": 119,
+     "sha256": "7514bba988bbb9d31c877097a0eb238b22337157abac072d1256580e1c535c01"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport's race report of August 1986, written at the time",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+      "offset": 12959,
+      "length": 112,
+      "sha256": "107edf7325d0c184944c4ddcb66d301e28973ffb4e1b4e336fb885ea9c914988"
+     },
+     {
+      "url": "https://www.grandprix.com/races/british-gp-1986.html",
+      "offset": 1676,
+      "length": 106,
+      "sha256": "785eef9e6258b49072175f569055f4c4760991e0ee263273a54c82cadce4702d"
+     }
+    ],
+    "checker": "race-sensitive-21",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "1ae0c48ab35fcb67": {
+   "en": "Nigel Mansell, whose own car had failed at the first start, needed two laps to get used to the spare, then closed on Piquet.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 14558,
+     "length": 133,
+     "sha256": "6b07db39f9f723ee58dea682170dabe5025465afd41c320da2bd2a709bdf814d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 15070,
+     "length": 49,
+     "sha256": "bdbd898fcc23a64a26390af3ffb024b6703efdcd6eb39e6f3045ddb251d5de0b"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/brands-hatch-f1s-beloved-countryside-amphitheatre",
+     "offset": 8652,
+     "length": 163,
+     "sha256": "c9fc72b202a88af951d32d32888f42ac4e3f8b56903480394e9d3fc71e23a82e"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "d48460363ad1ab2b": {
+   "en": "On lap 22 Piquet missed a gear and Mansell was through.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/f1/1986-f1s-power-year-part-1--boosted-rockets",
+     "offset": 5817,
+     "length": 68,
+     "sha256": "07e936b39677890129c4271cf8e34d6dc7fda95a1aa9c1c38586d430ee88adec"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/brands-hatch-f1s-beloved-countryside-amphitheatre",
+     "offset": 8893,
+     "length": 204,
+     "sha256": "a6fe2742d62df5f29f8736d15ef02b6f2e868c09c4545c7149f981cbe5595501"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 16013,
+     "length": 70,
+     "sha256": "fd56265a8189c2fc6e23e64dc9902dd41292e429acb825b898fb7e2d1060f888"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "6f7cf72d679c4580": {
+   "en": "Both then changed tyres, Piquet first, and Mansell rejoined just ahead on rubber that had been heated in advance.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 16084,
+     "length": 160,
+     "sha256": "5515464d0d2c4abc91052d09749c0a53f0c8603a58d55203d048ef0bbb1ff63a"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 16245,
+     "length": 139,
+     "sha256": "43fac6ccd49b31c338627d12abec6ee921a76f777c88eed7dd0bf0213013081d"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "a230b6124f81ebbc": {
+   "en": "From there they were rarely more than a few lengths apart, and as the fuel burned off and the cars grew lighter, the lap record fell again and again, now to one and now to the other.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 592,
+     "length": 151,
+     "sha256": "d9a8b3ff142ec64df521914e1f8bea48e50d33b37edb8cfb0efc4765909b88dc"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 16700,
+     "length": 62,
+     "sha256": "a52991ac24f03aaec90891cb702c849673214e576640b73d1a291637e2c558b9"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 16763,
+     "length": 51,
+     "sha256": "0b8c9fa108057d34a864952772080c964499b1d4235ef4d8836c0e380fedfb2e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 16815,
+     "length": 165,
+     "sha256": "a1fc54e85f0f188ac19bd9bb726be079b1bb834d2f00c6155a4d7115549970f0"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "a17ec2fbc1cd8e2d": {
+   "en": "Only near the very end did Piquet ease off and concede.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 17705,
+     "length": 149,
+     "sha256": "b4250c4d98311274596f51e972ef4f66d1e27d450f1b4585b46ffcad409f7690"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "b214bfe243c7ebe0": {
+   "en": "Far behind them Derek Warwick's Brabham ran dry on its last lap, and he crossed the line half out of the cockpit, rowing with his arms, while three cars went by.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 17855,
+     "length": 126,
+     "sha256": "bb77b69fc13f1dc293dbb91b562cd33b928960d24db42f2bbce82a81a539a90d"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 17982,
+     "length": 70,
+     "sha256": "1c8fba0b82e04f6c9c8699cdfbd6c2c76d5a81fa1bc413d2cd79fcb699f07d08"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/august-1986/61/in-the-garden-of-england/",
+     "offset": 18053,
+     "length": 74,
+     "sha256": "f8ce30d7399954f55c3fc9e1a17a3e64bb516ead7bc3b29311a8f6d3b5ad3f05"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "e6a4e1e4ca573d0a": {
+   "en": "Frank Williams, back in the paddock in a wheelchair, could have ordered his drivers to hold station without helping either Prost or Senna, and chose not to.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/f1/1986-f1s-power-year-part-1--boosted-rockets",
+     "offset": 5886,
+     "length": 68,
+     "sha256": "40a2f2fd0f83ce58c0b81bb60f356eaae29d8eaa7a9f5cffb10cbfd1380e7090"
+    },
+    {
+     "url": "https://goodwood.com/grr/f1/1986-f1s-power-year-part-1--boosted-rockets",
+     "offset": 6084,
+     "length": 115,
+     "sha256": "77745c813baeb13e29975ed18e01859da80bc468adac163ccc97e3ac9aed383e"
+    },
+    {
+     "url": "https://goodwood.com/grr/f1/1986-f1s-power-year-part-1--boosted-rockets",
+     "offset": 6200,
+     "length": 59,
+     "sha256": "e37832d28990d0c7d98e6ec88dd2f264803271a6ba44d2530503eecb4f5b99b7"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/sir-frank-williams-1942-2021-f1s-champion-maker-remembered.7CgrqpXEyERZX0zyeyk93N",
+     "offset": 594,
+     "length": 178,
+     "sha256": "24422e14e845f746d5557a0b8f99c6680ff866816d5865bf84b2d5e963c4450e"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  },
+  "71b61f8550d9d4d5": {
+   "en": "\"It was one of the best motor races I've ever watched,\" he said.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://goodwood.com/grr/f1/1986-f1s-power-year-part-1--boosted-rockets",
+     "offset": 6019,
+     "length": 64,
+     "sha256": "7d15af4f89403b0129213c64b462722deabddfb5b4ab33600c5a70a96e0d90cd"
+    }
+   ],
+   "checker": "race-checker-31",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "race_id": "1987-15",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "b6bf7dc3656b8788": {
+   "en": "Nigel Mansell needed to win both remaining races, and his chance ended on Friday at Suzuka.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 708,
+     "length": 171,
+     "sha256": "e5e6cf5a351780647d71061b990556656a3b53fd940530bd903e358465e416ab"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 1190,
+     "length": 118,
+     "sha256": "75bfe4b87933bfa4ae64a065b211e5ee98c2ac7178a9d16bf615562f47852489"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 2161,
+     "length": 122,
+     "sha256": "ff501c6ac7f287c1935fc57eb051ac881526a05509d678c491953beb39acc4c2"
+    }
+   ],
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "e2a2aad92fec69c7": {
+   "en": "In first qualifying he spun in the S-curves, hit the tyre wall backwards and was taken to hospital with an injured back.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 2584,
+     "length": 241,
+     "sha256": "32e4a14b7c1915a96b010af15ef5f42045e369cc5ef605a3cbe51c0be59ed4f0"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 2878,
+     "length": 168,
+     "sha256": "c39ea1130013d378715c69aac8b9f3be66dacc780bece56b0f877f7750ec1ec0"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 2878,
+      "length": 168,
+      "sha256": "c39ea1130013d378715c69aac8b9f3be66dacc780bece56b0f877f7750ec1ec0"
+     },
+     {
+      "url": "https://www.racefans.net/?p=966",
+      "offset": 670,
+      "length": 431,
+      "sha256": "6b9b49709385ba919593557029823172eab64d452f2d761131e192d3886dcfec"
+     },
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 2584,
+      "length": 241,
+      "sha256": "32e4a14b7c1915a96b010af15ef5f42045e369cc5ef605a3cbe51c0be59ed4f0"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+      "offset": 4318,
+      "length": 329,
+      "sha256": "5bfe50f82de115d208cb639a9842f9a42507b3a0ca4e8e625814f0a2c4fc1044"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "0b24c5256f1ca418": {
+   "en": "No bones were broken, but he was not cleared to race, and Nelson Piquet had his third world title without needing another point.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 3047,
+     "length": 100,
+     "sha256": "ece238d66578cb49b52c7d023d7a0837f6d5d88c281bd76f3ab6bcc9701fdace"
+    },
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 3148,
+     "length": 137,
+     "sha256": "648a4edd6e0b8aa315899db97dffc9b8e7fb5fbd2ba32edda4ac955d61226686"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 4728,
+     "length": 92,
+     "sha256": "f79b136e9ab763f822e5e32a56dc939fd0c6a0b009286dffa0a37bba88ec39df"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 3148,
+      "length": 137,
+      "sha256": "648a4edd6e0b8aa315899db97dffc9b8e7fb5fbd2ba32edda4ac955d61226686"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+      "offset": 4728,
+      "length": 92,
+      "sha256": "f79b136e9ab763f822e5e32a56dc939fd0c6a0b009286dffa0a37bba88ec39df"
+     },
+     {
+      "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+      "offset": 3047,
+      "length": 100,
+      "sha256": "ece238d66578cb49b52c7d023d7a0837f6d5d88c281bd76f3ab6bcc9701fdace"
+     }
+    ],
+    "checker": "race-sensitive-22",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "6e747e40efd05715": {
+   "en": "His withdrawal opened the last place on the grid to Roberto Moreno, newly signed by AGS.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 3674,
+     "length": 108,
+     "sha256": "f4dcfc3932eba917ad0b8e98259a0c9840908dfc20181188d2ba2492faf5885d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1987.html",
+     "offset": 652,
+     "length": 110,
+     "sha256": "d9d74e405c9245c4f6c65d2763cab17a076ba9745368ceb64ae8f25adaa8abb8"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "f41e621fb4521226": {
+   "en": "Suzuka was so new to the championship that the teams were given an extra session on Thursday to learn it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 3808,
+     "length": 101,
+     "sha256": "5ceb814b74b6022addc520527be7ebe37758aaabcca4a4367ed61361fd132cb2"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 4048,
+     "length": 90,
+     "sha256": "f6cab7b050368ece6b8509e7ff7c1354416b2e6ab5cd87381632ac24bd66cafe"
+    }
+   ],
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "7ed996c5833ea5e5": {
+   "en": "Many in the crowd were seeing Formula 1 live for the first time, on a figure of eight with a crossover, paid for by Soichiro Honda.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://global.honda/en/mansell/race/1987_Rd15_Japan",
+     "offset": 2023,
+     "length": 73,
+     "sha256": "589ca57b7e9b66615d57cebb27096da9aad9c2552d1e1c6c2c9a847137f0fb41"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/tremayne-john-hugenholtz-the-circuit-designer-who-made-suzuka-his-magnum.3W23U7JJ4xzzSwYKTOG1nx.html",
+     "offset": 3875,
+     "length": 165,
+     "sha256": "9ae26c124212fe996a1a8ba6e26d312ac571e441fff49728a9ed9bb6f30e296b"
+    }
+   ],
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "a5045b6c1097cc4b": {
+   "en": "Gerhard Berger put his Ferrari on pole and led from the start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1987.html",
+     "offset": 777,
+     "length": 221,
+     "sha256": "a130ced05f91649e6f0d1429da2c194e7e54d4f1d260476d03c2c00a60eca11d"
+    },
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1987.html",
+     "offset": 1199,
+     "length": 99,
+     "sha256": "5b6c292008bf99824d589178062ef700fa6f6e2fc4c860d0f158b9d21f4b7313"
+    }
+   ],
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "4ddca07eaf51a5e6": {
+   "en": "Alain Prost, beside him on the front row, picked up an early puncture, then charged back with the fastest lap but finished just outside the points.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 11037,
+     "length": 97,
+     "sha256": "e5d4565f4918a630523ab855dc39c64b4bd721bef23496470f204b6b966d2c7d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 11487,
+     "length": 124,
+     "sha256": "33ceb9395a96a566ecfa08aed2978fc16c67b169eaa63c401b056b65d32ccc02"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "daa475d346f9fc40": {
+   "en": "Stefan Johansson became the closest threat until worry over fuel let Ayrton Senna snatch second on the final lap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 11368,
+     "length": 118,
+     "sha256": "43f5bc291fec74441dcd86adbedac5273f6837af951440203507af568ad47e69"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 11612,
+     "length": 88,
+     "sha256": "89f189bbe3b354886549b2822e2a043aa4badbcd5a78c99d8b5571b34e7ca7e2"
+    }
+   ],
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "fdf89a6eaa948a4d": {
+   "en": "Piquet's engine failed in the closing laps, with the title already his.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/japanese-gp-1987.html",
+     "offset": 1375,
+     "length": 145,
+     "sha256": "6332c6f6eb4db7b808d4d88fadc9259f1cf1c596179fa5e62d322bb955b4c9d3"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 2009,
+     "length": 151,
+     "sha256": "64a9d2a4ab892b94c5174881e0058990504f5c4040c859d25b7a89644094f3a7"
+    }
+   ],
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "1f939b6c59de2cff": {
+   "en": "Michele Alboreto, who had stalled at the start, fought back to fourth, and Jonathan Palmer's eighth place secured him the Jim Clark Trophy for drivers of cars without turbos.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 11219,
+     "length": 148,
+     "sha256": "f428f993aabddd712e2d4367f105a351f3138c1df692c3d3b361858abd8db850"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 11904,
+     "length": 97,
+     "sha256": "083f955c370ea7655b24a2b36df4c884ac85ebd2665803104d12def02696601e"
+    }
+   ],
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  },
+  "6586a214d58529e3": {
+   "en": "For Berger and Ferrari it was the day that mattered: the team had not won since the German Grand Prix of 1985.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1987-japanese-grand-prix/",
+     "offset": 11701,
+     "length": 78,
+     "sha256": "93b18325cea39dd4a018e994a290bdbe3dd656b3689dcf5fab5c6b74b17b3fe7"
+    }
+   ],
+   "checker": "race-checker-32",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

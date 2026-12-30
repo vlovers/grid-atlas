@@ -1,0 +1,76 @@
+{
+ "race_id": "2022-06",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "795416f18a56f90f": {
+   "en": "Max Verstappen won in Barcelona after running off the circuit and then fighting a DRS that worked only now and then.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-spanish-grand-prix/",
+     "offset": 1977,
+     "length": 165,
+     "sha256": "7b3f24849cb1ec7ab425350c7bf9fcdb71081de4110403f714d43c8f3d1c7e8c"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2022-spanish-grand-prix/",
+     "offset": 2209,
+     "length": 130,
+     "sha256": "576ecd7da04651167ac5e3f64ca73899846555da777552d3087600172349c1da"
+    }
+   ],
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "38ca3bb48c95c05b": {
+   "en": "DRS is the flap in the rear wing that a chasing driver opens on a straight to cut drag, the main help in overtaking, so losing it at random is a serious handicap.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-spanish-grand-prix/",
+     "offset": 2209,
+     "length": 130,
+     "sha256": "576ecd7da04651167ac5e3f64ca73899846555da777552d3087600172349c1da"
+    }
+   ],
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "11c113331b003389": {
+   "en": "Charles Leclerc had been firmly in control from pole until his turbocharger failed after 27 laps, and with that retirement the championship lead passed to Verstappen, 110 points to 104.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2022-spanish-grand-prix/",
+     "offset": 2143,
+     "length": 65,
+     "sha256": "75ced77e2d2287d05f95c7cb021ee932acb6ae857117945fccfa2df222f38532"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2022-spanish-grand-prix/",
+     "offset": 2340,
+     "length": 128,
+     "sha256": "9f55601c4ef427cf8f4612dd99f98f540e4f189038a1d0249eb8d7f0bf766460"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  },
+  "52a58e4d105eb6a6": {
+   "en": "Sergio Pérez, who gave his team-mate a little help along the way, completed a Red Bull one-two.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/tremayne-new-rules-old-rivalries-and-plenty-of-action-how-the-first-season.43FiQW3g7F6PO0HIAdC3wU",
+     "offset": 2285,
+     "length": 162,
+     "sha256": "6f2762cf77ace95196ab9617fb1fbfcbb4e95522537e1b0625ef901615a0a2c1"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-65",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "race_id": "1997-12",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "b05661c296adc9fc": {
+   "en": "A downpour at Spa led to the first start behind a safety car in Formula 1.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1997-belgian-grand-prix/",
+     "offset": 1982,
+     "length": 130,
+     "sha256": "e1314ca9cb5d212f3f58adbb005385d7cca506a1d1fdcbb29d8694b38a6ce0be"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+     "offset": 13743,
+     "length": 193,
+     "sha256": "93f451d7c0a617b60365694da8bf3d07712a09ed6e57a177e94b63c9d4e887d5"
+    }
+   ],
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27"
+  },
+  "439f9ffee09a54bd": {
+   "en": "The novelty was so great that many in the paddock were unsure of the rule, some drivers among them: had the race begun, or was this another parade lap?",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+     "offset": 14164,
+     "length": 269,
+     "sha256": "ed488e8bc501bf3f5991f071e5dae7b0232a5d48dcd878240f7795a285eea177"
+    }
+   ],
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27"
+  },
+  "4bd46e1b4f9cb4ac": {
+   "en": "The grid marshals plainly did not know.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+     "offset": 14434,
+     "length": 41,
+     "sha256": "87bbca76bb3b2b6a4459538a28c8cde07342889e863564a4e2ce203c4f97b206"
+    }
+   ],
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27"
+  },
+  "ab33be5edffd0d01": {
+   "en": "When the field came round after the first lap, they were waving number boards to show the drivers their grid slots, and were surprised to be ignored.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+     "offset": 14476,
+     "length": 207,
+     "sha256": "66b3c4667052e30e330916caca42f221757b09215aee9b21f50288a0b2a062da"
+    }
+   ],
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27"
+  },
+  "db1fbd00fefb3456": {
+   "en": "Mika Häkkinen had welcomed the safety car but then went off behind it, and overtaking to get back his places broke the rules: the stewards let him off with a reprimand and a ban for one race, held in suspension.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+     "offset": 14099,
+     "length": 64,
+     "sha256": "7fa2b6dc3614a65a30ee337f924def54b3a4dcd1755e9adc711e38a4156ac73e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+     "offset": 14684,
+     "length": 147,
+     "sha256": "b1538fca20b039fd7b876b101f05a5dbc281b5c332fd8950a14e1039af8bee3a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+     "offset": 14950,
+     "length": 201,
+     "sha256": "58a615413aa3b2b74aba68b909a890e234154796696c3f4e7ef23f58d0408c30"
+    },
+    {
+     "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+     "offset": 15152,
+     "length": 204,
+     "sha256": "1fd31fa9780cf8d2dc0b703a9c46b7bb5f389debd20aeabfb08479d17fe0a986"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-41",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+      "offset": 14684,
+      "length": 147,
+      "sha256": "b1538fca20b039fd7b876b101f05a5dbc281b5c332fd8950a14e1039af8bee3a"
+     },
+     {
+      "url": "https://www.grandprix.com/races/belgian-gp-1997.html",
+      "offset": 14950,
+      "length": 201,
+      "sha256": "58a615413aa3b2b74aba68b909a890e234154796696c3f4e7ef23f58d0408c30"
+     }
+    ],
+    "checker": "race-sensitive-31",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

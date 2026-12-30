@@ -1,0 +1,24 @@
+feature,route,http_en,http_uk,status,evidence,gaps
+Home,,200,200,PARTIAL,"Renders in EN/UK, 0 console errors, 0 overflow at 1440/390px",No global search; legal full names instead of common names; no photographs
+Drivers catalogue,/drivers,200,200,CRITICAL_BUG,917 drivers listed with paging,Search 'Lewis Hamilton' returns 0 results: it matches only the legal full name or hyphenated id; Cyrillic search returns 0; CLS 0.278 on slow mobile profile
+Driver profile,/drivers/72,200,200,PARTIAL,"Career, seasons, teams, classifications and race moments from imported results","Biography slot shows 'Biography not available yet' for all 917; no qualifying, grid, sprint or pole detail; country names untranslated in UK"
+Constructors catalogue,/constructors,200,200,COMPLETE,187 constructors with search and paging,No Cyrillic search
+Constructor profile,/constructors/59,200,200,PARTIAL,History text and statistics rendered for 187/187,"Most texts under 100 words; no cars, engines, personnel or lineage data; internal editor notes visible in several texts"
+Circuits catalogue,/circuits,200,200,COMPLETE,78 circuits with layout drawings,No Cyrillic search
+Circuit profile,/circuits/50,200,200,PARTIAL,"Dossier text, layouts, winners and race list rendered for 78/78",Corner names not shown on any circuit; no maps beyond outline drawings; no photographs
+Seasons catalogue,/seasons,200,200,COMPLETE,77 seasons grouped by decade,-
+Season profile,/seasons/1988,200,200,PARTIAL,"Calendar, both championship tables and line-ups","No narrative overview, rules, technical context; sprint races absent; 2026 stops after round 17"
+Grands Prix (event history),/grands-prix,404,404,ABSENT,404,"54 Grand Prix identities exist in F1DB but have no table, API or page"
+Race page,/races/467,200,200,PARTIAL,"1,172 races; full classification for the 1,166 with results","No qualifying, grid, fastest laps, pit stops, sprint or times; no narrative"
+Statistics,/statistics,404,404,ABSENT,404,"No route, API or navigation entry"
+Records,/records,404,404,ABSENT,404,"No route, API or navigation entry"
+Compare,/compare,404,404,ABSENT,404; Time Machine compares two seasons of one entity only,No driver-to-driver or constructor-to-constructor comparison
+History Atlas,/atlas,200,200,PARTIAL,"Search, season map, race evidence and permalink worked in a real browser run on imported data",Driver map for one season is often two nodes; no career-wide graph; noindex; same search defect
+Time Machine,/time-machine,200,200,PARTIAL,Two-season comparison worked for Hamilton 2024 to 2025 on imported data,"Wording is defensive and hard for a general reader; compares associations only, not performance"
+Team Lineage Explorer,/lineage,200,200,PLACEHOLDER,Page and API work; API returns an empty list,0 lineage claims in the database; page states transitions are still to come
+Stories,/stories,200,200,PARTIAL,5 driver journeys and 10 race/season stories render in EN/UK,10 stories are missing from the sitemap; hub promises driver stories but journeys are record walk-throughs
+Collections,/collections,404,404,ABSENT,404,"No route, model or content"
+Sources,/sources,200,200,COMPLETE,"Shows F1DB release, checksum, licence and limits",Does not list editorial sources used by dossiers
+Global Search,/search,404,404,ABSENT,404,Search exists only inside each catalogue
+Cars and engines,/cars,404,404,ABSENT,404 on main; catalogue exists only on local branch recovery/technical-v2-20261223,Needs PR #438 plus the unpushed web branch; the planned API was not found on that branch
+Entrants,/entrants/1,200,200,PARTIAL,830 entrant pages respond,Orphan pages with no inbound links (issue #428)

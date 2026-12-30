@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grid Atlas: перевірка людиною</title>
+<style>
+:root{color-scheme:light dark;--line:#8886;--soft:#8881;--ok:#1a7f4b;--bad:#b3541e}
+*{box-sizing:border-box}body{margin:0 auto;max-width:860px;padding:0 20px 80px;font:17px/1.55 system-ui,sans-serif}
+header{position:sticky;top:0;background:Canvas;border-bottom:1px solid var(--line);padding:14px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;z-index:1}
+h1{font-size:19px;margin:0 auto 0 0}h2{font-size:22px;margin:44px 0 4px}button,input,textarea,select{font:inherit;color:inherit;background:Canvas;border:1px solid var(--line);border-radius:6px;padding:6px 12px}
+button{cursor:pointer}article{border-top:1px solid var(--line);padding:20px 0}p{margin:0 0 8px}.en{opacity:.75}blockquote{margin:12px 0;padding:10px 14px;background:var(--soft);font-size:15px;border-radius:6px;overflow-wrap:anywhere}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}textarea{width:100%;margin-top:8px}a{color:inherit}.warn{color:var(--bad)}
+[data-d=approved] .ok{background:var(--ok);color:#fff}[data-d=change] .no{background:var(--bad);color:#fff}
+details{margin:0 0 12px}summary{cursor:pointer}</style></head><body>
+<header><h1>Перевірка людиною <span id="n"></span></h1>
+<select id="f" aria-label="Фільтр"><option value="open">Без рішення</option><option value="all">Усі</option></select>
+<input id="who" placeholder="Ваше ім’я" aria-label="Ваше ім’я" size="14"><button id="save">Зберегти рішення</button></header>
+<p style="margin-top:16px">Прочитайте речення та уривок із джерела. «Погоджую» означає, що текст точний і коректний. «Змінити»: напишіть, що саме не так. Рішення зберігаються в цьому браузері; кнопка «Зберегти рішення» створює файл для архіву.</p>
+<main id="m"></main>
+<script>
+const items="__ITEMS__",K="grid-atlas-human-review",$=i=>document.getElementById(i);
+let d={};try{d=JSON.parse(localStorage[K]||"{}")}catch{}
+const keep=()=>{try{localStorage[K]=JSON.stringify(d)}catch{}count()};
+const count=()=>$("n").textContent=items.filter(i=>d[i.key]?.decision).length+" / "+items.length;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+function draw(){const m=$("m");m.textContent="";let g="";for(const i of items){if($("f").value==="open"&&d[i.key]?.decision)continue;
+ if(i.group!==g){g=i.group;m.append(el("h2","",g))}
+ const a=el("article");a.dataset.d=d[i.key]?.decision||"";a.append(el("p","",i.uk),el("p","en",i.en));
+ if(i.ai!=="supported"&&i.ai!=="name")a.append(el("p","warn","Автоматична перевірка: "+i.ai));
+ if(i.quote)a.append(el("blockquote","",i.quote));
+ const l=el("p","row");if(i.url){const s=el("a","","Джерело: "+new URL(i.url).hostname.replace("www.",""));s.href=i.url;s.target="_blank";s.rel="noreferrer";l.append(s)}const c=el("a","","Текст траси");c.href=i.page;c.target="_blank";c.rel="noreferrer";l.append(c);a.append(l);
+ if(i.context&&i.context!==i.uk){const x=el("details");x.append(el("summary","","Увесь розділ"),el("p","",i.context));a.append(x)}
+ const r=el("div","row"),ok=el("button","ok","Погоджую"),no=el("button","no","Змінити"),t=el("textarea");t.rows=2;t.placeholder="Що змінити";t.setAttribute("aria-label","Що змінити");t.value=d[i.key]?.note||"";t.hidden=d[i.key]?.decision!=="change";
+ const set=v=>{d[i.key]={decision:v,...(t.value?{note:t.value}:{})};a.dataset.d=v;t.hidden=v!=="change";keep()};
+ ok.onclick=()=>set("approved");no.onclick=()=>{set("change");t.focus()};t.oninput=()=>set("change");r.append(ok,no);a.append(r,t);m.append(a)}
+ count()}
+$("f").onchange=draw;$("save").onclick=()=>{if(!$("who").value.trim()){$("who").focus();return}
+ const u=URL.createObjectURL(new Blob([JSON.stringify({reviewer:$("who").value.trim(),on:new Date().toISOString().slice(0,10),decisions:Object.fromEntries(items.filter(i=>d[i.key]?.decision).map(i=>[i.key,d[i.key]]))},null,1)],{type:"application/json"}));
+ const a=el("a");a.href=u;a.download="human-review-decisions.json";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
+draw()
+</script></body></html>

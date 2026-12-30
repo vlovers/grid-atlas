@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "driver_id": "phil-hill",
+  "locale": "uk",
+  "title": "Філ Гілл — перший американський чемпіон світу",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "hill-f1-hall",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/Phil_Hill.html",
+      "title": "Hall of Fame — Phil Hill (1961)",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "hill-imshof",
+      "source_url": "https://www.motorsportshalloffame.com/inductees/phil-hill/",
+      "title": "Phil Hill — Class of 1991",
+      "publisher": "International Motorsports Hall of Fame",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "imshof"
+    },
+    {
+      "source_id": "hill-motorsportcom",
+      "source_url": "https://au.motorsport.com/f1/news/phil-hill-americas-first-formula-1-world-champion/4782985/",
+      "title": "Phil Hill – America's first F1 champion and Le Mans legend",
+      "publisher": "Motorsport.com",
+      "author": "David Malsher-Lopez",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 via automated fetch (summarised extraction); no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsportcom"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "phil-hill-v3-birth-early",
+      "topic": "early_career",
+      "statement": "Філ Гілл народився в Маямі 20 квітня 1927 року. І профіль Залу слави Формули-1, і Міжнародний зал слави автоспорту кажуть, що любов до автомобілів почалася з Ford Model T, подарованого тіткою. Він вивчав бізнес-адміністрування в Університеті Південної Каліфорнії, залишив навчання й працював у гаражах та з гоночними міджетами.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfBirth=1927-04-20, placeOfBirth=Miami; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Early life and Early racing paragraphs: Model T from aunt, USC business studies, mechanic's helper",
+          "supports": true
+        },
+        {
+          "source_id": "hill-imshof",
+          "locator": "Biography opening: Model T, USC business administration, Offenhauser midgets",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-sportscars",
+      "topic": "early_career",
+      "statement": "Гілл здобув репутацію в спорткарах ще до Формули-1. За профілем Формули-1, він почав гонятися на MG-TC у 1947 році й до середини 1950-х став найкращим спорткарним гонщиком Америки; запис Залу слави автоспорту додає, що він виграв першу шосейну гонку в Пебл-Біч у 1950 році, а перемога на «Тижні швидкості» в Нассау 1955 року відкрила йому заводський спорткарний контракт наступного року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Early racing paragraph: MG-TC from 1947, best American sports car racer by mid-1950s",
+          "supports": true
+        },
+        {
+          "source_id": "hill-imshof",
+          "locator": "Racing paragraph: Pebble Beach 1950, Nassau Speed Week 1955 and factory ride",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "Sportscar success and push for F1 section: sports car wins at Sebring, Buenos Aires, Road America and Monterey",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-le-mans",
+      "topic": "key_events",
+      "statement": "Гілл вигравав 24 години Ле-Мана разом із бельгійцем Олів'є Жандебьєном. І профіль Формули-1, і Motorsport.com нараховують три перемоги, причому друге джерело датує перемогу 1961 року в парі та третій успіх 1962 роком, а Зал слави автоспорту називає його першим американцем-переможцем цієї гонки.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Le Mans and Formula 1 entry paragraph: three Le Mans wins with Gendebien",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1961 sportscars and Le Mans; 1962 and leaving Ferrari sections: wins with Gendebien, third in 1962",
+          "supports": true
+        },
+        {
+          "source_id": "hill-imshof",
+          "locator": "Le Mans paragraph: won with Gendebien, first American winner",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-f1-entry",
+      "topic": "teams_seasons",
+      "statement": "Кар'єра Гілла у Формулі-1 почалася 1958 року. За Motorsport.com, він уперше сів за кермо Maserati Йо Бонньє на Гран-прі Франції та фінішував сьомим, а F1DB показує ще три старти 1958 року за Ferrari. Профіль Формули-1 каже, що Енцо Феррарі сумнівався, чи підходить Гілл для формульних болідів, але загибель Луїджі Муссо й Пітера Коллінза привела до його підвищення до команди Ferrari у Формулі-1, де він допоміг Майку Готорну виграти титул.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1958 round 6 constructorId=maserati position 7; 1958 constructorId=ferrari, 3 races; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Le Mans and Formula 1 entry paragraph: Ferrari's doubts, Musso and Collins, 1958 promotion",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1958 debut section: Bonnier's Maserati at the French GP, seventh",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-monza-1960",
+      "topic": "key_events",
+      "statement": "Першу перемогу в Гран-прі Гілл здобув у Монці 1960 року за кермом Ferrari зі стартом із поула. Motorsport.com називає її останньою перемогою Ferrari з переднім розташуванням двигуна в Гран-прі й зауважує, що багато провідних команд бойкотували гонку. У 1959 році він був четвертим у чемпіонаті без перемог.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1960 round 9 positionNumber=1 polePosition=true constructorId=ferrari; seasons-driver-standings 1959 position 4; no wins 1958-1959; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Le Mans and Formula 1 entry paragraph: first win at 1960 Italian Grand Prix",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1959 season and 1960 season sections: no win in 1959; Monza last front-engined Ferrari win, boycott",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-1961-title",
+      "topic": "championships",
+      "statement": "Гілл виграв чемпіонат світу 1961 року з Ferrari, набравши 34 очки проти 33 в напарника Вольфґанґа фон Трипса, і здобув перемоги в Бельгії та Італії. Сезон пройшов під знаком заднємоторної Ferrari 156 на прізвисько «Sharknose» за нової формули з двигунами 1,5 літра. Він став першим американцем — чемпіоном світу Формули-1.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1961 (hill 1st 34 championshipWon, von-trips 2nd 33); races-race-results 1961 positionNumber=1 rounds 3 and 7 constructorId=ferrari; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Introduction and 1961 title paragraphs: first American champion, Sharknose, one-point margin",
+          "supports": true
+        },
+        {
+          "source_id": "hill-imshof",
+          "locator": "Formula 1 title paragraph: won by a single point, 34-33",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1961 title section: Sharknose, close fight with von Trips",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-von-trips",
+      "topic": "key_events",
+      "statement": "Боротьба за титул із напарником по Ferrari фон Трипсом завершилася в Монці, де фон Трипс загинув в аварії, що забрала життя й 14 глядачів. Гілл виграв гонку та чемпіонат; за профілем Формули-1, він ніс труну на похороні фон Трипса й пережив це як глибоко сумний досвід.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "races-race-results: 1961 round 7 (Italy) positionNumber=1; seasons-driver-standings 1961; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "1961 title paragraph: von Trips's fatal Monza crash, 14 spectators, pallbearer",
+          "supports": true
+        },
+        {
+          "source_id": "hill-imshof",
+          "locator": "Formula 1 title paragraph: von Trips died in crash at Monza, Hill won race and title",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1961 title section: Monza crash involving Clark's Lotus, 14 spectators, Hill's win",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-after-ferrari",
+      "topic": "teams_seasons",
+      "statement": "У 1962 році Ferrari була неконкурентною, і Гілл не виграв жодного Гран-прі, посівши шосте місце в чемпіонаті. Після Ferrari він виступав за ATS у 1963-му та Cooper у 1964-му; і профіль Формули-1, і Motorsport.com оцінюють ці роки як розчарування, а профіль Формули-1 зазначає, що 1964 року він залишив гонки на одномісних болідах.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "seasons-driver-standings 1962 (6th, 14 points), 1964 (19th, 1 point); races-race-results constructorId=ats 1963 (5 races), constructorId=cooper 1964 (9 races); exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Later career paragraph: another Ferrari season, then ATS and Cooper, retired from single-seaters 1964",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "1962 and leaving Ferrari; post-Ferrari career sections: uncompetitive Ferrari, ATS and Cooper disappointing",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-style",
+      "topic": "driving_style",
+      "statement": "Профіль Формули-1 описує Гілла як обережного пілота, дбайливого до техніки й сміливого попри власні страхи, особливо сильного на вимогливих трасах на кшталт Спа та Нюрбургринга й у дощ. Motorsport.com так само називає його обережним гонщиком, що розумів механіку й залишав запас міцності на манер Хуана Мануеля Фанхіо, а повну швидкість показував лише тоді, коли це було потрібно.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Driving style paragraph: careful, easy on cars, courage, Spa, Nurburgring, wet conditions",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "Driving style section: cautious, mechanically sympathetic, safety margin, Fangio approach",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-retirement-later",
+      "topic": "significance",
+      "statement": "Після Формули-1 Гілл продовжував виступи в спорткарах; запис Залу слави автоспорту згадує перемоги в 1000 км Нюрбургринга та BOAC 500 і каже, що він завершив кар'єру у 39 років, тоді як Motorsport.com відносить перемогу на Нюрбургрингу до 1966 року, а завершення кар'єри — до 40 років. Профіль Формули-1 повідомляє, що він створив успішний бізнес із реставрації автомобілів у Каліфорнії, а Motorsport.com — що він писав для Road & Track.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hill-imshof",
+          "locator": "Later years paragraph: Nurburgring 1000 and BOAC 500 wins, retired at 39",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "Post-Ferrari career and later life sections: 1966 Nurburgring win, retired at 40, Road & Track",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Later career paragraph: sports cars and California restoration business",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-death",
+      "topic": "death",
+      "statement": "Гілл помер 28 серпня 2008 року у віці 81 року після тривалої хвороби. І профіль Формули-1, і Motorsport.com пов'язують його смерть із хворобою Паркінсона. Motorsport.com додає, що сучасники, зокрема Стірлінг Мосс і Тоні Брукс, пам'ятають його як розумного, безпечного й універсального пілота.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: dateOfDeath=2008-08-28; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Reflection and death paragraph: died 2008 aged 81, Parkinson's disease",
+          "supports": true
+        },
+        {
+          "source_id": "hill-motorsportcom",
+          "locator": "Later life and legacy section: died 28 August 2008, Parkinson's, tributes from Brooks and Moss",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "phil-hill-v3-career-totals",
+      "topic": "significance",
+      "statement": "Закріплений набір F1DB фіксує за Гіллом 48 стартів із 52 заявок, 3 перемоги, 6 поулів, 6 найшвидших кіл і 16 подіумів за один чемпіонський титул. Три перемоги припадають на Монцу 1960 року, Бельгію 1961 року та Монцу 1961 року.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers row: totalRaceStarts=48, totalRaceEntries=52, totalRaceWins=3, totalPolePositions=6, totalFastestLaps=6, totalPodiums=16, totalChampionshipWins=1; races-race-results positionNumber=1; exact driverId/id=phil-hill; see assertions/phil-hill.json for typed checks",
+          "supports": true
+        },
+        {
+          "source_id": "hill-f1-hall",
+          "locator": "Introduction: first American Formula 1 World Champion",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Від Маямі до американських спорткарів",
+      "claim_ids": [
+        "phil-hill-v3-birth-early",
+        "phil-hill-v3-sportscars"
+      ]
+    },
+    {
+      "section_id": "path",
+      "title": "Ле-Ман і запрошення до Формули-1",
+      "claim_ids": [
+        "phil-hill-v3-le-mans",
+        "phil-hill-v3-f1-entry"
+      ]
+    },
+    {
+      "section_id": "teams",
+      "title": "Перша перемога",
+      "claim_ids": [
+        "phil-hill-v3-monza-1960"
+      ]
+    },
+    {
+      "section_id": "seasons",
+      "title": "1961 рік: чемпіонство",
+      "claim_ids": [
+        "phil-hill-v3-1961-title"
+      ]
+    },
+    {
+      "section_id": "rivalries",
+      "title": "Суперництво з напарником завершується в Монці",
+      "claim_ids": [
+        "phil-hill-v3-von-trips"
+      ]
+    },
+    {
+      "section_id": "after",
+      "title": "Після Ferrari",
+      "claim_ids": [
+        "phil-hill-v3-after-ferrari"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Манера пілотування",
+      "claim_ids": [
+        "phil-hill-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Подальше життя та спадщина",
+      "claim_ids": [
+        "phil-hill-v3-retirement-later",
+        "phil-hill-v3-death",
+        "phil-hill-v3-career-totals"
+      ]
+    }
+  ],
+  "gaps": [
+    "Усі фрагменти та обидва переклади потребують незалежної редакторської перевірки; вебсторінки прочитано через автоматичне зведення, а копії джерел не архівовано.",
+    "Джерела розходяться щодо того, коли Гілл потрапив до спорткарної команди Ferrari (1955 чи 1956), чому він залишив Ferrari після 1962 року, а також щодо року й віку завершення кар'єри; текст подає суперечливі деталі з атрибуцією або опускає їх.",
+    "F1DB містить заявки 1966 року за Lotus, McLaren та Eagle і заявку 1962 року за Porsche; жодне прочитане джерело їх не пояснює, тому вони не розглядаються.",
+    "Сторінки журналу Ferrari не вдалося отримати, тому на них немає посилань. Шлюб і особисті захоплення Гілла підтверджені одним джерелом і пропущені.",
+    "Пов'язані сутності для перехресних посилань: пілоти Вольфґанґ фон Трипс, Майк Готорн і Олів'є Жандебьєн; команди Ferrari, ATS і Cooper; сезон 1961 та Гран-прі Італії 1961 року."
+  ],
+  "media": []
+}

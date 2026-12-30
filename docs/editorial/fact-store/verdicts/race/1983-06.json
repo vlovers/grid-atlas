@@ -1,0 +1,106 @@
+{
+ "race_id": "1983-06",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "6d78ea6c96852a89": {
+   "en": "The return to Spa, the first Grand Prix on the Francorchamps circuit since 1970, began with a false start: three cars stalled as the red light came on.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1983/74/le-grand-prix-de-belgique/",
+     "offset": 748,
+     "length": 188,
+     "sha256": "667963065a8b36cb7c1ab3b865f6d561a73fabcc184876d5d372dca44003303e"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/june-1983/74/le-grand-prix-de-belgique/",
+     "offset": 2349,
+     "length": 171,
+     "sha256": "00f6efc63d8dfe59a7b366fece02e9807fe3d56f977c277b4c9bc9b53289572a"
+    }
+   ],
+   "checker": "race-checker-28",
+   "checked_on": "2026-12-27"
+  },
+  "16cfbcdbb3f294dc": {
+   "en": "The rules forbade topping up tanks on the grid after an aborted start, and shortened the race instead, here from 42 laps to 40.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1983/48/the-belgian-grand-prix-2/",
+     "offset": 5802,
+     "length": 206,
+     "sha256": "27b6334f3c67ed9e78f57f1e9b79d4c92c1a2e5b4d4dbda8c81a50edfae0330a"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1983/48/the-belgian-grand-prix-2/",
+     "offset": 6009,
+     "length": 172,
+     "sha256": "aaba285ab9b12d002c487774fd29f358485d6722e556bc2f95bec9e2554e3a8d"
+    }
+   ],
+   "checker": "race-checker-28",
+   "checked_on": "2026-12-27"
+  },
+  "d7b640394d01b381": {
+   "en": "Yet Renault and Ferrari mechanics were seen carrying churns of petrol while the field waited, although nobody seems to have seen them pour any in.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1983/48/the-belgian-grand-prix-2/",
+     "offset": 6182,
+     "length": 166,
+     "sha256": "d49c0eef9a01c1e51a594d111d087f838dd7c86d02b1b51b93a43ad12e82d50c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-28",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, July 1983",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1983/48/the-belgian-grand-prix-2/",
+      "offset": 6182,
+      "length": 166,
+      "sha256": "d49c0eef9a01c1e51a594d111d087f838dd7c86d02b1b51b93a43ad12e82d50c"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "186b1566e65ee540": {
+   "en": "Protests followed, and Renault was fined $5,000 just for having the churns there.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/july-1983/48/the-belgian-grand-prix-2/",
+     "offset": 6349,
+     "length": 167,
+     "sha256": "277001cfe39598836fbeb5dd9a84980d8b67f199e436626c4f4e75523eca5ab1"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-28",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport race report, July 1983",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/july-1983/48/the-belgian-grand-prix-2/",
+      "offset": 6349,
+      "length": 167,
+      "sha256": "277001cfe39598836fbeb5dd9a84980d8b67f199e436626c4f4e75523eca5ab1"
+     }
+    ],
+    "checker": "race-sensitive-18",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

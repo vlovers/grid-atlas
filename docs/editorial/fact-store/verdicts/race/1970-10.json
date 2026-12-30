@@ -1,0 +1,608 @@
+{
+ "race_id": "1970-10",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "015a0220c0524201": {
+   "en": "On Friday Emerson Fittipaldi, trying a Lotus 72 for the first time, went off at the Parabolica, the last corner, crashed over an earth bank and ended up among the trees without hitting one.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+     "offset": 796,
+     "length": 120,
+     "sha256": "3bae566e91631e254deea201288b1266fc14f42cb88208bb96659c18ef7bd855"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+     "offset": 917,
+     "length": 69,
+     "sha256": "bf58eb3f5833b5a6c5d3802a2849bd9a50363ae7d4028cb4ae5c737d38908acf"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1970-italian-grand-prix/",
+     "offset": 4288,
+     "length": 118,
+     "sha256": "65dbecd4e90546bf1127078dca0d49b3e33e1b4e98a78b936dab0fe287a62972"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1970-italian-grand-prix/",
+     "offset": 4407,
+     "length": 83,
+     "sha256": "cfb3e279af625729c8769a7b08c739275fe2a17acea7b64cdc0f964a0e40c299"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1970-italian-grand-prix/",
+     "offset": 4931,
+     "length": 118,
+     "sha256": "c0f41caa7135c20b13b5bba97df41c1e10b74d2f9bcbd7de6644d903ef812eeb"
+    },
+    {
+     "url": "https://www.racefans.net/?p=36609",
+     "offset": 2644,
+     "length": 163,
+     "sha256": "05bceedf729b7ba999a59602b3f3a9dc119b80de5bb5254468d6b58025827cb2"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "bf4df7ad6cdf7722": {
+   "en": "On Saturday afternoon, at the same place, Jochen Rindt's Lotus darted to the left under braking and struck the barriers.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+     "offset": 987,
+     "length": 146,
+     "sha256": "b5a15a091a9b4c2b840a71302d6c1d808c536bc26f26f5ff67298c5c2b19eda5"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+      "offset": 987,
+      "length": 146,
+      "sha256": "b5a15a091a9b4c2b840a71302d6c1d808c536bc26f26f5ff67298c5c2b19eda5"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+      "offset": 1279,
+      "length": 407,
+      "sha256": "dc1d6b630931f921c90925a115e07c84547ac027d424768868b461be39fd146c"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "26881592f33af306": {
+   "en": "The barrier gave way and the car's nose was torn off; Rindt, the championship leader, was dead on arrival at hospital.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=36609",
+     "offset": 3171,
+     "length": 134,
+     "sha256": "9ebbc13b07f53efef7636cf4d68a38767445642edd218376a3f363fb9f486b76"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+     "offset": 1134,
+     "length": 85,
+     "sha256": "c37f69b45ec5b6420dc7b85f11c1f0a73f5a6a34d13b9d60dc4c889395cf6445"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1970-italian-grand-prix/",
+     "offset": 4691,
+     "length": 92,
+     "sha256": "e4ed6e3f984c9c7f02f00ffb88ba782639362d4356d88d4e0726ea8e1c82596a"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 3171,
+      "length": 134,
+      "sha256": "9ebbc13b07f53efef7636cf4d68a38767445642edd218376a3f363fb9f486b76"
+     },
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+      "offset": 1134,
+      "length": 85,
+      "sha256": "c37f69b45ec5b6420dc7b85f11c1f0a73f5a6a34d13b9d60dc4c889395cf6445"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/1970-italian-grand-prix/",
+      "offset": 6680,
+      "length": 342,
+      "sha256": "d35d598ff2c94d99e14b173eb79a4693027e59f94dc70f44a1b6679c45869d21"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "304e79e1866d1bdd": {
+   "en": "Like several rivals at this very fast track, he was running without wings to gain speed on the straights, at the cost of stability.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/1970-italian-grand-prix/",
+     "offset": 3888,
+     "length": 87,
+     "sha256": "74d8308ee46693dd9efbcb866d2a428e547f73421c779dd62f2b92a02e33779f"
+    },
+    {
+     "url": "https://www.racefans.net/?p=36609",
+     "offset": 2933,
+     "length": 79,
+     "sha256": "4e4afb158ea49163677f6348440056aed9caf198bd83c9793c708b91323fe6f6"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "car setup, no death, blame or cause stated",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/1970-italian-grand-prix/",
+      "offset": 3888,
+      "length": 87,
+      "sha256": "74d8308ee46693dd9efbcb866d2a428e547f73421c779dd62f2b92a02e33779f"
+     },
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 2933,
+      "length": 79,
+      "sha256": "4e4afb158ea49163677f6348440056aed9caf198bd83c9793c708b91323fe6f6"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "ae4f47c3491149cd": {
+   "en": "RaceFans writes that an investigation later showed a brake shaft had failed: the 72 carried its front brakes inboard, inside the body, with a shaft joining each to its wheel.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=36609",
+     "offset": 3013,
+     "length": 157,
+     "sha256": "bef9199d7f4ee2e019541a774e1a87a34657ac6e9bc4b075ded7888c95f6cad3"
+    },
+    {
+     "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+     "offset": 1772,
+     "length": 144,
+     "sha256": "32dd3f96831c671692ff5b499df99fceb191a86dcea3e8a06b4f959e871cffe2"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 3013,
+      "length": 157,
+      "sha256": "bef9199d7f4ee2e019541a774e1a87a34657ac6e9bc4b075ded7888c95f6cad3"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+      "offset": 1772,
+      "length": 144,
+      "sha256": "32dd3f96831c671692ff5b499df99fceb191a86dcea3e8a06b4f959e871cffe2"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "b6c80fedffbb8b7a": {
+   "en": "ESPN's account, by contrast, says the reason was never made clear and names both the missing wings and the shaft as possibilities.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://africa.espn.com/f1/story/_/id/29816915/remembering-jochen-rindt-50-years-death-monza",
+     "offset": 8074,
+     "length": 186,
+     "sha256": "71929223a170266898cec7af18a807c9f3fd4b242c0ef492db4170b2d35a071e"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "ESPN, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://africa.espn.com/f1/story/_/id/29816915/remembering-jochen-rindt-50-years-death-monza",
+      "offset": 8074,
+      "length": 186,
+      "sha256": "71929223a170266898cec7af18a807c9f3fd4b242c0ef492db4170b2d35a071e"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "0b6a911178e2c729": {
+   "en": "Goodwood's columnist adds that without wings the 72 was so unstable that Rindt's team-mate John Miles described it as \"the most awful race car I've ever driven\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+     "offset": 2275,
+     "length": 296,
+     "sha256": "8bd1eea217cf041fb1cf69e0f05638302290c949262dc89d1d5b1ab8b3df52b7"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Goodwood's columnist, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+      "offset": 2275,
+      "length": 296,
+      "sha256": "8bd1eea217cf041fb1cf69e0f05638302290c949262dc89d1d5b1ab8b3df52b7"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "c83a736172a45eaa": {
+   "en": "Team Lotus withdrew all its cars, and Rob Walker withdrew the Lotus he had entered for Graham Hill.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+     "offset": 1343,
+     "length": 33,
+     "sha256": "42df5b0e0e879cdfa0234b52adabfc699420d64943f5aebbd12e54dea2f90419"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1970-italian-grand-prix/",
+     "offset": 4691,
+     "length": 92,
+     "sha256": "e4ed6e3f984c9c7f02f00ffb88ba782639362d4356d88d4e0726ea8e1c82596a"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+      "offset": 1343,
+      "length": 33,
+      "sha256": "42df5b0e0e879cdfa0234b52adabfc699420d64943f5aebbd12e54dea2f90419"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+      "offset": 9687,
+      "length": 542,
+      "sha256": "8de4098f17024b7a931ab5e798dc44d514b5bac5fc39e92b3a01260ed5893997"
+     }
+    ],
+    "checker": "race-sensitive-10",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "8d765b5fa8872fc5": {
+   "en": "The race that followed was a slipstream fight in which the leader changed again and again, because the car behind could simply be towed past.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+     "offset": 1881,
+     "length": 146,
+     "sha256": "e17c2759a06d8c22b2beddbe8c23e0e95eeec36041f584448892070956bf0000"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+     "offset": 21623,
+     "length": 252,
+     "sha256": "770e6487c4ee3cc39291d269a8b4d5f5afe678794c347ef1e7a5717db503a9f0"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+     "offset": 22584,
+     "length": 247,
+     "sha256": "3a54041f2a5b74113e027d67b82c06d3a43130f613e1c1e1bce96ad97b554016"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "73c437264738847d": {
+   "en": "Stewart was in it with his old March, having given up on the new Tyrrell after its troubles in practice.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+     "offset": 441,
+     "length": 97,
+     "sha256": "0447a1196dc0bea76e466ec7d9e2f4b3b506bfcda09dc721e1ee2616bd3c51f7"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+     "offset": 539,
+     "length": 115,
+     "sha256": "86f5838c56b2132e2e3c2e52022d4a12a59924af59f2048866e2efa648135040"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+     "offset": 2365,
+     "length": 289,
+     "sha256": "0d0f82f6ebd9f39b9a9bca668f8ffbdf177860474f2aa3d09ff818feb756be4d"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "a2f4b8023c6cc400": {
+   "en": "Some laps paid cash: there was a share-out of prize money on laps 17, 34 and 51, and Jackie Stewart collected 590,000 lire for crossing the line first on lap 17, then dropped back to third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+     "offset": 17425,
+     "length": 197,
+     "sha256": "1759514a15c45bcb715731d26dfb5dfa16bbf56627f11b931d8e341035d42917"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+     "offset": 17623,
+     "length": 146,
+     "sha256": "03b48d8a2f485a964604805121fcb2b713b9f0e82ff4884758be64eb6478913d"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "1601ee71084182a6": {
+   "en": "While he led for BRM, Jackie Oliver knew where the cement dust lay and happily aimed through it, showering Stewart and Clay Regazzoni just as they had showered him when he was behind.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+     "offset": 18856,
+     "length": 237,
+     "sha256": "3deabf699e7155f1a4851d559a23e4a510834e36e197414631852b9b1a5d7650"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "5c99752205eb285c": {
+   "en": "The pace took a heavy toll on engines, and when Jacky Ickx's clutch broke up on lap 26 the home hopes rested on Regazzoni alone.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+     "offset": 19094,
+     "length": 317,
+     "sha256": "2eed8bc204dc503f174962d412e452f87ef4911066c4d773eaea0a908139b259"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+     "offset": 21135,
+     "length": 154,
+     "sha256": "6f16865248c4cbfcd7b9d735899f101bd3c63572f672082493a35a4c81076f86"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "324e147008e42824": {
+   "en": "At half distance eight cars were still fighting for the lead; Denny Hulme had spent the early laps playing a waiting game at the back of the bunch.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/66/italian-grand-prix/",
+     "offset": 55,
+     "length": 97,
+     "sha256": "3d1c5f6f7b00d584618d645f3406ab05dcb580126cb9d95eb4ca37d8b64b7cd7"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/66/italian-grand-prix/",
+     "offset": 1163,
+     "length": 258,
+     "sha256": "da5b75bf4f8b70d90aec76b6d5b26663f54218b2b0a7458f22590a871ffe74c4"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "f3b11f7e7ea4aac1": {
+   "en": "Regazzoni studied Stewart's March in earnest: on lap 52 he practised coming out of its slipstream and jumping it at the timing line, and judged it exactly.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+     "offset": 22584,
+     "length": 247,
+     "sha256": "3a54041f2a5b74113e027d67b82c06d3a43130f613e1c1e1bce96ad97b554016"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "66cf029a4129f1ab": {
+   "en": "On the next lap he tried again and missed by inches, but he had clearly got the measure of the March.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/32/41st-italian-grand-prix/",
+     "offset": 22832,
+     "length": 108,
+     "sha256": "bcd0f5716504fff2d1679cedaa286a66a329188cda94f3de31ee8cf9a9092eae"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "f3f3430bd6224531": {
+   "en": "In the closing laps he finally broke away and took his first Grand Prix victory in only his fifth start.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+     "offset": 2365,
+     "length": 289,
+     "sha256": "0d0f82f6ebd9f39b9a9bca668f8ffbdf177860474f2aa3d09ff818feb756be4d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/1970-italian-grand-prix/",
+     "offset": 6539,
+     "length": 114,
+     "sha256": "49ac943a55d4c44b9f26c6ab24058de403e3900b186ab69dfb57e0d5f81977d5"
+    }
+   ],
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "6a0207ec9b82f860": {
+   "en": "Fans swarmed over the fences, several cars had to brake hard short of the line, and after his slowing-down lap Regazzoni was hoisted shoulder-high in a crush that all but flattened his Ferrari.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/66/italian-grand-prix/",
+     "offset": 1798,
+     "length": 101,
+     "sha256": "1db02e15195e57b2078a487c5aa2134472fd4c6eadb34a2a81a3ceab8478db16"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/october-1970/66/italian-grand-prix/",
+     "offset": 1900,
+     "length": 183,
+     "sha256": "ec4cef689c4236be7723c0a2a9fc4c399e6fbf0b3198984db845574715be4a33"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "43d03cfecd261f59": {
+   "en": "In the teams, though, few felt like celebrating as they packed up and left for home.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-1970.html",
+     "offset": 2655,
+     "length": 106,
+     "sha256": "6ebc4fe2ad8a66eb67d9a73b66d11d813464978ebfcb5cf2046627e3825e3f17"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-15",
+   "checked_on": "2026-12-26"
+  },
+  "7ad4f3f40d642861": {
+   "en": "According to RaceFans, Denny Hulme, who was following close behind, saw the car swerve first one way and then the other.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=36609",
+     "offset": 3013,
+     "length": 157,
+     "sha256": "bef9199d7f4ee2e019541a774e1a87a34657ac6e9bc4b075ded7888c95f6cad3"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-10",
+   "checked_on": "2026-12-26",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 3013,
+      "length": 157,
+      "sha256": "bef9199d7f4ee2e019541a774e1a87a34657ac6e9bc4b075ded7888c95f6cad3"
+     }
+    ],
+    "checker": "race-sensitive-11",
+    "checked_on": "2026-12-26"
+   }
+  },
+  "fc31011219d88a55": {
+   "en": "According to RaceFans, Rindt habitually left the crotch straps of his harness unfastened, and in the impact he slid down inside the cockpit; Goodwood's columnist writes that what he feared most in an accident was fire, and that he wanted to be able to get out quickly.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.racefans.net/?p=36609",
+     "offset": 3306,
+     "length": 149,
+     "sha256": "4011e824e80ede758c27fe15e172010b0b709f7837f4673eb814fcf38e3b0f2e"
+    },
+    {
+     "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+     "offset": 1917,
+     "length": 196,
+     "sha256": "5c0ae03375b762e008317e4ecbd8fb308661e25c4bc291b8d0d88dec52746447"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-24",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "RaceFans and Goodwood's columnist, each named for its own detail",
+    "evidence": [
+     {
+      "url": "https://www.racefans.net/?p=36609",
+      "offset": 3306,
+      "length": 149,
+      "sha256": "4011e824e80ede758c27fe15e172010b0b709f7837f4673eb814fcf38e3b0f2e"
+     },
+     {
+      "url": "https://www.goodwood.com/grr/f1/jochen-rindt--greatness-cut-short--thank-frankel-its-friday/",
+      "offset": 1917,
+      "length": 196,
+      "sha256": "5c0ae03375b762e008317e4ecbd8fb308661e25c4bc291b8d0d88dec52746447"
+     }
+    ],
+    "checker": "race-confirm-3",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

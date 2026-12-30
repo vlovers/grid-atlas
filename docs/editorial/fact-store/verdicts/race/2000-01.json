@@ -1,0 +1,277 @@
+{
+ "race_id": "2000-01",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "3c63c7becceaff2a": {
+   "en": "The first suspicious moment came after Michael Schumacher's pit stop on lap 30, when he rejoined just in front of Jarno Trulli's Jordan and behind him the queue stopped moving.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 18647,
+     "length": 95,
+     "sha256": "ab0df7005476e48e3261e32508634a50b32ebe919ffe620a18ebad1b336d596b"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "2b85032156d93156": {
+   "en": "Trulli lost ten seconds in six laps. The Ferrari was heavy with fuel and hard to handle on fresh tyres, but a reporter at grandprix.com suspected that the team was holding Trulli up on purpose, for the sake of Rubens Barrichello.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 18743,
+     "length": 148,
+     "sha256": "21129d35636075536dbf5245100bc90262f15a8b7dc47b240e4aabbf556bc378"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 18892,
+     "length": 148,
+     "sha256": "380c5860ec291377d24a534120ac0f046610a0317b52419a3aaaee7caa216d7a"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "grandprix.com, named in the sentence, with the fuel and tyre explanation beside the suspicion",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+      "offset": 18743,
+      "length": 148,
+      "sha256": "21129d35636075536dbf5245100bc90262f15a8b7dc47b240e4aabbf556bc378"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+      "offset": 18892,
+      "length": 148,
+      "sha256": "380c5860ec291377d24a534120ac0f046610a0317b52419a3aaaee7caa216d7a"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "04ea20b90d37b242": {
+   "en": "By then the race was Ferrari's to lose. Mika Häkkinen and David Coulthard had started from the front row and pulled away, until the pneumatic valve system, which shuts an engine's valves with compressed gas instead of springs, failed in both McLarens.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 16567,
+     "length": 91,
+     "sha256": "3e8996b2fbb107efe6cf35e5803226aed3959006afc89fbc674113a1d6ed6449"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 16659,
+     "length": 49,
+     "sha256": "2aaee1394775032e0c084f2beca50dd065beb528ca8cde35876972272c1a8712"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 16810,
+     "length": 197,
+     "sha256": "53a663b6d299e82ee0dde9897cba3c1aef216bff69205c16f9a83f7f4f81a372"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 17008,
+     "length": 52,
+     "sha256": "2ea9bb6ffc963c08015e19f8c0f8249343355323f8cc419815deeddd2a6690e9"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 18062,
+     "length": 114,
+     "sha256": "5df073dd4c59e07207cc7c8c0bb53dd2f731c25e12bd482287724410f1be30bb"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "075c73f04819920e": {
+   "en": "Arrows had a matching pair of failures of its own: a steering arm broke and put Pedro de la Rosa into the wall, then Jos Verstappen's broke too, and the team would not risk sending him on with a new one.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 17123,
+     "length": 294,
+     "sha256": "62613059ed43393504e197a66dd40e1e33456e0ba2a19ebb4bd393013a17f6ca"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 17567,
+     "length": 105,
+     "sha256": "9ef842bd524980cbe2e61102edb027ad0ad1ed1b1cd6d4f2207bc31634ba99a4"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 17673,
+     "length": 183,
+     "sha256": "1ee1f81582e5232acbfdd3ceefa5304a2b6d1fbd0872580826c3d5c79840b5a8"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "5685dd33de425828": {
+   "en": "Barrichello's stop on lap 33 looked routine, but Ferrari had quietly moved him to two stops.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 19218,
+     "length": 82,
+     "sha256": "ba54a5cde09ed9b3cd1c365502012f875c6d4540840f1663a2a7bbfc6264b4ea"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 19368,
+     "length": 71,
+     "sha256": "acb4826b84625d16913df6295cf5b30be9595109ac0c27ee5a6ac6a4ea7f61d3"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "977e26aa09527098": {
+   "en": "With nobody left in his way, he closed on Schumacher so fast that his teammate seemed to be in trouble, and on lap 45 the Brazilian took the lead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 19680,
+     "length": 180,
+     "sha256": "d30520ceb9e7dbf120e6b3f3f659df308a96fc9596ef0a380aabe9fd1a2b6634"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 19861,
+     "length": 67,
+     "sha256": "50afc87ff6e0278c899fdf9c0acebfc4c2d215d0b95b61f0b11c745551d9c89b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 19929,
+     "length": 47,
+     "sha256": "c2b258753120e3f67db4e60d31d0355bb8bb22c44d78163bd56e460b65b3c52c"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "57e5f9e768c073f3": {
+   "en": "On the very next lap he dived into the pits, and it looked as though the team had called him in to hand the lead back.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 19977,
+     "length": 105,
+     "sha256": "989895598242c9cbe3713cd70ea4365ee4c778b051f1647a606eea8e4a6c495b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 20083,
+     "length": 141,
+     "sha256": "77f3181cdc9abc6af5812fdac9ef4c361605851df8bca9fc4b0a78643fa60d76"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time; the next sentence says the stop was for fuel",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+      "offset": 19977,
+      "length": 105,
+      "sha256": "989895598242c9cbe3713cd70ea4365ee4c778b051f1647a606eea8e4a6c495b"
+     },
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+      "offset": 20083,
+      "length": 141,
+      "sha256": "77f3181cdc9abc6af5812fdac9ef4c361605851df8bca9fc4b0a78643fa60d76"
+     }
+    ],
+    "checker": "race-sensitive-34",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "37346165517f30ff": {
+   "en": "It had not: he simply needed fuel to reach the flag. The extra stop proved unnecessary anyway, because Heinz-Harald Frentzen, the man it was meant to beat, was already out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 19977,
+     "length": 105,
+     "sha256": "989895598242c9cbe3713cd70ea4365ee4c778b051f1647a606eea8e4a6c495b"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 20225,
+     "length": 28,
+     "sha256": "ccb38f14f10c87c05b79b983d16ffe4c15b109986b126245d8436147cbd11fbf"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 20254,
+     "length": 27,
+     "sha256": "8956bbad77cd1b7b78a37856f78a40b58f6d6157bf604c7ab3147ae9d02bc917"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 20282,
+     "length": 95,
+     "sha256": "39f794c5df64e9b5174bfdd3e3771adc0e2a737bc753eae0c8afea57c9daa519"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 19680,
+     "length": 180,
+     "sha256": "d30520ceb9e7dbf120e6b3f3f659df308a96fc9596ef0a380aabe9fd1a2b6634"
+    }
+   ],
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  },
+  "bf3a0d2b3c4ef329": {
+   "en": "Schumacher won from third on the grid, Barrichello followed him home, and McLaren left the first race of the year without a point.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 20478,
+     "length": 70,
+     "sha256": "4c9d3a0748be23d306899467ba96dd5cabd385f937db6cfc444af96b8fe86b23"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2000.html",
+     "offset": 20549,
+     "length": 22,
+     "sha256": "9f9bce6b501d68faa36b8c8a829d5f6d083eec625d48029d18fab27fdd660927"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-44",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

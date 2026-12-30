@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "driver_id": "gilles-villeneuve",
+  "locale": "uk",
+  "title": "Жиль Вільнев — швидкість, відвага і Ferrari",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "gv-cdnenc",
+      "source_url": "https://thecanadianencyclopedia.ca/en/article/gilles-villeneuve",
+      "title": "Gilles Villeneuve",
+      "publisher": "The Canadian Encyclopedia (Historica Canada)",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "historica-canada"
+    },
+    {
+      "source_id": "gv-autosport",
+      "source_url": "https://www.autosport.com/f1/feature/4424/the-moments-that-defined-gilles",
+      "title": "The moments that defined Gilles",
+      "publisher": "Autosport",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-network"
+    },
+    {
+      "source_id": "gv-msm",
+      "source_url": "https://www.motorsportmagazine.com/special-article/the-75-greatest-grands-prix/136/5-1979-french-gp-the-f1-race-where-everybody-forgot-the-winner",
+      "title": "5. 1979 French GP: the F1 race where everybody forgot the winner",
+      "publisher": "Motor Sport Magazine",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    },
+    {
+      "source_id": "gv-f1",
+      "source_url": "https://www.formula1.com/en/latest/article.beyond-the-grid-andretti-scheckter-arnoux-and-more-remember-gilles.7lQgrMQnxn0fijFLsQ3x8U.html",
+      "title": "BEYOND THE GRID: Andretti, Scheckter, Arnoux and more remember Gilles Villeneuve",
+      "publisher": "Formula 1",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page fetched 15 December 2026 and read through the fetch tool's page summary; no immutable page revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "gilles-villeneuve-v3-origins",
+      "topic": "birth",
+      "statement": "Жиль Вільнев народився 18 січня 1950 року в Сен-Жан-сюр-Рішельє, Квебек. Канадська енциклопедія повідомляє, що родина переїхала до Бертьєвіля, коли йому було вісім, і що він рано полюбив автомобілі та їздив на моторних санях без страху. У перегонах на снігоходах енциклопедія називає чемпіонство Північної Америки 1971 року, титул Квебеку 1972-го та титул Канади 1973-го.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table: dateOfBirth and placeOfBirth for driverId=gilles-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 2 (body paragraphs counted from the opening): family move to Berthierville, motorised sleds, snowmobile championships 1971-73",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-path",
+      "topic": "early_career",
+      "statement": "Заробітки на снігоходах оплатили його перехід у Формулу Ford, де, за Канадською енциклопедією, він узяв титул Квебеку 1973 року. Після дебюту в Моспорті 1974 року, що закінчився зламаною ногою, він виграв гонку 1975-го, а 1976 року переміг у дев'яти з десяти канадських і американських гонок Формули Atlantic, додавши ще один титул Канади 1977-го. Autosport згадує його перемогу в Труа-Рив'єр 1976 року над пілотами Формули-1, серед яких Джеймс Гант, чия реакція допомогла йому здобути місце в McLaren.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 3: Formula Ford, 1973 Quebec crown, 1974 Mosport, 1975, 1976 nine of ten, 1977 Canadian title",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 1 (Trois-Rivieres, 1976), paragraphs 1.1-1.6: win against Hunt, Jones and Brambilla; Hunt's impression led to McLaren drive",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-mclaren",
+      "topic": "teams_seasons",
+      "statement": "Дебют Вільнева в чемпіонаті світу відбувся на Гран-прі Великої Британії 1977 року за кермом третього McLaren. Autosport повідомляє, що він кваліфікувався дев'ятим, їхав сьомим, доки не заїхав у бокси через несправний датчик тиску оливи, і фінішував одинадцятим, відставши на два кола. За F1DB, це одинадцяте місце за McLaren — його єдина гонка за цю команду.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1977 results round 10: constructorId=mclaren, positionNumber=11; exact driverId=gilles-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 2 (1977 British GP), paragraphs 2.1-2.6: third McLaren, ninth on grid, oil-pressure gauge stop, 11th and twice lapped",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-ferrari",
+      "topic": "teams_seasons",
+      "statement": "За даними Autosport, Ferrari підписала Вільнева, коли до кінця сезону 1977 року лишалося дві гонки, але тіфозі не були переконані, а ходили чутки, що його можуть замінити. F1DB показує ці два старти 1977 року за Ferrari і всі 65 його результатів з 1978 по 1982 рік за цю команду. Найсильнішими були 1979 рік — друге місце в чемпіонаті — і 1981-й, коли він був сьомим із 25 очками; 1980 року він посів 14-те місце з шістьма очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1977 rounds 16-17 and 1978-1982 constructorId=ferrari; 1979/1980/1981 standings; exact driverId=gilles-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 3, paragraph 3.1: Ferrari signing with two races left in 1977; fans unconvinced, rumours of replacement",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-canada78",
+      "topic": "key_events",
+      "statement": "Першу перемогу в чемпіонаті світу Вільнев здобув у Монреалі 1978 року, стартувавши третім. Autosport повідомляє, що витік оливи у Жар'є віддав йому лідерство приблизно за 20 кіл до фінішу і що він їхав обережно, прислухаючись до незвичних звуків боліда. Канадська енциклопедія називає монреальську перемогу першою в його кар'єрі в Гран-прі.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1978 round 16: positionNumber=1, gridPositionNumber=3, constructorId=ferrari; races table grandPrixId=canada; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 4, paragraphs 4.1-4.4: Montreal win, Jarier oil leak, cautious drive",
+          "supports": true
+        },
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 4: first Grand Prix win at Montreal",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-season79",
+      "topic": "championships",
+      "statement": "1979 року Вільнев виграв у Південній Африці, у Лонг-Бічі та в Воткінс-Глені. Він завершив чемпіонат другим із 47 очками, на чотири менше за напарника по Ferrari Джоді Шектера, який став чемпіоном із 51.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1979 results (rounds 3, 4, 15 wins) and 1979 standings for gilles-villeneuve and jody-scheckter; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 4: 1979 wins at Kyalami, Long Beach and Watkins Glen; second to Scheckter",
+          "supports": true
+        },
+        {
+          "source_id": "gv-f1",
+          "locator": "Paragraph 3: Scheckter as 1979 champion and Villeneuve's team-mate",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-dijon",
+      "topic": "key_events",
+      "statement": "Гран-прі Франції 1979 року в Діжоні виграв Жан-П'єр Жабуй на Renault, але запам'яталося воно боротьбою за друге місце. Motor Sport повідомляє, що Вільнев на зношених шинах і Арну багаторазово мінялися місцями з контактом колесо в колесо, а Вільнев повернув місце на лінії фінішу. За F1DB, Вільнев — другий, Арну — третій. Formula1.com показує Арну одночасно як суперника і як близького друга.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1979 round 8 (raceId 321) positions 1-3: Jabouille, Villeneuve, Arnoux; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-msm",
+          "locator": "Paragraphs 8-11 and results block: last-lap battle for second; paragraphs 1-3: remembered over the winner",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 6 (1979 French GP), paragraphs 6.1-6.4: late battle for second, worn tyres",
+          "supports": true
+        },
+        {
+          "source_id": "gv-f1",
+          "locator": "Paragraph 4: Arnoux recalls the 1979 duel; rival and close friend",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-y1981",
+      "topic": "key_events",
+      "statement": "1981 року Вільнев виграв у Монако та в Хараме. Autosport називає кваліфікаційне коло в Монако одним із найкращих у його кар'єрі: у Ferrari, мало пристосованій до цієї траси він відстав від поула Піке менш ніж на десяту частку секунди. У Хараме він стартував сьомим, вийшов уперед, коли на 14-му колі розвернуло Алана Джонса, і втримав колону суперників, яку очолював Ройтеманн, а далі йшли Лаффіт, Ватсон і де Анджеліс.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1981 rounds 6 (Monaco, grid 2) and 7 (Spain, grid 7) wins; exact driverId=gilles-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Sections 8 and 9 (1981 Monaco and Spanish GP), paragraphs 8.1-8.3 and 9.1-9.6",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-imola82",
+      "topic": "key_events",
+      "statement": "На Гран-прі Сан-Марино 1982 року, за даними Autosport, Ferrari попросила пілотів притримати темп, але Дідьє Піроні обігнав Вільнева і виграв, а Вільнев вважав, що командні розпорядження мали б діяти. За F1DB, в Імолі Піроні — перший, Вільнев — другий.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1982 round 4: Pironi positionNumber=1, Villeneuve positionNumber=2; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 10 (1982 San Marino GP), paragraphs 10.1-10.4: Ferrari order and Pironi's win",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-death",
+      "topic": "death",
+      "statement": "Вільнев загинув 8 травня 1982 року. Канадська енциклопедія повідомляє, що він зіткнувся приблизно на швидкості 250 км/год під час кваліфікації до Гран-прі Бельгії в Золдері. За F1DB, він не стартував у цій гонці, причина виходу — смертельна аварія в кваліфікації.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table dateOfDeath; 1982 round 5 reasonRetired; exact driverId=gilles-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 5: death on 8 May 1982 during Zolder qualifying",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-style",
+      "topic": "driving_style",
+      "statement": "Канадська енциклопедія зазначає, що вболівальники вважали його швидким і захопливим, і описує стиль, у якому він брав ситуацію під контроль і був запеклим суперником, тоді як поза трасою був доступним. Autosport ілюструє його небажання здаватися гонкою в Зандворті 1979 року, коли він повернувся в бокси на трьох колесах після відмови шини. Formula1.com збирає спогади колег: Андретті про його швидкість, а Шектер називає його відчайдухом.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraph 7: fast, fun to watch, take-control style, approachable",
+          "supports": true
+        },
+        {
+          "source_id": "gv-autosport",
+          "locator": "Section 7 (1979 Dutch GP), paragraphs 7.1-7.5: three-wheeled return to pits",
+          "supports": true
+        },
+        {
+          "source_id": "gv-f1",
+          "locator": "Paragraphs 2-3: Andretti on speed; Scheckter's daredevil label",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "gilles-villeneuve-v3-legacy",
+      "topic": "significance",
+      "statement": "За F1DB, Вільнев провів 67 стартів, виграв шість гонок, 13 разів піднімався на подіум і двічі здобував поул, але не здобув чемпіонського титулу. Канадська енциклопедія зазначає, що траса Гран-прі в Монреалі носить його ім'я, що 1988 року в Бертьєвілі відкрили музей і що його син Жак став чемпіоном світу 1997 року, що підтверджує й F1DB.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers table totalRaceStarts, totalRaceWins, totalPodiums, totalPolePositions, totalChampionshipWins; 1997 standings for jacques-villeneuve; see assertions/gilles-villeneuve.json",
+          "supports": true
+        },
+        {
+          "source_id": "gv-cdnenc",
+          "locator": "Paragraphs 5-8: circuit named for him, museum opened 1988, record and son Jacques's 1997 title",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Від снігоходів до Atlantic",
+      "claim_ids": [
+        "gilles-villeneuve-v3-origins",
+        "gilles-villeneuve-v3-path"
+      ]
+    },
+    {
+      "section_id": "f1",
+      "title": "У Формулі-1 з McLaren і Ferrari",
+      "claim_ids": [
+        "gilles-villeneuve-v3-mclaren",
+        "gilles-villeneuve-v3-ferrari",
+        "gilles-villeneuve-v3-canada78"
+      ]
+    },
+    {
+      "section_id": "peak",
+      "title": "1979 рік і двобій у Діжоні",
+      "claim_ids": [
+        "gilles-villeneuve-v3-season79",
+        "gilles-villeneuve-v3-dijon"
+      ]
+    },
+    {
+      "section_id": "late",
+      "title": "1981 і 1982 роки",
+      "claim_ids": [
+        "gilles-villeneuve-v3-y1981",
+        "gilles-villeneuve-v3-imola82",
+        "gilles-villeneuve-v3-death"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Манера пілотування",
+      "claim_ids": [
+        "gilles-villeneuve-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Спадщина",
+      "claim_ids": [
+        "gilles-villeneuve-v3-legacy"
+      ]
+    }
+  ],
+  "gaps": [
+    "Канадська енциклопедія не вказує дату підписання з Ferrari; використано «дві гонки до кінця 1977 року» з Autosport, а роль Енцо Феррарі не стверджується, бо жодне прочитане джерело її не підтверджує.",
+    "Сезон 1980 року, детально стосунки з Піроні та механіка аварії в Золдері потребують окремого джерела. Підсумок Autosport про Імолу 1982 року був нечітким щодо подій у Золдері, тож на нього спираємося лише в частині результату в Імолі.",
+    "Джерела розходяться або мовчать щодо років титулів у Формулі Atlantic; використано лише версію Канадської енциклопедії. Почесні відзнаки, як-от введення до Залу слави спорту Канади, не прочитано зі сторінки і тому опущено.",
+    "Усі уривки прочитано через підсумок сторінки від інструменту завантаження; редактори мають самі прочитати кожен процитований абзац і український переклад перед затвердженням."
+  ],
+  "media": []
+}

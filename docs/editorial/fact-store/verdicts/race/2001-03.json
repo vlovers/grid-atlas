@@ -1,0 +1,507 @@
+{
+ "race_id": "2001-03",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "750a2a9f67ac01fc": {
+   "en": "Michael Schumacher had won both opening races, led the standings by ten points and put his Ferrari on pole for the seventh Grand Prix running.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2001-brazilian-grand-prix/",
+     "offset": 7116,
+     "length": 120,
+     "sha256": "03216e31717cfb6b8e311ae4be0d233ccd62b96b99828488acc209238a227b9e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "deadcb4951540448": {
+   "en": "Beside him at Interlagos stood his brother Ralf, the first time brothers had filled the front row of a World Championship race.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2001-brazilian-grand-prix/",
+     "offset": 7116,
+     "length": 120,
+     "sha256": "03216e31717cfb6b8e311ae4be0d233ccd62b96b99828488acc209238a227b9e"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2001-brazilian-grand-prix/",
+     "offset": 7237,
+     "length": 104,
+     "sha256": "e93222e131a2848eb99980b55a3f2f935679b0caccce227eb91282dabccd2afb"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "b829e37a427bc9ef": {
+   "en": "The threat came from the second Williams, driven by Juan Pablo Montoya, a newcomer in his third Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2001-brazilian-grand-prix/",
+     "offset": 8017,
+     "length": 43,
+     "sha256": "de8c1aa7e18a8339f3426ab2b8d4dfeb52b9e8d9591d714c8bb3f12832c4c9d4"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/features/2015/11/do-you-remember_-montoyas-muscular-pass-on-schumacher.html",
+     "offset": 212,
+     "length": 140,
+     "sha256": "14cdd67981c3ade7a749b1e768afe192f4b8342c1d33d4917148c0a641fc9d3b"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "10fb31b4c4c47128": {
+   "en": "He had topped the final practice with a time quicker than the previous year's pole, then crashed early in qualifying, took the spare car and still finished fourth fastest.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2001-brazilian-grand-prix/",
+     "offset": 5625,
+     "length": 140,
+     "sha256": "be226fc07a1ff88a09666fd4cddb6663fe4d8a368ff7479a4ec8a71068ebd519"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2001-brazilian-grand-prix/",
+     "offset": 7342,
+     "length": 117,
+     "sha256": "41cebba127cd239203249c4e3eaa0afd6cd9afd72383dec78f105e16fdd1a704"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "2afcfc8fd157cfe4": {
+   "en": "Mika Häkkinen's McLaren stayed on the grid. Climbing out, the Finn did not refit his steering wheel properly, the marshals struggled to move the car, and he was fined 5,000 dollars.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 11097,
+     "length": 130,
+     "sha256": "65d22bcba0f1595af78a7e728b068c9032674e0e9a8c67cd499f2a9803907169"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 11228,
+     "length": 274,
+     "sha256": "c4bce197323bd20aecb39c36fb1714d5854f6be554c4b3fb5c747f09d6fce50b"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "grandprix.com race report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+      "offset": 11097,
+      "length": 130,
+      "sha256": "65d22bcba0f1595af78a7e728b068c9032674e0e9a8c67cd499f2a9803907169"
+     },
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+      "offset": 11228,
+      "length": 274,
+      "sha256": "c4bce197323bd20aecb39c36fb1714d5854f6be554c4b3fb5c747f09d6fce50b"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "54734c81ddf6e23e": {
+   "en": "The safety car came out for a lap, and Montoya, who knew such restarts well from American Champ Car racing, used that experience and BMW's power to force his way past Schumacher into the Senna S.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 12246,
+     "length": 268,
+     "sha256": "b6d8b339e1d9db3b06be719d92e926748a30f2c8d731bbac84822288c270cdee"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 12515,
+     "length": 112,
+     "sha256": "fc350e5b98b8cdcb8bec98f209d4b6212d0dd6d2ab0ecef21c090c3ec7431dd0"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 12628,
+     "length": 194,
+     "sha256": "413da53ced8ceb28cf830817dbdebf3241f2b19f04697d81396c2c38c631f4da"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "419ae3e23f88a547": {
+   "en": "The Ferrari, which looked undamaged after their brush, kept stepping out of line, and Schumacher had to catch it again and again while the gap grew by tenths.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 13020,
+     "length": 31,
+     "sha256": "ab421bf58482d9ac8ad5d2a055c814ddfab607f32729c42ce3fbd5dd0aad8c17"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 13052,
+     "length": 114,
+     "sha256": "933beb742ec643e5d9c690c5a34dc9ae6e4945622107b8b1c2cdac1183b8582a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 13167,
+     "length": 232,
+     "sha256": "608744b01d9811a0932938beb64ef4bdbcf70967bfe1178cc7fe492527905302"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "fdb011dd051ead2e": {
+   "en": "The pass was no fluke of one corner. Though the Williams carried more fuel than the Ferrari, he began to draw away.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/features/2015/11/do-you-remember_-montoyas-muscular-pass-on-schumacher.html",
+     "offset": 1895,
+     "length": 160,
+     "sha256": "5a7a7df7657ff18954c6ab29a66ecb3341b9721c4a0db1baa74d9386432c5a15"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "5239a62f731bf017": {
+   "en": "Williams was running on Michelin tyres against Ferrari's Bridgestones, and meant to stay out as long as it could and stop only once.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 14959,
+     "length": 130,
+     "sha256": "0fd0a8541cfbfd5c7886fa19c0ee1157658d3d84617917fb1b77efe95240bce7"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 15090,
+     "length": 221,
+     "sha256": "d6a67441593aaa15f3276f4f69b5c29fee1c866eabee9180a96406834c635666"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "3c49135a373bf30c": {
+   "en": "When Schumacher came in on lap 25 it was plain that he would have to stop twice. That all but handed the race to Montoya, provided nothing went wrong.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 15090,
+     "length": 221,
+     "sha256": "d6a67441593aaa15f3276f4f69b5c29fee1c866eabee9180a96406834c635666"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "12ea7ab4cb7eb79d": {
+   "en": "His fastest lap, on the 31st, put him 26 seconds ahead, and Schumacher had no reply.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 15312,
+     "length": 187,
+     "sha256": "c9b0a1f8fb9eed70cbb1cc96f29d2394e481cfa2153338f98c3feb91a9ebcd0a"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 15500,
+     "length": 270,
+     "sha256": "68dc207d4a4930177caa32bd18522e15fd0218e15bcf4ff6c9463f3e6df9f5c7"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "61bd2dfb0ca184af": {
+   "en": "By lap 39 he was more than half a minute clear, and the crew were beginning to think about that single stop.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 15500,
+     "length": 270,
+     "sha256": "68dc207d4a4930177caa32bd18522e15fd0218e15bcf4ff6c9463f3e6df9f5c7"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "ab26ef5f7c112104": {
+   "en": "It never came. Montoya had just lapped Jos Verstappen's Arrows and taken his line into Turn 4 when the Dutchman ran into the back of him hard enough to put both out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 15500,
+     "length": 270,
+     "sha256": "68dc207d4a4930177caa32bd18522e15fd0218e15bcf4ff6c9463f3e6df9f5c7"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 15771,
+     "length": 278,
+     "sha256": "40faef288aebad44b8d4e7be43314cf1f7efe4890731297294e0e50158a8cf82"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+      "offset": 15771,
+      "length": 278,
+      "sha256": "40faef288aebad44b8d4e7be43314cf1f7efe4890731297294e0e50158a8cf82"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/features/2015/11/do-you-remember_-montoyas-muscular-pass-on-schumacher.html",
+      "offset": 1946,
+      "length": 451,
+      "sha256": "52045986f424ea6ec15deab1f5c03795f82c00238358433cd44915e81a4fcfb8"
+     }
+    ],
+    "checker": "race-sensitive-35",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "5a6b4617d12badfa": {
+   "en": "The Colombian took it remarkably well. It had been about to become one of the best days of his life, he said, and better things would come.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 16050,
+     "length": 134,
+     "sha256": "5f1c411be800739d665058ed57e1d486f581db6ea72d43fed1357380254eec85"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 16185,
+     "length": 97,
+     "sha256": "cd75210136fd98a41452311fc04bb1af5a615e53b637fab31552f12a622d98a0"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 16283,
+     "length": 26,
+     "sha256": "93d15a8076dd52ee2dcfb983246de93cfeb88bb9f589a8ca4a65ffc7f2006a82"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "9d59772ec50c5e5c": {
+   "en": "Sir Frank Williams even managed a wry smile: a team that had not won for nearly four years could see that its lean spell was all but over.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 16310,
+     "length": 140,
+     "sha256": "711368bf7b6b8cc6d4f1baa72c3f27726fe4b4720fdad3fe1b4346e3fee7ee8a"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/features/2015/11/do-you-remember_-montoyas-muscular-pass-on-schumacher.html",
+     "offset": 2056,
+     "length": 221,
+     "sha256": "69dce6331668e388cda0af4e10d81275410b3b82ed8fe5e9c5165c97334885a7"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "a761c2e1e6701f62": {
+   "en": "The inheritance went to David Coulthard, fifth on the grid. Expecting the weather to turn, McLaren had compromised his set-up slightly so that the car would work in the damp.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 16451,
+     "length": 232,
+     "sha256": "f2722f3acc6b1620a6a4cf8293a12acf9b2fcf601af1f0e479a23684aa0fc533"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 18385,
+     "length": 169,
+     "sha256": "3449d93632f4d54b09f701f071b1396877cae7ae99d7e95ea831570d5f4c6bb4"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "7e73020b32dd2ad4": {
+   "en": "Drizzle became a downpour on lap 46. Schumacher, due for his second stop anyway, dived in for intermediates at once; Coulthard splashed round one more lap before doing the same.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 16684,
+     "length": 263,
+     "sha256": "a7a65b51a2c5f6d80e72861692fc5a4c3229e3160f170ed8e4e7a0b802295717"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 16948,
+     "length": 173,
+     "sha256": "13bc3de8c1dc76b6fe9c35b875c4f7929b992048c646aa57ebca1068a9b143df"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 17122,
+     "length": 138,
+     "sha256": "e5fec27ddc963e73e47d7d803a6b358a3bd5994d1cac2a303697479347c0a460"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 17261,
+     "length": 124,
+     "sha256": "57189c4f58a9d2c758740d93c623d15e2193104cb865baf4bd83432c5ab97d38"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "cf57e34a564b836c": {
+   "en": "Two laps after the storm broke, the Ferrari, back in front after the stops, slewed to a stop at Turn 4, and by the time it recovered the McLaren was on its tail. Coming off the banking, with Tarso Marques's Minardi in the way, Coulthard dived inside them both into the Senna S.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 17386,
+     "length": 263,
+     "sha256": "10a035a01db854d0004652d20ea683eac72c9b2addeee362faa19241300de3a0"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 17650,
+     "length": 256,
+     "sha256": "77addb8d691981251427e89710f817ae8d47afb0c81c746d8b09de5e28d261c6"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2001-brazilian-grand-prix/",
+     "offset": 10676,
+     "length": 140,
+     "sha256": "dda11aee9efa91f8a01e5ee7b4842a36f012b5c574fae2a301ee2d1adfb28031"
+    }
+   ],
+   "note": "corrected by the checker",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "006ff2e58142c1ca": {
+   "en": "The move echoed Häkkinen's celebrated pass at Spa the year before, with a backmarker in the middle. After that the Ferrari had no answer.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 17650,
+     "length": 256,
+     "sha256": "77addb8d691981251427e89710f817ae8d47afb0c81c746d8b09de5e28d261c6"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 17921,
+     "length": 216,
+     "sha256": "86a9549a7d66bf4ad5762f65388b6a0ba2190d37783fd22013ae5907ca1e35df"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "74b0c02be39ffd28": {
+   "en": "Coulthard called it the best feeling a Grand Prix win had ever given him. Schumacher, asked what had been wrong with his car, grew steadily more hostile and declined to discuss its set-up.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 18161,
+     "length": 223,
+     "sha256": "8282b1c9d25979753f3a39e2df5b53f758ee31a8e1f2077d8978e3edf4b0942f"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 18674,
+     "length": 193,
+     "sha256": "22a97c16bbf485d4ce71423e631c99d922a32b935398f20f597b503407da7e1e"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 18868,
+     "length": 54,
+     "sha256": "f949d8d5fdebb4fc51832cc9f72702e00a0ecb1b2e0333635fe282f50bd6d9eb"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 18923,
+     "length": 55,
+     "sha256": "3d49f4e500f28d5219f03ca9971cc62350e5cf2c5a24a636761bf48c0acd8b9a"
+    }
+   ],
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  },
+  "193c37d28c831f18": {
+   "en": "Coulthard won by 16 seconds. Schumacher's lead in the championship shrank to six points, and Montoya, the man many would remember from that afternoon, left without one.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 17921,
+     "length": 216,
+     "sha256": "86a9549a7d66bf4ad5762f65388b6a0ba2190d37783fd22013ae5907ca1e35df"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 19543,
+     "length": 203,
+     "sha256": "5c0207f33da76df2691aa190eabe1d657627949090af0dc4f6ca238694358e50"
+    },
+    {
+     "url": "https://www.grandprix.com/races/brazilian-gp-2001.html",
+     "offset": 19747,
+     "length": 219,
+     "sha256": "fe6f5c76514b4ad87c674fe5fc4e94005ec6be599827cbf7d9abdf15de4797be"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-45",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

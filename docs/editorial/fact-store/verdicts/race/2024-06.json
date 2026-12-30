@@ -1,0 +1,595 @@
+{
+ "race_id": "2024-06",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "09b9328993574c6f": {
+   "en": "Lando Norris did not complete a single lap of Saturday's Sprint in Miami, the short race held the day before the Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 3744,
+     "length": 191,
+     "sha256": "0322778b918e66d883c64828ace853bf77a66ee990837293d5ceec70f34b0933"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 14014,
+     "length": 42,
+     "sha256": "676764fb645f633f1602f842a5f290123b5880e351cd66cf229dccf7a73b4c7a"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "3247994c5c94e9e2": {
+   "en": "A tangle at the first corner that also caught Lewis Hamilton, Fernando Alonso and Lance Stroll ended it there.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 5055,
+     "length": 155,
+     "sha256": "5e5070a9844738af5199bcb50fe7d99565301ebee33f5be580903666368241db"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 14014,
+     "length": 42,
+     "sha256": "676764fb645f633f1602f842a5f290123b5880e351cd66cf229dccf7a73b4c7a"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "2e5a138f89de8d05": {
+   "en": "Twenty-four hours later he was a Grand Prix winner for the first time.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 5546,
+     "length": 222,
+     "sha256": "ac4381c544408cc0b00383e26c70c86cf2c9244aae0721bd22943e5d9f9ecef0"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclaren-a-first-constructors-title-in-26-years-but-can-a.4JGh7c8K36rxh1oYe4tg9P",
+     "offset": 964,
+     "length": 189,
+     "sha256": "72130b3059a04c7a9b048828c83656b68b05215603702e288188fb0de1ee48dc"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "f5b4450a174e1c8d": {
+   "en": "Little before May had suggested that the championship was open.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 6245,
+     "length": 302,
+     "sha256": "716dcad8b63fff752d564b604bded2640ccf220dcdb149ee9700b42874f2579e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "7a4f00b85fcb9bc1": {
+   "en": "Max Verstappen had arrived with dominant wins in Japan and China behind him, and with 110 points to Norris's 58 he was chasing a fourth consecutive title.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 6245,
+     "length": 302,
+     "sha256": "716dcad8b63fff752d564b604bded2640ccf220dcdb149ee9700b42874f2579e"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "5e4e837e1c2775cc": {
+   "en": "His team had troubles off the track: that week brought the news that Adrian Newey, the celebrated designer of its cars, was leaving Red Bull.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 6769,
+     "length": 352,
+     "sha256": "2ce02f4fa4ec2a79cec1f72f01257f80fae00c67577917b2b421edb28230de74"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a designer's departure, no death, blame, money or ruling",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+      "offset": 6769,
+      "length": 352,
+      "sha256": "2ce02f4fa4ec2a79cec1f72f01257f80fae00c67577917b2b421edb28230de74"
+     },
+     {
+      "url": "https://www.skysports.com/f1/news/12433/13193260/christian-horner-appeal-against-red-bull-team-principal-over-controlling-behaviour-allegations-dismissed",
+      "offset": 3087,
+      "length": 338,
+      "sha256": "211e4bb4bbe8613293a85f2b5ca2004d3f4ae541044d91ae5045dc627e839540"
+     }
+    ],
+    "checker": "race-sensitive-57",
+    "checked_on": "2026-12-28"
+   }
+  },
+  "bd7fda7ff54102ac": {
+   "en": "McLaren, meanwhile, had brought what was almost a new car: fresh wings, a new floor, reshaped bodywork and sidepod inlets, and revised front suspension.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 921,
+     "length": 230,
+     "sha256": "3664d1c221213b3cf44377b381f143eb94a7d6bc62226da0bb26c7ff7a43dca5"
+    },
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 1152,
+     "length": 147,
+     "sha256": "4f78272b0c58a7cbdbfc79eba0c2c384f56fd682924a9612244e7fc800e72b65"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "289e49fb362edd09": {
+   "en": "The team could take such a step in one go because it trusted its wind tunnel figures, a faith earned by the fixes that rescued a dreadful start to 2023.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 1152,
+     "length": 147,
+     "sha256": "4f78272b0c58a7cbdbfc79eba0c2c384f56fd682924a9612244e7fc800e72b65"
+    },
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 1300,
+     "length": 99,
+     "sha256": "da26a0b899e91278b5dbb6324b9f68299ea262eb191167a68a1442dbce210dc3"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "b0e48c434348c714": {
+   "en": "Norris started fifth, and for the first part of the race the afternoon did not look like his.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 17282,
+     "length": 106,
+     "sha256": "4d6e31258ba022c0d9557e3139c51e43fb200b8328fd06e9bd348b5b24d93c4c"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "c77349cfceb50441": {
+   "en": "The weekend allowed a single practice session, and McLaren's speed in qualifying for the Sprint, on medium tyres, had surprised even McLaren.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 3456,
+     "length": 287,
+     "sha256": "7698a1106307be7c44bdfda712e47a4061ee069561ffc76f139cd6eefbb5b40f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 4359,
+     "length": 74,
+     "sha256": "e4b93eca66cdc10503bae50ff0361034fedf7ef68b3c96bd139560cccb7785c3"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 4434,
+     "length": 163,
+     "sha256": "8e974593d221e1e908af93d41e3d165007e73b7b409dfbe01014a0df7bf82297"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "14c8840c054831b2": {
+   "en": "Sunday's grid was another matter: Verstappen on pole, the two Ferraris next, and Norris behind Pérez in the third row.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 5364,
+     "length": 103,
+     "sha256": "361c5a0802fdd69cf38704eddbe8cb83d740c0b0c0abea6843d5127676c7261d"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 5468,
+     "length": 77,
+     "sha256": "06d91566beb71d2cb772e93e9d90255d64008323b8e7f61b12e88e175c42fd46"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 5546,
+     "length": 222,
+     "sha256": "ac4381c544408cc0b00383e26c70c86cf2c9244aae0721bd22943e5d9f9ecef0"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "e5e462b068320b4e": {
+   "en": "Pirelli expected one stop to be enough, so the choice of its moment was about all the strategy there was.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 8052,
+     "length": 160,
+     "sha256": "060d3d854b995b382c3d77d592834d8f17646c4a20574d04fd7c1b5594cd6e34"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 16771,
+     "length": 39,
+     "sha256": "5cef193911748d5047d674f14aa76421490a4cb741b68330bf745d8799a7c497"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "02d3fba756603ea9": {
+   "en": "His team-mate Oscar Piastri was the McLaren making the running, jumping from sixth to third at the first corner and then passing Charles Leclerc's Ferrari for second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 17089,
+     "length": 192,
+     "sha256": "a54fb4376dba8452570220722d9c996347a140d6dffc964de1d458f01e152ed6"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 17626,
+     "length": 185,
+     "sha256": "3ac0ca41078c7ff61cbfb77b19888a749a3d2597f04d2ac530f64395736219b5"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "9bd4c5b73516a9b1": {
+   "en": "Norris sat behind Sergio Pérez, unable to get by.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 19025,
+     "length": 190,
+     "sha256": "72896145a3cbac5b30ed9e9bd2f636fe33bf113a7e770d72d8dccb487d5416de"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "b85983c7f59037c0": {
+   "en": "Then Pérez made an early stop on the hard tyre and left him with clear air ahead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 19216,
+     "length": 99,
+     "sha256": "ac8528984b27af974fc674c8ea04e3783212c8cfeb96cb3e79e5464951c2accd"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "d5d372baa80a21d9": {
+   "en": "Verstappen ran into a small trouble of his own at the chicane, where he struck a marker bollard, carried it a few metres and dropped it on the track.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 19616,
+     "length": 163,
+     "sha256": "047083f75d4b69f97fbf84a3e55914c02a66c8e863170dd7c06758189f281fa6"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "27226d930398cae0": {
+   "en": "A virtual safety car, which holds every driver to a reduced pace without bunching the field, let marshals collect it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 19832,
+     "length": 135,
+     "sha256": "75045c577b94c81550f49234124613e387ac478cd67a503ad608cf069c4db9e9"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 19968,
+     "length": 64,
+     "sha256": "6f09a111afcfe2912fa7e1bd0c46c2c49b675c8d5fdd161dcbe1b2d209f35fe2"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "d853c2c53a20b677": {
+   "en": "Verstappen stopped for tyres at the end of lap 23.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 19832,
+     "length": 135,
+     "sha256": "75045c577b94c81550f49234124613e387ac478cd67a503ad608cf069c4db9e9"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 19968,
+     "length": 64,
+     "sha256": "6f09a111afcfe2912fa7e1bd0c46c2c49b675c8d5fdd161dcbe1b2d209f35fe2"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "1016a22752d2dc04": {
+   "en": "Norris did not follow.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 20033,
+     "length": 97,
+     "sha256": "bfcb2de5b92c5bc88fc10d00188c62e702c731033558c66471b1debaba6eeb17"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "bed2dffbe24926ea": {
+   "en": "Piastri and Carlos Sainz stopped on lap 27, and the McLaren that had not pitted was now in front.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 20468,
+     "length": 98,
+     "sha256": "9f106004ca03f3ffd8417c3ce404c6d775a57c883026556f8da72cf642ab491b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 20567,
+     "length": 82,
+     "sha256": "1a55ef41d3e895aae9ff4a94c04d2e6f6a14e04e32f326ec89723d8ab5329bc7"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "a22e45cd842ee819": {
+   "en": "Then Kevin Magnussen tried to pass Logan Sargeant at Turn 2, they touched, and the Williams went into the barrier.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 21013,
+     "length": 167,
+     "sha256": "122e0c43032a20cc1e2ebe94991f234da681b5177e9d325dacce259c0e593dc7"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "555371525faa0908": {
+   "en": "The real safety car came out.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 20650,
+     "length": 135,
+     "sha256": "5cfef8350d43009f9994638f70372ebdc24aa0edcf446176ff8cc851365f8acf"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "5515e2c92d362df6": {
+   "en": "With the field slowed behind it, a pit stop cost far less time than usual, and Norris changed tyres and rejoined still ahead of Verstappen.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 20786,
+     "length": 94,
+     "sha256": "bb81071d02ce1d3530a78ff04f819f759d540d51012d7d6a01b0fe3873f81e1e"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 21385,
+     "length": 165,
+     "sha256": "57d1c30568742f3d3526fb9010e3c63ba4ee8ac337aa35e48264c6ba7816b06b"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "9edaec7d8f443899": {
+   "en": "Luck had given him the position, but it could not hold it for him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 20786,
+     "length": 94,
+     "sha256": "bb81071d02ce1d3530a78ff04f819f759d540d51012d7d6a01b0fe3873f81e1e"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "db1243c6203fa17d": {
+   "en": "Racing resumed at the end of lap 32 of 57, with the champion right behind.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 21810,
+     "length": 92,
+     "sha256": "d946d6110ccf47b2b0d28f59770546abeae94d53b54a2e99bbda7cf999482491"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 21903,
+     "length": 134,
+     "sha256": "d4c54f71a0a298d6d526399cca99f2d0dc0721fc0deb2719780884f10927051b"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "84d4f90bc7762152": {
+   "en": "Norris defended through the first sector, a Verstappen mistake gave him a little room, and he used it to get far enough ahead that the Red Bull could no longer open its rear wing to attack.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 21903,
+     "length": 134,
+     "sha256": "d4c54f71a0a298d6d526399cca99f2d0dc0721fc0deb2719780884f10927051b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 22038,
+     "length": 125,
+     "sha256": "9b839d9c3196dd2bbe6f1857bf44b1c86029c3b17e68a9ab7ca73db276214bb8"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "cfff4617be85e6f9": {
+   "en": "From there the gap only grew, while Verstappen fought the handling of his own car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 22283,
+     "length": 115,
+     "sha256": "f6b1912f0596a957eb46a0d4894e5411dbe2e02d3f7c36310b08cca2d1b09923"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "7f2c2d436339de9f": {
+   "en": "Behind them Sainz and Piastri fought over fourth until the Australian's front wing was broken and his points were gone.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 22399,
+     "length": 103,
+     "sha256": "8c1758b13a7392c484cb9db3d779d0c0535963178eda944270018d9241e1eb29"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 5995,
+     "length": 225,
+     "sha256": "1eb2f204964f17591548fb19e438f9726b75f347091a71136f090c14f79ba497"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "76b717e969922b41": {
+   "en": "Norris won by 7.6 seconds.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "074debdf895770b5": {
+   "en": "It was McLaren's first victory in almost three years, and the team's boss Andrea Stella said the upgrade had delivered \"slightly more\" than expected.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2024-miami-grand-prix/",
+     "offset": 22840,
+     "length": 186,
+     "sha256": "72f34376f79695a124c5aa1c23889bc92f394787195bb3db1ffeeabd266d2110"
+    },
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 1400,
+     "length": 172,
+     "sha256": "71a617e508809e6fad50377d3df24418bb7894f25eb170bd30c283d037083f35"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "884158fb445a723e": {
+   "en": "The champion still led the standings by 53 points, but he now had a rival with a car to match.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://the-race.com/formula-1/five-2024-f1-tech-upgrades-that-shaped-title-race",
+     "offset": 653,
+     "length": 102,
+     "sha256": "67582c407013bc2c568eb1e2d5b09816741d1677dfd3d70452ebda3b46640c83"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  },
+  "8f2234cfb8fcfe04": {
+   "en": "Norris won three more races that season, and McLaren finished it with its first constructors' title since 1998.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclaren-a-first-constructors-title-in-26-years-but-can-a.4JGh7c8K36rxh1oYe4tg9P",
+     "offset": 853,
+     "length": 110,
+     "sha256": "b057367627cfc8a46f1fa8282cbba5af10d830a5d8f5db555ca744a07eabd82a"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclaren-a-first-constructors-title-in-26-years-but-can-a.4JGh7c8K36rxh1oYe4tg9P",
+     "offset": 3477,
+     "length": 206,
+     "sha256": "899b5e1523bb6640b3b3632244923c7944e6ebde7ebb31d4416d69ff1fe4f800"
+    }
+   ],
+   "checker": "race-checker-67",
+   "checked_on": "2026-12-28"
+  }
+ }
+}

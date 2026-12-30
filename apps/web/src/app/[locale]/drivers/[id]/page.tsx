@@ -2,9 +2,12 @@ import { type ChampionshipRow } from '@/components/championship-table';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { getData, getOptionalArchiveData, getOptionalPublishedArticle } from '@/lib/api';
-import { DriverShowcase } from '@/components/driver/driver-showcase';
-import type { DriverProfile, DriverCareer, DriverSeason, DriverTeam, DriverSeasonResult } from '@/components/driver/showcase-model';
+import moments from '@/content/driver-moments.json';
+import { raceStory } from '@/components/editorial/race-story-data';
+import { entitySeo } from '@/lib/entity-seo';
+import { getData, getOptionalPublishedArticle, type DriverEntry } from '@/lib/api';
+import { DriverShowcase, type Teammate, type Told } from '@/components/driver/driver-showcase';
+import type { DriverProfile, DriverCareer, DriverSeason, DriverSeasonResult } from '@/components/driver/showcase-model';
 import type { MediaAsset } from '@/components/media/registry';
 import mediaPublication from '@/components/media/publication.json';
 import { IdentityFacts, type IdentityDetails } from '@/components/identity-facts';
@@ -15,33 +18,32 @@ function validId(id: string) { return /^[1-9][0-9]*$/.test(id) && Number(id) <= 
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations('UI');
-  const { id } = await params;
+  const { id, locale } = await params;
   if (!validId(id)) return { title: t('driverMissing') };
-  const profiles = await getData<DriverProfile>(`/api/drivers/${id}`);
-  return { title: profiles[0]?.name ?? t('driverMissing') };
+  return (await entitySeo('drivers', id, locale)).metadata;
 }
 
 export default async function DriverProfilePage({ params, searchParams }: Props) {
   const { id, locale: requestedLocale } = await params;
   if (!validId(id)) notFound();
   const locale = requestedLocale === 'en' ? 'en' : 'uk';
-  const [profiles, seasons, teams, careers, article, championships, query, identities] = await Promise.all([
-    getData<DriverProfile>(`/api/drivers/${id}`), getData<DriverSeason>(`/api/drivers/${id}/seasons`),
-    getData<DriverTeam>(`/api/drivers/${id}/teams`), getData<DriverCareer>(`/api/drivers/${id}/career?locale=${locale}`),
+  const [profiles, seasons, careers, article, championships, query, identities, entries, teammates] = await Promise.all([
+    getData<DriverProfile>(`/api/drivers/${id}`), getData<DriverSeason>(`/api/drivers/${id}/seasons`), getData<DriverCareer>(`/api/drivers/${id}/career?locale=${locale}`),
     getOptionalPublishedArticle(id, locale), getData<ChampionshipRow>(`/api/drivers/${id}/championships`), searchParams, getData<IdentityDetails>(`/api/drivers/${id}/identity`),
+    getData<DriverEntry>(`/api/drivers/${id}/entries`), getData<Teammate>(`/api/drivers/${id}/teammates`),
   ]);
   const driver = profiles[0];
   if (!driver) notFound();
-  const selectedYear = typeof query.season === 'string' && /^[0-9]{4}$/.test(query.season) ? Number(query.season) : null;
-  const defaultYear = seasons.reduce<number | null>((year, season) => year === null || season.year > year ? season.year : year, null);
-  const year = selectedYear !== null && seasons.some(season => season.year === selectedYear) ? selectedYear : defaultYear;
+  const requested = typeof query.season === 'string' && /^[0-9]{4}$/.test(query.season) ? Number(query.season) : null;
+  const year = seasons.find(season => season.year === requested)?.year ?? (seasons.length ? Math.max(...seasons.map(season => season.year)) : null);
   const seasonResults = year === null ? [] : await getData<DriverSeasonResult>(`/api/drivers/${id}/seasons/${year}/results`);
-  // Bound enrichment to two observed constructors; never infer a personal rivalry.
-  const constructorIds = [...new Set(teams.filter(team => team.year === year).map(team => team.constructor_id))].slice(0, 2);
-  const rosters = await Promise.all(constructorIds.map(constructorId => getOptionalArchiveData<{ driver_id: string; driver_name: string }>(`/api/constructors/${constructorId}/seasons/${year}/drivers`)));
-  const relatedDrivers = [...new Map(rosters.flatMap(roster => roster.value ?? []).filter(row => row.driver_id !== id).map(row => [row.driver_id, row])).values()].slice(0, 3);
-  return <DriverShowcase driver={driver} career={careers[0] ?? null} seasons={seasons} teams={teams}
-    identity={identities[0] && <IdentityFacts identity={identities[0]} locale={locale} />} identityDetails={identities[0]} championships={championships} relatedDrivers={relatedDrivers} relatedDriversUnavailable={rosters.some(roster => roster.status === 'unavailable')}
+  // Published race stories that name this driver; a story whose edition does not match its text is not read at all.
+  const told = (await Promise.all(((moments as unknown as Record<string, [string, number][]>)[driver.name] ?? []).map(async ([race, index]): Promise<Told | null> => {
+    const [season, round] = race.split('-').map(Number), entry = entries.find(e => e.season_year === season && e.round === round), section = entry && (await raceStory(season, round))?.story.sections[index];
+    return entry && section ? { entry, section } : null;
+  }))).filter(x => x !== null);
+  return <DriverShowcase driver={driver} career={careers[0] ?? null} seasons={seasons} entries={entries} teammates={teammates} told={told}
+    identity={identities[0] && <IdentityFacts identity={identities[0]} locale={locale} />} identityDetails={identities[0]} championships={championships}
     article={article.value} editorialUnavailable={article.status === 'unavailable'} media={mediaPublication.assets as MediaAsset[]} locale={locale}
     selectedSeason={year === null ? undefined : String(year)} seasonResults={seasonResults} />;
 }

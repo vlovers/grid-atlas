@@ -1,0 +1,390 @@
+{
+  "schema_version": 1,
+  "driver_id": "mike-hawthorn",
+  "locale": "uk",
+  "title": "Майк Готорн — перший британський чемпіон світу",
+  "author": "Claude AI-assisted research and bilingual drafting; accountable human editor unassigned",
+  "status": "needs_review",
+  "publication_status": "unpublished",
+  "reviewer": null,
+  "reviewed_at": null,
+  "sources": [
+    {
+      "source_id": "f1db",
+      "source_url": "https://github.com/f1db/f1db/releases/tag/v2026.17.0",
+      "title": "F1DB v2026.17.0 — checksum-pinned split JSON",
+      "publisher": "F1DB",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "v2026.17.0; f1db-json-splitted.zip SHA-256 0f1717eaebae646b7ced9ca96f6be3282c1c1d435d0a9d75f2c00f40feb7d2a8; CC BY 4.0. Field/record matches are not editorial approval.",
+      "independence_group": "f1db"
+    },
+    {
+      "source_id": "hawthorn-f1hof",
+      "source_url": "https://www.formula1.com/en/drivers/hall-of-fame/Mike_Hawthorn.html",
+      "title": "Mike Hawthorn — Hall of Fame (HALL OF FAME - 1958)",
+      "publisher": "Formula 1",
+      "author": "Gerald Donaldson",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "formula1"
+    },
+    {
+      "source_id": "hawthorn-aco",
+      "source_url": "https://www.24h-lemans.com/en/news/the-stunning-life-and-legacy-of-mike-hawthorn-58367",
+      "title": "The stunning life and legacy of Mike Hawthorn",
+      "publisher": "Automobile Club de l’Ouest",
+      "author": null,
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "aco"
+    },
+    {
+      "source_id": "hawthorn-motorsport",
+      "source_url": "https://www.motorsportmagazine.com/archive/article/february-2019/42/mike-hawthorn-britains-forgotten-world-champion",
+      "title": "Mike Hawthorn: Britain's forgotten world champion",
+      "publisher": "Motor Sport Magazine",
+      "author": "Paul Fearnley",
+      "accessed_on": "2026-12-15",
+      "version": "Live page read 15 December 2026 through an automated fetch tool that returned a summary of the page text; no immutable revision supplied. Human passage review pending.",
+      "independence_group": "motorsport-magazine"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "mike-hawthorn-v3-origins",
+      "topic": "birth",
+      "statement": "У F1DB зазначено, що Майк Готорн народився 10 квітня 1929 року в Мексборо (Велика Британія). У профілі організатора «24 годин Ле-Мана» сказано, що він походив із заможної родини з півночі Англії, а його батько Леслі, колишній гонщик, тримав елітний автосалон поблизу Брукландса, що й розбудило в хлопця інтерес до перегонів. Профіль із Залу слави Формули-1 розповідає, що він виріс поблизу Брукландса у Фарнемі (графство Суррей).",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers record id=mike-hawthorn: dateOfBirth, placeOfBirth; see assertions/mike-hawthorn.json",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-aco",
+          "locator": "Section 'Racing, a Family Affair', paragraph 1: family, father Leslie, dealership near Brooklands",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-f1hof",
+          "locator": "Early-life paragraph: Farnham, Surrey, near Brooklands",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "mike-hawthorn-v3-start",
+      "topic": "early_career",
+      "statement": "Стаття організатора «24 годин Ле-Мана» повідомляє, що Готорн почав гонятися у 21 рік, у 1950-1951 роках на Riley, а 1952-го купив болід Формули-2 Cooper-Bristol. За профілем із Залу слави, прорив стався в Гудвуді 1952 року, а Пол Фірнлі з Motor Sport називає його природним талантом, здатним вигравати з першої спроби, зокрема в дебютній гонці на одномісному боліді. У F1DB 1952 року зафіксовано п'ять гонок за Cooper і п'яте місце в заліку з 10 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hawthorn-aco",
+          "locator": "Section 'Racing, a Family Affair', paragraphs 1-2: began racing at 21, Riley, 1952 Cooper-Bristol",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-f1hof",
+          "locator": "Rise-to-Formula-1 paragraph: breakthrough at Goodwood in 1952",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-motorsport",
+          "locator": "Paragraph 4: natural talent, winning at the first attempt including single-seater debut",
+          "supports": true
+        },
+        {
+          "source_id": "f1db",
+          "locator": "1952 race results (constructorId=cooper) and standing; see assertions/mike-hawthorn.json",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "mike-hawthorn-v3-ferrari-53-54",
+      "topic": "teams_seasons",
+      "statement": "Стаття організатора «24 годин Ле-Мана» повідомляє, що Енцо Феррарі підписав Готорна на 1953 рік після його сильного виступу на Гран-прі Великої Британії 1952 року. У 1953-му він фінішував четвертим із 19 очками та виграв Гран-прі Франції в Реймсі, випередивши Хуана Мануеля Фанхіо, який був другим. У 1954-му він переміг в Іспанії й став третім у заліку з 24,64 очка. Профіль із Залу слави зазначає, що той рік позначили травми після аварії та смерть його батька.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1953-1954 Ferrari results (wins raceId 28 France 1953, 41 Spain 1954), Fangio second in raceId 28, standings; see assertions/mike-hawthorn.json",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-aco",
+          "locator": "Section 'In the Thick of It', paragraph 1: Ferrari signed him for 1953 after 1952 British GP",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-motorsport",
+          "locator": "Paragraphs 6-11: signed with Ferrari for 1953, stayed for 1954; wins at Reims 1953 and Spain 1954",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-f1hof",
+          "locator": "Paragraphs on 1953 French GP and setbacks: close win over Fangio at Reims; 1954 crash injuries and his father's death",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "mike-hawthorn-v3-lean-years",
+      "topic": "teams_seasons",
+      "statement": "Після 1954 року Готорн виступав за кілька команд. Стаття організатора «24 годин Ле-Мана» повідомляє, що на початку 1955-го його стосунки з Ferrari охололи, коли він віддав перевагу британським командам, а Motor Sport називає періоди в Jaguar, Vanwall і BRM. У F1DB зафіксовано лише короткі виступи у Формулі-1: Vanwall (дві гонки) і Ferrari (три) 1955 року, а потім Maserati, BRM і Vanwall 1956-го, і 12-те місце в заліку з 4 очками.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1955-1956 race results by constructorId and 1956 standing; see assertions/mike-hawthorn.json",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-aco",
+          "locator": "Section 'The Dark Years', paragraph 2: relationship with Ferrari cooled in early 1955",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-motorsport",
+          "locator": "Paragraph 13: spells at Jaguar, Vanwall and BRM before returning to Ferrari",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "mike-hawthorn-v3-le-mans-1955",
+      "topic": "key_events",
+      "statement": "На Ле-Мані 1955 року Готорн і напарник Айвор Бюб перемогли на Jaguar D-type після того, як Mercedes знялася з гонки ще до півночі. Стаття організатора «24 годин Ле-Мана» називає цю перемогу гірко-солодкою й повідомляє, що аварія за участі Готорна під час гонки минулася для нього без травм, а офіційне розслідування зрештою зняло з нього провину. Профіль із Залу слави каже, що трагічні перегони 1955 року тяжіли над ним.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hawthorn-aco",
+          "locator": "Section 'The Dark Years', paragraph 3: Jaguar D-type win with Ivor Bueb, Mercedes withdrawal, accident and investigation",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-f1hof",
+          "locator": "Setbacks paragraph: the tragic 1955 Le Mans race weighed on him",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "mike-hawthorn-v3-ferrari-1957",
+      "topic": "teams_seasons",
+      "statement": "За статтею організатора «24 годин Ле-Мана», Ferrari знову звернулася до Готорна на 1957 рік, а Motor Sport пише, що він повернувся і у Формулу-1, і в гонки спортивних автомобілів, поділивши статус першого пілота з Пітером Коллінзом та іншими. У F1DB зафіксовано сім гонок за Ferrari, четверте місце в заліку з 13 очками й жодної перемоги того сезону.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1957 race results (constructorId=ferrari, no positionNumber=1) and standing; see assertions/mike-hawthorn.json",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-aco",
+          "locator": "Section 'Phone Call from an Old Friend', paragraph 1: Ferrari contacted him for 1957",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-motorsport",
+          "locator": "Paragraphs 26-27: rejoined Ferrari, shared number-one status with Collins, no 1957 Formula 1 wins",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "mike-hawthorn-v3-title-1958",
+      "topic": "championships",
+      "statement": "Готорн виграв чемпіонат світу 1958 року в складі Ferrari з відривом в одне очко, 42 проти 41 у Стірлінга Мосса, а Тоні Брукс був третім із 24. Того сезону він виграв лише одну гонку, Гран-прі Франції в Реймсі, тоді як Мосс виграв чотири, проте Готорн здобув чотири поули (Бельгія, Франція, Німеччина, Марокко). Він став першим британським чемпіоном світу Формули-1, як зазначають Motor Sport, організатор «24 годин Ле-Мана» та профіль із Залу слави.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "1958 seasons-driver-standings (positions 1-3), race winners and poles; see assertions/mike-hawthorn.json",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-motorsport",
+          "locator": "Paragraphs 2 and 34: beat Moss by one point, Britain's first F1 world champion; Introduction: one win that season",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-aco",
+          "locator": "Section 'The Smile Finally Fades', paragraphs 3-5: won by one point, first British champion",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-f1hof",
+          "locator": "1958 championship paragraph: returned to Ferrari, title by one point, Britain's first World Champion",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "mike-hawthorn-v3-moss",
+      "topic": "key_events",
+      "statement": "Motor Sport називає Мосса головним британським суперником Готорна, зазначає, що вони ніколи не були напарниками (Готорн замінив Мосса в Jaguar), і характеризує їхні стосунки як загалом дружні та спортивні. Стаття організатора «24 годин Ле-Мана» згадує, що Мосс підтримав збереження Готорна в боротьбі після Гран-прі Португалії 1958 року, і додає, що в Реймсі Готорн скинув швидкість, пропустивши Фанхіо.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hawthorn-motorsport",
+          "locator": "Paragraphs 1-2 and 13: Moss as great rival, never team-mates, friendly and sporting",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-aco",
+          "locator": "Section 'The Smile Finally Fades', paragraphs 3-5: Moss's support after the Portuguese GP; Reims and Fangio",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "mike-hawthorn-v3-retirement",
+      "topic": "key_events",
+      "statement": "Пітер Коллінз, друг Готорна і напарник по Ferrari, загинув на Гран-прі Німеччини 1958 року, і профіль із Залу слави каже, що ця втрата глибоко вразила Готорна. Motor Sport пише, що він пообіцяв піти чемпіоном і офіційно оголосив про завершення кар'єри в грудні 1958 року. Стаття організатора «24 годин Ле-Мана» додає, що в нього діагностували хворобу нирок.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hawthorn-f1hof",
+          "locator": "1958 championship paragraph: Collins's death at the Nürburgring deeply affected him; retired at the end of 1958",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-motorsport",
+          "locator": "Paragraphs 33 and 35: vowed to retire after Collins's death, official in December 1958",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-aco",
+          "locator": "Section 'Shooting Star', paragraph 1: retirement announcement and kidney disease diagnosis",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "mike-hawthorn-v3-style",
+      "topic": "driving_style",
+      "statement": "Пол Фірнлі в Motor Sport повідомляє, що Мосс вважав Готорна менш невимушеним за кермом, ніж він сам, і описує його гонку 1958 року як вивірену, з дбайливим ставленням до шин, але водночас із характерною запальністю. Профіль із Залу слави змальовує його як яскраву, життєрадісну особистість, а Motor Sport як веселого й товариського, з репутацією золотого хлопця.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "hawthorn-motorsport",
+          "locator": "Paragraphs 1-3 and 29: Moss's view, cheerful and sociable, Golden Boy reputation, canny tyre-conscious 1958 drive",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-f1hof",
+          "locator": "Closing paragraphs: colourful, fun-loving personality",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "mike-hawthorn-v3-totals",
+      "topic": "key_events",
+      "statement": "F1DB зараховує Готорну 45 стартів, три перемоги, чотири поули, шість найшвидших кіл і 18 подіумів. Перемоги були на Гран-прі Франції 1953 і 1958 років, обидві в Реймсі за Ferrari, та на Гран-прі Іспанії 1954 року. Motor Sport називає ті самі три перемоги.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers totals and all positionNumber=1 race results; see assertions/mike-hawthorn.json",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-motorsport",
+          "locator": "Introduction and paragraphs 7, 11, 30: wins at Reims 1953, Spain 1954, Reims 1958",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "claim_id": "mike-hawthorn-v3-death",
+      "topic": "death",
+      "statement": "Готорн загинув 22 січня 1959 року в дорожній аварії, не доживши до 30 років. Motor Sport пише, що його Jaguar, пішовши в занос, врізався в дерево біля шосе A3, а стаття організатора «24 годин Ле-Мана» відносить аварію до південно-західного Лондона. Фірнлі стверджує, що його пам'ятають менше, ніж сучасників на кшталт Мосса, Стюарта, Гілла та Кларка, хоча він і був першим британським чемпіоном.",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "source_id": "f1db",
+          "locator": "drivers record: dateOfDeath; see assertions/mike-hawthorn.json",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-motorsport",
+          "locator": "Paragraphs 3 and 36: tree beside the A3, remembered less than peers",
+          "supports": true
+        },
+        {
+          "source_id": "hawthorn-aco",
+          "locator": "Section 'Shooting Star', paragraph 1: died 22 January 1959 in a car accident in south-west London",
+          "supports": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "origins",
+      "title": "Родина, автосалон і перші гонки",
+      "claim_ids": [
+        "mike-hawthorn-v3-origins",
+        "mike-hawthorn-v3-start"
+      ]
+    },
+    {
+      "section_id": "ferrari-first",
+      "title": "Ferrari і перші Гран-прі",
+      "claim_ids": [
+        "mike-hawthorn-v3-ferrari-53-54"
+      ]
+    },
+    {
+      "section_id": "wilderness",
+      "title": "Jaguar, Ле-Ман і повернення до Ferrari",
+      "claim_ids": [
+        "mike-hawthorn-v3-lean-years",
+        "mike-hawthorn-v3-le-mans-1955",
+        "mike-hawthorn-v3-ferrari-1957"
+      ]
+    },
+    {
+      "section_id": "title-1958",
+      "title": "Титул 1958 року",
+      "claim_ids": [
+        "mike-hawthorn-v3-title-1958"
+      ]
+    },
+    {
+      "section_id": "rivals-end",
+      "title": "Мосс, Коллінз і завершення кар'єри",
+      "claim_ids": [
+        "mike-hawthorn-v3-moss",
+        "mike-hawthorn-v3-retirement"
+      ]
+    },
+    {
+      "section_id": "style",
+      "title": "Манера і характер",
+      "claim_ids": [
+        "mike-hawthorn-v3-style"
+      ]
+    },
+    {
+      "section_id": "legacy",
+      "title": "Статистика, смерть і спадщина",
+      "claim_ids": [
+        "mike-hawthorn-v3-totals",
+        "mike-hawthorn-v3-death"
+      ]
+    }
+  ],
+  "gaps": [
+    "Описи фатальної аварії розходяться щодо місця: Motor Sport називає шосе A3, організатор «24 годин Ле-Мана» — південно-західний Лондон, а профіль Залу слави — місце біля його будинку у Фарнемі. Досьє фіксує лише дату й дорожню аварію; редактор має з'ясувати місце та обставини.",
+    "Уривки із Залу слави, від організатора «24 годин Ле-Мана» та з Motor Sport прочитано через автоматичні зведення сторінок, а не людським прочитанням; прив'язки до абзаців відповідають нумерації зведень і потребують перевірки.",
+    "Профіль Залу слави та інші джерела не звірено щодо формулювань про 1953 рік: фраза профілю про «першу й єдину» перемогу в чемпіонському сезоні суперечить трьом перемогам за F1DB і не використана.",
+    "Tourist Trophy у Дандроді 1955 року, подробиці командних переходів 1956 року, профілі Ferrari Magazine і Pirelli, а також бізнес і особисте життя Готорна не прочитано й пропущено.",
+    "Чи їздив Готорн на момент смерті за Роба Вокера, організатор «24 годин Ле-Мана» повідомляє як «найімовірніше»; це твердження пропущено."
+  ],
+  "media": []
+}

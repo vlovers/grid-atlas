@@ -1,0 +1,91 @@
+{
+ "race_id": "2018-08",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "9b178224bf61e615": {
+   "en": "The queue behind that car is meant to circulate at reduced speed, yet a driver may not dawdle in it as he pleases.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-french-grand-prix/",
+     "offset": 11319,
+     "length": 108,
+     "sha256": "894212f66c68974034a9c6ccd6e7a03ee26522847c8fe5b97fd28c7f008ae488"
+    }
+   ],
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27"
+  },
+  "d9512b037c993c63": {
+   "en": "It happened at the first French Grand Prix since 2008, which Lewis Hamilton won from pole to take back the championship lead.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-french-grand-prix/",
+     "offset": 3113,
+     "length": 138,
+     "sha256": "c1ede655921b5197e495629dd73c62cee994dcd4c47b873c0abb1744977b136b"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2018-french-grand-prix/",
+     "offset": 1991,
+     "length": 133,
+     "sha256": "7c5174dc29b58710a9f3974eaa9db4d781c055bf8e595f2004a314c2ab5fcd44"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2018-french-grand-prix/",
+     "offset": 10053,
+     "length": 53,
+     "sha256": "3e2eed0ee4dff4e61fd0a93b1ccee9e23d94fbff3e9af6e2ad6e7a336df4edd8"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27"
+  },
+  "e631348330758fd9": {
+   "en": "Paul Ricard itself had not held a championship race since 1990.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-french-grand-prix/",
+     "offset": 3113,
+     "length": 138,
+     "sha256": "c1ede655921b5197e495629dd73c62cee994dcd4c47b873c0abb1744977b136b"
+    }
+   ],
+   "checker": "race-checker-62",
+   "checked_on": "2026-12-27"
+  },
+  "703ce18a2b2e295b": {
+   "en": "Racing drivers are usually punished for haste, but at Paul Ricard, as the site Formula One History records, Sergey Sirotkin of Williams was given five seconds for the opposite offence: driving unnecessarily slowly behind the safety car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2018-french-grand-prix/",
+     "offset": 11319,
+     "length": 108,
+     "sha256": "894212f66c68974034a9c6ccd6e7a03ee26522847c8fe5b97fd28c7f008ae488"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-52",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "single_publisher_named",
+    "why": "Formula One History, named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2018-french-grand-prix/",
+      "offset": 11319,
+      "length": 108,
+      "sha256": "894212f66c68974034a9c6ccd6e7a03ee26522847c8fe5b97fd28c7f008ae488"
+     }
+    ],
+    "checker": "race-confirm-23",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}

@@ -46,3 +46,15 @@ class SeasonsImporterTests(unittest.TestCase):
         self.fixture([{"year": "1950"}])
         with self.assertRaisesRegex(ValueError, "Invalid"):
             module.verified_seasons(self.archive, self.checksums)
+
+    def test_cli_refuses_self_consistent_but_unaudited_fixture(self):
+        self.fixture([{"year": 1950}])
+        with self.assertRaisesRegex(ValueError, "audited F1DB release"):
+            module.require_audited_archive(self.archive)
+
+    def test_season_sql_validates_dynamic_values_and_refuses_downgrade(self):
+        with self.assertRaises(ValueError):
+            module.build_sql(["1950);DROP TABLE x"], "a"*64)
+        with self.assertRaises(ValueError):
+            module.build_sql([1950], "not-a-digest")
+        self.assertIn('Refusing downgrade',module.build_sql([1950],"a"*64))

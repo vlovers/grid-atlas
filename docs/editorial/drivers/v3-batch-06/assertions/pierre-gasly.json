@@ -1,0 +1,338 @@
+{
+  "assertions": [
+    {
+      "id": "pierre-gasly-identity",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-birth-early"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "pierre-gasly"
+      },
+      "select": [
+        "dateOfBirth",
+        "dateOfDeath",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1996-02-07",
+          null,
+          "Rouen"
+        ]
+      ]
+    },
+    {
+      "id": "pierre-gasly-totals",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "pierre-gasly"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceEntries",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          194,
+          195,
+          1,
+          1,
+          3,
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "pierre-gasly-ts-2017",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-debut-toro-rosso"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "pierre-gasly",
+        "constructorId": "toro-rosso",
+        "year": [
+          2017
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 5
+    },
+    {
+      "id": "pierre-gasly-bahrain-2018",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-debut-toro-rosso"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "pierre-gasly",
+        "year": 2018,
+        "round": 2
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          4,
+          "toro-rosso"
+        ]
+      ]
+    },
+    {
+      "id": "pierre-gasly-rb-2019",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-red-bull-2019"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "pierre-gasly",
+        "constructorId": "red-bull",
+        "year": [
+          2019
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 12
+    },
+    {
+      "id": "pierre-gasly-tr-2019",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-red-bull-2019"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "pierre-gasly",
+        "constructorId": "toro-rosso",
+        "year": [
+          2019
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 9
+    },
+    {
+      "id": "pierre-gasly-brazil-2019",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-red-bull-2019"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "pierre-gasly",
+        "year": 2019,
+        "round": 20
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2,
+          "toro-rosso"
+        ]
+      ]
+    },
+    {
+      "id": "pierre-gasly-monza-2020",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-monza-win"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "pierre-gasly",
+        "year": 2020,
+        "round": 8
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "alphatauri"
+        ]
+      ]
+    },
+    {
+      "id": "pierre-gasly-baku-2021",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-alphatauri-seasons"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "pierre-gasly",
+        "year": 2021,
+        "round": 6
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          3,
+          "alphatauri"
+        ]
+      ]
+    },
+    {
+      "id": "pierre-gasly-zandvoort-2023",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-alpine-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "pierre-gasly",
+        "year": 2023,
+        "round": 13
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          3,
+          "alpine"
+        ]
+      ]
+    },
+    {
+      "id": "pierre-gasly-brazil-2024",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-alpine-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "pierre-gasly",
+        "year": 2024,
+        "round": 21
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          3,
+          "alpine"
+        ]
+      ]
+    },
+    {
+      "id": "pierre-gasly-pole-2026",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-pole-2026"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "pierre-gasly",
+        "year": 2026,
+        "round": 13
+      },
+      "select": [
+        "gridPositionNumber",
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          7,
+          "alpine"
+        ]
+      ]
+    },
+    {
+      "id": "pierre-gasly-standings",
+      "driver_id": "pierre-gasly",
+      "claim_ids": [
+        "pierre-gasly-v3-debut-toro-rosso",
+        "pierre-gasly-v3-red-bull-2019",
+        "pierre-gasly-v3-monza-win",
+        "pierre-gasly-v3-alphatauri-seasons",
+        "pierre-gasly-v3-alpine-years"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "pierre-gasly",
+        "year": [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2018,
+          15,
+          29
+        ],
+        [
+          2019,
+          7,
+          95
+        ],
+        [
+          2020,
+          10,
+          75
+        ],
+        [
+          2021,
+          9,
+          110
+        ],
+        [
+          2022,
+          14,
+          23
+        ],
+        [
+          2023,
+          11,
+          62
+        ],
+        [
+          2024,
+          10,
+          42
+        ]
+      ]
+    }
+  ]
+}

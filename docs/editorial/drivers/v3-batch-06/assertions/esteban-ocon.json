@@ -1,0 +1,386 @@
+{
+  "assertions": [
+    {
+      "id": "esteban-ocon-identity",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-birth-early"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "esteban-ocon"
+      },
+      "select": [
+        "dateOfBirth",
+        "dateOfDeath",
+        "placeOfBirth"
+      ],
+      "expected": [
+        [
+          "1996-09-17",
+          null,
+          "Évreux"
+        ]
+      ]
+    },
+    {
+      "id": "esteban-ocon-totals",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-career-totals"
+      ],
+      "table": "drivers",
+      "where": {
+        "id": "esteban-ocon"
+      },
+      "select": [
+        "totalRaceStarts",
+        "totalRaceWins",
+        "totalPolePositions",
+        "totalFastestLaps",
+        "totalPodiums",
+        "totalChampionshipWins"
+      ],
+      "expected": [
+        [
+          197,
+          1,
+          0,
+          1,
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "esteban-ocon-manor-races",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-manor-2016"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "constructorId": "manor",
+        "year": [
+          2016
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 9
+    },
+    {
+      "id": "esteban-ocon-2016-standing",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-manor-2016"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "esteban-ocon",
+        "year": [
+          2016
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2016,
+          23,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "esteban-ocon-fi-2017",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-force-india"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "constructorId": "force-india",
+        "year": [
+          2017
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 20
+    },
+    {
+      "id": "esteban-ocon-fi-2018",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-force-india"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "constructorId": "force-india",
+        "year": [
+          2018
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 21
+    },
+    {
+      "id": "esteban-ocon-2017-fifths",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-force-india"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "year": 2017,
+        "positionNumber": 5
+      },
+      "select": [
+        "round",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          5,
+          "force-india"
+        ],
+        [
+          18,
+          "force-india"
+        ]
+      ]
+    },
+    {
+      "id": "esteban-ocon-fi-standings",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-force-india",
+        "esteban-ocon-v3-hungary-win",
+        "esteban-ocon-v3-alpine-years",
+        "esteban-ocon-v3-renault-sakhir",
+        "esteban-ocon-v3-haas-years"
+      ],
+      "table": "seasons-driver-standings",
+      "where": {
+        "driverId": "esteban-ocon",
+        "year": [
+          2017,
+          2018,
+          2020,
+          2021,
+          2022,
+          2025,
+          2026
+        ]
+      },
+      "select": [
+        "year",
+        "positionNumber",
+        "points"
+      ],
+      "expected": [
+        [
+          2017,
+          8,
+          87
+        ],
+        [
+          2018,
+          12,
+          49
+        ],
+        [
+          2020,
+          12,
+          62
+        ],
+        [
+          2021,
+          11,
+          74
+        ],
+        [
+          2022,
+          8,
+          92
+        ],
+        [
+          2025,
+          15,
+          38
+        ],
+        [
+          2026,
+          16,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "esteban-ocon-sakhir",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-renault-sakhir"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "year": 2020,
+        "round": 16
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2,
+          "renault"
+        ]
+      ]
+    },
+    {
+      "id": "esteban-ocon-hungary",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-hungary-win"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "year": 2021,
+        "round": 11
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          1,
+          "alpine"
+        ]
+      ]
+    },
+    {
+      "id": "esteban-ocon-monaco-2023",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-alpine-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "year": 2023,
+        "round": 6
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          3,
+          "alpine"
+        ]
+      ]
+    },
+    {
+      "id": "esteban-ocon-brazil-2024",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-alpine-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "year": 2024,
+        "round": 21
+      },
+      "select": [
+        "positionNumber",
+        "constructorId"
+      ],
+      "expected": [
+        [
+          2,
+          "alpine"
+        ]
+      ]
+    },
+    {
+      "id": "esteban-ocon-haas-2025",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-haas-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "constructorId": "haas",
+        "year": [
+          2025
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 24
+    },
+    {
+      "id": "esteban-ocon-haas-2026",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-haas-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "constructorId": "haas",
+        "year": [
+          2026
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 17
+    },
+    {
+      "id": "esteban-ocon-alpine-2021",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-alpine-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "constructorId": "alpine",
+        "year": [
+          2021
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 22
+    },
+    {
+      "id": "esteban-ocon-alpine-2024",
+      "driver_id": "esteban-ocon",
+      "claim_ids": [
+        "esteban-ocon-v3-alpine-years"
+      ],
+      "table": "races-race-results",
+      "where": {
+        "driverId": "esteban-ocon",
+        "constructorId": "alpine",
+        "year": [
+          2024
+        ]
+      },
+      "select": "distinct_races",
+      "expected": 23
+    }
+  ]
+}

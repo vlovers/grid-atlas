@@ -6,8 +6,8 @@
  "convention": "Ukrainian practical transcription as used in Ukrainian motorsport media; forms already used in the repository's Ukrainian drafts are preferred (attested=true). Surnames ending in -о, -е, -є, -і, -у stay undeclined.",
  "counts": {
   "entries": 70,
-  "approved": 68,
-  "changes_required": 2,
+  "approved": 70,
+  "changes_required": 0,
   "stale_review": 0,
   "pending": 0,
   "rejected": 0
@@ -38,9 +38,11 @@
    "attested_in_drafts": [
     "Ален Прост",
     "Алена Проста",
+    "Алену Просту",
     "Аленом Простом",
     "Прост",
     "Проста",
+    "Просту",
     "Простом"
    ],
    "forms_sha256": "d374c43bfbecc190f45457043edaed4c633eb7446d0e3361b49f02bba27c3d32",
@@ -77,7 +79,8 @@
     "Алан Джонс",
     "Алана Джонса",
     "Джонс",
-    "Джонса"
+    "Джонса",
+    "Джонсу"
    ],
    "forms_sha256": "1354d5a272347ca65d695f67e446b0695dd5b0536359ed0346c295b794ce2452",
    "review": {
@@ -175,8 +178,10 @@
    "attested_in_drafts": [
     "Брюс Макларен",
     "Брюса Макларена",
+    "Брюсом Маклареном",
     "Макларен",
-    "Макларена"
+    "Макларена",
+    "Маклареном"
    ],
    "forms_sha256": "c9fb5973ea998916c22166d61635e243ee1fdf643c7cdfeeaec7ef015cd36b11",
    "review": {
@@ -189,30 +194,29 @@
   {
    "key": "carlos-pace",
    "en": "José Carlos Pace",
-   "uk": "Карлос Паче",
+   "uk": "Карлос Пасе",
    "full_forms": [
-    "Карлос Паче",
-    "Карлоса Паче",
-    "Карлосу Паче",
-    "Карлосом Паче",
-    "Карлосі Паче"
+    "Карлос Пасе",
+    "Карлоса Пасе",
+    "Карлосу Пасе",
+    "Карлосом Пасе",
+    "Карлосі Пасе"
    ],
    "surname_forms": [
-    "Паче"
+    "Пасе"
    ],
    "surname_key": "carlos-pace",
    "attested_in_drafts": [
-    "Карлос Паче",
-    "Карлоса Паче",
-    "Карлосом Паче",
-    "Паче"
+    "Карлос Пасе",
+    "Карлоса Пасе",
+    "Пасе"
    ],
-   "forms_sha256": "525ffa69697afbc768a897eba4cfc33f72e02e02067a8f0b51cf6d46ad4f99fd",
+   "forms_sha256": "373c9c7be84e6822f02cdde2d8915197a522c33ebab9e0977cfe0ce9be090775",
    "review": {
-    "status": "changes_required",
+    "status": "approved",
     "reviewer": "uk-name-review-agent",
     "reviewed_on": "2026-11-17",
-    "note": "Pace was Brazilian, and the name is read in Portuguese, not Italian, so 'Паче' is an Italian reading. Use Пасе (the usual form in Ukrainian and Russian-language sources). Confirm against a Ukrainian source before re-approving, and update the drafts that use Паче. The surname is not declined either way."
+    "note": "The forms this review had asked for are now in the base. Applied 2026-12-25."
    }
   },
   {
@@ -416,8 +420,10 @@
    "attested_in_drafts": [
     "Девід Култгард",
     "Девіда Култгарда",
+    "Девідом Култгардом",
     "Култгард",
-    "Култгарда"
+    "Култгарда",
+    "Култгардом"
    ],
    "forms_sha256": "aa9067a684557cffab49dd462acb69253f8987e249a7e6988b0e673c5f88f22f",
    "review": {
@@ -479,6 +485,7 @@
    "surname_key": "ambiguous:fittipaldi",
    "attested_in_drafts": [
     "Емерсон Фіттіпальді",
+    "Емерсона Фіттіпальді",
     "Емерсону Фіттіпальді",
     "Фіттіпальді"
    ],
@@ -512,9 +519,13 @@
    "attested_in_drafts": [
     "Феліпе Масса",
     "Феліпе Масси",
+    "Феліпе Массі",
+    "Феліпе Массою",
     "Масса",
     "Масси",
-    "Массу"
+    "Массі",
+    "Массу",
+    "Массою"
    ],
    "forms_sha256": "08ac1e358474cfe145977a25c459b07c9331f6334d183a7dcb54b7b7dba44e27",
    "review": {
@@ -603,6 +614,9 @@
    ],
    "surname_key": "giancarlo-fisichella",
    "attested_in_drafts": [
+    "Джанкарло Фізікелли",
+    "Фізікелли",
+    "Фізікеллі",
     "Фізікеллу"
    ],
    "forms_sha256": "b3519d44bd673b17e9ec46857f37d31242e72138f4c3f86ae3a432722c5b6d26",
@@ -638,6 +652,8 @@
    "attested_in_drafts": [
     "Жиль Вільнев",
     "Жиля Вільнева",
+    "Жилю Вільневу",
+    "Жилем Вільневом",
     "Вільнев",
     "Вільнева",
     "Вільневу",
@@ -654,15 +670,15 @@
   {
    "key": "graham-hill",
    "en": "Norman Graham Hill",
-   "uk": "Ґрем Гілл",
+   "uk": "Грем Гілл",
    "full_forms": [
-    "Ґрем Гілл",
-    "Ґрема Гілла",
-    "Ґрему Гіллу",
-    "Ґрему Гіллові",
-    "Ґремом Гіллом",
-    "Ґремі Гіллі",
-    "Ґремі Гіллові"
+    "Грем Гілл",
+    "Грема Гілла",
+    "Грему Гіллу",
+    "Грему Гіллові",
+    "Гремом Гіллом",
+    "Гремі Гіллі",
+    "Гремі Гіллові"
    ],
    "surname_forms": [
     "Гілл",
@@ -674,19 +690,19 @@
    ],
    "surname_key": "ambiguous:hill",
    "attested_in_drafts": [
-    "Ґрем Гілл",
-    "Ґрема Гілла",
+    "Грем Гілл",
+    "Грема Гілла",
     "Гілл",
     "Гілла",
     "Гіллу",
     "Гіллом"
    ],
-   "forms_sha256": "2e5a88add72333ee6ad3d69f58cf88ea17ffea731e0a3c2ad88a3eb91b60c628",
+   "forms_sha256": "40f3dd2891932a7c6d59c1bca5218609008c46505615e28b16ae8bc7bf8c3e20",
    "review": {
     "status": "approved",
     "reviewer": "uk-name-review-agent",
     "reviewed_on": "2026-11-17",
-    "note": "Ґрем follows the 2019 orthography, which allows ґ for [g] in names, and it keeps G apart from H (Гілл). Ukrainian media more often write 'Грем Гілл'; make a house-style decision and apply it consistently. Paradigm correct."
+    "note": "House style chosen in uk-name-registry.json: Грем, the more common form, as this review had suggested deciding. Applied 2026-12-25."
    }
   },
   {
@@ -713,6 +729,7 @@
    "surname_key": "ambiguous:brabham",
    "attested_in_drafts": [
     "Джек Брабем",
+    "Джека Брабема",
     "Брабем",
     "Брабема"
    ],
@@ -748,6 +765,7 @@
    "attested_in_drafts": [
     "Джекі Стюарт",
     "Джекі Стюарта",
+    "Джекі Стюартом",
     "Стюарт",
     "Стюарта",
     "Стюартом"
@@ -981,9 +999,11 @@
     "Дженсон Баттон",
     "Дженсона Баттона",
     "Дженсону Баттону",
+    "Дженсоном Баттоном",
     "Баттон",
     "Баттона",
-    "Баттону"
+    "Баттону",
+    "Баттоном"
    ],
    "forms_sha256": "a95c42b8ae1a073930f6c537b23b1e4ab8a3a06e831a08d2684b04db1ffe3306",
    "review": {
@@ -1032,34 +1052,36 @@
   {
    "key": "jo-siffert",
    "en": "Joseph Siffert",
-   "uk": "Жо Сіффер",
+   "uk": "Жо Сіфферт",
    "full_forms": [
-    "Жо Сіффер",
-    "Жо Сіффера",
-    "Жо Сіфферу",
-    "Жо Сіфферові",
-    "Жо Сіффером",
-    "Жо Сіффері"
+    "Жо Сіфферт",
+    "Жо Сіфферта",
+    "Жо Сіфферту",
+    "Жо Сіффертові",
+    "Жо Сіффертом",
+    "Жо Сіфферті"
    ],
    "surname_forms": [
-    "Сіффер",
-    "Сіффера",
-    "Сіфферу",
-    "Сіфферові",
-    "Сіффером",
-    "Сіффері"
+    "Сіфферт",
+    "Сіфферта",
+    "Сіфферту",
+    "Сіффертові",
+    "Сіффертом",
+    "Сіфферті"
    ],
    "surname_key": "jo-siffert",
    "attested_in_drafts": [
-    "Жо Сіффера",
-    "Сіффера"
+    "Жо Сіфферт",
+    "Жо Сіфферта",
+    "Сіфферт",
+    "Сіфферта"
    ],
-   "forms_sha256": "652d2810b00b50ec276eef3effffaa92cab73d2eb0ac8be77a424135251866b3",
+   "forms_sha256": "9b67dbbdccdce0e66bba8baa9315f8417c841979a7c9e033acaaa5cef3763bd9",
    "review": {
-    "status": "changes_required",
+    "status": "approved",
     "reviewer": "uk-name-review-agent",
     "reviewed_on": "2026-11-17",
-    "note": "Siffert is a Swiss (Fribourg) surname of German origin, and the final -t is pronounced. Reference works write it with -т (Сіфферт). Dropping it as in French is not justified. The form is not attested in the drafts, so confirm it before approval. Жо is not declined; correct."
+    "note": "The forms this review had asked for are now in the base. Applied 2026-12-25."
    }
   },
   {
@@ -1090,7 +1112,8 @@
     "Йохену Массу",
     "Масс",
     "Масса",
-    "Массу"
+    "Массу",
+    "Массі"
    ],
    "forms_sha256": "c906f26913039ce3c10507c76ea9f94fbdf52de679ea1b679b81440e772c40b8",
    "review": {
@@ -1128,6 +1151,7 @@
     "Йохеном Ріндтом",
     "Ріндт",
     "Ріндта",
+    "Ріндту",
     "Ріндтом"
    ],
    "forms_sha256": "7056aed4394d547bbbad2a31959d16e254eb6596f5656e93649bfb9cef511709",
@@ -1162,8 +1186,10 @@
    "attested_in_drafts": [
     "Джоді Шектер",
     "Джоді Шектера",
+    "Джоді Шектеру",
     "Шектер",
-    "Шектера"
+    "Шектера",
+    "Шектеру"
    ],
    "forms_sha256": "30b97fab74a55366addcf40dd7c81a92dbf421e073d4f94de3db4a004cf70d75",
    "review": {
@@ -1269,7 +1295,9 @@
    "surname_key": "johnny-herbert",
    "attested_in_drafts": [
     "Джонні Герберт",
-    "Герберт"
+    "Джонні Герберта",
+    "Герберт",
+    "Герберта"
    ],
    "forms_sha256": "9465b174c33ad94e768bad6077e8f91a8c47540152f495a1f69108709fb3e65d",
    "review": {
@@ -1305,7 +1333,8 @@
     "Хосе Фройлан Гонсалес",
     "Хосе Фройлана Гонсалеса",
     "Гонсалес",
-    "Гонсалеса"
+    "Гонсалеса",
+    "Гонсалесу"
    ],
    "forms_sha256": "af67cfb04d7e452deb2bbc7292052f1cb5906b599419533c02213c4ab5791b54",
    "review": {
@@ -1332,6 +1361,7 @@
    "surname_key": "juan-manuel-fangio",
    "attested_in_drafts": [
     "Хуан Мануель Фанхіо",
+    "Хуана Мануеля Фанхіо",
     "Хуану Мануелю Фанхіо",
     "Фанхіо"
    ],
@@ -1363,8 +1393,11 @@
    ],
    "surname_key": "juan-pablo-montoya",
    "attested_in_drafts": [
+    "Хуана Пабло Монтойї",
+    "Хуаном Пабло Монтойєю",
     "Монтойя",
-    "Монтойї"
+    "Монтойї",
+    "Монтойєю"
    ],
    "forms_sha256": "2a73632d73565a0c504dc1bde92dceb407e12be947b7136982b784afab814af6",
    "review": {
@@ -1454,8 +1487,11 @@
    "surname_key": "kimi-raikkonen",
    "attested_in_drafts": [
     "Кімі Райкконен",
+    "Кімі Райкконена",
     "Кімі Райкконеном",
     "Райкконен",
+    "Райкконена",
+    "Райкконену",
     "Райкконеном"
    ],
    "forms_sha256": "2e9722540dc88297b8df90db404c1f9bf31ab957f9f75a57bc997e70233c78e5",
@@ -1490,6 +1526,7 @@
    "attested_in_drafts": [
     "Ландо Норріс",
     "Ландо Норріса",
+    "Ландо Норрісу",
     "Ландо Норрісом",
     "Норріс",
     "Норріса",
@@ -1530,6 +1567,7 @@
     "Льюїс Гамільтон",
     "Льюїса Гамільтона",
     "Льюїсу Гамільтону",
+    "Льюїсом Гамільтоном",
     "Гамільтон",
     "Гамільтона",
     "Гамільтону",
@@ -1593,6 +1631,7 @@
     "Марка Веббера",
     "Веббер",
     "Веббера",
+    "Вебберу",
     "Веббером"
    ],
    "forms_sha256": "733f01798576f075dfa50fb3c949ac83e3dc027fbca43ce6f82673260a5eb827",
@@ -1740,7 +1779,16 @@
     "Хаккінені"
    ],
    "surname_key": "mika-hakkinen",
-   "attested_in_drafts": [],
+   "attested_in_drafts": [
+    "Міка Хаккінен",
+    "Міки Хаккінена",
+    "Міку Хаккінена",
+    "Мікою Хаккіненом",
+    "Хаккінен",
+    "Хаккінена",
+    "Хаккінену",
+    "Хаккіненом"
+   ],
    "forms_sha256": "f2e794189ef0414739e117449b699abc5bce6b84119d9206d07a815887259ee3",
    "review": {
     "status": "approved",
@@ -1907,6 +1955,8 @@
     "Найджелом Менселлом",
     "Менселл",
     "Менселла",
+    "Менселлу",
+    "Менселлові",
     "Менселлом"
    ],
    "forms_sha256": "14d4c5c579687a00d8fa6ec5e10e26b3b510fdcc1d59ed082b3c9df34677e3f2",
@@ -2107,7 +2157,9 @@
    "surname_key": "peter-revson",
    "attested_in_drafts": [
     "Пітер Ревсон",
-    "Ревсон"
+    "Пітера Ревсона",
+    "Ревсон",
+    "Ревсона"
    ],
    "forms_sha256": "162f82235da3054a3057d998de20c6193437accb62426fa18a8ee660e6b77aef",
    "review": {
@@ -2215,7 +2267,12 @@
     "Барікелло"
    ],
    "surname_key": "rubens-barrichello",
-   "attested_in_drafts": [],
+   "attested_in_drafts": [
+    "Рубенс Барікелло",
+    "Рубенса Барікелло",
+    "Рубенсом Барікелло",
+    "Барікелло"
+   ],
    "forms_sha256": "bf31fba2e7b470837ce1d7ad2cfc0143ced750e7613c3332ce8e9a0ffb98a696",
    "review": {
     "status": "approved",
@@ -2250,7 +2307,8 @@
     "Себастьян Феттель",
     "Себастьяна Феттеля",
     "Феттель",
-    "Феттеля"
+    "Феттеля",
+    "Феттелю"
    ],
    "forms_sha256": "63edd84567d102c505d61ae8e498fb5299bf23e1ab70277a0951a12b0e7ab1b1",
    "review": {

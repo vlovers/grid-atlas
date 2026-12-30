@@ -1,0 +1,286 @@
+{
+ "race_id": "2011-01",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "72f6b3d04bf88586": {
+   "en": "The winter's forecast was grim: people feared that rubber from Pirelli, Formula 1's new tyre supplier, would force six stops a race. Then a rookie drove the last 34 laps in Melbourne on one set of soft tyres.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 610,
+     "length": 70,
+     "sha256": "4200bf47f71f214bbc0dc078d5ba9f9ff4a85356eb1acfc506093d95de477a78"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 681,
+     "length": 212,
+     "sha256": "419ce824a33addf9f79ce75932ef5694e252235e6e07f540d3878d3ec591872c"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2011-australian-grand-prix/",
+     "offset": 2115,
+     "length": 122,
+     "sha256": "6e60f29b99bf19122ae661b8f9d2e054ad6ab8260e074cb65f6408b2db6e9b47"
+    }
+   ],
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "306369aace942ef0": {
+   "en": "Sergio Pérez stopped only once and crossed the line seventh. Both Saubers were then excluded because their rear wings broke the rules, and the points went with them.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 681,
+     "length": 212,
+     "sha256": "419ce824a33addf9f79ce75932ef5694e252235e6e07f540d3878d3ec591872c"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2011-australian-grand-prix/",
+     "offset": 10333,
+     "length": 96,
+     "sha256": "ae188427c6e20b9730403c8f7e4c4e445cbea9283db65d1cce5392fafdb147fe"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "human_review",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+      "offset": 681,
+      "length": 212,
+      "sha256": "419ce824a33addf9f79ce75932ef5694e252235e6e07f540d3878d3ec591872c"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2011-australian-grand-prix/",
+      "offset": 10333,
+      "length": 96,
+      "sha256": "ae188427c6e20b9730403c8f7e4c4e445cbea9283db65d1cce5392fafdb147fe"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "7bce0326deff73b6": {
+   "en": "The opening race, held first because Bahrain had been called off amid protests, was also the debut of DRS, a flap in the rear wing that a driver opens to cut drag and pass. Its effect was modest, and one reporter counted only three overtakes that used it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.aljazeera.com/sports/2011/2/21/bahrain-cancels-formula-one-race",
+     "offset": 314,
+     "length": 118,
+     "sha256": "3e03a1af9a42cc43a319272b3ecd9b56c57b6c7803affdb7ee9419f9e6bf7884"
+    },
+    {
+     "url": "https://www.topgear.com/car-news/motorsport/it’s-official-bahrain-gp-cancelled",
+     "offset": 1408,
+     "length": 93,
+     "sha256": "fe9ee3b5a2d95e613c724979382c35af30be9d57212dcfe59881d4c3d56ddc23"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 894,
+     "length": 139,
+     "sha256": "130aef36f5c19ba4db67dedc20fd21a6d3dfd98cffc04e96557e9f76e266edd6"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 1700,
+     "length": 173,
+     "sha256": "6fa1933d35d542ff75529a29913884f33845125b28b40994f309cadf32f667cf"
+    }
+   ],
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "5da380a99995ca12": {
+   "en": "The other abbreviation was KERS, which stores braking energy and gives it back as extra power. Red Bull did without it: after signs of possible trouble on Sebastian Vettel's car on Friday, the team switched it off, and Mark Webber never used it at all.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 1874,
+     "length": 85,
+     "sha256": "e0d496c8b8f8cc39336566de43a551909fb8c44ea5fbfb88e67e9f0bdf503430"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 2086,
+     "length": 122,
+     "sha256": "24563932922d449f8704e7ffba513b642b8d4b481ed33350a9928ff578ae007f"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 2209,
+     "length": 156,
+     "sha256": "14ec27d88690a8fbb7864b50b810eb89abb80de744e8a8d91451b8247d98209f"
+    }
+   ],
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "b74131ec31b38892": {
+   "en": "It hardly mattered. Vettel won his first race as world champion by 22 seconds, with Lewis Hamilton nursing a damaged floor behind him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 99,
+     "length": 93,
+     "sha256": "a11d67b845381b8c25553249f45748c8e9572f32eef3be8fb05094045d736750"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 193,
+     "length": 270,
+     "sha256": "ca935e88c1082d4c871b40146e8e91a3a1e0ba8d75a88d0051f7d226c25b5615"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 2366,
+     "length": 91,
+     "sha256": "1f631ad312dc863e69c109ac0c57e0a15b75aa24a53b3ddb9d3d629c9290a6ae"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 2817,
+     "length": 71,
+     "sha256": "9767ed5458039b5c0fd8b37638ba9614c8515d80e1c2d9de3a2c131df0b3dfc4"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  },
+  "5f79e709d1f87e43": {
+   "en": "Button had his own trouble with Felipe Massa: he got past by cutting a chicane and was sent through the pit lane as punishment, which he and McLaren felt had robbed them.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 5314,
+     "length": 300,
+     "sha256": "b8ad92736e68dabeae4e981b3e76f4c97f9a5018516006f64b018ccb1a93b922"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2011-australian-grand-prix/",
+     "offset": 9878,
+     "length": 115,
+     "sha256": "9838b0ba34734f3694560901972def018abba1d82c019bcb0ec84244850df0cc"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+      "offset": 5314,
+      "length": 300,
+      "sha256": "b8ad92736e68dabeae4e981b3e76f4c97f9a5018516006f64b018ccb1a93b922"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2011-australian-grand-prix/",
+      "offset": 9878,
+      "length": 115,
+      "sha256": "9838b0ba34734f3694560901972def018abba1d82c019bcb0ec84244850df0cc"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "6fb2a31561417438": {
+   "en": "In third came Vitaly Petrov, the first Russian ever to stand on a Formula 1 podium, in the Renault team that had lost Robert Kubica, who was badly hurt in a rally crash.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 4419,
+     "length": 258,
+     "sha256": "928a15a5614565c6170609009c0677292c2e867aa654df15ce86141e735d41e1"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2011-australian-grand-prix/",
+     "offset": 3332,
+     "length": 61,
+     "sha256": "8b4bc1b45c294176dcf75349d12dc08ad61f8c083343985981558c6f9dc3eeda"
+    },
+    {
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/boullier-recalls-horror-of-kubicas-2011-crash-we-thought-he-might-die",
+     "offset": 483,
+     "length": 242,
+     "sha256": "50afd6f9232bcd90d64778f1ed24edc908c06ea2d95dc2163792a837f5f9e844"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+      "offset": 4419,
+      "length": 258,
+      "sha256": "928a15a5614565c6170609009c0677292c2e867aa654df15ce86141e735d41e1"
+     },
+     {
+      "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/boullier-recalls-horror-of-kubicas-2011-crash-we-thought-he-might-die",
+      "offset": 483,
+      "length": 242,
+      "sha256": "50afd6f9232bcd90d64778f1ed24edc908c06ea2d95dc2163792a837f5f9e844"
+     },
+     {
+      "url": "https://www.topgear.com/car-news/motorsport/robert-kubica’s-rally-crash-kubica-i’ll-be-back-f1-year-2011",
+      "offset": 0,
+      "length": 460,
+      "sha256": "cfb8a4aba99634ddc94fdf875af0736368e68a849fe2b4712255a20c299942fa"
+     }
+    ],
+    "checker": "race-sensitive-45",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "da13eda4ca5e1014": {
+   "en": "Webber, at home, was fifth, as he had been in Australia with Minardi and with Williams before.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 4838,
+     "length": 212,
+     "sha256": "0a07b5a6271e09fe3ab1744e69f0a73c7e0b0103d8bdf22e1e21f3b652452ff9"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 5051,
+     "length": 58,
+     "sha256": "6259d1ddc694193597455cd03573571181344bb8ff14b0a3a879b2d5716470cf"
+    },
+    {
+     "url": "https://www.grandprix.com/races/australian-gp-2011.html",
+     "offset": 5110,
+     "length": 67,
+     "sha256": "ea4717c6acfc07751ee7134419c148b432e0173508a249b65d811d0bc7140227"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-55",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

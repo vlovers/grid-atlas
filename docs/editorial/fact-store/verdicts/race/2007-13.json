@@ -1,0 +1,149 @@
+{
+ "race_id": "2007-13",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "46d5e63c3e1cad28": {
+   "en": "Immediately before qualifying at Monza, Italian legal authorities turned up at McLaren's motorhome to tell certain members of the team that they were under investigation, Motor Sport wrote.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+     "offset": 3629,
+     "length": 660,
+     "sha256": "4614eda2057aa96b9ee4d272995a44e977ec2b27273888e766165b6d887af39d"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, written in November 2007 and named in the sentence",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+      "offset": 3629,
+      "length": 660,
+      "sha256": "4614eda2057aa96b9ee4d272995a44e977ec2b27273888e766165b6d887af39d"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "7d553d3c0c67fb7c": {
+   "en": "The magazine mentioned the visit in its account of the season's espionage affair, which had become public in July with a suspicion that confidential Ferrari material had reached a McLaren employee.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+     "offset": 3629,
+     "length": 660,
+     "sha256": "4614eda2057aa96b9ee4d272995a44e977ec2b27273888e766165b6d887af39d"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "Motor Sport, written in November 2007",
+    "evidence": [
+     {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2007/34/clause-concern/",
+      "offset": 3629,
+      "length": 660,
+      "sha256": "4614eda2057aa96b9ee4d272995a44e977ec2b27273888e766165b6d887af39d"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "5dfdad7bbe3b0176": {
+   "en": "McLaren said it suspected the action was meant to disrupt its race and Thursday's hearing in Paris; the prosecutors in Modena denied it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://italymagazine.com/featured-story/f1-prosecutors-deny-disruptive-intent-monza",
+     "offset": 166,
+     "length": 157,
+     "sha256": "cf5ba16f741e9ef364fabc04d1f3d172994e7edc3c1c1c6c5e4c662687730fe4"
+    },
+    {
+     "url": "https://italymagazine.com/featured-story/f1-prosecutors-deny-disruptive-intent-monza",
+     "offset": 546,
+     "length": 217,
+     "sha256": "4b9af13d12fefad1548bed47ccd2941076789d420296ce2615a2b0e3e1aff844"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "report written at the time with McLaren's statement and the Modena prosecutors' denial",
+    "evidence": [
+     {
+      "url": "https://italymagazine.com/featured-story/f1-prosecutors-deny-disruptive-intent-monza",
+      "offset": 166,
+      "length": 157,
+      "sha256": "cf5ba16f741e9ef364fabc04d1f3d172994e7edc3c1c1c6c5e4c662687730fe4"
+     },
+     {
+      "url": "https://italymagazine.com/featured-story/f1-prosecutors-deny-disruptive-intent-monza",
+      "offset": 546,
+      "length": 217,
+      "sha256": "4b9af13d12fefad1548bed47ccd2941076789d420296ce2615a2b0e3e1aff844"
+     }
+    ],
+    "checker": "race-sensitive-41",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "3af757279763d2aa": {
+   "en": "On the track the team looked untroubled: Fernando Alonso won from pole, Lewis Hamilton was second, and Ferrari was beaten on home ground.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2007-italian-grand-prix/",
+     "offset": 1996,
+     "length": 127,
+     "sha256": "bfc7f51b14b34001bfcf52681d5911ac06f27f9cda0d7ae7e989551afbe56f25"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2007-italian-grand-prix/",
+     "offset": 10576,
+     "length": 58,
+     "sha256": "3ace6453b75ca7741ac8e322d17c86a34d39867272214b9550cc66f6c0d3f800"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  },
+  "97d4a666f8e7eb29": {
+   "en": "Alonso called it \"the perfect weekend for me\".",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2007.html",
+     "offset": 3773,
+     "length": 37,
+     "sha256": "a648b14ac4a82ba58bd1de7d8536e348b3fab157f3585bfc7c8c7a526aa8c714"
+    },
+    {
+     "url": "https://www.grandprix.com/races/italian-gp-2007.html",
+     "offset": 3811,
+     "length": 46,
+     "sha256": "6148e2a0bccc800d6208c6c104e20465a73ab8941e5e8912a3815ab4125a59ff"
+    }
+   ],
+   "checker": "race-checker-51",
+   "checked_on": "2026-12-27"
+  }
+ }
+}

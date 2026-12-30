@@ -1,0 +1,663 @@
+{
+ "race_id": "2020-08",
+ "note": "AI checker, separate from the writer. Not a human review.",
+ "verdicts": {
+  "5bf43b0a50fc2ddc": {
+   "en": "The pit lane at Monza was closed when Lewis Hamilton drove into it, leading the Italian Grand Prix.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 739,
+     "length": 288,
+     "sha256": "2fab1d51ca29406726f2e1fd8f5b5c1eedebeb6275c6ad1884a89a285e9ee225"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 9572,
+     "length": 74,
+     "sha256": "8c3ab58ec7fb12a9ce9e911d1f213ab220bbe5fec67ffb09bfc7c8495d48630f"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+      "offset": 739,
+      "length": 288,
+      "sha256": "2fab1d51ca29406726f2e1fd8f5b5c1eedebeb6275c6ad1884a89a285e9ee225"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+      "offset": 9572,
+      "length": 74,
+      "sha256": "8c3ab58ec7fb12a9ce9e911d1f213ab220bbe5fec67ffb09bfc7c8495d48630f"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "ba3cdc5bfb0c538d": {
+   "en": "The race had looked a Mercedes walkover, but that one wrong turn opened it up to drivers who had no reason to expect a chance, and Pierre Gasly of AlphaTauri was the one who took it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 9148,
+     "length": 292,
+     "sha256": "25a1d73024f559c550ebd03c3e5d0265662db2355c8086b838b6756db52ec28f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 2111,
+     "length": 152,
+     "sha256": "76111d74cd8ccb92b00dfb9d6d7e364f1cf87d040bee210cb0f4acf817cf7648"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "caeff6fa6340ce4e": {
+   "en": "Hamilton had come to Italy with a 47-point lead in the championship and had taken pole, with team-mate Valtteri Bottas beside him.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 3272,
+     "length": 84,
+     "sha256": "85733fc0b720355c4da77780fd76cee6c682efde4badcbdbf486701768d0fd23"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "26aafab5f9f5d58d": {
+   "en": "Gasly started tenth.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "6cd1bfec69382699": {
+   "en": "His previous 18 months had been rough: Red Bull had moved him out of its senior team, and his friend Anthoine Hubert, a Formula 2 driver, had died in a crash at Spa a year before.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/feature/950495/1/10-moments-defined-2020-f1-season-part-1",
+     "offset": 3753,
+     "length": 274,
+     "sha256": "254995225e31e920ddec1409aa82de1eb93728de97ceaf585a0553f3d35866a0"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "two_independent",
+    "evidence": [
+     {
+      "url": "https://www.crash.net/f1/feature/950495/1/10-moments-defined-2020-f1-season-part-1",
+      "offset": 3753,
+      "length": 274,
+      "sha256": "254995225e31e920ddec1409aa82de1eb93728de97ceaf585a0553f3d35866a0"
+     },
+     {
+      "url": "https://www.rte.ie/sport/motorsport/2020/0207/1113890-anthoine-hubert-fia-report",
+      "offset": 0,
+      "length": 460,
+      "sha256": "2c9803f7c2cd07e61aa60691cade177b81fd70a4549854a0b4b532c898553e5a"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "7b3186392f0403c2": {
+   "en": "AlphaTauri called him in on lap 19, which at that moment was an ordinary stop.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "9d4c621117127483": {
+   "en": "Very soon afterwards Kevin Magnussen's Haas came to a halt near the pit entry, the safety car came out and the pit lane was shut so that the car could be recovered.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 9572,
+     "length": 74,
+     "sha256": "8c3ab58ec7fb12a9ce9e911d1f213ab220bbe5fec67ffb09bfc7c8495d48630f"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 9647,
+     "length": 135,
+     "sha256": "ef8a6d0e232e1a9304705c9e52aec1bdf5ec5c2de600e91ab52e7f1656d405c6"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "f63a482b4fb3c294": {
+   "en": "Gasly had already made his stop; the other leaders had to wait.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 9647,
+     "length": 135,
+     "sha256": "ef8a6d0e232e1a9304705c9e52aec1bdf5ec5c2de600e91ab52e7f1656d405c6"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 1096,
+     "length": 312,
+     "sha256": "f0c585f952f400b893f617929be3b35c5a5a3a634718e2e311ece34702799c45"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "note": "corrected by the checker",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "3adac362dd7d8e29": {
+   "en": "Hamilton came in all the same, and so did Antonio Giovinazzi of Alfa Romeo.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 9783,
+     "length": 104,
+     "sha256": "98236af68420f7ccc9e6f0ada710c240814ef5d74089e4519f55c8d32ce95971"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 739,
+     "length": 288,
+     "sha256": "2fab1d51ca29406726f2e1fd8f5b5c1eedebeb6275c6ad1884a89a285e9ee225"
+    }
+   ],
+   "note": "corrected by the checker; human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+      "offset": 739,
+      "length": 288,
+      "sha256": "2fab1d51ca29406726f2e1fd8f5b5c1eedebeb6275c6ad1884a89a285e9ee225"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+      "offset": 9783,
+      "length": 104,
+      "sha256": "98236af68420f7ccc9e6f0ada710c240814ef5d74089e4519f55c8d32ce95971"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "466c90d535eee29e": {
+   "en": "Each was given a ten-second stop-and-go penalty, which means standing in the pit box while the clock runs, with no work allowed on the car.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 9783,
+     "length": 104,
+     "sha256": "98236af68420f7ccc9e6f0ada710c240814ef5d74089e4519f55c8d32ce95971"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 297,
+     "length": 325,
+     "sha256": "f2ccf11e3c426b1306c8ebf4c3e30594a0f59f9393974f38e50076e08b18824c"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+      "offset": 297,
+      "length": 325,
+      "sha256": "f2ccf11e3c426b1306c8ebf4c3e30594a0f59f9393974f38e50076e08b18824c"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+      "offset": 629,
+      "length": 518,
+      "sha256": "ad6ca5755962250c35a00c69cea19468ae1b8e981bdfdfc31d5fcd3f868818c8"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+      "offset": 9783,
+      "length": 104,
+      "sha256": "98236af68420f7ccc9e6f0ada710c240814ef5d74089e4519f55c8d32ce95971"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "03ff5d3ab76516d8": {
+   "en": "The order was shuffled again when Charles Leclerc crashed heavily at the Parabolica, the long final corner.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 9973,
+     "length": 51,
+     "sha256": "17c5e18d0d54015d9004d06ef5d0bc883bb4076aca710d8df999997c3cb2a41e"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 739,
+     "length": 288,
+     "sha256": "2fab1d51ca29406726f2e1fd8f5b5c1eedebeb6275c6ad1884a89a285e9ee225"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "crash without injury or blame",
+    "evidence": [
+     {
+      "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+      "offset": 9973,
+      "length": 51,
+      "sha256": "17c5e18d0d54015d9004d06ef5d0bc883bb4076aca710d8df999997c3cb2a41e"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+      "offset": 739,
+      "length": 288,
+      "sha256": "2fab1d51ca29406726f2e1fd8f5b5c1eedebeb6275c6ad1884a89a285e9ee225"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "6587e502add42737": {
+   "en": "Under a red flag tyres may be changed in the pit lane, so Lance Stroll, who had not yet stopped, in effect got his pit stop for nothing.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 6327,
+     "length": 446,
+     "sha256": "a1555d7e4b6036fba5724cefae34ea96e9ad16e161cd7af51e1e0a93a130164a"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "a49f147c545519a3": {
+   "en": "When the field set off again on lap 28, Hamilton led from Stroll, Gasly and Räikkönen.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 6829,
+     "length": 366,
+     "sha256": "8131e41be53da3a2a51b64e51780f8aa23c6e96cda035f89d7050eff17862a83"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "c911a54e2457534c": {
+   "en": "But Hamilton still had to serve his penalty within three laps, a loss put at about 30 seconds at Monza, and Stroll lost ground.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 6327,
+     "length": 446,
+     "sha256": "a1555d7e4b6036fba5724cefae34ea96e9ad16e161cd7af51e1e0a93a130164a"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 6829,
+     "length": 366,
+     "sha256": "8131e41be53da3a2a51b64e51780f8aa23c6e96cda035f89d7050eff17862a83"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 10155,
+     "length": 116,
+     "sha256": "3193a3a3096733af8633a3fe7c0506ef2617f8a1806d8921f114888bde76b3c0"
+    }
+   ],
+   "note": "human_review",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "authoritative_primary",
+    "why": "formula1.com report written at the time",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+      "offset": 6327,
+      "length": 446,
+      "sha256": "a1555d7e4b6036fba5724cefae34ea96e9ad16e161cd7af51e1e0a93a130164a"
+     },
+     {
+      "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+      "offset": 6829,
+      "length": 366,
+      "sha256": "8131e41be53da3a2a51b64e51780f8aa23c6e96cda035f89d7050eff17862a83"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+      "offset": 10155,
+      "length": 116,
+      "sha256": "3193a3a3096733af8633a3fe7c0506ef2617f8a1806d8921f114888bde76b3c0"
+     }
+    ],
+    "checker": "race-sensitive-54",
+    "checked_on": "2026-12-27"
+   }
+  },
+  "b8650a55b0b4173f": {
+   "en": "Once Hamilton had peeled off, Gasly was in front.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 10272,
+     "length": 97,
+     "sha256": "3b8b913259b81e037d75c3d6772f7eef66bcc4efe91a4f63019b7b4a1a4b296b"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "2666f2b599d8ec47": {
+   "en": "Holding the lead was another matter, with almost half the distance left to defend it and Carlos Sainz's McLaren working its way into second.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 10370,
+     "length": 62,
+     "sha256": "c70af7eabada9981e671910a2bc6908b4496cf14f639fae080f38ac2c7a4affb"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 739,
+     "length": 288,
+     "sha256": "2fab1d51ca29406726f2e1fd8f5b5c1eedebeb6275c6ad1884a89a285e9ee225"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "490d758841431bae": {
+   "en": "With 10 laps to go the gap was nearly three seconds, and Sainz kept eating into it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 8337,
+     "length": 312,
+     "sha256": "4a6ffaedc5e39abd127f59b19da8a63b00ded1e864289fdc97632e6b1c752cdf"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 10370,
+     "length": 62,
+     "sha256": "c70af7eabada9981e671910a2bc6908b4496cf14f639fae080f38ac2c7a4affb"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "b6354f61b350b9b1": {
+   "en": "By the final lap the McLaren was close enough to threaten, but Gasly placed the AlphaTauri carefully and never gave it a way through.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 10433,
+     "length": 114,
+     "sha256": "b336e2d33aeed62ea0247791f7aa7269bc8a66138a67518e1b239c7c47841df4"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 10548,
+     "length": 84,
+     "sha256": "ab484229c157c7c4bff3420d0d502f39fcc3aa6fa86285a1c8ac1add5c8241cd"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "db1d4c4d0e8d6e46": {
+   "en": "Gasly won by four tenths of a second.",
+   "verdict": "supported",
+   "evidence": [],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "0c0d4bbb9f2a9589": {
+   "en": "It was the first victory of his Formula 1 career and the first for a French driver since Olivier Panis in 1996.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 10892,
+     "length": 76,
+     "sha256": "cb7401f8caa7da2ac9f37420b6383b51f8888ab1ce95f740e1c3e0d21fe3f136"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 8987,
+     "length": 160,
+     "sha256": "52964c85ae97d092513d813b27ec955840e6dd21dbb329134fb4fe0041a5b8ee"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "f0d7c5746af513d0": {
+   "en": "For the Italian team it was a second win, both at its home race: the first had come in 2008, when it was called Toro Rosso and Sebastian Vettel drove for it.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/feature/950495/1/10-moments-defined-2020-f1-season-part-1",
+     "offset": 4514,
+     "length": 196,
+     "sha256": "cd5ba103a71d3444cb900b9aaa223742f958635c51d3d35563eb0d014614983b"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 8987,
+     "length": 160,
+     "sha256": "52964c85ae97d092513d813b27ec955840e6dd21dbb329134fb4fe0041a5b8ee"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "7c06d585a02428c5": {
+   "en": "\"This team have done so much for me,\" Gasly said, recalling that it had given him his first chance in Formula 1, his first podium and now his first win.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 11481,
+     "length": 144,
+     "sha256": "47d72a9d1b8d66235e0a4b1d196f21748e7d97e0cbc12ee88787998323eee56a"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "0ed085f99440a0fe": {
+   "en": "Afterwards Gasly stayed by himself on the highest step of the rostrum, taking it in.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.crash.net/f1/feature/950495/1/10-moments-defined-2020-f1-season-part-1",
+     "offset": 4028,
+     "length": 205,
+     "sha256": "4477baf52f7e8279b07e0f208eaa30720f80646b166535c065c9883140257234"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 10633,
+     "length": 445,
+     "sha256": "b80ea4415248ca6d61631554dc757727b36cdb3458503fe0b24e61bea1bd33bc"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "28bc58a7730efa2b": {
+   "en": "Sainz's second place was the best result of his career so far, and Stroll was third.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 10633,
+     "length": 445,
+     "sha256": "b80ea4415248ca6d61631554dc757727b36cdb3458503fe0b24e61bea1bd33bc"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 297,
+     "length": 325,
+     "sha256": "f2ccf11e3c426b1306c8ebf4c3e30594a0f59f9393974f38e50076e08b18824c"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "b6d0ab641d5055b6": {
+   "en": "Behind them the afternoon stayed untidy: both Mercedes had cooling trouble, and Alexander Albon, whose Red Bull had suffered heavy floor damage early on, finished 15th.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 8337,
+     "length": 312,
+     "sha256": "4a6ffaedc5e39abd127f59b19da8a63b00ded1e864289fdc97632e6b1c752cdf"
+    },
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 10088,
+     "length": 329,
+     "sha256": "a0051987a0d656c388dca3201ca7e06c6904f1e9cf2c7a385cce65c5c6f980c3"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "55b571ae1de9f25a": {
+   "en": "Hamilton climbed back to seventh and took the point for the fastest lap, while Max Verstappen retired with a technical failure.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 10710,
+     "length": 136,
+     "sha256": "589f657bda1bba6be992d4e2a72b7a87274e06b200dae8b4427de752f23a742e"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 10847,
+     "length": 44,
+     "sha256": "8cf9ba17e15e744805260a8104e28bcd0f31c40dd7a193b0dd8799ee6fb96c92"
+    }
+   ],
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "1ec39b89d5b87846": {
+   "en": "So even the day he lost cost Hamilton little at the top of the standings: the nearest man, now Bottas, was still 47 points behind.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 10969,
+     "length": 184,
+     "sha256": "4a3b0927c31753a87d3ed2512d17fa311b0d418e947a42a47924d413371450ef"
+    }
+   ],
+   "f1db": "pinned archive row",
+   "checker": "race-checker-64",
+   "checked_on": "2026-12-27"
+  },
+  "f4eb59faf447c32e": {
+   "en": "The race stopped for 25 minutes while the barriers were repaired.",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+     "offset": 739,
+     "length": 288,
+     "sha256": "2fab1d51ca29406726f2e1fd8f5b5c1eedebeb6275c6ad1884a89a285e9ee225"
+    },
+    {
+     "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+     "offset": 10025,
+     "length": 94,
+     "sha256": "77663ce03b5d4fc9b620f14a8ea3a2ce7e3a9a0fd889f2d7945a8705c050156a"
+    }
+   ],
+   "note": "corrected in the sensitive check",
+   "checker": "race-sensitive-54",
+   "checked_on": "2026-12-27",
+   "sensitive": {
+    "status": "AI_VERIFIED",
+    "basis": "not_sensitive",
+    "why": "a stoppage for barrier repairs, no injury or blame stated",
+    "evidence": [
+     {
+      "url": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+      "offset": 739,
+      "length": 288,
+      "sha256": "2fab1d51ca29406726f2e1fd8f5b5c1eedebeb6275c6ad1884a89a285e9ee225"
+     },
+     {
+      "url": "https://www.formulaonehistory.com/2020-italian-grand-prix/",
+      "offset": 10025,
+      "length": 94,
+      "sha256": "77663ce03b5d4fc9b620f14a8ea3a2ce7e3a9a0fd889f2d7945a8705c050156a"
+     }
+    ],
+    "checker": "race-confirm-25",
+    "checked_on": "2026-12-27"
+   }
+  }
+ }
+}
